@@ -1,0 +1,490 @@
+{
+ "slug": "tiny-to-titan",
+ "name": "Tiny to Titan: 3D Animal Evolution io Game",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "action",
+ "platform": "Phone and computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://playgama.com/export/game/tiny-to-titan?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/tiny-to-titan-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/tiny-to-titan-240.webp",
+  "120": "/assets/icons/v2/tiny-to-titan-120.webp"
+ },
+ "lede": {
+  "ar": "Tiny to Titan لعبة تطوّر حيواني ثلاثية الأبعاد: تبدأ دودة في مرج مشمس، وتأكل وتقاتل فتتحوّل إلى كاتربيلر وجرادة وضفدع وسلحفاة وثعلب وذئب وأسد وفيل وديناصور، حتى تنتهي تنينًا يطلق شعاع ليزر.",
+  "en": "Tiny to Titan is a three-dimensional evolution game: you begin as a worm on a sunny meadow and eat and fight your way through caterpillar, grasshopper, frog, turtle, fox, wolf, lion, elephant and dinosaur, ending as a dragon that fires a laser beam.",
+  "fr": "Tiny to Titan est un jeu d'evolution en trois dimensions : on commence ver de terre dans une prairie ensoleille et, a force de manger et de combattre, on traverse chenille, sauterelle, grenouille, tortue, renard, loup, lion, elephant et dinosaure, pour finir en dragon qui tire un rayon laser."
+ },
+ "controls": {
+  "ar": [
+   "على الحاسوب: WASD أو الأسهم للحركة، وQ وE أو سحب يمين الشاشة لتدوير الكاميرا، وSpace للهجوم (للتنين: استمرار الضغط لشعاع الليزر)، وEsc للإيقاف",
+   "على الهاتف: سحب يسار الشاشة للحركة، وسحب اليمين لتدوير الكاميرا، وزر الهجوم للنقر (وللتنين: الضغط المستمر لشعاع الليزر)",
+   "قائمة الناشر، ولم نتطوّر من دودة إلى شيء"
+  ],
+  "en": [
+   "On a computer: WASD or the arrows to move, Q and E or a drag on the right of the screen to turn the camera, Space to attack (as a dragon, hold it for the laser), Esc to pause",
+   "On a phone: drag the left of the screen to move, the right to turn the camera, and a button to attack (as a dragon, hold it for the laser)",
+   "Publisher's list; we have not evolved from a worm into anything"
+  ],
+  "fr": [
+   "Sur ordinateur : WASD ou les fleches pour se deplacer, Q et E ou un glissement a droite de l'ecran pour tourner la camera, Espace pour attaquer (en dragon, maintenir pour le laser), Echap pour la pause",
+   "Sur telephone : glisser a gauche de l'ecran pour se deplacer, a droite pour tourner la camera, et un bouton pour attaquer (en dragon, maintenir pour le laser)",
+   "Liste de l'editeur ; nous n'avons evolue du ver vers quoi que ce soit"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Tiny to Titan: من دودة إلى تنين",
+   "description": "لعبة تطوّر حيواني ثلاثية الأبعاد: ابدأ دودة، وكُل وقاتل فتتحوّل عبر خمسة عشر حيوانًا حتى التنين الذي يطلق شعاع ليزر، في خمسة أقاليم."
+  },
+  "en": {
+   "title": "Tiny to Titan: from worm to dragon",
+   "description": "A 3D evolution game: start as a worm, eat and fight your way through fifteen animals up to a laser-firing dragon, across five regions."
+  },
+  "fr": {
+   "title": "Tiny to Titan : du ver au dragon",
+   "description": "Jeu d'evolution 3D : commencez ver, mangez et combattez a travers quinze animaux jusqu'au dragon au laser, dans cinq regions."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Tiny to Titan",
+    "p": [
+     "لعبة تطوّر ثلاثية الأبعاد تبدأ فيها دودة في مستوى أول، وتنتهي بك تنينًا في المستوى 999.",
+     "تصنّفها بيانات المتجر ضمن الأكشن والمغامرة والمحاكاة وألعاب io، ومطوّرها Hekthor."
+    ]
+   },
+   {
+    "h2": "سلسلة التطوّر",
+    "p": [
+     "قائمة الناشر تعدّ خمسة عشر حيوانًا: كاتربيلر وجرادة وضفدع وسلحفاة وثعلب وذئب وخنزير بري وأسد ووحيد قرن وفيل وترايسيراتوبس وتي ريكس، ثم تنين.",
+     "وكل تطوّر لا يغيّر الشكل فقط: يغيّر ما تستطيع أن تأكله ومن يستطيع أن يأكلك."
+    ]
+   },
+   {
+    "h2": "الخبرة والتطوّر",
+    "p": [
+     "التطوّر يأتي من الأكل ومن هزيمة الحيوانات: كلاهما يعطي خبرة، والخبرة هي التي تنقلك إلى الحيوان التالي.",
+     "فاللعبة تدفعك إلى مخاطرة محسوبة: أكل ما هو أصغر آمن، وهزيمة ما يقاوم تعطي خبرة أكثر."
+    ]
+   },
+   {
+    "h2": "الدائرة الحمراء",
+    "p": [
+     "حين يقاتلك حيوان تظهر دائرة حمراء على الأرض تمتلئ تدريجيًا، وعليك أن تخرج منها قبل أن تكتمل لتفادي الضرر.",
+     "وهذا هو التحكم الدفاعي الوحيد في اللعبة، وهو تحكم بالحركة لا بزر: من يقف مكانه يأخذ الضربة."
+    ]
+   },
+   {
+    "h2": "الأقاليم الخمسة",
+    "p": [
+     "كل إقليم يُفتح حين تصير قويًّا بما يكفي: تعبر الممرّ الصخري إلى ضفّة البحيرة، ثم الغابة، ثم السافانا، ثم الوادي المفقود بأرضه البركانية وديناصوراته.",
+     "فالتقدّم هنا جغرافي أيضًا: الحيوان الذي لا يصلح لإقليم يمنعك من عبوره، والقوة هي الجواز."
+    ]
+   },
+   {
+    "h2": "الحمم",
+    "p": [
+     "الحمم تحرق كل شيء إلا التنين، بحسب قائمة الناشر.",
+     "وهذا يعني أن الوادي البركاني إقليم مغلق على من دون التنين: من يصل مبكرًا يجد أرضًا لا يستطيع أن يقف عليها."
+    ]
+   },
+   {
+    "h2": "حيوانات بلا أسماء",
+    "p": [
+     "الوصف يذكر أن حيوانات أخرى بأسماء لاعبين تجول الخريطة وتصطاد وتتطوّر مثلك.",
+     "أي أن ما يقابلك ليس وحوشًا مولّدة بترتيب ثابت، بل لاعبون آخرون في مراحل مختلفة من السلسلة نفسها."
+    ]
+   },
+   {
+    "h2": "التحكم على الحاسوب",
+    "p": [
+     "الحركة بـWASD أو الأسهم، وتدوير الكاميرا بـQ وE أو بسحب يمين الشاشة، والهجوم بـSpace، والإيقاف بـEsc.",
+     "والتنين يختلف: تستمر في الضغط على Space ليشعّ الليزر، أي أن الهجوم يصير فعلًا مستمرًّا لا نقرة."
+    ]
+   },
+   {
+    "h2": "التحكم على الهاتف",
+    "p": [
+     "على الهاتف تنقسم الشاشة نصفين: سحب اليسار للحركة، وسحب اليمين لتدوير الكاميرا، وزر للهجوم.",
+     "والزر يتحوّل إلى ضغط مستمر عند التنين، فما يفعله Space على الحاسوب يفعله الإبهام على الشاشة."
+    ]
+   },
+   {
+    "h2": "الحفظ",
+    "p": [
+     "الوصف يذكر أن التقدّم يُحفظ تلقائيًا.",
+     "وهذا مهم في لعبة تطوّر: العودة بعد يوم لتجد نفسك دودة من جديد تُلغي كل ما بنيته، والحفظ التلقائي هو ما يجعل السلسلة تُكمل."
+    ]
+   },
+   {
+    "h2": "الهاتف والاتجاه",
+    "p": [
+     "حقل الهاتف يذكر أندرويد وآي أو إس والحاسوب، وحقل الاتجاه يقول عمودي.",
+     "والشاشة الطولية تناسب السحب المزدوج: نصف للحركة ونصف للكاميرا، ويبقى زر الهجوم في متناول الإبهام."
+    ]
+   },
+   {
+    "h2": "اللغة",
+    "p": [
+     "ثلاث لغات يعلنها الناشر، الإنجليزية والروسية والتركية، ولا عربية بينها.",
+     "والنصوص في اللعبة قليلة: أسماء حيوانات وأرقام مستويات، فالفهم لا يتوقّف على قراءة طويلة."
+    ]
+   },
+   {
+    "h2": "لماذا اللعبة تُقاس بالسلسلة",
+    "p": [
+     "في ألعاب الجولة الواحدة تبدأ كل مرة من الصفر، وهنا يبقى الحيوان الذي وصلت إليه.",
+     "ومعنى ذلك أن كل ما تأكله اليوم يعمل لك غدًا: الدودة التي تحوّلت إلى ضفدع لا تعود دودة، والخبرة لا تُصفَّر.",
+     "ولهذا فإن أسوأ ما يمكن أن يحدث ليس الموت، بل أن تموت قبل أن تتطوّر فتحمل نفسك البداية من جديد."
+    ]
+   },
+   {
+    "h2": "نصائح للبداية",
+    "p": [
+     "في مرحلة الدودة لا تقاتل: كُل ما هو أصغر وابتعد عن كل ما يتحرك نحوك.",
+     "راقب الدائرة الحمراء لا الحيوان: هي التي تخبرك متى ستأتي الضربة.",
+     "ولا تدخل إقليمًا جديدًا قبل أن تتطوّر مرتين على الأقل، فالأقاليم مفاتيحها القوة لا الشجاعة."
+    ]
+   },
+   {
+    "h2": "الخلاصة",
+    "p": [
+     "خمسة عشر حيوانًا من الدودة إلى التنين: الخبرة من الأكل والقتال، والأقاليم تُفتح بالقوة، والحمم لا يعبرها إلا التنين.",
+     "والتقدّم محفوظ، فالسلسلة تُكمل ولا تعود إلى البداية.",
+     "والدائرة الحمراء على الأرض هي التحذير الوحيد قبل الضربة، فمن ينظر إليها ينجو."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يحب ألعاب النمو والتطوّر التي تُقاس بالسلسلة لا بالجولة، ومن يريد لعبًا حرًّا بلا مراحل مصمّمة.",
+     "ولا تناسب من يريد قصة أو مهامًا مرتّبة أو تحكمًا في فريق."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Tiny to Titan is",
+    "p": [
+     "A three-dimensional evolution game that starts you as a worm at level one and ends with you as a dragon at level 999.",
+     "The store data files it under action, adventure, simulation and io games, and names Hekthor as the developer."
+    ]
+   },
+   {
+    "h2": "The chain of evolution",
+    "p": [
+     "The publisher counts fifteen animals: caterpillar, grasshopper, frog, turtle, fox, wolf, boar, lion, rhino, elephant, triceratops and T-rex, and then the dragon.",
+     "Each step changes more than the shape. It changes what you can eat and who can eat you."
+    ]
+   },
+   {
+    "h2": "Experience and evolving",
+    "p": [
+     "Evolution comes from eating and from beating animals: both give experience, and experience is what carries you to the next animal.",
+     "So the game pushes you toward a measured risk."
+    ]
+   },
+   {
+    "h2": "The red circle",
+    "p": [
+     "When an animal attacks you, a red circle appears on the ground and fills gradually, and you have to leave it before it completes to avoid the damage.",
+     "That is the only defensive control in the game, and it is a control of movement rather than a button: stand still and you take the blow."
+    ]
+   },
+   {
+    "h2": "The five regions",
+    "p": [
+     "Each region opens once you are strong enough: you cross the rocky pass to the lakeshore, then the forest, then the savanna, then the lost valley with its volcanic ground and its dinosaurs.",
+     "Progress is therefore geographic too."
+    ]
+   },
+   {
+    "h2": "The lava",
+    "p": [
+     "Lava burns everything except the dragon, according to the publisher's list.",
+     "That closes the volcanic valley to anyone without a dragon: arrive early and you find ground you cannot stand on."
+    ]
+   },
+   {
+    "h2": "Animals without names",
+    "p": [
+     "The description says other animals carrying player names roam the map, hunting and evolving as you do.",
+     "What you meet is therefore not a set of creatures generated in a fixed order, but other players at different points of the same chain."
+    ]
+   },
+   {
+    "h2": "Controls on a computer",
+    "p": [
+     "Movement is on WASD or the arrows, the camera turns with Q and E or a drag on the right of the screen, attack is Space and pause is Esc.",
+     "The dragon differs: you hold Space and the laser keeps firing, which turns the attack into a continuous act rather than a click."
+    ]
+   },
+   {
+    "h2": "Controls on a phone",
+    "p": [
+     "On a phone the screen splits in two: drag the left half to move, the right half to turn the camera, and use a button to attack.",
+     "That button becomes a hold when you are a dragon, so what Space does on a computer the thumb does on the screen."
+    ]
+   },
+   {
+    "h2": "Saving",
+    "p": [
+     "The description says progress saves automatically.",
+     "That matters in an evolution game."
+    ]
+   },
+   {
+    "h2": "Phone and orientation",
+    "p": [
+     "The phone field names Android, iOS and desktop, and the orientation field says upright.",
+     "An upright screen suits the two-part drag: half for moving, half for the camera, with the attack button still under the thumb."
+    ]
+   },
+   {
+    "h2": "Languages",
+    "p": [
+     "The publisher declares three, English, Russian and Turkish, with no Arabic among them.",
+     "There is little text in the game, animal names and level numbers, so understanding does not wait on long reading."
+    ]
+   },
+   {
+    "h2": "Why the chain is what matters",
+    "p": [
+     "In single-run games you start from zero every time. Here the animal you reached stays with you.",
+     "Everything you eat today works for you tomorrow: a worm that became a frog does not turn back, and experience is not reset.",
+     "The worst that can happen is therefore not dying, but dying before you evolve and carrying yourself back to the beginning."
+    ]
+   },
+   {
+    "h2": "Tips for the start",
+    "p": [
+     "At the worm stage do not fight.",
+     "Watch the red circle rather than the animal, because the circle is what tells you when the hit lands.",
+     "Do not enter a new region before evolving at least twice, since regions are opened by strength and not by nerve."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who likes growth games measured by the chain rather than the run, and who wants free play with no designed levels.",
+     "It does not suit a player after a story, ordered missions or control over a team."
+    ]
+   },
+   {
+    "h2": "The short version",
+    "p": [
+     "A worm becomes a dragon across fifteen stages, and experience comes from two places only: what you swallow and what you beat.",
+     "The red circle on the ground is the whole defence, and the lava valley stays shut until the last animal in the chain is yours."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Tiny to Titan",
+    "p": [
+     "Un jeu d'evolution en trois dimensions qui vous fait commencer ver au niveau un et finir dragon au niveau 999.",
+     "Les donnees du magasin le classent en action, aventure, simulation et jeux io, et nomment Hekthor comme developpeur."
+    ]
+   },
+   {
+    "h2": "La chaine d'evolution",
+    "p": [
+     "L'editeur compte quinze animaux : chenille, sauterelle, grenouille, tortue, renard, loup, sanglier, lion, rhinoceros, elephant, triceratops et T-rex, puis le dragon.",
+     "Chaque etape change plus que l'apparence. Elle change ce qu'on peut manger et qui peut vous manger."
+    ]
+   },
+   {
+    "h2": "Experience et evolution",
+    "p": [
+     "L'evolution vient du fait de manger et de vaincre des animaux : les deux donnent de l'experience, et c'est elle qui porte vers l'animal suivant.",
+     "Le jeu pousse donc a un risque mesure."
+    ]
+   },
+   {
+    "h2": "Le cercle rouge",
+    "p": [
+     "Quand un animal vous attaque, un cercle rouge apparait au sol et se remplit peu a peu, et il faut en sortir avant qu'il se complete pour eviter les degats.",
+     "C'est la seule defense du jeu, et c'est une commande de deplacement plutot qu'un bouton : rester sur place, c'est prendre le coup."
+    ]
+   },
+   {
+    "h2": "Les cinq regions",
+    "p": [
+     "Chaque region s'ouvre quand on est assez fort : on franchit le passage rocheux vers le bord du lac, puis la foret, puis la savane, puis la vallee perdue, son sol volcanique et ses dinosaures.",
+     "La progression est donc aussi geographique."
+    ]
+   },
+   {
+    "h2": "La lave",
+    "p": [
+     "La lave brule tout sauf le dragon, selon la liste de l'editeur.",
+     "Cela ferme la vallee volcanique a qui n'a pas de dragon : arriver trop tot, c'est trouver un sol ou l'on ne peut pas se tenir."
+    ]
+   },
+   {
+    "h2": "Des animaux sans nom",
+    "p": [
+     "La description indique que d'autres animaux portant des noms de joueurs parcourent la carte, chassent et evoluent comme vous.",
+     "Ce que vous croisez n'est donc pas un ensemble de creatures generees dans un ordre fixe, mais d'autres joueurs a des points differents de la meme chaine."
+    ]
+   },
+   {
+    "h2": "Commandes sur ordinateur",
+    "p": [
+     "Le deplacement se fait a WASD ou aux fleches, la camera tourne avec Q et E ou un glissement a droite de l'ecran, l'attaque est sur Espace et la pause sur Echap.",
+     "Le dragon differe : on maintient Espace et le laser continue de tirer, ce qui transforme l'attaque en acte continu plutot qu'en clic."
+    ]
+   },
+   {
+    "h2": "Commandes sur telephone",
+    "p": [
+     "Sur telephone, l'ecran se coupe en deux : glisser a gauche pour se deplacer, a droite pour tourner la camera, et un bouton pour attaquer.",
+     "Ce bouton devient un maintien en dragon : ce que fait Espace sur ordinateur, le pouce le fait sur l'ecran."
+    ]
+   },
+   {
+    "h2": "La sauvegarde",
+    "p": [
+     "La description precise que la progression est sauvegardee automatiquement.",
+     "Cela compte dans un jeu d'evolution."
+    ]
+   },
+   {
+    "h2": "Telephone et orientation",
+    "p": [
+     "Le champ telephone cite Android, iOS et ordinateur, et le champ orientation indique la verticale.",
+     "Un ecran vertical convient au double glissement : une moitie pour se deplacer, une pour la camera, le bouton d'attaque restant sous le pouce."
+    ]
+   },
+   {
+    "h2": "Langues",
+    "p": [
+     "L'editeur en declare trois, anglais, russe et turc, sans arabe.",
+     "Le texte est rare dans le jeu, des noms d'animaux et des numeros de niveau, donc comprendre n'attend pas une longue lecture."
+    ]
+   },
+   {
+    "h2": "Pourquoi la chaine est l'essentiel",
+    "p": [
+     "Dans les jeux a partie unique, on repart de zero chaque fois. Ici, l'animal atteint reste acquis.",
+     "Ce qu'on mange aujourd'hui travaille pour demain : un ver devenu grenouille ne redevient pas ver, et l'experience ne se remet pas a zero.",
+     "Le pire n'est donc pas de mourir, mais de mourir avant d'evoluer et de se ramener au debut."
+    ]
+   },
+   {
+    "h2": "Conseils de depart",
+    "p": [
+     "Au stade du ver, ne combattez pas.",
+     "Regardez le cercle rouge plutot que l'animal, car c'est le cercle qui annonce le coup.",
+     "N'entrez pas dans une region nouvelle avant d'avoir evolue au moins deux fois, car les regions s'ouvrent par la force et non par le cran."
+    ]
+   },
+   {
+    "h2": "A qui cela convient",
+    "p": [
+     "A qui aime les jeux de croissance mesures par la chaine plutot que par la partie, et qui veut un jeu libre sans niveaux dessines.",
+     "Pas a qui cherche une histoire, des missions ordonnees ou la direction d'une equipe."
+    ]
+   },
+   {
+    "h2": "La version courte",
+    "p": [
+     "Un ver devient dragon en quinze etapes, et l'experience ne vient que de deux choses : ce qu'on avale et ce qu'on vainc.",
+     "Le cercle rouge au sol fait toute la defense, et la vallee de lave reste fermee jusqu'a ce que le dernier animal de la chaine soit a vous."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "كم حيوانًا في سلسلة التطوّر؟",
+    "خمسة عشر، من الدودة إلى التنين، بحسب الناشر."
+   ],
+   [
+    "كيف أتطوّر؟",
+    "بالأكل وهزيمة الحيوانات، فكلاهما يعطي خبرة."
+   ],
+   [
+    "كيف أتفادى الضرر؟",
+    "حين تمتلئ الدائرة الحمراء على الأرض تأتي الضربة، فاخرج منها قبل أن تكتمل."
+   ],
+   [
+    "كم إقليمًا؟",
+    "خمسة: البحيرة والغابة والسافانا والوادي المفقود، بعد عبور الممرّ الصخري."
+   ],
+   [
+    "هل الحمم تؤذي؟",
+    "نعم، تحرق كل شيء إلا التنين."
+   ],
+   [
+    "هل الواجهة عربية؟",
+    "لا، اللغات هي الإنجليزية والروسية والتركية."
+   ]
+  ],
+  "en": [
+   [
+    "How many animals are in the chain?",
+    "Fifteen, from the worm to the dragon, according to the publisher."
+   ],
+   [
+    "How do I evolve?",
+    "By eating and by beating animals, since both give experience."
+   ],
+   [
+    "How do I avoid damage?",
+    "When the red circle on the ground fills, the hit lands, so leave it before it completes."
+   ],
+   [
+    "How many regions are there?",
+    "Five: the lakeshore, the forest, the savanna and the lost valley, after crossing the rocky pass."
+   ],
+   [
+    "Does lava hurt?",
+    "Yes. It burns everything except the dragon."
+   ],
+   [
+    "Is the interface in Arabic?",
+    "No. The languages are English, Russian and Turkish."
+   ]
+  ],
+  "fr": [
+   [
+    "Combien d'animaux dans la chaine ?",
+    "Quinze, du ver au dragon, selon l'editeur."
+   ],
+   [
+    "Comment evoluer ?",
+    "En mangeant et en vainquant des animaux, car les deux donnent de l'experience."
+   ],
+   [
+    "Comment eviter les degats ?",
+    "Quand le cercle rouge au sol se remplit, le coup tombe : sortez-en avant qu'il se complete."
+   ],
+   [
+    "Combien de regions ?",
+    "Cinq : le bord du lac, la foret, la savane et la vallee perdue, apres le passage rocheux."
+   ],
+   [
+    "La lave fait-elle mal ?",
+    "Oui. Elle brule tout sauf le dragon."
+   ],
+   [
+    "L'interface est-elle en arabe ?",
+    "Non. Les langues sont l'anglais, le russe et le turc."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

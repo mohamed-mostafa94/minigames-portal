@@ -1,15 +1,15 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "action": 46,
-  "puzzle": 204,
+  "action": 50,
+  "puzzle": 208,
   "shooting": 30,
   "two-player": 14,
   "sports": 32,
-  "arcade": 203,
+  "arcade": 205,
   "racing": 23,
   "strategy": 14,
-  "all": 563
+  "all": 573
  },
  "games": [
   {
@@ -10379,6 +10379,186 @@
     "en": "Stickman Crowd Runner 3D",
     "ar": "Stickman Crowd Runner 3D",
     "fr": "Stickman Crowd Runner 3D"
+   }
+  },
+  {
+   "slug": "sprunki-2c27-1",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Sprunki Incredibox Original: drag, stack, listen",
+    "ar": "Sprunki Incredibox Original: مزيج موسيقي",
+    "fr": "Sprunki Incredibox Original : glisser, empiler, écouter"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Sprunki Music Creation Game",
+    "ar": "Sprunki Music Creation Game",
+    "fr": "Sprunki Music Creation Game"
+   }
+  },
+  {
+   "slug": "squishy-resale",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Squishy Resale: build, squeeze, bargain",
+    "ar": "Squishy Resale: محلّ الإسفنجيات",
+    "fr": "Squishy Resale : fabriquer, presser, marchander"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Squishy Resale: Cozy Shop Simulation Game",
+    "ar": "Squishy Resale: Cozy Shop Simulation Game",
+    "fr": "Squishy Resale: Cozy Shop Simulation Game"
+   }
+  },
+  {
+   "slug": "sticker-art-book-puzzle",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Sticker Art: a board of stickers",
+    "ar": "Sticker Art: لوحة الملصقات",
+    "fr": "Sticker Art : une planche d'autocollants"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Sticker Art Book Puzzle: Hidden Object Art Game",
+    "ar": "Sticker Art Book Puzzle: Hidden Object Art Game",
+    "fr": "Sticker Art Book Puzzle: Hidden Object Art Game"
+   }
+  },
+  {
+   "slug": "tiny-to-titan",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Tiny to Titan: from worm to dragon",
+    "ar": "Tiny to Titan: من دودة إلى تنين",
+    "fr": "Tiny to Titan : du ver au dragon"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Tiny to Titan: 3D Animal Evolution io Game",
+    "ar": "Tiny to Titan: 3D Animal Evolution io Game",
+    "fr": "Tiny to Titan: 3D Animal Evolution io Game"
+   }
+  },
+  {
+   "slug": "tnt-simulator",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Block Demolition: demolition with explosives",
+    "ar": "Block Demolition: هدم بالمتفجرات",
+    "fr": "Block Demolition : demolir a l'explosif"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "TNT Simulator: Voxel Demolition Sandbox",
+    "ar": "TNT Simulator: Voxel Demolition Sandbox",
+    "fr": "TNT Simulator: Voxel Demolition Sandbox"
+   }
+  },
+  {
+   "slug": "voxel-master",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Voxel Master: rebuild a model block by block, or build freely",
+    "ar": "Voxel Master: بناء بالمكعبات",
+    "fr": "Voxel Master : reconstruire un modèle bloc par bloc, ou bâtir librement"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Voxel Master: 3D Puzzle and Builder Game",
+    "ar": "Voxel Master: 3D Puzzle and Builder Game",
+    "fr": "Voxel Master: 3D Puzzle and Builder Game"
+   }
+  },
+  {
+   "slug": "wood-blocks-jam",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Wood Blocks Jam: blocks, gates and a calm sort",
+    "ar": "Wood Blocks Jam: مكعبات وبوابات",
+    "fr": "Wood Blocks Jam : des blocs, des portes et un tri tranquille"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Wood Blocks Jam: Color Matching Logic Puzzle",
+    "ar": "Wood Blocks Jam: Color Matching Logic Puzzle",
+    "fr": "Wood Blocks Jam: Color Matching Logic Puzzle"
+   }
+  },
+  {
+   "slug": "worldguessr",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "WorldGuessr: read the street, place the pin",
+    "ar": "WorldGuessr: خمّن موقعك",
+    "fr": "WorldGuessr : lire la rue, placer le point"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "WorldGuessr Geography Guessing Game",
+    "ar": "WorldGuessr Geography Guessing Game",
+    "fr": "WorldGuessr Geography Guessing Game"
+   }
+  },
+  {
+   "slug": "would-you-like-to-see-my-ants",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Would You Like to See My Ants? A colony that works while you rest",
+    "ar": "Would You Like to See My Ants? — مستعمرة نمل",
+    "fr": "Would You Like to See My Ants? Une colonie qui travaille sans vous"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Would You Like to See My Ants? Simulation Game",
+    "ar": "Would You Like to See My Ants? Simulation Game",
+    "fr": "Would You Like to See My Ants? Simulation Game"
+   }
+  },
+  {
+   "slug": "your-obby-labyrinth",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Your Obby Labyrinth: doors, levers and friends in a 3D maze",
+    "ar": "Your Obby Labyrinth: متاهات وأصدقاء",
+    "fr": "Your Obby Labyrinth : portes, leviers et amis dans un labyrinthe 3D"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Your Obby Labyrinth: Multiplayer Maze Adventure",
+    "ar": "Your Obby Labyrinth: Multiplayer Maze Adventure",
+    "fr": "Your Obby Labyrinth: Multiplayer Maze Adventure"
    }
   }
  ]

@@ -1,0 +1,469 @@
+{
+ "slug": "blobzio",
+ "name": "Blobz.io: Competitive Arena io Game",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "action",
+ "platform": "Phone and computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://playgama.com/export/game/blobzio?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/blobzio-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/blobzio-240.webp",
+  "120": "/assets/icons/v2/blobzio-120.webp"
+ },
+ "lede": {
+  "ar": "Blobz.io ساحة كتل سريعة: تأكل الحبيبات والكتل الأصغر فتكبر، وتنشقّ لتصطاد من هو أصغر، وتقذف كتلة من حجمك طُعمًا، حتى تصل إلى مرحلة السيطرة ثم الحلقة الأخيرة.",
+  "en": "Blobz.io is a fast blob arena: eat pellets and smaller blobs to grow, split to hunt something smaller, eject a piece of your own mass as bait, and push on through Domination to the last ring.",
+  "fr": "Blobz.io est une arène de blobs rapide : mangez des granulés et des blobs plus petits pour grossir, divisez vous pour chasser plus petit, éjectez une part de votre masse comme appât, et avancez jusqu'à la domination puis au dernier anneau."
+ },
+ "controls": {
+  "ar": [
+   "الحركة بالماوس على الحاسوب، أو بعصا على الشاشة في الهاتف",
+   "Space أو زر الانشقاق لشقّ الكتلة وقذف نصف الحجم إلى الأمام، وW أو زر القذف لقذف جزء من الحجم",
+   "قائمة الناشر، ولم ننشقّ بكتلة ولا قذفنا حجمًا"
+  ],
+  "en": [
+   "Move with the mouse on a computer, or with a stick on screen on a phone",
+   "Space or the split button cuts the blob and throws half the mass forward, W or the eject button throws out part of the mass",
+   "The publisher's list; we split no blob and ejected no mass"
+  ],
+  "fr": [
+   "Déplacez vous à la souris sur ordinateur, ou avec un stick à l'écran sur téléphone",
+   "Espace ou le bouton de division coupe le blob et projette la moitié de la masse devant, W ou le bouton d'éjection rejette une part de la masse",
+   "La liste de l'éditeur ; nous n'avons divisé aucun blob ni éjecté de masse"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Blobz.io: ساحة كتل تنشقّ",
+   "description": "ساحة كتل سريعة: كُل الحبيبات والكتل الأصغر، وانشقّ لتصطاد، وتفادَ الفيروسات والأكبر منك، حتى مرحلة السيطرة ثم الحلقة الأخيرة."
+  },
+  "en": {
+   "title": "Blobz.io: split, bait and dominate the ring",
+   "description": "Fast blob arena: eat pellets and smaller blobs, split to hunt, eject mass as bait, and avoid the green viruses until Domination and the last ring."
+  },
+  "fr": {
+   "title": "Blobz.io : se diviser, appâter, dominer l'anneau",
+   "description": "Arène de blobs : mangez granulés et blobs plus petits, divisez pour chasser, éjectez de la masse en appât et évitez les virus verts jusqu'à la domination."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Blobz.io",
+    "p": [
+     "لعبة ساحة أونلاين بأسلوب io: تبدأ كتلة صغيرة في حلقة مستديرة مليئة بالطعام والفيروسات ولاعبين آخرين.",
+     "تصنّفها بيانات المتجر ضمن الأكشن والبقاء وألعاب الجماعة، وتحت وسوم الساحة والجمع، ومطوّرها harooty."
+    ]
+   },
+   {
+    "h2": "الكبر بطيء والانشقاق سريع",
+    "p": [
+     "تنمو بأكل الحبيبات والكتل الأصغر منك، وهذا نمو تدريجي.",
+     "ثم يأتي الانشقاق: تنشقّ كتلتك فيقذف نصف حجمك إلى الأمام لتصطاد كتلة أصغر قبل أن تهرب. وهو أسرع طريق للصيد، وأسرع طريق للخسارة إن أخطأت الحساب."
+    ]
+   },
+   {
+    "h2": "القذف سلاح وطُعم",
+    "p": [
+     "قائمة الناشر تذكر أن W أو زر القذف يقذف قليلًا من حجمك.",
+     "والوصف يسمّي الفائدة: الطُعم أو الإطعام. أي أن ما تقذفه قد يكون فخًّا لغيرك، أو مساعدة لحليف، وفي الحالتين تخسر جزءًا من حجمك."
+    ]
+   },
+   {
+    "h2": "الفيروسات الخضراء",
+    "p": [
+     "في الساحة فيروسات خضراء، والوصف يطلب أن تبتعد عنها مثلما تبتعد عن الكتل الأكبر.",
+     "فالخطر هنا نوعان: لاعب يطاردك، وعنصر ثابت في الخريطة لا يطاردك لكنه ينهي الجولة إن لمستَه كبيرًا."
+    ]
+   },
+   {
+    "h2": "مرحلة السيطرة",
+    "p": [
+     "الناشر يحدّد شرطًا رقميًا واضحًا للسيطرة: أن تبلغ كتلة 4000 وأن تكون أكبر من أقوى منافس بمرة وستة أعشار.",
+     "وهذا شرط مزدوج لا رقم واحد: قد تبلغ الأربعة آلاف ولا تسيطر لأن في الساحة من هو أكبر منك، فالمقياس نسبي لا مطلق."
+    ]
+   },
+   {
+    "h2": "الحلقة الأخيرة",
+    "p": [
+     "حين تبلغ كتلة 10000 تبدأ النهاية: حلقة الساحة تنكمش، وتفوز إذا أكلت كل كتلة باقية.",
+     "فالجولة لا تنتهي بوقت ولا بحدّ نقاط، بل بشرط ساحة: أن يبقى واحد."
+    ]
+   },
+   {
+    "h2": "سجل الصيد",
+    "p": [
+     "الوصف يذكر سلسلة قتل وسجل صيد حيّ، مع إحصاءات مفصّلة وشاشة إنجازات.",
+     "وهذه التفاصيل تخدم نوعًا معروفًا من اللاعبين: من يريد أن يعرف بأي شيء انتهت جولته قبل أن يبدأ التالية."
+    ]
+   },
+   {
+    "h2": "أشكال تُفتح",
+    "p": [
+     "في اللعبة أشكال تُفتح، فتدخل الساحة بمظهر مختلف عن المرة السابقة.",
+     "والوصف لا يعد بأنها تغيّر شيئًا في اللعب، فلا نكتب أن المظهر يمنح ميزة."
+    ]
+   },
+   {
+    "h2": "التحكم",
+    "p": [
+     "على الحاسوب: الحركة بالماوس، والانشقاق بـSpace أو زر الانشقاق، والقذف بـW أو زر القذف.",
+     "وعلى الهاتف: عصا على الشاشة مع زرَّي الانشقاق والقذف. وهي قائمة قصيرة تحتاج حفظها مرة واحدة، ثم تصير يدًا."
+    ]
+   },
+   {
+    "h2": "الهاتف والاتجاه",
+    "p": [
+     "السجل يعلن دعم الهاتفين والحاسوب، والشاشة طولية.",
+     "وفي ساحة مستديرة، الاتجاه الطولي يعني أنك ترى مسافة أطول إلى الأمام وإلى الخلف، وهذا يفيد في الهرب أكثر من الرؤية الجانبية."
+    ]
+   },
+   {
+    "h2": "اللغة",
+    "p": [
+     "من اللغات الاثنتين والعشرين التي يعلنها الناشر العربية (ar-EG)، إلى جانب الإنجليزية والفرنسية والألمانية واليابانية والكورية وغيرها.",
+     "أي أن القوائم والإحصاءات يمكن أن تُقرأ بالعربية داخل اللعبة نفسها."
+    ]
+   },
+   {
+    "h2": "نصائح للجولة الأولى",
+    "p": [
+     "في البداية ابقَ على أطراف الساحة: الطعام أقل في الوسط لكن الخطر أيضًا أعلى.",
+     "لا تنشقّ إلا وأنت ترى هدفًا أصغر من نصفك، فالانشقاق الذي لا يصطاد شيئًا يعيدك أصغر مما كنت.",
+     "ولا تلمس الفيروس الأخضر كبيرًا: هو خطر ثابت لا يتحرك إليك، فمن يلاقيه كان هو الذي تحرّك."
+    ]
+   },
+   {
+    "h2": "لماذا تُقرأ الساحة كل ثانية",
+    "p": [
+     "في ساحة مفتوحة لا يوجد مكان آمن دائم: الطعام يتحرك مع اللاعبين، واللاعبون يتحركون معك.",
+     "فالقراءة هنا مستمرة: من أمامك، ومن خلفك، وأي كتلة تقترب من حجمك. والجولة التي تنتهي فجأة غالبًا كانت قد حُسمت قبلها بثانيتين من إهمال.",
+     "ولهذا يصف الوصف اللعبة بالسرعة: لا وقت للتردّد، وقرار الانشقاق يُتخذ في لحظة."
+    ]
+   },
+   {
+    "h2": "الكتلة الصغيرة ليست نهاية الجولة",
+    "p": [
+     "من يُؤكل يعود كتلة صغيرة، وهذا يعني أن الجولة لا تُخسر مرة واحدة بل تُعاد من الحجم الأدنى.",
+     "وفي هذا النوع من الألعاب هذا هو مصدر الإدمان: كل عودة تبدأ من الصفر، وكل صعود جديد أسرع من سابقه لأن اللاعب صار يعرف الساحة."
+    ]
+   },
+   {
+    "h2": "الحكم السريع",
+    "p": [
+     "كتلة في ساحة مستديرة: الحبيبات تُكبّرك، والانشقاق يصطاد، والقذف طُعم أو إطعام، والفيروس الأخضر خطر ثابت.",
+     "والفوز بشرط واضح: حلقة تنكمش عند عشرة آلاف، ومن يبقى وحده يفوز."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يحب ألعاب الساحة السريعة التي تُلعب في جولات قصيرة، ومن يريد قواعد واضحة لهدف واضح: أن تصير الأكبر.",
+     "ولا تناسب من يريد قصة أو مراحل مرتّبة أو لعبًا هادئًا بلا منافسين آخرين."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Blobz.io is",
+    "p": [
+     "Blobz.io is an online arena game in the io style: you start as a small blob in a round ring full of food, viruses and other players.",
+     "The store record files it under action, survival and crowd games, tags it arena and collecting, and names harooty as the developer."
+    ]
+   },
+   {
+    "h2": "Slow growth, fast split",
+    "p": [
+     "You grow by eating pellets and blobs smaller than yours, and that growth is gradual.",
+     "Then comes the split: your blob divides and throws half its mass forward to catch something smaller before it escapes, which is the quickest hunt and the quickest loss when the arithmetic is wrong."
+    ]
+   },
+   {
+    "h2": "Ejecting is a weapon and a bait",
+    "p": [
+     "The publisher's list notes that W, or the eject button, throws out a little of your mass.",
+     "The description names the use: bait, or feeding, so what you throw may be a trap for someone else or help for an ally, and either way you lose part of your size."
+    ]
+   },
+   {
+    "h2": "The green viruses",
+    "p": [
+     "The arena carries green viruses, and the description asks you to keep away from them as you would from larger blobs.",
+     "So danger here comes in two kinds: a player hunting you, and a fixed element that chases nobody but ends the round if a large blob touches it."
+    ]
+   },
+   {
+    "h2": "Domination",
+    "p": [
+     "The publisher sets a clear numeric condition for Domination: reach a mass of four thousand while being one point six times bigger than the strongest rival.",
+     "That is a double condition rather than a single number, since you can reach four thousand and still not dominate because someone in the ring is larger, so the measure is relative."
+    ]
+   },
+   {
+    "h2": "The last ring",
+    "p": [
+     "At a mass of ten thousand the end begins: the ring of the arena shrinks, and you win by eating every blob that remains.",
+     "A round in Blobz.io therefore ends neither on a clock nor on a score limit but on an arena condition, that one blob is left."
+    ]
+   },
+   {
+    "h2": "The kill feed",
+    "p": [
+     "The description mentions a kill streak and a live kill feed, along with detailed statistics and an achievements screen.",
+     "Those details serve a familiar kind of player, the one who wants to know what ended the round before starting the next."
+    ]
+   },
+   {
+    "h2": "Skins to unlock",
+    "p": [
+     "Blobz.io has skins to unlock, so you enter the arena looking different from last time."
+    ]
+   },
+   {
+    "h2": "Controls",
+    "p": [
+     "On a computer, movement is the mouse, splitting is Space or the split button, and ejecting is W or the eject button.",
+     "On a phone you get a stick on screen with split and eject buttons, a short list to learn once before it becomes a hand."
+    ]
+   },
+   {
+    "h2": "Phone and orientation",
+    "p": [
+     "Blobz.io is listed for Android, iOS and desktop, and its screen stays upright.",
+     "In a round ring an upright screen shows more distance ahead and behind, which helps escape more than side vision does."
+    ]
+   },
+   {
+    "h2": "Languages",
+    "p": [
+     "Arabic (ar-EG) is among the twenty two languages the publisher declares, beside English, French, German, Japanese, Korean and others.",
+     "So the menus and the statistics can be read in Arabic inside Blobz.io itself."
+    ]
+   },
+   {
+    "h2": "Advice for a first round",
+    "p": [
+     "Early on stay near the edges of the ring: there is less food in the middle, but also more danger.",
+     "Split only when you can see a target smaller than half of you, because a split that catches nothing leaves you smaller than before.",
+     "And do not touch a green virus while large: it is a fixed danger that never comes to you, so whoever meets it did the moving."
+    ]
+   },
+   {
+    "h2": "A small blob is not the end",
+    "p": [
+     "Being eaten returns you as a small blob, so a round is not lost once but restarted from the smallest size.",
+     "That is the pull of the genre: every return starts from nothing, and every climb is faster than the last because the player now knows the ring."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "Blobz.io suits players who like fast arena games in short rounds, and who want clear rules for a clear goal, which is to become the largest.",
+     "It does not suit anyone after a story, arranged levels, or a calm game without other players in it."
+    ]
+   },
+   {
+    "h2": "In short",
+    "p": [
+     "Blobz.io is about the trade between growing slowly and splitting fast, and the eject is both a weapon and a bait.",
+     "Green viruses, a closing ring and a kill feed that tells you who is eating whom keep a round readable, and the skins are the reason to come back."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Blobz.io",
+    "p": [
+     "Blobz.io est un jeu d'arène en ligne de style io : vous commencez en petit blob dans un anneau rond rempli de nourriture, de virus et d'autres joueurs.",
+     "La fiche du magasin le range dans action, survie et jeux de foule, le marque arène et collecte, et nomme harooty comme développeur."
+    ]
+   },
+   {
+    "h2": "Croissance lente, division rapide",
+    "p": [
+     "Vous grossissez en mangeant des granulés et des blobs plus petits que le vôtre, et cette croissance est progressive.",
+     "Vient ensuite la division : votre blob se coupe et projette la moitié de sa masse devant pour attraper plus petit avant qu'il ne fuie, chasse la plus rapide et perte la plus rapide quand le calcul est faux."
+    ]
+   },
+   {
+    "h2": "Éjecter, arme et appât",
+    "p": [
+     "La liste de l'éditeur note que W, ou le bouton d'éjection, rejette un peu de votre masse.",
+     "Le descriptif en donne l'usage : l'appât, ou le nourrissage, donc ce que vous jetez peut être un piège pour autrui ou une aide pour un allié, et dans les deux cas vous perdez de la taille."
+    ]
+   },
+   {
+    "h2": "Les virus verts",
+    "p": [
+     "L'arène porte des virus verts, et le descriptif demande de les éviter comme les blobs plus gros.",
+     "Le danger prend donc deux formes : un joueur qui vous chasse, et un élément fixe qui ne poursuit personne mais termine la manche si un gros blob le touche."
+    ]
+   },
+   {
+    "h2": "La domination",
+    "p": [
+     "L'éditeur fixe une condition chiffrée nette pour la domination : atteindre une masse de quatre mille tout en étant une fois et six dixièmes plus gros que le rival le plus fort.",
+     "C'est une double condition et non un seul chiffre : on peut atteindre quatre mille sans dominer parce qu'un autre est plus gros, donc la mesure est relative."
+    ]
+   },
+   {
+    "h2": "Le dernier anneau",
+    "p": [
+     "À dix mille de masse la fin commence : l'anneau de l'arène se rétrécit, et vous gagnez en mangeant tous les blobs restants.",
+     "Une manche de Blobz.io ne finit donc ni sur une horloge ni sur un score, mais sur une condition d'arène : qu'il n'en reste qu'un."
+    ]
+   },
+   {
+    "h2": "Le fil des éliminations",
+    "p": [
+     "Le descriptif mentionne une série d'éliminations et un fil en direct, avec des statistiques détaillées et un écran de succès."
+    ]
+   },
+   {
+    "h2": "Des apparences à ouvrir",
+    "p": [
+     "Blobz.io propose des apparences à débloquer, donc vous entrez dans l'arène avec un look différent de la dernière fois."
+    ]
+   },
+   {
+    "h2": "Les commandes",
+    "p": [
+     "Sur ordinateur, la souris déplace, Espace ou le bouton de division coupe, et W ou le bouton d'éjection rejette.",
+     "Sur téléphone, un stick à l'écran accompagne les boutons de division et d'éjection, une liste courte à retenir une fois avant qu'elle ne devienne un réflexe."
+    ]
+   },
+   {
+    "h2": "Téléphone et orientation",
+    "p": [
+     "Blobz.io est listé pour Android, iOS et ordinateur, et son écran reste en position verticale."
+    ]
+   },
+   {
+    "h2": "Les langues",
+    "p": [
+     "L'arabe (ar-EG) fait partie des vingt-deux langues déclarées par l'éditeur, avec l'anglais, le français, l'allemand, le japonais, le coréen et d'autres.",
+     "Les menus et les statistiques se lisent donc en arabe dans Blobz.io lui même."
+    ]
+   },
+   {
+    "h2": "Conseils pour une première manche",
+    "p": [
+     "Au début, restez près des bords de l'anneau : il y a moins de nourriture au centre, mais aussi plus de danger.",
+     "Ne vous divisez que si vous voyez une cible plus petite que la moitié de vous, car une division qui ne prend rien vous laisse plus petit qu'avant.",
+     "Et ne touchez pas un virus vert en étant gros : c'est un danger fixe qui ne vient jamais à vous, donc qui le rencontre est celui qui a bougé."
+    ]
+   },
+   {
+    "h2": "Un petit blob n'est pas la fin",
+    "p": [
+     "Être mangé vous rend un petit blob, donc une manche ne se perd pas une fois mais repart de la taille minimale.",
+     "C'est l'attrait du genre : chaque retour part de rien, et chaque montée est plus rapide que la précédente car le joueur connaît désormais l'anneau."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "Blobz.io convient à qui aime les jeux d'arène rapides en manches courtes, et qui veut des règles claires pour un but clair, devenir le plus gros.",
+     "Il ne convient pas à qui cherche une histoire, des niveaux agencés ou un jeu calme sans autres joueurs."
+    ]
+   },
+   {
+    "h2": "En bref",
+    "p": [
+     "Blobz.io tourne autour du choix entre grandir lentement et se diviser vite, et l'éjection sert à la fois d'arme et d'appât.",
+     "Les virus verts, un anneau qui se referme et un fil des éliminations qui dit qui mange qui rendent une manche lisible, et les apparences sont la raison de revenir."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "كيف أكبر؟",
+    "بأكل الحبيبات والكتل الأصغر منك في الساحة."
+   ],
+   [
+    "ما فائدة الانشقاق؟",
+    "يقذف نصف حجمك إلى الأمام لتصطاد كتلة أصغر، وهو صيد سريع لكنه مخاطرة إن أخطأت."
+   ],
+   [
+    "ما فائدة القذف؟",
+    "يقذف جزءًا من حجمك، ويستخدمه الوصف كطُعم أو إطعام."
+   ],
+   [
+    "كيف أبدأ السيطرة؟",
+    "ببلوغ كتلة 4000 وأن تكون أكبر من أقوى منافس بمرة وستة أعشار."
+   ],
+   [
+    "كيف أفوز؟",
+    "ببلوغ كتلة 10000 فتنكمش الحلقة، وتفوز إذا أكلت كل كتلة باقية."
+   ],
+   [
+    "هل الواجهة عربية؟",
+    "نعم، العربية (ar-EG) بين اللغات الاثنتين والعشرين المعلنة."
+   ]
+  ],
+  "en": [
+   [
+    "How do I grow?",
+    "Eat the pellets and the blobs smaller than yours in the arena."
+   ],
+   [
+    "What does splitting do?",
+    "It throws half your mass forward to catch a smaller blob, a quick hunt that costs you if you miss."
+   ],
+   [
+    "What is ejecting for?",
+    "It throws out part of your mass, and the description uses it as bait or as feeding."
+   ],
+   [
+    "When does Domination start?",
+    "At four thousand mass while being one point six times bigger than the strongest rival."
+   ],
+   [
+    "How do I win?",
+    "At ten thousand mass the ring shrinks, and you win by eating every remaining blob."
+   ],
+   [
+    "Is the interface in Arabic?",
+    "Yes, Arabic (ar-EG) is one of the twenty two declared languages."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment grossir ?",
+    "Mangez les granulés et les blobs plus petits que le vôtre dans l'arène."
+   ],
+   [
+    "À quoi sert la division ?",
+    "Elle projette la moitié de votre masse devant pour attraper un blob plus petit, une chasse rapide qui coûte cher si elle rate."
+   ],
+   [
+    "À quoi sert l'éjection ?",
+    "Elle rejette une part de votre masse, et le descriptif l'utilise comme appât ou comme nourrissage."
+   ],
+   [
+    "Quand la domination commence-t-elle ?",
+    "À quatre mille de masse en étant une fois et six dixièmes plus gros que le rival le plus fort."
+   ],
+   [
+    "Comment gagner ?",
+    "À dix mille de masse l'anneau se rétrécit, et vous gagnez en mangeant tous les blobs restants."
+   ],
+   [
+    "L'arabe est-il proposé ?",
+    "Oui, l'arabe (ar-EG) fait partie des vingt-deux langues déclarées."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

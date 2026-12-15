@@ -1,0 +1,484 @@
+{
+ "slug": "sprunki-2c27-1",
+ "name": "Sprunki Music Creation Game",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "action",
+ "platform": "Phone and computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://playgama.com/export/game/sprunki-2c27-1?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/sprunki-2c27-1-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/sprunki-2c27-1-240.webp",
+  "120": "/assets/icons/v2/sprunki-2c27-1-120.webp"
+ },
+ "lede": {
+  "ar": "مزيج موسيقي بالشخصيات: تسحب شخصية إلى حلبة الأصوات فتُضاف نبرتها، وتجمع طبقات إيقاع ولحن حتى تخرج بمقطوعة قصيرة من صنعك.",
+  "en": "Sprunki Incredibox Original is a music mix with characters: you drag a figure onto the sound stage so its voice joins the mix, and you stack rhythm and melody layers until a short piece of your own comes out.",
+  "fr": "Sprunki Incredibox Original est un mix musical avec des personnages : vous glissez une figure sur la scène des sons pour que sa voix entre dans le mix, et vous empilez des couches de rythme et de mélodie jusqu'à obtenir un court morceau de votre fait."
+ },
+ "controls": {
+  "ar": [
+   "اسحب شخصية من الأسفل وأفلتها على حلبة الأصوات لإضافة نبرتها",
+   "أضف شخصيات أخرى طبقة فوق طبقة حتى يكتمل الإيقاع",
+   "جرّب تركيبات مختلفة لفتح مشهد خفي ومؤثرات إضافية"
+  ],
+  "en": [
+   "Drag a character from the bottom and drop it on the sound stage to add its voice",
+   "Add further characters layer over layer until the rhythm is complete",
+   "Try different combinations to open a hidden scene and extra effects"
+  ],
+  "fr": [
+   "Glissez un personnage du bas et déposez le sur la scène des sons pour ajouter sa voix",
+   "Ajoutez d'autres personnages couche après couche jusqu'à ce que le rythme soit complet",
+   "Essayez d'autres combinaisons pour ouvrir une scène cachée et des effets supplémentaires"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Sprunki Incredibox Original: مزيج موسيقي",
+   "description": "مزيج موسيقي بالشخصيات: اسحب الأصوات طبقة فوق طبقة واصنع إيقاعك، مع تركيبات سرية تفتح مشهدًا مخفيًا، وواجهة عربية على الهاتف والحاسوب."
+  },
+  "en": {
+   "title": "Sprunki Incredibox Original: drag, stack, listen",
+   "description": "Music mix with characters: drag sounds layer over layer and make your own rhythm, with secret combinations that open a hidden scene, on phone and computer."
+  },
+  "fr": {
+   "title": "Sprunki Incredibox Original : glisser, empiler, écouter",
+   "description": "Mix musical avec des personnages : glissez les sons couche après couche et créez votre rythme, avec des combinaisons secrètes qui ouvrent une scène cachée."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Sprunki Incredibox Original",
+    "p": [
+     "لعبة مزيج موسيقي تعتمد على السحب والإفلات: كل شخصية تحمل نبرة واحدة، وأنت ترتّب النبرات فوق بعضها.",
+     "والنتيجة مقطوعة قصيرة تتغيّر كلما أضفت صوتًا أو أزلته.",
+     "وتصنّفها بيانات المتجر ضمن ألعاب الموسيقى والمحاكاة الخفيفة."
+    ]
+   },
+   {
+    "h2": "كيف تُبنى المقطوعة",
+    "p": [
+     "تبدأ بحلبة فارغة، ثم تسحب أول شخصية فتدخل نبرتها في التوقيت.",
+     "وبعدها تضيف طبقة ثانية وثالثة، وتسمع كيف يتغيّر الإيقاع مع كل إضافة.",
+     "والمتعة هنا في التوليف لا في النتيجة: تجرب، تسمع، تسحب واحدة خارجًا، وتجرب غيرها."
+    ]
+   },
+   {
+    "h2": "الشخصيات كآلات",
+    "p": [
+     "كل شخصية في اللعبة أقرب إلى آلة صغيرة: لها صوت واحد ثابت ودور محدد في المزيج.",
+     "بعضها يعطي إيقاعًا، وبعضها يعطي لحنًا، وبعضها صوتًا بشريًا قصيرًا.",
+     "وأنت الذي يقرّر أي الأصوات تتجاور، واللعبة تنفّذ.",
+     "وأنت الذي يقرّر أي الأصوات تتجاور وأيها تبقى خارج الحلبة."
+    ]
+   },
+   {
+    "h2": "المشهد الخفي",
+    "p": [
+     "يذكر الناشر مشهدًا سريًا يُفتح بتركيبات معينة من الشخصيات، مع مؤثرات إضافية.",
+     "وهذا يمنح اللعبة هدفًا خفيفًا بعد التجريب الحر: البحث عن التركيبة التي تفتح المكافأة.",
+     "ولم يذكر الوصف أي تركيبة بالاسم، فالاكتشاف جزء من اللعب.",
+     "ومن يجده يجد سببًا للعودة وتجربة تركيبات أخرى بعد أن كان يظن أنه رأى كل شيء."
+    ]
+   },
+   {
+    "h2": "حرية اللعب",
+    "p": [
+     "لا مستويات تُنهى ولا نقاط تُجمع في الوصف المعلن، فقط حلبة أصوات وقائمة شخصيات.",
+     "ويصف الناشر التجربة بأنها مريحة وتصلح للاسترخاء، وهذا يطابق طبيعة النوع.",
+     "ومن يريد هدفًا رقميًا سيحتاج أن يصنعه لنفسه، مثل مقطوعة بثلاث طبقات فقط.",
+     "ولهذا يلعبها الناس مرات كثيرة بنتائج مختلفة، لا مرة واحدة حتى النهاية."
+    ]
+   },
+   {
+    "h2": "الواجهة واللغة العربية",
+    "p": [
+     "تظهر العربية (ar-EG) بين ثلاث عشرة لغة يعلنها الناشر.",
+     "والقوائم تُعرض بالعربية، أما أسماء الشخصيات فتبقى كما هي لأنها أسماء."
+    ]
+   },
+   {
+    "h2": "الهاتف واتجاه الشاشة",
+    "p": [
+     "اللعبة معلّمة لأندرويد ولآي أو إس وللحاسوب، ويقبل عرضها الاتجاهين.",
+     "والسحب بالإصبع يعمل كما يعمل بالفأرة، لكن الدقة في الإفلات تحتاج إصبعًا ثابتًا."
+    ]
+   },
+   {
+    "h2": "الصوت أولًا",
+    "p": [
+     "هذه اللعبة بلا معنى إن لم يكن الصوت يعمل، فكل اللعب سماع.",
+     "ويذكر الناشر ملاحظة لمن يلعب على الآيفون: إن لم يكن الصوت مسموعًا فالمشكلة في إعدادات الجهاز لا في اللعبة.",
+     "ويستحق أن تجرّبها بسماعة، لأن الطبقات الصغيرة تضيع من مكبر الهاتف."
+    ]
+   },
+   {
+    "h2": "المشتريات",
+    "p": [
+     "لا مشتريات داخل اللعبة بحسب حقل المتجر.",
+     "فكل الشخصيات والأصوات متاحة دون دفع."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يحب التجريب السمعي ولا يريد قواعد معقّدة.",
+     "وتناسب جلسات قصيرة بين مهامّ، لأن المقطوعة الواحدة لا تحتاج وقتًا.",
+     "ولا تناسب من يريد قصة أو تحديًا أو تقدمًا محفوظًا."
+    ]
+   },
+   {
+    "h2": "نصائح لمزيج أفضل",
+    "p": [
+     "ابدأ بإيقاع ثابت قبل إضافة اللحن، فالإيقاع هو العمود الذي تستند إليه البقية.",
+     "ولا تملأ الحلبة كلها في أول دقيقة، فالصمت بين الأصوات جزء من المقطوعة.",
+     "واحفظ التركيبة التي أعجبتك في ذاكرتك أو في ورقة، فاللعبة لا تحفظها لك في الوصف المعلن.",
+     "وإذا أعجبك مزيج فاسحب طبقة واحدة فقط واستمع الفرق، فالفرق الصغير يُعلّم أكثر من التغيير الكامل."
+    ]
+   },
+   {
+    "h2": "الطبقات والصمت",
+    "p": [
+     "المزيج في هذا النوع يُبنى بالطبقات، وكل طبقة تُسمع على حدة قبل أن تختلط بغيرها.",
+     "ومن يسحب صوتًا خارج الحلبة يسمع فورًا ما الذي كان يغطيه، وهذا أسرع طريق للتعلّم.",
+     "والصمت ليس فراغًا، بل مسافة بين صوتين تجعل الإيقاع مفهومًا."
+    ]
+   },
+   {
+    "h2": "تجربة أول مزيج",
+    "p": [
+     "اسحب شخصية إيقاعية واحدة، ثم استمع دورة كاملة قبل أن تضيف الثانية.",
+     "بعدها أضف لحنًا خفيفًا، ثم جرّب صوتًا بشريًا قصيرًا في الخلفية.",
+     "وإن ثقل المزيج فاسحب الطبقة الأحدث، فالزيادة ليست دائمًا تحسينًا."
+    ]
+   },
+   {
+    "h2": "لماذا يجذب هذا النوع",
+    "p": [
+     "السبب أن النتيجة تظهر في ثوانٍ، بلا تعليم موسيقي ولا حفظ نوتات.",
+     "ومن لا يعرف قراءة النوتة يستطيع أن يميّز ما يسمعه ويعدّله، وهذا وحده كافٍ للشعور بأنه صنع شيئًا.",
+     "ولهذا يوصف النوع بأنه مريح أكثر من كونه تحديًا."
+    ]
+   },
+   {
+    "h2": "ما جرّبناه وما لم نجرّنه",
+    "p": [
+     "لم نلعبها بنفسنا، وما هنا منقول من وصف الناشر وبيانات المتجر.",
+     "ولم نسمع المشهد الخفي ولا نعرف التركيبة التي تفتحه، ولا عدد الشخصيات الكامل."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Sprunki Incredibox Original is",
+    "p": [
+     "This is a music mixing game built on drag and drop: every character carries one voice, and you arrange the voices on top of each other.",
+     "The result is a short piece that changes each time you add a sound or take one out.",
+     "The store record files it under music games and light simulation."
+    ]
+   },
+   {
+    "h2": "How the piece is built",
+    "p": [
+     "You start with an empty stage, then drag the first character so its voice enters on the beat.",
+     "After that you add a second layer and a third, and you hear how the rhythm shifts with each addition.",
+     "The pleasure sits in the mixing rather than in the result: you try, you listen, you pull one out and try another."
+    ]
+   },
+   {
+    "h2": "The characters as instruments",
+    "p": [
+     "Every character here is closer to a small instrument: one fixed sound and one clear part in the mix.",
+     "Some give rhythm, some give melody, some a short human voice.",
+     "You are the one deciding which sounds stand next to each other, and the game carries it out."
+    ]
+   },
+   {
+    "h2": "The hidden scene",
+    "p": [
+     "The publisher mentions a secret scene opened by particular combinations of characters, with extra effects.",
+     "That gives the game a light goal beyond free experiment, which is the hunt for the combination that opens the reward.",
+     "The description names no combination, so discovery is part of the play.",
+     "And whoever finds it has a reason to return and try other mixes after thinking they had seen everything."
+    ]
+   },
+   {
+    "h2": "Freedom of play",
+    "p": [
+     "There are no levels to finish and no points to collect in the published description, only a stage of sounds and a list of characters.",
+     "The publisher calls the experience comfortable and suited to relaxing, which matches the nature of the genre.",
+     "Anyone who wants a numbered goal will have to make one up, such as a piece with three layers only.",
+     "That is why people play it many times with different results rather than once to the end."
+    ]
+   },
+   {
+    "h2": "Interface and Arabic",
+    "p": [
+     "Arabic (ar-EG) appears among the thirteen languages the publisher declares.",
+     "The menus are shown in Arabic, while the character names stay as they are because they are names."
+    ]
+   },
+   {
+    "h2": "Phone and screen orientation",
+    "p": [
+     "The game is listed for Android, iOS and desktop, and its display accepts both orientations.",
+     "Dragging with a finger works as it does with a mouse, though a steady finger is needed for an accurate drop."
+    ]
+   },
+   {
+    "h2": "Sound first",
+    "p": [
+     "This game has no meaning if the sound is not working, since all of the play is listening.",
+     "The publisher notes for anyone playing on an iPhone that a silent device is a device setting rather than a fault in the game.",
+     "It is worth trying with headphones, because the small layers vanish from a phone speaker."
+    ]
+   },
+   {
+    "h2": "Purchases",
+    "p": [
+     "There are no in-game purchases according to the store field.",
+     "Every character and sound is available without paying."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "Sprunki Incredibox Original suits anyone who likes experimenting by ear and wants no complicated rules.",
+     "It also suits short sittings between tasks, since a single piece needs no time.",
+     "And it does not suit a player after a story, a challenge or saved progress."
+    ]
+   },
+   {
+    "h2": "Advice for a better mix",
+    "p": [
+     "Start with a steady rhythm before adding melody, since the rhythm is the column the rest leans on.",
+     "Do not fill the whole stage in the first minute, because silence between sounds is part of the piece.",
+     "And keep the mix you liked in your memory or on paper, since the published description does not say the game saves it."
+    ]
+   },
+   {
+    "h2": "Layers and silence",
+    "p": [
+     "A mix in this genre is built in layers, and each layer is heard on its own before it blends into the others.",
+     "And silence is not emptiness but a distance between two sounds that makes the rhythm legible."
+    ]
+   },
+   {
+    "h2": "A first mix",
+    "p": [
+     "Drag one rhythmic character, then listen to a full loop before adding the second.",
+     "After that add a light melody, then try a short human voice at the back.",
+     "And if the mix grows heavy, pull the newest layer out, because more is not always better."
+    ]
+   },
+   {
+    "h2": "What we played and what we did not",
+    "p": [
+     "We have not played it ourselves, and what is here comes from the publisher description and the store data.",
+     "We have not heard the hidden scene, we do not know the combination that opens it, and we do not know the full number of characters."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Sprunki Incredibox Original",
+    "p": [
+     "C'est un jeu de mix musical fondé sur le glisser déposer : chaque personnage porte une voix, et vous disposez les voix les unes sur les autres.",
+     "Le résultat est un court morceau qui change à chaque fois que vous ajoutez un son ou en retirez un.",
+     "La fiche du magasin le range dans jeux de musique et simulation légère."
+    ]
+   },
+   {
+    "h2": "Comment se construit le morceau",
+    "p": [
+     "Vous partez d'une scène vide, puis glissez le premier personnage pour que sa voix entre dans le temps.",
+     "Ensuite vous ajoutez une deuxième couche puis une troisième, et vous entendez le rythme se déplacer à chaque ajout.",
+     "Le plaisir est dans le mélange et non dans le résultat : vous essayez, vous écoutez, vous retirez un son et vous en essayez un autre."
+    ]
+   },
+   {
+    "h2": "Les personnages comme instruments",
+    "p": [
+     "Chaque personnage est ici proche d'un petit instrument : un son fixe et une part claire dans le mix.",
+     "Certains donnent le rythme, d'autres la mélodie, d'autres une courte voix humaine.",
+     "C'est vous qui décidez quels sons se placent côte à côte, et le jeu exécute."
+    ]
+   },
+   {
+    "h2": "La scène cachée",
+    "p": [
+     "L'éditeur mentionne une scène secrète ouverte par certaines combinaisons de personnages, avec des effets supplémentaires.",
+     "Cela donne au jeu un but léger au delà de l'essai libre : la recherche de la combinaison qui ouvre la récompense.",
+     "Le descriptif ne nomme aucune combinaison, donc la découverte fait partie du jeu.",
+     "Et qui la trouve a une raison de revenir essayer d'autres mélanges après avoir cru tout voir."
+    ]
+   },
+   {
+    "h2": "La liberté de jeu",
+    "p": [
+     "Il n'y a ni niveaux à finir ni points à récolter dans le descriptif publié, seulement une scène de sons et une liste de personnages.",
+     "L'éditeur qualifie l'expérience de confortable et propre à la détente, ce qui correspond à la nature du genre.",
+     "Qui veut un objectif chiffré devra l'inventer, par exemple un morceau à trois couches seulement.",
+     "C'est pourquoi on y joue plusieurs fois avec des résultats différents plutôt qu'une seule jusqu'au bout."
+    ]
+   },
+   {
+    "h2": "Interface et arabe",
+    "p": [
+     "L'arabe (ar-EG) figure parmi les treize langues déclarées par l'éditeur.",
+     "Les menus s'affichent en arabe, tandis que les noms des personnages restent tels quels, car ce sont des noms."
+    ]
+   },
+   {
+    "h2": "Téléphone et orientation de l'écran",
+    "p": [
+     "Le jeu est listé pour Android, iOS et ordinateur, et son affichage accepte les deux orientations.",
+     "Le glissement au doigt fonctionne comme à la souris, mais un doigt stable est nécessaire pour un dépôt précis."
+    ]
+   },
+   {
+    "h2": "Le son d'abord",
+    "p": [
+     "Ce jeu n'a pas de sens si le son ne marche pas, car tout le jeu est écoute.",
+     "L'éditeur signale à qui joue sur iPhone qu'un appareil muet relève d'un réglage de l'appareil et non d'un défaut du jeu.",
+     "Il vaut la peine de l'essayer au casque, car les petites couches disparaissent du haut parleur d'un téléphone."
+    ]
+   },
+   {
+    "h2": "Les achats",
+    "p": [
+     "Il n'y a pas d'achats intégrés selon le champ du magasin.",
+     "Tous les personnages et tous les sons sont disponibles sans payer."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "Sprunki Incredibox Original convient à qui aime expérimenter à l'oreille et ne veut pas de règles compliquées.",
+     "Il convient aussi aux courtes séances entre deux tâches, car un morceau ne demande pas de temps.",
+     "Et il ne convient pas à un joueur qui cherche une histoire, un défi ou une progression sauvegardée."
+    ]
+   },
+   {
+    "h2": "Conseils pour un meilleur mix",
+    "p": [
+     "Commencez par un rythme régulier avant d'ajouter la mélodie, car le rythme est la colonne sur laquelle le reste s'appuie.",
+     "Ne remplissez pas toute la scène dès la première minute, car le silence entre les sons fait partie du morceau.",
+     "Et retenez le mélange qui vous a plu, dans votre mémoire ou sur un papier, car le descriptif publié ne dit pas que le jeu le sauvegarde."
+    ]
+   },
+   {
+    "h2": "Couches et silence",
+    "p": [
+     "Un mix de ce genre se construit par couches, et chaque couche s'entend seule avant de se fondre dans les autres.",
+     "Et le silence n'est pas du vide mais une distance entre deux sons qui rend le rythme lisible."
+    ]
+   },
+   {
+    "h2": "Un premier mélange",
+    "p": [
+     "Glissez un personnage rythmique, puis écoutez une boucle entière avant d'ajouter le second.",
+     "Ajoutez ensuite une mélodie légère, puis essayez une courte voix humaine à l'arrière."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "p": [
+     "Nous n'y avons pas joué nous mêmes, et ce qui précède vient du descriptif de l'éditeur et des données du magasin.",
+     "Nous n'avons pas entendu la scène cachée, nous ignorons la combinaison qui l'ouvre et le nombre total de personnages."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "كيف أضيف صوتًا؟",
+    "اسحب شخصية من الأسفل وأفلتها على حلبة الأصوات، فتُضاف نبرتها."
+   ],
+   [
+    "هل هناك شيء يُفتح بالتركيب؟",
+    "نعم، يذكر الناشر مشهدًا سريًا يُفتح بتركيبات معينة مع مؤثرات إضافية."
+   ],
+   [
+    "هل فيها مشتريات؟",
+    "لا، المشتريات منفية في حقل المتجر."
+   ],
+   [
+    "هل الواجهة بالعربية؟",
+    "نعم، العربية (ar-EG) واحدة من ثلاث عشرة لغة يعلنها الناشر."
+   ],
+   [
+    "لماذا لا أسمع صوتًا على الآيفون؟",
+    "يذكر الناشر أن الحل تفعيل الإشعارات من زر خاص في الجهاز."
+   ],
+   [
+    "هل تعمل على الهاتف؟",
+    "نعم، لأندرويد ولآي أو إس وللحاسوب، والاتجاهان مقبولان."
+   ]
+  ],
+  "en": [
+   [
+    "How do I add a sound?",
+    "Drag a character from the bottom and drop it on the sound stage so its voice joins."
+   ],
+   [
+    "Is anything unlocked by a mix?",
+    "Yes, the publisher mentions a secret scene opened by particular combinations with extra effects."
+   ],
+   [
+    "Are there purchases?",
+    "No, the store field says there are none."
+   ],
+   [
+    "Is the interface in Arabic?",
+    "Yes, Arabic (ar-EG) is one of the thirteen languages the publisher declares."
+   ],
+   [
+    "Why is there no sound on an iPhone?",
+    "The publisher points to a device setting for notifications rather than a fault in the game."
+   ],
+   [
+    "Does it run on a phone?",
+    "Yes, on Android and iOS and on desktop, in either orientation."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment ajouter un son ?",
+    "Glissez un personnage du bas et déposez le sur la scène des sons pour que sa voix entre."
+   ],
+   [
+    "Quelque chose se débloque-t-il avec un mélange ?",
+    "Oui, l'éditeur mentionne une scène secrète ouverte par certaines combinaisons, avec des effets en plus."
+   ],
+   [
+    "Y a-t-il des achats ?",
+    "Non, le champ du magasin indique qu'il n'y en a pas."
+   ],
+   [
+    "L'interface est-elle en arabe ?",
+    "Oui, l'arabe (ar-EG) fait partie des treize langues déclarées par l'éditeur."
+   ],
+   [
+    "Pourquoi aucun son sur iPhone ?",
+    "L'éditeur renvoie à un réglage de notifications sur l'appareil et non à un défaut du jeu."
+   ],
+   [
+    "Tourne-t-il sur téléphone ?",
+    "Oui, sur Android et iOS et sur ordinateur, dans les deux orientations."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

@@ -1,0 +1,441 @@
+{
+ "slug": "janggi-9-dan-korean-chess",
+ "name": "Janggi 9 Dan: Korean Chess",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "strategy",
+ "platform": "Phone and computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://playgama.com/export/game/janggi-9-dan-korean-chess?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/janggi-9-dan-korean-chess-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/janggi-9-dan-korean-chess-240.webp",
+  "120": "/assets/icons/v2/janggi-9-dan-korean-chess-120.webp"
+ },
+ "lede": {
+  "ar": "Janggi 9 Dan لعبة الشطرنج الكوري: عربات ومدافع تقفز وأحصنة تُحجب وجنرال لا يخرج من قصره. تسع درجات صعودًا من المبتدئ إلى تسعة دان، ودروس من الصفر وألغاز كش مات.",
+  "en": "Janggi 9 Dan is Korean chess: chariots, cannons that jump, horses that can be blocked and a general who never leaves his palace. Nine ranks from novice to 9 dan, lessons from zero and checkmate puzzles.",
+  "fr": "Janggi 9 Dan, ce sont les échecs coréens : chars, canons qui sautent, chevaux que l'on peut bloquer et un général qui ne quitte jamais son palais. Neuf rangs de débutant à 9 dan, des leçons depuis zéro et des puzzles de mat."
+ },
+ "controls": {
+  "ar": [
+   "انقر على قطعة من قطعك (جهتك في الأسفل) لتحديدها، والنقاط الخضراء تُظهر حركاتها",
+   "انقر على نقطة للنقل، وانقر على القطعة مرة أخرى لإلغاء التحديد",
+   "من القائمة: تراجع، وتلميح، وتمرير، واستقالة، وأشكال، وإعدادات"
+  ],
+  "en": [
+   "Tap one of your pieces (your side is at the bottom) to select it, and green dots show its moves",
+   "Tap a dot to move, and tap the piece again to deselect it",
+   "From the menu: undo, hint, pass, resign, skins and settings"
+  ],
+  "fr": [
+   "Appuyer sur une de vos pièces (votre camp est en bas) pour la sélectionner, et des points verts montrent ses coups",
+   "Appuyer sur un point pour jouer, et sur la pièce de nouveau pour annuler la sélection",
+   "Dans le menu : annuler, indice, passer, abandonner, apparences et réglages"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Janggi 9 Dan: الشطرنج الكوري",
+   "description": "الشطرنج الكوري: مدافع تقفز وأحصنة تُحجب وجنرال في قصره. تسع درجات صعودًا، ودروس من الصفر، وألغاز كش مات يومية. واجهتها بالعربية."
+  },
+  "en": {
+   "title": "Janggi 9 Dan: Korean chess, from 18 kyu to 9 dan",
+   "description": "Korean chess with jumping cannons, blockable horses and a general held in his palace: nine ranks, lessons from zero, handicap games and daily mate puzzles."
+  },
+  "fr": {
+   "title": "Janggi 9 Dan : les échecs coréens, du 18 kyu au 9 dan",
+   "description": "Échecs coréens aux canons sauteurs, chevaux bloquables et général retenu au palais : neuf rangs, leçons depuis zéro, parties à handicap et puzzles."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Janggi",
+    "p": [
+     "جانغي هو الشطرنج الكوري، وله قواعده الخاصة: عربات، ومدافع تقفز فوق قطعة، وأحصنة يمكن أن تُحجب، وجنرال لا يخرج من قصره.",
+     "واللعبة تأخذك من أول نقلة إلى مستوى الماستر، بتسع درجات صعود.",
+     "وتصنّفها بيانات المتجر ضمن الاستراتيجية والشطرنج والمنطق وألعاب الطاولة."
+    ]
+   },
+   {
+    "h2": "كيف تتحرك القطع",
+    "p": [
+     "تنقر على قطعة من جهتك (وهي في الأسفل) فتضيء، والنقاط الخضراء تُظهر أين تذهب.",
+     "وتنقر على النقطة فتُنقل، وتنقر على القطعة مرة أخرى فتُلغى.",
+     "ومعنى ذلك أنك لا تحتاج إلى حفظ القواعد لتبدأ: اللعبة ترسم الحركات الممكنة أمامك."
+    ]
+   },
+   {
+    "h2": "ما يختلف عن الشطرنج المعروف",
+    "p": [
+     "ثلاثة اختلافات يذكرها الناشر: المدافع تقفز، والحصان يمكن أن تُسدّ طريقه، والجنرال يبقى داخل قصره.",
+     "وهذه الاختلافات ليست تفاصيل: القفز يغيّر قوة المدافع، والحجب يغيّر قيمة الحصان، والقصر يحدّد كيف يُدافع عن الجنرال.",
+     "ومن يلعب جانغي بقواعد الشطرنج الدولي يخسر من أول نقلة خاطئة."
+    ]
+   },
+   {
+    "h2": "لماذا القصر مهم",
+    "p": [
+     "الجنرال في جانغي لا يخرج من قصره، وهذا يقلب فكرة الدفاع: لا تهرب بالملك إلى وسط اللوحة كما في الشطرنج الدولي.",
+     "فالقصر يصير مساحة ضيقة يجب أن تدافع عنها، وكل قطعة تدخلها تكون قريبة من الجنرال.",
+     "ومعنى ذلك أن نهاية المباراة في جانغي أقرب إلى الحصار منها إلى المطاردة."
+    ]
+   },
+   {
+    "h2": "الصعود في الدرجات",
+    "p": [
+     "تبدأ عند 18 كيو، وتصعد حتى 9 دان، بمواجهة تسعة أساتذة محليين.",
+     "والناشر يذكر أن لكل أستاذ شخصية وبيتًا وأسلوب لعب، وأن كل درجة مباراة حقيقية ضد خصم مضبوط على تلك القوة.",
+     "فالتقدم هنا مباريات لا نقاط خبرة."
+    ]
+   },
+   {
+    "h2": "التعلّم من الصفر",
+    "p": [
+     "لمن لم يلعب جانغي قبلًا، يعلّمك كلب المدرسة بيكجو حركة كل قطعة، نجمة بعد نجمة.",
+     "ثم يأتي معلّمون ضيوف يشرحون الافتتاحيات، والتكتيكات (الشوكات، والحجب، والتضحيات)، ونهايات الكش مات، بأسهم وإبرازات على اللوحة.",
+     "وهذا هو الفرق بين نسخة تعرض لوحة ونسخة تُعلّم."
+    ]
+   },
+   {
+    "h2": "ما يعنيه التكتيك في هذه اللعبة",
+    "p": [
+     "الشوكة والحجب والتضحية مفاهيم توجد في الشطرنج، لكن أدواتها هنا مختلفة.",
+     "فالحصان المحجوب يعني أن الطريق إلى الشوكة قد يُغلق قبل أن تصل، والمدفع القافز يعني أن القطعة التي تحمي قد تصير هي نفسها وسيلة الهجوم.",
+     "ولهذا يأتي شرح التكتيكات بعد شرح الحركات لا قبله."
+    ]
+   },
+   {
+    "h2": "ألغاز الكش مات",
+    "p": [
+     "في اللعبة كتب ألغاز كش مات تبدأ من مات في نقلة واحدة، ومعها لغز يومي.",
+     "وإن أخطأت في كش، ترى كيف يفلت الجنرال بالضبط.",
+     "ومعنى ذلك أن الخطأ هنا درس مرئي لا رسالة خطأ."
+    ]
+   },
+   {
+    "h2": "المباريات بنقص قطعة",
+    "p": [
+     "لمن لا يريد مباراة كاملة، يمكن أن تلعب والأستاذ ناقص عربة أو مدفعًا أو أكثر.",
+     "ثم تكسب طريقك إلى مباريات متكافئة.",
+     "وهذا حل عملي لمن يجد الفارق كبيرًا: تُقلَّص القوة بدل أن تُخفَّض صعوبة الخصم كله."
+    ]
+   },
+   {
+    "h2": "مراجعة المباريات",
+    "p": [
+     "يذكر الناشر أن مبارياتك الأخيرة تُحفظ لتُراجعها.",
+     "وفي القائمة تراجع، وتلميح، وتمرير، واستقالة، وأشكال، وإعدادات.",
+     "ولا يفصّل السجل شكل المراجعة، فلا نكتب تفاصيل من عندنا."
+    ]
+   },
+   {
+    "h2": "اللغة والهاتف",
+    "p": [
+     "العربية (ar-EG) بين اللغات التسع التي يعدّها الناشر، ومعها الإنجليزية وغيرها.",
+     "وقوائم اللعبة ودروسها تُعرض بالعربية، وهذا مهم في لعبة تعليمية.",
+     "والاتجاه عمودي وحده، فتُلعب بالطول، ولا مشتريات داخل اللعبة بحسب الناشر."
+    ]
+   },
+   {
+    "h2": "أول خطوة",
+    "p": [
+     "ابدأ بالدروس لا بالمباريات: حركة المدافع القافز وحدها تكفي لتخسر إن لم تعرفها.",
+     "ثم العب مباراة بنقص عربة قبل أن تلعب مباراة كاملة، فالفارق في القوة كبير.",
+     "ولا تستخدم التلميح في المباريات الأولى: الألغاز هي المكان الذي تتعلّم فيه، لا المباراة."
+    ]
+   },
+   {
+    "h2": "كيف تستخدم المراجعة",
+    "p": [
+     "بعد كل مباراة، تعود إلى النقلات لترى أين تغيّر مسار اللعبة.",
+     "وهذا أهم من التلميح: التلميح يعطيك نقلة، والمراجعة تعطيك سببًا.",
+     "ومن يراجع مباراة واحدة يفهم أكثر ممن يلعب خمسًا بلا مراجعة."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يريد لعبة استراتيجية تُتعلَّم بالتدريج، ومن يعرف الشطرنج ويريد قواعده الكورية.",
+     "ولا تناسب من يريد مباراة سريعة بلا تعلّم، ولا من يريد اللعب بالعرض على الهاتف."
+    ]
+   },
+   {
+    "h2": "ما جرّبناه وما لم نجرّبه",
+    "p": [
+     "لم نلعب Janggi 9 Dan، وما في الصفحة منقول من وصف الناشر وتعليماته وحقول المتجر: قواعد القطع، والدرجات والتسعة أساتذة، والدروس، وألغاز الكش مات، ومباريات النقص، والقائمة.",
+     "ولا نقول إننا لعبنا مباراة ولا أننا حللنا لغزًا.",
+     "وما لم يذكره السجل من قوة المحرك أو عدد الألغاز تركنا مكانه بلا رقم."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What janggi is",
+    "p": [
+     "Janggi is Korean chess and it has rules of its own: chariots, cannons that jump over a piece, horses whose path can be blocked, and a general who never leaves his palace.",
+     "The game takes you from the first move to master level across nine ranks of promotion. The store data files it under strategy, chess, logic and board games."
+    ]
+   },
+   {
+    "h2": "How the pieces move",
+    "p": [
+     "Tap a piece on your side, which is at the bottom, and it lights up while green dots show where it can go.",
+     "Tap a dot to make the move, and tap the piece again to cancel. Nobody has to memorise the rules to start, since the game draws the possible moves in front of you."
+    ]
+   },
+   {
+    "h2": "What differs from the chess you know",
+    "p": [
+     "The publisher names three differences: the cannon jumps, the horse can be blocked, and the general stays inside his palace.",
+     "These are not small details, because the jump changes the cannon's strength, the block changes the horse's value, and the palace decides how the general is defended. Whoever plays janggi by international chess rules loses on the first wrong move."
+    ]
+   },
+   {
+    "h2": "Why the palace matters",
+    "p": [
+     "The general never leaves the palace, and that turns the idea of defence upside down, since there is no walking the king to the middle of the board.",
+     "The palace becomes a narrow space you must hold, and every piece entering it stands next to the general. Endings in janggi are therefore closer to a siege than to a hunt."
+    ]
+   },
+   {
+    "h2": "Climbing the ranks",
+    "p": [
+     "You start at 18 kyu and climb to 9 dan against nine local masters.",
+     "The publisher says each master has a personality, a home and a style of play, and that each rank is a real match against an opponent tuned to that strength. Progress here is matches and not experience points."
+    ]
+   },
+   {
+    "h2": "Learning from zero",
+    "p": [
+     "For anyone who has never played janggi, Baekgu the school dog teaches the movement of each piece, star by star.",
+     "Guest teachers then explain openings, tactics (forks, blocking, sacrifices) and endgame mates, with arrows and highlights on the board. That is the difference between an edition that shows a board and one that teaches."
+    ]
+   },
+   {
+    "h2": "The mate puzzles",
+    "p": [
+     "The game holds books of checkmate puzzles beginning with mate in one, along with a daily puzzle.",
+     "If you miss the mate, you see exactly how the general escapes. A mistake here is a visible lesson rather than an error message."
+    ]
+   },
+   {
+    "h2": "Games with a piece missing",
+    "p": [
+     "Anyone who does not want a full game can play with the master missing a chariot, a cannon or more.",
+     "You then earn your way to equal games. That is a practical answer for someone who finds the gap too wide, since the opponent's material is cut rather than his whole strength lowered."
+    ]
+   },
+   {
+    "h2": "Reviewing your games",
+    "p": [
+     "The publisher says your recent games are saved for review.",
+     "The menu also offers undo, hint, pass, resign, skins and settings."
+    ]
+   },
+   {
+    "h2": "Language and phone",
+    "p": [
+     "Arabic (ar-EG) is among the nine languages the publisher counts, with English among the others.",
+     "The menus and the lessons are shown in Arabic, which matters in a game that teaches. The orientation is portrait only, and the publisher reports no purchase inside."
+    ]
+   },
+   {
+    "h2": "A first step",
+    "p": [
+     "Begin with the lessons rather than the matches, since the jumping cannon alone is enough to lose a game you do not understand.",
+     "Then play a game with a chariot missing before you play a full one, because the gap in strength is wide. And keep the hint out of your first matches, since the puzzles are where learning happens."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who wants a strategy game learned step by step, and anyone who knows chess and wants its Korean rules.",
+     "It does not suit someone who wants a quick match with no learning, or wants to play sideways on a phone."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est le janggi",
+    "p": [
+     "Le janggi est le jeu d'échecs coréen et il a ses propres règles : des chars, des canons qui sautent par-dessus une pièce, des chevaux dont le chemin peut être bloqué et un général qui ne quitte jamais son palais.",
+     "Le jeu vous mène du premier coup au niveau maître, sur neuf rangs."
+    ]
+   },
+   {
+    "h2": "Comment bougent les pièces",
+    "p": [
+     "On appuie sur une pièce de son camp, qui est en bas, elle s'éclaire et des points verts montrent où elle peut aller.",
+     "On appuie sur un point pour jouer, et de nouveau sur la pièce pour annuler. Personne n'a besoin de retenir les règles pour commencer, car le jeu dessine les coups possibles devant vous."
+    ]
+   },
+   {
+    "h2": "Ce qui diffère des échecs connus",
+    "p": [
+     "L'éditeur nomme trois différences : le canon saute, le cheval peut être bloqué et le général reste dans son palais.",
+     "Ce ne sont pas de petits détails, car le saut change la force du canon, le blocage change la valeur du cheval et le palais décide de la défense du général. Qui joue au janggi avec les règles internationales perd au premier coup faux."
+    ]
+   },
+   {
+    "h2": "Pourquoi le palais compte",
+    "p": [
+     "Le général ne quitte jamais le palais, ce qui renverse l'idée de défense, puisqu'on ne promène pas le roi vers le centre du plateau.",
+     "Le palais devient un espace étroit à tenir, et chaque pièce qui y entre se place près du général. Les fins de partie au janggi sont donc plus proches du siège que de la chasse."
+    ]
+   },
+   {
+    "h2": "Gravir les rangs",
+    "p": [
+     "On part du 18 kyu et on monte jusqu'au 9 dan contre neuf maîtres locaux.",
+     "L'éditeur dit que chaque maître a une personnalité, une maison et un style, et que chaque rang est une vraie partie contre un adversaire réglé sur cette force. Ici, progresser se fait en parties, pas en points d'expérience."
+    ]
+   },
+   {
+    "h2": "Apprendre depuis zéro",
+    "p": [
+     "Pour qui n'a jamais joué au janggi, le chien de l'école Baekgu enseigne le déplacement de chaque pièce, étoile après étoile.",
+     "Des professeurs invités expliquent ensuite les ouvertures, les tactiques (fourchettes, blocages, sacrifices) et les mats de finale, avec des flèches et des surlignages sur le plateau. C'est la différence entre une édition qui montre un plateau et une qui enseigne."
+    ]
+   },
+   {
+    "h2": "Les puzzles de mat",
+    "p": [
+     "Le jeu contient des recueils de puzzles de mat qui commencent par un mat en un coup, avec un puzzle quotidien.",
+     "Si le mat est manqué, on voit exactement comment le général s'échappe. L'erreur est ici une leçon visible et non un message d'erreur."
+    ]
+   },
+   {
+    "h2": "Les parties avec une pièce en moins",
+    "p": [
+     "Qui ne veut pas d'une partie complète peut jouer avec le maître privé d'un char, d'un canon ou plus.",
+     "On gagne ensuite son chemin vers des parties égales. C'est une réponse pratique pour qui trouve l'écart trop grand : le matériel de l'adversaire est réduit plutôt que sa force entière abaissée."
+    ]
+   },
+   {
+    "h2": "Revoir ses parties",
+    "p": [
+     "L'éditeur indique que vos dernières parties sont conservées pour être revues.",
+     "Le menu propose aussi annuler, indice, passer, abandonner, apparences et réglages. La fiche ne décrit pas la forme de la revue, et aucun détail n'est inventé ici."
+    ]
+   },
+   {
+    "h2": "Langue et téléphone",
+    "p": [
+     "L'arabe (ar-EG) figure parmi les neuf langues comptées par l'éditeur, avec l'anglais entre autres.",
+     "Les menus et les leçons s'affichent en arabe, ce qui compte dans un jeu qui enseigne. L'orientation est verticale uniquement, et l'éditeur ne signale aucun achat dans le jeu."
+    ]
+   },
+   {
+    "h2": "Un premier pas",
+    "p": [
+     "Commencez par les leçons plutôt que par les parties, car le canon sauteur suffit à perdre une partie qu'on ne comprend pas.",
+     "Jouez ensuite une partie avec un char en moins avant une partie complète, car l'écart est large. Et laissez l'indice hors de vos premières parties, les puzzles étant le lieu de l'apprentissage."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "À qui veut un jeu de stratégie appris pas à pas, et à qui connaît les échecs et veut leurs règles coréennes.",
+     "Pas à qui cherche une partie rapide sans apprendre, ni à qui veut jouer à l'horizontale sur téléphone."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "p": [
+     "Nous n'avons pas joué à Janggi 9 Dan. Tout ici vient de la description de l'éditeur, de ses consignes et des champs du magasin : les règles des pièces, les rangs et les neuf maîtres, les leçons, les puzzles de mat, les parties à handicap et le menu.",
+     "Nous n'écrivons pas que nous avons joué une partie ni résolu un puzzle, et ce que la fiche ne dit pas, comme la force du moteur, reste ouvert."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "ما الفرق بينه وبين الشطرنج الدولي؟",
+    "المدافع تقفز، والحصان يمكن أن تُسدّ طريقه، والجنرال لا يخرج من قصره."
+   ],
+   [
+    "كيف أبدأ لو لم ألعب جانغي؟",
+    "بدروس كلب المدرسة بيكجو التي تعلّم حركة كل قطعة."
+   ],
+   [
+    "كم درجة صعود؟",
+    "من 18 كيو إلى 9 دان، بتسعة أساتذة."
+   ],
+   [
+    "هل أستطيع لعب مباراة أسهل؟",
+    "نعم، بمباريات ينقص فيها الأستاذ عربة أو مدفعًا أو أكثر."
+   ],
+   [
+    "هل تدعم العربية؟",
+    "نعم، العربية (ar-EG) بين اللغات التسع."
+   ],
+   [
+    "هل فيها مشتريات؟",
+    "لا مشتريات داخلية، والناشر يذكر ذلك بوضوح."
+   ]
+  ],
+  "en": [
+   [
+    "What makes it different from international chess?",
+    "The cannon jumps, the horse can be blocked, and the general never leaves his palace."
+   ],
+   [
+    "Where do I start if I never played janggi?",
+    "With Baekgu's lessons, which teach how each piece moves."
+   ],
+   [
+    "How many ranks are there?",
+    "From 18 kyu to 9 dan, against nine masters."
+   ],
+   [
+    "Can I play an easier match?",
+    "Yes, in handicap games where the master is missing a chariot or a cannon."
+   ],
+   [
+    "Is the game in Arabic?",
+    "Yes, Arabic (ar-EG) is among the nine languages, and the lessons are shown in Arabic."
+   ],
+   [
+    "Are there in-game purchases?",
+    "No, the publisher lists none for this title."
+   ]
+  ],
+  "fr": [
+   [
+    "Qu'est-ce qui le distingue des échecs internationaux ?",
+    "Le canon saute, le cheval peut être bloqué et le général ne quitte jamais son palais."
+   ],
+   [
+    "Par où commencer sans connaître le janggi ?",
+    "Par les leçons de Baekgu, qui enseignent le déplacement de chaque pièce."
+   ],
+   [
+    "Combien de rangs ?",
+    "Du 18 kyu au 9 dan, contre neuf maîtres."
+   ],
+   [
+    "Peut-on jouer une partie plus facile ?",
+    "Oui, avec des parties à handicap où le maître manque d'un char ou d'un canon."
+   ],
+   [
+    "Les leçons sont-elles en arabe ?",
+    "Oui, l'arabe (ar-EG) est l'une des neuf langues, et les leçons s'affichent en arabe."
+   ],
+   [
+    "Y a-t-il un achat dans ce jeu ?",
+    "Non, l'éditeur n'en liste aucun pour ce titre."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

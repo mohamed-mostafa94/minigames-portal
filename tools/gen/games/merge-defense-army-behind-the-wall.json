@@ -1,0 +1,463 @@
+{
+ "slug": "merge-defense-army-behind-the-wall",
+ "name": "Merge Defense: Army Behind the Wall",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "strategy",
+ "platform": "Phone and computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://playgama.com/export/game/merge-defense-army-behind-the-wall?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/merge-defense-army-behind-the-wall-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/merge-defense-army-behind-the-wall-240.webp",
+  "120": "/assets/icons/v2/merge-defense-army-behind-the-wall-120.webp"
+ },
+ "lede": {
+  "ar": "Merge Defense: Army Behind the Wall دفاع بجيش صغير خلف سور: تشتري المقاتلين وتدمج المتشابه منهم ليصير واحدًا أقوى، وتبدأ الموجة فيطلقون النار وحدهم، وكل عالم ينتهي بزعيم.",
+  "en": "Merge Defense: Army Behind the Wall is defence with a small army behind a rampart: you buy fighters, merge the identical ones into a stronger one, then start the wave and they fire on their own, and every world ends with a boss.",
+  "fr": "Merge Defense: Army Behind the Wall est un jeu de défense avec une petite armée derrière un rempart : vous achetez des combattants, fusionnez les identiques en un plus fort, puis lancez la vague et ils tirent seuls, et chaque monde se termine par un boss."
+ },
+ "controls": {
+  "ar": [
+   "اشترِ المقاتلين بالذهب فيقفون خلف السور، وادمج مقاتلين متشابهين فيصير أحدهما أقوى",
+   "ابدأ الموجة فيطلق الجيش النار وحده، والرماة يصيبون واحدًا والسحرة يصيبون عدة أعداء",
+   "قائمة الناشر، ولم نبدأ موجة بأنفسنا"
+  ],
+  "en": [
+   "Buy fighters with gold so they take their place behind the wall, and merge two identical fighters so one of them becomes stronger",
+   "Start the wave and the army fires on its own, with archers hitting one enemy and mages hitting several",
+   "The publisher's list; we started no wave ourselves"
+  ],
+  "fr": [
+   "Achetez des combattants avec l'or pour qu'ils prennent place derrière le mur, et fusionnez deux combattants identiques pour que l'un devienne plus fort",
+   "Lancez la vague et l'armée tire seule, les archers touchant un ennemi et les mages plusieurs",
+   "La liste de l'éditeur ; nous n'avons lancé aucune vague nous-mêmes"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Merge Defense: جيش خلف السور",
+   "description": "لعبة دفاع بجيش خلف سور: اشترِ المقاتلين بالذهب وادمج المتشابه ليصير أقوى، ثم ابدأ الموجة فيطلقون النار وحدهم، وكل عالم ينتهي بزعيم."
+  },
+  "en": {
+   "title": "Merge Defense: buy, merge, hold the wall",
+   "description": "Defence with a small army behind a wall: buy fighters with gold, merge the identical ones into a stronger one, then start the wave and let them fire."
+  },
+  "fr": {
+   "title": "Merge Defense : acheter, fusionner, tenir le mur",
+   "description": "Défense avec une petite armée derrière un mur : achetez des combattants, fusionnez les identiques en un plus fort, puis lancez la vague et laissez tirer."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي هذه اللعبة",
+    "p": [
+     "لعبة دفاع بجيش صغير: جيشك يقف في أسفل الشاشة، والوحوش تأتي من أعلى، ومهمتك أن تمنعها من تجاوز السور.",
+     "تصنّفها بيانات المتجر ضمن الاستراتيجية والأكشن والرماية، وتحت وسوم ألعاب الدفاع والأبطال والفانتازيا، ومطوّرها DudaGames."
+    ]
+   },
+   {
+    "h2": "الدوران الأساسيان",
+    "p": [
+     "اللعبة تقوم على فعلين متكرّرين: اشترِ مقاتلًا بالذهب، وادمج مقاتلين متشابهين ليصير واحد منهما أقوى.",
+     "وكل ما بعد ذلك يتفرّع من هذين الفعلين: الذهب يأتي من الأعداء الذين يسقطون، والدمج هو الطريق الوحيد الذي يرفع قوة الجيش."
+    ]
+   },
+   {
+    "h2": "الدمج هو قانون القوة",
+    "p": [
+     "قائمة الناشر تقولها بصراحة: دمج مقاتلين متشابهين هو الطريقة الوحيدة لتقوية الجيش.",
+     "فمن يشتري كثيرًا ولا يدمج يمتلئ جيشه بالمبتدئين، ومن يدمج بلا شراء يبقى بلا مادة يدمجها. والتوازن بين الاثنين هو اللعبة."
+    ]
+   },
+   {
+    "h2": "الرامي والساحر",
+    "p": [
+     "الرماة يصيبون عدوًا واحدًا، والسحرة يصيبون عدة أعداء في وقت واحد، ويطلب الناشر أن تضعهم بذكاء.",
+     "فالميدان ليس صفًا واحدًا متشابهًا: من يملأه بالرماة يتعامل مع الأعداء واحدًا واحدًا، ومن يخلط السحرة يعالج الأعداد المتزاحمة."
+    ]
+   },
+   {
+    "h2": "الموجة تمشي وحدها",
+    "p": [
+     "حين تضغط البدء يطلق الجيش النار وحده، ويأتيك الذهب عن كل عدو يُهزم.",
+     "وهذا يغيّر نوع اللعب: أنت لا تصوّب في الموجة، بل تُعدّ لها. كل ما تفعله قبل الضغط هو ما سيحدث بعدها."
+    ]
+   },
+   {
+    "h2": "السور هو شرط البقاء",
+    "p": [
+     "السور في اللعبة ليس خلفية: إذا سقط خسرت، ولهذا يُذكر ضمن ما يُشترى بالذهب إلى جانب المقاتلين والسحر.",
+     "فمن ينفق كل ذهبه على مقاتلين ويترك سوره ضعيفًا يخسر بجيش قوي، لأن الجيش لا يقاتل إلا ما دام هناك ما يحميه."
+    ]
+   },
+   {
+    "h2": "العوالم والزعماء",
+    "p": [
+     "تنتقل من عالم إلى عالم: مستنقع وجليد وصحراء وغابة فطر وغيرها، وفي نهاية كل عالم زعيم.",
+     "والمكافأة أن جيشك وذهبك يبقيان معك بعد كل عالم، فالتقدّم تراكمي لا يبدأ من الصفر في كل مرة."
+    ]
+   },
+   {
+    "h2": "لماذا يهمّ بقاء الجيش",
+    "p": [
+     "في ألعاب الدفاع التي تعيدك إلى الصفر بعد كل مرحلة، كل خسارة تُلغي عملك.",
+     "وهنا يقول الناشر إن الجيش والذهب يبقيان معك، فما بنيته في العالم الأول يعمل لك في الثاني، وهذا يجعل الدمج قرارًا طويل الأثر."
+    ]
+   },
+   {
+    "h2": "الشكل والأسلوب",
+    "p": [
+     "اللعبة ثنائية الأبعاد بطابع فانتازي: أبطال وسحرة ووحوش وأسوار، وتحت وسوم الأبطال والمغامرة.",
+     "والطابع الفانتازي هنا ليس قصة تُروى، بل مظهر يجعل أنواع المقاتلين وأدوارهم مفهومة من الصورة قبل النص."
+    ]
+   },
+   {
+    "h2": "الهاتف والاتجاه",
+    "p": [
+     "السجل يعلّم اللعبة لأندرويد ولآي أو إس وللحاسوب، والاتجاه عمودي.",
+     "والاتجاه الطولي يناسب تصميم الميدان: جيشك في الأسفل والوحوش في الأعلى، والمسافة بينهما هي ما تقرأه العين."
+    ]
+   },
+   {
+    "h2": "اللغة",
+    "p": [
+     "لا عربية في القائمة: الإنجليزية والروسية فقط.",
+     "والواجهة هنا فيها أسماء مقاتلين وأسعار وأزرار، فمن لا يقرأ الإنجليزية يفهم الميدان لكنه قد يخطئ في قراءة ثمن أو قدرة."
+    ]
+   },
+   {
+    "h2": "المشتريات داخل اللعبة",
+    "p": [
+     "اللعبة فيها مشتريات داخلية.",
+     "فننقل ما قيل: مشتريات موجودة، واللعب في المتصفح مجاني، والتفصيل لا نجتهد فيه."
+    ]
+   },
+   {
+    "h2": "نصائح قبل الموجة الأولى",
+    "p": [
+     "لا تبدأ الموجة قبل أن تدمج ما اشتريته، فالدمج هو القوة والبدء بالجيش الخام يهدر موجة كاملة.",
+     "وازن بين الرماة والسحرة: الرامي للواحد القوي، والساحر للزحام.",
+     "واحفظ جزءًا من الذهب للسور، فسقوطه خسارة فورية لا تُصلح بعد الموجة."
+    ]
+   },
+   {
+    "h2": "اقتصاد الذهب",
+    "p": [
+     "الذهب يأتي من الأعداء الذين يسقطون في الموجة، أي أن دخلك مرتبط بأداء جيشك لا بوقت تنتظره.",
+     "ومن هنا الحلقة: جيش أقوى يعني موجات أنظف وذهبًا أكثر، وذهب أكثر يعني جيشًا أقوى. ومن يبدأ الحلقة ضعيفًا يحتاج أن يصبر موجة أو موجتين.",
+     "وكل قرار إنفاق يُقرأ داخل هذه الحلقة: مقاتل الآن، أم دمج، أم سور، أم سحر."
+    ]
+   },
+   {
+    "h2": "أين تُخسر الموجة",
+    "p": [
+     "الخسارة في هذا النوع لا تأتي من عدو واحد قوي، بل من تراكم: جيش لا يقتل بسرعة كافية، فيصل الأعداء إلى السور، ثم يسقط.",
+     "ولهذا فإن تحسين الإنتاج أهم من تحسين الدفاع الأخير: من يقتل الأعداء قبل أن يصلوا لا يحتاج سورًا عظيمًا."
+    ]
+   },
+   {
+    "h2": "قبل أن تبدأ",
+    "p": [
+     "جيش خلف سور: شراء ودمج، ورماة يصيبون واحدًا وسحرة يصيبون عدة، والموجة تمشي وحدها بعد الضغط على البدء.",
+     "والذهب يأتي من الأعداء، فالجيش الأقوى يعيد الحلقة إلى بدايتها أقوى."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يحب ألعاب الدفاع التي تُحلّ بالتخطيط قبل الموجة لا بالتصويب داخلها، ومن يريد تقدّمًا يتراكم بين العوالم.",
+     "ولا تناسب من يريد قيادة الميدان بيده في كل لحظة أو تحكمًا مباشرًا في كل مقاتل."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What this game is",
+    "p": [
+     "Merge Defense: Army Behind the Wall is a defence game with a small army: your force stands at the bottom of the screen, monsters come from the top, and your job is to stop them passing the wall.",
+     "The store record files it under strategy, action and shooting, tags it defence, heroes and fantasy, and credits DudaGames as the developer."
+    ]
+   },
+   {
+    "h2": "The two basic actions",
+    "p": [
+     "The game rests on two repeated acts: buy a fighter with gold, and merge two identical fighters so one of them becomes stronger.",
+     "Everything after that branches from those two, since gold comes from the enemies that fall and merging is the only road that raises the strength of the army."
+    ]
+   },
+   {
+    "h2": "Merging is the law of strength",
+    "p": [
+     "The publisher says it plainly: merging two identical fighters is the only way to strengthen the army.",
+     "So whoever buys a great deal without merging fills the line with beginners, and whoever merges without buying has nothing to merge, and the balance between the two is the game."
+    ]
+   },
+   {
+    "h2": "Archer and mage",
+    "p": [
+     "Archers hit a single enemy, mages hit several at once, and the publisher asks you to place them with thought.",
+     "The field is therefore not one repeated row: whoever fills it with archers deals with enemies one by one, and whoever mixes in mages handles the crowded stretches."
+    ]
+   },
+   {
+    "h2": "The wave runs itself",
+    "p": [
+     "When you press start the army fires on its own, and gold arrives for every enemy defeated.",
+     "That changes the kind of play, because you do not aim during the wave, you prepare for it, and everything done before the press is what happens after it."
+    ]
+   },
+   {
+    "h2": "The wall is the condition for staying alive",
+    "p": [
+     "The wall in Merge Defense is not scenery: if it falls you lose, which is why it appears among the things bought with gold beside fighters and magic.",
+     "Whoever spends all the gold on fighters and leaves a thin wall loses with a strong army, because an army only fights while something protects it."
+    ]
+   },
+   {
+    "h2": "Worlds and bosses",
+    "p": [
+     "You move from world to world: a swamp, ice, a desert, a mushroom forest and others, and each world ends with a boss.",
+     "The reward is that the army and the gold stay with you after each world, so progress accumulates rather than starting from nothing each time."
+    ]
+   },
+   {
+    "h2": "Phone and orientation",
+    "p": [
+     "The record marks Merge Defense for Android, iOS and desktop, and the screen stays upright.",
+     "An upright screen suits the shape of the field: your army below and the monsters above, with the distance between them what the eye reads."
+    ]
+   },
+   {
+    "h2": "Language and purchases",
+    "p": [
+     "There is no Arabic on the list, only English and Russian.",
+     "The record states that the game has in-game purchases and does not say what is bought with real money, so we report that and invent no detail."
+    ]
+   },
+   {
+    "h2": "Before the first wave",
+    "p": [
+     "Do not start the wave before merging what you bought, because merging is the strength and starting with a raw army wastes a whole wave.",
+     "Balance archers and mages: the archer for one tough enemy and the mage for the crowd.",
+     "And keep part of the gold for the wall, since its fall is an immediate loss that no repair after the wave can undo."
+    ]
+   },
+   {
+    "h2": "The gold economy",
+    "p": [
+     "Gold comes from enemies that fall during a wave, so your income follows the performance of the army rather than time spent waiting.",
+     "Hence the loop: a stronger army means cleaner waves and more gold, and more gold means a stronger army, and whoever starts the loop weak needs to endure a wave or two."
+    ]
+   },
+   {
+    "h2": "Where a wave is lost",
+    "p": [
+     "A loss in this genre does not come from one strong enemy but from accumulation: an army that kills too slowly lets enemies reach the wall, and then the wall goes."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "Merge Defense suits players who like defence games solved by planning before the wave rather than by aiming inside it, and progress that accumulates across worlds.",
+     "It does not suit anyone who wants to command the field by hand at every moment, or to control each fighter directly."
+    ]
+   },
+   {
+    "h2": "What we played and what we did not",
+    "p": [
+     "We have not played Merge Defense; everything here comes from the publisher description, its control list and the store fields.",
+     "And we do not say an army held for us or that a boss fell, because that is what we did not see."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est ce jeu",
+    "p": [
+     "Merge Defense: Army Behind the Wall est un jeu de défense avec une petite armée : votre troupe se tient en bas de l'écran, les monstres arrivent d'en haut, et votre tâche est de les empêcher de passer le mur.",
+     "La fiche du magasin le range dans stratégie, action et tir, le marque défense, héros et fantastique, et crédite DudaGames comme développeur."
+    ]
+   },
+   {
+    "h2": "Les deux gestes de base",
+    "p": [
+     "Le jeu repose sur deux actes répétés : acheter un combattant avec de l'or, et fusionner deux combattants identiques pour que l'un devienne plus fort.",
+     "Tout le reste découle de ces deux gestes, car l'or vient des ennemis qui tombent et la fusion est la seule voie qui monte la force de l'armée."
+    ]
+   },
+   {
+    "h2": "La fusion est la loi de la force",
+    "p": [
+     "L'éditeur le dit clairement : fusionner deux combattants identiques est le seul moyen de renforcer l'armée.",
+     "Qui achète beaucoup sans fusionner remplit sa ligne de débutants, et qui fusionne sans acheter n'a rien à fusionner, et l'équilibre entre les deux est le jeu."
+    ]
+   },
+   {
+    "h2": "Archer et mage",
+    "p": [
+     "Les archers touchent un seul ennemi, les mages en touchent plusieurs à la fois, et l'éditeur demande de les placer avec réflexion.",
+     "Le terrain n'est donc pas une rangée répétée : qui le remplit d'archers traite les ennemis un par un, et qui y mêle des mages gère les passages encombrés."
+    ]
+   },
+   {
+    "h2": "La vague se déroule seule",
+    "p": [
+     "Quand vous appuyez sur départ, l'armée tire seule, et l'or arrive pour chaque ennemi vaincu.",
+     "Cela change la façon de jouer : vous ne visez pas pendant la vague, vous la préparez, et tout ce qui est fait avant l'appui est ce qui se produit après."
+    ]
+   },
+   {
+    "h2": "Le mur est la condition de survie",
+    "p": [
+     "Le mur de Merge Defense n'est pas un décor : s'il tombe vous perdez, et c'est pourquoi il figure parmi ce qui s'achète avec de l'or, à côté des combattants et de la magie."
+    ]
+   },
+   {
+    "h2": "Mondes et boss",
+    "p": [
+     "Vous passez d'un monde à l'autre : un marais, la glace, un désert, une forêt de champignons et d'autres, et chaque monde se termine par un boss.",
+     "La récompense est que l'armée et l'or restent avec vous après chaque monde, donc la progression s'accumule au lieu de repartir de zéro."
+    ]
+   },
+   {
+    "h2": "Téléphone et orientation",
+    "p": [
+     "La fiche marque Merge Defense pour Android, iOS et ordinateur, et l'écran reste vertical.",
+     "Un écran vertical convient à la forme du terrain : votre armée en bas et les monstres en haut, la distance entre eux étant ce que l'œil lit."
+    ]
+   },
+   {
+    "h2": "Langue et achats",
+    "p": [
+     "L'arabe n'est pas sur la liste, seulement l'anglais et le russe.",
+     "La fiche indique que le jeu comporte des achats intégrés sans dire ce qui s'achète en argent réel, donc nous le rapportons sans inventer de détail."
+    ]
+   },
+   {
+    "h2": "Avant la première vague",
+    "p": [
+     "Ne lancez pas la vague avant d'avoir fusionné ce que vous avez acheté, car la fusion est la force et partir avec une armée brute gaspille une vague entière.",
+     "Équilibrez archers et mages : l'archer pour un ennemi solide, le mage pour la foule.",
+     "Et gardez une part de l'or pour le mur, car sa chute est une défaite immédiate qu'aucune réparation après la vague ne rattrape."
+    ]
+   },
+   {
+    "h2": "L'économie de l'or",
+    "p": [
+     "L'or vient des ennemis qui tombent pendant la vague, donc votre revenu suit la performance de l'armée et non le temps passé à attendre.",
+     "D'où la boucle : une armée plus forte donne des vagues plus propres et plus d'or, et plus d'or donne une armée plus forte, et qui commence la boucle en faiblesse doit tenir une vague ou deux."
+    ]
+   },
+   {
+    "h2": "Où une vague se perd",
+    "p": [
+     "Une défaite dans ce genre ne vient pas d'un ennemi fort mais de l'accumulation : une armée qui tue trop lentement laisse les ennemis atteindre le mur, et le mur tombe."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "Merge Defense convient à qui aime les jeux de défense résolus par la préparation avant la vague plutôt que par la visée pendant, et une progression qui s'accumule entre les mondes.",
+     "Il ne convient pas à qui veut commander le terrain à la main à chaque instant, ou contrôler chaque combattant directement."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "p": [
+     "Nous n'avons pas joué à Merge Defense ; tout ici vient du descriptif de l'éditeur, de sa liste de commandes et des champs du magasin.",
+     "Et nous ne disons ni qu'une armée a tenu chez nous ni qu'un boss est tombé, car c'est ce que nous n'avons pas vu."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "كيف يقوى الجيش؟",
+    "بدمج مقاتلين متشابهين فيصير أحدهما أقوى، وهو الطريق الوحيد للتقوية بحسب الناشر."
+   ],
+   [
+    "ما الفرق بين الرامي والساحر؟",
+    "الرامي يصيب عدوًا واحدًا، والساحر يصيب عدة أعداء في وقت واحد."
+   ],
+   [
+    "هل أطلق النار بنفسي؟",
+    "لا، تبدأ الموجة فيطلق الجيش النار وحده، وأنت تُعدّ قبلها."
+   ],
+   [
+    "ماذا لو سقط السور؟",
+    "تخسر، ولهذا يُذكر السور ضمن ما يُشترى بالذهب."
+   ],
+   [
+    "هل يبقى جيشي بين العوالم؟",
+    "نعم، يذكر الناشر أن الجيش والذهب يبقيان معك."
+   ],
+   [
+    "هل الواجهة عربية؟",
+    "لا، اللغتان المعلنتان الإنجليزية والروسية."
+   ]
+  ],
+  "en": [
+   [
+    "How does the army get stronger?",
+    "By merging two identical fighters into a stronger one, the only route the publisher gives."
+   ],
+   [
+    "What separates archers and mages?",
+    "An archer hits one enemy, a mage hits several at the same time."
+   ],
+   [
+    "Do I shoot myself?",
+    "No. You start the wave and the army fires alone; your work is the preparation."
+   ],
+   [
+    "What if the wall falls?",
+    "You lose, which is why the wall is among the things bought with gold."
+   ],
+   [
+    "Does my army carry over?",
+    "Yes, the publisher says the army and the gold stay with you between worlds."
+   ],
+   [
+    "Is the interface in Arabic?",
+    "No. The declared languages are English and Russian."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment l'armée devient-elle plus forte ?",
+    "En fusionnant deux combattants identiques en un plus fort, la seule voie donnée par l'éditeur."
+   ],
+   [
+    "Qu'est-ce qui sépare archers et mages ?",
+    "Un archer touche un ennemi, un mage en touche plusieurs en même temps."
+   ],
+   [
+    "Est-ce moi qui tire ?",
+    "Non. Vous lancez la vague et l'armée tire seule ; votre travail est la préparation."
+   ],
+   [
+    "Et si le mur tombe ?",
+    "Vous perdez, et c'est pourquoi le mur figure parmi ce qui s'achète avec de l'or."
+   ],
+   [
+    "Mon armée est-elle conservée ?",
+    "Oui, l'éditeur indique que l'armée et l'or restent avec vous entre les mondes."
+   ],
+   [
+    "L'interface est-elle en arabe ?",
+    "Non. Les langues déclarées sont l'anglais et le russe."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

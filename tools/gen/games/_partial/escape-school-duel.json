@@ -1,0 +1,426 @@
+{
+ "slug": "escape-school-duel",
+ "name": "Escape School Duel",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "action",
+ "platform": "Phone and computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://playgama.com/export/game/escape-school-duel?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/escape-school-duel-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/escape-school-duel-240.webp",
+  "120": "/assets/icons/v2/escape-school-duel-120.webp"
+ },
+ "lede": {
+  "ar": "Escape School Duel لعبة هروب من مدرسة لا تريد أن تخرج منها: تتفادى الأفخاخ، وتتسلل من أمام المدير والمعلّمين، وتتسابق مع صديق على جهاز واحد، والهدف الوصول بأسرع وقت.",
+  "en": "Escape School Duel is an escape from a school that will not let you leave: dodge the traps, slip past the principal and the teachers, and race a friend on the same device for the fastest exit.",
+  "fr": "Escape School Duel est une évasion d'une école qui ne veut pas vous laisser sortir : éviter les pièges, se glisser devant le directeur et les professeurs, et courir contre un ami sur le même appareil pour la sortie la plus rapide."
+ },
+ "controls": {
+  "ar": [
+   "اللاعب الأول: W A S D للحركة، وSpace للقفز (مرتين للقفز المزدوج)، وShift للجري",
+   "اللاعب الثاني: الأسهم للحركة، وL للقفز (مرتين للقفز المزدوج)، وK للجري",
+   "الهدف: اخرج بأسرع وقت، وراقب نمط الأفخاخ"
+  ],
+  "en": [
+   "Player one: W A S D to move, Space to jump (twice for a double jump) and Shift to run",
+   "Player two: the arrow keys to move, L to jump (twice for a double jump) and K to run",
+   "The aim: get out as fast as you can, and watch the pattern of the traps"
+  ],
+  "fr": [
+   "Joueur un : W A S D pour se déplacer, Espace pour sauter (deux fois pour un double saut) et Maj pour courir",
+   "Joueur deux : les flèches pour se déplacer, L pour sauter (deux fois pour un double saut) et K pour courir",
+   "Le but : sortir le plus vite possible, en observant le rythme des pièges"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Escape School Duel: هروب من المدرسة",
+   "description": "هروب من مدرسة: تفادَ الأفخاخ، وتسلل من أمام المدير والمعلّمين، واستخدم القفز المزدوج، وتسابق مع صديق على جهاز واحد. واجهتها بالعربية."
+  },
+  "en": {
+   "title": "Escape School Duel: out of the school, fastest time wins",
+   "description": "An escape run through a school: dodge traps, slip past the principal and teachers, use the double jump, and race a friend on one device for the best time."
+  },
+  "fr": {
+   "title": "Escape School Duel : sortir de l'école le plus vite possible",
+   "description": "Une évasion dans une école : éviter les pièges, se glisser devant le directeur et les professeurs, double saut, et course à deux sur un appareil."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Escape School Duel",
+    "p": [
+     "لعبة هروب قصيرة وسريعة، مكانها مدرسة تمنعك من الخروج.",
+     "والفكرة تبدأ من الحصة: أنت في الفصل، ثم تقرّر أن تخرج، ومن هنا يبدأ الطريق.",
+     "وتصنّفها بيانات المتجر ضمن المغامرة وألعاب المنصات والهروب واللاعبين الاثنين."
+    ]
+   },
+   {
+    "h2": "الأفخاخ والمعلّمون",
+    "p": [
+     "في الطريق أفخاخ، وفي الممرات موظفون: المدير في ممر طويل، ومعلّم ينتظر قرب الفصل.",
+     "ومعنى ذلك أن الخطر نوعان: فخّ ثابت نمطه معروف، وشخصية تتحرك فتحتاج أن تعرف موقعها قبل أن تدخل.",
+     "والناشر يقول إن لكل قسم خطره، فالخريطة تُتعلَّم لا تُحفظ حركة واحدة فيها."
+    ]
+   },
+   {
+    "h2": "مدرسة تُتعلَّم لا تُحفظ",
+    "p": [
+     "كل قسم من المدرسة له خطره الخاص، والناشر يقول ذلك صريحًا.",
+     "ومعنى ذلك أن من يبدأ بالمحاولة السريعة يتعلم القسم الأول وحده، ومن يمشي مرة واحدة يتعلم المدرسة كلها.",
+     "وبعد ثلاث محاولات تصير الخريطة معروفة، ويبقى التوقيت هو الصعب."
+    ]
+   },
+   {
+    "h2": "القفز المزدوج",
+    "p": [
+     "القفزة الثانية في الهواء تفتح لك مسافات لا تصلها بقفزة واحدة، وتُنجيك من خطأ في التوقيت.",
+     "وهي أيضًا وسيلة لتجاوز فخّ بدل الالتفاف حوله.",
+     "ومن لا يستخدمها يلعب اللعبة كلها بمسار أضيق، لأن بعض الطرق مصمّمة لها."
+    ]
+   },
+   {
+    "h2": "السرعة مقابل الأمان",
+    "p": [
+     "الهدف أن تخرج بأسرع وقت، لكن الطريق الأسرع غالبًا هو الأكثر ازدحامًا بالموظفين.",
+     "فاللعبة تفرض قرارًا في كل ممر: هل أمرّ قرب المعلّم وأكسب ثانيتين، أم ألتفّ وأكسب سلامة؟",
+     "ولا يذكر السجل وجود مؤقّت يُنهي الجولة، فما نعرفه أن الوقت هو النتيجة لا الشرط."
+    ]
+   },
+   {
+    "h2": "لماذا الوقت هو النتيجة",
+    "p": [
+     "لا يوجد في اللعبة خصم يهزمك، بل خصم يقيسك: رقم الوقت الذي تخرج به.",
+     "فالخسارة الحقيقية أن تخرج متأخرًا، لا أن يعترضك المعلّم.",
+     "ومعنى ذلك أن اللعبة تُلعب ضد نفسك أولًا، وضد صديقك في وضع اللاعبين ثانيًا."
+    ]
+   },
+   {
+    "h2": "ما يجعله سباقًا لا مطاردة",
+    "p": [
+     "الموظفون في هذه اللعبة لا يطاردونك إلى النهاية: يعترضون مقطعًا، ومن يعرف المقطع يتجاوزه.",
+     "فاللعبة أشبه بمسار عوائق بمفاجآت بشرية، لا بمطاردة مفتوحة.",
+     "ولهذا يفيد حفظ المقطع أكثر من سرعة اليد، والسرعة تأتي بعد المعرفة لا قبلها."
+    ]
+   },
+   {
+    "h2": "التذاكر والمال",
+    "p": [
+     "أثناء الجري تلتقط تذاكر ومالًا، تُصرف على تغيير مظهرك.",
+     "فهذه ليست ترقيات تُقوّيك، بل مقتنيات تُغيّر الشكل، والغرض منها أن تعود لمحاولة أسرع.",
+     "ولا يذكر الناشر ما يُشترى بالضبط، فلا نكتب قائمة."
+    ]
+   },
+   {
+    "h2": "لاعبان على جهاز واحد",
+    "p": [
+     "في وضع اللاعبين يتشاركان الجهاز نفسه، لكل واحد مفاتيحه كاملة بما فيها القفز المزدوج والجري.",
+     "فالممر الواحد يصير سباقًا، والموظف نفسه يعترض الاثنين.",
+     "ولا ذكر لأي وضع شبكي في السجل، فالحصر على الجهاز الواحد."
+    ]
+   },
+   {
+    "h2": "اللغة والهاتف",
+    "p": [
+     "العربية (ar-EG) من بين اللغات السبع التي يعدّها الناشر، ومعها الإنجليزية وغيرها.",
+     "وقوائم اللعبة نفسها عربية، لا هذه الصفحة.",
+     "والشاشة أفقية، ولا شراء داخل اللعبة كما ينفي الناشر."
+    ]
+   },
+   {
+    "h2": "أول محاولة",
+    "p": [
+     "لا تجرِ في أول ممر: امشِ مرة واحدة لتتعلم نمط الفخ، ثم عُد للجري.",
+     "واحفظ مواضع الموظفين لا مواضع الأفخاخ: الفخ ثابت، والموظف هو ما يتغيّر.",
+     "وإن سقطت في فخ، فالخطأ غالبًا في التوقيت لا في المسار، فالقفزة المزدوجة تعطي تصحيحًا في الهواء."
+    ]
+   },
+   {
+    "h2": "كيف تحسّن وقتك",
+    "p": [
+     "حدّد مقطعًا واحدًا في كل محاولة: هذا الممر حتى نهايته، ثم أعد.",
+     "ولا تُغيّر مسارك كله في محاولة واحدة، فالتحسين يأتي بخطوة تُقاس لا بقفزة عشوائية.",
+     "وإذا كان الفخ يتكرّر بنمط، فانتظر دورته بدل أن تحاول تجاوزه في الهواء: الانتظار ثانيتين أرخص من الإعادة."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يريد جولة قصيرة يتسابق فيها مع صديق، ومن يحب أن يتعلم الخريطة بالتكرار.",
+     "ولا تناسب من يريد قصة أو قتالًا أو تحكمًا معقدًا، فكل شيء هنا في الجري والقفز."
+    ]
+   },
+   {
+    "h2": "ما جرّبناه وما لم نجرّبه",
+    "p": [
+     "لم نلعب Escape School Duel، وما في الصفحة منقول من وصف الناشر وتعليماته وحقول المتجر: الأفخاخ والموظفين، والقفز المزدوج، ووضع اللاعبين، والتذاكر والمال، واللغات.",
+     "ولا نقول إننا خرجنا من المدرسة ولا أننا سجّلنا وقتًا.",
+     "وما لم يذكره السجل من عدد المراحل أو أسعار المظاهر تركنا مكانه بلا رقم."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Escape School Duel is",
+    "p": [
+     "A short, fast escape game set in a school that keeps you from leaving.",
+     "The idea starts in a classroom: you are in a lesson, then you decide to leave, and the route begins there. The store data files it under adventure, platform, escape and two-player."
+    ]
+   },
+   {
+    "h2": "Traps and teachers",
+    "p": [
+     "There are traps along the way and staff in the corridors: the principal in a long hallway and a teacher waiting near the classroom.",
+     "So the danger comes in two kinds, a fixed trap with a known pattern and a person who moves and has to be located before you enter. The publisher says every section has its own danger, which makes the map something to learn rather than one movement to memorise."
+    ]
+   },
+   {
+    "h2": "A school to learn, not to memorise",
+    "p": [
+     "Each part of the school carries its own risk, and the publisher says so plainly.",
+     "That means whoever starts with a fast attempt learns the first section only, while whoever walks once learns the whole school. After three attempts the map is known and only the timing stays hard."
+    ]
+   },
+   {
+    "h2": "The double jump",
+    "p": [
+     "A second jump in the air opens distances a single one cannot reach and saves you from a mistimed leap.",
+     "It is also a way past a trap rather than around it. Whoever never uses it plays the whole game on a narrower path, because some routes are built for it."
+    ]
+   },
+   {
+    "h2": "Speed against safety",
+    "p": [
+     "The aim is to get out as fast as possible, but the fastest road is usually the one busiest with staff.",
+     "So every corridor asks a question: do I pass near the teacher and gain two seconds, or go around and gain safety? The record mentions no timer that ends the run, so time here is the result and not the condition."
+    ]
+   },
+   {
+    "h2": "Tickets and money",
+    "p": [
+     "As you run you pick up tickets and money, spent on changing how you look.",
+     "These are not upgrades that make you stronger but items that change your appearance, and their purpose is to bring you back for a faster attempt. The publisher does not say what exactly is bought, so no list is written here."
+    ]
+   },
+   {
+    "h2": "Two players on one device",
+    "p": [
+     "In the two-player mode both share the same device, each with a full set of keys including the double jump and the run.",
+     "One corridor then becomes a race and the same member of staff blocks both of you. The record mentions no network mode, so the play stays on one machine."
+    ]
+   },
+   {
+    "h2": "Language and phone",
+    "p": [
+     "Arabic (ar-EG) is one of the seven languages the publisher counts, with English among the others.",
+     "The menus of the game itself are Arabic, not only this page. The screen is landscape, and the publisher denies any purchase inside the game."
+    ]
+   },
+   {
+    "h2": "A first attempt",
+    "p": [
+     "Do not run down the first corridor: walk once to learn the trap's pattern, then go back to running.",
+     "Remember where the staff stand rather than where the traps are, since a trap is fixed and a person is what changes. And if you fall into a trap, the fault is usually the timing and not the route, because the double jump offers a correction in the air."
+    ]
+   },
+   {
+    "h2": "How to improve your time",
+    "p": [
+     "Pick one stretch per attempt: this corridor to its end, then start again.",
+     "Do not change the whole route in one try, since improvement comes from a measured step and not from a random leap. And when a trap repeats on a pattern, wait out its cycle instead of jumping through it, because two seconds of waiting is cheaper than a restart."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who wants a short run to race a friend through, and likes learning a map by repeating it.",
+     "It does not suit someone who wants a story, fighting or complicated control, since everything here is running and jumping."
+    ]
+   },
+   {
+    "h2": "What we played and what we did not",
+    "p": [
+     "We have not played Escape School Duel. Everything here comes from the publisher's description, its instructions and the store fields: the traps and the staff, the double jump, the two-player mode, the tickets and money, and the languages.",
+     "We do not write that we left the school or recorded a time, and what the record leaves out, such as the number of stages or the price of a look, stays open."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Escape School Duel",
+    "p": [
+     "Un jeu d'évasion court et rapide, situé dans une école qui vous empêche de sortir.",
+     "L'idée part d'une salle de classe : vous êtes en cours, puis vous décidez de sortir, et le parcours commence là. La fiche du magasin le classe en aventure, plateforme, évasion et deux joueurs."
+    ]
+   },
+   {
+    "h2": "Pièges et professeurs",
+    "p": [
+     "Des pièges jalonnent le chemin et du personnel occupe les couloirs : le directeur dans un long couloir et un professeur qui attend près de la classe.",
+     "Le danger est donc de deux sortes : un piège fixe au rythme connu et une personne qui bouge, à repérer avant d'entrer. L'éditeur dit que chaque partie de l'école a son propre danger, ce qui fait de la carte une chose à apprendre plutôt qu'un geste à retenir."
+    ]
+   },
+   {
+    "h2": "Une école à apprendre, pas à retenir",
+    "p": [
+     "Chaque partie de l'école porte son propre risque, et l'éditeur le dit clairement.",
+     "Qui commence par un essai rapide n'apprend donc que la première section, alors que qui marche une fois apprend toute l'école. Après trois essais la carte est connue et seul le timing reste difficile."
+    ]
+   },
+   {
+    "h2": "Le double saut",
+    "p": [
+     "Un second saut en l'air ouvre des distances qu'un seul n'atteint pas et sauve d'un saut mal chronométré.",
+     "C'est aussi un moyen de passer un piège plutôt que de le contourner. Qui ne l'utilise jamais joue tout le jeu sur un chemin plus étroit, car certaines routes sont faites pour lui."
+    ]
+   },
+   {
+    "h2": "La vitesse contre la sécurité",
+    "p": [
+     "Le but est de sortir le plus vite possible, mais la route la plus rapide est souvent la plus chargée en personnel.",
+     "Chaque couloir pose donc une question : passer près du professeur et gagner deux secondes, ou contourner et gagner en sécurité ? La fiche ne mentionne aucun chrono qui termine la manche, donc le temps est ici le résultat et non la condition."
+    ]
+   },
+   {
+    "h2": "Tickets et argent",
+    "p": [
+     "En courant, on ramasse des tickets et de l'argent, dépensés pour changer d'apparence.",
+     "Ce ne sont pas des améliorations qui rendent plus fort mais des objets qui changent le look, et leur but est de ramener le joueur pour un essai plus rapide. L'éditeur ne dit pas ce qui s'achète exactement, et aucune liste n'est écrite ici."
+    ]
+   },
+   {
+    "h2": "Deux joueurs sur un appareil",
+    "p": [
+     "En mode deux joueurs, les deux partagent le même appareil, chacun avec un jeu de touches complet, double saut et course compris.",
+     "Un couloir devient alors une course et le même membre du personnel bloque les deux. La fiche ne mentionne aucun mode réseau, le jeu reste donc sur une machine."
+    ]
+   },
+   {
+    "h2": "Langue et téléphone",
+    "p": [
+     "L'arabe (ar-EG) est l'une des sept langues comptées par l'éditeur, avec l'anglais entre autres.",
+     "Les menus du jeu lui-même sont en arabe, et pas seulement cette page. L'écran est horizontal, et l'éditeur nie tout achat à l'intérieur du jeu."
+    ]
+   },
+   {
+    "h2": "Un premier essai",
+    "p": [
+     "Ne courez pas dans le premier couloir : marchez une fois pour apprendre le rythme du piège, puis revenez à la course.",
+     "Retenez où se tiennent les membres du personnel plutôt que les pièges, car un piège est fixe et la personne est ce qui change. Et si vous tombez dans un piège, la faute est au timing et non au chemin, car le double saut offre une correction en l'air."
+    ]
+   },
+   {
+    "h2": "Comment améliorer son temps",
+    "p": [
+     "Choisissez un tronçon par essai : ce couloir jusqu'au bout, puis recommencez.",
+     "Ne changez pas toute la route en un essai, car le progrès vient d'un pas mesuré et non d'un saut au hasard. Et quand un piège se répète selon un rythme, attendez son cycle au lieu de le sauter, car deux secondes d'attente coûtent moins qu'une reprise."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "À qui veut une manche courte à courir contre un ami, et aime apprendre une carte en la répétant.",
+     "Pas à qui cherche une histoire, du combat ou un contrôle compliqué, car tout ici est course et saut."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "p": [
+     "Nous n'avons pas joué à Escape School Duel. Tout ici vient de la description de l'éditeur, de ses consignes et des champs du magasin : les pièges et le personnel, le double saut, le mode deux joueurs, les tickets et l'argent, et les langues.",
+     "Nous n'écrivons pas que nous sommes sortis de l'école ni enregistré un temps, et ce que la fiche ne dit pas, comme le nombre d'étapes ou le prix d'une apparence, reste ouvert."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "كيف أتحكم؟",
+    "اللاعب الأول بـWASD وSpace وShift، والثاني بالأسهم وL وK."
+   ],
+   [
+    "ما فائدة القفز المزدوج؟",
+    "يمدّ المسافة ويصحّح الخطأ في الهواء، وبعض الطرق مصمّمة له."
+   ],
+   [
+    "هل فيها لعب لشخصين؟",
+    "نعم، لاعبان على الجهاز نفسه."
+   ],
+   [
+    "ما الذي أجمعه في الطريق؟",
+    "تذاكر ومالًا تُصرف على تغيير المظهر."
+   ],
+   [
+    "هل تدعم العربية؟",
+    "نعم، وهي من سبع لغات معلنة."
+   ],
+   [
+    "هل فيها مشتريات؟",
+    "المشتريات منفية في بيانات المتجر."
+   ]
+  ],
+  "en": [
+   [
+    "How do I control the runner?",
+    "Player one on WASD, Space and Shift, and player two on the arrows, L and K."
+   ],
+   [
+    "What is the double jump for?",
+    "It extends a distance and corrects a mistake in the air, and some routes are built for it."
+   ],
+   [
+    "Can a friend join on the same device?",
+    "Yes, two players share one machine, each with their own keys."
+   ],
+   [
+    "What do I collect on the way?",
+    "Tickets and money, spent on changing how your character looks."
+   ],
+   [
+    "Is the game in Arabic?",
+    "Yes, Arabic (ar-EG) is among the seven languages, and the game's own menus are Arabic."
+   ],
+   [
+    "Does it have in-game purchases?",
+    "No, the publisher states there are none."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment contrôler le personnage ?",
+    "Joueur un sur WASD, Espace et Maj, joueur deux sur les flèches, L et K."
+   ],
+   [
+    "À quoi sert le double saut ?",
+    "Il allonge une distance et corrige une erreur en l'air, et certaines routes sont faites pour lui."
+   ],
+   [
+    "Peut-on jouer à deux sur place ?",
+    "Oui, deux joueurs partagent une machine, chacun avec ses touches."
+   ],
+   [
+    "Que ramasse-t-on en chemin ?",
+    "Des tickets et de l'argent, dépensés pour changer l'apparence du personnage."
+   ],
+   [
+    "L'interface est-elle en arabe ?",
+    "Oui : les menus sont en arabe, et ar-EG figure parmi les sept langues."
+   ],
+   [
+    "Le jeu propose-t-il des achats intégrés ?",
+    "Non, l'éditeur indique qu'il n'y en a pas."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

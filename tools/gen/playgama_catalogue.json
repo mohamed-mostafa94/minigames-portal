@@ -1819,5 +1819,1487 @@
   "verified_at": "read at build time",
   "verified_from": "https://playgama.com/game/tiny-to-titan",
   "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "3d-chess--arcane-edition",
+  "title": "3D Chess - Arcane Edition",
+  "gameURL": "https://playgama.com/export/game/3d-chess--arcane-edition?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/3d-chess--arcane-edition/big_preview/dfa40807c0a4422eba1df85387d77f27?width=448",
+   "https://static.playgama.com/p-img/pg/3d-chess--arcane-edition/icon/e7073e86d8a946e2b9e70cac6f1e133c?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/3d-chess--arcane-edition",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "age-of-heroes",
+  "title": "Age of Heroes Tower Defense Strategy Game",
+  "gameURL": "https://playgama.com/export/game/age-of-heroes?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/age-of-heroes/big_preview/2edf00207ba34813b41dd9b22da461c4?width=448",
+   "https://static.playgama.com/p-img/pg/age-of-heroes/icon/cc3d6b873852451a94931332e45e20a9?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/age-of-heroes",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "avocado-yard-ragdoll-sandbox",
+  "title": "Avocado Yard: Ragdoll Sandbox",
+  "gameURL": "https://playgama.com/export/game/avocado-yard-ragdoll-sandbox?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/preview/d5afeeafaa1045d0b35bf3850c05982d?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/avocado-yard-ragdoll-sandbox",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "ball-eating-simulator",
+  "title": "Ball Eating Simulator: Arena Growth Game",
+  "gameURL": "https://playgama.com/export/game/ball-eating-simulator?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/ball-eating-simulator/big_preview/042e8c06767a480fb790ce8fce01e728?width=448",
+   "https://static.playgama.com/p-img/pg/ball-eating-simulator/icon/cd0f73907b334050955a3132f101bef3?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/ball-eating-simulator",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "battlecross",
+  "title": "Battlecross Action RPG",
+  "gameURL": "https://playgama.com/export/game/battlecross?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/preview/14c73882357a44838e40456a3e556c9f?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/battlecross",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "blobzio",
+  "title": "Blobz.io: Competitive Arena io Game",
+  "gameURL": "https://playgama.com/export/game/blobzio?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/preview/3d8a34cf98a4429c8ae5b01a8491f8be?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/blobzio",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "block-blast-2048",
+  "title": "Block Blast 2048 Merge Puzzle",
+  "gameURL": "https://playgama.com/export/game/block-blast-2048?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/block-blast-2048/big-preview/15f394ba6c12422fb69c4905e35ed8ed?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/block-blast-2048",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "bottle-jump-3d",
+  "title": "Bottle Jump 3D: Skill Challenge Game",
+  "gameURL": "https://playgama.com/export/game/bottle-jump-3d?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/bottle-jump-3d/big_preview/845373a9035146028a44366f2e2bbdae?width=448",
+   "https://static.playgama.com/p-img/pg/bottle-jump-3d/icon/664c95d15e9349fb84724b8054933f64?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/bottle-jump-3d",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "cannon-basket",
+  "title": "Cannon Basket Physics Puzzle Game",
+  "gameURL": "https://playgama.com/export/game/cannon-basket?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/cannon-basket/big-preview/66f26e5879324ea7bcf1d5636fa76830?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/cannon-basket",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "car-racing-pro",
+  "title": "Car Racing Pro: 3D Arcade Driving Game",
+  "gameURL": "https://playgama.com/export/game/car-racing-pro?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/car-racing-pro/big_preview/f1badb8bda2b47ea82ab5ed306adb5c4?width=448",
+   "https://static.playgama.com/p-img/pg/car-racing-pro/icon/4ee40828ba3e4cb897db04f80aa60f21?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/car-racing-pro",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "car-stunt-races-mega-ramps",
+  "title": "Car Stunt Races: Mega Ramps",
+  "gameURL": "https://playgama.com/export/game/car-stunt-races-mega-ramps?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/car-stunt-races-mega-ramps/big_preview/56ea117f66894d3297cbe2119d92f10f?width=448",
+   "https://static.playgama.com/p-img/pg/car-stunt-races-mega-ramps/icon/abee9fa3bc9d40b696edfa09383cb20c?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/car-stunt-races-mega-ramps",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "chess-online-multiplayer",
+  "title": "Chess Online Multiplayer",
+  "gameURL": "https://playgama.com/export/game/chess-online-multiplayer?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/preview/dd9781afd09a46418fea5d992bb7edfa?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/chess-online-multiplayer",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "city-pop-drive",
+  "title": "City Pop Drive Arcade Racing Game",
+  "gameURL": "https://playgama.com/export/game/city-pop-drive?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/city-pop-drive/big_preview/70bdbd4fa2c14a618c90b29bb7ee23ef?width=448",
+   "https://static.playgama.com/p-img/pg/city-pop-drive/icon/3be11d6cb6ea4d8ca067e3a6465ece8f?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/city-pop-drive",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "clash-of-skulls",
+  "title": "Clash of Skulls: Tower Defense Strategy Game",
+  "gameURL": "https://playgama.com/export/game/clash-of-skulls?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/clash-of-skulls/big_preview/8b94cc67eccb4ba1812d9d1df255d1e1?width=448",
+   "https://static.playgama.com/p-img/pg/clash-of-skulls/icon/9e3466e667374b0ba7e57257a63470ee?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/clash-of-skulls",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "color-sort-puzzle-milk-tea-sorting",
+  "title": "Color Sort Puzzle Milk Tea Sorting",
+  "gameURL": "https://playgama.com/export/game/color-sort-puzzle-milk-tea-sorting?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/color-sort-puzzle-milk-tea-sorting/big-preview/c194150319b84ce58ef6d3a9e5333945?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/color-sort-puzzle-milk-tea-sorting",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "crash-test-simulator-3d",
+  "title": "Crash Test Simulator 3d: Realistic Car Destruction",
+  "gameURL": "https://playgama.com/export/game/crash-test-simulator-3d?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/crash-test-simulator-3d/big-preview/66c50ba764394832827b59772fab1221?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/crash-test-simulator-3d",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "emoji-solitaire",
+  "title": "Emoji Solitaire Card Puzzle Game",
+  "gameURL": "https://playgama.com/export/game/emoji-solitaire?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/emoji-solitaire/big-preview/aacbbe1688da440a86858af3c27a73dc?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/emoji-solitaire",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "escape-school-duel",
+  "title": "Escape School Duel",
+  "gameURL": "https://playgama.com/export/game/escape-school-duel?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/escape-school-duel/big_preview/23d2617d59234a6a9da67830b3d5819c?width=448",
+   "https://static.playgama.com/p-img/pg/escape-school-duel/icon/249dbf356b7042dc87d135d9988bbbce?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/escape-school-duel",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "evolution-survival",
+  "title": "Evolution: Survival",
+  "gameURL": "https://playgama.com/export/game/evolution-survival?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/evolution-survival/big_preview/c5c9f62714fc462eb7ee967739fc7a16?width=448",
+   "https://static.playgama.com/p-img/pg/evolution-survival/icon/b23b109ecab04fbf864bd6db753247b1?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/evolution-survival",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "find-the-pets",
+  "title": "Find The Pets: 3D Obby Platformer",
+  "gameURL": "https://playgama.com/export/game/find-the-pets?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/find-the-pets/big-preview/20e4b4d8c6134737aac9e9661f1de5d5?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/find-the-pets",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "football-free-kick",
+  "title": "Football Free Kick: 3D Skill Soccer Game",
+  "gameURL": "https://playgama.com/export/game/football-free-kick?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/football-free-kick/big_preview/852597d4ddb54575bb32bfa3a2f1a7d8?width=448",
+   "https://static.playgama.com/p-img/pg/football-free-kick/icon/7f94bb48b35449f6a09ecbe12d46201c?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/football-free-kick",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "fruit-fusion",
+  "title": "Fruit Fusion Merge Puzzle Game",
+  "gameURL": "https://playgama.com/export/game/fruit-fusion?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/fruit-fusion/big-preview/52762df0ea0c42e9b0132ce47c2220d5?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/fruit-fusion",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "geometry-vibes-monster",
+  "title": "Geometry Vibes Monster: Skill-Based Arcade Game",
+  "gameURL": "https://playgama.com/export/game/geometry-vibes-monster?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/geometry-vibes-monster/big-preview/21d5486615c94fafb5a7c296b97dc990?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/geometry-vibes-monster",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "hexa-master-3d-sort-puzzle",
+  "title": "Hexa Master 3D: Sort Puzzle",
+  "gameURL": "https://playgama.com/export/game/hexa-master-3d-sort-puzzle?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/hexa-master-3d-sort-puzzle/big-preview/4f4f8967ccc74972bf6b8c2fbd0f3f6c?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/hexa-master-3d-sort-puzzle",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "idle-game-dev-simulator",
+  "title": "Idle Game Dev Simulator: Build Your Studio Empire",
+  "gameURL": "https://playgama.com/export/game/idle-game-dev-simulator?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/idle-game-dev-simulator/big-preview/40ce900d1075451dad0bb74f5eeafc3e?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/idle-game-dev-simulator",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "idle-train-empire",
+  "title": "Idle Train Empire Tycoon: Build Your Railway Station",
+  "gameURL": "https://playgama.com/export/game/idle-train-empire?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/idle-train-empire/big-preview/e3802898026944ec8bd00e4beea2ca24?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/idle-train-empire",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "island-expander",
+  "title": "Island Expander: Crafting and Territory Building",
+  "gameURL": "https://playgama.com/export/game/island-expander?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/island-expander/big-preview/c599ea4f52b848a89a88208ebded6c2b?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/island-expander",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "janggi-9-dan-korean-chess",
+  "title": "Janggi 9 Dan: Korean Chess",
+  "gameURL": "https://playgama.com/export/game/janggi-9-dan-korean-chess?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/preview/968dfcce00ab4442a290bd3a5289a1f0?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/janggi-9-dan-korean-chess",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "jelly-gobble",
+  "title": "Jelly Gobble io Game",
+  "gameURL": "https://playgama.com/export/game/jelly-gobble?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/jelly-gobble/big_preview/fcf784fc9fd4402cba134caa322634f0?width=448",
+   "https://static.playgama.com/p-img/pg/jelly-gobble/icon/cb3ce04753c34eb1a111a8e8cf4a2839?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/jelly-gobble",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "mad-city-racings-big-city-openworld",
+  "title": "Mad City Racings Big City Openworld",
+  "gameURL": "https://playgama.com/export/game/mad-city-racings-big-city-openworld?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/preview/ad7acc0c111543259b580d006ff8e08d?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/mad-city-racings-big-city-openworld",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "mahjong-lines",
+  "title": "Mahjong Lines: Matching Puzzle Game",
+  "gameURL": "https://playgama.com/export/game/mahjong-lines?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/mahjong-lines/big_preview/96269817997541b48d15ed462ff66d47?width=448",
+   "https://static.playgama.com/p-img/pg/mahjong-lines/icon/c414c10941374924b807e56c0676f190?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/mahjong-lines",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "merge-defense-army-behind-the-wall",
+  "title": "Merge Defense: Army Behind the Wall",
+  "gameURL": "https://playgama.com/export/game/merge-defense-army-behind-the-wall?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/merge-defense-army-behind-the-wall/big_preview/ba078bbffeaf437a912f0ff3d718f520?width=448",
+   "https://static.playgama.com/p-img/pg/merge-defense-army-behind-the-wall/icon/a276c48b5694402cbefa44e6d27fcfeb?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/merge-defense-army-behind-the-wall",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "mine-survival-creative",
+  "title": "Mine - Survival & Creative: Sandbox Simulation",
+  "gameURL": "https://playgama.com/export/game/mine-survival-creative?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/mine-survival-creative/big_preview/5a3bdca4e3204b5e9aef894ac79d9d12?width=448",
+   "https://static.playgama.com/p-img/pg/mine-survival-creative/icon/bfd746f1d40448a09f16fad394a16d02?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/mine-survival-creative",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "monster-rush-evolution",
+  "title": "Monster Rush: Evolution",
+  "gameURL": "https://playgama.com/export/game/monster-rush-evolution?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/monster-rush-evolution/big_preview/49a1c9af3a304417b57e3a6ec253b6fb?width=448",
+   "https://static.playgama.com/p-img/pg/monster-rush-evolution/icon/539d3c66d9024f08b73ae9946301960b?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/monster-rush-evolution",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "moose-cafe",
+  "title": "Moose Cafe: Management and Tower Defense Game",
+  "gameURL": "https://playgama.com/export/game/moose-cafe?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/preview/7d893002a5ea4c34ab78ece7a3fefeed?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/moose-cafe",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "moto-x3m",
+  "title": "Moto X3M Racing Stunt Game",
+  "gameURL": "https://playgama.com/export/game/moto-x3m?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/moto-x3m/big_preview/6863e1c77f624087bae1d217cdf4c240?width=448",
+   "https://static.playgama.com/p-img/pg/moto-x3m/icon/c65bb58f726d4e538f3202f12675cc71?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/moto-x3m",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "nuts-puzzle-sort-by-color",
+  "title": "Nuts Puzzle: Sort By Color",
+  "gameURL": "https://playgama.com/export/game/nuts-puzzle-sort-by-color?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/nuts-puzzle-sort-by-color/big_preview/faab3ed519024179b5a31afb72cdf675?width=448",
+   "https://static.playgama.com/p-img/pg/nuts-puzzle-sort-by-color/icon/e5ff5a52e7d94ef188546cedbac10676?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/nuts-puzzle-sort-by-color",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "obby-defence",
+  "title": "Obby Defence! 3D Action Tower Defense Strategy",
+  "gameURL": "https://playgama.com/export/game/obby-defence?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/obby-defence/big_preview/ad1098a50bd1410598fe8dd92486837f?width=448",
+   "https://static.playgama.com/p-img/pg/obby-defence/icon/c3c91a5754fc43289ff3f50173303303?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/obby-defence",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "paintballzio",
+  "title": "Paintballz.io First-Person Shooter",
+  "gameURL": "https://playgama.com/export/game/paintballzio?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/paintballzio/big_preview/bf7792d1b6dc4ff4a1029d1b7eac5ed6?width=448",
+   "https://static.playgama.com/p-img/pg/paintballzio/icon/91419109dcf14962a00ef9cb51f75d7b?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/paintballzio",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "piece-of-cake-merge--bake",
+  "title": "Piece of Cake: Merge & Bake",
+  "gameURL": "https://playgama.com/export/game/piece-of-cake-merge--bake?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/piece-of-cake-merge--bake/big_preview/b772122937124aa6b59d6e130537c8a8?width=448",
+   "https://static.playgama.com/p-img/pg/piece-of-cake-merge--bake/icon/db5eeee7fee34af1984e6c7ff9199283?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/piece-of-cake-merge--bake",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "popping-candies",
+  "title": "Popping Candies Matching Puzzle Game",
+  "gameURL": "https://playgama.com/export/game/popping-candies?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/popping-candies/big-preview/7546f1f72f59475487a53c82adfb7c89?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/popping-candies",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "rocket-bloom",
+  "title": "Rocket Bloom Arcade Game",
+  "gameURL": "https://playgama.com/export/game/rocket-bloom?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/preview/3e5bffec9c4544768f02a95dc8bdf70d?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/rocket-bloom",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "slap-league",
+  "title": "Slap League: 3D Slap-Fighting Action Game",
+  "gameURL": "https://playgama.com/export/game/slap-league?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/slap-league/big_preview/9cb4d330e6b6479289a5992c87079b53?width=448",
+   "https://static.playgama.com/p-img/pg/slap-league/icon/e596c8ee5c5b4a63b35189f2fc246ff4?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/slap-league",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "sniper-for-brainrots",
+  "title": "Sniper for Brainrots",
+  "gameURL": "https://playgama.com/export/game/sniper-for-brainrots?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/preview/66eebb93368f45d6a75b22417e57929f?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/sniper-for-brainrots",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "soccer-random",
+  "title": "Soccer Random: Physics-Based Sports Game",
+  "gameURL": "https://playgama.com/export/game/soccer-random?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/soccer-random/big-preview/6f59ef235c1e42198225c02473d66943?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/soccer-random",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "sprunki-2c27-1",
+  "title": "Sprunki Music Creation Game",
+  "gameURL": "https://playgama.com/export/game/sprunki-2c27-1?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/sprunki-2c27-1/big-preview/0c80a1b350e54581ab19c5d17b0311a0?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/sprunki-2c27-1",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "squishy-resale",
+  "title": "Squishy Resale: Cozy Shop Simulation Game",
+  "gameURL": "https://playgama.com/export/game/squishy-resale?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/preview/9ede2c8b218a4f47a1d5803ce26b2180?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/squishy-resale",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "sticker-art-book-puzzle",
+  "title": "Sticker Art Book Puzzle: Hidden Object Art Game",
+  "gameURL": "https://playgama.com/export/game/sticker-art-book-puzzle?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/sticker-art-book-puzzle/big-preview/dee5b7da5ae240e6a8b03370e6eb8faa?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/sticker-art-book-puzzle",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "tnt-simulator",
+  "title": "TNT Simulator: Voxel Demolition Sandbox",
+  "gameURL": "https://playgama.com/export/game/tnt-simulator?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/tnt-simulator/big_preview/6dba5f372e0649178c6f6310a7d6b6ba?width=448",
+   "https://static.playgama.com/p-img/pg/tnt-simulator/icon/fb65b250d3584568adee73216d17f482?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/tnt-simulator",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "voxel-master",
+  "title": "Voxel Master: 3D Puzzle and Builder Game",
+  "gameURL": "https://playgama.com/export/game/voxel-master?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/voxel-master/big-preview/94bfc0e85dce4253854efeb6257f9b24?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/voxel-master",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "wood-blocks-jam",
+  "title": "Wood Blocks Jam: Color Matching Logic Puzzle",
+  "gameURL": "https://playgama.com/export/game/wood-blocks-jam?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/wood-blocks-jam/big-preview/f8a46a136d1043fd8ab89994b49ec933?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/wood-blocks-jam",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "worldguessr",
+  "title": "WorldGuessr Geography Guessing Game",
+  "gameURL": "https://playgama.com/export/game/worldguessr?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/preview/3559e61219da4b3fa9adecd207e1806b?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/worldguessr",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "would-you-like-to-see-my-ants",
+  "title": "Would You Like to See My Ants? Simulation Game",
+  "gameURL": "https://playgama.com/export/game/would-you-like-to-see-my-ants?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/would-you-like-to-see-my-ants/big_preview/3f1993c950dd4d42bafe17bd1cff4e25?width=448",
+   "https://static.playgama.com/p-img/pg/would-you-like-to-see-my-ants/icon/8df84d6ba0b14dbaaaeec7622ad78fa9?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/would-you-like-to-see-my-ants",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "your-obby-labyrinth",
+  "title": "Your Obby Labyrinth: Multiplayer Maze Adventure",
+  "gameURL": "https://playgama.com/export/game/your-obby-labyrinth?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/your-obby-labyrinth/big-preview/7508e89ca9304e4680b299bd2fb921b4?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/your-obby-labyrinth",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
  }
 ]

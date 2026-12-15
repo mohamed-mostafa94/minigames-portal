@@ -1,0 +1,399 @@
+{
+ "slug": "battlecross",
+ "name": "Battlecross Action RPG",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "action",
+ "platform": "Phone and computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://playgama.com/export/game/battlecross?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/battlecross-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/battlecross-240.webp",
+  "120": "/assets/icons/v2/battlecross-120.webp"
+ },
+ "lede": {
+  "ar": "Battlecross لعبة أكشن ومغامرة بأسلوب الأدوار: تجمع مهارات من ست عشرة طائفة، من درع الفارس إلى نار الساحر، وتقاتل حشود الغوبلن والأشجار والشياطين، وقراراتك تغيّر من يتاجر معك ومن يعلّمك.",
+  "en": "Battlecross is an action adventure in the manner of a role-playing game: skills gathered from sixteen classes, from a knight's shield to a wizard's fire, hordes of goblins, trees and demons, and choices that change who trades with you and who teaches you.",
+  "fr": "Battlecross est une aventure d'action à la manière d'un jeu de rôle : des compétences tirées de seize classes, du bouclier du chevalier au feu du sorcier, des hordes de gobelins, d'arbres et de démons, et des choix qui changent qui commerce avec vous."
+ },
+ "controls": {
+  "ar": [
+   "قرّب من العدو فيهجم بطلك تلقائيًا، واستخدم المهارات واشرب جرعة الصحة",
+   "اجمع نقاط الخصائص عند كل مستوى ووزّعها على القوة والرشاقة والذكاء والتحمّل والمهارة والجاذبية",
+   "في المدن اشترِ العتاد ووسّع حزام الجرعات عند المعالج وتعلّم المهارات من المدرّبين"
+  ],
+  "en": [
+   "Come close to an enemy and your hero attacks on his own; you use the skills and drink the health potion",
+   "Every level gives attribute points to spread over Strength, Dexterity, Intelligence, Endurance, Skill and Charisma",
+   "In towns, buy gear, widen the potion belt at the healer and learn skills from the trainers"
+  ],
+  "fr": [
+   "Approchez-vous d'un ennemi et votre héros attaque seul ; vous utilisez les compétences et buvez la potion de soin",
+   "Chaque niveau donne des points d'attributs à répartir entre force, dextérité, intelligence, endurance, habileté et charisme",
+   "En ville, achetez de l'équipement, élargissez la ceinture de potions chez le guérisseur et apprenez des compétences auprès des entraîneurs"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Battlecross: أكشن وأدوار بقرارات",
+   "description": "أكشن وأدوار: اجمع مهارات من ست عشرة طائفة، وقاتل حشود الغوبلن والشياطين، وقرّراتك تغيّر المدن والتجار والنهاية. واجهتها بالعربية."
+  },
+  "en": {
+   "title": "Battlecross: an action RPG where the hero attacks on his own",
+   "description": "An action adventure RPG: skills from sixteen classes, auto-attack at close range, six attributes to spend and choices that change towns and the ending."
+  },
+  "fr": {
+   "title": "Battlecross : un jeu de rôle d'action où le héros frappe seul",
+   "description": "Une aventure d'action teintée de jeu de rôle : seize classes, attaque automatique au contact, six attributs et des choix qui changent les villes."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Battlecross",
+    "p": [
+     "لعبة أكشن ومغامرة بأسلوب ألعاب الأدوار: بطل واحد، وعالم فيه غوبلن وأشجار متحركة وشياطين، وقرارات لا تُلغى.",
+     "الفكرة التي يقدّمها الناشر أن البطل يتعلّم من أي معلّم: درع الفارس مع نار الساحر، واستدعاء حرس ملكي، وإيقاف الزمن، وشعاع من السماء.",
+     "وتصنّفها بيانات المتجر ضمن الأكشن والمغامرة والاستراتيجية وألعاب الأدوار."
+    ]
+   },
+   {
+    "h2": "القتال",
+    "p": [
+     "تقترب من العدو فيهجم بطلك تلقائيًا، ودورك في المهارات وجرعة الصحة.",
+     "ومعنى ذلك أن القتال ليس ضغط أزرار متتابعة، بل إدارة موارد: متى تُستخدم المهارة، ومتى تُشرب الجرعة.",
+     "وإن سقطت فلا يضيع كل شيء: الخبرة والغنائم تبقى معك حتى لو خسرت، بحسب وصف الناشر."
+    ]
+   },
+   {
+    "h2": "منطقة تُنظّف لا مرحلة تُنهى",
+    "p": [
+     "تُنهي المنطقة حين تهزم كل مجموعات الأعداء، ثم زعيمها في النهاية.",
+     "فالتقدم هنا تنظيف لا وصول: لا تستطيع أن تتجاوز مجموعة وتهرب إلى النهاية.",
+     "ولهذا تكون المنطقة الواحدة جلسة كاملة، لا دقيقة عابرة."
+    ]
+   },
+   {
+    "h2": "لماذا الهجوم تلقائي",
+    "p": [
+     "البطل يهجم وحده حين تقترب من العدو، وهذا ينقل العبء من اليد إلى القرار.",
+     "فلا يوجد إيقاع ضغطات تحفظه: يوجد موضع تقف فيه، ومهارة تطلقها في وقتها، وجرعة تشربها قبل أن تنفد الصحة.",
+     "ومعنى ذلك أن المهارة هنا في اختيار اللحظة، لا في سرعة الأصابع."
+    ]
+   },
+   {
+    "h2": "نقاط الخصائص",
+    "p": [
+     "كل مستوى يمنح ثلاث نقاط تُوزّع على ست خصائص: القوة، والرشاقة، والذكاء، والتحمّل، والمهارة، والجاذبية.",
+     "وكل خاصية تفتح مهارات وعدة مختلفة، فالتوزيع هو ما يحدّد شكل البطل لا العتاد وحده.",
+     "ولا يفصّل السجل أي خاصية تفتح أي مهارة، فلا نكتب خريطة من عندنا."
+    ]
+   },
+   {
+    "h2": "ست عشرة طائفة",
+    "p": [
+     "في اللعبة ثماني خانات مهارات نشطة وأربع سلبية، ويمكن ملؤها من أي من الطوائف الست عشرة.",
+     "فهذا يعني أن البطل ليس من طائفة واحدة: يمكن أن يجمع بين قدرات لا تجتمع عادة.",
+     "والاختيار محدود بالخانات لا بالطوائف، فمن يريد كل شيء يجد نفسه مضطرًا للاختيار."
+    ]
+   },
+   {
+    "h2": "المدن",
+    "p": [
+     "في المدن تشتري العتاد، وتوسّع حزام الجرعات عند المعالج، وتتعلّم المهارات من المدرّبين.",
+     "والمدينة ليست محطة للراحة فقط: هي المكان الذي يتحوّل فيه الذهب إلى قدرة.",
+     "ولا يذكر الناشر عدد المدن ولا أسعار العتاد، فلا نضع أرقامًا."
+    ]
+   },
+   {
+    "h2": "كيف يبني اللاعب بطله",
+    "p": [
+     "مع ست خصائص وست عشرة طائفة، لا يوجد بطل واحد صحيح: يوجد بطل يناسب أسلوبًا.",
+     "ومن يوزّع نقاطه على كل شيء يحصل على بطل متوسط في كل شيء، وهذا في هذا النوع أسوأ من بطل ضعيف في نصف الأشياء وقوي في نصفها.",
+     "ولهذا يصير السؤال قبل كل توزيع: ما الذي أريد أن يفعله بطلي حين تعجز يدي؟"
+    ]
+   },
+   {
+    "h2": "القرارات التي لا تُلغى",
+    "p": [
+     "في نهاية بعض المناطق تُتخذ قرارات لا رجعة فيها، وتغيّر المدن والمتاجر والمدرّبين والنهاية.",
+     "ومعنى ذلك أن اللعبة ليست قتالًا فقط: من يتخذ قرارًا يخسر ما كان متاحًا في الطريق الآخر.",
+     "وهذا هو ما يمنحها طابع الأدوار الحقيقي: العالم يتغيّر بما تفعله لا بما تقتله."
+    ]
+   },
+   {
+    "h2": "اللغة والهاتف",
+    "p": [
+     "العربية (ar-EG) واحدة من اللغات الاثنتين والعشرين التي يعدّها الناشر، ومعها الإنجليزية والفرنسية والألمانية والإسبانية والتركية وغيرها.",
+     "فالمهارات والقوائم داخل اللعبة تُقرأ بالعربية، وهذا مهم في لعبة خصائص ومهارات.",
+     "والمنصات ثلاث، والاتجاهان مقبولان، ولا مشتريات داخل اللعبة بحسب الناشر."
+    ]
+   },
+   {
+    "h2": "أول منطقة",
+    "p": [
+     "لا توزّع النقاط الثلاث على ثلاث خصائص: اختر خاصية واحدة في البداية حتى تفتح مهارة تعرف كيف تستخدمها.",
+     "واشترِ جرعة قبل أن تشتري سلاحًا: البقاء أطول يعطيك خبرة أكثر من ضرر أعلى في جولة قصيرة.",
+     "ولا تتخذ قرارًا لا رجعة فيه قبل أن ترى ما يفتحه كل طريق، فالقرار يغيّر المتاجر نفسها."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يريد بناء بطل بيده لا بوصفة جاهزة، ومن يحب أن تكون قراراته مرئية في العالم بعد ساعات.",
+     "ولا تناسب من يريد قتالًا يدويًا سريعًا بتحكم مباشر، ولا من يريد قصة خطية بلا فروع."
+    ]
+   },
+   {
+    "h2": "ما جرّبناه وما لم نجرّبه",
+    "p": [
+     "لم نلعب Battlecross، وما في الصفحة منقول من وصف الناشر وتعليماته وحقول المتجر: الهجوم التلقائي والمهارات والجرعات، وتنظيف المناطق، ونقاط الخصائص الست، والخانات والطوائف، والمدن، والقرارات.",
+     "ولا نقول إننا فتحنا منطقة ولا أننا اتخذنا قرارًا واحدًا.",
+     "وما لم يذكره السجل عن عدد المناطق أو الطوائف تفصيلًا تركناه بلا تخمين."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Battlecross is",
+    "p": [
+     "An action adventure in the manner of a role-playing game: one hero, a world of goblins, walking trees and demons, and choices that are not undone.",
+     "The idea the publisher puts forward is that the hero learns from any teacher, so a knight's shield sits beside a wizard's fire, a royal guard is summoned, time is stopped and a beam comes down from the sky. The store data files it under action, adventure, strategy and role-playing."
+    ]
+   },
+   {
+    "h2": "The fighting",
+    "p": [
+     "Walk up to an enemy and your hero attacks on his own, so your part is the skills and the health potion.",
+     "Combat is therefore a matter of managing resources rather than a rhythm of presses: when to spend a skill and when to drink. A zone is finished by beating every group of enemies and then its leader at the end, which makes one zone a whole session rather than a passing minute."
+    ]
+   },
+   {
+    "h2": "Attribute points",
+    "p": [
+     "Every level gives three points to spread across six attributes: Strength, Dexterity, Intelligence, Endurance, Skill and Charisma.",
+     "Each attribute opens different skills and gear, so the spread shapes the hero more than the equipment does."
+    ]
+   },
+   {
+    "h2": "Sixteen classes",
+    "p": [
+     "The game has eight active skill slots and four passive ones, and any of the sixteen classes can fill them.",
+     "So the hero does not belong to one class and can join abilities that do not usually meet. The limit is the slots and not the classes, which means whoever wants everything is forced to choose."
+    ]
+   },
+   {
+    "h2": "Towns",
+    "p": [
+     "In towns you buy gear, widen the potion belt at the healer and learn skills from the trainers.",
+     "A town is not only a place to rest but the place where gold turns into capability. The publisher gives no number of towns and no prices for gear, so no numbers appear here."
+    ]
+   },
+   {
+    "h2": "How a player builds a hero",
+    "p": [
+     "With six attributes and sixteen classes there is no single right hero, only one that suits a way of playing.",
+     "Whoever spreads the points over everything gets a hero who is average at everything, and in this genre that is worse than a hero weak at half and strong at half. The question before every spread is what you want the hero to do when your hands cannot help."
+    ]
+   },
+   {
+    "h2": "Choices that are not undone",
+    "p": [
+     "At the end of some zones there are choices that cannot be reversed, and they change towns, shops, trainers and the ending.",
+     "The game is therefore not only fighting, since whoever takes one road loses what the other road held. That is what gives it the real role-playing feel: the world changes with what you do, not with what you kill."
+    ]
+   },
+   {
+    "h2": "Language and phone",
+    "p": [
+     "Arabic (ar-EG) is one of the twenty-two languages the publisher counts, with English, French, German, Spanish, Turkish and others.",
+     "The skills and the menus inside the game read in Arabic, which matters in a game of attributes and skills. The platforms are three, both orientations are accepted, and per the publisher there are no in-game purchases."
+    ]
+   },
+   {
+    "h2": "A first zone",
+    "p": [
+     "Do not spread the first three points over three attributes: pick one until it opens a skill you know how to use.",
+     "Buy a potion before you buy a weapon, since staying alive longer gives more experience than more damage in a short round. And do not take an irreversible choice before you see what each road opens, because the choice changes the shops themselves."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who wants to build a hero by hand rather than from a recipe, and likes their choices visible in the world hours later.",
+     "It does not suit someone who wants fast manual combat with direct control, or a linear story without branches."
+    ]
+   },
+   {
+    "h2": "The short version",
+    "p": [
+     "Sixteen classes feed one skill pool, and the points you spend on attributes cannot be taken back, so a hero is a set of commitments.",
+     "Combat is what earns the levels, and the towns between fights are where the build is decided.",
+     "Sixteen classes over six attributes are what keep two heroes of the same level from looking alike."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Battlecross",
+    "p": [
+     "Une aventure d'action à la manière d'un jeu de rôle : un héros, un monde de gobelins, d'arbres marchants et de démons, et des choix qui ne s'annulent pas.",
+     "L'idée avancée par l'éditeur est que le héros apprend de n'importe quel maître : un bouclier de chevalier voisine avec le feu du sorcier, une garde royale est invoquée, le temps s'arrête et un rayon tombe du ciel. La fiche du magasin le classe en action, aventure, stratégie et jeu de rôle."
+    ]
+   },
+   {
+    "h2": "Le combat",
+    "p": [
+     "Approchez-vous d'un ennemi et votre héros attaque seul, votre rôle étant les compétences et la potion de soin.",
+     "Le combat devient donc une gestion de ressources plutôt qu'un rythme d'appuis : quand dépenser une compétence, quand boire. Une zone se termine en battant chaque groupe d'ennemis puis son chef, ce qui fait d'une zone une séance entière et non une minute passagère."
+    ]
+   },
+   {
+    "h2": "Les points d'attributs",
+    "p": [
+     "Chaque niveau donne trois points à répartir entre six attributs : force, dextérité, intelligence, endurance, habileté et charisme.",
+     "Chaque attribut ouvre des compétences et un équipement différents, donc la répartition dessine le héros plus que l'équipement qu'il porte."
+    ]
+   },
+   {
+    "h2": "Seize classes",
+    "p": [
+     "Le jeu compte huit emplacements de compétences actives et quatre passives, que n'importe laquelle des seize classes peut remplir.",
+     "Le héros n'appartient donc pas à une seule classe et peut réunir des capacités qui ne se croisent pas d'habitude. La limite tient aux emplacements et non aux classes, si bien que qui veut tout doit choisir."
+    ]
+   },
+   {
+    "h2": "Les villes",
+    "p": [
+     "En ville, on achète de l'équipement, on élargit la ceinture de potions chez le guérisseur et on apprend des compétences auprès des entraîneurs.",
+     "La ville n'est pas qu'un lieu de repos, c'est là que l'or devient de la capacité. L'éditeur ne donne ni nombre de villes ni prix d'équipement, et aucun chiffre n'apparaît ici."
+    ]
+   },
+   {
+    "h2": "Comment on construit son héros",
+    "p": [
+     "Avec six attributs et seize classes, il n'y a pas un héros juste, seulement un héros qui convient à une façon de jouer.",
+     "Qui répartit ses points partout obtient un héros moyen en tout, et dans ce genre c'est pire qu'un héros faible sur la moitié et fort sur l'autre. La question avant chaque répartition est ce que l'on veut que le héros fasse quand les mains ne peuvent plus aider."
+    ]
+   },
+   {
+    "h2": "Des choix qui ne s'annulent pas",
+    "p": [
+     "À la fin de certaines zones, des choix ne se retournent pas et changent les villes, les boutiques, les entraîneurs et la fin.",
+     "Le jeu n'est donc pas que du combat, car qui prend une route perd ce que l'autre route contenait. C'est ce qui lui donne sa vraie couleur de jeu de rôle : le monde change avec ce que vous faites, pas avec ce que vous tuez."
+    ]
+   },
+   {
+    "h2": "Langue et téléphone",
+    "p": [
+     "L'arabe (ar-EG) fait partie des vingt-deux langues comptées par l'éditeur, avec l'anglais, le français, l'allemand, l'espagnol et le turc.",
+     "Les compétences et les menus du jeu se lisent en arabe, ce qui compte dans un jeu d'attributs et de compétences. Les plateformes sont trois, les deux orientations sont acceptées et, selon l'éditeur, il n'y a pas d'achat intégré."
+    ]
+   },
+   {
+    "h2": "Une première zone",
+    "p": [
+     "Ne répartissez pas les trois premiers points sur trois attributs : choisissez-en un jusqu'à ouvrir une compétence que vous savez utiliser.",
+     "Achetez une potion avant une arme, car rester en vie plus longtemps donne plus d'expérience que plus de dégâts sur une manche courte. Et ne prenez pas de choix irréversible avant de voir ce que chaque route ouvre, car le choix change les boutiques elles-mêmes."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "À qui veut bâtir un héros à la main plutôt que sur une recette, et aime voir ses choix dans le monde des heures plus tard.",
+     "Pas à qui cherche un combat manuel rapide en contrôle direct, ni une histoire linéaire sans branches.",
+     "Seize classes et six attributs font que deux héros du même niveau ne se ressemblent pas, et les choix qui ne se défont pas sont ce qui donne du poids à la répartition."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "كيف أهاجم؟",
+    "تقترب من العدو فيهجم بطلك تلقائيًا، وأنت تستخدم المهارات وتشرب الجرعات."
+   ],
+   [
+    "كيف أنمو؟",
+    "كل مستوى يعطي ثلاث نقاط خصائص توزّعها على ست خصائص."
+   ],
+   [
+    "كم خانة مهارة؟",
+    "ثماني نشطة وأربع سلبية، ويمكن ملؤها من أي من الطوائف الست عشرة."
+   ],
+   [
+    "ماذا يحدث إن خسرت؟",
+    "تبقى الخبرة والغنائم معك حتى لو سقطت."
+   ],
+   [
+    "هل القرارات دائمة؟",
+    "نعم، بعض قرارات نهاية المناطق لا رجعة فيها وتغيّر المدن والمتاجر والنهاية."
+   ],
+   [
+    "هل تدعم العربية؟",
+    "العربية مدعومة، والقائمة تضم اثنتين وعشرين لغة."
+   ]
+  ],
+  "en": [
+   [
+    "How do I attack?",
+    "Come close to an enemy and your hero attacks on his own, while you use skills and drink potions."
+   ],
+   [
+    "How do I grow?",
+    "Every level gives three attribute points to spread over six attributes."
+   ],
+   [
+    "How many skill slots?",
+    "Eight active and four passive, fillable from any of the sixteen classes."
+   ],
+   [
+    "What happens if I fall?",
+    "Experience and loot stay with you even in a loss."
+   ],
+   [
+    "Are the choices permanent?",
+    "Yes, some choices at the end of zones cannot be reversed and change towns, shops and the ending."
+   ],
+   [
+    "Is the game in Arabic?",
+    "Yes, Arabic (ar-EG) is among the twenty-two languages, and the in-game menus are Arabic."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment attaquer ?",
+    "On s'approche d'un ennemi et le héros frappe seul, pendant que vous lancez des compétences et buvez des potions."
+   ],
+   [
+    "Comment progresser ?",
+    "Chaque niveau donne trois points d'attributs à répartir entre six attributs."
+   ],
+   [
+    "Combien d'emplacements de compétences ?",
+    "Huit actives et quatre passives, à remplir depuis n'importe laquelle des seize classes."
+   ],
+   [
+    "Que se passe-t-il en cas de chute ?",
+    "L'expérience et le butin restent avec vous même après une défaite."
+   ],
+   [
+    "Les choix sont-ils définitifs ?",
+    "Oui, certains choix de fin de zone ne se retournent pas et changent les villes, les boutiques et la fin."
+   ],
+   [
+    "L'interface du jeu est-elle en arabe ?",
+    "Oui, l'arabe (ar-EG) figure parmi les vingt-deux langues et les menus sont en arabe."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

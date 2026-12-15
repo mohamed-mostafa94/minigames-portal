@@ -1,0 +1,490 @@
+{
+ "slug": "mine-survival-creative",
+ "name": "Mine - Survival & Creative: Sandbox Simulation",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "action",
+ "platform": "Phone and computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://playgama.com/export/game/mine-survival-creative?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/mine-survival-creative-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/mine-survival-creative-240.webp",
+  "120": "/assets/icons/v2/mine-survival-creative-120.webp"
+ },
+ "lede": {
+  "ar": "ساندبوكس مكعبات في المتصفح: تجمع الخشب والحجر وتبني مأوى قبل حلول الليل في وضع البقاء، أو تنتقل إلى الوضع الإبداعي وتطير لتبني ما تشاء.",
+  "en": "Mine - Survival & Creative is a block sandbox in the browser: gather wood and stone and raise a shelter before night falls in Survival, or switch to Creative, fly, and build whatever you like.",
+  "fr": "Mine - Survival & Creative est un bac à sable de blocs dans le navigateur : ramassez bois et pierre et montez un abri avant la nuit en mode Survie, ou passez en Créatif, volez et bâtissez ce qui vous plaît."
+ },
+ "controls": {
+  "ar": [
+   "على الحاسوب: WASD للحركة، ومسافة للقفز، والزر الأيسر يكسر والزر الأيمن يضع",
+   "E يفتح الحقيبة، وV يبدّل إلى منظور الشخص الثالث، وM يكبّر الخريطة المصغّرة",
+   "على الهاتف: عصا يسارية للحركة، وسحب للنظر، وأزرار يمينية للقفز والفعل والحقيبة"
+  ],
+  "en": [
+   "On a computer: WASD to move, space to jump, the left button breaks and the right button places",
+   "E opens the inventory, V switches to the third person view, M enlarges the minimap",
+   "On a phone: a stick on the left to move, a drag to look, and buttons on the right for jump, action and inventory"
+  ],
+  "fr": [
+   "Sur ordinateur : WASD pour bouger, espace pour sauter, le bouton gauche casse et le bouton droit pose",
+   "E ouvre l'inventaire, V passe à la vue à la troisième personne, M agrandit la mini carte",
+   "Sur téléphone : un stick à gauche pour bouger, un glissement pour regarder, et des boutons à droite pour sauter, agir et ouvrir l'inventaire"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Mine - Survival & Creative: بناء وبقاء في المتصفح",
+   "description": "ساندبوكس مكعبات: اجمع الخشب والحجر واصنع الأدوات وابنِ مأوى قبل الليل، أو طِر في الوضع الإبداعي، مع عشرين خريطة باركور وأكثر من ستين شكلًا."
+  },
+  "en": {
+   "title": "Mine - Survival & Creative: build before night",
+   "description": "Block sandbox: gather wood and stone, craft tools and build shelter before night, or fly in Creative, with twenty parkour maps and over sixty skins."
+  },
+  "fr": {
+   "title": "Mine - Survival & Creative : bâtir avant la nuit",
+   "description": "Bac à sable de blocs : ramassez bois et pierre, fabriquez des outils et un abri avant la nuit, ou volez en Créatif, avec vingt cartes de parkour."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Mine - Survival & Creative",
+    "p": [
+     "ساندبوكس مكعبات يعمل في المتصفح، ويقدّم وضعين: البقاء الذي يفرض عليك جمع الموارد، والإبداع الذي يترك لك البناء بلا قيود.",
+     "وتصنّفها بيانات المتجر ضمن ألعاب المكعبات والبقاء والمحاكاة.",
+     "وذكر الناشر أن العالم يُحفظ تلقائيًا على الحاسوب والهاتف، فلا يضيع البناء عند إغلاق الصفحة."
+    ]
+   },
+   {
+    "h2": "وضع البقاء",
+    "p": [
+     "تبدأ بجمع الخشب والحجر، ثم تصنع طاولة تصنيع وأدوات ومشاعل.",
+     "وتزرع حديقة وتربّي حيوانات وصغارها، وتستخرج الخامات، وتبني مأوى قبل أن يجيء الليل.",
+     "والليل هو الضغط الوحيد في هذا الوضع، فمن لم يبنِ shelter قبل حلوله يبدأ اليوم التالي من خسارة."
+    ]
+   },
+   {
+    "h2": "الوضع الإبداعي",
+    "p": [
+     "في الإبداع تطير حول العالم وتبني ما تتخيله بلا حاجة إلى جمع موارد.",
+     "وهذا الوضع يصلح لمن يريد البناء فقط، أو لمن يريد أن يرى حدود اللعبة قبل أن يبدأ مشروعًا كبيرًا."
+    ]
+   },
+   {
+    "h2": "عشرون خريطة باركور ومغامرة",
+    "p": [
+     "يذكر الناشر عشرين خريطة، بينها باركور حلزوني عملاق يمرّ على البيئات، وباركور في السماء، وسكاي بلوك.",
+     "وفي القائمة أيضًا مدرسة سحرية ومدينة كبيرة ومتنزه وقرية.",
+     "وكل خريطة تُفتح من قائمة Maps في القائمة الرئيسية، والهدف فيها الوصول إلى خط النهاية."
+    ]
+   },
+   {
+    "h2": "أكثر من ستين شكلًا ومحرّر خاص",
+    "p": [
+     "تحتوي اللعبة على أكثر من ستين شكلًا للشخصية، مع محرّر يتيح لك تصميم شكل خاص بك.",
+     "والمحرّر موجود في القائمة الرئيسية إلى جانب لعبة تلوين بكسل صغيرة تُفتح من المكان نفسه."
+    ]
+   },
+   {
+    "h2": "أدوات داخل العالم",
+    "p": [
+     "في اللعبة قوس وعربات منجم وخريطة مصغّرة ومنظور شخص ثالث.",
+     "والمنظور الثالث يفيد في تصوير البناء من بعيد، والخريطة المصغّرة تفيد في العودة إلى نقطة البداية.",
+     "ويمكن تشغيل إضاءات وظلال اختيارية من قائمة الإيقاف، وهي اختيارية لا أساسية."
+    ]
+   },
+   {
+    "h2": "التحكم على الحاسوب",
+    "p": [
+     "تتحرك بـ WASD أو الأسهم، وتقفز بمسافة، وتسرع بالضغط المزدوج على W أو بـ Alt مع W.",
+     "الزر الأيسر يكسر ويضرب، والزر الأيمن يضع المكعبات أو يستخدم العنصر، وShift للتسلل.",
+     "الأرقام من 1 إلى 9 أو عجلة الفأرة تختار الخانة، وE للحقيبة، وQ لرمي عنصر، وEsc للإيقاف."
+    ]
+   },
+   {
+    "h2": "التحكم على الهاتف",
+    "p": [
+     "عصا على اليسار للحركة، وسحب الإصبع للنظر حولك، وأزرار على اليمين للقفز والفعل وفتح الحقيبة.",
+     "وزر الكاميرا يبدّل إلى منظور الشخص الثالث.",
+     "وفي الوضع الإبداعي يذكر الناشر أن الطيران يعمل بمفتاح F أو بضغطتين على مسافة على الحاسوب."
+    ]
+   },
+   {
+    "h2": "اللغة",
+    "p": [
+     "اللغات المعلنة أربع، ولا عربية بينها.",
+     "فالقوائم بالإنجليزية أو بإحدى اللغات الأخرى، ويحتاج من لا يعرفها إلى تعوّد على أسماء العناصر."
+    ]
+   },
+   {
+    "h2": "الهاتف واتجاه الشاشة",
+    "p": [
+     "اللعبة معلّمة لأندرويد ولآي أو إس وللحاسوب، والاتجاه المعلن أفقي وحده.",
+     "والأفقي منطقي هنا، لأن الحقيبة والخريطة وأزرار الحركة تحتاج مساحة عرض."
+    ]
+   },
+   {
+    "h2": "المشتريات",
+    "p": [
+     "فيها مشتريات داخلية بحسب حقل المتجر.",
+     "ولا يذكر الوصف ما يُشترى، فلا نضيف تفصيلًا من عندنا."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يحب البناء التدريجي ويقبل أن يبدأ من الصفر في كل عالم جديد.",
+     "وتناسب من يريد خريطة باركور سريعة حين لا يملك وقتًا لمشروع بناء طويل.",
+     "ولا تناسب من يبحث عن قصة أو هدف نهائي يُنهي اللعبة."
+    ]
+   },
+   {
+    "h2": "نصائح لأول ليلة",
+    "p": [
+     "اجمع الخشب أولًا، فالأدوات كلها تبدأ منه، ثم اصنع مشعلًا قبل أن يعتم الضوء.",
+     "وابنِ مأوى صغيرًا لا قصرًا، فالجدار الأول أهم من الشكل في الليلة الأولى.",
+     "واحفظ موقعك بالخريطة المصغّرة قبل أن تبتعد، فالعودة في الظلام أصعب من البناء."
+    ]
+   },
+   {
+    "h2": "التصنيع في البداية",
+    "p": [
+     "أول ما تصنعه هو طاولة التصنيع، فمن دونها لا تفتح الأدوات ولا المشاعل.",
+     "وبعدها تأتي الأدوات الحجرية، ثم المشعل الذي يمنع الظلام من أن يصبح مشكلة.",
+     "والحديقة والحيوانات تأتي في اليوم الثاني، لا في الليلة الأولى."
+    ]
+   },
+   {
+    "h2": "البناء في الوضع الإبداعي",
+    "p": [
+     "الإبداع يصلح لتجربة شكل قبل بنائه في وضع البقاء، لأنك لا تخسر مواد عند الخطأ.",
+     "وابنِ جزءًا صغيرًا أولًا وارفع عنه الكاميرا، فالمنظور من الأعلى يكشف الفوضى أسرع من منظور الشخص.",
+     "والظلال الاختيارية تعطي البناء عمقًا، لكنها تبطئ الجهاز الضعيف."
+    ]
+   },
+   {
+    "h2": "ما جرّبناه وما لم نجرّنه",
+    "p": [
+     "لم نجرّب اللعبة، وما هنا منقول من وصف الناشر وبيانات المتجر.",
+     "ولم نرَ الخرائط العشرين واحدة واحدة، ولا نعرف حجم العالم ولا عدد العناصر القابلة للتصنيع."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Mine - Survival & Creative is",
+    "p": [
+     "Mine - Survival & Creative is a block sandbox running in the browser, offering two modes: Survival, which makes you gather resources, and Creative, which leaves you to build without limits.",
+     "The store record files it under block, survival and simulation games.",
+     "The publisher says the world is saved automatically on computer and phone, so a build is not lost when the page closes."
+    ]
+   },
+   {
+    "h2": "Survival mode",
+    "p": [
+     "You start by gathering wood and stone, then make a crafting table, tools and torches.",
+     "You plant a garden, raise animals and their young, mine ores, and build a shelter before the night arrives.",
+     "Night is the only pressure in this mode, since whoever has no shelter by then starts the next day from a loss."
+    ]
+   },
+   {
+    "h2": "Creative mode",
+    "p": [
+     "In Creative you fly around the world and build what you imagine without needing to gather materials."
+    ]
+   },
+   {
+    "h2": "Twenty parkour and adventure maps",
+    "p": [
+     "The publisher mentions twenty maps, among them a giant spiral parkour crossing the environments, a parkour in the sky, and a skyblock.",
+     "The list also holds a magic school, a big city, an amusement park and a village.",
+     "Each map opens from the Maps entry in the main menu, and the aim there is reaching the finish line."
+    ]
+   },
+   {
+    "h2": "Over sixty skins and an editor",
+    "p": [
+     "The game holds more than sixty character skins, with an editor that lets you design one of your own.",
+     "The editor sits in the main menu beside a small pixel colouring game opened from the same place."
+    ]
+   },
+   {
+    "h2": "Tools inside the world",
+    "p": [
+     "Mine - Survival & Creative carries a bow, minecarts, a minimap and a third person view."
+    ]
+   },
+   {
+    "h2": "Controls on a computer",
+    "p": [
+     "You move on WASD or the arrows, jump with space, and sprint by double tapping W or with Alt and W.",
+     "The left button breaks and hits, the right button places blocks or uses the item, and Shift sneaks.",
+     "The numbers 1 to 9 or the mouse wheel pick a slot, E is the inventory, Q throws an item and Esc pauses."
+    ]
+   },
+   {
+    "h2": "Controls on a phone",
+    "p": [
+     "A stick on the left moves, a finger drag looks around, and buttons on the right handle jump, action and the inventory.",
+     "A camera button switches to the third person view.",
+     "In Creative the publisher says flight works with F or a double press of space on a computer."
+    ]
+   },
+   {
+    "h2": "Language and orientation",
+    "p": [
+     "Four languages are declared, and Arabic is not one of them.",
+     "Menus therefore appear in English or another of those languages, and a player who knows none has to get used to the item names.",
+     "The game is listed for Android, iOS and desktop, and the declared orientation is landscape only.",
+     "Landscape makes sense here, because the inventory, the map and the movement buttons all need width."
+    ]
+   },
+   {
+    "h2": "Purchases",
+    "p": [
+     "The store field lists in-game purchases.",
+     "The description does not say what is bought, so this page adds no detail of its own."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "Mine - Survival & Creative suits players who like building up gradually and accept starting from nothing in each new world.",
+     "It also suits anyone who wants a quick parkour map when there is no time for a long building project.",
+     "And it does not suit whoever wants a story or a final goal that ends the game."
+    ]
+   },
+   {
+    "h2": "Advice for the first night",
+    "p": [
+     "Gather wood first, since every tool begins there, then make a torch before the light goes.",
+     "Build a small shelter rather than a palace, because the first wall matters more than the shape on night one.",
+     "And mark your position on the minimap before walking away, since coming back in the dark is harder than building."
+    ]
+   },
+   {
+    "h2": "Crafting at the start",
+    "p": [
+     "The first thing to make is the crafting table, because without it neither tools nor torches open.",
+     "Stone tools come next, then the torch that keeps the dark from becoming a problem.",
+     "The garden and the animals belong to the second day, not to the first night."
+    ]
+   },
+   {
+    "h2": "Building in Creative",
+    "p": [
+     "Creative is the place to test a shape before building it in Survival, because a mistake costs no materials."
+    ]
+   },
+   {
+    "h2": "What we played and what we did not",
+    "p": [
+     "We have not tried the game, and what is here comes from the publisher description and the store data.",
+     "We also did not see the twenty maps one by one, and we do not know the size of the world or how many items can be crafted."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Mine - Survival & Creative",
+    "p": [
+     "Mine - Survival & Creative est un bac à sable de blocs qui tourne dans le navigateur, avec deux modes : la Survie, qui impose de récolter des ressources, et le Créatif, qui laisse construire sans limites.",
+     "La fiche du magasin le range dans jeux de blocs, de survie et de simulation.",
+     "L'éditeur indique que le monde est sauvegardé automatiquement sur ordinateur et sur téléphone, donc une construction n'est pas perdue à la fermeture de la page."
+    ]
+   },
+   {
+    "h2": "Le mode Survie",
+    "p": [
+     "Vous commencez par récolter du bois et de la pierre, puis fabriquez un établi, des outils et des torches.",
+     "Vous plantez un jardin, élevez des animaux et leurs petits, extrayez des minerais, et bâtissez un abri avant la nuit."
+    ]
+   },
+   {
+    "h2": "Le mode Créatif",
+    "p": [
+     "En Créatif vous volez dans le monde et bâtissez ce que vous imaginez sans devoir récolter de matériaux."
+    ]
+   },
+   {
+    "h2": "Vingt cartes de parkour et d'aventure",
+    "p": [
+     "L'éditeur mentionne vingt cartes, dont un parkour en spirale géante qui traverse les environnements, un parkour dans le ciel et un skyblock.",
+     "La liste contient aussi une école de magie, une grande ville, un parc d'attractions et un village.",
+     "Chaque carte s'ouvre depuis l'entrée Maps du menu principal, et le but y est d'atteindre la ligne d'arrivée."
+    ]
+   },
+   {
+    "h2": "Plus de soixante apparences et un éditeur",
+    "p": [
+     "Le jeu compte plus de soixante apparences de personnage, avec un éditeur qui permet d'en dessiner une à soi.",
+     "L'éditeur se trouve dans le menu principal, à côté d'un petit jeu de coloriage en pixels ouvert au même endroit."
+    ]
+   },
+   {
+    "h2": "Des outils dans le monde",
+    "p": [
+     "Mine - Survival & Creative comporte un arc, des wagonnets, une mini carte et une vue à la troisième personne."
+    ]
+   },
+   {
+    "h2": "Les commandes sur ordinateur",
+    "p": [
+     "Vous bougez avec WASD ou les flèches, sautez avec espace, et courez en touchant W deux fois ou avec Alt et W.",
+     "Le bouton gauche casse et frappe, le bouton droit pose des blocs ou utilise l'objet, et Maj fait s'accroupir.",
+     "Les chiffres de 1 à 9 ou la molette choisissent une case, E ouvre l'inventaire, Q jette un objet et Échap met en pause."
+    ]
+   },
+   {
+    "h2": "Les commandes sur téléphone",
+    "p": [
+     "Un stick à gauche déplace, un glissement du doigt fait regarder, et des boutons à droite gèrent saut, action et inventaire.",
+     "Un bouton de caméra passe à la vue à la troisième personne.",
+     "En Créatif, l'éditeur indique que le vol se fait avec F ou par une double pression sur espace sur ordinateur."
+    ]
+   },
+   {
+    "h2": "La langue et l'orientation",
+    "p": [
+     "Quatre langues sont déclarées, et l'arabe n'en fait pas partie.",
+     "Les menus apparaissent donc en anglais ou dans une autre de ces langues, et qui n'en connaît aucune doit s'habituer aux noms des objets.",
+     "Le jeu est listé pour Android, iOS et ordinateur, et l'orientation déclarée est le paysage seulement.",
+     "Le paysage se justifie ici, car l'inventaire, la carte et les boutons de déplacement demandent tous de la largeur."
+    ]
+   },
+   {
+    "h2": "Les achats",
+    "p": [
+     "Le champ du magasin mentionne des achats intégrés.",
+     "Le descriptif ne dit pas ce qui s'achète, donc cette page n'ajoute aucun détail de son côté."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "Mine - Survival & Creative convient à qui aime bâtir peu à peu et accepte de repartir de rien dans chaque nouveau monde.",
+     "Il convient aussi à qui veut une carte de parkour rapide quand il n'a pas le temps d'un long projet de construction.",
+     "Et il ne convient pas à qui cherche une histoire ou un but final qui termine le jeu."
+    ]
+   },
+   {
+    "h2": "Conseils pour la première nuit",
+    "p": [
+     "Récoltez d'abord du bois, car tous les outils en partent, puis fabriquez une torche avant que la lumière tombe.",
+     "Bâtissez un petit abri plutôt qu'un palais, car le premier mur compte plus que la forme la première nuit."
+    ]
+   },
+   {
+    "h2": "La fabrication au début",
+    "p": [
+     "La première chose à faire est l'établi, car sans lui ni les outils ni les torches ne s'ouvrent.",
+     "Les outils de pierre viennent ensuite, puis la torche qui empêche le noir de devenir un problème."
+    ]
+   },
+   {
+    "h2": "Construire en Créatif",
+    "p": [
+     "Le Créatif sert à essayer une forme avant de la bâtir en Survie, car une erreur n'y coûte aucun matériau."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "p": [
+     "Nous n'avons pas essayé le jeu, et ce qui précède vient du descriptif de l'éditeur et des données du magasin.",
+     "Nous n'avons pas vu non plus les vingt cartes une à une, et nous ignorons la taille du monde comme le nombre d'objets fabricables."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "ما الفرق بين الوضعين؟",
+    "البقاء يفرض جمع الموارد والبناء قبل الليل، والإبداع يتيح الطيران والبناء بلا قيود."
+   ],
+   [
+    "كم خريطة في اللعبة؟",
+    "يذكر الناشر عشرين خريطة باركور ومغامرة تُفتح من قائمة Maps."
+   ],
+   [
+    "هل يُحفظ البناء؟",
+    "نعم، يقول الناشر إن العالم يُحفظ تلقائيًا على الحاسوب والهاتف."
+   ],
+   [
+    "هل الواجهة بالعربية؟",
+    "لا، أربع لغات معلنة ولا عربية بينها."
+   ],
+   [
+    "هل فيها مشتريات؟",
+    "نعم، فيها مشتريات داخلية بحسب حقل المتجر."
+   ],
+   [
+    "هل تعمل على الهاتف؟",
+    "نعم، لأندرويد ولآي أو إس وللحاسوب، والاتجاه أفقي."
+   ]
+  ],
+  "en": [
+   [
+    "What separates the two modes?",
+    "Survival makes you gather and build before night, while Creative lets you fly and build without limits."
+   ],
+   [
+    "How many maps are there?",
+    "The publisher names twenty parkour and adventure maps opened from the Maps entry."
+   ],
+   [
+    "Is the build saved?",
+    "Yes, the publisher says the world saves automatically on computer and phone."
+   ],
+   [
+    "Is the interface in Arabic?",
+    "No. Four languages are declared and Arabic is not among them."
+   ],
+   [
+    "Are there purchases?",
+    "Yes, the store field lists in-game purchases without saying what they buy."
+   ],
+   [
+    "Does it run on a phone?",
+    "Yes, on Android and iOS and on desktop, in landscape."
+   ]
+  ],
+  "fr": [
+   [
+    "Qu'est-ce qui sépare les deux modes ?",
+    "La Survie impose de récolter et de bâtir avant la nuit, le Créatif laisse voler et construire sans limites."
+   ],
+   [
+    "Combien de cartes ?",
+    "L'éditeur nomme vingt cartes de parkour et d'aventure ouvertes depuis l'entrée Maps."
+   ],
+   [
+    "La construction est-elle sauvegardée ?",
+    "Oui, l'éditeur indique une sauvegarde automatique sur ordinateur et téléphone."
+   ],
+   [
+    "L'interface est-elle en arabe ?",
+    "Non. Quatre langues sont déclarées et l'arabe n'en fait pas partie."
+   ],
+   [
+    "Y a-t-il des achats ?",
+    "Oui, le champ du magasin mentionne des achats intégrés sans préciser quoi."
+   ],
+   [
+    "Tourne-t-il sur téléphone ?",
+    "Oui, sur Android et iOS et sur ordinateur, en paysage."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

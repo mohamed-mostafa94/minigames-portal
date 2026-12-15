@@ -1,0 +1,504 @@
+{
+ "slug": "jelly-gobble",
+ "name": "Jelly Gobble io Game",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "arcade",
+ "platform": "Phone and computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://playgama.com/export/game/jelly-gobble?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/jelly-gobble-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/jelly-gobble-240.webp",
+  "120": "/assets/icons/v2/jelly-gobble-120.webp"
+ },
+ "lede": {
+  "ar": "Jelly Gobble ساحة هلام: أنت هلام صغير في بلدة بألوان هادئة، وكل ما هو أصغر منك طعام، فتبدأ بالحلوى وتنتهي بالعجلة العملاقة، وسبعة هلامات منافسة تريد البلدة نفسها.",
+  "en": "Jelly Gobble is a jelly arena: you are a small blob in a town of soft colours, everything smaller than you is food, so you start on sweets and finish on the giant wheel, with seven rival jellies after the same town.",
+  "fr": "Jelly Gobble est une arene de gelatine : vous etes une petite gelatine dans une ville aux couleurs douces, tout ce qui est plus petit que vous se mange, on commence donc par les bonbons et on finit par la grande roue, avec sept gelatines rivales apres la meme ville."
+ },
+ "controls": {
+  "ar": [
+   "الحركة بالماوس أو WASD أو مفاتيح الأسهم، وعلى الهاتف بالسحب في أي مكان",
+   "Space أو زر البصق لقذف كرة من الهلام تشلّ منافسك وتسرق غداءه",
+   "قائمة الناشر، ولم نبلع هلامًا ولا بصقنا"
+  ],
+  "en": [
+   "Move with the mouse, WASD or the arrow keys, and on a phone by dragging anywhere on the screen",
+   "Space, or the spit button, throws a ball of goo that stuns a rival and steals its lunch",
+   "Publisher's list; we have not swallowed a jelly or spat one"
+  ],
+  "fr": [
+   "On se deplace a la souris, a WASD ou aux fleches, et sur telephone en glissant n'importe ou sur l'ecran",
+   "Espace, ou le bouton de crachat, lance une boule de gelee qui etourdit un rival et lui vole son repas",
+   "Liste de l'editeur ; nous n'avons avale ni crache aucune gelatine"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Jelly Gobble: هلام يبلع بلدة",
+   "description": "لعبة ساحة هلام: كُل كل ما هو أصغر منك فتكبر من الحلوى إلى العجلة العملاقة، ونافس سبعة هلامات، واشلّهم بالبصق، وافتح بلدات جديدة."
+  },
+  "en": {
+   "title": "Jelly Gobble: a jelly eats a town",
+   "description": "A jelly arena game: eat everything smaller than you to grow from sweets to the giant wheel, race seven rivals, stun them with goo and open new towns."
+  },
+  "fr": {
+   "title": "Jelly Gobble : une gelatine avale la ville",
+   "description": "Jeu d'arene de gelatine : mangez tout ce qui est plus petit pour grandir du bonbon a la grande roue, defiez sept rivales et ouvrez de nouvelles villes."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Jelly Gobble",
+    "p": [
+     "لعبة ساحة تقوم على فكرة واحدة: كل ما هو أصغر منك طعام، وكل ما هو أكبر منك خطر.",
+     "تصنّفها بيانات المتجر ضمن الأركيد والأكشن وألعاب io ثلاثية الأبعاد، ومطوّرها Balth Games."
+    ]
+   },
+   {
+    "h2": "سلّم الطعام",
+    "p": [
+     "تبدأ بالحلوى والأقماع، ثم تصعد إلى الدراجات والسيارات والحافلات والمنازل، وتنتهي بالعجلة العملاقة.",
+     "وكل لقمة تكبّرك، وكل حجم يفتح طعامًا أكبر، فاللعبة تعطيك سلّمًا تراه بعينك لا قائمة تُقرأ."
+    ]
+   },
+   {
+    "h2": "بطن شفافة",
+    "p": [
+     "الوصف يذكر أن بطن الهلام شفافة، فترى ما أكلته يُهضم داخله.",
+     "وهذا التفصيل يعطي اللعبة شخصية: ما تأكله لا يختفي، بل يُعرض عليك، وهذا ما يجعل البلع نفسه متعة."
+    ]
+   },
+   {
+    "h2": "سبعة منافسين",
+    "p": [
+     "في البلدة سبعة هلامات منافسة تريد الطعام نفسه، ولكل منها شخصية.",
+     "وتغلّبك عليها إما بأن تكبر عليها فتبلعها، وإما بأن تبصق عليها كرة هلام فتشلّها وتسرق غداءها."
+    ]
+   },
+   {
+    "h2": "البصق",
+    "p": [
+     "البصق هو السلاح الوحيد في اللعبة، ووظيفته التشويش لا القتل: تشلّ منافسًا لحظة لتأخذ ما كان سيأكله.",
+     "ولهذا فهو قرار توقيت لا قوة: من يبصق مبكرًا يهدره، ومن ينتظر حتى يصل منافسه إلى أكبر شيء يربح الاثنين."
+    ]
+   },
+   {
+    "h2": "الشرهة اللونية",
+    "p": [
+     "الوصف يذكر شهوة لون معيّن تمنح نقاطًا مضاعفة، ودونات ذهبية تُلتقط، ثم حالة سكر سكري أخيرة تُطلق العنان للّعب.",
+     "فاللعبة لا تتركك على هدف واحد: تتنقّل بين أكبر شيء في الشارع وما يطلبه اللون الآن."
+    ]
+   },
+   {
+    "h2": "نمطان",
+    "p": [
+     "الوضع الأول مباراة بمنافسين، والثاني هو «الكنس النظيف»: بلا منافسين، و90 ثانية، وبلدة كاملة لتبلعها.",
+     "والوضع الثاني هو ما يُلعب حين لا يريد اللاعب منافسة، وحين يريد أن يقيس سرعته في البلع وحدها."
+    ]
+   },
+   {
+    "h2": "العملات والترقيات",
+    "p": [
+     "بين الجولات تصرف العملات على ترقيات ونكهات جديدة، وتذكر القائمة أربع ترقيات وتسع نكهات.",
+     "فالتقدّم هنا في طريقة اللعب نفسها: ما تشتريه يجعل الجولة التالية أسرع أو أسهل، لا أطول فقط."
+    ]
+   },
+   {
+    "h2": "البلدات الأربع",
+    "p": [
+     "مع الصعود تُفتح بلدات جديدة: الشاطئ، وقرية الثلج، ومدينة الروبوت.",
+     "وكل بلدة تعني أشياء جديدة تُبلع، أي أن الفتح ليس شكلًا جديدًا للخلفية بل محتوى جديدًا للّعب."
+    ]
+   },
+   {
+    "h2": "الأشياء الصغيرة",
+    "p": [
+     "في اللعبة ألبومات ملصقات لكل بلدة، و14 قبعة، وتحديات يومية، وهدية دخول، وصندوق مجاني.",
+     "وهي أسباب للعودة أكثر منها أدوات لعب، والناشر لا يذكر أنها تغيّر قوة الهلام."
+    ]
+   },
+   {
+    "h2": "التحكم",
+    "p": [
+     "الحركة بالماوس أو WASD أو الأسهم، وعلى الهاتف بالسحب في أي مكان من الشاشة.",
+     "والبصق بـSpace أو بزرّه على الشاشة. وهي قائمة قصيرة تناسب لاعبًا يلعب بإصبع واحدة."
+    ]
+   },
+   {
+    "h2": "الهاتف والاتجاه",
+    "p": [
+     "اللعبة معلّمة للهاتفين أندرويد وآي أو إس وللحاسوب، والاتجاه عمودي.",
+     "والسحب في أي مكان يعني أن الإصبع لا يحجب ما أمام الهلام، وهذا مهم في لعبة كل ما فيها أن ترى ما هو أكبر منك."
+    ]
+   },
+   {
+    "h2": "اللغة",
+    "p": [
+     "ثلاث لغات معلنة: الإنجليزية والفرنسية والإسبانية، ولا عربية.",
+     "والنصوص قليلة: أسماء بلدات وأزرار، فاللعب لا يتوقّف على قراءة."
+    ]
+   },
+   {
+    "h2": "نصائح للجولة الأولى",
+    "p": [
+     "لا تلاحق أكبر شيء تراه: ابدأ بما هو أصغر منك بكثير حتى يكبر الفارق.",
+     "راقب المنافسين أكثر من الطعام، فمن يكبر عليك سيلاحقك أنت.",
+     "وابصق حين يكون منافسك على وشك أن يبلغ شيئًا كبيرًا، لا حين يكون بعيدًا."
+    ]
+   },
+   {
+    "h2": "الحجم هو القاعدة كلها",
+    "p": [
+     "لا يوجد في اللعبة سلاح يُقتل به ولا صحة تُنقص: الفارق بين هلامين هو الحجم، وهو الذي يحدّد من يأكل من.",
+     "ولهذا فإن كل ثانية قرار: تكمل أكل الصغار، أم تقترب من شيء كبير ليأكلك، أم تبصق لتوقف من يكبر بسرعة أكبر منك."
+    ]
+   },
+   {
+    "h2": "خلاصة اللعبة",
+    "p": [
+     "هلام في بلدة: كل ما هو أصغر طعام، وسبعة منافسين، وبصقة تشلّ، وسلّم طعام يصل إلى العجلة العملاقة.",
+     "ووضع الكنس النظيف بلا منافسين، تسعون ثانية وبلدة كاملة.",
+     "والبصقة تُشلّ لحظة، فمن ينتظر حتى يقترب منافسه من أكبر شيء يربح الاثنين معًا."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يحب جولات قصيرة سريعة بلا تعلّم طويل، ومن يريد لعبة تُلعب بإصبع واحدة.",
+     "ولا تناسب من يريد قصة أو مراحل مرتّبة أو تحكمًا معقّدًا."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Jelly Gobble is",
+    "p": [
+     "An arena game built on one idea: anything smaller than you is food, and anything bigger than you is danger.",
+     "The store data files it under arcade, action and three-dimensional io games, and names Balth Games as the developer."
+    ]
+   },
+   {
+    "h2": "The food ladder",
+    "p": [
+     "You begin on sweets and cones, climb to bikes, cars, buses and houses, and end at the giant wheel.",
+     "Every mouthful makes you bigger, and every size opens larger food, so the game hands you a ladder you see with your eyes rather than a list you read."
+    ]
+   },
+   {
+    "h2": "A see-through belly",
+    "p": [
+     "The description says the jelly's belly is transparent, so you watch what you ate being digested inside it.",
+     "That detail gives the game its character: what you swallow does not vanish but is put on show, and that is what makes swallowing itself the pleasure."
+    ]
+   },
+   {
+    "h2": "Seven rivals",
+    "p": [
+     "Seven rival jellies want the same food in the same town, each with a personality of its own.",
+     "You beat them either by outgrowing them and eating them, or by hitting them with a ball of goo that stuns them while you take their lunch."
+    ]
+   },
+   {
+    "h2": "The spit",
+    "p": [
+     "Spitting is the only weapon in the game, and its job is disruption rather than killing: it freezes a rival for a moment so you can take what it was about to eat.",
+     "That makes it a question of timing rather than strength."
+    ]
+   },
+   {
+    "h2": "The colour craving",
+    "p": [
+     "The description mentions a craving for a particular colour that doubles your points, golden donuts to pick up, and a final Sugar Rush that lets the play loose."
+    ]
+   },
+   {
+    "h2": "Two modes",
+    "p": [
+     "The first mode is a match against rivals.",
+     "The second is what you play when you do not want a fight, and when you want to measure your own speed at eating and nothing else."
+    ]
+   },
+   {
+    "h2": "Coins and upgrades",
+    "p": [
+     "Between rounds you spend coins on upgrades and new flavours, and the list counts four upgrades and nine flavours.",
+     "Progress here changes how the game plays: what you buy makes the next round faster or easier, not merely longer."
+    ]
+   },
+   {
+    "h2": "The four towns",
+    "p": [
+     "As you climb, new towns open: the seaside, the snow village and robo city.",
+     "Each town means new things to swallow, so an unlock is new play rather than a new backdrop."
+    ]
+   },
+   {
+    "h2": "The small things",
+    "p": [
+     "The game holds sticker albums for each town, fourteen hats, daily challenges, a login gift and a free chest.",
+     "These are reasons to come back rather than tools for playing, and the publisher never says they change how strong the jelly is."
+    ]
+   },
+   {
+    "h2": "Controls",
+    "p": [
+     "Movement is on the mouse, WASD or the arrows, and on a phone by dragging anywhere on the screen.",
+     "Spitting is Space or its on-screen button."
+    ]
+   },
+   {
+    "h2": "Phone and orientation",
+    "p": [
+     "The game is listed for Android and iOS phones and for desktop, held upright.",
+     "Dragging anywhere means your finger does not cover what is ahead of the jelly, and that matters in a game where the whole job is seeing what is bigger than you."
+    ]
+   },
+   {
+    "h2": "Languages",
+    "p": [
+     "Three languages are declared: English, French and Spanish, with no Arabic.",
+     "The text is thin, mostly town names and buttons, so playing does not wait on reading."
+    ]
+   },
+   {
+    "h2": "Tips for the first round",
+    "p": [
+     "Do not chase the biggest thing you can see.",
+     "Watch the rivals more than the food.",
+     "Spit when a rival is about to reach something large, not when it is far away."
+    ]
+   },
+   {
+    "h2": "Size is the whole rule",
+    "p": [
+     "There is no weapon that kills and no health that drains: the difference between two jellies is size, and size decides who eats whom.",
+     "Every second is therefore a choice."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who likes short fast rounds with no long tutorial, and who wants a game played with one finger.",
+     "It does not suit a player after a story, ordered levels or complicated controls."
+    ]
+   },
+   {
+    "h2": "The short version",
+    "p": [
+     "Size decides everything: below you is a meal, above you is a threat, and the spit is the only way to interrupt someone growing faster.",
+     "Four towns, four upgrades and nine flavours sit behind the rounds, and Clean Sweep gives you a whole town with no rival in it."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Jelly Gobble",
+    "p": [
+     "Un jeu d'arene bati sur une seule idee : tout ce qui est plus petit que vous se mange, et tout ce qui est plus grand est un danger.",
+     "Les donnees du magasin le classent en arcade, action et jeux io en trois dimensions, et nomment Balth Games comme developpeur."
+    ]
+   },
+   {
+    "h2": "L'echelle alimentaire",
+    "p": [
+     "On commence par les bonbons et les cones, on monte vers les velos, les voitures, les bus et les maisons, et on finit par la grande roue."
+    ]
+   },
+   {
+    "h2": "Un ventre transparent",
+    "p": [
+     "La description indique que le ventre de la gelatine est transparent, si bien qu'on voit ce qu'elle a avale se digerer a l'interieur."
+    ]
+   },
+   {
+    "h2": "Sept rivales",
+    "p": [
+     "Sept gelatines rivales veulent la meme nourriture dans la meme ville, chacune avec sa personnalite.",
+     "On les bat soit en les depassant en taille et en les avalant, soit en leur lancant une boule de gelee qui les etourdit le temps de leur prendre leur repas."
+    ]
+   },
+   {
+    "h2": "Le crachat",
+    "p": [
+     "Cracher est la seule arme du jeu, et sa fonction est de deranger plutot que de tuer : il fige une rivale un instant pour prendre ce qu'elle allait manger.",
+     "C'est donc une affaire de moment et non de force."
+    ]
+   },
+   {
+    "h2": "L'envie de couleur",
+    "p": [
+     "La description evoque une envie d'une couleur precise qui double les points, des beignets dores a ramasser, et un Sugar Rush final qui lache la bride au jeu."
+    ]
+   },
+   {
+    "h2": "Deux modes",
+    "p": [
+     "Le premier mode est une partie contre des rivales.",
+     "Le second se joue quand on ne veut pas de combat, et quand on veut mesurer sa seule vitesse a manger."
+    ]
+   },
+   {
+    "h2": "Pieces et ameliorations",
+    "p": [
+     "Entre deux parties, on depense des pieces en ameliorations et en nouvelles saveurs, et la liste compte quatre ameliorations et neuf saveurs.",
+     "La progression change ici la facon de jouer : ce qu'on achete rend la partie suivante plus rapide ou plus facile, pas seulement plus longue."
+    ]
+   },
+   {
+    "h2": "Les quatre villes",
+    "p": [
+     "Au fil de la montee, de nouvelles villes s'ouvrent : le bord de mer, le village de neige et la ville des robots.",
+     "Chaque ville apporte de nouvelles choses a avaler : un deblocage est donc du jeu nouveau et non un simple decor."
+    ]
+   },
+   {
+    "h2": "Les petits extras",
+    "p": [
+     "Le jeu contient des albums de vignettes par ville, quatorze chapeaux, des defis quotidiens, un cadeau de connexion et un coffre gratuit.",
+     "Ce sont des raisons de revenir plutot que des outils de jeu, et l'editeur ne dit jamais qu'ils changent la force de la gelatine."
+    ]
+   },
+   {
+    "h2": "Commandes",
+    "p": [
+     "Le deplacement se fait a la souris, a WASD ou aux fleches, et sur telephone en glissant n'importe ou sur l'ecran.",
+     "Le crachat se declenche avec Espace ou son bouton a l'ecran."
+    ]
+   },
+   {
+    "h2": "Telephone et orientation",
+    "p": [
+     "Le jeu est annonce sur Android et iOS ainsi que sur ordinateur, tenu a la verticale.",
+     "Glisser n'importe ou evite que le doigt cache ce qui est devant la gelatine, ce qui compte dans un jeu ou tout consiste a voir ce qui est plus gros que soi."
+    ]
+   },
+   {
+    "h2": "Langues",
+    "p": [
+     "Trois langues sont declarees : anglais, francais et espagnol, sans arabe.",
+     "Le texte reste mince, surtout des noms de villes et des boutons, donc jouer n'attend pas la lecture."
+    ]
+   },
+   {
+    "h2": "Conseils pour la premiere partie",
+    "p": [
+     "Ne courez pas apres la plus grosse chose visible.",
+     "Surveillez les rivales plus que la nourriture.",
+     "Crachez quand une rivale est sur le point d'atteindre une grosse proie, pas quand elle est loin."
+    ]
+   },
+   {
+    "h2": "La taille est toute la regle",
+    "p": [
+     "Aucune arme ne tue et aucune sante ne baisse : la difference entre deux gelatines est la taille, et c'est elle qui decide qui mange qui.",
+     "Chaque seconde est donc un choix."
+    ]
+   },
+   {
+    "h2": "A qui cela convient",
+    "p": [
+     "A qui aime les parties courtes et rapides sans long apprentissage, et qui veut un jeu jouable avec un seul doigt.",
+     "Pas a qui cherche une histoire, des niveaux ordonnes ou des commandes compliquees."
+    ]
+   },
+   {
+    "h2": "La version courte",
+    "p": [
+     "La taille decide de tout : en dessous c'est un repas, au-dessus c'est une menace, et le crachat est le seul moyen d'interrompre plus gros que soi.",
+     "Quatre villes, quatre ameliorations et neuf saveurs attendent derriere les parties, et Clean Sweep offre une ville entiere sans rivale."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "كيف أكبر؟",
+    "ببلع كل ما هو أصغر منك، من الحلوى إلى العجلة العملاقة."
+   ],
+   [
+    "كم منافسًا؟",
+    "سبعة هلامات منافسة في البلدة، لكل واحدة شخصية."
+   ],
+   [
+    "كيف أوقف منافسًا؟",
+    "بقذف كرة هلام بالبصق (Space أو الزر) فتشلّه وتسرق غداءه."
+   ],
+   [
+    "ما وضع الكنس النظيف؟",
+    "وضع بلا منافسين، 90 ثانية، وبلدة كاملة لتبلعها."
+   ],
+   [
+    "كم بلدة في اللعبة؟",
+    "أربع، منها الشاطئ وقرية الثلج ومدينة الروبوت."
+   ],
+   [
+    "هل الواجهة عربية؟",
+    "لا، اللغات المعلنة الإنجليزية والفرنسية والإسبانية."
+   ]
+  ],
+  "en": [
+   [
+    "How do I grow?",
+    "By swallowing everything smaller than you, from sweets up to the giant wheel."
+   ],
+   [
+    "How many rivals?",
+    "Seven rival jellies in the town, each with its own personality."
+   ],
+   [
+    "How do I stop a rival?",
+    "By throwing a ball of goo with the spit, on Space or its button, which stuns it and steals its lunch."
+   ],
+   [
+    "What is Clean Sweep?",
+    "A mode with no rivals, ninety seconds, and a whole town to swallow."
+   ],
+   [
+    "How many towns are there?",
+    "Four, among them the seaside, the snow village and robo city."
+   ],
+   [
+    "Is the interface in Arabic?",
+    "No. The declared languages are English, French and Spanish."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment grandir ?",
+    "En avalant tout ce qui est plus petit que vous, du bonbon jusqu'a la grande roue."
+   ],
+   [
+    "Combien de rivales ?",
+    "Sept gelatines rivales dans la ville, chacune avec sa personnalite."
+   ],
+   [
+    "Comment arreter une rivale ?",
+    "En lancant une boule de gelee avec le crachat, sur Espace ou son bouton, ce qui l'etourdit et lui vole son repas."
+   ],
+   [
+    "Qu'est-ce que Clean Sweep ?",
+    "Un mode sans rivales, quatre-vingt-dix secondes et une ville entiere a avaler."
+   ],
+   [
+    "Combien de villes ?",
+    "Quatre, dont le bord de mer, le village de neige et la ville des robots."
+   ],
+   [
+    "L'interface est-elle en arabe ?",
+    "Non. Les langues declarees sont l'anglais, le francais et l'espagnol."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

@@ -1,0 +1,437 @@
+{
+ "slug": "color-sort-puzzle-milk-tea-sorting",
+ "name": "Color Sort Puzzle Milk Tea Sorting",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "puzzle",
+ "platform": "Phone and computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://playgama.com/export/game/color-sort-puzzle-milk-tea-sorting?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/color-sort-puzzle-milk-tea-sorting-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/color-sort-puzzle-milk-tea-sorting-240.webp",
+  "120": "/assets/icons/v2/color-sort-puzzle-milk-tea-sorting-120.webp"
+ },
+ "lede": {
+  "ar": "Color Sort Puzzle Milk Tea Sorting لغز سكب: زجاجات فيها سوائل ملوّنة مختلطة، ومهمتك أن تفرز كل لون في زجاجة واحدة، بقاعدة واحدة تحكم كل سكبة، وبلا مؤقّت.",
+  "en": "Color Sort Puzzle Milk Tea Sorting is a pouring puzzle: bottles hold mixed coloured liquids, and your task is to sort every colour into a bottle of its own, under one rule that governs every pour, with no timer at all.",
+  "fr": "Color Sort Puzzle Milk Tea Sorting est un puzzle de transvasement : des bouteilles contiennent des liquides colorés mélangés, et votre tâche est de ranger chaque couleur dans sa propre bouteille, sous une seule règle qui gouverne chaque versement, sans aucun minuteur."
+ },
+ "controls": {
+  "ar": [
+   "انقر زجاجة لتأخذها، ثم انقر زجاجة أخرى لتسكب فيها",
+   "السكب مسموح إذا كان اللون أعلى الزجاجة الهدف مطابقًا، أو كانت الزجاجة فارغة، وفيها متّسع",
+   "قائمة الناشر، ولم نسكب زجاجة بأيدينا"
+  ],
+  "en": [
+   "Tap a bottle to lift it, then tap another bottle to pour into it",
+   "A pour is allowed when the top colour of the target matches, or when the target is empty and has room",
+   "The publisher's list; we poured no bottle ourselves"
+  ],
+  "fr": [
+   "Touchez une bouteille pour la prendre, puis une autre pour y verser",
+   "Le versement est permis si la couleur du haut de la bouteille visée correspond, ou si elle est vide et qu'il reste de la place",
+   "La liste de l'éditeur ; nous n'avons versé aucune bouteille nous-mêmes"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Color Sort Puzzle: فرز السوائل",
+   "description": "لغز سكب السوائل الملوّنة: انقل اللون إلى زجاجة فارغة أو مطابقة للونه الأعلى، وافرز كل لون وحده، بلا مؤقّت وبمئات المستويات."
+  },
+  "en": {
+   "title": "Color Sort Puzzle: pour, match, sort the colours",
+   "description": "Pouring puzzle: move a colour into an empty bottle or onto a matching top colour, sort each colour on its own, with no timer and hundreds of levels."
+  },
+  "fr": {
+   "title": "Color Sort Puzzle : verser, assortir, trier les couleurs",
+   "description": "Puzzle de transvasement : versez une couleur dans une bouteille vide ou sur une couleur identique, rangez chaque teinte seule, sans minuteur."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي هذه اللعبة",
+    "p": [
+     "لغز فرز سوائل: عدة زجاجات فيها ماء ملوّن مختلط، والمطلوب أن تفرزها حتى تصير كل زجاجة بلون واحد فقط.",
+     "تصنّفها بيانات المتجر ضمن الألغاز والمطابقة والمنطق والألوان، وتحت وسوم الألعاب الخفيفة والاسترخاء وتدريب الدماغ، ومطوّرها Rebox."
+    ]
+   },
+   {
+    "h2": "قاعدة السكب",
+    "p": [
+     "قائمة الناشر تحدد ثلاثة شروط لا رابع لها: أن يكون اللون أعلى الزجاجة التي تسكب فيها مطابقًا للون الذي تسكبه، أو أن تكون الزجاجة الهدف فارغة، وأن يكون فيها متّسع.",
+     "فإذا اختل شرط منها لم تُسكب القطرة، وهذا هو كل ما تحتاجه لتفهم اللعبة في أول دقيقة."
+    ]
+   },
+   {
+    "h2": "لماذا يصعب اللغز",
+    "p": [
+     "الصعوبة لا تأتي من قاعدة جديدة بل من ندرة الأماكن: الزجاجات الفارغة هي المتنفّس الوحيد، وكل لون تصبّه في غير موضعه يقلّص هذا المتنفّس.",
+     "ومع التقدّم يزيد عدد الألوان وطبقاتها، فيصبح السؤال قبل كل سكبة: هل ما أفعله الآن يفتح مكانًا، أم يقفل آخر؟"
+    ]
+   },
+   {
+    "h2": "بلا مؤقّت",
+    "p": [
+     "الوصف يذكر أن اللعبة بلا حدود زمنية وأنك تلعب على إيقاعك، ويعد بمئات المستويات.",
+     "وفي هذا النوع من الألغاز هذا ليس تفصيلًا: من يعطي نفسه وقتًا أطول يرى الخطة، ومن يستعجل يسكب لونين في مكان واحد ثم يبحث عن مخرج لا يوجد."
+    ]
+   },
+   {
+    "h2": "السكب كحركة مرئية",
+    "p": [
+     "الوصف يذكر حركة السكب نفسها: تصبّ الزجاجة فتنساب السوائل في الزجاجة الأخرى بحركة ناعمة.",
+     "وهذه الحركة ليست تجميلًا فقط: اللاعب يقرأ منها كم قطرة نزلت وهل وصل اللون إلى القاع، خاصة حين تكون الزجاجة شبه ممتلئة."
+    ]
+   },
+   {
+    "h2": "الشكل والجو العام",
+    "p": [
+     "اللعبة تصف نفسها ببصريات هادئة وألوان زاهية، وتضع نفسها بين الاسترخاء وتدريب المنطق.",
+     "وهو وصف يناسب ما يظهر على الشاشة فعلًا في هذا النوع: خلفية بسيطة، وزجاجات واضحة، ولا عناصر تشتّت العين عن الألوان."
+    ]
+   },
+   {
+    "h2": "الهاتف والاتجاه",
+    "p": [
+     "تعمل على أندرويد وآي أو إس وعلى الحاسوب، والاتجاه عمودي كما يعلن السجل.",
+     "والنقر على الزجاجة ثم على الزجاجة الأخرى يناسب الإبهام، والشاشة الطولية تناسب ترتيب الزجاجات في صفوف فوق بعضها."
+    ]
+   },
+   {
+    "h2": "اللغة",
+    "p": [
+     "اللغة المعلنة إنجليزية وحدها، ولا عربية في القائمة.",
+     "وما يظهر على الشاشة قليل: أرقام مستويات وأزرار، فاللعب ممكن لمن لا يقرأ الإنجليزية، والفهم يأتي من الألوان نفسها."
+    ]
+   },
+   {
+    "h2": "نصائح للزجاجة الأولى",
+    "p": [
+     "لا تسكب في زجاجة فارغة إلا إذا كنت تعرف ما ستضع فيها بعدها، فالزجاجة الفارغة رصيد لا يُصرف إلا عند الحاجة.",
+     "أكمل لونًا واحدًا حتى ينتهي قبل أن تبدأ لونًا آخر، فاللون المكتمل يحرّر زجاجة كاملة.",
+     "وإذا وصلت إلى طريق مسدود، أعد ترتيب السكبات الأخيرة ذهنيًا: الخطأ عادة في أول سكبة من الثلاث الأخيرة."
+    ]
+   },
+   {
+    "h2": "أين يخطئ اللاعب عادة",
+    "p": [
+     "أكثر خطأ يتكرّر في هذا النوع هو صبّ لون في زجاجة فيها لون آخر لمجرد أن الأعلى مطابق، فتنتقل المشكلة إلى زجاجة أخرى بلا مكسب.",
+     "والخطأ الثاني أن يترك اللاعب لونًا واحدًا موزّعًا على أربع زجاجات في النهاية، فيصبح بحاجة إلى زجاجات فارغة أكثر مما بقي له.",
+     "والعلاج واحد في الحالتين: قبل كل سكبة اسأل نفسك ما الذي سيتغيّر بعدها في اللوحة كلها لا في الزجاجتين فقط."
+    ]
+   },
+   {
+    "h2": "الفرق بينها وبين ألعاب الفرز الأخرى",
+    "p": [
+     "ألعاب فرز الصواميل تنقل قطعة صلبة من برغي إلى برغي، وهذه تسكب سائلًا فيرتفع مستوى اللون في الزجاجة الهدف وينخفض في المصدر.",
+     "فالحساب هنا كمّي لا موضعي: الزجاجة تحتمل عددًا محدودًا من القطرات، والمتّسع المتبقي هو ما يحدّد إن كانت السكبة ممكنة أصلًا.",
+     "ولهذا يبدو اللغز بسيطًا في أول مستوى وصعبًا في العاشر: القاعدة نفسها، والمساحة المتاحة هي التي تتغيّر."
+    ]
+   },
+   {
+    "h2": "مئات المستويات تعني ماذا",
+    "p": [
+     "الوصف يعد بمئات المستويات، وهذا يعني أن اللعبة تُلعب على مدى أسابيع لا في جلسة واحدة.",
+     "والمستويات في هذا النوع لا تُقصّ قصة ولا تُخزن مهارة: كل لوحة قائمة بذاتها، ومن يفتحها بعد شهر يجد نفس القاعدة ونفس الصبر المطلوب."
+    ]
+   },
+   {
+    "h2": "خلاصة سريعة",
+    "p": [
+     "سوائل ملوّنة في زجاجات: السكب على لون مطابق أو زجاجة فارغة، والمتّسع هو الشرط الثالث.",
+     "وكل لون يُكمل زجاجة يحرّر مساحة، وكل سكبة عشوائية تضيّق ما بقي."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يحب ألغاز المنطق الهادئة، ومن يريد لعبة تُفتح في الانتظار القصير وتُغلق بلا التزام.",
+     "ولا تناسب من يبحث عن سرعة أو منافسة أو قصة، فما هنا ألوان وقاعدة واحدة وصبر."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What this game is",
+    "p": [
+     "Color Sort Puzzle Milk Tea Sorting is a liquid sorting puzzle: several bottles hold mixed coloured water, and the goal is to sort them until each bottle carries one colour only.",
+     "The store record files it under puzzle, matching, logic and colour games, tags it light, relaxing and brain training, and credits Rebox as the developer."
+    ]
+   },
+   {
+    "h2": "The pouring rule",
+    "p": [
+     "The publisher's list sets three conditions and no fourth: the colour on top of the target must match what you pour, or the target must be empty, and there must be room in it.",
+     "If one of those fails the drop does not fall, and that is everything needed to understand the game in the first minute."
+    ]
+   },
+   {
+    "h2": "Why the puzzle gets hard",
+    "p": [
+     "The difficulty comes not from a new rule but from scarce room: empty bottles are the only breathing space, and every colour poured into the wrong place shrinks that space.",
+     "As levels advance the colours multiply and stack, so the question before each pour becomes whether this move opens a place or closes another."
+    ]
+   },
+   {
+    "h2": "No timer",
+    "p": [
+     "The description says the game has no time limits, that you play at your own pace, and it promises hundreds of levels.",
+     "In a puzzle of this kind that is no detail: whoever gives themselves longer sees the plan, and whoever hurries pours two colours into one place and then hunts for an exit that is not there."
+    ]
+   },
+   {
+    "h2": "Pouring as a visible move",
+    "p": [
+     "The description names the pour itself: you tip a bottle and the liquids run into the other one in a smooth motion."
+    ]
+   },
+   {
+    "h2": "Look and mood",
+    "p": [
+     "Color Sort Puzzle Milk Tea Sorting describes itself with calm visuals and bright colours, and places itself between relaxation and logic training."
+    ]
+   },
+   {
+    "h2": "Phone and orientation",
+    "p": [
+     "It runs on Android, iOS and desktop, and the record declares an upright screen.",
+     "Tapping one bottle and then another suits a thumb, and a tall screen suits bottles arranged in rows above each other."
+    ]
+   },
+   {
+    "h2": "Language",
+    "p": [
+     "English is the only declared language, with no Arabic on the list.",
+     "What appears on screen is little more than level numbers and buttons, so play is possible without reading English, and the understanding comes from the colours themselves."
+    ]
+   },
+   {
+    "h2": "Advice for the first bottle",
+    "p": [
+     "Do not pour into an empty bottle unless you know what goes there next, because an empty bottle is credit spent only when needed.",
+     "Finish one colour before starting another, since a completed colour frees a whole bottle.",
+     "And if you reach a dead end, reread the last pours in your head: the mistake is usually in the first of the last three."
+    ]
+   },
+   {
+    "h2": "Where players usually go wrong",
+    "p": [
+     "The most repeated mistake in this genre is pouring a colour into a bottle holding another colour just because the top matches, which moves the problem to a new bottle with no gain.",
+     "The second is leaving one colour spread over four bottles at the end, so more empty bottles are needed than remain.",
+     "The cure is the same in both cases: before each pour ask what changes on the whole board, not only in the two bottles."
+    ]
+   },
+   {
+    "h2": "How it differs from other sorting games",
+    "p": [
+     "A nut sorting game carries a solid piece from one bolt to another, while this one pours a liquid, so the colour level rises in the target and falls in the source.",
+     "The arithmetic here is about quantity rather than position: a bottle holds a limited number of drops, and the room left decides whether a pour is even possible.",
+     "That is why the puzzle looks simple at level one and hard at level ten: the rule never changes, only the space available does."
+    ]
+   },
+   {
+    "h2": "What hundreds of levels means",
+    "p": [
+     "The description promises hundreds of levels, which means the game is played across weeks rather than in one sitting."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "Color Sort Puzzle Milk Tea Sorting suits players who like calm logic puzzles, and a game opened in a short wait and closed without commitment.",
+     "It does not suit anyone after speed, competition or a story, because what is here is colours, one rule and patience."
+    ]
+   },
+   {
+    "h2": "What we played and what we did not",
+    "p": [
+     "We have not played Color Sort Puzzle; everything here comes from the publisher description, its control list and the store fields.",
+     "And we do not write that we finished a level or filled a bottle with one colour, because that is what we did not see with our own eyes."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est ce jeu",
+    "p": [
+     "Color Sort Puzzle Milk Tea Sorting est un puzzle de tri de liquides : plusieurs bouteilles contiennent une eau colorée mélangée, et le but est de les trier jusqu'à ce que chaque bouteille n'ait qu'une couleur.",
+     "La fiche du magasin le range dans puzzle, association, logique et jeux de couleurs, le marque léger, relaxant et entraînement cérébral, et crédite Rebox comme développeur."
+    ]
+   },
+   {
+    "h2": "La règle du versement",
+    "p": [
+     "La liste de l'éditeur pose trois conditions et pas une quatrième : la couleur du haut de la bouteille visée doit correspondre à ce que vous versez, ou la bouteille doit être vide, et il faut de la place dedans.",
+     "Si l'une manque, la goutte ne tombe pas, et c'est tout ce qu'il faut pour comprendre le jeu dès la première minute."
+    ]
+   },
+   {
+    "h2": "Pourquoi le puzzle se corse",
+    "p": [
+     "La difficulté ne vient pas d'une règle nouvelle mais du manque de place : les bouteilles vides sont le seul bol d'air, et chaque couleur versée au mauvais endroit réduit cet espace.",
+     "Au fil des niveaux les couleurs se multiplient et s'empilent, donc la question avant chaque versement devient : ce geste ouvre t il une place ou en ferme t il une autre ?"
+    ]
+   },
+   {
+    "h2": "Sans minuteur",
+    "p": [
+     "Le descriptif indique que le jeu n'a pas de limite de temps, que vous jouez à votre rythme, et promet des centaines de niveaux."
+    ]
+   },
+   {
+    "h2": "Allure et ambiance",
+    "p": [
+     "Color Sort Puzzle Milk Tea Sorting se décrit avec des visuels calmes et des couleurs vives, et se place entre détente et entraînement de la logique."
+    ]
+   },
+   {
+    "h2": "Téléphone et orientation",
+    "p": [
+     "Il tourne sur Android, iOS et ordinateur, et la fiche déclare un écran vertical.",
+     "Toucher une bouteille puis une autre convient au pouce, et un écran haut convient à des bouteilles rangées en rangs superposés."
+    ]
+   },
+   {
+    "h2": "La langue",
+    "p": [
+     "L'anglais est la seule langue déclarée, sans arabe sur la liste.",
+     "Ce qui s'affiche se limite à des numéros de niveau et des boutons, donc on peut jouer sans lire l'anglais, et la compréhension vient des couleurs elles mêmes."
+    ]
+   },
+   {
+    "h2": "Conseils pour la première bouteille",
+    "p": [
+     "Ne versez pas dans une bouteille vide sans savoir ce qui y entrera ensuite, car une bouteille vide est un crédit dépensé seulement au besoin.",
+     "Terminez une couleur avant d'en commencer une autre, car une couleur complète libère une bouteille entière.",
+     "Et si vous arrivez dans une impasse, relisez les derniers versements dans votre tête : l'erreur est souvent dans le premier des trois derniers."
+    ]
+   },
+   {
+    "h2": "Où les joueurs se trompent",
+    "p": [
+     "L'erreur la plus répétée du genre est de verser une couleur dans une bouteille qui en contient déjà une autre simplement parce que le haut correspond, ce qui déplace le problème sans gain.",
+     "La seconde est de laisser une couleur répartie sur quatre bouteilles à la fin, si bien qu'il faut plus de bouteilles vides qu'il n'en reste.",
+     "Le remède est le même dans les deux cas : avant chaque versement, demandez ce qui change sur tout le plateau, et pas seulement dans les deux bouteilles."
+    ]
+   },
+   {
+    "h2": "La différence avec d'autres jeux de tri",
+    "p": [
+     "Un jeu de tri d'écrous transporte une pièce solide d'un boulon à l'autre, alors qu'ici on verse un liquide, donc le niveau de couleur monte dans la cible et baisse dans la source.",
+     "Le calcul est donc quantitatif et non positionnel : une bouteille tient un nombre limité de gouttes, et la place restante décide si le versement est seulement possible.",
+     "C'est pourquoi le puzzle paraît simple au premier niveau et dur au dixième : la règle ne change jamais, seule la place disponible change."
+    ]
+   },
+   {
+    "h2": "Ce que signifient des centaines de niveaux",
+    "p": [
+     "Le descriptif promet des centaines de niveaux, ce qui veut dire un jeu étalé sur des semaines plutôt qu'une séance."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "Color Sort Puzzle Milk Tea Sorting convient à qui aime les puzzles de logique calmes, et un jeu ouvert pendant une courte attente puis refermé sans engagement.",
+     "Il ne convient pas à qui cherche de la vitesse, de la compétition ou une histoire, car il y a ici des couleurs, une règle et de la patience."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "p": [
+     "Nous n'avons pas joué à Color Sort Puzzle ; tout ici vient du descriptif de l'éditeur, de sa liste de commandes et des champs du magasin.",
+     "Et nous n'écrivons ni avoir fini un niveau ni avoir rempli une bouteille d'une seule couleur, car c'est ce que nous n'avons pas vu de nos yeux."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "متى يُسمح بالسكب؟",
+    "إذا كان اللون أعلى الزجاجة الهدف مطابقًا، أو كانت الزجاجة فارغة، وفيها متّسع."
+   ],
+   [
+    "هل فيها مؤقّت؟",
+    "لا، الوصف يذكر أنها بلا حدود زمنية."
+   ],
+   [
+    "كم مستوى في اللعبة؟",
+    "يعد الوصف بمئات المستويات."
+   ],
+   [
+    "ما هدف اللعبة؟",
+    "أن تصير كل زجاجة بلون واحد فقط."
+   ],
+   [
+    "هل تعمل على الهاتف؟",
+    "نعم، أندرويد وآي أو إس، والشاشة عمودية."
+   ],
+   [
+    "هل الواجهة عربية؟",
+    "لا، اللغة المعلنة إنجليزية وحدها."
+   ]
+  ],
+  "en": [
+   [
+    "When is a pour allowed?",
+    "When the top colour of the target matches, or the target is empty and has room."
+   ],
+   [
+    "Is there a timer?",
+    "No, the description states there are no time limits."
+   ],
+   [
+    "How many levels are there?",
+    "The description promises hundreds of levels."
+   ],
+   [
+    "What is the goal?",
+    "To leave every bottle holding a single colour."
+   ],
+   [
+    "Does it run on a phone?",
+    "Yes, on Android and iOS, held vertically."
+   ],
+   [
+    "Is the interface in Arabic?",
+    "No. English is the only declared language."
+   ]
+  ],
+  "fr": [
+   [
+    "Quand un versement est-il permis ?",
+    "Quand la couleur du haut de la cible correspond, ou quand la cible est vide et qu'il reste de la place."
+   ],
+   [
+    "Y a-t-il un minuteur ?",
+    "Non, le descriptif indique l'absence de limite de temps."
+   ],
+   [
+    "Combien de niveaux ?",
+    "Le descriptif promet des centaines de niveaux."
+   ],
+   [
+    "Quel est le but ?",
+    "Laisser chaque bouteille avec une seule couleur."
+   ],
+   [
+    "Tourne-t-il sur téléphone ?",
+    "Oui, sur Android et iOS, tenu à la verticale."
+   ],
+   [
+    "L'interface est-elle en arabe ?",
+    "Non. L'anglais est la seule langue déclarée."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

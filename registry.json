@@ -11,7 +11,7 @@
   "two-player"
  ],
  "counts": {
-  "published": 548,
+  "published": 558,
   "available": 28,
   "rejected": 16,
   "controls-unverified-by-tooling": 2
@@ -6699,6 +6699,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "sprunki-2c27-1",
+   "title": "Sprunki Music Creation Game",
+   "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "squad-tower",
    "title": "Squad Tower",
    "category": "action",
@@ -6713,6 +6727,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "squishy-resale",
+   "title": "Squishy Resale: Cozy Shop Simulation Game",
+   "category": "arcade",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "stick-man-hook",
    "title": "Stickman Swing Hook",
    "category": "arcade",
@@ -6722,6 +6750,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "sticker-art-book-puzzle",
+   "title": "Sticker Art Book Puzzle: Hidden Object Art Game",
+   "category": "puzzle",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -7441,6 +7483,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "tiny-to-titan",
+   "title": "Tiny to Titan: 3D Animal Evolution io Game",
+   "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "tiny-tomb",
    "title": "Tiny Tomb",
    "category": "puzzle",
@@ -7450,6 +7506,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-07T12:30:04+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "tnt-simulator",
+   "title": "TNT Simulator: Voxel Demolition Sandbox",
+   "category": "arcade",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -7819,6 +7889,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "voxel-master",
+   "title": "Voxel Master: 3D Puzzle and Builder Game",
+   "category": "puzzle",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "waffle-words",
    "title": "Waffle Words",
    "category": "puzzle",
@@ -7987,6 +8071,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "wood-blocks-jam",
+   "title": "Wood Blocks Jam: Color Matching Logic Puzzle",
+   "category": "puzzle",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "world-cup-flag-match",
    "title": "World Cup Flag Match",
    "category": "puzzle",
@@ -8029,6 +8127,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "worldguessr",
+   "title": "WorldGuessr Geography Guessing Game",
+   "category": "puzzle",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "worms-zone",
    "title": "Worms Zone",
    "category": "arcade",
@@ -8038,6 +8150,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-13T22:54:55+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "would-you-like-to-see-my-ants",
+   "title": "Would You Like to See My Ants? Simulation Game",
+   "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -8108,6 +8234,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-08T21:50:52+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "your-obby-labyrinth",
+   "title": "Your Obby Labyrinth: Multiplayer Maze Adventure",
+   "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
