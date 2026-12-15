@@ -29,6 +29,24 @@ GAMES_HEADING = {
 }
 CARD = re.compile(r'<a class="b2-c" href="[^"]*?/game/([a-z0-9-]+)/"')
 
+# A card's class and href can appear in either order in the markup, so a single attribute-order
+# pattern misses cards: the /games/ heading said 589 against 629 rendered cards on 16 Dec 2026.
+CARD_ANY = re.compile(r'<a\b[^>]*>')
+GAME_HREF = re.compile(r'href="[^"]*?/game/([a-z0-9-]+)/')
+CARD_CLASS = re.compile(r'class="[^"]*\bb2-c\b')
+
+
+def game_slugs(html):
+    """Unique game slugs among the rendered b2-c cards, whatever the attribute order."""
+    out = []
+    for tag in CARD_ANY.findall(html):
+        if not CARD_CLASS.search(tag):
+            continue
+        m = GAME_HREF.search(tag)
+        if m:
+            out.append(m.group(1))
+    return list(dict.fromkeys(out))
+
 UNITS_F = ["", "واحدة", "اثنتان", "ثلاث", "أربع", "خمس", "ست", "سبع", "ثماني", "تسع"]
 TEENS_F = ["عشر", "إحدى عشرة", "اثنتا عشرة", "ثلاث عشرة", "أربع عشرة", "خمس عشرة",
            "ست عشرة", "سبع عشرة", "ثماني عشرة", "تسع عشرة"]
@@ -120,7 +138,7 @@ def rewrite_games_index():
         if not page.exists():
             continue
         s = page.read_text(encoding="utf-8")
-        n = len(CARD.findall(s))
+        n = len(game_slugs(s))
         rx = GAMES_HEADING[sub]
         new, cnt = re.subn(rx, lambda m: m.group(1) + str(n) + m.group(3), s, count=1)
         if cnt:
