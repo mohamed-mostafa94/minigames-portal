@@ -5,6 +5,7 @@ Every game page carries one iframe, id="gameFrame", whose data-src is one of thr
   /play/?g=<slug>                      our own engine player, for the games we built
   play-ext/?u=<play.gamepix.com/<slug>/embed?sid=99N79>   a publisher embed that names the game
   play-ext/?u=<html5.gamemonetize.games/<id>>                 a publisher embed that carries an id
+  play-ext/?u=<playgama.com/export/game/<slug>?clid=p_...>    a Playgama export, which names the game
 
 This asserts the page's own slug appears where the shape carries a slug, and that the frame host is
 one of the two approved ones. A page that points at another game, or at a host nobody approved, stops
@@ -15,8 +16,11 @@ import re
 import sys
 import urllib.parse
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from embed_url import PLAYGAMA_CLID  # noqa: E402
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-HOSTS = ("play.gamepix.com", "html5.gamemonetize.games")
+HOSTS = ("play.gamepix.com", "html5.gamemonetize.games", "playgama.com")
 FRAME = re.compile(r'id="gameFrame"[^>]*data-src="([^"]+)"')
 IDENTITIES = ROOT / "tools" / "gen" / "embed-identities.tsv"
 
@@ -63,6 +67,19 @@ def check(page, slug):
         if not e:
             return "gamepix frame with no slug"
         return None if e.group(1) == slug else "embeds %s" % e.group(1)
+    if host == "playgama.com":
+        # Playgama credits the play through clid, so a frame without it runs but earns nothing;
+        # and the export path names the game, so the page's own slug has to be in it.
+        parts = urllib.parse.urlparse(u)
+        e = re.search(r"/export/game/([a-z0-9-]+)/?$", parts.path)
+        if not e:
+            return "playgama frame with no export slug: %s" % parts.path
+        if e.group(1) != slug:
+            return "embeds %s" % e.group(1)
+        clid = urllib.parse.parse_qs(parts.query).get("clid", [""])[0]
+        if not clid:
+            return "playgama frame with no clid - the play would not be credited"
+        return None if clid == PLAYGAMA_CLID else "playgama clid %r is not ours" % clid
     path = urllib.parse.urlparse(u).path.strip("/")
     if not path:
         return "gamemonetize frame with no id"
