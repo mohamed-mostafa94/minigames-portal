@@ -75,6 +75,30 @@
    "result": "unresolved",
    "where": "site player",
    "evidence": "Clicked Play now, then GamePix's OK, PLAY NOW about 40 seconds later than the rest of the batch. The loader started and was moving normally - Loading 14% (1.5/10.2M) - when the test window ended. No stuck reading: it had simply not finished. Retest before any hold."
+  },
+  "power-grid": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player, browser config-a",
+   "evidence": "Clicked Play now, then GamePix's OK, PLAY NOW. The game drew its own title screen (POWER GRID, 'Press space or click here to start', plus M for a save code and S for speedrun). A click on the title moved it on, so the screen was not frozen. Further clicks walked through the opening story one line at a time (December 15th 202x -> Somewhere, in an unnamed major city -> the SYNAPSE slides) and then into the puzzle itself: a red-walled grid with a blue orb and on-screen arrow controls. Reached play and responded to every click. The page's own note about a frozen 10 Dec date screen did not reproduce."
+  },
+  "the-squared": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "Clicked Play now; a pre-roll ad played inside the frame with a SKIP button, skipped it. The game drew its own title screen (THE SQUARED, PLAY, by Technological Pixel), and a click on PLAY started the game: a sky-and-ground scene with best 0, score 0, the square character and spikes ahead. Playable screen reached."
+  },
+  "tob-vs-kov": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "Clicked Play now; a pre-roll ad played inside the frame with a SKIP button, skipped it. The game drew its own menu: the Tob vs Kov logo, two characters, stars and trees, PLAY and CREDITS buttons, and the control legend (Move Left, Move Right, Jump, Double Jump). Playable screen reached."
+  },
+  "water-sort-color-puzzle-game": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "Clicked Play now, then GamePix's OK, PLAY NOW. The game drew Level 1 with two test tubes holding yellow liquid and a restart button, which is the game's first puzzle. Playable screen reached."
   }
  }
 }
