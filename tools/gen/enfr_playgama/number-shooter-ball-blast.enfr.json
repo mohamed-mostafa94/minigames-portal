@@ -1,0 +1,216 @@
+{
+ "slug": "number-shooter-ball-blast",
+ "name": "Number Shooter: Ball Blast",
+ "publisher": "Playgama",
+ "category": "Arcade",
+ "platform": "Phone and computer",
+ "player_size": [
+  800,
+  450
+ ],
+ "embed": "https://playgama.com/export/game/number-shooter-ball-blast?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://static.playgama.com/p-img/pg/number-shooter-ball-blast/big_preview/29d815a00a484829aaf2ad10c3b61d65?width=448",
+ "icon": {
+  "240": "https://static.playgama.com/p-img/pg/number-shooter-ball-blast/icon/a54e9147f9d148319f65fff11bb90215?width=448",
+  "120": "https://static.playgama.com/p-img/pg/number-shooter-ball-blast/icon/a54e9147f9d148319f65fff11bb90215?width=448"
+ },
+ "lede": {
+  "en": "Number Shooter: Ball Blast is an endless arcade shooter built on one idea: the number on a ball is the score you get for it. Hit the ball until the number reaches zero and it bursts into two smaller ones.",
+  "fr": "Number Shooter: Ball Blast est un jeu de tir d'arcade sans fin construit sur une idée : le nombre inscrit sur une balle est le score qu'elle rapporte. On la frappe jusqu'à zéro et elle éclate en deux balles plus petites."
+ },
+ "controls": {
+  "en": [
+   "Hold the mouse button, or keep a finger on the screen, to play, and release to pause",
+   "Move the cannon by dragging left and right, or with the arrow keys or A and D",
+   "The cannon fires by itself, so the only thing you control is where you stand"
+  ],
+  "fr": [
+   "Maintenir le bouton de la souris, ou garder un doigt sur l'écran, pour jouer, et relâcher pour mettre en pause",
+   "Déplacer le canon en glissant à gauche et à droite, ou avec les flèches ou A et D",
+   "Le canon tire tout seul, donc la seule chose que l'on contrôle est l'endroit où l'on se tient"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Number Shooter: Ball Blast, where the number on the ball is the score | Box Games",
+   "description": "An endless arcade shooter: chip the number on each ball down to zero, split it into two, catch fire rate and damage drops, and spend coins on permanent upgrades."
+  },
+  "fr": {
+   "title": "Number Shooter: Ball Blast, où le nombre sur la balle est le score | Box Games",
+   "description": "Un jeu de tir d'arcade sans fin : réduire le nombre de chaque balle jusqu'à zéro, la couper en deux, attraper les bonus de cadence et de dégâts, et dépenser ses pièces en améliorations permanentes."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Number Shooter is",
+    "p": [
+     "An endless arcade shooter from the Playgama catalogue, built around one idea that the publisher states plainly: the number on the ball is your score.",
+     "Numbered balls slide in from the walls and bounce around while your cannon fires nonstop. Every hit chips the number down, and the number is what the ball is worth."
+    ]
+   },
+   {
+    "h2": "A ball that splits in two",
+    "p": [
+     "When the number reaches zero the ball bursts into two smaller ones. That is the engine of the game: one large ball cascades into a screen full of targets, each with its own number.",
+     "You never clear a level. The publisher says so directly, and says the waves keep coming and get harder. The only finish is the end of your run."
+    ]
+   },
+   {
+    "h2": "The cannon fires by itself",
+    "p": [
+     "You do not press fire. You hold the mouse button or keep a finger on the screen to play, and release to pause. The cannon fires on its own, and you move it by dragging or with the arrow keys or A and D.",
+     "So aiming is entirely a question of where you stand. A cannon that never stops firing is a cannon that keeps damaging whatever is in front of it, and the skill is in choosing what that is."
+    ]
+   },
+   {
+    "h2": "Drops, special items and one shield",
+    "p": [
+     "Broken balls drop things you catch. The publisher names three: a bolt that raises fire rate, a flame that raises damage, and a dollar sign that is coins.",
+     "Special items come from the first ball of a wave, and they are multi shot, shield, slow and magnet. A shield blocks one hit; without one, a single touch from a ball ends the run."
+    ]
+   },
+   {
+    "h2": "Coins and what stays after a run",
+    "p": [
+     "Coins buy permanent upgrades for fire rate, attack and item duration, and the publisher says those stay forever. They also buy 15 ball themes and 10 cannons, which carry over to your next run.",
+     "Every wave showers bonus coins, and every fifth wave pays out a lot more. That gives a short run a reason to exist even when it ends badly."
+    ]
+   },
+   {
+    "h2": "Score is damage, and one touch ends it",
+    "p": [
+     "The publisher's own tip is the important rule of the game: score is the damage you deal, so chipping a big number down earns you every point of it, and you do not have to land the final hit to be paid for your work.",
+     "The other rule is harsher. Your run ends the moment a ball touches your cannon. Not when a ball gets past it, and not when your health runs out: one touch."
+    ]
+   },
+   {
+    "h2": "A portrait game with a language list that has no English",
+    "p": [
+     "The game is portrait, with vertical on and horizontal off, and it is listed for Android, iOS and desktop with no in-game purchases.",
+     "One thing in the record is worth saying plainly: the publisher lists 12 languages, and English is not one of them. The list is Arabic, Chinese, German, Spanish, French, Indonesian, Japanese, Korean, Portuguese, Thai, Turkish and Vietnamese. Our English page describes a game whose own language list does not include English, and a reader deserves to know that before they start."
+    ]
+   },
+   {
+    "h2": "What this page does not claim",
+    "p": [
+     "Everything above comes from the publisher's record for this game: the description, the how-to-play text, the genre and tag lists, the language list, the orientation field and the purchase field. No run has been played for this page, so nothing here describes a score we reached.",
+     "The record gives no wave count, no coin amounts and no upgrade prices, and this page puts no numbers in those gaps. It says nothing about loading time or about what appears before the first screen either, and this page makes no claim about either."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Number Shooter",
+    "p": [
+     "Un jeu de tir d'arcade sans fin du catalogue Playgama, construit autour d'une idée que l'éditeur énonce clairement : le nombre inscrit sur la balle est votre score.",
+     "Des balles numérotées glissent depuis les murs et rebondissent pendant que votre canon tire sans arrêt. Chaque impact réduit le nombre, et c'est ce nombre qui donne la valeur de la balle."
+    ]
+   },
+   {
+    "h2": "Une balle qui se coupe en deux",
+    "p": [
+     "Quand le nombre atteint zéro, la balle éclate en deux balles plus petites. C'est le moteur du jeu : une grosse balle se transforme en un écran plein de cibles, chacune avec son propre nombre.",
+     "On ne termine jamais un niveau. L'éditeur le dit directement, et précise que les vagues continuent et deviennent plus difficiles. La seule fin est celle de la partie."
+    ]
+   },
+   {
+    "h2": "Le canon tire tout seul",
+    "p": [
+     "On n'appuie pas sur tir. On maintient le bouton de la souris ou un doigt sur l'écran pour jouer, et on relâche pour mettre en pause. Le canon tire de lui-même, et on le déplace en glissant ou avec les flèches ou A et D.",
+     "La visée est donc entièrement une question de position. Un canon qui ne s'arrête jamais de tirer continue d'endommager ce qui est devant lui, et l'habileté consiste à choisir ce que c'est."
+    ]
+   },
+   {
+    "h2": "Les bonus, les objets spéciaux et un bouclier",
+    "p": [
+     "Les balles brisées laissent tomber des choses à attraper. L'éditeur en nomme trois : un éclair qui augmente la cadence, une flamme qui augmente les dégâts, et un signe dollar qui donne des pièces.",
+     "Les objets spéciaux viennent de la première balle d'une vague, et ce sont le tir multiple, le bouclier, le ralentissement et l'aimant. Un bouclier bloque un impact ; sans lui, un simple contact avec une balle termine la partie."
+    ]
+   },
+   {
+    "h2": "Les pièces et ce qui reste après une partie",
+    "p": [
+     "Les pièces achètent des améliorations permanentes de cadence, d'attaque et de durée des objets, et l'éditeur précise qu'elles restent pour toujours. Elles achètent aussi 15 thèmes de balles et 10 canons, qui passent à la partie suivante.",
+     "Chaque vague fait pleuvoir des pièces bonus, et chaque cinquième vague paie beaucoup plus. Voilà pourquoi une partie courte a un intérêt même quand elle finit mal."
+    ]
+   },
+   {
+    "h2": "Le score, c'est les dégâts, et un contact suffit",
+    "p": [
+     "Le conseil de l'éditeur est la règle importante du jeu : le score correspond aux dégâts infligés, donc réduire un gros nombre rapporte tous ses points, et il n'est pas nécessaire de porter le coup final pour être payé de son travail.",
+     "L'autre règle est plus dure. La partie se termine à l'instant où une balle touche votre canon. Pas quand elle le dépasse, pas quand la vie tombe à zéro : un contact."
+    ]
+   },
+   {
+    "h2": "Un jeu en portrait avec une liste de langues sans anglais",
+    "p": [
+     "Le jeu est en portrait, vertical activé et horizontal désactivé, et il est annoncé pour Android, iOS et ordinateur, sans achat intégré.",
+     "Un point de la fiche mérite d'être dit clairement : l'éditeur annonce 12 langues, et l'anglais n'en fait pas partie. La liste est arabe, chinois, allemand, espagnol, français, indonésien, japonais, coréen, portugais, thaï, turc et vietnamien. Notre page anglaise décrit donc un jeu dont la liste de langues n'inclut pas l'anglais, et le lecteur mérite de le savoir avant de commencer."
+    ]
+   },
+   {
+    "h2": "Ce que cette page n'affirme pas",
+    "p": [
+     "Tout ce qui précède vient de la fiche de l'éditeur : la description, le texte d'explication, les genres et les étiquettes, la liste des langues, le champ d'orientation et celui des achats. Aucune partie n'a été jouée pour cette page, donc rien ici ne décrit un score que nous aurions atteint.",
+     "La fiche ne donne ni nombre de vagues, ni montants de pièces, ni prix des améliorations, et cette page n'avance aucun chiffre. Elle ne dit rien non plus sur le temps de chargement ni sur ce qui s'affiche avant le premier écran, et cette page n'affirme rien de tout cela."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How do I score in Number Shooter?",
+    "The number on the ball is the score. Every hit chips it down, and the damage you deal is what you are paid for."
+   ],
+   [
+    "What happens at zero?",
+    "The ball bursts into two smaller ones, so one big ball becomes a screen full of targets."
+   ],
+   [
+    "Do I have to press fire?",
+    "No. The cannon fires by itself. You hold the mouse button or a finger to play and you move the cannon."
+   ],
+   [
+    "How does a run end?",
+    "The moment a ball touches your cannon, unless a shield absorbs that one hit."
+   ],
+   [
+    "What do coins buy?",
+    "Permanent upgrades for fire rate, attack and item duration, plus 15 ball themes and 10 cannons that carry over."
+   ],
+   [
+    "Does it support English?",
+    "Not according to the publisher's language list. The 12 languages are Arabic, Chinese, German, Spanish, French, Indonesian, Japanese, Korean, Portuguese, Thai, Turkish and Vietnamese."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment marque-t-on des points ?",
+    "Le nombre sur la balle est le score. Chaque impact le réduit, et ce sont les dégâts infligés qui sont payés."
+   ],
+   [
+    "Que se passe-t-il à zéro ?",
+    "La balle éclate en deux plus petites, donc une grosse balle devient un écran plein de cibles."
+   ],
+   [
+    "Faut-il appuyer sur tir ?",
+    "Non. Le canon tire tout seul. On maintient le bouton de la souris ou un doigt pour jouer, et on déplace le canon."
+   ],
+   [
+    "Comment se termine une partie ?",
+    "À l'instant où une balle touche votre canon, sauf si un bouclier absorbe cet impact."
+   ],
+   [
+    "Que rapportent les pièces ?",
+    "Des améliorations permanentes de cadence, d'attaque et de durée des objets, plus 15 thèmes de balles et 10 canons qui se conservent."
+   ],
+   [
+    "L'anglais est-il pris en charge ?",
+    "Pas selon la liste de l'éditeur. Les 12 langues sont arabe, chinois, allemand, espagnol, français, indonésien, japonais, coréen, portugais, thaï, turc et vietnamien."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for number-shooter-ball-blast, ninth game of the Playgama pilot. Every fact comes from the publisher's own record for this slug in playgama-pilot-12: description, howToPlayText with the control lines and the tips, genres, tags, supportedLanguages (12, and English is not among them), screenOrientation (portrait only), mobileReady, inGamePurchases (No), embed. The missing English is stated plainly in the article and in the FAQ because it is a real limit for an English page. The publisher's own numbers (15 ball themes, 10 cannons, every fifth wave) are named as the publisher's. No wave count, no coin amounts and no upgrade prices are in the record, and the article puts no numbers in those gaps. No frame captured and no run played, so nothing is claimed about load time, about anything before the first screen, or about advertising. og_image and icon carry the publisher's own image URLs because no capture exists yet. Category from the site's own list: the publisher's genres include arcade. player_size 800 by 450 is the size on the publisher's own embed tag."
+}
