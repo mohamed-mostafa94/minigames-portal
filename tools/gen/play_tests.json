@@ -249,6 +249,12 @@
    "result": "plays",
    "where": "site player",
    "evidence": "After the Let's Play splash the game's own main menu appeared: QUICK MATCH, TWO PLAYER, TOURNAMENT and PRACTICE buttons, a gear, a coin counter and '© 2026 Made by ROCKET GAMES'."
+  },
+  "crown-guard": {
+   "date": "2026-12-15",
+   "result": "wrong-game",
+   "where": "site player, real Chrome through the cloud browser (config-a)",
+   "evidence": "Opened https://boxgames.online/game/crown-guard/ and clicked the site's poster. The Playgama splash showed the cover of Mahjong Village, a different game (a cat with domino tiles), with its own PLAY NOW button. Two clicks on PLAY NOW at the button's screen position left the same splash on screen. The page and its title promise Crown Guard, a tower defense, so a visitor is handed a game the page does not describe. Held noindex the same day."
   }
  },
  "batch_notes": [
