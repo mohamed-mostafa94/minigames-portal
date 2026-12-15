@@ -10767,21 +10767,21 @@
    }
   },
   {
-   "slug": "hatch-or-steal-online",
+   "slug": "steal-a-bird",
    "cat": "action",
    "label": null,
    "title": {
-    "en": "Hatch or Steal: Online - Play Free in Your Browser",
-    "ar": "هاتش أور ستيل أونلاين - العب مجانًا في المتصفح",
-    "fr": "Hatch or Steal: Online - Jouez gratuitement dans le navigateur"
+    "en": "Steal a Bird - Play Free in Your Browser",
+    "ar": "ستيل أ بيرد - العب مجانًا في المتصفح",
+    "fr": "Steal a Bird - Jouez gratuitement dans le navigateur"
    },
    "listed_in": [
     "action"
    ],
    "name": {
-    "en": "Hatch or Steal: Online",
-    "ar": "Hatch or Steal: Online",
-    "fr": "Hatch or Steal: Online"
+    "en": "Steal a Bird",
+    "ar": "Steal a Bird",
+    "fr": "Steal a Bird"
    }
   }
  ]

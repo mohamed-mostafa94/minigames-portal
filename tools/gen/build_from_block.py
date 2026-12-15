@@ -396,7 +396,7 @@ def build(slug, lang, dest_root):
         _shot_rel = depth + b['figure']['path'].lstrip('/')
     _capmap = {'en': '%s, cover image from the publisher', 'ar': '%s، صورة الغلاف من الناشر',
                'fr': '%s, image de couverture de l\'éditeur'}
-    _cap = ((b.get('figure_caption') or {}).get(lang) or _capmap[lang]) % name
+    _cap = (b.get('figure_caption') or {}).get(lang) or (_capmap[lang] % name)
     # FIGURE is module state that survives page to page, so a page with no picture must clear it
     # explicitly or it inherits the previous page's figure.
     if _og:
