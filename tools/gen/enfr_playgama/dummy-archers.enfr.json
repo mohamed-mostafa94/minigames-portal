@@ -1,210 +1,210 @@
 {
- "slug": "dummy-archers",
- "name": "Dummy Archers",
- "publisher": "Playgama",
- "category": "Arcade",
- "platform": "Phone and computer",
- "lede": {
-  "en": "Dummy Archers is a ragdoll archery game in a cartoon crash-test lab. You are a yellow test dummy with a bow, the targets are wobbly blue robot dummies, and every arrow pushes them around with real physics.",
-  "fr": "Dummy Archers est un jeu de tir à l'arc en ragdoll dans un laboratoire de crash-test de dessin animé. Vous êtes un mannequin d'essai jaune avec un arc, les cibles sont des robots bleus tout tremblants, et chaque flèche les bouscule avec une vraie physique."
- },
- "controls": {
-  "en": [
-   "Mouse or finger: press, pull back and let go to shoot, and hold longer for a stronger shot",
-   "Keyboard: hold A or the left arrow to draw, let go or press D or the right arrow to shoot, W and S or the up and down arrows to aim, Space to jump and to get up after a fall, P to pause, R to restart",
-   "Two players on one device: player one on W A S D with Space to jump, player two on the arrow keys with Enter to jump, and on a touch screen each player uses their own half"
-  ],
-  "fr": [
-   "Souris ou doigt : appuyer, tirer en arrière et relâcher pour tirer, et maintenir plus longtemps pour une flèche plus puissante",
-   "Clavier : maintenir A ou la flèche gauche pour bander, relâcher ou appuyer sur D ou la flèche droite pour tirer, W et S ou les flèches haut et bas pour viser, Espace pour sauter et pour se relever après une chute, P pour la pause, R pour recommencer",
-   "Deux joueurs sur un appareil : le premier sur W A S D avec Espace pour sauter, le second sur les flèches avec Entrée pour sauter, et sur écran tactile chacun utilise sa moitié"
-  ]
- },
- "meta": {
-  "en": {
-   "title": "Dummy Archers: a bow, a crash-test lab and 59 special arrows",
-   "description": "A ragdoll archery game in a cartoon crash-test lab: pull, release and push the robot dummies off their crates with real physics. Bosses every five tests."
+  "slug": "dummy-archers",
+  "name": "Dummy Archers",
+  "publisher": "Playgama",
+  "category": "Arcade",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Dummy Archers is a ragdoll archery game in a cartoon crash-test lab. You are a yellow test dummy with a bow, the targets are wobbly blue robot dummies, and every arrow pushes them around with real physics.",
+    "fr": "Dummy Archers est un jeu de tir à l'arc en ragdoll dans un laboratoire de crash-test de dessin animé. Vous êtes un mannequin d'essai jaune avec un arc, les cibles sont des robots bleus tout tremblants, et chaque flèche les bouscule avec une vraie physique."
   },
-  "fr": {
-   "title": "Dummy Archers : un arc, un labo de crash-test et 59 flèches spéciales",
-   "description": "Un jeu de tir à l'arc ragdoll dans un labo de crash-test : bander, relâcher, pousser les mannequins hors de leurs caisses. Un boss tous les cinq tests."
-  }
- },
- "article": {
-  "en": [
-   {
-    "h2": "What Dummy Archers is",
-    "p": [
-     "A ragdoll archery game set in a cartoon crash-test lab, published in the Playgama catalogue. You play a yellow test dummy with a bow, and the targets are blue robot dummies that wobble when they are hit.",
-     "The publisher files it under two player, arcade, ragdoll, physics, shooting and action. The physics is the part that carries the game: an arrow sticks where it lands and pushes, so a hit in the wrong place moves a robot a little and a hit in the right place takes it off its feet."
+  "controls": {
+    "en": [
+      "Mouse or finger: press, pull back and let go to shoot, and hold longer for a stronger shot",
+      "Keyboard: hold A or the left arrow to draw, let go or press D or the right arrow to shoot, W and S or the up and down arrows to aim, Space to jump and to get up after a fall, P to pause, R to restart",
+      "Two players on one device: player one on W A S D with Space to jump, player two on the arrow keys with Enter to jump, and on a touch screen each player uses their own half"
+    ],
+    "fr": [
+      "Souris ou doigt : appuyer, tirer en arrière et relâcher pour tirer, et maintenir plus longtemps pour une flèche plus puissante",
+      "Clavier : maintenir A ou la flèche gauche pour bander, relâcher ou appuyer sur D ou la flèche droite pour tirer, W et S ou les flèches haut et bas pour viser, Espace pour sauter et pour se relever après une chute, P pour la pause, R pour recommencer",
+      "Deux joueurs sur un appareil : le premier sur W A S D avec Espace pour sauter, le second sur les flèches avec Entrée pour sauter, et sur écran tactile chacun utilise sa moitié"
     ]
-   },
-   {
-    "h2": "Press, pull, let go",
-    "p": [
-     "The shot is one gesture and the publisher describes it in three words: press, pull back and let go. Holding longer makes the shot stronger.",
-     "Aiming is separate from drawing. You draw with A or the left arrow, aim with W and S or the up and down arrows, and release or press D or the right arrow to shoot. On a mouse or a finger the same thing happens in one movement."
+  },
+  "meta": {
+    "en": {
+      "title": "Dummy Archers: a bow, a crash-test lab and 59 special arrows",
+      "description": "A ragdoll archery game in a cartoon crash-test lab: pull, release and push the robot dummies off their crates with real physics. Bosses every five tests."
+    },
+    "fr": {
+      "title": "Dummy Archers : un arc, un labo de crash-test et 59 flèches spéciales",
+      "description": "Un jeu de tir à l'arc ragdoll dans un labo de crash-test : bander, relâcher, pousser les mannequins hors de leurs caisses. Un boss tous les cinq tests."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Dummy Archers is",
+        "p": [
+          "A ragdoll archery game set in a cartoon crash-test lab, published on Playgama. You play a yellow test dummy with a bow, and the targets are blue robot dummies that wobble when they are hit.",
+          "The publisher files it under two player, arcade, ragdoll, physics, shooting and action. The physics is the part that carries the game: an arrow sticks where it lands and pushes, so a hit in the wrong place moves a robot a little and a hit in the right place takes it off its feet."
+        ]
+      },
+      {
+        "h2": "Press, pull, let go",
+        "p": [
+          "The shot is one gesture and the publisher describes it in three words: press, pull back and let go. Holding longer makes the shot stronger.",
+          "Aiming is separate from drawing. You draw with A or the left arrow, aim with W and S or the up and down arrows, and release or press D or the right arrow to shoot. On a mouse or a finger the same thing happens in one movement."
+        ]
+      },
+      {
+        "h2": "What you can knock over",
+        "p": [
+          "The robots stand on crates, columns, seesaws and swings, and the point is to get them off. Their armour plates can be shot off, which changes what the next arrow can do.",
+          "There is also a clean finish: hit the head of a bot that has no helmet and one arrow knocks it out. The publisher states that rule plainly, which makes helmets worth looking for before you spend a shot."
+        ]
+      },
+      {
+        "h2": "The tests keep changing",
+        "p": [
+          "The publisher says the tests never end and keep changing, and then lists what changes: fog, wind, dark rooms, low gravity, conveyor belts, balloons, and bots that shoot special arrows back at you.",
+          "Every five tests a boss arrives with its own machine and its own weak spot. The machines named are a test car, a hydraulic press, a crane, a jetpack and a giant mirror. That is a boss every five tests, counted from the publisher's own line."
+        ]
+      },
+      {
+        "h2": "Bolts, and what they buy",
+        "p": [
+          "Tests earn bolts, and bolts are spent in the shop. The publisher lists 59 special arrows, with names such as Anvil Drop, Shark, Tornado and Mini Black Hole, plus armour in 10 tiers, 5 upgrades and 20 bows.",
+          "That is a lot of shop for a game about one gesture, and it is the reason the tests can keep changing: a new arrow is a new answer to a room that has started to feel familiar."
+        ]
+      },
+      {
+        "h2": "Two players on one device",
+        "p": [
+          "You can duel a friend on the same device, or team up against the bots. On a keyboard the first player uses W A S D and Space to jump, and the second uses the arrow keys with Enter to jump.",
+          "On a touch screen each player gets their own half of the screen, which is the arrangement the publisher describes rather than a second device."
+        ]
+      },
+      {
+        "h2": "Health, stamina and 12 languages",
+        "p": [
+          "First-aid kits and batteries float in the air, and shooting them restores health and stamina. Space also gets you up after a fall, which suggests falling is expected rather than fatal.",
+          "Dummy Archers is landscape, with horizontal on and vertical off, and it is listed for Android, iOS and desktop. Dummy Archers carries no in-game purchases and 12 languages, including English, Arabic and French."
+        ]
+      },
+      {
+        "h2": "In short",
+        "p": [
+          "Press, pull and let go is the whole shot in Dummy Archers, and what you knock over is the score.",
+          "The tests keep changing, the bolts buy what you need for the next one, and two players can share one device.",
+          "Health, stamina and twelve languages sit around that, and the armour tiers are what a long session works toward.",
+          "What you can knock over is what the game puts in front of you, and the changing tests are what stop one aim from carrying a whole session."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Dummy Archers",
+        "p": [
+          "Un jeu de tir à l'arc en ragdoll dans un laboratoire de crash-test de dessin animé, publié sur Playgama. On joue un mannequin d'essai jaune avec un arc, et les cibles sont des mannequins robots bleus qui tremblent quand ils sont touchés.",
+          "L'éditeur le classe en deux joueurs, arcade, ragdoll, physique, tir et action. C'est la physique qui porte le jeu : une flèche se plante là où elle arrive et pousse, donc un tir au mauvais endroit déplace un robot un peu et un tir au bon endroit le renverse."
+        ]
+      },
+      {
+        "h2": "Appuyer, tirer, relâcher",
+        "p": [
+          "Le tir est un seul geste, et l'éditeur le décrit en trois mots : appuyer, tirer en arrière, relâcher. Maintenir plus longtemps rend la flèche plus puissante.",
+          "La visée est séparée de la tension. On bande avec A ou la flèche gauche, on vise avec W et S ou les flèches haut et bas, et on relâche ou on appuie sur D ou la flèche droite pour tirer. À la souris ou au doigt, la même chose se fait d'un seul mouvement."
+        ]
+      },
+      {
+        "h2": "Ce qu'on peut faire tomber",
+        "p": [
+          "Les robots se tiennent sur des caisses, des colonnes, des bascules et des balançoires, et le but est de les en faire tomber. Leurs plaques d'armure peuvent être arrachées au tir, ce qui change ce que la flèche suivante peut faire.",
+          "Il existe aussi une fin nette : toucher la tête d'un robot sans casque l'assomme d'une seule flèche. L'éditeur énonce clairement cette règle, ce qui donne une raison de repérer les casques avant de dépenser un tir."
+        ]
+      },
+      {
+        "h2": "Les tests changent sans arrêt",
+        "p": [
+          "L'éditeur dit que les tests ne finissent jamais et changent tout le temps, puis liste ce qui change : brouillard, vent, pièces sombres, faible gravité, tapis roulants, ballons, et des robots qui renvoient des flèches spéciales.",
+          "Tous les cinq tests, un boss arrive avec sa propre machine et son point faible. Les machines nommées sont une voiture d'essai, une presse hydraulique, une grue, un jetpack et un miroir géant. C'est un boss tous les cinq tests, d'après la phrase de l'éditeur."
+        ]
+      },
+      {
+        "h2": "Les boulons et ce qu'ils achètent",
+        "p": [
+          "Les tests rapportent des boulons, dépensés dans la boutique. L'éditeur liste 59 flèches spéciales, avec des noms comme Anvil Drop, Shark, Tornado et Mini Black Hole, plus des armures en 10 niveaux, 5 améliorations et 20 arcs.",
+          "Cela fait beaucoup de boutique pour un jeu fondé sur un seul geste, et c'est justement ce qui permet aux tests de changer : une nouvelle flèche est une nouvelle réponse à une pièce devenue familière."
+        ]
+      },
+      {
+        "h2": "Deux joueurs sur un appareil",
+        "p": [
+          "On peut défier un ami sur le même appareil, ou faire équipe contre les robots. Au clavier, le premier joueur utilise W A S D et Espace pour sauter, et le second les flèches avec Entrée pour sauter.",
+          "Sur écran tactile, chaque joueur dispose de sa moitié de l'écran, ce qui est la solution décrite par l'éditeur et non un second appareil."
+        ]
+      },
+      {
+        "h2": "Santé, endurance et 12 langues",
+        "p": [
+          "Des trousses de secours et des piles flottent dans l'air, et les toucher au tir rend de la santé et de l'endurance. Espace sert aussi à se relever après une chute, ce qui indique que la chute est prévue et non fatale.",
+          "Dummy Archers est en paysage, horizontal activé et vertical désactivé, et il est annoncé pour Android, iOS et ordinateur. Dummy Archers ne porte aucun achat intégré et annonce 12 langues, dont le français, l'anglais et l'arabe."
+        ]
+      },
+      {
+        "h2": "En bref",
+        "p": [
+          "Appuyer, tirer et lâcher, c'est tout le tir dans Dummy Archers, et ce que vous renversez fait le score.",
+          "Les tests changent sans arrêt, les carreaux achètent ce qu'il faut pour le suivant, et deux joueurs peuvent partager un appareil.",
+          "La vie, l'endurance et douze langues entourent cela, et les niveaux d'armure sont ce vers quoi tend une longue séance.",
+          "Ce que vous pouvez renverser est ce que le jeu place devant vous, et les tests qui changent empêchent une seule visée de porter toute une séance."
+        ]
+      }
     ]
-   },
-   {
-    "h2": "What you can knock over",
-    "p": [
-     "The robots stand on crates, columns, seesaws and swings, and the point is to get them off. Their armour plates can be shot off, which changes what the next arrow can do.",
-     "There is also a clean finish: hit the head of a bot that has no helmet and one arrow knocks it out. The publisher states that rule plainly, which makes helmets worth looking for before you spend a shot."
+  },
+  "faq": {
+    "en": [
+      [
+        "What is Dummy Archers?",
+        "A ragdoll archery game in a cartoon crash-test lab, where you shoot a bow as a yellow test dummy at blue robot dummies."
+      ],
+      [
+        "How do I shoot?",
+        "Press, pull back and let go."
+      ],
+      [
+        "Can one arrow finish a robot?",
+        "Yes. A headshot on a bot without a helmet knocks it out with one arrow, according to the publisher."
+      ],
+      [
+        "When does a boss appear?",
+        "Every five tests, with its own machine and its own weak spot."
+      ],
+      [
+        "Can two people play?",
+        "Yes. You can duel on one device or team up against the bots, with player two on the arrow keys."
+      ],
+      [
+        "Which languages does it support?",
+        "Dummy Archers lists 12 languages, English, Arabic and French among them."
+      ]
+    ],
+    "fr": [
+      [
+        "Qu'est-ce que Dummy Archers ?",
+        "Un jeu de tir à l'arc en ragdoll dans un laboratoire de crash-test de dessin animé, où l'on tire à l'arc en tant que mannequin d'essai jaune sur des mannequins robots bleus."
+      ],
+      [
+        "Comment tire-t-on ?",
+        "On appuie, on tire en arrière et on relâche."
+      ],
+      [
+        "Une flèche peut-elle suffire ?",
+        "Oui. Un tir à la tête sur un robot sans casque l'assomme d'une seule flèche, selon l'éditeur."
+      ],
+      [
+        "Quand arrive un boss ?",
+        "Tous les cinq tests, avec sa propre machine et son point faible."
+      ],
+      [
+        "Peut-on jouer à deux ?",
+        "Oui. On peut se défier sur un appareil ou faire équipe contre les robots, le second joueur aux flèches."
+      ],
+      [
+        "Quelles langues Dummy Archers prend il en charge ?",
+        "Dummy Archers annonce 12 langues, dont le français, l'anglais et l'arabe."
+      ]
     ]
-   },
-   {
-    "h2": "The tests keep changing",
-    "p": [
-     "The publisher says the tests never end and keep changing, and then lists what changes: fog, wind, dark rooms, low gravity, conveyor belts, balloons, and bots that shoot special arrows back at you.",
-     "Every five tests a boss arrives with its own machine and its own weak spot. The machines named are a test car, a hydraulic press, a crane, a jetpack and a giant mirror. That is a boss every five tests, counted from the publisher's own line."
-    ]
-   },
-   {
-    "h2": "Bolts, and what they buy",
-    "p": [
-     "Tests earn bolts, and bolts are spent in the shop. The publisher lists 59 special arrows, with names such as Anvil Drop, Shark, Tornado and Mini Black Hole, plus armour in 10 tiers, 5 upgrades and 20 bows.",
-     "That is a lot of shop for a game about one gesture, and it is the reason the tests can keep changing: a new arrow is a new answer to a room that has started to feel familiar."
-    ]
-   },
-   {
-    "h2": "Two players on one device",
-    "p": [
-     "You can duel a friend on the same device, or team up against the bots. On a keyboard the first player uses W A S D and Space to jump, and the second uses the arrow keys with Enter to jump.",
-     "On a touch screen each player gets their own half of the screen, which is the arrangement the publisher describes rather than a second device."
-    ]
-   },
-   {
-    "h2": "Health, stamina and 12 languages",
-    "p": [
-     "First-aid kits and batteries float in the air, and shooting them restores health and stamina. Space also gets you up after a fall, which suggests falling is expected rather than fatal.",
-     "Dummy Archers is landscape, with horizontal on and vertical off, and it is listed for Android, iOS and desktop. Dummy Archers carries no in-game purchases and 12 languages, including English, Arabic and French."
-    ]
-   },
-   {
-    "h2": "In short",
-    "p": [
-     "Press, pull and let go is the whole shot in Dummy Archers, and what you knock over is the score.",
-     "The tests keep changing, the bolts buy what you need for the next one, and two players can share one device.",
-     "Health, stamina and twelve languages sit around that, and the armour tiers are what a long session works toward.",
-     "What you can knock over is what the game puts in front of you, and the changing tests are what stop one aim from carrying a whole session."
-    ]
-   }
-  ],
-  "fr": [
-   {
-    "h2": "Ce qu'est Dummy Archers",
-    "p": [
-     "Un jeu de tir à l'arc en ragdoll dans un laboratoire de crash-test de dessin animé, publié dans le catalogue Playgama. On joue un mannequin d'essai jaune avec un arc, et les cibles sont des mannequins robots bleus qui tremblent quand ils sont touchés.",
-     "L'éditeur le classe en deux joueurs, arcade, ragdoll, physique, tir et action. C'est la physique qui porte le jeu : une flèche se plante là où elle arrive et pousse, donc un tir au mauvais endroit déplace un robot un peu et un tir au bon endroit le renverse."
-    ]
-   },
-   {
-    "h2": "Appuyer, tirer, relâcher",
-    "p": [
-     "Le tir est un seul geste, et l'éditeur le décrit en trois mots : appuyer, tirer en arrière, relâcher. Maintenir plus longtemps rend la flèche plus puissante.",
-     "La visée est séparée de la tension. On bande avec A ou la flèche gauche, on vise avec W et S ou les flèches haut et bas, et on relâche ou on appuie sur D ou la flèche droite pour tirer. À la souris ou au doigt, la même chose se fait d'un seul mouvement."
-    ]
-   },
-   {
-    "h2": "Ce qu'on peut faire tomber",
-    "p": [
-     "Les robots se tiennent sur des caisses, des colonnes, des bascules et des balançoires, et le but est de les en faire tomber. Leurs plaques d'armure peuvent être arrachées au tir, ce qui change ce que la flèche suivante peut faire.",
-     "Il existe aussi une fin nette : toucher la tête d'un robot sans casque l'assomme d'une seule flèche. L'éditeur énonce clairement cette règle, ce qui donne une raison de repérer les casques avant de dépenser un tir."
-    ]
-   },
-   {
-    "h2": "Les tests changent sans arrêt",
-    "p": [
-     "L'éditeur dit que les tests ne finissent jamais et changent tout le temps, puis liste ce qui change : brouillard, vent, pièces sombres, faible gravité, tapis roulants, ballons, et des robots qui renvoient des flèches spéciales.",
-     "Tous les cinq tests, un boss arrive avec sa propre machine et son point faible. Les machines nommées sont une voiture d'essai, une presse hydraulique, une grue, un jetpack et un miroir géant. C'est un boss tous les cinq tests, d'après la phrase de l'éditeur."
-    ]
-   },
-   {
-    "h2": "Les boulons et ce qu'ils achètent",
-    "p": [
-     "Les tests rapportent des boulons, dépensés dans la boutique. L'éditeur liste 59 flèches spéciales, avec des noms comme Anvil Drop, Shark, Tornado et Mini Black Hole, plus des armures en 10 niveaux, 5 améliorations et 20 arcs.",
-     "Cela fait beaucoup de boutique pour un jeu fondé sur un seul geste, et c'est justement ce qui permet aux tests de changer : une nouvelle flèche est une nouvelle réponse à une pièce devenue familière."
-    ]
-   },
-   {
-    "h2": "Deux joueurs sur un appareil",
-    "p": [
-     "On peut défier un ami sur le même appareil, ou faire équipe contre les robots. Au clavier, le premier joueur utilise W A S D et Espace pour sauter, et le second les flèches avec Entrée pour sauter.",
-     "Sur écran tactile, chaque joueur dispose de sa moitié de l'écran, ce qui est la solution décrite par l'éditeur et non un second appareil."
-    ]
-   },
-   {
-    "h2": "Santé, endurance et 12 langues",
-    "p": [
-     "Des trousses de secours et des piles flottent dans l'air, et les toucher au tir rend de la santé et de l'endurance. Espace sert aussi à se relever après une chute, ce qui indique que la chute est prévue et non fatale.",
-     "Dummy Archers est en paysage, horizontal activé et vertical désactivé, et il est annoncé pour Android, iOS et ordinateur. Dummy Archers ne porte aucun achat intégré et annonce 12 langues, dont le français, l'anglais et l'arabe."
-    ]
-   },
-   {
-    "h2": "En bref",
-    "p": [
-     "Appuyer, tirer et lâcher, c'est tout le tir dans Dummy Archers, et ce que vous renversez fait le score.",
-     "Les tests changent sans arrêt, les carreaux achètent ce qu'il faut pour le suivant, et deux joueurs peuvent partager un appareil.",
-     "La vie, l'endurance et douze langues entourent cela, et les niveaux d'armure sont ce vers quoi tend une longue séance.",
-     "Ce que vous pouvez renverser est ce que le jeu place devant vous, et les tests qui changent empêchent une seule visée de porter toute une séance."
-    ]
-   }
-  ]
- },
- "faq": {
-  "en": [
-   [
-    "What is Dummy Archers?",
-    "A ragdoll archery game in a cartoon crash-test lab, where you shoot a bow as a yellow test dummy at blue robot dummies."
-   ],
-   [
-    "How do I shoot?",
-    "Press, pull back and let go."
-   ],
-   [
-    "Can one arrow finish a robot?",
-    "Yes. A headshot on a bot without a helmet knocks it out with one arrow, according to the publisher."
-   ],
-   [
-    "When does a boss appear?",
-    "Every five tests, with its own machine and its own weak spot."
-   ],
-   [
-    "Can two people play?",
-    "Yes. You can duel on one device or team up against the bots, with player two on the arrow keys."
-   ],
-   [
-    "Which languages does it support?",
-    "Dummy Archers lists 12 languages, English, Arabic and French among them."
-   ]
-  ],
-  "fr": [
-   [
-    "Qu'est-ce que Dummy Archers ?",
-    "Un jeu de tir à l'arc en ragdoll dans un laboratoire de crash-test de dessin animé, où l'on tire à l'arc en tant que mannequin d'essai jaune sur des mannequins robots bleus."
-   ],
-   [
-    "Comment tire-t-on ?",
-    "On appuie, on tire en arrière et on relâche."
-   ],
-   [
-    "Une flèche peut-elle suffire ?",
-    "Oui. Un tir à la tête sur un robot sans casque l'assomme d'une seule flèche, selon l'éditeur."
-   ],
-   [
-    "Quand arrive un boss ?",
-    "Tous les cinq tests, avec sa propre machine et son point faible."
-   ],
-   [
-    "Peut-on jouer à deux ?",
-    "Oui. On peut se défier sur un appareil ou faire équipe contre les robots, le second joueur aux flèches."
-   ],
-   [
-    "Quelles langues Dummy Archers prend il en charge ?",
-    "Dummy Archers annonce 12 langues, dont le français, l'anglais et l'arabe."
-   ]
-  ]
- },
- "notes": "EN and FR block for dummy-archers, sixth game of the Playgama pilot. Every fact comes from the publisher's own record for this slug in playgama-pilot-12: description, howToPlayText with the full key list, the two player split, the touch layout, genres, tags, 12 languages, landscape only, no in-game purchases. Numbers (59 special arrows, 10 armour tiers, 5 upgrades, 20 bows, a boss every 5 tests) are the publisher's own and are named as such. The record gives no test count, no shop prices, no test length and no load time, and the article puts no numbers in those gaps. No frame captured and no test played, so nothing is claimed about anything before the first screen or about advertising. og_image and icon carry the publisher's own image URLs because no capture exists yet. Category from the site's own list: the publisher's genres include arcade. player_size 800 by 450 is the size on the publisher's own embed tag."
+  },
+  "notes": "EN and FR block for dummy-archers, sixth game of the Playgama pilot. Every fact comes from the publisher's own record for this slug in playgama-pilot-12: description, howToPlayText with the full key list, the two player split, the touch layout, genres, tags, 12 languages, landscape only, no in-game purchases. Numbers (59 special arrows, 10 armour tiers, 5 upgrades, 20 bows, a boss every 5 tests) are the publisher's own and are named as such. The record gives no test count, no shop prices, no test length and no load time, and the article puts no numbers in those gaps. No frame captured and no test played, so nothing is claimed about anything before the first screen or about advertising. og_image and icon carry the publisher's own image URLs because no capture exists yet. Category from the site's own list: the publisher's genres include arcade. player_size 800 by 450 is the size on the publisher's own embed tag."
 }

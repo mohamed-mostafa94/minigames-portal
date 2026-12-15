@@ -1,282 +1,282 @@
 {
- "slug": "fruit-merge-playgama",
- "name": "Fruit Merge",
- "publisher": "Playgama",
- "category": "Puzzle",
- "platform": "Phone and computer",
- "lede": {
-  "en": "Fruit Merge drops fruit into a container: two of the same kind merge into a bigger one on contact, and space becomes the real opponent as what you build grows. One finger, short runs, and a giant fruit the publisher says one percent of players have made.",
-  "fr": "Fruit Merge fait tomber des fruits dans un récipient : deux fruits du même genre fusionnent en un plus gros au contact, et l'espace devient le vrai adversaire à mesure que ce que vous bâtissez grandit. Un doigt, des manches courtes, et un fruit géant que l'éditeur dit atteint par un pour cent des joueurs."
- },
- "controls": {
-  "en": [
-   "Choose where to drop and release the fruit",
-   "Two matching fruits merge on contact into a larger one, and the aim is to keep the container from overflowing",
-   "There is no aiming reticle and no timer, only the space you leave"
-  ],
-  "fr": [
-   "Choisissez le point de chute et lâchez le fruit",
-   "Deux fruits identiques fusionnent au contact en un plus gros, et le but est d'éviter que le récipient déborde",
-   "Il n'y a ni viseur ni chrono, seulement la place que vous laissez"
-  ]
- },
- "meta": {
-  "en": {
-   "title": "Fruit Merge: one rule, one giant fruit",
-   "description": "Merge fruit in a container: two of a kind touch and grow, space runs out as they get bigger, and one percent of players reach the giant fruit."
+  "slug": "fruit-merge-playgama",
+  "name": "Fruit Merge",
+  "publisher": "Playgama",
+  "category": "Puzzle",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Fruit Merge drops fruit into a container: two of the same kind merge into a bigger one on contact, and space becomes the real opponent as what you build grows. One finger, short runs, and a giant fruit the publisher says one percent of players have made.",
+    "fr": "Fruit Merge fait tomber des fruits dans un récipient : deux fruits du même genre fusionnent en un plus gros au contact, et l'espace devient le vrai adversaire à mesure que ce que vous bâtissez grandit. Un doigt, des manches courtes, et un fruit géant que l'éditeur dit atteint par un pour cent des joueurs."
   },
-  "fr": {
-   "title": "Fruit Merge : une règle, un fruit géant",
-   "description": "Fusionnez des fruits dans un récipient : deux identiques se touchent et grossissent, l'espace manque, et un pour cent des joueurs atteint le fruit géant."
-  }
- },
- "article": {
-  "en": [
-   {
-    "h2": "What Fruit Merge is",
-    "p": [
-     "A merge game with a one line rule: you drop fruit into a container, and when two of the same kind meet they turn into a larger fruit.",
-     "The store files it under puzzle and melon games, with a merge tag, and the developer is Bravestars."
+  "controls": {
+    "en": [
+      "Choose where to drop and release the fruit",
+      "Two matching fruits merge on contact into a larger one, and the aim is to keep the container from overflowing",
+      "There is no aiming reticle and no timer, only the space you leave"
+    ],
+    "fr": [
+      "Choisissez le point de chute et lâchez le fruit",
+      "Deux fruits identiques fusionnent au contact en un plus gros, et le but est d'éviter que le récipient déborde",
+      "Il n'y a ni viseur ni chrono, seulement la place que vous laissez"
     ]
-   },
-   {
-    "h2": "The rule, and what it asks",
-    "p": [
-     "The publisher's list says matching fruit merge on contact and asks you to pair the kinds cleverly until you reach the largest fruit possible without the container overflowing.",
-     "So the game is not about speed or about precise aim, it is about the order of what you drop."
+  },
+  "meta": {
+    "en": {
+      "title": "Fruit Merge: one rule, one giant fruit",
+      "description": "Merge fruit in a container: two of a kind touch and grow, space runs out as they get bigger, and one percent of players reach the giant fruit."
+    },
+    "fr": {
+      "title": "Fruit Merge : une règle, un fruit géant",
+      "description": "Fusionnez des fruits dans un récipient : deux identiques se touchent et grossissent, l'espace manque, et un pour cent des joueurs atteint le fruit géant."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Fruit Merge is",
+        "p": [
+          "A merge game with a one line rule: you drop fruit into a container, and when two of the same kind meet they turn into a larger fruit.",
+          "The store files it under puzzle and melon games, with a merge tag, and the developer is Bravestars."
+        ]
+      },
+      {
+        "h2": "The rule, and what it asks",
+        "p": [
+          "The publisher's list says matching fruit merge on contact and asks you to pair the kinds cleverly until you reach the largest fruit possible without the container overflowing.",
+          "So the game is not about speed or about precise aim, it is about the order of what you drop."
+        ]
+      },
+      {
+        "h2": "Space is the opponent",
+        "p": [
+          "The description names the challenge plainly: as the fruit grow, space becomes expensive, and managing it is the skill required.",
+          "A good player is therefore not thinking about the fruit in hand but about the gap that will be left three drops from now."
+        ]
+      },
+      {
+        "h2": "The giant fruit",
+        "p": [
+          "The publisher sets the distant target as a challenge, making the giant fruit, and says only one percent of players have reached it.",
+          "That figure gives the game a ceiling: it is not a game you finish in a session but one you keep trying for what others have not reached."
+        ]
+      },
+      {
+        "h2": "New kinds to discover",
+        "p": [
+          "With progress, new fruit varieties are discovered and unlocked.",
+          "Progress here is visual, since the ladder of fruit grows in front of you and each new kind means a new size that needs a new amount of room."
+        ]
+      },
+      {
+        "h2": "Why the container overflows",
+        "p": [
+          "Overflow does not happen at once. It happens because two small fruits were placed in two spots that never meet.",
+          "With time a large fruit becomes a stone in the middle of the container, and the small ones circle it with no room to merge.",
+          "A loss in this kind of game is the result of an old arrangement rather than of one bad tap."
+        ]
+      },
+      {
+        "h2": "A big fruit needs a neighbour",
+        "p": [
+          "A large fruit does not move as it likes, since what you merged in one place stays almost fixed.",
+          "That makes the edge or the bottom the best place for a large fruit and the middle the worst, because everything around the middle gets trapped."
+        ]
+      },
+      {
+        "h2": "One run",
+        "p": [
+          "A run is short by nature and needs no practice before it, so a loss is cheap: an empty container waits and you try a better arrangement than last time."
+        ]
+      },
+      {
+        "h2": "The visual ladder",
+        "p": [
+          "Every new kind of fruit is bigger than the one before, and that is what makes progress visible without numbers.",
+          "Whoever reaches a new kind finds that the space which was enough two minutes ago is no longer enough."
+        ]
+      },
+      {
+        "h2": "What the game does not put in your way",
+        "p": [
+          "There is no timer pressing you, no opponent playing against you, and no loss written into a record.",
+          "The only opponent is what you built in the previous minutes, which is what makes the learning fast, since every run teaches a lesson about space."
+        ]
+      },
+      {
+        "h2": "Phone, screen and language",
+        "p": [
+          "Fruit Merge is marked for Android, iOS and desktop, and the screen is portrait.",
+          "A container in a game like this needs height rather than width, so an upright screen gives the fruit room to fall before it settles.",
+          "English is the only language announced, and the text involved is fruit names and buttons, so understanding does not depend on reading."
+        ]
+      },
+      {
+        "h2": "Purchases and advice for a first container",
+        "p": [
+          "The game carries no in-game purchases, and its rating sits at 4.7 from 665 reviews.",
+          "Drop into the middle when you can, because the sides narrow faster than the centre does.",
+          "Do not scatter matching fruit to two opposite edges, since merging needs contact and not nearness.",
+          "And when the container is full you are already late, so look for the gap before the drop rather than after it."
+        ]
+      },
+      {
+        "h2": "In a nutshell",
+        "p": [
+          "Fruit Merge is one rule and one ceiling, with the giant fruit as the reason to come back and space as the only thing to manage.",
+          "Its runs are short, its portrait screen suits one thumb, and no timer decides when you stop: the container does."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Fruit Merge",
+        "p": [
+          "Un jeu de fusion à règle unique : on fait tomber des fruits dans un récipient, et quand deux fruits du même genre se rencontrent ils deviennent un fruit plus gros.",
+          "Le magasin le classe en puzzle et jeux de melon, avec une étiquette de fusion, et le développeur est Bravestars."
+        ]
+      },
+      {
+        "h2": "La règle et ce qu'elle demande",
+        "p": [
+          "La liste de l'éditeur dit que les fruits identiques fusionnent au contact et demande d'associer les genres avec intelligence jusqu'au plus gros fruit possible sans que le récipient déborde.",
+          "Le jeu ne porte donc ni sur la vitesse ni sur la visée précise, mais sur l'ordre de ce que vous lâchez."
+        ]
+      },
+      {
+        "h2": "L'espace est l'adversaire",
+        "p": [
+          "La description nomme le défi clairement : à mesure que les fruits grossissent, l'espace devient cher, et le gérer est l'adresse demandée.",
+          "Un bon joueur ne pense donc pas au fruit qu'il tient mais au vide qui restera trois chutes plus tard."
+        ]
+      },
+      {
+        "h2": "Le fruit géant",
+        "p": [
+          "L'éditeur pose l'objectif lointain comme un défi, fabriquer le fruit géant, et dit qu'un pour cent seulement des joueurs l'ont atteint.",
+          "Ce chiffre donne un plafond au jeu : ce n'est pas un jeu qu'on termine en une séance mais un jeu qu'on essaie pour ce que d'autres n'ont pas atteint."
+        ]
+      },
+      {
+        "h2": "De nouveaux genres à découvrir",
+        "p": [
+          "Avec la progression, de nouvelles variétés de fruits se découvrent et se débloquent.",
+          "La progression est ici visuelle, car l'échelle des fruits s'allonge devant vous et chaque nouveau genre veut un nouveau volume et une nouvelle place."
+        ]
+      },
+      {
+        "h2": "Pourquoi le récipient déborde",
+        "p": [
+          "Le débordement n'arrive pas d'un coup. Il arrive parce que deux petits fruits ont été posés à deux endroits qui ne se rencontrent jamais.",
+          "Avec le temps, un gros fruit devient une pierre au milieu du récipient, et les petits tournent autour sans place pour fusionner.",
+          "Une perte dans ce genre de jeu vient d'une disposition ancienne et non d'un seul mauvais toucher."
+        ]
+      },
+      {
+        "h2": "Un gros fruit a besoin d'un voisin",
+        "p": [
+          "Un gros fruit ne se déplace pas à volonté, car ce que vous avez fusionné à un endroit y reste presque fixe.",
+          "Cela fait du bord ou du fond la meilleure place pour un gros fruit et du milieu la pire, car tout ce qui l'entoure s'y trouve enfermé."
+        ]
+      },
+      {
+        "h2": "Une manche",
+        "p": [
+          "Une manche est courte par nature et ne demande aucun entraînement avant, donc une perte coûte peu : un récipient vide attend et vous essayez une disposition meilleure que la précédente."
+        ]
+      },
+      {
+        "h2": "L'échelle visuelle",
+        "p": [
+          "Chaque nouveau genre de fruit est plus gros que le précédent, et c'est ce qui rend la progression visible sans chiffres.",
+          "Qui atteint un nouveau genre découvre que l'espace qui suffisait il y a deux minutes ne suffit plus."
+        ]
+      },
+      {
+        "h2": "Ce que le jeu ne met pas sur votre route",
+        "p": [
+          "Il n'y a pas de chrono qui presse, pas d'adversaire qui joue contre vous, et pas de perte inscrite dans un relevé.",
+          "Le seul adversaire est ce que vous avez bâti dans les minutes précédentes, et c'est ce qui rend l'apprentissage rapide, chaque manche donnant une leçon sur l'espace."
+        ]
+      },
+      {
+        "h2": "Téléphone, écran et langue",
+        "p": [
+          "Fruit Merge est annoncé pour Android, iOS et ordinateur, et l'écran est en portrait.",
+          "Un récipient dans ce genre de jeu a besoin de hauteur plus que de largeur, donc un écran vertical donne aux fruits de la place pour tomber avant de se poser.",
+          "L'anglais est la seule langue annoncée, et le texte en jeu se limite à des noms de fruits et des boutons, donc la compréhension ne dépend pas de la lecture."
+        ]
+      },
+      {
+        "h2": "Achats et conseils pour un premier récipient",
+        "p": [
+          "Le jeu ne comporte aucun achat intégré, et sa note est de 4.7 sur 665 avis.",
+          "Lâchez au milieu quand vous pouvez, car les côtés se resserrent plus vite que le centre.",
+          "Ne dispersez pas des fruits identiques sur deux bords opposés, car la fusion demande le contact et non la proximité.",
+          "Et quand le récipient est plein vous êtes déjà en retard, donc cherchez le vide avant la chute et non après."
+        ]
+      },
+      {
+        "h2": "En bref",
+        "p": [
+          "Fruit Merge, c'est une règle et un plafond, le fruit géant étant la raison de revenir et l'espace la seule chose à gérer.",
+          "Ses manches sont courtes, son écran vertical convient à un pouce, et aucun chrono ne décide de l'arrêt : c'est le récipient."
+        ]
+      }
     ]
-   },
-   {
-    "h2": "Space is the opponent",
-    "p": [
-     "The description names the challenge plainly: as the fruit grow, space becomes expensive, and managing it is the skill required.",
-     "A good player is therefore not thinking about the fruit in hand but about the gap that will be left three drops from now."
+  },
+  "faq": {
+    "en": [
+      [
+        "How does the merging work?",
+        "Two fruits of the same kind merge into a larger one when they touch."
+      ],
+      [
+        "What is the goal?",
+        "To reach the largest fruit possible without the container overflowing."
+      ],
+      [
+        "Is there an ending?",
+        "A run ends when the container overflows, and a new one starts with an empty container."
+      ],
+      [
+        "How many players reached the giant fruit?",
+        "The publisher says one percent."
+      ],
+      [
+        "Does it work on a phone?",
+        "Fruit Merge runs on Android and iOS, in portrait."
+      ],
+      [
+        "Is the interface in Arabic?",
+        "Fruit Merge is announced in English alone."
+      ]
+    ],
+    "fr": [
+      [
+        "Comment se fait la fusion ?",
+        "Deux fruits du même genre fusionnent en un plus gros quand ils se touchent."
+      ],
+      [
+        "Quel est le but ?",
+        "Atteindre le plus gros fruit possible sans que le récipient déborde."
+      ],
+      [
+        "Y a-t-il une fin ?",
+        "Une manche finit quand le récipient déborde, et une nouvelle repart avec un récipient vide."
+      ],
+      [
+        "Combien de joueurs ont atteint le fruit géant ?",
+        "L'éditeur dit un pour cent."
+      ],
+      [
+        "Fonctionne-t-il sur téléphone ?",
+        "Fruit Merge tourne sur Android et iOS, en portrait."
+      ],
+      [
+        "L'interface est-elle en arabe ?",
+        "Fruit Merge n'est annoncé qu'en anglais."
+      ]
     ]
-   },
-   {
-    "h2": "The giant fruit",
-    "p": [
-     "The publisher sets the distant target as a challenge, making the giant fruit, and says only one percent of players have reached it.",
-     "That figure gives the game a ceiling: it is not a game you finish in a session but one you keep trying for what others have not reached."
-    ]
-   },
-   {
-    "h2": "New kinds to discover",
-    "p": [
-     "With progress, new fruit varieties are discovered and unlocked.",
-     "Progress here is visual, since the ladder of fruit grows in front of you and each new kind means a new size that needs a new amount of room."
-    ]
-   },
-   {
-    "h2": "Why the container overflows",
-    "p": [
-     "Overflow does not happen at once. It happens because two small fruits were placed in two spots that never meet.",
-     "With time a large fruit becomes a stone in the middle of the container, and the small ones circle it with no room to merge.",
-     "A loss in this kind of game is the result of an old arrangement rather than of one bad tap."
-    ]
-   },
-   {
-    "h2": "A big fruit needs a neighbour",
-    "p": [
-     "A large fruit does not move as it likes, since what you merged in one place stays almost fixed.",
-     "That makes the edge or the bottom the best place for a large fruit and the middle the worst, because everything around the middle gets trapped."
-    ]
-   },
-   {
-    "h2": "One run",
-    "p": [
-     "A run is short by nature and needs no practice before it, so a loss is cheap: an empty container waits and you try a better arrangement than last time."
-    ]
-   },
-   {
-    "h2": "The visual ladder",
-    "p": [
-     "Every new kind of fruit is bigger than the one before, and that is what makes progress visible without numbers.",
-     "Whoever reaches a new kind finds that the space which was enough two minutes ago is no longer enough."
-    ]
-   },
-   {
-    "h2": "What the game does not put in your way",
-    "p": [
-     "There is no timer pressing you, no opponent playing against you, and no loss written into a record.",
-     "The only opponent is what you built in the previous minutes, which is what makes the learning fast, since every run teaches a lesson about space."
-    ]
-   },
-   {
-    "h2": "Phone, screen and language",
-    "p": [
-     "Fruit Merge is marked for Android, iOS and desktop, and the screen is portrait.",
-     "A container in a game like this needs height rather than width, so an upright screen gives the fruit room to fall before it settles.",
-     "English is the only language announced, and the text involved is fruit names and buttons, so understanding does not depend on reading."
-    ]
-   },
-   {
-    "h2": "Purchases and advice for a first container",
-    "p": [
-     "The store field marks the game as carrying no in-game purchases, and its rating sits at 4.7 from 665 reviews.",
-     "Drop into the middle when you can, because the sides narrow faster than the centre does.",
-     "Do not scatter matching fruit to two opposite edges, since merging needs contact and not nearness.",
-     "And when the container is full you are already late, so look for the gap before the drop rather than after it."
-    ]
-   },
-   {
-    "h2": "In a nutshell",
-    "p": [
-     "Fruit Merge is one rule and one ceiling, with the giant fruit as the reason to come back and space as the only thing to manage.",
-     "Its runs are short, its portrait screen suits one thumb, and no timer decides when you stop: the container does."
-    ]
-   }
-  ],
-  "fr": [
-   {
-    "h2": "Ce qu'est Fruit Merge",
-    "p": [
-     "Un jeu de fusion à règle unique : on fait tomber des fruits dans un récipient, et quand deux fruits du même genre se rencontrent ils deviennent un fruit plus gros.",
-     "Le magasin le classe en puzzle et jeux de melon, avec une étiquette de fusion, et le développeur est Bravestars."
-    ]
-   },
-   {
-    "h2": "La règle et ce qu'elle demande",
-    "p": [
-     "La liste de l'éditeur dit que les fruits identiques fusionnent au contact et demande d'associer les genres avec intelligence jusqu'au plus gros fruit possible sans que le récipient déborde.",
-     "Le jeu ne porte donc ni sur la vitesse ni sur la visée précise, mais sur l'ordre de ce que vous lâchez."
-    ]
-   },
-   {
-    "h2": "L'espace est l'adversaire",
-    "p": [
-     "La description nomme le défi clairement : à mesure que les fruits grossissent, l'espace devient cher, et le gérer est l'adresse demandée.",
-     "Un bon joueur ne pense donc pas au fruit qu'il tient mais au vide qui restera trois chutes plus tard."
-    ]
-   },
-   {
-    "h2": "Le fruit géant",
-    "p": [
-     "L'éditeur pose l'objectif lointain comme un défi, fabriquer le fruit géant, et dit qu'un pour cent seulement des joueurs l'ont atteint.",
-     "Ce chiffre donne un plafond au jeu : ce n'est pas un jeu qu'on termine en une séance mais un jeu qu'on essaie pour ce que d'autres n'ont pas atteint."
-    ]
-   },
-   {
-    "h2": "De nouveaux genres à découvrir",
-    "p": [
-     "Avec la progression, de nouvelles variétés de fruits se découvrent et se débloquent.",
-     "La progression est ici visuelle, car l'échelle des fruits s'allonge devant vous et chaque nouveau genre veut un nouveau volume et une nouvelle place."
-    ]
-   },
-   {
-    "h2": "Pourquoi le récipient déborde",
-    "p": [
-     "Le débordement n'arrive pas d'un coup. Il arrive parce que deux petits fruits ont été posés à deux endroits qui ne se rencontrent jamais.",
-     "Avec le temps, un gros fruit devient une pierre au milieu du récipient, et les petits tournent autour sans place pour fusionner.",
-     "Une perte dans ce genre de jeu vient d'une disposition ancienne et non d'un seul mauvais toucher."
-    ]
-   },
-   {
-    "h2": "Un gros fruit a besoin d'un voisin",
-    "p": [
-     "Un gros fruit ne se déplace pas à volonté, car ce que vous avez fusionné à un endroit y reste presque fixe.",
-     "Cela fait du bord ou du fond la meilleure place pour un gros fruit et du milieu la pire, car tout ce qui l'entoure s'y trouve enfermé."
-    ]
-   },
-   {
-    "h2": "Une manche",
-    "p": [
-     "Une manche est courte par nature et ne demande aucun entraînement avant, donc une perte coûte peu : un récipient vide attend et vous essayez une disposition meilleure que la précédente."
-    ]
-   },
-   {
-    "h2": "L'échelle visuelle",
-    "p": [
-     "Chaque nouveau genre de fruit est plus gros que le précédent, et c'est ce qui rend la progression visible sans chiffres.",
-     "Qui atteint un nouveau genre découvre que l'espace qui suffisait il y a deux minutes ne suffit plus."
-    ]
-   },
-   {
-    "h2": "Ce que le jeu ne met pas sur votre route",
-    "p": [
-     "Il n'y a pas de chrono qui presse, pas d'adversaire qui joue contre vous, et pas de perte inscrite dans un relevé.",
-     "Le seul adversaire est ce que vous avez bâti dans les minutes précédentes, et c'est ce qui rend l'apprentissage rapide, chaque manche donnant une leçon sur l'espace."
-    ]
-   },
-   {
-    "h2": "Téléphone, écran et langue",
-    "p": [
-     "Fruit Merge est annoncé pour Android, iOS et ordinateur, et l'écran est en portrait.",
-     "Un récipient dans ce genre de jeu a besoin de hauteur plus que de largeur, donc un écran vertical donne aux fruits de la place pour tomber avant de se poser.",
-     "L'anglais est la seule langue annoncée, et le texte en jeu se limite à des noms de fruits et des boutons, donc la compréhension ne dépend pas de la lecture."
-    ]
-   },
-   {
-    "h2": "Achats et conseils pour un premier récipient",
-    "p": [
-     "Le champ du magasin indique que le jeu ne comporte aucun achat intégré, et sa note est de 4.7 sur 665 avis.",
-     "Lâchez au milieu quand vous pouvez, car les côtés se resserrent plus vite que le centre.",
-     "Ne dispersez pas des fruits identiques sur deux bords opposés, car la fusion demande le contact et non la proximité.",
-     "Et quand le récipient est plein vous êtes déjà en retard, donc cherchez le vide avant la chute et non après."
-    ]
-   },
-   {
-    "h2": "En bref",
-    "p": [
-     "Fruit Merge, c'est une règle et un plafond, le fruit géant étant la raison de revenir et l'espace la seule chose à gérer.",
-     "Ses manches sont courtes, son écran vertical convient à un pouce, et aucun chrono ne décide de l'arrêt : c'est le récipient."
-    ]
-   }
-  ]
- },
- "faq": {
-  "en": [
-   [
-    "How does the merging work?",
-    "Two fruits of the same kind merge into a larger one when they touch."
-   ],
-   [
-    "What is the goal?",
-    "To reach the largest fruit possible without the container overflowing."
-   ],
-   [
-    "Is there an ending?",
-    "A run ends when the container overflows, and a new one starts with an empty container."
-   ],
-   [
-    "How many players reached the giant fruit?",
-    "The publisher says one percent."
-   ],
-   [
-    "Does it work on a phone?",
-    "Fruit Merge runs on Android and iOS, in portrait."
-   ],
-   [
-    "Is the interface in Arabic?",
-    "Fruit Merge is announced in English alone."
-   ]
-  ],
-  "fr": [
-   [
-    "Comment se fait la fusion ?",
-    "Deux fruits du même genre fusionnent en un plus gros quand ils se touchent."
-   ],
-   [
-    "Quel est le but ?",
-    "Atteindre le plus gros fruit possible sans que le récipient déborde."
-   ],
-   [
-    "Y a-t-il une fin ?",
-    "Une manche finit quand le récipient déborde, et une nouvelle repart avec un récipient vide."
-   ],
-   [
-    "Combien de joueurs ont atteint le fruit géant ?",
-    "L'éditeur dit un pour cent."
-   ],
-   [
-    "Fonctionne-t-il sur téléphone ?",
-    "Fruit Merge tourne sur Android et iOS, en portrait."
-   ],
-   [
-    "L'interface est-elle en arabe ?",
-    "Fruit Merge n'est annoncé qu'en anglais."
-   ]
-  ]
- },
- "notes": "Playgama catalogue record for fruit-merge-playgama (Bravestars): merge puzzle, drop fruit into a container, two matching fruits merge, space scarce as fruits grow, new varieties unlock, publisher says 1% reached the giant fruit, portrait, en-US only, no in-game purchases, rating 4.7 from 665."
+  },
+  "notes": "Playgama catalogue record for fruit-merge-playgama (Bravestars): merge puzzle, drop fruit into a container, two matching fruits merge, space scarce as fruits grow, new varieties unlock, publisher says 1% reached the giant fruit, portrait, en-US only, no in-game purchases, rating 4.7 from 665."
 }
