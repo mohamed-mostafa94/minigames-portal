@@ -1,0 +1,268 @@
+{
+ "slug": "volleylat-3d-volleyball-online",
+ "name": "Volleylat: 3D Volleyball Online",
+ "publisher": "Playgama",
+ "category": "Sports",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Volleylat is 3D volleyball played in the browser: a quick six a side match against other people, with the computer filling any empty place so a match always starts. Serve, receive, set, spike, block and dive, with real rules, talents and abilities. The interface itself is in Arabic.",
+  "fr": "Volleylat est du volley 3D joué dans le navigateur : un match rapide six contre six contre d'autres joueurs, l'ordinateur comblant les places vides pour qu'une partie démarre toujours. Service, réception, passe, attaque, contre et plongeon, avec de vraies règles, des talents et des capacités. L'interface elle même est en arabe."
+ },
+ "controls": {
+  "en": [
+   "WASD to move, Space to jump, the left button to receive on the ground and spike in the air, E to set, Q to block in the air, C to dive",
+   "F for the ability when it fills, B for the expression wheel, the mouse to aim, Esc to pause, R to serve again in practice",
+   "A serve takes two clicks: one to set the power and one to throw and strike. Every key can be remapped and a gamepad works",
+   "Publisher's list, and we did not try these keys"
+  ],
+  "fr": [
+   "WASD pour se déplacer, Space pour sauter, le bouton gauche pour réceptionner au sol et attaquer en l'air, E pour la passe, Q pour le contre en l'air, C pour le plongeon",
+   "F pour la capacité quand elle se remplit, B pour la roue d'expressions, la souris pour viser, Esc pour la pause, R pour resservir à l'entraînement",
+   "Le service se fait en deux clics : le premier règle la puissance, le second lance et frappe. Chaque touche est réassignable et une manette fonctionne",
+   "Liste de l'éditeur, et nous n'avons pas essayé ces touches"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Volleylat: 3D volleyball on the net",
+   "description": "3D volleyball in the browser: a quick six a side match with bots filling the gaps, real rules, talents and abilities, and an Arabic interface."
+  },
+  "fr": {
+   "title": "Volleylat : volley 3D au filet",
+   "description": "Volley 3D dans le navigateur : match rapide six contre six avec des bots, vraies règles, talents et capacités, et une interface en arabe."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Volleylat is",
+    "p": [
+     "Volleylat is 3D volleyball played in the browser, and you drop into a quick six a side match with players from anywhere.",
+     "The publisher files it under sports, 3D, multiplayer, PvE, PvP and ball games, which tells you what it is: a team sport on a net, not a solo challenge."
+    ]
+   },
+   {
+    "h2": "The match and the rules",
+    "p": [
+     "The computer fills any empty slot, so a match always starts even when fewer than twelve people are online, and you are never left waiting at the net.",
+     "Play follows the real rules of volleyball: a serve timer, a foot fault, and a limit of three touches on the ball."
+    ]
+   },
+   {
+    "h2": "The six moves",
+    "p": [
+     "The game has a serve, a receive, a set, a spike, a block and a dive.",
+     "Receive and set are controlled by holding the button: you catch, then release, and the length of the hold sets the height of the ball. The spike needs the jump timed at its highest point, and the block needs you at the net."
+    ]
+   },
+   {
+    "h2": "Talents and abilities",
+    "p": [
+     "Talents and abilities are drawn with a roll, and each has a rarity that runs from Common to Secret, so what you draw is not equal.",
+     "Talents shape how you play: faster, higher jump, stronger spike or better defence. Abilities charge as you touch the ball and give a short burst when you fire them, such as a super sprint, a Comet Spike or a Hawk Eye.",
+     "The publisher gives no draw rates and does not say how rolls are earned, so we put no numbers into that gap."
+    ]
+   },
+   {
+    "h2": "Customisation and the account",
+    "p": [
+     "You customise your player with outfits, balls and trails.",
+     "Signing in with a Playgama account keeps your progress, which is what makes your customisation survive between sessions."
+    ]
+   },
+   {
+    "h2": "Ways to play",
+    "p": [
+     "You can practise alone, make a private room for your friends, or go straight into a quick match.",
+     "That split makes the game fit learning first, then playing with people you know, then competing with strangers."
+    ]
+   },
+   {
+    "h2": "Controls",
+    "p": [
+     "WASD to move, Space to jump, the left button to receive on the ground and spike in the air, E to set, Q to block, C to dive, F for the ability when it fills, and B for the expression wheel.",
+     "A serve takes two clicks: the first sets the power and the second throws and strikes. Every key can be remapped and a gamepad works. We did not try any of these keys."
+    ]
+   },
+   {
+    "h2": "The Arabic interface",
+    "p": [
+     "The game supports nineteen languages, including Arabic (ar-EG), English, French, German, Spanish, Portuguese, Russian, Turkish, Chinese, Japanese and Korean, among others.",
+     "This is worth stating plainly: the game's own interface is available in Arabic, not only the page you are reading. The menus and instructions appear in the reader's language."
+    ]
+   },
+   {
+    "h2": "Phone and purchases",
+    "p": [
+     "The game runs on a computer and on a phone with no download, the screen is landscape only, and the publisher states there are no in-game purchases.",
+     "On a phone you get a stick on the screen and buttons for spike, set, jump, block and dive, plus an ability bar you tap when it fills."
+    ]
+   },
+   {
+    "h2": "Tips for a beginner",
+    "p": [
+     "Start in practice: receive and set depend on how long you hold the button, and that is learned by repetition rather than by reading.",
+     "Spike at the top of your jump, because a spike out of time leaves the court or comes back easy for the opponent.",
+     "Do not jump to block before you see the spiker, since an early jump means you are landing before the ball arrives.",
+     "Save the ability for the moment it fills with the ball close, because the short burst is decided in a single moment."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who wants a team sport on the network without a download, and anyone who likes playing in a team with other people.",
+     "It does not suit someone who wants a long solo run, because the core is matches, not a campaign."
+    ]
+   },
+   {
+    "h2": "What we played and what we did not",
+    "p": [
+     "We did not play this game, so everything here comes from the publisher's description, its control list and the store data: the three rules, the six moves, the talents and abilities, the customisation and the account, and the nineteen languages.",
+     "We do not write that we tried a serve, a spike or a block, nor that any key worked."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Volleylat",
+    "p": [
+     "Volleylat est du volley 3D joué dans le navigateur, et vous entrez dans un match rapide six contre six avec des joueurs venus de partout.",
+     "L'éditeur le classe en sport, 3D, multijoueur, PvE, PvP et jeux de ballon, ce qui dit ce que c'est : un sport collectif au filet, pas un défi en solitaire."
+    ]
+   },
+   {
+    "h2": "Le match et les règles",
+    "p": [
+     "L'ordinateur comble toute place vide, donc un match démarre toujours même si moins de douze personnes sont en ligne, et vous n'attendez jamais au filet.",
+     "Le jeu suit les vraies règles du volley : chronomètre de service, faute de pied, et trois touches de balle au maximum."
+    ]
+   },
+   {
+    "h2": "Les six gestes",
+    "p": [
+     "Le jeu propose le service, la réception, la passe, l'attaque, le contre et le plongeon.",
+     "Réception et passe se contrôlent en maintenant le bouton : on capte, puis on relâche, et la durée de l'appui règle la hauteur de la balle. L'attaque demande un saut au point le plus haut, et le contre demande d'être au filet."
+    ]
+   },
+   {
+    "h2": "Talents et capacités",
+    "p": [
+     "Les talents et les capacités se tirent au hasard, et chacun a une rareté qui va de commune à secrète, donc ce que vous obtenez n'est pas équivalent.",
+     "Les talents dessinent votre façon de jouer : plus rapide, saut plus haut, attaque plus forte ou meilleure défense. Les capacités se chargent quand vous touchez la balle et donnent une courte accélération, comme un sprint surpuissant, une attaque comète ou un œil de faucon.",
+     "L'éditeur ne donne aucun taux de tirage et ne dit pas comment on gagne les tirages, donc nous ne mettons aucun chiffre dans ce vide."
+    ]
+   },
+   {
+    "h2": "Personnalisation et compte",
+    "p": [
+     "Vous personnalisez votre joueur avec des tenues, des ballons et des traînées.",
+     "Se connecter avec un compte Playgama conserve votre progression, et c'est ce qui fait survivre votre personnalisation d'une session à l'autre."
+    ]
+   },
+   {
+    "h2": "Façons de jouer",
+    "p": [
+     "Vous pouvez vous entraîner seul, créer une salle privée pour vos amis, ou entrer directement dans un match rapide."
+    ]
+   },
+   {
+    "h2": "Les commandes",
+    "p": [
+     "WASD pour se déplacer, Space pour sauter, le bouton gauche pour réceptionner au sol et attaquer en l'air, E pour la passe, Q pour le contre, C pour le plongeon, F pour la capacité et B pour la roue d'expressions.",
+     "Le service se fait en deux clics : le premier règle la puissance, le second lance et frappe. Chaque touche est réassignable et une manette fonctionne. Nous n'avons essayé aucune de ces touches."
+    ]
+   },
+   {
+    "h2": "L'interface en arabe",
+    "p": [
+     "Le jeu prend en charge dix-neuf langues, dont l'arabe (ar-EG), l'anglais, le français, l'allemand, l'espagnol, le portugais, le russe, le turc, le chinois, le japonais et le coréen, entre autres.",
+     "Il faut le dire clairement : l'interface du jeu elle même est disponible en arabe, et pas seulement la page que vous lisez. Les menus et les consignes s'affichent dans la langue du lecteur."
+    ]
+   },
+   {
+    "h2": "Téléphone et achats",
+    "p": [
+     "Le jeu tourne sur ordinateur et sur téléphone sans téléchargement, l'écran est en paysage uniquement, et l'éditeur précise qu'il n'y a pas d'achats intégrés.",
+     "Sur téléphone, vous avez un stick à l'écran et des boutons pour attaquer, passer, sauter, contrer et plonger, plus une barre de capacité à toucher quand elle se remplit."
+    ]
+   },
+   {
+    "h2": "Conseils pour débuter",
+    "p": [
+     "Commencez par l'entraînement : la réception et la passe dépendent de la durée de l'appui, et cela s'apprend par répétition, pas par lecture.",
+     "Attaquez au sommet de votre saut, car une attaque mal placée sort du terrain ou revient facilement à l'adversaire.",
+     "Ne sautez pas pour contrer avant de voir l'attaquant, car un saut trop tôt vous fait retomber avant l'arrivée de la balle.",
+     "Gardez la capacité pour l'instant où elle se remplit avec la balle proche, car cette courte accélération se joue en un seul moment."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "Il convient à qui veut un sport collectif en ligne sans téléchargement, et à qui aime jouer en équipe avec d'autres personnes."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "p": [
+     "Nous n'avons pas joué à ce jeu : tout ce qui figure ici vient de la description de l'éditeur, de sa liste de commandes et des données du magasin, soit les trois règles, les six gestes, les talents et capacités, la personnalisation, le compte et les dix-neuf langues.",
+     "Nous n'écrivons pas que nous avons essayé un service, une attaque ou un contre, ni qu'une touche a fonctionné."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "Is Volleylat free?",
+    "It plays in the browser with no download, and the publisher states there are no in-game purchases."
+   ],
+   [
+    "Does it support Arabic?",
+    "Yes, Arabic (ar-EG) is one of nineteen languages the publisher lists, and the interface itself is available in it."
+   ],
+   [
+    "How many players in a match?",
+    "Six a side, and the computer fills any empty place."
+   ],
+   [
+    "Which rules are applied?",
+    "A serve timer, a foot fault, and a limit of three touches on the ball."
+   ],
+   [
+    "How do I keep my progress?",
+    "By signing in with a Playgama account, according to the publisher."
+   ],
+   [
+    "Does it work on a phone?",
+    "Yes, with a stick and buttons on the screen, and the screen is landscape only."
+   ]
+  ],
+  "fr": [
+   [
+    "Volleylat est-il gratuit ?",
+    "Il se joue dans le navigateur sans téléchargement, et l'éditeur précise qu'il n'y a pas d'achats intégrés."
+   ],
+   [
+    "Prend-il en charge l'arabe ?",
+    "Oui, l'arabe (ar-EG) fait partie des dix-neuf langues annoncées, et l'interface elle même est disponible dans cette langue."
+   ],
+   [
+    "Combien de joueurs dans un match ?",
+    "Six contre six, et l'ordinateur comble les places vides."
+   ],
+   [
+    "Quelles règles sont appliquées ?",
+    "Chronomètre de service, faute de pied, et trois touches de balle au maximum."
+   ],
+   [
+    "Comment conserver ma progression ?",
+    "En se connectant avec un compte Playgama, selon l'éditeur."
+   ],
+   [
+    "Fonctionne-t-il sur téléphone ?",
+    "Oui, avec un stick et des boutons à l'écran, et l'écran est en paysage uniquement."
+   ]
+  ]
+ },
+ "notes": "Playgama catalogue record (games.json): 3D online volleyball in the browser, 6v6 Quick Match with bots filling empty slots, real rules (serve timer, foot faults, three-touch limit), serve/receive/set/spike/block/dive, hold receive or set to control height, Talents and Abilities rolled with rarity from Common to Secret, abilities charge on ball touches (super sprint, Comet Spike, Hawk Eye), outfits/balls/trails customization, Playgama account sign-in keeps progress, practice/private room/quick match, full control list with remapping and gamepad, 19 languages incl ar-EG (interface in Arabic), landscape only, PC and mobile, no in-game purchases. Not played by me; page says so."
+}
