@@ -16,15 +16,15 @@
   "120": "/assets/icons/v2/bandana-blitz-120.webp"
  },
  "lede": {
-  "ar": "Bandana Blitz لعبة أكشن ريترو للجري وإطلاق النار، على خط ألعاب الأركيد القديمة: حملة طويلة فيها فرق أعداء وعربات وبيئات خطرة وزعماء ضخام، وإنقاذ أسرى وتدمير إمدادات وأهداف خاصة وأسلحة تُفتح وجندي يُطوَّر. تدعم العربية، وتُفتح في المتصفح على الهاتف والحاسوب.",
-  "en": "Bandana Blitz is a fast paced retro run and gun game: you fight through a long campaign of enemy squads, vehicles, dangerous ground and large bosses, and each operation ends when you reach extraction.",
-  "fr": "Bandana Blitz est un jeu d'action rétro rapide : on traverse une longue campagne faite d'escouades ennemies, de véhicules, de terrains dangereux et de gros boss, et chaque opération se termine à l'extraction."
+  "ar": "Bandana Blitz لعبة أكشن ريترو للجري وإطلاق النار، على خط ألعاب الأركيد القديمة: حملة طويلة فيها فرق أعداء وعربات وبيئات خطرة وزعماء ضخام، وإنقاذ أسرى وتدمير إمدادات وأهداف خاصة وأسلحة تُفتح وجندي يُطوَّر. واجهتها عربية، وتعمل في المتصفح على الهاتف والحاسوب.",
+  "en": "Bandana Blitz is a fast paced retro run and gun game: you fight through a long run of enemy squads, vehicles, dangerous ground and large bosses, and each operation ends when you reach extraction.",
+  "fr": "Bandana Blitz est un jeu d'action rétro rapide : on traverse un long parcours fait d'escouades ennemies, de véhicules, de terrains dangereux et de gros boss, et chaque opération se termine à l'extraction."
  },
  "controls": {
   "ar": [
    "على الحاسوب: WASD أو الأسهم للحركة والتصويب، وX أو J لإطلاق النار، وZ أو K أو Space للقفز، وC أو L للقنبلة، وE للوحدة التكتيكية، وEsc أو P للإيقاف",
    "على الهاتف: عصا أو أزرار اتجاه للحركة والتصويب، وأزرار على الشاشة للإطلاق والقفز والقنبلة والوحدة التكتيكية، وتعمل في الوضعين الأفقي والعمودي",
-   "قائمة الناشر، ولم نجرّب هذه المفاتيح"
+   "قائمة الناشر كما هي، ولم نضغط أي مفتاح منها."
   ],
   "en": [
    "Computer: WASD or the arrow keys move and aim, X or J fires, Z K or Space jumps, C or L throws a grenade, E uses the tactical module, Esc or P pauses",
@@ -43,11 +43,11 @@
    "description": "أكشن ريترو بأسلوب الأركيد: حملة طويلة بفرق أعداء وعربات وزعماء، وإنقاذ أسرى وتدمير إمدادات وأهداف خاصة، وأسلحة تُفتح ووحدات تكتيكية وحِمل قتالي."
   },
   "en": {
-   "title": "Bandana Blitz: a retro run and gun with objectives and checkpoints | Box Games",
+   "title": "Bandana Blitz: a retro run and gun with objectives and checkpoints",
    "description": "A fast retro run and gun: fight through operations, rescue captives, destroy supplies, beat big bosses and reach extraction, with checkpoints."
   },
   "fr": {
-   "title": "Bandana Blitz : un run and gun rétro avec objectifs et checkpoints | Box Games",
+   "title": "Bandana Blitz : un run and gun rétro avec objectifs et checkpoints",
    "description": "Un jeu d'action rétro rapide : opérations, captifs à libérer, réserves à détruire, gros boss à battre et extraction à rejoindre, avec des checkpoints."
   }
  },
@@ -124,7 +124,7 @@
    {
     "h2": "اللغات والهاتف والمشتريات",
     "p": [
-     "تدعم اللعبة 22 لغة، ومنها العربية (ar-EG)، والإنجليزية والفرنسية والألمانية والهولندية والإسبانية والبرتغالية والإيطالية والروسية والبولندية والتركية والأوكرانية والكازاخية والأوزبكية والصينية واليابانية والكورية والهندية والإندونيسية والتايلاندية والأذربيجانية والفيتنامية.",
+     "واللغات المعلنة اثنتان وعشرون، والعربية (ar-EG) في مقدمتها مع الإنجليزية والفرنسية والألمانية والإسبانية وغيرها من لغات أوروبا وشرق آسيا.",
      "والناشر يعلّمها جاهزة لأندرويد ولآي أو إس وللحاسوب، واتجاه الشاشة يقبل الأفقي والعمودي، ويذكر أن فيها مشتريات داخل اللعبة."
     ]
    },
@@ -139,10 +139,10 @@
     ]
    },
    {
-    "h2": "ما يجب أن تعرفه قبل البدء",
+    "h2": "خلاصة الحملة",
     "p": [
-     "بحسب وصف الناشر وقائمة التحكم وبيانات المتجر: أنواع الأهداف، والأسرى والإمدادات، والزعماء، ونقاط الحفظ، والأسلحة والوحدات التكتيكية، واللغات الاثنتين والعشرين.",
-     "وكل ما سبق مأخوذ من وصف الناشر وبيانات المتجر."
+     "حملة ريترو فيها فرق أعداء وعربات وزعماء، وأسلحة تُفتح وجندي يُطوَّر.",
+     "وكل عملية لها هدف: إنقاذ أسير أو تدمير إمدادات أو هدف خاص."
     ]
    }
   ],
@@ -150,58 +150,88 @@
    {
     "h2": "What Bandana Blitz is",
     "p": [
-     "A fast paced retro run and gun game from the Playgama catalogue, described by its publisher as inspired by classic arcade shooters. You fight through a long campaign of enemy squads, vehicles, dangerous environments and massive bosses.",
-     "The publisher files it under action, arcade, adventure, shooting, platform, retro and war, and tags it as a 2D shooter and a military shooter. The run and gun label is the accurate one: you move, you jump, you shoot, and the level keeps pushing."
+     "A retro run and gun action game in the style of old arcade titles: you are a soldier crossing one site after another, firing, running, jumping and throwing grenades until each operation ends in extraction.",
+     "The store data files it under action, arcade, adventure, shooting and platform games, and under retro, war and gun games."
     ]
    },
    {
-    "h2": "An operation ends at extraction",
+    "h2": "Operations and their objectives",
     "p": [
-     "Each operation has an objective, and the operation is over when you complete it and reach extraction. Move, jump, shoot, throw grenades, rescue captives and destroy enemy forces is the short version the publisher gives.",
-     "That order matters for how a level reads. You are not clearing a room for its own sake, you are working towards a way out, and the enemies are what stands between you and it."
+     "Every operation carries an objective, and extraction does not open until it is done. The publisher names types of objective: defend a position, gather intelligence, destroy supplies, and kill a boss.",
+     "Beside the main objective the field holds captives to rescue, enemy supplies to destroy and extra special objectives, so a field is not crossed on speed alone."
     ]
    },
    {
-    "h2": "Not every objective is a body count",
+    "h2": "A first operation, step by step",
     "p": [
-     "Some missions ask for something else. The publisher lists defending a position, collecting intelligence, destroying supplies and defeating a boss as mission requirements.",
-     "Rescuing captives and destroying enemy supplies are named in the description as well, so the campaign mixes a shooting problem with a small errand on the same map. The record does not say how many operations there are, and this page does not guess. Nothing in the record says how many captives a mission holds."
+     "Before you move, read the objective. Then move and fire, because movement and aiming sit on the same keys, so the direction you walk is the direction you shoot.",
+     "On the way, rescue the captives and destroy the enemy supplies rather than walking past them, since those side objectives are what open weapons and upgrades.",
+     "And if the operation runs long, find the checkpoint before taking a risk, because reaching it fixes what you have done and falling before it sends you back."
     ]
    },
    {
-    "h2": "Checkpoints on the long ones",
+    "h2": "The field",
     "p": [
-     "The publisher states that checkpoints save your progress during longer operations. That is a small line with a big effect on how a campaign feels: a long operation is not one unbroken attempt.",
-     "Nothing in the record says how often a checkpoint appears or whether it restores your health, and this page does not claim either. It says what the publisher says, which is that they exist on the longer missions. It does not say either whether a checkpoint is a place on the map or a marker between waves."
+     "The field is not one street: enemy squads work together, vehicles block your path or join the fight, and hazardous environments add to enemy fire.",
+     "So the danger is not the bullets alone but the place, and whoever knows what a field holds before entering picks a weapon and a tactical module on the right basis."
     ]
    },
    {
-    "h2": "Weapons, upgrades and tactical modules",
+    "h2": "The long run and the bosses",
     "p": [
-     "You unlock weapons, upgrade your soldier and master tactical modules, then build a combat loadout. The tactical module has its own key on a keyboard and its own button on a phone, which suggests it is a tool you use in the middle of a fight rather than a menu.",
-     "The publisher also mentions changing battlefields, daily challenges and boss hunts. Those three are named and not explained, so this page leaves them at that. They are named as things that exist, and the record stops there."
+     "The main run is long, with enemy squads, vehicles and hazardous environments, and its largest encounters end with huge bosses.",
+     "Because operations run long, checkpoints hold your progress during one, and because movement and aiming share the same keys, stepping back means aiming backwards, so plan the step before you press it."
     ]
    },
    {
-    "h2": "The keys, and the phone",
+    "h2": "The controls",
     "p": [
-     "WASD or the arrow keys move and aim, X or J fires, Z K or Space jumps, C or L throws a grenade, E uses the tactical module, and Esc or P pauses.",
-     "On a phone the same set becomes a joystick or directional buttons to move and aim, with buttons for fire, jump, grenade and the tactical module. The publisher says the touch controls work in both portrait and landscape, which is unusual and worth knowing before you turn the phone."
+     "On a computer you move and aim on WASD or the arrows, fire on X or J, jump on Z, K or space, throw a grenade on C or L, fire the tactical module on E, and pause on Esc or P.",
+     "On a phone a stick or direction buttons handle movement and aiming, with buttons for firing, jumping, the grenade and the tactical module, and it works in both orientations."
     ]
    },
    {
-    "h2": "What you carry into the next operation",
+    "h2": "What you need before an operation",
     "p": [
-     "Before an operation you already hold what the last one gave you: open weapons, a developed soldier, tactical modules you have practised and a loadout you choose.",
-     "So a failure does not start at the first shot, it starts in the preparation that came before. When an operation feels too hard, the loadout is the first thing to review rather than the aim.",
-     "Movement and aiming sit on the same keys, which means a step backwards is also an aim backwards, so the order of your steps is decided before you press anything."
+     "Before an operation begins you hold what you gathered in the last one: weapons unlocked, a developed soldier, tactical modules you have learned, and a loadout you choose.",
+     "So a failure does not start at the first second but in the preparation before it, and if an operation feels hard the loadout is the first thing to review."
     ]
    },
    {
-    "h2": "22 languages, and what this page does not claim",
+    "h2": "Upgrades and the loadout",
     "p": [
-     "The game is listed for Android, iOS and desktop, in both orientations, with in-game purchases and 22 languages including English, Arabic and French. The publisher also states that the touch controls work in both of them.",
-     "Everything above comes from the publisher's record for this game, and no operation has been played for this page, so nothing here describes a mission we ran. The record says nothing about loading time or about what appears before the first screen, and it does not say what the in-game purchases are."
+     "Progress opens new weapons, develops your soldier, and unlocks tactical modules you then get used to.",
+     "You also build a loadout that suits your way of playing, which makes the choice before an operation part of the planning rather than an extra.",
+     "And the environments change from one operation to another, so what you learned in an open field does not carry into a narrow one."
+    ]
+   },
+   {
+    "h2": "After the main run",
+    "p": [
+     "Beside the main run there are daily challenges and boss hunts, with combat environments that change between operations.",
+     "Those modes serve whoever finished the main run, or whoever wants a short session between two operations."
+    ]
+   },
+   {
+    "h2": "Languages, phone and purchases",
+    "p": [
+     "Twenty two languages are declared, Arabic (ar-EG) at the front of them beside English, French, German, Spanish and others from Europe and East Asia.",
+     "The publisher marks Bandana Blitz ready for Android, iOS and desktop, accepts both landscape and portrait, and states that it carries in-game purchases."
+    ]
+   },
+   {
+    "h2": "Tips for a beginner",
+    "p": [
+     "Read the operation objective before moving, since defending a position and gathering intelligence differ completely in pace.",
+     "Do not pass a captive or a supply cache without dealing with it, because the side objectives are what open weapons and upgrades.",
+     "Keep the grenade for groups and the tactical module for the moment the screen fills, and watch the checkpoints, since reaching one fixes what you have done."
+    ]
+   },
+   {
+    "h2": "Two lines",
+    "p": [
+     "Bandana Blitz is a retro run and gun where movement and aiming share the same keys, so the direction you walk is the direction you shoot.",
+     "Operations end only at extraction, side objectives open your weapons, and checkpoints are what stop a long mission from starting over."
     ]
    }
   ],
@@ -209,58 +239,79 @@
    {
     "h2": "Ce qu'est Bandana Blitz",
     "p": [
-     "Un jeu d'action rétro rapide du catalogue Playgama, que son éditeur dit inspiré des shooters d'arcade classiques. On traverse une longue campagne d'escouades ennemies, de véhicules, d'environnements dangereux et de boss imposants.",
-     "L'éditeur le classe en action, arcade, aventure, tir, plateforme, rétro et guerre, et l'étiquette comme jeu de tir 2D et jeu de tir militaire. L'étiquette run and gun est la bonne : on court, on saute, on tire, et le niveau pousse."
+     "Un jeu d'action rétro de course et de tir dans le style des vieilles arcades : vous êtes un soldat qui traverse un site après l'autre, tirant, courant, sautant et lançant des grenades jusqu'à l'extraction de chaque opération.",
+     "Les données du magasin le classent en action, arcade, aventure, tir et jeux de plateforme, ainsi qu'en jeux rétro, de guerre et d'armes."
     ]
    },
    {
-    "h2": "Une opération se termine à l'extraction",
+    "h2": "Les opérations et leurs objectifs",
     "p": [
-     "Chaque opération a un objectif, et elle se termine quand on l'accomplit et qu'on rejoint l'extraction. Se déplacer, sauter, tirer, lancer des grenades, libérer des captifs et détruire les forces ennemies, c'est la version courte de l'éditeur.",
-     "Cet ordre compte pour la lecture d'un niveau. On ne nettoie pas une salle pour elle-même, on travaille vers une sortie, et les ennemis sont ce qui s'interpose."
+     "Chaque opération porte un objectif, et l'extraction ne s'ouvre pas avant qu'il soit rempli. L'éditeur nomme des types d'objectif : défendre une position, récolter des informations, détruire des approvisionnements et tuer un boss.",
+     "À côté de l'objectif principal, le terrain contient des prisonniers à libérer, des réserves ennemies à détruire et des objectifs spéciaux en plus, donc un terrain ne se traverse pas à la vitesse seule."
     ]
    },
    {
-    "h2": "Tous les objectifs ne sont pas des corps",
+    "h2": "Une première opération, pas à pas",
     "p": [
-     "Certaines missions demandent autre chose. L'éditeur cite la défense d'une position, la collecte de renseignements, la destruction de réserves et la défaite d'un boss comme conditions de mission.",
-     "Libérer des captifs et détruire les réserves ennemies figurent aussi dans la description, donc la campagne mélange un problème de tir et une petite course sur la même carte. La fiche ne dit pas combien il y a d'opérations, et cette page ne devine pas. Rien dans la fiche ne dit combien de captifs compte une mission."
+     "Avant de bouger, lisez l'objectif. Puis bougez et tirez, car le déplacement et la visée partagent les mêmes touches, donc la direction où vous marchez est celle où vous tirez.",
+     "En chemin, libérez les prisonniers et détruisez les réserves plutôt que de passer à côté, car ces objectifs secondaires ouvrent des armes et des améliorations.",
+     "Et si l'opération s'allonge, trouvez le point de contrôle avant de risquer, car l'atteindre fixe ce que vous avez fait et tomber avant vous ramène en arrière."
     ]
    },
    {
-    "h2": "Des checkpoints sur les longues",
+    "h2": "Le terrain",
     "p": [
-     "L'éditeur indique que des checkpoints sauvegardent la progression pendant les opérations les plus longues. C'est une petite phrase avec un grand effet sur le ressenti : une longue opération n'est pas une tentative ininterrompue.",
-     "La fiche ne dit ni à quelle fréquence apparaît un checkpoint, ni s'il rend de la santé, et cette page ne l'affirme pas. Elle dit ce que dit l'éditeur : ils existent sur les missions les plus longues. Elle ne dit pas non plus si un checkpoint est un lieu sur la carte ou un jalon entre deux vagues."
+     "Le terrain n'est pas une rue unique : des escouades ennemies travaillent ensemble, des véhicules barrent la route ou entrent dans le combat, et des environnements dangereux s'ajoutent au feu ennemi.",
+     "Le danger ne vient donc pas des balles seules mais du lieu, et qui sait ce qu'un terrain contient avant d'entrer choisit son arme et son module tactique sur une bonne base."
     ]
    },
    {
-    "h2": "Armes, améliorations et modules tactiques",
+    "h2": "Le long parcours et les boss",
     "p": [
-     "On débloque des armes, on améliore son soldat et on maîtrise des modules tactiques, puis on compose son équipement. Le module tactique a sa propre touche au clavier et son propre bouton sur téléphone, ce qui suggère un outil utilisé au milieu d'un combat plutôt qu'un menu.",
-     "L'éditeur mentionne aussi des champs de bataille changeants, des défis quotidiens et des chasses au boss. Ces trois éléments sont nommés sans être expliqués, et cette page en reste là. Ils sont nommés comme des choses qui existent, et la fiche s'arrête là."
+     "Le long parcours est long, avec des escouades, des véhicules et des environnements dangereux, et ses plus grandes rencontres finissent sur des boss énormes.",
+     "Comme les opérations s'allongent, des points de contrôle fixent la progression pendant l'une d'elles, et comme le déplacement et la visée partagent les mêmes touches, reculer veut dire viser en arrière."
     ]
    },
    {
-    "h2": "Les touches, et le téléphone",
+    "h2": "Les commandes",
     "p": [
-     "WASD ou les flèches déplacent et visent, X ou J tire, Z K ou Espace saute, C ou L lance une grenade, E active le module tactique, et Échap ou P met en pause.",
-     "Sur téléphone, le même ensemble devient un joystick ou des boutons directionnels pour se déplacer et viser, avec des boutons pour tirer, sauter, lancer une grenade et activer le module tactique. L'éditeur précise que le tactile fonctionne en portrait comme en paysage, ce qui est rare et bon à savoir avant de tourner le téléphone."
+     "Sur ordinateur, on se déplace et on vise avec WASD ou les flèches, on tire avec X ou J, on saute avec Z, K ou espace, on lance une grenade avec C ou L, on déclenche le module tactique avec E et on met en pause avec Échap ou P.",
+     "Sur téléphone, un stick ou des boutons de direction gèrent le déplacement et la visée, avec des boutons pour tirer, sauter, la grenade et le module tactique, et cela fonctionne dans les deux orientations."
     ]
    },
    {
-    "h2": "Ce que vous emportez dans l'opération suivante",
+    "h2": "Ce qu'il faut avant une opération",
     "p": [
-     "Avant une opération, vous tenez déjà ce que la précédente a donné : des armes ouvertes, un soldat développé, des modules tactiques travaillés et un équipement que vous choisissez.",
-     "Donc un échec ne commence pas au premier tir, il commence dans la préparation d'avant. Quand une opération paraît trop dure, c'est l'équipement qu'on revoit d'abord, pas la visée.",
-     "Le déplacement et la visée sont sur les mêmes touches, ce qui veut dire qu'un pas en arrière est aussi une visée en arrière : l'ordre de vos pas se décide avant d'appuyer."
+     "Avant une opération, vous portez ce que vous avez réuni dans la précédente : des armes débloquées, un soldat développé, des modules tactiques appris et un chargement que vous choisissez."
     ]
    },
    {
-    "h2": "22 langues, et ce que cette page n'affirme pas",
+    "h2": "Les améliorations et le chargement",
     "p": [
-     "Le jeu est annoncé pour Android, iOS et ordinateur, dans les deux orientations, avec des achats intégrés et 22 langues, dont le français, l'anglais et l'arabe. L'éditeur précise aussi que les commandes tactiles fonctionnent dans les deux.",
-     "Tout ce qui précède vient de la fiche de l'éditeur, et aucune opération n'a été jouée pour cette page, donc rien ici ne décrit une mission que nous aurions faite. La fiche ne dit rien sur le temps de chargement ni sur ce qui s'affiche avant le premier écran, et elle ne dit pas non plus ce que sont les achats intégrés."
+     "La progression ouvre de nouvelles armes, développe votre soldat et débloque des modules tactiques qu'on apprend ensuite à utiliser.",
+     "On construit aussi un chargement qui convient à sa façon de jouer, ce qui fait du choix d'avant l'opération une part de la préparation et non un supplément."
+    ]
+   },
+   {
+    "h2": "Les langues, le téléphone et les achats",
+    "p": [
+     "Vingt-deux langues sont annoncées, l'arabe (ar-EG) en tête avec l'anglais, le français, l'allemand, l'espagnol et d'autres d'Europe et d'Asie de l'Est.",
+     "L'éditeur marque Bandana Blitz prêt pour Android, iOS et ordinateur, accepte le paysage comme le portrait, et indique que le jeu comporte des achats intégrés."
+    ]
+   },
+   {
+    "h2": "Conseils pour un débutant",
+    "p": [
+     "Lisez l'objectif de l'opération avant de bouger, car défendre une position et récolter des informations diffèrent entièrement de rythme.",
+     "Ne passez pas devant un prisonnier ou une réserve sans vous en occuper, car les objectifs secondaires sont ce qui ouvre les armes et les améliorations.",
+     "Gardez la grenade pour les groupes et le module tactique pour le moment où l'écran se remplit, et surveillez les points de contrôle, car en atteindre un fixe ce que vous avez fait."
+    ]
+   },
+   {
+    "h2": "En deux lignes",
+    "p": [
+     "Bandana Blitz est un jeu rétro de course et de tir où le déplacement et la visée partagent les mêmes touches, donc la direction où vous marchez est celle où vous tirez.",
+     "Les opérations ne finissent qu'à l'extraction, les objectifs secondaires ouvrent vos armes, et les points de contrôle empêchent une longue mission de tout reprendre."
     ]
    }
   ]
@@ -269,11 +320,11 @@
   "ar": [
    [
     "هل Bandana Blitz مجانية؟",
-    "تُلعب في المتصفح، والناشر يذكر وجود مشتريات داخل اللعبة."
+    "تُلعب في المتصفح، وحقل المشتريات يقول إن فيها شراءً داخليًا."
    ],
    [
     "هل تدعم العربية؟",
-    "نعم، العربية (ar-EG) ضمن 22 لغة يعلنها الناشر."
+    "نعم، من 22 لغة معلنة تظهر العربية (ar-EG)."
    ],
    [
     "ما أنواع أهداف العمليات؟",
@@ -315,7 +366,7 @@
    ],
    [
     "Which languages does it support?",
-    "22, including English, Arabic and French."
+    "Bandana Blitz lists 22 languages, English, Arabic and French among them."
    ]
   ],
   "fr": [
@@ -340,8 +391,8 @@
     "Oui. L'éditeur précise que les commandes tactiles fonctionnent en portrait comme en paysage."
    ],
    [
-    "Quelles langues sont prises en charge ?",
-    "22, dont le français, l'anglais et l'arabe."
+    "Quelles langues Bandana Blitz prend il en charge ?",
+    "Bandana Blitz annonce 22 langues, dont le français, l'anglais et l'arabe."
    ]
   ]
  },

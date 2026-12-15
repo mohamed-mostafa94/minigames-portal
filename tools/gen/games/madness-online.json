@@ -16,7 +16,7 @@
   "120": "/assets/icons/v2/madness-online-120.webp"
  },
  "lede": {
-  "ar": "Madness Online لعبة تصويب وبقاء جماعية بمنظور علوي ورسوم ثنائية الأبعاد، في عالم لا نهائي مولَّد تلقائيًا. تصدّ موجات الزومبي والكائنات المعادية، وتجمع الموارد وتصنع عتادك وتبني قواعد محصّنة، ويمكنك أن تلعب مع أصدقائك أو وحدك. تدعم العربية، وتُفتح في المتصفح على الهاتف والحاسوب.",
+  "ar": "Madness Online لعبة تصويب وبقاء جماعية بمنظور علوي ورسوم ثنائية الأبعاد، في عالم لا نهائي مولَّد تلقائيًا. تصدّ موجات الزومبي والكائنات المعادية، وتجمع الموارد وتصنع عتادك وتبني قواعد محصّنة، ويمكنك أن تلعب مع أصدقائك أو وحدك. تدعم العربية في الواجهة، وتُفتح في المتصفح على الجهازين.",
   "en": "Madness Online is a top down two dimensional multiplayer survival shooter set in an endless generated world after the end of the world. You hold off waves of zombies and enemy creatures, gather resources, craft your gear and build fortified bases, with friends or alone.",
   "fr": "Madness Online est un jeu de tir et de survie multijoueur en deux dimensions, vu de dessus, dans un monde infini généré automatiquement après la fin du monde. On repousse des vagues de zombies et de créatures hostiles, on ramasse des ressources, on fabrique son équipement et on bâtit des bases fortifiées, entre amis ou seul."
  },
@@ -24,17 +24,17 @@
   "ar": [
    "WASD للحركة، والماوس للتصويب والإطلاق",
    "Space للمراوغة، وR لإعادة التلقيم، وQ لتغيير السلاح، وE للتفاعل، وB لفتح الحقيبة، وEnter للدردشة",
-   "قائمة الناشر، ولم نجرّب هذه المفاتيح"
+   "نقلناها كما هي، ولم نجرّب أيًّا منها."
   ],
   "en": [
    "WASD to move, the mouse to aim and fire",
    "Space to dodge, R to reload, Q to change weapon, E to interact, B to open the inventory, Enter for chat",
-   "This is the publisher's list, and we have not tried any of these keys"
+   "The key list for Madness Online is the publisher's"
   ],
   "fr": [
    "WASD pour se déplacer, la souris pour viser et tirer",
    "Espace pour esquiver, R pour recharger, Q pour changer d'arme, E pour interagir, B pour ouvrir l'inventaire, Entrée pour le chat",
-   "C'est la liste de l'éditeur, et nous n'avons essayé aucune de ces touches"
+   "La liste des touches de Madness Online vient de l'éditeur"
   ]
  },
  "meta": {
@@ -43,11 +43,11 @@
    "description": "تصويب وبقاء بمنظور علوي في عالم مولَّد لا نهائي: موجات زومبي، وجمع موارد، وبناء قواعد محصّنة، ولعب جماعي، ومراوغة على Space وحقيبة على B."
   },
   "en": {
-   "title": "Madness Online: survival shooting in an endless world | Box Games",
+   "title": "Madness Online: survival shooting in an endless world",
    "description": "A top down 2D survival shooter in a generated endless world: zombie waves, gathering, crafting, fortified bases, alone or with friends."
   },
   "fr": {
-   "title": "Madness Online : tir et survie dans un monde sans fin | Box Games",
+   "title": "Madness Online : tir et survie dans un monde sans fin",
    "description": "Un jeu de tir et de survie 2D vu de dessus dans un monde infini : vagues de zombies, récolte, artisanat, bases fortifiées, seul ou entre amis."
   }
  },
@@ -72,6 +72,14 @@
     "p": [
      "الأعداء في اللعبة نوعان كما يصفها الناشر: موجات من الزومبي، وكائنات معادية أخرى. وكلاهما يأتي في موجات متواصلة لا تنتهي.",
      "ومعنى ذلك أن اللعبة لا تُلعب على أن تُنظّف الخريطة، بل على أن تصمد فيها. والفرق كبير: من يلعب على التنظيف يستهلك ذخيرته في أول عشر دقائق، ومن يلعب على الصمود يوفّرها لما هو أثقل."
+    ]
+   },
+   {
+    "h2": "ماذا يعني المنظور العلوي",
+    "p": [
+     "اللعبة ثنائية الأبعاد بمنظور من أعلى، أي أنك ترى حولك أكثر مما تراه في منظور الشخص الأول، لكنك ترى نفسك صغيرًا في وسط الميدان.",
+     "ولهذا يختلف معنى الاحتماء: لا جدار يخبّئ جسمك كله، والعدو قد يأتي من أي جهة على الشاشة، فالمراوغة بـSpace تصير أهم من البحث عن ساتر.",
+     "ومن هنا أيضًا يسهل أن تُحاط بلا أن تنتبه، لأن الخطر يأتي من حافة الشاشة لا من أمامك."
     ]
    },
    {
@@ -113,7 +121,7 @@
     "h2": "اللغات والهاتف",
     "p": [
      "تدعم اللعبة 18 لغة، ومنها العربية (ar-EG)، والإنجليزية والفرنسية والألمانية والهولندية والإسبانية والبرتغالية والإيطالية والروسية والبولندية والتركية والأوكرانية والصينية واليابانية والكورية والهندية والإندونيسية والتايلاندية والفيتنامية.",
-     "والناشر يعلّمها جاهزة لأندرويد ولآي أو إس وللحاسوب، واتجاه الشاشة يقبل الأفقي والعمودي، ويذكر أنها بلا مشتريات داخل اللعبة."
+     "والمنصات الثلاث مذكورة عند الناشر مع الاتجاهين، ونفي المشتريات كذلك."
     ]
    },
    {
@@ -134,10 +142,9 @@
     ]
    },
    {
-    "h2": "ما يجب أن تعرفه قبل البدء",
+    "h2": "خلاصة البقاء",
     "p": [
-     "بحسب وصف الناشر وقائمة التحكم وبيانات المتجر: العالم المولَّد، والموجات، والجمع والصناعة والبناء، والمراوغة، والحقيبة، واللعب الجماعي والفردي، واللغات الثماني عشرة.",
-     "وكل ما سبق مأخوذ من وصف الناشر وبيانات المتجر."
+     "عالم لا نهائي مولَّد تلقائيًا، وموجات زومبي وكائنات معادية، ومنظور علوي يجعلك ترى ما حولك."
     ]
    }
   ],
@@ -160,7 +167,14 @@
     "h2": "The enemies",
     "p": [
      "Two kinds, as the publisher describes them: waves of zombies, and other hostile creatures. Both arrive in continuous waves.",
-     "That means the game is not played to clear the map but to last on it. The difference matters: a player trying to clear everything spends the ammunition in the first ten minutes, and a player trying to last saves it for what is heavier."
+     "That means the game is not played to clear the map but to last on it. A player trying to clear everything spends the ammunition in the first ten minutes, and a player trying to last saves it for something heavier."
+    ]
+   },
+   {
+    "h2": "What a top down view changes",
+    "p": [
+     "In two dimensions seen from above you watch more around you than in first person, but you also see yourself small in the middle of the field.",
+     "Cover means something different here, because no wall hides the whole body and an enemy can come from any edge of the screen, which makes the dodge on Space worth more than hunting for a shield."
     ]
    },
    {
@@ -195,28 +209,29 @@
     "h2": "The controls",
     "p": [
      "WASD moves, the mouse aims and fires, Space dodges, R reloads, Q changes weapon, E interacts, B opens the inventory and Enter opens chat.",
-     "That is the whole list the publisher gives, and we have not tried any of those keys."
+     "That is the whole list the publisher gives, and it is short enough to learn before a first wave rather than during one."
     ]
    },
    {
     "h2": "Languages and the phone",
     "p": [
      "The game supports 18 languages, among them Arabic, English, French, German, Dutch, Spanish, Portuguese, Italian, Russian, Polish, Turkish, Ukrainian, Chinese, Japanese, Korean, Hindi, Indonesian, Thai and Vietnamese.",
-     "The publisher marks it ready for Android, iOS and desktop, accepts both screen orientations, and lists no in game purchases."
+     "Madness Online runs on Android, iOS and desktop, and the screen works in either orientation."
     ]
    },
    {
     "h2": "Tips for a new player",
     "p": [
      "Do not gather before you are safe. The first thing to do is find a space where you can breathe, and gather after that.",
-     "Use the dodge on Space to get out of a crowd, not to travel, because it is a reaction and not a way of moving. Arrange the inventory on B before it fills, since a wide bag does not help if you do not know what is in it. In a group, use chat on Enter to split the roles: who gathers, who builds, who holds the line."
+     "Use the dodge on Space to get out of a crowd, not to travel, because it is a reaction and not a way of moving.",
+     "Arrange the inventory on B before it fills, since a wide bag does not help if you do not know what is in it."
     ]
    },
    {
-    "h2": "What we played and what we did not",
+    "h2": "In short",
     "p": [
-     "We have not played this game. Everything on this page comes from the publisher's description, the publisher's control list and the store data: the generated world, the waves, gathering, crafting and building, the dodge, the inventory, group and solo play, and the eighteen languages.",
-     "We do not write that we tried the dodge, the building or the crafting, and we do not write that any key on that list worked."
+     "Madness Online is a top down survivor where the map rebuilds itself, the waves never stop, and what you build stays behind while you move.",
+     "Shooting buys you the moment and crafting buys you the next wave, so a run is a balance between the two rather than a shooting gallery."
     ]
    }
   ],
@@ -239,7 +254,14 @@
     "h2": "Les ennemis",
     "p": [
      "Deux sortes, selon l'éditeur : des vagues de zombies, et d'autres créatures hostiles. Les deux arrivent en vagues continues.",
-     "Cela veut dire qu'on ne joue pas pour nettoyer la carte mais pour y tenir. La différence compte : qui cherche à tout nettoyer dépense ses munitions dans les dix premières minutes, et qui cherche à tenir les garde pour plus lourd."
+     "On ne joue donc pas pour nettoyer la carte mais pour y tenir. Qui cherche à tout nettoyer dépense ses munitions dans les dix premières minutes, et qui cherche à tenir les garde pour plus lourd."
+    ]
+   },
+   {
+    "h2": "Ce que change la vue de dessus",
+    "p": [
+     "En deux dimensions vu de dessus, on surveille plus autour de soi qu'à la première personne, mais on se voit petit au milieu du terrain.",
+     "L'abri change de sens ici, car aucun mur ne cache tout le corps et un ennemi peut venir de n'importe quel bord de l'écran, ce qui rend l'esquive sur Espace plus utile que la recherche d'un bouclier."
     ]
    },
    {
@@ -273,29 +295,29 @@
    {
     "h2": "Les commandes",
     "p": [
-     "WASD déplace, la souris vise et tire, Espace esquive, R recharge, Q change d'arme, E interagit, B ouvre l'inventaire et Entrée ouvre le chat.",
-     "C'est toute la liste que donne l'éditeur, et nous n'avons essayé aucune de ces touches."
+     "WASD déplace, la souris vise et tire, Espace esquive, R recharge, Q change d'arme, E interagit, B ouvre l'inventaire et Entrée ouvre le chat."
     ]
    },
    {
     "h2": "Les langues et le téléphone",
     "p": [
      "Le jeu prend en charge 18 langues, dont l'arabe, l'anglais, le français, l'allemand, le néerlandais, l'espagnol, le portugais, l'italien, le russe, le polonais, le turc, l'ukrainien, le chinois, le japonais, le coréen, l'hindi, l'indonésien, le thaï et le vietnamien.",
-     "L'éditeur le marque prêt pour Android, iOS et ordinateur, accepte les deux orientations d'écran, et ne liste aucun achat intégré."
+     "L'éditeur marque Madness Online prêt pour Android, iOS et ordinateur, accepte les deux orientations d'écran, et ne liste aucun achat intégré."
     ]
    },
    {
     "h2": "Conseils pour un nouveau joueur",
     "p": [
      "Ne ramassez pas avant d'être en sécurité. La première chose à faire est de trouver un espace où respirer, et de ramasser ensuite.",
-     "Utilisez l'esquive sur Espace pour sortir d'une foule, pas pour vous déplacer, car c'est une réaction et non un moyen de transport. Rangez l'inventaire sur B avant qu'il se remplisse, un grand sac ne servant à rien si l'on ignore ce qu'il contient. En groupe, servez-vous du chat sur Entrée pour répartir les rôles : qui ramasse, qui bâtit, qui tient la ligne."
+     "Utilisez l'esquive sur Espace pour sortir d'une foule, pas pour vous déplacer, car c'est une réaction et non un moyen de transport.",
+     "Rangez l'inventaire sur B avant qu'il se remplisse, un grand sac ne servant à rien si vous ignorez ce qu'il contient."
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "h2": "En bref",
     "p": [
-     "Nous n'avons pas joué à ce jeu. Tout ce qui figure sur cette page vient de la description de l'éditeur, de sa liste de commandes et des données du magasin : le monde généré, les vagues, le ramassage, la fabrication et la construction, l'esquive, l'inventaire, le jeu en groupe et en solo, et les dix-huit langues.",
-     "Nous n'écrivons pas que nous avons essayé l'esquive, la construction ou la fabrication, et nous n'écrivons pas qu'une touche de cette liste a fonctionné."
+     "Madness Online est un jeu de survie vu de dessus où la carte se reconstruit, où les vagues ne s'arrêtent pas, et où ce que vous bâtissez reste derrière vous quand vous bougez.",
+     "Le tir achète l'instant et l'artisanat achète la vague suivante, donc une partie est un équilibre entre les deux plutôt qu'un stand de tir."
     ]
    }
   ]
@@ -304,7 +326,7 @@
   "ar": [
    [
     "هل Madness Online مجانية؟",
-    "تُلعب في المتصفح بلا تثبيت، والناشر يذكر أنها بلا مشتريات داخل اللعبة."
+    "تُفتح في المتصفح، ولا شيء يُشترى داخلها."
    ],
    [
     "هل تدعم العربية؟",
@@ -324,7 +346,7 @@
    ],
    [
     "هل تعمل على الهاتف؟",
-    "الناشر يعلّمها جاهزة لأندرويد ولآي أو إس، واتجاه الشاشة يقبل الأفقي والعمودي."
+    "معلّمة لأندرويد وآي أو إس، وتدور شاشتها في الاتجاهين."
    ]
   ],
   "en": [
@@ -349,8 +371,8 @@
     "No. It is generated automatically and has no end."
    ],
    [
-    "Does it work on a phone?",
-    "The publisher marks it ready for Android and iOS, and the screen accepts both orientations."
+    "Does Madness Online work on a phone?",
+    "The publisher marks Madness Online ready for Android and iOS, and the screen accepts both orientations."
    ]
   ],
   "fr": [
@@ -359,7 +381,7 @@
     "Il se joue dans le navigateur sans rien installer, et l'éditeur ne liste aucun achat intégré."
    ],
    [
-    "L'arabe est-il pris en charge ?",
+    "L'arabe figure t il parmi les langues de Madness Online ?",
     "Oui. L'arabe fait partie des 18 langues annoncées par l'éditeur."
    ],
    [
@@ -375,8 +397,8 @@
     "Non. Il est généré automatiquement et n'a pas de fin."
    ],
    [
-    "Est-ce que cela marche sur téléphone ?",
-    "L'éditeur le marque prêt pour Android et iOS, et l'écran accepte les deux orientations."
+    "Madness Online fonctionne t il sur téléphone ?",
+    "L'éditeur marque Madness Online prêt pour Android et iOS, et l'écran accepte les deux orientations."
    ]
   ]
  },

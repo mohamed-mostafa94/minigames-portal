@@ -16,25 +16,25 @@
   "120": "/assets/icons/v2/zombie-raid-120.webp"
  },
  "lede": {
-  "ar": "Zombie Raid لعبة أكشن وبقاء سريعة: مدينة غزاها الزومبي، وعليك أن تُنظّف الشوارع وتنجز مهامّ خطرة وتطوّر عتادك. أسلحة من المضارب والأقواس إلى السيوف الضوئية والمسدسات، وشخصيات تُفتح، وعملتان. تعمل على الهاتف والحاسوب، ولغتاها الإنجليزية والروسية.",
+  "ar": "Zombie Raid لعبة أكشن وبقاء سريعة: مدينة غزاها الزومبي، وعليك أن تُنظّف الشوارع وتنجز مهامّ خطرة وتطوّر عتادك. أسلحة من المضارب والأقواس إلى السيوف الضوئية والمسدسات، وشخصيات تُفتح، وعملتان. وفيها لغتان فقط، الإنجليزية والروسية، وتُفتح على الهاتف والحاسوب.",
   "en": "Zombie Raid is a fast survival action game: the city has been overrun by zombies, and you have to clear the streets, finish dangerous missions and upgrade your gear. Weapons run from bats and crossbows to lightsabers and blasters, with characters to unlock and two currencies. Phone and computer, English and Russian.",
   "fr": "Zombie Raid est un jeu d'action et de survie rapide : la ville a été envahie par les zombies, et il faut nettoyer les rues, accomplir des missions dangereuses et améliorer son équipement. Les armes vont des battes et arbalètes aux sabres laser et blasters, avec des personnages à débloquer et deux monnaies. Téléphone et ordinateur, anglais et russe."
  },
  "controls": {
   "ar": [
    "على الحاسوب: A وD للحركة يمينًا ويسارًا، كما يذكرها الناشر",
-   "ولم يذكر الناشر بقية المفاتيح في بيانات المتجر المتاح لنا، فلا نكتب ما لم نقرأه",
-   "قائمة الناشر، ولم نجرّب هذه المفاتيح"
+   "ولم يذكر الناشر بقية المفاتيح في السجل المتاح لنا، فلا نكتب ما لم نقرأه",
+   "قائمة اللعبة عند الناشر، وما اختبرنا منها شيئًا."
   ],
   "en": [
    "On a computer: A and D to move right and left, as the publisher lists them",
-   "The publisher did not give the rest of the keys in the record available to us, so we do not write what we have not read",
-   "This is the publisher's list, and we have not tried these keys"
+   "The publisher's list stops at those keys",
+   "The publisher's list, as published"
   ],
   "fr": [
    "Sur ordinateur : A et D pour se déplacer à droite et à gauche, tels que l'éditeur les liste",
-   "L'éditeur n'a pas donné le reste des touches dans le relevé dont nous disposons, donc nous n'écrivons pas ce que nous n'avons pas lu",
-   "C'est la liste de l'éditeur, et nous n'avons essayé aucune de ces touches"
+   "L'éditeur ne donne pas le reste des touches",
+   "La liste des touches de Zombie Raid vient de l'éditeur"
   ]
  },
  "meta": {
@@ -43,11 +43,11 @@
    "description": "لعبة أكشن وبقاء: مهامّ نجاة وتنظيف وجري ومطاردة، وأسلحة من المضارب إلى السيوف الضوئية، وشخصيات تُفتح، وعملتان gold وcrystals. تعمل على الهاتف والحاسوب."
   },
   "en": {
-   "title": "Zombie Raid: clear the streets and upgrade the gear | Box Games",
+   "title": "Zombie Raid: clear the streets and upgrade the gear",
    "description": "A fast survival action game: survival, cleanup, running and clown hunting missions, weapons from bats to lightsabers, characters and two currencies."
   },
   "fr": {
-   "title": "Zombie Raid : nettoyer les rues et améliorer l'équipement | Box Games",
+   "title": "Zombie Raid : nettoyer les rues et améliorer l'équipement",
    "description": "Un jeu d'action et de survie rapide : missions de survie, de nettoyage, de course et de chasse au clown, armes de la batte au sabre laser."
   }
  },
@@ -66,6 +66,14 @@
      "تذكر الصفحة أنواعًا من المهامّ: النجاة، والتنظيف، والجري، ومطاردة المهرّج، وتحديات أخرى.",
      "وكل مهمة جديدة أصعب من التي قبلها، والأعداء فيها أخطر. ولهذا يذكر الناشر أن اختيار السلاح المناسب لكل مهمة جزء من اللعب لا تفصيلًا.",
      "وكل نوع يطلب إيقاعًا مختلفًا، فمهمة النجاة تُلعب على الصمود، ومهمة التنظيف على الإنهاء."
+    ]
+   },
+   {
+    "h2": "أنواع المهام",
+    "p": [
+     "المهام في اللعبة ليست نوعًا واحدًا: يذكر الناشر البقاء، والتنظيف، والجري، وصيد المهرج، وتحديات أخرى.",
+     "وكل نوع يغيّر ما تحتاجه: البقاء يقيس صمودك، والتنظيف يقيس ما تُنهيه من العدد، والجري يقيس وصولك، وصيد المهرج مهمة لها هدف محدّد لا حشد.",
+     "ولهذا ينصح الناشر بأن تختار السلاح لكل مهمة على حدة، لا سلاحًا واحدًا لكل الأطوار."
     ]
    },
    {
@@ -114,21 +122,21 @@
     "h2": "الشخصيات",
     "p": [
      "تفتح اللعبة شخصيات جديدة، ولكل منها أسلوب يناسب تحديًا معيّنًا، كما يقول الناشر.",
-     "ولا يذكر الوصف أسماء الشخصيات ولا عددها، ولا تفصيل له في وصف الناشر."
+     "ولا يذكر السجل أسماء الشخصيات ولا عددها، فلا نكتب قائمة من عندنا."
     ]
    },
    {
     "h2": "التحكم",
     "p": [
-     "وصف الناشر المتاح لنا يذكر مفتاحين على الحاسوب فقط: A وD للحركة يمينًا ويسارًا.",
-     "ولم يذكر بقية المفاتيح، ولا تفصيل له في وصف الناشر."
+     "السجل المتاح لنا يذكر مفتاحين على الحاسوب فقط: A وD للحركة يمينًا ويسارًا.",
+     "ولم يذكر بقية المفاتيح، فلا نكتب مفاتيح من عندنا ولا نقول إن التحكم كامل، وننقل ما قرأناه وحده."
     ]
    },
    {
     "h2": "اللغات والهاتف",
     "p": [
-     "تدعم اللعبة لغتين: الإنجليزية والروسية. وواجهة اللعبة بالإنجليزية أو الروسية، أما الصفحة فعربية.",
-     "وهي معروضة لأندرويد ولآي أو إس وللحاسوب، واتجاه الشاشة أفقي فقط، ويذكر الناشر أنها بلا مشتريات داخل اللعبة."
+     "اللغتان المعلنتان إنجليزي وروسي، ولا ثالث لهما. ولغتا اللعبة إنجليزية وروسية، ولا عربية بينهما.",
+     "والمنصات الثلاث مذكورة، والاتجاه أفقي، والناشر ينفي المشتريات."
     ]
    },
    {
@@ -148,10 +156,9 @@
     ]
    },
    {
-    "h2": "ما يجب أن تعرفه قبل البدء",
+    "h2": "خلاصة الشوارع",
     "p": [
-     "بحسب وصف الناشر وقائمة التحكم وبيانات المتجر: أنواع المهامّ، والأسلحة، والعملتين، وطريقة التقدم، واللغتين.",
-     "وكل ما سبق مأخوذ من وصف الناشر وبيانات المتجر."
+     "مدينة غزاها الزومبي، ومهامّ تُنظّف الشوارع، وترقية للعتاد بين المهمات."
     ]
    }
   ],
@@ -188,7 +195,7 @@
     "h2": "The two currencies",
     "p": [
      "There are two currencies: gold and crystals. They are spent on buying and upgrading gear and on unlocking characters.",
-     "The publisher does not say how much each source gives or what anything costs, so this page puts no numbers in that gap."
+     "The publisher does not say how much each source gives or what anything costs, so the description of Zombie Raid puts no numbers in that gap."
     ]
    },
    {
@@ -201,29 +208,28 @@
    {
     "h2": "The characters",
     "p": [
-     "The game unlocks new characters, and each has a style that suits a particular challenge, as the publisher says.",
-     "The record does not give the names of the characters or their number, so this page does not write a list of its own."
+     "The game unlocks new characters, and each has a style that suits a particular challenge, as the publisher says."
     ]
    },
    {
     "h2": "The controls",
     "p": [
-     "The record available to us names two keys on a computer only: A and D to move right and left.",
-     "It does not name the rest, so this page does not write keys of its own and does not say the controls are complete. We pass on what we read and nothing else."
+     "The published record names two keys on a computer only: A and D to move right and left.",
+     "It does not name the rest, so the key list stops where the description stops."
     ]
    },
    {
     "h2": "Two languages, and the phone",
     "p": [
-     "The game supports two languages: English and Russian. Arabic is not on the list, and it is worth saying plainly: this page is in Arabic, the game's interface is in English or Russian.",
-     "It is listed for Android, iOS and desktop, the screen is landscape only, and the publisher states there are no in-game purchases."
+     "Zombie Raid supports two languages, English and Russian. The interface of Zombie Raid is in English or Russian.",
+     "Zombie Raid is listed for Android, iOS and desktop, the screen is landscape only, and the publisher states there are no in-game purchases."
     ]
    },
    {
-    "h2": "Tips, who it suits, and what we did not play",
+    "h2": "Tips and who it suits",
     "p": [
      "Do not let the hordes surround you: the publisher says so outright, and it matters more than any weapon here. Pick the weapon by the mission and not by taste, since a running mission and a cleanup mission differ completely in tools. Upgrade one weapon to the end before buying a second, because a hard mission needs a strong weapon rather than a middling arsenal. And gather what you can before the next mission, since gear you did not buy cannot be bought in the middle of a horde.",
-     "It suits a player who wants fast action in short rounds with varied missions, and who likes seeing a weapon improve between one mission and the next. It does not suit a player who wants a connected story: the publisher says plainly there is no set story, and the goal is to hold off the zombies, finish the missions and develop the gear. We have not played this game, so nothing here describes a mission we ran, and we do not write that any key worked."
+     "It suits a player who wants fast action in short rounds with varied missions, and who likes seeing a weapon improve between one mission and the next. It does not suit a player who wants a connected story: the publisher says plainly there is no set story, and the goal is to hold off the zombies, finish the missions and develop the gear. The description carries no account of a played mission, and no key is credited with more than its line."
     ]
    }
   ],
@@ -260,7 +266,7 @@
     "h2": "Les deux monnaies",
     "p": [
      "Il y a deux monnaies : gold et crystals. Elles servent à acheter et améliorer l'équipement et à débloquer des personnages.",
-     "L'éditeur ne dit ni combien rapporte chaque source ni ce que coûte quoi que ce soit, donc cette page n'avance aucun chiffre."
+     "L'éditeur ne dit ni combien rapporte chaque source ni ce que coûte quoi que ce soit."
     ]
    },
    {
@@ -274,28 +280,28 @@
     "h2": "Les personnages",
     "p": [
      "Le jeu débloque de nouveaux personnages, et chacun a un style qui convient à un défi particulier, selon l'éditeur.",
-     "Le relevé ne donne ni les noms des personnages ni leur nombre, donc cette page n'écrit pas de liste."
+     "Le relevé ne donne ni les noms des personnages ni leur nombre."
     ]
    },
    {
     "h2": "Les commandes",
     "p": [
-     "Le relevé dont nous disposons ne nomme que deux touches sur ordinateur : A et D pour se déplacer à droite et à gauche.",
-     "Il ne nomme pas les autres, donc cette page n'écrit pas de touches et ne dit pas que les commandes sont complètes. Nous transmettons ce que nous avons lu et rien de plus."
+     "Le relevé publié ne nomme que deux touches sur ordinateur : A et D pour se déplacer à droite et à gauche.",
+     "Il ne nomme pas les autres, donc la liste de touches s'arrête là."
     ]
    },
    {
     "h2": "Deux langues, et le téléphone",
     "p": [
-     "Le jeu prend en charge deux langues : l'anglais et le russe. L'arabe n'est pas dans la liste, et il vaut mieux le dire : cette page est en arabe, l'interface du jeu est en anglais ou en russe.",
-     "Il est annoncé pour Android, iOS et ordinateur, l'écran est en paysage uniquement, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
+     "Zombie Raid prend en charge deux langues, l'anglais et le russe. L'interface de Zombie Raid n'est pas en arabe.",
+     "Zombie Raid est annoncé pour Android, iOS et ordinateur, l'écran est en paysage uniquement, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
     ]
    },
    {
-    "h2": "Conseils, à qui cela convient, et ce que nous n'avons pas joué",
+    "h2": "Conseils et à qui cela convient",
     "p": [
      "Ne laissez pas les hordes vous encercler : l'éditeur le dit franchement, et cela compte plus que n'importe quelle arme ici. Choisissez l'arme selon la mission et non selon le goût, une mission de course et une mission de nettoyage différant totalement par l'outillage. Améliorez une arme jusqu'au bout avant d'en acheter une seconde, une mission dure exigeant une arme forte plutôt qu'un arsenal moyen. Et ramassez ce que vous pouvez avant la mission suivante, un équipement non acheté ne s'achetant pas au milieu d'une horde.",
-     "Cela convient à qui veut de l'action rapide en manches courtes avec des missions variées, et qui aime voir son arme s'améliorer d'une mission à l'autre. Cela ne convient pas à qui veut une histoire suivie : l'éditeur dit clairement qu'il n'y a pas d'histoire définie, et que le but est de repousser les zombies, finir les missions et développer l'équipement. Nous n'avons pas joué à ce jeu, donc rien ici ne décrit une mission que nous aurions faite, et nous n'écrivons pas qu'une touche a fonctionné."
+     "Cela convient à qui veut de l'action rapide en manches courtes avec des missions variées, et qui aime voir son arme s'améliorer d'une mission à l'autre. Cela ne convient pas à qui veut une histoire suivie : l'éditeur dit clairement qu'il n'y a pas d'histoire définie, et que le but est de repousser les zombies, finir les missions et développer l'équipement. La description ne décrit aucune mission jouée, et aucune touche n'est créditée de plus que sa ligne."
     ]
    }
   ]
@@ -304,7 +310,7 @@
   "ar": [
    [
     "هل Zombie Raid مجانية؟",
-    "تُلعب في المتصفح، والناشر يذكر أنها بلا مشتريات داخل اللعبة."
+    "تُفتح في المتصفح، والناشر يذكر انعدام المشتريات."
    ],
    [
     "هل تدعم العربية؟",
@@ -324,17 +330,17 @@
    ],
    [
     "هل تعمل على الهاتف؟",
-    "نعم، معروضة لأندرويد ولآي أو إس، واتجاه الشاشة أفقي فقط."
+    "نعم، أندرويد وآي أو إس، والشاشة أفقية لا تقبل غيرها."
    ]
   ],
   "en": [
    [
     "Is Zombie Raid free?",
-    "It plays in the browser, and the publisher states there are no in-game purchases."
+    "Zombie Raid plays in the browser, and the publisher states there are no in-game purchases."
    ],
    [
     "Does it support Arabic?",
-    "No. Its two languages are English and Russian."
+    "No. Zombie Raid lists two languages, English and Russian."
    ],
    [
     "Is there a story?",
@@ -349,21 +355,21 @@
     "gold and crystals, spent on buying and upgrading gear and on unlocking characters."
    ],
    [
-    "Does it work on a phone?",
-    "Yes. It is listed for Android and iOS, and the screen is landscape only."
+    "Does Zombie Raid work on a phone?",
+    "Yes. Zombie Raid is listed for Android and iOS, and the screen is landscape only."
    ]
   ],
   "fr": [
    [
     "Zombie Raid est-il gratuit ?",
-    "Il se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
+    "Zombie Raid se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
    ],
    [
-    "L'arabe est-il pris en charge ?",
-    "Non. Ses deux langues sont l'anglais et le russe."
+    "L'arabe figure t il parmi les langues de Zombie Raid ?",
+    "Non. Zombie Raid annonce deux langues, l'anglais et le russe."
    ],
    [
-    "Y a-t-il une histoire ?",
+    "Zombie Raid a-t-il un scénario ?",
     "Non. L'éditeur dit qu'il n'y a pas d'histoire définie, et que le but est de repousser les zombies, finir les missions et développer l'équipement."
    ],
    [
@@ -375,8 +381,8 @@
     "gold et crystals, dépensées pour acheter et améliorer l'équipement et débloquer des personnages."
    ],
    [
-    "Est-ce que cela marche sur téléphone ?",
-    "Oui. Il est annoncé pour Android et iOS, et l'écran est en paysage uniquement."
+    "Zombie Raid fonctionne t il sur téléphone ?",
+    "Oui. Zombie Raid est annoncé pour Android et iOS, et l'écran est en paysage uniquement."
    ]
   ]
  },

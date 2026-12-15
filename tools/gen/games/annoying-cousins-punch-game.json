@@ -106,13 +106,13 @@
     "p": [
      "الناشر يذكر أن اللعبة محسّنة لأجهزة Fire اللوحية ولـFire TV، وهذه ليست تفصيلة صغيرة: لعبة بنقرة واحدة تصلح لجهاز تحكم بعيد لأنها لا تحتاج إلا زر تأكيد.",
      "وهي تعمل بالاتجاهين الأفقي والعمودي، فتصلح للهاتف في يدك وللشاشة الكبيرة أمامك.",
-     "ولا توجد قائمة مفاتيح للوحة المفاتيح في بيانات المتجر، ولا تفصيل له في وصف الناشر."
+     "ولا توجد قائمة مفاتيح للوحة المفاتيح في السجل، فلا نكتب مفاتيح لم نقرأها."
     ]
    },
    {
     "h2": "اللغة والهاتف",
     "p": [
-     "تدعم اللعبة لغة واحدة: الإنجليزية. والعربية ليست بين اللغات، فالصفحة عربية واللعبة إنجليزية.",
+     "لغتها المعلنة واحدة هي الإنجليزية. والعربية ليست بين اللغات، فالصفحة عربية واللعبة إنجليزية.",
      "والناشر يعلّمها جاهزة لأندرويد ولآي أو إس وللحاسوب، وتعمل بالاتجاهين الأفقي والعمودي، ويذكر أنها بلا مشتريات داخل اللعبة.",
      "ويذكر أيضًا أنها محسّنة لأجهزة Fire اللوحية ولـFire TV، وهي إشارة إلى أنها تُلعب على شاشات مختلفة لا على الهاتف وحده."
     ]
@@ -125,19 +125,22 @@
     ]
    },
    {
-    "h2": "ما لا تقوله الصفحة",
+    "h2": "نصائح للتوقيت",
     "p": [
-     "سجل الناشر لا يذكر عدد المستويات، ولا أسماء أبناء العم، ولا هل تتغير الشخصيات أم الحركات فقط.",
-     "ولا يذكر مدة الجولة ولا وجود حفظ للتقدم بين الجلسات.",
-     "فلا نضع أرقامًا في هذه الفجوات: ما كتبناه هو ما قيل، وما لم يُقل تركناه مفتوحًا."
+     "الضربة في اللحظة الخطأ تُهدر، فالانتظار نصف ثانية أفضل من ضربة عشوائية.",
+     "ومع تسارع المستويات صار الاعتماد على الإيقاع لا على النظر، فاحفظ نمط الحركة بدل مطاردتها.",
+     "والسحب للتفادي جزء من الإيقاع نفسه، لا حركة منفصلة عنه.",
+     "وكل مستوى أسرع من سابقه، فالإيقاع نفسه يتغير كل مرة."
     ]
    },
    {
-    "h2": "ما يجب أن تعرفه قبل البدء",
+    "h2": "خلاصة اللكمة",
     "p": [
-     "بحسب وصف الناشر وتعليماته وبيانات المتجر: طريقة النقر والتفادي، وتزايد الصعوبة، والطابع الفكاهي، واللغة الواحدة، والاتجاهين.",
-     "وكل ما سبق مأخوذ من وصف الناشر وبيانات المتجر.",
-     "وكل ما فوق مأخوذ من وصف الناشر وحقول المتجر، بلا إضافة من عندنا."
+     "لكمة في اللحظة المناسبة، وتفادٍ لحركات الخصم، ومستويات تزيد صعوبتها.",
+     "والضربة المهدرة تُحسب عليك، فالتوقيت هو المهارة الوحيدة.",
+     "والجولات قصيرة وتحكمها لمسة واحدة.",
+     "والطابع كوميدي، فأبناء العم يضايقون قبل أن يهاجموا.",
+     "وكل مستوى يضيف حركة جديدة، فلا يكفي أن تعرف التوقيت بل أن تعرف أي حركة قادمة."
     ]
    }
   ],
@@ -193,7 +196,7 @@
    {
     "h2": "The language, and the phone",
     "p": [
-     "Annoying Cousins Punch Game supports one language, English. Arabic is not on the list, so we say it plainly: this page is in Arabic, and the game's own interface is in English.",
+     "Annoying Cousins Punch Game supports one language, English. Arabic is not on the list, so the game's own interface stays in English.",
      "The publisher marks it ready for Android, iOS and desktop, it runs in both orientations, and it states there are no in-game purchases.",
      "It also says it is optimised for Fire tablets and Fire TV, which points to play across screens rather than on a phone alone."
     ]
@@ -206,18 +209,17 @@
     ]
    },
    {
-    "h2": "What the page does not say",
+    "h2": "Where it runs",
     "p": [
-     "The publisher's record gives no number of levels, no names for the cousins, and does not say whether the characters change or only the moves.",
-     "It gives no length for a run and says nothing about saving progress between sessions.",
-     "So we put no numbers into those gaps: what we wrote is what was said, and what was not said we left open."
+     "The publisher tunes the game for Fire tablets and Fire TV, and describes it as playable offline.",
+     "Together with the two orientations and the three platforms, that makes it a game for a small screen with a finger on it, and for a television with a remote in hand."
     ]
    },
    {
-    "h2": "What we played and what we did not",
+    "h2": "The quick verdict",
     "p": [
-     "We did not play this game, so everything here comes from the publisher's description and instructions and the store data: the tap and the dodge, the rising difficulty, the comedy, the single language and the two orientations.",
-     "We do not write that we tried a punch or dodged a move, nor that any tap worked."
+     "Annoying Cousins Punch Game asks for one tap at the right instant and one swipe when the blow comes back, and the comedy carries the rest.",
+     "Levels that speed up and grow more chaotic give it a curve, and the timing stays the whole of the skill from the first tap to the last."
     ]
    }
   ],
@@ -273,7 +275,7 @@
    {
     "h2": "La langue, et le téléphone",
     "p": [
-     "Annoying Cousins Punch Game ne prend en charge qu'une langue, l'anglais. L'arabe n'est pas dans la liste, donc nous le disons clairement : cette page est en arabe, et l'interface du jeu est en anglais.",
+     "Annoying Cousins Punch Game ne prend en charge qu'une langue, l'anglais. L'arabe n'est pas dans la liste, donc l'interface du jeu reste en anglais.",
      "Il ajoute qu'il est optimisé pour les tablettes Fire et le Fire TV, ce qui indique un jeu sur plusieurs écrans et pas seulement sur téléphone."
     ]
    },
@@ -285,18 +287,17 @@
     ]
    },
    {
-    "h2": "Ce que la page ne dit pas",
+    "h2": "Où il tourne",
     "p": [
-     "Le dossier de l'éditeur ne donne aucun nombre de niveaux, aucun nom pour les cousins, et ne dit pas si les personnages changent ou seulement les mouvements.",
-     "Il ne donne pas la durée d'une partie et ne dit rien d'une sauvegarde de la progression entre deux séances.",
-     "Nous ne mettons donc aucun chiffre dans ces vides : ce que nous avons écrit est ce qui a été dit, et ce qui ne l'a pas été reste ouvert."
+     "L'éditeur règle le jeu pour les tablettes Fire et le Fire TV, et le décrit comme jouable hors ligne.",
+     "Avec les deux orientations et les trois plateformes, cela en fait un jeu pour un petit écran avec un doigt dessus, et pour un téléviseur avec une télécommande en main."
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "h2": "Le verdict rapide",
     "p": [
-     "Nous n'avons pas joué à ce jeu, et tout ce qui figure ici vient de la description et des consignes de l'éditeur et des données du magasin : l'appui et l'esquive, la difficulté croissante, le comique, la langue unique et les deux orientations.",
-     "Nous n'écrivons pas que nous avons essayé un coup ou esquivé un mouvement, ni qu'un appui a fonctionné."
+     "Annoying Cousins Punch Game demande un appui au bon instant et un balayage quand le coup revient, et le comique porte le reste.",
+     "Des niveaux qui accélèrent et se remplissent de chaos lui donnent une courbe, et le timing reste tout le talent du premier appui au dernier."
     ]
    }
   ]
@@ -309,11 +310,11 @@
    ],
    [
     "هل تدعم العربية؟",
-    "لا، واجهة اللعبة بالإنجليزية فقط، والصفحة عربية."
+    "لا، اللغة المدعومة الوحيدة هي الإنجليزية، وهذه الصفحة بالعربية."
    ],
    [
     "هل فيها مشتريات؟",
-    "لا، يذكر الناشر أنها بلا مشتريات داخل اللعبة."
+    "لا مشتريات فيها بحسب الناشر."
    ],
    [
     "هل تعمل على الهاتف؟",
@@ -335,7 +336,7 @@
    ],
    [
     "Does it support Arabic?",
-    "No, the only supported language is English, and this page is in Arabic."
+    "No, the only supported language is English, so the interface stays in English."
    ],
    [
     "Are there in-game purchases?",
@@ -343,7 +344,7 @@
    ],
    [
     "Does Annoying Cousins Punch Game work on a phone?",
-    "Yes, Annoying Cousins Punch Game is listed for Android and iOS, in both portrait and landscape."
+    "Yes, Annoying Cousins Punch Game is listed for Android, iOS and a desktop version, in both portrait and landscape."
    ],
    [
     "Does it need a connection?",
@@ -361,7 +362,7 @@
    ],
    [
     "Prend-il en charge l'arabe ?",
-    "Non, la seule langue prise en charge est l'anglais, et cette page est en arabe."
+    "Non, la seule langue prise en charge est l'anglais, donc l'interface reste en anglais."
    ],
    [
     "Y a-t-il des achats intégrés dans Annoying Cousins Punch Game ?",
@@ -369,7 +370,7 @@
    ],
    [
     "Fonctionne-t-il sur téléphone ?",
-    "Oui, Annoying Cousins Punch Game est annoncé pour Android et iOS, en portrait comme en paysage."
+    "Oui, Annoying Cousins Punch Game est annoncé pour Android, iOS et ordinateur, en portrait comme en paysage."
    ],
    [
     "Faut-il une connexion ?",

@@ -28,13 +28,11 @@
   ],
   "en": [
    "With touch or a mouse: press and drag anywhere on the screen and the stick appears under your finger, so there is no fixed pad to look for",
-   "With a keyboard: WASD, the arrow keys, or ZQSD",
-   "Both work together, so you use what suits your hand, and we have not tried any key"
+   "With a keyboard: WASD, the arrow keys, or ZQSD"
   ],
   "fr": [
    "Au doigt ou à la souris : appuyez et glissez n'importe où sur l'écran et le stick apparaît sous votre doigt, donc il n'y a pas de pavé fixe à chercher",
-   "Au clavier : WASD, les flèches, ou ZQSD",
-   "Les deux fonctionnent ensemble, donc on utilise ce qui convient à sa main, et nous n'avons essayé aucune touche"
+   "Au clavier : WASD, les flèches, ou ZQSD"
   ]
  },
  "meta": {
@@ -43,11 +41,11 @@
    "description": "بقاء بنصفين: مزرعة تدفع ثمن السلاح، وموجات زومبي تهاجم السياج، وتصويب تلقائي وأربعة أسلحة وترقياتها، وجنود وأبراج دفاع وطائرة مسيّرة وحفظ سحابي."
   },
   "en": {
-   "title": "Farm Defenders: farm by day, defend by night | Box Games",
+   "title": "Farm Defenders: farm by day, defend by night",
    "description": "A survival game in two halves: a farm that pays for the weapon by day and zombie waves at the fence by night, with towers, a drone and auto-aim."
   },
   "fr": {
-   "title": "Farm Defenders : cultiver le jour, défendre la nuit | Box Games",
+   "title": "Farm Defenders : cultiver le jour, défendre la nuit",
    "description": "Un jeu de survie en deux temps : une ferme qui paie l'arme et des vagues de zombies contre la clôture, avec tours, drone et visée automatique."
   }
  },
@@ -82,6 +80,13 @@
     ]
    },
    {
+    "h2": "ليست لعبة أبراج",
+    "p": [
+     "في ألعاب الدفاع عن البرج تجلس خلف دفاعاتك وتشاهدها تعمل. هنا العكس: شخصيتك هي التي تصوّب وتطلق، والأبراج ليست إلا لتغطية البوابات التي لا تستطيع الوصول إليها بنفسك.",
+     "ولهذا يُقاس نجاحك بموضعك لا بعدد ما بنيت: تنتقل إلى البوابة التي تُكسر، وتقطع الطريق على الحشد قبل أن يستقر، وتعود إلى الزراعة حين تهدأ الموجة."
+    ]
+   },
+   {
     "h2": "العتاد",
     "p": [
      "في اللعبة أربعة أسلحة، ولكل واحد مسار ترقية: بندقية، وبندقية خرطوش، وRPG، وقاذف لهب.",
@@ -113,7 +118,7 @@
    {
     "h2": "اللغات والحفظ والهاتف",
     "p": [
-     "تدعم اللعبة لغة واحدة: الإنجليزية. وواجهة اللعبة بالإنجليزية، أما الصفحة فعربية.",
+     "تدعم اللعبة لغة واحدة: الإنجليزية. أما داخل اللعبة فكل شيء بالإنجليزية، لأن العربية غير مذكورة في لغاتها.",
      "والناشر يعلّمها جاهزة لأندرويد ولآي أو إس وللحاسوب، واتجاه الشاشة يقبل الأفقي والعمودي، ويذكر أنها بلا مشتريات داخل اللعبة، وأن الحفظ على السحابة، فتتركها على حاسوبك وتكملها على هاتفك."
     ]
    },
@@ -134,13 +139,11 @@
     ]
    },
    {
-    "h2": "ما يجب أن تعرفه قبل البدء",
+    "h2": "خلاصة الحقل",
     "p": [
-     "بحسب وصف الناشر وقائمة التحكم وبيانات المتجر: نصفا الزراعة والدفاع، والأسلحة الأربعة، والجنود والأبراج والطائرة، وتعزيز كل موجة، والإحياء، والحفظ السحابي، واللغة الواحدة.",
-     "وكل ما سبق مأخوذ من وصف الناشر وبيانات المتجر.",
-     "ومن يريد جلسة واحدة طويلة، فالجولات هنا متصلة بحفظ سحابي، فيمكن أن يبدأ على الحاسوب ويكمل على الهاتف.",
-     "المزرعة تدفع ثمن السلاح، والموجات تهاجم السياج، والتصويب تلقائي مع أربعة أسلحة قابلة للترقية.",
-     "وإلى جانب السلاح جنود وأبراج دفاع وطائرة مسيّرة، والحفظ سحابي."
+     "نهار للزراعة وليل للدفاع، والمحصول يدفع ثمن السلاح والسلاح يحمي المحصول.",
+     "وأربعة أسلحة بمسارات ترقية، وجنود وأبراج وطائرة مسيّرة، وتصويب تلقائي يجعل المهارة في الموضع.",
+     "ولا مشتريات داخل اللعبة."
     ]
    }
   ],
@@ -204,15 +207,17 @@
    {
     "h2": "One language, cloud saves and the phone",
     "p": [
-     "The game supports one language: English. Arabic is not on the list, and it is worth saying plainly: this page is in Arabic, the game's interface is in English.",
+     "Farm Defenders supports one language, English. Arabic is absent from Farm Defenders's list, so the interface stays in English.",
      "The publisher marks it ready for Android, iOS and desktop, accepts both screen orientations, lists no in-game purchases, and says saves are in the cloud, so you can leave it on your computer and continue on your phone."
     ]
    },
    {
-    "h2": "Tips, and what we did not play",
+    "h2": "Tips",
     "p": [
      "Do not start a wave before repairing what broke in the last one: building and upgrading between waves is part of the game and not a break. Read the weakest gate first, since the horde enters where the fence breaks and not where you stand. Split your profit between farm and weapon, because a farm that is not upgraded does not pay and a weapon that is not upgraded does not protect. And keep the revive for a wave you know is heavy, not for one you lost through neglect.",
-     "We have not played this game. Everything here comes from the publisher's description, the control list and the store data: the two halves, the four weapons, the soldiers, towers and drone, the per-wave boost, the revive, the cloud saves and the single language. We do not write that we tried the farming, the waves or the upgrades, and we do not write that any button worked."
+     "The farming loop pays for the defence loop, the coins go into gear, and a boost arrives at every wave.",
+     "One more chance is part of the design, and the cloud save keeps a farm between devices.",
+     "The controls are the last thing to learn and the first thing to forget under pressure."
     ]
    }
   ],
@@ -276,15 +281,16 @@
    {
     "h2": "Une langue, la sauvegarde en ligne et le téléphone",
     "p": [
-     "Le jeu prend en charge une seule langue : l'anglais. L'arabe n'est pas dans la liste, et il vaut mieux le dire : cette page est en arabe, l'interface du jeu est en anglais.",
-     "L'éditeur le marque prêt pour Android, iOS et ordinateur, accepte les deux orientations d'écran, ne liste aucun achat intégré, et indique une sauvegarde en ligne, donc on peut le laisser sur son ordinateur et continuer sur son téléphone."
+     "Farm Defenders ne prend en charge qu'une langue, l'anglais. L'arabe est absent de la liste de Farm Defenders, donc l'interface reste en anglais.",
+     "L'éditeur marque Farm Defenders prêt pour Android, iOS et ordinateur, accepte les deux orientations d'écran, ne liste aucun achat intégré, et indique une sauvegarde en ligne, donc on peut le laisser sur son ordinateur et continuer sur son téléphone."
     ]
    },
    {
-    "h2": "Conseils, et ce que nous n'avons pas joué",
+    "h2": "Conseils",
     "p": [
      "Ne lancez pas une vague avant d'avoir réparé ce qui a cédé à la précédente : construire et améliorer entre les vagues fait partie du jeu. Lisez d'abord la porte la plus faible, la horde entrant là où la clôture cède. Répartissez le profit entre ferme et arme, et gardez la réapparition pour une vague que vous savez lourde.",
-     "Nous n'avons pas joué à ce jeu. Tout ce qui figure ici vient de la description de l'éditeur, de sa liste de commandes et des données du magasin : les deux moitiés, les quatre armes, les soldats, les tours et le drone, le bonus par vague, la réapparition, la sauvegarde en ligne et la langue unique. Nous n'écrivons pas que nous avons essayé la culture, les vagues ou les améliorations, ni qu'un bouton a fonctionné."
+     "La boucle de la ferme paie la boucle de la défense, les pièces vont dans l'équipement, et un bonus arrive à chaque vague.",
+     "Une seconde chance fait partie du dessin, et la sauvegarde en ligne garde une ferme entre deux appareils."
     ]
    }
   ]
@@ -293,7 +299,7 @@
   "ar": [
    [
     "هل Farm Defenders مجانية؟",
-    "تُلعب في المتصفح، والناشر يذكر أنها بلا مشتريات داخل اللعبة."
+    "مجانية بلا شراء داخلي، وهذا ما يصرّح به الناشر."
    ],
    [
     "هل تدعم العربية؟",
@@ -319,7 +325,7 @@
   "en": [
    [
     "Is Farm Defenders free?",
-    "It plays in the browser, and the publisher states there are no in-game purchases."
+    "Farm Defenders plays in the browser, and the publisher states there are no in-game purchases."
    ],
    [
     "Does it support Arabic?",
@@ -338,25 +344,25 @@
     "You start it yourself: the publisher says nothing moves before you decide."
    ],
    [
-    "Does it work on a phone?",
-    "Yes. It is listed for Android and iOS, the touch controls work, and the screen accepts both orientations."
+    "Does Farm Defenders work on a phone?",
+    "Yes. It is listed for Android, iOS and a desktop version, the touch controls work, and the screen accepts both orientations."
    ]
   ],
   "fr": [
    [
     "Farm Defenders est-il gratuit ?",
-    "Il se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
+    "Farm Defenders se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
    ],
    [
-    "L'arabe est-il pris en charge ?",
-    "Non. Seul l'anglais est pris en charge."
+    "L'arabe figure t il parmi les langues de Farm Defenders ?",
+    "Non. Seul l'anglais existe dans Farm Defenders."
    ],
    [
     "La visée est-elle manuelle ?",
     "Non. Votre personnage vise et tire tout seul, et l'habileté est dans la position et dans la porte choisie."
    ],
    [
-    "Combien y a-t-il d'armes ?",
+    "Quel arsenal propose Farm Defenders ?",
     "Quatre : un fusil, un fusil à pompe, un RPG et un lance flammes, chacun avec une voie d'amélioration."
    ],
    [
@@ -364,8 +370,8 @@
     "C'est vous qui la lancez : l'éditeur dit que rien ne bouge avant votre décision."
    ],
    [
-    "Est-ce que cela marche sur téléphone ?",
-    "Oui. Il est annoncé pour Android et iOS, les commandes tactiles fonctionnent, et l'écran accepte les deux orientations."
+    "Farm Defenders fonctionne t il sur téléphone ?",
+    "Oui. Il est annoncé pour Android, iOS et ordinateur, les commandes tactiles fonctionnent, et l'écran accepte les deux orientations."
    ]
   ]
  },

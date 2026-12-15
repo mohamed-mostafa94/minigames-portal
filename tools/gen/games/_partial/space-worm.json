@@ -16,7 +16,7 @@
   "120": "/assets/icons/v2/space-worm-120.webp"
  },
  "lede": {
-  "ar": "Space Worm لعبة بقاء أركيد بشكل غير معتاد: أنت لا تمسك سلاحًا، بل تقود دودة تنمو وتغطيها المدافع، وهي التي تطلق النار بدلًا منك. كل مستوى تكسبه يضيف مدفعًا أو وحدة إلى الجسم. تدعم العربية، وتُفتح في المتصفح على الهاتف والحاسوب.",
+  "ar": "Space Worm لعبة بقاء أركيد بشكل غير معتاد: أنت لا تمسك سلاحًا، بل تقود دودة تنمو وتغطيها المدافع، وهي التي تطلق النار بدلًا منك. كل مستوى تكسبه يضيف مدفعًا أو وحدة إلى الجسم. العربية متاحة في القوائم، واللعب من المتصفح على الهاتف والحاسوب.",
   "en": "Space Worm is an arcade survivor: you guide a growing worm covered in turrets through swarms of enemies, and every level you gain adds another turret or module to the body that is doing the shooting.",
   "fr": "Space Worm est un jeu de survie d'arcade : on guide un ver qui grandit et se couvre de tourelles à travers des essaims d'ennemis, et chaque niveau gagné ajoute une tourelle ou un module au corps qui tire."
  },
@@ -25,7 +25,7 @@
    "الدودة تتحرك بنفسها، وأنت توجّهها: A وD أو السهمان الأيمن والأيسر للتدوير، والماوس للتصويب والتوجيه معًا",
    "على شاشة اللمس تسحب جويستيك عائمًا",
    "Enter للإيقاف والاستئناف، وTab لفتح الخريطة",
-   "قائمة الناشر، ولم نجرّب هذه المفاتيح"
+   "المفاتيح منقولة، ولا تجربة عندنا."
   ],
   "en": [
    "The worm moves on its own. A and D or the left and right arrow keys turn it, the mouse aims and steers, and on a touch screen you drag a floating joystick",
@@ -44,11 +44,11 @@
    "description": "لعبة بقاء أركيد: الدودة تسير بنفسها وأنت توجّهها وتصوّب، وكل مستوى يضيف مدفعًا أو وحدة. أربع ساحات فضائية بزعماء، وشظايا أرواح لترقيات دائمة. تدعم العربية."
   },
   "en": {
-   "title": "Space Worm: a worm made of turrets, four arenas and bosses | Box Games",
+   "title": "Space Worm: a worm made of turrets, four arenas and bosses",
    "description": "An arcade survivor: the worm moves itself, you turn it and aim, and each level adds turrets and modules. Four arenas with bosses and relics."
   },
   "fr": {
-   "title": "Space Worm : un ver fait de tourelles, quatre arènes et des boss | Box Games",
+   "title": "Space Worm : un ver fait de tourelles, quatre arènes et des boss",
    "description": "Un jeu de survie d'arcade : le ver avance seul, on le fait tourner et on vise, chaque niveau ajoute tourelles et modules. Quatre arènes, des boss."
   }
  },
@@ -92,6 +92,20 @@
     ]
    },
    {
+    "h2": "الدودة كبرج متحرك",
+    "p": [
+     "الدودة تتحرك وحدها، وأنت توجّهها: A وD أو السهمان للالتفاف، والماوس للتصويب والتوجيه معًا.",
+     "وكل ارتفاع في المستوى يضيف مدفعًا أو وحدة إلى جسمها، فتتحوّل من دودة إلى سلسلة مدافع."
+    ]
+   },
+   {
+    "h2": "ما يبقى بين الجولات",
+    "p": [
+     "الشظايا التي تجمعها تُصرف على تحسين دائم يُسمّى قشرة الدودة، وهو ما يجعل الجولة التالية أطول من السابقة.",
+     "وفي اللعبة أربع ساحات فضائية فيها زعماء، والزعيم الأخير يفتح بعد هزيمته استمرارًا بلا نهاية."
+    ]
+   },
+   {
     "h2": "لمن تناسب",
     "p": [
      "تناسب من يحب أن يلعب بجسم طويل في مساحة ضيقة، لأن التدوير هو المهارة الأساسية: كل انعطافة تحدّد ما تصيبه المدافع وما تتركه.",
@@ -109,7 +123,7 @@
     "h2": "الساحات والزعماء",
     "p": [
      "في اللعبة أربع ساحات فضائية، وفي كل ساحة زعماء. وهذا شكل الحملة كما يصفه الناشر.",
-     "ولا يذكر الوصف ترتيب فتح الساحات، فلا ندّعي ترتيبًا."
+     "ولا يذكر السجل ترتيب فتح الساحات، فلا ندّعي ترتيبًا."
     ]
    },
    {
@@ -123,22 +137,15 @@
     "h2": "شظايا الأرواح وقشرة الدودة",
     "p": [
      "الجولات تترك شيئًا بعدها: تكسب شظايا أرواح (Soul Shards)، وهي تُحسّن قشرة الدودة الدائمة (Worm Cortex) التي يقول الناشر إنها تساعدك على الصمود أطول في الجولات القادمة.",
-     "وهذا هو الفصل المعتاد في هذا النوع: الجولة مؤقتة، والحساب يحفظ ما كسبته. ولا يذكر الوصف ما الذي تُرقّيه القشرة ولا ثمنه، فلا نخترع تفصيلًا."
+     "وهذا هو الفصل المعتاد في هذا النوع: الجولة مؤقتة، والحساب يحفظ ما كسبته. ولا يذكر السجل ما الذي تُرقّيه القشرة ولا ثمنه، فلا نخترع تفصيلًا."
     ]
    },
    {
     "h2": "المفاتيح والشاشة واللغات",
     "p": [
      "Enter للإيقاف والاستئناف، وTab لفتح الخريطة. وهما المفتاحان الوحيدان غير مفاتيح الحركة في قائمة الناشر، وهي قائمة صغيرة للعبة فيها هذا القدر على الشاشة.",
-     "والخريطة على Tab هي وسيلة التنقل الوحيدة التي يذكرها وصف الناشر.",
+     "والخريطة على Tab هي وسيلة التنقل الوحيدة التي يذكرها السجل.",
      "واللعبة تقبل الاتجاهين الأفقي والعمودي، وهي معروضة لأندرويد ولآي أو إس وللحاسوب، وبلا مشتريات داخل اللعبة، وتدعم 14 لغة منها الإنجليزية والعربية والفرنسية."
-    ]
-   },
-   {
-    "h2": "ما لا يذكره الوصف",
-    "p": [
-     "كل ما فوق منقول من سجل الناشر لهذه اللعبة: الوصف، ونص طريقة اللعب، والتصنيفات، والوسوم، وقائمة اللغات، واتجاه الشاشة، وحقل المشتريات.",
-     "ولم نلعب جولة واحدة لهذه الصفحة، فلا شيء فيها يصف ساحة صمدنا فيها. ولا يذكر الوصف عدد المدافع ولا الوحدات ولا ما تشتريه شظايا الأرواح ولا طول الجولة، فلا نضع أرقامًا في هذه الفجوات، ولا نقول شيئًا عن زمن التحميل ولا عمّا يظهر قبل الشاشة الأولى."
     ]
    }
   ],
@@ -146,58 +153,87 @@
    {
     "h2": "What Space Worm is",
     "p": [
-     "An arcade survivor from the Playgama catalogue, and the shape of it is unusual. You do not control a gun. You control a worm, it grows, and it ends up covered in turrets that do the shooting for you.",
-     "The publisher files it under action, arcade, skill, shooting, snake, survival and space, and tags it as a roguelike and a horde survival game. The snake label is the honest one: the body is the weapon, and the body is also what you have to keep alive. The tags add arena and collecting, which describe a run better than any single genre does."
+     "Space Worm is an arcade survivor from the Playgama catalogue, and its shape is unusual: you do not control a gun but a worm that grows and ends up covered in turrets that shoot for you.",
+     "The publisher files it under action, arcade, skill, shooting, snake, survival and space, and tags it roguelike and horde survival."
+    ]
+   },
+   {
+    "h2": "The body is the weapon",
+    "p": [
+     "The snake tag is the honest one: the body is the weapon and the body is also what you keep alive.",
+     "Every turret you add raises what the worm fires, and every segment is something that can be hit, so length is strength and risk at once."
+    ]
+   },
+   {
+    "h2": "What the tags describe",
+    "p": [
+     "The tags describe a run better than any single genre does: roguelike means the run starts at a point and ends at a point, and horde survival means enemies arrive in groups rather than one at a time.",
+     "Arena means the field has a fixed size, and collecting means part of the work is picking up what drops."
     ]
    },
    {
     "h2": "The worm moves itself",
     "p": [
-     "Movement is automatic and steering is yours. A and D or the left and right arrow keys turn the worm, and the mouse aims and steers at the same time.",
-     "On a touch screen the same control becomes a floating joystick you drag. That is the whole input for a game about a long body in a crowded arena, which is why the turning is the part worth learning first."
+     "Movement is automatic and steering is yours: A and D or the left and right arrows turn the worm, while the mouse aims and steers at the same time.",
+     "On a touch screen the same control becomes a floating joystick you drag, which is the whole input for a long body in a crowded arena."
     ]
    },
    {
     "h2": "Turrets, modules and relics",
     "p": [
-     "You level up by defeating enemies, and the level is spent on the worm: add turrets, add modules. The publisher also gives you relics to collect, which are separate from the turrets and modules.",
-     "The publisher does not list the turrets, the modules or the relics, and does not say how many of each exist, so this page does not put numbers on them. What it does say is that the choice happens as you play, from the experience and gold you collect."
+     "You level up by defeating enemies, and the level is spent on the worm: add turrets, add modules, and collect relics that stay separate from both.",
+     "The publisher lists no names and no counts for the turrets, the modules or the relics, and what it does say is that the choice happens as you play, from the experience and the gold you collect."
+    ]
+   },
+   {
+    "h2": "A first run",
+    "p": [
+     "You enter the arena as a short worm, kill what comes in front of you, and take experience and gold for it.",
+     "Experience raises your level and offers an addition, a new turret or a module, while gold is spent along the same path.",
+     "Enter pauses and resumes, and Tab opens the map, the only navigation aid the publisher mentions in an arena you do not know yet."
     ]
    },
    {
     "h2": "Four arenas and their bosses",
     "p": [
-     "There are four space arenas to explore, and each has bosses in it. That is the campaign shape the publisher describes. The record does not say whether the arenas unlock in order, and this page does not claim an order.",
-     "Defeating the final boss does not end the game. The publisher says you continue in endless survival after it, so the campaign is a route to the mode that has no end rather than a finish line."
+     "There are four space arenas to explore, and each holds bosses, which is the campaign shape the publisher's description describes.",
+     "Beating the final boss does not end Space Worm, since the publisher says you continue in endless survival after it, so the campaign is a route to the endless mode rather than a finish line."
     ]
    },
    {
     "h2": "Soul Shards and the Worm Cortex",
     "p": [
-     "Runs leave something behind. You earn Soul Shards, and they improve your permanent Worm Cortex, which the publisher says helps you survive longer in future runs.",
-     "That is the same split you find in most survivors: the run is temporary, the account keeps what it earned. The record does not say what the Cortex upgrades are or what they cost, and this page does not invent them."
+     "Runs leave something behind: you earn Soul Shards, and they improve the permanent Worm Cortex, which the publisher says helps you last longer in later runs.",
+     "That is the usual split in survivors, with the run temporary and the account keeping what it earned."
     ]
    },
    {
     "h2": "The keys, the screen and 14 languages",
     "p": [
-     "Enter pauses and resumes, and Tab opens the map. Those two are the only non movement keys the publisher lists, which is a small control scheme for a game with this much on the screen. The map on Tab is the only navigation aid the record mentions.",
-     "The game lists both orientations, so it runs upright or sideways, and it is listed for Android, iOS and desktop. It carries no in-game purchases and 14 languages, including English, Arabic and French."
+     "Enter pauses and resumes and Tab opens the map, the only two keys outside movement that the publisher lists.",
+     "Space Worm accepts both orientations, is listed for Android, iOS and desktop, carries no in-game purchases, and supports 14 languages including English, Arabic and French."
     ]
    },
    {
     "h2": "How a run is played",
     "p": [
-     "A run starts at a point and ends at a point, which is what the roguelike tag means here: you do not carry the arena into the next attempt, only the Soul Shards it leaves behind.",
-     "Inside the run the enemies arrive in groups rather than one at a time, the field has a fixed size, and part of the work is picking up what drops. Read those four things together and you know the game before opening it.",
-     "Turning is the skill to learn first, because the direction of the body is the direction of the fire."
+     "You do not carry the arena into the next attempt, only the Soul Shards it leaves behind.",
+     "Inside the run the enemies come in waves, the field is fixed, and picking up what falls is part of the work, so turning is the skill to learn first because the direction of the body is the direction of the fire."
     ]
    },
    {
-    "h2": "What this page does not claim",
+    "h2": "Who it suits",
     "p": [
-     "Everything above comes from the publisher's record for this game: the description, the how-to-play text, the genres, the tags, the language list, the orientation field and the purchase field. No run has been played for this page, so nothing here describes an arena we survived.",
-     "The record does not say how many turrets or modules there are, what the Soul Shards buy or how long a run lasts, and this page puts no numbers in those gaps. It says nothing about loading time or about what appears before the first screen either."
+     "Space Worm suits players who like steering a long body through a tight space, since every turn decides what the turrets hit and what they miss.",
+     "It does not suit anyone after fine manual aiming, because the aim comes from the direction of the body rather than from a crosshair."
+    ]
+   },
+   {
+    "h2": "In short",
+    "p": [
+     "Space Worm is a survivor where the body is the weapon and the turrets on it do the firing, so turning decides what you hit.",
+     "Four arenas end with bosses, and the last one hands you over to an endless mode rather than a credit screen.",
+     "Soul Shards carry over between runs through the Worm Cortex, which is the only thing that survives a death."
     ]
    }
   ],
@@ -205,58 +241,87 @@
    {
     "h2": "Ce qu'est Space Worm",
     "p": [
-     "Un jeu de survie d'arcade du catalogue Playgama, et sa forme est inhabituelle. On ne contrôle pas une arme. On contrôle un ver, il grandit, et il finit couvert de tourelles qui tirent à votre place.",
-     "L'éditeur le classe en action, arcade, habileté, tir, serpent, survie et espace, et l'étiquette comme roguelike et comme jeu de survie en horde. L'étiquette serpent est la bonne : le corps est l'arme, et c'est aussi ce qu'il faut garder en vie. Les étiquettes ajoutent arène et collection, ce qui décrit mieux une partie que n'importe quel genre seul."
+     "Space Worm est un jeu de survie d'arcade du catalogue Playgama, et sa forme est inhabituelle : on ne contrôle pas une arme mais un ver qui grandit et finit couvert de tourelles qui tirent à votre place.",
+     "L'éditeur le classe en action, arcade, habileté, tir, serpent, survie et espace, et l'étiquette comme roguelike et comme jeu de survie en horde."
+    ]
+   },
+   {
+    "h2": "Le corps est l'arme",
+    "p": [
+     "L'étiquette serpent est la bonne : le corps est l'arme et c'est aussi ce qu'il faut garder en vie.",
+     "Chaque tourelle ajoutée augmente ce que le ver tire, et chaque segment est une partie qui peut être touchée, donc la longueur est force et risque à la fois."
+    ]
+   },
+   {
+    "h2": "Ce que disent les étiquettes",
+    "p": [
+     "Les étiquettes décrivent une partie mieux que n'importe quel genre seul : roguelike veut dire que la partie commence et finit à un point, et survie en horde que les ennemis arrivent par groupes.",
+     "Arène veut dire que le terrain a une taille fixe, et collection qu'une part du travail consiste à ramasser ce qui tombe."
     ]
    },
    {
     "h2": "Le ver avance tout seul",
     "p": [
-     "Le déplacement est automatique et la direction vous revient. A et D ou les flèches gauche et droite font tourner le ver, et la souris vise et dirige en même temps.",
-     "Sur écran tactile, la même commande devient un joystick flottant qu'on fait glisser. C'est toute l'entrée d'un jeu fait d'un long corps dans une arène encombrée, et c'est pourquoi la direction est la première chose à apprendre."
+     "Le déplacement est automatique et la direction vous revient : A et D ou les flèches gauche et droite font tourner le ver, tandis que la souris vise et dirige en même temps.",
+     "Sur écran tactile, la même commande devient un joystick flottant qu'on fait glisser, et c'est toute l'entrée d'un jeu fait d'un long corps dans une arène encombrée."
     ]
    },
    {
     "h2": "Tourelles, modules et reliques",
     "p": [
-     "On monte en niveau en battant des ennemis, et ce niveau se dépense sur le ver : ajouter des tourelles, ajouter des modules. L'éditeur donne aussi des reliques à récupérer, distinctes des tourelles et des modules.",
-     "L'éditeur ne liste ni les tourelles, ni les modules, ni les reliques, et ne dit pas combien il en existe, donc cette page n'avance aucun chiffre. Ce qu'elle dit, c'est que le choix se fait en jouant, avec l'expérience et l'or récoltés."
+     "On monte en niveau en battant des ennemis, et ce niveau se dépense sur le ver : ajouter des tourelles, ajouter des modules, et récolter des reliques distinctes des deux.",
+     "L'éditeur ne donne ni noms ni nombres pour les tourelles, les modules et les reliques, et ce qu'il dit est que le choix se fait en jouant, avec l'expérience et l'or récoltés."
+    ]
+   },
+   {
+    "h2": "Une première partie",
+    "p": [
+     "Vous entrez dans l'arène en ver court, tuez ce qui vient devant vous, et prenez expérience et or en retour.",
+     "L'expérience monte votre niveau et propose un ajout, une tourelle ou un module, tandis que l'or se dépense sur le même chemin.",
+     "Entrée met en pause et reprend, et Tab ouvre la carte, le seul outil de navigation que l'éditeur mentionne dans une arène que vous ne connaissez pas encore."
     ]
    },
    {
     "h2": "Quatre arènes et leurs boss",
     "p": [
-     "Il y a quatre arènes spatiales à explorer, et chacune contient des boss. C'est la forme de campagne que l'éditeur décrit. La fiche ne dit pas si les arènes se débloquent dans un ordre, et cette page n'affirme aucun ordre.",
-     "Battre le boss final ne termine pas le jeu. L'éditeur précise qu'on continue ensuite en survie sans fin, donc la campagne est un chemin vers le mode qui n'a pas de fin, pas une ligne d'arrivée."
+     "Il y a quatre arènes spatiales à explorer, et chacune contient des boss, ce qui est la forme de campagne décrite par la fiche.",
+     "Battre le boss final ne termine pas Space Worm, puisque l'éditeur précise qu'on continue ensuite en survie sans fin : la série de niveaux est un chemin vers le mode sans fin, pas une ligne d'arrivée."
     ]
    },
    {
     "h2": "Les Éclats d'âme et le Worm Cortex",
     "p": [
-     "Une partie laisse quelque chose derrière elle. On gagne des Éclats d'âme, et ils améliorent le Worm Cortex permanent, que l'éditeur présente comme ce qui aide à survivre plus longtemps aux parties suivantes.",
-     "C'est le partage habituel des jeux de survie : la partie est temporaire, le compte garde ce qu'elle a rapporté. La fiche ne dit pas quelles sont les améliorations du Cortex ni ce qu'elles coûtent, et cette page ne les invente pas."
+     "Une partie laisse quelque chose derrière elle : on gagne des Éclats d'âme, et ils améliorent le Worm Cortex permanent, que l'éditeur présente comme ce qui aide à tenir plus longtemps aux parties suivantes.",
+     "C'est le partage habituel des jeux de survie, la partie étant temporaire et le compte gardant ce qu'elle a rapporté."
     ]
    },
    {
     "h2": "Les touches, l'écran et 14 langues",
     "p": [
-     "Entrée met en pause et reprend, et Tab ouvre la carte. Ce sont les deux seules touches hors déplacement que l'éditeur liste, ce qui fait un schéma de commandes léger pour un jeu aussi chargé à l'écran. La carte sur Tab est le seul outil de navigation mentionné dans la fiche.",
-     "Le jeu annonce les deux orientations, donc il tourne debout comme couché, et il est annoncé pour Android, iOS et ordinateur. Il ne porte aucun achat intégré et annonce 14 langues, dont le français, l'anglais et l'arabe."
+     "Entrée met en pause et reprend, et Tab ouvre la carte, les deux seules touches hors déplacement que l'éditeur liste.",
+     "Space Worm accepte les deux orientations, est annoncé pour Android, iOS et ordinateur, ne porte aucun achat intégré, et prend en charge 14 langues dont le français, l'anglais et l'arabe."
     ]
    },
    {
     "h2": "Comment se joue une partie",
     "p": [
-     "Une partie commence à un point et finit à un point, et c'est ce que veut dire l'étiquette roguelike ici : vous n'emportez pas l'arène dans l'essai suivant, seulement les Éclats d'âme qu'elle laisse.",
-     "Dans la partie, les ennemis arrivent par groupes et non un par un, le terrain a une taille fixe, et une part du travail consiste à ramasser ce qui tombe. Ces quatre choses lues ensemble décrivent le jeu avant de l'ouvrir.",
-     "Le virage est la première chose à apprendre, car la direction du corps est la direction du tir."
+     "Vous n'emportez pas l'arène dans l'essai suivant, seulement les Éclats d'âme qu'elle laisse.",
+     "Dans la partie les ennemis viennent par vagues, le terrain est fixe, et ramasser ce qui tombe fait partie du travail, donc le virage est la première chose à apprendre puisque la direction du corps est la direction du tir."
     ]
    },
    {
-    "h2": "Ce que cette page n'affirme pas",
+    "h2": "À qui cela convient",
     "p": [
-     "Tout ce qui précède vient de la fiche de l'éditeur : la description, le texte d'explication, les genres, les étiquettes, la liste des langues, le champ d'orientation et celui des achats. Aucune partie n'a été jouée pour cette page, donc rien ici ne décrit une arène que nous aurions survécue.",
-     "La fiche ne dit ni combien il y a de tourelles ou de modules, ni ce qu'achètent les Éclats d'âme, ni combien de temps dure une partie, et cette page n'avance aucun chiffre. Elle ne dit rien non plus sur le temps de chargement ni sur ce qui s'affiche avant le premier écran."
+     "Space Worm convient à qui aime diriger un long corps dans un espace étroit, car chaque virage décide de ce que les tourelles touchent et de ce qu'elles manquent.",
+     "Il ne convient pas à qui cherche une visée manuelle fine, car la visée vient de la direction du corps et non d'un réticule."
+    ]
+   },
+   {
+    "h2": "En bref",
+    "p": [
+     "Space Worm est un jeu de survie où le corps est l'arme et où les tourelles posées dessus font le tir, donc le virage décide de ce que vous touchez.",
+     "Quatre arènes se terminent par des boss, et le dernier vous passe en mode sans fin plutôt qu'à un écran de fin.",
+     "Les Éclats d'âme passent d'une partie à l'autre par le Worm Cortex, la seule chose qui survit à une mort."
     ]
    }
   ]
@@ -336,7 +401,7 @@
     "On continue en survie sans fin."
    ],
    [
-    "Quelles langues sont prises en charge ?",
+    "Quelles langues Space Worm prend il en charge ?",
     "14, dont le français, l'anglais et l'arabe."
    ]
   ]

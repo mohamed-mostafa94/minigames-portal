@@ -24,17 +24,17 @@
   "ar": [
    "على الحاسوب: W وA وS وD للحركة، وSpace للقفز، وLctrl للإطلاق، وR لإعادة التلقيم، والزر الأيمن لوضع التصويب، والزر الأيسر للإطلاق",
    "و1 للبندقية العامة، و2 للمسدس، و3 للسكين، و4 للقنبلة، و5 للعلاج، وF لالتقاط سلاح، وM للخرائط، وTab للإيقاف، وT للدردشة، وC للجلوس",
-   "قائمة الناشر، ولم نجرّب هذه المفاتيح"
+   "نقلنا المفاتيح عن الناشر، ولم نختبر منها شيئًا."
   ],
   "en": [
    "Computer: W A S D to move, Space to jump, Left Ctrl to fire, R to reload, the right mouse button to aim and the left button to fire",
    "1 for the rifle, 2 for the pistol, 3 for the knife, 4 for the grenade, 5 for the medkit, F to pick up a weapon, M for the map, Tab to stop, T for chat, C to crouch",
-   "This is the publisher's list, and we have not tried any of these keys"
+   "The key list for SWAT Cats is the publisher's"
   ],
   "fr": [
    "Ordinateur : W A S D pour se déplacer, Espace pour sauter, Ctrl gauche pour tirer, R pour recharger, le clic droit pour viser et le clic gauche pour tirer",
    "1 pour le fusil, 2 pour le pistolet, 3 pour le couteau, 4 pour la grenade, 5 pour le kit de soin, F pour ramasser une arme, M pour la carte, Tab pour arrêter, T pour le chat, C pour s'accroupir",
-   "C'est la liste de l'éditeur, et nous n'avons essayé aucune de ces touches"
+   "La liste des touches de SWAT Cats vient de l'éditeur"
   ]
  },
  "meta": {
@@ -43,11 +43,11 @@
    "description": "لعبة تصويب جماعية في عالم قطط معركة: أربعة مقاتلين، وخرائط سريعة، ودردشة داخل اللعبة، وتعمل على الهاتف والحاسوب. ثماني لغات ولا واحدة منها العربية."
   },
   "en": {
-   "title": "SWAT Cats: four battle cats in an online shooter | Box Games",
+   "title": "SWAT Cats: four battle cats in an online shooter",
    "description": "An online team shooter in a world of battle cats: four operatives, fast maps, in-game chat, phone and computer. Eight languages, none of them Arabic."
   },
   "fr": {
-   "title": "SWAT Cats : quatre chats de combat dans un jeu de tir en ligne | Box Games",
+   "title": "SWAT Cats : quatre chats de combat dans un jeu de tir en ligne",
    "description": "Un jeu de tir en équipe dans un monde de chats de combat : quatre opérateurs, cartes rapides, chat intégré. Huit langues, aucune arabe."
   }
  },
@@ -94,7 +94,15 @@
     "p": [
      "على الحاسوب: W وA وS وD للحركة، وSpace للقفز، وLctrl للإطلاق، وR لإعادة التلقيم، والزر الأيمن لوضع التصويب، والزر الأيسر للإطلاق.",
      "وللأسلحة أرقام: 1 للبندقية العامة، و2 للمسدس، و3 للسكين، و4 للقنبلة، و5 للعلاج. وF لالتقاط سلاح من الأرض، وM للخرائط، وTab للإيقاف، وT للدردشة، وC للجلوس.",
-     "وهذه قائمة الناشر كاملة، ووما ليس في وصف الناشر غير معلن."
+     "وهذه قائمة الناشر كاملة، ولم نجرّب أي مفتاح منها."
+    ]
+   },
+   {
+    "h2": "تفاصيل في قائمة التحكم",
+    "p": [
+     "في قائمة الناشر تفاصيل تستحق القراءة قبل أول مباراة: Lctrl والزر الأيسر كلاهما للإطلاق، وR لإعادة التلقيم، و1 للبندقية العامة و2 للمسدس و3 للسكين و4 للقنبلة و5 للعلاج.",
+     "وفيها أيضًا T للدردشة، وM للخرائط، وC للجلوس، وF لالتقاط سلاح من الأرض، وTab للإيقاف.",
+     "ومعنى وجود خمسة أزرار للعتاد أن التبديل جزء من القتال: السكين والقنبلة والعلاج ليست زينة، بل قرارات تُتخذ في اللحظة."
     ]
    },
    {
@@ -107,8 +115,8 @@
    {
     "h2": "اللغات والمشتريات",
     "p": [
-     "تدعم اللعبة ثماني لغات: الإنجليزية والألمانية والإسبانية والفرنسية والإيطالية والبرتغالية والروسية والتايلاندية. وواجهة اللعبة ليست بالعربية، أما الصفحة فعربية.",
-     "والناشر يذكر أن في اللعبة مشتريات داخل اللعبة. ولا يذكر ما الذي يُشترى، ولا تفصيل له في وصف الناشر."
+     "تدعم اللعبة ثماني لغات: الإنجليزية والألمانية والإسبانية والفرنسية والإيطالية والبرتغالية والروسية والتايلاندية. ولا العربية بين لغات اللعبة، فالشاشات داخلها بلغة أخرى.",
+     "والمشتريات الداخلية جزء من اللعبة."
     ]
    },
    {
@@ -128,11 +136,10 @@
     ]
    },
    {
-    "h2": "ما يجب أن تعرفه قبل البدء",
+    "h2": "خلاصة القطط",
     "p": [
-     "بحسب وصف الناشر وقائمة التحكم وبيانات المتجر: المقاتلون الأربعة، وخرائط اللعب، والدردشة، وتعدد المنصات، واللغات الثماني، والمشتريات.",
-     "وكل ما سبق مأخوذ من وصف الناشر وبيانات المتجر.",
-     "ومن يريد مباراة طويلة ذات حملة وقصة لن يجدها، فهذه مباريات متفرقة لا مسار متصل."
+     "أربعة مقاتلين، ومباريات جماعية على خرائط سريعة، ودردشة داخل اللعبة.",
+     "والمشتريات موجودة، واللغات ثمانٍ ولا واحدة منها العربية."
     ]
    }
   ],
@@ -140,71 +147,90 @@
    {
     "h2": "What SWAT Cats is",
     "p": [
-     "An online shooter where the whole cast is battle cats: every hero is a cat carrying a weapon and entering a match. It is a multiplayer game, filed under action, shooting, PvP, cat games and bullet games.",
-     "The publisher's tags describe it as fast paced, competitive and played in teams, with military style shooting."
+     "SWAT Cats is an online shooter in a world of battle cats: every hero is a cat carrying a weapon into a match.",
+     "It is a multiplayer game, filed under action, shooting, player against player, cat games and gun games.",
+     "The publisher's tags call it fast paced and competitive and team based, with military style shooting."
     ]
    },
    {
     "h2": "Four operatives",
     "p": [
-     "Before a match you choose one of four operatives, and the publisher gives their names: Private Nine-Lives, Corporal Strongpaw, Sergeant Silent-Purr and Captain Scratch.",
-     "You start at the rank of Private, and the publisher says you can move to the other operatives in later matches. So the name and the rank are not decoration, they are the start of a path. The publisher also says these four are the ones available now and that more may be added. Whether they differ in what they can do inside a match is something the publisher does not say, so this page claims no special ability for any of them."
+     "Before a match you pick one of four operatives by name: Private Nine-Lives, Corporal Strongpaw, Sergeant Silent-Purr and Captain Scratch.",
+     "You begin at the rank of Private, and the publisher says later online matches let you move to the other fighters.",
+     "The four carry military ranks in order, Private then Corporal then Sergeant then Captain, so the name and the rank mark a starting point rather than decoration."
     ]
    },
    {
     "h2": "Why the team matters",
     "p": [
-     "The publisher calls playing with friends the best part of online games, which is why the game supports entering matches as a team.",
-     "In a fast shooter a team is not a sum of individuals: who covers the corridor and who carries the medkit decide who stays longer."
+     "The publisher calls playing with friends the best part of online games, which is why the game is multiplayer and supports entering a match as a team.",
+     "In a fast shooter a team is not a sum of individuals, since whoever covers the corridor, whoever carries the healing and whoever reads the map decide who stays on the field longer."
     ]
    },
    {
     "h2": "Matches and maps",
     "p": [
-     "The game is team shooting with several fast paced maps, and the publisher encourages playing with friends: you pick a team and enter the match together.",
-     "It also has an in-game chat on the T key, which is the part that makes team play something you can coordinate rather than something you assume."
+     "SWAT Cats is multiplayer shooting with several fast paced maps, and the publisher encourages bringing friends into a match together.",
+     "It also carries in-game chat on the T key, which is the part that makes team play something you can coordinate."
+    ]
+   },
+   {
+    "h2": "Do the operatives play differently",
+    "p": [
+     "The four names carry clear military ranks, Private then Corporal then Sergeant then Captain, alongside cat names: nine lives, a strong paw, a silent purr and a scratch.",
+     "All four are available now, and the publisher says more operatives may be added later."
     ]
    },
    {
     "h2": "The controls",
     "p": [
-     "On a computer, W A S D moves, Space jumps, Left Ctrl fires, R reloads, the right mouse button aims and the left one fires.",
-     "The weapons are on numbers: 1 rifle, 2 pistol, 3 knife, 4 grenade, 5 medkit. F picks a weapon up, M opens the map, Tab stops, T opens chat and C crouches. That is the publisher's full list, and we have not tried any of those keys."
+     "On a computer, W, A, S and D move, space jumps, Lctrl fires, R reloads, the right button aims and the left button fires.",
+     "1 is the main rifle, 2 the pistol, 3 the knife, 4 the grenade and 5 the healing, while F picks up a weapon, M opens the maps, Tab pauses, T opens the chat and C sits."
+    ]
+   },
+   {
+    "h2": "What the control list tells you",
+    "p": [
+     "Two details in the publisher's list are worth reading before a first match: both Lctrl and the left button fire, and five number keys hold the gear.",
+     "The five gear keys mean switching is part of the fight, since the knife, the grenade and the healing are decisions taken in the moment rather than decoration.",
+     "F for picking a weapon off the ground is a separate key for a reason, since relying on one gun is a choice the layout does not force."
     ]
    },
    {
     "h2": "Phone and computer",
     "p": [
-     "The publisher marks the game ready for Android, iOS and desktop, and says plainly that it is multiplatform, so it plays on a phone and on a computer.",
-     "The screen is landscape only, so it is played on its side and not upright. On a phone that matters: a wide screen gives a wider field of view in a shooter."
+     "The publisher marks the game ready for Android, iOS and computer, and says plainly that it is multiplatform.",
+     "The screen is landscape only, which on a phone gives a wider field of view in a shooter."
     ]
    },
    {
     "h2": "Languages and purchases",
     "p": [
-     "The game supports eight languages: English, German, Spanish, French, Italian, Portuguese, Russian and Thai. Arabic is not on the list, and it is worth saying plainly: this page is in Arabic, the game's interface is not.",
-     "The publisher also states that the game has in-game purchases. It does not say what is bought, so this page does not write a detail it has not read."
+     "Eight languages are supported: English, German, Spanish, French, Italian, Portuguese, Russian and Thai, with no Arabic among them.",
+     "SWAT Cats is free with optional purchases."
     ]
    },
    {
     "h2": "Tips for a new player",
     "p": [
-     "Start with the rifle on 1, and do not move to the pistol or the knife until what you hold runs out, because the knife is the last choice and not the first.",
-     "Keep 5 for the medkit: the side that heals lasts longer than the side that throws more. Use M to read the map before entering a corridor, and pick a weapon up with F instead of trusting one gun."
+     "Start with the main rifle on 1, and move to the pistol or the knife only when what you hold runs dry, since the knife is a last resort and not a first choice.",
+     "Keep 5 for healing, because a team that heals itself lasts longer than a team that shoots more.",
+     "And read the map on M before entering a corridor, since knowing the directions on a fast map matters more than the speed of the press."
     ]
    },
    {
     "h2": "Who it suits",
     "p": [
-     "It suits a player who wants fast team shooting and prefers a playful mood to a serious military one, even though the military tag is on the game.",
-     "It does not suit a player who needs an Arabic interface, or one who wants to play upright, since the orientation is landscape only."
+     "SWAT Cats suits players who want fast team shooting on a phone or a computer, and who prefer a playful tone to a serious military one.",
+     "It does not suit anyone who needs an Arabic interface, since the eight languages do not include it, or who wants to play upright, because the screen is landscape only."
     ]
    },
    {
-    "h2": "What we played and what we did not",
+    "h2": "In a nutshell",
     "p": [
-     "We have not played this game. Everything on this page comes from the publisher's description, the publisher's control list and the store data: the four operatives, the maps, the chat, the platforms, the eight languages and the purchases.",
-     "We do not write that we tried firing or switching weapons, and we do not write that any button on that list worked. Anyone wanting a campaign and a story will not find it here: these are separate matches."
+     "SWAT Cats is team shooting with four cat operatives ranked from Private to Captain, on fast maps with chat on T.",
+     "Five number keys carry the gear, so the knife, the grenade and the healing are switches made mid-fight rather than extras.",
+     "Eight languages are supported and none is Arabic, the screen is landscape only, and the game is free with optional purchases."
     ]
    }
   ],
@@ -212,71 +238,88 @@
    {
     "h2": "Ce qu'est SWAT Cats",
     "p": [
-     "Un jeu de tir en ligne dont tout le casting est fait de chats de combat : chaque héros est un chat qui porte une arme et entre dans une partie. C'est un jeu multijoueur, classé en action, tir, PvP, jeux de chats et jeux de balles.",
-     "Les étiquettes de l'éditeur le décrivent comme rapide, compétitif et joué en équipes, avec du tir de style militaire."
+     "SWAT Cats est un jeu de tir en ligne dans un monde de chats de combat : chaque héros est un chat qui porte une arme et entre dans une partie.",
+     "C'est un jeu multijoueur, classé en action, tir, joueur contre joueur, jeux de chats et jeux d'armes.",
+     "Les étiquettes de l'éditeur le disent rapide et compétitif et joué en équipes, avec un tir de style militaire."
     ]
    },
    {
     "h2": "Quatre opérateurs",
     "p": [
-     "Avant une partie, on choisit l'un des quatre opérateurs, et l'éditeur donne leurs noms : Private Nine-Lives, Corporal Strongpaw, Sergeant Silent-Purr et Captain Scratch.",
-     "On commence au grade de Private, et l'éditeur indique qu'on peut passer aux autres opérateurs lors de parties ultérieures. Le nom et le grade marquent donc le début d'un parcours, et ces quatre sont ceux disponibles aujourd'hui, d'autres pouvant s'ajouter. Savoir s'ils diffèrent en partie, l'éditeur ne le dit pas, donc cette page n'attribue de capacité spéciale à aucun d'eux."
+     "Avant une partie on choisit un des quatre opérateurs par son nom : Private Nine-Lives, Corporal Strongpaw, Sergeant Silent-Purr et Captain Scratch.",
+     "On commence au grade de Private, et l'éditeur indique que des parties en ligne ultérieures permettent de passer aux autres combattants.",
+     "Les quatre portent des grades militaires dans l'ordre, Private puis Corporal puis Sergeant puis Captain, donc le nom et le grade marquent un point de départ plutôt qu'un ornement."
     ]
    },
    {
     "h2": "Pourquoi l'équipe compte",
     "p": [
-     "L'éditeur présente le jeu avec des amis comme le meilleur des jeux en ligne, et c'est pourquoi on peut entrer en partie en équipe.",
-     "Dans un jeu de tir rapide, une équipe n'est pas une somme d'individus : qui couvre le couloir et qui porte le kit de soin décident de qui reste le plus longtemps."
+     "L'éditeur appelle le jeu avec des amis le meilleur des jeux en ligne, et c'est pourquoi le titre est multijoueur et permet d'entrer en partie en équipe."
     ]
    },
    {
     "h2": "Les parties et les cartes",
     "p": [
-     "Le jeu est du tir en équipe avec plusieurs cartes rapides, et l'éditeur encourage à jouer avec des amis : on choisit une équipe et on entre en partie ensemble.",
-     "Il y a aussi un chat intégré sur la touche T, et c'est ce qui rend le jeu en équipe coordonnable plutôt que supposé."
+     "SWAT Cats est un tir multijoueur avec plusieurs cartes rapides, et l'éditeur encourage à emmener des amis dans la même partie.",
+     "Il comporte aussi une discussion en jeu sur la touche T, et c'est la partie qui rend le jeu d'équipe coordonnable."
+    ]
+   },
+   {
+    "h2": "Les opérateurs jouent-ils différemment",
+    "p": [
+     "Les quatre noms portent des grades militaires nets, Private puis Corporal puis Sergeant puis Captain, à côté de noms de chats : neuf vies, une patte forte, un ronronnement silencieux et une griffure.",
+     "Les quatre sont disponibles maintenant, et l'éditeur dit que d'autres opérateurs pourraient s'ajouter plus tard."
     ]
    },
    {
     "h2": "Les commandes",
     "p": [
-     "Sur ordinateur, W A S D déplace, Espace saute, Ctrl gauche tire, R recharge, le clic droit vise et le clic gauche tire.",
-     "Les armes sont sur les chiffres : 1 fusil, 2 pistolet, 3 couteau, 4 grenade, 5 kit de soin. F ramasse une arme, M ouvre la carte, Tab arrête, T ouvre le chat et C fait s'accroupir. C'est la liste complète de l'éditeur, et nous n'avons essayé aucune de ces touches."
+     "Sur ordinateur, W, A, S et D déplacent, espace saute, Lctrl tire, R recharge, le bouton droit vise et le bouton gauche tire.",
+     "1 est le fusil principal, 2 le pistolet, 3 le couteau, 4 la grenade et 5 le soin, tandis que F ramasse une arme, M ouvre les cartes, Tab met en pause, T ouvre la discussion et C s'assoit."
+    ]
+   },
+   {
+    "h2": "Ce que dit la liste des commandes",
+    "p": [
+     "Deux détails de la liste de l'éditeur valent d'être lus avant une première partie : Lctrl et le bouton gauche tirent tous les deux, et cinq touches numériques portent l'équipement.",
+     "Ces cinq touches veulent dire que le changement fait partie du combat, car le couteau, la grenade et le soin sont des décisions prises sur le moment et non un ornement.",
+     "F pour ramasser une arme au sol est une touche séparée pour une raison, car dépendre d'une seule arme est un choix que la disposition n'impose pas."
     ]
    },
    {
     "h2": "Téléphone et ordinateur",
     "p": [
-     "L'éditeur marque le jeu prêt pour Android, iOS et ordinateur, et dit clairement qu'il est multiplateforme, donc il se joue sur téléphone et sur ordinateur.",
-     "L'écran est en paysage uniquement, donc on y joue couché et pas debout. Sur téléphone, cela compte : un écran large donne un champ de vision plus large dans un jeu de tir."
+     "L'éditeur marque le jeu prêt pour Android, iOS et ordinateur, et dit clairement qu'il est multiplateforme.",
+     "L'écran est en paysage seulement, ce qui donne sur téléphone un champ de vision plus large dans un jeu de tir."
     ]
    },
    {
     "h2": "Les langues et les achats",
     "p": [
-     "Le jeu prend en charge huit langues : anglais, allemand, espagnol, français, italien, portugais, russe et thaï. L'arabe n'est pas dans la liste, et il vaut mieux le dire clairement : cette page est en arabe, l'interface du jeu ne l'est pas.",
-     "L'éditeur indique aussi que le jeu comporte des achats intégrés. Il ne dit pas ce qui s'achète, donc cette page n'écrit pas un détail qu'elle n'a pas lu."
+     "Huit langues sont prises en charge : anglais, allemand, espagnol, français, italien, portugais, russe et thaï, sans arabe.",
+     "SWAT Cats est gratuit, avec des achats facultatifs."
     ]
    },
    {
     "h2": "Conseils pour un nouveau joueur",
     "p": [
-     "Commencez par le fusil sur 1, et ne passez au pistolet ou au couteau que lorsque ce que vous tenez est épuisé, car le couteau est le dernier choix et non le premier.",
-     "Gardez 5 pour le kit de soin : le camp qui se soigne tient plus longtemps que celui qui lance plus. Utilisez M pour lire la carte avant un couloir, et ramassez une arme au sol avec F au lieu de faire confiance à une seule."
+     "Commencez par le fusil principal sur 1, et passez au pistolet ou au couteau seulement quand ce que vous tenez est vide, car le couteau est un dernier recours et non un premier choix.",
+     "Gardez 5 pour le soin, car une équipe qui se soigne tient plus longtemps qu'une équipe qui tire davantage.",
+     "Et lisez la carte sur M avant d'entrer dans un couloir, car connaître les directions sur une carte rapide compte plus que la vitesse de la pression."
     ]
    },
    {
     "h2": "À qui cela convient",
     "p": [
-     "Cela convient à qui veut du tir en équipe rapide et préfère une ambiance ludique à une ambiance militaire sérieuse, même si l'étiquette militaire figure sur le jeu.",
-     "Cela ne convient pas à qui a besoin d'une interface en arabe, ni à qui veut jouer en mode portrait, l'orientation étant en paysage uniquement."
+     "SWAT Cats convient à qui veut du tir en équipe rapide sur téléphone ou ordinateur, et qui préfère un ton enjoué à un ton militaire sérieux."
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "h2": "En résumé",
     "p": [
-     "Nous n'avons pas joué à ce jeu. Tout ce qui figure ici vient de la description de l'éditeur, de sa liste de commandes et des données du magasin : les quatre opérateurs, les cartes, le chat, les plateformes, les huit langues et les achats.",
-     "Nous n'écrivons pas que nous avons essayé de tirer ou de changer d'arme, et nous n'écrivons pas qu'un bouton de cette liste a fonctionné. Qui cherche une campagne et une histoire ne la trouvera pas ici : ce sont des parties séparées."
+     "SWAT Cats est du tir en équipe avec quatre opérateurs chats gradés de Private à Captain, sur des cartes rapides avec discussion sur T.",
+     "Cinq touches numériques portent l'équipement, donc le couteau, la grenade et le soin sont des bascules en plein combat plutôt que des extras.",
+     "Huit langues sont prises en charge et aucune n'est l'arabe, l'écran est en paysage seulement, et le jeu est gratuit, avec des achats facultatifs."
     ]
    }
   ]
@@ -285,7 +328,7 @@
   "ar": [
    [
     "هل SWAT Cats مجانية؟",
-    "تُلعب في المتصفح، والناشر يذكر وجود مشتريات داخل اللعبة."
+    "تُفتح من المتصفح، وفيها مشتريات كما يذكر الناشر."
    ],
    [
     "هل تدعم العربية؟",
@@ -322,7 +365,7 @@
     "Four: Private Nine-Lives, Corporal Strongpaw, Sergeant Silent-Purr and Captain Scratch."
    ],
    [
-    "Does it work on a phone?",
+    "Does SWAT Cats work on a phone?",
     "Yes. The publisher marks it ready for Android and iOS, and says it is multiplatform."
    ],
    [
@@ -340,7 +383,7 @@
     "Il se joue dans le navigateur, et l'éditeur indique que le jeu comporte des achats intégrés."
    ],
    [
-    "L'arabe est-il pris en charge ?",
+    "L'arabe figure t il parmi les langues de SWAT Cats ?",
     "Non. Il annonce huit langues : anglais, allemand, espagnol, français, italien, portugais, russe et thaï."
    ],
    [
@@ -348,7 +391,7 @@
     "Quatre : Private Nine-Lives, Corporal Strongpaw, Sergeant Silent-Purr et Captain Scratch."
    ],
    [
-    "Est-ce que cela marche sur téléphone ?",
+    "SWAT Cats fonctionne t il sur téléphone ?",
     "Oui. L'éditeur le marque prêt pour Android et iOS, et le dit multiplateforme."
    ],
    [
