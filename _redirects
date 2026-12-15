@@ -1,3 +1,9 @@
+# slug rename 2026-12-15: the grass page showed a game the provider no longer serves under
+# that slug. The page files stay (nothing deleted) and answer noindex; the URL goes straight to the
+# page that shows a working game. First in the file on purpose: it must never fall off the cap.
+/game/grass-cutting-puzzle* /game/lawn-mower-puzzle/ 301
+/ar/game/grass-cutting-puzzle* /ar/game/lawn-mower-puzzle/ 301
+/fr/game/grass-cutting-puzzle* /fr/game/lawn-mower-puzzle/ 301
 # /popular/ and /new-games/ answered 404 to an outside audit on 13 December. The site has no
 # popularity ranking and no dated feed, so both spellings land on the full games list in the
 # visitor's own language rather than on an error page. Placed at the top of the file on purpose:
