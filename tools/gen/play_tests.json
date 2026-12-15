@@ -437,6 +437,18 @@
    "where": "site player, real Chrome through the cloud browser (config-a)",
    "preroll": null,
    "evidence": "After the site's Let's Play the game's own menu appeared with no ad in between: the SPACE WORM title under MODULAR SURVIVAL PROTOCOL and Grow. Build your arsenal. Survive., a START RUN button, WORM CORTEX 0, MISSIONS 85, UNLOCKABLES, SETTINGS, an unlock list and a survivor ranking leaderboard. Clicking START RUN opened the game's CHOOSE A MAP screen with Outer Orbit selected as MAP I - Recommended, 28 obstacles - 3 types, and MAP II to IV locked. The title on the screen matches the page."
+  },
+  "wiggly-whirl": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player, second pass on browser config-a",
+   "evidence": "Second pass on config-a. Play now -> the game's own big PLAY screen -> a plain click on PLAY did nothing, but a press-and-release with movement inside the game frame started the game: LEVEL 1 with a 00:05 timer and the prompt 'Drag the block out of the snake's way!', with the snake and the green block on the board. The earlier 'click did nothing' reading was the wrong input method, not a broken game. Screenshot cloud-browser-20261215-105000.png.",
+   "preroll": {
+    "placement": "none",
+    "ad_name": null,
+    "closed": false,
+    "note": "GameMonetize page in the site player: the site's own poster, then the game's own PLAY screen, then the game. No pre-roll ad was served between the poster and the game screen on this pass."
+   }
   }
  },
  "batch_notes": [
