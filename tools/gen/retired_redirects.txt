@@ -4,3 +4,6 @@
 /game/snaklaus* /category/arcade/ 301
 /ar/game/snaklaus* /ar/category/arcade/ 301
 /fr/game/snaklaus* /fr/category/arcade/ 301
+/game/soccerlat-3d-football-online* /category/arcade/ 301
+/ar/game/soccerlat-3d-football-online* /ar/category/arcade/ 301
+/fr/game/soccerlat-3d-football-online* /fr/category/arcade/ 301

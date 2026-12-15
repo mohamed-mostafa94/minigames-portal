@@ -2,14 +2,14 @@
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
   "action": 50,
-  "puzzle": 208,
-  "shooting": 30,
-  "two-player": 14,
-  "sports": 32,
   "arcade": 205,
+  "puzzle": 208,
   "racing": 23,
+  "shooting": 30,
+  "sports": 31,
   "strategy": 14,
-  "all": 573
+  "two-player": 14,
+  "all": 572
  },
  "games": [
   {
@@ -9605,24 +9605,6 @@
     "en": "Echolocation Shooter",
     "ar": "Echolocation Shooter",
     "fr": "Echolocation Shooter"
-   }
-  },
-  {
-   "slug": "soccerlat-3d-football-online",
-   "cat": "sports",
-   "label": null,
-   "title": {
-    "en": "SoccerLat: 3D football online from 1v1 to 11v11",
-    "ar": "SoccerLat: مباراة كرة قدم ثلاثية الأبعاد في المتصفح",
-    "fr": "SoccerLat : du football 3D en ligne du 1 contre 1 au 11 contre 11"
-   },
-   "listed_in": [
-    "sports"
-   ],
-   "name": {
-    "en": "SoccerLat: 3D Football Online",
-    "ar": "SoccerLat: 3D Football Online",
-    "fr": "SoccerLat: 3D Football Online"
    }
   },
   {
