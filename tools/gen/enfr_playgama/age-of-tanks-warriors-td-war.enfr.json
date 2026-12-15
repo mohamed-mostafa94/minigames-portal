@@ -1,276 +1,276 @@
 {
- "slug": "age-of-tanks-warriors-td-war",
- "name": "Age of Tanks Warriors",
- "publisher": "Playgama",
- "category": "Strategy",
- "platform": "Phone and computer",
- "lede": {
-  "en": "Age of Tanks Warriors is a one-click battle game: you deploy soldiers from your stone cave towards the cave opposite, balance what you send against what arrives, and upgrade the army until it reaches armour and artillery.",
-  "fr": "Age of Tanks Warriors est un jeu de bataille à un clic : on déploie ses soldats depuis sa caverne de pierre vers la caverne d'en face, on équilibre ce qu'on envoie et ce qui arrive, et on améliore l'armée jusqu'aux blindés et à l'artillerie."
- },
- "controls": {
-  "en": [
-   "Click the icon at the bottom right of the screen to deploy soldiers",
-   "The fight runs on its own after that, and the skill is in when and how much you send",
-   "The publisher's list, and the troops do the fighting rather than your hands"
-  ],
-  "fr": [
-   "Cliquez sur l'icône en bas à droite de l'écran pour déployer des soldats",
-   "Le combat se déroule seul ensuite, et l'adresse est dans le moment et la quantité envoyés",
-   "Les troupes combattent d'elles-mêmes plutôt que par vos mains"
-  ]
- },
- "meta": {
-  "en": {
-   "title": "Age of Tanks Warriors: one click, two caves",
-   "description": "One-click battles between two caves: deploy your soldiers, destroy the shelter opposite, and upgrade from sticks and stones to armour and artillery."
+  "slug": "age-of-tanks-warriors-td-war",
+  "name": "Age of Tanks Warriors",
+  "publisher": "Playgama",
+  "category": "Strategy",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Age of Tanks Warriors is a one-click battle game: you deploy soldiers from your stone cave towards the cave opposite, balance what you send against what arrives, and upgrade the army until it reaches armour and artillery.",
+    "fr": "Age of Tanks Warriors est un jeu de bataille à un clic : on déploie ses soldats depuis sa caverne de pierre vers la caverne d'en face, on équilibre ce qu'on envoie et ce qui arrive, et on améliore l'armée jusqu'aux blindés et à l'artillerie."
   },
-  "fr": {
-   "title": "Age of Tanks Warriors : un clic, deux cavernes",
-   "description": "Batailles à un clic entre deux cavernes : déployez vos soldats, détruisez l'abri d'en face et passez des pierres aux blindés et à l'artillerie."
-  }
- },
- "article": {
-  "en": [
-   {
-    "h2": "What Age of Tanks Warriors is",
-    "p": [
-     "A battle between two armies from two facing caves, yours and the opponent's, and the job is to beat his army and destroy the shelter it comes from.",
-     "The store files it under strategy, defence and armour games, and the developer is Noxgames."
+  "controls": {
+    "en": [
+      "Click the icon at the bottom right of the screen to deploy soldiers",
+      "The fight runs on its own after that, and the skill is in when and how much you send",
+      "The publisher's list, and the troops do the fighting rather than your hands"
+    ],
+    "fr": [
+      "Cliquez sur l'icône en bas à droite de l'écran pour déployer des soldats",
+      "Le combat se déroule seul ensuite, et l'adresse est dans le moment et la quantité envoyés",
+      "Les troupes combattent d'elles-mêmes plutôt que par vos mains"
     ]
-   },
-   {
-    "h2": "One click",
-    "p": [
-     "The publisher calls it a one-click battle game: the fighting part is simple and the difficulty sits in the strategy.",
-     "So what you do during a battle is little, and what you do before it is the game, which is who you send, when, and at what strength."
+  },
+  "meta": {
+    "en": {
+      "title": "Age of Tanks Warriors: one click, two caves",
+      "description": "One-click battles between two caves: deploy your soldiers, destroy the shelter opposite, and upgrade from sticks and stones to armour and artillery."
+    },
+    "fr": {
+      "title": "Age of Tanks Warriors : un clic, deux cavernes",
+      "description": "Batailles à un clic entre deux cavernes : déployez vos soldats, détruisez l'abri d'en face et passez des pierres aux blindés et à l'artillerie."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Age of Tanks Warriors is",
+        "p": [
+          "A battle between two armies from two facing caves, yours and the opponent's, and the job is to beat his army and destroy the shelter it comes from.",
+          "The store files it under strategy, defence and armour games, and the developer is Noxgames."
+        ]
+      },
+      {
+        "h2": "One click",
+        "p": [
+          "The publisher calls it a one-click battle game: the fighting part is simple and the difficulty sits in the strategy.",
+          "So what you do during a battle is little, and what you do before it is the game, which is who you send, when, and at what strength."
+        ]
+      },
+      {
+        "h2": "Your cave and his",
+        "p": [
+          "The game starts at your stone cave with the opponent's cave opposite, and soldiers are deployed by clicking the icon at the bottom right of the screen.",
+          "Every level carries one task: beat the army across the field and destroy what it protects."
+        ]
+      },
+      {
+        "h2": "Enough soldiers, in time",
+        "p": [
+          "The publisher names the main obstacle plainly: you may not have enough soldiers to send at the right moment to meet the opponent's troops.",
+          "So the battle is not the question of whose army is stronger but of whether yours arrives when his does."
+        ]
+      },
+      {
+        "h2": "The ages",
+        "p": [
+          "The game walks you through ages of war: it starts with sticks and stones and ends with armour and artillery, and the description closes with a science fiction space age.",
+          "Each age means a different arsenal rather than bigger numbers on the same weapon."
+        ]
+      },
+      {
+        "h2": "Upgrades between levels",
+        "p": [
+          "After a level you develop the army and the weapons, and that changes the strategy available rather than only its strength.",
+          "That is what ties the ages together, since what you open in one age becomes a new tool in the next."
+        ]
+      },
+      {
+        "h2": "A hundred against a hundred",
+        "p": [
+          "The description promises survival battles of a hundred against a hundred.",
+          "In a game run by one click that figure means the screen fills, and reading the field matters more than the tapping."
+        ]
+      },
+      {
+        "h2": "Fortresses that harden",
+        "p": [
+          "As levels advance the fortresses grow tougher and the attack on them becomes harder.",
+          "So the game asks you to raise your strength alongside the hardness of what you attack, or you reach a level your army cannot scratch."
+        ]
+      },
+      {
+        "h2": "Phone, screen and language",
+        "p": [
+          "It is listed for Android and the computer, and it runs in portrait or landscape.",
+          "An upright screen suits a field that faces up and down, with your cave at the bottom and the opponent's at the top.",
+          "The interface is English, and Arabic is not among its languages, so a player learns the ages and the upgrades by shape."
+        ]
+      },
+      {
+        "h2": "Purchases and advice for the first level",
+        "p": [
+          "The store marks the game as carrying no in-game purchases.",
+          "Do not send everything you own at the start, and keep part of the army for after the first wave.",
+          "Watch what the opponent sends before you answer, since blind deployment makes your army arrive scattered.",
+          "And upgrade what you lack rather than what you like: if speed is the problem, raise production, and if strength is, raise the weapon."
+        ]
+      },
+      {
+        "h2": "How it differs from other defence games",
+        "p": [
+          "An ordinary defence game has you building towers and waiting while the opponent comes to you.",
+          "Here the opponent builds as well, and the meeting is between two armies that advance, so timing becomes part of the plan."
+        ]
+      },
+      {
+        "h2": "Two lines",
+        "p": [
+          "Age of Tanks Warriors reduces a war to one question, whether what you sent is enough at the moment you sent it.",
+          "Two caves, a hundred against a hundred and an arsenal that runs from stones to artillery give it length, and the timing is what decides every level.",
+          "In a meeting of two armies the side that arrives in pieces loses even when it is larger, because every unit then fights alone.",
+          "Each age brings its own range, power and speed, so what counts as enough changes with the era rather than staying one figure.",
+          "The upgrade after every level is what makes a loss useful, since even a level you lose pays for the next one.",
+          "And the game is for anyone who likes quick planning without complicated control, not for anyone wanting to lead units by hand."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Age of Tanks Warriors",
+        "p": [
+          "Une bataille entre deux armées sorties de deux cavernes face à face, la vôtre et celle de l'adversaire, et le travail est de battre son armée et de détruire l'abri d'où elle vient.",
+          "Le magasin le classe en stratégie, défense et jeux de blindés, et le développeur est Noxgames."
+        ]
+      },
+      {
+        "h2": "Un seul clic",
+        "p": [
+          "L'éditeur l'appelle un jeu de bataille à un clic : la partie combat est simple et la difficulté tient à la stratégie.",
+          "Ce que vous faites pendant une bataille est donc peu, et ce que vous faites avant est le jeu : qui vous envoyez, quand, et avec quelle force."
+        ]
+      },
+      {
+        "h2": "Votre caverne et la sienne",
+        "p": [
+          "Le jeu part de votre caverne de pierre avec celle de l'adversaire en face, et les soldats se déploient en cliquant sur l'icône en bas à droite de l'écran.",
+          "Chaque niveau porte une tâche : battre l'armée d'en face et détruire ce qu'elle protège."
+        ]
+      },
+      {
+        "h2": "Assez de soldats, à temps",
+        "p": [
+          "L'éditeur nomme l'obstacle principal clairement : vous n'aurez peut-être pas assez de soldats à envoyer au bon moment pour répondre aux troupes adverses.",
+          "La bataille n'est donc pas la question de l'armée la plus forte mais de savoir si la vôtre arrive quand la sienne arrive."
+        ]
+      },
+      {
+        "h2": "Les époques",
+        "p": [
+          "Le jeu traverse les époques de la guerre : il commence avec des bâtons et des pierres et finit avec des blindés et de l'artillerie, et la description se ferme sur une ère spatiale de science fiction.",
+          "Chaque époque veut un arsenal différent et non des chiffres plus grands sur la même arme."
+        ]
+      },
+      {
+        "h2": "Les améliorations entre les niveaux",
+        "p": [
+          "Après un niveau vous développez l'armée et les armes, ce qui change la stratégie possible et pas seulement sa force.",
+          "C'est ce qui relie les époques, car ce qu'on ouvre dans l'une devient un outil neuf dans la suivante."
+        ]
+      },
+      {
+        "h2": "Cent contre cent",
+        "p": [
+          "La description promet des batailles de survie à cent contre cent.",
+          "Dans un jeu mené d'un clic, ce chiffre veut dire que l'écran se remplit et que lire le terrain compte plus que les clics."
+        ]
+      },
+      {
+        "h2": "Des forteresses qui durcissent",
+        "p": [
+          "À mesure que les niveaux avancent, les forteresses durcissent et l'attaque devient plus difficile.",
+          "Le jeu demande donc d'élever votre force en même temps que la dureté de ce que vous attaquez, sinon vous arrivez à un niveau que votre armée ne raye même pas."
+        ]
+      },
+      {
+        "h2": "Téléphone, écran et langue",
+        "p": [
+          "Il est annoncé pour Android et l'ordinateur, et il tourne en portrait comme en paysage.",
+          "Un écran vertical convient à un terrain qui se fait face de haut en bas, votre caverne en bas et celle de l'adversaire en haut.",
+          "L'interface est en anglais, et l'arabe n'est pas parmi ses langues, donc un joueur apprend les époques et les améliorations par la forme."
+        ]
+      },
+      {
+        "h2": "Achats et conseils pour le premier niveau",
+        "p": [
+          "Le magasin indique que le jeu ne comporte aucun achat intégré.",
+          "N'envoyez pas tout ce que vous possédez au départ, et gardez une part de l'armée pour après la première vague.",
+          "Regardez ce que l'adversaire envoie avant de répondre, car un déploiement aveugle fait arriver votre armée dispersée.",
+          "Et améliorez ce qui vous manque plutôt que ce qui vous plaît : si la vitesse est le problème, montez la production, et si c'est la force, montez l'arme."
+        ]
+      },
+      {
+        "h2": "Ce qui le sépare des autres jeux de défense",
+        "p": [
+          "Un jeu de défense ordinaire fait bâtir des tours et attendre pendant que l'adversaire vient à vous.",
+          "Ici l'adversaire construit aussi, et la rencontre se fait entre deux armées qui avancent, donc le timing entre dans le plan."
+        ]
+      },
+      {
+        "h2": "En deux lignes",
+        "p": [
+          "Age of Tanks Warriors réduit une guerre à une question, si ce que vous avez envoyé suffit au moment où vous l'avez envoyé.",
+          "Deux cavernes, cent contre cent et un arsenal qui va des pierres à l'artillerie lui donnent de la longueur, et le timing décide de chaque niveau.",
+          "Dans une rencontre entre deux armées, le camp qui arrive en pièces perd même quand il est plus nombreux, car chaque unité combat alors seule.",
+          "Chaque époque apporte sa portée, sa puissance et sa vitesse, donc ce qui compte comme suffisant change avec l'ère au lieu de rester un chiffre.",
+          "L'amélioration après chaque niveau est ce qui rend une perte utile, car même un niveau perdu paie le suivant.",
+          "Et le jeu est pour qui aime le plan rapide sans commande compliquée, non pour qui veut mener ses unités à la main."
+        ]
+      }
     ]
-   },
-   {
-    "h2": "Your cave and his",
-    "p": [
-     "The game starts at your stone cave with the opponent's cave opposite, and soldiers are deployed by clicking the icon at the bottom right of the screen.",
-     "Every level carries one task: beat the army across the field and destroy what it protects."
+  },
+  "faq": {
+    "en": [
+      [
+        "How do I deploy soldiers?",
+        "With the icon at the bottom right of the screen."
+      ],
+      [
+        "What is the goal of a level?",
+        "To beat the opponent's army and destroy its shelter."
+      ],
+      [
+        "Where is the difficulty?",
+        "In the strategy and the timing, since the fighting itself is one click."
+      ],
+      [
+        "How many ages are there?",
+        "From sticks and stones to armour and artillery, with a space age at the end of the description."
+      ],
+      [
+        "Does it work on a phone?",
+        "Age of Tanks Warriors runs on Android and a desktop version, in portrait or landscape."
+      ],
+      [
+        "Is the interface in Arabic?",
+        "Age of Tanks Warriors is announced in English alone."
+      ]
+    ],
+    "fr": [
+      [
+        "Comment déployer les soldats ?",
+        "Avec l'icône en bas à droite de l'écran."
+      ],
+      [
+        "Quel est le but d'un niveau ?",
+        "Battre l'armée adverse et détruire son abri."
+      ],
+      [
+        "Où est la difficulté ?",
+        "Dans la stratégie et le timing, car le combat lui-même tient à un clic."
+      ],
+      [
+        "Combien d'époques ?",
+        "Des bâtons et des pierres aux blindés et à l'artillerie, avec une ère spatiale à la fin de la description."
+      ],
+      [
+        "Fonctionne-t-il sur téléphone ?",
+        "Age of Tanks Warriors tourne sur Android et sur ordinateur, en portrait comme en paysage."
+      ],
+      [
+        "L'interface est-elle en arabe ?",
+        "Age of Tanks Warriors n'est annoncé qu'en anglais."
+      ]
     ]
-   },
-   {
-    "h2": "Enough soldiers, in time",
-    "p": [
-     "The publisher names the main obstacle plainly: you may not have enough soldiers to send at the right moment to meet the opponent's troops.",
-     "So the battle is not the question of whose army is stronger but of whether yours arrives when his does."
-    ]
-   },
-   {
-    "h2": "The ages",
-    "p": [
-     "The game walks you through ages of war: it starts with sticks and stones and ends with armour and artillery, and the description closes with a science fiction space age.",
-     "Each age means a different arsenal rather than bigger numbers on the same weapon."
-    ]
-   },
-   {
-    "h2": "Upgrades between levels",
-    "p": [
-     "After a level you develop the army and the weapons, and that changes the strategy available rather than only its strength.",
-     "That is what ties the ages together, since what you open in one age becomes a new tool in the next."
-    ]
-   },
-   {
-    "h2": "A hundred against a hundred",
-    "p": [
-     "The description promises survival battles of a hundred against a hundred.",
-     "In a game run by one click that figure means the screen fills, and reading the field matters more than the tapping."
-    ]
-   },
-   {
-    "h2": "Fortresses that harden",
-    "p": [
-     "As levels advance the fortresses grow tougher and the attack on them becomes harder.",
-     "So the game asks you to raise your strength alongside the hardness of what you attack, or you reach a level your army cannot scratch."
-    ]
-   },
-   {
-    "h2": "Phone, screen and language",
-    "p": [
-     "The store marks it for both phones and the computer, and the screen is portrait.",
-     "An upright screen suits a field that faces up and down, with your cave at the bottom and the opponent's at the top.",
-     "The interface is English, and Arabic is not among its languages, so a player learns the ages and the upgrades by shape."
-    ]
-   },
-   {
-    "h2": "Purchases and advice for the first level",
-    "p": [
-     "The store marks the game as carrying no in-game purchases.",
-     "Do not send everything you own at the start, and keep part of the army for after the first wave.",
-     "Watch what the opponent sends before you answer, since blind deployment makes your army arrive scattered.",
-     "And upgrade what you lack rather than what you like: if speed is the problem, raise production, and if strength is, raise the weapon."
-    ]
-   },
-   {
-    "h2": "How it differs from other defence games",
-    "p": [
-     "An ordinary defence game has you building towers and waiting while the opponent comes to you.",
-     "Here the opponent builds as well, and the meeting is between two armies that advance, so timing becomes part of the plan."
-    ]
-   },
-   {
-    "h2": "Two lines",
-    "p": [
-     "Age of Tanks Warriors reduces a war to one question, whether what you sent is enough at the moment you sent it.",
-     "Two caves, a hundred against a hundred and an arsenal that runs from stones to artillery give it length, and the timing is what decides every level.",
-     "In a meeting of two armies the side that arrives in pieces loses even when it is larger, because every unit then fights alone.",
-     "Each age brings its own range, power and speed, so what counts as enough changes with the era rather than staying one figure.",
-     "The upgrade after every level is what makes a loss useful, since even a level you lose pays for the next one.",
-     "And the game is for anyone who likes quick planning without complicated control, not for anyone wanting to lead units by hand."
-    ]
-   }
-  ],
-  "fr": [
-   {
-    "h2": "Ce qu'est Age of Tanks Warriors",
-    "p": [
-     "Une bataille entre deux armées sorties de deux cavernes face à face, la vôtre et celle de l'adversaire, et le travail est de battre son armée et de détruire l'abri d'où elle vient.",
-     "Le magasin le classe en stratégie, défense et jeux de blindés, et le développeur est Noxgames."
-    ]
-   },
-   {
-    "h2": "Un seul clic",
-    "p": [
-     "L'éditeur l'appelle un jeu de bataille à un clic : la partie combat est simple et la difficulté tient à la stratégie.",
-     "Ce que vous faites pendant une bataille est donc peu, et ce que vous faites avant est le jeu : qui vous envoyez, quand, et avec quelle force."
-    ]
-   },
-   {
-    "h2": "Votre caverne et la sienne",
-    "p": [
-     "Le jeu part de votre caverne de pierre avec celle de l'adversaire en face, et les soldats se déploient en cliquant sur l'icône en bas à droite de l'écran.",
-     "Chaque niveau porte une tâche : battre l'armée d'en face et détruire ce qu'elle protège."
-    ]
-   },
-   {
-    "h2": "Assez de soldats, à temps",
-    "p": [
-     "L'éditeur nomme l'obstacle principal clairement : vous n'aurez peut-être pas assez de soldats à envoyer au bon moment pour répondre aux troupes adverses.",
-     "La bataille n'est donc pas la question de l'armée la plus forte mais de savoir si la vôtre arrive quand la sienne arrive."
-    ]
-   },
-   {
-    "h2": "Les époques",
-    "p": [
-     "Le jeu traverse les époques de la guerre : il commence avec des bâtons et des pierres et finit avec des blindés et de l'artillerie, et la description se ferme sur une ère spatiale de science fiction.",
-     "Chaque époque veut un arsenal différent et non des chiffres plus grands sur la même arme."
-    ]
-   },
-   {
-    "h2": "Les améliorations entre les niveaux",
-    "p": [
-     "Après un niveau vous développez l'armée et les armes, ce qui change la stratégie possible et pas seulement sa force.",
-     "C'est ce qui relie les époques, car ce qu'on ouvre dans l'une devient un outil neuf dans la suivante."
-    ]
-   },
-   {
-    "h2": "Cent contre cent",
-    "p": [
-     "La description promet des batailles de survie à cent contre cent.",
-     "Dans un jeu mené d'un clic, ce chiffre veut dire que l'écran se remplit et que lire le terrain compte plus que les clics."
-    ]
-   },
-   {
-    "h2": "Des forteresses qui durcissent",
-    "p": [
-     "À mesure que les niveaux avancent, les forteresses durcissent et l'attaque devient plus difficile.",
-     "Le jeu demande donc d'élever votre force en même temps que la dureté de ce que vous attaquez, sinon vous arrivez à un niveau que votre armée ne raye même pas."
-    ]
-   },
-   {
-    "h2": "Téléphone, écran et langue",
-    "p": [
-     "Le magasin l'annonce pour les deux téléphones et pour l'ordinateur, et l'écran est en portrait.",
-     "Un écran vertical convient à un terrain qui se fait face de haut en bas, votre caverne en bas et celle de l'adversaire en haut.",
-     "L'interface est en anglais, et l'arabe n'est pas parmi ses langues, donc un joueur apprend les époques et les améliorations par la forme."
-    ]
-   },
-   {
-    "h2": "Achats et conseils pour le premier niveau",
-    "p": [
-     "Le magasin indique que le jeu ne comporte aucun achat intégré.",
-     "N'envoyez pas tout ce que vous possédez au départ, et gardez une part de l'armée pour après la première vague.",
-     "Regardez ce que l'adversaire envoie avant de répondre, car un déploiement aveugle fait arriver votre armée dispersée.",
-     "Et améliorez ce qui vous manque plutôt que ce qui vous plaît : si la vitesse est le problème, montez la production, et si c'est la force, montez l'arme."
-    ]
-   },
-   {
-    "h2": "Ce qui le sépare des autres jeux de défense",
-    "p": [
-     "Un jeu de défense ordinaire fait bâtir des tours et attendre pendant que l'adversaire vient à vous.",
-     "Ici l'adversaire construit aussi, et la rencontre se fait entre deux armées qui avancent, donc le timing entre dans le plan."
-    ]
-   },
-   {
-    "h2": "En deux lignes",
-    "p": [
-     "Age of Tanks Warriors réduit une guerre à une question, si ce que vous avez envoyé suffit au moment où vous l'avez envoyé.",
-     "Deux cavernes, cent contre cent et un arsenal qui va des pierres à l'artillerie lui donnent de la longueur, et le timing décide de chaque niveau.",
-     "Dans une rencontre entre deux armées, le camp qui arrive en pièces perd même quand il est plus nombreux, car chaque unité combat alors seule.",
-     "Chaque époque apporte sa portée, sa puissance et sa vitesse, donc ce qui compte comme suffisant change avec l'ère au lieu de rester un chiffre.",
-     "L'amélioration après chaque niveau est ce qui rend une perte utile, car même un niveau perdu paie le suivant.",
-     "Et le jeu est pour qui aime le plan rapide sans commande compliquée, non pour qui veut mener ses unités à la main."
-    ]
-   }
-  ]
- },
- "faq": {
-  "en": [
-   [
-    "How do I deploy soldiers?",
-    "With the icon at the bottom right of the screen."
-   ],
-   [
-    "What is the goal of a level?",
-    "To beat the opponent's army and destroy its shelter."
-   ],
-   [
-    "Where is the difficulty?",
-    "In the strategy and the timing, since the fighting itself is one click."
-   ],
-   [
-    "How many ages are there?",
-    "From sticks and stones to armour and artillery, with a space age at the end of the description."
-   ],
-   [
-    "Does it work on a phone?",
-    "Age of Tanks Warriors runs on Android and iOS, in portrait."
-   ],
-   [
-    "Is the interface in Arabic?",
-    "Age of Tanks Warriors is announced in English alone."
-   ]
-  ],
-  "fr": [
-   [
-    "Comment déployer les soldats ?",
-    "Avec l'icône en bas à droite de l'écran."
-   ],
-   [
-    "Quel est le but d'un niveau ?",
-    "Battre l'armée adverse et détruire son abri."
-   ],
-   [
-    "Où est la difficulté ?",
-    "Dans la stratégie et le timing, car le combat lui-même tient à un clic."
-   ],
-   [
-    "Combien d'époques ?",
-    "Des bâtons et des pierres aux blindés et à l'artillerie, avec une ère spatiale à la fin de la description."
-   ],
-   [
-    "Fonctionne-t-il sur téléphone ?",
-    "Age of Tanks Warriors tourne sur Android et iOS, en portrait."
-   ],
-   [
-    "L'interface est-elle en arabe ?",
-    "Age of Tanks Warriors n'est annoncé qu'en anglais."
-   ]
-  ]
- },
- "notes": "Playgama catalogue record for age-of-tanks-warriors-td-war (Noxgames): one-click battle game, your stone cave opposite the opponent's, deploy from the bottom-right icon, the difficulty is having enough soldiers out in time, destroy the shelter, fortresses harden, ages from sticks and stones to armour and artillery with a sci-fi era, 100vs100 survival, upgrades between levels, portrait, en-US only, no in-game purchases."
+  },
+  "notes": "Playgama catalogue record for age-of-tanks-warriors-td-war (Noxgames): one-click battle game, your stone cave opposite the opponent's, deploy from the bottom-right icon, the difficulty is having enough soldiers out in time, destroy the shelter, fortresses harden, ages from sticks and stones to armour and artillery with a sci-fi era, 100vs100 survival, upgrades between levels, portrait, en-US only, no in-game purchases."
 }

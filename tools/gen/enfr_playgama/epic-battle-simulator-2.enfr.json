@@ -1,260 +1,260 @@
 {
- "slug": "epic-battle-simulator-2",
- "name": "Epic Battle Simulator 2",
- "publisher": "Playgama",
- "category": "Strategy",
- "platform": "Phone and computer",
- "lede": {
-  "en": "Epic Battle Simulator 2 is a battle simulator: you choose your troops, place them on the field, then set the fight going and watch physics and ragdoll effects do the rest. Three upgrade levels, story battles, and battles of your own making.",
-  "fr": "Epic Battle Simulator 2 est un simulateur de batailles : on choisit ses troupes, on les place sur le champ, puis on lance le combat et on regarde la physique et le ragdoll faire le reste. Trois niveaux d'amélioration, des batailles d'histoire et des batailles de votre fabrication."
- },
- "controls": {
-  "en": [
-   "On a computer, move the camera with the arrows or WASD",
-   "On a phone, touch the bottom left of the screen and drag to move the camera",
-   "The camera is what you steer, not the units"
-  ],
-  "fr": [
-   "Sur ordinateur, déplacez la caméra avec les flèches ou WASD",
-   "Sur téléphone, touchez le bas à gauche de l'écran et faites glisser pour déplacer la caméra",
-   "C'est la caméra que vous dirigez, pas les unités"
-  ]
- },
- "meta": {
-  "en": {
-   "title": "Epic Battle Simulator 2: place them and watch",
-   "description": "Battle simulator: choose your troops, place them on the field and watch the physics fight. Three upgrade levels, story battles and custom battles."
+  "slug": "epic-battle-simulator-2",
+  "name": "Epic Battle Simulator 2",
+  "publisher": "Playgama",
+  "category": "Strategy",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Epic Battle Simulator 2 is a battle simulator: you choose your troops, place them on the field, then set the fight going and watch physics and ragdoll effects do the rest. Three upgrade levels, story battles, and battles of your own making.",
+    "fr": "Epic Battle Simulator 2 est un simulateur de batailles : on choisit ses troupes, on les place sur le champ, puis on lance le combat et on regarde la physique et le ragdoll faire le reste. Trois niveaux d'amélioration, des batailles d'histoire et des batailles de votre fabrication."
   },
-  "fr": {
-   "title": "Epic Battle Simulator 2 : placez et regardez",
-   "description": "Simulateur de batailles : choisissez vos troupes, placez-les et regardez la physique combattre. Trois niveaux, batailles d'histoire et batailles libres."
-  }
- },
- "article": {
-  "en": [
-   {
-    "h2": "What Epic Battle Simulator 2 is",
-    "p": [
-     "A battle simulator: you put your units on the field and let the fighting run, and watching is part of the game rather than a result of it.",
-     "The store files it under strategy and army games, and the developer behind it is Ermac Alex.",
-     "The number of units on screen shapes the battle more than the strength of any single one."
+  "controls": {
+    "en": [
+      "On a computer, move the camera with the arrows or WASD",
+      "On a phone, touch the bottom left of the screen and drag to move the camera",
+      "The camera is what you steer, not the units"
+    ],
+    "fr": [
+      "Sur ordinateur, déplacez la caméra avec les flèches ou WASD",
+      "Sur téléphone, touchez le bas à gauche de l'écran et faites glisser pour déplacer la caméra",
+      "C'est la caméra que vous dirigez, pas les unités"
     ]
-   },
-   {
-    "h2": "Place, then release",
-    "p": [
-     "The description asks you to develop strategies, choose your troops and place them on the field with care so that any opponent can be beaten.",
-     "The real play is in the distribution and everything after it is execution, which is why a well placed army shows its result before the fight starts."
+  },
+  "meta": {
+    "en": {
+      "title": "Epic Battle Simulator 2: place them and watch",
+      "description": "Battle simulator: choose your troops, place them on the field and watch the physics fight. Three upgrade levels, story battles and custom battles."
+    },
+    "fr": {
+      "title": "Epic Battle Simulator 2 : placez et regardez",
+      "description": "Simulateur de batailles : choisissez vos troupes, placez-les et regardez la physique combattre. Trois niveaux, batailles d'histoire et batailles libres."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Epic Battle Simulator 2 is",
+        "p": [
+          "A battle simulator: you put your units on the field and let the fighting run, and watching is part of the game rather than a result of it.",
+          "The store files it under strategy and army games, and the developer behind it is Ermac Alex.",
+          "The number of units on screen shapes the battle more than the strength of any single one."
+        ]
+      },
+      {
+        "h2": "Place, then release",
+        "p": [
+          "The description asks you to develop strategies, choose your troops and place them on the field with care so that any opponent can be beaten.",
+          "The real play is in the distribution and everything after it is execution, which is why a well placed army shows its result before the fight starts."
+        ]
+      },
+      {
+        "h2": "Story battles and free battles",
+        "p": [
+          "Two roads are open: story battles against set levels, and a custom mode where the battle is yours to build.",
+          "Whoever wants a target takes the campaign, and whoever wants to try an odd combination takes the custom mode without conditions."
+        ]
+      },
+      {
+        "h2": "Three upgrade levels",
+        "p": [
+          "The army upgrades through three levels, and each one brings stronger gear and higher stats.",
+          "A loss is therefore not final, since what you gather from battles comes back as a stronger army in the next one."
+        ]
+      },
+      {
+        "h2": "Physics and ragdoll",
+        "p": [
+          "The description repeats realistic physics and ragdoll effects, and says the battles gain from the improved graphics.",
+          "In a battle simulator that is the heart of the pleasure: bodies fly and units collide as bodies rather than as pictures.",
+          "And ragdoll is a reading tool too, because a body thrown aside shows where your line broke before the score does."
+        ]
+      },
+      {
+        "h2": "The smarter troops",
+        "p": [
+          "The publisher mentions smarter units, more realistic simulation and improved bots.",
+          "A plan that works against a still army does not necessarily work against one that moves and answers."
+        ]
+      },
+      {
+        "h2": "The placement system",
+        "p": [
+          "The description names an improved army placement system that makes the tactic precise.",
+          "That is the part the result judges: the same units in two different arrangements give two different battles."
+        ]
+      },
+      {
+        "h2": "Camera, phone and screen",
+        "p": [
+          "The control list is short. On a computer the arrows or WASD move the camera, and on a phone you touch the bottom left and drag.",
+          "The screen is landscape, which a large battle needs, since the ranks stretch across the width of the field and half a view makes for a bad arrangement."
+        ]
+      },
+      {
+        "h2": "Language and purchases",
+        "p": [
+          "English is the only language announced, and the words involved are unit and upgrade names, so a player learns them by shape after a couple of battles.",
+          "Epic Battle Simulator 2 carries no in-game purchases, and its rating sits at 4.6 from 4942 reviews."
+        ]
+      },
+      {
+        "h2": "Advice for a first battle",
+        "p": [
+          "Do not put your units in a single row, because one blow takes a row down whole.",
+          "Keep part of the army at the back, since the fight is often settled by whoever arrives last.",
+          "And after a loss, change one position rather than the whole arrangement, because the problem is usually the distribution rather than the strength."
+        ]
+      },
+      {
+        "h2": "The quick verdict",
+        "p": [
+          "Epic Battle Simulator 2 measures its player by placement rather than by the speed of a hand: you set the units, release the battle, and the physics supplies what you did not plan.",
+          "Three upgrade levels mean a beaten army can win tomorrow without a new plan, and the campaign and the custom mode give both a target and a playground.",
+          "A campaign hands you a known enemy on each level, so the arrangement starts from knowledge rather than from a guess, which is why it teaches first and the custom mode collects the lessons.",
+          "Running the same arrangement twice gives a close result rather than an identical one, because the physics adds what the plan did not count.",
+          "And the three levels leave two answers to a hard fight: think the plan through again, or raise what the army already carries."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Epic Battle Simulator 2",
+        "p": [
+          "Un simulateur de batailles : on pose ses unités sur le champ et on laisse le combat se dérouler, et regarder fait partie du jeu plutôt que d'en être le résultat.",
+          "Le magasin le classe en stratégie et jeux d'armées, et le développeur est Ermac Alex.",
+          "Le nombre d'unités à l'écran dessine la bataille plus que la force d'une unité seule."
+        ]
+      },
+      {
+        "h2": "Poser, puis lancer",
+        "p": [
+          "La description demande de développer des stratégies, de choisir ses troupes et de les placer avec soin pour battre n'importe quel adversaire.",
+          "Le vrai jeu est dans la répartition et tout ce qui suit est exécution, et c'est pourquoi une armée bien placée montre son résultat avant le combat."
+        ]
+      },
+      {
+        "h2": "Batailles d'histoire et batailles libres",
+        "p": [
+          "Deux routes sont ouvertes : des batailles d'histoire contre des niveaux fixés, et un mode libre où la bataille est la vôtre.",
+          "Qui veut un objectif prend la campagne, et qui veut essayer une combinaison étrange prend le mode libre sans condition."
+        ]
+      },
+      {
+        "h2": "Trois niveaux d'amélioration",
+        "p": [
+          "L'armée monte sur trois niveaux, et chacun apporte un équipement plus fort et des statistiques plus hautes.",
+          "Une défaite n'est donc pas définitive, car ce que les batailles rapportent revient en armée plus forte à la suivante."
+        ]
+      },
+      {
+        "h2": "La physique et le ragdoll",
+        "p": [
+          "La description répète la physique réaliste et les effets de ragdoll, et dit que les batailles gagnent aux graphismes améliorés.",
+          "Dans un simulateur de batailles, c'est le coeur du plaisir : les corps volent et les unités se heurtent comme des corps et non comme des images.",
+          "Et le ragdoll sert aussi à lire, car un corps projeté montre où votre ligne a cédé avant que le score ne le dise."
+        ]
+      },
+      {
+        "h2": "Des troupes plus intelligentes",
+        "p": [
+          "L'éditeur mentionne des unités plus intelligentes, une simulation plus réaliste et des bots améliorés.",
+          "Un plan qui marche contre une armée immobile ne marche pas forcément contre une armée qui bouge et répond."
+        ]
+      },
+      {
+        "h2": "Le système de placement",
+        "p": [
+          "La description nomme un système de placement amélioré qui rend la tactique précise.",
+          "C'est la partie que le résultat juge : les mêmes unités dans deux dispositions donnent deux batailles différentes."
+        ]
+      },
+      {
+        "h2": "Caméra, téléphone et écran",
+        "p": [
+          "La liste des commandes est courte. Sur ordinateur les flèches ou WASD déplacent la caméra, et sur téléphone on touche le bas à gauche et on fait glisser.",
+          "L'écran est en paysage, ce dont une grande bataille a besoin, car les rangs s'étendent sur la largeur du champ et une demi-vue donne une mauvaise disposition."
+        ]
+      },
+      {
+        "h2": "La langue et les achats",
+        "p": [
+          "L'anglais est la seule langue annoncée, et les mots en jeu sont des noms d'unités et d'améliorations, donc un joueur les apprend par la forme après deux batailles.",
+          "Epic Battle Simulator 2 ne comporte aucun achat intégré, et sa note est de 4,6 sur 4942 avis."
+        ]
+      },
+      {
+        "h2": "Conseils pour une première bataille",
+        "p": [
+          "Ne mettez pas vos unités sur un seul rang, car un coup abat un rang entier.",
+          "Gardez une part de l'armée à l'arrière, car le combat se décide souvent par celui qui arrive en dernier.",
+          "Et après une défaite, changez une position plutôt que toute la disposition, car le problème vient le plus souvent de la répartition et non de la force."
+        ]
+      },
+      {
+        "h2": "Le verdict rapide",
+        "p": [
+          "Epic Battle Simulator 2 juge son joueur au placement et non à la vitesse de la main : on pose les unités, on lance la bataille, et la physique fournit ce qui n'était pas prévu.",
+          "Trois niveaux d'amélioration font qu'une armée battue peut gagner demain sans nouveau plan, et la campagne comme le mode libre donnent un objectif et un terrain d'essai.",
+          "Une campagne donne un ennemi connu à chaque niveau, donc la disposition part d'un savoir plutôt que d'une devinette, et c'est pourquoi elle enseigne d'abord et que le mode libre rassemble ensuite les leçons.",
+          "Rejouer la même disposition donne un résultat proche et non identique, car la physique ajoute ce que le plan n'avait pas compté.",
+          "Et les trois niveaux laissent deux réponses à un combat dur : repenser le plan, ou élever ce que l'armée porte déjà."
+        ]
+      }
     ]
-   },
-   {
-    "h2": "Story battles and free battles",
-    "p": [
-     "Two roads are open: story battles against set levels, and a custom mode where the battle is yours to build.",
-     "Whoever wants a target takes the campaign, and whoever wants to try an odd combination takes the custom mode without conditions."
+  },
+  "faq": {
+    "en": [
+      [
+        "What is the goal?",
+        "To beat the opponent by placing your troops on the field before the battle is released."
+      ],
+      [
+        "Do I control the units?",
+        "No, you place them and watch, and the camera is what you steer."
+      ],
+      [
+        "How many upgrade levels are there?",
+        "Three, with stronger gear and higher stats."
+      ],
+      [
+        "Is there a custom mode?",
+        "Yes, beside the story battles, and there you build the battle yourself."
+      ],
+      [
+        "Does it work on a phone?",
+        "Yes, on Android and iOS, and the screen is landscape."
+      ],
+      [
+        "Is the interface in Arabic?",
+        "Epic Battle Simulator 2 is announced in English alone."
+      ]
+    ],
+    "fr": [
+      [
+        "Quel est le but ?",
+        "Battre l'adversaire en plaçant ses troupes sur le champ avant de lancer la bataille."
+      ],
+      [
+        "Est-ce que je contrôle les unités ?",
+        "Non, vous les placez et vous regardez, et c'est la caméra que vous dirigez."
+      ],
+      [
+        "Combien y a-t-il de niveaux d'amélioration ?",
+        "Trois, avec un équipement plus fort et des statistiques plus hautes."
+      ],
+      [
+        "Y a-t-il un mode libre ?",
+        "Oui, à côté des batailles d'histoire, et c'est là que vous composez la bataille."
+      ],
+      [
+        "Fonctionne-t-il sur téléphone ?",
+        "Oui, sur Android et iOS, et l'écran est en paysage."
+      ],
+      [
+        "L'interface est-elle en arabe ?",
+        "Epic Battle Simulator 2 n'est annoncé qu'en anglais."
+      ]
     ]
-   },
-   {
-    "h2": "Three upgrade levels",
-    "p": [
-     "The army upgrades through three levels, and each one brings stronger gear and higher stats.",
-     "A loss is therefore not final, since what you gather from battles comes back as a stronger army in the next one."
-    ]
-   },
-   {
-    "h2": "Physics and ragdoll",
-    "p": [
-     "The description repeats realistic physics and ragdoll effects, and says the battles gain from the improved graphics.",
-     "In a battle simulator that is the heart of the pleasure: bodies fly and units collide as bodies rather than as pictures.",
-     "And ragdoll is a reading tool too, because a body thrown aside shows where your line broke before the score does."
-    ]
-   },
-   {
-    "h2": "The smarter troops",
-    "p": [
-     "The publisher mentions smarter units, more realistic simulation and improved bots.",
-     "A plan that works against a still army does not necessarily work against one that moves and answers."
-    ]
-   },
-   {
-    "h2": "The placement system",
-    "p": [
-     "The description names an improved army placement system that makes the tactic precise.",
-     "That is the part the result judges: the same units in two different arrangements give two different battles."
-    ]
-   },
-   {
-    "h2": "Camera, phone and screen",
-    "p": [
-     "The control list is short. On a computer the arrows or WASD move the camera, and on a phone you touch the bottom left and drag.",
-     "The screen is landscape, which a large battle needs, since the ranks stretch across the width of the field and half a view makes for a bad arrangement."
-    ]
-   },
-   {
-    "h2": "Language and purchases",
-    "p": [
-     "English is the only language announced, and the words involved are unit and upgrade names, so a player learns them by shape after a couple of battles.",
-     "Epic Battle Simulator 2 carries no in-game purchases, and its rating sits at 4.6 from 860 reviews."
-    ]
-   },
-   {
-    "h2": "Advice for a first battle",
-    "p": [
-     "Do not put your units in a single row, because one blow takes a row down whole.",
-     "Keep part of the army at the back, since the fight is often settled by whoever arrives last.",
-     "And after a loss, change one position rather than the whole arrangement, because the problem is usually the distribution rather than the strength."
-    ]
-   },
-   {
-    "h2": "The quick verdict",
-    "p": [
-     "Epic Battle Simulator 2 measures its player by placement rather than by the speed of a hand: you set the units, release the battle, and the physics supplies what you did not plan.",
-     "Three upgrade levels mean a beaten army can win tomorrow without a new plan, and the campaign and the custom mode give both a target and a playground.",
-     "A campaign hands you a known enemy on each level, so the arrangement starts from knowledge rather than from a guess, which is why it teaches first and the custom mode collects the lessons.",
-     "Running the same arrangement twice gives a close result rather than an identical one, because the physics adds what the plan did not count.",
-     "And the three levels leave two answers to a hard fight: think the plan through again, or raise what the army already carries."
-    ]
-   }
-  ],
-  "fr": [
-   {
-    "h2": "Ce qu'est Epic Battle Simulator 2",
-    "p": [
-     "Un simulateur de batailles : on pose ses unités sur le champ et on laisse le combat se dérouler, et regarder fait partie du jeu plutôt que d'en être le résultat.",
-     "Le magasin le classe en stratégie et jeux d'armées, et le développeur est Ermac Alex.",
-     "Le nombre d'unités à l'écran dessine la bataille plus que la force d'une unité seule."
-    ]
-   },
-   {
-    "h2": "Poser, puis lancer",
-    "p": [
-     "La description demande de développer des stratégies, de choisir ses troupes et de les placer avec soin pour battre n'importe quel adversaire.",
-     "Le vrai jeu est dans la répartition et tout ce qui suit est exécution, et c'est pourquoi une armée bien placée montre son résultat avant le combat."
-    ]
-   },
-   {
-    "h2": "Batailles d'histoire et batailles libres",
-    "p": [
-     "Deux routes sont ouvertes : des batailles d'histoire contre des niveaux fixés, et un mode libre où la bataille est la vôtre.",
-     "Qui veut un objectif prend la campagne, et qui veut essayer une combinaison étrange prend le mode libre sans condition."
-    ]
-   },
-   {
-    "h2": "Trois niveaux d'amélioration",
-    "p": [
-     "L'armée monte sur trois niveaux, et chacun apporte un équipement plus fort et des statistiques plus hautes.",
-     "Une défaite n'est donc pas définitive, car ce que les batailles rapportent revient en armée plus forte à la suivante."
-    ]
-   },
-   {
-    "h2": "La physique et le ragdoll",
-    "p": [
-     "La description répète la physique réaliste et les effets de ragdoll, et dit que les batailles gagnent aux graphismes améliorés.",
-     "Dans un simulateur de batailles, c'est le coeur du plaisir : les corps volent et les unités se heurtent comme des corps et non comme des images.",
-     "Et le ragdoll sert aussi à lire, car un corps projeté montre où votre ligne a cédé avant que le score ne le dise."
-    ]
-   },
-   {
-    "h2": "Des troupes plus intelligentes",
-    "p": [
-     "L'éditeur mentionne des unités plus intelligentes, une simulation plus réaliste et des bots améliorés.",
-     "Un plan qui marche contre une armée immobile ne marche pas forcément contre une armée qui bouge et répond."
-    ]
-   },
-   {
-    "h2": "Le système de placement",
-    "p": [
-     "La description nomme un système de placement amélioré qui rend la tactique précise.",
-     "C'est la partie que le résultat juge : les mêmes unités dans deux dispositions donnent deux batailles différentes."
-    ]
-   },
-   {
-    "h2": "Caméra, téléphone et écran",
-    "p": [
-     "La liste des commandes est courte. Sur ordinateur les flèches ou WASD déplacent la caméra, et sur téléphone on touche le bas à gauche et on fait glisser.",
-     "L'écran est en paysage, ce dont une grande bataille a besoin, car les rangs s'étendent sur la largeur du champ et une demi-vue donne une mauvaise disposition."
-    ]
-   },
-   {
-    "h2": "La langue et les achats",
-    "p": [
-     "L'anglais est la seule langue annoncée, et les mots en jeu sont des noms d'unités et d'améliorations, donc un joueur les apprend par la forme après deux batailles.",
-     "Epic Battle Simulator 2 ne comporte aucun achat intégré, et sa note est de 4.6 sur 860 avis."
-    ]
-   },
-   {
-    "h2": "Conseils pour une première bataille",
-    "p": [
-     "Ne mettez pas vos unités sur un seul rang, car un coup abat un rang entier.",
-     "Gardez une part de l'armée à l'arrière, car le combat se décide souvent par celui qui arrive en dernier.",
-     "Et après une défaite, changez une position plutôt que toute la disposition, car le problème vient le plus souvent de la répartition et non de la force."
-    ]
-   },
-   {
-    "h2": "Le verdict rapide",
-    "p": [
-     "Epic Battle Simulator 2 juge son joueur au placement et non à la vitesse de la main : on pose les unités, on lance la bataille, et la physique fournit ce qui n'était pas prévu.",
-     "Trois niveaux d'amélioration font qu'une armée battue peut gagner demain sans nouveau plan, et la campagne comme le mode libre donnent un objectif et un terrain d'essai.",
-     "Une campagne donne un ennemi connu à chaque niveau, donc la disposition part d'un savoir plutôt que d'une devinette, et c'est pourquoi elle enseigne d'abord et que le mode libre rassemble ensuite les leçons.",
-     "Rejouer la même disposition donne un résultat proche et non identique, car la physique ajoute ce que le plan n'avait pas compté.",
-     "Et les trois niveaux laissent deux réponses à un combat dur : repenser le plan, ou élever ce que l'armée porte déjà."
-    ]
-   }
-  ]
- },
- "faq": {
-  "en": [
-   [
-    "What is the goal?",
-    "To beat the opponent by placing your troops on the field before the battle is released."
-   ],
-   [
-    "Do I control the units?",
-    "No, you place them and watch, and the camera is what you steer."
-   ],
-   [
-    "How many upgrade levels are there?",
-    "Three, with stronger gear and higher stats."
-   ],
-   [
-    "Is there a custom mode?",
-    "Yes, beside the story battles, and there you build the battle yourself."
-   ],
-   [
-    "Does it work on a phone?",
-    "Yes, on Android and iOS, and the screen is landscape."
-   ],
-   [
-    "Is the interface in Arabic?",
-    "Epic Battle Simulator 2 is announced in English alone."
-   ]
-  ],
-  "fr": [
-   [
-    "Quel est le but ?",
-    "Battre l'adversaire en plaçant ses troupes sur le champ avant de lancer la bataille."
-   ],
-   [
-    "Est-ce que je contrôle les unités ?",
-    "Non, vous les placez et vous regardez, et c'est la caméra que vous dirigez."
-   ],
-   [
-    "Combien y a-t-il de niveaux d'amélioration ?",
-    "Trois, avec un équipement plus fort et des statistiques plus hautes."
-   ],
-   [
-    "Y a-t-il un mode libre ?",
-    "Oui, à côté des batailles d'histoire, et c'est là que vous composez la bataille."
-   ],
-   [
-    "Fonctionne-t-il sur téléphone ?",
-    "Oui, sur Android et iOS, et l'écran est en paysage."
-   ],
-   [
-    "L'interface est-elle en arabe ?",
-    "Epic Battle Simulator 2 n'est annoncé qu'en anglais."
-   ]
-  ]
- },
- "notes": "Playgama catalogue record for epic-battle-simulator-2 (Ermac Alex): battle simulator, choose troops and place them, story battles plus custom mode, army upgrades to three levels, realistic physics and ragdoll, improved placement, smarter AI, camera on arrows/WASD or drag bottom-left, landscape, en-US only, no in-game purchases, rating 4.6 from 860."
+  },
+  "notes": "Playgama catalogue record for epic-battle-simulator-2 (Ermac Alex): battle simulator, choose troops and place them, story battles plus custom mode, army upgrades to three levels, realistic physics and ragdoll, improved placement, smarter AI, camera on arrows/WASD or drag bottom-left, landscape, en-US only, no in-game purchases, rating 4.6 from 860."
 }
