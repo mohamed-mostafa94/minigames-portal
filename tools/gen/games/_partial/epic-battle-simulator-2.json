@@ -120,7 +120,7 @@
    {
     "h2": "اللغة",
     "p": [
-     "النصوص إنجليزية فقط، فالعربية غير معلنة في السجل.",
+     "النصوص إنجليزية فقط، فالعربية غير معلنة في بيانات المتجر.",
      "والنصوص هنا أسماء وحدات وترقيات، فمن لا يقرأ الإنجليزية يتعلّمها بالشكل بعد معركتين."
     ]
    },
@@ -200,7 +200,7 @@
     ]
    },
    {
-    "h2": "Story battles and free battles",
+    "h2": "Campaigns and free battles",
     "p": [
      "Two roads are open: campaigns against set levels, and a custom mode where the battle is yours to build.",
      "Whoever wants a target takes the campaign, and whoever wants to try an odd combination takes the custom mode without conditions."
