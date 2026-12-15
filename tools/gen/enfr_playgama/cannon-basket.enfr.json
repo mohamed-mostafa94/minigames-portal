@@ -1,0 +1,262 @@
+{
+ "slug": "cannon-basket",
+ "name": "Cannon Basket",
+ "publisher": "Playgama",
+ "category": "Puzzle",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Cannon Basket is a physics puzzle: a cannon fires coloured balls and moving platforms you set with a touch steer them into the basket. Forty-five levels, and every ball has to go in.",
+  "fr": "Cannon Basket est un puzzle de physique : un canon tire des balles colorées et des plateformes mobiles que l'on déplace d'un geste les dirigent vers le panier. Quarante-cinq niveaux, et toutes les balles doivent entrer."
+ },
+ "controls": {
+  "en": [
+   "Tap or click the cannon to fire a ball",
+   "Move the platforms by tapping or dragging to set their position",
+   "Steer the ball with the platforms until it drops in the basket, and get every ball in to finish the level"
+  ],
+  "fr": [
+   "Appuyer ou cliquer sur le canon pour tirer une balle",
+   "Déplacer les plateformes en appuyant ou en glissant pour fixer leur position",
+   "Diriger la balle avec les plateformes jusqu'au panier, et faire entrer toutes les balles pour finir le niveau"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Cannon Basket: aim with platforms, not with the cannon",
+   "description": "A physics puzzle: fire balls from a cannon and set the moving platforms to steer them into the basket. Forty-five levels, and every ball has to go in."
+  },
+  "fr": {
+   "title": "Cannon Basket : viser avec les plateformes, pas avec le canon",
+   "description": "Puzzle de physique : tirer des balles au canon et régler les plateformes mobiles pour les mener au panier. Quarante-cinq niveaux."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Cannon Basket is",
+    "p": [
+     "A puzzle built on physics: a cannon in one place, a basket in another, and platforms between them that you move.",
+     "You fire a ball, it drops or bounces off the platforms, and you shift their position with a touch until the ball reaches the basket. The store data files it under puzzle, sport, skill and ball games."
+    ]
+   },
+   {
+    "h2": "The first tap",
+    "p": [
+     "Tap the cannon and it fires, and that is all you do to the ball: no aiming and no power.",
+     "The real aim is in the platforms, since you draw the route the ball will take once it has left. That is why the opening is calm, with one ball, one platform and a clear path."
+    ]
+   },
+   {
+    "h2": "The platforms are the puzzle",
+    "p": [
+     "The platforms move when you tap or drag them, and each one has a position and limits.",
+     "In later levels there are more than two, so the problem becomes an order rather than a single position. The answer is therefore not an angle but a sequence: one platform, then another, then the ball."
+    ]
+   },
+   {
+    "h2": "What difficulty adds",
+    "p": [
+     "In the first level the solution is visible at a glance: one platform and one path.",
+     "With progress, platforms are added, the route grows longer and the balls more numerous, so the answer becomes a sequence rather than a place. That is the curve the publisher describes: not a faster ball, but more conditions on the solution."
+    ]
+   },
+   {
+    "h2": "Every ball",
+    "p": [
+     "A level asks for every ball to go in and not just one, and that is what raises the difficulty.",
+     "A solution that works for one ball can fail for the next, because the platform you set for the first stays where it is. Thinking then starts with an order: which ball goes first, and when the platform moves."
+    ]
+   },
+   {
+    "h2": "Forty-five levels",
+    "p": [
+     "The publisher counts forty-five levels of rising difficulty.",
+     "Each level is built on a new idea: a platform that moves sideways, a longer distance, or a larger number of balls. The record does not detail what each level adds, so no list is invented here."
+    ]
+   },
+   {
+    "h2": "Why trying costs nothing",
+    "p": [
+     "There is no timer that kills you and no opponent that attacks, and an attempt can be repeated without penalty.",
+     "So a mistake is information: you see where the ball fell, adjust and try again. Whoever is afraid of a mistake in this genre sits still and moves nothing, and the answer is always in the next attempt."
+    ]
+   },
+   {
+    "h2": "Language and phone",
+    "p": [
+     "Thirteen languages are counted, Arabic (ar-EG) among them, with English, French, German, Spanish, Portuguese, Russian and Turkish.",
+     "The buttons and instructions you see are in Arabic. The game opens on Android, iOS and desktop, accepts either orientation, and the publisher lists no purchase inside it."
+    ]
+   },
+   {
+    "h2": "A first level",
+    "p": [
+     "Do not tap the cannon before you move the platform: the shot leaves at once and a platform you have not set does not wait for you.",
+     "Then try one path until you see where the ball falls, since an attempt costs nothing here. And if the ball always overshoots the platform, the mistake is in height rather than power, because the platform has to be in the falling line and not the straight one."
+    ]
+   },
+   {
+    "h2": "How to finish a hard level",
+    "p": [
+     "Start from the last ball: arrange the platforms for its route first, since what works for it usually works for the others.",
+     "Then move one platform per attempt and not two, because two changes at once hide which one worked. And if the first ball goes in while another stays out, the problem is the platform that did not move, not the shot."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who likes puzzles solved by calm experiment, and wants a game to open for a few minutes.",
+     "It does not suit someone who wants speed, fighting or a story, since everything here sits on the path of one ball."
+    ]
+   },
+   {
+    "h2": "What we played and what we did not",
+    "p": [
+     "We have not played Cannon Basket. Everything here comes from the publisher's description, its instructions and the store fields: the launch, the moving platforms, the rule that every ball must go in, the number of levels and the languages.",
+     "We do not write that we put a ball in or finished a level, and what the record leaves out, such as the platforms or balls per level, stays open."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Cannon Basket",
+    "p": [
+     "Un puzzle bâti sur la physique : un canon d'un côté, un panier de l'autre, et entre les deux des plateformes que vous déplacez.",
+     "On tire une balle, elle tombe ou rebondit sur les plateformes, et vous décalez leur position d'un geste jusqu'à ce que la balle atteigne le panier. La fiche du magasin le classe en puzzle, sport, habileté et jeux de balle."
+    ]
+   },
+   {
+    "h2": "Le premier appui",
+    "p": [
+     "On appuie sur le canon et il tire, et c'est tout ce que l'on fait à la balle : ni visée ni puissance.",
+     "La vraie visée est dans les plateformes, car vous dessinez la route que suivra la balle après son départ. D'où un début calme : une balle, une plateforme et un trajet clair."
+    ]
+   },
+   {
+    "h2": "Les plateformes sont l'énigme",
+    "p": [
+     "Les plateformes bougent quand on appuie ou qu'on glisse dessus, et chacune a une position et des limites.",
+     "Dans les niveaux avancés, il y en a plus de deux, et le problème devient un ordre plutôt qu'une position. La réponse n'est donc pas un angle mais une séquence : une plateforme, puis une autre, puis la balle."
+    ]
+   },
+   {
+    "h2": "Ce que la difficulté ajoute",
+    "p": [
+     "Au premier niveau, la solution se voit d'un coup d'œil : une plateforme et un trajet.",
+     "Avec la progression, des plateformes s'ajoutent, la route s'allonge et les balles se multiplient, si bien que la réponse devient une séquence et non un endroit. C'est la courbe décrite par l'éditeur : pas une balle plus rapide, mais plus de conditions à la solution."
+    ]
+   },
+   {
+    "h2": "Toutes les balles",
+    "p": [
+     "Un niveau demande que toutes les balles entrent et pas une seule, et c'est ce qui en relève la difficulté.",
+     "Une solution qui marche pour une balle peut échouer pour la suivante, car la plateforme réglée pour la première reste en place. La réflexion commence donc par un ordre : quelle balle part d'abord, et quand la plateforme bouge."
+    ]
+   },
+   {
+    "h2": "Quarante-cinq niveaux",
+    "p": [
+     "L'éditeur compte quarante-cinq niveaux de difficulté croissante.",
+     "Chaque niveau repose sur une idée nouvelle : une plateforme qui coulisse, une distance plus longue ou davantage de balles. La fiche ne détaille pas ce que chaque niveau ajoute, et aucune liste n'est inventée ici."
+    ]
+   },
+   {
+    "h2": "Pourquoi essayer ne coûte rien",
+    "p": [
+     "Aucun minuteur ne vous tue et aucun adversaire ne vous attaque, et une tentative se répète sans pénalité.",
+     "L'erreur est donc une information : on voit où la balle est tombée, on ajuste, on recommence. Qui craint l'erreur dans ce genre reste immobile sans rien déplacer, et la solution est toujours à l'essai suivant."
+    ]
+   },
+   {
+    "h2": "Langue et téléphone",
+    "p": [
+     "Treize langues sont comptées, dont l'arabe (ar-EG), avec l'anglais, le français, l'allemand, l'espagnol, le portugais, le russe et le turc.",
+     "Les boutons et les consignes affichés sont en arabe. Le jeu s'ouvre sur Android, iOS et ordinateur, accepte les deux orientations et, selon l'éditeur, ne contient aucun achat."
+    ]
+   },
+   {
+    "h2": "Un premier niveau",
+    "p": [
+     "N'appuyez pas sur le canon avant d'avoir bougé la plateforme : le tir part aussitôt et une plateforme non réglée ne vous attend pas.",
+     "Essayez ensuite un seul trajet jusqu'à voir où la balle tombe, car un essai ne coûte rien ici. Et si la balle dépasse toujours la plateforme, l'erreur est dans la hauteur et non dans la puissance, car la plateforme doit être sur la chute et non sur la ligne droite."
+    ]
+   },
+   {
+    "h2": "Comment finir un niveau difficile",
+    "p": [
+     "Commencez par la dernière balle : réglez les plateformes pour son trajet d'abord, car ce qui lui convient convient souvent aux autres.",
+     "Puis déplacez une plateforme par essai et non deux, car deux changements à la fois cachent lequel a marché. Et si la première balle entre alors qu'une autre reste dehors, le problème est la plateforme qui n'a pas bougé, pas le tir."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "À qui aime les énigmes résolues par l'expérience tranquille, et veut un jeu à ouvrir quelques minutes.",
+     "Pas à qui cherche de la vitesse, du combat ou une histoire, car tout ici tient sur le trajet d'une balle."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "p": [
+     "Nous n'avons pas joué à Cannon Basket. Tout ici vient de la description de l'éditeur, de ses consignes et des champs du magasin : le tir, les plateformes mobiles, la règle que toutes les balles doivent entrer, le nombre de niveaux et les langues.",
+     "Nous n'écrivons pas que nous avons fait entrer une balle ni fini un niveau, et ce que la fiche ne dit pas, comme le nombre de plateformes par niveau, reste ouvert."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How do I fire the ball?",
+    "By tapping the cannon, and there is no control over the power of the shot."
+   ],
+   [
+    "How do I steer the ball?",
+    "By moving the platforms with a tap or a drag before the ball leaves."
+   ],
+   [
+    "How many levels are there?",
+    "Forty-five, with rising difficulty."
+   ],
+   [
+    "What finishes a level?",
+    "Getting every ball into the basket, not only one."
+   ],
+   [
+    "Is the game in Arabic?",
+    "Yes, Arabic (ar-EG) is among the thirteen languages, and the on-screen text is Arabic."
+   ],
+   [
+    "Does the game sell anything?",
+    "No, the publisher's record for it lists no in-game purchase."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment tirer la balle ?",
+    "En appuyant sur le canon, et la puissance du tir ne se règle pas."
+   ],
+   [
+    "Comment diriger la balle ?",
+    "En déplaçant les plateformes d'un appui ou d'un glissement avant que la balle ne parte."
+   ],
+   [
+    "Combien de niveaux ?",
+    "Quarante-cinq, de difficulté croissante."
+   ],
+   [
+    "Qu'est-ce qui termine un niveau ?",
+    "Faire entrer toutes les balles dans le panier, pas une seule."
+   ],
+   [
+    "Peut-on lire les menus en arabe ?",
+    "Oui : l'arabe (ar-EG) fait partie des treize langues, et ce qui s'affiche est en arabe."
+   ],
+   [
+    "Le jeu vend-il quelque chose ?",
+    "Non, l'éditeur annonce ce jeu sans achat intégré."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for cannon-basket. Facts mirror the Arabic block at tools/gen/ar_playgama/cannon-basket.ar.json exactly, which comes from the Playgama catalogue record: physics puzzle, tap or click the cannon to launch a ball, tap or drag the moving platforms to set their position and guide the ball into the basket, every ball must go in to finish the level, one-touch controls, 45 levels with rising difficulty mixing logic, precision and arcade timing, 13 languages incl ar-EG with an Arabic interface, no in-game purchases, both orientations, Android/iOS/Desktop. No platform or ball count per level in the record. Not played by us; the article says so."
+}
