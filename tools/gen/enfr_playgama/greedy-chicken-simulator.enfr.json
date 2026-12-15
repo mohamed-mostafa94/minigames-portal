@@ -1,0 +1,234 @@
+{
+  "slug": "greedy-chicken-simulator",
+  "name": "Greedy Chicken Simulator",
+  "publisher": "GameMonetize",
+  "category": "Shooting",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Greedy Chicken Simulator is a voxel city parody about a chicken with rent due, and the only career open to it involves stealing cars and firing eggs at the police.",
+    "fr": "Greedy Chicken Simulator est une parodie de ville en voxels : un poulet doit payer son loyer, et le seul métier disponible consiste à voler des voitures et à tirer des œufs sur la police."
+  },
+  "controls": {
+    "en": [
+      "WASD or the arrow keys run, and the same keys drive once you are in a car",
+      "The mouse looks around, the left button fires eggs and F or a right click headbutts, which becomes a butt slam in the air",
+      "Space jumps and flaps, and holding it glides; in a car it becomes the drift",
+      "Shift sprints on foot and gives nitro in a car, and E steals or leaves a vehicle"
+    ],
+    "fr": [
+      "WASD ou les flèches font courir, et les mêmes touches conduisent une fois en voiture",
+      "La souris regarde autour, le bouton gauche tire des œufs et F ou un clic droit donne un coup de tête, qui devient un coup de derrière en l'air",
+      "Espace saute et bat des ailes, et le maintenir fait planer ; en voiture, cela devient le drift",
+      "Maj fait sprinter à pied et donne du nitro en voiture, et E vole ou quitte un véhicule"
+    ]
+  },
+  "meta": {
+    "en": {
+      "title": "Greedy Chicken Simulator, a chicken with rent to pay",
+      "description": "Greedy Chicken Simulator is a voxel city parody: steal cars, fire eggs at the cops, grow fatter and richer, and turn into CLUCKZILLA when rage fills up."
+    },
+    "fr": {
+      "title": "Greedy Chicken Simulator, un poulet qui doit payer son loyer",
+      "description": "Greedy Chicken Simulator est une parodie voxel : voler des voitures, tirer des œufs sur la police, grossir et s'enrichir, et devenir CLUCKZILLA en colère."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Greedy Chicken Simulator is",
+        "p": [
+          "Greedy Chicken Simulator opens with a premise rather than a tutorial: you are a chicken, you owe rent, and crime is the only option left.",
+          "It is a voxel open world built as a parody of the city crime games, so the streets are blocky, the police are persistent and the whole thing is played for comedy rather than menace."
+        ]
+      },
+      {
+        "h2": "How the money works",
+        "p": [
+          "Stealing cars, headbutting pedestrians and firing eggs at the police all pay, and every dollar you can carry is a dollar closer to the rent.",
+          "The greed is the mechanic, not just the theme. The greedier you get, the fatter you get, and the bigger your multiplier grows, so the run rewards pushing your luck rather than playing it safe."
+        ]
+      },
+      {
+        "h2": "The nest is the bank",
+        "p": [
+          "Get caught before you reach a nest and it is all gone, which turns every chase into a question about how much further you are willing to go with a full pocket.",
+          "That is the loop the game is built on: cause enough trouble to make the multiplier worth something, then get the money home before the police close the gap."
+        ]
+      },
+      {
+        "h2": "Each day, a mutation",
+        "p": [
+          "Survive each day, pay the rent, and then pick a mutation that changes the run. The mutation is the part that keeps two days from feeling like the same day.",
+          "Bosses sit on days 3, 6 and 9, which gives the campaign a rhythm you can plan around rather than a difficulty curve you have to guess at."
+        ]
+      },
+      {
+        "h2": "The streets",
+        "p": [
+          "The city is voxel and open, and a car is how you cover it: steal one, drive it to where the money is, and leave it when a street is easier on foot.",
+          "That is also why the headbutt and the eggs matter. A car gets you there, but the trouble that raises the multiplier is usually made standing beside it."
+        ]
+      },
+      {
+        "h2": "CLUCKZILLA",
+        "p": [
+          "When your rage is full you become CLUCKZILLA, and the city stops being a place to run around in and becomes something to take apart block by block.",
+          "It is the release valve the rest of the game is designed around. Everything before it is a chicken dodging police cars, and this is the minute where the chicken wins."
+        ]
+      },
+      {
+        "h2": "The controls",
+        "p": [
+          "WASD or the arrows run, and the same keys drive once you steal a car. The mouse looks around and the left button fires eggs.",
+          "F or a right click is the headbutt, and in the air it becomes a butt slam. Space jumps and flaps, and holding it glides. Shift sprints on foot and is the nitro in a car, and E takes or leaves a vehicle."
+        ]
+      },
+      {
+        "h2": "Where the pressure sits",
+        "p": [
+          "The pressure is the trip home. A multiplier only pays if the money reaches a nest, so the most profitable minute of a run is also the one where the police have the most reason to be close.",
+          "That makes the driving matter as much as the crime: a car is both the getaway and the thing that makes you easy to follow."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "It suits a player who likes a sandbox with a joke in it, where the goal is a number and the fun is in how loudly you go after it.",
+          "A player who wants a serious open world will find the chicken does not cooperate with the tone, and a player who wants a short session will find the day structure gives them a natural place to stop."
+        ]
+      },
+      {
+        "h2": "Verdict in a line",
+        "p": [
+          "A voxel crime parody where the rent is the deadline, the multiplier is the temptation and CLUCKZILLA is what happens when you stop running."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Greedy Chicken Simulator",
+        "p": [
+          "Greedy Chicken Simulator commence par une prémisse plutôt que par un tutoriel : vous êtes un poulet, vous devez un loyer, et le crime est la seule option qui reste.",
+          "C'est un monde ouvert en voxels construit comme une parodie des jeux de crime urbain : les rues sont en blocs, la police est tenace et l'ensemble est joué pour le comique plutôt que pour la menace."
+        ]
+      },
+      {
+        "h2": "Comment l'argent arrive",
+        "p": [
+          "Voler des voitures, donner des coups de tête aux passants et tirer des œufs sur la police rapportent, et chaque dollar transportable rapproche du loyer.",
+          "La cupidité est la mécanique, pas seulement le thème. Plus on est cupide, plus on grossit, et plus le multiplicateur monte : la partie récompense donc celui qui pousse sa chance plutôt que celui qui joue sûr."
+        ]
+      },
+      {
+        "h2": "Le nid, c'est la banque",
+        "p": [
+          "Se faire attraper avant d'atteindre un nid et tout est perdu, ce qui transforme chaque poursuite en question sur la distance qu'on accepte de faire avec les poches pleines.",
+          "C'est la boucle du jeu : faire assez de dégâts pour que le multiplicateur vaille quelque chose, puis ramener l'argent avant que la police ne referme l'écart."
+        ]
+      },
+      {
+        "h2": "Chaque jour, une mutation",
+        "p": [
+          "Survivre à chaque journée, payer le loyer, puis choisir une mutation qui change la partie. La mutation est ce qui empêche deux journées de se ressembler.",
+          "Les boss sont aux jours 3, 6 et 9, ce qui donne à la campagne un rythme qu'on peut anticiper plutôt qu'une courbe de difficulté à deviner."
+        ]
+      },
+      {
+        "h2": "Les rues",
+        "p": [
+          "La ville est en voxels et ouverte, et la voiture est le moyen de la couvrir : en voler une, la conduire là où est l'argent, et la quitter quand une rue se fait mieux à pied.",
+          "C'est aussi pourquoi le coup de tête et les œufs comptent. La voiture vous emmène, mais les dégâts qui font monter le multiplicateur se font le plus souvent à côté d'elle."
+        ]
+      },
+      {
+        "h2": "CLUCKZILLA",
+        "p": [
+          "Quand la rage est pleine, vous devenez CLUCKZILLA, et la ville cesse d'être un terrain de jeu pour devenir une chose à démonter bloc par bloc.",
+          "C'est la soupape autour de laquelle le reste du jeu est construit. Tout avant cela est un poulet qui esquive des voitures de police, et voici la minute où le poulet gagne."
+        ]
+      },
+      {
+        "h2": "Les commandes",
+        "p": [
+          "WASD ou les flèches font courir, et les mêmes touches conduisent une fois une voiture volée. La souris regarde autour et le bouton gauche tire des œufs.",
+          "F ou un clic droit est le coup de tête, et en l'air il devient un coup de derrière. Espace saute et bat des ailes, et le maintenir fait planer. Maj sprinte à pied et sert de nitro en voiture, et E prend ou quitte un véhicule."
+        ]
+      },
+      {
+        "h2": "Où se loge la pression",
+        "p": [
+          "La pression, c'est le retour. Un multiplicateur ne paie que si l'argent atteint un nid, donc la minute la plus rentable d'une partie est aussi celle où la police a le plus de raisons d'être proche.",
+          "La conduite compte donc autant que le crime : une voiture est à la fois la fuite et la chose qui vous rend facile à suivre."
+        ]
+      },
+      {
+        "h2": "Pour qui c'est",
+        "p": [
+          "C'est pour un joueur qui aime un bac à sable avec une blague dedans, où le but est un chiffre et où le plaisir est dans la façon bruyante de l'atteindre.",
+          "Un joueur qui veut un monde ouvert sérieux trouvera que le poulet ne suit pas le ton, et un joueur qui veut de courtes sessions verra que la structure par journées lui donne un point d'arrêt naturel."
+        ]
+      },
+      {
+        "h2": "Verdict en une ligne",
+        "p": [
+          "Une parodie de crime en voxels où le loyer est la date limite, le multiplicateur la tentation et CLUCKZILLA ce qui arrive quand on cesse de courir."
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "en": [
+      [
+        "What do you do in Greedy Chicken Simulator?",
+        "Play a chicken with rent due: steal cars, headbutt pedestrians, fire eggs at the police and carry the money to a nest."
+      ],
+      [
+        "What happens if I get caught?",
+        "The money you are carrying is gone, so the run is lost unless it reached a nest."
+      ],
+      [
+        "Why should I be greedy?",
+        "The greedier you are the fatter you get and the bigger your multiplier grows, but the police also get more reason to chase you."
+      ],
+      [
+        "What are the bosses?",
+        "Bosses sit on days 3, 6 and 9, and between them each day ends with rent to pay and a mutation to pick."
+      ],
+      [
+        "What is CLUCKZILLA?",
+        "When your rage is full you become CLUCKZILLA and can tear buildings down block by block."
+      ],
+      [
+        "Can I drive in it?",
+        "Yes, E steals or leaves a car, Shift gives nitro and Space becomes the drift while you are driving."
+      ]
+    ],
+    "fr": [
+      [
+        "Que fait-on dans Greedy Chicken Simulator ?",
+        "Jouer un poulet qui doit un loyer : voler des voitures, donner des coups de tête, tirer des œufs sur la police et porter l'argent à un nid."
+      ],
+      [
+        "Que se passe-t-il si on se fait attraper ?",
+        "L'argent transporté est perdu : la partie est perdue s'il n'a pas atteint un nid."
+      ],
+      [
+        "Pourquoi être cupide ?",
+        "Plus on est cupide, plus on grossit et plus le multiplicateur monte, mais la police a aussi plus de raisons de poursuivre."
+      ],
+      [
+        "Quels sont les boss ?",
+        "Les boss sont aux jours 3, 6 et 9, et entre eux chaque journée se termine par un loyer à payer et une mutation à choisir."
+      ],
+      [
+        "Qu'est-ce que CLUCKZILLA ?",
+        "Quand la rage est pleine, on devient CLUCKZILLA et on peut démonter des immeubles bloc par bloc."
+      ],
+      [
+        "Peut-on conduire ?",
+        "Oui, E vole ou quitte une voiture, Maj donne le nitro et Espace devient le drift au volant."
+      ]
+    ]
+  },
+  "notes": "GameMonetize feed record 2026-12-15: shooting, tags simulation/simulator (the provider's gta tag is SEO, not used), canvas 900x600. The rent premise, stealing cars, headbutting, eggs at the police, the fatter body and rising multiplier, losing the money if caught before a nest, the daily mutations, the bosses on days 3, 6 and 9 and CLUCKZILLA come from the description and instructions. No language list and no purchase field in the record."
+}

@@ -1,0 +1,234 @@
+{
+  "slug": "kingmoon",
+  "name": "Kingmoon",
+  "publisher": "GameMonetize",
+  "category": "Shooting",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Kingmoon is a 3D space action game where a flag planted on the ground takes a sector, and King Regulus has every planet to take back.",
+    "fr": "Kingmoon est un jeu d'action spatial 3D où c'est un drapeau planté au sol qui prend un secteur, et le roi Regulus a toutes les planètes à reprendre."
+  },
+  "controls": {
+    "en": [
+      "W accelerates and S brakes, while R and V pitch the nose up and down",
+      "A and D turn, the mouse aims and the left button fires, and Shift gives the nitro",
+      "E lands and takes off, F plants the flag, and holding Q calls the mech",
+      "1 to 3 switch weapons, M opens the map and P pauses; a gamepad and touch both work"
+    ],
+    "fr": [
+      "W accélère et S freine, tandis que R et V font monter et descendre le nez",
+      "A et D tournent, la souris vise et le bouton gauche tire, et Maj donne le nitro",
+      "E fait atterrir et décoller, F plante le drapeau, et maintenir Q appelle le mech",
+      "1 à 3 changent d'arme, M ouvre la carte et P met en pause ; manette et tactile fonctionnent"
+    ]
+  },
+  "meta": {
+    "en": {
+      "title": "Kingmoon, five worlds, one flag and a king to dethrone",
+      "description": "Kingmoon is a 3D space action game: fly low over five worlds, land, fight on foot and plant your flag through 25 story missions and five bosses."
+    },
+    "fr": {
+      "title": "Kingmoon, cinq mondes, un drapeau et un roi à détrôner",
+      "description": "Kingmoon est un jeu d'action spatial 3D : survoler cinq mondes, atterrir, combattre à pied et planter son drapeau sur 25 missions et cinq boss."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Kingmoon is",
+        "p": [
+          "Kingmoon is a 3D space action game, and the fight is not won in orbit. You fly low over a world, land, get out and take the ground on foot.",
+          "King Regulus rules the stars from his moon, and his robot and alien kingdoms hold every planet, so the campaign is a march through territory that already belongs to somebody else."
+        ]
+      },
+      {
+        "h2": "Five worlds with five sets of rules",
+        "p": [
+          "The five worlds are green Veyra, the ice of Glacia, the volcanoes of Pyra, the sandstorms of Sair and the machine planet Nucleon.",
+          "Each one changes the rules rather than the scenery: ice and sand are surfaces to fight on, volcanoes are a hazard to fly past, and a machine planet is a different kind of enemy to read."
+        ]
+      },
+      {
+        "h2": "The flag",
+        "p": [
+          "You start with one small ship and one flag, and the flag is the whole point. Planting it turns a sector to your side, which means a mission ends with you standing on the ground rather than flying over it.",
+          "That is what separates Kingmoon from a pure flight game: the flying gets you there, and the landing, the fight on foot and the flag are what count."
+        ]
+      },
+      {
+        "h2": "Twenty-five missions and five bosses",
+        "p": [
+          "The story runs 25 missions across five systems, and each system ends with a boss. After the five there is the final war on the King's Moon.",
+          "The structure is easy to read from the cockpit: a system is a stretch of learning, a boss is the exam, and the moon is the last one."
+        ]
+      },
+      {
+        "h2": "The mech and the hangar",
+        "p": [
+          "Holding Q calls your mech, which is the answer to a fight that has got too heavy for a pilot on foot.",
+          "Crystals buy upgrades in the hangar, and the hangar also paints the ship, so the same small craft can be made to look like the one you have been flying for hours. Progress saves automatically."
+        ]
+      },
+      {
+        "h2": "Four pilots",
+        "p": [
+          "Four pilots are available, among them Lira and the robot commander Vexar, and the choice is a matter of who you want to hear from between missions.",
+          "The game ships in six languages, which is worth knowing if the dialogue is part of the appeal rather than a thing to skip."
+        ]
+      },
+      {
+        "h2": "The controls",
+        "p": [
+          "W accelerates, S brakes, R and V work the nose, and A and D turn. The mouse aims, the left button fires and Shift is the nitro.",
+          "E lands and takes off, F plants the flag and holding Q calls the mech. Weapons are on 1 to 3, the map is on M and P pauses, and a gamepad or a touchscreen works as well as a keyboard."
+        ]
+      },
+      {
+        "h2": "Where the pressure sits",
+        "p": [
+          "The pressure is the gap between flying and standing. A sector is taken on foot, so every landing is a decision about how much fight you are willing to have without a hull around you.",
+          "That is also why the mech matters: it is the moment the game lets you bring the weight of the ship back down to the ground."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "It suits a player who wants a space campaign with boots on the ground, where the ship is transport and artillery and the flag is the score.",
+          "A player who wants a pure dogfighting sim will find the landing interrupts the flying, and a player who wants a strategy map will find the map is a menu rather than a game."
+        ]
+      },
+      {
+        "h2": "Verdict in a line",
+        "p": [
+          "A space campaign that ends every mission on foot, with one flag, five worlds and a king who has to be flown to."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Kingmoon",
+        "p": [
+          "Kingmoon est un jeu d'action spatial 3D, et le combat ne se gagne pas en orbite. On survole un monde à basse altitude, on atterrit, on descend et on prend le terrain à pied.",
+          "Le roi Regulus règne sur les étoiles depuis sa lune, et ses royaumes de robots et d'extraterrestres tiennent toutes les planètes : la campagne est donc une marche dans un territoire qui appartient déjà à quelqu'un."
+        ]
+      },
+      {
+        "h2": "Cinq mondes, cinq jeux de règles",
+        "p": [
+          "Les cinq mondes sont la verte Veyra, les glaces de Glacia, les volcans de Pyra, les tempêtes de sable de Sair et la planète machine Nucleon.",
+          "Chacun change les règles plutôt que le décor : la glace et le sable sont des surfaces de combat, les volcans un danger à contourner en vol, et une planète machine demande une autre lecture de l'ennemi."
+        ]
+      },
+      {
+        "h2": "Le drapeau",
+        "p": [
+          "On commence avec un petit vaisseau et un drapeau, et le drapeau est tout l'enjeu. Le planter fait basculer un secteur de son côté, ce qui veut dire qu'une mission se termine debout au sol plutôt qu'en survol.",
+          "C'est ce qui sépare Kingmoon d'un jeu de vol pur : le vol vous emmène, et ce qui compte, c'est l'atterrissage, le combat à pied et le drapeau."
+        ]
+      },
+      {
+        "h2": "Vingt-cinq missions et cinq boss",
+        "p": [
+          "L'histoire compte 25 missions réparties sur cinq systèmes, et chaque système se termine par un boss. Après les cinq vient la guerre finale sur la lune du roi.",
+          "La structure se lit facilement depuis le cockpit : un système est un apprentissage, un boss est l'examen, et la lune est le dernier."
+        ]
+      },
+      {
+        "h2": "Le mech et le hangar",
+        "p": [
+          "Maintenir Q appelle le mech, qui est la réponse à un combat devenu trop lourd pour un pilote à pied.",
+          "Les cristaux achètent des améliorations au hangar, et le hangar sert aussi à peindre le vaisseau : le même petit appareil peut ressembler à celui qu'on pilote depuis des heures. La progression est sauvegardée automatiquement."
+        ]
+      },
+      {
+        "h2": "Quatre pilotes",
+        "p": [
+          "Quatre pilotes sont disponibles, dont Lira et le commandant robot Vexar, et le choix tient à la voix qu'on veut entendre entre deux missions.",
+          "Le jeu sort en six langues, ce qui compte si les dialogues font partie de l'intérêt plutôt que d'une chose à passer."
+        ]
+      },
+      {
+        "h2": "Les commandes",
+        "p": [
+          "W accélère, S freine, R et V travaillent le nez, et A et D tournent. La souris vise, le bouton gauche tire et Maj donne le nitro.",
+          "E fait atterrir et décoller, F plante le drapeau et maintenir Q appelle le mech. Les armes sont sur 1 à 3, la carte sur M et P met en pause, et une manette ou un écran tactile fonctionne aussi bien qu'un clavier."
+        ]
+      },
+      {
+        "h2": "Où se loge la pression",
+        "p": [
+          "La pression, c'est l'écart entre voler et se tenir debout. Un secteur se prend à pied, donc chaque atterrissage est une décision sur la quantité de combat qu'on accepte sans coque autour de soi.",
+          "C'est aussi pourquoi le mech compte : c'est le moment où le jeu vous laisse ramener au sol le poids du vaisseau."
+        ]
+      },
+      {
+        "h2": "Pour qui c'est",
+        "p": [
+          "C'est pour un joueur qui veut une campagne spatiale avec les pieds sur terre, où le vaisseau transporte et bombarde et où le drapeau fait le score.",
+          "Un joueur qui veut un simulateur de combat aérien pur trouvera que l'atterrissage coupe le vol, et un joueur qui veut une carte stratégique verra que la carte est un menu et non un jeu."
+        ]
+      },
+      {
+        "h2": "Verdict en une ligne",
+        "p": [
+          "Une campagne spatiale qui finit chaque mission à pied, avec un drapeau, cinq mondes et un roi qu'il faut aller chercher en volant."
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "en": [
+      [
+        "What do you do in Kingmoon?",
+        "Fly low over a world, land, fight on foot and plant your flag to turn the sector to your side."
+      ],
+      [
+        "What are the five worlds?",
+        "Green Veyra, the ice of Glacia, the volcanoes of Pyra, the sandstorms of Sair and the machine planet Nucleon."
+      ],
+      [
+        "How many missions are there?",
+        "25 story missions across five systems, each system ending with a boss, then the final war on the King's Moon."
+      ],
+      [
+        "What does the mech do?",
+        "Holding Q calls it down when a fight on foot gets too heavy for the pilot."
+      ],
+      [
+        "Can I upgrade the ship?",
+        "Yes, crystals pay for upgrades in the hangar, and the same hangar paints the ship."
+      ],
+      [
+        "Does it work on a phone?",
+        "Yes, touch and gamepad are both supported alongside a keyboard and mouse."
+      ]
+    ],
+    "fr": [
+      [
+        "Que fait-on dans Kingmoon ?",
+        "Survoler un monde à basse altitude, atterrir, combattre à pied et planter son drapeau pour faire basculer le secteur."
+      ],
+      [
+        "Quels sont les cinq mondes ?",
+        "La verte Veyra, les glaces de Glacia, les volcans de Pyra, les tempêtes de sable de Sair et la planète machine Nucleon."
+      ],
+      [
+        "Combien de missions ?",
+        "25 missions sur cinq systèmes, chacun terminé par un boss, puis la guerre finale sur la lune du roi."
+      ],
+      [
+        "À quoi sert le mech ?",
+        "Maintenir Q le fait descendre quand un combat à pied devient trop lourd pour le pilote."
+      ],
+      [
+        "Peut-on améliorer le vaisseau ?",
+        "Oui, les cristaux paient des améliorations au hangar, et ce même hangar sert à peindre le vaisseau."
+      ],
+      [
+        "Fonctionne-t-il sur téléphone ?",
+        "Oui, le tactile et la manette sont pris en charge en plus du clavier et de la souris."
+      ]
+    ]
+  },
+  "notes": "GameMonetize feed record 2026-12-15: shooting, tags alien/flight/planet/robot/spaceship, canvas 1280x720. The five worlds, the flag, 25 missions in five systems with a boss each and the final war, the four pilots, the mech, the hangar crystals and the six languages come from the description and instructions. No purchase field in the record."
+}
