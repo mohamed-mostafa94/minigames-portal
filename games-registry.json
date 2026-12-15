@@ -11,9 +11,10 @@
   "two-player"
  ],
  "counts": {
-  "published": 574,
-  "available": 28,
-  "rejected": 19,
+  "published": 571,
+  "available": 27,
+  "rejected": 26,
+  "removed": 23,
   "controls-unverified-by-tooling": 2
  },
  "games": [
@@ -61,7 +62,7 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-14T02:03:24+02:00",
-   "reason": null,
+   "reason": "three self-closing pre-rolls before the first move, and the board resets (14 Dec 2026). Hidden, not deleted: the page stays and plays, it just does not go into the index or the sitemap. Same treatment as sky-color-online-game.",
    "note": null,
    "source": "gamemonetize"
   },
@@ -75,7 +76,7 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
-   "reason": null,
+   "reason": "religious-occasion game (christmas) - the owner excludes these",
    "note": null,
    "source": "gamemonetize"
   },
@@ -89,7 +90,21 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
-   "reason": null,
+   "reason": "religious-occasion game (christmas) - the owner excludes these",
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "fail-run-online",
+   "title": "Fail Run Online",
+   "category": "arcade",
+   "status": "available",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": "2026-12-11T05:22:29+00:00",
+   "reason": "gameplay not verified (15 Dec 2026, Main): on the site player and at the publisher the game reaches its title card and the loader bar stays empty after about 70 seconds. Not verified in the test environment, which is not the same as broken (CONTENT_POLICY.md). Kept noindex and out of the sitemap; the Arabic article stays on the page but does not release the hold. Moved from content_holds so debt_check cannot release it.",
    "note": null,
    "source": "gamemonetize"
   },
@@ -171,7 +186,7 @@
    "tested_by": "boxgames QA reviewer + independent second tester (report to main 2026-12-14)",
    "input": "mouse|keyboard",
    "published_at": null,
-   "reason": null,
+   "reason": "not mobile-ready (Main, 15 Dec 2026). Held out of the index and the sitemap for good: it came back once through a rebuild, and this file is the one place every writer has to read.",
    "note": "Verification report 2026-12-14. Playable: a click then Tab moved ammo from 30/30 to 29/30. Controls: mouse and keyboard. Ads: one, with Skip. Defect: it sat on \"Building the arena... 0%\" for about 70 s, which is a slow load the page should mention, not a reason to refuse it. Short verification session, basic controls only, not a full review: levels, difficulty and the end of the game are not covered.",
    "source": "gamemonetize"
   },
@@ -185,7 +200,7 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
-   "reason": null,
+   "reason": "the game does not start at the publisher: the level never begins inside our frame or on GamePix's own page in a separate tab (13 Dec 2026). Hidden, not deleted - removal is the owner's decision.",
    "note": null,
    "source": "gamemonetize"
   },
@@ -199,7 +214,7 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
-   "reason": null,
+   "reason": "religious-occasion game (santa) - the owner excludes these",
    "note": null,
    "source": "gamemonetize"
   },
@@ -213,7 +228,7 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
-   "reason": null,
+   "reason": "religious-occasion game (santa) - the owner excludes these",
    "note": null,
    "source": "gamemonetize"
   },
@@ -227,22 +242,8 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
-   "reason": null,
+   "reason": "religious-occasion game (santa) - the owner excludes these",
    "note": null,
-   "source": "gamemonetize"
-  },
-  {
-   "slug": "santa-vs-zomby-2",
-   "title": "SANTA VS ZOMBY 2",
-   "category": "puzzle",
-   "status": "available",
-   "assigned_to": null,
-   "tested_at": "2026-12-14T15:26:00+02:00",
-   "tested_by": "boxgames QA reviewer + independent second tester (report to main 2026-12-14)",
-   "input": null,
-   "published_at": null,
-   "reason": null,
-   "note": "Verification report 2026-12-14. Playable: drag to aim and release launched Santa, and the screen showed LEVEL CLEAR / Shots 2. Controls: drag and drop, no keyboard. Ads: one at the start and one after choosing a level. Defect: none. Short verification session, basic controls only, not a full review: levels, difficulty and the end of the game are not covered.",
    "source": "gamemonetize"
   },
   {
@@ -255,7 +256,7 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
-   "reason": null,
+   "reason": "religious-occasion game (santa) - the owner excludes these",
    "note": null,
    "source": "gamemonetize"
   },
@@ -269,7 +270,7 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
-   "reason": null,
+   "reason": "three or more ads before the first move and the board resets (14 Dec 2026). Hidden, not deleted: the page stays and plays, it just does not go into the index or the sitemap.",
    "note": null,
    "source": "gamemonetize"
   },
@@ -308,20 +309,6 @@
    "source": "playgama"
   },
   {
-   "slug": "sunleaf",
-   "title": "Sunleaf: The Stolen Sun",
-   "category": "arcade",
-   "status": "available",
-   "assigned_to": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": "2026-12-14T05:39:04+02:00",
-   "reason": null,
-   "note": null,
-   "source": "gamemonetize"
-  },
-  {
    "slug": "the-visitor",
    "title": "The Visitor",
    "category": "puzzle",
@@ -331,7 +318,7 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
-   "reason": null,
+   "reason": "gameplay not verified (15 Dec 2026, Main): the game loads at the publisher and on the site player and shows its night-lake scene, but clicks on it showed no visible reaction, so interactive play is not confirmed. The 14 Dec Newgrounds/Cloudflare page did not reappear on 15 Dec. Kept noindex and out of the sitemap; the Arabic article stays on the page but does not release the hold. Removal is the owner's decision.",
    "note": null,
    "source": "gamemonetize"
   },
@@ -413,7 +400,7 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-12T17:55:31+02:00",
-   "reason": null,
+   "reason": "the game does not start: the PLAY button does not respond, and a control test on 2048 shows it is the game and not the pointer (14 Dec 2026). A page that says Play while the game does nothing is worse than no page. Hidden and out of the sitemap; removal is the owner's decision.",
    "note": "PLAY does not respond to clicks: tried screenshot-pixel coordinates, CSS-pixel coordinates and Enter, and the page exposes no accessibility refs, so the game cannot be started and the title screen is the only capture available. Decision 2026-12-14: the page stays up but is noindex in all three languages and out of the sitemap until the publisher fixes the button. Removing the page is the user's call.",
    "source": "gamemonetize"
   },
@@ -427,7 +414,7 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
-   "reason": null,
+   "reason": "religious-occasion game (santa) - the owner excludes these",
    "note": null,
    "source": "gamemonetize"
   },
@@ -777,6 +764,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "army-run-3d",
+   "title": "Army Run 3D",
+   "category": "arcade",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "arrow-escape-maze-puzzle",
    "title": "Arrow Escape - Maze Puzzle",
    "category": "puzzle",
@@ -842,20 +843,6 @@
    "tested_by": null,
    "input": null,
    "published_at": null,
-   "reason": null,
-   "note": null,
-   "source": "gamemonetize"
-  },
-  {
-   "slug": "avatar-maker",
-   "title": "Avatar Maker",
-   "category": "puzzle",
-   "status": "published",
-   "assigned_to": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -1057,6 +1044,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "beam-drive-car-crash-test-simulator",
+   "title": "Beam Drive Car Crash Test Simulator",
+   "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "big-donuts-mania",
    "title": "Big Donuts Mania",
    "category": "puzzle",
@@ -1185,20 +1186,6 @@
   {
    "slug": "blocky-squirrel",
    "title": "Blocky Squirrel",
-   "category": "arcade",
-   "status": "published",
-   "assigned_to": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": "2026-12-11T05:22:29+00:00",
-   "reason": null,
-   "note": null,
-   "source": "gamemonetize"
-  },
-  {
-   "slug": "boca-moca-freelancer",
-   "title": "Boca Moca Freelancer",
    "category": "arcade",
    "status": "published",
    "assigned_to": null,
@@ -1388,6 +1375,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "break-the-walls",
+   "title": "Break The Walls",
+   "category": "arcade",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -1589,20 +1590,6 @@
    "source": "gamemonetize"
   },
   {
-   "slug": "burger-restaurant-simulator-3d",
-   "title": "Burger Restaurant Simulator 3D",
-   "category": "action",
-   "status": "published",
-   "assigned_to": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": null,
-   "reason": null,
-   "note": null,
-   "source": "gamemonetize"
-  },
-  {
    "slug": "bus-parking-out",
    "title": "Bus Parking Out",
    "category": "racing",
@@ -1701,8 +1688,8 @@
    "source": "gamemonetize"
   },
   {
-   "slug": "car-stunt-racing-game-3d--car-games",
-   "title": "Car Stunt Racing Game 3D : Car Games",
+   "slug": "car-smash-simulator-crash--tune",
+   "title": "Car Smash Simulator: Crash & Tune",
    "category": "racing",
    "status": "published",
    "assigned_to": null,
@@ -1715,15 +1702,15 @@
    "source": "gamemonetize"
   },
   {
-   "slug": "cartoon-flight",
-   "title": "Cartoon Flight",
-   "category": "arcade",
+   "slug": "car-stunt-racing-game-3d--car-games",
+   "title": "Car Stunt Racing Game 3D : Car Games",
+   "category": "racing",
    "status": "published",
    "assigned_to": null,
    "tested_at": null,
    "tested_by": null,
    "input": null,
-   "published_at": "2026-12-10T00:48:30+02:00",
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -2093,6 +2080,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "cooking-shawarma-idle-game",
+   "title": "Cooking Shawarma Idle Game",
+   "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "corsa-park",
    "title": "Corsa Park",
    "category": "racing",
@@ -2172,20 +2173,6 @@
    "tested_by": "boxgames game tester",
    "input": null,
    "published_at": "2026-12-14T09:36:54+02:00",
-   "reason": null,
-   "note": null,
-   "source": "gamemonetize"
-  },
-  {
-   "slug": "crime-detective-spot-differencs",
-   "title": "Crime Detective - Spot Differences",
-   "category": "puzzle",
-   "status": "published",
-   "assigned_to": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -2569,20 +2556,6 @@
    "source": "gamemonetize"
   },
   {
-   "slug": "draw-to-home-draw-the-line",
-   "title": "Draw to Home - Draw the Line",
-   "category": "puzzle",
-   "status": "published",
-   "assigned_to": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": "2026-12-10T00:29:34+02:00",
-   "reason": null,
-   "note": null,
-   "source": "gamemonetize"
-  },
-  {
    "slug": "drift-avenue",
    "title": "Drift Avenue",
    "category": "racing",
@@ -2592,6 +2565,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-13T09:53:07+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "driver-club-highway-racing",
+   "title": "Driver Club: Highway Racing",
+   "category": "racing",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -2877,20 +2864,6 @@
    "source": "gamemonetize"
   },
   {
-   "slug": "fail-run-online",
-   "title": "Fail Run Online",
-   "category": "arcade",
-   "status": "published",
-   "assigned_to": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": "2026-12-11T05:22:29+00:00",
-   "reason": null,
-   "note": null,
-   "source": "gamemonetize"
-  },
-  {
    "slug": "faily-skater",
    "title": "Faily Skater",
    "category": "action",
@@ -2970,6 +2943,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "favorite-puzzles",
+   "title": "Favorite Puzzles: Jigsaw Matching Game",
+   "category": "puzzle",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -3297,15 +3284,15 @@
    "source": "gamemonetize"
   },
   {
-   "slug": "fractal-combat-x",
-   "title": "Fractal Combat X",
+   "slug": "fragen",
+   "title": "FRAGEN",
    "category": "shooting",
    "status": "published",
    "assigned_to": null,
    "tested_at": null,
    "tested_by": null,
    "input": null,
-   "published_at": "2026-12-08T22:19:15+02:00",
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -4095,6 +4082,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "idle-cookie-tycoon",
+   "title": "Idle Cookie Tycoon",
+   "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "idle-gold-miner",
    "title": "Idle Gold Miner",
    "category": "arcade",
@@ -4216,20 +4217,6 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-06T18:29:26+02:00",
-   "reason": null,
-   "note": null,
-   "source": "gamemonetize"
-  },
-  {
-   "slug": "jigpic-solitaire",
-   "title": "Jigpic Solitaire: Relaxing Matching Puzzle",
-   "category": "puzzle",
-   "status": "published",
-   "assigned_to": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -4375,6 +4362,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "kamikaze-flight",
+   "title": "Kamikaze Flight",
+   "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "katana-fruits",
    "title": "Katana Fruits",
    "category": "puzzle",
@@ -4403,9 +4404,9 @@
    "source": "gamemonetize"
   },
   {
-   "slug": "klondike-classic-1-or-3-cards",
-   "title": "Klondike Classic (1 or 3 cards)",
-   "category": "action",
+   "slug": "king-rugni-tower-defense",
+   "title": "King Rugni Tower Defense",
+   "category": "strategy",
    "status": "published",
    "assigned_to": null,
    "tested_at": null,
@@ -4510,20 +4511,6 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-06T04:09:30+02:00",
-   "reason": null,
-   "note": null,
-   "source": "gamemonetize"
-  },
-  {
-   "slug": "laser-survivor",
-   "title": "Laser Survivor: Cyberpunk Roguelike Survival",
-   "category": "action",
-   "status": "published",
-   "assigned_to": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -4636,6 +4623,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-13T10:01:54+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "lunar-sweepers-moon-dust-simulator",
+   "title": "Lunar Sweepers: Moon Dust Simulator",
+   "category": "arcade",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -4767,6 +4768,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "math-meteors",
+   "title": "Math Meteors",
+   "category": "arcade",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "medieval-pong",
    "title": "Medieval Pong",
    "category": "arcade",
@@ -4798,20 +4813,6 @@
    "slug": "merge-ant-insect-fusion",
    "title": "Merge Ant: Insect Fusion",
    "category": "arcade",
-   "status": "published",
-   "assigned_to": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": "2026-12-10T01:03:50+02:00",
-   "reason": null,
-   "note": null,
-   "source": "gamemonetize"
-  },
-  {
-   "slug": "merge-cooking-game",
-   "title": "Merge Cooking Games",
-   "category": "puzzle",
    "status": "published",
    "assigned_to": null,
    "tested_at": null,
@@ -5000,6 +5001,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "modern-sniper-gun-game-sniper-3d",
+   "title": "Modern Sniper Gun Game Sniper 3D",
+   "category": "shooting",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -5705,34 +5720,6 @@
    "source": "gamemonetize"
   },
   {
-   "slug": "princess-rescue-fruit-connect",
-   "title": "Princess Rescue Fruit Connect",
-   "category": "puzzle",
-   "status": "published",
-   "assigned_to": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": "2026-12-07T12:23:33+02:00",
-   "reason": null,
-   "note": null,
-   "source": "gamemonetize"
-  },
-  {
-   "slug": "princess-vs-shark",
-   "title": "Princess vs Shark",
-   "category": "puzzle",
-   "status": "published",
-   "assigned_to": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": "2026-12-11T05:22:29+00:00",
-   "reason": null,
-   "note": null,
-   "source": "gamemonetize"
-  },
-  {
    "slug": "prism-match-3d",
    "title": "Prism Match 3D",
    "category": "puzzle",
@@ -5915,20 +5902,6 @@
    "source": "gamemonetize"
   },
   {
-   "slug": "queen-of-the-maze",
-   "title": "Queen of the Maze",
-   "category": "puzzle",
-   "status": "published",
-   "assigned_to": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": "2026-12-10T01:03:50+02:00",
-   "reason": null,
-   "note": null,
-   "source": "gamemonetize"
-  },
-  {
    "slug": "queens",
    "title": "Queens",
    "category": "puzzle",
@@ -6041,6 +6014,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "retakesio",
+   "title": "Retakes.io",
+   "category": "shooting",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "rigth-time",
    "title": "Right Time",
    "category": "arcade",
@@ -6106,20 +6093,6 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
-   "reason": null,
-   "note": null,
-   "source": "gamemonetize"
-  },
-  {
-   "slug": "roll-rush-ice-cream-tycoon",
-   "title": "Roll Rush: Ice Cream Tycoon",
-   "category": "arcade",
-   "status": "published",
-   "assigned_to": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": "2026-12-11T13:39:24+02:00",
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -6671,6 +6644,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "sniper-attack2",
+   "title": "Sniper Attack2",
+   "category": "shooting",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "snow-mo-cannon-shooting-game",
    "title": "Snow Mo-Cannon Shooting Game",
    "category": "action",
@@ -6699,22 +6686,8 @@
    "source": "gamemonetize"
   },
   {
-   "slug": "solitaire-master",
-   "title": "Solitaire Master",
-   "category": "puzzle",
-   "status": "published",
-   "assigned_to": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": "2026-12-08T21:56:54+02:00",
-   "reason": null,
-   "note": null,
-   "source": "gamemonetize"
-  },
-  {
-   "slug": "solitaire-the-collection",
-   "title": "Solitaire The Collection: 33 Card Game Variants",
+   "slug": "solar-smash",
+   "title": "Solar Smash",
    "category": "action",
    "status": "published",
    "assigned_to": null,
@@ -6881,20 +6854,6 @@
    "source": "gamemonetize"
   },
   {
-   "slug": "spin-unlock",
-   "title": "Spin Unlock",
-   "category": "puzzle",
-   "status": "published",
-   "assigned_to": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": "2026-12-07T05:55:16+02:00",
-   "reason": null,
-   "note": null,
-   "source": "gamemonetize"
-  },
-  {
    "slug": "spinrush",
    "title": "SpinRush",
    "category": "arcade",
@@ -6926,6 +6885,20 @@
    "slug": "sprunki-2c27-1",
    "title": "Sprunki Music Creation Game",
    "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "sprunki-collect-all-characters",
+   "title": "Sprunki: Collect All Characters!",
+   "category": "arcade",
    "status": "published",
    "assigned_to": null,
    "tested_at": null,
@@ -7637,6 +7610,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "tile-pop--block-blast",
+   "title": "Tile Pop : Block Blast",
+   "category": "puzzle",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "tile-valley",
    "title": "Tile Valley: Mahjong-Inspired Matching Puzzle",
    "category": "puzzle",
@@ -7660,20 +7647,6 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
-   "reason": null,
-   "note": null,
-   "source": "gamemonetize"
-  },
-  {
-   "slug": "timber-guy",
-   "title": "Timber Guy",
-   "category": "puzzle",
-   "status": "published",
-   "assigned_to": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -7917,6 +7890,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "turballio",
+   "title": "Turball.io",
+   "category": "sports",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "turbo-dismounting",
    "title": "Turbo Dismounting",
    "category": "racing",
@@ -8001,20 +7988,6 @@
    "source": "gamemonetize"
   },
   {
-   "slug": "underwater",
-   "title": "Underwater Adventures: Match 3",
-   "category": "puzzle",
-   "status": "published",
-   "assigned_to": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": "2026-12-07T12:26:45+02:00",
-   "reason": null,
-   "note": null,
-   "source": "gamemonetize"
-  },
-  {
    "slug": "unlock-the-pattern",
    "title": "Unlock the Pattern",
    "category": "puzzle",
@@ -8038,20 +8011,6 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
-   "reason": null,
-   "note": null,
-   "source": "gamemonetize"
-  },
-  {
-   "slug": "valiant-knight-save-the-princess",
-   "title": "Valiant Knight Save the Princess",
-   "category": "arcade",
-   "status": "published",
-   "assigned_to": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -8435,20 +8394,6 @@
    "source": "gamemonetize"
   },
   {
-   "slug": "xmas-furious",
-   "title": "Xmas Furious",
-   "category": "arcade",
-   "status": "published",
-   "assigned_to": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": "2026-12-10T01:03:50+02:00",
-   "reason": null,
-   "note": null,
-   "source": "gamemonetize"
-  },
-  {
    "slug": "yarn-untangled",
    "title": "Yarn Untangled",
    "category": "puzzle",
@@ -8596,6 +8541,19 @@
    "note": null
   },
   {
+   "slug": "emoji-solitaire",
+   "title": null,
+   "category": null,
+   "status": "rejected",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": "A card game (solitaire). Mohamed's rule: card games are off the site entirely. Removed 15 Dec 2026; answers 410 in all three languages.",
+   "note": null
+  },
+  {
    "slug": "extreme-buggy-rush",
    "title": "Extreme Buggy Rush",
    "category": "racing",
@@ -8623,6 +8581,45 @@
    "input": null,
    "published_at": null,
    "reason": "Previously removed after gameplay could not be verified.",
+   "note": null
+  },
+  {
+   "slug": "hair-salon-3d",
+   "title": null,
+   "category": null,
+   "status": "rejected",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": "Skipped before build: girls-category hair-styling game; the only available screenshot shows a customer from behind, so a female character in the game's own art cannot be ruled out.",
+   "note": null
+  },
+  {
+   "slug": "meow-captcha",
+   "title": null,
+   "category": null,
+   "status": "rejected",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": "Owner decision: store art caricatures a public figure (an orange cat with blond hair and a suit); celebrity likenesses are not allowed on the site.",
+   "note": null
+  },
+  {
+   "slug": "midnight-house",
+   "title": null,
+   "category": null,
+   "status": "rejected",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": "Removed from Playgama itself: both the games API and the game page answer 404. A page whose game does not load is worse than no page.",
    "note": null
   },
   {
@@ -8658,6 +8655,19 @@
    "provider_id": "94524",
    "embed": "https://html5.gamemonetize.co/6ilv1ocfng8rhcv46dmlnvqxob2pwwss/",
    "source": "gamemonetize"
+  },
+  {
+   "slug": "rope-chef",
+   "title": null,
+   "category": null,
+   "status": "rejected",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": "Removed from Playgama itself: both the games API and the game page answer 404. A page whose game does not load is worse than no page.",
+   "note": null
   },
   {
    "slug": "santa-runner-online",
@@ -8725,6 +8735,19 @@
    "note": null
   },
   {
+   "slug": "sunleaf",
+   "title": "Sunleaf: The Stolen Sun",
+   "category": "arcade",
+   "status": "rejected",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": "2026-12-14T05:39:04+02:00",
+   "reason": "Owner rule: the game's protagonist is a girl. It was available, never published, and comes out of the queue.",
+   "note": null
+  },
+  {
    "slug": "sweet-match-puzzle",
    "title": "Sweet Match Puzzle",
    "category": "puzzle",
@@ -8740,6 +8763,19 @@
    "provider_id": "93603",
    "embed": "https://html5.gamemonetize.co/43kay3nhng996175n1e734dc2wulnapf/",
    "source": "gamemonetize"
+  },
+  {
+   "slug": "teleport-blade-ninja-strike",
+   "title": null,
+   "category": null,
+   "status": "rejected",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": "Removed from Playgama itself: both the games API and the game page answer 404. A page whose game does not load is worse than no page.",
+   "note": null
   },
   {
    "slug": "trap-castle-troll-platformer",
@@ -8799,6 +8835,305 @@
    "input": null,
    "published_at": null,
    "reason": "Owner rule: store art shows a woman chained in a cell; women in images are not allowed on the site.",
+   "note": null
+  },
+  {
+   "slug": "avatar-maker",
+   "title": "Avatar Maker",
+   "category": "puzzle",
+   "status": "removed",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": "2026-12-11T05:22:29+00:00",
+   "reason": "The game's own art is an avatar grid, and three of the nine avatars are women: one with a blonde bob, make-up and red lips; one female face with a pink bow and lipstick; one with long brown hair and lipstick. They are the same image on the live page's play card (assets/shots/avatar-maker-1-v1.webp) and its og:image (assets/og/avatar-maker.jpg).",
+   "note": null
+  },
+  {
+   "slug": "boca-moca-freelancer",
+   "title": "Boca Moca Freelancer",
+   "category": "arcade",
+   "status": "removed",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": "2026-12-11T05:22:29+00:00",
+   "reason": "Owner rule: the game's own subject is female (a woman's wardrobe/lifestyle sim). No picture can fix a subject.",
+   "note": null
+  },
+  {
+   "slug": "burger-restaurant-simulator-3d",
+   "title": "Burger Restaurant Simulator 3D",
+   "category": "action",
+   "status": "removed",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": "A woman is in the game's own art: the store image and the in-game scenes both show her holding a tray.",
+   "note": null
+  },
+  {
+   "slug": "cartoon-flight",
+   "title": "Cartoon Flight",
+   "category": "arcade",
+   "status": "removed",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": "2026-12-10T00:48:30+02:00",
+   "reason": "A cartoon woman with red hair and a bare midriff is the game's own cover art.",
+   "note": null
+  },
+  {
+   "slug": "crime-detective-spot-differencs",
+   "title": "Crime Detective - Spot Differences",
+   "category": "puzzle",
+   "status": "removed",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": "2026-12-10T00:29:34+02:00",
+   "reason": "The game's cover art is a woman detective.",
+   "note": null
+  },
+  {
+   "slug": "draw-to-home-draw-the-line",
+   "title": "Draw to Home - Draw the Line",
+   "category": "puzzle",
+   "status": "removed",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": "2026-12-10T00:29:34+02:00",
+   "reason": "The game's cover art is a woman with a ponytail in a pink dress.",
+   "note": null
+  },
+  {
+   "slug": "fractal-combat-x",
+   "title": "Fractal Combat X",
+   "category": "shooting",
+   "status": "removed",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": "2026-12-08T22:19:15+02:00",
+   "reason": "The 'Mai' portrait inside the game is a female face with make-up. A female face is a depiction of a woman.",
+   "note": null
+  },
+  {
+   "slug": "jigpic-solitaire",
+   "title": "Jigpic Solitaire: Relaxing Matching Puzzle",
+   "category": "puzzle",
+   "status": "removed",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": "موقوفة بانتظار قرار محمد — القاعدة غير مثبتة. The earlier record cited a card-game rule as Mohamed's; no message of his carries it, so the rule is not established and this record no longer claims one.",
+   "note": null
+  },
+  {
+   "slug": "klondike-classic-1-or-3-cards",
+   "title": "Klondike Classic (1 or 3 cards)",
+   "category": "action",
+   "status": "removed",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": "موقوفة بانتظار قرار محمد — القاعدة غير مثبتة. The earlier record cited a card-game rule as Mohamed's; no message of his carries it, so the rule is not established and this record no longer claims one.",
+   "note": null
+  },
+  {
+   "slug": "laser-survivor",
+   "title": "Laser Survivor: Cyberpunk Roguelike Survival",
+   "category": "action",
+   "status": "removed",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": "Already rejected; recorded here so no build or listing can bring it back.",
+   "note": null
+  },
+  {
+   "slug": "merge-cooking-game",
+   "title": "Merge Cooking Games",
+   "category": "puzzle",
+   "status": "removed",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": "2026-12-10T01:03:50+02:00",
+   "reason": "A woman in a pink apron is part of the game's own cover art.",
+   "note": null
+  },
+  {
+   "slug": "princess-rescue-fruit-connect",
+   "title": "Princess Rescue Fruit Connect",
+   "category": "puzzle",
+   "status": "removed",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": "2026-12-07T12:23:33+02:00",
+   "reason": "A woman with a braid, a short turquoise dress, bare legs and high heels is in the game's own screenshot.",
+   "note": null
+  },
+  {
+   "slug": "princess-vs-shark",
+   "title": "Princess vs Shark",
+   "category": "puzzle",
+   "status": "removed",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": "2026-12-11T05:22:29+00:00",
+   "reason": "Owner rule: the game's subject is female (a princess character).",
+   "note": null
+  },
+  {
+   "slug": "queen-of-the-maze",
+   "title": "Queen of the Maze",
+   "category": "puzzle",
+   "status": "removed",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": "2026-12-10T01:03:50+02:00",
+   "reason": "Owner rule: the game's subject is female (a queen character).",
+   "note": null
+  },
+  {
+   "slug": "roll-rush-ice-cream-tycoon",
+   "title": "Roll Rush: Ice Cream Tycoon",
+   "category": "arcade",
+   "status": "removed",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": "2026-12-11T13:39:24+02:00",
+   "reason": "The game's cover art is a girl with a ponytail and a chef hat.",
+   "note": null
+  },
+  {
+   "slug": "santa-vs-zomby-2",
+   "title": "SANTA VS ZOMBY 2",
+   "category": "puzzle",
+   "status": "removed",
+   "assigned_to": null,
+   "tested_at": "2026-12-14T15:26:00+02:00",
+   "tested_by": "boxgames QA reviewer + independent second tester (report to main 2026-12-14)",
+   "input": null,
+   "published_at": null,
+   "reason": "Christmas game: Mohamed rejected Christmas games in his own voice message of 13 Dec 2026 01:38 (content policy rule 7).",
+   "note": "Verification report 2026-12-14. Playable: drag to aim and release launched Santa, and the screen showed LEVEL CLEAR / Shots 2. Controls: drag and drop, no keyboard. Ads: one at the start and one after choosing a level. Defect: none. Short verification session, basic controls only, not a full review: levels, difficulty and the end of the game are not covered."
+  },
+  {
+   "slug": "solitaire-master",
+   "title": "Solitaire Master",
+   "category": "puzzle",
+   "status": "removed",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": "2026-12-08T21:56:54+02:00",
+   "reason": "موقوفة بانتظار قرار محمد — القاعدة غير مثبتة. The earlier record cited a card-game rule as Mohamed's; no message of his carries it, so the rule is not established and this record no longer claims one.",
+   "note": null
+  },
+  {
+   "slug": "solitaire-the-collection",
+   "title": "Solitaire The Collection: 33 Card Game Variants",
+   "category": "action",
+   "status": "removed",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": "موقوفة بانتظار قرار محمد — القاعدة غير مثبتة. The earlier record cited a card-game rule as Mohamed's; no message of his carries it, so the rule is not established and this record no longer claims one.",
+   "note": null
+  },
+  {
+   "slug": "spin-unlock",
+   "title": "Spin Unlock",
+   "category": "puzzle",
+   "status": "removed",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": "2026-12-07T05:55:16+02:00",
+   "reason": "Removed from Playgama itself: both the games API and the game page answer 404. A page whose game does not load is worse than no page.",
+   "note": null
+  },
+  {
+   "slug": "timber-guy",
+   "title": "Timber Guy",
+   "category": "puzzle",
+   "status": "removed",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": "2026-12-10T00:48:30+02:00",
+   "reason": "A female character is in the game's own art: the screenshot, the social preview and all three languages. Women in images (Mohamed's standing rule).",
+   "note": null
+  },
+  {
+   "slug": "underwater",
+   "title": "Underwater Adventures: Match 3",
+   "category": "puzzle",
+   "status": "removed",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": "2026-12-07T12:26:45+02:00",
+   "reason": "A girl with turquoise and purple hair, a short top showing her midriff and tight trousers is the game's own art (Underwater Adventures: Match 3).",
+   "note": null
+  },
+  {
+   "slug": "valiant-knight-save-the-princess",
+   "title": "Valiant Knight Save the Princess",
+   "category": "arcade",
+   "status": "removed",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": "2026-12-10T00:48:30+02:00",
+   "reason": "A princess with a tiara, eyelashes and red lips is the game's cover art.",
+   "note": null
+  },
+  {
+   "slug": "xmas-furious",
+   "title": "Xmas Furious",
+   "category": "arcade",
+   "status": "removed",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": "2026-12-10T01:03:50+02:00",
+   "reason": "Christmas game: Mohamed rejected Christmas games in his own voice message of 13 Dec 2026 01:38 (content policy rule 7).",
    "note": null
   }
  ]
