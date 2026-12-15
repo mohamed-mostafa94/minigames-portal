@@ -11,7 +11,9 @@
     "paintball-squad": "not mobile-ready (Main, 15 Dec 2026). Held out of the index and the sitemap for good: it came back once through a rebuild, and this file is the one place every writer has to read.",
     "doodle-halloween-momo-cat-academy": "Halloween game. Mohamed asked for religious-occasion games to be off the site (15 Dec 2026); exclusions.py also refuses any slug carrying christmas/santa/easter/halloween/diwali/hanukkah/ramadan/eid.",
     "idol-livestream-doll-dress-up": "images show female characters - the owner excludes women in pictures and video (Main, 15 Dec 2026)",
-    "my-town-home-family-playhouse": "images show female characters - the owner excludes women in pictures and video (Main, 15 Dec 2026)"
+    "my-town-home-family-playhouse": "images show female characters - the owner excludes women in pictures and video (Main, 15 Dec 2026)",
+    "numicolor": "images show female characters - the owner excludes women in pictures and video (Main, 15 Dec 2026)",
+    "hidden-object-street-of-secrets": "images show female characters - the owner excludes women in pictures and video (Main, 15 Dec 2026)"
   },
   "content_holds": {
     "fail-run-online": "shell page with no written body in any language (14 Dec 2026): held out of the index and the sitemap until its text exists. Content work, not a design decision.",

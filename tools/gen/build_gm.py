@@ -2647,6 +2647,14 @@ def build(slug, lang, dry=False):
     word through shell_page; a game with no page yet goes through build_pack_pages, which is
     the same shell without prose. One path for the shape, whatever the provider.
     """
+    # A slug exclusions.py refuses is not built at all. noindex_gate already forces such a page to
+    # noindex, but a page that exists is crawled and counted even when it is noindex (Main, 15 Dec
+    # 2026: "a full refusal, not just a noindex"). This builder reads the registry directly, so it
+    # never sees a desk file that could have caught the exclusion earlier.
+    import exclusions
+    bad, why = exclusions.blocked(slug)
+    if bad:
+        raise SystemExit("REFUSED: %s is excluded (%s) - no page is written" % (slug, why))
     spec = SPECS[slug]
     dest = ROOT / OUT[lang] / slug / "index.html"
     row = {"slug": slug, "cat": _cat(slug, dest), "u": spec["embed"], "title": spec["title"],
