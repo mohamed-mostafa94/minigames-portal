@@ -1,0 +1,276 @@
+{
+ "slug": "clash-of-skulls",
+ "name": "Clash of Skulls",
+ "publisher": "Playgama",
+ "category": "Strategy",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Clash of Skulls is a side-on defence and strategy game: deploy skeleton units from a hand of cards, spend mana that refills itself, and send them down the lane at the enemy tower while yours has to stand.",
+  "fr": "Clash of Skulls est un jeu de défense et de stratégie de côté : déployer des squelettes depuis une main de cartes, dépenser une mana qui se recharge, et les envoyer vers la tour adverse pendant que la vôtre doit tenir."
+ },
+ "controls": {
+  "en": [
+   "On a computer: click the cards to place units on the field",
+   "On a phone: tap the cards to place units",
+   "The aim: bring the enemy tower down before yours falls"
+  ],
+  "fr": [
+   "Sur ordinateur : cliquer sur les cartes pour poser des unités sur le terrain",
+   "Sur téléphone : toucher les cartes pour poser des unités",
+   "Le but : abattre la tour adverse avant que la vôtre ne tombe"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Clash of Skulls: cards, mana and one lane to the tower",
+   "description": "A side-on tower defence: deploy skeletons from a card hand, manage mana that refills, and bring the enemy tower down before yours does. Six languages."
+  },
+  "fr": {
+   "title": "Clash of Skulls : des cartes, de la mana et un couloir jusqu'à la tour",
+   "description": "Une défense de tour vue de côté : déployer des squelettes depuis une main de cartes, gérer la mana et abattre la tour adverse avant la vôtre."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Clash of Skulls is",
+    "p": [
+     "A side-on defence game that works like a tug of war: you deploy units into one lane, and they march at the enemy tower and fight whatever blocks them.",
+     "Winning is not about kills but about the tower, since its health bar at the top of the screen is the only measure. The store files it under action, strategy and tower defence."
+    ]
+   },
+   {
+    "h2": "Mana is the limit",
+    "p": [
+     "Every unit you deploy spends mana, and mana refills over time.",
+     "Playing is therefore managing: whoever empties the bar in one moment has nothing left when it is needed. The question every second is whether to deploy now or wait for a heavier unit."
+    ]
+   },
+   {
+    "h2": "The hand and the cards",
+    "p": [
+     "Units come from a hand of cards, so you choose from what arrived and not from an open list.",
+     "There are melee fighters and ranged ones, and a heavy unit the publisher calls a hog rider. The record gives neither the number of cards nor their values, so no figures appear here."
+    ]
+   },
+   {
+    "h2": "The skeleton units",
+    "p": [
+     "The publisher counts several kinds of skeleton warrior: blades, spears, scythes, explosives and a battering ram.",
+     "Each kind has a role, since the scythe cuts, the explosives open a way and the ram strikes the building. A mixed line succeeds where a group of one kind fails."
+    ]
+   },
+   {
+    "h2": "Why one lane changes the play",
+    "p": [
+     "The battle happens in a horizontal lane, so units meet face to face and not around a circle.",
+     "The unit deployed first therefore occupies the ground and the next one stands behind it. Order becomes part of the strength, since a heavy unit in front means the light one behind it is not hit."
+    ]
+   },
+   {
+    "h2": "Combining and levelling",
+    "p": [
+     "Units can be combined and upgraded to raise their damage, as the publisher describes it.",
+     "Strength then comes from the level of what you deploy rather than from the number of cards. The record does not say how a unit is upgraded, so no steps are invented here."
+    ]
+   },
+   {
+    "h2": "Defence, then attack",
+    "p": [
+     "The publisher describes two phases: holding off the horde that wants to invade your land, then planning your own attack on the enemy's.",
+     "The game does not stop at holding, since whoever defends well moves on to attacking. The record does not detail the shape of the attack phase, so nothing is added."
+    ]
+   },
+   {
+    "h2": "The look",
+    "p": [
+     "The art is 2D cartoon with flat lines, green hills and a blue sky.",
+     "The publisher calls the colours bright, which runs against what a game of skulls and explosives suggests. The record gives no number of stages or maps."
+    ]
+   },
+   {
+    "h2": "Language and phone",
+    "p": [
+     "The game supports six languages and Arabic is not among them, so this page is Arabic while the interface is not.",
+     "The control is simple, a click or a tap on a card, so the instructions do not need long reading. The screen is used sideways, and per the publisher there is no purchase inside."
+    ]
+   },
+   {
+    "h2": "A first match",
+    "p": [
+     "Do not deploy the first card you see: wait until you know what the opponent is sending.",
+     "Put a heavy unit in front of a light group, since the heavy one holds the road while the light ones strike from behind it. And if half your tower is gone, do not change the whole plan, because pressure in one lane beats spreading across every lane."
+    ]
+   },
+   {
+    "h2": "How a loss happens",
+    "p": [
+     "A match does not end on a kill count but on the tower's health bar.",
+     "So a loss looks slow and then ends suddenly: the tower holds, and holds, and then falls in seconds. That is why the bar deserves more attention than the field, since the field says what is happening now and the bar says what is about to."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who likes simple resource management with automatic fighting, and anyone who wants short matches on a phone.",
+     "It does not suit someone who wants direct control of their units, or an Arabic interface."
+    ]
+   },
+   {
+    "h2": "What we played and what we did not",
+    "p": [
+     "We have not played Clash of Skulls. Everything here comes from the publisher's description, its instructions and the store fields: the lane and the tower, the mana, the card hand, the unit kinds, the combining and levelling, and the two phases.",
+     "We do not write that we brought down a tower or deployed a single unit, and what the record leaves out, such as the number of cards or stages, stays open."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Clash of Skulls",
+    "p": [
+     "Un jeu de défense vu de côté qui fonctionne comme un tir à la corde : on déploie des unités dans un couloir, elles marchent vers la tour adverse et combattent ce qui les bloque.",
+     "Gagner ne tient pas aux éliminations mais à la tour, car sa barre de vie en haut de l'écran est la seule mesure. La fiche le classe en action, stratégie et défense de tour."
+    ]
+   },
+   {
+    "h2": "La mana est la limite",
+    "p": [
+     "Chaque unité déployée dépense de la mana, et la mana se recharge avec le temps.",
+     "Jouer, c'est donc gérer : qui vide la réserve d'un coup n'a plus rien quand il en faut. La question de chaque seconde est de déployer maintenant ou d'attendre une unité plus lourde."
+    ]
+   },
+   {
+    "h2": "La main et les cartes",
+    "p": [
+     "Les unités viennent d'une main de cartes, donc on choisit parmi ce qui arrive et non dans une liste ouverte.",
+     "Il y a des combattants de mêlée et des tireurs, et une unité lourde que l'éditeur nomme hog rider. La fiche ne donne ni le nombre de cartes ni leurs valeurs, et aucun chiffre n'apparaît ici."
+    ]
+   },
+   {
+    "h2": "Les unités squelettes",
+    "p": [
+     "L'éditeur compte plusieurs sortes de guerriers squelettes : lames, lances, faux, explosifs et un bélier.",
+     "Chaque sorte a un rôle, car la faux tranche, les explosifs ouvrent la voie et le bélier frappe le bâtiment. Une ligne mélangée réussit là où un groupe d'une seule sorte échoue."
+    ]
+   },
+   {
+    "h2": "Pourquoi un seul couloir change le jeu",
+    "p": [
+     "La bataille se déroule dans un couloir horizontal, donc les unités se rencontrent face à face et non autour d'un cercle.",
+     "L'unité déployée en premier occupe donc le terrain et la suivante se place derrière elle. L'ordre devient une part de la force, car une unité lourde devant signifie que la légère derrière elle n'est pas touchée."
+    ]
+   },
+   {
+    "h2": "Combiner et améliorer",
+    "p": [
+     "Les unités peuvent être combinées et améliorées pour augmenter leurs dégâts, comme le décrit l'éditeur.",
+     "La force vient donc du niveau de ce que l'on déploie et non du nombre de cartes. La fiche ne dit pas comment une unité s'améliore, et aucune étape n'est inventée ici."
+    ]
+   },
+   {
+    "h2": "Défendre, puis attaquer",
+    "p": [
+     "L'éditeur décrit deux phases : retenir la horde qui veut envahir votre terre, puis préparer votre attaque sur celle de l'adversaire.",
+     "Le jeu ne s'arrête pas à tenir, car qui défend bien passe à l'attaque. La fiche ne détaille pas la forme de la phase d'attaque, et rien n'est ajouté."
+    ]
+   },
+   {
+    "h2": "L'allure",
+    "p": [
+     "Le dessin est en 2D cartoon aux lignes plates, avec des collines vertes et un ciel bleu.",
+     "L'éditeur parle de couleurs vives, ce qui va contre ce que suggère un jeu de squelettes et d'explosifs. La fiche ne donne aucun nombre d'étapes ni de cartes."
+    ]
+   },
+   {
+    "h2": "Langue et téléphone",
+    "p": [
+     "Le jeu prend en charge six langues et l'arabe n'en fait pas partie, donc cette page est en arabe alors que l'interface ne l'est pas.",
+     "La commande est simple, un clic ou un appui sur une carte, donc les consignes ne demandent pas de longue lecture. L'écran s'utilise couché et, selon l'éditeur, aucun achat n'existe à l'intérieur."
+    ]
+   },
+   {
+    "h2": "Une première partie",
+    "p": [
+     "Ne déployez pas la première carte venue : attendez de savoir ce que l'adversaire envoie.",
+     "Placez une unité lourde devant un groupe léger, car la lourde tient la route pendant que les légères frappent derrière. Et si la moitié de votre tour est tombée, ne changez pas tout le plan, car la pression dans un couloir bat la dispersion."
+    ]
+   },
+   {
+    "h2": "Comment arrive la défaite",
+    "p": [
+     "Une partie ne se termine pas sur un compte d'éliminations mais sur la barre de vie de la tour.",
+     "La défaite paraît donc lente puis se termine d'un coup : la tour tient, tient encore, puis tombe en quelques secondes. C'est pourquoi la barre mérite plus d'attention que le terrain."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "À qui aime une gestion de ressources simple avec des combats automatiques, et à qui veut des parties courtes sur téléphone.",
+     "Pas à qui cherche le contrôle direct de ses unités, ni une interface en arabe."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "p": [
+     "Nous n'avons pas joué à Clash of Skulls. Tout ici vient de la description de l'éditeur, de ses consignes et des champs du magasin : le couloir et la tour, la mana, la main de cartes, les sortes d'unités, la combinaison et les deux phases.",
+     "Nous n'écrivons pas que nous avons abattu une tour ni déployé une seule unité, et ce que la fiche ne dit pas, comme le nombre de cartes, reste ouvert."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How do I deploy units?",
+    "By clicking the cards on a computer and tapping them on a phone."
+   ],
+   [
+    "How do I win?",
+    "By bringing the enemy tower down before yours falls."
+   ],
+   [
+    "What decides what I can deploy?",
+    "The regenerating mana, since every unit spends some of it."
+   ],
+   [
+    "Can I upgrade units?",
+    "Yes, the publisher mentions combining and levelling for more damage."
+   ],
+   [
+    "Does it support Arabic?",
+    "No, the six languages do not include Arabic, so the interface is not Arabic."
+   ],
+   [
+    "Are there in-game purchases?",
+    "No, nothing in the record suggests an in-game purchase."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment déployer des unités ?",
+    "En cliquant les cartes sur ordinateur et en les touchant sur téléphone."
+   ],
+   [
+    "Comment gagner ?",
+    "En abattant la tour adverse avant que la vôtre ne tombe."
+   ],
+   [
+    "Qu'est-ce qui décide de ce que je peux déployer ?",
+    "La mana qui se recharge, car chaque unité en dépense."
+   ],
+   [
+    "Peut-on améliorer les unités ?",
+    "Oui, l'éditeur mentionne la combinaison et l'amélioration pour plus de dégâts."
+   ],
+   [
+    "Y a-t-il une interface arabe ?",
+    "Non, l'interface n'est pas en arabe, car les six langues ne l'incluent pas."
+   ],
+   [
+    "Le jeu vend-il des objets ?",
+    "Non, la fiche n'en signale aucun."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for clash-of-skulls. Facts mirror the Arabic block at tools/gen/ar_playgama/clash-of-skulls.ar.json exactly, which comes from the Playgama catalogue record: side-scrolling lane-based tug-of-war tower defence, deploy skeleton units from a card hand by clicking or tapping the cards, a regenerating mana resource limits summons, units march toward the enemy base and fight on contact, victory by depleting the enemy tower's health bar shown at the top, unit types include blades, spears, scythes, explosives, battering rams and a heavy hog rider, units can be combined and levelled for more damage, after defence comes planning attacks on enemy territory, clean 2D cartoon flat-vector art on green hills and blue sky, 6 languages with no Arabic interface, no in-game purchases, landscape only, Android/iOS/Desktop. No card count and no stage count in the record. Not played by us; the article says so."
+}
