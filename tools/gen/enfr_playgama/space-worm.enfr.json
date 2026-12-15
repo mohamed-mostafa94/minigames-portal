@@ -1,0 +1,202 @@
+{
+ "slug": "space-worm",
+ "name": "Space Worm",
+ "publisher": "Playgama",
+ "category": "Arcade",
+ "platform": "Phone and computer",
+ "player_size": [
+  800,
+  450
+ ],
+ "embed": "https://playgama.com/export/game/space-worm?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://static.playgama.com/p-img/pg/space-worm/big_preview/4cd6f7451e85486b8b6e6972b101fcbf?width=448",
+ "icon": {
+  "240": "https://static.playgama.com/p-img/pg/space-worm/icon/46477ec39caf42e987849abae0e0d71e?width=448",
+  "120": "https://static.playgama.com/p-img/pg/space-worm/icon/46477ec39caf42e987849abae0e0d71e?width=448"
+ },
+ "lede": {
+  "en": "Space Worm is an arcade survivor: you guide a growing worm covered in turrets through swarms of enemies, and every level you gain adds another turret or module to the body that is doing the shooting.",
+  "fr": "Space Worm est un jeu de survie d'arcade : on guide un ver qui grandit et se couvre de tourelles à travers des essaims d'ennemis, et chaque niveau gagné ajoute une tourelle ou un module au corps qui tire."
+ },
+ "controls": {
+  "en": [
+   "The worm moves on its own. A and D or the left and right arrow keys turn it, the mouse aims and steers, and on a touch screen you drag a floating joystick",
+   "Enter pauses and resumes the game, and Tab opens the map",
+   "Defeating enemies gives experience and gold, and the upgrades and relics are chosen from what that earns"
+  ],
+  "fr": [
+   "Le ver avance tout seul. A et D ou les flèches gauche et droite le font tourner, la souris vise et dirige, et sur écran tactile on fait glisser un joystick flottant",
+   "Entrée met en pause et reprend la partie, et Tab ouvre la carte",
+   "Vaincre les ennemis donne de l'expérience et de l'or, et les améliorations et reliques se choisissent avec ce que cela rapporte"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Space Worm: a worm made of turrets, four arenas and bosses | Box Games",
+   "description": "An arcade survivor: the worm moves itself, you turn it and aim, and each level adds turrets and modules. Four space arenas with bosses, relics, and Soul Shards for permanent upgrades."
+  },
+  "fr": {
+   "title": "Space Worm : un ver fait de tourelles, quatre arènes et des boss | Box Games",
+   "description": "Un jeu de survie d'arcade : le ver avance seul, on le fait tourner et on vise, et chaque niveau ajoute des tourelles et des modules. Quatre arènes spatiales avec boss, des reliques et des Éclats d'âme pour progresser."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Space Worm is",
+    "p": [
+     "An arcade survivor from the Playgama catalogue, and the shape of it is unusual. You do not control a gun. You control a worm, it grows, and it ends up covered in turrets that do the shooting for you.",
+     "The publisher files it under action, arcade, skill, shooting, snake, survival and space, and tags it as a roguelike and a horde survival game. The snake label is the honest one: the body is the weapon, and the body is also what you have to keep alive. The tags add arena and collecting, which describe a run better than any single genre does."
+    ]
+   },
+   {
+    "h2": "The worm moves itself",
+    "p": [
+     "Movement is automatic and steering is yours. A and D or the left and right arrow keys turn the worm, and the mouse aims and steers at the same time.",
+     "On a touch screen the same control becomes a floating joystick you drag. That is the whole input for a game about a long body in a crowded arena, which is why the turning is the part worth learning first."
+    ]
+   },
+   {
+    "h2": "Turrets, modules and relics",
+    "p": [
+     "You level up by defeating enemies, and the level is spent on the worm: add turrets, add modules. The publisher also gives you relics to collect, which are separate from the turrets and modules.",
+     "The publisher does not list the turrets, the modules or the relics, and does not say how many of each exist, so this page does not put numbers on them. What it does say is that the choice happens as you play, from the experience and gold you collect."
+    ]
+   },
+   {
+    "h2": "Four arenas and their bosses",
+    "p": [
+     "There are four space arenas to explore, and each has bosses in it. That is the campaign shape the publisher describes. The record does not say whether the arenas unlock in order, and this page does not claim an order.",
+     "Defeating the final boss does not end the game. The publisher says you continue in endless survival after it, so the campaign is a route to the mode that has no end rather than a finish line."
+    ]
+   },
+   {
+    "h2": "Soul Shards and the Worm Cortex",
+    "p": [
+     "Runs leave something behind. You earn Soul Shards, and they improve your permanent Worm Cortex, which the publisher says helps you survive longer in future runs.",
+     "That is the same split you find in most survivors: the run is temporary, the account keeps what it earned. The record does not say what the Cortex upgrades are or what they cost, and this page does not invent them."
+    ]
+   },
+   {
+    "h2": "The keys, the screen and 14 languages",
+    "p": [
+     "Enter pauses and resumes, and Tab opens the map. Those two are the only non movement keys the publisher lists, which is a small control scheme for a game with this much on the screen. The map on Tab is the only navigation aid the record mentions.",
+     "The game lists both orientations, so it runs upright or sideways, and it is listed for Android, iOS and desktop. It carries no in-game purchases and 14 languages, including English, Arabic and French."
+    ]
+   },
+   {
+    "h2": "What this page does not claim",
+    "p": [
+     "Everything above comes from the publisher's record for this game: the description, the how-to-play text, the genres, the tags, the language list, the orientation field and the purchase field. No run has been played for this page, so nothing here describes an arena we survived.",
+     "The record does not say how many turrets or modules there are, what the Soul Shards buy or how long a run lasts, and this page puts no numbers in those gaps. It says nothing about loading time or about what appears before the first screen either."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Space Worm",
+    "p": [
+     "Un jeu de survie d'arcade du catalogue Playgama, et sa forme est inhabituelle. On ne contrôle pas une arme. On contrôle un ver, il grandit, et il finit couvert de tourelles qui tirent à votre place.",
+     "L'éditeur le classe en action, arcade, habileté, tir, serpent, survie et espace, et l'étiquette comme roguelike et comme jeu de survie en horde. L'étiquette serpent est la bonne : le corps est l'arme, et c'est aussi ce qu'il faut garder en vie. Les étiquettes ajoutent arène et collection, ce qui décrit mieux une partie que n'importe quel genre seul."
+    ]
+   },
+   {
+    "h2": "Le ver avance tout seul",
+    "p": [
+     "Le déplacement est automatique et la direction vous revient. A et D ou les flèches gauche et droite font tourner le ver, et la souris vise et dirige en même temps.",
+     "Sur écran tactile, la même commande devient un joystick flottant qu'on fait glisser. C'est toute l'entrée d'un jeu fait d'un long corps dans une arène encombrée, et c'est pourquoi la direction est la première chose à apprendre."
+    ]
+   },
+   {
+    "h2": "Tourelles, modules et reliques",
+    "p": [
+     "On monte en niveau en battant des ennemis, et ce niveau se dépense sur le ver : ajouter des tourelles, ajouter des modules. L'éditeur donne aussi des reliques à récupérer, distinctes des tourelles et des modules.",
+     "L'éditeur ne liste ni les tourelles, ni les modules, ni les reliques, et ne dit pas combien il en existe, donc cette page n'avance aucun chiffre. Ce qu'elle dit, c'est que le choix se fait en jouant, avec l'expérience et l'or récoltés."
+    ]
+   },
+   {
+    "h2": "Quatre arènes et leurs boss",
+    "p": [
+     "Il y a quatre arènes spatiales à explorer, et chacune contient des boss. C'est la forme de campagne que l'éditeur décrit. La fiche ne dit pas si les arènes se débloquent dans un ordre, et cette page n'affirme aucun ordre.",
+     "Battre le boss final ne termine pas le jeu. L'éditeur précise qu'on continue ensuite en survie sans fin, donc la campagne est un chemin vers le mode qui n'a pas de fin, pas une ligne d'arrivée."
+    ]
+   },
+   {
+    "h2": "Les Éclats d'âme et le Worm Cortex",
+    "p": [
+     "Une partie laisse quelque chose derrière elle. On gagne des Éclats d'âme, et ils améliorent le Worm Cortex permanent, que l'éditeur présente comme ce qui aide à survivre plus longtemps aux parties suivantes.",
+     "C'est le partage habituel des jeux de survie : la partie est temporaire, le compte garde ce qu'elle a rapporté. La fiche ne dit pas quelles sont les améliorations du Cortex ni ce qu'elles coûtent, et cette page ne les invente pas."
+    ]
+   },
+   {
+    "h2": "Les touches, l'écran et 14 langues",
+    "p": [
+     "Entrée met en pause et reprend, et Tab ouvre la carte. Ce sont les deux seules touches hors déplacement que l'éditeur liste, ce qui fait un schéma de commandes léger pour un jeu aussi chargé à l'écran. La carte sur Tab est le seul outil de navigation mentionné dans la fiche.",
+     "Le jeu annonce les deux orientations, donc il tourne debout comme couché, et il est annoncé pour Android, iOS et ordinateur. Il ne porte aucun achat intégré et annonce 14 langues, dont le français, l'anglais et l'arabe."
+    ]
+   },
+   {
+    "h2": "Ce que cette page n'affirme pas",
+    "p": [
+     "Tout ce qui précède vient de la fiche de l'éditeur : la description, le texte d'explication, les genres, les étiquettes, la liste des langues, le champ d'orientation et celui des achats. Aucune partie n'a été jouée pour cette page, donc rien ici ne décrit une arène que nous aurions survécue.",
+     "La fiche ne dit ni combien il y a de tourelles ou de modules, ni ce qu'achètent les Éclats d'âme, ni combien de temps dure une partie, et cette page n'avance aucun chiffre. Elle ne dit rien non plus sur le temps de chargement ni sur ce qui s'affiche avant le premier écran."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "What is Space Worm?",
+    "An arcade survivor where you guide a growing worm covered in turrets through enemy swarms."
+   ],
+   [
+    "Do I steer the worm?",
+    "Yes. It moves on its own, and you turn it with A and D or the arrow keys, or with the mouse, or with a floating joystick on a touch screen."
+   ],
+   [
+    "How do I get more turrets?",
+    "By levelling up from the enemies you defeat, then spending the level on turrets and modules."
+   ],
+   [
+    "What are Soul Shards for?",
+    "They improve the permanent Worm Cortex, which the publisher says helps you survive longer in future runs."
+   ],
+   [
+    "What happens after the final boss?",
+    "You continue in endless survival."
+   ],
+   [
+    "Which languages does it support?",
+    "14, including English, Arabic and French."
+   ]
+  ],
+  "fr": [
+   [
+    "Qu'est-ce que Space Worm ?",
+    "Un jeu de survie d'arcade où l'on guide un ver qui grandit et se couvre de tourelles à travers des essaims d'ennemis."
+   ],
+   [
+    "Dirige-t-on le ver ?",
+    "Oui. Il avance tout seul, et on le fait tourner avec A et D ou les flèches, avec la souris, ou avec un joystick flottant sur écran tactile."
+   ],
+   [
+    "Comment obtient-on plus de tourelles ?",
+    "En montant en niveau grâce aux ennemis vaincus, puis en dépensant ce niveau en tourelles et en modules."
+   ],
+   [
+    "À quoi servent les Éclats d'âme ?",
+    "Ils améliorent le Worm Cortex permanent, que l'éditeur présente comme ce qui aide à survivre plus longtemps aux parties suivantes."
+   ],
+   [
+    "Que se passe-t-il après le boss final ?",
+    "On continue en survie sans fin."
+   ],
+   [
+    "Quelles langues sont prises en charge ?",
+    "14, dont le français, l'anglais et l'arabe."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for space-worm, tenth game of the Playgama pilot. Every fact comes from the publisher's own record for this slug in playgama-pilot-12: description, howToPlayText (worm moves automatically, A and D or arrows to turn, mouse to aim and steer, floating joystick on touch, Enter pause, Tab map), genres, tags, 14 languages, both orientations, no in-game purchases. The record gives no turret count, no module count, no relic list, no Soul Shard prices and no run length, and the article puts no numbers in those gaps. No frame captured and no run played, so nothing is claimed about load time, about anything before the first screen, or about advertising. og_image and icon carry the publisher's own image URLs because no capture exists yet. Category from the site's own list: the publisher's genres include arcade. player_size 800 by 450 is the size on the publisher's own embed tag."
+}
