@@ -73,8 +73,8 @@
   "snowboard-game-party": {
    "date": "2026-12-15",
    "result": "unresolved",
-   "where": "site player",
-   "evidence": "Clicked Play now, then GamePix's OK, PLAY NOW about 40 seconds later than the rest of the batch. The loader started and was moving normally - Loading 14% (1.5/10.2M) - when the test window ended. No stuck reading: it had simply not finished. Retest before any hold."
+   "where": "site player, browser config-a",
+   "evidence": "Two runs, both through the site player. First run stopped at 14% of the 10.2 MB download after about 2 minutes. Second run, given the longer window, was still downloading and had reached 34% (3.5 of 10.2 MB) after 6 minutes, roughly 0.6 MB a minute. The bar moves the whole time and the artwork renders, so the loader is slow rather than stuck. Left in a tab to finish and will record the verdict on the next pass."
   },
   "power-grid": {
    "date": "2026-12-15",
