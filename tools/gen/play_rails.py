@@ -29,6 +29,12 @@ LANG_PREFIX = {"en": "/", "ar": "/ar/", "fr": "/fr/"}
 RAIL_LABEL = {"en": "More games", "ar": "\u0623\u0644\u0639\u0627\u0628 \u0623\u062e\u0631\u0649", "fr": "Plus de jeux"}
 LEFT_N, RIGHT_N, STRIP_N = 9, 9, 12
 
+# A slug that must not appear in a rail. roll-rush-ice-cream-tycoon's only real art shows a
+# female character, and Mohamed's rule is that a game with a woman in its art comes off whole
+# (15 Dec 2026). Its fate is Main's call; until then it is not shown beside other games, and
+# the grey placeholder is not shown either.
+EXCLUDE = {"roll-rush-ice-cream-tycoon"}
+
 CSS = (
     ".b2-play{display:grid;grid-template-columns:80px auto 80px;gap:14px;justify-content:center;"
     "align-items:start;max-width:1360px;margin:10px auto 0;padding:0 12px}"
@@ -115,6 +121,8 @@ def _pool(lang, slug, page_slugs, games):
     out, seen = [], {slug}
 
     def add(sl):
+        if sl in EXCLUDE:
+            return
         if sl in seen or not (ICONS / ("%s-120.webp" % sl)).is_file():
             return
         seen.add(sl)
