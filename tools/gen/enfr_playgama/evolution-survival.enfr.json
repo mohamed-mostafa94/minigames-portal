@@ -1,0 +1,268 @@
+{
+ "slug": "evolution-survival",
+ "name": "Evolution: Survival",
+ "publisher": "Playgama",
+ "category": "Action",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Evolution: Survival starts you as a tiny cell in a primordial soup and ends you as a creature that changes shape with every evolution: you gather DNA by eating and by beating enemies, then pick a mutation, and the world itself moves from ocean to dry land. The interface is in Arabic.",
+  "fr": "Evolution: Survival vous fait commencer en cellule minuscule dans une soupe primordiale et finir en créature qui change de forme à chaque évolution : on récolte de l'ADN en mangeant et en battant des ennemis, puis on choisit une mutation, et le monde lui même passe de l'océan à la terre ferme. L'interface est en arabe."
+ },
+ "controls": {
+  "en": [
+   "The mouse or the finger steers the creature, and on a computer WASD and the arrows work too",
+   "The ability buttons sit at the bottom of the screen, or the keys 1 to 5",
+   "Spacebar for the dash, once it is unlocked"
+  ],
+  "fr": [
+   "La souris ou le doigt dirige la créature, et sur ordinateur WASD et les flèches fonctionnent aussi",
+   "Les boutons de capacités sont en bas de l'écran, ou les touches 1 à 5",
+   "Spacebar pour l'élan, une fois débloqué"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Evolution Survival: from cell to creature",
+   "description": "Survival from a tiny cell: gather DNA, choose your mutation, and watch the world move from ocean to land. Arabic interface."
+  },
+  "fr": {
+   "title": "Evolution Survival : de la cellule à la créature",
+   "description": "Survie depuis une cellule minuscule : récolter de l'ADN, choisir sa mutation, et voir le monde passer de l'océan à la terre. Interface en arabe."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Evolution Survival is",
+    "p": [
+     "Evolution: Survival is a survival game that starts with a tiny cell in a primordial soup and ends with a creature that changes shape every time it evolves.",
+     "You gather DNA by eating food and by defeating enemies, and each evolution opens a mutation for you to choose.",
+     "The publisher files it under action and survival."
+    ]
+   },
+   {
+    "h2": "The six mutations",
+    "p": [
+     "The publisher counts six mutations: speed, attack, defence, poison, regeneration and intelligence.",
+     "Each one changes how you survive, since whoever takes poison kills slowly at close range, whoever takes speed survives by running, and whoever takes regeneration takes more punishment.",
+     "No mutation is better than another, because the choice depends on what faces you now rather than on a ranking list."
+    ]
+   },
+   {
+    "h2": "The world changes with you",
+    "p": [
+     "With every evolution the world shifts: from the open ocean to the deep sea, and from shallow water to dry land.",
+     "Each stage is therefore not just a new background, because the enemies are stronger there, elite opponents appear, and then bosses.",
+     "Evolution is not a prize added to you but a change in the rules that forces a new choice."
+    ]
+   },
+   {
+    "h2": "The secret forms",
+    "p": [
+     "Some mutations, combined, open secret forms, and the publisher names the Dragon, the Leviathan, the Phantom and the Hive Mind among them.",
+     "These are not extra mutations but a result of combining, so whoever chose carefully finds a form that was not on the list.",
+     "The record does not detail which combination opens which form, so we write no combination of our own."
+    ]
+   },
+   {
+    "h2": "Evolution and the permanent upgrade",
+    "p": [
+     "An evolution happens inside the run and changes your shape and your rules, while a permanent upgrade is bought with stars and stays after the run ends.",
+     "The first is temporary and repeated, and the second accumulates and never returns to zero.",
+     "So a run you lose after collecting stars is not a wasted run, and a run you win with no stars gives you pleasure rather than gain."
+    ]
+   },
+   {
+    "h2": "The stars and the permanent upgrades",
+    "p": [
+     "Rare stars are scattered on the map, and they are invested in permanent upgrades that stay with you between runs.",
+     "There is therefore what you build inside a run and what you build outside it, and a loss does not cancel the second.",
+     "The publisher advises collecting the golden stars in particular, because they are the currency that buys the permanent upgrades."
+    ]
+   },
+   {
+    "h2": "The active abilities",
+    "p": [
+     "Beside the mutations there are abilities used with a press: the dash, the acid spit, the death cloud, the traps and the cover.",
+     "Each has a moment that suits it, since the dash is for escaping a siege, the spit for finishing a slowed enemy, and the traps for slowing a pursuer.",
+     "The dash has to be unlocked first, and then it runs on Spacebar on a computer."
+    ]
+   },
+   {
+    "h2": "What you pick up from the ground",
+    "p": [
+     "The publisher lists four drops from enemies: healing, a magnet, a shield and an explosion.",
+     "Their presence makes the ground part of the plan, because whoever moves in a space where he can pick things up lasts longer than whoever fights in a corner.",
+     "The record gives no run length and no number of evolutions, so we put no numbers there."
+    ]
+   },
+   {
+    "h2": "The Arabic interface",
+    "p": [
+     "Arabic (ar-EG) is one of the sixteen languages the publisher counts, with English, French, German, Spanish, Portuguese, Russian and Turkish among others.",
+     "The menus and the abilities inside the game are read in Arabic, and not this page alone.",
+     "The screen is portrait only, so it plays upright on a phone, and the publisher states there are no in-game purchases."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who likes starting small and transforming, and anyone who wants short runs with a permanent gain afterwards.",
+     "It does not suit someone who wants fast fighting with a steady hand, nor anyone who wants to play in landscape on a phone, because the screen is portrait."
+    ]
+   },
+   {
+    "h2": "What we played and what we did not",
+    "p": [
+     "We have not played Evolution: Survival, and what is on this page comes from the publisher's description and instructions and the store fields: the six mutations, the changing world, the secret forms, the stars, the abilities and the drops.",
+     "We do not say that we evolved once or that we opened a secret form.",
+     "What the record leaves out about combinations or numbers we left empty."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Evolution Survival",
+    "p": [
+     "Evolution: Survival est un jeu de survie qui commence par une cellule minuscule dans une soupe primordiale et finit par une créature qui change de forme à chaque évolution.",
+     "On récolte de l'ADN en mangeant et en battant des ennemis, et chaque évolution ouvre une mutation à choisir.",
+     "L'éditeur le classe en action et survie."
+    ]
+   },
+   {
+    "h2": "Les six mutations",
+    "p": [
+     "L'éditeur compte six mutations : vitesse, attaque, défense, poison, régénération et intelligence.",
+     "Chacune change la façon de survivre, car qui prend le poison tue lentement de près, qui prend la vitesse survit en fuyant, et qui prend la régénération encaisse davantage.",
+     "Aucune mutation n'est meilleure qu'une autre, car le choix dépend de ce qui vous fait face maintenant et non d'une liste de classement."
+    ]
+   },
+   {
+    "h2": "Le monde change avec vous",
+    "p": [
+     "À chaque évolution le monde bascule : de l'océan ouvert à la mer profonde, et des eaux peu profondes à la terre ferme.",
+     "Chaque étape n'est donc pas qu'un décor neuf, car les ennemis y sont plus forts, des adversaires d'élite apparaissent, puis des boss.",
+     "L'évolution n'est pas un prix qu'on vous ajoute mais un changement de règles qui impose un nouveau choix."
+    ]
+   },
+   {
+    "h2": "Les formes secrètes",
+    "p": [
+     "Certaines mutations, combinées, ouvrent des formes secrètes, et l'éditeur cite le Dragon, le Léviathan, le Phantom et l'Hive Mind.",
+     "Ce ne sont pas des mutations en plus mais le résultat d'une combinaison, donc qui a choisi avec soin trouve une forme qui n'était pas sur la liste.",
+     "Le dossier ne détaille pas quelle combinaison ouvre quelle forme, donc nous n'écrivons aucune combinaison de notre cru."
+    ]
+   },
+   {
+    "h2": "Évolution et amélioration permanente",
+    "p": [
+     "Une évolution se produit dans la partie et change votre forme et vos règles, tandis qu'une amélioration permanente s'achète avec des étoiles et reste après la fin de la partie.",
+     "La première est temporaire et répétée, et la seconde s'accumule et ne revient jamais à zéro.",
+     "Une partie perdue après avoir récolté des étoiles n'est donc pas perdue, et une partie gagnée sans étoiles donne du plaisir plutôt qu'un gain."
+    ]
+   },
+   {
+    "h2": "Les étoiles et les améliorations",
+    "p": [
+     "Des étoiles rares sont dispersées sur la carte, et elles s'investissent en améliorations permanentes qui restent avec vous entre les parties.",
+     "Il y a donc ce qu'on bâtit dans une partie et ce qu'on bâtit en dehors, et une défaite n'annule pas le second.",
+     "L'éditeur conseille de ramasser les étoiles dorées en particulier, car ce sont elles qui achètent les améliorations permanentes."
+    ]
+   },
+   {
+    "h2": "Les capacités actives",
+    "p": [
+     "À côté des mutations il y a des capacités qu'on utilise d'un appui : l'élan, le crachat acide, le nuage de mort, les pièges et la couverture.",
+     "Chacune a un moment qui lui convient, car l'élan sert à sortir d'un siège, le crachat à finir un ennemi ralenti, et les pièges à ralentir un poursuivant.",
+     "L'élan doit d'abord être débloqué, puis il fonctionne avec Spacebar sur ordinateur."
+    ]
+   },
+   {
+    "h2": "Ce que vous ramassez au sol",
+    "p": [
+     "L'éditeur cite quatre objets lâchés par les ennemis : le soin, l'aimant, le bouclier et l'explosion.",
+     "Leur présence fait du sol une part du plan, car qui se déplace dans un espace où il peut ramasser tient plus longtemps que qui combat dans un coin.",
+     "Le dossier ne donne ni durée de partie ni nombre d'évolutions, donc nous n'écrivons aucun chiffre."
+    ]
+   },
+   {
+    "h2": "L'interface en arabe",
+    "p": [
+     "L'arabe (ar-EG) fait partie des seize langues que compte l'éditeur, avec l'anglais, le français, l'allemand, l'espagnol, le portugais, le russe et le turc entre autres.",
+     "Les menus et les capacités dans le jeu se lisent en arabe, et pas seulement cette page.",
+     "L'écran est en portrait uniquement, donc il se joue debout sur téléphone, et l'éditeur précise qu'il n'y a pas d'achats intégrés."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "Il convient à qui aime commencer petit et se transformer, et à qui veut des parties courtes avec un gain permanent ensuite.",
+     "Il ne convient pas à qui veut un combat rapide à main sûre, ni à qui veut jouer en paysage sur téléphone, car l'écran est en portrait."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "p": [
+     "Nous n'avons pas joué à Evolution: Survival, et ce qui figure ici vient de la description et des consignes de l'éditeur et des champs du magasin : les six mutations, le monde changeant, les formes secrètes, les étoiles, les capacités et les objets lâchés.",
+     "Nous ne disons pas avoir évolué une fois ni avoir ouvert une forme secrète.",
+     "Ce que le dossier omet sur les combinaisons ou les chiffres, nous l'avons laissé vide."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How do I evolve?",
+    "By gathering DNA from eating and from defeating enemies, then choosing a mutation at each evolution."
+   ],
+   [
+    "Which mutations are there?",
+    "Speed, attack, defence, poison, regeneration and intelligence."
+   ],
+   [
+    "How do I open the secret forms?",
+    "By combining certain mutations together, among them the Dragon, the Leviathan and the Phantom."
+   ],
+   [
+    "What are the stars for?",
+    "They are invested in permanent upgrades that stay with you between runs."
+   ],
+   [
+    "Does it support Arabic?",
+    "Yes, Arabic (ar-EG) is among the sixteen languages, and the interface itself is available in it."
+   ],
+   [
+    "Can I play it in landscape on a phone?",
+    "No, the screen is portrait only."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment évoluer ?",
+    "En récoltant de l'ADN en mangeant et en battant des ennemis, puis en choisissant une mutation à chaque évolution."
+   ],
+   [
+    "Quelles mutations existent ?",
+    "Vitesse, attaque, défense, poison, régénération et intelligence."
+   ],
+   [
+    "Comment ouvrir les formes secrètes ?",
+    "En combinant certaines mutations, dont le Dragon, le Léviathan et le Phantom."
+   ],
+   [
+    "À quoi servent les étoiles ?",
+    "Elles s'investissent en améliorations permanentes qui restent entre les parties."
+   ],
+   [
+    "Prend-il en charge l'arabe ?",
+    "Oui, l'arabe (ar-EG) fait partie des seize langues, et l'interface elle même est disponible dans cette langue."
+   ],
+   [
+    "Peut-on y jouer en paysage sur téléphone ?",
+    "Non, l'écran est en portrait uniquement."
+   ]
+  ]
+ },
+ "notes": "Playgama catalogue record: survival game starting as a tiny cell in primordial soup, collect DNA by eating food and defeating enemies, choose a mutation at each evolution (speed, attack, defence, poison, regeneration, intelligence), the world transforms with each evolution (open ocean, deep sea, shallow water, dry land), stronger enemies, elites and bosses, combining mutations unlocks secret forms (Dragon, Leviathan, Phantom, Hive Mind), rare golden stars buy permanent upgrades that carry between runs, active abilities dash, acid spit, death cloud, traps and cover, enemy drops healing/magnet/shield/explosion, controls mouse or finger, WASD/arrows, ability buttons or 1-5, Space to dash, 16 languages incl ar-EG (Arabic interface), no in-game purchases, Android/iOS/Desktop, portrait only. Not played by me; page says so."
+}
