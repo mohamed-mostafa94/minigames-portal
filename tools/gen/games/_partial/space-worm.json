@@ -177,6 +177,14 @@
     ]
    },
    {
+    "h2": "How a run is played",
+    "p": [
+     "A run starts at a point and ends at a point, which is what the roguelike tag means here: you do not carry the arena into the next attempt, only the Soul Shards it leaves behind.",
+     "Inside the run the enemies arrive in groups rather than one at a time, the field has a fixed size, and part of the work is picking up what drops. Read those four things together and you know the game before opening it.",
+     "Turning is the skill to learn first, because the direction of the body is the direction of the fire."
+    ]
+   },
+   {
     "h2": "What this page does not claim",
     "p": [
      "Everything above comes from the publisher's record for this game: the description, the how-to-play text, the genres, the tags, the language list, the orientation field and the purchase field. No run has been played for this page, so nothing here describes an arena we survived.",
@@ -225,6 +233,14 @@
     "p": [
      "Entrée met en pause et reprend, et Tab ouvre la carte. Ce sont les deux seules touches hors déplacement que l'éditeur liste, ce qui fait un schéma de commandes léger pour un jeu aussi chargé à l'écran. La carte sur Tab est le seul outil de navigation mentionné dans la fiche.",
      "Le jeu annonce les deux orientations, donc il tourne debout comme couché, et il est annoncé pour Android, iOS et ordinateur. Il ne porte aucun achat intégré et annonce 14 langues, dont le français, l'anglais et l'arabe."
+    ]
+   },
+   {
+    "h2": "Comment se joue une partie",
+    "p": [
+     "Une partie commence à un point et finit à un point, et c'est ce que veut dire l'étiquette roguelike ici : vous n'emportez pas l'arène dans l'essai suivant, seulement les Éclats d'âme qu'elle laisse.",
+     "Dans la partie, les ennemis arrivent par groupes et non un par un, le terrain a une taille fixe, et une part du travail consiste à ramasser ce qui tombe. Ces quatre choses lues ensemble décrivent le jeu avant de l'ouvrir.",
+     "Le virage est la première chose à apprendre, car la direction du corps est la direction du tir."
     ]
    },
    {

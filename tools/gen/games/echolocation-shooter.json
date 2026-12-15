@@ -123,6 +123,20 @@
     ]
    },
    {
+    "h2": "ما يعنيه أن الأعداء من اللعبة",
+    "p": [
+     "اللعبة مصنّفة PvE، أي أن ما تواجهه من موجات يأتي من اللعبة لا من لاعبين آخرين، وهي بلاعب واحد.",
+     "وهذا يغيّر التوقع: لا أحد ينتظرك في زاوية، ولا أحد يتعلّم من أخطائك، لكن الموجة التالية أطول من التي قبلها في كل مرة."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يحب التصويب الذي يُلعب بالحسابات لا بالسرعة، ومن يجد متعة في أن يبني صورة المكان من أثر ضوء قصير.",
+     "ولا تناسب من يريد رؤية واضحة لكل ما حوله، ولا من يريد واجهة عربية صريحة داخل اللعب، ولا من يبحث عن قصة أو حملة لها نهاية، فالموجات هنا لا تنتهي."
+    ]
+   },
+   {
     "h2": "ما جرّبناه وما لم نجرّبه",
     "p": [
      "لم نلعب هذه اللعبة، فكل ما في هذه الصفحة منقول من وصف الناشر وقائمة تحكمه ومن بيانات المتجر: الموجات التي لا تنتهي، وأعداء النيون، والبنادق والمدافع والقنابل، والترقيات، واللغات الاثنتين والعشرين.",
@@ -174,6 +188,14 @@
     ]
    },
    {
+    "h2": "A room you learn by firing into it",
+    "p": [
+     "The level stays dark even after you know it, because the light does not last. That is the whole design: memory of the room and the wave you send are the two things that stand in for a lamp.",
+     "The left click does two jobs at once, sending the wave and interacting with what is there, so one press can reveal a space and open what sits in it.",
+     "The publisher files it under PvE for a single player, so every enemy comes from the game and none from another person, and the horror tone rests on the contrast between the dark and the neon."
+    ]
+   },
+   {
     "h2": "What this page does not claim",
     "p": [
      "Everything above comes from the publisher's record for this game: the description, the how-to-play text, the genres, the tags, the language list, the orientation field and the purchase field. No round has been played for this page, so nothing here describes a wave we survived.",
@@ -222,6 +244,14 @@
     "p": [
      "La partie mobile de la fiche dit seulement qu'il y a des boutons. Elle ne les nomme pas, ne les place pas et ne décrit pas ce qu'ils font, donc cette page ne le fait pas non plus.",
      "Le jeu est en paysage, horizontal activé et vertical désactivé, et il est annoncé pour Android, iOS et ordinateur. Il ne porte aucun achat intégré et annonce 22 langues, dont le français, l'anglais et l'arabe."
+    ]
+   },
+   {
+    "h2": "Une pièce qu'on apprend en tirant dedans",
+    "p": [
+     "Le niveau reste sombre même quand on le connaît, car la lumière ne dure pas. C'est tout le dessin : la mémoire de la pièce et l'onde qu'on envoie remplacent la lampe.",
+     "Le clic gauche fait deux choses à la fois, envoyer l'onde et interagir avec ce qui est là, donc un seul appui peut révéler un espace et ouvrir ce qui s'y trouve.",
+     "L'éditeur le classe en PvE à un joueur, donc chaque ennemi vient du jeu et aucun d'une autre personne, et le ton horrifique repose sur le contraste entre l'obscurité et le néon."
     ]
    },
    {
