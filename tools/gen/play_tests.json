@@ -682,6 +682,12 @@
    "result": "plays",
    "where": "publisher embed (html5.gamemonetize.co/pi8d420dgd3gin6po7ftf2a31o08eai3)",
    "evidence": "GameMonetize pre-roll, then the game's own base screen: a desert with a helicopter on an H pad and a resource bar reading tanks 1/10, fuel 100/100, money 1000/1000, with a Start Mission button. Start Mission opened a second ad; after skipping it the mission map appeared: an enemy base with smoking chimneys in the top right, ringed by teal turrets, and a bottom bar with Tank:1 Destroy:0 for each side. Dragging the tank from the bar onto the desert placed it there inside a green selection box (the drag is what works - a click on the bar then the map did nothing). We did not finish a mission, so this record does not claim how the firing plays out. Screenshots /downloads/cloud-browser-20261215-141742.png (tank placed), -141720.png (mission map), -141649.png (base screen)."
+  },
+  "cold-iron-last-extraction": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "Site player: the site's own Play now gate, then the game's own loading screen PREPARING GRAPHICS (77% on the first try), then the game itself. What the screen showed: a third-person soldier in helmet and body armour standing in a city plaza with trees, lamp posts and a green skip, a live HUD with health 100, a stamina bar at 40%, money 100 and pistol ammunition 17/102, and the game's own tutorial overlay on step 1 of 9: TRAINING 1/9 - MOVE, 'Move with W A S D and look with the mouse. Walk a little.' with a 0/10 m counter, plus 'Skip step (N)'. The overlay sat over the running game, not over a loader. The movement keys themselves were not driven from this browser (the browser tool sends named keys only, and W A S D are not among them), so reaction to WASD rests on the page's own gameplay capture, which shows a run in progress with the extraction timer at 2:52, an enemy in the plaza and the rifle's ammunition counter (asset /assets/play/cold-iron-last-extraction-play-v1.webp, served 200)."
   }
  },
  "batch_notes": [
