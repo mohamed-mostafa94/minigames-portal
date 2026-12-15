@@ -1,0 +1,235 @@
+{
+  "slug": "flying-ants-quest",
+  "name": "Flying Ants Quest",
+  "publisher": "GameMonetize",
+  "category": "Adventure",
+  "platform": "Phone, tablet and computer",
+  "lede": {
+    "en": "Flying Ants Quest is a 3D ant adventure in a garden drawn like an ink sketch, where the job is to carry crumbs home before the clock runs out.",
+    "fr": "Flying Ants Quest est une aventure 3D de fourmi dans un jardin dessiné à l'encre, où il faut rapporter des miettes au nid avant la fin du chrono."
+  },
+  "controls": {
+    "en": [
+      "WASD or the arrow keys move, and dragging looks around",
+      "Space spreads the wings and Shift sprints, which are the two ways to cross the garden faster",
+      "X smells the way to the next crumb or back home, and E bites: hold it for a heavy bite",
+      "P or Escape pauses and M mutes; on a phone or tablet a stick moves and the Smell, Bite and Fly buttons are on screen"
+    ],
+    "fr": [
+      "WASD ou les flèches déplacent, et faire glisser regarde autour",
+      "Espace déploie les ailes et Maj fait sprinter : ce sont les deux façons de traverser le jardin plus vite",
+      "X sent le chemin vers la prochaine miette ou vers la maison, et E mord : maintenez pour une morsure lourde",
+      "P ou Échap met en pause et M coupe le son ; sur téléphone ou tablette un stick déplace et les boutons Smell, Bite et Fly sont à l'écran"
+    ]
+  },
+  "meta": {
+    "en": {
+      "title": "Flying Ants Quest, carry crumbs home before the clock",
+      "description": "Flying Ants Quest is a 3D ant adventure in an ink-sketch garden: smell out crumbs, sprint or fly past the predators and get home before the timer."
+    },
+    "fr": {
+      "title": "Flying Ants Quest, rapporter les miettes avant la fin du chrono",
+      "description": "Flying Ants Quest est une aventure de fourmi 3D dans un jardin à l'encre : sentir les miettes, sprinter ou voler et rentrer avant la fin du temps."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Flying Ants Quest is",
+        "p": [
+          "Flying Ants Quest is an open-world 3D adventure for one player, and the world is a garden seen from the height of an ant.",
+          "The job is small and specific: carry crumbs back to the anthill, one at a time, before the clock runs out. The whole game is that errand, repeated under more pressure."
+        ]
+      },
+      {
+        "h2": "One crumb at a time",
+        "p": [
+          "The limit of one crumb per trip is what shapes everything. You cannot collect a pile and bring it back; you find a crumb, take it, deliver it, and go out again.",
+          "That makes distance the real cost. A crumb on the far side of the garden is not a crumb, it is two crossings and whatever the predators do to you in between."
+        ]
+      },
+      {
+        "h2": "Smell, sprint, fly",
+        "p": [
+          "X smells the way to the next crumb, or back home when the load is on you, and that scent trail is how the game keeps an open world from becoming a search.",
+          "Shift sprints and Space spreads the wings. Flying is the faster route and the more exposed one, since a predator on the ground is no longer a thing you can walk around."
+        ]
+      },
+      {
+        "h2": "The garden's residents",
+        "p": [
+          "Beetles, spiders, wasps, a centipede and antlion pits all stand between you and the anthill. The answer is to bite back or to fly over, and each one punishes a different choice.",
+          "Winning a round does not clear the garden. New foes move in: small rival ants first, then big ones, then praying mantises.",
+          "The antlion pits are the one hazard you cannot bite, since the sand does the fighting for the antlion, and that makes a detour the only honest answer."
+        ]
+      },
+      {
+        "h2": "Four rounds",
+        "p": [
+          "Four rounds carry the campaign, and they scale: from 6 crumbs in 7 minutes up to 15 crumbs in 28.",
+          "That progression is worth reading closely, because the time grows more slowly than the crumbs do. The last round is not a longer version of the first, it is a tighter one."
+        ]
+      },
+      {
+        "h2": "Drawn like an ink sketch",
+        "p": [
+          "The garden is drawn in ink rather than rendered for realism, which suits a game where the important thing is a crumb you can see from a distance.",
+          "The design and tuning are credited to Reuven Naor, the game ships in six languages and it is free to play."
+        ]
+      },
+      {
+        "h2": "The controls",
+        "p": [
+          "WASD or the arrows move, dragging looks, Space flies and Shift sprints. X smells the way and E bites, and holding E gives a heavy bite.",
+          "P or Escape pauses and M mutes. On a phone or tablet a stick moves and the Smell, Bite and Fly buttons are on screen, so the same run works without a keyboard."
+        ]
+      },
+      {
+        "h2": "Where the pressure sits",
+        "p": [
+          "The pressure is the return trip. Going out is a search, coming back is a delivery, and the second half is where a wasp or an antlion pit costs you the crumb you already found.",
+          "That is also why the scent trail matters so much: a player who is lost with a crumb is a player losing time twice, once to the wrong direction and once to the trip back."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "It suits a player who likes a small open world used well, where the routes between places are the game and the map is learned rather than opened.",
+          "A player who wants a long campaign will find four rounds, and a player who wants to fight everything will find that flying past is often the cheaper answer."
+        ]
+      },
+      {
+        "h2": "Verdict in a line",
+        "p": [
+          "An ant errand in an ink garden, where one crumb a trip makes distance the enemy and the flight home the whole game."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Flying Ants Quest",
+        "p": [
+          "Flying Ants Quest est une aventure 3D en monde ouvert pour un joueur, et ce monde est un jardin vu à hauteur de fourmi.",
+          "Le travail est petit et précis : rapporter des miettes à la fourmilière, une à la fois, avant la fin du chrono. Tout le jeu est cette course, répétée sous une pression croissante."
+        ]
+      },
+      {
+        "h2": "Une miette à la fois",
+        "p": [
+          "La limite d'une miette par trajet façonne tout le reste. On ne ramasse pas un tas pour le rapporter : on trouve une miette, on la prend, on la livre, et on repart.",
+          "La distance devient donc le vrai coût. Une miette de l'autre côté du jardin n'est pas une miette, c'est deux traversées et ce que les prédateurs vous font entre les deux."
+        ]
+      },
+      {
+        "h2": "Sentir, sprinter, voler",
+        "p": [
+          "X sent le chemin vers la prochaine miette, ou vers la maison quand la charge est sur vous, et cette piste olfactive empêche un monde ouvert de devenir une recherche.",
+          "Maj fait sprinter et Espace déploie les ailes. Voler est la route la plus rapide et la plus exposée, puisqu'un prédateur au sol n'est plus une chose qu'on contourne."
+        ]
+      },
+      {
+        "h2": "Les habitants du jardin",
+        "p": [
+          "Scarabées, araignées, guêpes, un mille-pattes et des pièges de fourmilion se dressent entre vous et la fourmilière. La réponse est de mordre ou de passer en vol, et chacun punit un choix différent.",
+          "Gagner une manche ne vide pas le jardin. De nouveaux ennemis s'installent : de petites fourmis rivales d'abord, puis de grosses, puis des mantes religieuses."
+        ]
+      },
+      {
+        "h2": "Quatre manches",
+        "p": [
+          "Quatre manches portent la campagne, et elles montent en puissance : de 6 miettes en 7 minutes jusqu'à 15 miettes en 28.",
+          "Cette progression mérite d'être lue de près, parce que le temps grandit plus lentement que le nombre de miettes. La dernière manche n'est pas une version plus longue de la première, c'est une version plus serrée."
+        ]
+      },
+      {
+        "h2": "Dessiné à l'encre",
+        "p": [
+          "Le jardin est dessiné à l'encre plutôt que rendu pour le réalisme, ce qui convient à un jeu où l'important est une miette qu'on voit de loin.",
+          "Le design et le réglage sont crédités à Reuven Naor, le jeu sort en six langues et il est gratuit."
+        ]
+      },
+      {
+        "h2": "Les commandes",
+        "p": [
+          "WASD ou les flèches déplacent, faire glisser regarde, Espace vole et Maj sprinte. X sent le chemin et E mord, et maintenir E donne une morsure lourde.",
+          "P ou Échap met en pause et M coupe le son. Sur téléphone ou tablette, un stick déplace et les boutons Smell, Bite et Fly sont à l'écran : la même course fonctionne sans clavier."
+        ]
+      },
+      {
+        "h2": "Où se loge la pression",
+        "p": [
+          "La pression, c'est le trajet du retour. Sortir est une recherche, revenir est une livraison, et c'est la seconde moitié où une guêpe ou un piège de fourmilion coûte la miette déjà trouvée.",
+          "C'est aussi pourquoi la piste olfactive compte autant : un joueur perdu avec une miette est un joueur qui perd du temps deux fois, une fois sur la mauvaise direction et une fois sur le retour."
+        ]
+      },
+      {
+        "h2": "Pour qui c'est",
+        "p": [
+          "C'est pour un joueur qui aime un petit monde ouvert bien utilisé, où les trajets entre les lieux font le jeu et où la carte s'apprend au lieu de s'ouvrir.",
+          "Un joueur qui veut une longue campagne trouvera quatre manches, et un joueur qui veut tout combattre verra que passer en vol est souvent la réponse la moins chère."
+        ]
+      },
+      {
+        "h2": "Verdict en une ligne",
+        "p": [
+          "Une course de fourmi dans un jardin à l'encre, où une miette par trajet fait de la distance l'ennemi et du retour le vrai jeu."
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "en": [
+      [
+        "What is the job in Flying Ants Quest?",
+        "Carry crumbs back to the anthill one at a time before the clock runs out."
+      ],
+      [
+        "How do I find the next crumb?",
+        "Press X to smell the way to the next crumb, or the way home when you are carrying one."
+      ],
+      [
+        "Can I fight the insects?",
+        "Yes, E bites and holding it gives a heavy bite, or you can spread your wings with Space and fly over them."
+      ],
+      [
+        "What are the four rounds?",
+        "They go from 6 crumbs in 7 minutes up to 15 crumbs in 28 minutes."
+      ],
+      [
+        "Who moves in after a round?",
+        "Small rival ants first, then big ones, then praying mantises, on top of the beetles, wasps, spiders, centipede and antlion pits."
+      ],
+      [
+        "Does it work on a phone or tablet?",
+        "Yes, with a stick to move and on-screen Smell, Bite and Fly buttons, and the game is in six languages."
+      ]
+    ],
+    "fr": [
+      [
+        "Quel est le travail dans Flying Ants Quest ?",
+        "Rapporter les miettes à la fourmilière une par une avant la fin du chrono."
+      ],
+      [
+        "Comment trouver la prochaine miette ?",
+        "Appuyer sur X pour sentir le chemin vers la prochaine miette, ou vers la maison quand on en porte une."
+      ],
+      [
+        "Peut-on combattre les insectes ?",
+        "Oui, E mord et le maintenir donne une morsure lourde, ou on peut déployer les ailes avec Espace et passer au-dessus."
+      ],
+      [
+        "Quelles sont les quatre manches ?",
+        "Elles vont de 6 miettes en 7 minutes jusqu'à 15 miettes en 28 minutes."
+      ],
+      [
+        "Qui s'installe après une manche ?",
+        "De petites fourmis rivales d'abord, puis de grosses, puis des mantes religieuses, en plus des scarabées, guêpes, araignées, mille-pattes et pièges de fourmilion."
+      ],
+      [
+        "Fonctionne-t-il sur téléphone ou tablette ?",
+        "Oui, avec un stick pour se déplacer et les boutons Smell, Bite et Fly à l'écran, et le jeu est en six langues."
+      ]
+    ]
+  },
+  "notes": "GameMonetize feed record 2026-12-15: adventure, tags animal/collecting/fly/garden, canvas 1280x720. The crumb errand, the scent trail, the predators, the four rounds with their crumb and minute counts, the ink-sketch garden, the designer credit, the six languages and the free price come from the description and instructions. No purchase field in the record."
+}

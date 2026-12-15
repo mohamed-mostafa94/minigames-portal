@@ -1,0 +1,233 @@
+{
+  "slug": "eggshot-3d",
+  "name": "EggShot 3D",
+  "publisher": "GameMonetize",
+  "category": "Shooting",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "EggShot 3D is a shooting gallery where every target is an egg and every bullet is one you will miss later.",
+    "fr": "EggShot 3D est un stand de tir où chaque cible est un œuf et où chaque balle est une balle qui manquera plus tard."
+  },
+  "controls": {
+    "en": [
+      "WASD moves, the mouse aims, the left button shoots and the right button zooms",
+      "Space jumps and R reloads, and Escape or P pauses",
+      "On a phone the left joystick moves, dragging the right side aims, and the fire, zoom, jump and reload buttons are on screen"
+    ],
+    "fr": [
+      "WASD déplace, la souris vise, le bouton gauche tire et le bouton droit zoome",
+      "Espace saute et R recharge, et Échap ou P met en pause",
+      "Sur téléphone, le joystick gauche déplace, faire glisser la droite vise, et les boutons tir, zoom, saut et rechargement sont à l'écran"
+    ]
+  },
+  "meta": {
+    "en": {
+      "title": "EggShot 3D, four hundred levels of eggs to crack",
+      "description": "EggShot 3D is a 3D egg shooter with limited ammo: aim for headshots, grab ammo pickups, use Double Shot and crack your way through 400 levels."
+    },
+    "fr": {
+      "title": "EggShot 3D, quatre cents niveaux d'œufs à casser",
+      "description": "EggShot 3D est un jeu de tir 3D aux munitions limitées : viser la tête, ramasser des munitions, utiliser Double Shot et casser 400 niveaux."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What EggShot 3D is",
+        "p": [
+          "EggShot 3D is a single-player shooter built on one idea: the targets are eggs, and the eggs do not move in a straight line for you.",
+          "The game asks for a careful aim rather than a fast trigger. A cracked egg counts, and a missed shot is a round you no longer have."
+        ]
+      },
+      {
+        "h2": "Ammo is the rule",
+        "p": [
+          "Ammo is limited, which is what turns a shooting gallery into a puzzle. Smart shots, headshots and ammo pickups are the three things that keep a level going.",
+          "That also means the scoring rewards accuracy over volume: a player who waits for the right moment will finish a level with rounds to spare, and a player who sprays will run dry in front of a full rack."
+        ]
+      },
+      {
+        "h2": "Four hundred levels",
+        "p": [
+          "There are 400 levels spread across many different worlds, and each world has its own look and its own set of challenges.",
+          "The variety is in the eggs rather than the gun. New egg types arrive as you go, and the tougher ones are the reason a level that looked like a warm-up stops being one."
+        ]
+      },
+      {
+        "h2": "Bosses, power-ups and new weapons",
+        "p": [
+          "Big bosses turn up as well, and they take more than one careful shot, so the ammo economy becomes a fight rather than a formality.",
+          "Power-ups help, and Double Shot is the one worth watching for, since a second round in the air is a second chance at the same egg. New weapons unlock as you go."
+        ]
+      },
+      {
+        "h2": "Three difficulties",
+        "p": [
+          "Easy, Medium and Hard are all there, and the choice is really about how much of the ammo rule you want to feel.",
+          "That is a sensible way to set a game like this up: the levels stay the same, and the difficulty decides how unforgiving a missed shot becomes."
+        ]
+      },
+      {
+        "h2": "The controls",
+        "p": [
+          "WASD moves, the mouse aims, the left button shoots and the right button zooms. Space jumps and R reloads, and Escape or P pauses.",
+          "On a phone the left joystick moves and dragging the right side aims, with the fire, zoom, jump and reload buttons on screen. The canvas is 1280 by 720 in both cases."
+        ]
+      },
+      {
+        "h2": "A level, start to finish",
+        "p": [
+          "A level begins with a full rack and a count of rounds that is smaller than the count of eggs. The first few shots teach where the eggs come from, and the rest of the level is spent choosing which ones to take first.",
+          "The end of a level is usually quiet: the last egg, the last round, and a score that says whether the patience was worth it."
+        ]
+      },
+      {
+        "h2": "Where the pressure sits",
+        "p": [
+          "The pressure is arithmetic. Every egg on the rack is a known number of rounds, and the pickups are placed where a player who is aiming well can reach them.",
+          "So a bad level is rarely a level you could not shoot. It is a level where you spent three rounds on the egg that needed one.",
+          "The zoom is the other half of that: a scoped shot costs a moment of stillness, and a level with fast eggs punishes the player who never uses it."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "It suits a player who likes a shooter with a scoreboard and a short level, where the improvement is visible from one run to the next.",
+          "A player who wants a story will find none, and a player who wants to move fast through a level will find the ammo counter disagreeing."
+        ]
+      },
+      {
+        "h2": "Verdict in a line",
+        "p": [
+          "A bright egg shooter where accuracy is the whole economy, and where the level you fail is the one you were too quick in."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est EggShot 3D",
+        "p": [
+          "EggShot 3D est un jeu de tir solo construit sur une idée : les cibles sont des œufs, et les œufs ne se déplacent pas en ligne droite pour vous.",
+          "Le jeu demande une visée soignée plutôt qu'une détente rapide. Un œuf cassé compte, et un tir manqué est une cartouche que vous n'avez plus."
+        ]
+      },
+      {
+        "h2": "Les munitions font la règle",
+        "p": [
+          "Les munitions sont limitées, et c'est ce qui transforme un stand de tir en casse-tête. Les tirs intelligents, les tirs à la tête et les munitions ramassées sont les trois choses qui font durer un niveau.",
+          "Cela veut aussi dire que le score récompense la précision plutôt que le volume : un joueur qui attend le bon moment finira un niveau avec des cartouches en trop, et un joueur qui arrose tombera à sec devant un râtelier plein."
+        ]
+      },
+      {
+        "h2": "Quatre cents niveaux",
+        "p": [
+          "Il y a 400 niveaux répartis sur beaucoup de mondes différents, et chaque monde a son propre look et son propre lot de défis.",
+          "La variété est dans les œufs plutôt que dans l'arme. De nouveaux types d'œufs arrivent en cours de route, et les plus coriaces sont la raison pour laquelle un niveau qui ressemblait à un échauffement cesse de l'être."
+        ]
+      },
+      {
+        "h2": "Boss, bonus et nouvelles armes",
+        "p": [
+          "De gros boss apparaissent aussi, et ils demandent plus d'un tir soigné : l'économie de munitions devient alors un combat et non une formalité.",
+          "Les bonus aident, et Double Shot est celui à guetter, puisqu'une seconde cartouche en l'air est une seconde chance sur le même œuf. De nouvelles armes se débloquent en avançant."
+        ]
+      },
+      {
+        "h2": "Trois difficultés",
+        "p": [
+          "Facile, Moyen et Difficile sont là, et le choix porte en réalité sur la dose de règle de munitions que vous voulez ressentir.",
+          "C'est une façon sensée de régler un jeu comme celui-ci : les niveaux restent les mêmes, et la difficulté décide de la sévérité d'un tir manqué."
+        ]
+      },
+      {
+        "h2": "Les commandes",
+        "p": [
+          "WASD déplace, la souris vise, le bouton gauche tire et le bouton droit zoome. Espace saute et R recharge, et Échap ou P met en pause.",
+          "Sur téléphone, le joystick gauche déplace et faire glisser la droite vise, avec les boutons tir, zoom, saut et rechargement à l'écran. La zone de jeu fait 1280 sur 720 dans les deux cas."
+        ]
+      },
+      {
+        "h2": "Un niveau, du début à la fin",
+        "p": [
+          "Un niveau commence avec un râtelier plein et un compte de cartouches inférieur au nombre d'œufs. Les premiers tirs apprennent d'où viennent les œufs, et le reste du niveau se passe à choisir lesquels prendre d'abord.",
+          "La fin d'un niveau est souvent silencieuse : le dernier œuf, la dernière cartouche, et un score qui dit si la patience valait le coup."
+        ]
+      },
+      {
+        "h2": "Où se loge la pression",
+        "p": [
+          "La pression est une affaire d'arithmétique. Chaque œuf du râtelier vaut un nombre connu de cartouches, et les munitions sont posées là où un joueur qui vise bien peut les atteindre.",
+          "Un mauvais niveau est donc rarement un niveau impossible à tirer : c'est un niveau où vous avez mis trois cartouches dans l'œuf qui en demandait une."
+        ]
+      },
+      {
+        "h2": "Pour qui c'est",
+        "p": [
+          "C'est pour un joueur qui aime un jeu de tir avec un score et un niveau court, où le progrès se voit d'une partie à l'autre.",
+          "Un joueur qui veut une histoire n'en trouvera pas, et un joueur qui veut traverser un niveau vite verra le compteur de munitions ne pas être d'accord."
+        ]
+      },
+      {
+        "h2": "Verdict en une ligne",
+        "p": [
+          "Un jeu de tir d'œufs coloré où la précision fait toute l'économie, et où le niveau qu'on rate est celui où on est allé trop vite."
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "en": [
+      [
+        "What is the aim of EggShot 3D?",
+        "Crack every egg on the rack with limited ammo, keeping shots smart and picking up rounds where you can."
+      ],
+      [
+        "Why does ammo matter so much?",
+        "Because it is limited, so headshots and ammo pickups are what keep a level going rather than rate of fire."
+      ],
+      [
+        "How many levels are there?",
+        "400, spread across many different worlds with their own look and challenges."
+      ],
+      [
+        "Are there bosses?",
+        "Yes, big bosses turn up and take more than one careful shot, and power-ups like Double Shot help."
+      ],
+      [
+        "Can I choose the difficulty?",
+        "Yes, Easy, Medium and Hard are all available."
+      ],
+      [
+        "Does it work on a phone?",
+        "Yes, with a left joystick, dragging the right side to aim and on-screen fire, zoom, jump and reload buttons."
+      ]
+    ],
+    "fr": [
+      [
+        "Quel est le but dans EggShot 3D ?",
+        "Casser chaque œuf du râtelier avec des munitions limitées, en gardant des tirs intelligents et en ramassant des cartouches."
+      ],
+      [
+        "Pourquoi les munitions comptent-elles autant ?",
+        "Parce qu'elles sont limitées : les tirs à la tête et les munitions ramassées font durer un niveau, pas la cadence de tir."
+      ],
+      [
+        "Combien de niveaux ?",
+        "400, répartis sur de nombreux mondes avec leur look et leurs défis."
+      ],
+      [
+        "Y a-t-il des boss ?",
+        "Oui, de gros boss arrivent et demandent plus d'un tir soigné, et des bonus comme Double Shot aident."
+      ],
+      [
+        "Peut-on choisir la difficulté ?",
+        "Oui, Facile, Moyen et Difficile sont disponibles."
+      ],
+      [
+        "Fonctionne-t-il sur téléphone ?",
+        "Oui, avec un joystick gauche, la droite à faire glisser pour viser et des boutons tir, zoom, saut et rechargement."
+      ]
+    ]
+  },
+  "notes": "GameMonetize feed record 2026-12-15: shooting, tags 3D/casual/egg/fun, canvas 1280x720. The limited ammo, headshots and ammo pickups, the 400 levels and their worlds, the tougher egg types, bosses, Double Shot, new weapons and the three difficulties come from the description and instructions. No language list and no purchase field in the record."
+}
