@@ -1,0 +1,26 @@
+<!doctype html><meta charset=utf-8><title>adsize</title>
+<style>body{background:#111;color:#eee;font:14px system-ui}div.b{background:#222;margin:8px;display:inline-block;vertical-align:top}</style>
+<div class="b" id="b300x600" data-s="300,600" style="width:300px;height:600px"></div>
+<div class="b" id="b160x600" data-s="160,600" style="width:160px;height:600px"></div>
+<div class="b" id="b300x250" data-s="300,250" style="width:300px;height:250px"></div>
+<div class="b" id="b728x90" data-s="728,90" style="width:728px;height:90px"></div>
+<script src="https://playgama.com/ads/v0.3.js?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57"></script>
+<script>
+window.RESULTS={};
+function go(){
+  if(!window.pgAds){ window.RESULTS.err='no pgAds'; return; }
+  try{ window.pgAds.init(); }catch(e){}
+  document.querySelectorAll('div.b').forEach(function(box){
+    var sz=box.dataset.s.split(',').map(Number);
+    try{
+      var pr=window.pgAds.requestPageAd({el:box.id,type:'banner_1',sizes:[sz]});
+      if(pr&&pr.then) pr.then(function(banner){
+        window.RESULTS[box.id]={state:banner&&banner.state};
+        if(banner&&banner.addEventListener){ ['ready','empty','error','rendered'].forEach(function(ev){ try{ banner.addEventListener(ev,function(){ window.RESULTS[box.id].ev=ev; window.RESULTS[box.id].state=banner.state; }); }catch(e){} }); }
+      },function(e){ window.RESULTS[box.id]={rej:String(e)}; });
+      else window.RESULTS[box.id]={sync:String(pr)};
+    }catch(e){ window.RESULTS[box.id]={throw:e.message}; }
+  });
+}
+setTimeout(go,1500);
+</script>
