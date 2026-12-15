@@ -4591,5 +4591,41 @@
   ],
   "inGamePurchases": "No",
   "embed": "<iframe src='https://playgama.com/export/game/sniper-attack2?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+ },
+ {
+  "id": "123006",
+  "slug": "king-rugni-tower-defense",
+  "title": "King Rugni Tower Defense",
+  "description": "A classic Tower Defense game with lots of enemies and territories to conquer. Join King Rügni on his epic adventure against hordes of elementals.\n\nCore Gameplay & Story\n\nQ: What is the game about? What do you need to do?\nA: It's a tower defense game where you need to place and upgrade towers that shoot at enemies.\n\nQ: Is there a storyline in the game?\nA: There is no storyline.\n\nQ: What is the unique feature of the game? What can hook players?\nA: The game features a cool character - King Rugni, several maps with different themes like forests and winter settings, great design, music, and effects. There are different types of enemies with various attack styles - some walk directly on the path while others fly straight to the target.\n\nQ: Are there any currencies in the game and what are they used for (regular - gold, premium - crystals, etc.)?\nA: Every defeated enemy rewards us with gems used for building new towers. There is also gold earned by winning levels, which is spent on upgrading existing towers and purchasing new ones.\n\nMechanics & Progression\n\nQ: How does leveling up work exactly? What needs to be done to level up faster?\nA: To level up faster, you need to win levels by defeating enemies and completing all waves. This earns you gold that can be spent on tower upgrades and new purchases.\n\nEconomy & Customization\n\nQ: Are there in-game purchases? What can be bought and what is the impact? Does paying accelerate game progress?\nA: No.\n\nRetention & Engagement\n\nQ: Are there leaderboards? How to access them? What types are available (weekly, monthly, all-time, etc.)?\nA: No.\n\nQ: What are the engaging content elements (weapons, vehicles, locations, skills, references to famous franchises, etc.)?\nA: The game stands out with its excellent design and music.\n\nQ: Is there any customization in the game? Can you customize the appearance of the hero, location editor, car tuning, etc.?\nA: No.\n\nQ: Are there daily rewards or something similar to encourage players to return?\nA: No.\n\nQ: Is it preferable to play with sound to immerse oneself better in the atmosphere, or will there be difficulties in passing without sound?\nA: It is preferable to play with sound because it enhances the experience.\n\nQ: Are there mini-games within the main storyline? For example, \"match-three\" puzzles within a strategy game.\nA: No.\n\nQ: Is the number of levels clear? How many are there? (dash if unclear)\nA: 30",
+  "howToPlayText": "Build towers and raise your defense system against enemies. Keep at least one of your 10 lives to complete the levels. Beware the final bosses of each zone. If they make it through the level alive, you'll be doomed.",
+  "gameURL": "https://playgama.com/export/game/king-rugni-tower-defense?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "strategy",
+   "tower-defense"
+  ],
+  "tags": [
+   "2d-games",
+   "defense-games",
+   "1-player-games",
+   "action-adventure"
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/king-rugni-tower-defense/big-preview/d1868b5896f8468ca6001fecb2e5f527?width=1200?width=448",
+   "https://static.playgama.com/p-img/pg/backfill/game-123006/icon/d921e973e9500f4238d8ddb95c9e5f0e46a89b0056292d31e1819c8ee2e6e8dc?width=218?width=448"
+  ],
+  "supportedLanguages": [
+   "en-US"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "mobileReady": [
+   "For IOS",
+   "For Android",
+   "For Desktop"
+  ],
+  "inGamePurchases": "No",
+  "embed": "<iframe src='https://playgama.com/export/game/king-rugni-tower-defense?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
  }
 ]
