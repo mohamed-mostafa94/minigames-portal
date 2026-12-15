@@ -20,13 +20,25 @@
    "date": "2026-12-15",
    "result": "loader-stuck",
    "where": "site player and publisher embed",
-   "evidence": "Site player: after Play now and GamePix's OK, PLAY NOW the loader cycled models 2/6 84% -> player 5/6 88% -> models 2/6 91% -> images 1/6 74% -> misc 6/6 27% over about two and a half minutes and never reached a play screen. The publisher's embed in a separate tab did the same (sounds 3/6 30% -> images 1/6 33% -> player 5/6 37%) over about two minutes. No input surface exists because no game screen is drawn. Held noindex the same day."
+   "evidence": "Site player: after Play now and GamePix's OK, PLAY NOW the loader cycled models 2/6 84% -> player 5/6 88% -> models 2/6 91% -> images 1/6 74% -> misc 6/6 27% over about two and a half minutes and never reached a play screen. The publisher's embed in a separate tab did the same (sounds 3/6 30% -> images 1/6 33% -> player 5/6 37%) over about two minutes. No input surface exists because no game screen is drawn. Held noindex the same day. Second pass on config-a the same day confirmed it: after Play now and GamePix's OK, PLAY NOW the game's own loader still cycles (Loading sounds 3/6 90% at 30 seconds, then back to Loading models 2/6 32% at 70 seconds) and no play screen is drawn. No ad appears between the gate and the loader. Screenshots cloud-browser-20261215-104018.png and -104103.png.",
+   "preroll": {
+    "placement": "none",
+    "ad_name": null,
+    "closed": false,
+    "note": "GamePix page in the site player: the site's own poster, then GamePix's OK, PLAY NOW gate, then the game itself. No pre-roll ad was served before the game screen on this page."
+   }
   },
   "hexa-stack-sort": {
    "date": "2026-12-15",
    "result": "loader-stuck",
    "where": "site player and publisher embed",
-   "evidence": "Site player: after Play now and GamePix's OK, PLAY NOW the loader cycled sounds 3/6 76% -> scenes 4/6 99% -> images 1/6 68% -> misc 6/6 39% over about two and a half minutes and never reached a play screen. GamePix's own embed https://play.gamepix.com/hexa-stack-sort/embed in a separate tab did the same: 60 seconds after OK, PLAY NOW it showed Loading misc (6/6) 77%. No input surface exists because no game screen is drawn."
+   "evidence": "Site player: after Play now and GamePix's OK, PLAY NOW the loader cycled sounds 3/6 76% -> scenes 4/6 99% -> images 1/6 68% -> misc 6/6 39% over about two and a half minutes and never reached a play screen. GamePix's own embed https://play.gamepix.com/hexa-stack-sort/embed in a separate tab did the same: 60 seconds after OK, PLAY NOW it showed Loading misc (6/6) 77%. No input surface exists because no game screen is drawn. Second pass on config-a the same day confirmed it: after Play now and GamePix's OK, PLAY NOW the loader cycled (Loading scenes 4/6 47% at 35 seconds, Loading sounds 3/6 49% at 80 seconds) and no play screen is drawn. No ad appears between the gate and the loader. Screenshots cloud-browser-20261215-104227.png and -104317.png.",
+   "preroll": {
+    "placement": "none",
+    "ad_name": null,
+    "closed": false,
+    "note": "GamePix page in the site player: the site's own poster, then GamePix's OK, PLAY NOW gate, then the game itself. No pre-roll ad was served before the game screen on this page."
+   }
   },
   "noob-baby-vs-pro-baby": {
    "date": "2026-12-15",
@@ -72,15 +84,27 @@
   },
   "snowboard-game-party": {
    "date": "2026-12-15",
-   "result": "loader-stuck",
-   "where": "site player",
-   "evidence": "Play now -> GamePix 'OK, PLAY NOW!' -> the game's own loader on a 10.2 MB download. First attempt: 34% (3.5/10.2M) after six minutes. A fresh reload after that: 4% immediately, 11% (1.2/10.2M) after about two minutes. The loader moves, so the file is downloading, but a visitor does not reach play inside two minutes; held noindex temporarily on Main's rule (15 Dec 2026). Inputs tried: none possible, no game screen was ever drawn."
+   "result": "plays",
+   "where": "site player, second pass on browser config-a",
+   "evidence": "Second pass on config-a. Play now -> GamePix 'OK, PLAY NOW!' -> the game's own main menu inside a minute: the Snowboard Game Party logo, the mountain run, a large Start button, a Stop button and a sound toggle. Clicks on Start from the page did not register, so pointer and mouse events were dispatched on the game's canvas inside its own frame; that opened the character and level select: Arctic Canyon with its description, a yellow-suited character, and a Match panel with seven characters. The first reading (loader-stuck, 10.2 MB at 34% after six minutes) was a slow first download; the game loads and runs now. Screenshots cloud-browser-20261215-104442.png (menu), -104527.png (character and level select).",
+   "preroll": {
+    "placement": "none",
+    "ad_name": null,
+    "closed": false,
+    "note": "GamePix page in the site player: the site's own poster, then GamePix's OK, PLAY NOW gate, then the game itself. No pre-roll ad was served before the game screen on this page."
+   }
   },
   "power-grid": {
    "date": "2026-12-15",
-   "result": "no-input",
-   "where": "site player and publisher embed",
-   "evidence": "Site player: Play now -> GamePix 'OK, PLAY NOW!' -> the game's own title (pixel POWER GRID logo, 'Press space or click here to start', plus greyed save-code and speedrun lines) -> 9 story slides that each advance on a click (Dec 15th 2029 / Somewhere, an unnamed major city / the power grid is controlled by a team of experienced technicians / SYNAPSE can do their job / the technicians do not give Synapse control / Synapse controls a simulation and makes predictions / a glitch lost the simulation / This is where YOU come in) -> level 1 after 11 clicks, about two minutes. The board is an 8x8 grid: red hatched walls, grey hatched floor, a solid blue node at centre, a blue exit strip on the right edge, a glowing green cell top-left, and four on-screen arrow buttons bottom-left. Nothing moved the node: the on-screen arrows lit on hover but did not move it, arrow keys reached the game (it printed '[You can press H for a hint]') but did not move it either, and clicking cells and dragging the node did nothing. Publisher embed in its own tab showed the same pre-roll and title and its title did not advance on repeated clicks for 60s. Not verified in the test environment is not the same as broken; held noindex temporarily with a 7-day review."
+   "result": "plays",
+   "where": "site player, second pass on browser config-a",
+   "evidence": "Second pass on config-a. Play now -> GamePix 'OK, PLAY NOW!' -> the game's own title, which does not advance on clicks; a Space keydown dispatched inside the game's own frame (games.builds.gamepix.com) advanced it -> date card 'December 15th, 20XX' -> 13 clicks through the story slides -> level 1 board. On the board the four on-screen arrow buttons move the green avatar: two clicks on the right arrow and one on the up arrow took it from the grid's top-left cell to the cell directly above the grid. The blue node is a fixed target, which is why the first reading (watching the blue node) read as no movement. Screenshots cloud-browser-20261215-103737.png (title), -103841.png (story), -104724.png (board), -104730.png (avatar moved).",
+   "preroll": {
+    "placement": "none",
+    "ad_name": null,
+    "closed": false,
+    "note": "GamePix page in the site player: the site's own poster, then GamePix's OK, PLAY NOW gate, then the game itself. No pre-roll ad was served before the game screen on this page."
+   }
   },
   "the-squared": {
    "date": "2026-12-15",
@@ -126,9 +150,15 @@
   },
   "dinosaurs-vs-asteroids": {
    "date": "2026-12-15",
-   "result": "no-input",
-   "where": "site player",
-   "evidence": "Play now -> GamePix 'OK, PLAY NOW!' -> the game's title with a green arrow play button, a gift button, sound, settings, a CLOSED button and its own version number. The background animates (birds cross the sky) but the arrow did not respond to two clicks on it, a click elsewhere on the frame, Enter or Space, over about two minutes. Held noindex temporarily."
+   "result": "plays",
+   "where": "site player, second pass on browser config-a",
+   "evidence": "Second pass on config-a. Play now -> GamePix 'OK, PLAY NOW!' -> the game's own title (green arrow, gift, sound, settings, CLOSED). Two clicks on the arrow did nothing, but a drag across it opened the game's level select: BASIC LEVELS open, HARD LEVELS 'WILL UNLOCK AFTER COMPLETING LEVEL 30', CONNECTION MODE 'CLOSED'. The first reading (no-input) was click-only; this game's play arrow takes a drag. Screenshots cloud-browser-20261215-103614.png (title) and -103653.png (level select).",
+   "preroll": {
+    "placement": "none",
+    "ad_name": null,
+    "closed": false,
+    "note": "GamePix page in the site player: the site's own poster, then GamePix's OK, PLAY NOW gate, then the game itself. No pre-roll ad was served before the game screen on this page."
+   }
   },
   "arrow-jam-3d": {
    "date": "2026-12-15",
