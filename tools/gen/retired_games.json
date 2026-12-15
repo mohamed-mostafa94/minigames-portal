@@ -120,5 +120,40 @@
   "reason": "A card game. Main, on the owner's decision: card games come off the site.",
   "authorized": "main, 2026-12-15 07:15",
   "evidence": "live page 200 before retirement"
+ },
+ "cartoon-flight": {
+  "date": "2026-12-15",
+  "recorded": "2026-12-15",
+  "reason": "A cartoon woman with red hair and a bare midriff is the game's own cover art.",
+  "authorized": "main, 2026-12-15 07:15 - if the woman is in the game's own art, the game comes off",
+  "evidence": "live page 200 before retirement; art reviewed at 07:20"
+ },
+ "crime-detective-spot-differencs": {
+  "date": "2026-12-15",
+  "recorded": "2026-12-15",
+  "reason": "The game's cover art is a woman detective.",
+  "authorized": "main, 2026-12-15 07:15 - if the woman is in the game's own art, the game comes off",
+  "evidence": "live page 200 before retirement; art reviewed at 07:20"
+ },
+ "draw-to-home-draw-the-line": {
+  "date": "2026-12-15",
+  "recorded": "2026-12-15",
+  "reason": "The game's cover art is a woman with a ponytail in a pink dress.",
+  "authorized": "main, 2026-12-15 07:15 - if the woman is in the game's own art, the game comes off",
+  "evidence": "live page 200 before retirement; art reviewed at 07:20"
+ },
+ "merge-cooking-game": {
+  "date": "2026-12-15",
+  "recorded": "2026-12-15",
+  "reason": "A woman in a pink apron is part of the game's own cover art.",
+  "authorized": "main, 2026-12-15 07:15 - if the woman is in the game's own art, the game comes off",
+  "evidence": "live page 200 before retirement; art reviewed at 07:20"
+ },
+ "roll-rush-ice-cream-tycoon": {
+  "date": "2026-12-15",
+  "recorded": "2026-12-15",
+  "reason": "The game's cover art is a girl with a ponytail and a chef hat.",
+  "authorized": "main, 2026-12-15 07:15 - if the woman is in the game's own art, the game comes off",
+  "evidence": "live page 200 before retirement; art reviewed at 07:20"
  }
 }

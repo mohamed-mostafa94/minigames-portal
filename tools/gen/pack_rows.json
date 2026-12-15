@@ -307,20 +307,6 @@
   "verdict_reason": "provider privacy-consent overlay reached; embed alive; game behind overlay not gameplay-verified",
   "consent_gated_unplayed": true
  },
- "draw-to-home-draw-the-line": {
-  "slug": "draw-to-home-draw-the-line",
-  "cat": "puzzle",
-  "host": "play.gamepix.com",
-  "u": "https://play.gamepix.com/draw-to-home-draw-the-line/embed?sid=99N79",
-  "title": "Draw to Home - Draw the Line",
-  "w": 600,
-  "h": 800,
-  "provider_url_checked": "https://play.gamepix.com/draw-to-home-draw-the-line/embed?sid=99N79",
-  "checked_at": "2026-12-09T21:38:00.746Z",
-  "verdict": "CONSENT-GATED",
-  "verdict_reason": "provider privacy-consent overlay reached; embed alive; game behind overlay not gameplay-verified",
-  "consent_gated_unplayed": true
- },
  "rigth-time": {
   "slug": "rigth-time",
   "cat": "arcade",
@@ -373,20 +359,6 @@
   "h": 800,
   "provider_url_checked": "https://play.gamepix.com/100-doors-escape-puzzle/embed?sid=99N79",
   "checked_at": "2026-12-09T21:38:44.788Z",
-  "verdict": "CONSENT-GATED",
-  "verdict_reason": "provider privacy-consent overlay reached; embed alive; game behind overlay not gameplay-verified",
-  "consent_gated_unplayed": true
- },
- "crime-detective-spot-differencs": {
-  "slug": "crime-detective-spot-differencs",
-  "cat": "puzzle",
-  "host": "play.gamepix.com",
-  "u": "https://play.gamepix.com/crime-detective-spot-differencs/embed?sid=99N79",
-  "title": "Crime Detective - Spot Differences",
-  "w": 800,
-  "h": 600,
-  "provider_url_checked": "https://play.gamepix.com/crime-detective-spot-differencs/embed?sid=99N79",
-  "checked_at": "2026-12-09T21:39:07.748Z",
   "verdict": "CONSENT-GATED",
   "verdict_reason": "provider privacy-consent overlay reached; embed alive; game behind overlay not gameplay-verified",
   "consent_gated_unplayed": true
@@ -1041,19 +1013,6 @@
   "verdict": "PASS",
   "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded"
  },
- "cartoon-flight": {
-  "slug": "cartoon-flight",
-  "cat": "arcade",
-  "host": "play.gamepix.com",
-  "u": "https://play.gamepix.com/cartoon-flight/embed?sid=99N79",
-  "title": "Cartoon Flight",
-  "w": 600,
-  "h": 800,
-  "provider_url_checked": "https://play.gamepix.com/cartoon-flight/embed?sid=99N79",
-  "checked_at": "2026-12-09T22:03:25.260Z",
-  "verdict": "PASS",
-  "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded"
- },
  "water-sort-color-sort-puzzle": {
   "slug": "water-sort-color-sort-puzzle",
   "cat": "puzzle",
@@ -1331,20 +1290,6 @@
   "h": 800,
   "provider_url_checked": "https://play.gamepix.com/trick-shot-world-challenge/embed?sid=99N79",
   "checked_at": "2026-12-09T22:03:19.321Z",
-  "verdict": "PASS",
-  "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded",
-  "multiplayer": false
- },
- "merge-cooking-game": {
-  "slug": "merge-cooking-game",
-  "cat": "puzzle",
-  "host": "play.gamepix.com",
-  "u": "https://play.gamepix.com/merge-cooking-game/embed?sid=99N79",
-  "title": "Merge Cooking Game",
-  "w": 800,
-  "h": 600,
-  "provider_url_checked": "https://play.gamepix.com/merge-cooking-game/embed?sid=99N79",
-  "checked_at": "2026-12-09T22:03:19.323Z",
   "verdict": "PASS",
   "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded",
   "multiplayer": false
