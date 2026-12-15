@@ -1,0 +1,234 @@
+{
+  "slug": "bubble-tea-idrink-simulator",
+  "name": "Bubble Tea: iDrink Simulator",
+  "publisher": "GameMonetize",
+  "category": "Girls",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Bubble Tea: iDrink Simulator is a drink-making game with liquid physics, where the glass you fill is also the glass you tilt and drink from.",
+    "fr": "Bubble Tea: iDrink Simulator est un jeu de préparation de boissons avec une physique des liquides, où le verre qu'on remplit est aussi celui qu'on incline et qu'on boit."
+  },
+  "controls": {
+    "en": [
+      "Hold a tap to pour, and use the small arrow beside it to change the colour",
+      "Click toppings in the left bar and backgrounds in the right bar to add them",
+      "Drag left or right on an empty spot to tilt the glass, or use A, D and the arrow keys",
+      "On a phone, hold to pour and drag to tilt"
+    ],
+    "fr": [
+      "Maintenez un robinet pour verser, et utilisez la petite flèche à côté pour changer la couleur",
+      "Cliquez les toppings dans la barre de gauche et les fonds dans celle de droite pour les ajouter",
+      "Faites glisser à gauche ou à droite sur une zone vide pour incliner le verre, ou utilisez A, D et les flèches",
+      "Sur téléphone, maintenez pour verser et faites glisser pour incliner"
+    ]
+  },
+  "meta": {
+    "en": {
+      "title": "Bubble Tea: iDrink Simulator, a drink you build and sip",
+      "description": "Bubble Tea: iDrink Simulator pours drinks with real liquid physics: 16 glasses, 44 toppings, 12 colours and a Drink mode where you tilt the glass and sip."
+    },
+    "fr": {
+      "title": "Bubble Tea: iDrink Simulator, une boisson à composer et à siroter",
+      "description": "Bubble Tea: iDrink Simulator verse des boissons avec une vraie physique des liquides : 16 verres, 44 toppings et 12 couleurs à mélanger."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Bubble Tea: iDrink Simulator is",
+        "p": [
+          "Bubble Tea: iDrink Simulator is a drink-making game built on liquid physics. You pick a glass, hold the taps to pour, add toppings, and watch what you poured splash, float and settle instead of snapping into place.",
+          "The canvas is 540 by 960, so the game is drawn upright for a phone, and the same pouring works with a mouse on a computer."
+        ]
+      },
+      {
+        "h2": "Making a drink",
+        "p": [
+          "A drink starts with a glass. Each tap pours one colour, and a small arrow beside the tap changes what that colour is, so a glass can be layered rather than filled with a single flat drink.",
+          "Whipped cream comes from the same pouring, and the toppings drop in from the left bar: ice cubes, gummy hearts, stars and the rest. The result is a drink you assembled rather than one you chose from a list."
+        ]
+      },
+      {
+        "h2": "The two modes",
+        "p": [
+          "Play mode is the one where you build the drink from scratch, choosing the glass, the colours and everything that goes in it.",
+          "Drink mode turns the same glass around: a drink is prepared for you, and the job is to tilt it and drink the whole thing, toppings included. It is a small shift that changes the game from making into finishing."
+        ]
+      },
+      {
+        "h2": "What you can use",
+        "p": [
+          "The shelf holds sixteen glasses and cups, forty-four toppings and ingredients, twelve drink colours and fifteen backgrounds.",
+          "That is enough variety that two drinks rarely look alike, and the backgrounds do real work: the same glass reads differently against a bright backdrop and a dark one."
+        ]
+      },
+      {
+        "h2": "The physics",
+        "p": [
+          "The liquid is the point of the whole thing. Pour quickly and it splashes, pour slowly and it settles, and the toppings drift and float where the liquid carries them.",
+          "Because the glass tilts, the drink moves when you move it, which is what makes Drink mode feel like holding something rather than watching a bar fill."
+        ]
+      },
+      {
+        "h2": "Unlocking things",
+        "p": [
+          "Some items unlock by watching a short advert. The game says so plainly rather than hiding it behind a timer, and the unlocked items and the sound settings are saved automatically.",
+          "There is no countdown anywhere else, so the unlocks are the only thing standing between you and the full shelf."
+        ]
+      },
+      {
+        "h2": "The controls",
+        "p": [
+          "Hold a tap to pour, click the arrow beside a tap to change its colour, click toppings on the left and backgrounds on the right, and drag left or right on an empty spot to tilt the glass.",
+          "The keyboard does the tilting too, with A, D or the arrow keys. On a phone the same holds and drags work, which suits a game drawn for one hand."
+        ]
+      },
+      {
+        "h2": "No timer and no pressure",
+        "p": [
+          "Nothing in the game is scored against a clock. You can leave a glass half poured, change the background and start again, and the drink will wait.",
+          "That is the whole design: a drink is a small thing to finish, and the game treats it as one rather than as a level to beat."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "It suits someone who wants a few quiet minutes and likes watching something settle. The pouring is the play, and the drink at the end is the reward for having poured it well.",
+          "A player who wants a score, a timer or an opponent will not find one here. The satisfaction is in the liquid and in the glass being finished."
+        ]
+      },
+      {
+        "h2": "Verdict in a line",
+        "p": [
+          "A drink simulator that takes the physics seriously and everything else calmly, with two modes that turn one glass into both a recipe and a sip."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Bubble Tea: iDrink Simulator",
+        "p": [
+          "Bubble Tea: iDrink Simulator est un jeu de préparation de boissons bâti sur la physique des liquides. On choisit un verre, on maintient les robinets pour verser, on ajoute des toppings, et on regarde ce qu'on a versé éclabousser, flotter et se poser au lieu de se ranger d'un coup.",
+          "La zone de jeu fait 540 sur 960 : le jeu est dessiné à la verticale pour un téléphone, et le même versement fonctionne à la souris sur ordinateur."
+        ]
+      },
+      {
+        "h2": "Préparer une boisson",
+        "p": [
+          "Une boisson commence par un verre. Chaque robinet verse une couleur, et une petite flèche à côté du robinet change cette couleur, donc un verre se superpose au lieu de se remplir d'une seule teinte.",
+          "La crème fouettée sort du même versement, et les toppings tombent depuis la barre de gauche : glaçons, cœurs gélifiés, étoiles et le reste. Le résultat est une boisson assemblée, pas choisie dans une liste."
+        ]
+      },
+      {
+        "h2": "Les deux modes",
+        "p": [
+          "Le mode Play est celui où l'on construit la boisson de zéro, en choisissant le verre, les couleurs et tout ce qui entre dedans.",
+          "Le mode Drink retourne le même verre : une boisson est préparée pour vous, et il faut l'incliner et la boire entièrement, toppings compris. C'est un petit déplacement qui fait passer le jeu de la fabrication à la finition."
+        ]
+      },
+      {
+        "h2": "Ce qu'on peut utiliser",
+        "p": [
+          "L'étagère contient seize verres et tasses, quarante-quatre toppings et ingrédients, douze couleurs de boisson et quinze fonds.",
+          "Cela suffit pour que deux boissons se ressemblent rarement, et les fonds font un vrai travail : le même verre se lit autrement sur un décor clair et sur un décor sombre."
+        ]
+      },
+      {
+        "h2": "La physique",
+        "p": [
+          "Le liquide est le cœur du jeu. Verser vite éclabousse, verser lentement laisse se poser, et les toppings dérivent et flottent là où le liquide les porte.",
+          "Comme le verre s'incline, la boisson bouge quand on bouge, et c'est ce qui donne au mode Drink l'impression de tenir quelque chose plutôt que de regarder une jauge se remplir."
+        ]
+      },
+      {
+        "h2": "Débloquer des éléments",
+        "p": [
+          "Certains éléments se débloquent en regardant une courte publicité. Le jeu le dit franchement plutôt que de le cacher derrière un minuteur, et les éléments débloqués comme les réglages de son sont sauvegardés automatiquement.",
+          "Il n'y a de compte à rebours nulle part ailleurs : les déblocages sont donc la seule chose entre vous et l'étagère complète."
+        ]
+      },
+      {
+        "h2": "Les commandes",
+        "p": [
+          "Maintenez un robinet pour verser, cliquez la flèche à côté d'un robinet pour changer sa couleur, cliquez les toppings à gauche et les fonds à droite, et faites glisser à gauche ou à droite sur une zone vide pour incliner le verre.",
+          "Le clavier incline aussi, avec A, D ou les flèches. Sur téléphone, les mêmes appuis longs et glissements fonctionnent, ce qui convient à un jeu dessiné pour une seule main."
+        ]
+      },
+      {
+        "h2": "Sans chrono ni pression",
+        "p": [
+          "Rien dans le jeu ne se mesure à l'horloge. On peut laisser un verre à moitié versé, changer le fond et recommencer, la boisson attendra.",
+          "C'est tout le dessin : une boisson est une petite chose à finir, et le jeu la traite comme telle plutôt que comme un niveau à battre."
+        ]
+      },
+      {
+        "h2": "À qui il convient",
+        "p": [
+          "À qui veut quelques minutes calmes et aime regarder quelque chose se poser. Le versement est le jeu, et la boisson finale la récompense d'avoir bien versé.",
+          "Qui cherche un score, un chrono ou un adversaire ne le trouvera pas ici : la satisfaction est dans le liquide et dans le verre terminé."
+        ]
+      },
+      {
+        "h2": "Verdict en une ligne",
+        "p": [
+          "Un simulateur de boissons qui prend la physique au sérieux et tout le reste calmement, avec deux modes qui font d'un verre à la fois une recette et une gorgée."
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "en": [
+      [
+        "What do I do in Bubble Tea: iDrink Simulator?",
+        "Pick a glass, hold the taps to pour colours and cream, add toppings from the left bar, then tilt the glass and drink it in Drink mode."
+      ],
+      [
+        "How do I change a drink's colour?",
+        "Click the small arrow beside a tap and the colour that tap pours changes."
+      ],
+      [
+        "How many glasses and toppings are there?",
+        "Sixteen glasses and cups, forty-four toppings and ingredients, twelve colours and fifteen backgrounds."
+      ],
+      [
+        "Is there a timer?",
+        "No, the game has no timer and no pressure, so a drink can be left and finished later."
+      ],
+      [
+        "How do I unlock the locked items?",
+        "Some items open by watching a short advert."
+      ],
+      [
+        "Does it work on a phone?",
+        "Yes, holding to pour and dragging to tilt work the same way on a touch screen."
+      ]
+    ],
+    "fr": [
+      [
+        "Que fait-on dans Bubble Tea: iDrink Simulator ?",
+        "On choisit un verre, on maintient les robinets pour verser couleurs et crème, on ajoute des toppings depuis la barre de gauche, puis on incline le verre et on le boit en mode Drink."
+      ],
+      [
+        "Comment changer la couleur d'une boisson ?",
+        "On clique la petite flèche à côté d'un robinet, et la couleur versée par ce robinet change."
+      ],
+      [
+        "Combien de verres et de toppings ?",
+        "Seize verres et tasses, quarante-quatre toppings et ingrédients, douze couleurs et quinze fonds."
+      ],
+      [
+        "Y a-t-il un chrono ?",
+        "Non, le jeu n'a ni minuteur ni pression, donc une boisson peut être laissée et finie plus tard."
+      ],
+      [
+        "Comment débloquer les éléments fermés ?",
+        "Certains éléments s'ouvrent en regardant une courte publicité."
+      ],
+      [
+        "Fonctionne-t-il sur téléphone ?",
+        "Oui, maintenir pour verser et faire glisser pour incliner fonctionnent de la même façon sur écran tactile."
+      ]
+    ]
+  },
+  "notes": "GameMonetize feed record 2026-12-15: category Girls, tags 2D/casual/cooking/food/physics/simulation/webgl, canvas 540x960 (portrait). The record mentions ad-gated unlocks and automatic saving; it carries no language list and no purchase field, so neither is on the page."
+}
