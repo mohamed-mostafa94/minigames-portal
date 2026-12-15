@@ -119,6 +119,8 @@ STEPS = [
     "category_counts.py",
     # One card per game per grid: a duplicate card inflates every count taken from the page.
     "card_dup_guard.py",
+    # A card whose icon 404s is a game with no picture: the icon is a condition of publishing.
+    "icon_gate.py",
     # The PC-only badge and the noscript fallback links are both generated facts: the class
     # comes from control-allowance.tsv, the href has to be absolute to work from a shelf URL.
     "fix_kb_badge.py",
