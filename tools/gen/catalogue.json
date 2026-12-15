@@ -1,15 +1,15 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "puzzle": 210,
+  "puzzle": 211,
   "shooting": 33,
   "two-player": 14,
-  "arcade": 204,
+  "arcade": 205,
   "action": 54,
   "sports": 33,
   "racing": 26,
   "strategy": 16,
-  "all": 587
+  "all": 589
  },
  "games": [
   {
@@ -10803,6 +10803,42 @@
     "en": "Sprunki: Collect All Characters!",
     "ar": "Sprunki: Collect All Characters!",
     "fr": "Sprunki: Collect All Characters!"
+   }
+  },
+  {
+   "slug": "math-meteors",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Math Meteors: type the answer, blow it up",
+    "ar": "Math Meteors: حساب ذهني سريع",
+    "fr": "Math Meteors : taper la réponse"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Math Meteors",
+    "ar": "Math Meteors",
+    "fr": "Math Meteors"
+   }
+  },
+  {
+   "slug": "tile-pop--block-blast",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Tile Pop: drag blocks, clear rows",
+    "ar": "Tile Pop: Block Blast: أحجية المكعبات",
+    "fr": "Tile Pop : glisser les blocs"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Tile Pop : Block Blast",
+    "ar": "Tile Pop : Block Blast",
+    "fr": "Tile Pop : Block Blast"
    }
   }
  ]

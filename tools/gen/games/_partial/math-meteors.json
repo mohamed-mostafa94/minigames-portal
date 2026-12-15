@@ -1,0 +1,541 @@
+{
+ "slug": "math-meteors",
+ "name": "Math Meteors",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "arcade",
+ "platform": "Phone and computer",
+ "player_size": [
+  540,
+  960
+ ],
+ "embed": "https://playgama.com/export/game/math-meteors?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/math-meteors-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/math-meteors-240.webp",
+  "120": "/assets/icons/v2/math-meteors-120.webp"
+ },
+ "lede": {
+  "ar": "حساب ذهني تحت المطر: كل نيزك يحمل مسألة، تكتب جوابها على اللوحة فينفجر، وإن وصل نيزك إلى السطح خسرت قلبًا من ثلاثة.",
+  "en": "Math Meteors is mental arithmetic under falling rocks: every meteor carries a problem, you type the answer on a keypad and it blows up, and a meteor that reaches the ground costs one of three hearts.",
+  "fr": "Math Meteors est du calcul mental sous une pluie de météores : chaque météore porte un problème, vous tapez la réponse sur un pavé et il explose, et un météore qui touche le sol coûte un des trois cœurs."
+ },
+ "controls": {
+  "ar": [
+   "اكتب الجواب على لوحة الأرقام ثم اضغط علامة التأكيد",
+   "على الحاسوب استخدم أرقام لوحة المفاتيح، وBackspace للمحو، وEnter للتأكيد",
+   "غيّر النمط والصعوبة من بلاطات القائمة قبل الجولة"
+  ],
+  "en": [
+   "Type the answer on the number pad and press the confirm key",
+   "On a computer, use the number keys, Backspace to erase and Enter to confirm",
+   "Change the mode and the difficulty from the menu tiles before a round",
+   "The publisher's control list, with the game's own screenshots"
+  ],
+  "fr": [
+   "Tapez la réponse sur le pavé numérique et appuyez sur la touche de confirmation",
+   "Sur ordinateur, utilisez les touches de chiffres, Retour arrière pour effacer et Entrée pour confirmer",
+   "Changez le mode et la difficulté depuis les tuiles du menu avant une manche",
+   "Liste de l'éditeur, avec les captures du jeu"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Math Meteors: حساب ذهني سريع",
+   "description": "أركيد حساب ذهني: اكتب جواب كل مسألة قبل أن يصل النيزك إلى السطح، مع ثلاثة مستويات صعوبة وعاصفة نيازك كل دقيقة وثلاثة قلوب."
+  },
+  "en": {
+   "title": "Math Meteors: type the answer, blow it up",
+   "description": "A mental-math arcade game: type the answer to each falling meteor before it lands, with three hearts, three difficulties and five practice modes."
+  },
+  "fr": {
+   "title": "Math Meteors : taper la réponse",
+   "description": "Jeu d'arcade de calcul mental : tapez la réponse de chaque météore avant qu'il tombe, avec trois cœurs, trois difficultés et cinq modes."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Math Meteors",
+    "p": [
+     "أركيد حساب ذهني: نيازك تهبط نحو الكوكب، وكل واحد يحمل مسألة رياضية.",
+     "تكتب الجواب فينفجر النيزك الذي يحمله، وإن وصل أحدها إلى السطح خسرت قلبًا.",
+     "وتصنّفها بيانات المتجر ضمن الأركيد والاختبارات والتعليم."
+    ]
+   },
+   {
+    "h2": "ثلاثة قلوب والجواب المكتوب",
+    "p": [
+     "معك ثلاثة قلوب في الجولة، وكل نيزك يصل يستهلك واحدًا.",
+     "والجواب يُكتب لا يُختار، فلا مجال للتخمين بين خيارات، وهذا ما يميّزها عن ألعاب الاختبار المعتادة.",
+     "ومن لا يحسب بسرعة يخسر القلوب لا النقاط."
+    ]
+   },
+   {
+    "h2": "تدرّج المسائل",
+    "p": [
+     "يبدأ الناشر بالجمع والطرح في حدود العشرة، ثم الضرب والقسمة، ثم أعداد إلى المئة.",
+     "وبعدها تظهر مسائل من خطوتين وأقواس، وأنواع جديدة تظهر تدريجيًا.",
+     "فالصعوبة تنتقل من الحساب المباشر إلى ترتيب العمليات."
+    ]
+   },
+   {
+    "h2": "إيقاع السماء",
+    "p": [
+     "السماء تتغيّر: فترات هادئة، وأخرى مزدحمة، وكل دقيقة عاصفة عشر ثوانٍ تسمّيها اللعبة Apocalypse.",
+     "وفي العاصفة تتوالى النيازك بسرعة أعلى من المعتاد.",
+     "وهذا يجعل الجولة متغيّرة لا خطًّا مستقيمًا من الصعوبة."
+    ]
+   },
+   {
+    "h2": "النيازك المنقسمة والزعيم",
+    "p": [
+     "بعض النيازك ينقسم إلى نيزكين أو ثلاثة أصغر، فتصبح مسألة واحدة عدة مسائل.",
+     "ويظهر أحيانًا زعيم: نيزك بنفسجي كبير يحمل سلسلة مسائل، وكل جواب صحيح يكسر جزءًا منه.",
+     "والتعامل مع الزعيم يحتاج ترتيبًا: أي جزء تكسره أولًا."
+    ]
+   },
+   {
+    "h2": "ثلاثة مستويات صعوبة",
+    "p": [
+     "المستويات الثلاثة تغيّر سرعة النيازك وعددها، لا شكل المسائل فقط.",
+     "فمن يريد تدريبًا هادئًا يختار الأسهل، ومن يريد اختبارًا حقيقيًا ينتقل إلى الأصعب.",
+     "ويمكن تبديل المستوى من القائمة أو من شاشة النتيجة."
+    ]
+   },
+   {
+    "h2": "الأنماط",
+    "p": [
+     "للعب أنماط: كل المسائل، أو الجمع والطرح، أو الضرب والقسمة، أو جدول الضرب، أو المربّعات.",
+     "والنمط يحدّد ما تتدرب عليه، فمن يريد تحسين جدول الضرب يختاره وحده.",
+     "وهذا يجعل اللعبة أداة تدريب لا لعبة واحدة ثابتة."
+    ]
+   },
+   {
+    "h2": "الإنجازات والمكافآت",
+    "p": [
+     "ثمانية إنجازات تعلّم المحطات: أول نيزك يُسقط، وخمسمئة وألفا نقطة في جولة، وعشرون إصابة بلا خطأ.",
+     "وكل إنجاز يضيف شارة إلى مجموعتك.",
+     "وفي اللعبة مكافأة يومية، وسلسلة الأيام تُضاف إليها نجوم عند ثلاثة وسبعة وثلاثين يومًا."
+    ]
+   },
+   {
+    "h2": "الاستمرار بعد إعلان",
+    "p": [
+     "إذا خسرت الجولة يمكنك مرة واحدة أن تشاهد إعلانًا لتكملها بدل البدء من جديد.",
+     "وهذا اختياري، والجولة تُعاد بلا إعلان إن أردت.",
+     "ولا تأثير للإعلان على النتيجة النهائية إلا بما تكسبه في الاستمرار."
+    ]
+   },
+   {
+    "h2": "اللغة",
+    "p": [
+     "اللغات المعلنة سبع، والعربية ليست واحدة منها.",
+     "والأرقام والرموز مفهومة بلا نص، فالحاجز اللغوي هنا محدود."
+    ]
+   },
+   {
+    "h2": "الهاتف واتجاه الشاشة",
+    "p": [
+     "معلّمة للهاتفين والحاسوب، والاتجاهان مقبولان معًا.",
+     "وفي العمودي تكون لوحة الأرقام أسفل الشاشة، وفي الأفقي على الجانب.",
+     "ويمكن اللعب بالفأرة أو باللمس أو بلوحة المفاتيح."
+    ]
+   },
+   {
+    "h2": "المشتريات",
+    "p": [
+     "ولا مشتريات داخلها كما يقول حقل المتجر.",
+     "فالأنماط والمستويات والإنجازات كلها متاحة باللعب."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يريد تمرينًا سريعًا على الحساب الذهني في دقائق.",
+     "وتناسب من يدرس جدول الضرب ويريد تكرارًا ممتعًا.",
+     "ولا تناسب من يريد لعبة قصة أو منافسة بين لاعبين."
+    ]
+   },
+   {
+    "h2": "نصائح لأول جولة",
+    "p": [
+     "ابدأ بالنمط الذي تعرف فيه نقاط ضعفك، لا بالنمط الكامل.",
+     "واحسب بالتقريب أولًا، فإن لم يطابق أي نيزك فأنت في المسألة الخطأ.",
+     "ولا تنفق الاستمرار في أول جولة، احفظه لجولة قاربت على النهاية."
+    ]
+   },
+   {
+    "h2": "لماذا الكتابة أفضل من الاختيار",
+    "p": [
+     "في ألعاب الاختيار يمكن الوصول إلى الجواب بالحذف، وهنا لا يوجد ما تحذفه.",
+     "فتكتب الرقم كاملًا، وإن أخطأت تمسح وتعيد.",
+     "وهذا يجعل كل إجابة تمرينًا حقيقيًا على الحساب، لا على التخمين."
+    ]
+   },
+   {
+    "h2": "كيف تتعامل مع الازدحام",
+    "p": [
+     "حين تزدحم السماء ابدأ بالمسألة الأسهل لا بالأقرب إلى السطح.",
+     "فالأسهل تنتهي في ثانية وتفتح لك وقتًا للباقي.",
+     "ومن يبدأ بالأصعب يخسر قلوبًا وهو يحسب مسألة واحدة."
+    ]
+   },
+   {
+    "h2": "جلسة قصيرة أم طويلة",
+    "p": [
+     "الجولة الواحدة تنتهي بثلاثة أخطاء، فطولها بيد مهارتك لا بيد ساعة.",
+     "ومن يريد جلسة أطول يلعب عدة جولات بمستويات مختلفة.",
+     "والإنجازات تعطي سببًا للعودة في اليوم التالي."
+    ]
+   },
+   {
+    "h2": "ماذا تتدرب عليه فعلًا",
+    "p": [
+     "اللعبة لا تشرح قاعدة ولا تعطي درسًا، بل تضع المسألة وتنتظر جوابك.",
+     "فالتدريب هنا بالتكرار، والتفسير يأتي من خارج اللعبة.",
+     "ومن يريد شرحًا لترتيب العمليات لن يجده في الشاشة."
+    ]
+   },
+   {
+    "h2": "خلاصة الحساب",
+    "p": [
+     "كل نيزك يحمل مسألة، والجواب يُكتب على اللوحة فينفجر النيزك.",
+     "وثلاثة قلوب هي الرصيد، وإن وصل نيزك إلى السطح خسرت واحدًا.",
+     "وثلاثة مستويات صعوبة وأنماط متعددة، والنيازك المنقسمة تحتاج جوابين لا جوابًا.",
+     "والكتابة أفضل من الاختيار لأنها لا تعطي إجابة جاهزة تُعرف بالحذف."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What the game is",
+    "p": [
+     "An arcade game about mental arithmetic: meteors drop toward the ground and each one carries a sum.",
+     "Type the answer and the meteor carrying it explodes; let one land and you lose a heart.",
+     "The store files it under arcade, quizzes and education."
+    ]
+   },
+   {
+    "h2": "Three hearts and a written answer",
+    "p": [
+     "A round gives you three hearts, and every meteor that reaches the surface takes one.",
+     "The answer is typed rather than picked, so there is nothing to guess between.",
+     "That is the difference from the usual quiz game: you cannot arrive at the answer by removing the options that look wrong."
+    ]
+   },
+   {
+    "h2": "The problems climb",
+    "p": [
+     "The publisher starts with addition and subtraction within ten, then moves to multiplication and division, then to numbers up to a hundred.",
+     "After that come two-step problems and brackets, and new types arrive gradually.",
+     "So the difficulty moves from plain arithmetic to the order of operations."
+    ]
+   },
+   {
+    "h2": "The sky changes",
+    "p": [
+     "The sky is not steady: there are calm stretches and crowded ones.",
+     "Every minute brings a ten-second storm the game calls Apocalypse, and meteors follow each other faster than usual.",
+     "A round therefore rises and falls rather than climbing in a straight line."
+    ]
+   },
+   {
+    "h2": "Splitting meteors and the boss",
+    "p": [
+     "Some meteors break into two or three smaller ones, which turns a single problem into several.",
+     "A boss turns up now and then: a large purple meteor carrying a chain of problems, where each correct answer breaks off a part of it.",
+     "Handling the boss needs an order of its own, since you choose which part goes first."
+    ]
+   },
+   {
+    "h2": "Three difficulties",
+    "p": [
+     "The three levels change the speed and the number of meteors, not only the look of the problems.",
+     "A player after calm practice takes the easiest, and one after a real test moves to the hardest.",
+     "The level can be changed from the menu or from the results screen."
+    ]
+   },
+   {
+    "h2": "The modes",
+    "p": [
+     "Five are listed: all problems, addition and subtraction, multiplication and division, times tables, and squares.",
+     "A mode decides what you practise, so a player working on times tables can choose that alone.",
+     "That is what makes it a practice tool rather than one fixed game."
+    ]
+   },
+   {
+    "h2": "Achievements and rewards",
+    "p": [
+     "Eight achievements mark the stages: the first meteor down, five hundred and a thousand points in a round, twenty hits without a mistake.",
+     "Each one adds a badge to the collection.",
+     "A daily reward is there too, and the streak adds stars at three, seven and thirty days."
+    ]
+   },
+   {
+    "h2": "One ad to continue",
+    "p": [
+     "After losing a round you can watch an advert once to carry on instead of starting again.",
+     "The choice is yours, and the round can be replayed with no advert at all.",
+     "Nothing about the advert changes the score beyond what the continuation earns you."
+    ]
+   },
+   {
+    "h2": "Language and screen",
+    "p": [
+     "Seven languages are declared, and Arabic is not among them.",
+     "Numbers and symbols carry the game without text, so the language barrier here is small.",
+     "Both phone systems and the computer are listed, and either orientation works: upright puts the keypad at the bottom, sideways puts it at the side."
+    ]
+   },
+   {
+    "h2": "Purchases",
+    "p": [
+     "Nothing in it is sold: the modes and the achievements come from playing.",
+     "Modes, difficulties and achievements all come from playing."
+    ]
+   },
+   {
+    "h2": "Handling a crowded sky",
+    "p": [
+     "When the sky fills, start with the easiest problem rather than the nearest to the ground.",
+     "The easy one takes a second and buys time for the rest.",
+     "A player who starts with the hardest loses hearts while still working on one sum."
+    ]
+   },
+   {
+    "h2": "Tips for the first round",
+    "p": [
+     "Begin with the mode where you know your weak spot, not with all problems.",
+     "Estimate first: if no meteor carries your figure, you are on the wrong problem.",
+     "Do not spend the continuation on a first round, and save it for one that got close to the end."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "Anyone who wants a quick mental-arithmetic drill in a few minutes.",
+     "It suits a student learning times tables who wants repetition that does not feel like homework.",
+     "It does not suit a player who wants a story or a match against another person."
+    ]
+   },
+   {
+    "h2": "Where the details come from",
+    "p": [
+     "Everything here comes from the game's Playgama record, which carries the description, the control list, the mode and difficulty lists, the achievement set and the language list.",
+     "The screenshots on the game's page supplied the look of it.",
+     "No round was played to write the description of Math Meteors."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est le jeu",
+    "p": [
+     "Un jeu d'arcade sur le calcul mental : des météores descendent vers le sol et chacun porte une opération.",
+     "Tapez la réponse et le météore qui la porte explose ; laissez-en un atterrir et vous perdez un cœur.",
+     "Le magasin le classe en arcade, quiz et éducation."
+    ]
+   },
+   {
+    "h2": "Trois cœurs et une réponse écrite",
+    "p": [
+     "Une manche donne trois cœurs, et chaque météore qui atteint la surface en prend un.",
+     "La réponse se tape au lieu de se choisir, il n'y a donc rien à deviner entre des options.",
+     "C'est la différence avec le quiz habituel : on ne peut pas arriver à la réponse en éliminant les fausses."
+    ]
+   },
+   {
+    "h2": "Les problèmes montent",
+    "p": [
+     "L'éditeur commence par l'addition et la soustraction jusqu'à dix, puis passe à la multiplication et à la division, puis aux nombres jusqu'à cent.",
+     "Viennent ensuite des problèmes en deux étapes et des parenthèses, et de nouveaux types arrivent peu à peu.",
+     "La difficulté passe donc de l'arithmétique simple à l'ordre des opérations."
+    ]
+   },
+   {
+    "h2": "Le ciel change",
+    "p": [
+     "Le ciel n'est pas régulier : il y a des moments calmes et des moments chargés.",
+     "Chaque minute amène une tempête de dix secondes que le jeu appelle Apocalypse, et les météores se suivent plus vite que d'habitude."
+    ]
+   },
+   {
+    "h2": "Météores qui se divisent et boss",
+    "p": [
+     "Certains météores se brisent en deux ou trois plus petits, ce qui transforme un problème en plusieurs.",
+     "Un boss apparaît de temps en temps : un gros météore violet portant une chaîne de problèmes, où chaque bonne réponse en détache une partie."
+    ]
+   },
+   {
+    "h2": "Trois difficultés",
+    "p": [
+     "Les trois niveaux changent la vitesse et le nombre de météores, pas seulement l'allure des problèmes.",
+     "Qui cherche un entraînement calme prend le plus facile, qui cherche une vraie épreuve passe au plus dur.",
+     "Le niveau se change depuis le menu ou depuis l'écran de résultat."
+    ]
+   },
+   {
+    "h2": "Les modes",
+    "p": [
+     "Cinq sont listés : tous les problèmes, addition et soustraction, multiplication et division, tables de multiplication, et carrés.",
+     "Un mode décide de ce qu'on travaille, qui révise ses tables peut donc choisir celui-là seul.",
+     "C'est ce qui en fait un outil d'entraînement plutôt qu'un jeu figé."
+    ]
+   },
+   {
+    "h2": "Succès et récompenses",
+    "p": [
+     "Huit succès marquent les étapes : le premier météore abattu, cinq cents et mille points dans une manche, vingt tirs sans faute.",
+     "Chacun ajoute un badge à la collection."
+    ]
+   },
+   {
+    "h2": "Une publicité pour continuer",
+    "p": [
+     "Après une manche perdue, on peut regarder une publicité une fois pour continuer au lieu de recommencer.",
+     "Le choix vous revient, et la manche se rejoue sans aucune publicité.",
+     "Rien de la publicité ne change le score au-delà de ce que la reprise rapporte."
+    ]
+   },
+   {
+    "h2": "Langue et écran",
+    "p": [
+     "Sept langues sont déclarées, et l'arabe n'en fait pas partie.",
+     "Les chiffres et les symboles portent le jeu sans texte, la barrière de langue est donc faible ici.",
+     "Les deux systèmes de téléphone et l'ordinateur sont listés, et les deux orientations marchent : à la verticale le pavé est en bas, à l'horizontale il est sur le côté."
+    ]
+   },
+   {
+    "h2": "Les achats",
+    "p": [
+     "Rien ne s'y vend : modes et succès viennent du jeu.",
+     "Modes, difficultés et succès viennent tous du jeu."
+    ]
+   },
+   {
+    "h2": "Pourquoi taper vaut mieux que choisir",
+    "p": [
+     "Dans un jeu à choix multiple, la réponse s'atteint par élimination, et ici il n'y a rien à éliminer.",
+     "On écrit le nombre entier, et une erreur oblige à effacer et recommencer."
+    ]
+   },
+   {
+    "h2": "Gérer un ciel chargé",
+    "p": [
+     "Quand le ciel se remplit, commencez par le problème le plus facile plutôt que par le plus proche du sol.",
+     "Le facile prend une seconde et achète du temps pour le reste."
+    ]
+   },
+   {
+    "h2": "Conseils pour la première manche",
+    "p": [
+     "Commencez par le mode où vous connaissez votre point faible, pas par tous les problèmes.",
+     "Estimez d'abord : si aucun météore ne porte votre chiffre, vous êtes sur le mauvais problème.",
+     "Ne dépensez pas la reprise sur une première manche, gardez-la pour une manche qui est allée près de la fin."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "À qui veut un entraînement rapide au calcul mental en quelques minutes.",
+     "Cela convient à un élève qui apprend ses tables et veut une répétition qui ne ressemble pas à un devoir.",
+     "Pas à qui cherche une histoire ou une partie contre une autre personne."
+    ]
+   },
+   {
+    "h2": "D'où viennent les détails",
+    "p": [
+     "Tout ici vient du dossier Playgama du jeu, qui porte la description, la liste des commandes, les listes de modes et de difficultés, les succès et la liste des langues.",
+     "Les captures de la page du jeu ont fourni son allure.",
+     "Aucune manche n'a été jouée pour écrire la description de Math Meteors."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "كيف ألعب؟",
+    "اكتب جواب المسألة على لوحة الأرقام وأكّده، فينفجر النيزك الذي يحمله."
+   ],
+   [
+    "كم قلبًا عندي؟",
+    "ثلاثة قلوب، وكل نيزك يصل إلى السطح يستهلك واحدًا."
+   ],
+   [
+    "ما أنماط اللعب؟",
+    "كل المسائل، أو الجمع والطرح، أو الضرب والقسمة، أو جدول الضرب، أو المربّعات."
+   ],
+   [
+    "هل فيها مشتريات؟",
+    "لا، ولا مشتريات داخلية فيها."
+   ],
+   [
+    "هل الواجهة بالعربية؟",
+    "لا، سبع لغات معلنة ولا عربية بينها، لكن الأرقام مفهومة بلا نص."
+   ],
+   [
+    "هل تعمل على الهاتف؟",
+    "نعم، على الهاتفين والحاسوب، والاتجاهان متاحان."
+   ]
+  ],
+  "en": [
+   [
+    "How do I play?",
+    "Type the answer to the problem on the number pad and confirm it, and the meteor carrying it explodes."
+   ],
+   [
+    "How many hearts do I have?",
+    "Three, and every meteor that reaches the ground takes one."
+   ],
+   [
+    "What modes are there?",
+    "All problems, addition and subtraction, multiplication and division, times tables, and squares."
+   ],
+   [
+    "Does it have purchases?",
+    "No, the publisher's description lists none inside the game."
+   ],
+   [
+    "Is there an Arabic interface?",
+    "No, seven languages are declared and Arabic is not one of them, though the numbers read without text."
+   ],
+   [
+    "Does it run on a phone?",
+    "Yes, on Android, iOS and a desktop, upright or sideways."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment joue-t-on ?",
+    "On tape la réponse sur le pavé et on la confirme, et le météore qui la porte explose."
+   ],
+   [
+    "Combien de cœurs ?",
+    "Trois, et chaque météore qui atteint le sol en prend un."
+   ],
+   [
+    "Quels modes ?",
+    "Tous les problèmes, addition et soustraction, multiplication et division, tables, et carrés."
+   ],
+   [
+    "Y a-t-il des achats ?",
+    "Non, la description de l'éditeur n'en liste aucun dans le jeu."
+   ],
+   [
+    "Y a-t-il une interface arabe ?",
+    "Non, sept langues sont déclarées et l'arabe n'en fait pas partie, même si les chiffres se lisent sans texte."
+   ],
+   [
+    "Tourne-t-il sur téléphone ?",
+    "Oui, sous Android, iOS et sur ordinateur, à la verticale comme à l'horizontale."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}
