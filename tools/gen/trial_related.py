@@ -23,14 +23,14 @@ CSS = """<style data-fx="reltri">
 .rel-strip i{display:block;font-size:10px;color:var(--mut);font-style:normal;margin-top:2px}
 .rel-h{font-size:12px;font-weight:700;color:var(--dim);padding:2px 0 8px}
 @media(min-width:1100px){
-  .rel-tri{display:grid;grid-template-columns:190px minmax(0,1fr) 190px;gap:18px;align-items:start}
+  .rel-tri{display:grid;grid-template-columns:200px minmax(0,1fr) 200px;gap:20px;align-items:start;max-width:1120px;margin:0 auto}
   .rel-col{display:flex;flex-direction:column;gap:8px}
   .rel-col .rel-h{grid-column:1/-1}
   .rel-col a{display:flex;align-items:center;gap:9px;padding:7px 8px;border:1px solid var(--line);border-radius:10px;background:var(--card);text-decoration:none}
   .rel-col img{width:34px;height:34px;border-radius:8px;flex:0 0 auto}
   .rel-col b{font-size:12px;font-weight:650;color:var(--txt);display:block;line-height:1.2;max-height:2.4em;overflow:hidden}
   .rel-col i{font-size:10px;color:var(--mut);font-style:normal;display:block}
-  .rel-strip{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:10px;overflow:visible}
+  .rel-strip{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:10px;overflow:visible;max-width:1120px;margin:0 auto}
   .rel-strip a{flex:none}
 }
 </style>"""
