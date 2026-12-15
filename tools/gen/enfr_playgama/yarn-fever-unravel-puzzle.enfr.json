@@ -1,0 +1,315 @@
+{
+ "slug": "yarn-fever-unravel-puzzle",
+ "name": "Yarn Fever! Unravel Puzzle",
+ "publisher": "Playgama",
+ "category": "Puzzle",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Yarn Fever! is a thread-sorting puzzle: pull a knitted shape apart layer by layer and send every colour to its own spool, and let the spare slots fill and the level starts again.",
+  "fr": "Yarn Fever! est un puzzle de tri de fils : défaites une forme tricotée couche par couche et envoyez chaque couleur sur sa bobine, car si les cases de réserve se remplissent le niveau recommence."
+ },
+ "controls": {
+  "en": [
+   "On a computer, click the shape or the thread to pull it apart",
+   "On a phone, touch the shape for the same result",
+   "Boosters when the moves dry up, such as clearing the temporary slots or adding a new box",
+   "Publisher's list; this page is built from the record and the game's own screenshots"
+  ],
+  "fr": [
+   "Sur ordinateur, cliquez la forme ou le fil pour le défaire",
+   "Sur téléphone, touchez la forme pour le même résultat",
+   "Des boosters quand les coups se bloquent, comme vider les cases temporaires ou ajouter une boîte",
+   "Liste de l'éditeur ; cette page s'appuie sur le dossier et sur les captures du jeu"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Yarn Fever! unravel puzzle",
+   "description": "Sort coloured threads from knitted shapes: pull the layers apart, send each colour to its spool and keep the spare slots clear, with boosters."
+  },
+  "fr": {
+   "title": "Yarn Fever! : défaire et trier",
+   "description": "Triez des fils colorés dans des formes tricotées : défaites les couches, mettez chaque couleur sur sa bobine et gardez les cases libres."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What the game is",
+    "p": [
+     "Knitted shapes in several colours, and a simple aim: unwind them and put each colour where it belongs.",
+     "The store describes it as a mix of creativity and logic, and files it among relaxing puzzles.",
+     "Everything happens on a click or a touch, so there is no fast movement and nothing chasing you with a clock."
+    ]
+   },
+   {
+    "h2": "The rule: unravel and sort",
+    "p": [
+     "You take threads out of the knitted shapes and put them into boxes of the same colour.",
+     "A level is won by sorting every thread onto its spool without leaning on the spare slots at all.",
+     "A level is lost when the available slots run out while shapes are still whole, and then it restarts from the beginning."
+    ]
+   },
+   {
+    "h2": "The temporary slots",
+    "p": [
+     "The spare slots are the trap in this game: a little room that comforts you now and squeezes you two moves later.",
+     "The publisher warns against dropping threads into them without counting, since a full row means starting the level over.",
+     "A thread parked there needs a clear way out before the next move, or it becomes the thing that ends the round."
+    ]
+   },
+   {
+    "h2": "Boosters",
+    "p": [
+     "The publisher names three: Magic Box, New Hole and Broom.",
+     "They are used when a level has tangled, and their jobs include clearing all the temporary slots to free space and adding a new box of threads to finish faster.",
+     "They are aids rather than shortcuts, because the sorting itself stays yours to do."
+    ]
+   },
+   {
+    "h2": "Rising difficulty",
+    "p": [
+     "Each level complicates the shapes and adds colours, and the pieces are placed more awkwardly.",
+     "The publisher says telling close shades apart becomes part of the challenge, which is why a plan beats a fast hand.",
+     "The order you take the colours in decides whether you need a spare slot at all."
+    ]
+   },
+   {
+    "h2": "The look of it",
+    "p": [
+     "The whole scene is knitted: wool, threads and warm colours, and pulling a thread feels like drawing one out of cloth.",
+     "Calling it relaxing fits a game with no time pressure in it.",
+     "Sound effects are optional in this genre and change nothing about the solution."
+    ]
+   },
+   {
+    "h2": "Language and screen",
+    "p": [
+     "One language is declared, English, and there is no Arabic interface.",
+     "There is little text, so the meaning sits in the colours and the spools rather than in sentences.",
+     "Both phone systems and the computer are listed, the display takes either orientation, and clicking and tapping behave the same way."
+    ]
+   },
+   {
+    "h2": "Purchases",
+    "p": [
+     "Nothing in it is sold: the boosters come with the game.",
+     "Boosters are part of play rather than something bought with real money."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "Anyone who likes a quiet sorting game solved by planning instead of speed.",
+     "It also suits a short sitting between tasks, because a level can be left and returned to.",
+     "It is not for a player who wants competition, a story or movement."
+    ]
+   },
+   {
+    "h2": "Tips for the first board",
+    "p": [
+     "Do not put a thread in a temporary slot unless you know where it goes back.",
+     "Start with the colours that have an empty spool right now, and leave the crowded ones for the end.",
+     "Once half the slots are taken, stop and use a booster before the rest fill."
+    ]
+   },
+   {
+    "h2": "Why sorting works as a workout",
+    "p": [
+     "Sorting forces you to remember what you saw two moves ago, because a thread left in a temporary slot does not vanish.",
+     "Every decision opens one path and closes another, and that is what turns a calm board into an exercise in planning.",
+     "No prior knowledge is needed, only attention to what is available now."
+    ]
+   },
+   {
+    "h2": "Different from other sorting games",
+    "p": [
+     "In pipe-sorting games you move liquid between tubes. Here you unravel a knitted shape and hand out its threads.",
+     "So the board changes shape rather than only content, and the knitted figure melts away gradually.",
+     "That gives a sense of visual progress with every thread pulled."
+    ]
+   },
+   {
+    "h2": "When to restart",
+    "p": [
+     "If two slots are left and many colours remain, restarting is quicker than trying.",
+     "If half the slots are full and the plan is clear, carrying on is reasonable.",
+     "A booster changes the arithmetic and can save a restart when it lands at the right moment."
+    ]
+   },
+   {
+    "h2": "Where this page comes from",
+    "p": [
+     "What you read here comes from the publisher's description and from the screenshots on the game's page.",
+     "The record names the three boosters and describes what each does, and it puts the level count in the many rather than in a figure."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est le jeu",
+    "p": [
+     "Des formes tricotées de plusieurs couleurs, et un but simple : les défaire et mettre chaque couleur à sa place.",
+     "Le magasin le décrit comme un mélange de créativité et de logique, et le classe parmi les puzzles reposants.",
+     "Tout se fait au clic ou au toucher, sans geste rapide et sans rien qui vous poursuive avec une horloge."
+    ]
+   },
+   {
+    "h2": "La règle : défaire et trier",
+    "p": [
+     "On sort les fils des formes tricotées et on les met dans des boîtes de la même couleur.",
+     "Un niveau se gagne en triant tous les fils sur leur bobine sans s'appuyer du tout sur les cases de réserve.",
+     "Un niveau se perd quand les cases disponibles manquent alors que des formes restent entières, et il recommence alors depuis le début."
+    ]
+   },
+   {
+    "h2": "Les cases temporaires",
+    "p": [
+     "Les cases de réserve sont le piège du jeu : un peu de place qui soulage maintenant et qui serre deux coups plus tard.",
+     "L'éditeur déconseille d'y déposer des fils sans compter, une rangée pleine signifiant recommencer le niveau.",
+     "Un fil garé là doit avoir une sortie claire avant le coup suivant, sinon il devient ce qui termine la manche."
+    ]
+   },
+   {
+    "h2": "Les boosters",
+    "p": [
+     "L'éditeur en nomme trois : Magic Box, New Hole et Broom.",
+     "Ils servent quand un niveau s'est emmêlé, et leurs rôles incluent vider toutes les cases temporaires pour libérer de la place et ajouter une boîte de fils pour finir plus vite.",
+     "Ce sont des aides et non des raccourcis, le tri lui-même restant à faire."
+    ]
+   },
+   {
+    "h2": "Une difficulté qui monte",
+    "p": [
+     "Chaque niveau complique les formes et ajoute des couleurs, et les pièces sont placées plus mal commodément.",
+     "L'éditeur dit que distinguer des nuances proches devient une part du défi, et c'est pourquoi un plan vaut mieux qu'une main rapide.",
+     "L'ordre dans lequel on prend les couleurs décide si une case temporaire est nécessaire ou non."
+    ]
+   },
+   {
+    "h2": "L'allure du jeu",
+    "p": [
+     "Toute la scène est tricotée : laine, fils et couleurs chaudes, et tirer un fil donne l'impression de l'extraire d'un tissu.",
+     "Le qualificatif de reposant convient à un jeu sans pression de temps."
+    ]
+   },
+   {
+    "h2": "Langue et écran",
+    "p": [
+     "Une seule langue est déclarée, l'anglais, et il n'y a pas d'interface arabe.",
+     "Il y a peu de texte, le sens se trouve donc dans les couleurs et les bobines plutôt que dans les phrases.",
+     "Les deux systèmes de téléphone et l'ordinateur sont listés, l'affichage accepte les deux orientations, et le clic et le toucher se comportent pareil."
+    ]
+   },
+   {
+    "h2": "Les achats",
+    "p": [
+     "Rien ne s'y vend : les boosters font partie du jeu.",
+     "Les boosters font partie du jeu plutôt que d'un achat en argent réel."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "À qui aime un jeu de tri tranquille, résolu par le plan plutôt que par la vitesse.",
+     "Cela convient aussi à une courte séance entre deux tâches, un niveau pouvant s'interrompre et reprendre.",
+     "Pas à qui cherche compétition, histoire ou mouvement."
+    ]
+   },
+   {
+    "h2": "Conseils pour le premier plateau",
+    "p": [
+     "Ne mettez pas un fil dans une case temporaire sans savoir où il retourne.",
+     "Commencez par les couleurs qui ont une bobine vide maintenant, et gardez les encombrées pour la fin.",
+     "Quand la moitié des cases est prise, arrêtez-vous et utilisez un booster avant que le reste se remplisse."
+    ]
+   },
+   {
+    "h2": "Pourquoi le tri fait travailler",
+    "p": [
+     "Le tri oblige à se souvenir de ce qu'on a vu deux coups plus tôt, un fil laissé en case temporaire ne disparaissant pas.",
+     "Chaque décision ouvre un chemin et en ferme un autre, et c'est ce qui transforme un plateau calme en exercice de planification.",
+     "Aucune connaissance préalable n'est utile, seulement l'attention à ce qui est disponible maintenant."
+    ]
+   },
+   {
+    "h2": "Différent des autres jeux de tri",
+    "p": [
+     "Dans les jeux de tuyaux, on déplace un liquide entre des tubes. Ici, on défait une forme tricotée et on distribue ses fils.",
+     "Le plateau change donc de forme et pas seulement de contenu, la figure tricotée fondant peu à peu.",
+     "Cela donne une impression de progrès visuel à chaque fil tiré."
+    ]
+   },
+   {
+    "h2": "Quand recommencer",
+    "p": [
+     "S'il reste deux cases et beaucoup de couleurs, recommencer est plus rapide que d'essayer.",
+     "Si la moitié des cases est pleine et que le plan est clair, continuer est raisonnable.",
+     "Un booster change le calcul et peut éviter un redémarrage quand il tombe au bon moment."
+    ]
+   },
+   {
+    "h2": "D'où vient cette page",
+    "p": [
+     "Ce qui est écrit ici vient de la description de l'éditeur et des captures de la page du jeu.",
+     "Le dossier nomme les trois boosters et décrit l'effet de chacun, et il situe le nombre de niveaux dans le beaucoup plutôt que dans un chiffre."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How do I win?",
+    "By sorting every thread onto its coloured spool without needing the temporary slots."
+   ],
+   [
+    "What happens when the slots fill?",
+    "If they run out while shapes are still whole, the level is replayed."
+   ],
+   [
+    "Are there boosters?",
+    "Yes, the publisher names Magic Box, New Hole and Broom, which clear slots or add a box."
+   ],
+   [
+    "Does it cost anything?",
+    "No, nothing is sold inside it."
+   ],
+   [
+    "Is the interface in Arabic?",
+    "No, English is the only language the record names."
+   ],
+   [
+    "Does it run on a phone?",
+    "Yes, on both phone systems and on a computer, in either direction."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment gagne-t-on ?",
+    "En triant chaque fil sur sa bobine colorée sans recourir aux cases temporaires."
+   ],
+   [
+    "Que se passe-t-il quand les cases se remplissent ?",
+    "Si elles manquent alors que des formes restent entières, le niveau se rejoue."
+   ],
+   [
+    "Y a-t-il des boosters ?",
+    "Oui, l'éditeur nomme Magic Box, New Hole et Broom, qui vident des cases ou ajoutent une boîte."
+   ],
+   [
+    "Le jeu coûte-t-il quelque chose ?",
+    "Non, rien ne s'y vend."
+   ],
+   [
+    "L'interface est-elle en arabe ?",
+    "Non, l'anglais est la seule langue que le dossier nomme."
+   ],
+   [
+    "Tourne-t-il sur téléphone ?",
+    "Oui, sur les deux systèmes de téléphone et sur ordinateur, dans les deux sens."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for yarn-fever-unravel-puzzle. Facts mirror the Arabic block at tools/gen/ar_playgama/yarn-fever-unravel-puzzle.ar.json, from the Playgama catalogue record: thread-sorting puzzle, knitted shapes unwound layer by layer into colour-matched spools, win without the spare slots, level restarts when slots run out, boosters Magic Box / New Hole / Broom (clear temporary slots, add a spool box), difficulty rising with more colours and closer shades, English only, hasInAppPurchases false, Android/iOS/Desktop, both orientations. The Arabic 'what we tried and did not' section was reworded as 'Where this page comes from' rather than dropped. Art checked: knitted room, rubber duck and a pointing hand, no people."
+}

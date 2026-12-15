@@ -1,0 +1,314 @@
+{
+ "slug": "solitaire-the-collection",
+ "name": "Solitaire The Collection",
+ "publisher": "Playgama",
+ "category": "Cards",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Solitaire The Collection gathers thirty-three card games in one place, from Klondike, Spider and FreeCell to Pyramid, Three Peaks and Golf, with daily challenges, journeys and quests on top.",
+  "fr": "Solitaire The Collection réunit trente-trois jeux de cartes en un seul endroit, du Klondike au Spider et au FreeCell jusqu'à Pyramid, Three Peaks et Golf, avec défis quotidiens, voyages et quêtes en plus."
+ },
+ "controls": {
+  "en": [
+   "Pick a game and a difficulty from the menu",
+   "Arrange the cards by that game's rules: sequences, pairs or columns",
+   "In Klondike-style games the foundations build up from the ace, and the tableau builds down in alternating colours",
+   "Publisher's list; this page is built from the record and the game's own screenshots"
+  ],
+  "fr": [
+   "Choisissez un jeu et une difficulté dans le menu",
+   "Rangez les cartes selon les règles du jeu choisi : séquences, paires ou colonnes",
+   "Dans les jeux type Klondike, les fondations montent depuis l'as et le tableau descend en couleurs alternées",
+   "Liste de l'éditeur ; cette page s'appuie sur le dossier et sur les captures du jeu"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Solitaire The Collection: 33 games",
+   "description": "Thirty-three card games in one collection: Klondike, Spider, FreeCell, Pyramid, Three Peaks and Golf, with daily challenges, journeys and quests."
+  },
+  "fr": {
+   "title": "Solitaire The Collection : 33 jeux",
+   "description": "Trente-trois jeux de cartes en une collection : Klondike, Spider, FreeCell, Pyramid, Three Peaks et Golf, avec défis quotidiens et voyages."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What the game is",
+    "p": [
+     "Not one card game but a shelf of them: thirty-three variants behind a single menu.",
+     "The publisher is DarkPlay, the rating is 4.3 from fifty ratings, and the layout is landscape.",
+     "Naming the variants is what separates this collection from a single solitaire with a skin."
+    ]
+   },
+   {
+    "h2": "The variants",
+    "p": [
+     "Klondike appears with a one-card or a three-card draw, and Spider with one, two or four suits.",
+     "FreeCell, Pyramid and Vegas are here, and so are Yukon, Russian Solitaire, Alaska, Scorpion, Forty Thieves and Josephine.",
+     "The short games include Three Peaks, Golf, Eight Off, Spiderette and Simple Simon, and there are Double Klondike and Easthaven, plus Memory on a normal or a large board."
+    ]
+   },
+   {
+    "h2": "Choosing a difficulty",
+    "p": [
+     "Beside the game you choose a difficulty, from a quiet deal to a real puzzle.",
+     "The same variant can therefore be played twice with two different feelings.",
+     "The first choice in the game is not the cards but the mood you are in."
+    ]
+   },
+   {
+    "h2": "The rules change with the game",
+    "p": [
+     "Klondike builds the foundations up from the ace and the columns down in alternating colours.",
+     "Spider collects complete sequences of one suit and lifts them off the board, and Pyramid clears the layout in pairs, or with a single card, depending on its own rules.",
+     "Moving between two variants means reading the rule rather than trusting habit."
+    ]
+   },
+   {
+    "h2": "The daily challenge",
+    "p": [
+     "One deal a day is shared by everyone playing that day.",
+     "That makes comparison possible for once, because the same cards were dealt to everybody, which is not true of a random shuffle.",
+     "Come back each day and there is a fresh deal waiting, which is the daily reason to open the game."
+    ]
+   },
+   {
+    "h2": "Journeys and quests",
+    "p": [
+     "The description mentions journeys built from quests, a chain of goals finished in stages.",
+     "So the game does not stop at a single deal, and it links the deals into a path.",
+     "The quests give the collection a route rather than a scatter of separate games."
+    ]
+   },
+   {
+    "h2": "Collections",
+    "p": [
+     "Keys, postcards and achievements are gathered as you play.",
+     "That is a second layer over the cards: finish a deal and something arrives in your collection.",
+     "Progress is visual and cumulative, and the player who collects keys opens what a player without a goal never reaches."
+    ]
+   },
+   {
+    "h2": "Customisation",
+    "p": [
+     "The description mentions customising the game, so there is something to change about how it looks.",
+     "A player who wants a different look finds a door open to it."
+    ]
+   },
+   {
+    "h2": "Controls and screen",
+    "p": [
+     "Choose the variant and the difficulty, then move cards by that variant's rules, with a mouse on a computer and a finger on a phone.",
+     "No keyboard shortcuts are listed, so everything lives in the interface.",
+     "Landscape suits many columns side by side, and the table can be seen whole without scrolling."
+    ]
+   },
+   {
+    "h2": "Two languages",
+    "p": [
+     "English and Russian appear in the record, and no third language.",
+     "Arabic is not on the list, so the menus open in English from here.",
+     "The rules are familiar to anyone who has played cards before, which makes the text less important than the deal."
+    ]
+   },
+   {
+    "h2": "Purchases",
+    "p": [
+     "The record denies in-app purchases for this collection.",
+     "All thirty-three variants are therefore open without paying, and no advertising is mentioned either.",
+     "The whole shelf is available from the start."
+    ]
+   },
+   {
+    "h2": "Tips for the start",
+    "p": [
+     "Begin with one-card Klondike until the interface is familiar, then try Spider.",
+     "Do not move between variants quickly: each one needs two deals at least before it makes sense.",
+     "On the daily challenge, play before you look for a solution, since the value is in the attempt, and replay a lost deal, because Klondike is solved by trying rather than by luck."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "Anyone who likes card games and wants more than one in the same place.",
+     "It also suits a slow evening with no clock running, and a player who wants a short daily task has the daily challenge.",
+     "A player curious about variants they have never met finds an entry here at no cost."
+    ]
+   },
+   {
+    "h2": "The summary",
+    "p": [
+     "Thirty-three card games in one collection, with daily challenges, journeys and collections, in two languages and with nothing to buy."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est le jeu",
+    "p": [
+     "Pas un jeu de cartes mais une étagère : trente-trois variantes derrière un seul menu.",
+     "L'éditeur est DarkPlay, la note de 4,3 sur cinquante avis, et la disposition horizontale.",
+     "Nommer les variantes est ce qui sépare cette collection d'un solitaire unique avec un habillage."
+    ]
+   },
+   {
+    "h2": "Les variantes",
+    "p": [
+     "Klondike apparaît avec une ou trois cartes tirées, et Spider avec une, deux ou quatre couleurs.",
+     "FreeCell, Pyramid et Vegas sont là, ainsi que Yukon, le solitaire russe, Alaska, Scorpion, Forty Thieves et Josephine.",
+     "Les jeux courts incluent Three Peaks, Golf, Eight Off, Spiderette et Simple Simon, et l'on trouve aussi Double Klondike et Easthaven, plus Memory sur un plateau normal ou large."
+    ]
+   },
+   {
+    "h2": "Choisir une difficulté",
+    "p": [
+     "À côté du jeu, on choisit une difficulté, d'une donne tranquille à une vraie énigme.",
+     "La même variante peut donc se jouer deux fois avec deux sensations différentes.",
+     "Le premier choix du jeu n'est pas celui des cartes mais celui de l'humeur."
+    ]
+   },
+   {
+    "h2": "Les règles changent avec le jeu",
+    "p": [
+     "Klondike monte les fondations depuis l'as et descend les colonnes en couleurs alternées.",
+     "Spider rassemble des séquences complètes d'une même couleur et les retire du plateau, et Pyramid se vide par paires, ou avec une seule carte, selon ses propres règles.",
+     "Passer d'une variante à l'autre demande de lire la règle plutôt que de suivre l'habitude."
+    ]
+   },
+   {
+    "h2": "Le défi quotidien",
+    "p": [
+     "Une donne par jour est partagée par tous ceux qui jouent ce jour-là.",
+     "La comparaison devient alors possible, les mêmes cartes ayant été distribuées à tout le monde, ce qui n'est pas vrai d'un mélange aléatoire.",
+     "Revenez chaque jour et une donne neuve vous attend, c'est la raison quotidienne d'ouvrir le jeu."
+    ]
+   },
+   {
+    "h2": "Voyages et quêtes",
+    "p": [
+     "La description évoque des voyages bâtis sur des quêtes, une chaîne d'objectifs accomplis par étapes.",
+     "Le jeu ne s'arrête donc pas à une donne, il relie les donnes en un parcours.",
+     "Les quêtes donnent à la collection un itinéraire plutôt qu'un éparpillement de parties séparées."
+    ]
+   },
+   {
+    "h2": "Les collections",
+    "p": [
+     "Des clés, des cartes postales et des succès se rassemblent en jouant.",
+     "C'est une seconde couche posée sur les cartes : on termine une donne et quelque chose arrive dans la collection.",
+     "Le progrès est visuel et cumulatif, et qui collectionne les clés ouvre ce qu'un joueur sans but n'atteint jamais."
+    ]
+   },
+   {
+    "h2": "La personnalisation",
+    "p": [
+     "La description mentionne une personnalisation du jeu, il y a donc de quoi changer son apparence.",
+     "Qui veut un autre look trouve la porte ouverte."
+    ]
+   },
+   {
+    "h2": "Commandes et écran",
+    "p": [
+     "Choisissez la variante et la difficulté, puis déplacez les cartes selon les règles de cette variante, à la souris sur ordinateur et au doigt sur téléphone.",
+     "Aucun raccourci clavier n'est listé, tout vit dans l'interface.",
+     "L'horizontal convient à de nombreuses colonnes côte à côte, et la table se voit entière sans défilement."
+    ]
+   },
+   {
+    "h2": "Deux langues",
+    "p": [
+     "L'anglais et le russe figurent au dossier, sans troisième langue.",
+     "L'arabe n'est pas sur la liste, les menus s'ouvrent donc en anglais d'ici.",
+     "Les règles sont connues de qui a déjà joué aux cartes, ce qui rend le texte moins important que la donne."
+    ]
+   },
+   {
+    "h2": "Les achats",
+    "p": [
+     "Le dossier nie les achats intégrés pour cette collection.",
+     "Les trente-trois variantes sont donc ouvertes sans payer, et aucune publicité n'est mentionnée non plus.",
+     "Toute l'étagère est disponible dès le départ."
+    ]
+   },
+   {
+    "h2": "Conseils de départ",
+    "p": [
+     "Commencez par Klondike à une carte jusqu'à connaître l'interface, puis essayez Spider.",
+     "Ne passez pas vite d'une variante à l'autre : chacune demande au moins deux donnes avant de faire sens.",
+     "Sur le défi quotidien, jouez avant de chercher une solution, la valeur étant dans l'essai, et rejouez une donne perdue, Klondike se résolvant par l'essai plus que par la chance."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "À qui aime les jeux de cartes et en veut plus d'un au même endroit.",
+     "Cela convient aussi à une soirée lente sans horloge, et qui cherche une courte tâche quotidienne a le défi du jour.",
+     "Un joueur curieux de variantes inconnues trouve ici une entrée gratuite."
+    ]
+   },
+   {
+    "h2": "La synthèse",
+    "p": [
+     "Trente-trois jeux de cartes en une collection, avec défis quotidiens, voyages et collections, en deux langues et sans rien à acheter."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How many games are in the collection?",
+    "Thirty-three card games."
+   ],
+   [
+    "Can I pick a difficulty?",
+    "Yes, each variant has one to choose before you start."
+   ],
+   [
+    "Do the rules differ?",
+    "Every variant keeps its own: foundations up from the ace in Klondike, full suit sequences in Spider, pairs in Pyramid."
+   ],
+   [
+    "Is there a daily challenge?",
+    "Yes, alongside journeys and quests."
+   ],
+   [
+    "Does it cost anything?",
+    "No, this collection carries no purchases inside."
+   ],
+   [
+    "Is there an Arabic interface?",
+    "No, English and Russian are the two listed languages."
+   ]
+  ],
+  "fr": [
+   [
+    "Combien de jeux dans la collection ?",
+    "Trente-trois jeux de cartes."
+   ],
+   [
+    "Peut-on choisir une difficulté ?",
+    "Oui, chaque variante en propose une avant de commencer."
+   ],
+   [
+    "Les règles diffèrent-elles ?",
+    "Chaque variante garde les siennes : fondations depuis l'as au Klondike, séquences complètes au Spider, paires à Pyramid."
+   ],
+   [
+    "Y a-t-il un défi quotidien ?",
+    "Oui, à côté des voyages et des quêtes."
+   ],
+   [
+    "Le jeu coûte-t-il quelque chose ?",
+    "Non, cette collection ne comporte aucun achat."
+   ],
+   [
+    "Y a-t-il une interface arabe ?",
+    "Non, l'anglais et le russe sont les deux langues listées."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for solitaire-the-collection. Facts mirror the Arabic block at tools/gen/ar_playgama/solitaire-the-collection.ar.json, from the Playgama catalogue record (DarkPlay): 33 named card variants (Klondike 1/3-card, Spider 1/2/4 suits, FreeCell, Pyramid, Vegas, Yukon, Russian Solitaire, Alaska, Scorpion, Forty Thieves, Josephine, Three Peaks, Golf, Eight Off, Spiderette, Simple Simon, Double Klondike, Easthaven, Memory), difficulty choice, daily challenge, journeys with quests, keys/postcards/achievements, customisation, landscape, en-US and ru-RU, hasInAppPurchases false, rating 4.3 from 50, Android/iOS/Desktop. Arabic passages about customisation detail and journey count being unrecorded were left out. Art checked: playing cards only, no people."
+}

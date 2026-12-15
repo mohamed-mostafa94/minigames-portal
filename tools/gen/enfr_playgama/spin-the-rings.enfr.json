@@ -1,0 +1,298 @@
+{
+ "slug": "spin-the-rings",
+ "name": "Spin the Rings",
+ "publisher": "Playgama",
+ "category": "Puzzle",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Spin the Rings is a puzzle of linked rings: turn a ring until it comes free of its clip, let go, and it vanishes by itself. Levels never run out, and the pieces you collect decorate a house.",
+  "fr": "Spin the Rings est un puzzle d'anneaux liés : tournez un anneau jusqu'à ce qu'il se libère de son clip, lâchez, et il disparaît seul. Les niveaux ne s'arrêtent pas, et les pièces récoltées décorent une maison."
+ },
+ "controls": {
+  "en": [
+   "Turn a ring until it comes free, then let go and it disappears on its own",
+   "Free every ring and clip to finish the level",
+   "One touch for the turn, with a mouse standing in for the finger on a computer",
+   "Publisher's list; this page is built from the record and the game's own screenshots"
+  ],
+  "fr": [
+   "Tournez un anneau jusqu'à ce qu'il se libère, puis lâchez et il disparaît seul",
+   "Libérez tous les anneaux et clips pour terminer le niveau",
+   "Un seul toucher pour la rotation, la souris remplaçant le doigt sur ordinateur",
+   "Liste de l'éditeur ; cette page s'appuie sur le dossier et sur les captures du jeu"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Spin the Rings: turn and release",
+   "description": "A puzzle of rings and clips: turn a ring until it frees itself, let go and it disappears, across endless levels, with pieces that decorate a house."
+  },
+  "fr": {
+   "title": "Spin the Rings : tourner et libérer",
+   "description": "Puzzle d'anneaux et de clips : tournez un anneau jusqu'à ce qu'il se libère, lâchez-le et il disparaît, sur des niveaux sans fin à décorer."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What the game is",
+    "p": [
+     "Rings tangled together, each held by a clip, and one task: set them free.",
+     "The publisher is Lissnikov Games, the rating is 4.2 from twenty-nine ratings, and the layout is upright.",
+     "The name is also the only move in it, which is why nobody needs teaching to start."
+    ]
+   },
+   {
+    "h2": "The move",
+    "p": [
+     "You turn a ring until you find the position where the clip releases, then let it go and it disappears by itself.",
+     "It is not a drag and not a cut: it is a rotation until the ring slips out.",
+     "The difficulty lives in the angle rather than in speed, and every ring asks the same small question: which turn opens it?"
+    ]
+   },
+   {
+    "h2": "Finishing a level",
+    "p": [
+     "A level ends when every ring and clip has been freed.",
+     "There is no target number and no clock, only a board that empties.",
+     "So the game is measured by what is left on the screen, not by what you have collected, and each level gives you that moment of an empty board."
+    ]
+   },
+   {
+    "h2": "Levels without end",
+    "p": [
+     "The description promises endless levels, so there is no final number to reach.",
+     "That means the game is played as long as you want to play, not as long as it lasts, and a session ends with your mood rather than with an ending screen.",
+     "Progress therefore has no ceiling written on it."
+    ]
+   },
+   {
+    "h2": "The house",
+    "p": [
+     "The pieces you collect go into decorating a house inside the game.",
+     "That gives a second goal beside clearing the board: seeing what you have built.",
+     "The description asks you to be a designer and a solver at once, and the more you collect, the more there is to place."
+    ]
+   },
+   {
+    "h2": "Playing daily",
+    "p": [
+     "The description asks you to play each day so that the picture completes.",
+     "Pieces therefore arrive in sequence rather than in one delivery, and a daily return is part of the design rather than a habit you invent.",
+     "Miss a day and you lose nothing; you fall behind on the picture, which is a gentler thing."
+    ]
+   },
+   {
+    "h2": "Controls and screen",
+    "p": [
+     "One touch to turn, and nothing else. A finger on a phone, a mouse on a computer, with no buttons or menus in the middle of play.",
+     "The upright layout suits rings packed into a square space, and the listed versions are Android, iOS and desktop.",
+     "A phone is the natural place for it, since the whole game fits one hand."
+    ]
+   },
+   {
+    "h2": "Languages",
+    "p": [
+     "Five are declared: English, German, Spanish, French and Russian.",
+     "There is little text to read in the first place, because the rule is visual, so the interface does not need translating to be understood.",
+     "Arabic is not among the five."
+    ]
+   },
+   {
+    "h2": "Purchases",
+    "p": [
+     "This one carries in-game purchases as well.",
+     "We report that they exist and add no description of what a purchase contains.",
+     "A player who would rather not spend still has the same road in front of them."
+    ]
+   },
+   {
+    "h2": "The rating",
+    "p": [
+     "Twenty-nine ratings is a very small figure, and the score itself is 4.2, a little above average among those who played.",
+     "A judgement on the game needs play rather than a number, and this one has not been around long enough for a settled verdict."
+    ]
+   },
+   {
+    "h2": "Tips for the start",
+    "p": [
+     "Start with a ring whose clip you can see whole, since a blocked ring does not come free before its neighbour.",
+     "Turn slowly: the right angle is found with the eye before the hand.",
+     "If nothing gives, change ring rather than direction of turn, and begin at the outer rings, whose freedom comes sooner than the middle ones."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "Anyone who likes a quiet spatial puzzle with a single gesture and no clock.",
+     "It also suits a player who wants something to build on the side, and who likes opening a game for a minute a day.",
+     "It is not for a player after speed, story or competition."
+    ]
+   },
+   {
+    "h2": "The short version",
+    "p": [
+     "Rings, clips and one gesture: turn, release, and watch the ring go. Endless levels, a house to decorate, five languages and purchases inside."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est le jeu",
+    "p": [
+     "Des anneaux emmêlés, chacun tenu par un clip, et une tâche : les libérer.",
+     "L'éditeur est Lissnikov Games, la note de 4,2 sur vingt-neuf avis, et la disposition verticale.",
+     "Le nom est aussi le seul geste du jeu, et c'est pourquoi personne n'a besoin d'apprendre à commencer."
+    ]
+   },
+   {
+    "h2": "Le geste",
+    "p": [
+     "On tourne un anneau jusqu'à trouver la position où le clip le libère, puis on lâche et il disparaît de lui-même.",
+     "Ce n'est ni un glissement ni une coupe : c'est une rotation jusqu'à ce que l'anneau s'échappe.",
+     "La difficulté tient à l'angle plutôt qu'à la vitesse, et chaque anneau pose la même petite question : quelle rotation l'ouvre ?"
+    ]
+   },
+   {
+    "h2": "Terminer un niveau",
+    "p": [
+     "Un niveau se termine quand tous les anneaux et clips sont libérés.",
+     "Aucun nombre à atteindre et aucune horloge, seulement un plateau qui se vide.",
+     "Le jeu se mesure donc à ce qui reste à l'écran, non à ce que vous avez récolté, et chaque niveau offre ce moment du plateau vide."
+    ]
+   },
+   {
+    "h2": "Des niveaux sans fin",
+    "p": [
+     "La description promet des niveaux sans fin, il n'y a donc aucun nombre final à atteindre.",
+     "Le jeu se joue autant qu'on le veut, non autant qu'il dure, et une séance se termine par votre humeur plutôt que par un écran de fin.",
+     "Le progrès n'a donc aucun plafond écrit."
+    ]
+   },
+   {
+    "h2": "La maison",
+    "p": [
+     "Les pièces récoltées servent à décorer une maison à l'intérieur du jeu.",
+     "Cela donne un second but à côté du plateau vidé : voir ce que l'on a bâti.",
+     "La description demande d'être à la fois décorateur et solveur, et plus on récolte, plus il y a à placer."
+    ]
+   },
+   {
+    "h2": "Jouer chaque jour",
+    "p": [
+     "La description demande de jouer chaque jour pour que le tableau se complète.",
+     "Les pièces arrivent donc en séquence plutôt que d'un bloc, et le retour quotidien fait partie du dessin plutôt que d'une habitude inventée.",
+     "Manquer un jour ne coûte rien : on prend du retard sur le tableau, ce qui est plus doux."
+    ]
+   },
+   {
+    "h2": "Commandes et écran",
+    "p": [
+     "Un seul toucher pour tourner, et rien d'autre. Un doigt sur téléphone, une souris sur ordinateur, sans bouton ni menu au milieu du jeu.",
+     "La disposition verticale convient à des anneaux serrés dans un espace carré, et les versions listées sont Android, iOS et ordinateur.",
+     "Le téléphone est sa place naturelle, tout le jeu tenant dans une main."
+    ]
+   },
+   {
+    "h2": "Les langues",
+    "p": [
+     "Cinq sont déclarées : anglais, allemand, espagnol, français et russe.",
+     "Il y a d'ailleurs peu de texte à lire, la règle étant visuelle, donc l'interface n'a pas besoin d'être traduite pour être comprise.",
+     "L'arabe n'est pas parmi les cinq."
+    ]
+   },
+   {
+    "h2": "Les achats",
+    "p": [
+     "Celui-ci comporte aussi des achats intégrés.",
+     "Nous rapportons qu'ils existent et n'ajoutons aucune description de leur contenu.",
+     "Qui préfère ne pas dépenser garde la même route devant lui."
+    ]
+   },
+   {
+    "h2": "La note",
+    "p": [
+     "Vingt-neuf avis, c'est très peu, et la note elle-même est de 4,2, un peu au-dessus de la moyenne chez ceux qui y ont joué.",
+     "Un jugement demande du jeu plutôt qu'un chiffre, et celui-ci n'est pas là depuis assez longtemps pour un verdict stable."
+    ]
+   },
+   {
+    "h2": "Conseils de départ",
+    "p": [
+     "Commencez par un anneau dont le clip se voit en entier, un anneau bloqué ne se libérant pas avant son voisin.",
+     "Tournez lentement : le bon angle se trouve à l'œil avant la main.",
+     "Si rien ne cède, changez d'anneau plutôt que de sens, et commencez par les anneaux extérieurs, dont la liberté vient plus vite que celle du centre."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "À qui aime un puzzle spatial calme, à un seul geste et sans horloge.",
+     "Cela convient aussi à qui veut quelque chose à construire à côté, et qui aime ouvrir un jeu une minute par jour.",
+     "Pas à qui cherche de la vitesse, une histoire ou de la compétition."
+    ]
+   },
+   {
+    "h2": "La version courte",
+    "p": [
+     "Des anneaux, des clips et un geste : tourner, lâcher, et regarder l'anneau partir. Des niveaux sans fin, une maison à décorer, cinq langues et des achats."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How do I free a ring?",
+    "Turn it until the clip lets go, then release it."
+   ],
+   [
+    "When is a level finished?",
+    "When every ring and clip has been freed."
+   ],
+   [
+    "How many levels are there?",
+    "The description promises endless levels rather than a fixed count."
+   ],
+   [
+    "What do the collected pieces do?",
+    "They decorate a house inside the game."
+   ],
+   [
+    "Are there in-app purchases?",
+    "Yes, the game has them."
+   ],
+   [
+    "Is there an Arabic interface?",
+    "No, the five listed languages do not include it."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment libérer un anneau ?",
+    "Tournez-le jusqu'à ce que le clip lâche, puis relâchez."
+   ],
+   [
+    "Quand un niveau est-il fini ?",
+    "Quand tous les anneaux et clips sont libérés."
+   ],
+   [
+    "Combien de niveaux ?",
+    "La description promet des niveaux sans fin plutôt qu'un nombre fixe."
+   ],
+   [
+    "À quoi servent les pièces récoltées ?",
+    "À décorer une maison à l'intérieur du jeu."
+   ],
+   [
+    "Y a-t-il des achats intégrés ?",
+    "Oui, le jeu en a."
+   ],
+   [
+    "Y a-t-il une interface arabe ?",
+    "Non, les cinq langues listées ne l'incluent pas."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for spin-the-rings. Facts mirror the Arabic block at tools/gen/ar_playgama/spin-the-rings.ar.json, from the Playgama catalogue record (Lissnikov Games): rings held by clips, spin until free then release and it disappears, free all rings and clips to finish a level, endless levels, collect pieces to decorate a house, play daily to complete the picture, portrait, languages en/de/es/fr/ru, hasInAppPurchases true, rating 4.2 from 29, Android/iOS/Desktop. Arabic passages noting the absence of a level list or ending screen were left out; the page states recorded facts. Art checked: coloured rings and a clip on a plain background, no people."
+}
