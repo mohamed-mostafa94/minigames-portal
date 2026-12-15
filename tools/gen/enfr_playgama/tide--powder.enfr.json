@@ -37,64 +37,86 @@
    {
     "h2": "What Tide & Powder is",
     "p": [
-     "A 3D pirate sailing game for one player, in the roguelike style: you steer a small warship, sail coastal water with changing wind, and build a stronger ship through naval combat, salvage and visits to harbours.",
-     "The publisher files it under action, shooting, 3D, pirate games and ship games."
+     "Tide & Powder is a single player three dimensional pirate sailing roguelike: you command a small warship, sail coastal waters under shifting winds, and build a stronger ship through naval fighting, salvage and harbour visits.",
+     "The store data files it under action, shooting, three dimensional and pirate and ship games."
     ]
    },
    {
     "h2": "The naval fighting",
     "p": [
-     "Fighting here is not firing in one direction. You turn the ship until the port or starboard side is in the firing position, use the bow and stern guns, and time each volley to the reload.",
-     "Wind, sail settings, firing angles and islands all shape how you approach. The game is played on position and angle more than on speed."
+     "Combat is not firing in one direction: you steer the ship until the port or starboard side sits in a firing position, use the bow and stern guns, and time each broadside around its reload.",
+     "Wind, sail settings, firing arcs and islands all shape the way you approach, so the game is played on position and angle rather than on speed."
     ]
    },
    {
     "h2": "Exploring and upgrading",
     "p": [
-     "You sail between tropical islands, rugged coasts, settlements and ports. After sinking a ship you approach its wreck to collect gold and choose an upgrade for weapons, crew, rigging or hull.",
-     "In the harbours you spend gold on repairing the hull or buying a stronger ship. The publisher says the enemies become more dangerous as your hull and your upgrades improve."
+     "You sail between tropical islands, rough coasts, settlements and ports, and after sinking a ship you come alongside the wreck to collect gold and pick an upgrade for weapons, crew, rigging or hull.",
+     "In a harbour the gold goes on repairing the hull or buying a stronger ship, and the publisher says enemies grow more dangerous as your hull and upgrades improve."
     ]
    },
    {
     "h2": "The three sail settings",
     "p": [
-     "There are three settings: furled, half and full, cycled with 1, 2 and 3 or with Space.",
-     "Each has a price. Full sails give you speed but make it harder to stop on the right angle, and furled sails give you control but stretch the fight. Choosing between them is the skill of steering."
+     "Three sail settings exist: furled, half and full, switched with 1, 2 and 3 or with Space.",
+     "Each has a price, since full sails give speed but make stopping on the right angle harder, while furled sails give control and stretch the fight out."
     ]
    },
    {
     "h2": "Why it says roguelike",
     "p": [
-     "The game calls itself a roguelike, and that shows in how it is built: every voyage starts with a small ship, is built up by fighting, salvage and upgrades, and ends either by completing the operation or by sinking.",
-     "So progress inside the voyage is what counts, and there is no single long path saved from the first day."
+     "The game calls itself a roguelike, and the structure shows it: every voyage starts with a small ship, is built through fighting, salvage and upgrades, and ends either with the operation finished or with a sinking.",
+     "What counts is progress inside the voyage, not one long path saved from the first day."
     ]
    },
    {
     "h2": "Finishing an operation",
     "p": [
-     "Each operation has objectives to follow, and ends with an assault on a fortified pirate island: you destroy its defensive batteries and its central powder magazine, and the operation is done and another voyage begins.",
-     "The game is played in voyages, and every voyage starts with a small ship and ends either at a fortified island or at the bottom."
+     "Each operation carries objectives to follow and ends with an assault on a fortified pirate island, where you break the defensive batteries and the central powder magazine.",
+     "That completes the operation and opens another voyage, so the game is played in runs rather than in a campaign."
     ]
    },
    {
     "h2": "Saving and the optional videos",
     "p": [
-     "The publisher says the voyage's progress saves automatically, and that pause and sound sit in the menu.",
-     "It also mentions optional rewarded videos: they give a second upgrade of your choosing, or extra gold at the harbour, each offer shows its reward before you watch, and the fighting, salvage and upgrade choices stay available without watching any of them."
+     "The publisher says the voyage saves automatically, and that pausing and sound sit in the menu.",
+     "It also mentions optional rewarded videos that grant a second upgrade from an earned choice or extra gold in a harbour, with each offer showing its reward before it plays, and fighting, salvage and upgrading stay available without watching any of them."
+    ]
+   },
+   {
+    "h2": "The controls",
+    "p": [
+     "A or the left arrow steers left, D or the right arrow steers right, Q fires the port side, E the starboard side, W the bow guns and S the stern guns.",
+     "1 furls the sails, 2 sets them half, 3 sets them full, and Space cycles between the settings."
     ]
    },
    {
     "h2": "One language, and the phone",
     "p": [
-     "Tide & Powder supports one language, English. Arabic is absent from Tide & Powder's list, so this page is in Arabic while the interface is in English.",
-     "It is listed for Android, iOS and desktop, plays in landscape or portrait, with a keyboard and mouse or with touch, and the publisher states there are no in-game purchases."
+     "English is the only language on the list, so the menus are English even though this page is Arabic.",
+     "The publisher marks the game ready for Android, iOS and desktop, playable in landscape or portrait, with a keyboard and mouse or by touch, and states there are no in-game purchases."
     ]
    },
    {
-    "h2": "Tips, and what we did not play",
+    "h2": "Tips for a beginner",
     "p": [
-     "Do not fire from the bow at close range: the side guns are stronger, and coming in at the right angle is half the fight. Watch the wind before you open the full sails on 3, since too much speed carries you past your firing angle. Approach the wreck after every victory, because the gold and the upgrade you choose there are cheaper than anything in the harbour. And repair the hull before you buy, since a strong damaged ship sinks faster than a small sound one.",
-     "We have not played Tide & Powder. Everything here comes from the publisher's description, the control list and the store data: the naval fighting, the wind and sails, the upgrades and harbours, the final assault, the saving, the optional videos and the single language. We do not write that we tried a broadside, a voyage or an upgrade, and we do not write that any key worked."
+     "Do not fire from the bow while you are close: the side guns are stronger, and closing on the right angle is half the fight.",
+     "Watch the wind before opening full sails on 3, since too much speed carries you past your firing angle.",
+     "And come alongside the wreck after every victory, because the gold and the upgrade you choose there are cheaper than anything bought in a harbour."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "Tide & Powder suits players who like fighting with position and angle rather than fast aiming, and a game played in a short voyage that ends in one large battle.",
+     "It does not suit anyone who needs an Arabic interface, since English is the only language, or who wants combat on foot, because all of the play is on a ship's deck."
+    ]
+   },
+   {
+    "h2": "Summary",
+    "p": [
+     "Tide & Powder is a pirate roguelike where the fight is decided by the angle of your broadside and the setting of your sails.",
+     "Voyages build a ship from a small hull into something that can break a fortified island, and what you salvage is what makes the next attempt stronger."
     ]
    }
   ],
@@ -102,64 +124,86 @@
    {
     "h2": "Ce qu'est Tide & Powder",
     "p": [
-     "Un jeu de navigation pirate en 3D pour un joueur, dans le style roguelike : on pilote un petit navire de guerre, on navigue en eaux côtières à vent changeant, et on bâtit un navire plus fort par le combat naval, la récupération et les visites aux ports.",
-     "L'éditeur le classe en action, tir, 3D, jeux de pirates et jeux de navires."
+     "Tide & Powder est un roguelike de navigation pirate en trois dimensions pour un joueur : vous commandez un petit navire de guerre, naviguez des eaux côtières sous des vents changeants, et bâtissez un navire plus fort par le combat naval, le sauvetage et les visites de ports.",
+     "Les données du magasin le classent en action, tir, trois dimensions et jeux de pirates et de navires."
     ]
    },
    {
     "h2": "Le combat naval",
     "p": [
-     "On ne tire pas ici dans une seule direction. On tourne le navire jusqu'à mettre le flanc bâbord ou tribord en position de tir, on utilise les canons de proue et de poupe, et on cale chaque salve sur le rechargement.",
-     "Le vent, les réglages de voiles, les angles de tir et les îles façonnent tous votre approche. Le jeu se joue sur la position et l'angle plus que sur la vitesse."
+     "Le combat n'est pas un tir dans une seule direction : on dirige le navire jusqu'à placer le bâbord ou le tribord en position de tir, on utilise les canons de proue et de poupe, et on cale chaque bordée sur son temps de rechargement.",
+     "Le vent, les réglages de voiles, les angles de tir et les îles dessinent tous votre approche, donc le jeu se joue sur la position et l'angle plutôt que sur la vitesse."
     ]
    },
    {
     "h2": "Explorer et améliorer",
     "p": [
-     "On navigue entre des îles tropicales, des côtes escarpées, des colonies et des ports. Après avoir coulé un navire, on approche de son épave pour ramasser l'or et choisir une amélioration pour les armes, l'équipage, le gréement ou la coque.",
-     "Dans les ports, on dépense l'or pour réparer la coque ou acheter un navire plus fort. L'éditeur indique que les ennemis deviennent plus dangereux à mesure que la coque et les améliorations progressent."
+     "On navigue entre des îles tropicales, des côtes rudes, des colonies et des ports, et après avoir coulé un navire on s'approche de l'épave pour ramasser l'or et choisir une amélioration d'armes, d'équipage, de gréement ou de coque.",
+     "Au port, l'or part dans la réparation de la coque ou dans l'achat d'un navire plus fort, et l'éditeur indique que les ennemis deviennent plus dangereux à mesure que la coque et les améliorations progressent."
     ]
    },
    {
     "h2": "Les trois réglages de voiles",
     "p": [
-     "Il y a trois réglages : ferlées, à demi et en entier, que l'on fait tourner avec 1, 2 et 3 ou avec Espace.",
-     "Chacun a un prix. Les voiles en entier donnent de la vitesse mais rendent l'arrêt sur le bon angle plus difficile, et les voiles ferlées donnent du contrôle mais allongent le combat. Choisir entre les deux est l'habileté de la barre."
+     "Trois réglages existent : voiles ferlées, à demi et pleines, obtenus avec 1, 2 et 3 ou avec Espace.",
+     "Chacun a son prix, les voiles pleines donnant de la vitesse mais rendant l'arrêt sur le bon angle plus dur, et les voiles ferlées donnant du contrôle tout en allongeant le combat."
     ]
    },
    {
     "h2": "Pourquoi roguelike",
     "p": [
-     "Le jeu se dit roguelike, et cela se voit dans sa construction : chaque traversée commence avec un petit navire, se construit par le combat, la récupération et les améliorations, et se termine soit par l'opération accomplie, soit par le naufrage.",
-     "C'est donc la progression dans la traversée qui compte, et il n'y a pas un long parcours unique sauvegardé dès le premier jour."
+     "Le jeu se dit roguelike, et sa structure le montre : chaque voyage part d'un petit navire, se construit par le combat, le sauvetage et les améliorations, et finit soit par l'opération accomplie, soit par un naufrage.",
+     "Ce qui compte est le progrès à l'intérieur du voyage, et non un long chemin unique sauvegardé dès le premier jour."
     ]
    },
    {
     "h2": "Terminer une opération",
     "p": [
-     "Chaque opération a des objectifs à suivre, et se termine par un assaut sur une île pirate fortifiée : on détruit ses batteries défensives et sa poudrière centrale, l'opération est finie et une autre traversée commence.",
-     "Le jeu se joue en traversées, et chacune commence avec un petit navire et finit soit à une île fortifiée, soit au fond."
+     "Chaque opération porte des objectifs à suivre et se termine par l'assaut d'une île pirate fortifiée, où l'on détruit les batteries défensives et la réserve de poudre centrale.",
+     "Cela accomplit l'opération et en ouvre une autre, donc le jeu se joue par voyages plutôt que par campagne."
     ]
    },
    {
     "h2": "La sauvegarde et les vidéos facultatives",
     "p": [
-     "L'éditeur indique que la progression de la traversée est sauvegardée automatiquement, et que la pause et le son sont dans le menu.",
-     "Il mentionne aussi des vidéos facultatives avec récompense : elles donnent une seconde amélioration de votre choix, ou de l'or supplémentaire au port, chaque offre montrant sa récompense avant la lecture, et les choix de combat, de récupération et d'amélioration restant disponibles sans en regarder aucune."
+     "L'éditeur indique que le voyage se sauvegarde automatiquement, et que la pause et le son sont dans le menu.",
+     "Il mentionne aussi des vidéos facultatives à récompense qui accordent une seconde amélioration choisie ou de l'or supplémentaire au port, chaque offre montrant sa récompense avant de se lancer, et le combat, le sauvetage et l'amélioration restant disponibles sans en regarder aucune."
+    ]
+   },
+   {
+    "h2": "Les commandes",
+    "p": [
+     "A ou la flèche gauche dirige à gauche, D ou la flèche droite à droite, Q tire le bâbord, E le tribord, W les canons de proue et S ceux de poupe.",
+     "1 ferle les voiles, 2 les met à demi, 3 les met pleines, et Espace passe d'un réglage à l'autre."
     ]
    },
    {
     "h2": "Une seule langue, et le téléphone",
     "p": [
-     "Tide & Powder ne prend en charge qu'une langue, l'anglais. L'arabe est absent de la liste de Tide & Powder, donc cette page est en arabe et l'interface en anglais.",
-     "Il est annoncé pour Android, iOS et ordinateur, se joue en paysage ou en portrait, au clavier et à la souris ou au tactile, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
+     "L'anglais est la seule langue de la liste, donc les menus sont en anglais même si cette page est en arabe.",
+     "L'éditeur marque le jeu prêt pour Android, iOS et ordinateur, jouable en paysage ou en portrait, au clavier et à la souris ou au toucher, et indique l'absence d'achats intégrés."
     ]
    },
    {
-    "h2": "Conseils, et ce que nous n'avons pas joué",
+    "h2": "Conseils pour un débutant",
     "p": [
-     "Ne tirez pas de la proue à courte distance : les canons de flanc sont plus forts, et venir sous le bon angle fait la moitié du combat. Surveillez le vent avant d'ouvrir les voiles en entier sur 3, trop de vitesse vous emportant au delà de votre angle de tir. Approchez l'épave après chaque victoire, l'or et l'amélioration choisis là étant moins chers que tout ce qui s'achète au port. Et réparez la coque avant d'acheter, un navire fort endommagé coulant plus vite qu'un petit navire intact.",
-     "Nous n'avons pas joué à Tide & Powder. Tout ce qui figure ici vient de la description de Tide & Powder par l'éditeur, de sa liste de commandes et des données du magasin : le combat naval, le vent et les voiles, les améliorations et les ports, l'assaut final, la sauvegarde, les vidéos facultatives et la langue unique. Nous n'écrivons pas que nous avons essayé une bordée, une traversée ou une amélioration, ni qu'une touche a fonctionné."
+     "Ne tirez pas de la proue quand vous êtes près : les canons de flanc sont plus forts, et fermer sur le bon angle est la moitié du combat.",
+     "Surveillez le vent avant d'ouvrir les voiles pleines sur 3, car trop de vitesse vous emporte au delà de votre angle de tir.",
+     "Et approchez vous de l'épave après chaque victoire, car l'or et l'amélioration choisis là coûtent moins que tout achat au port."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "Tide & Powder convient à qui aime combattre par la position et l'angle plutôt que par la visée rapide, et un jeu joué en un court voyage qui finit par une grande bataille.",
+     "Il ne convient pas à qui a besoin d'une interface en arabe, l'anglais étant la seule langue, ni à qui veut du combat à pied, tout le jeu se passant sur le pont d'un navire."
+    ]
+   },
+   {
+    "h2": "Résumé",
+    "p": [
+     "Tide & Powder est un roguelike pirate où le combat se décide par l'angle de la bordée et le réglage des voiles.",
+     "Les voyages font d'une petite coque un navire capable de briser une île fortifiée, et ce que vous récupérez rend l'essai suivant plus fort."
     ]
    }
   ]
