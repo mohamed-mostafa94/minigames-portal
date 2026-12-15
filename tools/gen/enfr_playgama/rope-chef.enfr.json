@@ -1,0 +1,290 @@
+{
+ "slug": "rope-chef",
+ "name": "Rope Chef",
+ "publisher": "GameMonetize",
+ "category": "Puzzle",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Rope Chef is a physics puzzle about cooking: ingredients hang from ropes above a pot, and you cut the ropes at the right moment so each one swings, bounces or floats in the order the recipe card asks for.",
+  "fr": "Rope Chef est un puzzle de physique culinaire : les ingredients pendent a des cordes au-dessus d'une marmite, et on coupe les cordes au bon moment pour que chacun balance, rebondisse ou flotte dans l'ordre exige par la fiche recette."
+ },
+ "controls": {
+  "en": [
+   "Click or drag across a rope to cut it, and tap a bubble to pop it",
+   "On a phone, swipe across the rope and tap the bubbles",
+   "Watch the recipe card at the top and send the ingredients into the pot in that order"
+  ],
+  "fr": [
+   "Cliquez ou glissez sur une corde pour la couper, et touchez une bulle pour l'éclater",
+   "Sur téléphone, balayez la corde et touchez les bulles",
+   "Regardez la fiche recette en haut et envoyez les ingredients dans la marmite dans cet ordre"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Rope Chef",
+   "description": "A physics cooking puzzle: cut the ropes so the ingredients swing and bounce into the pot in the order the recipe card shows, across fifty levels."
+  },
+  "fr": {
+   "title": "Rope Chef",
+   "description": "Puzzle de cuisine physique : coupez les cordes pour que les ingredients tombent dans la marmite dans l'ordre de la fiche, sur cinquante niveaux."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Rope Chef is",
+    "p": [
+     "A cooking puzzle where nothing is fried, chopped or stirred: the whole job is to cut ropes in the right order and at the right instant.",
+     "The catalogue files it under puzzle, with tags for physics, timing and food."
+    ]
+   },
+   {
+    "h2": "The recipe card is the rule",
+    "p": [
+     "A card at the top shows the order the ingredients have to enter the pot, and that order is the puzzle.",
+     "Send the wrong one first and the dish fails, which makes the card the only thing worth reading before the first cut."
+    ]
+   },
+   {
+    "h2": "Cutting is the whole control",
+    "p": [
+     "Click or drag across a rope and it parts; the ingredient drops, swings or floats depending on how it was hanging.",
+     "That is all the game asks of your hand. Everything else is reading where a thing will land before you release it."
+    ]
+   },
+   {
+    "h2": "Fifty levels, fourteen cuisines",
+    "p": [
+     "The levels run across fourteen kitchens, from a Singapore hawker stall to Japan, Italy, Mexico, India, Korea, France, the United States, Thailand, the Middle East, China, Vietnam, Spain and Peru.",
+     "Each cuisine changes the ingredients and the props, so the puzzle refreshes rather than repeats."
+    ]
+   },
+   {
+    "h2": "Why timing beats thinking",
+    "p": [
+     "Every ingredient hangs with its own pendulum, so two ropes cut a second apart can deliver their contents in the opposite order.",
+     "That is why the game feels like a kitchen and reads like a clock: the decision is made before the cut, and the cut is the only moment you control."
+    ]
+   },
+   {
+    "h2": "The twists",
+    "p": [
+     "Every world adds a device: bounce pads, bubbles to pop, fans, a moving pot, a hot pan, portals, conveyor belts, flippers, wind, a rival chef's decoy pot, burning ropes and slippery ice.",
+     "Each one changes the timing rather than the rule, and a level that worked by cutting early stops working once a fan is in the way."
+    ]
+   },
+   {
+    "h2": "Three stars per dish",
+    "p": [
+     "A dish pays up to three stars: serve it, grab the spice, and beat the par time.",
+     "The three conditions pull against each other, since the quick route to the pot is rarely the route that collects the spice on the way."
+    ]
+   },
+   {
+    "h2": "The ghost line",
+    "p": [
+     "A ghost line previews a swing before you commit, which turns a guess into a decision.",
+     "It is the most useful thing in the game for a new prop, and the least useful once you already know the timing."
+    ]
+   },
+   {
+    "h2": "Nibbs",
+    "p": [
+     "Nibbs is the steamed-bun chef, and Nibbs swoons when the order goes wrong.",
+     "The failure animation is the game's whole tone: nothing is punished, and a bad dish is a joke rather than a loss."
+    ]
+   },
+   {
+    "h2": "Worlds, streaks and skipping",
+    "p": [
+     "Worlds unlock with stars, so a kitchen you cannot open yet is a kitchen you have not scored well enough.",
+     "There is a daily streak to keep, and a dish that will not fall can be skipped outright."
+    ]
+   },
+   {
+    "h2": "Controls",
+    "p": [
+     "The mouse cuts a rope with a click or a drag, and a tap pops a bubble; on a phone the same two gestures become a swipe and a tap.",
+     "Bubbles matter because they hold ingredients, and popping one early changes the order everything else arrives in."
+    ]
+   },
+   {
+    "h2": "A first dish",
+    "p": [
+     "Read the card twice before the first cut, then take the ingredient that is furthest from the pot: it needs the longest swing.",
+     "Cut one rope at a time at the start. Two at once is how a correct order turns into a collision."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who likes a short puzzle solved by timing rather than by thought, and who enjoys a level enough to replay it for the third star.",
+     "It does not suit a player after a long session, since fifty levels are all short and the pleasure is repetition, not progress."
+    ]
+   },
+   {
+    "h2": "The short version",
+    "p": [
+     "Ropes hold the ingredients, the card fixes the order, and your cut decides the timing: three elements, fifty dishes, fourteen kitchens.",
+     "Stars come from serving, from the spice and from the clock, and a ghost line shows the swing before you make it."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Rope Chef",
+    "p": [
+     "Un puzzle culinaire ou rien ne se frit, ne se hache ni ne se remue : tout le travail est de couper des cordes dans le bon ordre et au bon instant.",
+     "Le catalogue le classe en puzzle, avec des etiquettes de physique, de timing et de nourriture."
+    ]
+   },
+   {
+    "h2": "La fiche recette fait la regle",
+    "p": [
+     "Une fiche en haut montre l'ordre dans lequel les ingredients doivent entrer dans la marmite, et cet ordre est l'enigme.",
+     "Envoyez le mauvais en premier et le plat echoue, ce qui fait de la fiche la seule chose a lire avant la premiere coupe."
+    ]
+   },
+   {
+    "h2": "Couper est toute la commande",
+    "p": [
+     "Cliquez ou glissez sur une corde et elle cede ; l'ingredient tombe, balance ou flotte selon sa facon de pendre.",
+     "C'est tout ce que le jeu demande a votre main. Le reste est de lire ou une chose va atterrir avant de la liberer."
+    ]
+   },
+   {
+    "h2": "Cinquante niveaux, quatorze cuisines",
+    "p": [
+     "Les niveaux traversent quatorze cuisines, d'un stand de rue de Singapour au Japon, a l'Italie, au Mexique, a l'Inde, a la Coree, a la France, aux Etats-Unis, a la Thailande, au Moyen-Orient, a la Chine, au Vietnam, a l'Espagne et au Perou.",
+     "Chaque cuisine change les ingredients et les accessoires, donc l'enigme se renouvelle au lieu de se repeter."
+    ]
+   },
+   {
+    "h2": "Pourquoi le timing prime",
+    "p": [
+     "Chaque ingredient pend avec son propre balancier, donc deux cordes coupees a une seconde d'ecart peuvent livrer leur contenu dans l'ordre inverse.",
+     "C'est pourquoi le jeu ressemble a une cuisine et se lit comme une horloge : la decision se prend avant la coupe, et la coupe est le seul instant que vous maitrisez."
+    ]
+   },
+   {
+    "h2": "Les variantes",
+    "p": [
+     "Chaque monde ajoute un dispositif : tapis rebondissants, bulles a eclater, ventilateurs, marmite mobile, poele chaude, portails, tapis roulants, palmes, vent, marmite leurre d'un chef rival, cordes qui brulent et glace glissante.",
+     "Chacun change le minutage et non la regle, et un niveau qui marchait en coupant tot cesse de marcher des qu'un ventilateur s'en mele."
+    ]
+   },
+   {
+    "h2": "Trois etoiles par plat",
+    "p": [
+     "Un plat paie jusqu'a trois etoiles : le servir, attraper l'epice, et battre le temps de reference.",
+     "Les trois conditions se contredisent, car la route rapide vers la marmite est rarement celle qui ramasse l'epice en chemin."
+    ]
+   },
+   {
+    "h2": "La ligne fantome",
+    "p": [
+     "Une ligne fantome montre le balancement avant de vous engager, ce qui transforme une supposition en decision.",
+     "C'est l'aide la plus utile devant un nouvel accessoire, et la moins utile une fois le minutage connu."
+    ]
+   },
+   {
+    "h2": "Nibbs",
+    "p": [
+     "Nibbs est le chef petit pain vapeur, et Nibbs defaille quand l'ordre tourne mal.",
+     "L'animation d'echec donne le ton du jeu : rien n'est puni, et un mauvais plat est une plaisanterie plutot qu'une perte."
+    ]
+   },
+   {
+    "h2": "Mondes, series et passage",
+    "p": [
+     "Les mondes s'ouvrent avec des etoiles, donc une cuisine encore fermee est une cuisine pas assez notee.",
+     "Il y a une serie quotidienne a tenir, et un plat qui ne tombe pas peut etre passe outright."
+    ]
+   },
+   {
+    "h2": "Commandes",
+    "p": [
+     "La souris coupe une corde d'un clic ou d'un glissement, et un appui fait eclater une bulle ; sur telephone les deux gestes deviennent un balayage et un appui.",
+     "Les bulles comptent parce qu'elles retiennent des ingredients, et en eclater une tot change l'ordre d'arrivee de tout le reste."
+    ]
+   },
+   {
+    "h2": "Un premier plat",
+    "p": [
+     "Lisez la fiche deux fois avant la premiere coupe, puis prenez l'ingredient le plus eloigne de la marmite : c'est lui qui a le plus long balancement.",
+     "Coupez une corde a la fois au debut. Deux d'un coup, c'est ainsi qu'un ordre correct devient une collision."
+    ]
+   },
+   {
+    "h2": "A qui cela convient",
+    "p": [
+     "A qui aime une enigme courte resolue par le timing plutot que par la reflexion, et qui rejoue un niveau pour la troisieme etoile.",
+     "Pas a qui cherche une longue seance, car les cinquante niveaux sont courts et le plaisir est la repetition, non le progres."
+    ]
+   },
+   {
+    "h2": "La version courte",
+    "p": [
+     "Les cordes tiennent les ingredients, la fiche fixe l'ordre, et votre coupe decide du moment : trois elements, cinquante plats, quatorze cuisines.",
+     "Les etoiles viennent du service, de l'epice et du chrono, et une ligne fantome montre le balancement avant de le faire."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How do I play?",
+    "Cut the ropes with a click or a drag so the ingredients land in the pot in the order the card shows."
+   ],
+   [
+    "How many levels are there?",
+    "Fifty short levels spread across fourteen cuisines."
+   ],
+   [
+    "How do I earn three stars?",
+    "By serving the dish, grabbing the spice and beating the par time."
+   ],
+   [
+    "What do bubbles do?",
+    "They hold ingredients, and popping one changes the order everything else arrives in."
+   ],
+   [
+    "What is the ghost line?",
+    "A preview of how an ingredient will swing, before you cut the rope."
+   ],
+   [
+    "Can I skip a level?",
+    "Yes, a dish you are stuck on can be skipped."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment jouer ?",
+    "Coupez les cordes d'un clic ou d'un glissement pour que les ingredients tombent dans l'ordre de la fiche."
+   ],
+   [
+    "Combien de niveaux ?",
+    "Cinquante niveaux courts repartis sur quatorze cuisines."
+   ],
+   [
+    "Comment obtenir trois etoiles ?",
+    "En servant le plat, en attrapant l'epice et en battant le temps de reference."
+   ],
+   [
+    "A quoi servent les bulles ?",
+    "Elles retiennent des ingredients, et en eclater une change l'ordre d'arrivee du reste."
+   ],
+   [
+    "Qu'est-ce que la ligne fantome ?",
+    "Un apercu du balancement d'un ingredient, avant de couper la corde."
+   ],
+   [
+    "Peut-on passer un niveau ?",
+    "Oui, un plat qui bloque peut etre passe."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for rope-chef, built from the GameMonetize feed record: physics cooking puzzle, ingredients hang on ropes above a pot, cut at the right moment so each swings, bounces or floats in the recipe card order, 50 short levels across 14 cuisines (Singapore hawker, Japan, Italy, Mexico, India, Korea, France, USA, Thailand, Middle East, China, Vietnam, Spain, Peru), twists include bounce pads, bubbles, fans, moving pot, hot pan, portals, conveyors, flippers, wind, rival decoy pot, burning ropes, slippery ice, up to 3 stars for serving, spice and par time, worlds unlock with stars, daily streak, ghost line preview, level skip, Nibbs the steamed-bun chef. The feed carries no language list and no in-app purchase flag, so neither appears on the page. Thumb checked: cartoon ingredients and a bun chef, no women."
+}

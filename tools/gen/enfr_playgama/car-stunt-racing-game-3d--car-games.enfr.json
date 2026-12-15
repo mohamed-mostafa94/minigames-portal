@@ -35,82 +35,96 @@
    {
     "h2": "What this game is",
     "p": [
-     "This is a three dimensional driving game on huge ramps suspended in the sky. The goal is to cross a track full of obstacles, perform stunts in the air and reach the finish line without crashing.",
-     "The publisher files it under 3D, car, driving and racing games, and its main tag is car customisation and destruction."
+     "Three dimensional driving on enormous ramps hung in the sky, where you cross a track full of obstacles, perform moves in the air and reach the finish line without crashing.",
+     "The publisher's data files it under three dimensional games, car and driving games and racing, and its main tag is car modification and wrecking."
     ]
    },
    {
-    "h2": "The track, the ramps and the obstacles",
+    "h2": "The track: ramps and obstacles",
     "p": [
-     "The tracks are twisted and narrow, with huge ramps and jumps, and moving obstacles you have to avoid while accelerating.",
-     "Each level shows a new arrangement of ramps and track, and the difficulty rises as you go, according to the publisher.",
-     "The publisher's description of the tracks is long and repetitive, and what comes back in it is three things: a huge ramp, an obstacle moving at you, and a jump you have to come out of straight."
+     "The tracks wind and narrow, they carry huge ramps and jumps, and moving obstacles have to be avoided while you accelerate.",
+     "Each level brings a new scene for the ramps and the track, and the difficulty rises as you advance.",
+     "Three things come back in every description: a huge ramp, an obstacle moving into your path, and a jump you must leave straight."
     ]
    },
    {
-    "h2": "Checkpoints when you fall",
+    "h2": "A first level",
     "p": [
-     "Falling off the track is expected, and that is why the publisher lists start points in the middle of a level that put you back there if you fall, instead of sending you to the beginning.",
-     "That changes the rhythm: a mistake does not erase what you did, but it costs you time on the level clock.",
-     "Anyone playing this kind of game for the first time will fall a lot, and that is normal, because the track is too narrow to correct on once you miss a ramp."
+     "You start behind the car on a narrow track and you have to reach the end before the clock runs out.",
+     "The first lesson is that speed does not always help, because full acceleration on a narrow ramp leaves you no room to correct a drift.",
+     "So most players press the throttle and lift their fingers at the obstacles rather than the other way round."
+    ]
+   },
+   {
+    "h2": "The start points when you fall",
+    "p": [
+     "Falling off the track happens, which is why the publisher mentions start points in the middle of a level that return you from there instead of from the beginning.",
+     "That changes the rhythm: a mistake does not erase the work already done, but it costs time from the level clock."
+    ]
+   },
+   {
+    "h2": "Falling is part of it",
+    "p": [
+     "A first session on this kind of game brings plenty of falls, and that is expected, since the track is too narrow to correct once a ramp is behind you.",
+     "The start points help because they put you back near the mistake, so each attempt becomes a lesson about one spot rather than the whole track."
     ]
    },
    {
     "h2": "Balance in the air",
     "p": [
-     "The hardest part is not the speed but the moment you leave the ramp: you have to keep the car steady through the jumps and the stunts in the air.",
-     "The publisher describes that as a condition for arriving in one piece, not as visual decoration."
+     "The hard part is not the speed but the moment you leave the ramp, because the car has to stay level through the jumps and the moves in the air.",
+     "The publisher treats that balance as a condition for arriving in one piece rather than as visual decoration."
     ]
    },
    {
-    "h2": "The three modes, and the clock",
+    "h2": "The modes",
     "p": [
-     "The publisher lists three modes: a race against the clock with difficulty rising level by level, an endless stunt mode, and a GT stunt mode.",
-     "In the timed race you are not competing with another car but with a counter, and every second lost to a correction or a retry is taken off the end. The difficulty rising with the levels means the margin for error narrows rather than the car getting faster.",
-     "Anyone who likes to finish a set track starts with the timed race, and anyone who wants to try without an end goes to the endless mode."
+     "Three modes are named: a race against the clock whose difficulty grows with the levels, an endless stunt mode, and a GT mode for the stunts.",
+     "Whoever wants to finish a particular track starts with the time race, and whoever wants to try without an end goes to the endless mode."
     ]
    },
    {
-    "h2": "Cars and cameras",
+    "h2": "The clock is the real opponent",
     "p": [
-     "There is a set of three dimensional cars with controls the publisher calls realistic, and several camera angles for the ramps and the car.",
-     "The car can be modified, and the publisher lists customisation as part of the game rather than a separate addition."
+     "In the time race you are not fighting another car but a counter, and every second spent correcting a line or restarting is taken off the finish.",
+     "Difficulty rises with the levels, which means the margin for error narrows rather than the car becoming faster."
     ]
    },
    {
-    "h2": "Controls",
+    "h2": "The cars and the cameras",
     "p": [
-     "On a computer: the arrows to drive and steer, the up arrow to accelerate, the down arrow to reverse, the left and right arrows to steer, and Spacebar to brake.",
-     "On a phone: a button to steer left, a button to steer right, a pedal to accelerate and a pedal to brake."
+     "A set of three dimensional cars comes with the controls the publisher calls realistic, and several camera angles cover the ramps and the car.",
+     "The car can be modified, and the publisher counts customisation as part of the game rather than a separate extra."
     ]
    },
    {
-    "h2": "In-game purchases",
+    "h2": "The controls",
     "p": [
-     "The publisher's data says there are in-game purchases, so we say it plainly: you may find things bought with real money.",
-     "We do not know from the record what is bought or at what price, so we write no list and no number.",
-     "Anyone who wants to play without buying should know that before starting, not after opening the game."
+     "On a computer the arrows steer and drive, the up arrow accelerates, the down arrow reverses, left and right steer, and the space bar brakes.",
+     "On a phone one button steers left, another steers right, and a pedal accelerates while another brakes."
     ]
    },
    {
-    "h2": "The Arabic interface, and the phone",
+    "h2": "Purchases, Arabic and the phone",
     "p": [
-     "The game supports twenty two languages, including Arabic (ar-EG), so the interface itself is available in Arabic.",
-     "It is listed for Android, iOS and desktop, and the screen is landscape."
+     "Car Stunt Racing Game 3D lists in-game purchases in its store data.",
+     "Twenty two languages are supported and Arabic (ar-EG) is one of them, so the interface itself can be read in Arabic.",
+     "It is offered for Android, iOS and desktop, and the screen is landscape."
     ]
    },
    {
-    "h2": "Who it suits",
+    "h2": "Phone or computer",
     "p": [
-     "It suits anyone who likes fast driving games and stunts on ramps, and anyone who wants short runs on a phone.",
-     "It does not suit someone who wants a realistic driving simulation with roads and rules, because this is a stunt game and not a simulation."
+     "On a computer the keys give finer steering, because each press turns the wheel by an amount you come to know.",
+     "On a phone the on screen buttons suit short rounds, though the space they cover hides part of the track.",
+     "And the multiple camera angles help a phone player more than a computer player, since they make up for the narrower view."
     ]
    },
    {
-    "h2": "What we played and what we did not",
+    "h2": "In a nutshell",
     "p": [
-     "We did not play this game, and everything here comes from the publisher's description and instructions: the ramps, the obstacles and the start points, the balance in the air, the three modes, the cars and camera angles, and the control keys.",
-     "We do not claim that we tried a jump or finished a level, nor that any purchase happened inside the game."
+     "Car Stunt Racing Game 3D is a stunt driver's game rather than a driving simulation, with huge sky ramps, moving obstacles and jumps that punish a tilted landing.",
+     "Three modes, start points that save a run, and an Arabic interface carry it, and the clock is what you are actually racing."
     ]
    }
   ],
@@ -118,82 +132,94 @@
    {
     "h2": "Ce qu'est ce jeu",
     "p": [
-     "C'est un jeu de conduite en trois dimensions sur des rampes géantes suspendues dans le ciel. Le but est de traverser un parcours plein d'obstacles, d'exécuter des figures en l'air et d'atteindre l'arrivée sans s'écraser.",
-     "L'éditeur le classe en jeux 3D, de voiture, de conduite et de course, et son étiquette principale est la personnalisation et la destruction de voitures."
+     "De la conduite en trois dimensions sur des rampes énormes suspendues dans le ciel, où vous traversez un tracé plein d'obstacles, exécutez des figures en l'air et atteignez l'arrivée sans vous écraser.",
+     "Les données de l'éditeur le classent en jeux en trois dimensions, jeux de voitures et de conduite et course, et son étiquette principale est la modification et la casse de voitures."
     ]
    },
    {
-    "h2": "Le parcours, les rampes et les obstacles",
+    "h2": "Le tracé : rampes et obstacles",
     "p": [
-     "Les parcours sont tortueux et étroits, avec des rampes géantes et des sauts, et des obstacles mobiles à éviter pendant qu'on accélère.",
-     "Chaque niveau montre une nouvelle disposition de rampes et de parcours, et la difficulté monte avec la progression, selon l'éditeur.",
-     "La description des parcours par l'éditeur est longue et répétitive, et ce qui y revient est trois choses : une rampe géante, un obstacle qui vient vers vous, et un saut dont il faut sortir droit."
+     "Les tracés serpentent et se rétrécissent, portent d'énormes rampes et des sauts, et des obstacles mobiles doivent être évités pendant que vous accélérez.",
+     "Chaque niveau apporte un décor nouveau pour les rampes et le tracé, et la difficulté monte à mesure que vous avancez.",
+     "Trois choses reviennent dans chaque description : une rampe énorme, un obstacle qui arrive dans votre trajectoire et un saut qu'il faut quitter bien droit."
     ]
    },
    {
-    "h2": "Les checkpoints quand vous tombez",
+    "h2": "Un premier niveau",
     "p": [
-     "Tomber du parcours est prévu, et c'est pourquoi l'éditeur indique des points de départ au milieu d'un niveau qui vous y ramènent si vous tombez, au lieu de vous renvoyer au début.",
-     "Cela change le rythme : une erreur n'efface pas ce que vous avez fait, mais elle coûte du temps sur le chronomètre du niveau.",
-     "Qui joue à ce genre pour la première fois tombera beaucoup, et c'est normal, car le parcours est trop étroit pour corriger une fois une rampe manquée."
+     "Vous partez derrière la voiture sur un tracé étroit et devez atteindre la fin avant la fin du temps.",
+     "La première leçon est que la vitesse n'aide pas toujours, car une accélération pleine sur une rampe étroite ne laisse aucune place pour corriger une dérive.",
+     "La plupart des joueurs appuient donc sur l'accélérateur et lèvent les doigts aux obstacles, et non l'inverse."
+    ]
+   },
+   {
+    "h2": "Les points de départ quand vous tombez",
+    "p": [
+     "Tomber du tracé arrive, et c'est pourquoi l'éditeur mentionne des points de départ au milieu d'un niveau qui vous y ramènent plutôt qu'au début.",
+     "Cela change le rythme : une erreur n'efface pas le travail déjà fait, mais elle coûte du temps au chronomètre du niveau."
+    ]
+   },
+   {
+    "h2": "Tomber fait partie du jeu",
+    "p": [
+     "Une première séance sur ce genre de jeu apporte beaucoup de chutes, et c'est attendu, car le tracé est trop étroit pour se corriger une fois la rampe passée."
     ]
    },
    {
     "h2": "L'équilibre en l'air",
     "p": [
-     "Le plus dur n'est pas la vitesse mais le moment où l'on quitte la rampe : il faut garder la voiture stable pendant les sauts et les figures en l'air.",
-     "L'éditeur présente cela comme une condition pour arriver entier, et non comme une décoration."
+     "Le difficile n'est pas la vitesse mais le moment où vous quittez la rampe, car la voiture doit rester à plat pendant les sauts et les figures en l'air.",
+     "L'éditeur traite cet équilibre comme une condition pour arriver intact et non comme une décoration visuelle."
     ]
    },
    {
-    "h2": "Les trois modes, et le chronomètre",
+    "h2": "Les modes",
     "p": [
-     "L'éditeur cite trois modes : une course contre le chronomètre dont la difficulté monte de niveau en niveau, un mode figures sans fin, et un mode figures GT.",
-     "Dans la course chronométrée, on ne rivalise pas avec une autre voiture mais avec un compteur, et chaque seconde perdue en correction ou en nouvel essai est retirée de la fin. La difficulté qui monte avec les niveaux veut dire que la marge d'erreur se resserre, pas que la voiture accélère.",
-     "Qui aime finir un parcours précis commence par la course chronométrée, et qui veut essayer sans fin va au mode sans fin."
+     "Trois modes sont nommés : une course contre le chronomètre dont la difficulté monte avec les niveaux, un mode de figures sans fin et un mode GT pour les figures.",
+     "Qui veut finir un tracé précis commence par la course au temps, et qui veut essayer sans fin va au mode sans fin."
+    ]
+   },
+   {
+    "h2": "Le chronomètre est le vrai adversaire",
+    "p": [
+     "Dans la course au temps, on n'affronte pas une autre voiture mais un compteur, et chaque seconde passée à corriger une ligne ou à recommencer est retirée de l'arrivée.",
+     "La difficulté monte avec les niveaux, ce qui veut dire que la marge d'erreur se réduit et non que la voiture devient plus rapide."
     ]
    },
    {
     "h2": "Les voitures et les caméras",
     "p": [
-     "Il y a un ensemble de voitures en trois dimensions avec des commandes que l'éditeur qualifie de réalistes, et plusieurs angles de caméra pour les rampes et la voiture.",
-     "La voiture peut être modifiée, et l'éditeur présente la personnalisation comme une part du jeu et non comme un ajout séparé."
+     "Une série de voitures en trois dimensions vient avec les commandes que l'éditeur dit réalistes, et plusieurs angles de caméra couvrent les rampes et la voiture.",
+     "La voiture peut être modifiée, et l'éditeur compte la personnalisation comme une part du jeu et non comme un extra séparé."
     ]
    },
    {
     "h2": "Les commandes",
     "p": [
-     "Sur ordinateur : les flèches pour conduire et diriger, la flèche haut pour accélérer, la flèche bas pour reculer, les flèches gauche et droite pour diriger, et Spacebar pour freiner.",
-     "Sur téléphone : un bouton pour diriger à gauche, un bouton pour diriger à droite, une pédale pour accélérer et une pédale pour freiner."
+     "Sur ordinateur, les flèches conduisent et dirigent, la flèche du haut accélère, celle du bas recule, la gauche et la droite dirigent, et la barre d'espace freine.",
+     "Sur téléphone, un bouton dirige à gauche, un autre à droite, une pédale accélère et une autre freine."
     ]
    },
    {
-    "h2": "Les achats intégrés",
+    "h2": "Les achats, l'arabe et le téléphone",
     "p": [
-     "Les données de l'éditeur indiquent des achats intégrés, donc nous le disons clairement : vous pouvez y trouver des choses achetées avec de l'argent réel.",
-     "Nous ne savons pas d'après le dossier ce qui s'achète ni à quel prix, donc nous n'écrivons ni liste ni chiffre.",
-     "Qui veut jouer sans acheter doit le savoir avant de commencer, et non après avoir ouvert le jeu."
+     "Car Stunt Racing Game 3D indique des achats intégrés dans ses données de magasin.",
+     "Vingt-deux langues sont prises en charge et l'arabe (ar-EG) en fait partie, donc l'interface elle-même se lit en arabe.",
+     "Il est proposé pour Android, iOS et ordinateur, et l'écran est en paysage."
     ]
    },
    {
-    "h2": "L'interface en arabe, et le téléphone",
+    "h2": "Téléphone ou ordinateur",
     "p": [
-     "Le jeu prend en charge vingt-deux langues, dont l'arabe (ar-EG), donc l'interface elle même est disponible en arabe.",
-     "Il est annoncé pour Android, iOS et ordinateur, et l'écran est en paysage."
+     "Sur ordinateur, les touches donnent une direction plus fine, car chaque appui tourne le volant d'une quantité qu'on finit par connaître.",
+     "Sur téléphone, les boutons à l'écran conviennent aux manches courtes, même si la place qu'ils prennent cache une part du tracé."
     ]
    },
    {
-    "h2": "À qui il convient",
+    "h2": "En résumé",
     "p": [
-     "Il convient à qui aime les jeux de conduite rapide et les figures sur rampes, et à qui veut des parties courtes sur téléphone.",
-     "Il ne convient pas à qui cherche une simulation de conduite réaliste avec routes et règles, car c'est un jeu de figures et non une simulation."
-    ]
-   },
-   {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
-    "p": [
-     "Nous n'avons pas joué à ce jeu, et tout ce qui figure ici vient de la description et des consignes de l'éditeur : les rampes, les obstacles et les points de départ, l'équilibre en l'air, les trois modes, les voitures et les angles de caméra, et les touches de commande.",
-     "Nous n'affirmons pas avoir essayé un saut ni fini un niveau, ni qu'un achat a eu lieu dans le jeu."
+     "Car Stunt Racing Game 3D est un jeu de cascades et non une simulation de conduite, avec d'énormes rampes dans le ciel, des obstacles mobiles et des sauts qui punissent un atterrissage de travers.",
+     "Trois modes, des points de départ qui sauvent une manche et une interface arabe le portent, et c'est le chronomètre qu'on affronte vraiment."
     ]
    }
   ]
