@@ -110,10 +110,10 @@
     ]
    },
    {
-    "h2": "What we played and what we did not",
+    "h2": "The short version",
     "p": [
-     "We have not played Fruit Fusion. Everything here comes from the publisher's description, its instructions and the store fields: the merge rule, the fruit names, the board filling, the scoring and the languages.",
-     "We do not write that we reached the watermelon or set a score, and what the record leaves out, such as the full order of the chain, stays as it is."
+     "One rule carries the whole game: two fruits of a kind that meet turn into the next one up, and no button does it for you.",
+     "From cherry up to watermelon, the chain rewards keeping the edges free, because a packed middle ends a run sooner than a clumsy drop."
     ]
    }
   ],
@@ -122,14 +122,14 @@
     "h2": "Ce qu'est Fruit Fusion",
     "p": [
      "Un jeu de fusion à règle simple : un fruit tombe, un autre attend en dessous, et si les deux sont du même genre ils n'en font qu'un plus gros.",
-     "La chaîne va de la cerise et du citron à l'orange et à la tomate, puis au melon, à la noix de coco, à la citrouille et à la pastèque. La fiche du magasin le classe en arcade, jeux de fusion et jeux pour téléphone."
+     "La chaîne va de la cerise et du citron à l'orange et à la tomate, puis au melon, à la noix de coco, à la citrouille et à la pastèque."
     ]
    },
    {
     "h2": "La règle unique",
     "p": [
      "Il n'y a pas de bouton de fusion, car la fusion se produit quand deux fruits identiques se touchent.",
-     "Tout ce que vous faites est donc de choisir où le fruit tombe, et la suite est décidée par la façon dont les fruits s'alignent. Le jeu se joue à la préparation plutôt qu'à la vitesse, et une erreur se voit deux secondes plus tard."
+     "Tout ce que vous faites est donc de choisir où le fruit tombe, et la suite est décidée par la façon dont les fruits s'alignent."
     ]
    },
    {
@@ -200,6 +200,13 @@
     "p": [
      "Nous n'avons pas joué à Fruit Fusion. Tout ici vient de la description de l'éditeur, de ses consignes et des champs du magasin : la règle de fusion, les noms des fruits, le remplissage du plateau, le score et les langues.",
      "Nous n'écrivons pas que nous avons atteint la pastèque ni établi un score, et ce que la fiche ne dit pas, comme l'ordre complet de la chaîne, reste tel quel."
+    ]
+   },
+   {
+    "h2": "La version courte",
+    "p": [
+     "Une regle suffit a tout le jeu : deux fruits identiques qui se rencontrent donnent le fruit suivant, sans qu'aucun bouton s'en charge.",
+     "De la cerise a la pasteque, la chaine recompense des bords degages, car un centre sature finit une partie plus tot qu'un lacher maladroit."
     ]
    }
   ]

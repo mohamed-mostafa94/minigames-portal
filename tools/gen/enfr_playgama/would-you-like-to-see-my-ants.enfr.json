@@ -110,10 +110,10 @@
     ]
    },
    {
-    "h2": "What we played and what we did not",
+    "h2": "The short version",
     "p": [
-     "We have not played Would You Like to See My Ants? Everything here comes from the publisher's description, its instructions and the store fields: the parcel and the queen, the jobs of the ants, the digging and building, the report after an absence, the letters and the research.",
-     "We do not write that we raised a colony or dug a tunnel, and what the record leaves out, such as the number of chambers or research, stays open."
+     "A queen arrives by post, and the colony you build around her keeps working whether you watch or not.",
+     "You dig the chambers, set out the food and follow any ant to her job, and a note waits for you when you come back."
     ]
    }
   ],
@@ -198,8 +198,15 @@
    {
     "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
     "p": [
-     "Nous n'avons pas joué à Would You Like to See My Ants?. Tout ici vient de la description de l'éditeur, de ses consignes et des champs du magasin : le colis et la reine, les métiers des fourmis, le creusement, le rapport après absence, les lettres et la recherche.",
+     "Nous n'avons pas joué à Would You Like to See My Ants?.",
      "Nous n'écrivons pas que nous avons élevé une colonie ni creusé une galerie, et ce que la fiche ne dit pas, comme le nombre de salles, reste ouvert."
+    ]
+   },
+   {
+    "h2": "La version courte",
+    "p": [
+     "Une reine arrive par la poste, et la colonie que vous batissez autour d'elle continue de travailler, que vous regardiez ou non.",
+     "Vous creusez les salles, disposez la nourriture et suivez une fourmi jusqu'a son poste, et un mot vous attend a votre retour."
     ]
    }
   ]

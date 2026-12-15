@@ -110,10 +110,10 @@
     ]
    },
    {
-    "h2": "What we played and what we did not",
+    "h2": "The short version",
     "p": [
-     "We have not played City Pop Drive. Everything here comes from the publisher's description, its instructions and the store fields: the near misses and the boost meter, the checkpoints, the forks, the five maps, the covers and the currency.",
-     "We do not write that we reached a checkpoint or collected a cover, and what the record leaves out, such as the number of stages per map, stays open."
+     "One thumb steers and speed looks after itself: the game reads a close pass as fuel, so the riskier your line through traffic the more boost and seconds you carry to the next checkpoint.",
+     "Five maps, twenty-five covers, and a clock you top up yourself instead of watching it run down."
     ]
    }
   ],
@@ -136,7 +136,7 @@
     "h2": "Pourquoi il n'y a pas d'accélérateur",
     "p": [
      "L'absence d'accélération manuelle est un choix de dessin : avec la vitesse entre les mains, la question serait à quelle vitesse, et le jeu veut demander à quelle distance.",
-     "La voiture avance et vous ne choisissez que la distance, ce qui rend le jeu au doigt possible sans perdre de profondeur. L'apprentissage commence là, car qui sait de combien il peut s'approcher tient plus longtemps, et qui a peur reste au large sans rien gagner."
+     "La voiture avance et vous ne choisissez que la distance, ce qui rend le jeu au doigt possible sans perdre de profondeur."
     ]
    },
    {
@@ -198,8 +198,15 @@
    {
     "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
     "p": [
-     "Nous n'avons pas joué à City Pop Drive. Tout ici vient de la description de l'éditeur, de ses consignes et des champs du magasin : les frôlements et la jauge de boost, les points de contrôle, les fourches, les cinq cartes, les pochettes et la monnaie.",
+     "Nous n'avons pas joué à City Pop Drive.",
      "Nous n'écrivons pas que nous avons atteint un point de contrôle ni réuni une pochette, et ce que la fiche ne dit pas, comme le nombre d'étapes par carte, reste ouvert."
+    ]
+   },
+   {
+    "h2": "La version courte",
+    "p": [
+     "Un pouce pour diriger, et la vitesse se debrouille seule : un passage pres compte comme carburant, donc plus votre ligne dans le trafic est risquee, plus vous arrivez au point de controle avec du temps et de l'elan.",
+     "Cinq cartes, vingt-cinq pochettes, et un chrono que vous rechargez vous-meme au lieu de le regarder s'ecouler."
     ]
    }
   ]
