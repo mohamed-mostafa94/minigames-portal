@@ -1,0 +1,302 @@
+{
+ "slug": "worldguessr",
+ "name": "WorldGuessr",
+ "publisher": "Playgama",
+ "category": "Puzzle",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "WorldGuessr is a geography guessing game: it drops you somewhere random on real street imagery, you read signs, plates and plants to work out where you are, and you pin your guess on the map, with more points the closer you land.",
+  "fr": "WorldGuessr est un jeu de devinettes géographiques : il vous dépose au hasard sur de vraies images de rues, vous lisez panneaux, plaques et végétation pour situer l'endroit, puis vous placez votre réponse sur la carte, avec d'autant plus de points que vous êtes proche."
+ },
+ "controls": {
+  "en": [
+   "Drag with the mouse or swipe on a phone to turn, click the arrows or the road to move, zoom with the wheel or a pinch",
+   "Open the map, click where you think you are, then press Guess or the space bar",
+   "The publisher's list; we guessed no location ourselves"
+  ],
+  "fr": [
+   "Faites glisser à la souris ou balayez sur téléphone pour tourner, cliquez les flèches ou la route pour avancer, zoomez à la molette ou par pincement",
+   "Ouvrez la carte, cliquez l'endroit supposé, puis appuyez sur Deviner ou sur la barre d'espace",
+   "La liste de l'éditeur ; nous n'avons deviné aucun lieu nous-mêmes"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "WorldGuessr: read the street, place the pin",
+   "description": "Geography guessing game on real street imagery: read signs, plates and plants to place yourself, and score by how close your pin lands."
+  },
+  "fr": {
+   "title": "WorldGuessr : lire la rue, placer le point",
+   "description": "Jeu de devinettes géographiques sur de vraies images de rues : lisez panneaux et plantes pour vous situer, et marquez selon la proximité."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What WorldGuessr is",
+    "p": [
+     "WorldGuessr is a free geography guessing game: it sets you down at a random spot on real street imagery and asks where you are.",
+     "The store record files it under puzzle, skill, quiz and multiplayer, tags it guessing, relaxing and competitive, and names codergautam as the developer."
+    ]
+   },
+   {
+    "h2": "How the score works",
+    "p": [
+     "The publisher sets the ceiling: a round pays up to five thousand points, a match runs five rounds, and the total is what a player is measured by.",
+     "Points follow how near your pin landed, so a small miss inside a large country can beat a large miss on another continent."
+    ]
+   },
+   {
+    "h2": "The clues you read",
+    "p": [
+     "The description lists what to look at: signs, licence plates, architecture, vegetation and the side of the road traffic drives on.",
+     "That list is the real method of WorldGuessr: whoever reads the language on a sign knows the country, whoever reads the plants knows the climate, and the driving side rules places out."
+    ]
+   },
+   {
+    "h2": "Moving inside the picture",
+    "p": [
+     "You do not stand still: you turn by dragging, move forward by clicking the arrows or the road, and zoom with the wheel or a pinch on a phone.",
+     "So a round is an exploration rather than one photograph, and each step may uncover the sign or the building that settles the guess."
+    ]
+   },
+   {
+    "h2": "The map and the guess",
+    "p": [
+     "After exploring you open the map, click the spot you expect, then press Guess or the space bar.",
+     "The guess closes the round, with no correction after it, which is why a good player waits for a second clue instead of pinning the first hunch."
+    ]
+   },
+   {
+    "h2": "Four ways to play",
+    "p": [
+     "The description names quiet solo rounds, a country guessing mode, themed community maps, and ranked duels in real time against players around the world.",
+     "WorldGuessr therefore serves the player who wants to learn alone and the one who wants to measure themselves, both on the same imagery and the same rule."
+    ]
+   },
+   {
+    "h2": "Solo against duels",
+    "p": [
+     "A solo round runs at your own pace: you move as much as you like before pinning.",
+     "A ranked duel in WorldGuessr adds time and an opponent, and there hesitation costs the round, since whoever reads the clue quickly gets there first."
+    ]
+   },
+   {
+    "h2": "Multiplayer",
+    "p": [
+     "The game classes itself as multiplayer with live competition, through duels in real time."
+    ]
+   },
+   {
+    "h2": "Phone and orientation",
+    "p": [
+     "The store fields name Android, iOS and desktop, and the screen stays upright.",
+     "A swipe replaces the mouse drag and a two finger pinch replaces the wheel, so the small screen plays the same round one handed."
+    ]
+   },
+   {
+    "h2": "Languages",
+    "p": [
+     "Five languages are declared: English, German, Spanish, French and Russian, with no Arabic among them.",
+     "That does not block play, since most of what you read in a round is signage inside the photographs rather than menu text."
+    ]
+   },
+   {
+    "h2": "Advice for a first round",
+    "p": [
+     "Do not guess from the first view: take a step or two, because the second sign is usually clearer than the first.",
+     "Look for written text before you look at scenery, since language narrows the options faster than mountains or trees do.",
+     "And if you spot the driving side, remember it, because it rules out whole countries without a single letter read."
+    ]
+   },
+   {
+    "h2": "Why the image beats the map",
+    "p": [
+     "The map in WorldGuessr is the end of the road rather than the start: a player who begins with the map guesses from memory, while one who begins with the picture guesses from what is in front of them."
+    ]
+   },
+   {
+    "h2": "Accuracy is points",
+    "p": [
+     "A ceiling of five thousand points per round means the gap between the right city and the right neighbourhood is a real gap in the total.",
+     "Someone who knows only the country takes a share of the points, and someone who reads city and district takes more, which is what makes this a skill you learn rather than luck."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "WorldGuessr suits players who like geography, or travelling from a screen, and a calm game that takes minutes and teaches something.",
+     "It does not suit anyone after action or fast hands, because a round here is slow by nature."
+    ]
+   },
+   {
+    "h2": "What we played and what we did not",
+    "p": [
+     "We have not played WorldGuessr; everything here comes from the publisher description, its control list and the store fields.",
+     "So we do not write that we hit a location or that a duel ended our way, because we never opened the game."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est WorldGuessr",
+    "p": [
+     "WorldGuessr est un jeu de devinettes géographiques gratuit : il vous dépose à un endroit aléatoire sur de vraies images de rues et demande où vous êtes.",
+     "La fiche du magasin le range dans puzzle, habileté, quiz et multijoueur, le marque devinettes, détente et compétition, et nomme codergautam comme développeur."
+    ]
+   },
+   {
+    "h2": "Comment le score se calcule",
+    "p": [
+     "L'éditeur fixe le plafond : une manche rapporte jusqu'à cinq mille points, une partie compte cinq manches, et le total est la mesure du joueur.",
+     "Les points suivent la proximité de votre point, donc un petit écart dans un grand pays peut valoir mieux qu'un grand écart sur un autre continent."
+    ]
+   },
+   {
+    "h2": "Les indices que l'on lit",
+    "p": [
+     "Le descriptif liste ce qu'il faut regarder : panneaux, plaques d'immatriculation, architecture, végétation et sens de circulation.",
+     "Cette liste est la vraie méthode de WorldGuessr : qui lit la langue d'un panneau connaît le pays, qui lit les plantes connaît le climat, et le sens de circulation écarte des régions entières."
+    ]
+   },
+   {
+    "h2": "Se déplacer dans l'image",
+    "p": [
+     "Vous ne restez pas immobile : vous tournez en glissant, avancez en cliquant les flèches ou la route, et zoomez à la molette ou par pincement sur téléphone.",
+     "Une manche est donc une exploration et non une seule photo, et chaque pas peut révéler le panneau ou le bâtiment qui tranche la réponse."
+    ]
+   },
+   {
+    "h2": "La carte et la réponse",
+    "p": [
+     "Après l'exploration, vous ouvrez la carte, cliquez le point attendu, puis appuyez sur Deviner ou sur la barre d'espace.",
+     "La réponse ferme la manche, sans correction ensuite, et c'est pourquoi le bon joueur attend un second indice au lieu de placer sa première intuition."
+    ]
+   },
+   {
+    "h2": "Quatre façons de jouer",
+    "p": [
+     "Le descriptif nomme des manches solo tranquilles, un mode de devinette de pays, des cartes communautaires à thème et des duels classés en temps réel contre des joueurs du monde.",
+     "WorldGuessr sert donc autant celui qui veut apprendre seul que celui qui veut se mesurer, sur les mêmes images et la même règle."
+    ]
+   },
+   {
+    "h2": "Solo contre duels",
+    "p": [
+     "Une manche solo suit votre rythme : vous avancez autant que vous voulez avant de placer votre point.",
+     "Un duel classé de WorldGuessr ajoute le temps et un adversaire, et là l'hésitation coûte la manche, car qui lit vite l'indice arrive avant l'autre."
+    ]
+   },
+   {
+    "h2": "Le multijoueur",
+    "p": [
+     "Le jeu se classe lui même dans le multijoueur et la compétition en direct, par des duels en temps réel."
+    ]
+   },
+   {
+    "h2": "Téléphone et orientation",
+    "p": [
+     "Les champs du magasin nomment Android, iOS et ordinateur, et l'écran reste en position verticale.",
+     "Un balayage remplace le glissement de souris et un pincement à deux doigts remplace la molette, donc le petit écran se joue d'une main."
+    ]
+   },
+   {
+    "h2": "Les langues",
+    "p": [
+     "Cinq langues sont déclarées : anglais, allemand, espagnol, français et russe, sans arabe.",
+     "Cela ne bloque pas le jeu, car l'essentiel de ce qu'on lit dans une manche est la signalétique des photos plutôt que les menus."
+    ]
+   },
+   {
+    "h2": "Conseils pour une première manche",
+    "p": [
+     "Ne devinez pas au premier regard : avancez d'un pas ou deux, car le second panneau est souvent plus clair que le premier.",
+     "Cherchez du texte écrit avant de regarder le paysage, la langue resserrant les possibilités plus vite que les montagnes ou les arbres.",
+     "Et si vous repérez le sens de circulation, retenez le, il écarte des pays entiers sans lire une seule lettre."
+    ]
+   },
+   {
+    "h2": "Pourquoi l'image bat la carte",
+    "p": [
+     "La carte de WorldGuessr est la fin du chemin et non le début : qui commence par la carte devine de mémoire, qui commence par l'image devine ce qu'il a sous les yeux."
+    ]
+   },
+   {
+    "h2": "La précision fait les points",
+    "p": [
+     "Un plafond de cinq mille points par manche signifie que l'écart entre la bonne ville et le bon quartier est un vrai écart dans le total.",
+     "Qui ne connaît que le pays prend une part des points, et qui lit la ville et le quartier prend davantage, ce qui fait de ce jeu une habileté et non une chance."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "WorldGuessr convient à qui aime la géographie, ou voyager depuis un écran, et un jeu calme qui prend quelques minutes et apprend quelque chose.",
+     "Il ne convient pas à qui cherche de l'action ou de la vitesse de main, car une manche ici est lente par nature."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "p": [
+     "Nous n'avons pas joué à WorldGuessr ; tout ce qui précède vient du descriptif de l'éditeur, de sa liste de commandes et des champs du magasin.",
+     "Nous n'écrivons donc ni avoir trouvé un lieu ni avoir gagné un duel, puisque nous n'avons jamais ouvert le jeu."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How do I play?",
+    "Look around and move inside the street imagery, then pin your guess on the map."
+   ],
+   [
+    "How many points per round?",
+    "Up to five thousand, and a match runs five rounds according to the publisher."
+   ],
+   [
+    "Which clues help most?",
+    "Signs, licence plates, architecture, vegetation and the side traffic drives on."
+   ],
+   [
+    "Can I play against people?",
+    "Yes, ranked duels in real time alongside the solo rounds."
+   ],
+   [
+    "Does it work on a phone?",
+    "Yes, on Android and iOS, in an upright screen."
+   ],
+   [
+    "Is the interface in Arabic?",
+    "No. Five languages are declared and Arabic is not one of them."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment jouer ?",
+    "Regardez autour de vous et avancez dans les images de rues, puis placez votre réponse sur la carte."
+   ],
+   [
+    "Combien de points par manche ?",
+    "Jusqu'à cinq mille, et une partie compte cinq manches selon l'éditeur."
+   ],
+   [
+    "Quels indices aident le plus ?",
+    "Panneaux, plaques, architecture, végétation et sens de circulation."
+   ],
+   [
+    "Peut-on jouer contre d'autres ?",
+    "Oui, des duels classés en temps réel à côté des manches solo."
+   ],
+   [
+    "Fonctionne-t-il sur téléphone ?",
+    "Oui, sur Android et iOS, en écran vertical."
+   ],
+   [
+    "L'interface est-elle en arabe ?",
+    "Non. Cinq langues sont déclarées et l'arabe n'en fait pas partie."
+   ]
+  ]
+ },
+ "notes": "Playgama catalogue record for worldguessr (codergautam): geography guessing game on real Street View imagery, up to 5000 points per round, five rounds per game, solo rounds, Country Guesser mode, themed community maps, real-time ranked duels, clues named as signs, licence plates, architecture, vegetation and driving side, controls drag or swipe to rotate, click arrows or road to move, scroll or pinch to zoom, map guess then Guess button or Space, portrait, en/de/es/fr/ru, no in-game purchases, Android/iOS/Desktop, rating 4.6 from 99. Not played by us; the page says so."
+}
