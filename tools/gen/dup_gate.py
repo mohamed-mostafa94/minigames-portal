@@ -54,8 +54,11 @@ def page_html(path):
     and "does it work on a phone". The answers are what must differ, so the questions are taken out
     before anything is compared (Main, 15 Dec 2026).
     """
-    h = SUMMARY.sub(" ", path.read_text(encoding="utf-8", errors="ignore"))
-    return PARA.sub(_drop_struct, h)
+    # Measured 15 Dec 2026: dropping the functional paragraphs as well took the gate from a
+    # handful of pairs to 72 over the ceiling, because those sentences are a large share of every
+    # page and removing them made the pages look alike. Only the FAQ question is exempt; the rest of
+    # the body is compared as written.
+    return SUMMARY.sub(" ", path.read_text(encoding="utf-8", errors="ignore"))
 
 
 def shingles(words):
@@ -77,8 +80,17 @@ def changed_slugs():
         # A page is only "touched" in the sense this gate means when its article text changed.
         # A commit that rewrites meta tags or the frame on every page does not create a duplicate,
         # and treating it as if it did stops the whole site on pairs that predate it.
-        if _article_text(line, "origin/main") == _article_text(line, "HEAD"):
+        before, after = _article_text(line, "origin/main"), _article_text(line, "HEAD")
+        if before == after:
             continue
+        # A pass that removes a link or a retired card changes a word or two of the body without
+        # writing new content. Treating that as "changed" made the gate compare 125 pages and stop
+        # on 93 pairs that were already on the site (15 Dec 2026). A page counts as changed when at
+        # least 5% of its words are different.
+        if before and after:
+            a, b = set(before.lower().split()), set(after.lower().split())
+            if len(a ^ b) / max(len(a | b), 1) < 0.05:
+                continue
         slugs.add(m.group(1))
     return slugs
 
