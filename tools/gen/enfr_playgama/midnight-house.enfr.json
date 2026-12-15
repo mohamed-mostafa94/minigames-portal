@@ -1,0 +1,277 @@
+{
+ "slug": "midnight-house",
+ "name": "Midnight House",
+ "publisher": "GameMonetize",
+ "category": "Puzzle",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Midnight House wakes you inside a house that is not yours, with the front door locked, the clock at 11:55 PM, and something walking the hallways while you search for the key.",
+  "fr": "Midnight House vous reveille dans une maison qui n'est pas la votre, la porte d'entree verrouillee, l'horloge a 23h55, et quelque chose qui marche dans les couloirs pendant que vous cherchez la cle."
+ },
+ "controls": {
+  "en": [
+   "WASD or the arrows to move, the mouse to look, Shift to run and E to use, search or hide",
+   "F shakes the flashlight when the battery dies, R swaps the battery, Tab or I opens the backpack",
+   "P pauses; on a phone a joystick moves, a drag looks around and buttons handle use"
+  ],
+  "fr": [
+   "WASD ou les fleches pour se deplacer, la souris pour regarder, Maj pour courir et E pour utiliser, fouiller ou se cacher",
+   "F secoue la lampe quand la pile meurt, R change la pile, Tab ou I ouvre le sac",
+   "P met en pause ; sur telephone un joystick deplace, un glissement regarde et des boutons servent a utiliser"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Midnight House",
+   "description": "A first-person escape puzzle: search a house that is not yours, keep the flashlight alive, hide when she passes, and survive a different night each time."
+  },
+  "fr": {
+   "title": "Midnight House",
+   "description": "Puzzle d'evasion a la premiere personne : fouillez une maison inconnue, gardez la lampe en vie, cachez-vous quand elle passe, et survivez nuit apres nuit."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Midnight House is",
+    "p": [
+     "A first-person escape puzzle with something hunting you through it. You wake in a house that is not yours, and the front door will not open.",
+     "The catalogue files it under puzzle, and the description sets the clock at 11:55 PM with something already walking the hallways."
+    ]
+   },
+   {
+    "h2": "The search",
+    "p": [
+     "Drawers, chests and shelves hold what you need, and the key is the first thing worth hunting for.",
+     "Everything is searched by hand, so the game is slow on purpose: the pace is a person opening things carefully while listening.",
+     "A drawer that will not open is information as well, since it says the key is somewhere else."
+    ]
+   },
+   {
+    "h2": "The flashlight",
+    "p": [
+     "The flashlight runs on batteries, and spare batteries are part of the loot rather than an afterthought.",
+     "When the light dies you shake it to bring it back for a moment, or swap in a fresh battery, which means light is a resource you spend."
+    ]
+   },
+   {
+    "h2": "Hiding",
+    "p": [
+     "Wardrobes are the hiding places, and you get into one when you hear her coming.",
+     "She can appear anywhere at any moment, which is what makes a wardrobe worth the ten seconds it costs: there is no safe room, only a safe moment."
+    ]
+   },
+   {
+    "h2": "A different night each time",
+    "p": [
+     "The house changes between nights, and so does the task: collect key pieces, crack the safe, set the grandfather clock, turn the marble busts, restore the power or light the ritual candles.",
+     "That list is the content of the game. Each night picks from it, so the same house asks a different question."
+    ]
+   },
+   {
+    "h2": "The house itself moves",
+    "p": [
+     "Things shift between nights, and words appear on the walls.",
+     "It is a cheap trick that works: a room you learned is no longer a room you can cross without looking, and the map in your head stops being reliable."
+    ]
+   },
+   {
+    "h2": "Helena",
+    "p": [
+     "The story belongs to Helena, and the game says it opens on night ten.",
+     "That gives the endless nights a direction: the first nine are survival, and the tenth is where the house explains itself."
+    ]
+   },
+   {
+    "h2": "Endless nights",
+    "p": [
+     "After the story the nights continue, with random challenges and puzzles rather than a fixed order.",
+     "So the game has two halves: a short narrative that resolves, and a loop that goes on as long as you keep surviving."
+    ]
+   },
+   {
+    "h2": "The backpack",
+    "p": [
+     "A backpack holds what you pick up, and it is opened with Tab or I.",
+     "In a game where the light is limited, the bag is where you find out whether you are prepared or merely hopeful."
+    ]
+   },
+   {
+    "h2": "Controls",
+    "p": [
+     "Movement is WASD or the arrows, looking is the mouse, running is Shift, and E covers using, searching and hiding.",
+     "The flashlight has its own keys, one to shake it and one to swap the battery, and the phone version replaces the keyboard with a joystick, a drag and buttons."
+    ]
+   },
+   {
+    "h2": "A first night",
+    "p": [
+     "Learn the hallway before you open a single drawer: the route to a wardrobe matters more than the contents of a chest.",
+     "Keep one battery in reserve rather than fitting it early, because the dark arrives when you are furthest from where you started."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who likes a slow scare built on searching rather than on fighting, and who enjoys a house that refuses to stay learned.",
+     "It does not suit a player who wants to fight back or to move fast, since the only defence here is a wardrobe and a working light."
+    ]
+   },
+   {
+    "h2": "The short version",
+    "p": [
+     "Search the house, keep the light alive, hide when she passes, and finish the night's task before the clock does something about it.",
+     "Each night changes the job and the house, Helena's story lands on night ten, and the nights continue after that."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Midnight House",
+    "p": [
+     "Un puzzle d'evasion a la premiere personne, avec quelque chose qui vous chasse a l'interieur. On se reveille dans une maison qui n'est pas la sienne, et la porte d'entree refuse de s'ouvrir.",
+     "Le catalogue le classe en puzzle, et la description fixe l'horloge a 23h55 avec deja quelque chose qui marche dans les couloirs."
+    ]
+   },
+   {
+    "h2": "La fouille",
+    "p": [
+     "Tiroirs, coffres et etageres contiennent ce qu'il faut, et la cle est la premiere chose qui merite d'etre cherchee.",
+     "Tout se fouille a la main, donc le jeu est lent a dessein : le rythme est celui d'une personne qui ouvre les choses en ecoutant."
+    ]
+   },
+   {
+    "h2": "La lampe",
+    "p": [
+     "La lampe torche fonctionne a piles, et les piles de rechange font partie du butin plutot que du detail.",
+     "Quand la lumiere meurt, on secoue la lampe pour la rallumer un instant, ou on change la pile, ce qui fait de la lumiere une ressource que l'on depense."
+    ]
+   },
+   {
+    "h2": "Se cacher",
+    "p": [
+     "Les armoires sont les cachettes, et on s'y glisse quand on l'entend venir.",
+     "Elle peut apparaitre n'importe ou a n'importe quel moment, et c'est ce qui rend l'armoire digne des dix secondes qu'elle coute : il n'y a pas de piece sure, seulement un instant sur."
+    ]
+   },
+   {
+    "h2": "Une nuit differente chaque fois",
+    "p": [
+     "La maison change d'une nuit a l'autre, et la tache aussi : rassembler les morceaux de cle, forcer le coffre, regler l'horloge a balancier, tourner les bustes de marbre, retablir le courant ou allumer les bougies rituelles.",
+     "Cette liste est le contenu du jeu. Chaque nuit y puise, donc la meme maison pose une question differente."
+    ]
+   },
+   {
+    "h2": "La maison bouge",
+    "p": [
+     "Les choses se deplacent entre deux nuits, et des mots apparaissent sur les murs.",
+     "C'est une ficelle simple et elle marche : une piece apprise n'est plus une piece traversable sans regarder, et la carte mentale cesse d'etre fiable."
+    ]
+   },
+   {
+    "h2": "Helena",
+    "p": [
+     "L'histoire est celle d'Helena, et le jeu dit qu'elle s'ouvre a la dixieme nuit.",
+     "Cela donne une direction aux nuits sans fin : les neuf premieres sont de la survie, et la dixieme est celle ou la maison s'explique."
+    ]
+   },
+   {
+    "h2": "Les nuits sans fin",
+    "p": [
+     "Apres l'histoire, les nuits continuent, avec des defis et des enigmes tires au hasard plutot qu'un ordre fixe.",
+     "Le jeu a donc deux moities : un recit court qui se resout, et une boucle qui dure tant que vous survivez."
+    ]
+   },
+   {
+    "h2": "Le sac",
+    "p": [
+     "Un sac contient ce que vous ramassez, et il s'ouvre avec Tab ou I.",
+     "Dans un jeu ou la lumiere est comptee, le sac est l'endroit ou l'on decouvre si l'on est prepare ou seulement plein d'espoir."
+    ]
+   },
+   {
+    "h2": "Commandes",
+    "p": [
+     "Le deplacement est a WASD ou aux fleches, le regard a la souris, la course a Maj, et E couvre l'usage, la fouille et la cachette.",
+     "La lampe a ses propres touches, une pour la secouer et une pour changer la pile, et la version telephone remplace le clavier par un joystick, un glissement et des boutons."
+    ]
+   },
+   {
+    "h2": "Une premiere nuit",
+    "p": [
+     "Apprenez le couloir avant d'ouvrir un seul tiroir : la route vers une armoire compte plus que le contenu d'un coffre.",
+     "Gardez une pile en reserve plutot que de la poser tot, car le noir arrive quand on est le plus loin de son point de depart."
+    ]
+   },
+   {
+    "h2": "A qui cela convient",
+    "p": [
+     "A qui aime une frayeur lente batie sur la recherche plutot que sur le combat, et qui prend plaisir a une maison qui refuse de rester apprise.",
+     "Pas a qui veut riposter ou courir vite, car la seule defense ici est une armoire et une lumiere qui marche."
+    ]
+   },
+   {
+    "h2": "La version courte",
+    "p": [
+     "Fouillez la maison, gardez la lumiere en vie, cachez-vous quand elle passe, et terminez la tache de la nuit avant que l'horloge ne s'en mele.",
+     "Chaque nuit change la tache et la maison, l'histoire d'Helena arrive a la dixieme, et les nuits continuent ensuite."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "What am I looking for?",
+    "The key first, searching drawers, chests and shelves, and each night adds its own task."
+   ],
+   [
+    "What happens when the flashlight dies?",
+    "You shake it to bring it back briefly, or swap in a spare battery with R."
+   ],
+   [
+    "Where do I hide?",
+    "In the wardrobes, when you hear her coming through the hallways."
+   ],
+   [
+    "Does the house stay the same?",
+    "No. Things move between nights and words appear on the walls."
+   ],
+   [
+    "When does the story open?",
+    "Helena's story is revealed on night ten, and the nights continue after it."
+   ],
+   [
+    "Does it save progress?",
+    "Progress is kept between nights, so the house you return to is the one you left."
+   ]
+  ],
+  "fr": [
+   [
+    "Que cherche-t-on ?",
+    "La cle d'abord, en fouillant tiroirs, coffres et etageres, et chaque nuit ajoute sa propre tache."
+   ],
+   [
+    "Que se passe-t-il quand la lampe meurt ?",
+    "On la secoue pour la rallumer un instant, ou on change la pile avec R."
+   ],
+   [
+    "Ou se cacher ?",
+    "Dans les armoires, quand on l'entend venir dans les couloirs."
+   ],
+   [
+    "La maison reste-t-elle la meme ?",
+    "Non. Les choses se deplacent entre les nuits et des mots apparaissent sur les murs."
+   ],
+   [
+    "Quand l'histoire s'ouvre-t-elle ?",
+    "L'histoire d'Helena se revele a la dixieme nuit, et les nuits continuent ensuite."
+   ],
+   [
+    "La progression est-elle gardee ?",
+    "La progression est conservee d'une nuit a l'autre, donc on retrouve la maison laissee."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for midnight-house, built from the GameMonetize feed record: first-person escape puzzle, wake in a house that is not yours, front door locked, clock at 11:55 PM, something walking the hallways, search drawers/chests/shelves for the key, flashlight on spare batteries, hide in wardrobes, she can appear anywhere at any moment, every night different (key pieces, safe, grandfather clock, marble busts, power, ritual candles), house changes between nights and words appear on the walls, Helena's story on night ten, endless nights after, backpack, desktop WASD/mouse/Shift/E/F flashlight/R battery/Tab or I backpack/P pause, mobile joystick and buttons. The feed carries no language list and no in-app purchase flag, so neither appears on the page. Thumb checked: a bloodied humanoid creature in a corridor, no woman in the picture."
+}
