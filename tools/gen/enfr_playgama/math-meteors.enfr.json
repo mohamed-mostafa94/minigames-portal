@@ -1,0 +1,337 @@
+{
+ "slug": "math-meteors",
+ "name": "Math Meteors",
+ "publisher": "Playgama",
+ "category": "Educational",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Math Meteors is mental arithmetic under falling rocks: every meteor carries a problem, you type the answer on a keypad and it blows up, and a meteor that reaches the ground costs one of three hearts.",
+  "fr": "Math Meteors est du calcul mental sous une pluie de météores : chaque météore porte un problème, vous tapez la réponse sur un pavé et il explose, et un météore qui touche le sol coûte un des trois cœurs."
+ },
+ "controls": {
+  "en": [
+   "Type the answer on the number pad and press the confirm key",
+   "On a computer, use the number keys, Backspace to erase and Enter to confirm",
+   "Change the mode and the difficulty from the menu tiles before a round",
+   "Publisher's list; this page is built from the record and the game's own screenshots"
+  ],
+  "fr": [
+   "Tapez la réponse sur le pavé numérique et appuyez sur la touche de confirmation",
+   "Sur ordinateur, utilisez les touches de chiffres, Retour arrière pour effacer et Entrée pour confirmer",
+   "Changez le mode et la difficulté depuis les tuiles du menu avant une manche",
+   "Liste de l'éditeur ; cette page s'appuie sur le dossier et sur les captures du jeu"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Math Meteors: type the answer, blow it up",
+   "description": "A mental-math arcade game: type the answer to each falling meteor before it lands, with three hearts, three difficulties and five practice modes."
+  },
+  "fr": {
+   "title": "Math Meteors : taper la réponse",
+   "description": "Jeu d'arcade de calcul mental : tapez la réponse de chaque météore avant qu'il tombe, avec trois cœurs, trois difficultés et cinq modes."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What the game is",
+    "p": [
+     "An arcade game about mental arithmetic: meteors drop toward the ground and each one carries a sum.",
+     "Type the answer and the meteor carrying it explodes; let one land and you lose a heart.",
+     "The store files it under arcade, quizzes and education."
+    ]
+   },
+   {
+    "h2": "Three hearts and a written answer",
+    "p": [
+     "A round gives you three hearts, and every meteor that reaches the surface takes one.",
+     "The answer is typed rather than picked, so there is nothing to guess between.",
+     "That is the difference from the usual quiz game: you cannot arrive at the answer by removing the options that look wrong."
+    ]
+   },
+   {
+    "h2": "The problems climb",
+    "p": [
+     "The publisher starts with addition and subtraction within ten, then moves to multiplication and division, then to numbers up to a hundred.",
+     "After that come two-step problems and brackets, and new types arrive gradually.",
+     "So the difficulty moves from plain arithmetic to the order of operations."
+    ]
+   },
+   {
+    "h2": "The sky changes",
+    "p": [
+     "The sky is not steady: there are calm stretches and crowded ones.",
+     "Every minute brings a ten-second storm the game calls Apocalypse, and meteors follow each other faster than usual.",
+     "A round therefore rises and falls rather than climbing in a straight line."
+    ]
+   },
+   {
+    "h2": "Splitting meteors and the boss",
+    "p": [
+     "Some meteors break into two or three smaller ones, which turns a single problem into several.",
+     "A boss turns up now and then: a large purple meteor carrying a chain of problems, where each correct answer breaks off a part of it.",
+     "Handling the boss needs an order of its own, since you choose which part goes first."
+    ]
+   },
+   {
+    "h2": "Three difficulties",
+    "p": [
+     "The three levels change the speed and the number of meteors, not only the look of the problems.",
+     "A player after calm practice takes the easiest, and one after a real test moves to the hardest.",
+     "The level can be changed from the menu or from the results screen."
+    ]
+   },
+   {
+    "h2": "The modes",
+    "p": [
+     "Five are listed: all problems, addition and subtraction, multiplication and division, times tables, and squares.",
+     "A mode decides what you practise, so a player working on times tables can choose that alone.",
+     "That is what makes it a practice tool rather than one fixed game."
+    ]
+   },
+   {
+    "h2": "Achievements and rewards",
+    "p": [
+     "Eight achievements mark the stages: the first meteor down, five hundred and a thousand points in a round, twenty hits without a mistake.",
+     "Each one adds a badge to the collection.",
+     "A daily reward is there too, and the streak adds stars at three, seven and thirty days."
+    ]
+   },
+   {
+    "h2": "One ad to continue",
+    "p": [
+     "After losing a round you can watch an advert once to carry on instead of starting again.",
+     "The choice is yours, and the round can be replayed with no advert at all.",
+     "Nothing about the advert changes the score beyond what the continuation earns you."
+    ]
+   },
+   {
+    "h2": "Language and screen",
+    "p": [
+     "Seven languages are declared, and Arabic is not among them.",
+     "Numbers and symbols carry the game without text, so the language barrier here is small.",
+     "Both phone systems and the computer are listed, and either orientation works: upright puts the keypad at the bottom, sideways puts it at the side."
+    ]
+   },
+   {
+    "h2": "Purchases",
+    "p": [
+     "The store field lists no in-game purchases.",
+     "Modes, difficulties and achievements all come from playing."
+    ]
+   },
+   {
+    "h2": "Handling a crowded sky",
+    "p": [
+     "When the sky fills, start with the easiest problem rather than the nearest to the ground.",
+     "The easy one takes a second and buys time for the rest.",
+     "A player who starts with the hardest loses hearts while still working on one sum."
+    ]
+   },
+   {
+    "h2": "Tips for the first round",
+    "p": [
+     "Begin with the mode where you know your weak spot, not with all problems.",
+     "Estimate first: if no meteor carries your figure, you are on the wrong problem.",
+     "Do not spend the continuation on a first round, and save it for one that got close to the end."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "Anyone who wants a quick mental-arithmetic drill in a few minutes.",
+     "It suits a student learning times tables who wants repetition that does not feel like homework.",
+     "It does not suit a player who wants a story or a match against another person."
+    ]
+   },
+   {
+    "h2": "Where this page comes from",
+    "p": [
+     "Everything here comes from the game's Playgama record, which carries the description, the control list, the mode and difficulty lists, the achievement set and the language list.",
+     "The screenshots on the game's page supplied the look of it.",
+     "No round was played to write this page."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est le jeu",
+    "p": [
+     "Un jeu d'arcade sur le calcul mental : des météores descendent vers le sol et chacun porte une opération.",
+     "Tapez la réponse et le météore qui la porte explose ; laissez-en un atterrir et vous perdez un cœur.",
+     "Le magasin le classe en arcade, quiz et éducation."
+    ]
+   },
+   {
+    "h2": "Trois cœurs et une réponse écrite",
+    "p": [
+     "Une manche donne trois cœurs, et chaque météore qui atteint la surface en prend un.",
+     "La réponse se tape au lieu de se choisir, il n'y a donc rien à deviner entre des options.",
+     "C'est la différence avec le quiz habituel : on ne peut pas arriver à la réponse en éliminant les fausses."
+    ]
+   },
+   {
+    "h2": "Les problèmes montent",
+    "p": [
+     "L'éditeur commence par l'addition et la soustraction jusqu'à dix, puis passe à la multiplication et à la division, puis aux nombres jusqu'à cent.",
+     "Viennent ensuite des problèmes en deux étapes et des parenthèses, et de nouveaux types arrivent peu à peu.",
+     "La difficulté passe donc de l'arithmétique simple à l'ordre des opérations."
+    ]
+   },
+   {
+    "h2": "Le ciel change",
+    "p": [
+     "Le ciel n'est pas régulier : il y a des moments calmes et des moments chargés.",
+     "Chaque minute amène une tempête de dix secondes que le jeu appelle Apocalypse, et les météores se suivent plus vite que d'habitude."
+    ]
+   },
+   {
+    "h2": "Météores qui se divisent et boss",
+    "p": [
+     "Certains météores se brisent en deux ou trois plus petits, ce qui transforme un problème en plusieurs.",
+     "Un boss apparaît de temps en temps : un gros météore violet portant une chaîne de problèmes, où chaque bonne réponse en détache une partie."
+    ]
+   },
+   {
+    "h2": "Trois difficultés",
+    "p": [
+     "Les trois niveaux changent la vitesse et le nombre de météores, pas seulement l'allure des problèmes.",
+     "Qui cherche un entraînement calme prend le plus facile, qui cherche une vraie épreuve passe au plus dur.",
+     "Le niveau se change depuis le menu ou depuis l'écran de résultat."
+    ]
+   },
+   {
+    "h2": "Les modes",
+    "p": [
+     "Cinq sont listés : tous les problèmes, addition et soustraction, multiplication et division, tables de multiplication, et carrés.",
+     "Un mode décide de ce qu'on travaille, qui révise ses tables peut donc choisir celui-là seul.",
+     "C'est ce qui en fait un outil d'entraînement plutôt qu'un jeu figé."
+    ]
+   },
+   {
+    "h2": "Succès et récompenses",
+    "p": [
+     "Huit succès marquent les étapes : le premier météore abattu, cinq cents et mille points dans une manche, vingt tirs sans faute.",
+     "Chacun ajoute un badge à la collection."
+    ]
+   },
+   {
+    "h2": "Une publicité pour continuer",
+    "p": [
+     "Après une manche perdue, on peut regarder une publicité une fois pour continuer au lieu de recommencer.",
+     "Le choix vous revient, et la manche se rejoue sans aucune publicité.",
+     "Rien de la publicité ne change le score au-delà de ce que la reprise rapporte."
+    ]
+   },
+   {
+    "h2": "Langue et écran",
+    "p": [
+     "Sept langues sont déclarées, et l'arabe n'en fait pas partie.",
+     "Les chiffres et les symboles portent le jeu sans texte, la barrière de langue est donc faible ici.",
+     "Les deux systèmes de téléphone et l'ordinateur sont listés, et les deux orientations marchent : à la verticale le pavé est en bas, à l'horizontale il est sur le côté."
+    ]
+   },
+   {
+    "h2": "Les achats",
+    "p": [
+     "Le champ du magasin ne liste aucun achat intégré.",
+     "Modes, difficultés et succès viennent tous du jeu."
+    ]
+   },
+   {
+    "h2": "Pourquoi taper vaut mieux que choisir",
+    "p": [
+     "Dans un jeu à choix multiple, la réponse s'atteint par élimination, et ici il n'y a rien à éliminer.",
+     "On écrit le nombre entier, et une erreur oblige à effacer et recommencer."
+    ]
+   },
+   {
+    "h2": "Gérer un ciel chargé",
+    "p": [
+     "Quand le ciel se remplit, commencez par le problème le plus facile plutôt que par le plus proche du sol.",
+     "Le facile prend une seconde et achète du temps pour le reste."
+    ]
+   },
+   {
+    "h2": "Conseils pour la première manche",
+    "p": [
+     "Commencez par le mode où vous connaissez votre point faible, pas par tous les problèmes.",
+     "Estimez d'abord : si aucun météore ne porte votre chiffre, vous êtes sur le mauvais problème.",
+     "Ne dépensez pas la reprise sur une première manche, gardez-la pour une manche qui est allée près de la fin."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "À qui veut un entraînement rapide au calcul mental en quelques minutes.",
+     "Cela convient à un élève qui apprend ses tables et veut une répétition qui ne ressemble pas à un devoir.",
+     "Pas à qui cherche une histoire ou une partie contre une autre personne."
+    ]
+   },
+   {
+    "h2": "D'où vient cette page",
+    "p": [
+     "Tout ici vient du dossier Playgama du jeu, qui porte la description, la liste des commandes, les listes de modes et de difficultés, les succès et la liste des langues.",
+     "Les captures de la page du jeu ont fourni son allure.",
+     "Aucune manche n'a été jouée pour écrire cette page."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How do I play?",
+    "Type the answer to the problem on the number pad and confirm it, and the meteor carrying it explodes."
+   ],
+   [
+    "How many hearts do I have?",
+    "Three, and every meteor that reaches the ground takes one."
+   ],
+   [
+    "What modes are there?",
+    "All problems, addition and subtraction, multiplication and division, times tables, and squares."
+   ],
+   [
+    "Does it have purchases?",
+    "No, the record lists none inside the game."
+   ],
+   [
+    "Is there an Arabic interface?",
+    "No, seven languages are declared and Arabic is not one of them, though the numbers read without text."
+   ],
+   [
+    "Does it run on a phone?",
+    "Yes, on both phone systems and on a computer, in either orientation."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment joue-t-on ?",
+    "On tape la réponse sur le pavé et on la confirme, et le météore qui la porte explose."
+   ],
+   [
+    "Combien de cœurs ?",
+    "Trois, et chaque météore qui atteint le sol en prend un."
+   ],
+   [
+    "Quels modes ?",
+    "Tous les problèmes, addition et soustraction, multiplication et division, tables, et carrés."
+   ],
+   [
+    "Y a-t-il des achats ?",
+    "Non, le dossier n'en liste aucun dans le jeu."
+   ],
+   [
+    "Y a-t-il une interface arabe ?",
+    "Non, sept langues sont déclarées et l'arabe n'en fait pas partie, même si les chiffres se lisent sans texte."
+   ],
+   [
+    "Tourne-t-il sur téléphone ?",
+    "Oui, sur les deux systèmes de téléphone et sur ordinateur, dans les deux orientations."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for math-meteors. Facts mirror the Arabic block at tools/gen/ar_playgama/math-meteors.ar.json, from the Playgama catalogue record: mental-math arcade, meteors carry a problem, type the answer on a keypad and confirm, three hearts, progression from addition and subtraction within ten through multiplication, division, numbers to a hundred, two-step problems and brackets, calm and busy stretches with a ten-second Apocalypse every minute, meteors that split into two or three, purple boss meteor with a chain of problems, three difficulty levels changing speed and frequency, five modes (all, + and -, x and /, times tables, squares), eight achievements, daily reward with 3/7/30-day streaks, one optional ad continue per round, both orientations, seven languages with no Arabic, hasInAppPurchases false, Android/iOS/Desktop. Art checked: falling meteors carrying arithmetic, no people."
+}
