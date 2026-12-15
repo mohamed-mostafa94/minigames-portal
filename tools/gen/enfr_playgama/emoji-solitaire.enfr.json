@@ -1,0 +1,262 @@
+{
+ "slug": "emoji-solitaire",
+ "name": "Emoji Solitaire",
+ "publisher": "Playgama",
+ "category": "Puzzle",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Emoji Solitaire is solitaire with different cards: each one carries a word and an emoji instead of a suit, and you sort every word onto its own foundation, from animals and food to music and space, before the moves run out.",
+  "fr": "Emoji Solitaire est un solitaire aux cartes différentes : chacune porte un mot et un emoji au lieu d'une couleur, et il faut ranger chaque mot sur sa fondation, des animaux et de la nourriture à la musique et à l'espace, avant la fin des coups."
+ },
+ "controls": {
+  "en": [
+   "Look at the category foundations along the top of the screen",
+   "Drag a word card onto the foundation that matches its subject, or stack matching cards on the tableau to reveal what is underneath",
+   "If you are stuck, tap the deck for new cards, and use the empty spaces to park a card for a while"
+  ],
+  "fr": [
+   "Regarder les fondations de catégories en haut de l'écran",
+   "Glisser une carte mot sur la fondation qui correspond à son sujet, ou empiler des cartes identiques sur le tableau pour découvrir ce qui est dessous",
+   "En cas de blocage, toucher la pioche pour de nouvelles cartes, et utiliser les espaces vides pour garer une carte un moment"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Emoji Solitaire: sort the words onto their own foundations",
+   "description": "Solitaire with words and emoji instead of suits: sort each card onto its category, from animals to space, and uncover hidden cards before the moves end."
+  },
+  "fr": {
+   "title": "Emoji Solitaire : ranger les mots sur leurs fondations",
+   "description": "Un solitaire aux mots et aux emoji : ranger chaque carte sur sa catégorie, des animaux à l'espace, et retourner les cartes cachées avant la fin des coups."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Emoji Solitaire is",
+    "p": [
+     "A solitaire game with familiar rules and unfamiliar cards, since every card carries a word and an emoji instead of a suit and a rank.",
+     "The task is to empty the board by sorting the words onto foundations by subject. The store files it under puzzle, card and solitaire."
+    ]
+   },
+   {
+    "h2": "Categories instead of suits",
+    "p": [
+     "The categories the publisher lists are animals, food, music, space, weather, sports and nature.",
+     "So a card is known by its meaning and not by its colour, which makes the sorting part of the puzzle. The game is played with knowledge too, since whoever sees that a word belongs to food places it faster."
+    ]
+   },
+   {
+    "h2": "Why words make it easier and harder",
+    "p": [
+     "Easier, because you know what a word means at a glance without memorising a symbol.",
+     "Harder, because the sorting can be ambiguous, since one word may fit two categories and the game accepts one. The hard card is therefore not the one you do not know but the one you know and can place twice."
+    ]
+   },
+   {
+    "h2": "How a turn works",
+    "p": [
+     "You drag a word card onto the foundation that matches its subject, or stack matching cards on the tableau to reveal the face-down one beneath.",
+     "If you are stuck you tap the deck and new cards come up, and the empty spaces are used to park a card that is blocking a row."
+    ]
+   },
+   {
+    "h2": "The number of moves",
+    "p": [
+     "A level is solved within a limited number of moves, and that is the real constraint.",
+     "This is not patience without an end, since every move counts and whoever moves without a plan runs out. The card you remove now may be the one you need three moves later."
+    ]
+   },
+   {
+    "h2": "The move that closes the board",
+    "p": [
+     "What ends a level most often is not a difficult card but an early move that took space you needed.",
+     "An empty space is a resource in solitaire, and whoever spends it just to be rid of a card pays for it shortly after. The practical rule is not to fill an empty space except with a card you know will come out of it soon."
+    ]
+   },
+   {
+    "h2": "What later levels add",
+    "p": [
+     "The publisher mentions three additions that appear with the levels: blocker cards, locked cards and more intricate category boards.",
+     "The first level is simple, and the difficulty comes from the restrictions rather than from the number of cards. The record does not say how a locked card opens, so no rule is invented here."
+    ]
+   },
+   {
+    "h2": "Language and phone",
+    "p": [
+     "The language list holds twenty-two languages, and Arabic (ar-EG) is one of them with English, French, German, Turkish and others.",
+     "The menus are Arabic, which helps in a word game, since whoever reads a word in their own language sorts it faster. Both orientations are accepted, the platforms are three, and per the publisher there is no purchase inside."
+    ]
+   },
+   {
+    "h2": "A first level",
+    "p": [
+     "Before drawing a card, read the category foundations, since they decide what you are looking for.",
+     "Start with the cards whose category you know without thinking and keep the ambiguous ones for the end. And leave the deck alone until nothing on the board can be stacked, because a draw also spends a move."
+    ]
+   },
+   {
+    "h2": "How to finish a hard level",
+    "p": [
+     "Empty the foundations first, since every card put in place uncovers what lies beneath it.",
+     "Then use the empty spaces in order: the card that blocks a row moves first, not the card you want to see. And if cards remain in the deck, draw once and look at what arrived, because repeated draws spend moves for nothing."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who wants a calm game that occupies the head a little, and anyone learning a language who wants vocabulary grouped by subject.",
+     "It does not suit someone who wants speed, fighting or a story, since everything here is arranging cards."
+    ]
+   },
+   {
+    "h2": "What we played and what we did not",
+    "p": [
+     "We have not played Emoji Solitaire. Everything here comes from the publisher's description, its instructions and the store fields: the seven categories, the dragging and stacking, the deck, the empty spaces, the move limit and the later additions.",
+     "We do not write that we solved a level or opened a locked card, and what the record leaves out, such as the number of levels or moves, stays open."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Emoji Solitaire",
+    "p": [
+     "Un solitaire aux règles connues et aux cartes inhabituelles, car chaque carte porte un mot et un emoji au lieu d'une couleur et d'une valeur.",
+     "Il s'agit de vider le plateau en rangeant les mots sur des fondations par sujet. La fiche le classe en puzzle, cartes et solitaire."
+    ]
+   },
+   {
+    "h2": "Des catégories au lieu des couleurs",
+    "p": [
+     "Les catégories citées par l'éditeur sont les animaux, la nourriture, la musique, l'espace, la météo, le sport et la nature.",
+     "Une carte se reconnaît donc à son sens et non à sa couleur, ce qui fait du classement une part de l'énigme. Le jeu se joue aussi avec des connaissances, car qui voit qu'un mot appartient à la nourriture le place plus vite."
+    ]
+   },
+   {
+    "h2": "Pourquoi les mots rendent le jeu plus facile et plus dur",
+    "p": [
+     "Plus facile, car on sait ce que veut dire un mot d'un coup d'œil sans retenir un symbole.",
+     "Plus dur, car le classement peut être ambigu, un mot pouvant convenir à deux catégories et le jeu n'en acceptant qu'une. La carte difficile n'est donc pas celle qu'on ignore mais celle qu'on connaît et qu'on peut placer deux fois."
+    ]
+   },
+   {
+    "h2": "Comment se joue un coup",
+    "p": [
+     "On glisse une carte mot sur la fondation qui correspond à son sujet, ou on empile des cartes identiques sur le tableau pour découvrir celle qui est dessous.",
+     "En cas de blocage, on touche la pioche et de nouvelles cartes arrivent, et les espaces vides servent à garer une carte qui bloque une rangée."
+    ]
+   },
+   {
+    "h2": "Le nombre de coups",
+    "p": [
+     "Un niveau se résout en un nombre limité de coups, et c'est la vraie contrainte.",
+     "Ce n'est pas de la patience sans fin, car chaque coup compte et qui bouge sans plan se retrouve à sec. La carte retirée maintenant peut être celle qu'il faudra trois coups plus tard."
+    ]
+   },
+   {
+    "h2": "Le coup qui ferme le plateau",
+    "p": [
+     "Ce qui termine un niveau est rarement une carte difficile mais un coup trop tôt qui a pris la place nécessaire.",
+     "Un espace vide est une ressource au solitaire, et qui le dépense pour se débarrasser d'une carte le paie peu après. La règle pratique est de ne remplir un espace vide qu'avec une carte dont on sait qu'elle en sortira vite."
+    ]
+   },
+   {
+    "h2": "Ce que les niveaux suivants ajoutent",
+    "p": [
+     "L'éditeur cite trois ajouts qui apparaissent avec les niveaux : des cartes bloqueuses, des cartes verrouillées et des plateaux de catégories plus complexes.",
+     "Le premier niveau est simple, et la difficulté vient des restrictions plutôt que du nombre de cartes. La fiche ne dit pas comment s'ouvre une carte verrouillée, et aucune règle n'est inventée ici."
+    ]
+   },
+   {
+    "h2": "Langue et téléphone",
+    "p": [
+     "La liste compte vingt-deux langues, et l'arabe (ar-EG) en fait partie avec l'anglais, le français, l'allemand, le turc et d'autres.",
+     "Les menus sont en arabe, ce qui aide dans un jeu de mots, car qui lit un mot dans sa langue le range plus vite. Les deux orientations passent, les plateformes sont trois et, d'après l'éditeur, le jeu ne contient aucun achat."
+    ]
+   },
+   {
+    "h2": "Un premier niveau",
+    "p": [
+     "Avant de piocher, lisez les fondations de catégories, car ce sont elles qui décident de ce que vous cherchez.",
+     "Le jeu se joue dans les deux orientations, sur trois plateformes, et l'éditeur ne signale aucun achat à l'intérieur."
+    ]
+   },
+   {
+    "h2": "Comment finir un niveau difficile",
+    "p": [
+     "Videz d'abord les fondations, car chaque carte placée découvre ce qui est dessous.",
+     "Ensuite, utilisez les espaces vides dans l'ordre : la carte qui bloque une rangée bouge en premier, pas celle que vous voulez voir. Et s'il reste des cartes dans la pioche, piochez une fois et regardez ce qui arrive, car piocher sans cesse dépense des coups pour rien."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "À qui veut un jeu calme qui occupe un peu la tête, et à qui apprend une langue et veut du vocabulaire classé par sujet.",
+     "Pas à qui cherche de la vitesse, du combat ou une histoire, car tout ici est affaire de cartes à ranger."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "p": [
+     "Nous n'avons pas joué à Emoji Solitaire. Tout ici vient de la description de l'éditeur, de ses consignes et des champs du magasin : les sept catégories, le glissement et l'empilement, la pioche, les espaces vides, la limite de coups et les ajouts des niveaux suivants.",
+     "Nous n'écrivons pas que nous avons résolu un niveau ni ouvert une carte verrouillée, et ce que la fiche ne dit pas, comme le nombre de niveaux, reste ouvert."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How do I play?",
+    "Drag a word card onto the foundation of its category, or stack matching cards on the tableau."
+   ],
+   [
+    "What are the categories?",
+    "Animals, food, music, space, weather, sports and nature."
+   ],
+   [
+    "What do I do when I am stuck?",
+    "Tap the deck for new cards, or park a card in an empty space for a while."
+   ],
+   [
+    "How do I lose?",
+    "When the moves run out before the board is empty."
+   ],
+   [
+    "Is the game in Arabic?",
+    "Yes, Arabic (ar-EG) is among the twenty-two languages, and the menus are Arabic."
+   ],
+   [
+    "Are there purchases inside?",
+    "Nothing in the record mentions a purchase."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment jouer ?",
+    "Glisser une carte mot sur la fondation de sa catégorie, ou empiler des cartes identiques sur le tableau."
+   ],
+   [
+    "Quelles sont les catégories ?",
+    "Animaux, nourriture, musique, espace, météo, sport et nature."
+   ],
+   [
+    "Que faire en cas de blocage ?",
+    "Toucher la pioche pour de nouvelles cartes, ou garer une carte dans un espace vide."
+   ],
+   [
+    "Comment perd-on ?",
+    "Quand les coups s'épuisent avant que le plateau ne soit vide."
+   ],
+   [
+    "L'arabe figure-t-il dans les menus ?",
+    "Oui, l'arabe (ar-EG) est l'une des vingt-deux langues et les menus sont en arabe."
+   ],
+   [
+    "Peut-on acheter en jeu ?",
+    "Non, rien dans la fiche ne le mentionne."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for emoji-solitaire. Facts mirror the Arabic block at tools/gen/ar_playgama/emoji-solitaire.ar.json exactly, which comes from the Playgama catalogue record: solitaire with word and emoji cards instead of suits, categories are animals, food, music, space, weather, sports and nature, drag word cards onto matching category foundations or stack matching cards on the tableau to reveal face-down cards, tap the deck to draw when stuck, use open spaces to park cards, clear the board within a limited pool of moves, later levels add blocker cards, locked cards and more intricate boards, 22 languages incl ar-EG with an Arabic interface, no in-game purchases, both orientations, Android/iOS/Desktop. No level count and no hint in the record. Not played by us; the article says so."
+}
