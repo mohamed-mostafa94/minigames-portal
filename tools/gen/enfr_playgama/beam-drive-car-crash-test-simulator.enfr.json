@@ -1,0 +1,350 @@
+{
+ "slug": "beam-drive-car-crash-test-simulator",
+ "name": "Beam Drive Car Crash Test Simulator",
+ "publisher": "Playgama",
+ "category": "Simulation",
+ "platform": {
+  "en": [
+   "A crash at an angle bends the frame in a way a flat hit never does, so the approach is half the experiment.",
+   "And the editor turns the game into a test bench, where an idea costs one slope rather than a whole map."
+  ],
+  "fr": [
+   "Un choc en angle plie le châssis autrement qu'un choc à plat, donc l'approche fait la moitié de l'expérience.",
+   "Et l'éditeur transforme le jeu en banc d'essai, où une idée coûte une pente au lieu d'une carte entière."
+  ]
+ },
+ "lede": {
+  "en": "Beam Drive Car Crash Test Simulator is a destruction sandbox: pick one of three cars, hit obstacles on eight ready maps or build your own, and watch the metal bend and the parts fly.",
+  "fr": "Beam Drive Car Crash Test Simulator est un bac à sable de destruction : choisissez une des trois voitures, frappez des obstacles sur huit cartes prêtes ou bâtissez la vôtre, et regardez le métal plier."
+ },
+ "controls": {
+  "en": [
+   "On a computer, WASD moves and the right mouse button turns the camera",
+   "Space is the handbrake, C changes the camera and B looks back",
+   "H sounds the horn, J works the hazard lights and Z and X the turn signals"
+  ],
+  "fr": [
+   "Sur ordinateur, WASD déplace et le bouton droit tourne la caméra",
+   "Espace est le frein à main, C change la caméra et B regarde en arrière",
+   "H klaxonne, J allume les feux de détresse et Z et X les clignotants"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Beam Drive: three cars and one wall",
+   "description": "Crash test sandbox with destruction physics: three cars, eight ready maps, a map editor of your own and no fixed goal at all."
+  },
+  "fr": {
+   "title": "Beam Drive : trois voitures et un mur",
+   "description": "Bac à sable de crash test avec physique de destruction : trois voitures, huit cartes prêtes, un éditeur à vous et aucun but imposé."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Beam Drive is",
+    "p": [
+     "A crash test simulator in the browser, and its subject is how much a car survives against an obstacle.",
+     "The rules are open: you can finish the challenges, or destroy the car at the first thing in its path.",
+     "And the store files it under simulation, driving and car games."
+    ]
+   },
+   {
+    "h2": "The physics and the damage",
+    "p": [
+     "The description rests on destructibility: the car bends, splits and throws parts when it hits.",
+     "That damage is not a fixed scene but the result of the speed and the angle of the blow.",
+     "So the same obstacle gives a different result from one car to another, and from one map to another."
+    ]
+   },
+   {
+    "h2": "The three cars",
+    "p": [
+     "The publisher names three: Caro, a strong muscle car, Flash, a fast future electric, and Syper, a sports car built for speed.",
+     "The difference between them is how they behave on the map rather than how they look.",
+     "Anyone testing solidity takes the heaviest, and anyone chasing speed takes the lightest.",
+     "And the same obstacle is what reveals the real difference between the three."
+    ]
+   },
+   {
+    "h2": "Eight maps and an editor",
+    "p": [
+     "The classic mode holds eight ready maps for trying the cars.",
+     "Beside it sits a separate large world, the map editor, where you build obstacles and challenges of your own.",
+     "And the publisher describes the editor as free space rather than a limited settings list."
+    ]
+   },
+   {
+    "h2": "No imposed goal",
+    "p": [
+     "The game calls itself a sandbox, and you are the one who sets the rules.",
+     "You can complete the challenges, or wreck the car at once and watch what follows.",
+     "So anyone looking for stages with a clock and a score finds none of that in Beam Drive."
+    ]
+   },
+   {
+    "h2": "The computer controls",
+    "p": [
+     "WASD moves, the right mouse button turns the camera, and the wheel zooms.",
+     "Space works the handbrake, C changes the camera, and B looks back.",
+     "The list also holds H for the horn, J for the hazard lights, and Z and X for the turn signals."
+    ]
+   },
+   {
+    "h2": "The phone controls",
+    "p": [
+     "On a phone the keys become buttons on the screen: accelerate, reverse, and turn left or right.",
+     "The description adds that the camera turns with a touch as well.",
+     "And the phone run is the simpler one, since building a map is more precise with a mouse."
+    ]
+   },
+   {
+    "h2": "Language, screen and purchases",
+    "p": [
+     "English is the only announced language, and there is no Arabic interface, so the menus keep their English names.",
+     "Both phones and a computer are listed, and the orientation is landscape only.",
+     "The landscape is needed here, because driving wants a wide forward view.",
+     "There are no in-game purchases, so the cars, the maps and the editor all come with the game."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who likes destruction physics and watching a result rather than winning points.",
+     "It suits a player who wants to build a private map and test an idea on it.",
+     "And it does not suit anyone wanting organised races or online competition."
+    ]
+   },
+   {
+    "h2": "Advice for the first run",
+    "p": [
+     "Start on the first map with a muscle car, since weight makes the difference at the moment of impact visible.",
+     "Do not build a large map before you have tried the editor in a small space.",
+     "And for a clear scene, hit a corner rather than a flat face."
+    ]
+   },
+   {
+    "h2": "What sandbox means here",
+    "p": [
+     "In this kind of game nothing is lost and no points are won.",
+     "Everything you do appears in front of you: a car that bends, holds or falls apart.",
+     "And two runs teach you that the value sits in the attempt rather than in the ending."
+    ]
+   },
+   {
+    "h2": "A first map",
+    "p": [
+     "Begin small, with one slope and one obstacle, and try a car on it.",
+     "Once the physics make sense, add a second obstacle and then a third.",
+     "And every element you add deserves its own run, because two obstacles together change the whole result."
+    ]
+   },
+   {
+    "h2": "The difference between the cars on the map",
+    "p": [
+     "The muscle car takes more but turns more slowly.",
+     "The electric one leaves faster, and the sports car is lighter and quicker on a straight line."
+    ]
+   },
+   {
+    "h2": "A short session or a long one",
+    "p": [
+     "A short session is enough for one car on a ready map."
+    ]
+   },
+   {
+    "h2": "What makes a crash readable",
+    "p": [
+     "Each blow tells you something about the car: where it bends, where it holds, where a part comes away."
+    ]
+   },
+   {
+    "h2": "The short of it",
+    "p": [
+     "Three cars, eight ready maps and a map editor, with destruction physics, no purchases and English only, in landscape.",
+     "Beam Drive asks for curiosity rather than skill, and the crash is the answer."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Beam Drive",
+    "p": [
+     "Un simulateur de crash test dans le navigateur, et son sujet est la résistance d'une voiture contre un obstacle.",
+     "Les règles sont ouvertes : vous pouvez finir les défis, ou détruire la voiture au premier objet sur sa route.",
+     "Et le magasin le range en simulation, conduite et jeux de voitures."
+    ]
+   },
+   {
+    "h2": "La physique et les dégâts",
+    "p": [
+     "La description repose sur la destructibilité : la voiture plie, se fend et jette des pièces à l'impact.",
+     "Ce dégât n'est pas une scène fixe mais le résultat de la vitesse et de l'angle du choc.",
+     "Le même obstacle donne donc un résultat différent d'une voiture à l'autre et d'une carte à l'autre."
+    ]
+   },
+   {
+    "h2": "Les trois voitures",
+    "p": [
+     "L'éditeur en nomme trois : Caro, une muscle car solide, Flash, une électrique du futur rapide, et Syper, une sportive faite pour la vitesse.",
+     "La différence entre elles tient à leur comportement sur la carte et non à leur apparence.",
+     "Qui teste la solidité prend la plus lourde, et qui cherche la vitesse prend la plus légère.",
+     "Et le même obstacle révèle la vraie différence entre les trois."
+    ]
+   },
+   {
+    "h2": "Huit cartes et un éditeur",
+    "p": [
+     "Le mode classique contient huit cartes prêtes pour essayer les voitures.",
+     "À côté se tient un grand monde séparé, l'éditeur de cartes, où vous bâtissez vos propres obstacles et défis.",
+     "Et l'éditeur est décrit comme un espace libre plutôt qu'une liste de réglages."
+    ]
+   },
+   {
+    "h2": "Aucun but imposé",
+    "p": [
+     "Le jeu se nomme lui même bac à sable, et c'est vous qui posez les règles.",
+     "Vous pouvez finir les défis, ou détruire la voiture tout de suite et regarder la suite.",
+     "Qui cherche des étapes avec chrono et score n'en trouve aucune dans Beam Drive."
+    ]
+   },
+   {
+    "h2": "Les commandes sur ordinateur",
+    "p": [
+     "WASD déplace, le bouton droit de la souris tourne la caméra et la molette zoome.",
+     "Espace actionne le frein à main, C change la caméra et B regarde en arrière.",
+     "La liste contient aussi H pour le klaxon, J pour les feux de détresse, et Z et X pour les clignotants."
+    ]
+   },
+   {
+    "h2": "Les commandes sur téléphone",
+    "p": [
+     "Sur téléphone les touches deviennent des boutons à l'écran : accélérer, reculer, et tourner à gauche ou à droite.",
+     "La description ajoute que la caméra se tourne aussi au toucher.",
+     "Et la partie sur téléphone est la plus simple, car bâtir une carte demande la précision d'une souris."
+    ]
+   },
+   {
+    "h2": "Langue, écran et achats",
+    "p": [
+     "L'anglais est la seule langue annoncée, et il n'y a pas d'interface arabe, donc les menus gardent leurs noms anglais.",
+     "Les deux téléphones et un ordinateur figurent au relevé, et l'orientation est en paysage seulement.",
+     "Le paysage est nécessaire ici, car la conduite veut une vue large vers l'avant.",
+     "Il n'y a aucun achat intégré, donc les voitures, les cartes et l'éditeur viennent avec le jeu."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "Il convient à qui aime la physique de la destruction et regarder un résultat plutôt que gagner des points.",
+     "Il convient à un joueur qui veut bâtir une carte privée et y tester une idée.",
+     "Et il ne convient pas à qui veut des courses organisées ou une compétition en ligne."
+    ]
+   },
+   {
+    "h2": "Conseils pour la première sortie",
+    "p": [
+     "Commencez sur la première carte avec une muscle car, car le poids rend la différence visible au choc.",
+     "Ne bâtissez pas une grande carte avant d'avoir essayé l'éditeur dans un petit espace.",
+     "Et pour une scène nette, frappez un coin plutôt qu'une face plate."
+    ]
+   },
+   {
+    "h2": "Ce que bac à sable veut dire ici",
+    "p": [
+     "Dans ce genre, rien ne se perd et aucun point ne se gagne.",
+     "Tout ce que vous faites apparaît devant vous : une voiture qui plie, tient ou se défait.",
+     "Et deux essais apprennent que la valeur est dans l'essai et non dans la fin."
+    ]
+   },
+   {
+    "h2": "Une première carte",
+    "p": [
+     "Commencez petit, avec une pente et un obstacle, et essayez une voiture dessus.",
+     "Quand la physique devient claire, ajoutez un deuxième obstacle puis un troisième.",
+     "Et chaque élément ajouté mérite son propre essai, car deux obstacles ensemble changent tout le résultat."
+    ]
+   },
+   {
+    "h2": "La différence entre les voitures sur la carte",
+    "p": [
+     "La muscle car encaisse davantage mais tourne plus lentement."
+    ]
+   },
+   {
+    "h2": "Une séance courte ou longue",
+    "p": [
+     "Une séance courte suffit pour une voiture sur une carte prête."
+    ]
+   },
+   {
+    "h2": "Ce qui rend un choc lisible",
+    "p": [
+     "Chaque coup vous dit quelque chose de la voiture : où elle plie, où elle tient, où une pièce se détache."
+    ]
+   },
+   {
+    "h2": "En peu de mots",
+    "p": [
+     "Trois voitures, huit cartes prêtes et un éditeur de cartes, avec la physique de la destruction, sans achats et en anglais, en paysage.",
+     "Beam Drive demande de la curiosité plutôt que de l'habileté, et le choc est la réponse."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "What is the aim?",
+    "No aim is imposed: test how the cars hold in the challenges, wreck them at once, or build your own maps."
+   ],
+   [
+    "How many cars are there?",
+    "Three, Caro, Flash and Syper, and each behaves differently on the map."
+   ],
+   [
+    "How many ready maps?",
+    "Eight in the classic mode, with a separate map editor beside them."
+   ],
+   [
+    "Does it have purchases?",
+    "No, the store field denies in-game purchases."
+   ],
+   [
+    "Is the interface in Arabic?",
+    "No, one language is announced, English."
+   ],
+   [
+    "Does it work on a phone?",
+    "Yes, on both phones and on a computer, in landscape."
+   ]
+  ],
+  "fr": [
+   [
+    "Quel est le but ?",
+    "Aucun but n'est imposé : testez la tenue des voitures dans les défis, détruisez-les tout de suite, ou bâtissez vos cartes."
+   ],
+   [
+    "Combien de voitures ?",
+    "Trois, Caro, Flash et Syper, et chacune se comporte autrement sur la carte."
+   ],
+   [
+    "Combien de cartes prêtes ?",
+    "Huit dans le mode classique, avec un éditeur de cartes séparé à côté."
+   ],
+   [
+    "Comporte-t-il des achats ?",
+    "Non, le champ du magasin nie les achats intégrés."
+   ],
+   [
+    "L'interface est elle en arabe ?",
+    "Non, une seule langue est annoncée, l'anglais."
+   ],
+   [
+    "Fonctionne-t-il sur téléphone ?",
+    "Oui, sur les deux téléphones et sur ordinateur, en paysage."
+   ]
+  ]
+ },
+ "notes": "Playgama catalogue record for beam-drive-car-crash-test-simulator: destruction physics crash test, three cars (Caro muscle, Flash electric, Syper sports), classic mode with eight ready maps, separate map editor, sandbox with no fixed goal, desktop WASD plus right mouse button camera, wheel zoom, Space handbrake, C camera, B look back, H horn, J hazards, Z and X turn signals, mobile on-screen buttons, English only, no in-game purchases, Android/iOS/Desktop, landscape only."
+}
