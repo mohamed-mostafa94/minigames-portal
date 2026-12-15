@@ -45,14 +45,7 @@
     "h2": "Day: the station",
     "p": [
      "By day you run the station: fill the customers' cars, charge them at the register, carry boxes from the store to the shelves, and take the fuel can to the generator.",
-     "The generator is not a detail: if its fuel runs out the lights go out at night, and the publisher says zombies in the light are slower and easier to hit. So your work in the day sets the difficulty of your night."
-    ]
-   },
-   {
-    "h2": "The suspicious customers",
-    "p": [
-     "Whoever serves the customers notices details: a bandage, a cough, grey skin. That may mean an infection.",
-     "The game leaves the decision to you: do you give the stranger the bathroom key? The publisher asks the question and does not answer it, so it is your choice."
+     "The generator is not a detail: if its fuel runs out the lights go out at night, and the publisher says zombies in the light are slower and easier to hit. So your work in the day sets the difficulty of your night. Watch the customers too: a bandage, a cough or grey skin may mean an infection, and whether to give a stranger the bathroom key is your call."
     ]
    },
    {
@@ -110,14 +103,7 @@
     "h2": "Le jour : la station",
     "p": [
      "Le jour, on gère la station : on remplit les voitures des clients, on les encaisse à la caisse, on porte les cartons du stock aux étagères, et on emmène le bidon de carburant au groupe électrogène.",
-     "Le groupe n'est pas un détail : si son carburant manque, les lumières s'éteignent la nuit, et l'éditeur indique que les zombies dans la lumière sont plus lents et plus faciles à toucher. Votre travail du jour fixe donc la difficulté de votre nuit."
-    ]
-   },
-   {
-    "h2": "Les clients suspects",
-    "p": [
-     "Qui sert les clients remarque les détails : un bandage, une toux, une peau grise. Cela peut vouloir dire une infection.",
-     "Le jeu vous laisse la décision : donnez-vous la clé des toilettes à l'inconnu ? L'éditeur pose la question et n'y répond pas, c'est donc votre choix."
+     "Le groupe n'est pas un détail : si son carburant manque, les lumières s'éteignent la nuit, et l'éditeur indique que les zombies dans la lumière sont plus lents et plus faciles à toucher. Votre travail du jour fixe donc la difficulté de votre nuit. Surveillez aussi les clients : un bandage, une toux ou une peau grise peuvent signaler une infection, et donner la clé des toilettes à un inconnu reste votre décision."
     ]
    },
    {
