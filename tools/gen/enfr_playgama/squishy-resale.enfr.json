@@ -1,0 +1,302 @@
+{
+ "slug": "squishy-resale",
+ "name": "Squishy Resale",
+ "publisher": "Playgama",
+ "category": "Arcade",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Squishy Resale is a small shop of sponge toys: you take the buyer's order in the chat, build the piece by shape, filling, colour and decoration, test it with a squeeze into the green zone, then bargain over the price until the day closes.",
+  "fr": "Squishy Resale est une petite boutique de jouets en éponge : vous prenez la commande de l'acheteur dans la discussion, fabriquez la pièce par forme, garnissage, couleur et décoration, la testez d'une pression dans la zone verte, puis marchandez le prix jusqu'à la fin de la journée."
+ },
+ "controls": {
+  "en": [
+   "On a computer: click and drag with the mouse, and press and hold for the squeeze",
+   "On a phone: tap and drag with a finger, and press and hold for the squeeze",
+   "The publisher's list; we squeezed no toy and sold nothing"
+  ],
+  "fr": [
+   "Sur ordinateur : clic et glissement à la souris, et appui maintenu pour la pression",
+   "Sur téléphone : tape et glissement au doigt, et appui maintenu pour la pression",
+   "La liste de l'éditeur ; nous n'avons pressé aucun jouet et rien vendu"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Squishy Resale: build, squeeze, bargain",
+   "description": "Sponge toy shop: build the buyer's order by shape, filling, colour and decor, test it with a squeeze into the green zone, then bargain until the day ends."
+  },
+  "fr": {
+   "title": "Squishy Resale : fabriquer, presser, marchander",
+   "description": "Boutique de jouets en éponge : fabriquez la commande par forme, garnissage et déco, testez la d'une pression dans la zone verte, puis marchandez."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Squishy Resale is",
+    "p": [
+     "Squishy Resale is a small shop simulator: you make sponge toys to a buyer's order, sell them, and put what you earn back into the workshop.",
+     "The store record files it under simulation, arcade and three dimensional games, and credits Nas Games as the developer."
+    ]
+   },
+   {
+    "h2": "The order arrives in the chat",
+    "p": [
+     "Every buyer asks for a piece, and the request comes through the chat: you open the conversation tab, tap the buyer, and see what they want.",
+     "That is the whole entry to the game, since you do not make what you like but what was asked, and the gap between those two is the gap between a sale and a refusal."
+    ]
+   },
+   {
+    "h2": "The five steps",
+    "p": [
+     "The publisher's list names the steps: choose the shape, then the filling, then the colour, then the effect, then the decoration.",
+     "The description mentions 12 shapes and dozens of fillings, colours, effects and decorations, so variety is what makes each order different from the last."
+    ]
+   },
+   {
+    "h2": "The green tags",
+    "p": [
+     "When you pick what the buyer asked for, the tags turn green and the price rises.",
+     "That is the real scoring in Squishy Resale: you judge your piece by how it matches the order rather than by your own taste, and the game shows the match as colour rather than as a number."
+    ]
+   },
+   {
+    "h2": "The squeeze",
+    "p": [
+     "After building you test the piece: press and hold, then release when the marker reaches the green zone.",
+     "A better squeeze gives more stars, and stars multiply the price, so the skill here sits in timing and not in speed."
+    ]
+   },
+   {
+    "h2": "The bargain",
+    "p": [
+     "After you send the piece the bargaining starts, and in each reply you choose to give in, hold the price, or make an argument.",
+     "If the buyer's patience runs out they walk away, so the loss is not in the piece but in the words, and whoever holds a price without a reason loses the whole order."
+    ]
+   },
+   {
+    "h2": "Different buyers",
+    "p": [
+     "The description draws three types: a collector who pays more for rare pieces, a thrifty kid who haggles over the last coin, and a blogger hunting the piece of the day."
+    ]
+   },
+   {
+    "h2": "One day at a time",
+    "p": [
+     "A working day in Squishy Resale takes a few minutes and ends with an end of day button that shows the results and starts a new day."
+    ]
+   },
+   {
+    "h2": "Reputation and the workshop",
+    "p": [
+     "Reputation unlocks new shapes, materials and buyer types, while coins go on materials in the shop and on workshop upgrades, furniture, pets and themes."
+    ]
+   },
+   {
+    "h2": "Rare mutations",
+    "p": [
+     "The description mentions hunting rare mutations and completing a collection."
+    ]
+   },
+   {
+    "h2": "Phone and orientation",
+    "p": [
+     "It runs on Android, iOS and desktop, and the screen is upright.",
+     "Press and hold for the squeeze suits a thumb, and a tall screen suits the chat and the shelf at the same time.",
+     "With tap and drag beside it, most steps of Squishy Resale are played with one finger, and the squeeze is the only move that needs a held press."
+    ]
+   },
+   {
+    "h2": "Language and purchases",
+    "p": [
+     "Fourteen languages are declared, among them English, Russian, Turkish, German, French, Spanish, Italian, Portuguese, Polish, Indonesian, Japanese, Korean, Chinese and Thai, with no Arabic.",
+     "Text matters here more than in most games on the list, because the orders, the chats and the arguments are all words.",
+     "The record states that the game carries in-game purchases and does not detail what is bought with real money, so we report that and claim nothing about progress."
+    ]
+   },
+   {
+    "h2": "Advice for the first day",
+    "p": [
+     "Read the whole order before choosing the first part, since the tags are scored together and not one by one.",
+     "Do not miss the green zone in the squeeze, because two or three stars multiply the price more than any bargain does.",
+     "And save one argument for a buyer who looks undecided, rather than spending it on someone who pays without a word."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "Squishy Resale suits players who like short simulation games with talking and haggling in them, and a game closed in a few minutes.",
+     "It does not suit anyone after combat, fast hands or a game played without reading."
+    ]
+   },
+   {
+    "h2": "What we played and what we did not",
+    "p": [
+     "We have not played Squishy Resale; everything here comes from the publisher description, its control list and the store fields.",
+     "And we do not say we sold a piece or that a bargain worked, because that is what we did not do."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Squishy Resale",
+    "p": [
+     "Squishy Resale est un simulateur de petite boutique : vous fabriquez des jouets en éponge selon la commande d'un acheteur, vous les vendez, et vous remettez le gain dans l'atelier.",
+     "La fiche du magasin le range dans simulation, arcade et jeux en trois dimensions, et crédite Nas Games comme développeur."
+    ]
+   },
+   {
+    "h2": "La commande arrive dans la discussion",
+    "p": [
+     "Chaque acheteur demande une pièce, et la demande arrive par la discussion : vous ouvrez l'onglet des conversations, touchez l'acheteur, et voyez ce qu'il veut.",
+     "C'est toute l'entrée du jeu : vous ne fabriquez pas ce qui vous plaît mais ce qui a été demandé, et l'écart entre les deux est l'écart entre une vente et un refus."
+    ]
+   },
+   {
+    "h2": "Les cinq étapes",
+    "p": [
+     "La liste de l'éditeur nomme les étapes : choisir la forme, puis le garnissage, puis la couleur, puis l'effet, puis la décoration.",
+     "Le descriptif mentionne 12 formes et des dizaines de garnissages, couleurs, effets et décorations, donc la variété fait que chaque commande diffère de la précédente."
+    ]
+   },
+   {
+    "h2": "Les étiquettes vertes",
+    "p": [
+     "Quand vous choisissez ce que l'acheteur demande, les étiquettes passent au vert et le prix monte.",
+     "C'est la vraie notation de Squishy Resale : on juge sa pièce à sa correspondance avec la commande et non à son goût, et le jeu montre cette correspondance en couleur et non en chiffre."
+    ]
+   },
+   {
+    "h2": "La pression",
+    "p": [
+     "Après la fabrication vous testez la pièce : appuyez et maintenez, puis relâchez quand le repère atteint la zone verte.",
+     "Une meilleure pression donne plus d'étoiles, et les étoiles multiplient le prix, donc l'habileté tient au moment et non à la vitesse."
+    ]
+   },
+   {
+    "h2": "Le marchandage",
+    "p": [
+     "Après l'envoi le marchandage commence, et à chaque réponse vous choisissez de céder, de tenir le prix ou d'avancer un argument.",
+     "Si la patience de l'acheteur s'épuise, il part, donc la perte n'est pas dans la pièce mais dans les mots, et qui tient un prix sans raison perd la commande entière."
+    ]
+   },
+   {
+    "h2": "Des acheteurs différents",
+    "p": [
+     "Le descriptif en dessine trois : un collectionneur qui paie plus cher les pièces rares, un enfant économe qui marchande jusqu'à la dernière pièce, et un blogueur qui cherche la pièce du jour."
+    ]
+   },
+   {
+    "h2": "Une journée à la fois",
+    "p": [
+     "Une journée de travail dans Squishy Resale dure quelques minutes et se termine par un bouton de fin de journée qui affiche les résultats et en ouvre une autre."
+    ]
+   },
+   {
+    "h2": "Réputation et atelier",
+    "p": [
+     "La réputation ouvre de nouvelles formes, matières et catégories d'acheteurs, et les pièces vont aux matières de la boutique et aux améliorations de l'atelier, au mobilier, aux animaux et aux thèmes."
+    ]
+   },
+   {
+    "h2": "Les mutations rares",
+    "p": [
+     "Le descriptif parle de chasser des mutations rares et de compléter une collection."
+    ]
+   },
+   {
+    "h2": "Téléphone et orientation",
+    "p": [
+     "Il tourne sur Android, iOS et ordinateur, et l'écran est vertical.",
+     "L'appui maintenu pour la pression convient au pouce, et un écran haut convient à la discussion et à l'étagère en même temps.",
+     "Avec le tap et le glissement à côté, la plupart des étapes se jouent d'un doigt, et la pression est le seul geste qui demande un appui tenu."
+    ]
+   },
+   {
+    "h2": "Langue et achats",
+    "p": [
+     "Quatorze langues sont déclarées, dont l'anglais, le russe, le turc, l'allemand, le français, l'espagnol, l'italien, le portugais, le polonais, l'indonésien, le japonais, le coréen, le chinois et le thaï, sans arabe.",
+     "Le texte compte ici plus que dans la plupart des jeux de la liste, car les commandes, les discussions et les arguments sont des mots.",
+     "La fiche indique que le jeu comporte des achats intégrés sans détailler ce qui s'achète en argent réel, donc nous le rapportons sans rien affirmer sur la progression."
+    ]
+   },
+   {
+    "h2": "Conseils pour le premier jour",
+    "p": [
+     "Lisez la commande entière avant de choisir la première pièce, car les étiquettes se notent ensemble et non une par une.",
+     "Ne manquez pas la zone verte de la pression, car deux ou trois étoiles multiplient le prix plus que n'importe quel marchandage.",
+     "Et gardez un argument pour un acheteur qui semble hésiter, au lieu de le dépenser sur qui paie sans un mot."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "Squishy Resale convient à qui aime les simulations courtes où l'on parle et marchande, et un jeu refermé en quelques minutes.",
+     "Il ne convient pas à qui cherche du combat, de la vitesse de main ou un jeu joué sans lire."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "p": [
+     "Nous n'avons pas joué à Squishy Resale ; tout ici vient du descriptif de l'éditeur, de sa liste de commandes et des champs du magasin.",
+     "Et nous ne disons ni avoir vendu une pièce ni qu'un marchandage a réussi, car c'est ce que nous n'avons pas fait."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How does an order start?",
+    "From the chat tab: tap the buyer, then build the piece step by step."
+   ],
+   [
+    "What raises the price?",
+    "Matching what the buyer asked, which turns the tags green, then a good squeeze for multiplying stars."
+   ],
+   [
+    "How do I pass the squeeze?",
+    "Press and hold, and release when the marker reaches the green zone."
+   ],
+   [
+    "How does bargaining work?",
+    "Each reply lets you give in, hold the price or argue, and a buyer whose patience runs out leaves."
+   ],
+   [
+    "How long is a day?",
+    "A few minutes, then you press end of day to see the results."
+   ],
+   [
+    "Is the interface in Arabic?",
+    "No. Fourteen languages are declared and Arabic is not among them."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment démarre une commande ?",
+    "Depuis l'onglet des discussions : touchez l'acheteur, puis fabriquez la pièce étape par étape."
+   ],
+   [
+    "Qu'est-ce qui fait monter le prix ?",
+    "La correspondance avec la demande, qui passe les étiquettes au vert, puis une bonne pression pour multiplier les étoiles."
+   ],
+   [
+    "Comment réussir la pression ?",
+    "Appuyez et maintenez, puis relâchez quand le repère atteint la zone verte."
+   ],
+   [
+    "Comment marche le marchandage ?",
+    "Chaque réponse permet de céder, de tenir le prix ou d'argumenter, et un acheteur à bout de patience s'en va."
+   ],
+   [
+    "Combien dure une journée ?",
+    "Quelques minutes, puis vous appuyez sur la fin de journée pour voir les résultats."
+   ],
+   [
+    "L'interface est-elle en arabe ?",
+    "Non. Quatorze langues sont déclarées et l'arabe n'en fait pas partie."
+   ]
+  ]
+ },
+ "notes": "Playgama catalogue record for squishy-resale (Nas Games): cozy shop simulator, orders arrive in the chat, build the squishy by shape (12), filling, colour, effect and decor, matching tags turn green and raise the price, squeeze test by press and hold then release in the green zone with stars multiplying the price, bargain by giving in holding or arguing, buyers leave when patience runs out, buyer types include collector thrifty kid and blogger, reputation unlocks shapes materials and buyer types, coins for materials and workshop upgrades furniture pets and themes, rare mutations and a collection, one working day takes a few minutes, desktop click and hold, mobile tap and hold, portrait, 14 languages without Arabic, in-game purchases present and unspecified, Android/iOS/Desktop, rating 4.6 from 329. Not played by us; the page says so."
+}
