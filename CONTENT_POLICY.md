@@ -32,6 +32,10 @@ silently.
    2026-12-04, corrected the same day); the site is not a place to mark other
    religions' occasions. The rule covers the game, its title and its art, so a
    Christmas-themed endless runner is out even if the gameplay is ordinary.
+   **Halloween is included** (added 2026-12-15, his words: "بلاش منها لو سمحت").
+   A Halloween-themed game, a Halloween zombie game, or ghosts used as a festive
+   theme is out even when the gameplay is ordinary. Ordinary horror is not a
+   holiday theme: `the-tall-man` stays, and a plain zombie survival game stays.
 
 ## Cards and board games
 Card games are allowed: the line is gambling and dice, not cards (he confirmed
