@@ -139,7 +139,9 @@ def check(root=ROOT):
 
     # 3. The other direction: a page whose test says it does not play must not be index.
     for slug, rec in sorted(tests.items()):
-        if not isinstance(rec, dict) or str(rec.get("result")) == "plays":
+        # A tooling limit is not evidence that the game does not play (Main, 15 Dec 2026):
+        # unverified_retest_pending does not keep a page out of the index, and a re-test is owed.
+        if not isinstance(rec, dict) or str(rec.get("result")) in ("plays", "unverified_retest_pending"):
             continue
         states = page_state(root, slug)
         if "index" in states.values():
