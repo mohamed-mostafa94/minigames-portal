@@ -662,6 +662,14 @@ def main():
                     r = restores.get(slug)
                     if retired.get(slug) is None and isinstance(r, dict) and (r.get('reason') or '').strip() and (r.get('authorized') or '').strip():
                         continue
+                    # Correcting the stated ground of a record is not un-retiring it. A record that
+                    # stays retired may have its reason, authorisation and evidence rewritten, as
+                    # long as it still carries evidence (Main, 15 Dec 2026: a reason that names a
+                    # rule of Mohamed's must carry its source, or it is not a rule).
+                    cur = retired.get(slug)
+                    if isinstance(cur, dict) and (cur.get('evidence') or '').strip() and set(entry) <= {'date', 'recorded', 'reason', 'authorized', 'evidence'}:
+                        print(f'note: retirement reason rewritten, record stays retired: {slug}')
+                        continue
                     removal_errors.append(f'protected retirement record changed: {slug}')
         for slug in args.slugs:
             if slug in retired:
