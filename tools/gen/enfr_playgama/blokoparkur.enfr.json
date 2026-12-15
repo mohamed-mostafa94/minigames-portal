@@ -1,0 +1,240 @@
+{
+  "slug": "blokoparkur",
+  "name": "Blokoparkur",
+  "publisher": "GameMonetize",
+  "category": "Arcade",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Blokoparkur is a first-person parkour game in a world built out of blocks, where every level ends at a portal.",
+    "fr": "Blokoparkur est un jeu de parkour à la première personne dans un monde fait de blocs, où chaque niveau se termine par un portail."
+  },
+  "controls": {
+    "en": [
+      "WASD or the arrow keys to move, and the mouse to look around",
+      "Space to jump and Shift to sprint for longer jumps",
+      "R returns you to the checkpoint, and Escape or P pauses",
+      "On a touch screen a joystick moves, a swipe looks around and a button jumps"
+    ],
+    "fr": [
+      "WASD ou les flèches pour se déplacer, et la souris pour regarder autour",
+      "Espace pour sauter et Maj pour sprinter et allonger les sauts",
+      "R ramène au point de contrôle, et Échap ou P met en pause",
+      "Sur écran tactile, un joystick déplace, un glissement regarde et un bouton fait sauter"
+    ]
+  },
+  "meta": {
+    "en": {
+      "title": "Blokoparkur, a blocky parkour run to the portal",
+      "description": "Blokoparkur is a first-person parkour game across 20 block levels, with three diamonds hidden in each, checkpoints, a timer and a saved best time."
+    },
+    "fr": {
+      "title": "Blokoparkur, un parkour de blocs jusqu'au portail",
+      "description": "Blokoparkur est un parkour à la première personne en 20 niveaux de blocs, avec trois diamants cachés dans chacun, des points de contrôle et un chrono."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Blokoparkur is",
+        "p": [
+          "Blokoparkur is a first-person parkour game in a world made of blocks. You run and jump from block to block, and the portal at the end of a level is what opens the next one.",
+          "The canvas is 1280 by 720, so it is drawn wide, and the same run works on a computer or a phone: a touch screen gets a joystick and a jump button in place of the keys.",
+          "There is no story to follow and no opponent to beat: the game is a set of stages and a clock, and the portal is the only thing that has to be reached."
+        ]
+      },
+      {
+        "h2": "The twenty levels",
+        "p": [
+          "Twenty levels carry you from a sunny meadow and a forest stream to ice islands, fire ruins, a volcano forge and a crystal dawn.",
+          "Each world brings its own obstacles rather than a new skin: moving platforms and lifts, blocks that crumble under you, ice that slides, and slime that throws you high into the air.",
+          "A level rarely asks for the same skill twice in a row, so the run from the meadow to the crystal dawn keeps changing what a jump means."
+        ]
+      },
+      {
+        "h2": "Three diamonds a level",
+        "p": [
+          "Every level hides three diamonds, and the total across the game is sixty. Finding them is a second route through a stage you already know, since a diamond rarely sits on the straight line to the portal.",
+          "Checkpoints mean a fall costs you the last stretch rather than the whole level, which is what makes the search worth attempting."
+        ]
+      },
+      {
+        "h2": "The timer and the records",
+        "p": [
+          "A timer runs beside the jumps and shows where a route can be faster. Your best time on each level is saved.",
+          "The sum of your best times on the first eleven levels is what goes to the records table, so the early levels keep mattering after you have cleared them."
+        ]
+      },
+      {
+        "h2": "Movement and the feel of it",
+        "p": [
+          "Movement is the whole skill: a run into a jump carries further than a standing one, and sprinting adds the extra distance that some gaps ask for.",
+          "Because the world is built from blocks, the edges are honest. You can read the distance in front of you, which makes a failed jump feel like your timing rather than the game's."
+        ]
+      },
+      {
+        "h2": "Trying again costs little",
+        "p": [
+          "Because a checkpoint holds your place, a hard stretch can be attempted ten times without replaying the easy opening.",
+          "That is the difference between a parkour game that respects your time and one that wastes it, and it is why the diamonds are worth chasing in stages you have already cleared."
+        ]
+      },
+      {
+        "h2": "The controls",
+        "p": [
+          "WASD or the arrow keys move, the mouse looks around, Space jumps and Shift sprints. R takes you back to the last checkpoint and Escape or P pauses the run.",
+          "On a phone the joystick moves, a swipe on the screen looks around, and a button jumps. Nothing is lost in the translation except the precision of a mouse."
+        ]
+      },
+      {
+        "h2": "The language",
+        "p": [
+          "The game is in English and Russian, and the language follows the browser rather than a menu inside the game.",
+          "A player whose browser is set to another language gets one of those two, so the interface is readable in either case but not chosen by hand."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "It suits a player who likes a short stage repeated until it is clean. The diamonds give a reason to go back, the timer gives a reason to go faster, and the checkpoints keep the repetition from turning into punishment.",
+          "A player who wants a story or an opponent will not find one here. The measure is your own best time and the sixty diamonds.",
+          "The sixty diamonds are the long goal and the records table is the short one, which gives two separate reasons to return to a stage you have already finished."
+        ]
+      },
+      {
+        "h2": "Verdict in a line",
+        "p": [
+          "A parkour game of honest block edges, twenty stages, sixty hidden diamonds and a records table that only asks how fast you can be."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Blokoparkur",
+        "p": [
+          "Blokoparkur est un jeu de parkour à la première personne dans un monde fait de blocs. On court et on saute de bloc en bloc, et le portail au bout d'un niveau ouvre le suivant.",
+          "La zone de jeu fait 1280 sur 720 : le jeu est dessiné large, et la même course fonctionne sur ordinateur ou sur téléphone, l'écran tactile recevant un joystick et un bouton de saut à la place des touches.",
+          "Il n'y a ni histoire à suivre ni adversaire à battre : le jeu est un ensemble de stages et un chrono, et le portail est la seule chose qu'il faut atteindre."
+        ]
+      },
+      {
+        "h2": "Les vingt niveaux",
+        "p": [
+          "Vingt niveaux mènent d'une prairie ensoleillée et d'un ruisseau de forêt aux îles de glace, aux ruines de feu, à la forge du volcan et à une aube de cristal.",
+          "Chaque monde apporte ses propres obstacles plutôt qu'un simple décor : plateformes mobiles et ascenseurs, blocs qui s'effritent sous les pieds, glace qui glisse et slime qui projette en l'air.",
+          "Un niveau demande rarement deux fois de suite la même habileté, donc la course de la prairie à l'aube de cristal change sans cesse ce que veut dire sauter."
+        ]
+      },
+      {
+        "h2": "Trois diamants par niveau",
+        "p": [
+          "Chaque niveau cache trois diamants, et le total sur tout le jeu fait soixante. Les chercher, c'est parcourir autrement un stage déjà connu, car un diamant se tient rarement sur la ligne droite vers le portail.",
+          "Les points de contrôle font qu'une chute coûte le dernier tronçon et non le niveau entier, et c'est ce qui rend la recherche tentante."
+        ]
+      },
+      {
+        "h2": "Le chrono et les records",
+        "p": [
+          "Un chronomètre accompagne les sauts et montre où le trajet peut être plus rapide. Le meilleur temps de chaque niveau est enregistré.",
+          "La somme des meilleurs temps des onze premiers niveaux est ce qui entre au tableau des records, donc les premiers niveaux comptent encore après avoir été terminés."
+        ]
+      },
+      {
+        "h2": "Le mouvement et sa sensation",
+        "p": [
+          "Tout l'apprentissage tient au mouvement : une course suivie d'un saut porte plus loin qu'un saut à l'arrêt, et sprinter donne la distance que certains écarts réclament.",
+          "Comme le monde est fait de blocs, les bords sont francs. On lit la distance devant soi, et un saut manqué se ressent comme une question de timing et non comme une injustice du jeu."
+        ]
+      },
+      {
+        "h2": "Réessayer coûte peu",
+        "p": [
+          "Comme le point de contrôle garde la place, un passage difficile s'essaie dix fois sans rejouer l'ouverture facile.",
+          "C'est la différence entre un parkour qui respecte le temps du joueur et un qui le gaspille, et c'est ce qui rend les diamants intéressants dans des stages déjà terminés."
+        ]
+      },
+      {
+        "h2": "Les commandes",
+        "p": [
+          "WASD ou les flèches déplacent, la souris regarde autour, Espace saute et Maj sprinte. R ramène au dernier point de contrôle et Échap ou P met en pause.",
+          "Sur téléphone, le joystick déplace, un glissement regarde et un bouton saute. On ne perd que la précision d'une souris."
+        ]
+      },
+      {
+        "h2": "La langue",
+        "p": [
+          "Le jeu est en anglais et en russe, et la langue suit le navigateur plutôt qu'un menu interne.",
+          "Un joueur dont le navigateur est réglé sur une autre langue reçoit l'une de ces deux, donc l'interface reste lisible sans être choisie à la main."
+        ]
+      },
+      {
+        "h2": "À qui il convient",
+        "p": [
+          "À qui aime répéter un stage court jusqu'à ce qu'il soit propre. Les diamants donnent une raison de revenir, le chrono une raison d'aller plus vite, et les points de contrôle empêchent la répétition de devenir une punition.",
+          "Qui cherche une histoire ou un adversaire ne le trouvera pas ici : la mesure, c'est son propre meilleur temps et les soixante diamants.",
+          "Les soixante diamants sont l'objectif long et le tableau des records l'objectif court, ce qui donne deux raisons distinctes de revenir sur un stage déjà fini."
+        ]
+      },
+      {
+        "h2": "Verdict en une ligne",
+        "p": [
+          "Un parkour aux bords francs, vingt stages, soixante diamants cachés et un tableau des records qui ne demande qu'à quelle vitesse on va."
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "en": [
+      [
+        "What is the goal in Blokoparkur?",
+        "Reach the portal at the end of each of the 20 levels, and the next one opens."
+      ],
+      [
+        "How many diamonds are there?",
+        "Three hidden in each level, sixty in total across the game."
+      ],
+      [
+        "Does a fall send me back to the start?",
+        "No, checkpoints hold your place, and R takes you back to the last one."
+      ],
+      [
+        "How do the records work?",
+        "Your best time on each level is saved, and the sum of your best times on the first eleven levels goes to the records table."
+      ],
+      [
+        "Does it work on a phone?",
+        "Yes, a touch screen gets a joystick, a swipe to look around and a jump button."
+      ],
+      [
+        "Which languages does Blokoparkur use?",
+        "English and Russian, and the language follows the browser."
+      ]
+    ],
+    "fr": [
+      [
+        "Quel est le but dans Blokoparkur ?",
+        "Atteindre le portail au bout de chacun des 20 niveaux, ce qui ouvre le suivant."
+      ],
+      [
+        "Combien y a-t-il de diamants ?",
+        "Trois cachés par niveau, soixante en tout sur le jeu."
+      ],
+      [
+        "Une chute renvoie-t-elle au début ?",
+        "Non, les points de contrôle gardent la place, et R ramène au dernier."
+      ],
+      [
+        "Comment marchent les records ?",
+        "Le meilleur temps de chaque niveau est enregistré, et la somme des onze premiers entre au tableau des records."
+      ],
+      [
+        "Fonctionne-t-il sur téléphone ?",
+        "Oui, l'écran tactile reçoit un joystick, un glissement pour regarder et un bouton de saut."
+      ],
+      [
+        "Quelles langues utilise Blokoparkur ?",
+        "L'anglais et le russe, et la langue suit le navigateur."
+      ]
+    ]
+  },
+  "notes": "GameMonetize feed record 2026-12-15: arcade, tags 3D/block/jumping/levels/obstacle/platform/skill/voxel, canvas 1280x720 (landscape), languages en+ru from the description, no purchase field in the feed."
+}
