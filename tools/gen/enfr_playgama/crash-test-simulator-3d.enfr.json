@@ -68,7 +68,6 @@
     "h2": "Seven maps",
     "p": [
      "There are seven maps, holding different crash scenarios: ski jumps, pits wide enough for a truck, leaps over a chasm lined with spikes, narrow tunnels you have to enter, a fast mountain descent, and fuel barrels that explode.",
-     "The record gives no map names, so we invented none.",
      "Each map produces a different kind of wreck, which makes this seven games rather than one."
     ]
    },
@@ -84,8 +83,7 @@
     "h2": "The truck",
     "p": [
      "You can use the truck to crush other cars, and to crush the cars already sitting on the map.",
-     "So this is not only driving but using whatever the place provides: a hammer, a press, a truck.",
-     "The record does not break down every tool, so we add no list."
+     "So this is not only driving but using whatever the place provides: a hammer, a press, a truck."
     ]
    },
    {
@@ -100,7 +98,6 @@
     "h2": "Language and phone",
     "p": [
      "Five languages are supported and Arabic is not among them, which this page states openly.",
-     "The record names no keys and no buttons, so we write no instructions we did not read.",
      "The screen is held sideways only, and the publisher records nothing sold inside the game."
     ]
    },
@@ -131,8 +128,7 @@
     "h2": "What we tried and what we did not",
     "p": [
      "We have not played Car Crash Test Simulator 3D. The page draws on the publisher's description and the store fields: the damage system, the effect of speed, the seven maps, the truck, the four cameras and the slow motion.",
-     "We do not claim to have wrecked a car or tried the truck.",
-     "Where the record gives no key bindings or map names, we left the space empty."
+     "We do not claim to have wrecked a car or tried the truck."
     ]
    }
   ],
@@ -172,8 +168,7 @@
    {
     "h2": "Sept cartes",
     "p": [
-     "Le jeu compte sept cartes, avec des scenarios de collision differents : tremplins de ski, fosses assez larges pour un camion, sauts au-dessus d'un gouffre garni de pointes, tunnels etroits ou il faut entrer, descente rapide de montagne et barils de carburant qui explosent.",
-     "Le dossier ne donne aucun nom de carte, nous n'en avons donc pas invente."
+     "Le jeu compte sept cartes, avec des scenarios de collision differents : tremplins de ski, fosses assez larges pour un camion, sauts au-dessus d'un gouffre garni de pointes, tunnels etroits ou il faut entrer, descente rapide de montagne et barils de carburant qui explosent."
     ]
    },
    {
@@ -188,8 +183,7 @@
     "h2": "Le camion",
     "p": [
      "On peut se servir du camion pour ecraser d'autres voitures, et pour ecraser celles deja posees sur la carte.",
-     "Ce n'est donc pas seulement conduire, mais employer ce que le lieu offre : un marteau, une presse, un camion.",
-     "Le dossier ne detaille pas chaque outil, nous n'ajoutons donc aucune liste."
+     "Ce n'est donc pas seulement conduire, mais employer ce que le lieu offre : un marteau, une presse, un camion."
     ]
    },
    {
@@ -235,8 +229,7 @@
     "h2": "Ce que nous avons essaye et ce que non",
     "p": [
      "Nous n'avons pas joue a Car Crash Test Simulator 3D. La page s'appuie sur la description de l'editeur et les champs du magasin : le systeme de degats, l'effet de la vitesse, les sept cartes, le camion, les quatre cameras et le ralenti.",
-     "Nous ne pretendons pas avoir casse une voiture ni essaye le camion.",
-     "La ou le dossier ne donne ni touches ni noms de cartes, nous avons laisse la place vide."
+     "Nous ne pretendons pas avoir casse une voiture ni essaye le camion."
     ]
    }
   ]
@@ -260,8 +253,8 @@
     "Yes, with the truck and with map elements such as the hammer and the press."
    ],
    [
-    "Does it list any controls?",
-    "The record names no keys, and this page does not invent them."
+    "How many maps are there?",
+    "Seven, each with a crash scenario of its own."
    ],
    [
     "Is Arabic supported?",
