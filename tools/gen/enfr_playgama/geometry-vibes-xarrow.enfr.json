@@ -25,11 +25,11 @@
  "meta": {
   "en": {
    "title": "Geometry Vibes X-Arrow: an arrow in geometric corridors",
-   "description": "An arcade game of reaction: every press lifts the arrow and every release drops it, and the goal is to reach the gate without touching. Five modes and local play for up to four players. It supports Arabic."
+   "description": "An arcade reaction game: every press lifts the arrow and every release drops it, and you reach the gate without touching. Five modes, up to four players."
   },
   "fr": {
    "title": "Geometry Vibes X-Arrow : une flèche dans des couloirs géométriques",
-   "description": "Un jeu arcade de réaction : chaque appui fait monter la flèche et chaque relâchement la fait descendre, et le but est d'atteindre la porte sans rien toucher. Cinq modes et du jeu local jusqu'à quatre joueurs. Il prend en charge l'arabe."
+   "description": "Un jeu arcade de réaction : chaque appui monte la flèche, chaque relâchement la descend, et il faut atteindre la porte sans toucher. Cinq modes."
   }
  },
  "article": {

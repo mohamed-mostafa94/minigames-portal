@@ -33,11 +33,11 @@
  "meta": {
   "en": {
    "title": "Number Shooter: Ball Blast, where the number on the ball is the score | Box Games",
-   "description": "An endless arcade shooter: chip the number on each ball down to zero, split it into two, catch fire rate and damage drops, and spend coins on permanent upgrades."
+   "description": "An endless arcade shooter: chip each ball's number down to zero, split it in two, catch fire rate and damage drops, buy permanent upgrades."
   },
   "fr": {
    "title": "Number Shooter: Ball Blast, où le nombre sur la balle est le score | Box Games",
-   "description": "Un jeu de tir d'arcade sans fin : réduire le nombre de chaque balle jusqu'à zéro, la couper en deux, attraper les bonus de cadence et de dégâts, et dépenser ses pièces en améliorations permanentes."
+   "description": "Un jeu de tir d'arcade sans fin : réduire le nombre de chaque balle à zéro, la couper en deux, attraper les bonus et acheter des améliorations."
   }
  },
  "article": {
