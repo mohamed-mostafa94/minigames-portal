@@ -84,6 +84,9 @@ if(document.readyState!=='loading'){sync()}else{document.addEventListener('DOMCo
 window.addEventListener('load',sync);setTimeout(sync,150);})();
 </script>"""
 
+FIGURE = {}
+
+
 def article_html(secs):
     out = []
     for s in secs:
@@ -313,13 +316,31 @@ def build(slug, lang, dest_root):
     s = re.sub(r'<img class="(poster-bg(?: poster-bg-blur)?)"[^>]*>', poster_image, s)
     s = re.sub(r'(<img[^>]*class="poster-logo"[^>]*src=")[^"]*(")', lambda m: m.group(1) + b['icon']['240'].lstrip('/').replace('assets', depth + 'assets', 1) + m.group(2), s, count=1)
 
+    # ---- the article carries the game's own picture as a figure: an alt a screen reader can read
+    # and a caption a person can read. The poster behind the play button stays as it is.
+    _alt_tail = (b.get('lede') or {}).get(lang) or ''
+    _alt_tail = re.split(r'(?<=[.!؟])\s', _alt_tail.strip())[0][:120].strip()
+    _shot_rel = b['og_image'].replace(BASE, depth)
+    _cap = {'en': '%s, a screenshot from the game', 'ar': '%s، لقطة من اللعبة',
+            'fr': '%s, une capture du jeu'}[lang] % name
+    FIGURE[lang] = ('<figure class="kh-shot"><img src="%s" width="%d" height="%d" alt="%s" loading="lazy" decoding="async">'
+                    '<figcaption>%s</figcaption></figure>'
+                    % (_shot_rel, _w, _h, html.escape((name + ': ' + _alt_tail).strip(' :')), html.escape(_cap)))
+
+    # ---- the search description: the owner's ceiling is 160 characters, and a page that carries
+    # a longer one is not built. The words are the desks' own; this only refuses to ship them long.
+    _desc = ((b.get('meta') or {}).get(lang) or {}).get('description') or ''
+    if len(_desc) > 160:
+        raise SystemExit('%s [%s]: meta description is %d characters, the ceiling is 160 - '
+                         'the desk has to shorten it' % (slug, lang, len(_desc)))
+
     # ---- the article and the FAQ
     # The page opens like a book (Main, 15 Dec 2026): the heading and the article's first
     # section sit above the player, the rest of the article stays below it. The opening
     # section is moved, not copied - the same words are on the page once.
     _secs = b['article'][lang]
     _opening = _secs[0]['p'] if _secs else []
-    art = article_html(_secs[1:])
+    art = FIGURE.get(lang, '') + article_html(_secs[1:])
     s = re.sub(r'(?s)(<div class="article">).*?(</div>\s*(?=<div class="faq"))',
                lambda m: m.group(1) + art + '</div>\n', s, count=1)
     # The visible FAQ is the one a visitor reads, and the donor's own questions were

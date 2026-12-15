@@ -1049,5 +1049,226 @@
   "verified_at": "2026-12-15T04:40+02:00",
   "verified_from": "https://playgama.com/game/zombie-raid",
   "note": "Built from Playgama's own game page: export 200, availableOnDevice Desktop/Mobile/Tablet. Playgama ships no square icon for this game, so the icon is cut from its key art."
+ },
+ {
+  "slug": "basket-sport-stars",
+  "title": "Basket Sport Stars Basketball Game",
+  "gameURL": "https://playgama.com/export/game/basket-sport-stars?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/basket-sport-stars/big_preview/911f428fd4a14cb0bff044898fe9a120?width=448",
+   "https://static.playgama.com/p-img/pg/basket-sport-stars/icon/6a4617121d6b4dbda0922d692b5bea66?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/basket-sport-stars",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "block-battle--noob-vs-pro",
+  "title": "Block Battle - Noob vs Pro",
+  "gameURL": "https://playgama.com/export/game/block-battle--noob-vs-pro?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/block-battle--noob-vs-pro/big-preview/2f8d34ba30c44a4c8ba6c20cb40bc95d?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/block-battle--noob-vs-pro",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "block-zero",
+  "title": "Block Zero: Third-Person Zombie Action Game",
+  "gameURL": "https://playgama.com/export/game/block-zero?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/block-zero/big_preview/0e39480c6fd24f4c8641736adcec56bb?width=448",
+   "https://static.playgama.com/p-img/pg/block-zero/icon/dcc443351b7f4664bd23274adab5af24?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/block-zero",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "geometry-vibes-xarrow",
+  "title": "Geometry Vibes X-Arrow Adventure Game",
+  "gameURL": "https://playgama.com/export/game/geometry-vibes-xarrow?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/geometry-vibes-xarrow/big-preview/2a6f6a8a06784a539869d0a1818a61df?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/geometry-vibes-xarrow",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "rebound-rascals",
+  "title": "Rebound Rascals Puzzle Roguelite",
+  "gameURL": "https://playgama.com/export/game/rebound-rascals?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/rebound-rascals/big_preview/cad0b5abdb5c4c33bd34c34235df3723?width=448",
+   "https://static.playgama.com/p-img/pg/rebound-rascals/icon/9873e4e1b15d40b4a19fc75e992ccc46?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/rebound-rascals",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "the-tall-man",
+  "title": "The Tall Man Horror Survival Game",
+  "gameURL": "https://playgama.com/export/game/the-tall-man?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/the-tall-man/big_preview/cad21af835d348db83f9aace4ccca043?width=448",
+   "https://static.playgama.com/p-img/pg/the-tall-man/icon/2273553b6282464ca5d9ed962482fa96?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/the-tall-man",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "tide--powder",
+  "title": "Tide & Powder 3D Pirate Sailing and Shooting",
+  "gameURL": "https://playgama.com/export/game/tide--powder?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/tide-powder/big_preview/b852616ceca248b8bfe2b4acda1e58e7?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/tide--powder",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "wasteland-gas-station",
+  "title": "Wasteland Gas Station: First-Person Zombie Survival",
+  "gameURL": "https://playgama.com/export/game/wasteland-gas-station?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/wasteland-gas-station/big_preview/ec809d27db7247fab0b230b4f03ad570?width=448",
+   "https://static.playgama.com/p-img/pg/wasteland-gas-station/icon/dc4ea72753d04669aa1218bc96e53ff1?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/wasteland-gas-station",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
  }
 ]

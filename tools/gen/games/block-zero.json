@@ -1,0 +1,377 @@
+{
+ "slug": "block-zero",
+ "name": "Block Zero: Third-Person Zombie Action Game",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "action",
+ "platform": "Phone and computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://playgama.com/export/game/block-zero?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/block-zero-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/block-zero-240.webp",
+  "120": "/assets/icons/v2/block-zero-120.webp"
+ },
+ "lede": {
+  "ar": "Block Zero لعبة أكشن من منظور الشخص الثالث في مدينة مفتوحة منخفضة التفاصيل: أنت مخلوق مكعّب وُلد من الوباء، وكل جدار طريق إلى السطح وكل سطح منصة انطلاق. تجري على الجدران، وتطير شراعًا، وتنقضّ في الهواء، وتمتصّ أعداءك لتُشفى وتتخذ شكلهم. تعمل على الهاتف والحاسوب، ولغاتها سبع ولا واحدة منها العربية.",
+  "en": "Block Zero is a third person action game in a low detail open city where you are a blocky creature born of the plague, and every wall is a way to the roof while every roof is a launch pad. You run up walls, glide, dash in the air, and absorb enemies to heal and to take their shape.",
+  "fr": "Block Zero est un jeu d'action à la troisième personne dans une ville ouverte en faible définition, où l'on est une créature en blocs née de l'épidémie, et où chaque mur est un chemin vers le toit et chaque toit une rampe de lancement. On court sur les murs, on plane, on fonce en l'air, et on absorbe ses ennemis pour se soigner et prendre leur apparence."
+ },
+ "controls": {
+  "ar": [
+   "WASD أو الأسهم للحركة، وShift أو دفع العصا إلى الحافة للعدو",
+   "اجرِ نحو الجدار لتصعده، وSpace نقرة للقفز القصير واستمرار للقفز العالي، والاستمرار في الهواء للطيران شراعًا، وCtrl أو زر الانقضاض للانقضاض الأمامي",
+   "الزر الأيسر أو زر الهجوم للضرب بالمخالب، وثلاث نقرات لسلسلة، والكاميرا تدور بالماوس بعد النقر على اللعبة، وعلى اللمس بالسحب على النصف الأيمن",
+   "قائمة الناشر، ولم نجرّب هذه المفاتيح"
+  ],
+  "en": [
+   "WASD or the arrow keys to move, and Shift or pushing the stick to the edge to run",
+   "Run at a wall to climb it, tap Space for a short jump and hold it for a high jump, hold in the air to glide, and Ctrl or the dash button for the forward dash",
+   "The left button or the attack button strikes with the claws, three presses make a combo, and the camera turns with the mouse after you click the game or by dragging the right half on touch",
+   "This is the publisher's list, and we have not tried any of these keys"
+  ],
+  "fr": [
+   "WASD ou les flèches pour se déplacer, et Maj ou pousser le stick à fond pour courir",
+   "Courez vers un mur pour le grimper, une pression sur Espace pour un saut court et un maintien pour un saut haut, un maintien en l'air pour planer, et Ctrl ou le bouton de ruée pour la ruée avant",
+   "Le clic gauche ou le bouton d'attaque frappe avec les griffes, trois pressions font une série, et la caméra tourne à la souris après un clic sur le jeu ou par glissement sur la moitié droite au tactile",
+   "C'est la liste de l'éditeur, et nous n'avons essayé aucune de ces touches"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Block Zero: أكشن مدينة مفتوحة بجري على الجدران",
+   "description": "لعبة أكشن من منظور الشخص الثالث في مدينة مفتوحة من 64 مكعبًا: جري على الجدران وطيران شراعًا وانقضاض، وامتصاص الأعداء واتخاذ شكلهم، و12 مهمة وتحديات ميداليات. على الهاتف والحاسوب."
+  },
+  "en": {
+   "title": "Block Zero: open city action with wall running | Box Games",
+   "description": "A third person action game in a 64 block open city: wall running, gliding, air dashes, absorbing enemies to take their shape, twelve missions and medal challenges."
+  },
+  "fr": {
+   "title": "Block Zero : de l'action en ville ouverte avec course sur les murs | Box Games",
+   "description": "Un jeu d'action à la troisième personne dans une ville ouverte de 64 blocs : course sur les murs, vol plané, ruées, absorption des ennemis pour prendre leur forme, douze missions et défis de médailles."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Block Zero",
+    "p": [
+     "Block Zero لعبة أكشن من منظور الشخص الثالث في مدينة مفتوحة منخفضة التفاصيل، وأنت فيها مخلوق مكعّب وُلد من الوباء.",
+     "وتصنّفها بيانات الناشر ضمن الأكشن والمغامرة والمنصات والقتال والزومبي، ووسومها تشير إلى التدمير والسرعة والعالم المفتوح."
+    ]
+   },
+   {
+    "h2": "الحركة هي اللعبة",
+    "p": [
+     "الفكرة التي تقوم عليها اللعبة أن كل جدار طريق إلى السطح، وكل سطح منصة انطلاق. فأنت تجري صاعدًا على الحائط، وتطير شراعًا عبر الشوارع، وتنقضّ في الهواء وتهبط حيث تريد.",
+     "وأول حركة في اللعبة قفزة من سطح إلى حشد من المصابين، أي أن اللعبة تعلّمك الحركة بالتطبيق من الثانية الأولى."
+    ]
+   },
+   {
+    "h2": "المدينة والأحياء",
+    "p": [
+     "المدينة 64 مكعبًا، وفيها ثلاثة أحياء: الأحياء السكنية الهادئة، والحجر المليء بالمصابين، وقاعدة الشركة في الشمال.",
+     "ويذكر الناشر أنه لا شاشات تحميل ولا حواجز خفية بين الأسطح، فالانتقال بين الأحياء جزء من الحركة لا فصل بين مستويات.",
+     "والسطح في هذه المدينة ليس نهاية الطريق بل بدايته، ومن يتقن الانتقال بين الأسطح يقطع المدينة أسرع من الشوارع."
+    ]
+   },
+   {
+    "h2": "المهام",
+    "p": [
+     "محطات المقاومة تعطي مهامّ قصيرة: تقليل عدد المصابين، أو تعقّب شاهد، أو إحراق عشّ يقاتل على ثلاث موجات.",
+     "وبعد التدريب هناك 12 مهمة فيها زعماء أعشاش، ومطاردة ساعٍ، ورتل، ومواجهة أخيرة اسمها Source."
+    ]
+   },
+   {
+    "h2": "الامتصاص",
+    "p": [
+     "تُضعف العدو ثم تمتصّه: تُشفى، وتزيد كتلتك الحيوية، وتتخذ شكله. والأمن لا يطلق النار على واحد منهم.",
+     "وهذا يجعل التخفّي أداة لعب لا زينة: الدخول إلى موقع بشكل خاطئ قد يكون أسهل من الدخول إليه بالقتال."
+    ]
+   },
+   {
+    "h2": "القتال",
+    "p": [
+     "تضرب بالمخالب بسلاسل، مع تصويب تلقائي ورفع للخصم ومضاعف للنقاط، ولكل إصابة توقف لحظي وارتجاج كاميرا وصوت خاص.",
+     "ومع المخالب مطارق، وحربة، وقدرة على رمي السيارات. والإنذار في اللعبة يستدعي فرقًا ومسيّرات وطائرة مروحية."
+    ]
+   },
+   {
+    "h2": "التحديات والميداليات",
+    "p": [
+     "بين المهامّ تبدأ أعمدة صفراء تحديات ميداليات: سباقات أسطح عبر سلسلة بوابات، وساحات Smash مدتها 60 ثانية فيها سيارات ومسيّرات وأبراج.",
+     "والميداليات برونزية وفضية وذهبية، وإعادة المحاولة بضغطة واحدة. والتحدي اليومي واحد للجميع ومعه تعديل مثل جذب ضعيف أو سيارات متفجرة، ويحفظ سلسلة تجعل أثر المخالب ينمو."
+    ]
+   },
+   {
+    "h2": "الترقيات والتحكم",
+    "p": [
+     "يذكر الناشر 12 تحولًا و18 شكلًا و20 كبسولة بيانات مخفية و10 إنجازات ومكافأة يومية.",
+     "والتحكم: WASD أو الأسهم للحركة، وShift للعدو، والجري على الجدار بالاصطدام به، وSpace نقرة للقفز القصير واستمرار للقفز العالي والطيران، وCtrl أو زر الانقضاض للانقضاض، والزر الأيسر للمخالب بثلاث نقرات لسلسلة."
+    ]
+   },
+   {
+    "h2": "اللغات والهاتف",
+    "p": [
+     "واجهة اللعبة بسبع لغات: الإنجليزية والروسية والتركية والإسبانية والبرتغالية والإندونيسية والفرنسية. ولا توجد العربية في القائمة، فنقول ذلك صريحًا: هذه الصفحة بالعربية، أما واجهة اللعبة فليست كذلك.",
+     "واللعبة معروضة لأندرويد ولآي أو إس وللحاسوب، وتُلعب بالعرض أو بالطول، وماوس ولوحة مفاتيح أو لمس، ويذكر الناشر أن ارتجاج الكاميرا والحركة يمكن تخفيفهما من الإعدادات. وهي بلا مشتريات داخل اللعبة."
+    ]
+   },
+   {
+    "h2": "نصائح للمبتدئ",
+    "p": [
+     "تعلّم الجري على الجدار أولًا: هو الذي يفتح المدينة، وبلا إتقانه تصير الأسطح جدرانًا مسدودة.",
+     "ولا تهبط في حشد قبل أن تعرف مخرجك: الهبوط سهل، والخروج من وسط المصابين هو المهارة.",
+     "وامتصّ عدوًا ضعيفًا بدلًا من قتله حين تحتاج شفاءً أو شكلًا: الامتصاص يعطيك اثنين في وقت واحد.",
+     "واحفظ الانقضاض للانتقالات الطويلة، فالسقوط في مكان خاطئ يعني مسافة أطول تعودها على قدميك."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يحب الحركة أكثر من الوقوف والتصويب، ومن يجد متعة في مدينة تُعبر بالأسطح لا بالشوارع.",
+     "ولا تناسب من يريد واجهة عربية، ولا من يريد قتالًا واقعيًا بطيئًا، فالأسلوب مكعّب وسريع."
+    ]
+   },
+   {
+    "h2": "ما جرّبناه وما لم نجرّبه",
+    "p": [
+     "لم نلعب هذه اللعبة، فكل ما في هذه الصفحة منقول من وصف الناشر وقائمة تحكمه ومن بيانات المتجر: المدينة وأحياءها، والحركة، والمهام الاثنتا عشرة، والامتصاص، والتحديات، والأرقام التي ذكرها، واللغات السبع.",
+     "ولا نكتب أننا جرّبنا الجري على الجدار ولا الطيران ولا الامتصاص، ولا أن أي مفتاح عمل."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Block Zero is",
+    "p": [
+     "A third person action game in a low detail open city, where you are a blocky creature born of the plague.",
+     "The publisher files it under action, adventure, platform, fighting and zombie, and its tags point at destruction, speed and the open world."
+    ]
+   },
+   {
+    "h2": "Movement is the game",
+    "p": [
+     "The idea it rests on is that every wall is a way to the roof and every roof is a launch pad. You run up a wall, glide across the streets, dash in the air and land where you want.",
+     "The first move in the game is a jump from a roof into a crowd of the infected, so the game teaches you to move by doing it from the first second."
+    ]
+   },
+   {
+    "h2": "The city and its districts",
+    "p": [
+     "The city is 64 blocks, with three districts: the quiet residential area, the quarantine full of the infected, and the company base in the north.",
+     "The publisher says there are no loading screens and no hidden barriers between rooftops, so moving between districts is part of the movement and not a break between levels. A roof here is the start of the road and not its end."
+    ]
+   },
+   {
+    "h2": "The missions",
+    "p": [
+     "Resistance terminals give short missions: reduce the number of the infected, follow a witness, or burn a nest that fights back over three waves.",
+     "After the training there are 12 missions with nest bosses, a courier chase, a convoy, and a final confrontation called Source."
+    ]
+   },
+   {
+    "h2": "Absorption",
+    "p": [
+     "You weaken an enemy and then absorb it: you heal, your biomass grows, and you take its shape. Security does not shoot at one of their own.",
+     "That makes disguise a tool of play and not decoration: entering a site in the wrong shape may be easier than entering it fighting."
+    ]
+   },
+   {
+    "h2": "The fighting",
+    "p": [
+     "You strike with the claws in combos, with auto aim, launching the opponent and a score multiplier, and every hit has a brief freeze, camera shake and its own sound.",
+     "Alongside the claws there are mauls, a harpoon and the ability to throw cars. The alarm in the game calls squads, drones and a helicopter."
+    ]
+   },
+   {
+    "h2": "Challenges and medals",
+    "p": [
+     "Between missions yellow pillars start medal challenges: rooftop races through a chain of gates, and Smash arenas of 60 seconds with cars, drones and towers.",
+     "The medals are bronze, silver and gold, with a one press retry. The daily challenge is the same for everyone and comes with a modifier such as weak gravity or exploding cars, and it keeps a streak that makes the claw trail grow."
+    ]
+   },
+   {
+    "h2": "Upgrades and the controls",
+    "p": [
+     "The publisher lists 12 mutations, 18 forms, 20 hidden data capsules, 10 achievements and a daily reward.",
+     "WASD or the arrows move, Shift runs, running at a wall climbs it, a tap on Space is a short jump while holding it gives a high jump and a glide, Ctrl or the dash button dashes, and the left button is the claws with three presses for a combo."
+    ]
+   },
+   {
+    "h2": "Languages and the phone",
+    "p": [
+     "The interface is in seven languages: English, Russian, Turkish, Spanish, Portuguese, Indonesian and French. Arabic is not on the list, and it is worth saying plainly: this page is in Arabic, the game's interface is not.",
+     "The game is listed for Android, iOS and desktop, plays in landscape or portrait, with a mouse and keyboard or touch, and the publisher says camera shake and motion can be reduced in the settings. It has no in-game purchases."
+    ]
+   },
+   {
+    "h2": "Tips, and what we did not play",
+    "p": [
+     "Learn wall running first: it is what opens the city, and without it the rooftops become dead ends. Do not drop into a crowd before you know your way out, since landing is easy and leaving the middle of the infected is the skill. Absorb a weak enemy instead of killing it when you need healing or a shape, because absorbing gives you both at once. And keep the dash for the long crossings, since landing in the wrong place means a longer walk back.",
+     "We have not played this game. Everything here comes from the publisher's description, the control list and the store data: the city and its districts, the movement, the twelve missions, absorption, the challenges, the numbers the publisher gives, and the seven languages. We do not write that we tried wall running, gliding or absorbing, and we do not write that any key worked."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Block Zero",
+    "p": [
+     "Un jeu d'action à la troisième personne dans une ville ouverte en faible définition, où l'on est une créature en blocs née de l'épidémie.",
+     "L'éditeur le classe en action, aventure, plateforme, combat et zombie, et ses étiquettes renvoient à la destruction, à la vitesse et au monde ouvert."
+    ]
+   },
+   {
+    "h2": "Le mouvement est le jeu",
+    "p": [
+     "L'idée sur laquelle il repose est que chaque mur est un chemin vers le toit et chaque toit une rampe de lancement. On court sur un mur, on plane au dessus des rues, on fonce en l'air et on atterrit où l'on veut.",
+     "Le premier geste du jeu est un saut d'un toit dans une foule d'infectés : le jeu enseigne donc le mouvement en le faisant pratiquer dès la première seconde."
+    ]
+   },
+   {
+    "h2": "La ville et ses quartiers",
+    "p": [
+     "La ville compte 64 blocs, avec trois quartiers : les zones résidentielles calmes, la quarantaine pleine d'infectés, et la base de la compagnie au nord.",
+     "L'éditeur indique qu'il n'y a ni écrans de chargement ni barrières cachées entre les toits, donc passer d'un quartier à l'autre fait partie du mouvement. Un toit est ici le début du chemin et non sa fin."
+    ]
+   },
+   {
+    "h2": "Les missions",
+    "p": [
+     "Les bornes de la résistance donnent des missions courtes : réduire le nombre d'infectés, suivre un témoin, ou brûler un nid qui se défend sur trois vagues.",
+     "Après l'entraînement, il y a 12 missions avec des boss de nid, une course poursuite, un convoi, et une confrontation finale nommée Source."
+    ]
+   },
+   {
+    "h2": "L'absorption",
+    "p": [
+     "On affaiblit un ennemi puis on l'absorbe : on se soigne, la biomasse augmente et on prend sa forme. La sécurité ne tire pas sur l'un des siens.",
+     "Le déguisement est donc un outil de jeu : entrer sur un site sous la mauvaise forme peut être plus simple qu'y entrer en combattant."
+    ]
+   },
+   {
+    "h2": "Le combat",
+    "p": [
+     "On frappe avec les griffes en séries, avec visée automatique, envoi de l'adversaire et multiplicateur de points, et chaque touche a un bref arrêt, une secousse de caméra et son propre son.",
+     "Avec les griffes il y a des masses, un harpon et la possibilité de lancer des voitures. L'alarme appelle des escouades, des drones et un hélicoptère."
+    ]
+   },
+   {
+    "h2": "Les défis et les médailles",
+    "p": [
+     "Entre les missions, des piliers jaunes lancent des défis de médailles : des courses de toits enchaînant des portes, et des arènes Smash de 60 secondes avec voitures, drones et tours.",
+     "Les médailles sont bronze, argent et or, avec une reprise en une pression. Le défi quotidien est le même pour tous avec un modificateur comme une gravité faible ou des voitures explosives, et il entretient une série qui fait grandir la traînée des griffes."
+    ]
+   },
+   {
+    "h2": "Les améliorations et les commandes",
+    "p": [
+     "L'éditeur annonce 12 mutations, 18 formes, 20 capsules de données cachées, 10 succès et une récompense quotidienne.",
+     "WASD ou les flèches déplacent, Maj court, courir contre un mur le grimpe, une pression sur Espace est un saut court tandis qu'un maintien donne un saut haut, Ctrl ou le bouton de ruée fonce, et le clic gauche est la griffe avec trois pressions pour une série."
+    ]
+   },
+   {
+    "h2": "Les langues et le téléphone",
+    "p": [
+     "L'interface est en sept langues : anglais, russe, turc, espagnol, portugais, indonésien et français. L'arabe n'est pas dans la liste, et il vaut mieux le dire : cette page est en arabe, l'interface du jeu ne l'est pas.",
+     "Le jeu est annoncé pour Android, iOS et ordinateur, en paysage ou en portrait, au tactile ou à la souris et au clavier, et la secousse de caméra peut être réduite dans les réglages. Il ne comporte pas d'achats intégrés."
+    ]
+   },
+   {
+    "h2": "Conseils, et ce que nous n'avons pas joué",
+    "p": [
+     "Apprenez d'abord la course sur les murs : c'est elle qui ouvre la ville, et sans elle les toits deviennent des culs de sac. Ne tombez pas dans une foule avant de connaître votre sortie, sortir du milieu des infectés étant la compétence. Absorbez un ennemi faible quand il vous faut un soin ou une forme, l'absorption donnant les deux. Et gardez la ruée pour les longues traversées.",
+     "Nous n'avons pas joué à ce jeu. Tout ce qui figure ici vient de la description de l'éditeur, de sa liste de commandes et des données du magasin : la ville et ses quartiers, le mouvement, les douze missions, l'absorption, les défis, les chiffres de l'éditeur, et les sept langues. Nous n'écrivons pas que nous avons essayé la course sur les murs ou l'absorption, ni qu'une touche a fonctionné."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "هل Block Zero مجانية؟",
+    "تُلعب في المتصفح، والناشر يذكر أنها بلا مشتريات داخل اللعبة."
+   ],
+   [
+    "هل تدعم العربية؟",
+    "لا، واجهتها بسبع لغات ولا واحدة منها العربية."
+   ],
+   [
+    "كم مساحة المدينة؟",
+    "64 مكعبًا في ثلاثة أحياء، وبلا شاشات تحميل بين الأسطح."
+   ],
+   [
+    "كم مهمة في اللعبة؟",
+    "12 مهمة بعد التدريب، فيها زعماء أعشاش ومطاردة ساعٍ ورتل ومواجهة أخيرة."
+   ],
+   [
+    "ماذا يفعل الامتصاص؟",
+    "يشفيك ويزيد كتلتك الحيوية ويتيح لك اتخاذ شكل العدو."
+   ],
+   [
+    "هل تعمل على الهاتف؟",
+    "نعم، معروضة لأندرويد ولآي أو إس، بالعرض أو بالطول، مع لمس أو ماوس ولوحة مفاتيح."
+   ]
+  ],
+  "en": [
+   [
+    "Is Block Zero free?",
+    "It plays in the browser, and the publisher states there are no in-game purchases."
+   ],
+   [
+    "Does it support Arabic?",
+    "No. Its interface is in seven languages and none of them is Arabic."
+   ],
+   [
+    "How big is the city?",
+    "64 blocks in three districts, with no loading screens between rooftops."
+   ],
+   [
+    "How many missions are there?",
+    "12 after the training, with nest bosses, a courier chase, a convoy and a final confrontation."
+   ],
+   [
+    "What does absorbing do?",
+    "It heals you, raises your biomass and lets you take the enemy's shape."
+   ],
+   [
+    "Does it work on a phone?",
+    "Yes. It is listed for Android and iOS, in landscape or portrait, with touch or a mouse and keyboard."
+   ]
+  ],
+  "fr": [
+   [
+    "Block Zero est-il gratuit ?",
+    "Il se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
+   ],
+   [
+    "L'arabe est-il pris en charge ?",
+    "Non. Son interface est en sept langues et aucune n'est l'arabe."
+   ],
+   [
+    "Quelle est la taille de la ville ?",
+    "64 blocs en trois quartiers, sans écran de chargement entre les toits."
+   ],
+   [
+    "Combien y a-t-il de missions ?",
+    "12 après l'entraînement, avec des boss de nid, une course poursuite, un convoi et une confrontation finale."
+   ],
+   [
+    "À quoi sert l'absorption ?",
+    "Elle soigne, augmente la biomasse et permet de prendre la forme de l'ennemi."
+   ],
+   [
+    "Est-ce que cela marche sur téléphone ?",
+    "Oui. Il est annoncé pour Android et iOS, en paysage ou en portrait, au tactile ou à la souris et au clavier."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

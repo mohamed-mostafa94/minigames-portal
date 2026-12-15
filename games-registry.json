@@ -11,9 +11,9 @@
   "two-player"
  ],
  "counts": {
-  "published": 537,
-  "available": 14,
+  "published": 546,
   "rejected": 16,
+  "available": 13,
   "controls-unverified-by-tooling": 2
  },
  "games": [
@@ -117,20 +117,6 @@
    "note": null,
    "provider_id": "94314",
    "embed": "https://html5.gamemonetize.co/lp90c9pvy5hevxosrahge3ex6cxdd4j6/",
-   "source": "gamemonetize"
-  },
-  {
-   "slug": "paintball-squad",
-   "title": "Paintball Squad",
-   "category": "shooting",
-   "status": "available",
-   "assigned_to": null,
-   "tested_at": "2026-12-14T15:26:00+02:00",
-   "tested_by": "boxgames QA reviewer + independent second tester (report to main 2026-12-14)",
-   "input": "mouse|keyboard",
-   "published_at": null,
-   "reason": null,
-   "note": "Verification report 2026-12-14. Playable: a click then Tab moved ammo from 30/30 to 29/30. Controls: mouse and keyboard. Ads: one, with Skip. Defect: it sat on \"Building the arena... 0%\" for about 70 s, which is a slow load the page should mention, not a reason to refuse it. Short verification session, basic controls only, not a full review: levels, difficulty and the end of the game are not covered.",
    "source": "gamemonetize"
   },
   {
@@ -707,6 +693,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "basket-sport-stars",
+   "title": "Basket Sport Stars Basketball Game",
+   "category": "sports",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "basketball-stars",
    "title": "Basketball Stars",
    "category": "sports",
@@ -791,6 +791,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "block-battle--noob-vs-pro",
+   "title": "Block Battle - Noob vs Pro",
+   "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "block-breaker",
    "title": "Block Breaker",
    "category": "arcade",
@@ -831,6 +845,20 @@
    "reason": null,
    "note": null,
    "source": "playgama"
+  },
+  {
+   "slug": "block-zero",
+   "title": "Block Zero: Third-Person Zombie Action Game",
+   "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "blockminer-run",
@@ -3157,6 +3185,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "geometry-vibes-xarrow",
+   "title": "Geometry Vibes X-Arrow Adventure Game",
+   "category": "arcade",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "gerrymandering-master",
    "title": "Gerrymandering Master",
    "category": "puzzle",
@@ -4879,6 +4921,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "paintball-squad",
+   "title": "Paintball Squad",
+   "category": "shooting",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": "2026-12-14T15:26:00+02:00",
+   "tested_by": "boxgames QA reviewer + independent second tester (report to main 2026-12-14)",
+   "input": "mouse|keyboard",
+   "published_at": null,
+   "reason": null,
+   "note": "Verification report 2026-12-14. Playable: a click then Tab moved ammo from 30/30 to 29/30. Controls: mouse and keyboard. Ads: one, with Skip. Defect: it sat on \"Building the arena... 0%\" for about 70 s, which is a slow load the page should mention, not a reason to refuse it. Short verification session, basic controls only, not a full review: levels, difficulty and the end of the game are not covered.",
+   "source": "gamemonetize"
+  },
+  {
    "slug": "parking-solution",
    "title": "Parking Solution",
    "category": "puzzle",
@@ -5406,6 +5462,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-06T04:51:41+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "rebound-rascals",
+   "title": "Rebound Rascals Puzzle Roguelite",
+   "category": "arcade",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -6937,6 +7007,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "the-tall-man",
+   "title": "The Tall Man Horror Survival Game",
+   "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "the-tribal-warrior-of-fortune",
    "title": "The Tribal Warrior of Fortune",
    "category": "arcade",
@@ -7016,6 +7100,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-04T22:01:26+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "tide--powder",
+   "title": "Tide & Powder 3D Pirate Sailing and Shooting",
+   "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -7506,6 +7604,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "wasteland-gas-station",
+   "title": "Wasteland Gas Station: First-Person Zombie Survival",
+   "category": "shooting",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"

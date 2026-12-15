@@ -22,7 +22,8 @@ GEN = ROOT / "tools" / "gen"
 TITLE = re.compile(r"<title>(.*?)</title>", re.S)
 OG = re.compile(r'(<meta property="og:title" content=")([^"]*)(")')
 TW = re.compile(r'(<meta name="twitter:title" content=")([^"]*)(")')
-SUFFIXES = (" | Box Games", " | بوكس جيمز", "| Box Games", "| بوكس جيمز")
+SUFFIXES = (" | Box Games", " | BoxGames", " | بوكس جيمز",
+            "| Box Games", "| BoxGames", "| بوكس جيمز")
 ARABIC = re.compile(r"[\u0600-\u06FF]")
 DASH = re.compile(r"\s*[—–]\s*")
 

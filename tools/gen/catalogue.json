@@ -1,15 +1,15 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "action": 40,
+  "action": 44,
   "puzzle": 202,
-  "shooting": 29,
+  "shooting": 30,
   "two-player": 14,
-  "sports": 29,
-  "arcade": 193,
+  "sports": 30,
+  "arcade": 195,
   "racing": 21,
   "strategy": 13,
-  "all": 538
+  "all": 546
  },
  "games": [
   {
@@ -9929,6 +9929,150 @@
     "en": "Zombie Raid Survival Action Game",
     "ar": "Zombie Raid Survival Action Game",
     "fr": "Zombie Raid Survival Action Game"
+   }
+  },
+  {
+   "slug": "basket-sport-stars",
+   "cat": "sports",
+   "label": null,
+   "title": {
+    "en": "Basket Sport Stars: arcade basketball on a colourful court",
+    "ar": "Basket Sport Stars: كرة سلة أركيد على ملعب ملوّن",
+    "fr": "Basket Sport Stars : basket arcade sur un terrain coloré"
+   },
+   "listed_in": [
+    "sports"
+   ],
+   "name": {
+    "en": "Basket Sport Stars Basketball Game",
+    "ar": "Basket Sport Stars Basketball Game",
+    "fr": "Basket Sport Stars Basketball Game"
+   }
+  },
+  {
+   "slug": "block-battle--noob-vs-pro",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Block Battle: fighting and building in a block world",
+    "ar": "Block Battle: قتال وبناء في عالم المكعبات",
+    "fr": "Block Battle : combattre et construire dans un monde de blocs"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Block Battle - Noob vs Pro",
+    "ar": "Block Battle - Noob vs Pro",
+    "fr": "Block Battle - Noob vs Pro"
+   }
+  },
+  {
+   "slug": "block-zero",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Block Zero: open city action with wall running",
+    "ar": "Block Zero: أكشن مدينة مفتوحة بجري على الجدران",
+    "fr": "Block Zero : de l'action en ville ouverte avec course sur les murs"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Block Zero: Third-Person Zombie Action Game",
+    "ar": "Block Zero: Third-Person Zombie Action Game",
+    "fr": "Block Zero: Third-Person Zombie Action Game"
+   }
+  },
+  {
+   "slug": "geometry-vibes-xarrow",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Geometry Vibes X-Arrow: an arrow in geometric corridors",
+    "ar": "Geometry Vibes X-Arrow: سهم في ممرات هندسية",
+    "fr": "Geometry Vibes X-Arrow : une flèche dans des couloirs géométriques"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Geometry Vibes X-Arrow Adventure Game",
+    "ar": "Geometry Vibes X-Arrow Adventure Game",
+    "fr": "Geometry Vibes X-Arrow Adventure Game"
+   }
+  },
+  {
+   "slug": "rebound-rascals",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Rebound Rascals: every shot bounces and builds damage",
+    "ar": "Rebound Rascals: كل تسديدة ترتد وتُحدث ضررًا",
+    "fr": "Rebound Rascals : chaque tir rebondit et gagne en dégâts"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Rebound Rascals Puzzle Roguelite",
+    "ar": "Rebound Rascals Puzzle Roguelite",
+    "fr": "Rebound Rascals Puzzle Roguelite"
+   }
+  },
+  {
+   "slug": "the-tall-man",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "The Tall Man: nine pages in a dark forest",
+    "ar": "The Tall Man: تسع صفحات في غابة مظلمة",
+    "fr": "The Tall Man : neuf pages dans une forêt sombre"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "The Tall Man Horror Survival Game",
+    "ar": "The Tall Man Horror Survival Game",
+    "fr": "The Tall Man Horror Survival Game"
+   }
+  },
+  {
+   "slug": "tide--powder",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Tide & Powder: sailing a pirate ship in changing water",
+    "ar": "Tide & Powder: قيادة سفينة قرصنة في بحر متغيّر",
+    "fr": "Tide & Powder : piloter un navire pirate en eaux changeantes"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Tide & Powder 3D Pirate Sailing and Shooting",
+    "ar": "Tide & Powder 3D Pirate Sailing and Shooting",
+    "fr": "Tide & Powder 3D Pirate Sailing and Shooting"
+   }
+  },
+  {
+   "slug": "wasteland-gas-station",
+   "cat": "shooting",
+   "label": null,
+   "title": {
+    "en": "Wasteland Gas Station: thirty nights at a petrol station",
+    "ar": "Wasteland Gas Station: ثلاثون ليلة في محطة وقود",
+    "fr": "Wasteland Gas Station : trente nuits dans une station service"
+   },
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "Wasteland Gas Station: First-Person Zombie Survival",
+    "ar": "Wasteland Gas Station: First-Person Zombie Survival",
+    "fr": "Wasteland Gas Station: First-Person Zombie Survival"
    }
   }
  ]

@@ -1,0 +1,342 @@
+{
+ "slug": "wasteland-gas-station",
+ "name": "Wasteland Gas Station: First-Person Zombie Survival",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "shooting",
+ "platform": "Phone and computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://playgama.com/export/game/wasteland-gas-station?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/wasteland-gas-station-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/wasteland-gas-station-240.webp",
+  "120": "/assets/icons/v2/wasteland-gas-station-120.webp"
+ },
+ "lede": {
+  "ar": "Wasteland Gas Station لعبة بقاء من منظور الشخص الأول في محطة وقود على أطراف الصحراء، ونصفان مختلفان: تخدم الزبائن وتعبّئ الخزانات وتشغّل المولّد في النهار، وتصدّ الموتى من الثانية صباحًا حتى الشروق. ثلاثون ليلة ومقابل مالي كبير. تعمل على الهاتف والحاسوب، ولغتها الإنجليزية فقط.",
+  "en": "Wasteland Gas Station is a first person survival game at a petrol station on the edge of the desert, and it has two different halves: you serve customers, fill the tanks and run the generator by day, and hold off the dead from two in the morning until sunrise. Thirty nights and a large payment, in English only.",
+  "fr": "Wasteland Gas Station est un jeu de survie à la première personne dans une station service à la lisière du désert, et il a deux moitiés : on sert les clients, remplit les cuves et fait tourner le groupe électrogène le jour, et on repousse les morts de deux heures du matin jusqu'au lever du soleil. Trente nuits et un gros paiement, en anglais uniquement."
+ },
+ "controls": {
+  "ar": [
+   "على الحاسوب: WASD للحركة، وShift للعدو، والماوس للنظر، وE للاستخدام والتفاعل بالاستمرار، وQ للفحص، وX للرفض، وG للإسقاط",
+   "والزر الأيسر للإطلاق، والأيمن للتصويب، وR لإعادة التلقيم، وF للدفع، و1 و2 و3 للأسلحة، و4 إلى 7 أو T للأفخاخ، وH لحقيبة الإسعاف، وV للكشّاف، وSpace للتحرر عند الإمساك بك، وM لكتم الصوت",
+   "على الهاتف: عصا افتراضية على اليسار للحركة (ادفعها للحافة لتعدو)، وسحب على اليمين للنظر، وأزرار إطلاق وتصويب وتلقيم، واستمرار الضغط على الأيقونات الدائرية لاستخدام المضخات والكاشير والرفوف والمولّد، وشريط سفلي للأسلحة والأفخاخ والإسعاف والكشّاف",
+   "قائمة الناشر، ولم نجرّب هذه المفاتيح"
+  ],
+  "en": [
+   "Computer: WASD to move, Shift to run, the mouse to look, hold E to use and interact, Q to inspect, X to refuse, G to drop",
+   "Computer: the left button fires, the right aims, R reloads, F pushes, 1 2 and 3 are the weapons, 4 to 7 or T the traps, H the first aid kit, V the flashlight, Space frees you when grabbed, M mutes",
+   "Phone: a virtual stick on the left to move, pushed to the edge to run, a drag on the right to look, buttons to fire aim and reload, a hold on the round icons to use the pumps the register the shelves and the generator, and a bottom bar for weapons traps first aid and the flashlight",
+   "This is the publisher's list, and we have not tried any of these keys"
+  ],
+  "fr": [
+   "Ordinateur : WASD pour se déplacer, Maj pour courir, la souris pour regarder, maintenir E pour utiliser et interagir, Q pour inspecter, X pour refuser, G pour lâcher",
+   "Ordinateur : le clic gauche tire, le droit vise, R recharge, F pousse, 1 2 et 3 sont les armes, 4 à 7 ou T les pièges, H la trousse de secours, V la lampe, Espace vous libère quand on vous attrape, M coupe le son",
+   "Téléphone : un stick virtuel à gauche pour se déplacer, poussé à fond pour courir, un glissement à droite pour regarder, des boutons pour tirer viser et recharger, un maintien sur les icônes rondes pour les pompes la caisse les étagères et le groupe, et une barre basse pour armes pièges secours et lampe",
+   "C'est la liste de l'éditeur, et nous n'avons essayé aucune de ces touches"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Wasteland Gas Station: ثلاثون ليلة في محطة وقود",
+   "description": "لعبة بقاء من منظور الشخص الأول: محطة وقود بالنهار وموجات زومبي بالليل، وثلاث أسلحة وأفخاخ وأنواع زومبي، ومهام ليلية ومولّد يجب أن يبقى مشتعلًا. على الهاتف والحاسوب."
+  },
+  "en": {
+   "title": "Wasteland Gas Station: thirty nights at a petrol station | Box Games",
+   "description": "A first person survival game: a petrol station by day and zombie waves by night, three weapons and traps, nightly missions, and a generator that has to stay lit."
+  },
+  "fr": {
+   "title": "Wasteland Gas Station : trente nuits dans une station service | Box Games",
+   "description": "Un jeu de survie à la première personne : une station service le jour et des vagues de zombies la nuit, trois armes et des pièges, des missions nocturnes, et un groupe électrogène qui doit rester allumé."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Wasteland Gas Station",
+    "p": [
+     "Wasteland Gas Station لعبة بقاء من منظور الشخص الأول، تجري في محطة وقود على أطراف الصحراء، ويعمل فيها حارس مقابل مبلغ كبير لأن الموتى يخرجون من الرمل كل ليلة.",
+     "وتصنّفها بيانات الناشر ضمن الأكشن والتصويب والبقاء والزومبي والمحاكاة والإدارة، وضمن ألعاب الحشود وألعاب المتاجر وإدارة الموارد."
+    ]
+   },
+   {
+    "h2": "النهار: المحطة",
+    "p": [
+     "في النهار تُدير المحطة: تعبّئ سيارات الزبائن، وتحاسبهم على الكاشير، وتنقل الصناديق من المخزن إلى الرفوف، وتحمل جركن الوقود إلى المولّد.",
+     "والمولّد ليس تفصيلًا: إن نفد وقوده انطفأت الأنوار في الليل، والناشر يذكر أن الزومبي في الضوء أبطأ وأسهل إصابة. أي أن عملك في النهار يحدد صعوبة ليلتك."
+    ]
+   },
+   {
+    "h2": "الزبائن المشبوهون",
+    "p": [
+     "من يخدم الزبائن يلاحظ التفاصيل: ضمادة، أو سعال، أو جلد رمادي. وقد يعني ذلك إصابة.",
+     "واللعبة تترك لك القرار: هل تعطي الغريب مفتاح الحمّام؟ الناشر يطرح السؤال ولا يجيب عنه، فهذا اختيارك."
+    ]
+   },
+   {
+    "h2": "الليل: الخط",
+    "p": [
+     "في الساعة الثامنة مساءً يُغلق المتجر، فتصرف ما ربحته على ذخيرة وحقائب إسعاف ووقود وأفخاخ. والهجوم يبدأ من الثانية صباحًا، والنجاة حتى الخامسة صباحًا مع إتمام مهمة الليلة هي شرط العبور.",
+     "وكل ليلة مهمة مختلفة: حراسة مضخات الوقود، أو شاحنة عالقة، أو مخيم لاجئين، أو هوائي راديو. ومعها مفاجآت مثل عواصف رملية وانقطاع كهرباء وحشود ضخمة."
+    ]
+   },
+   {
+    "h2": "الأسلحة والقتال",
+    "p": [
+     "ثلاثة أسلحة: مسدس قديم، وبندقية خرطوش عنيفة، وبندقية صيد تخترق عدة زومبي في الطلقة الواحدة.",
+     "والقتال كرتوني في مظهره ودقيق في قواعده: إصابة الرأس تُفجّره، وإصابة الساق تُسقط الزومبي زاحفًا، والخرطوش يدفعهم إلى الخلف. والناشر ينصح بالرأس لأن من يُصاب في الجسم قد ينهض مرة أخرى."
+    ]
+   },
+   {
+    "h2": "الأفخاخ والأنواع",
+    "p": [
+     "في اللعبة أفخاخ ودفاعات: أفخاخ دببة، وأسلاك شائكة، وقنابل غاز، وراديو صاخب يستدرج الزومبي بعيدًا، ومدافع آلية، وأسوار وشبكات نوافذ.",
+     "وللزومبي أنواع: زواحف، وصرّاخون، ومدرّعون، ومنتفخون ينفجرون، وقافزون، ومتربصون يختبئون في الظلام، وزعيم اسمه Butcher."
+    ]
+   },
+   {
+    "h2": "التقدم والتحكم",
+    "p": [
+     "سلاسل القتل تفتح تعزيزات مؤقتة: مخزن ذخيرة لا ينفد، وضرر مضاعف، وبطء في الزمن.",
+     "وعلى الحاسوب تتحرك بـWASD وتعدو بـShift وتنظر بالماوس، وتتفاعل بـE بالاستمرار، وتفحص الزبون بـQ وترفضه بـX، وتطلق بالزر الأيسر وتصوّب بالأيمن، وتغيّر السلاح بـ1 و2 و3، والأفخاخ بـ4 إلى 7 أو T، والإسعاف بـH، والكشّاف بـV، وتتحرر من الإمساك بـSpace.",
+     "وعلى الهاتف عصا افتراضية على اليسار وسحب على اليمين وأزرار للإطلاق والتصويب والتلقيم، وشريط سفلي للأسلحة والأفخاخ والإسعاف والكشّاف."
+    ]
+   },
+   {
+    "h2": "اللغة والهاتف والحفظ",
+    "p": [
+     "تدعم اللعبة لغة واحدة: الإنجليزية. ولا توجد العربية في القائمة، فنقول ذلك صريحًا: هذه الصفحة بالعربية، أما واجهة اللعبة فبالإنجليزية.",
+     "وهي معروضة لأندرويد ولآي أو إس وللحاسوب، واتجاه الشاشة أفقي فقط، ويذكر الناشر أنها بلا مشتريات داخل اللعبة، وأن التقدم يُحفظ فتكمل من حيث توقفت، وفيها تدريب في اليوم الأول."
+    ]
+   },
+   {
+    "h2": "نصائح للمبتدئ",
+    "p": [
+     "لا تنم على المولّد: الوقود الذي تحمله في النهار هو الضوء الذي يقاتل معك في الليل.",
+     "واقرأ الزبون قبل أن تخدمه: السعال والضمادة والجلد الرمادي إشارات، والقرار في لحظتها أرخص من مواجهة الليل كله.",
+     "واضرب الرأس دائمًا، وإذا مرّ زومبي من أمامك فأصبه في ساقه ليزحف بدلًا من أن ينهض.",
+     "وأنفق قبل الثانية صباحًا لا بعدها: المتجر يُغلق في الثامنة، والذخيرة التي لم تشترها لا تُشترى في المعركة."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يريد بقاءً له نصفان: إدارة هادئة في النهار ومواجهة في الليل، ومن يحب أن يكون عمله في الصمت هو الذي يحدد نجاته في الضجيج.",
+     "ولا تناسب من يريد واجهة عربية، ولا من يريد لعبًا عموديًا على الهاتف، فالاتجاه أفقي فقط."
+    ]
+   },
+   {
+    "h2": "ما جرّبناه وما لم نجرّبه",
+    "p": [
+     "لم نلعب هذه اللعبة، فكل ما في هذه الصفحة منقول من وصف الناشر وقائمة تحكمه ومن بيانات المتجر: نصفا النهار والليل، والمهام الليلية، والأسلحة الثلاثة، والأفخاخ، وأنواع الزومبي، والمولّد والضوء، والتعزيزات، واللغة الواحدة.",
+     "ولا نكتب أننا جرّبنا التعبئة ولا الفحص ولا الأفخاخ ولا القتال، ولا أن أي زر من القائمة عمل."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Wasteland Gas Station is",
+    "p": [
+     "A first person survival game at a petrol station on the edge of the desert, where you work as a guard for a large payment because the dead come out of the sand every night.",
+     "The publisher files it under action, shooting, survival, zombie, simulation and management, and under horde games, shop games and resource management."
+    ]
+   },
+   {
+    "h2": "Day: the station",
+    "p": [
+     "By day you run the station: fill the customers' cars, charge them at the register, carry boxes from the store to the shelves, and take the fuel can to the generator.",
+     "The generator is not a detail: if its fuel runs out the lights go out at night, and the publisher says zombies in the light are slower and easier to hit. So your work in the day sets the difficulty of your night. Watch the customers too: a bandage, a cough or grey skin may mean an infection, and whether to give a stranger the bathroom key is your call."
+    ]
+   },
+   {
+    "h2": "Night: the line",
+    "p": [
+     "At eight in the evening the shop closes, and you spend what you earned on ammunition, first aid kits, fuel and traps. The attack starts at two in the morning, and surviving until five with the night's mission done is what moves you on.",
+     "Every night has a different mission: guarding the fuel pumps, a stranded van, a refugee camp or a radio antenna. With them come surprises such as sandstorms, blackouts and huge hordes."
+    ]
+   },
+   {
+    "h2": "The weapons and the fighting",
+    "p": [
+     "Three weapons: an old revolver, a violent shotgun, and a hunting rifle that goes through several zombies in one shot.",
+     "The fighting is cartoon in its look and precise in its rules: a headshot pops, a leg shot drops a zombie crawling, and the shotgun pushes them back. The publisher advises the head, because one hit in the body may get up again."
+    ]
+   },
+   {
+    "h2": "Traps and the types",
+    "p": [
+     "There are traps and defences: bear traps, barbed wire, gas bombs, a loud radio that draws zombies away, automatic turrets, and fences and window grilles.",
+     "The zombies come in types: crawlers, screamers, armoured ones, bloated ones that explode, jumpers, stalkers that hide in the dark, and a boss called Butcher."
+    ]
+   },
+   {
+    "h2": "Progress and the controls",
+    "p": [
+     "Kill streaks unlock temporary boosts: a magazine that does not run out, double damage and slow motion.",
+     "On a computer WASD moves, Shift runs and the mouse looks, holding E interacts, Q inspects a customer and X refuses, the left button fires and the right aims, 1 2 and 3 change weapon, 4 to 7 or T are the traps, H is the first aid kit and V the flashlight, and Space frees you when grabbed. On a phone a stick on the left and a drag on the right do the moving and looking, with a bottom bar for weapons traps first aid and the flashlight."
+    ]
+   },
+   {
+    "h2": "One language, the phone, and the save",
+    "p": [
+     "The game supports one language: English. Arabic is not on the list, and it is worth saying plainly: this page is in Arabic, the game's interface is in English.",
+     "It is listed for Android, iOS and desktop, the screen is landscape only, the publisher states there are no in-game purchases, progress is saved so you continue where you stopped, and there is a tutorial on the first day."
+    ]
+   },
+   {
+    "h2": "Tips, and what we did not play",
+    "p": [
+     "Do not sleep on the generator: the fuel you carry by day is the light that fights beside you at night. Read the customer before you serve him, since a cough, a bandage and grey skin are signals, and deciding at that moment is cheaper than facing the whole night. Always hit the head, and if a zombie walks past you, shoot its leg so it crawls instead of getting up. And spend before two in the morning and not after, because the shop shuts at eight and ammunition you did not buy cannot be bought in the fight.",
+     "We have not played this game. Everything here comes from the publisher's description, the control list and the store data: the two halves of day and night, the nightly missions, the three weapons, the traps, the zombie types, the generator and the light, the boosts and the single language. We do not write that we tried filling, inspecting, trapping or fighting, and we do not write that any button on the list worked."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Wasteland Gas Station",
+    "p": [
+     "Un jeu de survie à la première personne dans une station service à la lisière du désert, où l'on travaille comme gardien pour un gros paiement parce que les morts sortent du sable chaque nuit.",
+     "L'éditeur le classe en action, tir, survie, zombie, simulation et gestion, ainsi qu'en jeux de hordes, jeux de boutique et gestion de ressources."
+    ]
+   },
+   {
+    "h2": "Le jour : la station",
+    "p": [
+     "Le jour, on gère la station : on remplit les voitures des clients, on les encaisse à la caisse, on porte les cartons du stock aux étagères, et on emmène le bidon de carburant au groupe électrogène.",
+     "Le groupe n'est pas un détail : si son carburant manque, les lumières s'éteignent la nuit, et l'éditeur indique que les zombies dans la lumière sont plus lents et plus faciles à toucher. Votre travail du jour fixe donc la difficulté de votre nuit. Surveillez aussi les clients : un bandage, une toux ou une peau grise peuvent signaler une infection, et donner la clé des toilettes à un inconnu reste votre décision."
+    ]
+   },
+   {
+    "h2": "La nuit : la ligne",
+    "p": [
+     "À vingt heures la boutique ferme, et vous dépensez ce que vous avez gagné en munitions, trousses de secours, carburant et pièges. L'attaque commence à deux heures du matin, et survivre jusqu'à cinq heures avec la mission accomplie permet de passer.",
+     "Chaque nuit a une mission différente : garder les pompes, une camionnette bloquée, un camp de réfugiés ou une antenne radio. Avec elles viennent des surprises comme des tempêtes de sable, des coupures de courant et des hordes énormes."
+    ]
+   },
+   {
+    "h2": "Les armes et le combat",
+    "p": [
+     "Trois armes : un vieux revolver, un fusil à pompe violent, et une carabine de chasse qui traverse plusieurs zombies d'une balle.",
+     "Le combat est cartoon d'apparence et précis dans ses règles : une balle dans la tête fait éclater, une balle dans la jambe fait ramper, et le fusil à pompe les repousse. L'éditeur conseille la tête, une balle dans le corps pouvant se relever."
+    ]
+   },
+   {
+    "h2": "Les pièges et les types",
+    "p": [
+     "Il y a des pièges et des défenses : pièges à mâchoires, fil barbelé, bombes au gaz, une radio bruyante qui attire les zombies ailleurs, des tourelles automatiques, et des clôtures et grilles aux fenêtres.",
+     "Les zombies ont des types : rampants, hurleurs, blindés, gonflés qui explosent, sauteurs, rôdeurs cachés dans le noir, et un boss nommé Butcher."
+    ]
+   },
+   {
+    "h2": "La progression et les commandes",
+    "p": [
+     "Les séries d'éliminations débloquent des bonus temporaires : un chargeur inépuisable, des dégâts doublés et un ralenti.",
+     "Sur ordinateur, WASD déplace, Maj court et la souris regarde, maintenir E interagit, Q inspecte un client et X le refuse, le clic gauche tire et le droit vise, 1 2 et 3 changent d'arme, 4 à 7 ou T sont les pièges, H la trousse et V la lampe, et Espace vous libère quand on vous attrape. Sur téléphone, un stick à gauche et un glissement à droite font le déplacement et le regard, avec une barre basse pour armes, pièges, secours et lampe."
+    ]
+   },
+   {
+    "h2": "Une seule langue, le téléphone et la sauvegarde",
+    "p": [
+     "Le jeu prend en charge une seule langue : l'anglais. L'arabe n'est pas dans la liste, et il vaut mieux le dire : cette page est en arabe, l'interface du jeu est en anglais.",
+     "Il est annoncé pour Android, iOS et ordinateur, l'écran est en paysage uniquement, l'éditeur indique qu'il n'y a pas d'achats intégrés, la progression est sauvegardée, et il y a un tutoriel le premier jour."
+    ]
+   },
+   {
+    "h2": "Conseils, et ce que nous n'avons pas joué",
+    "p": [
+     "Ne dormez pas sur le groupe électrogène : le carburant porté le jour est la lumière qui combat à vos côtés la nuit. Lisez le client avant de le servir, une toux, un bandage et une peau grise étant des signaux. Visez toujours la tête, et si un zombie vous dépasse, tirez dans sa jambe pour qu'il rampe au lieu de se relever. Et dépensez avant deux heures du matin, la boutique fermant à vingt heures.",
+     "Nous n'avons pas joué à ce jeu. Tout ce qui figure ici vient de la description de l'éditeur, de sa liste de commandes et des données du magasin : les deux moitiés du jour et de la nuit, les missions nocturnes, les trois armes, les pièges, les types de zombies, le groupe et la lumière, les bonus et la langue unique. Nous n'écrivons pas que nous avons essayé de remplir, d'inspecter, de piéger ou de combattre, ni qu'un bouton a fonctionné."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "هل Wasteland Gas Station مجانية؟",
+    "تُلعب في المتصفح، والناشر يذكر أنها بلا مشتريات داخل اللعبة."
+   ],
+   [
+    "هل تدعم العربية؟",
+    "لا، لغتها الإنجليزية فقط."
+   ],
+   [
+    "متى يبدأ هجوم الليل؟",
+    "من الثانية صباحًا، والنجاة حتى الخامسة صباحًا مع إتمام مهمة الليلة."
+   ],
+   [
+    "كم سلاحًا في اللعبة؟",
+    "ثلاثة: مسدس قديم، وبندقية خرطوش، وبندقية صيد تخترق عدة زومبي."
+   ],
+   [
+    "ما فائدة المولّد؟",
+    "الضوء يجعل الزومبي أبطأ وأسهل إصابة، وبلا وقود تنطفئ الأنوار."
+   ],
+   [
+    "هل تعمل على الهاتف؟",
+    "نعم، معروضة لأندرويد ولآي أو إس، مع عصا وأزرار على الشاشة، واتجاه الشاشة أفقي."
+   ]
+  ],
+  "en": [
+   [
+    "Is Wasteland Gas Station free?",
+    "It plays in the browser, and the publisher states there are no in-game purchases."
+   ],
+   [
+    "Does it support Arabic?",
+    "No. It supports English only."
+   ],
+   [
+    "When does the night attack start?",
+    "At two in the morning, and you survive until five with the night's mission done."
+   ],
+   [
+    "How many weapons are there?",
+    "Three: an old revolver, a shotgun, and a hunting rifle that goes through several zombies."
+   ],
+   [
+    "What is the generator for?",
+    "The light makes zombies slower and easier to hit, and without fuel the lights go out."
+   ],
+   [
+    "Does it work on a phone?",
+    "Yes. It is listed for Android and iOS with a stick and buttons on screen, and the screen is landscape."
+   ]
+  ],
+  "fr": [
+   [
+    "Wasteland Gas Station est-il gratuit ?",
+    "Il se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
+   ],
+   [
+    "L'arabe est-il pris en charge ?",
+    "Non. Seul l'anglais est pris en charge."
+   ],
+   [
+    "Quand commence l'attaque nocturne ?",
+    "À deux heures du matin, et il faut survivre jusqu'à cinq heures avec la mission accomplie."
+   ],
+   [
+    "Combien y a-t-il d'armes ?",
+    "Trois : un vieux revolver, un fusil à pompe, et une carabine qui traverse plusieurs zombies."
+   ],
+   [
+    "À quoi sert le groupe électrogène ?",
+    "La lumière ralentit les zombies et les rend plus faciles à toucher, et sans carburant les lumières s'éteignent."
+   ],
+   [
+    "Est-ce que cela marche sur téléphone ?",
+    "Oui. Il est annoncé pour Android et iOS avec un stick et des boutons à l'écran, et l'écran est en paysage."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}
