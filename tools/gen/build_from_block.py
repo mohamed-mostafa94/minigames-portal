@@ -372,7 +372,11 @@ def build(slug, lang, dest_root):
         s = re.sub(r'<img class="(poster-bg(?: poster-bg-blur)?)"[^>]*>', poster_image, s)
     else:
         s = re.sub(r'\n?[ \t]*<img class="poster-bg(?: poster-bg-blur)?"[^>]*>', '', s)
-    s = re.sub(r'(<img[^>]*class="poster-logo"[^>]*src=")[^"]*(")', lambda m: m.group(1) + b['icon']['240'].lstrip('/').replace('assets', depth + 'assets', 1) + m.group(2), s, count=1)
+    if _og:
+        s = re.sub(r'(<img[^>]*class="poster-logo"[^>]*src=")[^"]*(")', lambda m: m.group(1) + b['icon']['240'].lstrip('/').replace('assets', depth + 'assets', 1) + m.group(2), s, count=1)
+    else:
+        # The stage icon is art too: on a page that ships no picture it goes with the rest.
+        s = re.sub(r'\n?[ \t]*<img[^>]*class="poster-logo"[^>]*>', '', s)
 
     # ---- the article carries the game's own picture as a figure: an alt a screen reader can read
     # and a caption a person can read. The poster behind the play button stays as it is.
