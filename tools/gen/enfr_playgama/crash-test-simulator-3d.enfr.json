@@ -128,7 +128,8 @@
     "h2": "The short version",
     "p": [
      "Seven maps, four cameras and a switch that stretches the second of impact: the game is built around watching a shell fail.",
-     "Speed decides how much comes apart, the truck crushes what is left standing, and lava closes the volcanic valley to anything but the dragon."
+     "Speed decides how much comes apart, the truck crushes what is left standing, and lava closes the volcanic valley to anything but the dragon.",
+     "Damage is the subject rather than the penalty, and the slow motion is what lets you watch it happen."
     ]
    }
   ],
@@ -198,7 +199,6 @@
     "h2": "Langue et telephone",
     "p": [
      "Cinq langues sont prises en charge et l'arabe n'en fait pas partie, ce que cette page dit ouvertement.",
-     "Le dossier ne nomme ni touches ni boutons, nous n'ecrivons donc aucune consigne que nous n'avons pas lue.",
      "L'ecran se tient a l'horizontale uniquement, et l'editeur ne signale rien de vendu dans le jeu."
     ]
    },
