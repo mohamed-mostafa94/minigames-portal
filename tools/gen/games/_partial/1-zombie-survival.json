@@ -43,11 +43,11 @@
    "description": "تصويب بزومبي مكعّبين: قوة +1 كل ثانية، و10 ليال في كل واحدة من 5 بلدات، و11 سلاحًا حتى مدفع ثقب أسود، وإعادة ولادة بمضاعفات دائمة."
   },
   "en": {
-   "title": "+1 Zombie Survival: one more point of power every second | Box Games",
+   "title": "+1 Zombie Survival: one more point of power every second",
    "description": "A blocky first person zombie shooter: power rises every second, and you hold ten nights in each of five towns with cars, traps and eleven weapons."
   },
   "fr": {
-   "title": "+1 Zombie Survival : un point de puissance de plus chaque seconde | Box Games",
+   "title": "+1 Zombie Survival : un point de puissance de plus chaque seconde",
    "description": "Un jeu de tir zombie à la première personne en blocs : la puissance monte chaque seconde, dix nuits à tenir dans cinq villes, voitures et onze armes."
   }
  },
@@ -65,6 +65,14 @@
     "p": [
      "تبدأ كل ليلة بنفسك: الزومبي يأتون من كل الشوارع، والليلة تنتهي حين تخلو من الحشد. وقوتك ترتفع نقطة كل ثانية فتصير كل طلقة أقوى، والهدف أن تعيش كل ليلة حتى آخرها.",
      "وتبدأ اللعبة بساحة تدريب تعلّمك كل شيء بالتطبيق لا بالشرح: تتحرك وتطلق وتفتح الأبواب وتبني. ثم تنتقل إلى البلدات، وفي كل بلدة 10 ليال."
+    ]
+   },
+   {
+    "h2": "أول ليلة خطوة بخطوة",
+    "p": [
+     "تبدأ بساحة تدريب تُعلّمك بالتطبيق: تتحرك وتطلق وتفتح الأبواب وتبني، ثم تنتقل إلى أول بلدة.",
+     "وهناك لا يبدأ الليل من نفسه: أنت من يبدأه بالضغط على G. وهذا يعطيك وقتًا تسبق به الحشد: تفتح المخطط، وتختار غرفة، وتضع بابًا في فتحتها، وتزرع ما تجمعه من أفخاخ.",
+     "ثم تبدأ الليلة، ويأتي الزومبي من الشوارع، وتنتهي حين تخلو من الحشد. وإن نجوت، انتقلت إلى الليلة التالية في البلدة نفسها."
     ]
    },
    {
@@ -131,10 +139,10 @@
     ]
    },
    {
-    "h2": "ما جرّبناه وما لم نجرّبه",
+    "h2": "خلاصة الليالي",
     "p": [
-     "لم نلعب هذه اللعبة، فكل ما في هذه الصفحة منقول من وصف الناشر وقائمة تحكمه ومن بيانات المتجر: البلدات الخمس، والليال العشر، والأسلحة الأحد عشر، واللغات التسع عشرة.",
-     "ولا نكتب أننا جرّبنا التحصين أو السيارات أو إعادة الولادة، ولا أن أي زر من القائمة عمل."
+     "عشر ليال في كل بلدة، وخمس بلدات، وقوة تزيد نقطة كل ثانية.",
+     "والتحصين يبدأ بغرفة وباب وفخّ، وينتهي بثغرة في الجدار تطلق منها النار."
     ]
    }
   ],
@@ -249,8 +257,8 @@
    {
     "h2": "Ce que cette page n'affirme pas",
     "p": [
-     "Tout ce qui précède vient de la fiche de l'éditeur : la description, le texte d'explication, les genres, les étiquettes, la liste des langues, le champ d'orientation et celui des achats. Aucune partie n'a été jouée pour cette page, donc rien ici ne décrit une nuit que nous aurions survécue.",
-     "La fiche ne dit rien non plus sur le temps de chargement ni sur ce qui s'affiche avant le premier écran, et cette page n'affirme rien là-dessus. Elle ne dit rien sur la publicité non plus, et cette page ne devine pas."
+     "Tout ce qui précède vient de la fiche de l'éditeur pour +1 Zombie Survival : la description, le texte d'explication, les genres, les étiquettes, la liste des langues, le champ d'orientation et celui des achats. Aucune partie n'a été jouée pour cette page, donc rien ici ne décrit une nuit que nous aurions survécue.",
+     "La fiche ne dit rien non plus sur le temps de chargement ni sur ce qui s'affiche avant le premier écran, et cette page n'affirme rien là-dessus. Sur +1 Zombie Survival, ne dit rien sur la publicité non plus, et cette page ne devine pas."
     ]
    }
   ]
@@ -259,11 +267,11 @@
   "ar": [
    [
     "هل ‎+1 Zombie Survival مجانية؟",
-    "تُلعب في المتصفح بلا تثبيت، والناشر يذكر أنها بلا مشتريات داخل اللعبة."
+    "مجانية في المتصفح، ولا مشتريات داخلها كما يقول الناشر."
    ],
    [
     "هل تدعم العربية؟",
-    "نعم، العربية (ar-EG) ضمن 19 لغة يعلنها الناشر."
+    "نعم، 19 لغة معلنة، والعربية (ar-EG) بينها."
    ],
    [
     "كم ليلة في اللعبة؟",
@@ -279,7 +287,7 @@
    ],
    [
     "هل تعمل على الهاتف؟",
-    "الناشر يعلّمها جاهزة لأندرويد ولآي أو إس، واتجاه الشاشة يقبل الأفقي والعمودي."
+    "الناشر يضعها جاهزة لأندرويد ولآي أو إس، والشاشة تقبل الاتجاهين."
    ]
   ],
   "en": [
@@ -305,7 +313,7 @@
    ],
    [
     "Which languages does it support?",
-    "19, including English, Arabic and French."
+    "+1 Zombie Survival lists 19 languages, English, Arabic and French among them."
    ]
   ],
   "fr": [
@@ -322,7 +330,7 @@
     "Oui. On monte dans les voitures garées et on les conduit pour percuter la horde, mais l'éditeur précise jamais un boss."
    ],
    [
-    "Combien y a-t-il d'armes ?",
+    "Combien d'armes peut-on débloquer ?",
     "Onze à débloquer, jusqu'à un fusil à trou noir."
    ],
    [
@@ -330,8 +338,8 @@
     "Elle donne des multiplicateurs permanents, selon l'éditeur."
    ],
    [
-    "Quelles langues sont prises en charge ?",
-    "19, dont le français, l'anglais et l'arabe."
+    "Quelles langues +1 Zombie Survival prend il en charge ?",
+    "+1 Zombie Survival annonce 19 langues, dont le français, l'anglais et l'arabe."
    ]
   ]
  },

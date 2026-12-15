@@ -154,10 +154,11 @@
     ]
    },
    {
-    "h2": "ما جرّبناه وما لم نجرّنه",
+    "h2": "خلاصة الأبراج",
     "p": [
-     "لم نلعب هذه اللعبة، وما هنا منقول من وصف الناشر وبيانات المتجر لا من تجربة.",
-     "ولم نتحقق من توازن المعارك بين اللاعبين، ولا من سرعة التقدّم في العصور، ولا من أسعار المشتريات."
+     "أبطال من ستة عصور، من الحجر إلى الفضاء، يُجمعون في جيش واحد ويُطوّرون.",
+     "والدفاع عن الأبراج وحصار القلاع هو قلب المعركة.",
+     "والمعارك بين الفرق تُلعب بعد الأرض، فلا تنتهي اللعبة بآخر برج."
     ]
    }
   ],
@@ -226,7 +227,7 @@
    {
     "h2": "Interface and language",
     "p": [
-     "Thirteen languages are declared, and Arabic is not one of them.",
+     "Age of Heroes lists thirteen languages, and none of them is Arabic.",
      "Menus and names therefore appear in English or another of those languages, and a player who knows none of them has to get used to the upgrade vocabulary."
     ]
    },
@@ -240,7 +241,7 @@
    {
     "h2": "Purchases",
     "p": [
-     "The game carries in-game purchases."
+     "Age of Heroes includes in-game purchases."
     ]
    },
    {
@@ -331,7 +332,7 @@
    {
     "h2": "Interface et langue",
     "p": [
-     "Treize langues sont déclarées, et l'arabe n'en fait pas partie."
+     "Age of Heroes annonce treize langues, et aucune n'est l'arabe."
     ]
    },
    {
@@ -344,7 +345,7 @@
    {
     "h2": "Les achats",
     "p": [
-     "Le jeu comporte des achats intégrés."
+     "Age of Heroes comporte des achats intégrés."
     ]
    },
    {
@@ -414,7 +415,7 @@
    ],
    [
     "Is the interface in Arabic?",
-    "No. Thirteen languages are declared and Arabic is not one of them."
+    "No. Thirteen languages appear for Age of Heroes, with no Arabic among them."
    ],
    [
     "Are there purchases?",
@@ -422,7 +423,7 @@
    ],
    [
     "Does it run on a phone?",
-    "Yes, on Android and iOS and on desktop, in either orientation."
+    "Age of Heroes runs on Android, iOS and desktop, in either orientation."
    ]
   ],
   "fr": [
@@ -440,7 +441,7 @@
    ],
    [
     "L'interface est-elle en arabe ?",
-    "Non. Treize langues sont déclarées et l'arabe n'en fait pas partie."
+    "Non. Treize langues paraissent pour Age of Heroes, sans l'arabe."
    ],
    [
     "Y a-t-il des achats ?",
@@ -448,7 +449,7 @@
    ],
    [
     "Tourne-t-il sur téléphone ?",
-    "Oui, sur Android et iOS et sur ordinateur, dans les deux orientations."
+    "Age of Heroes tourne sur Android, iOS et ordinateur, dans les deux orientations."
    ]
   ]
  },
