@@ -1,0 +1,248 @@
+{
+  "slug": "jelly-factory",
+  "name": "Jelly Factory",
+  "publisher": "GameMonetize",
+  "category": "Clicker",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Jelly Factory is an idle tycoon about a jelly line underground, where the job is to find the part of the chain that is holding the rest back.",
+    "fr": "Jelly Factory est un jeu de gestion oisif sur une chaîne de gelées souterraine, où le travail consiste à trouver la partie qui retient tout le reste."
+  },
+  "controls": {
+    "en": [
+      "Click or tap a worker, the elevator or the truck to make that part work",
+      "Click a unit's level button to upgrade it",
+      "Hire managers so each part of the chain runs without you",
+      "Drag or scroll to move around the factory, and use the zoom buttons to zoom in and out"
+    ],
+    "fr": [
+      "Cliquez ou touchez un ouvrier, l'ascenseur ou le camion pour faire travailler cette partie",
+      "Cliquez le bouton de niveau d'une unité pour l'améliorer",
+      "Engagez des managers pour que chaque partie de la chaîne tourne sans vous",
+      "Faites glisser ou défiler pour vous déplacer dans l'usine, et utilisez les boutons de zoom"
+    ]
+  },
+  "meta": {
+    "en": {
+      "title": "Jelly Factory, an idle line with ten floors of flavour",
+      "description": "Jelly Factory is an idle tycoon: fruit becomes jellies, an elevator lifts them and a truck sells them, across 10 floors with managers and offline earnings."
+    },
+    "fr": {
+      "title": "Jelly Factory, une chaîne oisive à dix étages de saveurs",
+      "description": "Jelly Factory est un jeu de gestion oisif : les fruits deviennent des gelées, l'ascenseur les monte et le camion les vend, sur 10 étages avec managers."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Jelly Factory is",
+        "p": [
+          "Jelly Factory is a single player idle factory tycoon, and the factory is underground. Workers turn fresh fruit into glossy jellies, an elevator carries them up to storage, and a truck delivers them to the candy shop for coins.",
+          "The canvas is 800 by 600, so the whole line fits on one screen, and the game is played with clicks or taps rather than a keyboard."
+        ]
+      },
+      {
+        "h2": "The chain",
+        "p": [
+          "Four things have to happen in order: the fruit becomes jelly, the jelly goes up, the storage holds it and the truck sells it. Any one of them can be the bottleneck.",
+          "That is the whole game. You upgrade a part, watch where the pile now forms, and upgrade the next part, which is why an idle game here still asks a question every few minutes."
+        ]
+      },
+      {
+        "h2": "Ten floors",
+        "p": [
+          "Ten jelly floors each carry their own flavour, from strawberry and lemon to mint, grape, cola, cotton candy and rainbow.",
+          "The floors are the map as well as the menu, and machines change their look as they level up, so a line that has been upgraded reads differently from one that has not."
+        ]
+      },
+      {
+        "h2": "Reading the numbers",
+        "p": [
+          "An idle game is read as much as played. The income per second is the number that matters, and the level button that raises it most is rarely the one that looks cheapest.",
+          "Finding the bottleneck is the same skill as reading a queue: the part with the pile in front of it is the part that is slow, and the pile behind it is the part that is waiting."
+        ]
+      },
+      {
+        "h2": "Managers and the foreman",
+        "p": [
+          "The workers and the foreman run the line while you are there, and hired managers automate each part so it keeps running when you are not.",
+          "Managers come with a speed multiplier, which is the difference between a factory you tap and a factory you own."
+        ]
+      },
+      {
+        "h2": "Money away from the screen",
+        "p": [
+          "Offline earnings mean the line keeps paying while the game is closed, and the perks, quests, daily rewards, surprise boxes and treasure chests are the rest of the income.",
+          "New City resets the run and pays Gold Jelly bonuses for it, which is the loop that turns a finished factory into the start of a bigger one."
+        ]
+      },
+      {
+        "h2": "The controls",
+        "p": [
+          "Clicking or tapping a worker, the elevator or the truck makes that part work, and clicking a unit's level button upgrades it.",
+          "Hiring a manager is what removes the tapping. Dragging or scrolling moves around the factory, and the zoom buttons change how much of it you see."
+        ]
+      },
+      {
+        "h2": "The three languages",
+        "p": [
+          "The game is available in English, Turkish and Russian, and those are the three the interface offers.",
+          "There is no Arabic among them, so a reader of this page plays Jelly Factory in one of those three rather than in their own language."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "It suits a player who likes a number that goes up and a line that can be understood. The bottleneck is visible, and the fix is one click away, which is the quiet pleasure of the genre.",
+          "A player who wants a hand on the controls will find the game automates itself, and a player who wants an ending will find the New City reset instead."
+        ]
+      },
+      {
+        "h2": "Verdict in a line",
+        "p": [
+          "An idle line of ten jelly floors where the fun is finding which part of it is slow, and the reward is a factory that runs without you."
+        ]
+      },
+      {
+        "h2": "What keeps it going",
+        "p": [
+          "Quests and daily rewards give a reason to open the game, and the surprise boxes and treasure chests give a reason to open them twice.",
+          "The perks sit on top of that, and the Gold Jelly from a New City reset is what makes starting again feel like progress rather than a loss."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Jelly Factory",
+        "p": [
+          "Jelly Factory est un jeu de gestion oisif en solo, et l'usine est souterraine. Des ouvriers transforment des fruits frais en gelées brillantes, un ascenseur les monte au stockage, et un camion les livre à la boutique de bonbons contre des pièces.",
+          "La zone de jeu fait 800 sur 600 : toute la chaîne tient sur un écran, et le jeu se joue au clic ou au toucher plutôt qu'au clavier."
+        ]
+      },
+      {
+        "h2": "La chaîne",
+        "p": [
+          "Quatre choses doivent arriver dans l'ordre : le fruit devient gelée, la gelée monte, le stockage la garde et le camion la vend. N'importe laquelle peut être le goulot.",
+          "C'est tout le jeu. On améliore une partie, on regarde où le tas se forme maintenant, et on améliore la suivante, et c'est pourquoi un jeu oisif pose ici une question toutes les quelques minutes."
+        ]
+      },
+      {
+        "h2": "Dix étages",
+        "p": [
+          "Dix étages de gelée portent chacun leur saveur, de la fraise et du citron à la menthe, au raisin, au cola, à la barbe à papa et à l'arc-en-ciel.",
+          "Les étages sont la carte autant que le menu, et les machines changent d'apparence en montant de niveau, donc une chaîne améliorée ne se lit pas comme une autre."
+        ]
+      },
+      {
+        "h2": "Lire les chiffres",
+        "p": [
+          "Un jeu oisif se lit autant qu'il se joue. Le revenu par seconde est le chiffre qui compte, et le bouton de niveau qui le monte le plus est rarement celui qui paraît le moins cher.",
+          "Trouver le goulot est la même habileté que lire une file : la partie devant laquelle le tas se forme est celle qui est lente, et le tas derrière est celle qui attend."
+        ]
+      },
+      {
+        "h2": "Managers et contremaître",
+        "p": [
+          "Les ouvriers et le contremaître font tourner la chaîne quand vous êtes là, et les managers engagés automatisent chaque partie pour qu'elle continue quand vous n'êtes pas là.",
+          "Les managers apportent un multiplicateur de vitesse, et c'est la différence entre une usine qu'on touche et une usine qu'on possède."
+        ]
+      },
+      {
+        "h2": "De l'argent hors de l'écran",
+        "p": [
+          "Les gains hors ligne font que la chaîne paie même jeu fermé, et les avantages, quêtes, récompenses quotidiennes, boîtes surprises et coffres au trésor complètent le revenu.",
+          "New City remet la partie à zéro et la paie en bonus de Gold Jelly, et c'est la boucle qui transforme une usine finie en début d'une plus grande."
+        ]
+      },
+      {
+        "h2": "Les commandes",
+        "p": [
+          "Cliquer ou toucher un ouvrier, l'ascenseur ou le camion fait travailler cette partie, et cliquer le bouton de niveau d'une unité l'améliore.",
+          "Engager un manager, c'est ce qui retire les clics. Le glissement ou le défilement déplace dans l'usine, et les boutons de zoom changent la part visible."
+        ]
+      },
+      {
+        "h2": "Les trois langues",
+        "p": [
+          "Le jeu est disponible en anglais, en turc et en russe, et ce sont les trois langues que l'interface propose.",
+          "L'arabe n'en fait pas partie, donc un lecteur de cette page joue à Jelly Factory dans l'une de ces trois langues plutôt que dans la sienne."
+        ]
+      },
+      {
+        "h2": "À qui il convient",
+        "p": [
+          "À qui aime un nombre qui monte et une chaîne qu'on peut comprendre. Le goulot est visible et la correction est à un clic, ce qui est le plaisir tranquille du genre.",
+          "Qui veut garder la main trouvera que le jeu s'automatise, et qui veut une fin trouvera la remise à zéro de New City."
+        ]
+      },
+      {
+        "h2": "Verdict en une ligne",
+        "p": [
+          "Une chaîne oisive de dix étages de gelée où le plaisir est de trouver la partie lente, et la récompense une usine qui tourne sans vous."
+        ]
+      },
+      {
+        "h2": "Ce qui fait revenir",
+        "p": [
+          "Les quêtes et les récompenses quotidiennes donnent une raison d'ouvrir le jeu, et les boîtes surprises comme les coffres donnent une raison de les ouvrir deux fois.",
+          "Les avantages se posent par-dessus, et le Gold Jelly d'une remise à zéro New City est ce qui fait d'un recommencement un progrès plutôt qu'une perte."
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "en": [
+      [
+        "What do I do in Jelly Factory?",
+        "Upgrade the four parts of the line, work out which one is the bottleneck, and hire managers so the factory runs without tapping."
+      ],
+      [
+        "How many floors are there?",
+        "Ten jelly floors, each with its own flavour from strawberry to rainbow."
+      ],
+      [
+        "What do managers do?",
+        "They automate each part of the chain and come with a speed multiplier."
+      ],
+      [
+        "Does it earn while closed?",
+        "Yes, offline earnings keep the line paying while the game is not open."
+      ],
+      [
+        "What is New City?",
+        "A reset that starts the run again and pays Gold Jelly bonuses for it."
+      ],
+      [
+        "Which languages does Jelly Factory use?",
+        "English, Turkish and Russian."
+      ]
+    ],
+    "fr": [
+      [
+        "Que fait-on dans Jelly Factory ?",
+        "On améliore les quatre parties de la chaîne, on repère le goulot et on engage des managers pour que l'usine tourne sans cliquer."
+      ],
+      [
+        "Combien d'étages ?",
+        "Dix étages de gelée, chacun avec sa saveur, de la fraise à l'arc-en-ciel."
+      ],
+      [
+        "À quoi servent les managers ?",
+        "Ils automatisent chaque partie de la chaîne et apportent un multiplicateur de vitesse."
+      ],
+      [
+        "Gagne-t-on jeu fermé ?",
+        "Oui, les gains hors ligne font payer la chaîne quand le jeu n'est pas ouvert."
+      ],
+      [
+        "Qu'est-ce que New City ?",
+        "Une remise à zéro qui relance la partie et la paie en bonus de Gold Jelly."
+      ],
+      [
+        "Quelles langues propose Jelly Factory ?",
+        "L'anglais, le turc et le russe."
+      ]
+    ]
+  },
+  "notes": "GameMonetize feed record 2026-12-15: clicker, tags business/candy/fruit/idle/management/simulation, canvas 800x600, languages en+tr+ru stated in the description. No purchase field in the record."
+}
