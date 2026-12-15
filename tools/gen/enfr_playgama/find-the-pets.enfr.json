@@ -125,10 +125,10 @@
     ]
    },
    {
-    "h2": "What the game does not tell you",
+    "h2": "In short",
     "p": [
-     "Everything we wrote is what was said, and we left the rest open rather than filling it with a guess.",
-     "The only stated measure is a hundred and fifty animals over six maps."
+     "Find The Pets hides a hundred and fifty animals across six maps, and the search itself is the game rather than the arrival.",
+     "Three boosts, a radar that narrows the field, and a pet list that counts what you found are what keep a map worth a second walk."
     ]
    }
   ],
@@ -230,6 +230,13 @@
     "h2": "Ce que le jeu ne dit pas",
     "p": [
      "Tout ce que nous avons ecrit est ce qui a ete dit, et nous avons laisse le reste ouvert au lieu de le combler par une supposition."
+    ]
+   },
+   {
+    "h2": "En bref",
+    "p": [
+     "Find The Pets cache cent cinquante animaux sur six cartes, et la recherche elle-même est le jeu plutôt que l'arrivée.",
+     "Trois bonus, un radar qui resserre le champ et une liste d'animaux qui compte les trouvailles rendent une carte digne d'une seconde promenade."
     ]
    }
   ]

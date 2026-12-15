@@ -1,0 +1,320 @@
+{
+ "slug": "mr-racer-car-racing",
+ "name": "MR RACER - Car Racing",
+ "publisher": "Playgama",
+ "category": "Racing",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "MR RACER is supercar racing on crowded streets: a hundred challenge levels, a chase with no ceiling, a career, five places, six modes and fifteen cars with paint, wheels and performance upgrades.",
+  "fr": "MR RACER est de la course de supercars dans des rues encombrées : cent niveaux de défi, une poursuite sans plafond, une carrière, cinq lieux, six modes et quinze voitures avec peinture, jantes et améliorations."
+ },
+ "controls": {
+  "en": [
+   "Driving described by the publisher as simple: accelerate and steer between the traffic",
+   "Three cameras: inside the car, behind it, and from above",
+   "Publisher's control list; we have not driven it ourselves"
+  ],
+  "fr": [
+   "Une conduite que l'éditeur dit simple : accélérer et diriger entre la circulation",
+   "Trois caméras : à l'intérieur, derrière la voiture et vue d'en haut",
+   "Liste de l'éditeur ; nous n'avons pas conduit nous-mêmes"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "MR RACER: supercar racing",
+   "description": "Supercar racing on crowded streets: a hundred challenge levels, an endless chase, a career with named rivals, five places and fifteen tunable cars."
+  },
+  "fr": {
+   "title": "MR RACER : course de supercars",
+   "description": "Course de supercars dans des rues encombrées : cent niveaux de défi, une poursuite sans fin, une carrière avec rivaux nommés et quinze voitures."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What MR RACER is",
+    "p": [
+     "A supercar racing game set on crowded streets, gathering three ideas in one place: a fixed challenge, an open chase, and a career.",
+     "The store data files it under racing and cars, tags it as a boys' title, and names ChennaiGames as the developer."
+    ]
+   },
+   {
+    "h2": "Six modes",
+    "p": [
+     "The publisher counts six: Challenge, Career, Chase, Endless, Time Trial and Free ride.",
+     "That is the widest thing in the game, since each mode answers a different question, from whether you can clear a level to how long you last in a pursuit."
+    ]
+   },
+   {
+    "h2": "A hundred challenge levels",
+    "p": [
+     "Challenge mode holds a hundred levels, and the description asks how many of them you can finish.",
+     "A closed level means a set target rather than a distance measured out, which is what separates it from the open modes."
+    ]
+   },
+   {
+    "h2": "The chase has no ceiling",
+    "p": [
+     "Chase mode has no limit on levels, and the job is to hunt your rivals down and show who the master is.",
+     "Because there is no roof on it, this is the mode that measures skill rather than memory: nothing is learned by heart, and the race lasts as long as you hold on."
+    ]
+   },
+   {
+    "h2": "The career",
+    "p": [
+     "Career mode is built on beating rivals until you become a legend.",
+     "What separates it from Challenge is that the opponent has a name instead of a number, so you advance because you beat somebody rather than because you passed a stage."
+    ]
+   },
+   {
+    "h2": "Five places",
+    "p": [
+     "The description promises five: farmland, city, mountain by day, mountain by night, and snow.",
+     "The place changes what you see rather than only how it looks. Night and snow alter what is visible before the corner arrives."
+    ]
+   },
+   {
+    "h2": "Fifteen cars",
+    "p": [
+     "Fifteen supercars open as you go.",
+     "The description mentions upgrades for performance and paint and wheels for the look, which splits the money in two: one half buys times, the other buys pictures."
+    ]
+   },
+   {
+    "h2": "The three cameras",
+    "p": [
+     "You can drive from inside the car, from behind it, or from above.",
+     "Each changes the kind of decision you make. The cockpit gives you distance precisely, and the top view shows you the road well before you reach it."
+    ]
+   },
+   {
+    "h2": "Simple driving",
+    "p": [
+     "The publisher calls the car very easy to control and the racing fun.",
+     "That puts the difficulty in the road and the traffic rather than in teaching the buttons: someone who can already drive starts at once."
+    ]
+   },
+   {
+    "h2": "Phone and orientation",
+    "p": [
+     "It runs on Android, iOS and desktop, held sideways.",
+     "Landscape suits a racer with three cameras, and the top view above all needs width to show what is coming from either side."
+    ]
+   },
+   {
+    "h2": "Language",
+    "p": [
+     "The interface is English only, and Arabic is not declared.",
+     "In a game with modes, car names and upgrades, the text is what tells you what you have just opened."
+    ]
+   },
+   {
+    "h2": "Purchases",
+    "p": [
+     "The record mentions in-game purchases without breaking down what is bought with money.",
+     "We report what was written and add nothing to it."
+    ]
+   },
+   {
+    "h2": "Tips for the start",
+    "p": [
+     "Begin in Challenge mode until you know how the traffic behaves, then move to the chase.",
+     "Try the top camera in the crowded places, because it shows the road before the corner does.",
+     "Spend your first coins on performance rather than paint: paint changes how the car looks and an upgrade changes where you finish."
+    ]
+   },
+   {
+    "h2": "Why the chase outlives the challenge",
+    "p": [
+     "Challenge hands you a hundred set targets, and each one is finished once.",
+     "The chase has no roof, so it is the mode a player returns to after everything else is done: what it offers is not a new level but a better number."
+    ]
+   },
+   {
+    "h2": "Traffic as the opponent",
+    "p": [
+     "The description puts traffic at the centre of the racing: crowded streets and cars to be avoided.",
+     "In a race like that the first mistake is rarely at a corner. It is the car you never saw, which is why looking past your own bonnet is the skill."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who likes fast racing between traffic, and who wants progress that opens cars and upgrades.",
+     "It does not suit a player after a realistic driving simulation or a head-to-head on a closed circuit."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est MR RACER",
+    "p": [
+     "Un jeu de course de supercars installé dans des rues encombrées, qui réunit trois idées : un défi fixe, une poursuite ouverte et une carrière.",
+     "Les données du magasin le classent en course et voitures, avec une étiquette de jeu pour garçons, et nomment ChennaiGames comme développeur."
+    ]
+   },
+   {
+    "h2": "Six modes",
+    "p": [
+     "L'éditeur en compte six : défi, carrière, poursuite, sans fin, contre-la-montre et balade libre.",
+     "C'est la partie la plus large du jeu, car chaque mode répond à une question différente, du niveau qu'on arrive à passer au temps qu'on tient en poursuite."
+    ]
+   },
+   {
+    "h2": "Cent niveaux de défi",
+    "p": [
+     "Le mode défi contient cent niveaux, et la description demande combien vous en terminerez.",
+     "Un niveau fermé impose un objectif précis plutôt qu'une distance à parcourir, et c'est ce qui le sépare des modes ouverts."
+    ]
+   },
+   {
+    "h2": "La poursuite sans plafond",
+    "p": [
+     "Le mode poursuite n'a pas de limite de niveaux, et le travail consiste à traquer ses rivaux pour montrer qui est le maître.",
+     "Comme rien ne le plafonne, c'est le mode qui mesure l'habileté plutôt que la mémoire : rien ne s'apprend par cœur, et la course dure tant que vous tenez."
+    ]
+   },
+   {
+    "h2": "La carrière",
+    "p": [
+     "Le mode carrière repose sur des rivaux à battre jusqu'à devenir une légende.",
+     "Ce qui le sépare du défi est que l'adversaire porte un nom au lieu d'un numéro : on avance parce qu'on a battu quelqu'un, non parce qu'on a franchi une étape."
+    ]
+   },
+   {
+    "h2": "Cinq lieux",
+    "p": [
+     "La description en promet cinq : campagne, ville, montagne de jour, montagne de nuit et neige.",
+     "Le lieu change ce qu'on voit et pas seulement l'allure. La nuit et la neige modifient ce qui est visible avant le virage."
+    ]
+   },
+   {
+    "h2": "Quinze voitures",
+    "p": [
+     "Quinze supercars s'ouvrent au fil du jeu.",
+     "La description évoque des améliorations de performance et de la peinture avec des jantes pour l'allure, ce qui coupe l'argent en deux : une moitié achète des chronos, l'autre achète des images."
+    ]
+   },
+   {
+    "h2": "Les trois caméras",
+    "p": [
+     "On peut conduire de l'intérieur, depuis l'arrière ou d'en haut.",
+     "Chacune change le type de décision. L'habitacle donne la distance avec précision, et la vue du dessus montre la route bien avant qu'on y arrive."
+    ]
+   },
+   {
+    "h2": "Une conduite simple",
+    "p": [
+     "L'éditeur dit la voiture très facile à contrôler et la course amusante.",
+     "La difficulté se place donc dans la route et la circulation plutôt que dans l'apprentissage des touches : qui sait déjà conduire commence tout de suite."
+    ]
+   },
+   {
+    "h2": "Téléphone et orientation",
+    "p": [
+     "Le jeu tourne sur Android, iOS et ordinateur, tenu à l'horizontale.",
+     "Le paysage convient à un jeu de course à trois caméras, et la vue du dessus demande surtout de la largeur pour montrer ce qui arrive de chaque côté."
+    ]
+   },
+   {
+    "h2": "Langue",
+    "p": [
+     "L'interface est en anglais seulement, et l'arabe n'est pas déclaré.",
+     "Dans un jeu avec des modes, des noms de voitures et des améliorations, le texte est ce qui indique ce qu'on vient d'ouvrir."
+    ]
+   },
+   {
+    "h2": "Les achats",
+    "p": [
+     "Le dossier mentionne des achats intégrés sans détailler ce qui s'achète avec de l'argent.",
+     "Nous rapportons ce qui a été écrit sans rien y ajouter."
+    ]
+   },
+   {
+    "h2": "Conseils de départ",
+    "p": [
+     "Commencez par le mode défi jusqu'à connaître le comportement de la circulation, puis passez à la poursuite.",
+     "Essayez la caméra du dessus dans les endroits chargés, car elle montre la route avant le virage.",
+     "Mettez vos premières pièces dans la performance plutôt que dans la peinture : la peinture change l'allure, l'amélioration change la place à l'arrivée."
+    ]
+   },
+   {
+    "h2": "Pourquoi la poursuite survit au défi",
+    "p": [
+     "Le défi donne cent objectifs fixes, et chacun se termine une seule fois.",
+     "La poursuite n'a pas de plafond, donc c'est le mode où l'on revient une fois le reste fini : il n'offre pas un niveau nouveau mais un meilleur chiffre."
+    ]
+   },
+   {
+    "h2": "La circulation comme adversaire",
+    "p": [
+     "La description place la circulation au centre de la course : rues encombrées et voitures à éviter.",
+     "Dans une course de ce genre, la première faute n'est presque jamais au virage. C'est la voiture qu'on n'a pas vue, et c'est pourquoi regarder au-delà de son capot est la compétence."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "À qui aime la course rapide dans la circulation, et qui veut une progression qui ouvre voitures et améliorations.",
+     "Pas à qui cherche une simulation de conduite réaliste ou un duel sur circuit fermé."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How many modes are there?",
+    "Six: Challenge, Career, Chase, Endless, Time Trial and Free ride."
+   ],
+   [
+    "How many challenge levels?",
+    "A hundred, according to the publisher, while the chase has no limit."
+   ],
+   [
+    "How many cars?",
+    "Fifteen supercars, each open to upgrades and to paint and wheel changes."
+   ],
+   [
+    "What are the five places?",
+    "Farmland, city, mountain by day, mountain by night and snow."
+   ],
+   [
+    "Can I change the camera?",
+    "Yes: inside the car, behind it, or from above."
+   ],
+   [
+    "Is the interface in Arabic?",
+    "No: English is the only language the record declares."
+   ]
+  ],
+  "fr": [
+   [
+    "Combien de modes ?",
+    "Six : défi, carrière, poursuite, sans fin, contre-la-montre et balade libre."
+   ],
+   [
+    "Combien de niveaux de défi ?",
+    "Cent selon l'éditeur, alors que la poursuite n'a pas de limite."
+   ],
+   [
+    "Combien de voitures ?",
+    "Quinze supercars, toutes ouvertes aux améliorations et aux changements de peinture et de jantes."
+   ],
+   [
+    "Quels sont les cinq lieux ?",
+    "Campagne, ville, montagne de jour, montagne de nuit et neige."
+   ],
+   [
+    "Peut-on changer de caméra ?",
+    "Oui : à l'intérieur, derrière la voiture ou vue d'en haut."
+   ],
+   [
+    "L'interface est-elle en arabe ?",
+    "Non : l'anglais est la seule langue que le dossier déclare."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for mr-racer-car-racing. Facts mirror the Arabic block at tools/gen/ar_playgama/mr-racer-car-racing.ar.json exactly, which comes from the Playgama catalogue record (ChennaiGames): supercar racing on busy streets, 100 Challenge levels, unlimited Chase levels, Career mode with named rivals, 15 supercars with performance upgrades and paint/wheel customisation, five locations (farmland, city, mountain day, mountain night, snow), six modes (Challenge, Career, Chase, Endless, Time Trial, Free ride), three camera views (first person, third person, top-down), described as very easy to control, landscape, en-US only, in-game purchases present without detail, Android/iOS/Desktop. Not played by us; the article says so."
+}

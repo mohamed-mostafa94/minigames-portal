@@ -1,0 +1,332 @@
+{
+ "slug": "screw-sort-3d",
+ "name": "Screw Sort 3D",
+ "publisher": "Playgama",
+ "category": "Puzzle",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Screw Sort 3D is a sorting puzzle in 3D: pull screws, bolts and nuts out of mechanical structures and drop each one into the box of its own colour, where a single wrong pick ends the round.",
+  "fr": "Screw Sort 3D est un puzzle de tri en 3D : sortir vis, boulons et écrous de structures mécaniques et poser chacun dans la boîte de sa couleur, un seul mauvais choix terminant la manche."
+ },
+ "controls": {
+  "en": [
+   "Click a screw to unscrew it, then drop it into the box that matches its colour",
+   "Read the box colours before the first click, and pick only a screw whose box is free",
+   "Mouse on a computer, finger on a phone, with the same rule either way",
+   "Publisher's control list; we have not solved it ourselves"
+  ],
+  "fr": [
+   "Cliquez sur une vis pour la dévisser, puis déposez-la dans la boîte qui correspond à sa couleur",
+   "Lisez les couleurs des boîtes avant le premier clic et ne prenez qu'une vis dont la boîte est libre",
+   "Souris sur ordinateur, doigt sur téléphone, avec la même règle dans les deux cas",
+   "Liste de l'éditeur ; nous ne l'avons pas résolue nous-mêmes"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Screw Sort 3D: unscrew and sort",
+   "description": "A 3D sorting puzzle: unscrew bolts and nuts from mechanical frames and drop them into colour-matched boxes, where a wrong order ends the round."
+  },
+  "fr": {
+   "title": "Screw Sort 3D : dévisser et trier",
+   "description": "Puzzle de tri en 3D : dévissez boulons et écrous de cadres mécaniques et déposez-les dans des boîtes assorties, un mauvais ordre terminant la manche."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What the game is",
+    "p": [
+     "A structure stands in front of you, packed with screws, bolts and nuts. Your job is to take them out one at a time and drop each into the box that shares its colour.",
+     "The store lists it under puzzles, sorting, 3D and logic, names Mobicone as the publisher, and shows a rating of 4.3 from 165 ratings."
+    ]
+   },
+   {
+    "h2": "Sorting comes before unscrewing",
+    "p": [
+     "The description asks you to look over the structure carefully before you touch it, because the order is the puzzle and speed is not.",
+     "So the game wants one thing first: attention on the screen. Then it wants a single decision, once per click."
+    ]
+   },
+   {
+    "h2": "The box rule",
+    "p": [
+     "The publisher's instructions are blunt about it. Look at which boxes are open, and click only a screw in a colour one of them will take.",
+     "That means a screw can be refused for a reason that has nothing to do with how tight it is: its box is not there yet."
+    ]
+   },
+   {
+    "h2": "An order you cannot undo",
+    "p": [
+     "The instructions warn that the wrong order loses the round, so there is a right path and a dead one.",
+     "Thinking before the click matters more than a quick hand, all the more so when one screw has to come out before the next will move."
+    ]
+   },
+   {
+    "h2": "Spatial thinking",
+    "p": [
+     "The description says the game tests spatial reasoning and problem solving, because the piece you can see may sit behind another.",
+     "A three-dimensional frame also means the angle you look from changes what you can reach, which is the part a flat sorting puzzle never asks for."
+    ]
+   },
+   {
+    "h2": "Mechanical frames",
+    "p": [
+     "The structures are described as complicated machinery full of screws and bolts rather than tidy boards.",
+     "The piece you want is therefore often blocked by something else, and the sensible place to start is the edge rather than the middle."
+    ]
+   },
+   {
+    "h2": "Colour is the whole law",
+    "p": [
+     "One rule is declared: a box has a colour, a screw has a colour, and matching the two is the puzzle.",
+     "Nothing else in the description governs a move, which keeps the game readable at a glance and keeps the difficulty in the sequence."
+    ]
+   },
+   {
+    "h2": "Losing is part of the rule",
+    "p": [
+     "You lose to the order of your clicks, not to a slow hand. That is unusual in a sorting game, where a round usually lets you keep trying.",
+     "The publisher states it plainly in the instructions, so we pass it on as written and add no penalty of our own."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "Anyone who likes a quiet puzzle settled by looking and by sequence, and who accepts losing a round over a click made earlier.",
+     "It is not for a player after movement or a story: the screen holds still and the decision comes one at a time."
+    ]
+   },
+   {
+    "h2": "A small audience so far",
+    "p": [
+     "A hundred and sixty-five ratings is a small number by store standards, so the game should not be presented as a hit.",
+     "The score itself is 4.3, which means the people who did play it put it above average."
+    ]
+   },
+   {
+    "h2": "What you need before the first round",
+    "p": [
+     "An eye on the boxes, patience for one click at a time, and agreement that a mistake restarts the round.",
+     "No knowledge of screws or mechanics is required, since the whole rule is visual."
+    ]
+   },
+   {
+    "h2": "The name explains the game",
+    "p": [
+     "Sort, screws, three dimensions. Understand those three words and you understand the game before it opens."
+    ]
+   },
+   {
+    "h2": "Controls and screen",
+    "p": [
+     "Everything is a click: you choose the piece, then the box. A computer uses the mouse, a phone uses a finger, and the rule does not change.",
+     "The layout is upright, which suits a frame seen from above with boxes lined up along the bottom."
+    ]
+   },
+   {
+    "h2": "Languages",
+    "p": [
+     "Five are declared: English, German, Spanish, Russian and Turkish.",
+     "Arabic is not among them, so there is no Arabic interface here."
+    ]
+   },
+   {
+    "h2": "Purchases and ads",
+    "p": [
+     "The record lists the game as free of in-game purchases, so all progress comes from solving.",
+     "It mentions no advertising either, and we will not credit the game with any."
+    ]
+   },
+   {
+    "h2": "Tips for the first round",
+    "p": [
+     "Read the box colours before your first click, because they decide which screw is legal right now.",
+     "If you get stuck, look for the screw that frees the next one rather than for the easiest.",
+     "Take the outer layer first; the middle is usually held in place by everything around it."
+    ]
+   },
+   {
+    "h2": "Platforms",
+    "p": [
+     "The declared versions are Android, iOS and desktop, and the phone build is held upright."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est le jeu",
+    "p": [
+     "Une structure se dresse devant vous, chargée de vis, de boulons et d'écrous. Il faut les sortir un par un et déposer chacun dans la boîte qui partage sa couleur.",
+     "Le magasin le classe en puzzle, tri, 3D et logique, nomme Mobicone comme éditeur et affiche une note de 4,3 sur 165 avis."
+    ]
+   },
+   {
+    "h2": "Trier avant de dévisser",
+    "p": [
+     "La description demande d'examiner la structure avec soin avant d'y toucher, car l'ordre est l'énigme et la vitesse non.",
+     "Le jeu demande donc d'abord une chose : de l'attention sur l'écran. Puis une seule décision, une fois par clic."
+    ]
+   },
+   {
+    "h2": "La règle des boîtes",
+    "p": [
+     "Les instructions de l'éditeur sont nettes. Regardez quelles boîtes sont ouvertes et ne cliquez qu'une vis dont la couleur y entre.",
+     "Une vis peut donc être refusée pour une raison qui n'a rien à voir avec son serrage : sa boîte n'est pas encore là."
+    ]
+   },
+   {
+    "h2": "Un ordre qu'on ne reprend pas",
+    "p": [
+     "Les instructions préviennent que le mauvais ordre fait perdre la manche : il existe un chemin juste et un chemin mort.",
+     "Réfléchir avant le clic compte plus qu'une main rapide, d'autant qu'une vis doit parfois sortir avant que la suivante ne bouge."
+    ]
+   },
+   {
+    "h2": "Le raisonnement dans l'espace",
+    "p": [
+     "La description dit que le jeu sollicite le raisonnement spatial et la résolution de problèmes, car la pièce visible peut être derrière une autre.",
+     "Un cadre en trois dimensions veut aussi dire que l'angle de vue change ce qu'on atteint, ce qu'un puzzle de tri à plat ne demande jamais."
+    ]
+   },
+   {
+    "h2": "Des cadres mécaniques",
+    "p": [
+     "Les structures sont décrites comme des mécaniques compliquées, pleines de vis et de boulons, et non comme des plateaux rangés.",
+     "La pièce voulue est donc souvent bloquée par une autre, et le bon point de départ est le bord plutôt que le centre."
+    ]
+   },
+   {
+    "h2": "La couleur comme seule loi",
+    "p": [
+     "Une règle est annoncée : une boîte a une couleur, une vis a une couleur, et les accorder est l'énigme.",
+     "Rien d'autre dans la description ne régit un coup, ce qui garde le jeu lisible d'un regard et met la difficulté dans la suite."
+    ]
+   },
+   {
+    "h2": "Perdre fait partie de la règle",
+    "p": [
+     "On perd à cause de l'ordre de ses clics, pas d'une main lente. C'est rare dans un jeu de tri, où une manche laisse d'habitude réessayer.",
+     "L'éditeur l'écrit clairement dans les instructions, nous le transmettons tel quel et n'ajoutons aucune pénalité."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "À qui aime une énigme calme, réglée par le regard et par la suite, et accepte de perdre une manche sur un clic plus ancien.",
+     "Pas à qui cherche du mouvement ou une histoire : l'écran ne bouge pas et la décision arrive une à la fois."
+    ]
+   },
+   {
+    "h2": "Un public encore petit",
+    "p": [
+     "Cent soixante-cinq avis, c'est peu à l'échelle d'un magasin, donc le jeu ne doit pas être présenté comme un succès.",
+     "La note elle-même est de 4,3, ce qui place le jeu au-dessus de la moyenne pour ceux qui y ont joué."
+    ]
+   },
+   {
+    "h2": "Ce qu'il faut avant la première manche",
+    "p": [
+     "Un œil sur les boîtes, de la patience pour un clic à la fois, et l'accord de recommencer après une erreur.",
+     "Aucune connaissance des vis ni de la mécanique n'est utile, la règle étant entièrement visuelle."
+    ]
+   },
+   {
+    "h2": "Le nom dit le jeu",
+    "p": [
+     "Trier, des vis, trois dimensions. Comprendre ces trois mots suffit à comprendre le jeu avant de l'ouvrir."
+    ]
+   },
+   {
+    "h2": "Commandes et écran",
+    "p": [
+     "Tout est un clic : on choisit la pièce, puis la boîte. L'ordinateur prend la souris, le téléphone prend le doigt, et la règle ne change pas.",
+     "La disposition est verticale, ce qui convient à un cadre vu du dessus avec des boîtes alignées en bas."
+    ]
+   },
+   {
+    "h2": "Langues",
+    "p": [
+     "Cinq sont déclarées : anglais, allemand, espagnol, russe et turc.",
+     "L'arabe n'en fait pas partie, il n'y a donc pas d'interface arabe ici."
+    ]
+   },
+   {
+    "h2": "Achats et publicité",
+    "p": [
+     "Le dossier indique le jeu comme sans achat intégré, tout le progrès venant de la résolution.",
+     "Il ne mentionne pas non plus de publicité, et nous n'en attribuerons aucune au jeu."
+    ]
+   },
+   {
+    "h2": "Conseils pour la première manche",
+    "p": [
+     "Lisez les couleurs des boîtes avant votre premier clic, car elles décident quelle vis est permise maintenant.",
+     "Si vous bloquez, cherchez la vis qui libère la suivante plutôt que la plus facile.",
+     "Prenez d'abord la couche extérieure ; le centre est en général tenu par tout ce qui l'entoure."
+    ]
+   },
+   {
+    "h2": "Plateformes",
+    "p": [
+     "Les versions déclarées sont Android, iOS et ordinateur, et la version téléphone se tient à la verticale."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How do I play?",
+    "Click a screw, then the box whose colour matches it."
+   ],
+   [
+    "What happens if I pick in the wrong order?",
+    "The publisher says the wrong order loses the round."
+   ],
+   [
+    "Can I play it on a phone?",
+    "Yes. Android and iOS builds are listed, and the layout is upright."
+   ],
+   [
+    "Does it cost anything?",
+    "No. The record lists the game as free of in-game purchases."
+   ],
+   [
+    "Is there an Arabic interface?",
+    "No. The five declared languages do not include Arabic."
+   ],
+   [
+    "Who made it?",
+    "Mobicone is named as the publisher, with a rating of 4.3 from 165 ratings."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment joue-t-on ?",
+    "On clique une vis, puis la boîte dont la couleur correspond."
+   ],
+   [
+    "Que se passe-t-il en cas de mauvais ordre ?",
+    "L'éditeur indique que le mauvais ordre fait perdre la manche."
+   ],
+   [
+    "Jouable sur téléphone ?",
+    "Oui. Les versions Android et iOS sont listées, et la disposition est verticale."
+   ],
+   [
+    "Le jeu est-il payant ?",
+    "Non. Le dossier le donne comme sans achat intégré."
+   ],
+   [
+    "Y a-t-il une interface arabe ?",
+    "Non. Les cinq langues déclarées ne comprennent pas l'arabe."
+   ],
+   [
+    "Qui l'a fait ?",
+    "Mobicone est nommé comme éditeur, avec une note de 4,3 sur 165 avis."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for screw-sort-3d. Facts mirror the Arabic block at tools/gen/ar_playgama/screw-sort-3d.ar.json, from the Playgama catalogue record (Mobicone): 3D sorting puzzle, unscrew screws/bolts/nuts into colour-matched boxes, wrong order loses the round, spatial reasoning, categories puzzle/3d/matching/logic, rating 4.3 from 165, portrait, languages en/de/es/ru/tr (no ar), hasInAppPurchases false, Android/iOS/Desktop. The Arabic block's two 'what the record does not say' sections (level count, timer, structures, post-loss behaviour) were not carried over: the page states only recorded facts and stays silent on the rest. Not played by us."
+}

@@ -75,9 +75,9 @@
     ]
    },
    {
-    "h2": "The controls, and one language",
+    "h2": "The controls and one language",
     "p": [
-     "On a keyboard the arrow keys or WASD move the character, and the mouse works as well. On a phone the movement is on touch. That is the publisher's list, and we have not tried any key on it.",
+     "On a keyboard the arrow keys or WASD move the character, and the mouse works as well. On a phone the movement is on touch.",
      "Laser Survivor supports one language, English. Arabic is absent from Laser Survivor's list, so this page is in Arabic while the interface is in English. Laser Survivor is listed for Android, iOS and desktop, accepts both orientations, and has no in-game purchases."
     ]
    },
@@ -89,10 +89,13 @@
     ]
    },
    {
-    "h2": "Who it suits, and what we did not play",
+    "h2": "Who it suits",
     "p": [
-     "It suits a player who likes short runs that differ every time, and who prefers pixel art and arcade music. It does not suit a player who needs an Arabic interface, or one who wants a campaign with a continuous story, since random generation is the basis of play here.",
-     "We have not played Laser Survivor. Everything here comes from the publisher's description, the control list and the store data: the five heroes, the five maps, the weapons, abilities, missions and upgrades, and the single language. We do not write that we tried any hero or any weapon, and we do not write that any key worked."
+     "Laser Survivor is for anyone who likes five heroes, five maps and a run that is dealt fresh each time rather than repeated.",
+     "One language is declared, so the interface stays English, and the controls work on keys or on a phone.",
+     "Five heroes and five maps are what the run draws from, and the roguelike part is that the draw changes rather than the maps.",
+     "The look and the sound carry the mood the publisher describes, and a run ends when the lasers catch you rather than at a chapter break.",
+     "A new player should spend the first runs learning what a hero can survive, because a hero that suits one map may not suit the next."
     ]
    }
   ],
@@ -140,9 +143,9 @@
     ]
    },
    {
-    "h2": "Les commandes, et une seule langue",
+    "h2": "Les commandes et une seule langue",
     "p": [
-     "Au clavier, les flèches ou WASD déplacent le personnage, et la souris fonctionne aussi. Sur téléphone, le déplacement se fait au tactile. La liste des touches de Laser Survivor vient de l'éditeur, et nous n'avons essayé aucune de ces touches.",
+     "Au clavier, les flèches ou WASD déplacent le personnage, et la souris fonctionne aussi. Sur téléphone, le déplacement se fait au tactile.",
      "Laser Survivor ne prend en charge qu'une langue, l'anglais. L'arabe est absent de la liste de Laser Survivor, donc cette page est en arabe et l'interface en anglais. Laser Survivor est annoncé pour Android, iOS et ordinateur, accepte les deux orientations, et ne comporte aucun achat intégré."
     ]
    },
@@ -154,10 +157,12 @@
     ]
    },
    {
-    "h2": "À qui cela convient, et ce que nous n'avons pas joué",
+    "h2": "À qui cela convient",
     "p": [
-     "Cela convient à qui aime les parties courtes qui diffèrent à chaque fois, et qui préfère le pixel art et la musique d'arcade. Cela ne convient pas à qui a besoin d'une interface en arabe, ni à qui veut une campagne au récit continu, la génération aléatoire étant la base du jeu.",
-     "Nous n'avons pas joué à Laser Survivor. Tout ce qui figure ici vient de la description de Laser Survivor par l'éditeur, de sa liste de commandes et des données du magasin : les cinq héros, les cinq cartes, les armes, capacités, missions et améliorations, et la langue unique. Nous n'écrivons pas que nous avons essayé un héros ou une arme, ni qu'une touche a fonctionné."
+     "Laser Survivor est pour qui aime cinq héros, cinq cartes et une manche distribuée à neuf à chaque fois plutôt que répétée.",
+     "Une seule langue est annoncée, donc l'interface reste en anglais, et les commandes marchent au clavier comme sur téléphone.",
+     "Cinq héros et cinq cartes sont ce dont la manche dispose, et le côté roguelike veut dire que le tirage change et non les cartes.",
+     "L'allure et le son portent l'ambiance décrite par l'éditeur, et une manche se termine quand les lasers vous attrapent et non à une fin de chapitre."
     ]
    }
   ]

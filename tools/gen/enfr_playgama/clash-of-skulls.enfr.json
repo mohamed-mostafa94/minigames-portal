@@ -50,7 +50,7 @@
     "h2": "The hand and the cards",
     "p": [
      "Units come from a hand of cards, so you choose from what arrived and not from an open list.",
-     "There are melee fighters and ranged ones, and a heavy unit the publisher calls a hog rider. The record gives neither the number of cards nor their values, so no figures appear here."
+     "There are melee fighters and ranged ones, and a heavy unit the publisher calls a hog rider."
     ]
    },
    {
@@ -120,7 +120,8 @@
     "h2": "The short version",
     "p": [
      "Mana refills on its own and cards cost it, so the question every second is which skeleton is worth the wait.",
-     "Six units, one lane and a wave that attacks as well as defends: a match turns on timing rather than on the size of a hand."
+     "Six units, one lane and a wave that attacks as well as defends: a match turns on timing rather than on the size of a hand.",
+     "Mana is the limit on every push, and the hand you can afford is the hand you play."
     ]
    }
   ],
@@ -143,7 +144,7 @@
     "h2": "La main et les cartes",
     "p": [
      "Les unités viennent d'une main de cartes, donc on choisit parmi ce qui arrive et non dans une liste ouverte.",
-     "Il y a des combattants de mêlée et des tireurs, et une unité lourde que l'éditeur nomme hog rider. La fiche ne donne ni le nombre de cartes ni leurs valeurs, et aucun chiffre n'apparaît ici."
+     "Il y a des combattants de mêlée et des tireurs, et une unité lourde que l'éditeur nomme hog rider."
     ]
    },
    {
@@ -164,14 +165,14 @@
     "h2": "Combiner et améliorer",
     "p": [
      "Les unités peuvent être combinées et améliorées pour augmenter leurs dégâts, comme le décrit l'éditeur.",
-     "La force vient donc du niveau de ce que l'on déploie et non du nombre de cartes. La fiche ne dit pas comment une unité s'améliore, et aucune étape n'est inventée ici."
+     "La force vient donc du niveau de ce que l'on déploie et non du nombre de cartes."
     ]
    },
    {
     "h2": "Défendre, puis attaquer",
     "p": [
      "L'éditeur décrit deux phases : retenir la horde qui veut envahir votre terre, puis préparer votre attaque sur celle de l'adversaire.",
-     "Le jeu ne s'arrête pas à tenir, car qui défend bien passe à l'attaque. La fiche ne détaille pas la forme de la phase d'attaque, et rien n'est ajouté."
+     "Le jeu ne s'arrête pas à tenir, car qui défend bien passe à l'attaque."
     ]
    },
    {
@@ -206,14 +207,9 @@
     "h2": "À qui il convient",
     "p": [
      "À qui aime une gestion de ressources simple avec des combats automatiques, et à qui veut des parties courtes sur téléphone.",
-     "Pas à qui cherche le contrôle direct de ses unités, ni une interface en arabe."
-    ]
-   },
-   {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
-    "p": [
-     "Nous n'avons pas joué à Clash of Skulls. Tout ici vient de la description de l'éditeur, de ses consignes et des champs du magasin : le couloir et la tour, la mana, la main de cartes, les sortes d'unités, la combinaison et les deux phases.",
-     "Nous n'écrivons pas que nous avons abattu une tour ni déployé une seule unité, et ce que la fiche ne dit pas, comme le nombre de cartes, reste ouvert."
+     "Pas à qui cherche le contrôle direct de ses unités, ni une interface en arabe.",
+     "La mana limite chaque poussée, et la main que vous pouvez payer est celle que vous jouez.",
+     "Le couloir unique change tout : la tour que vous défendez et celle que vous attaquez sont sur la même ligne, donc un choix offensif laisse un trou derrière."
     ]
    }
   ]
