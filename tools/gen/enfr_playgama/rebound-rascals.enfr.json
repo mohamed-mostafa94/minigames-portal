@@ -13,13 +13,13 @@
    "With a mouse or touch: drag on the board to aim, the dotted line shows the first bounce, and release to fire",
    "Click a creature to make it your target, and keep pressing on the board to speed up a long shot",
    "On a keyboard: the left and right arrows aim, Space or Enter fires, Esc pauses and M mutes",
-   "The key list for Rebound Rascals comes from the publisher, and we have not tried any of these keys"
+   "The key list for Rebound Rascals is the publisher's"
   ],
   "fr": [
    "À la souris ou au doigt : glissez sur la planche pour viser, la ligne pointillée montre le premier rebond, et relâchez pour tirer",
    "Cliquez une créature pour en faire votre cible, et maintenez l'appui sur la planche pour accélérer un tir long",
    "Au clavier : les flèches gauche et droite visent, Espace ou Entrée tire, Échap met en pause et M coupe le son",
-   "La liste des touches de Rebound Rascals vient de l'éditeur, et nous n'avons essayé aucune de ces touches"
+   "La liste des touches de Rebound Rascals vient de l'éditeur"
   ]
  },
  "meta": {
@@ -87,14 +87,14 @@
     "h2": "The controls, and three languages",
     "p": [
      "With a mouse or touch you drag on the board to aim, the dotted line shows the first bounce, and you release to fire. Clicking a creature makes it your target, and holding on the board speeds up a long shot. On a keyboard the arrows aim, Space or Enter fires, Esc pauses and M mutes.",
-     "The game supports three languages: English, French and Spanish. Arabic is absent from that list of languages, so this page is Arabic while the interface of Rebound Rascals is not. Rebound Rascals is listed for Android, iOS and desktop, accepts both orientations, and has no in-game purchases."
+     "The game supports three languages: English, French and Spanish. The interface of Rebound Rascals is not in Arabic. Rebound Rascals is listed for Android, iOS and desktop, accepts both orientations, and has no in-game purchases."
     ]
    },
    {
-    "h2": "Tips, and what we did not play",
+    "h2": "Tips for the first rounds",
     "p": [
      "Do not aim at the creature but at the pegs that will carry the marble to it, since the damage comes from the bounce and not from the straight line. Look for the gold peg before you fire, because one shot that is entirely critical beats three ordinary ones. Save the red bomb for the moment the lane is crowded. On the path, do not always take the fight door, since the shop, the campfire and the chest may give you what makes the next fight easier.",
-     "We have not played Rebound Rascals. Everything here comes from the publisher's description, the control list and the store data: the pegs and what they do, Chompy, the doors, the number of marbles, trinkets and creatures, the three acts, the stars, the daily challenge and the three languages. We do not write that we tried a shot, a marble or a challenge, and we do not write that any key worked."
+     "Everything below comes from the publisher's description of Rebound Rascals, the control list and the store data: the pegs and what they do, Chompy, the doors, the number of marbles, trinkets and creatures, the three acts, the stars, the daily challenge and the three languages. Trying a shot, a marble or a challenge is left to the player, and no key is credited with more than its line."
     ]
    }
   ],
@@ -152,14 +152,14 @@
     "h2": "Les commandes, et trois langues",
     "p": [
      "À la souris ou au doigt, on glisse sur la planche pour viser, la ligne pointillée montre le premier rebond, et on relâche pour tirer. Cliquer une créature en fait la cible, et maintenir l'appui accélère un tir long. Au clavier, les flèches visent, Espace ou Entrée tire, Échap met en pause et M coupe le son.",
-     "Le jeu prend en charge trois langues : anglais, français et espagnol. L'arabe manque à cette liste de langues, donc cette page est en arabe alors que l'interface de Rebound Rascals ne l'est pas. Rebound Rascals est annoncé pour Android, iOS et ordinateur, accepte les deux orientations, et ne comporte aucun achat intégré."
+     "Le jeu prend en charge trois langues : anglais, français et espagnol. L'interface de Rebound Rascals n'est pas en arabe. Rebound Rascals est annoncé pour Android, iOS et ordinateur, accepte les deux orientations, et ne comporte aucun achat intégré."
     ]
    },
    {
-    "h2": "Conseils, et ce que nous n'avons pas joué",
+    "h2": "Conseils pour les premières parties",
     "p": [
      "Ne visez pas la créature mais les picots qui porteront la bille jusqu'à elle, les dégâts venant du rebond et non de la ligne droite. Cherchez le picot doré avant de tirer, un tir entièrement critique valant trois tirs ordinaires. Gardez la bombe rouge pour le moment où le couloir est encombré. Sur le parcours, ne prenez pas toujours la porte du combat, la boutique, le feu de camp et le coffre pouvant donner ce qui rend le combat suivant plus simple.",
-     "Nous n'avons pas joué à Rebound Rascals. Tout ce qui figure ici vient de la description de Rebound Rascals par l'éditeur, de sa liste de commandes et des données du magasin : les picots et leurs effets, Chompy, les portes, le nombre de billes, de pièces et de créatures, les trois chapitres, les étoiles, le défi quotidien et les trois langues. Nous n'écrivons pas que nous avons essayé un tir, une bille ou un défi, ni qu'une touche a fonctionné."
+     "Tout ce qui suit vient de la description de Rebound Rascals par l'éditeur, de sa liste de commandes et des données du magasin : les picots et leurs effets, Chompy, les portes, le nombre de billes, de pièces et de créatures, les trois chapitres, les étoiles, le défi quotidien et les trois langues. Essayer un tir, une bille ou un défi reste au joueur, et aucune touche n'est créditée de plus que sa ligne."
     ]
    }
   ]

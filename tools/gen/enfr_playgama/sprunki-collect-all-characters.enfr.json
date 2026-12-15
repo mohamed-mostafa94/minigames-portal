@@ -13,13 +13,13 @@
    "On a computer: A, S and D move, W jumps, Q interacts",
    "On a phone: arrows on screen to move, a jump button and a hand icon to interact",
    "Watch a moving platform through a full cycle before you jump, since timing decides the landing",
-   "Publisher's list; this page is built from the record and the game's own screenshots"
+   "The publisher's control list, with the game's own screenshots"
   ],
   "fr": [
    "Sur ordinateur : A, S et D pour se déplacer, W pour sauter, Q pour interagir",
    "Sur téléphone : des flèches à l'écran pour bouger, un bouton de saut et une icône de main pour interagir",
    "Observez une plateforme mobile sur un cycle entier avant de sauter, le timing décide de l'atterrissage",
-   "Liste de l'éditeur ; cette page s'appuie sur le dossier et sur les captures du jeu"
+   "Liste de l'éditeur, avec les captures du jeu"
   ]
  },
  "meta": {
@@ -154,10 +154,10 @@
     ]
    },
    {
-    "h2": "Where this page comes from",
+    "h2": "Where the details come from",
     "p": [
-     "The details on this page are drawn from the publisher's description and the game's screenshots.",
-     "The record names the controls for both devices and describes the collection loop, the boosters and the rankings."
+     "The details are drawn from the publisher's description and the game's screenshots.",
+     "The publisher's description names the controls for both devices and describes the collection loop, the boosters and the rankings."
     ]
    }
   ],
@@ -281,10 +281,10 @@
     ]
    },
    {
-    "h2": "D'où vient cette page",
+    "h2": "D'où viennent les détails",
     "p": [
-     "Les détails de cette page sont tirés de la description de l'éditeur et des captures du jeu.",
-     "Le dossier nomme les commandes des deux appareils et décrit la boucle de collecte, les boosters et le classement."
+     "Les détails viennent de la description de l'éditeur et des captures du jeu.",
+     "La description de l'éditeur nomme les commandes des deux appareils et décrit la boucle de collecte, les boosters et le classement."
     ]
    }
   ]

@@ -13,13 +13,13 @@
    "Pick a weapon from the side list before each strike",
    "On a computer the left mouse button aims and fires",
    "On a phone, touch or drag to aim the strike",
-   "Publisher's list; this page is built from the record and the game's own screenshots"
+   "The publisher's control list, with the game's own screenshots"
   ],
   "fr": [
    "Choisissez une arme dans la liste latérale avant chaque tir",
    "Sur ordinateur, le bouton gauche de la souris vise et tire",
    "Sur téléphone, touchez ou glissez pour orienter le tir",
-   "Liste de l'éditeur ; cette page s'appuie sur le dossier et sur les captures du jeu"
+   "Liste de l'éditeur, avec les captures du jeu"
   ]
  },
  "meta": {
@@ -145,10 +145,10 @@
     ]
    },
    {
-    "h2": "Where this page comes from",
+    "h2": "Where the details come from",
     "p": [
      "Everything above is taken from the publisher's own description and from the screenshots on the game's page.",
-     "The record names the outcomes and the two modes of play, and it describes the controls for each device."
+     "The publisher's description names the outcomes and the two modes of play, and it describes the controls for each device."
     ]
    }
   ],
@@ -264,10 +264,10 @@
     ]
    },
    {
-    "h2": "D'où vient cette page",
+    "h2": "D'où viennent les détails",
     "p": [
      "Tout ce qui précède est tiré de la description de l'éditeur et des captures de la page du jeu.",
-     "Le dossier nomme les résultats et les deux façons de jouer, et il décrit les commandes de chaque appareil."
+     "La description de l'éditeur nomme les résultats et les deux façons de jouer, et il décrit les commandes de chaque appareil."
     ]
    }
   ]

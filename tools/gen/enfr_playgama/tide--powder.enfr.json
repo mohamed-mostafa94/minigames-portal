@@ -13,13 +13,13 @@
    "A or the left arrow to steer left, D or the right arrow to steer right",
    "Q fires the port side, E the starboard side, W the bow guns and S the stern guns",
    "1 furls the sails, 2 half sails, 3 full sails, and Space cycles through the sail settings",
-   "The key list for Tide & Powder comes from the publisher, and we have not tried any of these keys"
+   "The key list for Tide & Powder is the publisher's"
   ],
   "fr": [
    "A ou la flèche gauche pour aller à gauche, D ou la flèche droite pour aller à droite",
    "Q tire le flanc bâbord, E le flanc tribord, W les canons de proue et S ceux de poupe",
    "1 ferle les voiles, 2 les met à demi, 3 les met en entier, et Espace fait le tour des réglages",
-   "La liste des touches de Tide & Powder vient de l'éditeur, et nous n'avons essayé aucune de ces touches"
+   "La liste des touches de Tide & Powder vient de l'éditeur"
   ]
  },
  "meta": {
@@ -93,7 +93,7 @@
    {
     "h2": "One language, and the phone",
     "p": [
-     "English is the only language on the list, so the menus are English even though this page is Arabic.",
+     "English is the only language on the list, so the menus are English.",
      "The publisher marks the game ready for Android, iOS and desktop, playable in landscape or portrait, with a keyboard and mouse or by touch, and states there are no in-game purchases."
     ]
    },
@@ -180,7 +180,7 @@
    {
     "h2": "Une seule langue, et le téléphone",
     "p": [
-     "L'anglais est la seule langue de la liste, donc les menus sont en anglais même si cette page est en arabe.",
+     "L'anglais est la seule langue de la liste, donc les menus sont en anglais.",
      "L'éditeur marque le jeu prêt pour Android, iOS et ordinateur, jouable en paysage ou en portrait, au clavier et à la souris ou au toucher, et indique l'absence d'achats intégrés."
     ]
    },

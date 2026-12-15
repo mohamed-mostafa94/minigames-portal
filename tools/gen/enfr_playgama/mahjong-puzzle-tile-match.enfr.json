@@ -13,13 +13,13 @@
    "Click two identical tiles that sit next to each other, horizontally or vertically, to remove them",
    "Two tiles in the same row or column can be linked even with empty space between them",
    "Matching tiles can be moved into the same row or column first",
-   "Publisher's control list; we have not played it ourselves"
+   "The publisher's control list, as published"
   ],
   "fr": [
    "Cliquez deux tuiles identiques voisines, à l'horizontale ou à la verticale, pour les retirer",
    "Deux tuiles d'une même rangée ou colonne se lient même avec du vide entre elles",
    "On peut d'abord déplacer des tuiles identiques dans une même rangée ou colonne",
-   "Liste de l'éditeur ; nous n'y avons pas joué nous-mêmes"
+   "Liste de l'éditeur, telle que publiée"
   ]
  },
  "meta": {
@@ -102,7 +102,7 @@
    {
     "h2": "Two languages",
     "p": [
-     "The record declares English and Russian.",
+     "The publisher's description declares English and Russian.",
      "Arabic is not among them, so the interface opens in English from here, and a game serving two language audiences rather than one explains part of its modest rating count."
     ]
    },
@@ -212,7 +212,7 @@
    {
     "h2": "Deux langues",
     "p": [
-     "Le dossier déclare l'anglais et le russe.",
+     "La description de l'éditeur déclare l'anglais et le russe.",
      "L'arabe n'en fait pas partie, l'interface s'ouvre donc en anglais d'ici, et un jeu qui sert deux publics linguistiques plutôt qu'un explique en partie son nombre d'avis modeste."
     ]
    },
@@ -270,7 +270,7 @@
    ],
    [
     "Is it classic mahjong?",
-    "The record describes linking identical tiles along a row or column, not the classic layered game."
+    "The publisher's description describes linking identical tiles along a row or column, not the classic layered game."
    ],
    [
     "Does it cost anything?",
@@ -296,7 +296,7 @@
    ],
    [
     "Est-ce du mahjong classique ?",
-    "Le dossier décrit la liaison de tuiles identiques sur une rangée ou une colonne, pas le jeu classique en couches."
+    "La description de l'éditeur décrit la liaison de tuiles identiques sur une rangée ou une colonne, pas le jeu classique en couches."
    ],
    [
     "Le jeu est-il payant ?",

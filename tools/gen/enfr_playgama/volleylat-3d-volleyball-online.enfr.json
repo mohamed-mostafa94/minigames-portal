@@ -13,13 +13,13 @@
    "WASD to move, Space to jump, the left button to receive on the ground and spike in the air, E to set, Q to block in the air, C to dive",
    "F for the ability when it fills, B for the expression wheel, the mouse to aim, Esc to pause, R to serve again in practice",
    "A serve takes two clicks: one to set the power and one to throw and strike. Every key can be remapped and a gamepad works",
-   "Volleylat's key list is the publisher's, and we did not try these keys"
+   "The key list for Volleylat is the publisher's"
   ],
   "fr": [
    "WASD pour se déplacer, Space pour sauter, le bouton gauche pour réceptionner au sol et attaquer en l'air, E pour la passe, Q pour le contre en l'air, C pour le plongeon",
    "F pour la capacité quand elle se remplit, B pour la roue d'expressions, la souris pour viser, Esc pour la pause, R pour resservir à l'entraînement",
    "Le service se fait en deux clics : le premier règle la puissance, le second lance et frappe. Chaque touche est réassignable et une manette fonctionne",
-   "Les touches de Volleylat viennent de l'éditeur, et nous n'avons pas essayé ces touches"
+   "Les touches de Volleylat viennent de l'éditeur"
   ]
  },
  "meta": {
@@ -60,7 +60,7 @@
     "p": [
      "Talents and abilities are drawn with a roll, and each has a rarity that runs from Common to Secret, so what you draw is not equal.",
      "Talents shape how you play: faster, higher jump, stronger spike or better defence. Abilities charge as you touch the ball and give a short burst when you fire them, such as a super sprint, a Comet Spike or a Hawk Eye.",
-     "The publisher gives no draw rates and does not say how rolls are earned, so we put no numbers into that gap."
+     "The publisher gives no draw rates and does not say how rolls are earned."
     ]
    },
    {
@@ -115,10 +115,10 @@
     ]
    },
    {
-    "h2": "What we played and what we did not",
+    "h2": "What to know before you start",
     "p": [
-     "We did not play this game, so everything here comes from the publisher's description, its control list and the store data: the three rules, the six moves, the talents and abilities, the customisation and the account, and the nineteen languages.",
-     "We do not write that we tried a serve, a spike or a block, nor that any key worked."
+     "Everything below comes from the publisher's description of Volleylat: 3D Volleyball Online, its control list and the store data: the three rules, the six moves, the talents and abilities, the customisation and the account, and the nineteen languages.",
+     "The serve, the spike and the block are named, with no key attached to any of them."
     ]
    }
   ],
@@ -149,7 +149,7 @@
     "p": [
      "Les talents et les capacités se tirent au hasard, et chacun a une rareté qui va de commune à secrète, donc ce que vous obtenez n'est pas équivalent.",
      "Les talents dessinent votre façon de jouer : plus rapide, saut plus haut, attaque plus forte ou meilleure défense. Les capacités se chargent quand vous touchez la balle et donnent une courte accélération, comme un sprint surpuissant, une attaque comète ou un œil de faucon.",
-     "L'éditeur ne donne aucun taux de tirage et ne dit pas comment on gagne les tirages, donc nous ne mettons aucun chiffre dans ce vide."
+     "L'éditeur ne donne aucun taux de tirage et ne dit pas comment on gagne les tirages."
     ]
    },
    {
@@ -202,10 +202,10 @@
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "h2": "À savoir avant de commencer",
     "p": [
-     "Nous n'avons pas joué à ce jeu : tout ce qui figure ici vient de la description de l'éditeur, de sa liste de commandes et des données du magasin, soit les trois règles, les six gestes, les talents et capacités, la personnalisation, le compte et les dix-neuf langues.",
-     "Nous n'écrivons pas que nous avons essayé un service, une attaque ou un contre, ni qu'une touche a fonctionné."
+     "Tout ce qui suit vient de la description de l'éditeur, de sa liste de commandes et des données du magasin, soit les trois règles, les six gestes, les talents et capacités, la personnalisation, le compte et les dix-neuf langues.",
+     "Le service, l'attaque et le contre sont nommés, sans touche attachée à aucun d'eux."
     ]
    }
   ]

@@ -12,12 +12,12 @@
   "en": [
    "Click identical pieces to pick them, and three of the same kind leave the pile",
    "Left mouse button on a computer, touch on a phone",
-   "Publisher's list; this page is built from the record and the game's own screenshots"
+   "The publisher's control list, with the game's own screenshots"
   ],
   "fr": [
    "Cliquez des pièces identiques pour les prendre, et trois du même genre quittent le tas",
    "Bouton gauche sur ordinateur, toucher sur téléphone",
-   "Liste de l'éditeur ; cette page s'appuie sur le dossier et sur les captures du jeu"
+   "Liste de l'éditeur, avec les captures du jeu"
   ]
  },
  "meta": {
@@ -104,7 +104,7 @@
    {
     "h2": "Language and purchases",
     "p": [
-     "English is the only language the record declares, and Arabic is not on its list.",
+     "English is the only language the publisher's description declares, and Arabic is not on its list.",
      "The rule is entirely visual, so the first three pieces teach it without a word of text.",
      "Nothing inside the game is sold: the bar cannot be emptied with money and the clock cannot be bought back."
     ]
@@ -206,7 +206,7 @@
    {
     "h2": "Langue et achats",
     "p": [
-     "L'anglais est la seule langue que le dossier déclare, et l'arabe n'y figure pas.",
+     "L'anglais est la seule langue que la description de l'éditeur déclare, et l'arabe n'y figure pas.",
      "La règle est entièrement visuelle, donc les trois premières pièces l'enseignent sans un mot de texte.",
      "Rien à l'intérieur du jeu ne s'achète : la barre ne se vide pas avec de l'argent et l'horloge ne se rachète pas."
     ]

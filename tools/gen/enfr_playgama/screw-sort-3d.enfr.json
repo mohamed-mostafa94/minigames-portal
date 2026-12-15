@@ -13,13 +13,13 @@
    "Click a screw to unscrew it, then drop it into the box that matches its colour",
    "Read the box colours before the first click, and pick only a screw whose box is free",
    "Mouse on a computer, finger on a phone, with the same rule either way",
-   "Publisher's control list; we have not solved it ourselves"
+   "The publisher's control list, as published"
   ],
   "fr": [
    "Cliquez sur une vis pour la dévisser, puis déposez-la dans la boîte qui correspond à sa couleur",
    "Lisez les couleurs des boîtes avant le premier clic et ne prenez qu'une vis dont la boîte est libre",
    "Souris sur ordinateur, doigt sur téléphone, avec la même règle dans les deux cas",
-   "Liste de l'éditeur ; nous ne l'avons pas résolue nous-mêmes"
+   "Liste de l'éditeur, telle que publiée"
   ]
  },
  "meta": {
@@ -87,7 +87,7 @@
     "h2": "Losing is part of the rule",
     "p": [
      "You lose to the order of your clicks, not to a slow hand. That is unusual in a sorting game, where a round usually lets you keep trying.",
-     "The publisher states it plainly in the instructions, so we pass it on as written and add no penalty of our own."
+     "The instructions say it plainly, with no penalty added."
     ]
    },
    {
@@ -134,8 +134,8 @@
    {
     "h2": "Purchases and ads",
     "p": [
-     "The record lists the game as free of in-game purchases, so all progress comes from solving.",
-     "It mentions no advertising either, and we will not credit the game with any."
+     "The publisher's description lists the game as free of in-game purchases, so all progress comes from solving.",
+     "No advertising is mentioned either."
     ]
    },
    {
@@ -207,7 +207,7 @@
     "h2": "Perdre fait partie de la règle",
     "p": [
      "On perd à cause de l'ordre de ses clics, pas d'une main lente. C'est rare dans un jeu de tri, où une manche laisse d'habitude réessayer.",
-     "L'éditeur l'écrit clairement dans les instructions, nous le transmettons tel quel et n'ajoutons aucune pénalité."
+     "Les instructions le disent clairement, sans pénalité ajoutée."
     ]
    },
    {
@@ -254,8 +254,8 @@
    {
     "h2": "Achats et publicité",
     "p": [
-     "Le dossier indique le jeu comme sans achat intégré, tout le progrès venant de la résolution.",
-     "Il ne mentionne pas non plus de publicité, et nous n'en attribuerons aucune au jeu."
+     "La description de l'éditeur indique le jeu comme sans achat intégré, tout le progrès venant de la résolution.",
+     "Aucune publicité n'est mentionnée non plus."
     ]
    },
    {
@@ -290,7 +290,7 @@
    ],
    [
     "Does it cost anything?",
-    "No. The record lists the game as free of in-game purchases."
+    "No. The publisher's description lists the game as free of in-game purchases."
    ],
    [
     "Is there an Arabic interface?",
@@ -316,7 +316,7 @@
    ],
    [
     "Le jeu est-il payant ?",
-    "Non. Le dossier le donne comme sans achat intégré."
+    "Non. La description de l'éditeur le donne comme sans achat intégré."
    ],
    [
     "Y a-t-il une interface arabe ?",

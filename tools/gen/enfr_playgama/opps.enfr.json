@@ -12,12 +12,12 @@
   "en": [
    "Computer: WASD to move, the mouse to look, the left button to fire, the right button to aim, R to reload, Space to jump, Shift or C to slide, and 1 2 3 and 4 for the rifle, the pistol, the close range weapon and the grenades",
    "Phone: a left stick to move, a drag on the right of the screen to look, and buttons for firing, reloading, jumping, sliding and switching weapon",
-   "The key list for Opps comes from the publisher, and we have not tried any of these keys"
+   "The key list for Opps is the publisher's"
   ],
   "fr": [
    "Ordinateur : WASD pour se déplacer, la souris pour regarder, le clic gauche pour tirer, le clic droit pour viser, R pour recharger, Espace pour sauter, Maj ou C pour glisser, et 1 2 3 et 4 pour le fusil, le pistolet, l'arme de près et les grenades",
    "Téléphone : un stick à gauche pour se déplacer, un glissement à droite de l'écran pour regarder, et des boutons pour tirer, recharger, sauter, glisser et changer d'arme",
-   "La liste des touches de Opps vient de l'éditeur, et nous n'avons essayé aucune de ces touches"
+   "La liste des touches de Opps vient de l'éditeur"
   ]
  },
  "meta": {
@@ -42,7 +42,7 @@
    {
     "h2": "The kill goal",
     "p": [
-     "A match is settled by a number: the first team to reach the kill goal wins it. The publisher does not say what that goal is, so this page writes no figure of its own. The publisher also says opponents get stronger as you advance, without saying how much or how many levels there are.",
+     "A match is settled by a number: the first team to reach the kill goal wins it. The publisher does not say what that goal is, so the description of Opps writes no figure of its own. The publisher also says opponents get stronger as you advance, without saying how much or how many levels there are.",
      "With instant respawn after every fall, the goal becomes more arithmetic than it looks. Every death brings the other team closer to their target, so dying is not zero: it is a withdrawal from your balance."
     ]
    },
@@ -77,7 +77,7 @@
    {
     "h2": "Two languages, and the phone",
     "p": [
-     "The game supports two languages only: English and Russian. Arabic is absent from that list of languages, so this page is Arabic while the interface of Opps is not.",
+     "The game supports two languages only: English and Russian. The interface of Opps is not in Arabic.",
      "Opps ships for Android, iOS and desktop, handles both screen orientations, and carries no in-game purchases according to the publisher."
     ]
    },
@@ -89,10 +89,10 @@
     ]
    },
    {
-    "h2": "Who it suits, and what we did not play",
+    "h2": "Who it suits",
     "p": [
      "It suits a player who wants fast short shooting on a phone, and who prefers coming back into the fight in a second to waiting for the round to end. It does not suit a player who needs an Arabic interface, or one who wants a quiet session built on long planning, since the pace here is fast and the match is settled by kills.",
-     "We have not played Opps. Everything here comes from Opps's publisher description, its control list and the store data. We do not write that we tried firing, sliding or opening a case, and we do not write that any button on that list worked."
+     "Everything below comes from the publisher description of Opps, its control list and the store data. Trying firing, sliding or opening a case is left to the player, and no key is credited with more than its line."
     ]
    }
   ],
@@ -107,7 +107,7 @@
    {
     "h2": "L'objectif de mises à mort",
     "p": [
-     "Une partie se règle sur un nombre : la première équipe à atteindre l'objectif de mises à mort la gagne. L'éditeur ne dit pas quel est cet objectif, donc cette page n'avance aucun chiffre. Il indique en revanche que les adversaires deviennent plus forts à mesure qu'on avance, sans dire de combien.",
+     "Une partie se règle sur un nombre : la première équipe à atteindre l'objectif de mises à mort la gagne. L'éditeur ne dit pas quel est cet objectif, donc aucun chiffre n'est avancé. Il indique en revanche que les adversaires deviennent plus forts à mesure qu'on avance, sans dire de combien.",
      "Avec la réapparition immédiate après chaque chute, l'objectif devient plus arithmétique qu'il n'y paraît. Chaque mort rapproche l'autre équipe de son but, donc mourir n'est pas zéro : c'est un retrait sur votre solde."
     ]
    },
@@ -142,7 +142,7 @@
    {
     "h2": "Deux langues, et le téléphone",
     "p": [
-     "Le jeu prend en charge deux langues seulement : l'anglais et le russe. L'arabe manque à cette liste de langues, donc cette page est en arabe alors que l'interface de Opps ne l'est pas.",
+     "Le jeu prend en charge deux langues seulement : l'anglais et le russe. L'interface de Opps n'est pas en arabe.",
      "L'éditeur marque Opps prêt pour Android, iOS et ordinateur, accepte les deux orientations d'écran, et ne liste aucun achat intégré."
     ]
    },
@@ -154,10 +154,10 @@
     ]
    },
    {
-    "h2": "À qui cela convient, et ce que nous n'avons pas joué",
+    "h2": "À qui cela convient",
     "p": [
      "Cela convient à qui veut du tir rapide et court sur téléphone, et qui préfère revenir au combat en une seconde plutôt que d'attendre la fin de la manche. Cela ne convient pas à qui a besoin d'une interface en arabe, ni à qui veut une séance calme fondée sur la planification, le rythme étant ici rapide et la partie réglée par les mises à mort.",
-     "Nous n'avons pas joué à Opps. Tout ce qui figure ici vient de la description de Opps par l'éditeur, de sa liste de commandes et des données du magasin. Nous n'écrivons pas que nous avons essayé de tirer, de glisser ou d'ouvrir un coffre, ni qu'un bouton a fonctionné."
+     "Tout ce qui suit vient de la description de Opps par l'éditeur, de sa liste de commandes et des données du magasin. Essayer de tirer, de glisser ou d'ouvrir un coffre reste au joueur, et aucun bouton n'est crédité de plus que sa ligne."
     ]
    }
   ]

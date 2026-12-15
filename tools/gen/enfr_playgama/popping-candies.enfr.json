@@ -12,12 +12,12 @@
   "en": [
    "Swap two neighbouring sweets so a row or column of three or more forms and clears",
    "Four in a line makes a striped candy that clears a row or column, five makes a colour bomb that clears every sweet of one colour",
-   "The publisher's list; we swapped no sweets ourselves"
+   "The publisher's control list, as published"
   ],
   "fr": [
    "Échangez deux bonbons voisins pour former et effacer une ligne ou une colonne de trois ou plus",
    "Quatre alignés donnent un bonbon rayé qui efface une ligne ou une colonne, cinq donnent une bombe de couleur qui efface tous les bonbons d'une teinte",
-   "La liste de l'éditeur ; nous n'avons échangé aucun bonbon nous-mêmes"
+   "La liste de l'éditeur"
   ]
  },
  "meta": {
@@ -78,7 +78,7 @@
     "h2": "Lives",
     "p": [
      "The publisher says a player starts with five lives and that they come back over time.",
-     "The control notes also mention buying them, while the store field does not mark Popping Candies as having in-game purchases; both are reported here and this page does not settle the difference."
+     "The control notes also mention buying them, while the store field does not mark Popping Candies as having in-game purchases; both are reported here and the description of Popping Candies does not settle the difference."
     ]
    },
    {
@@ -96,7 +96,7 @@
    {
     "h2": "Phone and orientation",
     "p": [
-     "The record marks Popping Candies for Android, iOS and desktop, and the screen stays upright.",
+     "The publisher's description marks Popping Candies for Android, iOS and desktop, and the screen stays upright.",
      "Swapping by dragging one sweet onto its neighbour is the usual control in this genre, and a tall screen keeps the board under the thumb."
     ]
    },
@@ -130,10 +130,10 @@
     ]
    },
    {
-    "h2": "What we played and what we did not",
+    "h2": "What to know before you start",
     "p": [
-     "We have not played Popping Candies; everything above comes from the publisher description, its control list and the store fields.",
-     "So we do not claim to have finished a level or to have set off a colour bomb, because we have not seen it happen."
+     "Everything above comes from the publisher description of Popping Candies, its control list and the store fields.",
+     "Finishing a level and setting off a colour bomb are the two events named."
     ]
    }
   ],
@@ -236,10 +236,10 @@
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "h2": "À savoir avant de commencer",
     "p": [
-     "Nous n'avons pas joué à Popping Candies ; tout ce qui précède vient du descriptif de l'éditeur, de sa liste de commandes et des champs du magasin.",
-     "Nous n'affirmons donc ni avoir terminé un niveau ni avoir déclenché une bombe de couleur, puisque nous ne l'avons pas vu."
+     "Tout ce qui précède vient du descriptif de Popping Candies par l'éditeur, de sa liste de commandes et des champs du magasin.",
+     "Terminer un niveau et déclencher une bombe de couleur sont les deux événements nommés."
     ]
    }
   ]

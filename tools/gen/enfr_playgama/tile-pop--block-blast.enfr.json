@@ -13,13 +13,13 @@
    "On a computer: press a piece, hold the left button, drag it onto the grid and drop it",
    "On a phone: touch a piece, hold, drag it with a finger and drop it on free cells",
    "Three pieces are offered at a time, and no new set appears until all three are placed",
-   "Publisher's list; this page is built from the record and the game's own screenshots"
+   "The publisher's control list, with the game's own screenshots"
   ],
   "fr": [
    "Sur ordinateur : appuyez sur une pièce, maintenez le bouton gauche, glissez-la sur la grille et déposez",
    "Sur téléphone : touchez une pièce, maintenez, glissez-la au doigt et déposez-la sur des cases libres",
    "Trois pièces sont proposées à la fois, et aucune nouvelle série n'apparaît avant que les trois soient posées",
-   "Liste de l'éditeur ; cette page s'appuie sur le dossier et sur les captures du jeu"
+   "Liste de l'éditeur, avec les captures du jeu"
   ]
  },
  "meta": {
@@ -91,7 +91,7 @@
    {
     "h2": "Language and screen",
     "p": [
-     "The record declares English alone, and the interface offers no Arabic.",
+     "The publisher's description declares English alone, and the interface offers no Arabic.",
      "There is little text, so the rules come across from the board itself.",
      "Android, iOS and desktop are listed, and both orientations are accepted; upright suits a phone, because a thumb drag needs a short distance."
     ]
@@ -152,10 +152,10 @@
     ]
    },
    {
-    "h2": "Where this page comes from",
+    "h2": "Where the details come from",
     "p": [
      "Every fact here follows the publisher's description and the screenshots shown on the game's page.",
-     "The record lists the obstacle types and the two modes, and it describes the drag for each device."
+     "The publisher's description lists the obstacle types and the two modes, and it describes the drag for each device."
     ]
    }
   ],
@@ -217,7 +217,7 @@
    {
     "h2": "Langue et écran",
     "p": [
-     "Le dossier ne déclare que l'anglais, et l'interface n'offre pas d'arabe.",
+     "La description de l'éditeur ne déclare que l'anglais, et l'interface n'offre pas d'arabe.",
      "Il y a peu de texte, les règles se lisent donc sur le plateau lui-même.",
      "Android, iOS et ordinateur sont listés, et les deux orientations sont acceptées ; le vertical convient au téléphone, un glissement au pouce demandant une courte distance."
     ]
@@ -277,10 +277,10 @@
     ]
    },
    {
-    "h2": "D'où vient cette page",
+    "h2": "D'où viennent les détails",
     "p": [
-     "Chaque fait ici suit la description de l'éditeur et les captures montrées sur la page du jeu.",
-     "Le dossier liste les types d'obstacles et les deux modes, et il décrit le glissement pour chaque appareil."
+     "Chaque fait ici suit la description de l'éditeur et les captures du jeu.",
+     "La description de l'éditeur liste les types d'obstacles et les deux modes, et il décrit le glissement pour chaque appareil."
     ]
    }
   ]

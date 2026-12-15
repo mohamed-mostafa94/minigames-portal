@@ -13,13 +13,13 @@
    "Type the answer on the number pad and press the confirm key",
    "On a computer, use the number keys, Backspace to erase and Enter to confirm",
    "Change the mode and the difficulty from the menu tiles before a round",
-   "Publisher's list; this page is built from the record and the game's own screenshots"
+   "The publisher's control list, with the game's own screenshots"
   ],
   "fr": [
    "Tapez la réponse sur le pavé numérique et appuyez sur la touche de confirmation",
    "Sur ordinateur, utilisez les touches de chiffres, Retour arrière pour effacer et Entrée pour confirmer",
    "Changez le mode et la difficulté depuis les tuiles du menu avant une manche",
-   "Liste de l'éditeur ; cette page s'appuie sur le dossier et sur les captures du jeu"
+   "Liste de l'éditeur, avec les captures du jeu"
   ]
  },
  "meta": {
@@ -146,11 +146,11 @@
     ]
    },
    {
-    "h2": "Where this page comes from",
+    "h2": "Where the details come from",
     "p": [
      "Everything here comes from the game's Playgama record, which carries the description, the control list, the mode and difficulty lists, the achievement set and the language list.",
      "The screenshots on the game's page supplied the look of it.",
-     "No round was played to write this page."
+     "No round was played to write the description of Math Meteors."
     ]
    }
   ],
@@ -270,11 +270,11 @@
     ]
    },
    {
-    "h2": "D'où vient cette page",
+    "h2": "D'où viennent les détails",
     "p": [
      "Tout ici vient du dossier Playgama du jeu, qui porte la description, la liste des commandes, les listes de modes et de difficultés, les succès et la liste des langues.",
      "Les captures de la page du jeu ont fourni son allure.",
-     "Aucune manche n'a été jouée pour écrire cette page."
+     "Aucune manche n'a été jouée pour écrire la description de Math Meteors."
     ]
    }
   ]
@@ -295,7 +295,7 @@
    ],
    [
     "Does it have purchases?",
-    "No, the record lists none inside the game."
+    "No, the publisher's description lists none inside the game."
    ],
    [
     "Is there an Arabic interface?",
@@ -321,7 +321,7 @@
    ],
    [
     "Y a-t-il des achats ?",
-    "Non, le dossier n'en liste aucun dans le jeu."
+    "Non, la description de l'éditeur n'en liste aucun dans le jeu."
    ],
    [
     "Y a-t-il une interface arabe ?",

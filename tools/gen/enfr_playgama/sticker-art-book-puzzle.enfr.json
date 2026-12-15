@@ -12,12 +12,12 @@
   "en": [
    "Use the numbers and shapes to work out where each sticker goes, then place it",
    "Hints and power-ups are there for when a level stalls",
-   "Publisher's list; we have not placed a sticker ourselves"
+   "The publisher's control list, as published"
   ],
   "fr": [
    "Servez-vous des chiffres et des formes pour savoir ou va chaque autocollant, puis posez-le",
    "Des indices et des bonus sont la quand un niveau bloque",
-   "Liste de l'editeur ; nous n'avons pose aucun autocollant"
+   "Liste de l'editeur"
   ]
  },
  "meta": {
@@ -98,7 +98,7 @@
     "h2": "Purchases",
     "p": [
      "The store field does not mark the game as carrying in-game purchases.",
-     "We report that as it stands and do not write that everything is free forever, because we have not played it."
+     "The wording stands as it is, and nothing promises that everything stays free."
     ]
    },
    {
@@ -211,7 +211,7 @@
     "h2": "Les achats",
     "p": [
      "Le champ du magasin ne signale pas d'achats integres dans ce jeu.",
-     "Nous le rapportons tel quel et n'ecrivons pas que tout est gratuit pour toujours, car nous n'y avons pas joue."
+     "La formulation reste telle quelle, et rien ne promet que tout est gratuit pour toujours."
     ]
    },
    {
