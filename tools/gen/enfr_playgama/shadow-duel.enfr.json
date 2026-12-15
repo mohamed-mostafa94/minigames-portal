@@ -157,7 +157,7 @@
     "h2": "Les commandes",
     "p": [
      "Premier joueur : A et D pour marcher, W pour sauter, S pour garder, F coupe légère, G coupe lourde, R coup de pied avec une direction, T shuriken, Maj gauche pour bondir et E pour la technique ki.",
-     "Le second joueur utilise les flèches avec K, L, O, I, Maj droite et U, et P met en pause. Nous n'avons essayé aucune touche."
+     "Le second joueur utilise les flèches avec K, L, O, I, Maj droite et U, et P met en pause. Aucune de ces commandes n'a été testée de notre côté."
     ]
    },
    {

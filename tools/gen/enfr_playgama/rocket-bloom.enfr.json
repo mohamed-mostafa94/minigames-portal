@@ -1,0 +1,276 @@
+{
+ "slug": "rocket-bloom",
+ "name": "Rocket Bloom",
+ "publisher": "Playgama",
+ "category": "Arcade",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Rocket Bloom is a climb with a small rocket that has real weight: hold the screen to rise and release to fall, collect the coins and rings, merge two rockets into the stronger one, and aim for a hundred thousand metres.",
+  "fr": "Rocket Bloom est une ascension avec une petite fusée qui a un vrai poids : maintenir l'écran pour monter et relâcher pour descendre, ramasser pièces et anneaux, fusionner deux fusées en une plus forte, et viser cent mille mètres."
+ },
+ "controls": {
+  "en": [
+   "Hold anywhere or press Space to fire the engine, and release to let the rocket fall",
+   "Drag a finger or use the arrow keys to steer towards coins, rings, balloons and fuel cans",
+   "When the ring turns green at a stage separation, press again for a perfect boost"
+  ],
+  "fr": [
+   "Maintenir n'importe où ou appuyer sur Espace pour allumer le moteur, et relâcher pour laisser tomber la fusée",
+   "Glisser le doigt ou utiliser les flèches pour viser les pièces, les anneaux, les ballons et les bidons de carburant",
+   "Quand l'anneau devient vert à une séparation d'étape, appuyer encore pour une poussée parfaite"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Rocket Bloom: hold to rise, release to fall, and catch it again",
+   "description": "A rocket climb with weight: hold to rise, release to drop and catch it, chain coins for triple value, merge twelve rockets, and climb to 100,000 metres."
+  },
+  "fr": {
+   "title": "Rocket Bloom : maintenir pour monter, relâcher pour rattraper",
+   "description": "Ascension de fusée avec du poids : maintenir pour monter, relâcher pour rattraper, enchaîner les pièces et fusionner jusqu'à douze fusées."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Rocket Bloom is",
+    "p": [
+     "A vertical climbing game: a small rocket stands on a platform and you hold the screen to make it rise.",
+     "What separates it from the usual climbing games is that the rocket has weight, so releasing slows it, stops it and brings it down. The store data files it under arcade, merge, physics and space games."
+    ]
+   },
+   {
+    "h2": "One key with a real meaning",
+    "p": [
+     "The press runs the engine and the release cuts it, and there is no button for going down.",
+     "The whole control is the rhythm of the press, since a long hold lifts you and a short one corrects a fall. Whoever presses without stopping leaves the path, and whoever never presses sinks to the ground."
+    ]
+   },
+   {
+    "h2": "What you pick up on the way",
+    "p": [
+     "The route holds coins, rings, balloons and fuel cans.",
+     "Coins are what the shop spends, rings mark the stages, and fuel decides whether you continue or stop. The record does not detail exactly what each item does, so no figures are given here."
+    ]
+   },
+   {
+    "h2": "The streak and the triple coins",
+    "p": [
+     "Ten coins in a row open a state called AFTERBURN, where the value of coins is tripled.",
+     "The streak therefore matters more than the single coin, since missing one loses the multiplier and not one coin. That is why steering towards coins sometimes beats climbing quickly."
+    ]
+   },
+   {
+    "h2": "Stage separation",
+    "p": [
+     "At a stage separation the ring turns green, and pressing at that moment gives a perfect boost.",
+     "A perfect boost means passing the sound barrier into higher layers: the clouds, the aurora and the space station. Whoever misses the moment still continues, only more slowly."
+    ]
+   },
+   {
+    "h2": "The parachute descent",
+    "p": [
+     "After the flight the rocket comes down under its parachute, as the publisher describes it.",
+     "That is not the end of the run but the way it finishes, and whoever lands returns to the shop with what was collected. The record does not say whether the descent ends the run or restarts it, so this page does not decide."
+    ]
+   },
+   {
+    "h2": "The shop",
+    "p": [
+     "Coins are spent on five things the publisher names: a stronger engine, a bigger fuel tank, longer fins, more valuable coins and a tractor beam.",
+     "Upgrading here is not one number, since each one changes something in the flight, from its length to what you collect during it. The publisher gives no prices, so no figures appear here."
+    ]
+   },
+   {
+    "h2": "Merging",
+    "p": [
+     "You can obtain a second rocket and merge it with the first, and it becomes a new, stronger rocket.",
+     "The publisher mentions twelve rockets discovered this way. Progress is therefore not only buying, since merging turns what you own into the material for what comes next."
+    ]
+   },
+   {
+    "h2": "The goal",
+    "p": [
+     "The announced goal is to reach space at a hundred thousand metres, and then to carry on to the Moon.",
+     "The game gives you a clear number to chase and another one after it. The record gives neither the length of a flight nor the number of stages between the Earth and the Moon."
+    ]
+   },
+   {
+    "h2": "Language and phone",
+    "p": [
+     "Arabic (ar-EG) is one of the three languages the publisher counts, with English among them.",
+     "The menus of the game itself are Arabic, which helps in a game of a shop and upgrades. Both orientations are accepted, the platforms are three, and per the publisher there is no purchase inside the game."
+    ]
+   },
+   {
+    "h2": "A first flight",
+    "p": [
+     "Do not press without stopping: hold until you rise, then release to catch a coin on the way down.",
+     "Save a press for the next stage at the green ring, since a perfect boost is worth more than two extra metres. And do not buy the engine first, because the fuel tank lengthens the flight and a longer flight collects more."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who wants a game on one key with short flights, and likes numbers that grow and small upgrades.",
+     "It does not suit someone who wants full control, fighting or a story, since everything here is a press and a release."
+    ]
+   },
+   {
+    "h2": "What we played and what we did not",
+    "p": [
+     "We have not played Rocket Bloom. Everything here comes from the publisher's description, its instructions and the store fields: the press and release, the items collected, the afterburn, the stage separation, the parachute, the five upgrades, the merging and the goal.",
+     "We do not write that we reached space or merged two rockets, and what the record leaves out, such as prices or the length of a flight, stays open."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Rocket Bloom",
+    "p": [
+     "Un jeu d'ascension verticale : une petite fusée se tient sur une plateforme et vous maintenez l'écran pour la faire monter.",
+     "Ce qui le sépare des jeux d'ascension habituels est que la fusée a un poids, donc relâcher la ralentit, l'arrête et la fait descendre. La fiche du magasin le classe en arcade, fusion, physique et jeux d'espace."
+    ]
+   },
+   {
+    "h2": "Une touche au sens réel",
+    "p": [
+     "L'appui allume le moteur et le relâchement le coupe, et il n'y a pas de bouton pour descendre.",
+     "Toute la commande tient au rythme de l'appui, car un appui long fait monter et un appui court corrige une chute. Qui appuie sans arrêt sort du chemin, et qui n'appuie jamais descend au sol."
+    ]
+   },
+   {
+    "h2": "Ce que l'on ramasse en route",
+    "p": [
+     "Le parcours contient des pièces, des anneaux, des ballons et des bidons de carburant.",
+     "Les pièces servent à la boutique, les anneaux marquent les étapes et le carburant décide si l'on continue ou si l'on s'arrête. La fiche ne détaille pas l'effet exact de chaque élément, et aucun chiffre n'est donné ici."
+    ]
+   },
+   {
+    "h2": "La série et les pièces triplées",
+    "p": [
+     "Dix pièces d'affilée ouvrent un état nommé AFTERBURN, où la valeur des pièces est triplée.",
+     "La série compte donc plus que la pièce isolée, car en manquer une fait perdre le multiplicateur et pas une pièce. C'est pourquoi viser les pièces bat parfois la montée rapide."
+    ]
+   },
+   {
+    "h2": "La séparation d'étape",
+    "p": [
+     "À une séparation d'étape, l'anneau devient vert, et appuyer à cet instant donne une poussée parfaite.",
+     "Une poussée parfaite fait passer le mur du son vers des couches plus hautes : les nuages, l'aurore et la station spatiale. Qui rate l'instant continue quand même, seulement plus lentement."
+    ]
+   },
+   {
+    "h2": "La descente en parachute",
+    "p": [
+     "Après le vol, la fusée redescend sous son parachute, comme le décrit l'éditeur.",
+     "Ce n'est pas la fin de la manche mais sa façon de se terminer, et qui atterrit revient à la boutique avec sa récolte. La fiche ne dit pas si la descente termine la manche ou la relance, et cette page ne tranche pas."
+    ]
+   },
+   {
+    "h2": "La boutique",
+    "p": [
+     "Les pièces s'échangent contre cinq choses nommées par l'éditeur : un moteur plus fort, un réservoir plus grand, des ailerons plus longs, des pièces de plus grande valeur et un rayon tracteur.",
+     "L'amélioration n'est pas un seul chiffre ici, car chacune change quelque chose du vol, de sa durée à ce qu'on y ramasse. L'éditeur ne donne aucun prix, et aucun chiffre n'apparaît ici."
+    ]
+   },
+   {
+    "h2": "La fusion",
+    "p": [
+     "On peut obtenir une seconde fusée et la fusionner avec la première, qui devient une fusée nouvelle et plus forte.",
+     "L'éditeur mentionne douze fusées découvertes de cette façon. La progression n'est donc pas qu'un achat, car la fusion fait de ce que l'on possède la matière de la suite."
+    ]
+   },
+   {
+    "h2": "Le but",
+    "p": [
+     "Le but annoncé est d'atteindre l'espace à cent mille mètres, puis de continuer jusqu'à la Lune.",
+     "Le jeu donne un chiffre clair à poursuivre, puis un autre après lui. La fiche ne donne ni la durée d'un vol ni le nombre d'étapes entre la Terre et la Lune."
+    ]
+   },
+   {
+    "h2": "Langue et téléphone",
+    "p": [
+     "L'arabe (ar-EG) est l'une des trois langues comptées par l'éditeur, avec l'anglais entre elles.",
+     "Les menus du jeu sont en arabe, ce qui aide dans un jeu de boutique et d'améliorations. Les deux orientations sont acceptées, les plateformes sont trois et, selon l'éditeur, aucun achat n'existe dans le jeu."
+    ]
+   },
+   {
+    "h2": "Un premier vol",
+    "p": [
+     "N'appuyez pas sans arrêt : maintenez pour monter, puis relâchez pour attraper une pièce en descendant.",
+     "Gardez un appui pour l'étape suivante à l'anneau vert, car une poussée parfaite vaut plus que deux mètres de plus. Et n'achetez pas le moteur d'abord, car le réservoir allonge le vol et un vol plus long ramasse davantage."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "À qui veut un jeu sur une touche avec des vols courts, et aime les chiffres qui montent et les petites améliorations.",
+     "Pas à qui cherche un contrôle complet, du combat ou une histoire, car tout ici est un appui et un relâchement."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "p": [
+     "Nous n'avons pas joué à Rocket Bloom. Tout ici vient de la description de l'éditeur, de ses consignes et des champs du magasin : l'appui et le relâchement, les éléments ramassés, l'afterburn, la séparation d'étape, le parachute, les cinq améliorations, la fusion et le but.",
+     "Nous n'écrivons pas que nous avons atteint l'espace ni fusionné deux fusées, et ce que la fiche ne dit pas, comme les prix ou la durée d'un vol, reste ouvert."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How do I rise?",
+    "Hold the screen or press Space, and release to let the rocket fall."
+   ],
+   [
+    "What is AFTERBURN?",
+    "A state opened by ten coins in a row, where the value of coins is tripled."
+   ],
+   [
+    "How do I get a perfect boost?",
+    "By pressing at the moment the ring turns green at a stage separation."
+   ],
+   [
+    "How many rockets are there?",
+    "Twelve, discovered by merging."
+   ],
+   [
+    "How far can I go?",
+    "Space is at a hundred thousand metres, and the Moon comes after it."
+   ],
+   [
+    "Are there any purchases inside?",
+    "None, according to the publisher's record."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment monter ?",
+    "Maintenir l'écran ou appuyer sur Espace, et relâcher pour laisser tomber la fusée."
+   ],
+   [
+    "Qu'est-ce que l'AFTERBURN ?",
+    "Un état ouvert par dix pièces d'affilée, où la valeur des pièces est triplée."
+   ],
+   [
+    "Comment obtenir une poussée parfaite ?",
+    "En appuyant au moment où l'anneau devient vert à une séparation d'étape."
+   ],
+   [
+    "Combien de fusées ?",
+    "Douze, découvertes par fusion."
+   ],
+   [
+    "Jusqu'où faut-il monter ?",
+    "L'espace est à cent mille mètres, et la Lune vient après."
+   ],
+   [
+    "Peut-on acheter quelque chose dedans ?",
+    "Rien, d'après la fiche de l'éditeur."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for rocket-bloom. Facts mirror the Arabic block at tools/gen/ar_playgama/rocket-bloom.ar.json exactly, which comes from the Playgama catalogue record: vertical launch arcade game, hold the screen or SPACE to run the engine and release to let the rocket fall and catch it again, steer with a finger or the arrow keys into coins, rings, balloons and fuel cans, ten coins in a row triggers AFTERBURN with triple coins, a green ring at a stage separation gives a PERFECT boost past the clouds, the aurora and the space station, descent under a parachute, shop upgrades for a stronger engine, a bigger fuel tank, longer fins, more valuable coins and a tractor beam, a second rocket can be merged into a stronger one with 12 rockets to discover, the goal is space at 100,000 m then the Moon, 3 languages incl ar-EG with an Arabic interface, no in-game purchases, both orientations, Android/iOS/Desktop. No prices and no flight length in the record. Not played by us; the article says so."
+}

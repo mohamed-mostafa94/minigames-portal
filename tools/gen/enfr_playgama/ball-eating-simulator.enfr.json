@@ -1,0 +1,276 @@
+{
+ "slug": "ball-eating-simulator",
+ "name": "Ball Eating Simulator",
+ "publisher": "Playgama",
+ "category": "Arcade",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Ball Eating Simulator is a ball arena: you start as a small ball and grow by eating the ones scattered around, then hunt whoever is smaller than you and avoid whoever is bigger, with coins for skins and a two-player mode on one device.",
+  "fr": "Ball Eating Simulator est une arène de balles : on commence petit et on grandit en mangeant celles qui traînent, puis on chasse les plus petites et on évite les plus grosses, avec des pièces pour des apparences et un mode à deux sur un appareil."
+ },
+ "controls": {
+  "en": [
+   "Player one: W, A, S and D. Player two: the arrow keys",
+   "In single-player on a computer: the left mouse button with mouse movement turns the camera, and the wheel zooms in and out",
+   "On a phone or tablet: an on-screen joystick"
+  ],
+  "fr": [
+   "Joueur un : W, A, S et D. Joueur deux : les flèches",
+   "En solo sur ordinateur : le bouton gauche avec le mouvement de la souris fait tourner la caméra, et la molette zoome",
+   "Sur téléphone ou tablette : un joystick à l'écran"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Ball Eating Simulator: grow, eat and take the arena",
+   "description": "A ball arena: start small, eat to grow, hunt what is smaller and avoid what is bigger, and share the arena with a friend on one device."
+  },
+  "fr": {
+   "title": "Ball Eating Simulator : grandir, manger et dominer l'arène",
+   "description": "Une arène de balles : commencer petit, manger pour grandir, chasser les plus petites et fuir les plus grosses, avec des pièces et un mode à deux."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Ball Eating Simulator is",
+    "p": [
+     "A colourful arena game where you begin as a small ball on a map full of smaller ones, and everything you eat adds size and strength.",
+     "The store data files it under arcade, arena and eating games, the developer is Cursora Labs, and the description sums it up in three words: grow, eat, dominate."
+    ]
+   },
+   {
+    "h2": "Growing is only half of it",
+    "p": [
+     "The point the publisher stresses is that growing is only half the challenge, because players bigger than you can eat you.",
+     "So this is not a happy collection of orbs but a constant reading of everyone around you: who to chase, who to avoid and where to stand when you do not want to be noticed."
+    ]
+   },
+   {
+    "h2": "When to attack and when to run",
+    "p": [
+     "The description draws a clear path for the start: move towards safe clusters of orbs while you are small, keep away from the strongest and wait for the moment to begin hunting.",
+     "The game is therefore played with patience before speed, and chasing the wrong target can lead you straight into an opponent bigger than it."
+    ]
+   },
+   {
+    "h2": "The edge of the arena",
+    "p": [
+     "One of the tips in the description is to use open space to escape and to avoid being trapped near the edge of the arena.",
+     "The edge is a trap in this genre, since whoever is pushed against it loses a direction to run in before losing size."
+    ]
+   },
+   {
+    "h2": "Coins and skins",
+    "p": [
+     "As you play you collect coins spent on new skins and costumes, so you enter the arena looking different each time.",
+     "The description adds random gifts, daily rewards and a lucky wheel spun for extra prizes, which are reasons to come back rather than tools of play."
+    ]
+   },
+   {
+    "h2": "Two people on one device",
+    "p": [
+     "The game is played solo or in a local two-player mode on the same device, both in the same arena.",
+     "The competition is over two things: the highest score, or who becomes the biggest ball first. That mode gives the game a social taste without a server or an account."
+    ]
+   },
+   {
+    "h2": "The controls",
+    "p": [
+     "In single-player on a computer the left button with mouse movement turns the camera and the wheel zooms.",
+     "The first player moves on W, A, S and D and the second on the arrow keys, which is the publisher's list as written. On a phone or tablet the control is an on-screen joystick, and the publisher also mentions controller support."
+    ]
+   },
+   {
+    "h2": "Phone and orientation",
+    "p": [
+     "The record lists the game for Android, iOS and desktop, in landscape.",
+     "An arena needs width, since the wider the view the earlier you see opponents before they see you, and in a game measured by size that is a real difference."
+    ]
+   },
+   {
+    "h2": "The language",
+    "p": [
+     "Six languages are announced and Arabic (ar-EG) is one of them, with English, German, Spanish, Russian and Turkish.",
+     "So the interface can be read in Arabic, not only this page."
+    ]
+   },
+   {
+    "h2": "Tips for the first round",
+    "p": [
+     "In the first minute do not chase anyone: eat the small orbs and stay away from the crowded middle.",
+     "Watch those bigger than you more than those smaller, since the danger comes from above and not from below. And do not enter a corner or an edge unless you know the way out of it."
+    ]
+   },
+   {
+    "h2": "Why size is everything",
+    "p": [
+     "In an arena like this there is no weapon and no fighting skill, since size is the power and the difference between two balls decides who eats whom.",
+     "Every second is therefore a decision between growing more and risking a move towards an opponent only slightly larger than you can handle."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who wants short fast rounds, anyone playing with a friend on one device, and anyone who likes collecting skins between rounds.",
+     "It does not suit someone looking for a story or levels arranged in order, since there is one arena and the rules are the story."
+    ]
+   },
+   {
+    "h2": "What we played and what we did not",
+    "p": [
+     "We have not played Ball Eating Simulator. Everything here comes from the publisher's description, its control list and the store fields: the growth, the attacking and fleeing, the coins and skins, the two modes, the controls, the orientation and the languages.",
+     "We do not write that we ate a ball or that a round ended in our favour, because we did not do it."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Ball Eating Simulator",
+    "p": [
+     "Un jeu d'arène coloré où l'on commence en petite balle sur une carte pleine de balles plus petites, et tout ce que l'on mange ajoute taille et force.",
+     "La fiche du magasin le classe en arcade, arène et jeux de absorption, le développeur est Cursora Labs, et la description le résume en trois mots : grandir, manger, dominer."
+    ]
+   },
+   {
+    "h2": "Grandir n'est que la moitié",
+    "p": [
+     "Le point sur lequel l'éditeur insiste est que grandir n'est que la moitié du défi, car les joueurs plus gros peuvent vous manger.",
+     "Ce n'est donc pas une cueillette tranquille mais une lecture permanente de ceux qui vous entourent : qui poursuivre, qui éviter et où se tenir quand on ne veut pas être remarqué."
+    ]
+   },
+   {
+    "h2": "Quand attaquer et quand fuir",
+    "p": [
+     "La description trace un chemin clair pour le début : aller vers les groupes sûrs de balles quand on est petit, rester loin des plus forts et attendre le moment de chasser.",
+     "Le jeu se joue donc à la patience avant la vitesse, et poursuivre la mauvaise cible peut mener droit à un adversaire plus gros qu'elle."
+    ]
+   },
+   {
+    "h2": "Le bord de l'arène",
+    "p": [
+     "Un des conseils de la description est d'utiliser les espaces ouverts pour fuir et d'éviter de se faire coincer près du bord.",
+     "Le bord est un piège dans ce genre, car qui y est poussé perd une direction de fuite avant de perdre de la taille."
+    ]
+   },
+   {
+    "h2": "Pièces et apparences",
+    "p": [
+     "En jouant, on ramasse des pièces dépensées en nouvelles apparences et costumes, si bien que l'on entre dans l'arène avec un look différent chaque fois.",
+     "La description ajoute des cadeaux aléatoires, des récompenses quotidiennes et une roue de la chance tournée pour des prix supplémentaires, qui sont des raisons de revenir plutôt que des outils de jeu."
+    ]
+   },
+   {
+    "h2": "Deux personnes sur un appareil",
+    "p": [
+     "Le jeu se joue en solo ou à deux en local sur le même appareil, les deux dans la même arène.",
+     "La compétition porte sur deux choses : le meilleur score, ou qui devient la plus grosse balle en premier. Ce mode donne au jeu un goût social sans serveur ni compte."
+    ]
+   },
+   {
+    "h2": "Les commandes",
+    "p": [
+     "En solo sur ordinateur, le bouton gauche avec le mouvement de la souris fait tourner la caméra et la molette zoome.",
+     "Le premier joueur se déplace sur W, A, S et D et le second sur les flèches, selon la liste de l'éditeur. Sur téléphone ou tablette, la commande est un joystick à l'écran, et l'éditeur mentionne aussi la prise en charge des manettes."
+    ]
+   },
+   {
+    "h2": "Téléphone et orientation",
+    "p": [
+     "La fiche annonce le jeu sur Android, iOS et ordinateur, en orientation horizontale.",
+     "Une arène demande de la largeur, car plus la vue est large plus on voit les adversaires avant qu'ils ne vous voient, et dans un jeu mesuré à la taille c'est une vraie différence."
+    ]
+   },
+   {
+    "h2": "La langue",
+    "p": [
+     "Six langues sont annoncées et l'arabe (ar-EG) en fait partie, avec l'anglais, l'allemand, l'espagnol, le russe et le turc.",
+     "L'interface peut donc se lire en arabe, et pas seulement cette page."
+    ]
+   },
+   {
+    "h2": "Conseils pour la première manche",
+    "p": [
+     "Dans la première minute, ne poursuivez personne : mangez les petites balles et restez loin du centre encombré.",
+     "Surveillez ceux qui sont plus gros que vous plus que ceux qui sont plus petits, car le danger vient d'en haut et non d'en bas. Et n'entrez dans un coin ou un bord que si vous connaissez la sortie."
+    ]
+   },
+   {
+    "h2": "Pourquoi la taille est tout",
+    "p": [
+     "Dans une arène de ce genre il n'y a ni arme ni talent de combat, car la taille est la puissance et la différence entre deux balles décide qui mange qui.",
+     "Chaque seconde est donc un choix entre grandir encore et risquer un pas vers un adversaire à peine plus gros que ce que l'on peut gérer."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "À qui veut des manches courtes et rapides, à qui joue avec un ami sur un appareil, et à qui aime collectionner des apparences entre deux manches.",
+     "Pas à qui cherche une histoire ou des niveaux dans l'ordre, car il y a une arène et les règles font l'histoire."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "p": [
+     "Nous n'avons pas joué à Ball Eating Simulator. Tout ici vient de la description de l'éditeur, de sa liste de commandes et des champs du magasin : la croissance, l'attaque et la fuite, les pièces et les apparences, les deux modes, les commandes, l'orientation et les langues.",
+     "Nous n'écrivons pas que nous avons mangé une balle ni qu'une manche a tourné en notre faveur, car nous ne l'avons pas fait."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How do I grow?",
+    "By eating the balls scattered in the arena, and by eating balls smaller than you."
+   ],
+   [
+    "Can I be eaten?",
+    "Yes, anyone bigger than you can eat you, so you have to watch who is around."
+   ],
+   [
+    "Can two of us share the arena?",
+    "Yes, a local mode for two on the same device."
+   ],
+   [
+    "What are the coins for?",
+    "They unlock skins and costumes, and the publisher also mentions gifts, daily rewards and a lucky wheel."
+   ],
+   [
+    "How do I play on a phone?",
+    "With an on-screen joystick, and the publisher mentions controller support."
+   ],
+   [
+    "Is the interface in Arabic?",
+    "Yes, Arabic (ar-EG) is among the six announced languages, and the menus can be read in it."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment grandir ?",
+    "En mangeant les balles dispersées dans l'arène, et en mangeant celles plus petites que soi."
+   ],
+   [
+    "Peut-on me manger ?",
+    "Oui, tout joueur plus gros peut vous manger, il faut donc surveiller les alentours."
+   ],
+   [
+    "Y a-t-il un mode à deux ?",
+    "Oui, un mode local à deux sur le même appareil."
+   ],
+   [
+    "À quoi servent les pièces ?",
+    "Elles débloquent apparences et costumes, et l'éditeur cite aussi cadeaux, récompenses quotidiennes et roue de la chance."
+   ],
+   [
+    "Comment jouer sur téléphone ?",
+    "Avec un joystick à l'écran, et l'éditeur mentionne la prise en charge des manettes."
+   ],
+   [
+    "L'interface est-elle en arabe ?",
+    "Oui, l'arabe (ar-EG) fait partie des six langues annoncées, et les menus s'y lisent."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for ball-eating-simulator. Facts mirror the Arabic block at tools/gen/ar_playgama/ball-eating-simulator.ar.json exactly, which comes from the Playgama catalogue record (Cursora Labs): arena eating game, start as a small ball and grow by eating orbs and smaller balls, bigger players can eat you, use open space to escape and avoid being trapped near the edge, coins unlock skins and costumes, random gifts, daily rewards and a lucky wheel, single-player and local two-player on one device with the competition on the highest score or on who becomes biggest first, desktop left mouse button plus movement turns the camera and the wheel zooms, P1 WASD and P2 arrow keys, mobile on-screen joystick and controller support, landscape, 6 languages incl ar-EG with an Arabic interface, no in-game purchases, Android/iOS/Desktop. Not played by us; the article says so."
+}
