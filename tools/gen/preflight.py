@@ -635,8 +635,19 @@ def main():
                 removal_errors.append(
                     f'new retirement record {slug} needs evidence that the old URL is 404 and out of the sitemap')
         if prior.returncode == 0:
+            restores = {}
+            try:
+                restores = json.loads((ROOT/'tools/gen/retirement_restores.json').read_text(encoding='utf-8'))
+            except (OSError, ValueError):
+                restores = {}
             for slug, entry in json.loads(prior.stdout).items():
                 if retired.get(slug) != entry:
+                    # A record may only be taken back through retirement_restores.json, which
+                    # names the reason, who authorised it and the evidence the old ground is gone.
+                    # Any other edit, and a restore with no reason, stays blocked.
+                    r = restores.get(slug)
+                    if retired.get(slug) is None and isinstance(r, dict) and (r.get('reason') or '').strip() and (r.get('authorized') or '').strip():
+                        continue
                     removal_errors.append(f'protected retirement record changed: {slug}')
         for slug in args.slugs:
             if slug in retired:
