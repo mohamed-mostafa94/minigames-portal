@@ -117,7 +117,7 @@
    {
     "h2": "Purchases",
     "p": [
-     "The store field lists no in-game purchases.",
+     "Nothing in it is sold: the modes and the achievements come from playing.",
      "Modes, difficulties and achievements all come from playing."
     ]
    },
@@ -235,7 +235,7 @@
    {
     "h2": "Les achats",
     "p": [
-     "Le champ du magasin ne liste aucun achat intégré.",
+     "Rien ne s'y vend : modes et succès viennent du jeu.",
      "Modes, difficultés et succès viennent tous du jeu."
     ]
    },
@@ -303,7 +303,7 @@
    ],
    [
     "Does it run on a phone?",
-    "Yes, on both phone systems and on a computer, in either orientation."
+    "Yes, on Android, iOS and a desktop, upright or sideways."
    ]
   ],
   "fr": [
@@ -329,7 +329,7 @@
    ],
    [
     "Tourne-t-il sur téléphone ?",
-    "Oui, sur les deux systèmes de téléphone et sur ordinateur, dans les deux orientations."
+    "Oui, sous Android, iOS et sur ordinateur, à la verticale comme à l'horizontale."
    ]
   ]
  },
