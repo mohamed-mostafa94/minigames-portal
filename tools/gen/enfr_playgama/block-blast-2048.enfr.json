@@ -1,0 +1,262 @@
+{
+ "slug": "block-blast-2048",
+ "name": "Block Blast 2048",
+ "publisher": "Playgama",
+ "category": "Puzzle",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Block Blast 2048 is a quiet number puzzle: tap two neighbouring blocks carrying the same number and they merge into a bigger one, and what you win is board space before it is points, with no clock pressing on you.",
+  "fr": "Block Blast 2048 est un puzzle de chiffres tranquille : toucher deux blocs voisins portant le même nombre pour les fusionner en un plus grand, et le gain est de la place sur le plateau avant des points, sans horloge."
+ },
+ "controls": {
+  "en": [
+   "Tap two neighbouring blocks with the same number and they merge into a larger value",
+   "Every merge raises the score and frees space on the board, and managing that space is the key to long runs",
+   "That is the publisher's list as written, and we have not merged two blocks ourselves"
+  ],
+  "fr": [
+   "Toucher deux blocs voisins portant le même nombre, qui fusionnent en une valeur plus grande",
+   "Chaque fusion monte le score et libère de la place, et la gestion de cet espace décide des longues parties",
+   "C'est la liste de l'éditeur telle quelle, et nous n'avons pas fusionné deux blocs nous-mêmes"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Block Blast 2048: merge the numbers, keep the space",
+   "description": "A quiet number puzzle: tap two neighbouring blocks with the same number to merge them, win board space before points, and play with no clock at all."
+  },
+  "fr": {
+   "title": "Block Blast 2048 : fusionner les nombres et garder la place",
+   "description": "Un puzzle de chiffres tranquille : toucher deux blocs voisins du même nombre pour les fusionner, gagner de la place avant des points, sans horloge."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Block Blast 2048 is",
+    "p": [
+     "A number puzzle built on merging: the board is full of blocks carrying numbers, and the task is to merge the neighbouring ones when the numbers are equal.",
+     "The store files it under puzzle, numbers, merge and blocks, with tags for addictive and sliding games, and the developer is Dmitry FTD."
+    ]
+   },
+   {
+    "h2": "Merging in one step",
+    "p": [
+     "The rule as the publisher writes it: tap two neighbouring blocks with the same number and they merge into a larger value.",
+     "The description adds that every merge raises the score and frees space on the board, and that planning is what lengthens a run, since space is the real resource and not the points."
+    ]
+   },
+   {
+    "h2": "Space before points",
+    "p": [
+     "Anyone who plays this genre fast finds that the danger is not a number that will not grow but a board that fills until no merge is left.",
+     "So every merge does two things, raising your value and opening a gap. Whoever merges somewhere that opens nothing pays for it ten moves later and not on the move itself."
+    ]
+   },
+   {
+    "h2": "No clock",
+    "p": [
+     "The game describes itself as not rushing you, with a pace and a strategy you choose, and as suited to a short break or a long session.",
+     "That is a large promise in a merging game, since the difference between a player who loses quickly and one who reaches high numbers is the time spent looking at the board before tapping."
+    ]
+   },
+   {
+    "h2": "Difficulty that rises without pressure",
+    "p": [
+     "The description mentions difficulty that grows gradually without pressure, so the game imposes neither speed nor a time penalty, and instead narrows the options as the numbers climb.",
+     "Failure here belongs to a decision and not to a slow hand, since every board that ends had begun ten decisions earlier."
+    ]
+   },
+   {
+    "h2": "Eight languages",
+    "p": [
+     "Eight languages are announced: English, German, Spanish, French, Italian, Portuguese, Russian and Turkish, and Arabic is not among them.",
+     "What playing needs is numbers and buttons, and short text is all that appears on screen."
+    ]
+   },
+   {
+    "h2": "Phone and orientation",
+    "p": [
+     "The game is listed for the Android and iOS phones and works on a computer too, and the screen is held upright.",
+     "A tall screen suits the board better than a wide one, since the eye scans it from top to bottom and one finger is enough. On a computer the mouse clicks the two blocks, which is less comfortable than a thumb in this kind of puzzle."
+    ]
+   },
+   {
+    "h2": "How to read the board",
+    "p": [
+     "The first thing to do in any run is scan for small neighbouring numbers, since they open space fastest.",
+     "Then look at the large ones: merging two big numbers helps the value but frees only one spot, and that can cost more than it looks. A good decision serves both at once, raising the number and opening a spot together."
+    ]
+   },
+   {
+    "h2": "How it differs from classic 2048",
+    "p": [
+     "In the familiar 2048 you push the whole row one way and the blocks slide and merge, while here you pick the two blocks yourself.",
+     "The game is therefore closer to a precise choice than to a collective push, which makes a plan matter longer, since a mistake here is a mistake in one spot and not in a whole direction."
+    ]
+   },
+   {
+    "h2": "Tips for a longer run",
+    "p": [
+     "Do not merge at the edge unless the resulting spot will be used, since the edge is the narrowest part of the board and the first to fill.",
+     "Keep small numbers near each other as your reserve for when no spot is left, and keep at least one empty spot at all times. And if the board jams, reread the last five merges, because the first of them holds the error."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who likes calm puzzles that do not punish a pause, and anyone who wants a game to open for a few minutes in a gap.",
+     "It does not suit someone looking for a race, a timer or direct competition with another player."
+    ]
+   },
+   {
+    "h2": "What we played and what we did not",
+    "p": [
+     "We have not played Block Blast 2048. Everything here comes from the publisher's description, its control list and the store fields: the merge rule, the scoring, the space management, the difficulty, the languages and the orientation.",
+     "We do not claim that we reached a given number or that a board closed on us, because we did not open it on a device to play."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Block Blast 2048",
+    "p": [
+     "Un puzzle de chiffres bâti sur la fusion : le plateau est rempli de blocs portant des nombres, et il faut fusionner les voisins quand les nombres sont égaux.",
+     "La fiche le classe en puzzle, chiffres, fusion et blocs, avec des étiquettes jeu addictif et glissement, et le développeur est Dmitry FTD."
+    ]
+   },
+   {
+    "h2": "Fusionner en un geste",
+    "p": [
+     "La règle telle que l'écrit l'éditeur : toucher deux blocs voisins portant le même nombre, qui fusionnent en une valeur plus grande.",
+     "La description ajoute que chaque fusion monte le score et libère de la place, et que la préparation allonge la partie, car l'espace est la vraie ressource et non les points."
+    ]
+   },
+   {
+    "h2": "La place avant les points",
+    "p": [
+     "Qui joue à ce genre rapidement découvre que le danger n'est pas un nombre qui refuse de grandir mais un plateau qui se remplit jusqu'à ce qu'aucune fusion ne reste.",
+     "Chaque fusion fait donc deux choses, elle monte la valeur et ouvre un vide. Qui fusionne là où rien ne s'ouvre le paie dix coups plus tard et non sur le coup."
+    ]
+   },
+   {
+    "h2": "Sans horloge",
+    "p": [
+     "Le jeu se décrit comme ne vous pressant pas, avec un rythme et une stratégie que vous choisissez, et comme adapté à une courte pause comme à une longue séance.",
+     "C'est une grande promesse dans un jeu de fusion, car la différence entre un joueur qui perd vite et un qui atteint de grands nombres est le temps passé à regarder le plateau avant de toucher."
+    ]
+   },
+   {
+    "h2": "Une difficulté qui monte sans pression",
+    "p": [
+     "La description parle d'une difficulté qui croît peu à peu sans pression, donc le jeu n'impose ni vitesse ni pénalité de temps, et resserre plutôt les options à mesure que les nombres montent.",
+     "L'échec tient ici à une décision et non à une main lente, car tout plateau qui se termine avait commencé dix décisions plus tôt."
+    ]
+   },
+   {
+    "h2": "Huit langues",
+    "p": [
+     "Huit langues sont annoncées : anglais, allemand, espagnol, français, italien, portugais, russe et turc, et l'arabe n'en fait pas partie.",
+     "Ce qu'il faut pour jouer, ce sont des nombres et des boutons, et le texte court est tout ce qui s'affiche."
+    ]
+   },
+   {
+    "h2": "Téléphone et orientation",
+    "p": [
+     "Le jeu est annoncé pour les téléphones Android et iOS et fonctionne aussi sur ordinateur, et l'écran se tient debout.",
+     "Un écran haut convient mieux au plateau qu'un large, car l'œil le balaie de haut en bas et un doigt suffit. Sur ordinateur, la souris clique les deux blocs, ce qui est moins confortable que le pouce ici."
+    ]
+   },
+   {
+    "h2": "Comment lire le plateau",
+    "p": [
+     "La première chose à faire dans une partie est de chercher les petits nombres voisins, car ils ouvrent de la place le plus vite.",
+     "Regardez ensuite les grands : fusionner deux grands nombres aide la valeur mais ne libère qu'un endroit, et cela peut coûter plus qu'il n'y paraît. Une bonne décision sert les deux à la fois."
+    ]
+   },
+   {
+    "h2": "La différence avec le 2048 classique",
+    "p": [
+     "Dans le 2048 connu, on pousse toute la ligne dans une direction et les blocs glissent et fusionnent, alors qu'ici on choisit les deux blocs soi-même.",
+     "Le jeu est donc plus proche du choix précis que de la poussée collective, ce qui fait durer un plan plus longtemps, car l'erreur ici est localisée et non directionnelle."
+    ]
+   },
+   {
+    "h2": "Conseils pour une partie plus longue",
+    "p": [
+     "Ne fusionnez pas au bord sauf si l'endroit obtenu servira, car le bord est la partie la plus étroite du plateau et la première à se remplir.",
+     "Gardez des petits nombres proches les uns des autres comme réserve quand plus rien ne reste, et gardez toujours au moins un endroit vide. Et si le plateau se bloque, relisez les cinq dernières fusions, la première tient l'erreur."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "À qui aime les puzzles calmes qui ne punissent pas une pause, et à qui veut un jeu à ouvrir quelques minutes dans un creux.",
+     "Pas à qui cherche une course, un chrono ou une compétition directe avec un autre joueur."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "p": [
+     "Nous n'avons pas joué à Block Blast 2048. Tout ici vient de la description de l'éditeur, de sa liste de commandes et des champs du magasin : la règle de fusion, les points, la gestion de l'espace, la difficulté, les langues et l'orientation.",
+     "Nous n'affirmons pas avoir atteint un nombre donné ni qu'un plateau s'est fermé sur nous, car nous ne l'avons pas ouvert sur un appareil."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How do I merge the blocks?",
+    "Tap two neighbouring blocks carrying the same number and they merge into a larger value."
+   ],
+   [
+    "Is there a timer?",
+    "No, the game describes itself as having none and a pace the player chooses."
+   ],
+   [
+    "What matters most in play?",
+    "Managing space, since every merge opens a spot and raises the score together."
+   ],
+   [
+    "Does the difficulty rise?",
+    "Yes, gradually and without time pressure, according to the description."
+   ],
+   [
+    "Is there a mobile version?",
+    "Yes, on Android and iOS, held upright."
+   ],
+   [
+    "Is the interface in Arabic?",
+    "No, eight languages are announced and Arabic is not among them."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment fusionner les blocs ?",
+    "Toucher deux blocs voisins portant le même nombre, qui fusionnent en une valeur plus grande."
+   ],
+   [
+    "Le temps presse-t-il ?",
+    "Non, le jeu se décrit comme sans chrono et au rythme choisi par le joueur."
+   ],
+   [
+    "Qu'est-ce qui compte le plus ?",
+    "La gestion de l'espace, car chaque fusion ouvre un endroit et monte le score à la fois."
+   ],
+   [
+    "La difficulté monte-t-elle ?",
+    "Oui, peu à peu et sans pression de temps, selon la description."
+   ],
+   [
+    "Fonctionne-t-il sur téléphone ?",
+    "Oui, sur Android et iOS, tenu debout."
+   ],
+   [
+    "L'interface est-elle en arabe ?",
+    "Non, huit langues sont annoncées et l'arabe n'en fait pas partie."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for block-blast-2048. Facts mirror the Arabic block at tools/gen/ar_playgama/block-blast-2048.ar.json exactly, which comes from the Playgama catalogue record (Dmitry FTD): number-merge puzzle, tap two adjacent blocks with the same number to merge them, every merge raises the score and frees board space, space management decides long runs, no timers, gradually rising difficulty without pressure, portrait, eight languages (en, de, es, fr, it, pt, ru, tr) with no Arabic interface, no in-game purchases, Android/iOS/Desktop. Not played by us; the article says so."
+}
