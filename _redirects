@@ -141,3 +141,10 @@
 /ar/game/your-obby-labyrinth* /ar/category/arcade/ 301
 /fr/game/your-obby-labyrinth* /fr/category/arcade/ 301
 # END GENERATED RETIRED GAME REDIRECTS
+
+# Internal build and test trees are never pages of the site (Main, 16 Dec 2026 01:46)
+/proto/* /404.html 404
+/*/build/* /404.html 404
+/*/build-v1/* /404.html 404
+/test/* /404.html 404
+/play-ext/* /404.html 404
