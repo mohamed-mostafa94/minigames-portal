@@ -13,13 +13,13 @@
    "First player: A and D to walk, W to jump, S to guard (tap a moment before the blow lands to parry, then answer), F light cut, G heavy cut, R kick (with a direction to sweep, spin or disarm), T shuriken, left Shift to lunge, E for the ki technique",
    "Second player: the arrows, and K, L, O, I, right Shift and U",
    "P to pause, and a gamepad works. On a phone a direction stick sits on the left (down to guard) with attack buttons on the right, in landscape",
-   "Publisher's list, and we did not try these keys"
+   "Shadow Duel's key list is the publisher's, and we did not try these keys"
   ],
   "fr": [
    "Premier joueur : A et D pour marcher, W pour sauter, S pour garder (appuyer un instant avant le coup pour parer, puis répondre), F coupe légère, G coupe lourde, R coup de pied (avec une direction pour balayer, tourner ou désarmer), T shuriken, Maj gauche pour bondir, E pour la technique ki",
    "Second joueur : les flèches, puis K, L, O, I, Maj droite et U",
    "P pour la pause, et une manette fonctionne. Sur téléphone, un stick directionnel à gauche (bas pour garder) et des boutons d'attaque à droite, en paysage",
-   "Liste de l'éditeur, et nous n'avons pas essayé ces touches"
+   "Les touches de Shadow Duel viennent de l'éditeur, et nous n'avons pas essayé ces touches"
   ]
  },
  "meta": {
@@ -75,14 +75,14 @@
     "h2": "Controls",
     "p": [
      "First player: A and D to walk, W to jump, S to guard, F light cut, G heavy cut, R kick with a direction, T shuriken, left Shift to lunge and E for the ki technique.",
-     "The second player uses the arrows with K, L, O, I, right Shift and U, and P pauses. We did not try any key."
+     "The second player uses the arrows with K, L, O, I, right Shift and U, and P pauses. Not one key in Shadow Duel was tried."
     ]
    },
    {
     "h2": "The Arabic interface",
     "p": [
      "The game supports seventeen languages, including Arabic (ar-EG), English, French, German, Spanish, Portuguese, Italian, Russian, Polish, Turkish, Hindi, Japanese and Korean, among others.",
-     "Worth stating plainly: the game's own interface is available in Arabic, not only the page you are reading."
+     "Worth stating plainly: Shadow Duel's own interface is available in Arabic, not only the page you are reading."
     ]
    },
    {
@@ -164,7 +164,7 @@
     "h2": "L'interface en arabe",
     "p": [
      "Le jeu prend en charge dix-sept langues, dont l'arabe (ar-EG), l'anglais, le français, l'allemand, l'espagnol, le portugais, l'italien, le russe, le polonais, le turc, le hindi, le japonais et le coréen, entre autres.",
-     "À dire clairement : l'interface du jeu elle même est disponible en arabe, et pas seulement la page que vous lisez."
+     "À dire clairement : l'interface de Shadow Duel elle même est disponible en arabe, et pas seulement la page que vous lisez."
     ]
    },
    {
@@ -202,7 +202,7 @@
   "en": [
    [
     "Is Shadow Duel free?",
-    "It plays in the browser, and the publisher states there are no in-game purchases."
+    "Shadow Duel plays in the browser, and the publisher states there are no in-game purchases."
    ],
    [
     "Does it support Arabic?",
@@ -221,14 +221,14 @@
     "Yes, two players on one keyboard or with two gamepads, or against the computer on three difficulties."
    ],
    [
-    "Does it work on a phone?",
+    "Does Shadow Duel work on a phone?",
     "Yes, with a direction stick and attack buttons on the screen, and the screen is landscape only."
    ]
   ],
   "fr": [
    [
     "Shadow Duel est-il gratuit ?",
-    "Il se joue dans le navigateur, et l'éditeur précise qu'il n'y a pas d'achats intégrés."
+    "Shadow Duel se joue dans le navigateur, et l'éditeur précise qu'il n'y a pas d'achats intégrés."
    ],
    [
     "Prend-il en charge l'arabe ?",

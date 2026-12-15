@@ -13,13 +13,13 @@
    "WASD to move, the mouse to aim, click to fire, R to reload, Space to jump, Shift to run",
    "Esc or P to pause, M to mute, F for full screen",
    "Two players on the same machine: the first on WASD with F, the second on the arrow keys with Enter",
-   "This is the publisher's list, and we have not tried any of these keys"
+   "The key list for Bug War comes from the publisher, and we have not tried any of these keys"
   ],
   "fr": [
    "WASD pour se déplacer, la souris pour viser, le clic pour tirer, R pour recharger, Espace pour sauter, Maj pour courir",
    "Échap ou P pour la pause, M pour couper le son, F pour le plein écran",
    "Deux joueurs sur la même machine : le premier sur WASD avec F, le second sur les flèches avec Entrée",
-   "C'est la liste de l'éditeur, et nous n'avons essayé aucune de ces touches"
+   "La liste des touches de Bug War vient de l'éditeur, et nous n'avons essayé aucune de ces touches"
   ]
  },
  "meta": {
@@ -80,13 +80,13 @@
     "h2": "The controls",
     "p": [
      "WASD moves, the mouse aims, a click fires, R reloads, Space jumps and Shift runs.",
-     "Esc or P pauses, M mutes and F goes full screen. We have not tried any key on that list."
+     "Esc or P pauses, M mutes and F goes full screen. No key on Bug War's list was tried."
     ]
    },
    {
     "h2": "One language, and the phone",
     "p": [
-     "The game supports one language: English. Arabic is not on the list, and it is worth saying plainly: this page is in Arabic, the game's interface is in English.",
+     "Bug War supports one language, English. Arabic is absent from Bug War's list, so this page is in Arabic while the interface is in English.",
      "The publisher marks it ready for Android, iOS and desktop, accepts both screen orientations, and states that there are no in-game purchases."
     ]
    },
@@ -101,7 +101,7 @@
     "h2": "Who it suits, and what we did not play",
     "p": [
      "It suits a player who wants fast shooting with a two player mode on one machine, and who likes the idea of something small with a large effect. It does not suit a player who needs an Arabic interface, or one who wants large scale online play, since the battle here is four against four.",
-     "We have not played this game. Everything on this page comes from the publisher's description, the publisher's control list and the store data: the eighteen stages, the fifteen ranks, the 4v4 battle, the two player mode and the single language. We do not write that we tried firing or the split screen, and we do not write that any button on that list worked."
+     "We have not played Bug War. Everything on this page comes from the publisher's description, the publisher's control list and the store data: the eighteen stages, the fifteen ranks, the 4v4 battle, the two player mode and the single language. We do not write that we tried firing or the split screen, and we do not write that any button on that list worked."
     ]
    }
   ],
@@ -152,14 +152,14 @@
     "h2": "Les commandes",
     "p": [
      "WASD déplace, la souris vise, le clic tire, R recharge, Espace saute et Maj court.",
-     "Échap ou P met en pause, M coupe le son et F passe en plein écran. Nous n'avons essayé aucune touche de cette liste."
+     "Échap ou P met en pause, M coupe le son et F passe en plein écran. Aucune touche de la liste de Bug War n'a été essayée."
     ]
    },
    {
     "h2": "Une seule langue, et le téléphone",
     "p": [
-     "Le jeu prend en charge une seule langue : l'anglais. L'arabe n'est pas dans la liste, et il vaut mieux le dire clairement : cette page est en arabe, l'interface du jeu est en anglais.",
-     "L'éditeur le marque prêt pour Android, iOS et ordinateur, accepte les deux orientations d'écran, et indique qu'il n'y a pas d'achats intégrés."
+     "Bug War ne prend en charge qu'une langue, l'anglais. L'arabe n'est pas dans la liste, et il vaut mieux le dire clairement : cette page est en arabe, l'interface du jeu est en anglais.",
+     "L'éditeur marque Bug War prêt pour Android, iOS et ordinateur, accepte les deux orientations d'écran, et indique qu'il n'y a pas d'achats intégrés."
     ]
    },
    {
@@ -173,7 +173,7 @@
     "h2": "À qui cela convient, et ce que nous n'avons pas joué",
     "p": [
      "Cela convient à qui veut du tir rapide avec un mode deux joueurs sur une machine, et qui aime l'idée de quelque chose de petit à grand effet. Cela ne convient pas à qui a besoin d'une interface en arabe, ni à qui veut du jeu en ligne à grande échelle, la bataille étant ici du quatre contre quatre.",
-     "Nous n'avons pas joué à ce jeu. Tout ce qui figure ici vient de la description de l'éditeur, de sa liste de commandes et des données du magasin. Nous n'écrivons pas que nous avons essayé de tirer ou l'écran partagé, ni qu'un bouton de cette liste a fonctionné."
+     "Nous n'avons pas joué à Bug War. Tout ce qui figure ici vient de la description de Bug War par l'éditeur, de sa liste de commandes et des données du magasin. Nous n'écrivons pas que nous avons essayé de tirer ou l'écran partagé, ni qu'un bouton de cette liste a fonctionné."
     ]
    }
   ]
@@ -201,18 +201,18 @@
     "15 to climb as you advance, unlocking weapons and paint jobs."
    ],
    [
-    "Does it work on a phone?",
-    "The publisher marks it ready for Android and iOS, and the screen accepts both orientations."
+    "Does Bug War work on a phone?",
+    "The publisher marks Bug War ready for Android and iOS, and the screen accepts both orientations."
    ]
   ],
   "fr": [
    [
     "Bug War est-il gratuit ?",
-    "Il se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
+    "Bug War se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
    ],
    [
-    "L'arabe est-il pris en charge ?",
-    "Non. Seul l'anglais est pris en charge."
+    "L'arabe figure t il parmi les langues de Bug War ?",
+    "Non. Seul l'anglais existe dans Bug War."
    ],
    [
     "Combien d'étapes compte la campagne ?",
@@ -227,8 +227,8 @@
     "15 à gravir en avançant, avec des armes et des motifs à débloquer."
    ],
    [
-    "Est-ce que cela marche sur téléphone ?",
-    "L'éditeur le marque prêt pour Android et iOS, et l'écran accepte les deux orientations."
+    "Bug War fonctionne t il sur téléphone ?",
+    "L'éditeur marque Bug War prêt pour Android et iOS, et l'écran accepte les deux orientations."
    ]
   ]
  },

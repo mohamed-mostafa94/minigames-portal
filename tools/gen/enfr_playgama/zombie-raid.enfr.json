@@ -17,7 +17,7 @@
   "fr": [
    "Sur ordinateur : A et D pour se déplacer à droite et à gauche, tels que l'éditeur les liste",
    "L'éditeur n'a pas donné le reste des touches dans le relevé dont nous disposons, donc nous n'écrivons pas ce que nous n'avons pas lu",
-   "C'est la liste de l'éditeur, et nous n'avons essayé aucune de ces touches"
+   "La liste des touches de Zombie Raid vient de l'éditeur, et nous n'avons essayé aucune de ces touches"
   ]
  },
  "meta": {
@@ -91,8 +91,8 @@
    {
     "h2": "Two languages, and the phone",
     "p": [
-     "The game supports two languages: English and Russian. Arabic is not on the list, and it is worth saying plainly: this page is in Arabic, the game's interface is in English or Russian.",
-     "It is listed for Android, iOS and desktop, the screen is landscape only, and the publisher states there are no in-game purchases."
+     "Zombie Raid supports two languages, English and Russian. Arabic is absent from that list of languages, so this page is Arabic while the interface of Zombie Raid is in English or Russian.",
+     "Zombie Raid is listed for Android, iOS and desktop, the screen is landscape only, and the publisher states there are no in-game purchases."
     ]
    },
    {
@@ -163,8 +163,8 @@
    {
     "h2": "Deux langues, et le téléphone",
     "p": [
-     "Le jeu prend en charge deux langues : l'anglais et le russe. L'arabe n'est pas dans la liste, et il vaut mieux le dire : cette page est en arabe, l'interface du jeu est en anglais ou en russe.",
-     "Il est annoncé pour Android, iOS et ordinateur, l'écran est en paysage uniquement, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
+     "Zombie Raid prend en charge deux langues, l'anglais et le russe. L'arabe manque à cette liste de langues, donc cette page est en arabe alors que l'interface de Zombie Raid est en anglais ou en russe.",
+     "Zombie Raid est annoncé pour Android, iOS et ordinateur, l'écran est en paysage uniquement, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
     ]
    },
    {
@@ -180,11 +180,11 @@
   "en": [
    [
     "Is Zombie Raid free?",
-    "It plays in the browser, and the publisher states there are no in-game purchases."
+    "Zombie Raid plays in the browser, and the publisher states there are no in-game purchases."
    ],
    [
     "Does it support Arabic?",
-    "No. Its two languages are English and Russian."
+    "No. Zombie Raid lists two languages, English and Russian."
    ],
    [
     "Is there a story?",
@@ -199,18 +199,18 @@
     "gold and crystals, spent on buying and upgrading gear and on unlocking characters."
    ],
    [
-    "Does it work on a phone?",
-    "Yes. It is listed for Android and iOS, and the screen is landscape only."
+    "Does Zombie Raid work on a phone?",
+    "Yes. Zombie Raid is listed for Android and iOS, and the screen is landscape only."
    ]
   ],
   "fr": [
    [
     "Zombie Raid est-il gratuit ?",
-    "Il se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
+    "Zombie Raid se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
    ],
    [
-    "L'arabe est-il pris en charge ?",
-    "Non. Ses deux langues sont l'anglais et le russe."
+    "L'arabe figure t il parmi les langues de Zombie Raid ?",
+    "Non. Zombie Raid annonce deux langues, l'anglais et le russe."
    ],
    [
     "Y a-t-il une histoire ?",
@@ -225,8 +225,8 @@
     "gold et crystals, dépensées pour acheter et améliorer l'équipement et débloquer des personnages."
    ],
    [
-    "Est-ce que cela marche sur téléphone ?",
-    "Oui. Il est annoncé pour Android et iOS, et l'écran est en paysage uniquement."
+    "Zombie Raid fonctionne t il sur téléphone ?",
+    "Oui. Zombie Raid est annoncé pour Android et iOS, et l'écran est en paysage uniquement."
    ]
   ]
  },

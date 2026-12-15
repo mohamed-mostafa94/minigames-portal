@@ -152,8 +152,8 @@
    {
     "h2": "Ce que cette page n'affirme pas",
     "p": [
-     "Tout ce qui précède vient de la fiche de l'éditeur : la description, le texte d'explication, les genres, les étiquettes, la liste des langues, le champ d'orientation et celui des achats. Aucune partie n'a été jouée pour cette page, donc rien ici ne décrit une nuit que nous aurions survécue.",
-     "La fiche ne dit rien non plus sur le temps de chargement ni sur ce qui s'affiche avant le premier écran, et cette page n'affirme rien là-dessus. Elle ne dit rien sur la publicité non plus, et cette page ne devine pas."
+     "Tout ce qui précède vient de la fiche de l'éditeur pour +1 Zombie Survival : la description, le texte d'explication, les genres, les étiquettes, la liste des langues, le champ d'orientation et celui des achats. Aucune partie n'a été jouée pour cette page, donc rien ici ne décrit une nuit que nous aurions survécue.",
+     "La fiche ne dit rien non plus sur le temps de chargement ni sur ce qui s'affiche avant le premier écran, et cette page n'affirme rien là-dessus. Sur +1 Zombie Survival, ne dit rien sur la publicité non plus, et cette page ne devine pas."
     ]
    }
   ]
@@ -182,7 +182,7 @@
    ],
    [
     "Which languages does it support?",
-    "19, including English, Arabic and French."
+    "+1 Zombie Survival lists 19 languages, English, Arabic and French among them."
    ]
   ],
   "fr": [
@@ -207,8 +207,8 @@
     "Elle donne des multiplicateurs permanents, selon l'éditeur."
    ],
    [
-    "Quelles langues sont prises en charge ?",
-    "19, dont le français, l'anglais et l'arabe."
+    "Quelles langues +1 Zombie Survival prend il en charge ?",
+    "+1 Zombie Survival annonce 19 langues, dont le français, l'anglais et l'arabe."
    ]
   ]
  },

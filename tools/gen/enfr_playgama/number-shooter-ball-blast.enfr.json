@@ -15,8 +15,8 @@
   "120": "https://static.playgama.com/p-img/pg/number-shooter-ball-blast/icon/a54e9147f9d148319f65fff11bb90215?width=448"
  },
  "lede": {
-  "en": "Number Shooter: Ball Blast is an endless arcade shooter built on one idea: the number on a ball is the score you get for it. Hit the ball until the number reaches zero and it bursts into two smaller ones.",
-  "fr": "Number Shooter: Ball Blast est un jeu de tir d'arcade sans fin construit sur une idée : le nombre inscrit sur une balle est le score qu'elle rapporte. On la frappe jusqu'à zéro et elle éclate en deux balles plus petites."
+  "en": "Number Shooter is an endless arcade shooter built on one idea: the number on a ball is the score you get for it. Hit the ball until the number reaches zero and it bursts into two smaller ones.",
+  "fr": "Number Shooter est un jeu de tir d'arcade sans fin construit sur une idée : le nombre inscrit sur une balle est le score qu'elle rapporte. On la frappe jusqu'à zéro et elle éclate en deux balles plus petites."
  },
  "controls": {
   "en": [
@@ -94,8 +94,8 @@
    {
     "h2": "What this page does not claim",
     "p": [
-     "Everything above comes from the publisher's record for this game: the description, the how-to-play text, the genre and tag lists, the language list, the orientation field and the purchase field. No run has been played for this page, so nothing here describes a score we reached.",
-     "The record gives no wave count, no coin amounts and no upgrade prices, and this page puts no numbers in those gaps. It says nothing about loading time or about what appears before the first screen either, and this page makes no claim about either."
+     "Everything above comes from the publisher's record for Number Shooter: the description, the how-to-play text, the genre and tag lists, the language list, the orientation field and the purchase field. No run has been played for this page, so nothing here describes a score we reached.",
+     "The record gives no wave count, no coin amounts and no upgrade prices, and this page puts no numbers in those gaps. Number Shooter says nothing about loading time or about what appears before the first screen either, and this page makes no claim about either."
     ]
    }
   ],
@@ -152,8 +152,8 @@
    {
     "h2": "Ce que cette page n'affirme pas",
     "p": [
-     "Tout ce qui précède vient de la fiche de l'éditeur : la description, le texte d'explication, les genres et les étiquettes, la liste des langues, le champ d'orientation et celui des achats. Aucune partie n'a été jouée pour cette page, donc rien ici ne décrit un score que nous aurions atteint.",
-     "La fiche ne donne ni nombre de vagues, ni montants de pièces, ni prix des améliorations, et cette page n'avance aucun chiffre. Elle ne dit rien non plus sur le temps de chargement ni sur ce qui s'affiche avant le premier écran, et cette page n'affirme rien de tout cela."
+     "Tout ce qui précède vient de la fiche de l'éditeur pour Number Shooter : la description, le texte d'explication, les genres et les étiquettes, la liste des langues, le champ d'orientation et celui des achats. Aucune partie n'a été jouée pour cette page, donc rien ici ne décrit un score que nous aurions atteint.",
+     "La fiche ne donne ni nombre de vagues, ni montants de pièces, ni prix des améliorations, et cette page n'avance aucun chiffre. Sur Number Shooter, ne dit rien non plus sur le temps de chargement ni sur ce qui s'affiche avant le premier écran, et cette page n'affirme rien de tout cela."
     ]
    }
   ]

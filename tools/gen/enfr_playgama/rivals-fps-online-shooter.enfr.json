@@ -15,8 +15,8 @@
   "120": "https://static.playgama.com/p-img/pg/rivals-fps-online-shooter/icon/0d5ef6af771b445685c78000fc32a36e?width=448"
  },
  "lede": {
-  "en": "RIVALS FPS: Online Shooter is a free multiplayer first person shooter built around arena battles: team firefights, several maps and several game modes, played in the browser on a phone or a computer with nothing to download.",
-  "fr": "RIVALS FPS: Online Shooter est un jeu de tir à la première personne multijoueur gratuit, construit autour de batailles d'arène : des fusillades en équipe, plusieurs cartes et plusieurs modes, dans le navigateur sur téléphone ou ordinateur, sans rien télécharger."
+  "en": "RIVALS FPS is a free multiplayer first person shooter built around arena battles: team firefights, several maps and several game modes, played in the browser on a phone or a computer with nothing to download.",
+  "fr": "RIVALS FPS est un jeu de tir à la première personne multijoueur gratuit, construit autour de batailles d'arène : des fusillades en équipe, plusieurs cartes et plusieurs modes, dans le navigateur sur téléphone ou ordinateur, sans rien télécharger."
  },
  "controls": {
   "en": [
@@ -74,7 +74,7 @@
     "h2": "Two languages, and that is the whole list",
     "p": [
      "The publisher lists two supported languages for this game: English and Russian. That is the complete list, and it is worth saying before someone expects their own language in the menus.",
-     "The game is landscape, with horizontal on and vertical off, and it is listed for PC, Android and iOS."
+     "RIVALS FPS is landscape, with horizontal on and vertical off, and it is listed for PC, Android and iOS."
     ]
    },
    {
@@ -132,7 +132,7 @@
     "h2": "Deux langues, et c'est toute la liste",
     "p": [
      "L'éditeur annonce deux langues prises en charge pour ce jeu : l'anglais et le russe. C'est la liste complète, et il vaut mieux le dire avant que quelqu'un attende sa langue dans les menus.",
-     "Le jeu est en paysage, horizontal activé et vertical désactivé, et il est annoncé pour PC, Android et iOS."
+     "RIVALS FPS est en paysage, horizontal activé et vertical désactivé, et il est annoncé pour PC, Android et iOS."
     ]
    },
    {
@@ -177,7 +177,7 @@
     "Two: English and Russian."
    ],
    [
-    "Does it work on a phone?",
+    "Does RIVALS FPS work on a phone?",
     "Yes. It is listed for PC, Android and iOS, with a virtual joystick and swipe look on mobile."
    ],
    [
@@ -199,11 +199,11 @@
     "WASD pour se déplacer, la souris pour tourner la caméra, Espace pour sauter, C pour s'accroupir, E pour interagir."
    ],
    [
-    "Quelles langues sont prises en charge ?",
+    "Quelles langues RIVALS FPS prend il en charge ?",
     "Deux : l'anglais et le russe."
    ],
    [
-    "Est-ce que cela marche sur téléphone ?",
+    "RIVALS FPS fonctionne t il sur téléphone ?",
     "Oui. Le jeu est annoncé pour PC, Android et iOS, avec un joystick virtuel et la caméra au glissement sur mobile."
    ],
    [

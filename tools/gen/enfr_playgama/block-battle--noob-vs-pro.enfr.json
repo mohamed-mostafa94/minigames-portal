@@ -12,12 +12,12 @@
   "en": [
    "On a computer: WASD or the arrow keys to move",
    "On a phone: touch the screen and a virtual joystick appears",
-   "This is the publisher's list, and we have not tried any of these keys"
+   "The key list for Block Battle comes from the publisher, and we have not tried any of these keys"
   ],
   "fr": [
    "Sur ordinateur : WASD ou les flèches pour se déplacer",
    "Sur téléphone : toucher l'écran fait apparaître un joystick virtuel",
-   "C'est la liste de l'éditeur, et nous n'avons essayé aucune de ces touches"
+   "La liste des touches de Block Battle vient de l'éditeur, et nous n'avons essayé aucune de ces touches"
   ]
  },
  "meta": {
@@ -106,7 +106,7 @@
     "h2": "Controls, languages, and what we did not play",
     "p": [
      "On a computer, WASD or the arrow keys move. On a phone, touching the screen brings up a virtual joystick. That is the publisher's list, and we have not tried any of those keys.",
-     "The game supports five languages: English, Chinese, Japanese, Russian and Turkish. Arabic is not on the list, and it is worth saying plainly: this page is in Arabic, the game's interface is not. It is listed for Android, iOS and desktop, the screen is landscape only, and there are no in-game purchases. We have not played the game, so nothing here describes a battle, a build or an upgrade we did, and we do not write that any key worked."
+     "The game supports five languages: English, Chinese, Japanese, Russian and Turkish. Arabic is absent from that list of languages, so this page is Arabic while the interface of Block Battle - Noob vs Pro is not. It is listed for Android, iOS and desktop, the screen is landscape only, and there are no in-game purchases. We have not played the game, so nothing here describes a battle, a build or an upgrade we did, and we do not write that any key worked."
     ]
    }
   ],
@@ -184,8 +184,8 @@
    {
     "h2": "Les commandes, les langues, et ce que nous n'avons pas joué",
     "p": [
-     "Sur ordinateur, WASD ou les flèches déplacent. Sur téléphone, toucher l'écran fait apparaître un joystick virtuel. C'est la liste de l'éditeur, et nous n'avons essayé aucune de ces touches.",
-     "Le jeu prend en charge cinq langues : anglais, chinois, japonais, russe et turc. L'arabe n'est pas dans la liste, et il vaut mieux le dire : cette page est en arabe, l'interface du jeu ne l'est pas. Il est annoncé pour Android, iOS et ordinateur, l'écran est en paysage uniquement, et il n'y a pas d'achats intégrés. Nous n'avons pas joué au jeu, donc rien ici ne décrit une bataille, une construction ou une amélioration que nous aurions faite, et nous n'écrivons pas qu'une touche a fonctionné."
+     "Sur ordinateur, WASD ou les flèches déplacent. Sur téléphone, toucher l'écran fait apparaître un joystick virtuel. La liste des touches de Block Battle vient de l'éditeur, et nous n'avons essayé aucune de ces touches.",
+     "Le jeu prend en charge cinq langues : anglais, chinois, japonais, russe et turc. L'arabe manque à cette liste de langues, donc cette page est en arabe alors que l'interface de Block Battle - Noob vs Pro ne l'est pas. Il est annoncé pour Android, iOS et ordinateur, l'écran est en paysage uniquement, et il n'y a pas d'achats intégrés. Nous n'avons pas joué au jeu, donc rien ici ne décrit une bataille, une construction ou une amélioration que nous aurions faite, et nous n'écrivons pas qu'une touche a fonctionné."
     ]
    }
   ]
@@ -194,7 +194,7 @@
   "en": [
    [
     "Is Block Battle free?",
-    "It plays in the browser, and the publisher states there are no in-game purchases."
+    "Block Battle plays in the browser, and the publisher states there are no in-game purchases."
    ],
    [
     "Does it support Arabic?",
@@ -213,17 +213,17 @@
     "Character upgrades for speed, experience and level, and buying skins."
    ],
    [
-    "Does it work on a phone?",
+    "Does Block Battle work on a phone?",
     "Yes. It is listed for Android and iOS with a virtual joystick, and the screen is landscape only."
    ]
   ],
   "fr": [
    [
     "Block Battle est-il gratuit ?",
-    "Il se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
+    "Block Battle se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
    ],
    [
-    "L'arabe est-il pris en charge ?",
+    "L'arabe figure t il parmi les langues de Block Battle ?",
     "Non. Il compte cinq langues : anglais, chinois, japonais, russe et turc."
    ],
    [
@@ -239,7 +239,7 @@
     "Aux améliorations du personnage (vitesse, expérience et niveau) et à l'achat d'apparences."
    ],
    [
-    "Est-ce que cela marche sur téléphone ?",
+    "Block Battle fonctionne t il sur téléphone ?",
     "Oui. Il est annoncé pour Android et iOS avec un joystick virtuel, et l'écran est en paysage uniquement."
    ]
   ]

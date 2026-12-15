@@ -12,12 +12,12 @@
   "en": [
    "On a keyboard: the arrow keys or WASD to move the character, and the mouse works as well",
    "On a phone: touch controls to move the character",
-   "This is the publisher's list, and we have not tried any of these keys"
+   "The key list for Laser Survivor comes from the publisher, and we have not tried any of these keys"
   ],
   "fr": [
    "Au clavier : les flèches ou WASD pour déplacer le personnage, et la souris fonctionne aussi",
    "Sur téléphone : des commandes tactiles pour déplacer le personnage",
-   "C'est la liste de l'éditeur, et nous n'avons essayé aucune de ces touches"
+   "La liste des touches de Laser Survivor vient de l'éditeur, et nous n'avons essayé aucune de ces touches"
   ]
  },
  "meta": {
@@ -78,7 +78,7 @@
     "h2": "The controls, and one language",
     "p": [
      "On a keyboard the arrow keys or WASD move the character, and the mouse works as well. On a phone the movement is on touch. That is the publisher's list, and we have not tried any key on it.",
-     "The game supports one language: English. Arabic is not on the list, and it is worth saying plainly: this page is in Arabic, the game's interface is in English. It is listed for Android, iOS and desktop, accepts both orientations, and has no in-game purchases."
+     "Laser Survivor supports one language, English. Arabic is absent from Laser Survivor's list, so this page is in Arabic while the interface is in English. Laser Survivor is listed for Android, iOS and desktop, accepts both orientations, and has no in-game purchases."
     ]
    },
    {
@@ -92,7 +92,7 @@
     "h2": "Who it suits, and what we did not play",
     "p": [
      "It suits a player who likes short runs that differ every time, and who prefers pixel art and arcade music. It does not suit a player who needs an Arabic interface, or one who wants a campaign with a continuous story, since random generation is the basis of play here.",
-     "We have not played this game. Everything here comes from the publisher's description, the control list and the store data: the five heroes, the five maps, the weapons, abilities, missions and upgrades, and the single language. We do not write that we tried any hero or any weapon, and we do not write that any key worked."
+     "We have not played Laser Survivor. Everything here comes from the publisher's description, the control list and the store data: the five heroes, the five maps, the weapons, abilities, missions and upgrades, and the single language. We do not write that we tried any hero or any weapon, and we do not write that any key worked."
     ]
    }
   ],
@@ -142,8 +142,8 @@
    {
     "h2": "Les commandes, et une seule langue",
     "p": [
-     "Au clavier, les flèches ou WASD déplacent le personnage, et la souris fonctionne aussi. Sur téléphone, le déplacement se fait au tactile. C'est la liste de l'éditeur, et nous n'avons essayé aucune de ces touches.",
-     "Le jeu prend en charge une seule langue : l'anglais. L'arabe n'est pas dans la liste, et il vaut mieux le dire : cette page est en arabe, l'interface du jeu est en anglais. Il est annoncé pour Android, iOS et ordinateur, accepte les deux orientations, et ne comporte aucun achat intégré."
+     "Au clavier, les flèches ou WASD déplacent le personnage, et la souris fonctionne aussi. Sur téléphone, le déplacement se fait au tactile. La liste des touches de Laser Survivor vient de l'éditeur, et nous n'avons essayé aucune de ces touches.",
+     "Laser Survivor ne prend en charge qu'une langue, l'anglais. L'arabe est absent de la liste de Laser Survivor, donc cette page est en arabe et l'interface en anglais. Laser Survivor est annoncé pour Android, iOS et ordinateur, accepte les deux orientations, et ne comporte aucun achat intégré."
     ]
    },
    {
@@ -157,7 +157,7 @@
     "h2": "À qui cela convient, et ce que nous n'avons pas joué",
     "p": [
      "Cela convient à qui aime les parties courtes qui diffèrent à chaque fois, et qui préfère le pixel art et la musique d'arcade. Cela ne convient pas à qui a besoin d'une interface en arabe, ni à qui veut une campagne au récit continu, la génération aléatoire étant la base du jeu.",
-     "Nous n'avons pas joué à ce jeu. Tout ce qui figure ici vient de la description de l'éditeur, de sa liste de commandes et des données du magasin : les cinq héros, les cinq cartes, les armes, capacités, missions et améliorations, et la langue unique. Nous n'écrivons pas que nous avons essayé un héros ou une arme, ni qu'une touche a fonctionné."
+     "Nous n'avons pas joué à Laser Survivor. Tout ce qui figure ici vient de la description de Laser Survivor par l'éditeur, de sa liste de commandes et des données du magasin : les cinq héros, les cinq cartes, les armes, capacités, missions et améliorations, et la langue unique. Nous n'écrivons pas que nous avons essayé un héros ou une arme, ni qu'une touche a fonctionné."
     ]
    }
   ]
@@ -166,7 +166,7 @@
   "en": [
    [
     "Is Laser Survivor free?",
-    "It plays in the browser, and the publisher states there are no in-game purchases."
+    "Laser Survivor plays in the browser, and the publisher states there are no in-game purchases."
    ],
    [
     "Does it support Arabic?",
@@ -185,18 +185,18 @@
     "Five: the lab, the forest, the crypt, the factory and the dungeons."
    ],
    [
-    "Does it work on a phone?",
+    "Does Laser Survivor work on a phone?",
     "Yes. It is listed for Android and iOS with touch controls, and the screen accepts both orientations."
    ]
   ],
   "fr": [
    [
     "Laser Survivor est-il gratuit ?",
-    "Il se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
+    "Laser Survivor se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
    ],
    [
-    "L'arabe est-il pris en charge ?",
-    "Non. Seul l'anglais est pris en charge."
+    "L'arabe figure t il parmi les langues de Laser Survivor ?",
+    "Non. Seul l'anglais existe dans Laser Survivor."
    ],
    [
     "Combien y a-t-il de héros ?",
@@ -207,11 +207,11 @@
     "Non. Les points d'apparition, les armes et les capacités sont générés au hasard à chaque partie."
    ],
    [
-    "Combien y a-t-il de cartes ?",
+    "Combien de cartes compte Laser Survivor ?",
     "Cinq : le laboratoire, la forêt, la crypte, l'usine et les donjons."
    ],
    [
-    "Est-ce que cela marche sur téléphone ?",
+    "Laser Survivor fonctionne t il sur téléphone ?",
     "Oui. Il est annoncé pour Android et iOS avec des commandes tactiles, et l'écran accepte les deux orientations."
    ]
   ]

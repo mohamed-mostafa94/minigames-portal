@@ -12,12 +12,12 @@
   "en": [
    "P for the menu and pause, W A S D to move, Space to jump, Left Shift to run, E to interact",
    "1 to 5 for the slots, Z or the left button for the left punch, X or the right button for the right punch, F to operate and use, C to switch off, Q to drop an item",
-   "This is the publisher's list, and we have not tried any of these keys"
+   "The key list for LifeCode comes from the publisher, and we have not tried any of these keys"
   ],
   "fr": [
    "P pour le menu et la pause, W A S D pour se déplacer, Espace pour sauter, Maj gauche pour courir, E pour interagir",
    "1 à 5 pour les emplacements, Z ou le clic gauche pour le coup gauche, X ou le clic droit pour le coup droit, F pour actionner et utiliser, C pour éteindre, Q pour lâcher un objet",
-   "C'est la liste de l'éditeur, et nous n'avons essayé aucune de ces touches"
+   "La liste des touches de LifeCode vient de l'éditeur, et nous n'avons essayé aucune de ces touches"
   ]
  },
  "meta": {
@@ -84,15 +84,15 @@
    {
     "h2": "Two languages, and the phone",
     "p": [
-     "The game supports two languages: English and Russian. Arabic is not on the list, and it is worth saying plainly: this page is in Arabic, the game's interface is in English or Russian.",
-     "It is listed for Android, iOS and desktop, the screen is landscape only, and the publisher states there are no in-game purchases."
+     "LifeCode supports two languages, English and Russian. Arabic is absent from that list of languages, so this page is Arabic while the interface of LifeCode is in English or Russian.",
+     "LifeCode is listed for Android, iOS and desktop, the screen is landscape only, and the publisher states there are no in-game purchases."
     ]
    },
    {
     "h2": "Tips, and what we did not play",
     "p": [
      "Set the antenna carefully before you go down: the difference in accuracy shows in the memory you get hours later. Do not carry what you do not need, because an item you drop stays but the time you spend coming back for it does not. Start back at the eleven o'clock siren and not at midnight, since the way out of a generated facility can be longer than you remember.",
-     "We have not played this game. Everything here comes from the publisher's description, the control list and the store data: the day's loop, the antenna, the M3N node and its duration, the second stage, midnight and its penalty, the siren, the N-Neutron amounts, and the two languages. We do not write that we tried the export, the alignment or the escape before midnight, and we do not write that any key worked."
+     "We have not played LifeCode. Everything here comes from the publisher's description, the control list and the store data: the day's loop, the antenna, the M3N node and its duration, the second stage, midnight and its penalty, the siren, the N-Neutron amounts, and the two languages. We do not write that we tried the export, the alignment or the escape before midnight, and we do not write that any key worked."
     ]
    }
   ],
@@ -149,15 +149,15 @@
    {
     "h2": "Deux langues, et le téléphone",
     "p": [
-     "Le jeu prend en charge deux langues : l'anglais et le russe. L'arabe n'est pas dans la liste, et il vaut mieux le dire : cette page est en arabe, l'interface du jeu est en anglais ou en russe.",
-     "Il est annoncé pour Android, iOS et ordinateur, l'écran est en paysage uniquement, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
+     "LifeCode prend en charge deux langues, l'anglais et le russe. L'arabe manque à cette liste de langues, donc cette page est en arabe alors que l'interface de LifeCode est en anglais ou en russe.",
+     "LifeCode est annoncé pour Android, iOS et ordinateur, l'écran est en paysage uniquement, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
     ]
    },
    {
     "h2": "Conseils, et ce que nous n'avons pas joué",
     "p": [
      "Réglez l'antenne avec soin avant de descendre : la différence de précision se voit des heures plus tard. Ne portez pas ce dont vous n'avez pas besoin, le temps passé à revenir chercher un objet ne revenant pas. Commencez à rentrer à la sirène de onze heures et non à minuit, la sortie d'un site généré pouvant être plus longue qu'on ne le croit.",
-     "Nous n'avons pas joué à ce jeu. Tout ce qui figure ici vient de la description de l'éditeur, de sa liste de commandes et des données du magasin : la boucle de la journée, l'antenne, le nœud M3N et sa durée, la seconde étape, minuit et sa sanction, la sirène, les montants en N-Neutrons, et les deux langues. Nous n'écrivons pas que nous avons essayé l'export, le réglage ou l'évasion avant minuit, ni qu'une touche a fonctionné."
+     "Nous n'avons pas joué à LifeCode. Tout ce qui figure ici vient de la description de LifeCode par l'éditeur, de sa liste de commandes et des données du magasin : la boucle de la journée, l'antenne, le nœud M3N et sa durée, la seconde étape, minuit et sa sanction, la sirène, les montants en N-Neutrons, et les deux langues. Nous n'écrivons pas que nous avons essayé l'export, le réglage ou l'évasion avant minuit, ni qu'une touche a fonctionné."
     ]
    }
   ]
@@ -166,11 +166,11 @@
   "en": [
    [
     "Is LifeCode free?",
-    "It plays in the browser, and the publisher states there are no in-game purchases."
+    "LifeCode plays in the browser, and the publisher states there are no in-game purchases."
    ],
    [
     "Does it support Arabic?",
-    "No. Its two languages are English and Russian."
+    "No. LifeCode lists two languages, English and Russian."
    ],
    [
     "What happens if I stay past midnight?",
@@ -185,18 +185,18 @@
     "N-Neutrons, used to buy items from the vending machines."
    ],
    [
-    "Does it work on a phone?",
-    "Yes. It is listed for Android and iOS, and the screen is landscape only."
+    "Does LifeCode work on a phone?",
+    "Yes. LifeCode is listed for Android and iOS, and the screen is landscape only."
    ]
   ],
   "fr": [
    [
     "LifeCode est-il gratuit ?",
-    "Il se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
+    "LifeCode se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
    ],
    [
-    "L'arabe est-il pris en charge ?",
-    "Non. Ses deux langues sont l'anglais et le russe."
+    "L'arabe figure t il parmi les langues de LifeCode ?",
+    "Non. LifeCode annonce deux langues, l'anglais et le russe."
    ],
    [
     "Que se passe-t-il si je reste après minuit ?",
@@ -211,8 +211,8 @@
     "Les N-Neutrons, utilisés pour acheter des objets aux distributeurs."
    ],
    [
-    "Est-ce que cela marche sur téléphone ?",
-    "Oui. Il est annoncé pour Android et iOS, et l'écran est en paysage uniquement."
+    "LifeCode fonctionne t il sur téléphone ?",
+    "Oui. LifeCode est annoncé pour Android et iOS, et l'écran est en paysage uniquement."
    ]
   ]
  },

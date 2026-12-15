@@ -5,19 +5,19 @@
  "category": "Sports",
  "platform": "Phone and computer",
  "lede": {
-  "en": "Basket Sport Stars is a fast arcade basketball game on colourful courts: you pick your player and face the computer or a friend on the same keyboard. You move into position, jump for the ball, hold to aim with a dotted line and release at the right moment. It supports Arabic and runs on phone and computer with no in-game purchases.",
-  "fr": "Basket Sport Stars est un jeu de basket arcade rapide sur des terrains colorés : vous choisissez votre joueur et affrontez l'ordinateur ou un ami sur le même clavier. Vous vous placez, sautez vers le ballon, maintenez pour viser avec une ligne pointillée et relâchez au bon moment. Il prend en charge l'arabe et tourne sur téléphone et ordinateur sans achats intégrés."
+  "en": "Basket Sport Stars is a fast arcade basketball game on colourful courts: you pick your player and face the computer or a friend on the same keyboard. You move into position, jump for the ball, hold to aim with a dotted line and release at the right moment. Basket Sport Stars supports Arabic and runs on phone and computer with no in-game purchases.",
+  "fr": "Basket Sport Stars est un jeu de basket arcade rapide sur des terrains colorés : vous choisissez votre joueur et affrontez l'ordinateur ou un ami sur le même clavier. Vous vous placez, sautez vers le ballon, maintenez pour viser avec une ligne pointillée et relâchez au bon moment. Basket Sport Stars prend en charge l'arabe et tourne sur téléphone et ordinateur sans achats intégrés."
  },
  "controls": {
   "en": [
    "First player: A and D to move, W to jump, hold W then release to aim and shoot, S to attack, G to use the gift",
    "Second player: left and right arrows to move, up arrow to jump, hold up then release to shoot, down arrow to attack, L for the gift",
-   "Publisher's list, and we did not try these keys"
+   "Basket Sport Stars's key list is the publisher's, and we did not try these keys"
   ],
   "fr": [
    "Premier joueur : A et D pour se déplacer, W pour sauter, maintenir W puis relâcher pour viser et tirer, S pour attaquer, G pour le cadeau",
    "Second joueur : flèches gauche et droite pour se déplacer, flèche haut pour sauter, maintenir haut puis relâcher pour tirer, flèche bas pour attaquer, L pour le cadeau",
-   "Liste de l'éditeur, et nous n'avons pas essayé ces touches"
+   "Les touches de Basket Sport Stars viennent de l'éditeur, et nous n'avons pas essayé ces touches"
   ]
  },
  "meta": {
@@ -87,7 +87,7 @@
     "h2": "Languages and phone",
     "p": [
      "The game supports six languages, including Arabic (ar-EG), English, German, Spanish, Russian and Turkish.",
-     "The publisher marks it ready for Android, iOS and desktop, the screen is landscape only, and it states there are no in-game purchases."
+     "The publisher marks Basket Sport Stars ready for Android, iOS and desktop, the screen is landscape only, and it states there are no in-game purchases."
     ]
    },
    {
@@ -170,7 +170,7 @@
     "h2": "Langues et téléphone",
     "p": [
      "Le jeu prend en charge six langues, dont l'arabe (ar-EG), l'anglais, l'allemand, l'espagnol, le russe et le turc.",
-     "L'éditeur l'annonce prêt pour Android, iOS et ordinateur, l'écran est en paysage uniquement, et il précise qu'il n'y a pas d'achats intégrés."
+     "L'éditeur annonce Basket Sport Stars prêt pour Android, iOS et ordinateur, l'écran est en paysage uniquement, et il précise qu'il n'y a pas d'achats intégrés."
     ]
    },
    {
@@ -202,7 +202,7 @@
   "en": [
    [
     "Is Basket Sport Stars free?",
-    "It plays in the browser, and the publisher states there are no in-game purchases."
+    "Basket Sport Stars plays in the browser, and the publisher states there are no in-game purchases."
    ],
    [
     "Does it support Arabic?",
@@ -221,14 +221,14 @@
     "Jump to the ball, hold the button, watch the dotted line, and release when the indicator turns green."
    ],
    [
-    "Does it work on a phone?",
-    "Yes, it is listed for Android and iOS, and the screen is landscape only."
+    "Does Basket Sport Stars work on a phone?",
+    "Yes, Basket Sport Stars is listed for Android and iOS, and the screen is landscape only."
    ]
   ],
   "fr": [
    [
     "Basket Sport Stars est-il gratuit ?",
-    "Il se joue dans le navigateur, et l'éditeur précise qu'il n'y a pas d'achats intégrés."
+    "Basket Sport Stars se joue dans le navigateur, et l'éditeur précise qu'il n'y a pas d'achats intégrés."
    ],
    [
     "Prend-il en charge l'arabe ?",
@@ -248,7 +248,7 @@
    ],
    [
     "Fonctionne-t-il sur téléphone ?",
-    "Oui, il est annoncé pour Android et iOS, et l'écran est en paysage uniquement."
+    "Oui, Basket Sport Stars est annoncé pour Android et iOS, et l'écran est en paysage uniquement."
    ]
   ]
  },

@@ -5,21 +5,21 @@
  "category": "Arcade",
  "platform": "Phone and computer",
  "lede": {
-  "en": "Geometry Vibes X-Arrow is an arcade game of pure reaction: you steer an arrow through geometric corridors, every press lifts it and every release drops it, and the goal is to reach the gate without touching anything. Five modes and local play for up to four players on one device. It supports Arabic and runs on phone and computer with no in-game purchases.",
-  "fr": "Geometry Vibes X-Arrow est un jeu arcade de pure réaction : vous pilotez une flèche dans des couloirs géométriques, chaque appui la fait monter et chaque relâchement la fait descendre, et le but est d'atteindre la porte sans rien toucher. Cinq modes et du jeu local jusqu'à quatre joueurs sur un appareil. Il prend en charge l'arabe et tourne sur téléphone et ordinateur sans achats intégrés."
+  "en": "Geometry Vibes X-Arrow is an arcade game of pure reaction: you steer an arrow through geometric corridors, every press lifts it and every release drops it, and the goal is to reach the gate without touching anything. Five modes and local play for up to four players on one device. Geometry Vibes X-Arrow supports Arabic and runs on phone and computer with no in-game purchases.",
+  "fr": "Geometry Vibes X-Arrow est un jeu arcade de pure réaction : vous pilotez une flèche dans des couloirs géométriques, chaque appui la fait monter et chaque relâchement la fait descendre, et le but est d'atteindre la porte sans rien toucher. Cinq modes et du jeu local jusqu'à quatre joueurs sur un appareil. Geometry Vibes X-Arrow prend en charge l'arabe et tourne sur téléphone et ordinateur sans achats intégrés."
  },
  "controls": {
   "en": [
    "The left mouse button or Space to rise, and release to fall",
    "In multiplayer the other players use H, L and the up arrow",
    "Touch is supported on phone and tablet",
-   "Publisher's list, and we did not try these keys"
+   "Geometry Vibes X-Arrow's key list is the publisher's, and we did not try these keys"
   ],
   "fr": [
    "Le bouton gauche de la souris ou Space pour monter, et relâcher pour descendre",
    "En multijoueur, les autres joueurs utilisent H, L et la flèche haut",
    "Le tactile est pris en charge sur téléphone et tablette",
-   "Liste de l'éditeur, et nous n'avons pas essayé ces touches"
+   "Les touches de Geometry Vibes X-Arrow viennent de l'éditeur, et nous n'avons pas essayé ces touches"
   ]
  },
  "meta": {
@@ -75,7 +75,7 @@
     "h2": "Controls",
     "p": [
      "The left mouse button or Space to rise, and release to fall. In multiplayer the other players use H, L and the up arrow.",
-     "Touch is supported on phone and tablet. We did not try any of these keys."
+     "Touch is supported on phone and tablet. None of Geometry Vibes X-Arrow's keys were tried."
     ]
    },
    {
@@ -95,8 +95,8 @@
    {
     "h2": "Languages and phone",
     "p": [
-     "The game supports seven languages, including Arabic (ar-EG), English, German, Spanish, Portuguese, Russian and Turkish.",
-     "The publisher marks it ready for Android, iOS and desktop, the screen is landscape only, and it states there are no in-game purchases."
+     "Geometry Vibes X-Arrow supports seven languages, including Arabic (ar-EG), English, German, Spanish, Portuguese, Russian and Turkish.",
+     "The publisher marks Geometry Vibes X-Arrow ready for Android, iOS and desktop, the screen is landscape only, and it states there are no in-game purchases."
     ]
    },
    {
@@ -112,7 +112,7 @@
     "h2": "Who it suits",
     "p": [
      "It suits anyone who likes games played with one button and mastered over hundreds of tries, and anyone who wants quick local competition with friends.",
-     "It does not suit someone who wants a story or a long progression, because the core is a short round you play again."
+     "Geometry Vibes X-Arrow does not suit someone who wants a story or a long progression, because the core is a short round you play again."
     ]
    },
    {
@@ -165,7 +165,7 @@
     "h2": "Les commandes",
     "p": [
      "Le bouton gauche de la souris ou Space pour monter, et relâcher pour descendre. En multijoueur, les autres joueurs utilisent H, L et la flèche haut.",
-     "Le tactile est pris en charge sur téléphone et tablette. Nous n'avons essayé aucune de ces touches."
+     "Le tactile est pris en charge sur téléphone et tablette. Aucune des touches de Geometry Vibes X-Arrow n'a été essayée."
     ]
    },
    {
@@ -185,8 +185,8 @@
    {
     "h2": "Langues et téléphone",
     "p": [
-     "Le jeu prend en charge sept langues, dont l'arabe (ar-EG), l'anglais, l'allemand, l'espagnol, le portugais, le russe et le turc.",
-     "L'éditeur l'annonce prêt pour Android, iOS et ordinateur, l'écran est en paysage uniquement, et il précise qu'il n'y a pas d'achats intégrés."
+     "Geometry Vibes X-Arrow prend en charge sept langues, dont l'arabe (ar-EG), l'anglais, l'allemand, l'espagnol, le portugais, le russe et le turc.",
+     "L'éditeur annonce Geometry Vibes X-Arrow prêt pour Android, iOS et ordinateur, l'écran est en paysage uniquement, et il précise qu'il n'y a pas d'achats intégrés."
     ]
    },
    {
@@ -194,7 +194,6 @@
     "p": [
      "Ne gardez pas le bouton appuyé : cela vous colle au plafond, alors que la flèche a plus besoin d'être au milieu que d'être haute.",
      "Commencez par Classic avant Challenge : les niveaux faits à la main enseignent les distances, et les étapes avancées supposent que vous les connaissez.",
-     "En Spam Mode ne regardez pas seulement le mur le plus proche, car le resserrement vient des deux côtés.",
      "En multijoueur, gardez-vous de la place : quatre flèches dans un couloir, et le crash devient une question de moment, pas de hasard."
     ]
    },
@@ -202,7 +201,7 @@
     "h2": "À qui il convient",
     "p": [
      "Il convient à qui aime les jeux à un seul bouton, maîtrisés en des centaines d'essais, et à qui veut une compétition locale rapide avec des amis.",
-     "Il ne convient pas à qui cherche une histoire ou une longue progression, car le cœur est une manche courte que l'on rejoue."
+     "Geometry Vibes X-Arrow ne convient pas à qui cherche une histoire ou une longue progression, car le cœur est une manche courte que l'on rejoue."
     ]
    },
    {
@@ -218,7 +217,7 @@
   "en": [
    [
     "Is Geometry Vibes X-Arrow free?",
-    "It plays in the browser, and the publisher states there are no in-game purchases."
+    "Geometry Vibes X-Arrow plays in the browser, and the publisher states there are no in-game purchases."
    ],
    [
     "Does it support Arabic?",
@@ -237,14 +236,14 @@
     "Up to four, and each player has separate keys."
    ],
    [
-    "Does it work on a phone?",
+    "Does Geometry Vibes X-Arrow work on a phone?",
     "Yes, it is listed for Android and iOS, touch is supported, and the screen is landscape only."
    ]
   ],
   "fr": [
    [
     "Geometry Vibes X-Arrow est-il gratuit ?",
-    "Il se joue dans le navigateur, et l'éditeur précise qu'il n'y a pas d'achats intégrés."
+    "Geometry Vibes X-Arrow se joue dans le navigateur, et l'éditeur précise qu'il n'y a pas d'achats intégrés."
    ],
    [
     "Prend-il en charge l'arabe ?",

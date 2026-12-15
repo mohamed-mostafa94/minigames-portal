@@ -13,13 +13,13 @@
    "WASD or the arrow keys to move, and Shift or pushing the stick to the edge to run",
    "Run at a wall to climb it, tap Space for a short jump and hold it for a high jump, hold in the air to glide, and Ctrl or the dash button for the forward dash",
    "The left button or the attack button strikes with the claws, three presses make a combo, and the camera turns with the mouse after you click the game or by dragging the right half on touch",
-   "This is the publisher's list, and we have not tried any of these keys"
+   "The key list for Block Zero comes from the publisher, and we have not tried any of these keys"
   ],
   "fr": [
    "WASD ou les flèches pour se déplacer, et Maj ou pousser le stick à fond pour courir",
    "Courez vers un mur pour le grimper, une pression sur Espace pour un saut court et un maintien pour un saut haut, un maintien en l'air pour planer, et Ctrl ou le bouton de ruée pour la ruée avant",
    "Le clic gauche ou le bouton d'attaque frappe avec les griffes, trois pressions font une série, et la caméra tourne à la souris après un clic sur le jeu ou par glissement sur la moitié droite au tactile",
-   "C'est la liste de l'éditeur, et nous n'avons essayé aucune de ces touches"
+   "La liste des touches de Block Zero vient de l'éditeur, et nous n'avons essayé aucune de ces touches"
   ]
  },
  "meta": {
@@ -93,7 +93,7 @@
    {
     "h2": "Languages and the phone",
     "p": [
-     "The interface is in seven languages: English, Russian, Turkish, Spanish, Portuguese, Indonesian and French. Arabic is not on the list, and it is worth saying plainly: this page is in Arabic, the game's interface is not.",
+     "The interface is in seven languages: English, Russian, Turkish, Spanish, Portuguese, Indonesian and French. Arabic is absent from that list of languages, so this page is Arabic while the interface of Block Zero is not.",
      "The game is listed for Android, iOS and desktop, plays in landscape or portrait, with a mouse and keyboard or touch, and the publisher says camera shake and motion can be reduced in the settings. It has no in-game purchases."
     ]
    },
@@ -101,7 +101,7 @@
     "h2": "Tips, and what we did not play",
     "p": [
      "Learn wall running first: it is what opens the city, and without it the rooftops become dead ends. Do not drop into a crowd before you know your way out, since landing is easy and leaving the middle of the infected is the skill. Absorb a weak enemy instead of killing it when you need healing or a shape, because absorbing gives you both at once. And keep the dash for the long crossings, since landing in the wrong place means a longer walk back.",
-     "We have not played this game. Everything here comes from the publisher's description, the control list and the store data: the city and its districts, the movement, the twelve missions, absorption, the challenges, the numbers the publisher gives, and the seven languages. We do not write that we tried wall running, gliding or absorbing, and we do not write that any key worked."
+     "We have not played Block Zero. Everything here comes from the publisher's description, the control list and the store data: the city and its districts, the movement, the twelve missions, absorption, the challenges, the numbers the publisher gives, and the seven languages. We do not write that we tried wall running, gliding or absorbing, and we do not write that any key worked."
     ]
    }
   ],
@@ -165,7 +165,7 @@
    {
     "h2": "Les langues et le téléphone",
     "p": [
-     "L'interface est en sept langues : anglais, russe, turc, espagnol, portugais, indonésien et français. L'arabe n'est pas dans la liste, et il vaut mieux le dire : cette page est en arabe, l'interface du jeu ne l'est pas.",
+     "L'interface est en sept langues : anglais, russe, turc, espagnol, portugais, indonésien et français. L'arabe manque à cette liste de langues, donc cette page est en arabe alors que l'interface de Block Zero ne l'est pas.",
      "Le jeu est annoncé pour Android, iOS et ordinateur, en paysage ou en portrait, au tactile ou à la souris et au clavier, et la secousse de caméra peut être réduite dans les réglages. Il ne comporte pas d'achats intégrés."
     ]
    },
@@ -173,7 +173,7 @@
     "h2": "Conseils, et ce que nous n'avons pas joué",
     "p": [
      "Apprenez d'abord la course sur les murs : c'est elle qui ouvre la ville, et sans elle les toits deviennent des culs de sac. Ne tombez pas dans une foule avant de connaître votre sortie, sortir du milieu des infectés étant la compétence. Absorbez un ennemi faible quand il vous faut un soin ou une forme, l'absorption donnant les deux. Et gardez la ruée pour les longues traversées.",
-     "Nous n'avons pas joué à ce jeu. Tout ce qui figure ici vient de la description de l'éditeur, de sa liste de commandes et des données du magasin : la ville et ses quartiers, le mouvement, les douze missions, l'absorption, les défis, les chiffres de l'éditeur, et les sept langues. Nous n'écrivons pas que nous avons essayé la course sur les murs ou l'absorption, ni qu'une touche a fonctionné."
+     "Nous n'avons pas joué à Block Zero. Tout ce qui figure ici vient de la description de Block Zero par l'éditeur, de sa liste de commandes et des données du magasin : la ville et ses quartiers, le mouvement, les douze missions, l'absorption, les défis, les chiffres de l'éditeur, et les sept langues. Nous n'écrivons pas que nous avons essayé la course sur les murs ou l'absorption, ni qu'une touche a fonctionné."
     ]
    }
   ]
@@ -182,7 +182,7 @@
   "en": [
    [
     "Is Block Zero free?",
-    "It plays in the browser, and the publisher states there are no in-game purchases."
+    "Block Zero plays in the browser, and the publisher states there are no in-game purchases."
    ],
    [
     "Does it support Arabic?",
@@ -201,17 +201,17 @@
     "It heals you, raises your biomass and lets you take the enemy's shape."
    ],
    [
-    "Does it work on a phone?",
+    "Does Block Zero work on a phone?",
     "Yes. It is listed for Android and iOS, in landscape or portrait, with touch or a mouse and keyboard."
    ]
   ],
   "fr": [
    [
     "Block Zero est-il gratuit ?",
-    "Il se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
+    "Block Zero se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
    ],
    [
-    "L'arabe est-il pris en charge ?",
+    "L'arabe figure t il parmi les langues de Block Zero ?",
     "Non. Son interface est en sept langues et aucune n'est l'arabe."
    ],
    [
@@ -227,7 +227,7 @@
     "Elle soigne, augmente la biomasse et permet de prendre la forme de l'ennemi."
    ],
    [
-    "Est-ce que cela marche sur téléphone ?",
+    "Block Zero fonctionne t il sur téléphone ?",
     "Oui. Il est annoncé pour Android et iOS, en paysage ou en portrait, au tactile ou à la souris et au clavier."
    ]
   ]

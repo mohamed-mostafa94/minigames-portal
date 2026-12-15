@@ -87,7 +87,7 @@
     "h2": "The Arabic interface",
     "p": [
      "The game supports six languages, including Arabic (ar-EG), English, French, German, Spanish and Turkish.",
-     "This is worth stating plainly: the game's own interface is available in Arabic, not only the page you are reading."
+     "This is worth stating plainly: the interface of Eat Blobs Simulator itself is available in Arabic, not only the page you are reading."
     ]
    },
    {
@@ -176,7 +176,7 @@
     "h2": "L'interface en arabe",
     "p": [
      "Le jeu prend en charge six langues, dont l'arabe (ar-EG), l'anglais, le français, l'allemand, l'espagnol et le turc.",
-     "À dire clairement : l'interface du jeu elle même est disponible en arabe, et pas seulement la page que vous lisez."
+     "À dire clairement : l'interface de Eat Blobs Simulator elle même est disponible en arabe, et pas seulement la page que vous lisez."
     ]
    },
    {
@@ -215,7 +215,7 @@
   "en": [
    [
     "Is Eat Blobs Simulator free?",
-    "It plays in the browser, and the publisher states there are no in-game purchases."
+    "Eat Blobs Simulator plays in the browser, and the publisher states there are no in-game purchases."
    ],
    [
     "Does it support Arabic?",
@@ -234,14 +234,14 @@
     "Yes, two players on the same device, alongside the solo mode."
    ],
    [
-    "Does it work on a phone?",
-    "Yes, it is listed for Android and iOS, and the screen is landscape only."
+    "Does Eat Blobs Simulator work on a phone?",
+    "Yes, Eat Blobs Simulator is listed for Android and iOS, and the screen is landscape only."
    ]
   ],
   "fr": [
    [
     "Eat Blobs Simulator est-il gratuit ?",
-    "Il se joue dans le navigateur, et l'éditeur précise qu'il n'y a pas d'achats intégrés."
+    "Eat Blobs Simulator se joue dans le navigateur, et l'éditeur précise qu'il n'y a pas d'achats intégrés."
    ],
    [
     "Prend-il en charge l'arabe ?",
@@ -261,7 +261,7 @@
    ],
    [
     "Fonctionne-t-il sur téléphone ?",
-    "Oui, il est annoncé pour Android et iOS, et l'écran est en paysage uniquement."
+    "Oui, Eat Blobs Simulator est annoncé pour Android et iOS, et l'écran est en paysage uniquement."
    ]
   ]
  },

@@ -11,11 +11,11 @@
  "controls": {
   "en": [
    "W A S D to move, the mouse to look, and Shift to run",
-   "This is the publisher's list, and we have not tried any of these keys"
+   "The key list for The Tall Man comes from the publisher, and we have not tried any of these keys"
   ],
   "fr": [
    "W A S D pour se déplacer, la souris pour regarder, et Maj pour courir",
-   "C'est la liste de l'éditeur, et nous n'avons essayé aucune de ces touches"
+   "La liste des touches de The Tall Man vient de l'éditeur, et nous n'avons essayé aucune de ces touches"
   ]
  },
  "meta": {
@@ -83,14 +83,14 @@
     "h2": "The controls, and one language",
     "p": [
      "W A S D move, the mouse looks, and Shift runs. That is the list the publisher gives, and we have not tried any key on it.",
-     "The game supports one language: English. Arabic is not on the list, and it is worth saying plainly: this page is in Arabic, the game's interface is in English. It is listed for Android, iOS and desktop, accepts both orientations, and has no in-game purchases."
+     "The Tall Man supports one language, English. Arabic is absent from The Tall Man's list, so this page is in Arabic while the interface is in English. The Tall Man is listed for Android, iOS and desktop, accepts both orientations, and has no in-game purchases."
     ]
    },
    {
     "h2": "Tips, and what we did not play",
     "p": [
      "Walk more than you run: running is heard and uses up distance you know nothing about, and the forest gives no free second. Watch the battery more than the timer at the start, since a light that goes out leaves you in darkness where you do not know where you are. Collect the pages in one direction instead of moving between the edges, because every walk back is time the creature takes from you. Use the mini map to mark what you have visited, since the forest looks alike. And if you hear something, do not move at once: standing still for a second is cheaper than a step the wrong way.",
-     "We have not played this game. Everything here comes from the publisher's description, the control list and the store data: the nine pages, the flashlight and its battery, the four items on the interface, the escalation with each page, and the single language. We do not write that we tried collecting or escaping the creature, and we do not write that any key worked."
+     "We have not played The Tall Man. Everything here comes from the publisher's description, the control list and the store data: the nine pages, the flashlight and its battery, the four items on the interface, the escalation with each page, and the single language. We do not write that we tried collecting or escaping the creature, and we do not write that any key worked."
     ]
    }
   ],
@@ -148,14 +148,14 @@
     "h2": "Les commandes, et une seule langue",
     "p": [
      "W A S D déplacent, la souris regarde et Maj court. C'est la liste que donne l'éditeur, et nous n'avons essayé aucune de ces touches.",
-     "Le jeu prend en charge une seule langue : l'anglais. L'arabe n'est pas dans la liste, et il vaut mieux le dire : cette page est en arabe, l'interface du jeu est en anglais. Il est annoncé pour Android, iOS et ordinateur, accepte les deux orientations, et ne comporte aucun achat intégré."
+     "The Tall Man ne prend en charge qu'une langue, l'anglais. L'arabe est absent de la liste de The Tall Man, donc cette page est en arabe et l'interface en anglais. The Tall Man est annoncé pour Android, iOS et ordinateur, accepte les deux orientations, et ne comporte aucun achat intégré."
     ]
    },
    {
     "h2": "Conseils, et ce que nous n'avons pas joué",
     "p": [
      "Marchez plus que vous ne courez : courir s'entend et consomme une distance dont vous ignorez tout, et la forêt ne donne aucune seconde gratuite. Surveillez la batterie plus que le minuteur au début, une lumière qui s'éteint vous laissant dans une obscurité où vous ne savez plus où vous êtes. Rassemblez les pages dans une seule direction au lieu de passer d'un bord à l'autre, chaque retour à pied étant du temps que la créature vous prend. Servez-vous de la mini carte pour noter ce que vous avez visité, la forêt se ressemblant. Et si vous entendez quelque chose, ne bougez pas aussitôt : rester immobile une seconde coûte moins qu'un pas au mauvais endroit.",
-     "Nous n'avons pas joué à ce jeu. Tout ce qui figure ici vient de la description de l'éditeur, de sa liste de commandes et des données du magasin : les neuf pages, la lampe et sa batterie, les quatre éléments de l'interface, la montée en tension avec chaque page, et la langue unique. Nous n'écrivons pas que nous avons essayé de rassembler les pages ou d'échapper à la créature, ni qu'une touche a fonctionné."
+     "Nous n'avons pas joué à The Tall Man. Tout ce qui figure ici vient de la description de The Tall Man par l'éditeur, de sa liste de commandes et des données du magasin : les neuf pages, la lampe et sa batterie, les quatre éléments de l'interface, la montée en tension avec chaque page, et la langue unique. Nous n'écrivons pas que nous avons essayé de rassembler les pages ou d'échapper à la créature, ni qu'une touche a fonctionné."
     ]
    }
   ]
@@ -164,7 +164,7 @@
   "en": [
    [
     "Is The Tall Man free?",
-    "It plays in the browser, and the publisher states there are no in-game purchases."
+    "The Tall Man plays in the browser, and the publisher states there are no in-game purchases."
    ],
    [
     "Does it support Arabic?",
@@ -183,18 +183,18 @@
     "Yes. The publisher says it runs down, and it has an indicator on screen."
    ],
    [
-    "Does it work on a phone?",
-    "Yes. It is listed for Android and iOS, and the screen accepts both orientations."
+    "Does The Tall Man work on a phone?",
+    "Yes. The Tall Man is listed for Android and iOS, and the screen accepts both orientations."
    ]
   ],
   "fr": [
    [
     "The Tall Man est-il gratuit ?",
-    "Il se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
+    "The Tall Man se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
    ],
    [
-    "L'arabe est-il pris en charge ?",
-    "Non. Seul l'anglais est pris en charge."
+    "L'arabe figure t il parmi les langues de The Tall Man ?",
+    "Non. Seul l'anglais existe dans The Tall Man."
    ],
    [
     "Que faut-il rassembler ?",
@@ -209,8 +209,8 @@
     "Oui. L'éditeur indique qu'elle diminue, et elle a un indicateur à l'écran."
    ],
    [
-    "Est-ce que cela marche sur téléphone ?",
-    "Oui. Il est annoncé pour Android et iOS, et l'écran accepte les deux orientations."
+    "The Tall Man fonctionne t il sur téléphone ?",
+    "Oui. The Tall Man est annoncé pour Android et iOS, et l'écran accepte les deux orientations."
    ]
   ]
  },

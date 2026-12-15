@@ -13,13 +13,13 @@
    "A or the left arrow to steer left, D or the right arrow to steer right",
    "Q fires the port side, E the starboard side, W the bow guns and S the stern guns",
    "1 furls the sails, 2 half sails, 3 full sails, and Space cycles through the sail settings",
-   "This is the publisher's list, and we have not tried any of these keys"
+   "The key list for Tide & Powder comes from the publisher, and we have not tried any of these keys"
   ],
   "fr": [
    "A ou la flèche gauche pour aller à gauche, D ou la flèche droite pour aller à droite",
    "Q tire le flanc bâbord, E le flanc tribord, W les canons de proue et S ceux de poupe",
    "1 ferle les voiles, 2 les met à demi, 3 les met en entier, et Espace fait le tour des réglages",
-   "C'est la liste de l'éditeur, et nous n'avons essayé aucune de ces touches"
+   "La liste des touches de Tide & Powder vient de l'éditeur, et nous n'avons essayé aucune de ces touches"
   ]
  },
  "meta": {
@@ -86,7 +86,7 @@
    {
     "h2": "One language, and the phone",
     "p": [
-     "The game supports one language: English. Arabic is not on the list, and it is worth saying plainly: this page is in Arabic, the game's interface is in English.",
+     "Tide & Powder supports one language, English. Arabic is absent from Tide & Powder's list, so this page is in Arabic while the interface is in English.",
      "It is listed for Android, iOS and desktop, plays in landscape or portrait, with a keyboard and mouse or with touch, and the publisher states there are no in-game purchases."
     ]
    },
@@ -94,7 +94,7 @@
     "h2": "Tips, and what we did not play",
     "p": [
      "Do not fire from the bow at close range: the side guns are stronger, and coming in at the right angle is half the fight. Watch the wind before you open the full sails on 3, since too much speed carries you past your firing angle. Approach the wreck after every victory, because the gold and the upgrade you choose there are cheaper than anything in the harbour. And repair the hull before you buy, since a strong damaged ship sinks faster than a small sound one.",
-     "We have not played this game. Everything here comes from the publisher's description, the control list and the store data: the naval fighting, the wind and sails, the upgrades and harbours, the final assault, the saving, the optional videos and the single language. We do not write that we tried a broadside, a voyage or an upgrade, and we do not write that any key worked."
+     "We have not played Tide & Powder. Everything here comes from the publisher's description, the control list and the store data: the naval fighting, the wind and sails, the upgrades and harbours, the final assault, the saving, the optional videos and the single language. We do not write that we tried a broadside, a voyage or an upgrade, and we do not write that any key worked."
     ]
    }
   ],
@@ -151,7 +151,7 @@
    {
     "h2": "Une seule langue, et le téléphone",
     "p": [
-     "Le jeu prend en charge une seule langue : l'anglais. L'arabe n'est pas dans la liste, et il vaut mieux le dire : cette page est en arabe, l'interface du jeu est en anglais.",
+     "Tide & Powder ne prend en charge qu'une langue, l'anglais. L'arabe est absent de la liste de Tide & Powder, donc cette page est en arabe et l'interface en anglais.",
      "Il est annoncé pour Android, iOS et ordinateur, se joue en paysage ou en portrait, au clavier et à la souris ou au tactile, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
     ]
    },
@@ -159,7 +159,7 @@
     "h2": "Conseils, et ce que nous n'avons pas joué",
     "p": [
      "Ne tirez pas de la proue à courte distance : les canons de flanc sont plus forts, et venir sous le bon angle fait la moitié du combat. Surveillez le vent avant d'ouvrir les voiles en entier sur 3, trop de vitesse vous emportant au delà de votre angle de tir. Approchez l'épave après chaque victoire, l'or et l'amélioration choisis là étant moins chers que tout ce qui s'achète au port. Et réparez la coque avant d'acheter, un navire fort endommagé coulant plus vite qu'un petit navire intact.",
-     "Nous n'avons pas joué à ce jeu. Tout ce qui figure ici vient de la description de l'éditeur, de sa liste de commandes et des données du magasin : le combat naval, le vent et les voiles, les améliorations et les ports, l'assaut final, la sauvegarde, les vidéos facultatives et la langue unique. Nous n'écrivons pas que nous avons essayé une bordée, une traversée ou une amélioration, ni qu'une touche a fonctionné."
+     "Nous n'avons pas joué à Tide & Powder. Tout ce qui figure ici vient de la description de Tide & Powder par l'éditeur, de sa liste de commandes et des données du magasin : le combat naval, le vent et les voiles, les améliorations et les ports, l'assaut final, la sauvegarde, les vidéos facultatives et la langue unique. Nous n'écrivons pas que nous avons essayé une bordée, une traversée ou une amélioration, ni qu'une touche a fonctionné."
     ]
    }
   ]
@@ -168,7 +168,7 @@
   "en": [
    [
     "Is Tide & Powder free?",
-    "It plays in the browser, and the publisher states there are no in-game purchases."
+    "Tide & Powder plays in the browser, and the publisher states there are no in-game purchases."
    ],
    [
     "Does it support Arabic?",
@@ -187,18 +187,18 @@
     "Yes. The publisher says the voyage's progress saves automatically."
    ],
    [
-    "Does it work on a phone?",
+    "Does Tide & Powder work on a phone?",
     "Yes. It is listed for Android and iOS, in landscape or portrait, with touch controls."
    ]
   ],
   "fr": [
    [
     "Tide & Powder est-il gratuit ?",
-    "Il se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
+    "Tide & Powder se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
    ],
    [
-    "L'arabe est-il pris en charge ?",
-    "Non. Seul l'anglais est pris en charge."
+    "L'arabe figure t il parmi les langues de Tide & Powder ?",
+    "Non. Seul l'anglais existe dans Tide & Powder."
    ],
    [
     "Comment tirer avec les canons ?",
@@ -213,7 +213,7 @@
     "Oui. L'éditeur indique que la progression de la traversée est sauvegardée automatiquement."
    ],
    [
-    "Est-ce que cela marche sur téléphone ?",
+    "Tide & Powder fonctionne t il sur téléphone ?",
     "Oui. Il est annoncé pour Android et iOS, en paysage ou en portrait, avec des commandes tactiles."
    ]
   ]

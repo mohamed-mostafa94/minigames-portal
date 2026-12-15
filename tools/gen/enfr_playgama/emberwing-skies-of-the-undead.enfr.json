@@ -15,8 +15,8 @@
   "120": "https://static.playgama.com/p-img/pg/icon/e187c5538c5b48819c4a11f743fbcdfb?width=448"
  },
  "lede": {
-  "en": "Emberwing: Skies of the Undead is a 3D dragon shooter. You ride an elemental dragon, burn the necro spires and the hordes below them, and take back five skies from the undead, one chapter and one boss at a time.",
-  "fr": "Emberwing: Skies of the Undead est un jeu de tir 3D sur un dragon. Vous chevauchez un dragon élémentaire, vous brûlez les flèches nécrotiques et les hordes en dessous, et vous reprenez cinq ciels aux morts vivants, chapitre après chapitre et boss après boss."
+  "en": "Emberwing is a 3D dragon shooter. You ride an elemental dragon, burn the necro spires and the hordes below them, and take back five skies from the undead, one chapter and one boss at a time.",
+  "fr": "Emberwing est un jeu de tir 3D sur un dragon. Vous chevauchez un dragon élémentaire, vous brûlez les flèches nécrotiques et les hordes en dessous, et vous reprenez cinq ciels aux morts vivants, chapitre après chapitre et boss après boss."
  },
  "controls": {
   "en": [
@@ -94,8 +94,8 @@
    {
     "h2": "What this page does not claim",
     "p": [
-     "Everything above comes from the publisher's record for this game: the description, the how-to-play text, the genres, the tags, the language list, the orientation field and the purchase field. No round has been played for this page, so nothing here describes a chapter we flew.",
-     "The record says nothing about loading time or about what appears before the first screen, and this page makes no claim about either. It lists 22 languages, both orientations, Android, iOS and desktop, and no in-game purchases."
+     "Everything above comes from the publisher's record for Emberwing: the description, the how-to-play text, the genres, the tags, the language list, the orientation field and the purchase field. No round has been played for this page, so nothing here describes a chapter we flew.",
+     "The record for Emberwing says nothing about loading time or about what appears before the first screen, and this page makes no claim about either. It lists 22 languages, both orientations, Android, iOS and desktop, and no in-game purchases."
     ]
    }
   ],
@@ -152,8 +152,8 @@
    {
     "h2": "Ce que cette page n'affirme pas",
     "p": [
-     "Tout ce qui précède vient de la fiche de l'éditeur : la description, le texte d'explication, les genres, les étiquettes, la liste des langues, le champ d'orientation et celui des achats. Aucune partie n'a été jouée pour cette page, donc rien ici ne décrit un chapitre que nous aurions survolé.",
-     "La fiche ne dit rien sur le temps de chargement ni sur ce qui s'affiche avant le premier écran, et cette page n'affirme rien là-dessus. Elle annonce 22 langues, les deux orientations, Android, iOS et ordinateur, et aucun achat intégré."
+     "Tout ce qui précède vient de la fiche de l'éditeur pour Emberwing : la description, le texte d'explication, les genres, les étiquettes, la liste des langues, le champ d'orientation et celui des achats. Aucune partie n'a été jouée pour cette page, donc rien ici ne décrit un chapitre que nous aurions survolé.",
+     "La fiche de Emberwing ne dit rien sur le temps de chargement ni sur ce qui s'affiche avant le premier écran, et cette page n'affirme rien là-dessus. Elle annonce 22 langues, les deux orientations, Android, iOS et ordinateur, et aucun achat intégré."
     ]
    }
   ]
@@ -182,7 +182,7 @@
    ],
    [
     "Which languages does it support?",
-    "22, including English, Arabic and French."
+    "Emberwing lists 22 languages, English, Arabic and French among them."
    ]
   ],
   "fr": [
@@ -207,8 +207,8 @@
     "Skyfall survival, Contracts, Boss Rush et le Daily Flight."
    ],
    [
-    "Quelles langues sont prises en charge ?",
-    "22, dont le français, l'anglais et l'arabe."
+    "Quelles langues Emberwing prend il en charge ?",
+    "Emberwing annonce 22 langues, dont le français, l'anglais et l'arabe."
    ]
   ]
  },

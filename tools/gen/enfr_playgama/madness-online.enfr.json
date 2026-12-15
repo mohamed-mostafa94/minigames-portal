@@ -12,12 +12,12 @@
   "en": [
    "WASD to move, the mouse to aim and fire",
    "Space to dodge, R to reload, Q to change weapon, E to interact, B to open the inventory, Enter for chat",
-   "This is the publisher's list, and we have not tried any of these keys"
+   "The key list for Madness Online comes from the publisher, and we have not tried any of these keys"
   ],
   "fr": [
    "WASD pour se déplacer, la souris pour viser et tirer",
    "Espace pour esquiver, R pour recharger, Q pour changer d'arme, E pour interagir, B pour ouvrir l'inventaire, Entrée pour le chat",
-   "C'est la liste de l'éditeur, et nous n'avons essayé aucune de ces touches"
+   "La liste des touches de Madness Online vient de l'éditeur, et nous n'avons essayé aucune de ces touches"
   ]
  },
  "meta": {
@@ -105,7 +105,7 @@
    {
     "h2": "What we played and what we did not",
     "p": [
-     "We have not played this game. Everything on this page comes from the publisher's description, the publisher's control list and the store data: the generated world, the waves, gathering, crafting and building, the dodge, the inventory, group and solo play, and the eighteen languages.",
+     "We have not played Madness Online. Everything on this page comes from the publisher's description, the publisher's control list and the store data: the generated world, the waves, gathering, crafting and building, the dodge, the inventory, group and solo play, and the eighteen languages.",
      "We do not write that we tried the dodge, the building or the crafting, and we do not write that any key on that list worked."
     ]
    }
@@ -171,7 +171,7 @@
     "h2": "Les langues et le téléphone",
     "p": [
      "Le jeu prend en charge 18 langues, dont l'arabe, l'anglais, le français, l'allemand, le néerlandais, l'espagnol, le portugais, l'italien, le russe, le polonais, le turc, l'ukrainien, le chinois, le japonais, le coréen, l'hindi, l'indonésien, le thaï et le vietnamien.",
-     "L'éditeur le marque prêt pour Android, iOS et ordinateur, accepte les deux orientations d'écran, et ne liste aucun achat intégré."
+     "L'éditeur marque Madness Online prêt pour Android, iOS et ordinateur, accepte les deux orientations d'écran, et ne liste aucun achat intégré."
     ]
    },
    {
@@ -184,7 +184,7 @@
    {
     "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
     "p": [
-     "Nous n'avons pas joué à ce jeu. Tout ce qui figure sur cette page vient de la description de l'éditeur, de sa liste de commandes et des données du magasin : le monde généré, les vagues, le ramassage, la fabrication et la construction, l'esquive, l'inventaire, le jeu en groupe et en solo, et les dix-huit langues.",
+     "Nous n'avons pas joué à Madness Online. Tout ce qui figure sur cette page vient de la description de l'éditeur, de sa liste de commandes et des données du magasin : le monde généré, les vagues, le ramassage, la fabrication et la construction, l'esquive, l'inventaire, le jeu en groupe et en solo, et les dix-huit langues.",
      "Nous n'écrivons pas que nous avons essayé l'esquive, la construction ou la fabrication, et nous n'écrivons pas qu'une touche de cette liste a fonctionné."
     ]
    }
@@ -213,8 +213,8 @@
     "No. It is generated automatically and has no end."
    ],
    [
-    "Does it work on a phone?",
-    "The publisher marks it ready for Android and iOS, and the screen accepts both orientations."
+    "Does Madness Online work on a phone?",
+    "The publisher marks Madness Online ready for Android and iOS, and the screen accepts both orientations."
    ]
   ],
   "fr": [
@@ -223,7 +223,7 @@
     "Il se joue dans le navigateur sans rien installer, et l'éditeur ne liste aucun achat intégré."
    ],
    [
-    "L'arabe est-il pris en charge ?",
+    "L'arabe figure t il parmi les langues de Madness Online ?",
     "Oui. L'arabe fait partie des 18 langues annoncées par l'éditeur."
    ],
    [
@@ -239,8 +239,8 @@
     "Non. Il est généré automatiquement et n'a pas de fin."
    ],
    [
-    "Est-ce que cela marche sur téléphone ?",
-    "L'éditeur le marque prêt pour Android et iOS, et l'écran accepte les deux orientations."
+    "Madness Online fonctionne t il sur téléphone ?",
+    "L'éditeur marque Madness Online prêt pour Android et iOS, et l'écran accepte les deux orientations."
    ]
   ]
  },

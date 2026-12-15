@@ -12,12 +12,12 @@
   "en": [
    "Computer: move the mouse to steer and aim, the left button or J or F to strike, the right button or Space or Shift or Q to dash, E for an emote, and Space on the end screen to play again",
    "Phone: a virtual stick on the left to move, a strike button on the right, a boost button to dash, and an emote button at the top right",
-   "This is the publisher's list, and we have not tried any of these keys"
+   "The key list for SmashSite.io comes from the publisher, and we have not tried any of these keys"
   ],
   "fr": [
    "Ordinateur : la souris pour diriger et viser, le clic gauche ou J ou F pour frapper, le clic droit ou Espace ou Maj ou Q pour foncer, E pour une émote, et Espace sur l'écran de fin pour rejouer",
    "Téléphone : un stick virtuel à gauche pour se déplacer, un bouton de frappe à droite, un bouton de boost pour foncer, et un bouton d'émote en haut à droite",
-   "C'est la liste de l'éditeur, et nous n'avons essayé aucune de ces touches"
+   "La liste des touches de SmashSite.io vient de l'éditeur, et nous n'avons essayé aucune de ces touches"
   ]
  },
  "meta": {
@@ -85,7 +85,7 @@
     "h2": "The controls",
     "p": [
      "On a computer the mouse steers and aims, the left button or J or F strikes, the right button or Space or Shift or Q dashes, E is an emote, and Space on the end screen plays again.",
-     "On a phone a virtual stick on the left moves, a button on the right strikes, a boost button dashes and an emote button sits at the top right. We have not tried any key on that list."
+     "On a phone a virtual stick on the left moves, a button on the right strikes, a boost button dashes and an emote button sits at the top right. No key on SmashSite.io's list was tried."
     ]
    },
    {
@@ -99,7 +99,7 @@
     "h2": "Languages, purchases, and what we did not play",
     "p": [
      "The game supports 12 languages: English, German, Dutch, Spanish, French, Indonesian, Italian, Polish, Portuguese, Russian, Turkish and Vietnamese. Arabic is not on the list, and it is worth saying plainly. The publisher states there are no in-game purchases, and that progress, skins, weapons and daily rewards are unlocked by playing. It is listed for Android, iOS and desktop, in landscape only.",
-     "We have not played this game. Everything here comes from the publisher's description, the control list and the store data. We do not write that we tried striking, dashing or growing into a giant, and we do not write that any button on that list worked."
+     "We have not played SmashSite.io. Everything here comes from SmashSite.io's publisher description, its control list and the store data. We do not write that we tried striking, dashing or growing into a giant, and we do not write that any button on that list worked."
     ]
    }
   ],
@@ -157,7 +157,7 @@
     "h2": "Les commandes",
     "p": [
      "Sur ordinateur, la souris dirige et vise, le clic gauche ou J ou F frappe, le clic droit ou Espace ou Maj ou Q fait foncer, E est une émote, et Espace sur l'écran de fin rejoue.",
-     "Sur téléphone, un stick virtuel à gauche déplace, un bouton à droite frappe, un bouton de boost fait foncer et un bouton d'émote est en haut à droite. Nous n'avons essayé aucune touche de cette liste."
+     "Sur téléphone, un stick virtuel à gauche déplace, un bouton à droite frappe, un bouton de boost fait foncer et un bouton d'émote est en haut à droite. Aucune touche de la liste de SmashSite.io n'a été essayée."
     ]
    },
    {
@@ -171,7 +171,7 @@
     "h2": "Les langues, les achats, et ce que nous n'avons pas joué",
     "p": [
      "Le jeu prend en charge 12 langues : anglais, allemand, néerlandais, espagnol, français, indonésien, italien, polonais, portugais, russe, turc et vietnamien. L'arabe n'est pas dans la liste, et il vaut mieux le dire. L'éditeur indique qu'il n'y a pas d'achats intégrés, et que la progression, les skins, les armes et les récompenses quotidiennes se débloquent en jouant. Il est annoncé pour Android, iOS et ordinateur, en paysage uniquement.",
-     "Nous n'avons pas joué à ce jeu. Tout ce qui figure ici vient de la description de l'éditeur, de sa liste de commandes et des données du magasin. Nous n'écrivons pas que nous avons essayé de frapper, de foncer ou de devenir géant, ni qu'un bouton de cette liste a fonctionné."
+     "Nous n'avons pas joué à SmashSite.io. Tout ce qui figure ici vient de la description de SmashSite.io par l'éditeur, de sa liste de commandes et des données du magasin. Nous n'écrivons pas que nous avons essayé de frapper, de foncer ou de devenir géant, ni qu'un bouton de cette liste a fonctionné."
     ]
    }
   ]
@@ -184,7 +184,7 @@
    ],
    [
     "Does it support Arabic?",
-    "No. It lists twelve languages and none of them is Arabic."
+    "No. SmashSite.io lists twelve languages and none of them is Arabic."
    ],
    [
     "How many fighters in a round?",
@@ -199,7 +199,7 @@
     "You slide for 1.5 seconds and are left open to a hit."
    ],
    [
-    "Does it work on a phone?",
+    "Does SmashSite.io work on a phone?",
     "Yes. It is listed for Android and iOS, with a stick, a strike button and a boost button, and the screen is landscape."
    ]
   ],
@@ -209,8 +209,8 @@
     "Il se joue dans le navigateur sans rien installer, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
    ],
    [
-    "L'arabe est-il pris en charge ?",
-    "Non. Il annonce douze langues et aucune n'est l'arabe."
+    "L'arabe figure t il parmi les langues de SmashSite.io ?",
+    "Non. SmashSite.io annonce douze langues et aucune n'est l'arabe."
    ],
    [
     "Combien de combattants par manche ?",
@@ -225,7 +225,7 @@
     "Vous glissez 1,5 seconde et restez ouvert à un coup."
    ],
    [
-    "Est-ce que cela marche sur téléphone ?",
+    "SmashSite.io fonctionne t il sur téléphone ?",
     "Oui. Il est annoncé pour Android et iOS, avec un stick, un bouton de frappe et un bouton de boost, et l'écran est en paysage."
    ]
   ]

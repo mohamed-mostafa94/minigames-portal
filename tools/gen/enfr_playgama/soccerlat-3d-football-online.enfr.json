@@ -15,8 +15,8 @@
   "120": "https://static.playgama.com/p-img/pg/icon/c687d38d83bd4a03ac0fe8c342bb0885?width=448"
  },
  "lede": {
-  "en": "SoccerLat: 3D Football Online is a 3D football game you play in the browser against other people in real time, from 1v1 up to 11v11. Fouls, free kicks, penalties, corners and throw ins are in, and the ball is simulated rather than scripted.",
-  "fr": "SoccerLat: 3D Football Online est un jeu de football 3D qui se joue dans le navigateur contre d'autres personnes en temps réel, du 1 contre 1 jusqu'au 11 contre 11. Fautes, coups francs, penalties, corners et touches sont là, et le ballon est simulé plutôt que scripté."
+  "en": "SoccerLat is a 3D football game you play in the browser against other people in real time, from 1v1 up to 11v11. Fouls, free kicks, penalties, corners and throw ins are in, and the ball is simulated rather than scripted.",
+  "fr": "SoccerLat est un jeu de football 3D qui se joue dans le navigateur contre d'autres personnes en temps réel, du 1 contre 1 jusqu'au 11 contre 11. Fautes, coups francs, penalties, corners et touches sont là, et le ballon est simulé plutôt que scripté."
  },
  "controls": {
   "en": [
@@ -80,7 +80,7 @@
    {
     "h2": "On a phone, and in 19 languages",
     "p": [
-     "On a phone you get an on screen joystick and buttons, and you look by dragging. The game is landscape, with horizontal on and vertical off, and it is listed for Android, iOS and desktop. A gamepad is the third way in, and the publisher supports it on the same build.",
+     "On a phone you get an on screen joystick and buttons, and you look by dragging. SoccerLat is landscape, with horizontal on and vertical off, and it is listed for Android, iOS and desktop. A gamepad is the third way in, and the publisher supports it on the same build.",
      "The publisher lists in-game purchases for this title without saying what is sold, and lists 19 languages, including English, Arabic and French."
     ]
    },
@@ -95,7 +95,7 @@
    {
     "h2": "What this page does not claim",
     "p": [
-     "Everything above comes from the publisher's record for this game: the description, the how-to-play text, the genres, the tags, the language list, the orientation field and the purchase field. No match has been played for this page, so nothing here describes a match we played.",
+     "Everything above comes from the publisher's record for SoccerLat: the description, the how-to-play text, the genres, the tags, the language list, the orientation field and the purchase field. No match has been played for this page, so nothing here describes a match we played.",
      "The record does not say how many players are online, how matchmaking works, or what a match costs in time. It says nothing about loading time or about what appears before the first screen either, and this page makes no claim about any of it."
     ]
    }
@@ -139,7 +139,7 @@
    {
     "h2": "Sur téléphone, et en 19 langues",
     "p": [
-     "Sur téléphone, on a un joystick et des boutons à l'écran, et on regarde en glissant. Le jeu est en paysage, horizontal activé et vertical désactivé, et il est annoncé pour Android, iOS et ordinateur.",
+     "Sur téléphone, on a un joystick et des boutons à l'écran, et on regarde en glissant. SoccerLat est en paysage, horizontal activé et vertical désactivé, et il est annoncé pour Android, iOS et ordinateur.",
      "L'éditeur mentionne des achats intégrés sans dire ce qui est vendu, et annonce 19 langues, dont le français, l'anglais et l'arabe."
     ]
    },
@@ -154,8 +154,8 @@
    {
     "h2": "Ce que cette page n'affirme pas",
     "p": [
-     "Tout ce qui précède vient de la fiche de l'éditeur : la description, le texte d'explication, les genres, les étiquettes, la liste des langues, le champ d'orientation et celui des achats. Aucun match n'a été joué pour cette page, donc rien ici ne décrit une partie que nous aurions jouée.",
-     "La fiche ne dit ni combien de joueurs sont en ligne, ni comment se fait l'appariement, ni combien de temps dure un match. Elle ne dit rien non plus sur le temps de chargement ni sur ce qui s'affiche avant le premier écran, et cette page n'affirme rien de tout cela."
+     "Tout ce qui précède vient de la fiche de l'éditeur pour SoccerLat : la description, le texte d'explication, les genres, les étiquettes, la liste des langues, le champ d'orientation et celui des achats. Aucun match n'a été joué pour cette page, donc rien ici ne décrit une partie que nous aurions jouée.",
+     "La fiche ne dit ni combien de joueurs sont en ligne, ni comment se fait l'appariement, ni combien de temps dure un match. Sur SoccerLat, ne dit rien non plus sur le temps de chargement ni sur ce qui s'affiche avant le premier écran, et cette page n'affirme rien de tout cela."
     ]
    }
   ]
@@ -167,7 +167,7 @@
     "Yes. The publisher describes it as a 3D football game played in the browser against other people in real time."
    ],
    [
-    "How many players in a match?",
+    "How many players does SoccerLat put in a match?",
     "Anything from 1v1 to 11v11, and bot goalkeepers can fill the goals when a team is short."
    ],
    [
@@ -184,7 +184,7 @@
    ],
    [
     "Which languages does it support?",
-    "19, including English, Arabic and French."
+    "SoccerLat lists 19 languages, English, Arabic and French among them."
    ]
   ],
   "fr": [
@@ -209,8 +209,8 @@
     "Oui. L'éditeur prévient qu'un tacle en retard est une faute et que l'arbitre la sifflera."
    ],
    [
-    "Quelles langues sont prises en charge ?",
-    "19, dont le français, l'anglais et l'arabe."
+    "Quelles langues SoccerLat prend il en charge ?",
+    "SoccerLat annonce 19 langues, dont le français, l'anglais et l'arabe."
    ]
   ]
  },
