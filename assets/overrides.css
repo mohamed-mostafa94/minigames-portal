@@ -298,3 +298,10 @@ html,body{overflow-x:clip;max-width:100%}
   .b2-strip.b2-strip .b2-ic{width:100%!important;height:auto!important;aspect-ratio:1/1!important}
   body{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))!important}
 }
+
+/* Main, 16 Dec 2026 01:32 (from Mohamed): the header mark is the logo - bigger, and the wordmark is
+   gone. The link keeps an accessible name (aria-label on the link, alt on the image) so the page is
+   still "Box Games" to a reader and to search. */
+.b2-bm.b2-bm{gap:0}
+.b2-bm .b2-bmk{width:34px!important;height:34px!important;flex:0 0 34px!important}
+@media(min-width:561px){.b2-bm .b2-bmk{width:40px!important;height:40px!important;flex:0 0 40px!important}}
