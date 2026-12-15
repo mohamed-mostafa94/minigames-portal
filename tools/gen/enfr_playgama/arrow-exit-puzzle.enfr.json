@@ -1,0 +1,270 @@
+{
+ "slug": "arrow-exit-puzzle",
+ "name": "Arrow Exit Puzzle",
+ "publisher": "Playgama",
+ "category": "Puzzle",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Arrow Exit Puzzle is a logic puzzle with a plain look: a grid of arrows and one job, empty it. Each tap sends an arrow along its own direction, a blocked arrow costs one of three points, and the order is the whole answer.",
+  "fr": "Arrow Exit Puzzle est un puzzle logique au look simple : une grille de flèches et un seul travail, la vider. Chaque toucher envoie une flèche dans sa direction, une flèche bloquée coûte un des trois points, et l'ordre est toute la réponse."
+ },
+ "controls": {
+  "en": [
+   "Tap an arrow and it moves the way it points",
+   "A blocked arrow does not leave and costs one of your three points",
+   "Losing all three ends the round"
+  ],
+  "fr": [
+   "Touchez une flèche et elle avance dans la direction qu'elle indique",
+   "Une flèche bloquée ne sort pas et coûte un de vos trois points",
+   "Perdre les trois termine la manche"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Arrow Exit Puzzle: three points and one order",
+   "description": "A quiet arrow puzzle: tap an arrow to send it out, and every blocked arrow costs one of three points. The order of the taps is the solution."
+  },
+  "fr": {
+   "title": "Arrow Exit Puzzle : trois points et un ordre",
+   "description": "Puzzle de flèches paisible : touchez une flèche pour la sortir, et chaque flèche bloquée coûte un des trois points. L'ordre des touchers est la solution."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Arrow Exit Puzzle is",
+    "p": [
+     "A logic puzzle with a plain look: a grid of arrows and one aim, to empty it completely.",
+     "The publisher is Bravestars, the rating sits at 4.6 from 180 reviews, and the screen is portrait.",
+     "The description calls it a calm mental exercise rather than a speed game, and the screen carries no timer at all."
+    ]
+   },
+   {
+    "h2": "The rule in one line",
+    "p": [
+     "You tap an arrow and it travels the way it points until it leaves the grid.",
+     "If something stands in its path the arrow stops, and you lose one of three points.",
+     "So every tap is a small bet, either an exit or half a loss, and the obstacle can be another arrow that has not left yet."
+    ]
+   },
+   {
+    "h2": "Three points, and no fourth",
+    "p": [
+     "Three points are all you carry in a round, and a fourth never arrives.",
+     "The third mistake therefore ends the whole attempt, which makes reading before tapping worth more than a fast hand.",
+     "That leaves room for two errors and no more, so a player who taps at random finishes quickly."
+    ]
+   },
+   {
+    "h2": "The order is the puzzle",
+    "p": [
+     "The description asks you to find the correct sequence that empties the grid, so the problem is not one arrow but the order of dozens.",
+     "Every arrow that leaves opens the road for another, or closes it when it goes at the wrong time.",
+     "And the grid changes with each exit, so what you counted before a tap may not hold after it."
+    ]
+   },
+   {
+    "h2": "Spatial thinking",
+    "p": [
+     "The game is classed as an exercise in spatial imagination, since you picture each arrow's path before tapping it.",
+     "The path is not one line, because an arrow crosses whatever stands between it and the edge, and that may be another arrow or a wall.",
+     "Seeing the grid as one picture reads faster than looking at each arrow alone."
+    ]
+   },
+   {
+    "h2": "The plain shape",
+    "p": [
+     "The description uses the word minimalist, and that describes the look rather than the difficulty.",
+     "There are two elements, an arrow and an obstacle, and the rest is empty space.",
+     "The simplicity is necessary, because the eye needs the whole grid in a single glance."
+    ]
+   },
+   {
+    "h2": "The controls and the screen",
+    "p": [
+     "One tap on an arrow, with a mouse or a finger, and no dragging and no releasing.",
+     "The screen is portrait, which a square grid needs rather than a wide one, and the record lists both phones and a desktop version.",
+     "The shape is the same on whatever screen you open."
+    ]
+   },
+   {
+    "h2": "Language and purchases",
+    "p": [
+     "English is the only language announced, and there is little text to read, since the whole rule sits in one line of instructions.",
+     "The store field is negative on in-game purchases, so progress comes from the solution and the three points cannot be bought."
+    ]
+   },
+   {
+    "h2": "Advice for the start",
+    "p": [
+     "Look for the arrow with nothing in front of it and begin there, since every grid holds at least one free arrow.",
+     "If you cannot find one, look at the far edge first, because what leaves from there blocks nothing after it.",
+     "And do not tap to test, since a test here costs a point."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who likes quiet puzzles solved by looking and thinking a turn ahead.",
+     "It also suits short sittings, because a round is short and a loss is quick.",
+     "And it does not suit anyone wanting a story or movement, since the screen is still and the decision is one tap."
+    ]
+   },
+   {
+    "h2": "A short summary",
+    "p": [
+     "Arrows leave along their own direction, obstacles cost you three points, and the order is the answer, in English and with no purchases.",
+     "Starting from the edges is the habit that pays, because an edge arrow blocks in one direction only.",
+     "Reading the far edge first is a habit rather than a rule, since an arrow on the border has only one direction to be blocked from.",
+     "Once you know the last arrow that must leave, the first one to tap usually shows itself, which is why some players work the grid backwards."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Arrow Exit Puzzle",
+    "p": [
+     "Un puzzle logique au look simple : une grille de flèches et un seul but, la vider entièrement.",
+     "L'éditeur est Bravestars, la note est de 4.6 sur 180 avis, et l'écran est en portrait.",
+     "La description le dit exercice mental paisible plutôt que jeu de vitesse, et l'écran ne porte aucun chrono."
+    ]
+   },
+   {
+    "h2": "La règle en une ligne",
+    "p": [
+     "Vous touchez une flèche et elle avance dans la direction qu'elle indique jusqu'à sortir de la grille.",
+     "Si quelque chose se dresse sur son chemin, la flèche s'arrête et vous perdez un de vos trois points.",
+     "Chaque toucher est donc un petit pari, une sortie ou une demi-perte, et l'obstacle peut être une autre flèche qui n'est pas encore sortie."
+    ]
+   },
+   {
+    "h2": "Trois points, et pas de quatrième",
+    "p": [
+     "Trois points sont tout ce que vous portez dans une manche, et un quatrième n'arrive jamais.",
+     "La troisième erreur termine donc l'essai entier, ce qui rend la lecture avant le toucher plus payante qu'une main rapide.",
+     "Il reste la place de deux erreurs et pas plus, donc qui touche au hasard finit vite."
+    ]
+   },
+   {
+    "h2": "L'ordre est le puzzle",
+    "p": [
+     "La description demande de trouver la séquence correcte qui vide la grille, donc le problème n'est pas une flèche mais l'ordre de dizaines.",
+     "Chaque flèche qui sort ouvre la route à une autre, ou la ferme quand elle part au mauvais moment.",
+     "Et la grille change à chaque sortie, donc ce que vous avez compté avant un toucher peut ne plus tenir après."
+    ]
+   },
+   {
+    "h2": "La pensée spatiale",
+    "p": [
+     "Le jeu est classé comme exercice d'imagination spatiale, car on se représente le trajet de chaque flèche avant de la toucher.",
+     "Le trajet n'est pas une ligne, car une flèche traverse ce qui se tient entre elle et le bord, et ce peut être une autre flèche ou un mur.",
+     "Voir la grille comme une seule image se lit plus vite que regarder chaque flèche seule."
+    ]
+   },
+   {
+    "h2": "La forme dépouillée",
+    "p": [
+     "La description emploie le mot minimaliste, et cela décrit l'allure et non la difficulté.",
+     "Il y a deux éléments, une flèche et un obstacle, et le reste est de l'espace vide.",
+     "La simplicité est nécessaire, car l'oeil a besoin de la grille entière d'un seul regard."
+    ]
+   },
+   {
+    "h2": "Les commandes et l'écran",
+    "p": [
+     "Un seul toucher sur une flèche, à la souris ou au doigt, sans glisser et sans relâcher.",
+     "L'écran est en portrait, ce dont une grille carrée a besoin plutôt que d'une largeur, et le relevé annonce les deux téléphones et une version pour ordinateur.",
+     "La forme est la même sur l'écran que vous ouvrez."
+    ]
+   },
+   {
+    "h2": "La langue et les achats",
+    "p": [
+     "L'anglais est la seule langue annoncée, et il y a peu de texte, car toute la règle tient en une ligne de consignes.",
+     "Le champ du magasin est négatif sur les achats intégrés, donc la progression vient de la solution et les trois points ne s'achètent pas."
+    ]
+   },
+   {
+    "h2": "Conseils pour le départ",
+    "p": [
+     "Cherchez la flèche qui n'a rien devant elle et commencez par là, car chaque grille porte au moins une flèche libre.",
+     "Si vous n'en trouvez pas, regardez d'abord le bord éloigné, car ce qui sort de là ne bloque plus rien après.",
+     "Et ne touchez pas pour essayer, car un essai ici coûte un point."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "Il convient à qui aime les puzzles paisibles résolus en regardant et en pensant un tour à l'avance.",
+     "Il convient aussi aux courtes séances, car une manche est brève et une perte rapide.",
+     "Et il ne convient pas à qui veut une histoire ou du mouvement, car l'écran est immobile et la décision tient à un toucher."
+    ]
+   },
+   {
+    "h2": "Un résumé court",
+    "p": [
+     "Les flèches sortent dans leur direction, les obstacles coûtent trois points, et l'ordre est la réponse, en anglais et sans achats.",
+     "Partir des bords est l'habitude qui paie, car une flèche de bord ne bloque que dans une direction.",
+     "Lire d'abord le bord éloigné est une habitude plutôt qu'une règle, car une flèche de bord ne peut être bloquée que d'une direction.",
+     "Une fois que vous connaissez la dernière flèche qui doit sortir, la première à toucher se montre souvent, et c'est pourquoi certains joueurs remontent la grille à l'envers."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How do I send an arrow out?",
+    "Tap it and it moves the way it points."
+   ],
+   [
+    "What happens if it hits an obstacle?",
+    "The arrow stops and you lose one of three points."
+   ],
+   [
+    "When do I lose the round?",
+    "When all three points are gone."
+   ],
+   [
+    "Is there a timer?",
+    "No timer appears in the record."
+   ],
+   [
+    "Does it have purchases?",
+    "No, there are none in the game."
+   ],
+   [
+    "Is there Arabic?",
+    "No, English alone is announced."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment faire sortir une flèche ?",
+    "Touchez-la et elle avance dans la direction qu'elle indique."
+   ],
+   [
+    "Que se passe-t-il si elle heurte un obstacle ?",
+    "La flèche s'arrête et vous perdez un des trois points."
+   ],
+   [
+    "Quand est-ce que je perds la manche ?",
+    "Quand les trois points sont perdus."
+   ],
+   [
+    "Y a-t-il un chrono ?",
+    "Aucun chrono n'apparaît au relevé."
+   ],
+   [
+    "Comporte-t-il des achats ?",
+    "Non, il n'y en a aucun dans le jeu."
+   ],
+   [
+    "Y a-t-il de l'arabe ?",
+    "Non, l'anglais seul est annoncé."
+   ]
+  ]
+ },
+ "notes": "Playgama catalogue record for arrow-exit-puzzle (Bravestars), rating 4.6 from 180, portrait, en-US only, no in-game purchases, tap an arrow to send it along its direction, a blocked arrow costs one of three points, order is the solution."
+}

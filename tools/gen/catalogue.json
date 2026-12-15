@@ -9608,24 +9608,6 @@
    }
   },
   {
-   "slug": "soccerlat-3d-football-online",
-   "cat": "sports",
-   "label": null,
-   "title": {
-    "en": "SoccerLat: 3D football online from 1v1 to 11v11",
-    "ar": "SoccerLat: مباراة كرة قدم ثلاثية الأبعاد في المتصفح",
-    "fr": "SoccerLat : du football 3D en ligne du 1 contre 1 au 11 contre 11"
-   },
-   "listed_in": [
-    "sports"
-   ],
-   "name": {
-    "en": "SoccerLat: 3D Football Online",
-    "ar": "SoccerLat: 3D Football Online",
-    "fr": "SoccerLat: 3D Football Online"
-   }
-  },
-  {
    "slug": "dummy-archers",
    "cat": "arcade",
    "label": null,
@@ -10109,24 +10091,6 @@
     "en": "Geometry Vibes 3D: Rhythm-Based Skill Game",
     "ar": "Geometry Vibes 3D: Rhythm-Based Skill Game",
     "fr": "Geometry Vibes 3D: Rhythm-Based Skill Game"
-   }
-  },
-  {
-   "slug": "shadow-duel",
-   "cat": "action",
-   "label": null,
-   "title": {
-    "en": "Shadow Duel: a samurai duel in ink and moonlight",
-    "ar": "Shadow Duel: مبارزة ساموراي بالحبر وضوء القمر",
-    "fr": "Shadow Duel : un duel de samouraïs à l'encre et au clair de lune"
-   },
-   "listed_in": [
-    "action"
-   ],
-   "name": {
-    "en": "Shadow Duel: 2D Fighting Skill Game",
-    "ar": "Shadow Duel: 2D Fighting Skill Game",
-    "fr": "Shadow Duel: 2D Fighting Skill Game"
    }
   },
   {
