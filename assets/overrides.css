@@ -253,3 +253,21 @@ body.expanded #expandBtn{position:fixed!important;bottom:12px!important;top:auto
   right:auto!important;inset-inline-start:auto!important;inset-inline-end:auto!important;transform:translateX(-50%)!important;
   z-index:2147483000!important;background:rgba(13,11,30,.86)!important;color:#fff!important;
   border:1px solid rgba(255,255,255,.35)!important;border-radius:999px!important;opacity:1!important}
+
+/* Main, 16 Dec 2026 00:08-00:09 (from Mohamed): even tile counts only - 8 tiles per rail (4 full rows
+   of two), the strip in even rows of six on desktop and four on smaller screens - and the vertical
+   gaps on a wide game tightened to the same 16px rhythm as the tiles. */
+.b2-rail .b2-ic:nth-child(n+9){display:none!important}
+.b2-strip.b2-strip{display:grid!important;grid-template-columns:repeat(4,132px)!important;gap:16px!important;
+  justify-content:center!important}
+@media(min-width:900px){.b2-strip.b2-strip{grid-template-columns:repeat(6,132px)!important;justify-content:center!important}}
+.b2-play:not([data-por]){align-items:start}
+.b2-play:not([data-por])>.pg-ad-1{margin:16px auto 0!important}
+.b2-strip.b2-strip{margin-top:16px!important}
+/* The rails span both rows so the frame row is only as tall as the frame: the ad sits 16px under it
+   instead of being pushed down to the bottom of a tall rail. */
+@media(min-width:900px){
+  .b2-play:not([data-por])>.b2-rail{grid-row:1/span 2}
+  .b2-play:not([data-por])>.b2-gcard{grid-row:1}
+  .b2-play:not([data-por])>.pg-ad-1{grid-row:2;margin-top:16px!important}
+}
