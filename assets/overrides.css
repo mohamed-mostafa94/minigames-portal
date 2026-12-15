@@ -115,7 +115,8 @@ body.expanded .stage-frame .stage-ctl{
   /* the rail columns are a fixed 280px (two 132px tiles + 16px) so they can never overflow:
      with an auto middle column the landscape card took every pixel and pushed the left rail to
      x=-188, off the screen. The card centres inside the middle column instead. */
-  .b2-play.b2-play{grid-template-columns:132px minmax(0,1fr) 132px;gap:12px}
+  .b2-play.b2-play{grid-template-columns:132px minmax(0,1fr) 132px;gap:14px}
+  .b2-play.b2-play .b2-gcard{max-width:100%!important}
   .b2-play.b2-play .b2-gcard{max-width:100%}
   /* The rail is a grid, not one column (Main, 15 Dec 2026 22:56, from Mohamed: two 80px columns
      and a huge dark gap made the page look empty). Two 132px tiles across on 1280 and up, one
@@ -126,6 +127,13 @@ body.expanded .stage-frame .stage-ctl{
   .b2-play .b2-rail-r{justify-self:start}
 }
 @media(min-width:900px){
-  .b2-play.b2-play{grid-template-columns:280px minmax(0,1fr) 280px;gap:20px}
-  .b2-play .b2-rail{grid-template-columns:repeat(2,132px);gap:16px}
+  /* Main, 15 Dec 2026 23:24 (from Mohamed): the number of columns follows the GAME's shape, not the
+     screen width - a wide game leaves room for one rail each side, a portrait game leaves room for
+     two. A wide game's single rail grows to 160px rather than leaving a gap. */
+  .b2-play.b2-play{grid-template-columns:160px minmax(0,1fr) 160px;gap:18px}
+  .b2-play .b2-rail{grid-template-columns:160px;gap:16px}
+  .b2-play .b2-rail .b2-ic{width:160px;height:160px}
+  .b2-play[data-por]{grid-template-columns:280px minmax(0,1fr) 280px;gap:20px}
+  .b2-play[data-por] .b2-rail{grid-template-columns:repeat(2,132px);gap:16px}
+  .b2-play[data-por] .b2-rail .b2-ic{width:132px;height:132px}
 }
