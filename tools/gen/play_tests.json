@@ -20,13 +20,25 @@
       "date": "2026-12-15",
       "result": "loader-stuck",
       "where": "site player and publisher embed",
-      "evidence": "Site player: after Play now and GamePix's OK, PLAY NOW the loader cycled models 2/6 84% -> player 5/6 88% -> models 2/6 91% -> images 1/6 74% -> misc 6/6 27% over about two and a half minutes and never reached a play screen. The publisher's embed in a separate tab did the same (sounds 3/6 30% -> images 1/6 33% -> player 5/6 37%) over about two minutes. No input surface exists because no game screen is drawn. Held noindex the same day."
+      "evidence": "Site player: after Play now and GamePix's OK, PLAY NOW the loader cycled models 2/6 84% -> player 5/6 88% -> models 2/6 91% -> images 1/6 74% -> misc 6/6 27% over about two and a half minutes and never reached a play screen. The publisher's embed in a separate tab did the same (sounds 3/6 30% -> images 1/6 33% -> player 5/6 37%) over about two minutes. No input surface exists because no game screen is drawn. Held noindex the same day. Second pass on config-a the same day confirmed it: after Play now and GamePix's OK, PLAY NOW the game's own loader still cycles (Loading sounds 3/6 90% at 30 seconds, then back to Loading models 2/6 32% at 70 seconds) and no play screen is drawn. No ad appears between the gate and the loader. Screenshots cloud-browser-20261215-104018.png and -104103.png.",
+      "preroll": {
+        "placement": "none",
+        "ad_name": null,
+        "closed": false,
+        "note": "GamePix page in the site player: the site's own poster, then GamePix's OK, PLAY NOW gate, then the game itself. No pre-roll ad was served before the game screen on this page."
+      }
     },
     "hexa-stack-sort": {
       "date": "2026-12-15",
       "result": "loader-stuck",
       "where": "site player and publisher embed",
-      "evidence": "Site player: after Play now and GamePix's OK, PLAY NOW the loader cycled sounds 3/6 76% -> scenes 4/6 99% -> images 1/6 68% -> misc 6/6 39% over about two and a half minutes and never reached a play screen. GamePix's own embed https://play.gamepix.com/hexa-stack-sort/embed in a separate tab did the same: 60 seconds after OK, PLAY NOW it showed Loading misc (6/6) 77%. No input surface exists because no game screen is drawn."
+      "evidence": "Site player: after Play now and GamePix's OK, PLAY NOW the loader cycled sounds 3/6 76% -> scenes 4/6 99% -> images 1/6 68% -> misc 6/6 39% over about two and a half minutes and never reached a play screen. GamePix's own embed https://play.gamepix.com/hexa-stack-sort/embed in a separate tab did the same: 60 seconds after OK, PLAY NOW it showed Loading misc (6/6) 77%. No input surface exists because no game screen is drawn. Second pass on config-a the same day confirmed it: after Play now and GamePix's OK, PLAY NOW the loader cycled (Loading scenes 4/6 47% at 35 seconds, Loading sounds 3/6 49% at 80 seconds) and no play screen is drawn. No ad appears between the gate and the loader. Screenshots cloud-browser-20261215-104227.png and -104317.png.",
+      "preroll": {
+        "placement": "none",
+        "ad_name": null,
+        "closed": false,
+        "note": "GamePix page in the site player: the site's own poster, then GamePix's OK, PLAY NOW gate, then the game itself. No pre-roll ad was served before the game screen on this page."
+      }
     },
     "noob-baby-vs-pro-baby": {
       "date": "2026-12-15",
@@ -72,15 +84,27 @@
     },
     "snowboard-game-party": {
       "date": "2026-12-15",
-      "result": "loader-stuck",
-      "where": "site player",
-      "evidence": "Play now -> GamePix 'OK, PLAY NOW!' -> the game's own loader on a 10.2 MB download. First attempt: 34% (3.5/10.2M) after six minutes. A fresh reload after that: 4% immediately, 11% (1.2/10.2M) after about two minutes. The loader moves, so the file is downloading, but a visitor does not reach play inside two minutes; held noindex temporarily on Main's rule (15 Dec 2026). Inputs tried: none possible, no game screen was ever drawn."
+      "result": "plays",
+      "where": "site player, second pass on browser config-a",
+      "evidence": "Second pass on config-a. Play now -> GamePix 'OK, PLAY NOW!' -> the game's own main menu inside a minute: the Snowboard Game Party logo, the mountain run, a large Start button, a Stop button and a sound toggle. Clicks on Start from the page did not register, so pointer and mouse events were dispatched on the game's canvas inside its own frame; that opened the character and level select: Arctic Canyon with its description, a yellow-suited character, and a Match panel with seven characters. The first reading (loader-stuck, 10.2 MB at 34% after six minutes) was a slow first download; the game loads and runs now. Screenshots cloud-browser-20261215-104442.png (menu), -104527.png (character and level select).",
+      "preroll": {
+        "placement": "none",
+        "ad_name": null,
+        "closed": false,
+        "note": "GamePix page in the site player: the site's own poster, then GamePix's OK, PLAY NOW gate, then the game itself. No pre-roll ad was served before the game screen on this page."
+      }
     },
     "power-grid": {
       "date": "2026-12-15",
-      "result": "no-input",
-      "where": "site player and publisher embed",
-      "evidence": "Site player: Play now -> GamePix 'OK, PLAY NOW!' -> the game's own title (pixel POWER GRID logo, 'Press space or click here to start', plus greyed save-code and speedrun lines) -> 9 story slides that each advance on a click (Dec 15th 2029 / Somewhere, an unnamed major city / the power grid is controlled by a team of experienced technicians / SYNAPSE can do their job / the technicians do not give Synapse control / Synapse controls a simulation and makes predictions / a glitch lost the simulation / This is where YOU come in) -> level 1 after 11 clicks, about two minutes. The board is an 8x8 grid: red hatched walls, grey hatched floor, a solid blue node at centre, a blue exit strip on the right edge, a glowing green cell top-left, and four on-screen arrow buttons bottom-left. Nothing moved the node: the on-screen arrows lit on hover but did not move it, arrow keys reached the game (it printed '[You can press H for a hint]') but did not move it either, and clicking cells and dragging the node did nothing. Publisher embed in its own tab showed the same pre-roll and title and its title did not advance on repeated clicks for 60s. Not verified in the test environment is not the same as broken; held noindex temporarily with a 7-day review."
+      "result": "plays",
+      "where": "site player, second pass on browser config-a",
+      "evidence": "Second pass on config-a. Play now -> GamePix 'OK, PLAY NOW!' -> the game's own title, which does not advance on clicks; a Space keydown dispatched inside the game's own frame (games.builds.gamepix.com) advanced it -> date card 'December 15th, 20XX' -> 13 clicks through the story slides -> level 1 board. On the board the four on-screen arrow buttons move the green avatar: two clicks on the right arrow and one on the up arrow took it from the grid's top-left cell to the cell directly above the grid. The blue node is a fixed target, which is why the first reading (watching the blue node) read as no movement. Screenshots cloud-browser-20261215-103737.png (title), -103841.png (story), -104724.png (board), -104730.png (avatar moved).",
+      "preroll": {
+        "placement": "none",
+        "ad_name": null,
+        "closed": false,
+        "note": "GamePix page in the site player: the site's own poster, then GamePix's OK, PLAY NOW gate, then the game itself. No pre-roll ad was served before the game screen on this page."
+      }
     },
     "the-squared": {
       "date": "2026-12-15",
@@ -126,9 +150,15 @@
     },
     "dinosaurs-vs-asteroids": {
       "date": "2026-12-15",
-      "result": "no-input",
-      "where": "site player",
-      "evidence": "Play now -> GamePix 'OK, PLAY NOW!' -> the game's title with a green arrow play button, a gift button, sound, settings, a CLOSED button and its own version number. The background animates (birds cross the sky) but the arrow did not respond to two clicks on it, a click elsewhere on the frame, Enter or Space, over about two minutes. Held noindex temporarily."
+      "result": "plays",
+      "where": "site player, second pass on browser config-a",
+      "evidence": "Second pass on config-a. Play now -> GamePix 'OK, PLAY NOW!' -> the game's own title (green arrow, gift, sound, settings, CLOSED). Two clicks on the arrow did nothing, but a drag across it opened the game's level select: BASIC LEVELS open, HARD LEVELS 'WILL UNLOCK AFTER COMPLETING LEVEL 30', CONNECTION MODE 'CLOSED'. The first reading (no-input) was click-only; this game's play arrow takes a drag. Screenshots cloud-browser-20261215-103614.png (title) and -103653.png (level select).",
+      "preroll": {
+        "placement": "none",
+        "ad_name": null,
+        "closed": false,
+        "note": "GamePix page in the site player: the site's own poster, then GamePix's OK, PLAY NOW gate, then the game itself. No pre-roll ad was served before the game screen on this page."
+      }
     },
     "arrow-jam-3d": {
       "date": "2026-12-15",
@@ -310,6 +340,116 @@
       "where": "site player",
       "evidence": "Running tutorial: 'STEP 1/5 GRAB THE GEMS' with a mine cart, WASD/ARROWS TO WALK and a $100 counter; the splash names the game Kaboom Miner."
     },
+    "1-zombie-survival": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player, real Chrome through the cloud browser (config-a)",
+      "preroll": {
+        "placement": "interstitial_preroll",
+        "ad_name": "Penalty Legends",
+        "closed": true,
+        "note": "Playgama serves a pre-roll ad on this page before the game. Its cover can belong to a different game and it must be closed before the page is judged."
+      },
+      "evidence": "After the site's Let's Play and closing the pre-roll ad the game's own screen appeared: TRAINING GROUND with the instruction WASD - walk to the yellow light and a Skip training button, a yellow ground marker, an energy counter 1 +1/s, a coin counter, a 100 health bar, a BUILD button and a pistol showing 12/12. The game, the HUD and the training prompt all match a zombie survival shooter, which is what the page describes."
+    },
+    "bandana-blitz": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player, real Chrome through the cloud browser (config-a)",
+      "preroll": {
+        "placement": "interstitial_preroll",
+        "ad_name": "unnamed pre-roll (Close Ad x)",
+        "closed": true,
+        "note": "Playgama serves a pre-roll ad on this page before the game. Its cover can belong to a different game and it must be closed before the page is judged."
+      },
+      "evidence": "After closing the pre-roll ad the game's own main menu appeared: the BANDANA BLITZ: THE LONG ROAD logo on a desert scene with a soldier, and the buttons DEPLOY, CAMPAIGN MAP, QUICK SORTIE, COMMANDER HUNTS, ARSENAL, SERVICE RECORD 0/40, LEADERBOARD, FIELD STORE, CHALLENGES, SETTINGS, with ARROWS/WASD, X FIRE, SPACE JUMP, E SKILL along the bottom. The title on the screen matches the page."
+    },
+    "block-shooter-shoot-the-blocks": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player, real Chrome through the cloud browser (config-a)",
+      "preroll": {
+        "placement": "interstitial_preroll",
+        "ad_name": "unnamed pre-roll (Close Ad x)",
+        "closed": true,
+        "note": "Playgama serves a pre-roll ad on this page before the game. Its cover can belong to a different game and it must be closed before the page is judged."
+      },
+      "evidence": "After closing the pre-roll ad the game's own title screen appeared: SHOOT THE BLOCKS in orange letters over a floating block of green and grey cubes, a PLAY button and the line Press any key or tap to play. The title on the screen matches the page."
+    },
+    "crown-guard": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player, real Chrome through the cloud browser (config-a)",
+      "preroll": {
+        "placement": "interstitial_preroll",
+        "ad_name": "Kelp Corsair",
+        "closed": true,
+        "note": "Playgama serves a pre-roll ad on this page before the game. Its cover can belong to a different game and it must be closed before the page is judged."
+      },
+      "evidence": "After the site's Let's Play and closing the pre-roll ad the game's own start screen appeared: a crown emblem with YOUR CROWN. YOUR KINGDOM., the title CROWN GUARD, Build your army. Gather gold. Defend the keep from the red horde., the chips 100 maps / 5 waves per map / 10 biomes, a FOR THE KING! button, a Language selector on Automatic - English and a Kingdom atlas button. The page's tower defense promise matches the game."
+    },
+    "dummy-archers": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player, real Chrome through the cloud browser (config-a)",
+      "preroll": null,
+      "evidence": "After the site's Let's Play the game's own screen appeared with no ad in between: the DUMMY ARCHERS title, BEST 0, TAP TO START with Hold, pull and release to shoot, a yellow archer on a platform and a blue archer opposite with 100/100 bars, and the modes 1P ENDLESS, 2P PVP, 2P ENDLESS and SHOP. The title on the screen matches the page."
+    },
+    "echolocation-shooter": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player, real Chrome through the cloud browser (config-a)",
+      "preroll": {
+        "placement": "interstitial_preroll",
+        "ad_name": "Whack-a-Mole: Desert Frenzy",
+        "closed": true,
+        "note": "Playgama serves a pre-roll ad on this page before the game. Its cover can belong to a different game and it must be closed before the page is judged."
+      },
+      "evidence": "After the site's Let's Play and closing the pre-roll ad the game's own first-person screen appeared: a dark corridor with a glowing running figure, the keys W A S D with arrow icons, a health bar, an ammo counter reading 40/40 and a score of 0, drawn in the neon wireframe style the page describes. The game matches the page."
+    },
+    "emberwing-skies-of-the-undead": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player, real Chrome through the cloud browser (config-a)",
+      "preroll": {
+        "placement": "interstitial_preroll",
+        "ad_name": "Gridhold",
+        "closed": true,
+        "note": "Playgama serves a pre-roll ad on this page before the game. Its cover can belong to a different game and it must be closed before the page is judged."
+      },
+      "evidence": "After the site's Let's Play and closing the pre-roll ad the game's own main menu appeared: the EMBERWING: SKIES OF THE UNDEAD logo over a landscape, A TALE OF THE DRAGON-PACTS, and BEGIN CAMPAIGN, DRAGON ROSTER, BESTIARY & CODEX, SETTINGS, HOW TO FLY, WATCH AN AD: +100 EMBERS, SOUND: ON, LEADERBOARDS, TROPHY HALL 0/55, PROFILE, CREDITS, 0/5 chapters cleared, ENTER to begin. The title on the screen matches the page."
+    },
+    "number-shooter-ball-blast": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player, real Chrome through the cloud browser (config-a)",
+      "preroll": {
+        "placement": "interstitial_preroll",
+        "ad_name": "unnamed pre-roll (Close ad)",
+        "closed": true,
+        "note": "Playgama serves a pre-roll ad on this page before the game. Its cover can belong to a different game and it must be closed before the page is judged."
+      },
+      "evidence": "After the site's Let's Play and closing the pre-roll ad the game's own screen appeared: a How to Play panel over WAVE 1 with a score of 0, listing Drag left/right to move the cannon, Missiles fire automatically, Hit the numbered ball to pop them. They split at 0, Game over if a ball hits the cannon, and a green PLAY button. The game matches the page's numbered-ball shooter."
+    },
+    "space-worm": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player, real Chrome through the cloud browser (config-a)",
+      "preroll": null,
+      "evidence": "After the site's Let's Play the game's own menu appeared with no ad in between: the SPACE WORM title under MODULAR SURVIVAL PROTOCOL and Grow. Build your arsenal. Survive., a START RUN button, WORM CORTEX 0, MISSIONS 85, UNLOCKABLES, SETTINGS, an unlock list and a survivor ranking leaderboard. Clicking START RUN opened the game's CHOOSE A MAP screen with Outer Orbit selected as MAP I - Recommended, 28 obstacles - 3 types, and MAP II to IV locked. The title on the screen matches the page."
+    },
+    "wiggly-whirl": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player, second pass on browser config-a",
+      "evidence": "Second pass on config-a. Play now -> the game's own big PLAY screen -> a plain click on PLAY did nothing, but a press-and-release with movement inside the game frame started the game: LEVEL 1 with a 00:05 timer and the prompt 'Drag the block out of the snake's way!', with the snake and the green block on the board. The earlier 'click did nothing' reading was the wrong input method, not a broken game. Screenshot cloud-browser-20261215-105000.png.",
+      "preroll": {
+        "placement": "none",
+        "ad_name": null,
+        "closed": false,
+        "note": "GameMonetize page in the site player: the site's own poster, then the game's own PLAY screen, then the game. No pre-roll ad was served between the poster and the game screen on this pass."
+      }
+    },
     "escape-the-temple": {
       "date": "2026-12-15",
       "result": "plays",
@@ -398,6 +538,11 @@
       "date": "2026-12-15",
       "batch": "GameMonetize 3/11",
       "note": "Ten tested three tabs at a time. GameMonetize pages often put an ad landing (SURVIVAL ZONE, NIGHT STRIKE 3D, BLOCK TO BILLIONS, ZARYA MERGE ISLAND) between the site's Play now and the game; one reload of the game page cleared it every time, so a pre-roll alone is never recorded as broken. Playgama pages show a Let's Play splash, then a loader, then the game's own screen. All ten reached playable content, no holds."
+    },
+    {
+      "date": "2026-12-15",
+      "batch": "Playgama 9, second pass",
+      "note": "Playgama serves a pre-roll ad (placement=interstitial_preroll) on every game page before the game itself, and the ad's cover can belong to a different game. A screenshot of a splash is not evidence of which game a page serves: click the site's Let's Play, then Close ad / Close Ad x, and only then read the game's own screen. Read the ad's DOM too - the PLAY NOW element is a link to ssp.playgama.com/v1/event/click with placement=interstitial_preroll and runtime_game_hru=<slug>, which names the page the ad was served on. On 15 Dec 2026 this mistake put crown-guard into noindex_hold as a wrong game; the page in fact served Crown Guard after the ad was closed, and the hold was reverted (345c22b1)."
     },
     {
       "date": "2026-12-15",
