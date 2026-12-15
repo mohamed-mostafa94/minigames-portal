@@ -4,16 +4,6 @@
  "publisher": "Playgama",
  "category": "Arcade",
  "platform": "Phone and computer",
- "player_size": [
-  800,
-  450
- ],
- "embed": "https://playgama.com/export/game/dummy-archers?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
- "og_image": "https://static.playgama.com/p-img/pg/dummy-archers/big_preview/544748d4e1ad4a0fae650cdd1ec28ea6?width=448",
- "icon": {
-  "240": "https://static.playgama.com/p-img/pg/dummy-archers/icon/a695dfbd155c47a6a7795db6ac7203a4?width=448",
-  "120": "https://static.playgama.com/p-img/pg/dummy-archers/icon/a695dfbd155c47a6a7795db6ac7203a4?width=448"
- },
  "lede": {
   "en": "Dummy Archers is a ragdoll archery game in a cartoon crash-test lab. You are a yellow test dummy with a bow, the targets are wobbly blue robot dummies, and every arrow pushes them around with real physics.",
   "fr": "Dummy Archers est un jeu de tir à l'arc en ragdoll dans un laboratoire de crash-test de dessin animé. Vous êtes un mannequin d'essai jaune avec un arc, les cibles sont des robots bleus tout tremblants, et chaque flèche les bouscule avec une vraie physique."
@@ -32,11 +22,11 @@
  },
  "meta": {
   "en": {
-   "title": "Dummy Archers: a bow, a crash-test lab and 59 special arrows | Box Games",
+   "title": "Dummy Archers: a bow, a crash-test lab and 59 special arrows",
    "description": "A ragdoll archery game in a cartoon crash-test lab: pull, release and push the robot dummies off their crates with real physics. Bosses every five tests."
   },
   "fr": {
-   "title": "Dummy Archers : un arc, un labo de crash-test et 59 flèches spéciales | Box Games",
+   "title": "Dummy Archers : un arc, un labo de crash-test et 59 flèches spéciales",
    "description": "Un jeu de tir à l'arc ragdoll dans un labo de crash-test : bander, relâcher, pousser les mannequins hors de leurs caisses. Un boss tous les cinq tests."
   }
  },
@@ -166,7 +156,7 @@
    ],
    [
     "How do I shoot?",
-    "Press, pull back and let go. Holding longer makes the shot stronger."
+    "Press, pull back and let go."
    ],
    [
     "Can one arrow finish a robot?",
@@ -192,7 +182,7 @@
    ],
    [
     "Comment tire-t-on ?",
-    "On appuie, on tire en arrière et on relâche. Maintenir plus longtemps rend la flèche plus puissante."
+    "On appuie, on tire en arrière et on relâche."
    ],
    [
     "Une flèche peut-elle suffire ?",
