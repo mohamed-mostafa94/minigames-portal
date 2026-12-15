@@ -1765,5 +1765,59 @@
   "verified_at": "read at build time",
   "verified_from": "https://playgama.com/game/stickman-crowd-runner-3d",
   "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "my-perfect-farm-idle-tycoon",
+  "title": "My Perfect Farm: Idle Tycoon",
+  "gameURL": "https://playgama.com/export/game/my-perfect-farm-idle-tycoon?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/preview/49db82cd330c47de905a56b603b6ba6a?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/my-perfect-farm-idle-tycoon",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "tiny-to-titan",
+  "title": "Tiny to Titan: 3D Animal Evolution io Game",
+  "gameURL": "https://playgama.com/export/game/tiny-to-titan?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/preview/f51d38db9f384c2baaae3dafe15c0db7?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/tiny-to-titan",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
  }
 ]
