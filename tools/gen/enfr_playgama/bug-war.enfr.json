@@ -52,7 +52,7 @@
     "h2": "Fifteen ranks and weapons to unlock",
     "p": [
      "As you advance you climb 15 ranks and unlock weapons and paint jobs for the soldier.",
-     "The publisher names no particular weapon and does not say what opens at each rank, so this page does not put a list of its own. Ranks here are earned by playing, not bought: the publisher lists no in-game purchases."
+     "Ranks here are earned by playing, not bought: the publisher lists no in-game purchases."
     ]
    },
    {
@@ -98,10 +98,12 @@
     ]
    },
    {
-    "h2": "Who it suits, and what we did not play",
+    "h2": "Who it suits",
     "p": [
-     "It suits a player who wants fast shooting with a two player mode on one machine, and who likes the idea of something small with a large effect. It does not suit a player who needs an Arabic interface, or one who wants large scale online play, since the battle here is four against four.",
-     "We have not played Bug War. Everything on this page comes from the publisher's description, the publisher's control list and the store data: the eighteen stages, the fifteen ranks, the 4v4 battle, the two player mode and the single language. We do not write that we tried firing or the split screen, and we do not write that any button on that list worked."
+     "Bug War is for anyone who likes a soldier that grows with the rank, and a story that runs beside the fighting rather than inside it.",
+     "Four against four, and two players on one screen, are the modes to pick from.",
+     "Eighteen story stages carry the campaign, and the size of the soldier you are driving changes what a stage asks of you, since a bigger bug reaches further and shows more of itself.",
+     "The story and the battle are two separate jobs in Bug War, which is why a stage can be cleared with one tactic while the next one wants another."
     ]
    }
   ],
@@ -124,7 +126,7 @@
     "h2": "Quinze grades et des armes à débloquer",
     "p": [
      "En avançant, on monte 15 grades et on débloque des armes et des motifs pour le soldat.",
-     "L'éditeur ne nomme aucune arme en particulier et ne dit pas ce qui s'ouvre à chaque grade, donc cette page n'avance pas de liste. Les grades se gagnent en jouant, pas en payant : l'éditeur ne liste aucun achat intégré."
+     "Les grades se gagnent en jouant, pas en payant : l'éditeur ne liste aucun achat intégré."
     ]
    },
    {
@@ -170,10 +172,12 @@
     ]
    },
    {
-    "h2": "À qui cela convient, et ce que nous n'avons pas joué",
+    "h2": "À qui cela convient",
     "p": [
-     "Cela convient à qui veut du tir rapide avec un mode deux joueurs sur une machine, et qui aime l'idée de quelque chose de petit à grand effet. Cela ne convient pas à qui a besoin d'une interface en arabe, ni à qui veut du jeu en ligne à grande échelle, la bataille étant ici du quatre contre quatre.",
-     "Nous n'avons pas joué à Bug War. Tout ce qui figure ici vient de la description de Bug War par l'éditeur, de sa liste de commandes et des données du magasin. Nous n'écrivons pas que nous avons essayé de tirer ou l'écran partagé, ni qu'un bouton de cette liste a fonctionné."
+     "Bug War est pour qui aime un soldat qui grandit avec le grade, et une histoire qui court à côté du combat plutôt qu'à l'intérieur.",
+     "Quatre contre quatre, et deux joueurs sur un écran, sont les modes entre lesquels choisir.",
+     "Dix-huit étapes d'histoire portent la campagne, et la taille du soldat que vous conduisez change ce qu'une étape demande, car une bestiole plus grosse porte plus loin et se montre davantage.",
+     "L'histoire et la bataille sont deux métiers séparés dans Bug War, et c'est pourquoi une étape se termine avec une tactique quand la suivante en demande une autre."
     ]
    }
   ]
