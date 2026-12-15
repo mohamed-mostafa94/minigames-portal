@@ -9,6 +9,12 @@ Two kinds of exclusion, both permanent until a person removes them:
            carries one of these words is refused whatever the desks write. Islamic content that
            is not an occasion game is not excluded - that is the owner's existing rule.
 
+The owner's rule for pictures is not a theme and cannot be read from a slug: women may not appear
+in the site's pictures or video. A game whose art shows female characters is held by name, with
+that reason in noindex_hold.json - idol-livestream-doll-dress-up and my-town-home-family-playhouse
+on 15 Dec 2026 were the first two. A slug cannot say whether its art has a person in it, so the
+desk that opens the screenshot is what catches these, and the hold is what stops the build.
+
 Read by the build, by publish_ready and by games_registry, so no path can publish one.
 """
 import json
