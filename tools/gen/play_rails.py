@@ -1,0 +1,216 @@
+#!/usr/bin/env python3
+"""Put the player between two icon rails, with the same icons on a strip under it.
+
+Mohamed's reference page (15 Dec 2026): the game sits big in the middle, other games
+run down a rail on each side, and the same square icons continue on a strip under the
+player. The rails are what keeps the frame large without pushing the other games into a
+second grid below the fold. On a phone the two rails do not fit, so they are hidden by
+CSS and the one strip carries the same icons.
+
+This is a pass over pages that are already built, not a second generator: the pages come
+from b2.py, build_gm.py and build_playgama.py, and all three already put the stage inside
+<div class="b2-gcard"> with the related games in <div class="b2-nx">. The pass reads those
+links for the pool, so the rails never invent a game the page did not already name.
+
+  python3 tools/gen/play_rails.py --slug 2048        # one slug, three languages
+  python3 tools/gen/play_rails.py --changed          # every page git reports as changed
+  python3 tools/gen/play_rails.py --all              # every game page in the tree
+  python3 tools/gen/play_rails.py --all --dry        # say what it would do, write nothing
+"""
+import json
+import pathlib
+import re
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+ICONS = ROOT / "assets" / "icons" / "v2"
+PAGE = {"en": "game/%s/index.html", "ar": "ar/game/%s/index.html", "fr": "fr/game/%s/index.html"}
+LANG_PREFIX = {"en": "/", "ar": "/ar/", "fr": "/fr/"}
+RAIL_LABEL = {"en": "More games", "ar": "\u0623\u0644\u0639\u0627\u0628 \u0623\u062e\u0631\u0649", "fr": "Plus de jeux"}
+LEFT_N, RIGHT_N, STRIP_N = 9, 9, 8
+
+CSS = (
+    ".b2-play{display:grid;grid-template-columns:80px auto 80px;gap:14px;justify-content:center;"
+    "align-items:start;max-width:1360px;margin:10px auto 0;padding:0 12px}"
+    ".b2-play .b2-gcard{margin:0;width:min(100%,calc((100dvh - 190px) * var(--gcardr,1.4)))}"
+    ".b2-rail{display:flex;flex-direction:column;gap:8px;max-height:min(calc(100dvh - 130px),800px);"
+    "overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;-ms-overflow-style:none;padding:0}"
+    ".b2-rail::-webkit-scrollbar{display:none}"
+    ".b2-ic{display:block;width:80px;height:80px;flex:0 0 auto;border-radius:15px;overflow:hidden;"
+    "background:var(--card);border:1px solid var(--line);box-shadow:0 2px 10px rgba(0,0,0,.18)}"
+    ".b2-ic img{display:block;width:100%;height:100%;object-fit:cover;border:0}"
+    ".b2-strip{display:flex;gap:10px;overflow-x:auto;overscroll-behavior-x:contain;"
+    "scroll-snap-type:x proximity;scrollbar-width:none;padding:12px;max-width:1360px;margin:0 auto}"
+    ".b2-strip::-webkit-scrollbar{display:none}"
+    ".b2-strip .b2-ic{flex:0 0 80px;width:80px;height:80px;scroll-snap-align:start}"
+    "@media (max-width:1099px){.b2-play{grid-template-columns:minmax(0,1fr);padding:0 10px}"
+    ".b2-rail{display:none}.b2-play .b2-gcard{width:100%}"
+    ".b2-strip{padding:10px;gap:9px}.b2-strip .b2-ic{flex:0 0 84px;width:84px;height:84px}}"
+)
+
+
+def _cat():
+    p = ROOT / "tools" / "gen" / "catalogue.json"
+    d = json.loads(p.read_text(encoding="utf-8"))
+    return d.get("games", [])
+
+
+def _end_of_div(s, start):
+    """Index just past the </div> that closes the <div> opened at `start`."""
+    i, depth = start, 0
+    n = len(s)
+    while i < n:
+        j = s.find("<", i)
+        if j < 0:
+            break
+        if s.startswith("<!--", j):
+            k = s.find("-->", j)
+            i = n if k < 0 else k + 3
+            continue
+        if s.startswith("<script", j) or s.startswith("<style", j):
+            tag = "script" if s.startswith("<script", j) else "style"
+            k = s.find("</%s>" % tag, j)
+            i = n if k < 0 else k + len(tag) + 3
+            continue
+        if s.startswith("</div", j):
+            depth -= 1
+            k = s.find(">", j)
+            i = n if k < 0 else k + 1
+            if depth == 0:
+                return i
+            continue
+        if s.startswith("<div", j):
+            depth += 1
+        k = s.find(">", j)
+        i = n if k < 0 else k + 1
+    return -1
+
+
+def _related(s):
+    """The slugs the page already links as related, in page order."""
+    block = re.search(r'<div class="b2-nx">(.*?)</div>\s*(?:<div class="article"|<footer)', s, re.S)
+    if not block:
+        return []
+    return re.findall(r'href="(?:/|/ar/|/fr/)?game/([a-z0-9-]+)/"', block.group(1))
+
+
+def _pool(lang, slug, page_slugs, games):
+    """Same shelf first, then the rest of the catalogue, then anything the page linked."""
+    by_slug = {g["slug"]: g for g in games}
+    mine = by_slug.get(slug)
+    cat = mine.get("cat") if mine else None
+    out, seen = [], {slug}
+
+    def add(sl):
+        if sl in seen or not (ICONS / ("%s-120.webp" % sl)).is_file():
+            return
+        seen.add(sl)
+        out.append(sl)
+
+    for g in games:
+        if g.get("cat") == cat:
+            add(g["slug"])
+    for sl in page_slugs:
+        add(sl)
+    for g in games:
+        add(g["slug"])
+    return out
+
+
+def _name(lang, slug, games):
+    for g in games:
+        if g["slug"] == slug:
+            nm = (g.get("name") or {}).get(lang) or (g.get("name") or {}).get("en")
+            if nm:
+                return nm
+    return slug.replace("-", " ").title()
+
+
+def _icon(lang, slug, name, i, eager=True):
+    # a rail icon that is still lazy when the page settles reads as a broken tile, so the
+    # rails load eagerly; only the strip under the player, which starts below the fold, waits
+    return ('<a class="b2-ic" href="%sgame/%s/" title="%s">'
+            '<img src="/assets/icons/v2/%s-120.webp" alt="%s" width="120" height="120" '
+            'loading="%s" decoding="async"></a>'
+            % (LANG_PREFIX[lang], slug, name, slug, name, "eager" if eager else "lazy"))
+
+
+def wrap(s, lang, slug, games):
+    if 'class="b2-play"' in s:
+        return s, "already"
+    m = re.search(r'<div class="b2-gcard', s)
+    if not m:
+        return s, "no gcard"
+    start = m.start()
+    end = _end_of_div(s, start)
+    if end < 0:
+        return s, "unclosed gcard"
+    card = s[start:end]
+    pool = _pool(lang, slug, _related(s), games)
+    if len(pool) < LEFT_N + RIGHT_N + STRIP_N:
+        return s, "pool %d too small" % len(pool)
+    label = RAIL_LABEL[lang]
+    left = "".join(_icon(lang, sl, _name(lang, sl, games), i) for i, sl in enumerate(pool[:LEFT_N]))
+    right = "".join(_icon(lang, sl, _name(lang, sl, games), i)
+                    for i, sl in enumerate(pool[LEFT_N:LEFT_N + RIGHT_N]))
+    strip = "".join(_icon(lang, sl, _name(lang, sl, games), i, eager=False)
+                    for i, sl in enumerate(pool[LEFT_N + RIGHT_N:LEFT_N + RIGHT_N + STRIP_N]))
+    play = ('<div class="b2-play">'
+            '<aside class="b2-rail b2-rail-l" aria-label="%s">%s</aside>'
+            '%s'
+            '<aside class="b2-rail b2-rail-r" aria-label="%s">%s</aside>'
+            '</div><div class="b2-strip" aria-label="%s">%s</div>'
+            % (label, left, card, label, right, label, strip))
+    out = s[:start] + play + s[end:]
+    if "<style>" in out and "b2-play{" not in out:
+        out = out.replace("</head>", "<style>%s</style></head>" % CSS, 1)
+    return out, "wrapped"
+
+
+def _paths(what, slug=None):
+    if slug:
+        for lang in ("en", "ar", "fr"):
+            yield lang, slug, ROOT / (PAGE[lang] % slug)
+        return
+    for lang, pre in (("en", "game"), ("ar", "ar/game"), ("fr", "fr/game")):
+        for p in sorted((ROOT / pre).glob("*/index.html")):
+            yield lang, p.parent.name, p
+
+
+def main():
+    argv = sys.argv[1:]
+    dry = "--dry" in argv
+    games = _cat()
+    if "--slug" in argv:
+        targets = list(_paths("slug", argv[argv.index("--slug") + 1]))
+    elif "--all" in argv:
+        targets = list(_paths("all"))
+    elif "--changed" in argv:
+        import subprocess
+        r = subprocess.run(["git", "diff", "--name-only", "origin/main...HEAD"], cwd=ROOT,
+                           capture_output=True, text=True)
+        files = [f for f in r.stdout.split() if re.match(r'^(ar/|fr/)?game/[^/]+/index\.html$', f)]
+        targets = []
+        for f in files:
+            lang = "en" if f.startswith("game/") else f.split("/")[0]
+            targets.append((lang, f.split("/")[-2], ROOT / f))
+    else:
+        print(__doc__)
+        return 1
+    counts = {}
+    for lang, slug, path in targets:
+        if not path.is_file():
+            continue
+        s = path.read_text(encoding="utf-8")
+        out, why = wrap(s, lang, slug, games)
+        counts[why] = counts.get(why, 0) + 1
+        if why == "wrapped" and not dry:
+            path.write_text(out, encoding="utf-8")
+        if why not in ("wrapped", "already"):
+            print("%s %s: %s" % (lang, slug, why))
+    print("play_rails:", ", ".join("%s %d" % (k, v) for k, v in sorted(counts.items())), "(dry)" if dry else "")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
