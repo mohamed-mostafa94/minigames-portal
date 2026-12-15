@@ -5,29 +5,29 @@
  "category": "Arcade",
  "platform": "Phone and computer",
  "lede": {
-  "en": "Geometry Vibes Monster is a reaction arcade from Playgama: keep your craft on course between obstacles and spikes, dodge the attack patterns of eight monsters, and race friends on the same machine.",
-  "fr": "Geometry Vibes Monster est un arcade de réflexe de Playgama : gardez votre engin sur le parcours entre obstacles et piques, esquivez les motifs de huit monstres et affrontez vos amis sur la même machine."
+  "en": "Geometry Vibes Monster is a reaction arcade game: keep your craft on its course past obstacles and spikes, dodge the attack patterns of eight monsters, and race your friends on the same device.",
+  "fr": "Geometry Vibes Monster est un jeu d'arcade de réflexe : garder son engin sur sa trajectoire entre obstacles et pointes, esquiver les attaques de huit monstres, et courir contre ses amis sur le même appareil."
  },
  "controls": {
   "en": [
-   "Hold the mouse or Spacebar to climb, release to dive",
-   "In a race for two, three or four: the arrows, Spacebar, H and L",
-   "The goal is to keep the craft on course and touch nothing"
+   "Hold the mouse or Spacebar to climb, release to drop",
+   "In a race for two, three or four players: the arrow keys, Spacebar, H and L",
+   "The aim is to keep the craft on its course and never hit an obstacle"
   ],
   "fr": [
-   "Maintenez la souris ou la barre d'espace pour monter, relâchez pour plonger",
-   "En course à deux, trois ou quatre : les flèches, la barre d'espace, H et L",
-   "Le but est de garder l'engin sur le parcours sans rien toucher"
+   "Maintenir la souris ou Espace pour monter, relâcher pour descendre",
+   "En course à deux, trois ou quatre joueurs : les flèches, Espace, H et L",
+   "Le but est de garder l'engin sur sa trajectoire sans jamais toucher un obstacle"
   ]
  },
  "meta": {
   "en": {
-   "title": "Geometry Vibes Monster: dodge eight monsters",
-   "description": "Reaction arcade from Playgama: keep the craft off the obstacles and spikes, dodge the attack patterns of eight monsters, and race friends on one keyboard."
+   "title": "Geometry Vibes Monster: hold to climb, release to dive",
+   "description": "A reaction arcade game: keep the craft on course past spikes and obstacles, dodge eight monster attack patterns, and race up to four on one device."
   },
   "fr": {
-   "title": "Geometry Vibes Monster : esquiver huit monstres",
-   "description": "Arcade de réflexe Playgama : évitez obstacles et piques, esquivez les motifs de huit monstres et courez contre vos amis sur un seul clavier."
+   "title": "Geometry Vibes Monster : maintenir pour monter, relâcher pour plonger",
+   "description": "Jeu d'arcade de réflexe : garder l'engin sur sa trajectoire entre pointes et obstacles, esquiver huit monstres, et courir jusqu'à quatre sur un appareil."
   }
  },
  "article": {
@@ -35,107 +35,85 @@
    {
     "h2": "What Geometry Vibes Monster is",
     "p": [
-     "Geometry Vibes Monster is a reaction arcade from Playgama: a craft runs along a course while obstacles, spikes and monsters come at it.",
-     "The store record files the game under arcade, multiplayer and monster games, and its whole loop sits inside those three tags.",
-     "Nothing in the description asks you to build, collect or unlock; the run itself is the game."
+     "An arcade game built on reaction: a craft moving along a course, obstacles and spikes in the way, and monsters that attack in patterns of their own.",
+     "The aim is to travel farther than before without hitting anything. The store data files it under arcade, multiplayer and monster games."
     ]
    },
    {
     "h2": "One key, two directions",
     "p": [
-     "Control is a single button: hold the mouse or Spacebar and the craft climbs, release and it dives.",
-     "Everything else is timing, because the length of the press decides the height and the height decides whether a spike is cleared."
+     "The control is a single press: hold and the craft climbs, release and it drops.",
+     "Everything therefore sits in how long you hold, since a long press lifts you to the ceiling and a short one is not enough to clear an obstacle. One key is enough because the difficulty is in the patterns and not in the buttons."
     ]
    },
    {
     "h2": "What a run measures",
     "p": [
-     "A run is scored by the distance travelled before the craft touches something.",
-     "There are no points to gather and no enemies to defeat, so every extra second on the course is visible progress.",
-     "That is the arcade bargain here: a short attempt, an instant restart, and a number you want to beat."
+     "One thing is measured here: the distance you covered before you hit something.",
+     "No points are collected and no enemies are killed, which makes every extra second a clear gain. That is what arcade means in this case: a short run, an attempt you restart at once, and a number to beat."
     ]
    },
    {
     "h2": "The eight monsters",
     "p": [
-     "Playgama counts eight monsters in Geometry Vibes Monster, and each one carries its own attack pattern.",
-     "The publisher calls pattern knowledge the key to mastery, which is accurate: a player who recognises the shape moves once and survives.",
-     "The record does not break down how any single monster attacks, so this page invents no attack types."
+     "The publisher counts eight monsters, each with its own attack pattern.",
+     "Learning those patterns is what the publisher calls the key to mastery, and that is an accurate description, since whoever knows a pattern is ahead of it by one move. The record does not detail each attack, so no patterns are invented here."
     ]
    },
    {
-    "h2": "How a pattern is learned",
+    "h2": "How you learn a pattern",
     "p": [
-     "Learning starts with one observation: where the monster stood when the attack began.",
-     "Position gives direction, direction tells you where to be before the attack starts, and the lesson ends there.",
-     "Geometry Vibes Monster rewards a small memory of each monster more than raw reflex, especially once the courses speed up."
+     "Learning a pattern starts with one observation: where the monster was when the attack began.",
+     "Know the position and you know the direction, and know the direction and you know where to be before it starts. That is the difference between playing on reaction alone and playing with a small memory of each monster."
     ]
    },
    {
-    "h2": "Speed and difficulty",
+    "h2": "The monster is not another obstacle",
     "p": [
-     "Courses in Geometry Vibes Monster are fast, and the publisher says difficulty rises as you progress.",
-     "Rising difficulty can mean a quicker course or a pattern you have not met yet, and the record does not say which comes first."
+     "An obstacle is fixed or moves on a known path, while a monster attacks by decision: it starts the attack and then leaves a trail to avoid.",
+     "Handling them differs, since an obstacle is measured by distance and a monster by timing. Whoever treats the two the same way clears the first and falls to the second."
     ]
    },
    {
-    "h2": "A monster is not another obstacle",
+    "h2": "The local race",
     "p": [
-     "An obstacle is fixed or follows a known line, while a monster decides to attack and then leaves something you must avoid.",
-     "So the two are read differently: distance handles the obstacle, timing handles the monster.",
-     "A player who treats them the same way clears the spikes and falls to the first attack pattern."
+     "Beside the single-player run, two, three or four people can race on the same device, each with a key of their own.",
+     "The game then becomes a race rather than a survival, since whoever goes farthest wins and a mistake takes you out. The record mentions no play over a network, so this page promises none."
     ]
    },
    {
-    "h2": "Local multiplayer",
+    "h2": "Why holding is a mistake",
     "p": [
-     "Two, three or four players can race on one machine, each with a key of their own: the arrow, Spacebar, H and L.",
-     "In that mode Geometry Vibes Monster turns into a race rather than a survival run, and the first mistake ends your attempt.",
-     "The record mentions no online play at all, so treat this as a sofa game and nothing more."
-    ]
-   },
-   {
-    "h2": "Sound and picture",
-    "p": [
-     "Playgama describes the graphics as vivid and the music as carrying the mood.",
-     "In a rhythm game sound is not decoration: hearing a pattern before you see it buys the moment you need."
+     "Holding the key lifts the craft to the top of the screen, and there is no room to manoeuvre up there, since the next obstacle can only be avoided by dropping.",
+     "So the right way to play is in pulses: a short climb, a release, then a climb when needed. Every new monster changes the rhythm, because the pattern decides when you need height and when you do not."
     ]
    },
    {
     "h2": "Language and phone",
     "p": [
-     "Arabic (ar-EG) is one of the seven languages the publisher counts, alongside English and others.",
-     "The menus you meet inside Geometry Vibes Monster are written in Arabic, which matters in a game played in seconds.",
-     "The game runs in landscape only, ships on Android, iOS and desktop, and the publisher states there are no in-game purchases."
+     "Seven languages are announced, with Arabic (ar-EG) among them and English beside it.",
+     "The menus in the game are Arabic, which helps in a game measured in seconds. The orientation is landscape only, the platforms are three, and the publisher states there are no in-game purchases."
     ]
    },
    {
-    "h2": "A first run",
+    "h2": "A first attempt",
     "p": [
-     "Do not try to stay high: a held key pins the craft to the ceiling, and the ceiling is as solid as the floor.",
-     "Watch the monster rather than your craft, since the attack starts from a place you can see early.",
-     "In a four player race leave yourself room, because a crowded course drops more players than any monster does."
-    ]
-   },
-   {
-    "h2": "Who plays first",
-    "p": [
-     "With friends on one machine, run a solo attempt before the race, since a player who does not know a pattern loses to the first monster.",
-     "Agree on the keys first, because four hands on one keyboard turn confusion into a lost round."
+     "Do not try to stay high: a continuous press pushes you into the ceiling, and the ceiling is an obstacle like the floor.",
+     "Watch the monster rather than your craft, since the attack comes from a place you know if you look early. And in a group race leave yourself space, because crowding one line drops more players than any monster."
     ]
    },
    {
     "h2": "Who it suits",
     "p": [
-     "Geometry Vibes Monster suits players who want rounds of seconds and friends on the same device."
+     "It suits anyone who wants runs of a few seconds, and anyone who likes playing with friends on one device.",
+     "It does not suit someone who wants complicated controls, a story, or play over a network."
     ]
    },
    {
     "h2": "What we played and what we did not",
     "p": [
-     "We have not played Geometry Vibes Monster; everything here comes from the publisher description, its control notes and the store fields.",
-     "So we make no claim about dodging a specific attack or about the distance we reached.",
-     "Attack patterns and level counts the record leaves out stay out of this page."
+     "We have not played Geometry Vibes Monster. Everything here comes from the publisher's description, its instructions and the store fields: the hold and release, the eight monsters, the speed and difficulty, the local race and the languages.",
+     "We do not write that we dodged an attack or travelled a given distance, and what the record leaves out, such as the attack patterns or the level count, stays open."
     ]
    }
   ],
@@ -143,107 +121,85 @@
    {
     "h2": "Ce qu'est Geometry Vibes Monster",
     "p": [
-     "Geometry Vibes Monster est un arcade de réflexe signé Playgama : un engin file sur un parcours pendant que obstacles, piques et monstres arrivent sur lui.",
-     "La fiche du magasin le range dans arcade, multijoueur et jeux de monstres, et sa boucle tient entièrement dans ces trois étiquettes.",
-     "Rien dans le descriptif ne demande de construire, de collectionner ou de débloquer : la manche est le jeu."
+     "Un jeu d'arcade bâti sur le réflexe : un engin qui avance sur une trajectoire, des obstacles et des pointes sur le chemin, et des monstres qui attaquent selon leurs propres schémas.",
+     "Le but est d'aller plus loin qu'avant sans rien toucher. La fiche du magasin le classe en arcade, multijoueur et jeux de monstres."
     ]
    },
    {
     "h2": "Une touche, deux directions",
     "p": [
-     "La commande tient en un bouton : maintenir la souris ou la barre d'espace fait monter l'engin, relâcher le fait plonger.",
-     "Le reste est affaire de cadence, car la durée de l'appui fixe la hauteur et la hauteur décide si la pique est passée."
+     "La commande est un seul appui : maintenir et l'engin monte, relâcher et il descend.",
+     "Tout tient donc dans la durée de l'appui, car un appui long monte jusqu'au plafond et un appui court ne suffit pas à passer un obstacle. Une touche suffit parce que la difficulté est dans les schémas et non dans les boutons."
     ]
    },
    {
     "h2": "Ce que mesure une manche",
     "p": [
-     "Une manche se compte en distance parcourue avant que l'engin touche quelque chose.",
-     "Il n'y a ni points à ramasser ni ennemis à abattre, donc chaque seconde de plus sur le parcours se voit.",
-     "C'est le contrat de l'arcade ici : tentative courte, relance immédiate, et un chiffre que l'on veut dépasser."
+     "Une seule chose est mesurée : la distance parcourue avant de toucher quelque chose.",
+     "Aucun point ne se ramasse et aucun ennemi ne se tue, ce qui fait de chaque seconde gagnée un progrès net. C'est ce que veut dire arcade ici : une manche courte, un essai relancé aussitôt et un chiffre à battre."
     ]
    },
    {
     "h2": "Les huit monstres",
     "p": [
-     "Playgama annonce huit monstres dans Geometry Vibes Monster, chacun avec son propre motif d'attaque.",
-     "L'éditeur appelle la connaissance des motifs la clé de la maîtrise, et c'est juste : qui reconnaît la forme bouge une fois et survit.",
-     "La fiche ne détaille l'attaque d'aucun monstre, donc cette page n'invente aucun type d'attaque."
+     "L'éditeur compte huit monstres, chacun avec son propre schéma d'attaque.",
+     "Apprendre ces schémas est ce que l'éditeur appelle la clé de la maîtrise, et la formule est juste, car qui connaît un schéma le devance d'un mouvement. La fiche ne détaille pas chaque attaque, et aucun schéma n'est inventé ici."
     ]
    },
    {
-    "h2": "Apprendre un motif",
+    "h2": "Comment on apprend un schéma",
     "p": [
-     "L'apprentissage part d'une seule observation : la place du monstre au moment où l'attaque démarre.",
-     "La position donne la direction, la direction dit où être avant le départ, et la leçon s'arrête là.",
-     "Geometry Vibes Monster paie davantage une petite mémoire de chaque monstre qu'un réflexe brut, surtout quand les parcours accélèrent."
+     "L'apprentissage commence par une observation : où était le monstre quand l'attaque a commencé.",
+     "Connaître la position donne la direction, et connaître la direction donne l'endroit où être avant le départ. C'est la différence entre jouer au réflexe seul et jouer avec une petite mémoire de chaque monstre."
     ]
    },
    {
-    "h2": "Vitesse et difficulté",
+    "h2": "Le monstre n'est pas un obstacle de plus",
     "p": [
-     "Les parcours de Geometry Vibes Monster sont rapides, et l'éditeur annonce une difficulté qui monte avec la progression.",
-     "Cette montée peut être un parcours plus vif ou un motif encore jamais vu, et la fiche ne tranche pas."
+     "Un obstacle est fixe ou suit un chemin connu, alors qu'un monstre attaque par décision : il lance l'attaque puis laisse une trace à éviter.",
+     "Les traiter diffère, car l'obstacle se mesure en distance et le monstre en timing. Qui traite les deux de la même façon passe le premier et tombe sur le second."
     ]
    },
    {
-    "h2": "Un monstre n'est pas un obstacle",
+    "h2": "La course locale",
     "p": [
-     "L'obstacle est fixe ou suit une ligne connue, alors que le monstre décide d'attaquer puis laisse une trace à éviter.",
-     "Les deux se lisent donc autrement : la distance règle l'obstacle, le timing règle le monstre.",
-     "Qui les traite de la même façon franchit les piques et tombe sur le premier motif."
+     "À côté de la manche solo, deux, trois ou quatre personnes peuvent courir sur le même appareil, chacune avec sa touche.",
+     "Le jeu devient alors une course plutôt qu'une survie, car qui va le plus loin gagne et une erreur élimine. La fiche ne mentionne aucun jeu en réseau, et cette page n'en promet aucun."
     ]
    },
    {
-    "h2": "Multijoueur local",
+    "h2": "Pourquoi maintenir est une erreur",
     "p": [
-     "Deux, trois ou quatre joueurs peuvent courir sur la même machine, chacun avec sa touche : flèche, barre d'espace, H et L.",
-     "Dans ce mode, Geometry Vibes Monster devient une course plutôt qu'une survie, et la première erreur termine la manche.",
-     "La fiche ne mentionne aucun jeu en ligne : c'est un jeu de salon, rien de plus."
-    ]
-   },
-   {
-    "h2": "Son et image",
-    "p": [
-     "Playgama décrit des graphismes vifs et une musique qui porte l'ambiance.",
-     "Dans un jeu de rythme, le son n'est pas un décor : entendre un motif avant de le voir offre l'instant nécessaire."
+     "Maintenir la touche pousse l'engin en haut de l'écran, et là il n'y a plus de place pour manœuvrer, car l'obstacle suivant ne s'évite qu'en descendant.",
+     "La bonne façon de jouer est donc par impulsions : une montée courte, un relâchement, puis une montée au besoin. Chaque nouveau monstre change le rythme, car le schéma décide quand il faut de la hauteur."
     ]
    },
    {
     "h2": "Langue et téléphone",
     "p": [
-     "L'arabe (ar-EG) figure parmi les sept langues recensées par Playgama, avec l'anglais et quelques autres encore.",
-     "Les menus rencontrés dans Geometry Vibes Monster sont écrits en arabe, ce qui compte dans un jeu joué en secondes.",
-     "Le jeu tient en paysage seulement, sort sur Android, iOS et ordinateur, et l'éditeur précise l'absence d'achats intégrés."
+     "Sept langues sont annoncées, dont l'arabe (ar-EG), avec l'anglais à côté.",
+     "Les menus du jeu sont en arabe, ce qui aide dans un jeu qui se mesure en secondes. L'orientation est horizontale uniquement, les plateformes sont trois et l'éditeur indique l'absence d'achats intégrés."
     ]
    },
    {
-    "h2": "Une première manche",
+    "h2": "Un premier essai",
     "p": [
-     "N'essayez pas de rester en haut : un appui maintenu colle l'engin au plafond, et le plafond est aussi solide que le sol.",
-     "Regardez le monstre plutôt que votre engin, car l'attaque part d'un endroit visible assez tôt.",
-     "En course à quatre, gardez de la place : un parcours encombré élimine plus de joueurs que n'importe quel monstre."
+     "N'essayez pas de rester en haut : un appui continu vous pousse au plafond, et le plafond est un obstacle comme le sol.",
+     "Regardez le monstre plutôt que votre engin, car l'attaque vient d'un endroit que vous connaissez si vous regardez tôt. Et en course de groupe, gardez-vous de l'espace, car l'entassement sur une ligne élimine plus que n'importe quel monstre."
     ]
    },
    {
-    "h2": "Qui commence",
+    "h2": "À qui il convient",
     "p": [
-     "Avec des amis sur une machine, faites une manche solo avant la course : qui ignore un motif perd contre le premier monstre.",
-     "Mettez-vous d'accord sur les touches, car quatre mains sur un clavier transforment la confusion en manche perdue."
-    ]
-   },
-   {
-    "h2": "À qui cela convient",
-    "p": [
-     "Geometry Vibes Monster convient à qui veut des manches de quelques secondes et des amis sur le même appareil."
+     "À qui veut des manches de quelques secondes, et à qui aime jouer avec des amis sur un seul appareil.",
+     "Pas à qui cherche des commandes compliquées, une histoire ou du jeu en réseau."
     ]
    },
    {
     "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
     "p": [
-     "Nous n'avons pas joué à Geometry Vibes Monster ; tout ici vient du descriptif de l'éditeur, de ses notes de commandes et des champs du magasin.",
-     "Nous n'affirmons donc ni avoir évité une attaque précise ni avoir atteint une distance donnée.",
-     "Les motifs d'attaque et le nombre de niveaux absents de la fiche restent absents de cette page."
+     "Nous n'avons pas joué à Geometry Vibes Monster. Tout ici vient de la description de l'éditeur, de ses consignes et des champs du magasin : l'appui et le relâchement, les huit monstres, la vitesse et la difficulté, la course locale et les langues.",
+     "Nous n'écrivons pas que nous avons esquivé une attaque ni parcouru une distance donnée, et ce que la fiche ne dit pas, comme les schémas d'attaque ou le nombre de niveaux, reste ouvert."
     ]
    }
   ]
@@ -252,55 +208,55 @@
   "en": [
    [
     "How do I control the craft?",
-    "Hold the mouse or Spacebar to climb, release to dive, and steer nothing else."
+    "Hold the mouse or Spacebar to climb and release to drop."
    ],
    [
     "How many monsters are there?",
-    "Eight, each with a separate attack pattern the record does not detail."
+    "Eight, and each one has its own attack pattern."
    ],
    [
-    "Is there local multiplayer?",
-    "Yes, up to four players on one machine with the arrow, Spacebar, H and L."
+    "Is there a multiplayer mode?",
+    "Yes, up to four players on the same device."
    ],
    [
-    "Can I play online?",
-    "The publisher's record lists no online play, so expect local races only."
+    "Can I play against people online?",
+    "The record mentions no online play."
    ],
    [
-    "Does it support Arabic?",
-    "Yes, Arabic (ar-EG) is one of the seven languages, menus included."
+    "Is the game in Arabic?",
+    "Yes, Arabic (ar-EG) is one of the seven languages, and the game's menus are Arabic."
    ],
    [
-    "Are there in-game purchases?",
-    "No, the publisher states Geometry Vibes Monster has none."
+    "Does it sell anything inside?",
+    "No, the publisher states it has no in-game purchases."
    ]
   ],
   "fr": [
    [
     "Comment contrôler l'engin ?",
-    "Maintenez la souris ou la barre d'espace pour monter, relâchez pour plonger ; rien d'autre à diriger."
+    "Maintenir la souris ou Espace pour monter, relâcher pour descendre."
    ],
    [
     "Combien de monstres ?",
-    "Huit, chacun avec un motif d'attaque que la fiche ne détaille pas."
+    "Huit, chacun avec son propre schéma d'attaque."
    ],
    [
-    "Y a-t-il un multijoueur local ?",
-    "Oui, jusqu'à quatre joueurs sur une machine avec la flèche, la barre d'espace, H et L."
+    "Peut-on courir à plusieurs ?",
+    "Oui, jusqu'à quatre joueurs sur le même appareil."
    ],
    [
-    "Peut-on jouer en ligne ?",
-    "La fiche de l'éditeur ne mentionne aucun jeu en ligne : comptez sur les courses locales."
+    "Peut-on jouer en ligne contre d'autres ?",
+    "La fiche ne mentionne aucun jeu en ligne."
    ],
    [
-    "Les textes du jeu sont-ils en arabe ?",
-    "Oui, l'arabe (ar-EG) fait partie des sept langues, menus compris."
+    "L'arabe fait-il partie des langues ?",
+    "Oui, l'arabe (ar-EG) est l'une des sept langues, et les menus du jeu sont en arabe."
    ],
    [
-    "Geometry Vibes Monster comporte-t-il des achats intégrés ?",
-    "Non, l'éditeur précise que Geometry Vibes Monster n'en comporte aucun."
+    "Le jeu vend-il quelque chose à l'intérieur ?",
+    "Non, l'éditeur indique qu'il n'y a pas d'achat intégré."
    ]
   ]
  },
- "notes": "Playgama catalogue record: reaction arcade, craft on a course dodging obstacles and spikes, eight monsters each with its own attack pattern, mouse or SPACEBAR held to ascend and released to dive, local race for 2/3/4 players on the arrow, SPACEBAR, H and L, fast courses with rising difficulty, vivid graphics and music, 7 languages incl ar-EG with an Arabic interface, no in-game purchases, landscape only, Android/iOS/Desktop, no online play mentioned. Not played by us; the page says so."
+ "notes": "EN and FR block for geometry-vibes-monster. Facts mirror the Arabic block at tools/gen/ar_playgama/geometry-vibes-monster.ar.json exactly, which comes from the Playgama catalogue record: reaction arcade, keep the craft on course and dodge obstacles, spikes and 8 monsters each with its own attack pattern, hold the mouse or SPACE to ascend and release to dive, local race for 2/3/4 players on UP ARROW, SPACEBAR, H and L, fast courses with rising difficulty, vivid graphics and music, 7 languages incl ar-EG with an Arabic interface, no in-game purchases, landscape only, Android/iOS/Desktop, no online play mentioned. Not played by us; the article says so."
 }
