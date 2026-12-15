@@ -17,6 +17,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 LANGS = ("", "ar/", "fr/")
 META = '<meta name="robots" content="%s,follow,max-image-preview:large,max-snippet:-1">'
 
@@ -33,7 +34,13 @@ def main(argv):
             print("unreadable block %s: %s" % (bp.name, e))
             continue
         slug = block.get("slug") or bp.stem
-        want = "index" if block.get("indexable", True) else "noindex"
+        # A slug exclusions.py refuses is noindex whatever its block says. The build and the
+        # noindex gate already enforce that, but this check compared the page with the block alone
+        # and so counted a correctly excluded page as out of line - the gate punished the exclusion
+        # it had itself applied (Main, 15 Dec 2026). The exclusion wins here too.
+        import exclusions
+        excluded, why = exclusions.blocked(slug)
+        want = "index" if (block.get("indexable", True) and not excluded) else "noindex"
         for lang in LANGS:
             p = ROOT / lang / "game" / slug / "index.html"
             if not p.exists():
@@ -43,7 +50,9 @@ def main(argv):
             have = "noindex" if (m and "noindex" in m.group(1)) else "index"
             if have == want:
                 continue
-            out_of_line.append("%s (block says %s, page says %s)" % (p.relative_to(ROOT), want, have))
+            out_of_line.append("%s (block says %s%s, page says %s)"
+                               % (p.relative_to(ROOT), want,
+                                  " - excluded: " + why if excluded else "", have))
             if check_only:
                 continue
             if m:
