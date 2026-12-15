@@ -1,0 +1,302 @@
+{
+ "slug": "kamikaze-flight",
+ "name": "Kamikaze Flight",
+ "publisher": "Playgama",
+ "category": "Simulation",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Kamikaze Flight is a 3D arcade aircraft game: fly through anti-aircraft fire, put one strike into a ship's weak points, and watch decks, guns and hull sections come apart.",
+  "fr": "Kamikaze Flight est un jeu d'avion d'arcade en 3D : traversez le tir antiaérien, placez une frappe sur les points faibles d'un navire, et regardez ponts, canons et coques se disloquer."
+ },
+ "controls": {
+  "en": [
+   "W or Up raises the nose, S or Down lowers it",
+   "A, D or the left and right arrows steer",
+   "Hold Space to boost on a computer",
+   "On a phone: an on-screen joystick steers, with a boost button and a gadget button",
+   "Source: the game's own catalogue page; we have not flown a mission ourselves"
+  ],
+  "fr": [
+   "W ou Haut lève le nez, S ou Bas le baisse",
+   "A, D ou les flèches gauche et droite dirigent",
+   "Maintenez Espace pour booster sur ordinateur",
+   "Sur téléphone : un joystick à l'écran dirige, avec un bouton de boost et un bouton de gadget",
+   "Source : la fiche catalogue du jeu ; nous n'avons pas volé de mission nous-mêmes"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Kamikaze Flight: strike the weak points",
+   "description": "A 3D arcade aircraft game: fly through anti-aircraft fire, hit a ship's weak systems, and work through a 54-mission campaign with coins for upgrades."
+  },
+  "fr": {
+   "title": "Kamikaze Flight : frapper les points faibles",
+   "description": "Jeu d'avion d'arcade en 3D : traversez le tir antiaérien, frappez les points faibles d'un navire et suivez une campagne de 54 missions."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What the game is",
+    "p": [
+     "A 3D arcade aircraft game built on one idea: a single well-placed strike sets off a chain reaction.",
+     "You steer through anti-aircraft fire, line up on a ship's vulnerable systems, and watch decks, guns and hull sections break apart on impact.",
+     "The catalogue lists it under simulation, and the developer field names no studio."
+    ]
+   },
+   {
+    "h2": "The targets",
+    "p": [
+     "The weak points are named: anti-aircraft guns, the bridge, ammunition stores and engines.",
+     "Destroying the required targets finishes the mission, so the aim is a specific part rather than the ship as a whole.",
+     "That is what separates it from a shooting game where any hit counts the same."
+    ]
+   },
+   {
+    "h2": "The campaign",
+    "p": [
+     "A campaign of 54 missions forms the backbone, against varied vessels and defences that get harder as it goes.",
+     "Damage carries over between sorties, so every attack on a target counts toward finishing the mission.",
+     "When a mission needs several attacks, the assault continues with all the damage already done still standing."
+    ]
+   },
+   {
+    "h2": "Beyond the campaign",
+    "p": [
+     "Sandbox challenges, daily operations and an aircraft-carrier trial sit beside the missions.",
+     "Each gives a different frame for the same flight model: one asks for a specific result, another for a repeatable run.",
+     "The carrier trial is the one that most resembles a test rather than a mission."
+    ]
+   },
+   {
+    "h2": "Coins and upgrades",
+    "p": [
+     "Coins earned through play go on upgrades, new aircraft and wider loadout options.",
+     "So progress is spent on the machine rather than only on passing a mission.",
+     "A player who upgrades early meets the harder defences with a better aircraft rather than with a harder attempt."
+    ]
+   },
+   {
+    "h2": "Where a sortie begins",
+    "p": [
+     "Everything starts in the hangar, where missions and loadouts are chosen before each flight.",
+     "A first-flight tutorial and on-screen hints walk through the basics.",
+     "Once airborne, the pattern is approach, evade, and aim at a named system."
+    ]
+   },
+   {
+    "h2": "Graphics, weather and destruction",
+    "p": [
+     "The catalogue mentions adjustable graphics, weather effects and cinematic destruction sequences.",
+     "Weather changes what you can see of the ship before the run, which matters when the target is a gun mount rather than the hull.",
+     "The destruction sequences are the reward the game is built around, so the camera and the effects carry a lot of the appeal."
+    ]
+   },
+   {
+    "h2": "Controls",
+    "p": [
+     "On a computer, W or Up raises the nose, S or Down lowers it, and A, D or the arrow keys steer.",
+     "Holding Space boosts.",
+     "On a phone, an on-screen joystick steers, with a boost button and a gadget button beside it."
+    ]
+   },
+   {
+    "h2": "Screen and languages",
+    "p": [
+     "The game runs on desktop and mobile, and the catalogue lists both landscape and portrait orientation.",
+     "Three languages are declared: English, Russian and Turkish.",
+     "Arabic is not among them, so the menus open in one of the three."
+    ]
+   },
+   {
+    "h2": "The rating",
+    "p": [
+     "The catalogue shows a rating of 4.2 from four votes, and a release in November 2026 with an update the following month.",
+     "Four votes is far too few for a settled verdict, so treat the score as a first impression rather than a measurement."
+    ]
+   },
+   {
+    "h2": "Tips for a first sortie",
+    "p": [
+     "Start in the hangar and read the mission before choosing a loadout, since the target decides what you need.",
+     "Go for the guns first when they are named, because they are what makes the approach dangerous.",
+     "If a mission takes several attacks, keep the damage you have done in mind and finish the same system rather than spreading hits."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "Anyone who likes arcade flight and watching a big hit land on a large target.",
+     "It suits a player who prefers short sorties with a clear objective to a long simulation.",
+     "It does not suit a player who wants a realistic flight model or a story campaign with characters."
+    ]
+   },
+   {
+    "h2": "Where this page comes from",
+    "p": [
+     "Everything here comes from the game's catalogue page, which carries the description, the control list, the mission count and the language list.",
+     "No mission was flown to write it, so the account of the flying is the source's description rather than our experience."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est le jeu",
+    "p": [
+     "Un jeu d'avion d'arcade en 3D bâti sur une idée : une frappe bien placée déclenche une réaction en chaîne.",
+     "Vous traversez le tir antiaérien, vous vous alignez sur les systèmes vulnérables d'un navire, et vous regardez ponts, canons et morceaux de coque se disloquer à l'impact.",
+     "Le catalogue le classe en simulation, et le champ développeur ne nomme aucun studio."
+    ]
+   },
+   {
+    "h2": "Les cibles",
+    "p": [
+     "Les points faibles sont nommés : canons antiaériens, passerelle, soutes à munitions et moteurs.",
+     "Détruire les cibles demandées termine la mission, l'objectif est donc une partie précise plutôt que le navire entier.",
+     "C'est ce qui le sépare d'un jeu de tir où n'importe quel impact compte pareil."
+    ]
+   },
+   {
+    "h2": "La campagne",
+    "p": [
+     "Une campagne de 54 missions forme l'ossature, contre des navires variés et des défenses de plus en plus dures.",
+     "Les dégâts se reportent d'une sortie à l'autre, chaque attaque sur une cible compte donc pour finir la mission.",
+     "Quand une mission demande plusieurs attaques, l'assaut reprend avec tous les dégâts déjà infligés toujours en place."
+    ]
+   },
+   {
+    "h2": "Au-delà de la campagne",
+    "p": [
+     "Des défis sandbox, des opérations quotidiennes et un essai sur porte-avions entourent les missions.",
+     "Chacun donne un cadre différent au même modèle de vol : l'un demande un résultat précis, l'autre une série répétable.",
+     "L'essai sur porte-avions est celui qui ressemble le plus à une épreuve plutôt qu'à une mission."
+    ]
+   },
+   {
+    "h2": "Pièces et améliorations",
+    "p": [
+     "Les pièces gagnées en jouant servent aux améliorations, aux nouveaux avions et à des chargements plus larges.",
+     "Le progrès se dépense donc dans la machine et pas seulement dans le passage d'une mission.",
+     "Qui améliore tôt affronte les défenses dures avec un meilleur avion plutôt qu'avec un essai de plus."
+    ]
+   },
+   {
+    "h2": "Où commence une sortie",
+    "p": [
+     "Tout commence dans le hangar, où missions et chargements se choisissent avant chaque vol.",
+     "Un tutoriel de premier vol et des indications à l'écran expliquent les bases.",
+     "Une fois en l'air, le schéma est : approcher, esquiver, viser un système nommé."
+    ]
+   },
+   {
+    "h2": "Graphismes, météo et destruction",
+    "p": [
+     "Le catalogue mentionne des graphismes réglables, des effets météo et des séquences de destruction cinématographiques.",
+     "La météo change ce qu'on voit du navire avant la passe, ce qui compte quand la cible est un affût de canon et non la coque.",
+     "Les séquences de destruction sont la récompense autour de laquelle le jeu est construit, la caméra et les effets portent donc une bonne part de l'attrait."
+    ]
+   },
+   {
+    "h2": "Les commandes",
+    "p": [
+     "Sur ordinateur, W ou Haut lève le nez, S ou Bas le baisse, et A, D ou les flèches dirigent.",
+     "Maintenir Espace donne le boost.",
+     "Sur téléphone, un joystick à l'écran dirige, avec un bouton de boost et un bouton de gadget à côté."
+    ]
+   },
+   {
+    "h2": "Écran et langues",
+    "p": [
+     "Le jeu tourne sur ordinateur et sur mobile, et le catalogue liste l'horizontale comme le portrait.",
+     "Trois langues sont déclarées : anglais, russe et turc.",
+     "L'arabe n'en fait pas partie, les menus s'ouvrent donc dans une des trois."
+    ]
+   },
+   {
+    "h2": "La note",
+    "p": [
+     "Le catalogue affiche une note de 4,2 sur quatre votes, avec une sortie en novembre 2026 et une mise à jour le mois suivant.",
+     "Quatre votes, c'est bien trop peu pour un verdict stable, prenez donc la note comme une première impression et non comme une mesure."
+    ]
+   },
+   {
+    "h2": "Conseils pour une première sortie",
+    "p": [
+     "Commencez par le hangar et lisez la mission avant de choisir un chargement, la cible décidant de ce qu'il vous faut.",
+     "Visez les canons en premier quand ils sont nommés, car ce sont eux qui rendent l'approche dangereuse.",
+     "Si une mission demande plusieurs attaques, gardez en tête les dégâts déjà faits et finissez le même système plutôt que de disperser les coups."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "À qui aime le vol d'arcade et voir une grosse frappe tomber sur une grande cible.",
+     "Cela convient à qui préfère des sorties courtes à objectif clair plutôt qu'une longue simulation.",
+     "Pas à qui cherche un modèle de vol réaliste ou une campagne scénarisée avec des personnages."
+    ]
+   },
+   {
+    "h2": "D'où vient cette page",
+    "p": [
+     "Tout ici vient de la fiche catalogue du jeu, qui porte la description, la liste des commandes, le nombre de missions et la liste des langues.",
+     "Aucune mission n'a été volée pour l'écrire, le récit du vol est donc la description de la source et non notre expérience."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "What are the targets?",
+    "A ship's anti-aircraft guns, bridge, ammunition stores and engines."
+   ],
+   [
+    "How long is the campaign?",
+    "54 missions, against varied vessels and harder defences."
+   ],
+   [
+    "Does damage carry over?",
+    "Yes, damage stays on a target between sorties until the mission is finished."
+   ],
+   [
+    "What do coins buy?",
+    "Upgrades, new aircraft and wider loadout options."
+   ],
+   [
+    "Where do I start?",
+    "In the hangar, where the mission and the loadout are chosen."
+   ],
+   [
+    "Is there an Arabic interface?",
+    "No, the three declared languages are English, Russian and Turkish."
+   ]
+  ],
+  "fr": [
+   [
+    "Quelles sont les cibles ?",
+    "Les canons antiaériens, la passerelle, les soutes à munitions et les moteurs d'un navire."
+   ],
+   [
+    "Combien de missions ?",
+    "54 missions, contre des navires variés et des défenses plus dures."
+   ],
+   [
+    "Les dégâts se reportent-ils ?",
+    "Oui, les dégâts restent sur une cible d'une sortie à l'autre jusqu'à la fin de la mission."
+   ],
+   [
+    "Que achètent les pièces ?",
+    "Des améliorations, de nouveaux avions et des chargements plus larges."
+   ],
+   [
+    "Où commence-t-on ?",
+    "Dans le hangar, où la mission et le chargement se choisissent."
+   ],
+   [
+    "Y a-t-il une interface arabe ?",
+    "Non, les trois langues déclarées sont anglais, russe et turc."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for kamikaze-flight. Facts from the game's Playgama catalogue page: 3D arcade aircraft strike game, anti-aircraft fire, target systems (AA guns, bridge, ammunition stores, engines), 54-mission campaign, damage carries over between sorties, sandbox challenges, daily operations, aircraft-carrier trial, coins for upgrades/new aircraft/loadouts, hangar, first-flight tutorial, adjustable graphics, weather effects, cinematic destruction, desktop and mobile controls, languages en/ru/tr, landscape and portrait, rating 4.2 from 4 votes, developer field empty. Art checked: a red jet over a warship, no people."
+}
