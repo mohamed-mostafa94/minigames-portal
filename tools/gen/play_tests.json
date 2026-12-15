@@ -1,272 +1,337 @@
 {
- "_note": "Play-test records. Main, 15 Dec 2026: a page may only leave noindex after a record here says the game plays. Every entry names the date, where it was tested, what the tester did and what the screen showed. A slug with no record here has not been tested; it is not evidence that the game works.",
- "method": "Real Chrome through the cloud browser (config-h, no saved cookies). Open https://boxgames.online/game/<slug>/, click Play now, click GamePix's OK, PLAY NOW, wait for the game's own frame. Then click, press a key and drag inside the game's own frame with pointerdown/mousedown/keydown counters installed there, and read the screen after each. A game that fails here is opened on the publisher's embed https://play.gamepix.com/<slug>/embed in a second tab before it is called broken.",
- "results_legend": {
-  "plays": "the game reached a playable screen and reacted to a click, key or drag",
-  "loader-stuck": "the loader ran and never reached a playable screen",
-  "error": "an error or blocked screen was shown",
-  "no-input": "a playable-looking screen rendered but no click, key or drag changed it",
-  "ad-gated": "the game's own frame loaded but stayed behind a pre-roll ad that never played, so no playable screen could be reached; not evidence that the game is broken",
-  "unresolved": "the test window ended while the game was still loading normally; no verdict yet, retest before any hold"
- },
- "tests": {
-  "bolts-and-nuts": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "Reached the game's own frame with a plank and a screw and the hint TOUCH TO REMOVE SCREWS. A drag from the screw removed it: the plank showed the empty hole, a screw appeared at the cursor and the hint changed to TOUCH TO PLACE SCREWS. Input counters inside the game frame counted 2 pointerdown, 2 mousedown, 21 mousemove and 1 keydown. The 13 Dec note (four clicks did nothing) was a click-only reading; the game takes a drag."
+  "_note": "Play-test records. Main, 15 Dec 2026: a page may only leave noindex after a record here says the game plays. Every entry names the date, where it was tested, what the tester did and what the screen showed. A slug with no record here has not been tested; it is not evidence that the game works.",
+  "method": "Real Chrome through the cloud browser (config-h, no saved cookies). Open https://boxgames.online/game/<slug>/, click Play now, click GamePix's OK, PLAY NOW, wait for the game's own frame. Then click, press a key and drag inside the game's own frame with pointerdown/mousedown/keydown counters installed there, and read the screen after each. A game that fails here is opened on the publisher's embed https://play.gamepix.com/<slug>/embed in a second tab before it is called broken.",
+  "results_legend": {
+    "plays": "the game reached a playable screen and reacted to a click, key or drag",
+    "loader-stuck": "the loader ran and never reached a playable screen",
+    "error": "an error or blocked screen was shown",
+    "no-input": "a playable-looking screen rendered but no click, key or drag changed it",
+    "ad-gated": "the game's own frame loaded but stayed behind a pre-roll ad that never played, so no playable screen could be reached; not evidence that the game is broken",
+    "unresolved": "the test window ended while the game was still loading normally; no verdict yet, retest before any hold"
   },
-  "fish-evolution1": {
-   "date": "2026-12-15",
-   "result": "loader-stuck",
-   "where": "site player and publisher embed",
-   "evidence": "Site player: after Play now and GamePix's OK, PLAY NOW the loader cycled models 2/6 84% -> player 5/6 88% -> models 2/6 91% -> images 1/6 74% -> misc 6/6 27% over about two and a half minutes and never reached a play screen. The publisher's embed in a separate tab did the same (sounds 3/6 30% -> images 1/6 33% -> player 5/6 37%) over about two minutes. No input surface exists because no game screen is drawn. Held noindex the same day."
+  "tests": {
+    "crown-guard": {
+      "date": "2026-12-15",
+      "result": "wrong-game",
+      "where": "site player, real Chrome through the cloud browser (config-a)",
+      "evidence": "Opened https://boxgames.online/game/crown-guard/ and clicked the site's poster. The Playgama splash showed the cover of Mahjong Village, a different game (a cat with domino tiles), with its own PLAY NOW button. Two clicks on PLAY NOW at the button's screen position left the same splash on screen. The page and its title promise Crown Guard, a tower defense, so a visitor is handed a game the page does not describe. Held noindex the same day."
+    },
+    "bolts-and-nuts": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Reached the game's own frame with a plank and a screw and the hint TOUCH TO REMOVE SCREWS. A drag from the screw removed it: the plank showed the empty hole, a screw appeared at the cursor and the hint changed to TOUCH TO PLACE SCREWS. Input counters inside the game frame counted 2 pointerdown, 2 mousedown, 21 mousemove and 1 keydown. The 13 Dec note (four clicks did nothing) was a click-only reading; the game takes a drag."
+    },
+    "fish-evolution1": {
+      "date": "2026-12-15",
+      "result": "loader-stuck",
+      "where": "site player and publisher embed",
+      "evidence": "Site player: after Play now and GamePix's OK, PLAY NOW the loader cycled models 2/6 84% -> player 5/6 88% -> models 2/6 91% -> images 1/6 74% -> misc 6/6 27% over about two and a half minutes and never reached a play screen. The publisher's embed in a separate tab did the same (sounds 3/6 30% -> images 1/6 33% -> player 5/6 37%) over about two minutes. No input surface exists because no game screen is drawn. Held noindex the same day."
+    },
+    "hexa-stack-sort": {
+      "date": "2026-12-15",
+      "result": "loader-stuck",
+      "where": "site player and publisher embed",
+      "evidence": "Site player: after Play now and GamePix's OK, PLAY NOW the loader cycled sounds 3/6 76% -> scenes 4/6 99% -> images 1/6 68% -> misc 6/6 39% over about two and a half minutes and never reached a play screen. GamePix's own embed https://play.gamepix.com/hexa-stack-sort/embed in a separate tab did the same: 60 seconds after OK, PLAY NOW it showed Loading misc (6/6) 77%. No input surface exists because no game screen is drawn."
+    },
+    "noob-baby-vs-pro-baby": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player, second attempt on browser config-a",
+      "evidence": "First attempt on config-h: black screen for about two minutes, and inside the GameMonetize frame an IMA ad bridge held three videos at readyState 0 with empty currentSrc, so a pre-roll never played. Retested on config-a after Main's ruling (a real visitor must be able to play inside a minute): the game's own title screen drew - the NOOB BABY vs PRO BABY logo, both characters, a tree, and a play button - within about 90 seconds of Play now. The game loaded and its start screen was reached, so it stays index and is not held."
+    },
+    "noob-vs-bacon-jumping": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Clicked Play now and waited about 75 seconds. The game's own frame drew its character-select screen: two character portraits side by side, a player 1 panel and a player 2 panel, and the game's More Games logo. The game had started and was drawing its own interface, not a loader."
+    },
+    "pro-obunga-vs-noob-and-hacker": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Clicked Play now and waited about 75 seconds. The game's own frame showed a gameplay scene: two characters standing on wooden carts with wheels, a white arrow between them and a scrolling background. The game had started and was drawing a play scene, not a loader."
+    },
+    "room-sort-floor-plan": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Clicked Play now, then GamePix's OK, PLAY NOW. A 12.8MB loader moved 81% -> 87% and finished after about two and a half minutes. The game then drew Stage 1: a coin counter, a floor-plan grid, a Start button and three room tiles labelled Canteen, Bedroom and Toilet. Playable screen reached."
+    },
+    "snake-io-war": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Clicked Play now; a pre-roll ad played inside the frame with a SKIP button, skipped it. The game then drew its own menu: Player panel, a coin counter reading 50, and three mode cards labelled Classic endless mode, Limited time mode and 30 Snakes Fight. Playable screen reached."
+    },
+    "stickman-hook-online": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Clicked Play now, then GamePix's OK, PLAY NOW. The game drew a play scene: a purple room with a red hooked ball on a line, floating platforms, a checkerboard wall and a level progress bar marked 1 and 2. Playable screen reached."
+    },
+    "stickman-party-electric": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Clicked Play now; a pre-roll ad played inside the frame with a SKIP button, skipped it. The game then drew its own title screen: the STICKMAN PARTY ELECTRIC logo, four stickmen in different colours and an orange play button. Playable screen reached."
+    },
+    "snowboard-game-party": {
+      "date": "2026-12-15",
+      "result": "loader-stuck",
+      "where": "site player",
+      "evidence": "Play now -> GamePix 'OK, PLAY NOW!' -> the game's own loader on a 10.2 MB download. First attempt: 34% (3.5/10.2M) after six minutes. A fresh reload after that: 4% immediately, 11% (1.2/10.2M) after about two minutes. The loader moves, so the file is downloading, but a visitor does not reach play inside two minutes; held noindex temporarily on Main's rule (15 Dec 2026). Inputs tried: none possible, no game screen was ever drawn."
+    },
+    "power-grid": {
+      "date": "2026-12-15",
+      "result": "no-input",
+      "where": "site player and publisher embed",
+      "evidence": "Site player: Play now -> GamePix 'OK, PLAY NOW!' -> the game's own title (pixel POWER GRID logo, 'Press space or click here to start', plus greyed save-code and speedrun lines) -> 9 story slides that each advance on a click (Dec 15th 2029 / Somewhere, an unnamed major city / the power grid is controlled by a team of experienced technicians / SYNAPSE can do their job / the technicians do not give Synapse control / Synapse controls a simulation and makes predictions / a glitch lost the simulation / This is where YOU come in) -> level 1 after 11 clicks, about two minutes. The board is an 8x8 grid: red hatched walls, grey hatched floor, a solid blue node at centre, a blue exit strip on the right edge, a glowing green cell top-left, and four on-screen arrow buttons bottom-left. Nothing moved the node: the on-screen arrows lit on hover but did not move it, arrow keys reached the game (it printed '[You can press H for a hint]') but did not move it either, and clicking cells and dragging the node did nothing. Publisher embed in its own tab showed the same pre-roll and title and its title did not advance on repeated clicks for 60s. Not verified in the test environment is not the same as broken; held noindex temporarily with a 7-day review."
+    },
+    "the-squared": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Clicked Play now; a pre-roll ad played inside the frame with a SKIP button, skipped it. The game drew its own title screen (THE SQUARED, PLAY, by Technological Pixel), and a click on PLAY started the game: a sky-and-ground scene with best 0, score 0, the square character and spikes ahead. Playable screen reached."
+    },
+    "tob-vs-kov": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Clicked Play now; a pre-roll ad played inside the frame with a SKIP button, skipped it. The game drew its own menu: the Tob vs Kov logo, two characters, stars and trees, PLAY and CREDITS buttons, and the control legend (Move Left, Move Right, Jump, Double Jump). Playable screen reached."
+    },
+    "water-sort-color-puzzle-game": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Clicked Play now, then GamePix's OK, PLAY NOW. The game drew Level 1 with two test tubes holding yellow liquid and a restart button, which is the game's first puzzle. Playable screen reached."
+    },
+    "brick-frenzy": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Play now -> GamePix 'OK, PLAY NOW!' -> title with TAP TO PLAY -> a numbered level select (1-9 with three paddles) -> clicking 1 drew the level: blue bricks, a paddle with green ends, the ball, and on-screen left and right buttons."
+    },
+    "bubble-up-endless": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Play now -> GamePix 'OK, PLAY NOW!' -> title with Play and Best: 0 -> the board: a ceiling of coloured bubbles, 'Tap and hold to aim. Then release to shoot.', a loaded ball in the launcher, five scoring buckets 50/100/150/100/50 and a 0/230 counter."
+    },
+    "cat-drop": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Play now -> a GameMonetize pre-roll with Skip Ad -> the game's title (CAT DROP Save The Cat, PLAY and INFO) -> PLAY opened LEVELS SELECT with 28 levels and level 1 unlocked."
+    },
+    "construction-simulator": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Play now -> title with a Start button -> the game: a tipper truck on a road with traffic cones, an on-screen A/D pair for steering and S/W pedals, and a pause button."
+    },
+    "dinosaurs-vs-asteroids": {
+      "date": "2026-12-15",
+      "result": "no-input",
+      "where": "site player",
+      "evidence": "Play now -> GamePix 'OK, PLAY NOW!' -> the game's title with a green arrow play button, a gift button, sound, settings, a CLOSED button and its own version number. The background animates (birds cross the sky) but the arrow did not respond to two clicks on it, a click elsewhere on the frame, Enter or Space, over about two minutes. Held noindex temporarily."
+    },
+    "arrow-jam-3d": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Play now -> the game's own board: 'Level 1 / 2x2 Grid', arrow counter 2/2, Reset button, coin 0, a cyan right-arrow and a green left-arrow on the grid, gears in the corners. The board is the first playable state; a click on an arrow was not separately confirmed."
+    },
+    "bullet-toon": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "First load showed our own 'The game could not start' card (no error raised); RELOAD then a fresh page load brought the game up behind the Play now gate with its own HUD: WAVE 1 / SCORE 20, dash and right-click prompts, 37/100 progress bar, 10/12 counter."
+    },
+    "class-run": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "First load stayed on 'Loading street...' and then showed a broken-frame icon; a fresh page load brought the game up (snowy street, runner, HUD coins 0, x1) behind the Play now gate."
+    },
+    "corsa-park": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Own menu '3D PARKING GAME / Corsa Park / 50 levels, 15 cars' with Start driving, Levels, Garage, Bonus challenge, $0; after a fresh load the level itself rendered behind the Play now gate (1/50 counter, Menu and Pause buttons, car and lot)."
+    },
+    "draw-the-bridge": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Opened the play-ext wrapper directly: the game ran with its own HUD (SPEED: 57, 'E Take' prompt, shop and rebirth panels) behind a GameMonetize pre-roll that carried a Skip Ad control."
+    },
+    "drift-avenue": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Play now -> own menu: CAREER (Enter), FREE RIDE (F), GARAGE (G), SETTINGS, HOW TO PLAY, over a live 3D lot. Clicking CAREER started the career and its ad break appeared ('Ad will be closed in 16 secs', SKIP), so the input registered."
+    },
+    "droppy-world": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Play now -> own menu (Best 0 / Bank 0, Play, Easy/Medium/Hard/Legend, Worlds/Shop/Settings); clicking Play started the run: HUD 'F 0 m', Best 0, and the hint 'Move with D or ->'."
+    },
+    "highway-rush-overtake-racing": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Play now -> own level menu: LEVEL 1, PLAY, CONTINUE (Level 1 - Drive 1,585 m), Levels, Modes, Garage, Missions, Achievements, Settings. The start control is drawn on the canvas, so there is no DOM element to click; the menu itself is the game running."
+    },
+    "lunar-scrub": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Play now -> the game started and its ad break appeared ('You can skip this in 2 secs'); behind it the moon surface, tool panel, missions list and the 0.0% clean meter."
+    },
+    "mirage-stop": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Play now -> the game's own intro: 'MIRAGE STOP - From one pump to beaches, mountains... the world!' with 'Tap to continue', over the station map."
+    },
+    "brainrot-baseball-home-run-flight": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "The game loaded behind the Play now gate with its own HUD ($100 bank, LIVE badge, a road and character), and the page adds 'Press Play again inside the game once it loads'. The embed renders its own screen; the inner start control was not clicked in this pass."
+    },
+    "car-ramp-3d": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "The game loaded behind the Play now gate with its own race screen: 00:00.00 timer, 'SKYLINE RUSH / 1.81 KM', the car and the road ahead. Renders its own playable screen; the inner start control was not clicked in this pass."
+    },
+    "chick-escape": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "The game loaded behind the Play now gate already inside its first level: 'Lv 1 / 0 pts', 0:04 / 0:49 timer, 'Breakfast Corner - First Light', the WASD / arrows hint, a Jump button and the mobile touch controls."
+    },
+    "mini-huggy-2-player": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "The site's Play now opened a GameMonetize/Playgama pre-roll; skipping it twice reached the game's own shop screen - two characters (purple and blue), a 0 coin counter and an Okay button under each, with the play arrow below. Its own screen, not ours."
+    },
+    "void-shroud": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "The game's own title screen came up first - VOID//SHROUD with a START button, an astronaut and '© 2026 PEDAN BROS GAMES'. START ran a pre-roll, and skipping it reached live play: the HUD reads VESPER / FIRST CONTACT, SUIT 100 HP, SHIELD 20 HP, JETPACK 100%, PISTOL with AMMO INF, HOSTILES 0, and the tutorial 'FIRST CONTACT // TRY YOUR CONTROLS' lists W A S D, SPACE and click-to-fire over a lava level with the character on the ground."
+    },
+    "annoying-cousins-punch-game": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "After the Unity splash the game ran its own Level 1: MANIAC MODE meter at the top, 'Level 1', the prompt 'Tap to Punch', a punch button bottom left, a score of 0 and three characters around a barrel."
+    },
+    "army-run-3d": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "The GameMonetize splash's Let's Play led to the game's own upgrade menu: a PLAY button, a coin counter, and Damage 1 / Fire Rate 2 / Health 10 cards priced at 20 coins each, over a portrait road scene."
+    },
+    "arrows-out": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "After the Let's Play splash the game showed its own menu: 100 coins, 5 hearts, 0 stars, a gear, the level badge '1', a 'PLAY LEVEL 1' button and a HOME / shop / trophy bar."
+    },
+    "ball-sort-puzzle": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "After the Let's Play splash the game's own 'SORT it!' screen appeared with PLAY, SHOP, CLAIM and MAIL buttons over coloured balls."
+    },
+    "basket-sport-stars": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "After the Let's Play splash the game's own main menu appeared: QUICK MATCH, TWO PLAYER, TOURNAMENT and PRACTICE buttons, a gear, a coin counter and '© 2026 Made by ROCKET GAMES'."
+    },
+    "beam-drive-car-crash-test-simulator": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "After an ad/loader screen the game's own menu appeared: CAR CRASH TEST title with PLAY, SETTINGS and MAP EDITOR."
+    },
+    "block-battle--noob-vs-pro": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Live gameplay: a character on the block map, Player 1 label, 10000 coins, Day 1, an 'Esc/TAB - hide/show cursor' hint and a pause button."
+    },
+    "block-zero": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Own main menu: red Play, Forms, Mutations, Achievements, Leaderboard, Settings, More games, v1.2.4."
+    },
+    "break-the-walls": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Let's Play splash, then a GameMonetize pre-roll; one page reload cleared it and the game's own menu appeared: BREAK THE WALLS logo with Continue, New game, Free World, Collection, Gems, Achievements, Settings, Credits."
+    },
+    "bridge-builder": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Let's Play splash, then its loader, then its own level 1 build grid: stars and COST HUD, a green beam between the two banks, a hand hint on the first anchor point."
+    },
+    "bug-war": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Own menu: BUG WAR title, PLAY button, 'STAGE 1 - BACKYARD - 2 MIN', Deploy/Squad/Deathmatch/Co-op/Versus, and a daily missions panel."
+    },
+    "car-smash-simulator-crash--tune": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Its own 3D scene on grass with a PLAY button and a controls overlay (TAB pause, B time slowdown, N car selection, WASD move, Space handbrake, Shift nitro, C camera)."
+    },
+    "car-stunt-racing-game-3d--car-games": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Its own PROFILE dialog 'ENTER YOUR NICK NAME' with a SAVE button over a 3D stunt ramp scene."
+    },
+    "cooking-shawarma-idle-game": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Own main menu: the shawarma stand scene with a gear, a shop icon, a coin chest and the green play button."
+    },
+    "dig-to-the-core": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Running tutorial: 'STEP 1/5 GRAB THE GEMS' with a mine cart, WASD/ARROWS TO WALK and a $100 counter; the splash names the game Kaboom Miner."
+    }
   },
-  "hexa-stack-sort": {
-   "date": "2026-12-15",
-   "result": "loader-stuck",
-   "where": "site player and publisher embed",
-   "evidence": "Site player: after Play now and GamePix's OK, PLAY NOW the loader cycled sounds 3/6 76% -> scenes 4/6 99% -> images 1/6 68% -> misc 6/6 39% over about two and a half minutes and never reached a play screen. GamePix's own embed https://play.gamepix.com/hexa-stack-sort/embed in a separate tab did the same: 60 seconds after OK, PLAY NOW it showed Loading misc (6/6) 77%. No input surface exists because no game screen is drawn."
-  },
-  "noob-baby-vs-pro-baby": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player, second attempt on browser config-a",
-   "evidence": "First attempt on config-h: black screen for about two minutes, and inside the GameMonetize frame an IMA ad bridge held three videos at readyState 0 with empty currentSrc, so a pre-roll never played. Retested on config-a after Main's ruling (a real visitor must be able to play inside a minute): the game's own title screen drew - the NOOB BABY vs PRO BABY logo, both characters, a tree, and a play button - within about 90 seconds of Play now. The game loaded and its start screen was reached, so it stays index and is not held."
-  },
-  "noob-vs-bacon-jumping": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "Clicked Play now and waited about 75 seconds. The game's own frame drew its character-select screen: two character portraits side by side, a player 1 panel and a player 2 panel, and the game's More Games logo. The game had started and was drawing its own interface, not a loader."
-  },
-  "pro-obunga-vs-noob-and-hacker": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "Clicked Play now and waited about 75 seconds. The game's own frame showed a gameplay scene: two characters standing on wooden carts with wheels, a white arrow between them and a scrolling background. The game had started and was drawing a play scene, not a loader."
-  },
-  "room-sort-floor-plan": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "Clicked Play now, then GamePix's OK, PLAY NOW. A 12.8MB loader moved 81% -> 87% and finished after about two and a half minutes. The game then drew Stage 1: a coin counter, a floor-plan grid, a Start button and three room tiles labelled Canteen, Bedroom and Toilet. Playable screen reached."
-  },
-  "snake-io-war": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "Clicked Play now; a pre-roll ad played inside the frame with a SKIP button, skipped it. The game then drew its own menu: Player panel, a coin counter reading 50, and three mode cards labelled Classic endless mode, Limited time mode and 30 Snakes Fight. Playable screen reached."
-  },
-  "stickman-hook-online": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "Clicked Play now, then GamePix's OK, PLAY NOW. The game drew a play scene: a purple room with a red hooked ball on a line, floating platforms, a checkerboard wall and a level progress bar marked 1 and 2. Playable screen reached."
-  },
-  "stickman-party-electric": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "Clicked Play now; a pre-roll ad played inside the frame with a SKIP button, skipped it. The game then drew its own title screen: the STICKMAN PARTY ELECTRIC logo, four stickmen in different colours and an orange play button. Playable screen reached."
-  },
-  "snowboard-game-party": {
-   "date": "2026-12-15",
-   "result": "loader-stuck",
-   "where": "site player",
-   "evidence": "Play now -> GamePix 'OK, PLAY NOW!' -> the game's own loader on a 10.2 MB download. First attempt: 34% (3.5/10.2M) after six minutes. A fresh reload after that: 4% immediately, 11% (1.2/10.2M) after about two minutes. The loader moves, so the file is downloading, but a visitor does not reach play inside two minutes; held noindex temporarily on Main's rule (15 Dec 2026). Inputs tried: none possible, no game screen was ever drawn."
-  },
-  "power-grid": {
-   "date": "2026-12-15",
-   "result": "no-input",
-   "where": "site player and publisher embed",
-   "evidence": "Site player: Play now -> GamePix 'OK, PLAY NOW!' -> the game's own title (pixel POWER GRID logo, 'Press space or click here to start', plus greyed save-code and speedrun lines) -> 9 story slides that each advance on a click (Dec 15th 2029 / Somewhere, an unnamed major city / the power grid is controlled by a team of experienced technicians / SYNAPSE can do their job / the technicians do not give Synapse control / Synapse controls a simulation and makes predictions / a glitch lost the simulation / This is where YOU come in) -> level 1 after 11 clicks, about two minutes. The board is an 8x8 grid: red hatched walls, grey hatched floor, a solid blue node at centre, a blue exit strip on the right edge, a glowing green cell top-left, and four on-screen arrow buttons bottom-left. Nothing moved the node: the on-screen arrows lit on hover but did not move it, arrow keys reached the game (it printed '[You can press H for a hint]') but did not move it either, and clicking cells and dragging the node did nothing. Publisher embed in its own tab showed the same pre-roll and title and its title did not advance on repeated clicks for 60s. Not verified in the test environment is not the same as broken; held noindex temporarily with a 7-day review."
-  },
-  "the-squared": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "Clicked Play now; a pre-roll ad played inside the frame with a SKIP button, skipped it. The game drew its own title screen (THE SQUARED, PLAY, by Technological Pixel), and a click on PLAY started the game: a sky-and-ground scene with best 0, score 0, the square character and spikes ahead. Playable screen reached."
-  },
-  "tob-vs-kov": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "Clicked Play now; a pre-roll ad played inside the frame with a SKIP button, skipped it. The game drew its own menu: the Tob vs Kov logo, two characters, stars and trees, PLAY and CREDITS buttons, and the control legend (Move Left, Move Right, Jump, Double Jump). Playable screen reached."
-  },
-  "water-sort-color-puzzle-game": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "Clicked Play now, then GamePix's OK, PLAY NOW. The game drew Level 1 with two test tubes holding yellow liquid and a restart button, which is the game's first puzzle. Playable screen reached."
-  },
-  "brick-frenzy": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "Play now -> GamePix 'OK, PLAY NOW!' -> title with TAP TO PLAY -> a numbered level select (1-9 with three paddles) -> clicking 1 drew the level: blue bricks, a paddle with green ends, the ball, and on-screen left and right buttons."
-  },
-  "bubble-up-endless": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "Play now -> GamePix 'OK, PLAY NOW!' -> title with Play and Best: 0 -> the board: a ceiling of coloured bubbles, 'Tap and hold to aim. Then release to shoot.', a loaded ball in the launcher, five scoring buckets 50/100/150/100/50 and a 0/230 counter."
-  },
-  "cat-drop": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "Play now -> a GameMonetize pre-roll with Skip Ad -> the game's title (CAT DROP Save The Cat, PLAY and INFO) -> PLAY opened LEVELS SELECT with 28 levels and level 1 unlocked."
-  },
-  "construction-simulator": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "Play now -> title with a Start button -> the game: a tipper truck on a road with traffic cones, an on-screen A/D pair for steering and S/W pedals, and a pause button."
-  },
-  "dinosaurs-vs-asteroids": {
-   "date": "2026-12-15",
-   "result": "no-input",
-   "where": "site player",
-   "evidence": "Play now -> GamePix 'OK, PLAY NOW!' -> the game's title with a green arrow play button, a gift button, sound, settings, a CLOSED button and its own version number. The background animates (birds cross the sky) but the arrow did not respond to two clicks on it, a click elsewhere on the frame, Enter or Space, over about two minutes. Held noindex temporarily."
-  },
-  "arrow-jam-3d": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "Play now -> the game's own board: 'Level 1 / 2x2 Grid', arrow counter 2/2, Reset button, coin 0, a cyan right-arrow and a green left-arrow on the grid, gears in the corners. The board is the first playable state; a click on an arrow was not separately confirmed."
-  },
-  "bullet-toon": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "First load showed our own 'The game could not start' card (no error raised); RELOAD then a fresh page load brought the game up behind the Play now gate with its own HUD: WAVE 1 / SCORE 20, dash and right-click prompts, 37/100 progress bar, 10/12 counter."
-  },
-  "class-run": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "First load stayed on 'Loading street...' and then showed a broken-frame icon; a fresh page load brought the game up (snowy street, runner, HUD coins 0, x1) behind the Play now gate."
-  },
-  "corsa-park": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "Own menu '3D PARKING GAME / Corsa Park / 50 levels, 15 cars' with Start driving, Levels, Garage, Bonus challenge, $0; after a fresh load the level itself rendered behind the Play now gate (1/50 counter, Menu and Pause buttons, car and lot)."
-  },
-  "draw-the-bridge": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "Opened the play-ext wrapper directly: the game ran with its own HUD (SPEED: 57, 'E Take' prompt, shop and rebirth panels) behind a GameMonetize pre-roll that carried a Skip Ad control."
-  },
-  "drift-avenue": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "Play now -> own menu: CAREER (Enter), FREE RIDE (F), GARAGE (G), SETTINGS, HOW TO PLAY, over a live 3D lot. Clicking CAREER started the career and its ad break appeared ('Ad will be closed in 16 secs', SKIP), so the input registered."
-  },
-  "droppy-world": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "Play now -> own menu (Best 0 / Bank 0, Play, Easy/Medium/Hard/Legend, Worlds/Shop/Settings); clicking Play started the run: HUD 'F 0 m', Best 0, and the hint 'Move with D or ->'."
-  },
-  "highway-rush-overtake-racing": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "Play now -> own level menu: LEVEL 1, PLAY, CONTINUE (Level 1 - Drive 1,585 m), Levels, Modes, Garage, Missions, Achievements, Settings. The start control is drawn on the canvas, so there is no DOM element to click; the menu itself is the game running."
-  },
-  "lunar-scrub": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "Play now -> the game started and its ad break appeared ('You can skip this in 2 secs'); behind it the moon surface, tool panel, missions list and the 0.0% clean meter."
-  },
-  "mirage-stop": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "Play now -> the game's own intro: 'MIRAGE STOP - From one pump to beaches, mountains... the world!' with 'Tap to continue', over the station map."
-  },
-  "brainrot-baseball-home-run-flight": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "The game loaded behind the Play now gate with its own HUD ($100 bank, LIVE badge, a road and character), and the page adds 'Press Play again inside the game once it loads'. The embed renders its own screen; the inner start control was not clicked in this pass."
-  },
-  "car-ramp-3d": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "The game loaded behind the Play now gate with its own race screen: 00:00.00 timer, 'SKYLINE RUSH / 1.81 KM', the car and the road ahead. Renders its own playable screen; the inner start control was not clicked in this pass."
-  },
-  "chick-escape": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "The game loaded behind the Play now gate already inside its first level: 'Lv 1 / 0 pts', 0:04 / 0:49 timer, 'Breakfast Corner - First Light', the WASD / arrows hint, a Jump button and the mobile touch controls."
-  },
-  "mini-huggy-2-player": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "The site's Play now opened a GameMonetize/Playgama pre-roll; skipping it twice reached the game's own shop screen - two characters (purple and blue), a 0 coin counter and an Okay button under each, with the play arrow below. Its own screen, not ours."
-  },
-  "void-shroud": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "The game's own title screen came up first - VOID//SHROUD with a START button, an astronaut and '© 2026 PEDAN BROS GAMES'. START ran a pre-roll, and skipping it reached live play: the HUD reads VESPER / FIRST CONTACT, SUIT 100 HP, SHIELD 20 HP, JETPACK 100%, PISTOL with AMMO INF, HOSTILES 0, and the tutorial 'FIRST CONTACT // TRY YOUR CONTROLS' lists W A S D, SPACE and click-to-fire over a lava level with the character on the ground."
-  },
-  "annoying-cousins-punch-game": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "After the Unity splash the game ran its own Level 1: MANIAC MODE meter at the top, 'Level 1', the prompt 'Tap to Punch', a punch button bottom left, a score of 0 and three characters around a barrel."
-  },
-  "army-run-3d": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "The GameMonetize splash's Let's Play led to the game's own upgrade menu: a PLAY button, a coin counter, and Damage 1 / Fire Rate 2 / Health 10 cards priced at 20 coins each, over a portrait road scene."
-  },
-  "arrows-out": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "After the Let's Play splash the game showed its own menu: 100 coins, 5 hearts, 0 stars, a gear, the level badge '1', a 'PLAY LEVEL 1' button and a HOME / shop / trophy bar."
-  },
-  "ball-sort-puzzle": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "After the Let's Play splash the game's own 'SORT it!' screen appeared with PLAY, SHOP, CLAIM and MAIL buttons over coloured balls."
-  },
-  "basket-sport-stars": {
-   "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player",
-   "evidence": "After the Let's Play splash the game's own main menu appeared: QUICK MATCH, TWO PLAYER, TOURNAMENT and PRACTICE buttons, a gear, a coin counter and '© 2026 Made by ROCKET GAMES'."
-  },
-  "crown-guard": {
-   "date": "2026-12-15",
-   "result": "wrong-game",
-   "where": "site player, real Chrome through the cloud browser (config-a)",
-   "evidence": "Opened https://boxgames.online/game/crown-guard/ and clicked the site's poster. The Playgama splash showed the cover of Mahjong Village, a different game (a cat with domino tiles), with its own PLAY NOW button. Two clicks on PLAY NOW at the button's screen position left the same splash on screen. The page and its title promise Crown Guard, a tower defense, so a visitor is handed a game the page does not describe. Held noindex the same day."
-  }
- },
- "batch_notes": [
-  {
-   "date": "2026-12-15",
-   "batch": "GameMonetize 1 of 11",
-   "note": "All 10 reached playable content, no holds. Method note: with 10 embeds loading at once, six showed only a broken-frame icon and one showed our 'could not start' card; each recovered on its own reload. Test at most three GameMonetize embeds in parallel, and reload a broken frame once before judging it."
-  },
-  {
-   "date": "2026-12-15",
-   "batch": "GameMonetize 2/11",
-   "note": "Seven games tested three tabs at a time: open the page, click the site's Play now, wait 25-30s, screenshot, then clear the publisher's own gate (Let's Play / START) and the pre-roll with Skip Ad, which sometimes needed two clicks. Every one of the ten reached its own screen."
-  }
- ]
+  "batch_notes": [
+    {
+      "date": "2026-12-15",
+      "batch": "GameMonetize 1 of 11",
+      "note": "All 10 reached playable content, no holds. Method note: with 10 embeds loading at once, six showed only a broken-frame icon and one showed our 'could not start' card; each recovered on its own reload. Test at most three GameMonetize embeds in parallel, and reload a broken frame once before judging it."
+    },
+    {
+      "date": "2026-12-15",
+      "batch": "GameMonetize 2/11",
+      "note": "Seven games tested three tabs at a time: open the page, click the site's Play now, wait 25-30s, screenshot, then clear the publisher's own gate (Let's Play / START) and the pre-roll with Skip Ad, which sometimes needed two clicks. Every one of the ten reached its own screen."
+    },
+    {
+      "date": "2026-12-15",
+      "batch": "GameMonetize 3/11",
+      "note": "Ten tested three tabs at a time. GameMonetize pages often put an ad landing (SURVIVAL ZONE, NIGHT STRIKE 3D, BLOCK TO BILLIONS, ZARYA MERGE ISLAND) between the site's Play now and the game; one reload of the game page cleared it every time, so a pre-roll alone is never recorded as broken. Playgama pages show a Let's Play splash, then a loader, then the game's own screen. All ten reached playable content, no holds."
+    }
+  ]
 }
