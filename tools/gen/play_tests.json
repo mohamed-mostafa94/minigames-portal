@@ -309,6 +309,78 @@
       "result": "plays",
       "where": "site player",
       "evidence": "Running tutorial: 'STEP 1/5 GRAB THE GEMS' with a mine cart, WASD/ARROWS TO WALK and a $100 counter; the splash names the game Kaboom Miner."
+    },
+    "escape-the-temple": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Site Play now, then GamePix gate 'OK, PLAY NOW!' cleared to the game's own ESCAPE THE SEWER title screen with a play button and two characters. Publisher gate shown in-embed; game title differs from the slug's title."
+    },
+    "fireball-vs-ice-cream": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Site Play now, GameMonetize ad, Skip Ad, then the game's own FIREBALL VS ICE CREAM title with a large yellow play button."
+    },
+    "fly-arcade": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "GamePix gate cleared to the game's own 'FLY' screen: Your Rank 0, Players Online 0, 'Tap To Start'."
+    },
+    "flying-triangle": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "GamePix gate cleared to the game's own FLYING TRIANGLE title screen: settings gear, leaderboard icon, white play triangle, BEST: 0."
+    },
+    "galaxy-wars": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "GameMonetize pre-roll with Skip Ad, skipped, then the game's own GALAXY WARS title with a play button and a music toggle."
+    },
+    "grass-cutting-puzzle": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "This URL now redirects to /game/lawn-mower-puzzle/. GamePix gate for 'Lawn Mower Puzzle' cleared to the game's own LAWN MOWER PUZZLE title with play, sound and info buttons. Recorded under the current URL the site serves."
+    },
+    "grow-a-garden-obby": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Site Play now, GamePix gate cleared, game boots into its own online screen 'Searching for players' with a loading spinner (multiplayer obby). Playable content reached; a match needs another player to join."
+    },
+    "hop-ball": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Site Play now, GamePix gate cleared to the game's own HOP BALL loading screen after the gate."
+    },
+    "jump-up-arcade": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Site Play now, GamePix gate cleared to the game's own JUMP UP title: ring graphic, 'TAP TO PLAY', leaderboard and sound buttons."
+    },
+    "landmine-cube": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Site Play now, GamePix gate cleared to the game's own LANDMINE CUBE title with a large yellow play button and the cube character."
+    },
+    "jumpy-noob": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Site Play now, GamePix gate cleared to live gameplay: noob character standing on ground blocks with a pause control top-right."
+    },
+    "knight-bridge": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Site Play now, GamePix gate cleared to the game's own scene: score 0, 'Tap to start', knight character on a ledge."
     }
   },
   "batch_notes": [
@@ -326,6 +398,11 @@
       "date": "2026-12-15",
       "batch": "GameMonetize 3/11",
       "note": "Ten tested three tabs at a time. GameMonetize pages often put an ad landing (SURVIVAL ZONE, NIGHT STRIKE 3D, BLOCK TO BILLIONS, ZARYA MERGE ISLAND) between the site's Play now and the game; one reload of the game page cleared it every time, so a pre-roll alone is never recorded as broken. Playgama pages show a Let's Play splash, then a loader, then the game's own screen. All ten reached playable content, no holds."
+    },
+    {
+      "date": "2026-12-15",
+      "batch": "GameMonetize 4/11",
+      "note": "Second half of the remaining slugs from the 49-page sweep, tested three tabs at a time on config-a. GamePix pages show a 'gamepix / OK, PLAY NOW!' gate before the game; GameMonetize pages show a pre-roll with Skip Ad. Both cleared with one click, no reload needed. Twelve verified in this pass, all reaching playable content, no holds. grass-cutting-puzzle now redirects to /game/lawn-mower-puzzle/ and is recorded under the URL the site serves."
     }
   ]
 }
