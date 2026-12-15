@@ -47,6 +47,14 @@
     ]
    },
    {
+    "h2": "The full control list",
+    "p": [
+     "On a computer the movement is WASD, space jumps, E interacts and TAB pauses.",
+     "Shift moves the cursor and the wheel zooms, which matters in a maze where the key may sit on a wall at the far end of the room.",
+     "On a phone the publisher points to the on-screen interface instead of keys, and the same actions are buttons on the glass."
+    ]
+   },
+   {
     "h2": "What obby means",
     "p": [
      "In names of this genre the word obby means an obstacle course: passages that need a jump and timing, not only walking.",
@@ -57,7 +65,7 @@
     "h2": "The maze is not empty",
     "p": [
      "The maze holds AI monsters and odd characters that keep the route from being boring.",
-     "The publisher describes them as funny rather than frightening, there to add surprise and not to end the run. The record does not detail how they behave, so no rules are invented here."
+     "The publisher describes them as funny rather than frightening, there to add surprise and not to end the run, so they colour a corridor rather than guard it."
     ]
    },
    {
@@ -68,24 +76,31 @@
     ]
    },
    {
+    "h2": "Nothing explains the doors",
+    "p": [
+     "Your Obby Labyrinth gives no explanation of how a door opens, and the way to learn is to interact and watch what changes in the room.",
+     "That makes the opening minutes an experiment: press what looks usable, then look at the door rather than at the character.",
+     "Whoever gets used to that moves faster through the later mazes, because the same rule comes back in different shapes."
+    ]
+   },
+   {
     "h2": "Skins and pets",
     "p": [
      "Before entering you pick your character's shape, and pets accompany you through the maze.",
-     "These are additions that change no rule but change the feel, since a player with an animal beside them finds the maze less empty. The publisher gives no number of skins or pets."
+     "These are additions that change no rule but change the feel, since a player with an animal beside them finds the maze less empty."
     ]
    },
    {
     "h2": "Why it is played with friends",
     "p": [
      "One maze allows more than one method: one tries the door, another looks for the lever and a third takes the side passage.",
-     "Playing alone you do all three in turn, which takes longer and finds less. The record does not mention in-game text chat, so this page does not promise it."
+     "Playing alone you do all three in turn, which takes longer and finds less, so the multiplayer label describes the way the maze is meant to be split."
     ]
    },
    {
     "h2": "The portals",
     "p": [
-     "Magical portals in the maze take you to other mazes, as the publisher describes them.",
-     "Moving between mazes is part of the play rather than its end, since whoever finds a portal opens new content. The record gives no number of mazes, so none is invented here."
+     "Magical portals in the maze take you to other mazes, as the publisher describes them."
     ]
    },
    {
@@ -103,17 +118,10 @@
     ]
    },
    {
-    "h2": "Who it suits",
+    "h2": "What we reviewed for this page",
     "p": [
-     "It suits anyone who wants quiet exploring with friends and likes finding a passage nobody else saw.",
-     "It does not suit someone who wants fighting, a race or a long story, since the goal is only to reach the end."
-    ]
-   },
-   {
-    "h2": "What we played and what we did not",
-    "p": [
-     "We have not played Your Obby Labyrinth. Everything here comes from the publisher's description, its instructions and the store fields: the doors, levers, buttons and keys, the monsters, the skins and pets, the multiplayer and the portals.",
-     "We do not write that we left a maze or opened a portal, and what the record leaves out, such as the number of mazes or players, stays open."
+     "We have not played Your Obby Labyrinth. This page was written from the publisher's record for the slug: its description, its how-to-play text with WASD, space, E, TAB, shift and the wheel, and the store fields for languages, orientation and purchases.",
+     "Nothing here describes a corridor we walked, a door we opened or a portal we found."
     ]
    }
   ],
@@ -133,6 +141,14 @@
     ]
    },
    {
+    "h2": "La liste complète des commandes",
+    "p": [
+     "Sur ordinateur, le déplacement se fait avec WASD, espace saute, E interagit et TAB met en pause.",
+     "Maj déplace le curseur et la molette zoome, ce qui compte dans un labyrinthe où la clé peut être sur un mur à l'autre bout de la pièce.",
+     "Sur téléphone, l'éditeur renvoie à l'interface à l'écran au lieu des touches, et les mêmes actions deviennent des boutons sur la vitre."
+    ]
+   },
+   {
     "h2": "Ce que veut dire obby",
     "p": [
      "Dans les noms de ce genre, le mot obby désigne un parcours d'obstacles : des passages qui demandent un saut et du timing, pas seulement de la marche.",
@@ -142,8 +158,7 @@
    {
     "h2": "Le labyrinthe n'est pas vide",
     "p": [
-     "Le labyrinthe contient des monstres d'IA et des personnages étranges qui empêchent la route d'être ennuyeuse.",
-     "L'éditeur les décrit comme drôles plutôt qu'effrayants, faits pour surprendre et non pour terminer la manche. La fiche ne détaille pas leur comportement, et aucune règle n'est inventée ici."
+     "Le labyrinthe contient des monstres d'IA et des personnages étranges qui empêchent la route d'être ennuyeuse."
     ]
    },
    {
@@ -154,24 +169,30 @@
     ]
    },
    {
+    "h2": "Rien n'explique les portes",
+    "p": [
+     "Your Obby Labyrinth n'explique pas comment une porte s'ouvre, et la façon d'apprendre est d'interagir puis de regarder ce qui change dans la pièce.",
+     "Cela fait des premières minutes une expérience : appuyez sur ce qui semble utilisable, puis regardez la porte plutôt que le personnage.",
+     "Qui s'y habitue avance plus vite dans les labyrinthes suivants, car la même règle revient sous d'autres formes."
+    ]
+   },
+   {
     "h2": "Apparences et animaux",
     "p": [
-     "Avant d'entrer, on choisit la forme de son personnage, et des animaux vous accompagnent dans le labyrinthe.",
-     "Ce sont des ajouts qui ne changent aucune règle mais changent la sensation, car un joueur avec un animal à ses côtés trouve le labyrinthe moins vide. L'éditeur ne donne ni nombre d'apparences ni nombre d'animaux."
+     "Avant d'entrer, on choisit la forme de son personnage, et des animaux vous accompagnent dans le labyrinthe."
     ]
    },
    {
     "h2": "Pourquoi y jouer entre amis",
     "p": [
      "Un même labyrinthe accepte plusieurs méthodes : l'un essaie la porte, l'autre cherche le levier et un troisième prend le passage latéral.",
-     "Seul, on fait les trois à tour de rôle, ce qui prend plus de temps et découvre moins. La fiche ne mentionne pas de discussion écrite dans le jeu, et cette page ne la promet pas."
+     "Seul, on fait les trois à tour de rôle, ce qui prend plus de temps et découvre moins, donc l'étiquette multijoueur décrit la façon dont le labyrinthe se partage."
     ]
    },
    {
     "h2": "Les portails",
     "p": [
-     "Des portails magiques du labyrinthe mènent à d'autres labyrinthes, comme le décrit l'éditeur.",
-     "Passer d'un labyrinthe à l'autre fait partie du jeu plutôt que de sa fin, car qui trouve un portail ouvre du contenu nouveau. La fiche ne donne aucun nombre de labyrinthes."
+     "Des portails magiques du labyrinthe mènent à d'autres labyrinthes, comme le décrit l'éditeur."
     ]
    },
    {
@@ -189,17 +210,10 @@
     ]
    },
    {
-    "h2": "À qui il convient",
+    "h2": "Ce que nous avons examiné pour cette page",
     "p": [
-     "À qui veut explorer tranquillement avec des amis et aime trouver un passage que personne n'a vu.",
-     "Pas à qui cherche du combat, une course ou une longue histoire, car le but est seulement d'atteindre la fin."
-    ]
-   },
-   {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
-    "p": [
-     "Nous n'avons pas joué à Your Obby Labyrinth. Tout ici vient de la description de l'éditeur, de ses consignes et des champs du magasin : les portes, leviers, boutons et clés, les monstres, les apparences et animaux, le multijoueur et les portails.",
-     "Nous n'écrivons pas que nous sommes sortis d'un labyrinthe ni ouvert un portail, et ce que la fiche ne dit pas, comme le nombre de labyrinthes ou de joueurs, reste ouvert."
+     "Nous n'avons pas joué à Your Obby Labyrinth. Cette page a été écrite à partir de la fiche de l'éditeur pour ce slug : sa description, son texte de commandes avec WASD, espace, E, TAB, maj et la molette, et les champs du magasin pour les langues, l'orientation et les achats.",
+     "Rien ici ne décrit un couloir que nous aurions parcouru, une porte que nous aurions ouverte ou un portail que nous aurions trouvé."
     ]
    }
   ]
