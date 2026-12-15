@@ -84,7 +84,7 @@
    {
     "h2": "Phone and computer",
     "p": [
-     "The publisher's description lists the game for Android, iOS and desktop, in portrait.",
+     "The publisher's description lists the game for Android, iOS and desktop, and it runs upright or on its side.",
      "The published list is all keyboard"
     ]
    },
@@ -177,7 +177,7 @@
    {
     "h2": "Téléphone et ordinateur",
     "p": [
-     "La fiche liste le jeu sur Android, iOS et ordinateur, en orientation verticale.",
+     "La fiche liste le jeu sur Android, iOS et ordinateur, et il tourne à la verticale comme à l'horizontale.",
      "La liste publiée est entièrement au clavier, sans rien dire du tactile ni de son équivalent."
     ]
    },

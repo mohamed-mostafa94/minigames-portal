@@ -77,8 +77,8 @@
    {
     "h2": "Phone and orientation",
     "p": [
-     "The store data lists the game for Android, iOS and desktop, in portrait, so the phone is held upright.",
-     "In a one-key game nobody needs width, since the portrait screen is enough and there is nothing hidden behind narrow edges."
+     "The store data lists the game for Android, iOS and desktop, and it works upright or on its side.",
+     "In a one-key game nobody needs width, since an upright screen is enough and there is nothing hidden behind narrow edges."
     ]
    },
    {
@@ -156,8 +156,8 @@
    {
     "h2": "Téléphone et orientation",
     "p": [
-     "La fiche liste le jeu sur Android, iOS et ordinateur, en orientation verticale, donc le téléphone se tient debout.",
-     "Dans un jeu à une touche, personne n'a besoin de largeur, l'écran vertical suffit et rien n'est caché derrière des bords étroits."
+     "La fiche liste le jeu sur Android, iOS et ordinateur, et il fonctionne à la verticale comme à l'horizontale.",
+     "Dans un jeu à une touche, personne n'a besoin de largeur, un écran vertical suffit et rien n'est caché derrière des bords étroits."
     ]
    },
    {

@@ -106,8 +106,8 @@
     "h2": "Screen and languages",
     "p": [
      "The publisher's description declares English only.",
-     "It is played upright, on iOS, Android and desktop.",
-     "A portrait car game is unusual, and it makes the phone the natural way to hold it."
+     "It is played upright by default, on iOS, Android and desktop, and it also runs on its side.",
+     "A car game played upright is unusual, and it makes the phone the natural way to hold it."
     ]
    },
    {
@@ -212,8 +212,8 @@
     "h2": "Écran et langues",
     "p": [
      "La description de l'éditeur ne déclare que l'anglais.",
-     "Il se joue à la verticale, sur iOS, Android et ordinateur.",
-     "Un jeu de voitures en portrait est inhabituel, et il fait du téléphone la façon naturelle de le tenir."
+     "Il se joue à la verticale par défaut, sur iOS, Android et ordinateur, et tourne aussi à l'horizontale.",
+     "Un jeu de voitures joué à la verticale est inhabituel, et il fait du téléphone la façon naturelle de le tenir."
     ]
    },
    {

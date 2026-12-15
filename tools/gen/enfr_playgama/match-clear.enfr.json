@@ -36,7 +36,7 @@
     "h2": "What the game is",
     "p": [
      "A pile of scattered pieces, and one instruction: find three that match and take them out.",
-     "The publisher is wavegame, the rating is 4.2 from 138 ratings, and the layout is upright. The description calls it a relaxing brain workout, drawn in 3D with pieces that behave like objects."
+     "The publisher is wavegame, the rating is 4.2 from 138 ratings, and the layout works upright or on its side. The description calls it a relaxing brain workout, drawn in 3D with pieces that behave like objects."
     ]
    },
    {
@@ -97,7 +97,7 @@
    {
     "h2": "The upright screen",
     "p": [
-     "Portrait suits a tall pile that you want to look down on, and the listed versions are Android, iOS and desktop.",
+     "Portrait suits a tall pile that you want to look down on, the screen also works on its side, and the listed versions are Android, iOS and desktop.",
      "The rule does not change with the screen, and neither does the pile."
     ]
    },
@@ -138,7 +138,7 @@
     "h2": "Ce qu'est le jeu",
     "p": [
      "Un tas de pièces éparpillées, et une consigne : trouver trois pièces identiques et les sortir.",
-     "L'éditeur est wavegame, la note de 4,2 sur 138 avis, et la disposition verticale. La description parle d'un exercice mental reposant, dessiné en 3D avec des pièces qui se comportent comme des objets."
+     "L'éditeur est wavegame, la note de 4,2 sur 138 avis, et la disposition fonctionne à la verticale comme à l'horizontale. La description parle d'un exercice mental reposant, dessiné en 3D avec des pièces qui se comportent comme des objets."
     ]
    },
    {
@@ -199,7 +199,7 @@
    {
     "h2": "L'écran vertical",
     "p": [
-     "Le vertical convient à un tas haut qu'on veut regarder de dessus, et les versions listées sont Android, iOS et ordinateur.",
+     "Le vertical convient à un tas haut qu'on veut regarder de dessus, l'écran marche aussi à l'horizontale, et les versions listées sont Android, iOS et ordinateur.",
      "La règle ne change pas avec l'écran, et le tas non plus."
     ]
    },

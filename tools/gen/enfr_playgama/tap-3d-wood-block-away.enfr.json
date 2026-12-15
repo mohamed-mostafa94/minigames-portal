@@ -90,7 +90,7 @@
    {
     "h2": "The upright screen",
     "p": [
-     "The layout is portrait, which puts the block in the middle of the screen with your fingers around it rather than on top of it.",
+     "The layout is upright by default, which puts the block in the middle of the screen with your fingers around it rather than on top of it, and the game runs in either orientation.",
      "The listed builds are Android, iOS and desktop.",
      "On a narrow screen turning stops being optional, because a single angle never shows a whole block."
     ]
@@ -137,7 +137,7 @@
    {
     "h2": "The short version",
     "p": [
-     "A wooden block, a hidden design and two gestures: turn, and tap in the right order. Upright, in English, with nothing to buy."
+     "A wooden block, a hidden design and two gestures: turn, and tap in the right order. In English, with nothing to buy, in either orientation."
     ]
    }
   ],
@@ -190,7 +190,7 @@
    {
     "h2": "L'écran vertical",
     "p": [
-     "La disposition est verticale, ce qui place le bloc au milieu de l'écran avec les doigts autour plutôt que dessus.",
+     "La disposition est verticale par défaut, ce qui place le bloc au milieu de l'écran avec les doigts autour plutôt que dessus, et le jeu tourne dans les deux orientations.",
      "Les versions listées sont Android, iOS et ordinateur.",
      "Sur un écran étroit, tourner cesse d'être un choix, car un seul angle ne montre jamais un bloc entier."
     ]
@@ -237,7 +237,7 @@
    {
     "h2": "La version courte",
     "p": [
-     "Un bloc de bois, un motif caché et deux gestes : tourner, et taper dans le bon ordre. Vertical, en anglais, sans rien à acheter."
+     "Un bloc de bois, un motif caché et deux gestes : tourner, et taper dans le bon ordre. En anglais, sans rien à acheter, dans les deux orientations."
     ]
    }
   ]
