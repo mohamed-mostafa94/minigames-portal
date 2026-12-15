@@ -75,7 +75,7 @@ KH_OPEN_STYLE = """<style data-fx="kh-open">
 KH_OPEN_JS = """<script data-fx="kh-open">
 (function(){var ps=document.querySelectorAll('.kh-openbody p'),b=document.querySelector('.kh-more');
 if(!ps.length||!b)return;
-function anyClamped(){for(var i=0;i<ps.length;i++){if(ps[i].scrollHeight-ps[i].clientHeight>8)return true}return false}
+function anyClamped(){for(var i=0;i<ps.length;i++){if(ps[i].scrollHeight-ps[i].clientHeight>2)return true}return false}
 function sync(){if(ps[0].classList.contains('rm-open')){b.hidden=false;return}b.hidden=!anyClamped()}
 b.addEventListener('click',function(){var open=!ps[0].classList.contains('rm-open');
 for(var i=0;i<ps.length;i++){ps[i].classList.toggle('rm-open',open)}
@@ -297,7 +297,7 @@ def build(slug, lang, dest_root):
     s = re.sub(r'(</nav>)', lambda m: m.group(1) + '\n' + '\n'.join(_open), s, count=1)
     s = s.replace('</head>', KH_OPEN_STYLE + '\n</head>', 1)
     _less = {'en': 'Read less', 'ar': 'اقرأ أقل', 'fr': 'Réduire'}[lang]
-    s = s.replace('</body>', KH_OPEN_JS % (_less.replace("'", '"'), _more.replace("'", '"')) + '\n</body>', 1)
+    s = s.replace('</body>', KH_OPEN_JS % ('"%s"' % _less, '"%s"' % _more) + '\n</body>', 1)
     depth = '../../' if lang == 'en' else '../../../'
     embed = depth + 'play-ext/?' + urlencode({'u': tagged(b['embed']), 't': name, 'w': player_w, 'h': player_h, 'l': lang, 'nr': 1})
     s = re.sub(r'(<iframe id="gameFrame" data-src=")[^"]*(")', lambda m: m.group(1) + embed + m.group(2), s, count=1)
