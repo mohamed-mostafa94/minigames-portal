@@ -126,7 +126,7 @@
     "h2": "Where this page comes from",
     "p": [
      "The facts here follow the game's Playgama record, which carries the description, the mode list, the control list, the language list and the rating.",
-     "The screenshots on the game's page supplied the look of it.",
+     "The visuals on the game's page gave this page its look.",
      "No run was driven before this page was written."
     ]
    },
@@ -232,7 +232,7 @@
     "h2": "D'où vient cette page",
     "p": [
      "Les faits ici suivent le dossier Playgama du jeu, qui porte la description, la liste des modes, la liste des commandes, la liste des langues et la note.",
-     "Les captures de la page du jeu ont fourni son allure.",
+     "Les visuels de la page du jeu ont donné l'allure de cette page.",
      "Aucune course n'a été conduite avant d'écrire cette page."
     ]
    }
@@ -288,7 +288,7 @@
    ],
    [
     "Y a-t-il une interface arabe ?",
-    "Non, les deux langues déclarées sont l'anglais et le russe."
+    "Non, l'anglais et le russe seulement."
    ]
   ]
  },
