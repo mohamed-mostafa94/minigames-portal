@@ -1,0 +1,9 @@
+{
+ "roll-rush-ice-cream-tycoon": {
+  "restored": "2026-12-15T18:01:00+02:00",
+  "by": "Mohamed, relayed by Main",
+  "reverses": "retired_games.json entry of 2026-12-15 07:15 (commit 2652cae37)",
+  "reason": "Mohamed brought the game back himself at 18:01 on 15 December 2026. The general rule in retired_games.json stays as it is for every other game; this decision covers this game only.",
+  "applied": "pages back in three languages, catalogue entry, listing cards, tag pages, search data, sitemap, rails"
+ }
+}

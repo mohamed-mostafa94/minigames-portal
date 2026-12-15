@@ -10837,6 +10837,24 @@
     "ar": "Help Me: Brain Tricky Story",
     "fr": "Help Me: Brain Tricky Story"
    }
+  },
+  {
+   "slug": "roll-rush-ice-cream-tycoon",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Roll Rush: Ice Cream Tycoon: scrape the rolls and serve the queue",
+    "ar": "رول راش (Roll Rush: Ice Cream Tycoon): لُفّ الرولات واخدم الطابور",
+    "fr": "Roll Rush: Ice Cream Tycoon : roulez les glaces et servez la file"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Roll Rush: Ice Cream Tycoon",
+    "ar": "رول راش",
+    "fr": "Roll Rush: Ice Cream Tycoon"
+   }
   }
  ]
 }

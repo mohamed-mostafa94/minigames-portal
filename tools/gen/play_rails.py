@@ -29,16 +29,16 @@ LANG_PREFIX = {"en": "/", "ar": "/ar/", "fr": "/fr/"}
 RAIL_LABEL = {"en": "More games", "ar": "\u0623\u0644\u0639\u0627\u0628 \u0623\u062e\u0631\u0649", "fr": "Plus de jeux"}
 LEFT_N, RIGHT_N, STRIP_N = 9, 9, 12
 
-# A slug that must not appear in a rail. roll-rush-ice-cream-tycoon's only real art shows a
-# female character, and Mohamed's rule is that a game with a woman in its art comes off whole
-# (15 Dec 2026). Its fate is Main's call; until then it is not shown beside other games, and
-# the grey placeholder is not shown either.
-EXCLUDE = {"roll-rush-ice-cream-tycoon"}
+# A slug that must not appear in a rail. Empty on purpose: Mohamed decided on 15 Dec 2026 that
+# roll-rush-ice-cream-tycoon stays in the rails with its own art, and that no game is removed on
+# the strength of a character in its art. The hook stays so the next hold has somewhere to go.
+EXCLUDE = set()
 
 # Slugs whose icon file was replaced on 15 Dec 2026. Only these three are switched to the
 # versioned name: other -v2 files in the folder belong to an older icon generation and are
 # not this pass's business.
-ICON_V2 = {"curve-free-kick", "neo-traffic-rider-championship", "stronghold-saladin-online"}
+ICON_V2 = {"curve-free-kick", "neo-traffic-rider-championship", "stronghold-saladin-online",
+           "roll-rush-ice-cream-tycoon"}
 
 CSS = (
     ".b2-play{display:grid;grid-template-columns:80px auto 80px;gap:14px;justify-content:center;"
