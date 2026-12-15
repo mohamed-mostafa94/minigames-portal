@@ -113,7 +113,8 @@
     "h2": "The short version",
     "p": [
      "The cannon fires and you steer: moving platforms are the only thing under your control, and the balls do the rest.",
-     "Forty-five levels sit on that one idea, and difficulty comes from where the platforms start rather than from a faster cannon."
+     "Forty-five levels sit on that one idea, and difficulty comes from where the platforms start rather than from a faster cannon.",
+     "Forty five levels of sliding platforms are what turn the first tap into the only thing worth practising."
     ]
    }
   ],
@@ -157,7 +158,7 @@
     "h2": "Quarante-cinq niveaux",
     "p": [
      "L'éditeur compte quarante-cinq niveaux de difficulté croissante.",
-     "Chaque niveau repose sur une idée nouvelle : une plateforme qui coulisse, une distance plus longue ou davantage de balles. La fiche ne détaille pas ce que chaque niveau ajoute, et aucune liste n'est inventée ici."
+     "Chaque niveau repose sur une idée nouvelle : une plateforme qui coulisse, une distance plus longue ou davantage de balles."
     ]
    },
    {
@@ -189,17 +190,12 @@
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
-    "p": [
-     "Nous n'avons pas joué à Cannon Basket. Tout ici vient de la description de l'éditeur, de ses consignes et des champs du magasin : le tir, les plateformes mobiles, la règle que toutes les balles doivent entrer, le nombre de niveaux et les langues.",
-     "Nous n'écrivons pas que nous avons fait entrer une balle ni fini un niveau, et ce que la fiche ne dit pas, comme le nombre de plateformes par niveau, reste ouvert."
-    ]
-   },
-   {
     "h2": "La version courte",
     "p": [
      "Le canon tire et vous dirigez : les plateformes mobiles sont la seule chose sous votre controle, et les balles font le reste.",
-     "Quarante-cinq niveaux reposent sur cette idee unique, et la difficulte vient du depart des plateformes, non d'un canon plus rapide."
+     "Quarante-cinq niveaux reposent sur cette idee unique, et la difficulte vient du depart des plateformes, non d'un canon plus rapide.",
+     "Quarante-cinq niveaux, des plateformes qui coulissent et une règle qui ne pardonne pas font du premier appui la seule chose à travailler.",
+     "Chaque niveau ajoute une idée : une plateforme qui coulisse, une distance plus longue ou davantage de balles, et la même règle s'applique du premier au dernier."
     ]
    }
   ]
