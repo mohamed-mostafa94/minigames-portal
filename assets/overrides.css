@@ -14,3 +14,31 @@
   mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 56px),rgba(0,0,0,0) 100%);
   -webkit-mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 56px),rgba(0,0,0,0) 100%);
 }
+
+/* ---- 15 Dec 2026: the "turn your phone" cue, and the player's own controls ---- */
+
+/* The cue is a phone cue, and the page's own script already works out when it is true:
+   body.pf-turn = a landscape game on an upright phone, body.pf-up = a portrait game on a
+   sideways phone. The older inline rules hid it in exactly those cases (every stage carries
+   .stage-port, and the sideways cue was hidden whenever the phone was sideways), so these two
+   rules are the ones that win. Nothing shows while the player is open. */
+body .stage .turn-cue,body .stage .up-cue{display:none !important}
+body.pf-turn:not(.playing):not(.expanded) .stage .turn-cue{display:flex !important}
+body.pf-up:not(.playing):not(.expanded) .stage .up-cue{display:flex !important}
+
+/* While a game is open our own controls sat in the frame's top-right corner, over the game and
+   over the pre-game ad. On a phone the frame is letterboxed, so they move into the empty band
+   above it (upright) or beside it (sideways), and fall back to the corner only when the game's
+   shape fills the screen and there is no band. --garr is the game's ratio, written on the stage
+   by the page script. The frame clips its own contents and is a containment box, so while the
+   player is open it stops clipping and the controls are taken out of its box entirely. */
+html body.playing .stage-frame,html body.expanded .stage-frame{overflow:visible !important;container-type:normal !important}
+body.playing .stage-frame .stage-ctl,
+body.expanded .stage-frame .stage-ctl{
+  position:fixed !important;
+  top:max(8px,env(safe-area-inset-top)) !important;
+  right:max(8px,calc(max(0px,(100vw - 100dvh * var(--garr,1.5)) / 2) / 2 - 22px)) !important;
+  left:auto !important;
+  flex-direction:column;gap:6px;align-items:center;
+  z-index:80;
+}
