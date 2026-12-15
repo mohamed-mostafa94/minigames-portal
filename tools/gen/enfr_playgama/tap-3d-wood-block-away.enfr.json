@@ -98,14 +98,14 @@
    {
     "h2": "Language",
     "p": [
-     "English is the one language the record declares for the game.",
+     "The only language the catalogue lists for it is English.",
      "Arabic appears in none of its fields, so a player who does not read English will follow the rule by watching, since the instructions are short to begin with."
     ]
    },
    {
     "h2": "Purchases",
     "p": [
-     "The purchase field is negative, so nothing inside the game is sold for money.",
+     "There is nothing to buy anywhere in this one, so every level is opened by solving the one before.",
      "Progress comes from solving, and no level is opened by paying.",
      "That also keeps the comparison between players fair: whoever gets further got there by thinking."
     ]
@@ -198,14 +198,14 @@
    {
     "h2": "La langue",
     "p": [
-     "L'anglais est la seule langue que le dossier déclare pour le jeu.",
+     "La seule langue que le catalogue lui attribue est l'anglais.",
      "L'arabe n'apparaît dans aucun de ses champs, donc un joueur qui ne lit pas l'anglais suivra la règle en regardant, les consignes étant courtes au départ."
     ]
    },
    {
     "h2": "Les achats",
     "p": [
-     "Le champ des achats est négatif, rien à l'intérieur du jeu ne s'achète avec de l'argent.",
+     "Il n'y a rien à acheter ici, chaque niveau s'ouvre en résolvant le précédent.",
      "Le progrès vient de la résolution, et aucun niveau ne s'ouvre en payant.",
      "Cela garde aussi la comparaison entre joueurs loyale : qui va plus loin y est arrivé en réfléchissant."
     ]
@@ -258,11 +258,11 @@
    ],
    [
     "Does it cost anything?",
-    "No, the purchase field in the record is negative."
+    "No. You cannot spend anything inside it."
    ],
    [
     "Is there an Arabic interface?",
-    "No. English is the only declared language."
+    "No. English stands alone on its language list."
    ],
    [
     "Who made it?",
@@ -284,11 +284,11 @@
    ],
    [
     "Le jeu est-il payant ?",
-    "Non, le champ des achats du dossier est négatif."
+    "Non. On n'y dépense rien."
    ],
    [
     "Y a-t-il une interface arabe ?",
-    "Non. L'anglais est la seule langue déclarée."
+    "Non. L'anglais figure seul sur la liste des langues."
    ],
    [
     "Qui l'a fait ?",

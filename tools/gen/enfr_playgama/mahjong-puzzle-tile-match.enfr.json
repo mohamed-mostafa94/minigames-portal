@@ -109,7 +109,7 @@
    {
     "h2": "Purchases and ads",
     "p": [
-     "The purchase field is negative, so nothing inside the game is sold for money.",
+     "Nothing in the store listing is sold for money, so a round costs only the time you give it.",
      "No advertising is mentioned either, and the whole of the progress comes from understanding the board."
     ]
    },
@@ -219,7 +219,7 @@
    {
     "h2": "Achats et publicité",
     "p": [
-     "Le champ des achats est négatif, rien à l'intérieur du jeu ne s'achète avec de l'argent.",
+     "Rien dans la fiche du magasin ne s'achète, une manche ne coûte donc que le temps qu'on lui donne.",
      "Aucune publicité n'est mentionnée non plus, et tout le progrès vient de la compréhension du plateau."
     ]
    },
@@ -274,11 +274,11 @@
    ],
    [
     "Does it cost anything?",
-    "No, the purchase field in the record is negative."
+    "No. Nothing in this one is sold, so a round costs only your time."
    ],
    [
     "Is there an Arabic interface?",
-    "No. The two declared languages are English and Russian."
+    "No. Only English and Russian are listed, so it opens in English here."
    ]
   ],
   "fr": [
@@ -300,11 +300,11 @@
    ],
    [
     "Le jeu est-il payant ?",
-    "Non, le champ des achats du dossier est négatif."
+    "Non. Rien ne s'y vend, une manche ne coûte que du temps."
    ],
    [
     "Y a-t-il une interface arabe ?",
-    "Non. Les deux langues déclarées sont l'anglais et le russe."
+    "Non. Seuls l'anglais et le russe sont listés, il s'ouvre donc en anglais ici."
    ]
   ]
  },
