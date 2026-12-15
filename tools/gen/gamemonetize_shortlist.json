@@ -1,0 +1,3122 @@
+{
+ "generated_from": "tools/gen/gamemonetize_feed.json",
+ "eligible": 681,
+ "selected": 120,
+ "rule": "description of two or more real sentences, non-empty instructions, no seasonal titles, page not already built",
+ "art_rule": "the feed thumb still has to be looked at: no clearly identifiable woman in the picture",
+ "games": [
+  {
+   "slug": "save-the-pets",
+   "title": "Save the Pets",
+   "score": 84,
+   "facts": {
+    "description_sentences": 12,
+    "description_words": 165,
+    "instruction_words": 50,
+    "category": "puzzle",
+    "tags": [
+     "2D",
+     "Animal",
+     "Brain",
+     "Casual",
+     "Cute",
+     "Draw",
+     "Drawing",
+     "HTML5",
+     "Logic",
+     "Mobile",
+     "Physics",
+     "Puzzle",
+     "WebGL"
+    ]
+   },
+   "feed_id": "90736",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "pyramid-builders",
+   "title": "Pyramid Builders",
+   "score": 82,
+   "facts": {
+    "description_sentences": 19,
+    "description_words": 225,
+    "instruction_words": 48,
+    "category": "clicker",
+    "tags": [
+     "3D",
+     "Alien",
+     "builder",
+     "building",
+     "Casual",
+     "Clicker",
+     "construction",
+     "idle",
+     "Simulation"
+    ]
+   },
+   "feed_id": "91609",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "rope-chef",
+   "title": "Rope Chef",
+   "score": 82,
+   "facts": {
+    "description_sentences": 11,
+    "description_words": 171,
+    "instruction_words": 46,
+    "category": "puzzle",
+    "tags": [
+     "Arcade",
+     "Brain",
+     "Casual",
+     "Cook",
+     "Cooking",
+     "cut",
+     "Cute",
+     "Food",
+     "Fun",
+     "HTML5",
+     "Kids",
+     "Logic",
+     "Mobile",
+     "onetouch",
+     "Physics",
+     "Puzzle",
+     "Restaurant",
+     "Skill",
+     "Timing",
+     "touch"
+    ]
+   },
+   "feed_id": "89097",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "help-me-brain-tricky-story",
+   "title": "Help Me: Brain Tricky Story",
+   "score": 80,
+   "facts": {
+    "description_sentences": 12,
+    "description_words": 156,
+    "instruction_words": 45,
+    "category": "puzzle",
+    "tags": [
+     "2D",
+     "Brain",
+     "Casual",
+     "Funny",
+     "HTML5",
+     "Logic",
+     "Mind",
+     "Mobile",
+     "Physics",
+     "Puzzle",
+     "Quiz",
+     "Stickman",
+     "WebGL"
+    ]
+   },
+   "feed_id": "90740",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "spin-unlock",
+   "title": "Spin Unlock",
+   "score": 80,
+   "facts": {
+    "description_sentences": 9,
+    "description_words": 159,
+    "instruction_words": 49,
+    "category": "puzzle",
+    "tags": [
+     "Brain",
+     "Casual",
+     "HTML5",
+     "Levels",
+     "Logic",
+     "Mind",
+     "Mobile",
+     "Puzzle",
+     "Relaxation",
+     "touchscreen"
+    ]
+   },
+   "feed_id": "93085",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "villadash-hero-rescue",
+   "title": "Villadash Hero Rescue",
+   "score": 80,
+   "facts": {
+    "description_sentences": 8,
+    "description_words": 178,
+    "instruction_words": 49,
+    "category": "adventure",
+    "tags": [
+     "3D",
+     "Action",
+     "Adventure",
+     "Fantasy",
+     "Knight",
+     "Magic",
+     "Rescue"
+    ]
+   },
+   "feed_id": "88789",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "cold-iron-last-extraction",
+   "title": "Cold Iron: Last Extraction",
+   "score": 79,
+   "facts": {
+    "description_sentences": 12,
+    "description_words": 159,
+    "instruction_words": 58,
+    "category": "shooting",
+    "tags": [
+     "1",
+     "Player",
+     "3D",
+     "Action",
+     "Bomb",
+     "city",
+     "Gun",
+     "HTML5",
+     "military",
+     "Mobile",
+     "Shooter",
+     "Shooting",
+     "Sniper",
+     "Stealth",
+     "survival",
+     "War",
+     "weapons",
+     "WebGL"
+    ]
+   },
+   "feed_id": "90582",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "lunar-sweepers-moon-dust-simulator",
+   "title": "Lunar Sweepers: Moon Dust Simulator",
+   "score": 79,
+   "facts": {
+    "description_sentences": 9,
+    "description_words": 152,
+    "instruction_words": 46,
+    "category": "arcade",
+    "tags": [
+     "1",
+     "Player",
+     "3D",
+     "Casual",
+     "Cleaning",
+     "Collecting",
+     "Relaxation",
+     "Robot",
+     "Simulation",
+     "Simulator",
+     "Space"
+    ]
+   },
+   "feed_id": "92881",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "teleport-blade-ninja-strike",
+   "title": "Teleport Blade: Ninja Strike",
+   "score": 79,
+   "facts": {
+    "description_sentences": 13,
+    "description_words": 157,
+    "instruction_words": 47,
+    "category": "action",
+    "tags": [
+     "3D",
+     "Action",
+     "Arcade",
+     "assassin",
+     "Fighting",
+     "HTML5",
+     "Mobile",
+     "Ninja",
+     "Skill",
+     "Stealth",
+     "Sword",
+     "throwing",
+     "WebGL"
+    ]
+   },
+   "feed_id": "90750",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "midnight-house",
+   "title": "Midnight House",
+   "score": 78,
+   "facts": {
+    "description_sentences": 8,
+    "description_words": 153,
+    "instruction_words": 43,
+    "category": "puzzle",
+    "tags": [
+     "3D",
+     "Adventure",
+     "Escape",
+     "Ghost",
+     "Hidden",
+     "Horror",
+     "House",
+     "HTML5",
+     "Monster",
+     "Puzzle"
+    ]
+   },
+   "feed_id": "94367",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "million-coin-vault",
+   "title": "Million Coin Vault",
+   "score": 78,
+   "facts": {
+    "description_sentences": 8,
+    "description_words": 148,
+    "instruction_words": 51,
+    "category": "clicker",
+    "tags": [
+     "3D",
+     "3D",
+     "Games",
+     "Casual",
+     "Clicker",
+     "Dragon",
+     "Gold",
+     "idle",
+     "Simulator"
+    ]
+   },
+   "feed_id": "90515",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "scamper-karts",
+   "title": "Scamper Karts",
+   "score": 78,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 170,
+    "instruction_words": 50,
+    "category": "racing",
+    "tags": [
+     "3D",
+     "Animal",
+     "Cars",
+     "Cartoon",
+     "Driving",
+     "Kart",
+     "Race",
+     "Racing"
+    ]
+   },
+   "feed_id": "92743",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "sticky-scenes",
+   "title": "Sticky Scenes",
+   "score": 78,
+   "facts": {
+    "description_sentences": 13,
+    "description_words": 170,
+    "instruction_words": 35,
+    "category": "puzzle",
+    "tags": [
+     "1",
+     "Player",
+     "2D",
+     "Animal",
+     "Casual",
+     "Cute",
+     "HTML5",
+     "Levels",
+     "Mobile",
+     "Puzzle",
+     "Relaxation",
+     "WebGL"
+    ]
+   },
+   "feed_id": "91624",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "bao-bazaar-asmr",
+   "title": "Bao Bazaar ASMR",
+   "score": 77,
+   "facts": {
+    "description_sentences": 11,
+    "description_words": 171,
+    "instruction_words": 50,
+    "category": "hypercasual",
+    "tags": [
+     "Casual",
+     "Collecting",
+     "Collection",
+     "Cute",
+     "Food",
+     "Girls",
+     "Mobile",
+     "Relaxation",
+     "Simulation",
+     "Simulator"
+    ]
+   },
+   "feed_id": "91550",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "blokoparkur",
+   "title": "Blokoparkur",
+   "score": 77,
+   "facts": {
+    "description_sentences": 9,
+    "description_words": 155,
+    "instruction_words": 43,
+    "category": "arcade",
+    "tags": [
+     "3D",
+     "3D",
+     "Games",
+     "Block",
+     "blocky",
+     "Jumping",
+     "Levels",
+     "Obstacle",
+     "Platform",
+     "Skill",
+     "voxel"
+    ]
+   },
+   "feed_id": "92469",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "bubble-tea-idrink-simulator",
+   "title": "Bubble Tea: iDrink Simulator",
+   "score": 77,
+   "facts": {
+    "description_sentences": 10,
+    "description_words": 167,
+    "instruction_words": 51,
+    "category": "girls",
+    "tags": [
+     "2D",
+     "Casual",
+     "Cooking",
+     "Food",
+     "Fun",
+     "Girls",
+     "HTML5",
+     "Mobile",
+     "Physics",
+     "Restaurant",
+     "Simulation",
+     "Simulator",
+     "WebGL"
+    ]
+   },
+   "feed_id": "90743",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "citadel-fortress-defense",
+   "title": "Citadel: Fortress Defense",
+   "score": 77,
+   "facts": {
+    "description_sentences": 10,
+    "description_words": 105,
+    "instruction_words": 58,
+    "category": "action",
+    "tags": [
+     "1",
+     "Player",
+     "3D",
+     "building",
+     "Castle",
+     "Defense",
+     "Fantasy",
+     "Knight",
+     "Strategy",
+     "survival",
+     "Tower",
+     "Defense"
+    ]
+   },
+   "feed_id": "87496",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "clearfell-forest-outpost",
+   "title": "Clearfell: Forest Outpost",
+   "score": 77,
+   "facts": {
+    "description_sentences": 8,
+    "description_words": 101,
+    "instruction_words": 57,
+    "category": "action",
+    "tags": [
+     "3D",
+     "Crafting",
+     "Defense",
+     "Forest",
+     "Shooter",
+     "Strategy",
+     "survival",
+     "Tower",
+     "Defense"
+    ]
+   },
+   "feed_id": "89387",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "frontline-strike",
+   "title": "Frontline Strike",
+   "score": 77,
+   "facts": {
+    "description_sentences": 8,
+    "description_words": 143,
+    "instruction_words": 45,
+    "category": "shooting",
+    "tags": [
+     "3D",
+     "Action",
+     "Army",
+     "First",
+     "Person",
+     "Shooter",
+     "fps",
+     "Gun",
+     "military",
+     "Shooter",
+     "Shooting",
+     "survival",
+     "War",
+     "weapons"
+    ]
+   },
+   "feed_id": "90450",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "number-jungle-math-game-for-kids",
+   "title": "Number Jungle   Math game for kids",
+   "score": 77,
+   "facts": {
+    "description_sentences": 9,
+    "description_words": 116,
+    "instruction_words": 52,
+    "category": "arcade",
+    "tags": [
+     "Educational",
+     "endless",
+     "jungle",
+     "Kids",
+     "Math",
+     "running",
+     "School"
+    ]
+   },
+   "feed_id": "93177",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "obby-park-tycoon",
+   "title": "Obby Park Tycoon",
+   "score": 77,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 150,
+    "instruction_words": 52,
+    "category": "arcade",
+    "tags": [
+     "1",
+     "Player",
+     "3D",
+     "3D",
+     "Games",
+     "blocky",
+     "build",
+     "building",
+     "Candy",
+     "Casual",
+     "Fun",
+     "idle",
+     "jump",
+     "Jumping",
+     "Kids",
+     "Management",
+     "Mobile",
+     "Obstacle",
+     "Platform",
+     "Simulation",
+     "Space",
+     "unity",
+     "WebGL"
+    ]
+   },
+   "feed_id": "91631",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "shihab-world-run",
+   "title": "Shihab: World Run",
+   "score": 77,
+   "facts": {
+    "description_sentences": 8,
+    "description_words": 112,
+    "instruction_words": 53,
+    "category": "arcade",
+    "tags": [
+     "3D",
+     "3D",
+     "Games",
+     "Arcade",
+     "Casual",
+     "city",
+     "endless",
+     "Kids",
+     "Mobile",
+     "run",
+     "running",
+     "Superhero",
+     "World"
+    ]
+   },
+   "feed_id": "92714",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "table-tennis-rivals",
+   "title": "Table Tennis Rivals",
+   "score": 77,
+   "facts": {
+    "description_sentences": 12,
+    "description_words": 152,
+    "instruction_words": 48,
+    "category": "sports",
+    "tags": [
+     "3D",
+     "Ball",
+     "Mouse",
+     "Skill",
+     "Sports"
+    ]
+   },
+   "feed_id": "93840",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "zombie-surge",
+   "title": "Zombie Surge",
+   "score": 77,
+   "facts": {
+    "description_sentences": 10,
+    "description_words": 143,
+    "instruction_words": 47,
+    "category": "shooting",
+    "tags": [
+     "3D",
+     "Defense",
+     "Gun",
+     "Shooter",
+     "Shooting",
+     "survival",
+     "Zombie"
+    ]
+   },
+   "feed_id": "90304",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "animals-go-kart-2",
+   "title": "Animals Go Kart 2",
+   "score": 76,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 140,
+    "instruction_words": 54,
+    "category": "racing",
+    "tags": [
+     "Animal",
+     "Arcade",
+     "Cartoon",
+     "Kart",
+     "mapi",
+     "games",
+     "Mario",
+     "Race",
+     "Racing"
+    ]
+   },
+   "feed_id": "87958",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "crumple-rumble",
+   "title": "Crumple Rumble",
+   "score": 76,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 162,
+    "instruction_words": 52,
+    "category": "stickman",
+    "tags": [
+     "2",
+     "Player",
+     "Action",
+     "Arcade",
+     "Brawl",
+     "Cartoon",
+     "Fighting",
+     "HTML5",
+     "Mobile",
+     "Stickman",
+     "Street",
+     "Fighting"
+    ]
+   },
+   "feed_id": "88778",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "hush-maze-horror-escape",
+   "title": "Hush Maze: Horror Escape",
+   "score": 76,
+   "facts": {
+    "description_sentences": 10,
+    "description_words": 114,
+    "instruction_words": 48,
+    "category": "puzzle",
+    "tags": [
+     "1",
+     "Player",
+     "Adventure",
+     "Escape",
+     "Horror",
+     "HTML5",
+     "Maze",
+     "Mobile",
+     "Monster",
+     "Puzzle",
+     "Stealth"
+    ]
+   },
+   "feed_id": "93659",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "liquid-sort-loop-puzzle",
+   "title": "Liquid Sort Loop Puzzle",
+   "score": 76,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 121,
+    "instruction_words": 50,
+    "category": "puzzle",
+    "tags": [
+     "2D",
+     "Casual",
+     "Color",
+     "Coloring",
+     "Puzzle",
+     "sorting",
+     "unity",
+     "games",
+     "water"
+    ]
+   },
+   "feed_id": "94314",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "paws-gears",
+   "title": "Paws Gears",
+   "score": 76,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 122,
+    "instruction_words": 52,
+    "category": "puzzle",
+    "tags": [
+     "2D",
+     "Brain",
+     "build",
+     "Casual",
+     "Cat",
+     "Cute",
+     "Fun",
+     "HTML5",
+     "Logic",
+     "Machine",
+     "Mobile",
+     "Physics",
+     "Puzzle"
+    ]
+   },
+   "feed_id": "93832",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "pocket-rumble",
+   "title": "Pocket Rumble",
+   "score": 76,
+   "facts": {
+    "description_sentences": 8,
+    "description_words": 112,
+    "instruction_words": 57,
+    "category": "sports",
+    "tags": [
+     "1",
+     "Player",
+     "3D",
+     "Action",
+     "Arcade",
+     "Boxing",
+     "Cute",
+     "Fighting",
+     "Funny",
+     "Mobile",
+     "Multiplayer",
+     "Punch",
+     "Sport",
+     "Sports",
+     "unity",
+     "WebGL"
+    ]
+   },
+   "feed_id": "93969",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "ring-unhook",
+   "title": "Ring Unhook",
+   "score": 76,
+   "facts": {
+    "description_sentences": 12,
+    "description_words": 154,
+    "instruction_words": 37,
+    "category": "puzzle",
+    "tags": [
+     "2D",
+     "Brain",
+     "Casual",
+     "HTML5",
+     "Logic",
+     "Mind",
+     "Mobile",
+     "Puzzle",
+     "Relaxation",
+     "Skill",
+     "WebGL"
+    ]
+   },
+   "feed_id": "90730",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "caveman-grill",
+   "title": "Caveman Grill",
+   "score": 75,
+   "facts": {
+    "description_sentences": 10,
+    "description_words": 166,
+    "instruction_words": 46,
+    "category": "hypercasual",
+    "tags": [
+     "3D",
+     "3D",
+     "Games",
+     "Android",
+     "Animal",
+     "Business",
+     "Casual",
+     "Clicker",
+     "Cooking",
+     "Food",
+     "HTML5",
+     "hunter",
+     "Hunting",
+     "idle",
+     "Kids",
+     "Management",
+     "Mobile",
+     "Restaurant",
+     "Simulation",
+     "Simulator",
+     "Strategy"
+    ]
+   },
+   "feed_id": "88904",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "clear-snow-town-simulator",
+   "title": "Clear Snow Town Simulator",
+   "score": 75,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 138,
+    "instruction_words": 50,
+    "category": "arcade",
+    "tags": [
+     "1",
+     "Player",
+     "3D",
+     "Casual",
+     "Christmas",
+     "Cleaning",
+     "Collecting",
+     "Relaxation",
+     "Simulation",
+     "Simulator",
+     "Snow",
+     "Winter"
+    ]
+   },
+   "feed_id": "95311",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "gravepowder",
+   "title": "Gravepowder",
+   "score": 75,
+   "facts": {
+    "description_sentences": 10,
+    "description_words": 160,
+    "instruction_words": 48,
+    "category": "multiplayer",
+    "tags": [
+     "3D",
+     "Action",
+     "Blood",
+     "Fantasy",
+     "Knight",
+     "Multiplayer",
+     "Online",
+     "PvP",
+     "RPG",
+     "Sword",
+     "Undead"
+    ]
+   },
+   "feed_id": "92208",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "dream-room-arrangement-of-objects",
+   "title": "Dream room: arrangement of objects",
+   "score": 74,
+   "facts": {
+    "description_sentences": 9,
+    "description_words": 96,
+    "instruction_words": 48,
+    "category": "puzzle",
+    "tags": [
+     "2D",
+     "Android",
+     "Balance",
+     "Brain",
+     "Casual",
+     "Design",
+     "free",
+     "games",
+     "for",
+     "your",
+     "site",
+     "free",
+     "games",
+     "for",
+     "your",
+     "website",
+     "Mobile",
+     "Puzzle",
+     "Room",
+     "unity",
+     "unity",
+     "games",
+     "WebGL"
+    ]
+   },
+   "feed_id": "88556",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "hypofangs",
+   "title": "HYPOFANGS",
+   "score": 74,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 156,
+    "instruction_words": 45,
+    "category": "adventure",
+    "tags": [
+     "1",
+     "Player",
+     "2D",
+     "Action",
+     "Adventure",
+     "assassin",
+     "Fighting",
+     "Ninja",
+     "Pixel",
+     "Platform",
+     "Retro",
+     "Samurai",
+     "Sword"
+    ]
+   },
+   "feed_id": "94987",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "island-mayhem-tiki-blast-3d",
+   "title": "Island Mayhem: Tiki Blast 3D",
+   "score": 74,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 113,
+    "instruction_words": 52,
+    "category": "puzzle",
+    "tags": [
+     "3D",
+     "cannon",
+     "Casual",
+     "Island",
+     "Physics",
+     "Pirate",
+     "Shooting",
+     "smash"
+    ]
+   },
+   "feed_id": "88913",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "jelly-factory",
+   "title": "Jelly Factory",
+   "score": 74,
+   "facts": {
+    "description_sentences": 8,
+    "description_words": 120,
+    "instruction_words": 49,
+    "category": "clicker",
+    "tags": [
+     "1",
+     "Player",
+     "Business",
+     "Candy",
+     "Casual",
+     "Clicker",
+     "Fruit",
+     "HTML5",
+     "idle",
+     "Management",
+     "Mobile",
+     "Simulation"
+    ]
+   },
+   "feed_id": "90608",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "mahjong-tasty-pairs",
+   "title": "Mahjong Tasty Pairs",
+   "score": 74,
+   "facts": {
+    "description_sentences": 8,
+    "description_words": 89,
+    "instruction_words": 46,
+    "category": "puzzle",
+    "tags": [
+     "1",
+     "Player",
+     "2026",
+     "games",
+     "2D",
+     "Best",
+     "Games",
+     "Casual",
+     "Clicker",
+     "Food",
+     "Hypercasual",
+     "Kid",
+     "Kids",
+     "Mahjong",
+     "Point",
+     "And",
+     "Click",
+     "Puzzle",
+     "Relaxation"
+    ]
+   },
+   "feed_id": "85895",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "nitrovenant-2",
+   "title": "Nitrovenant 2",
+   "score": 74,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 130,
+    "instruction_words": 55,
+    "category": "racing",
+    "tags": [
+     "3D",
+     "Action",
+     "Car",
+     "Racing",
+     "Shooting",
+     "survival",
+     "Zombie"
+    ]
+   },
+   "feed_id": "89617",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "add-me-up",
+   "title": "Add Me Up!",
+   "score": 73,
+   "facts": {
+    "description_sentences": 8,
+    "description_words": 89,
+    "instruction_words": 52,
+    "category": "puzzle",
+    "tags": [
+     "Brain",
+     "Logic",
+     "Math"
+    ]
+   },
+   "feed_id": "93647",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "bone-crypt",
+   "title": "Bone Crypt",
+   "score": 73,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 108,
+    "instruction_words": 53,
+    "category": "arcade",
+    "tags": [
+     "3D",
+     "Action",
+     "Arena",
+     "Dungeon",
+     "Fantasy",
+     "Fighting",
+     "Halloween",
+     "HTML",
+     "HTML5",
+     "Knight",
+     "Monster",
+     "Sword",
+     "Undead",
+     "Warrior"
+    ]
+   },
+   "feed_id": "93046",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "firebreak",
+   "title": "FireBreak",
+   "score": 73,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 107,
+    "instruction_words": 51,
+    "category": "action",
+    "tags": [
+     "Action",
+     "Aircraft",
+     "airplane",
+     "Fire",
+     "Flight",
+     "Multiplayer",
+     "Simulation"
+    ]
+   },
+   "feed_id": "92896",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "jungle-run",
+   "title": "Jungle Run",
+   "score": 73,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 112,
+    "instruction_words": 54,
+    "category": "arcade",
+    "tags": [
+     "amazing",
+     "Arcade",
+     "Cartoon",
+     "Game",
+     "Kids",
+     "Minecraft",
+     "Mobile",
+     "Person",
+     "Play",
+     "Relaxation",
+     "running",
+     "swipe",
+     "temple",
+     "tree"
+    ]
+   },
+   "feed_id": "88648",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "kingmoon",
+   "title": "Kingmoon",
+   "score": 73,
+   "facts": {
+    "description_sentences": 9,
+    "description_words": 127,
+    "instruction_words": 42,
+    "category": "shooting",
+    "tags": [
+     "3D",
+     "Games",
+     "Alien",
+     "Flight",
+     "Planet",
+     "Robot",
+     "Spaceship"
+    ]
+   },
+   "feed_id": "89712",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "lurk",
+   "title": "Lurk",
+   "score": 73,
+   "facts": {
+    "description_sentences": 8,
+    "description_words": 120,
+    "instruction_words": 46,
+    "category": "clicker",
+    "tags": [
+     "2D",
+     "Arcade",
+     "Clicker",
+     "Horror",
+     "Mobile"
+    ]
+   },
+   "feed_id": "93180",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "one-last-clown",
+   "title": "One Last Clown",
+   "score": 73,
+   "facts": {
+    "description_sentences": 12,
+    "description_words": 148,
+    "instruction_words": 35,
+    "category": "adventure",
+    "tags": [
+     "1",
+     "Player",
+     "3D",
+     "Escape",
+     "Horror"
+    ]
+   },
+   "feed_id": "91835",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "open-rings",
+   "title": "Open Rings",
+   "score": 73,
+   "facts": {
+    "description_sentences": 8,
+    "description_words": 104,
+    "instruction_words": 44,
+    "category": "puzzle",
+    "tags": [
+     "2D",
+     "Brain",
+     "Logic",
+     "Puzzle",
+     "Relaxation"
+    ]
+   },
+   "feed_id": "88229",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "unmatched-basketball",
+   "title": "Unmatched Basketball",
+   "score": 73,
+   "facts": {
+    "description_sentences": 8,
+    "description_words": 111,
+    "instruction_words": 49,
+    "category": "sports",
+    "tags": [
+     "3D",
+     "Ball",
+     "Basketball",
+     "Multiplayer",
+     "Sports"
+    ]
+   },
+   "feed_id": "93744",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "67-blocks",
+   "title": "67 BLOCKS",
+   "score": 72,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 154,
+    "instruction_words": 49,
+    "category": "puzzle",
+    "tags": [
+     "Minecraft",
+     "roblox"
+    ]
+   },
+   "feed_id": "94267",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "bus-driver-legends",
+   "title": "Bus Driver Legends",
+   "score": 72,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 107,
+    "instruction_words": 52,
+    "category": "racing",
+    "tags": [
+     "3D",
+     "bus",
+     "carparking",
+     "city",
+     "Driving",
+     "Ever",
+     "After",
+     "High",
+     "Mobile",
+     "Parking",
+     "Simulator",
+     "Traffic",
+     "WebGL"
+    ]
+   },
+   "feed_id": "92406",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "chicago-mayhem",
+   "title": "CHICAGO MAYHEM",
+   "score": 72,
+   "facts": {
+    "description_sentences": 8,
+    "description_words": 104,
+    "instruction_words": 49,
+    "category": "shooting",
+    "tags": [
+     "3D",
+     "Car",
+     "city",
+     "Gun",
+     "Police"
+    ]
+   },
+   "feed_id": "91593",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "eggcavation",
+   "title": "Eggcavation",
+   "score": 72,
+   "facts": {
+    "description_sentences": 9,
+    "description_words": 122,
+    "instruction_words": 40,
+    "category": "clicker",
+    "tags": [
+     "3D",
+     "Casual",
+     "Clicker",
+     "destruction",
+     "egg",
+     "Funny",
+     "idle",
+     "Mobile",
+     "Simulation"
+    ]
+   },
+   "feed_id": "91460",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "eggshot-3d",
+   "title": "EggShot 3D",
+   "score": 72,
+   "facts": {
+    "description_sentences": 8,
+    "description_words": 80,
+    "instruction_words": 51,
+    "category": "shooting",
+    "tags": [
+     "3D",
+     "Casual",
+     "egg",
+     "Fun",
+     "Shooting"
+    ]
+   },
+   "feed_id": "93853",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "flying-ants-quest",
+   "title": "Flying Ants Quest",
+   "score": 72,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 110,
+    "instruction_words": 55,
+    "category": "adventure",
+    "tags": [
+     "3D",
+     "3D",
+     "Games",
+     "Action",
+     "Adventure",
+     "Animal",
+     "Collecting",
+     "fly",
+     "garden",
+     "Mobile"
+    ]
+   },
+   "feed_id": "89991",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "greedy-chicken-simulator",
+   "title": "Greedy Chicken Simulator",
+   "score": 72,
+   "facts": {
+    "description_sentences": 8,
+    "description_words": 104,
+    "instruction_words": 56,
+    "category": "shooting",
+    "tags": [
+     "gta",
+     "Simulation",
+     "Simulator"
+    ]
+   },
+   "feed_id": "96120",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "mischief-mutt",
+   "title": "Mischief Mutt",
+   "score": 72,
+   "facts": {
+    "description_sentences": 6,
+    "description_words": 144,
+    "instruction_words": 53,
+    "category": "adventure",
+    "tags": [
+     "3D",
+     "Games",
+     "Action",
+     "Adventure",
+     "Animal",
+     "Cat",
+     "catcher",
+     "Fun",
+     "Game",
+     "Kids",
+     "Mobile",
+     "NoViolence",
+     "quests",
+     "Simulator",
+     "Thief"
+    ]
+   },
+   "feed_id": "93310",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "netherton-volleyball",
+   "title": "Netherton Volleyball",
+   "score": 72,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 116,
+    "instruction_words": 53,
+    "category": "sports",
+    "tags": [
+     "1",
+     "Player",
+     "Ball",
+     "HTML5",
+     "Management",
+     "Mobile",
+     "NoViolence",
+     "Pixel",
+     "Retro",
+     "Skill",
+     "Sport",
+     "Sports",
+     "Timing"
+    ]
+   },
+   "feed_id": "89044",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "oops-air-airplane-crew",
+   "title": "Oops Air: Airplane Crew",
+   "score": 72,
+   "facts": {
+    "description_sentences": 12,
+    "description_words": 165,
+    "instruction_words": 26,
+    "category": "adventure",
+    "tags": [
+     "airplane",
+     "Flight",
+     "fly",
+     "Management",
+     "Physics",
+     "Plane",
+     "ragdoll",
+     "Simulation"
+    ]
+   },
+   "feed_id": "92092",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "screw-nuts-snap-puzzle",
+   "title": "Screw Nuts Snap Puzzle",
+   "score": 72,
+   "facts": {
+    "description_sentences": 8,
+    "description_words": 96,
+    "instruction_words": 42,
+    "category": "puzzle",
+    "tags": [
+     "1",
+     "Player",
+     "2D",
+     "Brain",
+     "Logic",
+     "Match",
+     "3"
+    ]
+   },
+   "feed_id": "87503",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "slime-tilt",
+   "title": "Slime Tilt",
+   "score": 72,
+   "facts": {
+    "description_sentences": 9,
+    "description_words": 124,
+    "instruction_words": 30,
+    "category": "puzzle",
+    "tags": [
+     "Brain",
+     "Casual",
+     "Cute",
+     "HTML",
+     "Jelly",
+     "Levels",
+     "Logic",
+     "Matching",
+     "Mobile",
+     "NoViolence",
+     "Puzzle",
+     "sliding"
+    ]
+   },
+   "feed_id": "92459",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "block-tide",
+   "title": "Block Tide",
+   "score": 71,
+   "facts": {
+    "description_sentences": 8,
+    "description_words": 121,
+    "instruction_words": 37,
+    "category": "shooting",
+    "tags": [
+     "3D",
+     "Arena",
+     "blocky",
+     "First",
+     "Person",
+     "Shooter",
+     "fps",
+     "Gun",
+     "Multiplayer",
+     "Online",
+     "PvP",
+     "Shooter",
+     "Sniper",
+     "unity",
+     "voxel",
+     "WebGL"
+    ]
+   },
+   "feed_id": "89463",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "embermarch",
+   "title": "Embermarch",
+   "score": 71,
+   "facts": {
+    "description_sentences": 8,
+    "description_words": 142,
+    "instruction_words": 44,
+    "category": "multiplayer",
+    "tags": [
+     "1",
+     "Player",
+     "2",
+     "Player",
+     "3D",
+     "Action",
+     "Adventure",
+     "Battle",
+     "Dungeon",
+     "Fantasy",
+     "First",
+     "Person",
+     "Shooter",
+     "fps",
+     "Knight",
+     "Multiplayer",
+     "Online",
+     "PvP",
+     "RPG",
+     "Sword",
+     "WebGL",
+     "Winter"
+    ]
+   },
+   "feed_id": "92210",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "how-to-rob-a-bank",
+   "title": "How to Rob a Bank",
+   "score": 71,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 101,
+    "instruction_words": 51,
+    "category": "shooting",
+    "tags": [
+     "3D",
+     "3D",
+     "Games",
+     "Action",
+     "Shoot",
+     "Shooter",
+     "Shooting"
+    ]
+   },
+   "feed_id": "91754",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "little-monster-shop",
+   "title": "Little Monster Shop",
+   "score": 71,
+   "facts": {
+    "description_sentences": 9,
+    "description_words": 139,
+    "instruction_words": 46,
+    "category": "hypercasual",
+    "tags": [
+     "1",
+     "Player",
+     "Business",
+     "Casual",
+     "Cute",
+     "Food",
+     "HTML5",
+     "idle",
+     "Management",
+     "Mobile",
+     "Monster",
+     "Shopping",
+     "Simulation"
+    ]
+   },
+   "feed_id": "90609",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "pitbull-vs-jaguar",
+   "title": "Pitbull vs Jaguar",
+   "score": 71,
+   "facts": {
+    "description_sentences": 8,
+    "description_words": 130,
+    "instruction_words": 49,
+    "category": "boys",
+    "tags": [
+     "3D",
+     "3D",
+     "Games",
+     "Action",
+     "Animal",
+     "Battle",
+     "Defense",
+     "endless",
+     "Farm",
+     "HTML5",
+     "jungle",
+     "Mobile",
+     "Strategy",
+     "Tower",
+     "Defense"
+    ]
+   },
+   "feed_id": "95147",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "postman-rush-mail-delivery",
+   "title": "Postman Rush: Mail Delivery",
+   "score": 71,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 116,
+    "instruction_words": 50,
+    "category": "racing",
+    "tags": [
+     "Casual",
+     "city",
+     "Driving",
+     "Motorcycle",
+     "Truck"
+    ]
+   },
+   "feed_id": "91608",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "apex-race",
+   "title": "Apex Race",
+   "score": 70,
+   "facts": {
+    "description_sentences": 8,
+    "description_words": 112,
+    "instruction_words": 39,
+    "category": "racing",
+    "tags": [
+     "3D",
+     "3D",
+     "Games",
+     "Arcade",
+     "Boy",
+     "Boys",
+     "Car",
+     "Cars",
+     "drift",
+     "drifting",
+     "Driving",
+     "Enemies",
+     "HTML",
+     "Racing",
+     "Supercars"
+    ]
+   },
+   "feed_id": "89092",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "block-world-craft-amp-mods",
+   "title": "Block World: Craft &amp; Mods",
+   "score": 70,
+   "facts": {
+    "description_sentences": 9,
+    "description_words": 131,
+    "instruction_words": 33,
+    "category": "adventure",
+    "tags": [
+     "blocky",
+     "build",
+     "builder",
+     "Craft",
+     "Crafting",
+     "Sandbox"
+    ]
+   },
+   "feed_id": "92109",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "fruit-shelf-sort",
+   "title": "Fruit Shelf Sort",
+   "score": 70,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 144,
+    "instruction_words": 33,
+    "category": "puzzle",
+    "tags": [
+     "1",
+     "Player",
+     "Brain",
+     "Casual",
+     "Cute",
+     "Food",
+     "Fruit",
+     "Fruits",
+     "HTML5",
+     "Levels",
+     "Logic",
+     "Match",
+     "3",
+     "Matching",
+     "Mouse",
+     "Puzzle",
+     "sort",
+     "sorting"
+    ]
+   },
+   "feed_id": "91810",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "mask-of-six-moons",
+   "title": "Mask of six Moons",
+   "score": 70,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 103,
+    "instruction_words": 47,
+    "category": "adventure",
+    "tags": [
+     "Action",
+     "Adventure",
+     "Dungeon",
+     "Fantasy",
+     "Pixel",
+     "Platform",
+     "RPG",
+     "Sword"
+    ]
+   },
+   "feed_id": "88779",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "tidal-kart",
+   "title": "Tidal Kart",
+   "score": 70,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 120,
+    "instruction_words": 40,
+    "category": "racing",
+    "tags": [
+     "3D",
+     "buggy",
+     "Cars",
+     "Cartoon",
+     "drift",
+     "Driving",
+     "Kart",
+     "Race",
+     "Racing"
+    ]
+   },
+   "feed_id": "90457",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "tidewash",
+   "title": "Tidewash",
+   "score": 70,
+   "facts": {
+    "description_sentences": 12,
+    "description_words": 171,
+    "instruction_words": 17,
+    "category": "puzzle",
+    "tags": [
+     "Block",
+     "Brain",
+     "Casual",
+     "HTML5",
+     "Levels",
+     "Logic",
+     "Match",
+     "3",
+     "Mobile",
+     "Puzzle",
+     "Relaxation"
+    ]
+   },
+   "feed_id": "91475",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "worlds-deepest-hole",
+   "title": "Worlds Deepest Hole",
+   "score": 70,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 156,
+    "instruction_words": 40,
+    "category": "clicker",
+    "tags": [
+     "3D",
+     "Casual",
+     "Clicker",
+     "idle",
+     "Mine",
+     "Miner",
+     "Simulation",
+     "voxel"
+    ]
+   },
+   "feed_id": "91613",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "classic-ludo-dice-game",
+   "title": "Classic Ludo Dice Game",
+   "score": 69,
+   "facts": {
+    "description_sentences": 9,
+    "description_words": 103,
+    "instruction_words": 47,
+    "category": "ai",
+    "tags": [
+     "1",
+     "Player",
+     "2",
+     "Player",
+     "2",
+     "Player",
+     "Games",
+     "2026",
+     "games",
+     "2D"
+    ]
+   },
+   "feed_id": "86824",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "drift-road",
+   "title": "Drift Road",
+   "score": 69,
+   "facts": {
+    "description_sentences": 9,
+    "description_words": 126,
+    "instruction_words": 44,
+    "category": "ai",
+    "tags": [
+     "1",
+     "Player",
+     "3D",
+     "Car",
+     "drift",
+     "drifting"
+    ]
+   },
+   "feed_id": "92269",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "kingdom-kohort-army",
+   "title": "Kingdom Kohort Army",
+   "score": 69,
+   "facts": {
+    "description_sentences": 9,
+    "description_words": 103,
+    "instruction_words": 37,
+    "category": "arcade",
+    "tags": [
+     "1",
+     "Player",
+     "3D",
+     "Strategy"
+    ]
+   },
+   "feed_id": "95148",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "last-shift-bot-battle",
+   "title": "Last Shift: Bot Battle",
+   "score": 69,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 107,
+    "instruction_words": 45,
+    "category": "shooting",
+    "tags": [
+     "1",
+     "Player",
+     "3D",
+     "Games",
+     "Action",
+     "First",
+     "Person",
+     "Shooter",
+     "Gun",
+     "HTML5",
+     "military",
+     "survival",
+     "weapons",
+     "WebGL"
+    ]
+   },
+   "feed_id": "93340",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "mech-strike-frozen-sky",
+   "title": "Mech Strike: Frozen Sky",
+   "score": 69,
+   "facts": {
+    "description_sentences": 9,
+    "description_words": 150,
+    "instruction_words": 27,
+    "category": "shooting",
+    "tags": [
+     "3D",
+     "Flight",
+     "jet",
+     "Multiplayer",
+     "Robot",
+     "Shooter",
+     "Shooting",
+     "sky",
+     "survival",
+     "War"
+    ]
+   },
+   "feed_id": "92207",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "oxy-arena",
+   "title": "Oxy Arena",
+   "score": 69,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 106,
+    "instruction_words": 45,
+    "category": "shooting",
+    "tags": [
+     "3D",
+     "blocky",
+     "fps",
+     "Multiplayer",
+     "Online",
+     "PvP",
+     "Shooter",
+     "survival",
+     "Zombie"
+    ]
+   },
+   "feed_id": "89817",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "road-restore",
+   "title": "Road Restore",
+   "score": 69,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 114,
+    "instruction_words": 41,
+    "category": "arcade",
+    "tags": [
+     "1",
+     "Player",
+     "Driving",
+     "paint",
+     "Road",
+     "Simulation"
+    ]
+   },
+   "feed_id": "88659",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "roll-rush-ice-cream-tycoon",
+   "title": "Roll Rush: Ice Cream Tycoon",
+   "score": 69,
+   "facts": {
+    "description_sentences": 8,
+    "description_words": 139,
+    "instruction_words": 43,
+    "category": "hypercasual",
+    "tags": [
+     "3D",
+     "Casual",
+     "Cooking",
+     "Food",
+     "Kids",
+     "Mobile",
+     "Restaurant",
+     "Simulation"
+    ]
+   },
+   "feed_id": "93176",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "six-fold",
+   "title": "SIX FOLD",
+   "score": 69,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 85,
+    "instruction_words": 52,
+    "category": "arcade",
+    "tags": [
+     "1",
+     "Player",
+     "3D",
+     "Snake"
+    ]
+   },
+   "feed_id": "89045",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "wreck-kings-car",
+   "title": "Wreck Kings Car",
+   "score": 69,
+   "facts": {
+    "description_sentences": 8,
+    "description_words": 112,
+    "instruction_words": 43,
+    "category": "sports",
+    "tags": [
+     "Car",
+     "destruction",
+     "Driving"
+    ]
+   },
+   "feed_id": "92560",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "bus-simulator-game-2026",
+   "title": "Bus Simulator Game 2026",
+   "score": 68,
+   "facts": {
+    "description_sentences": 8,
+    "description_words": 107,
+    "instruction_words": 31,
+    "category": "racing",
+    "tags": [
+     "2026",
+     "games",
+     "Adventure",
+     "amazing",
+     "bus",
+     "Racing",
+     "Simulation"
+    ]
+   },
+   "feed_id": "89329",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "drone-simulator-fpv-racing",
+   "title": "Drone Simulator: FPV Racing",
+   "score": 68,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 112,
+    "instruction_words": 44,
+    "category": "racing",
+    "tags": [
+     "3D",
+     "Driving",
+     "Flight",
+     "fly",
+     "Physics",
+     "Race",
+     "Racing",
+     "Simulation",
+     "Simulator",
+     "Skill",
+     "sky",
+     "WebGL"
+    ]
+   },
+   "feed_id": "93041",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "storky-number-drop",
+   "title": "Storky Number Drop",
+   "score": 68,
+   "facts": {
+    "description_sentences": 6,
+    "description_words": 91,
+    "instruction_words": 51,
+    "category": "puzzle",
+    "tags": [
+     "2048",
+     "Ball",
+     "Ballon",
+     "Bubble",
+     "Casual",
+     "Logic",
+     "Math",
+     "Physics"
+    ]
+   },
+   "feed_id": "91327",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "tinyracers-io",
+   "title": "TinyRacers.io",
+   "score": 68,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 99,
+    "instruction_words": 45,
+    "category": "racing",
+    "tags": [
+     ".io",
+     ".io",
+     "Games",
+     "3D",
+     "Games",
+     "Multiplayer",
+     "Racing"
+    ]
+   },
+   "feed_id": "90413",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "unbolt-run",
+   "title": "Unbolt Run",
+   "score": 68,
+   "facts": {
+    "description_sentences": 6,
+    "description_words": 82,
+    "instruction_words": 50,
+    "category": "puzzle",
+    "tags": [
+     "1",
+     "Player",
+     "3D",
+     "Escape",
+     "running",
+     "Skills"
+    ]
+   },
+   "feed_id": "92055",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "apex-drift",
+   "title": "Apex Drift",
+   "score": 67,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 117,
+    "instruction_words": 41,
+    "category": "racing",
+    "tags": [
+     "3D",
+     "Car",
+     "drift",
+     "Driving",
+     "Race"
+    ]
+   },
+   "feed_id": "91588",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "chancla-fury-auntie-bertha-world",
+   "title": "Chancla Fury Auntie Bertha World",
+   "score": 67,
+   "facts": {
+    "description_sentences": 6,
+    "description_words": 133,
+    "instruction_words": 46,
+    "category": "arcade",
+    "tags": [
+     "Arcade",
+     "Fighting",
+     "Funny",
+     "Superhero"
+    ]
+   },
+   "feed_id": "92887",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "recoils",
+   "title": "RECOILS",
+   "score": 67,
+   "facts": {
+    "description_sentences": 10,
+    "description_words": 122,
+    "instruction_words": 25,
+    "category": "shooting",
+    "tags": [
+     "1",
+     "Player",
+     "2026",
+     "games",
+     "2D",
+     "destroying",
+     "endless",
+     "free",
+     "html5",
+     "games",
+     "for",
+     "your",
+     "website",
+     "Shooting"
+    ]
+   },
+   "feed_id": "89340",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "sky-pixel-shooter",
+   "title": "Sky Pixel Shooter",
+   "score": 67,
+   "facts": {
+    "description_sentences": 8,
+    "description_words": 116,
+    "instruction_words": 33,
+    "category": "shooting",
+    "tags": [
+     "1",
+     "Player",
+     "Aircraft",
+     "Matching",
+     "Pixel",
+     "Space",
+     "Strategy"
+    ]
+   },
+   "feed_id": "89436",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "snake-vs-ai",
+   "title": "Snake VS AI",
+   "score": 67,
+   "facts": {
+    "description_sentences": 10,
+    "description_words": 177,
+    "instruction_words": 10,
+    "category": "arcade",
+    "tags": [
+     ".io",
+     ".io",
+     "Games",
+     "1",
+     "Player",
+     "Arcade",
+     "Snake"
+    ]
+   },
+   "feed_id": "89303",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "boing-knight",
+   "title": "Boing Knight",
+   "score": 66,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 116,
+    "instruction_words": 38,
+    "category": "arcade",
+    "tags": [
+     "2D",
+     "Battle",
+     "Fun",
+     "Jumping",
+     "Knight"
+    ]
+   },
+   "feed_id": "91457",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "bumper-logic-dynamic-parking",
+   "title": "Bumper Logic: Dynamic Parking",
+   "score": 66,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 122,
+    "instruction_words": 29,
+    "category": "puzzle",
+    "tags": [
+     "Brain",
+     "Car",
+     "carparking",
+     "Cars",
+     "Casual",
+     "HTML5",
+     "Logic",
+     "Mobile",
+     "NoViolence",
+     "Parking",
+     "Police",
+     "Puzzle",
+     "Traffic"
+    ]
+   },
+   "feed_id": "94350",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "glow-rush-racing",
+   "title": "Glow Rush Racing",
+   "score": 66,
+   "facts": {
+    "description_sentences": 6,
+    "description_words": 90,
+    "instruction_words": 56,
+    "category": "racing",
+    "tags": [
+     "Animal",
+     "Car",
+     "Cartoon",
+     "Fun",
+     "Kart",
+     "Kids",
+     "Racing"
+    ]
+   },
+   "feed_id": "93979",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "last-shift",
+   "title": "Last Shift",
+   "score": 66,
+   "facts": {
+    "description_sentences": 8,
+    "description_words": 140,
+    "instruction_words": 23,
+    "category": "shooting",
+    "tags": [
+     "3D",
+     "Action",
+     "Arena",
+     "Casual",
+     "survival"
+    ]
+   },
+   "feed_id": "89178",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "midnight-valet",
+   "title": "Midnight Valet",
+   "score": 66,
+   "facts": {
+    "description_sentences": 6,
+    "description_words": 95,
+    "instruction_words": 55,
+    "category": "racing",
+    "tags": [
+     "Car",
+     "carparking",
+     "Driving",
+     "Parking",
+     "Simulation",
+     "Simulator"
+    ]
+   },
+   "feed_id": "88606",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "moto-rush-highway-rider",
+   "title": "Moto Rush Highway Rider",
+   "score": 66,
+   "facts": {
+    "description_sentences": 8,
+    "description_words": 117,
+    "instruction_words": 26,
+    "category": "sports",
+    "tags": [
+     "3D",
+     "Bike",
+     "endless",
+     "HTML",
+     "Mobile",
+     "Moto",
+     "Motorcycle",
+     "Race",
+     "Racing",
+     "Traffic",
+     "unity",
+     "games",
+     "WebGL"
+    ]
+   },
+   "feed_id": "93596",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "onet-gravity",
+   "title": "Onet Gravity",
+   "score": 66,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 121,
+    "instruction_words": 28,
+    "category": "puzzle",
+    "tags": [
+     "Brain",
+     "Casual",
+     "Fruit",
+     "Fruits",
+     "Logic",
+     "Logical",
+     "Mahjong",
+     "Puzzle",
+     "puzzleblock",
+     "Relaxation"
+    ]
+   },
+   "feed_id": "91478",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "snake-warz-eat-amp-survive",
+   "title": "Snake Warz: Eat &amp; Survive",
+   "score": 66,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 98,
+    "instruction_words": 41,
+    "category": "puzzle",
+    "tags": [
+     "1",
+     "Player",
+     "2D",
+     "Snake"
+    ]
+   },
+   "feed_id": "91195",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "trailbalance",
+   "title": "TrailBalance",
+   "score": 66,
+   "facts": {
+    "description_sentences": 6,
+    "description_words": 110,
+    "instruction_words": 47,
+    "category": "sports",
+    "tags": [
+     "3D",
+     "Bicycle",
+     "Bike",
+     "Driving",
+     "mountain",
+     "offroad",
+     "Physics",
+     "Race",
+     "Racing",
+     "Sports",
+     "unity",
+     "WebGL"
+    ]
+   },
+   "feed_id": "90555",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "breach-ops",
+   "title": "Breach Ops",
+   "score": 65,
+   "facts": {
+    "description_sentences": 6,
+    "description_words": 89,
+    "instruction_words": 56,
+    "category": "shooting",
+    "tags": [
+     "Arena",
+     "First",
+     "Person",
+     "Shooter",
+     "fps",
+     "Gun",
+     "Shooter"
+    ]
+   },
+   "feed_id": "89343",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "dream-kids-monster-blaster",
+   "title": "Dream Kids: Monster Blaster",
+   "score": 65,
+   "facts": {
+    "description_sentences": 6,
+    "description_words": 87,
+    "instruction_words": 50,
+    "category": "shooting",
+    "tags": [
+     "1",
+     "Player",
+     "3D",
+     "Action",
+     "Adventure",
+     "Arcade",
+     "Monster",
+     "Shooting"
+    ]
+   },
+   "feed_id": "90275",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "escape-from-zombies-game",
+   "title": "Escape from Zombies Game",
+   "score": 65,
+   "facts": {
+    "description_sentences": 8,
+    "description_words": 133,
+    "instruction_words": 24,
+    "category": "shooting",
+    "tags": [
+     "3D",
+     "Defense",
+     "Helicopter",
+     "Shooting",
+     "survival",
+     "Zombie"
+    ]
+   },
+   "feed_id": "94120",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "mega-chicken-run",
+   "title": "Mega Chicken Run",
+   "score": 65,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 106,
+    "instruction_words": 33,
+    "category": "arcade",
+    "tags": [
+     "Adventure",
+     "Animal",
+     "Arcade",
+     "Cartoon",
+     "Casual",
+     "Chicken",
+     "html5",
+     "games",
+     "Hypercasual",
+     "jump",
+     "Jumping",
+     "Kids",
+     "Mobile",
+     "Platform",
+     "running"
+    ]
+   },
+   "feed_id": "92969",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "plane-launch-fly-amp-upgrade",
+   "title": "Plane Launch: Fly &amp; Upgrade",
+   "score": 65,
+   "facts": {
+    "description_sentences": 9,
+    "description_words": 126,
+    "instruction_words": 31,
+    "category": "hypercasual",
+    "tags": [
+     "airplane",
+     "Flight",
+     "fly",
+     "idle",
+     "Launch",
+     "Plane"
+    ]
+   },
+   "feed_id": "92101",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "rescue-claus-3d",
+   "title": "Rescue Claus 3D",
+   "score": 65,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 144,
+    "instruction_words": 25,
+    "category": "shooting",
+    "tags": [
+     "3D",
+     "Alien",
+     "Christmas",
+     "Holiday",
+     "Mobile",
+     "Rescue",
+     "Santa",
+     "Santa",
+     "Claus",
+     "Shoot",
+     "'Em",
+     "Up",
+     "Shooter",
+     "Space",
+     "Spaceship",
+     "WebGL"
+    ]
+   },
+   "feed_id": "94766",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "rocket-car-football-championship",
+   "title": "Rocket Car Football Championship",
+   "score": 65,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 113,
+    "instruction_words": 49,
+    "category": "soccer",
+    "tags": [
+     "1",
+     "Player",
+     "3D",
+     "3D",
+     "Games",
+     "Action",
+     "Adventure",
+     "Arena",
+     "Ball",
+     "Car",
+     "Football",
+     "Soccer"
+    ]
+   },
+   "feed_id": "89132",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "sidefire",
+   "title": "SIDEFIRE",
+   "score": 65,
+   "facts": {
+    "description_sentences": 6,
+    "description_words": 100,
+    "instruction_words": 48,
+    "category": "shooting",
+    "tags": [
+     "2D",
+     "Army",
+     "Gun",
+     "military",
+     "Shooter",
+     "War",
+     "weapons"
+    ]
+   },
+   "feed_id": "89250",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "snow-war",
+   "title": "Snow War",
+   "score": 65,
+   "facts": {
+    "description_sentences": 5,
+    "description_words": 153,
+    "instruction_words": 41,
+    "category": "arcade",
+    "tags": [
+     "Action",
+     "Arcade",
+     "Boys",
+     "Casual",
+     "Christmas",
+     "Kids",
+     "Levels",
+     "Mouse",
+     "Snow",
+     "throwing",
+     "touch",
+     "Winter"
+    ]
+   },
+   "feed_id": "87213",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "thornvale",
+   "title": "Thornvale ",
+   "score": 65,
+   "facts": {
+    "description_sentences": 6,
+    "description_words": 119,
+    "instruction_words": 49,
+    "category": "adventure",
+    "tags": [
+     "Action",
+     "Adventure",
+     "Dungeon",
+     "Fantasy",
+     "RPG"
+    ]
+   },
+   "feed_id": "91903",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "bathroom-blitz",
+   "title": "Bathroom Blitz!",
+   "score": 64,
+   "facts": {
+    "description_sentences": 6,
+    "description_words": 100,
+    "instruction_words": 49,
+    "category": "clicker",
+    "tags": [
+     "1",
+     "Player",
+     "2026",
+     "games",
+     "2D",
+     "Action",
+     "Arcade",
+     "Casual",
+     "Classic",
+     "endless",
+     "Fun",
+     "html5",
+     "games",
+     "Mobile",
+     "Point",
+     "And",
+     "Click",
+     "smash",
+     "survival"
+    ]
+   },
+   "feed_id": "94675",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "buggy-blast",
+   "title": "Buggy Blast",
+   "score": 64,
+   "facts": {
+    "description_sentences": 6,
+    "description_words": 82,
+    "instruction_words": 48,
+    "category": "racing",
+    "tags": [
+     "Arcade",
+     "buggy",
+     "Car",
+     "mapi",
+     "games",
+     "Racing",
+     "Sport"
+    ]
+   },
+   "feed_id": "87539",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "candy-combo-trail",
+   "title": "Candy Combo Trail",
+   "score": 64,
+   "facts": {
+    "description_sentences": 7,
+    "description_words": 85,
+    "instruction_words": 30,
+    "category": "puzzle",
+    "tags": [
+     "Brain",
+     "Candy",
+     "Casual",
+     "Color",
+     "Fun",
+     "Girls",
+     "HTML5",
+     "Kids",
+     "Logic",
+     "Match",
+     "3",
+     "Matching",
+     "Puzzle"
+    ]
+   },
+   "feed_id": "93585",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "grand-father-action-6",
+   "title": "Grand Father Action 6",
+   "score": 64,
+   "facts": {
+    "description_sentences": 6,
+    "description_words": 110,
+    "instruction_words": 45,
+    "category": "adventure",
+    "tags": [
+     "Crafting",
+     "Driving",
+     "gta",
+     "Simulator"
+    ]
+   },
+   "feed_id": "90691",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "hexa-blast-block-puzzle",
+   "title": "Hexa Blast: Block Puzzle",
+   "score": 64,
+   "facts": {
+    "description_sentences": 6,
+    "description_words": 79,
+    "instruction_words": 45,
+    "category": "puzzle",
+    "tags": [
+     "Brain",
+     "Casual",
+     "hexa",
+     "hexagon",
+     "HTML5",
+     "Logic",
+     "Logical",
+     "Mobile",
+     "Puzzle"
+    ]
+   },
+   "feed_id": "93402",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "juice-blender-3d",
+   "title": "Juice Blender 3D",
+   "score": 64,
+   "facts": {
+    "description_sentences": 8,
+    "description_words": 100,
+    "instruction_words": 16,
+    "category": "puzzle",
+    "tags": [
+     "3D",
+     "Brain",
+     "Cooking",
+     "Food",
+     "Fruit",
+     "Fruits",
+     "Hypercasual",
+     "Logic",
+     "Matching",
+     "Puzzle",
+     "sort",
+     "sorting"
+    ]
+   },
+   "feed_id": "74443",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  },
+  {
+   "slug": "misregister",
+   "title": "MISREGISTER",
+   "score": 64,
+   "facts": {
+    "description_sentences": 6,
+    "description_words": 97,
+    "instruction_words": 49,
+    "category": "arcade",
+    "tags": [
+     "1",
+     "Player",
+     "3D",
+     "Arcade",
+     "Color"
+    ]
+   },
+   "feed_id": "89231",
+   "art_check": "thumb not inspected: no women in the picture is a manual check",
+   "note": ""
+  }
+ ]
+}

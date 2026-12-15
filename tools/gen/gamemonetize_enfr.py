@@ -205,6 +205,42 @@ def compose(rec, slug):
     }
 
 
+DEMAND = {"puzzle": 10, "arcade": 9, "action": 9, "racing": 8, "simulation": 8,
+          "sports": 8, "adventure": 8, "shooting": 7, "board": 7, "strategy": 7,
+          "two-player": 6, "clicker": 6, "stickman": 6, "io": 8, "casual": 7}
+
+
+def score(rec):
+    desc = [s for s in sentences(rec.get("description", "")) if len(s.split()) >= 5]
+    dw = sum(len(s.split()) for s in desc)
+    iw = len((rec.get("instructions") or "").split())
+    cat = (rec.get("category") or "").strip().lower()
+    tags = [t for t in re.split(r"[,\s]+", rec.get("tags") or "") if t]
+    s = 0
+    s += min(len(desc), 8) * 4            # a real description, not a slogan
+    s += min(dw // 20, 10) * 2            # length of the publisher's own text
+    s += min(iw // 5, 10) * 2             # a usable control list
+    s += DEMAND.get(cat, 3)
+    s += min(len(tags), 6)
+    return s, {"description_sentences": len(desc), "description_words": dw,
+               "instruction_words": iw, "category": cat or "none", "tags": tags}
+
+
+def shortlist(games, reg, limit):
+    rows = []
+    for rec in games:
+        slug, why = classify(rec, reg)
+        if why:
+            continue
+        sc, facts = score(rec)
+        rows.append({"slug": slug, "title": rec.get("title", ""), "score": sc,
+                     "facts": facts, "feed_id": rec.get("id"),
+                     "art_check": "thumb not inspected: no women in the picture is a manual check",
+                     "note": ""})
+    rows.sort(key=lambda r: (-r["score"], r["slug"]))
+    return rows[:limit], len(rows)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--stats", action="store_true")
@@ -212,6 +248,7 @@ def main():
     ap.add_argument("--brief")
     ap.add_argument("--build")
     ap.add_argument("--write", action="store_true")
+    ap.add_argument("--shortlist", type=int, default=0)
     a = ap.parse_args()
     feed, games, reg = load()
 
@@ -226,6 +263,22 @@ def main():
             else:
                 thin += 1
         print("feed records: %d | ready: %d | already have a page: %d | refused: %d" % (len(games), ok, dup, thin))
+        return 0
+
+    if a.shortlist:
+        rows, total = shortlist(games, reg, a.shortlist)
+        out = ROOT / "tools" / "gen" / "gamemonetize_shortlist.json"
+        payload = {"generated_from": "tools/gen/gamemonetize_feed.json",
+                   "eligible": total, "selected": len(rows),
+                   "rule": "description of two or more real sentences, non-empty instructions, no seasonal titles, page not already built",
+                   "art_rule": "the feed thumb still has to be looked at: no clearly identifiable woman in the picture",
+                   "games": rows}
+        if a.write:
+            out.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            print("wrote %s: %d of %d eligible" % (out.relative_to(ROOT), len(rows), total))
+        for r in rows[:10]:
+            print("%4d  %-40s %-12s %s" % (r["score"], r["slug"], r["facts"]["category"], r["title"][:40]))
+        print("... %d selected out of %d eligible" % (len(rows), total))
         return 0
 
     if a.list:
