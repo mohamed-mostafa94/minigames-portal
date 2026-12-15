@@ -26,6 +26,10 @@ K = 5
 
 SUMMARY = re.compile(r"(?is)<summary\b[^>]*>.*?</summary>")
 
+# The embed block is the same fixed code on every game page (15 Dec 2026). It is not the game's
+# prose, so it is taken out before any comparison.
+EMBED = re.compile(r"(?s)<!-- embed-block:start -->.*?<!-- embed-block:end -->")
+
 # Instructions that every game page carries and that say nothing about the game itself: how the
 # frame works, how to reload it, that there is nothing to download, that the page was checked in a
 # desktop browser. They are functional text, not padding (Main, 15 Dec 2026), and measuring them
@@ -87,6 +91,11 @@ def changed_slugs():
         # writing new content. Treating that as "changed" made the gate compare 125 pages and stop
         # on 93 pairs that were already on the site (15 Dec 2026). A page counts as changed when at
         # least 5% of its words are different.
+        # The embed block is a fixed block of code the site puts on every game page (15 Dec 2026).
+        # It says nothing about the game, so it is taken out before the two versions are compared;
+        # otherwise adding it to 1,950 pages would make every page look rewritten.
+        strip = lambda t: re.sub(r"(?s)<!-- embed-block:start -->.*?<!-- embed-block:end -->", " ", t or "")
+        before, after = strip(before), strip(after)
         if before and after:
             a, b = set(before.lower().split()), set(after.lower().split())
             if len(a ^ b) / max(len(a | b), 1) < 0.05:
@@ -102,10 +111,13 @@ def _article_text(path, rev):
                          capture_output=True, text=True)
     if out.returncode != 0:
         return None
-    m = re.search(r'(?s)<div class="article".*?</div>\s*(?:</section>|</main>|</article>)', out.stdout)
-    text = m.group(0) if m else out.stdout
-    text = re.sub(r"<[^>]+>", " ", text)
-    return re.sub(r"\s+", " ", text).strip()
+    # Read it the same way the gate reads the current page, so the two sides are comparable.
+    # (The old regex matched a short fragment on one revision and the whole page on another,
+    # which made every page look rewritten - measured 15 Dec 2026.)
+    a = ArticleParser()
+    a.feed(out.stdout)
+    a.close()
+    return " ".join(a.words)
 
 
 def _touched_desk_files():
@@ -182,7 +194,7 @@ def main():
             if not f.exists():
                 continue
             a = ArticleParser()
-            a.feed(page_html(f))
+            a.feed(EMBED.sub(" ", page_html(f)))
             a.close()
             docs[s] = shingles(a.words)
         for x, y in itertools.combinations(sorted(docs), 2):
@@ -201,7 +213,7 @@ def main():
             if not f.exists():
                 continue
             a = ArticleParser()
-            a.feed(page_html(f))
+            a.feed(EMBED.sub(" ", page_html(f)))
             a.close()
             txt = " ".join(a.words)
             for part in re.split(r"(?<=[.!؟])\s+", txt):
