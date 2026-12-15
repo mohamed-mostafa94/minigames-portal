@@ -207,6 +207,48 @@
    "result": "plays",
    "where": "site player",
    "evidence": "The game loaded behind the Play now gate already inside its first level: 'Lv 1 / 0 pts', 0:04 / 0:49 timer, 'Breakfast Corner - First Light', the WASD / arrows hint, a Jump button and the mobile touch controls."
+  },
+  "mini-huggy-2-player": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "The site's Play now opened a GameMonetize/Playgama pre-roll; skipping it twice reached the game's own shop screen - two characters (purple and blue), a 0 coin counter and an Okay button under each, with the play arrow below. Its own screen, not ours."
+  },
+  "void-shroud": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "The game's own title screen came up first - VOID//SHROUD with a START button, an astronaut and '© 2026 PEDAN BROS GAMES'. START ran a pre-roll, and skipping it reached live play: the HUD reads VESPER / FIRST CONTACT, SUIT 100 HP, SHIELD 20 HP, JETPACK 100%, PISTOL with AMMO INF, HOSTILES 0, and the tutorial 'FIRST CONTACT // TRY YOUR CONTROLS' lists W A S D, SPACE and click-to-fire over a lava level with the character on the ground."
+  },
+  "annoying-cousins-punch-game": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "After the Unity splash the game ran its own Level 1: MANIAC MODE meter at the top, 'Level 1', the prompt 'Tap to Punch', a punch button bottom left, a score of 0 and three characters around a barrel."
+  },
+  "army-run-3d": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "The GameMonetize splash's Let's Play led to the game's own upgrade menu: a PLAY button, a coin counter, and Damage 1 / Fire Rate 2 / Health 10 cards priced at 20 coins each, over a portrait road scene."
+  },
+  "arrows-out": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "After the Let's Play splash the game showed its own menu: 100 coins, 5 hearts, 0 stars, a gear, the level badge '1', a 'PLAY LEVEL 1' button and a HOME / shop / trophy bar."
+  },
+  "ball-sort-puzzle": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "After the Let's Play splash the game's own 'SORT it!' screen appeared with PLAY, SHOP, CLAIM and MAIL buttons over coloured balls."
+  },
+  "basket-sport-stars": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "After the Let's Play splash the game's own main menu appeared: QUICK MATCH, TWO PLAYER, TOURNAMENT and PRACTICE buttons, a gear, a coin counter and '© 2026 Made by ROCKET GAMES'."
   }
  },
  "batch_notes": [
@@ -214,6 +256,11 @@
    "date": "2026-12-15",
    "batch": "GameMonetize 1 of 11",
    "note": "All 10 reached playable content, no holds. Method note: with 10 embeds loading at once, six showed only a broken-frame icon and one showed our 'could not start' card; each recovered on its own reload. Test at most three GameMonetize embeds in parallel, and reload a broken frame once before judging it."
+  },
+  {
+   "date": "2026-12-15",
+   "batch": "GameMonetize 2/11",
+   "note": "Seven games tested three tabs at a time: open the page, click the site's Play now, wait 25-30s, screenshot, then clear the publisher's own gate (Let's Play / START) and the pre-roll with Skip Ad, which sometimes needed two clicks. Every one of the ten reached its own screen."
   }
  ]
 }
