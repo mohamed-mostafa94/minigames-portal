@@ -90,10 +90,7 @@ body.expanded .stage-frame .stage-ctl{
   .b2-play[data-por] .b2-gcard .stage-frame,
   .b2-play[data-por] .b2-gcard .poster,
   .b2-play[data-por] .b2-gcard .poster-bg{background:transparent!important}
-  .b2-play[data-por] .b2-rail{display:grid;grid-template-columns:1fr;gap:14px;max-width:180px;
-    max-height:none;overflow:visible;align-content:start;padding-top:4px}
-  .b2-play[data-por] .b2-rail-l{justify-self:end}
-  .b2-play[data-por] .b2-rail-r{justify-self:start}
+  .b2-play[data-por] .b2-rail{max-height:none;overflow:visible}
   .b2-play[data-por] .b2-ic{display:flex;flex-direction:column;align-items:center;gap:7px;
     width:100%;height:auto;border:0;background:none;box-shadow:none;border-radius:0;overflow:visible}
   .b2-play[data-por] .b2-ic img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;
@@ -112,6 +109,16 @@ body.expanded .stage-frame .stage-ctl{
    Mohamed: the 80px tiles read as "small"). The phone hides the rails already, so it is desktop
    only. Portrait pages keep their own grid rule below. */
 @media(min-width:821px){
-  .b2-play{grid-template-columns:132px auto 132px;gap:18px}
   .b2-play .b2-rail .b2-ic{width:132px;height:132px;border-radius:18px}
+  .b2-play{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:20px}
+  /* The rail is a grid, not one column (Main, 15 Dec 2026 22:56, from Mohamed: two 80px columns
+     and a huge dark gap made the page look empty). Two 132px tiles across on 1280 and up, one
+     below that, 16px between them, and the grid runs from the frame to the page edge. */
+  .b2-play .b2-rail{display:grid;grid-template-columns:132px;gap:16px;max-height:none;overflow:visible;
+    align-content:start;padding-top:4px}
+  .b2-play .b2-rail-l{justify-self:end}
+  .b2-play .b2-rail-r{justify-self:start}
+}
+@media(min-width:1280px){
+  .b2-play .b2-rail{grid-template-columns:repeat(2,132px)}
 }
