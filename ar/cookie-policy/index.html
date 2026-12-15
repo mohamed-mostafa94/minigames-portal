@@ -53,8 +53,8 @@
 
 document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getItem('bg_engine_ok')==='1'){Array.prototype.forEach.call(document.querySelectorAll('.sz[data-cached]'),function(e){e.textContent=e.dataset.cached;});}}catch(e){}});
 </script>
-<script>(function(){function l(){var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-VQQ0YD6HRC";document.head.appendChild(s);}if(document.readyState==="complete"){setTimeout(l,0);}else{window.addEventListener("load",l,{once:true});}})();</script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-VQQ0YD6HRC");</script>
+
+
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="سياسة الكوكيز | Box Games">
@@ -311,61 +311,23 @@ body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * v
 .thm[data-open="1"] .thm-b[data-t="dark"]{top:calc(100% + 94px)}
 .thm[data-open="1"] .thm-b + .thm-b{box-shadow:0 -1px 0 var(--line,#DDE1E8)}
 @media(max-width:759px){.thm{min-width:44px;min-height:44px}.thm .thm-b[aria-pressed="true"]{width:44px;height:44px}.thm .thm-b[aria-pressed="true"] svg{width:20px;height:20px}}</style><style data-fx="cardframe">.b2-c .b2-art{border:0!important}.b2-c .b2-art::after{box-shadow:none!important}.b2-c .b2-art img{transform:none!important}</style><style data-fx="bnav-clean">.bnav{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--card);border-top:1px solid var(--line);backdrop-filter:blur(10px);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}.bnav a,.bnav button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:0;min-height:48px;padding:4px 0;font-size:10.5px;line-height:1.15;color:var(--dim);background:none;border:0;font-family:inherit;text-decoration:none;text-align:center}.bnav a svg,.bnav .ic svg{width:20px;height:20px;flex:0 0 20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.bnav .on{color:var(--acc)}@media (min-width:700px){.bnav{display:none}}body.playing .bnav{display:none}/* the bar is 61px at 390 and 67px where the longest label wraps; 84px leaves at least 17px of clear page under it at every width */body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}@media (min-width:700px){body{padding-bottom:0}}</style><style data-fx="unifyA">header.b2-hd{height:50px}.foot-cols{grid-template-columns:1fr}</style><style data-fx="dayframe">/* day theme: the page is a tinted off-white so a white card reads as a card, and every tile and   stage carries a line heavy enough to survive a phone screen at arm's length */html[data-theme="light"]{--bg:#E6E9EF}[data-theme="light"] .stage{background:#fff;border-color:#AEB7C6;box-shadow:0 10px 28px rgba(16,24,40,.12)}[data-theme="light"] .stage-frame{background:#fff}[data-theme="light"] .b2-c .b2-art{background:#fff;border:2px solid #AEB7C6}/* text that was hardcoded for a dark card and went invisible on a white one: measured at a   contrast ratio of 1.59 on a game page and 1.69 on the active category chip */[data-theme="light"] .b2-ctl .ctrl{color:#2A2F3A}[data-theme="light"] .b2-ch.on b{color:inherit}/* the stage bar sits on a dark gradient in both themes, so its text is light in both */.stage-bar .stage-title,.stage-bar .chip{color:#F2EFFA}</style><link rel="stylesheet" href="/assets/overrides.css">
+<link rel="stylesheet" href="/assets/box-privacy.v1.css">
+<script src="/assets/box-privacy.v1.js" defer></script>
 </head>
 <body data-lang="ar" data-ar="https://boxgames.online/ar/cookie-policy/" data-fr="https://boxgames.online/fr/cookie-policy/"><header class="b2-hd"><button class="mnu-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navDrawer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><a class="b2-bm" href="/ar/"><img class="b2-bmk" src="/assets/mark.svg" alt="" aria-hidden="true" width="22" height="22" decoding="async">Box Games</a><div class="b2-lgw"><button class="b2-lgb" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langMenu" aria-label="Language"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg></button><ul class="b2-lgm" id="langMenu" hidden><li><a href="https://boxgames.online/cookie-policy/" hreflang="en">EN</a></li><li><a href="https://boxgames.online/fr/cookie-policy/" hreflang="fr">FR</a></li><li><a href="https://boxgames.online/ar/cookie-policy/" hreflang="ar" class="on">AR</a></li></ul></div><form class="b2-srch" role="search" action="/ar/search/" method="get"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg><input class="b2-sq" type="search" name="q" placeholder="ابحث عن لعبة" aria-label="ابحث عن لعبة" autocomplete="off"></form><span class="b2-lgs b2-lgs-dw"><a class="b2-lg" href="/cookie-policy/" hreflang="en">EN</a><a class="b2-lg on" href="/ar/cookie-policy/" hreflang="ar">ع</a><a class="b2-lg" href="/fr/cookie-policy/" hreflang="fr">FR</a></span>                                                                                                                                                                                      <div class="thm" id="thmSeg" role="group" aria-label="Colour theme" data-l="ar"><button type="button" class="thm-b" data-t="system" aria-pressed="true" title="النظام" aria-label="النظام"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M8.5 20h7M12 16.5V20"/></svg></button><button type="button" class="thm-b" data-t="light" aria-pressed="false" title="فاتح" aria-label="فاتح"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.6M12 19v2.6M2.4 12H5M19 12h2.6M5.2 5.2l1.8 1.8M17 17l1.8 1.8M18.8 5.2L17 7M7 17l-1.8 1.8"/></svg></button><button type="button" class="thm-b" data-t="dark" aria-pressed="false" title="غامق" aria-label="غامق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 14.6A8.3 8.3 0 1 1 9.4 3.8a6.6 6.6 0 0 0 10.8 10.8z"/></svg></button></div>         </header><main><div class="st-wrap">
 
 <div class="article"><h1 class="b2-ph1 b2-ph1v">سياسة الكوكيز</h1>
-<h2 class="sec">ما الذي تغطّيه هذه الصفحة</h2>
-<p>الكوكيز ملفات صغيرة يطلب الموقع من متصفحك أن يحتفظ بها ليتعرّف على المتصفح نفسه في المرة القادمة. يستخدم Box Games عددًا قليلًا جدًا منها، وأكثر ما يتذكّره عنك يحفظه في التخزين المحلي للمتصفح لا في كوكي. هذه الصفحة تذكر الاثنين معًا: وظيفة كل واحد، وكم يبقى، وكيف تحذفه.</p>
-<p>لا حسابات ولا تسجيل دخول في Box Games، فلا يوجد كوكي يُبقيك مسجّلًا، ولا شيء هنا يبني عنك ملفًا شخصيًا لبيعه.</p>
-
-<h2 class="sec">الكوكي الوحيد الذي يضعه الموقع بنفسه</h2>
-<p>عندما تقيّم لعبة أو تضغط إعجابًا أو عدم إعجاب، يضع الموقع كوكي واحدًا من طرفه الأول اسمه <code>bgv</code>. لا يحمل إلا معرّفًا عشوائيًا واحدًا ولا شيء غيره: لا اسم ولا عنوان ولا بصمة جهاز ولا قائمة بما لعبت.</p>
-<p>سببه واحد. تُحفظ الأصوات على الخادم كسطر واحد لكل لعبة لكل زائر، ولولا معرّف لاستطاع شخص واحد أن يقيّم اللعبة نفسها مئة مرة. المعرّف هو ما يجعل صوتك صوتك، ويُبقي العدّ صحيحًا.</p>
-<p>يبقى الكوكي سنة واحدة، وموسوم HttpOnly فلا تستطيع السكربتات في الصفحة قراءته، وموسوم Secure فلا ينتقل إلا على اتصال مشفّر، وموسوم SameSite=Lax فلا يُرسل مع طلبات قادمة من مواقع أخرى. ولا يُضبط إلا إذا صوّتت. مجرد التصفّح أو فتح لعبة أو قراءة مقال لا يضع منّا شيئًا.</p>
-<p>إن حذفته فلا تتغيّر الأعداد ولا يتعطّل شيء: يكفّ الموقع عن معرفة أن صوتًا سابقًا كان لك، فيسمح لك بالتصويت على تلك اللعبة مرة أخرى.</p>
-
-<h2 class="sec">التحليلات</h2>
-<p>يستخدم Box Games خدمة Google Analytics بمعرّف القياس G-VQQ0YD6HRC لمعرفة عدد الزائرين وأي الصفحات يفتحون وأي الألعاب تُلعب. وعلى هذا تُبنى ترتيب الصفحة الأولى واختيار ما يُضاف بعد ذلك. وهي تعمل في كل صفحة من الموقع، بما فيها هذه.</p>
-<p>تضع Google Analytics كوكيزها الخاصة، عادةً <code>_ga</code> وكوكي ثانٍ باسم معرّف القياس، وتبقى حتى سنتين. تحمل معرّف عميل عشوائيًا وتقرأها جوجل لا نحن. وتعمل جوجل معالِجًا لهذه البيانات وفق شروطها، وهي موصوفة في <a href="https://policies.google.com/privacy" rel="noopener nofollow" target="_blank">سياسة خصوصية جوجل</a>.</p>
-<p>ما نراه أرقام مجمّعة: كم زيارة، وأي صفحات، وأي بلاد. وما لا نراه هو من أنت.</p>
-
-<h2 class="sec">ما تضعه الألعاب</h2>
-<p>الألعاب ليست لنا. كل لعبة تُقدَّم داخل إطار من مزوّدها، GamePix أو GameMonetize، وكل ما يجري داخل ذلك الإطار بينك وبين المزوّد. هذه الإطارات قد تضع كوكيزها، وهي التي تعرض الإعلانات التي تدفع مقابل الألعاب.</p>
-<p>يعرض المزوّدون إشعار الموافقة الخاص بهم قبل استخدام كوكيز الإعلانات. إشعاراتهم لهم صياغتها ولهم الالتزام بها؛ وBox Games لا يخفيها ولا يغيّر شكلها ولا يجيب عنها نيابةً عن أحد. وسياساتهم هم تصف ما يحفظونه:</p>
-<ul>
-<li><a href="https://www.gamepix.com/privacy-cookie" rel="noopener nofollow" target="_blank">سياسة الخصوصية والكوكيز عند GamePix</a></li>
-<li><a href="https://gamemonetize.com" rel="noopener nofollow" target="_blank">GameMonetize</a>، وينشر سياسته على موقعه</li>
-</ul>
-<p>صفحاتنا نحن لا تحمل أي سكربتات إعلانية. وإن لم تفتح لعبة قط، فلا يضع شيء يقدّمه Box Games أي كوكي إعلاني.</p>
-
-<h2 class="sec">ما يُحفظ في متصفحك وليس كوكيًا</h2>
-<p>ثلاثة تفضيلات صغيرة تسكن التخزين المحلي، وهو يبقى في متصفحك ولا يُرسل إلى الخادم أبدًا:</p>
-<ul>
-<li><code>bg_lang</code> يتذكّر اللغة التي اخترتها، فتفتح الصفحة التالية بها.</li>
-<li><code>bg_mute</code> يتذكّر هل أطفأت صوت الألعاب.</li>
-<li><code>bg_engine_ok</code> يتذكّر أن إطار لعبة حُمّل سليمًا مرة، فلا يعيد الموقع فحصًا أنجزه من قبل.</li>
-</ul>
-<p>لا شيء منها يعرّف بك، ومسح بيانات المتصفح يزيلها جميعًا.</p>
-
-<h2 class="sec">القائمة في مكان واحد</h2>
-<ul>
-<li><code>bgv</code>: من طرف الموقع الأول، يُضبط فقط عند التصويت، سنة واحدة، يمنع الزائر الواحد من التصويت مرتين على اللعبة نفسها.</li>
-<li><code>_ga</code> و<code>_ga_&lt;معرّف القياس&gt;</code>: تضعهما Google Analytics في كل صفحة، حتى سنتين، تخبران جوجل أن زيارتين جاءتا من المتصفح نفسه فلا تتضخّم الأعداد.</li>
-<li>كوكيز داخل إطار اللعبة: يضعها GamePix أو GameMonetize، ولا يستطيع Box Games قراءتها، وتغطيها سياساتهم وإشعارات موافقتهم.</li>
-<li><code>bg_lang</code> و<code>bg_mute</code> و<code>bg_engine_ok</code>: تخزين محلي لا كوكيز، لا يُرسل إلى الخادم، ولا بيانات شخصية فيه.</li>
-</ul>
-
-<h2 class="sec">المستضيف</h2>
-<p>يُقدَّم Box Games عبر شبكة Cloudflare، وهي تعالج كل طلب لتوصيل الصفحة وإبقاء الخدمة عاملة، وتحتفظ بسجلات تقنية عادية كما يفعل أي مستضيف. و<a href="https://www.cloudflare.com/privacypolicy/" rel="noopener nofollow" target="_blank">سياسة خصوصية Cloudflare</a> تغطّي تلك المعالجة.</p>
-
-<h2 class="sec">كيف ترفضها أو تحذفها</h2>
-<p>كل متصفح يتيح لك رؤية كوكيز الموقع وحذفها وحجبها لموقع بعينه أو للكل. أدوات التحكّم تحت إعدادات الخصوصية أو المحتوى، ونافذة التصفّح الخاص ترمي كل شيء عند إغلاقها.</p>
-<p>حجب الكوكيز هنا له أثران ظاهران لا غير: تتوقّف أصوات الألعاب عن التسجيل، وتُنسى اختيارات اللغة والصوت بين الزيارات. أما الألعاب فتُحمّل وتُعلب كما هي.</p>
-<p>وللتحليلات تحديدًا، تنشر جوجل إضافة للمتصفح تمنع Google Analytics من جمع زياراتك في كل موقع يستخدمها: <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener nofollow" target="_blank">إضافة الانسحاب من Google Analytics</a>.</p>
-
-<h2 class="sec">إذا تغيّر شيء</h2>
-<p>إن بدأ الموقع يضع شيئًا جديدًا فسيُوصف هنا في وقت سريانه لا بعده. و<a href="../privacy/">صفحة الخصوصية</a> تغطّي السؤال الأوسع: ما الذي يُجمع ولماذا، و<a href="../terms/">صفحة الشروط</a> تغطّي قواعد استخدام الموقع، و<a href="../contact/">صفحة التواصل</a> هي مكان السؤال عن أي من ذلك.</p>
+<h2 class="sec">نطاق السياسة</h2>
+<p>تشرح السياسة ملفات تعريف الارتباط والتخزين في المتصفح على موقع بوكس جيمز. ممكن الألعاب التابعة لجهات خارجية تستخدم ملفات وإعدادات منفصلة.</p>
+<h2 class="sec">تشغيل الموقع</h2>
+<p>ممكن يحفظ بوكس جيمز تفضيلات زي اللغة والصوت في متصفحك. لو صوّتّ على لعبة، الموقع يضع ملف bgv التابع له لمدة تصل لسنة علشان يمنع تكرار التصويت. يحفظ الموقع اختيارك لقياس الزيارات محليًا لمدة تصل إلى ١٨٠ يوم، إلا لو غيّرته أو مسحت بيانات الموقع قبلها.</p>
+<h2 class="sec">Google Analytics الاختياري</h2>
+<p>لا يُحمّل Google Analytics إلا لو سمحت. قد يستخدم ملفات مثل _ga و_ga_VQQ0YD6HRC للتمييز بين المتصفحات وقياس الزيارات عبر الوقت. المدة المعتادة لملفات Google Analytics تصل لسنتين؛ إعدادات المتصفح ممكن تقلّل المدة. بنستخدم القياس لفهم الزيارات، مش لتخصيص الإعلانات.</p>
+<h2 class="sec">الإعلانات والألعاب</h2>
+<p>مفيش بانرات Playgama على بوكس جيمز حاليًا. ممكن الألعاب المضمّنة تستخدم ملفات تعريف الارتباط والإعلانات الخاصة بيها. راجع إشعار الجهة المسؤولة عن اللعبة وإعداداتها داخل اللعبة.</p>
+<h2 class="sec">تغيير اختيارك</h2>
+<p>افتح إعدادات الخصوصية لرفض قياس الزيارات أو سحب الموافقة. سحب الموافقة يوقف جمع بيانات Google Analytics بعد كده من الموقع ويمسح ملفات القياس اللي الموقع يقدر يوصل لها. إشارة Global Privacy Control بتوقف القياس الاختياري. تقدر كمان تمسح ملفات تعريف الارتباط والتفضيلات المحلية من إعدادات المتصفح.</p>
+<p><a href="/ar/cookie-policy/" data-bg-privacy-open>إعدادات الخصوصية</a> · <a href="/ar/contact/">التواصل مع بوكس جيمز</a> · <a href="/ar/privacy/">إشعار الخصوصية</a></p>
 </div>
 </main><footer class="foot">
   <div class="foot-cols">

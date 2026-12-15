@@ -280,7 +280,9 @@ def chrome(lang, up, crumb, h1, active, arurl):
         home = "بوكس جيمز"
         brand = "بوكس جيمز"
     hnav = "\n".join('    <a href="%s">%s</a>' % (h, t) for t, h in nav)
-    return """</head>
+    return """<link rel="stylesheet" href="/assets/box-privacy.v1.css">
+<script src="/assets/box-privacy.v1.js" defer></script>
+</head>
 <body data-lang="{lang}" data-ar="{arurl}">
 <div class="wrap">
 <header class="hdr">
@@ -365,8 +367,8 @@ TAIL = """<script>
   location.replace('/ar'+here+location.search);
 }catch(e){}})();
 </script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-VQQ0YD6HRC"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-VQQ0YD6HRC");</script>
+
+
 </body>
 </html>
 """
