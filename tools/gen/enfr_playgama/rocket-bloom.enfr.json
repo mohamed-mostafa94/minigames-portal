@@ -92,7 +92,7 @@
     "h2": "The goal",
     "p": [
      "The announced goal is to reach space at a hundred thousand metres, and then to carry on to the Moon.",
-     "The game gives you a clear number to chase and another one after it. The record gives neither the length of a flight nor the number of stages between the Earth and the Moon."
+     "The game gives you a clear number to chase and another one after it. The publisher's description gives neither the length of a flight nor the number of stages between the Earth and the Moon."
     ]
    },
    {
@@ -157,7 +157,7 @@
     "h2": "La descente en parachute",
     "p": [
      "Après le vol, la fusée redescend sous son parachute, comme le décrit l'éditeur.",
-     "Ce n'est pas la fin de la manche mais sa façon de se terminer, et qui atterrit revient à la boutique avec sa récolte. La fiche ne dit pas si la descente termine la manche ou la relance, et cette page ne tranche pas."
+     "Ce n'est pas la fin de la manche mais sa façon de se terminer, et qui atterrit revient à la boutique avec sa récolte. La fiche ne dit pas si la descente termine la manche ou la relance, et rien ne tranche."
     ]
    },
    {
@@ -203,10 +203,10 @@
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "h2": "À savoir avant de commencer",
     "p": [
-     "Nous n'avons pas joué à Rocket Bloom. Tout ici vient de la description de l'éditeur, de ses consignes et des champs du magasin : l'appui et le relâchement, les éléments ramassés, l'afterburn, la séparation d'étape, le parachute, les cinq améliorations, la fusion et le but.",
-     "Nous n'écrivons pas que nous avons atteint l'espace ni fusionné deux fusées, et ce que la fiche ne dit pas, comme les prix ou la durée d'un vol, reste ouvert."
+     "Tout ce qui suit vient de la description de Rocket Bloom par l'éditeur, de ses consignes et des champs du magasin : l'appui et le relâchement, les éléments ramassés, l'afterburn, la séparation d'étape, le parachute, les cinq améliorations, la fusion et le but.",
+     "Atteindre l'espace et fusionner deux fusées sont nommés, et ce que la fiche ne dit pas, comme les prix ou la durée d'un vol, reste ouvert."
     ]
    }
   ]

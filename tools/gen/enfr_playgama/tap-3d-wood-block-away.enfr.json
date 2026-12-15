@@ -13,13 +13,13 @@
    "Swipe to turn the shape, then tap the cube you want to take away",
    "The order matters: random tapping will not reveal the design",
    "The same works with a mouse on a computer and a finger on a phone",
-   "Publisher's control list; we have not cleared a level ourselves"
+   "The publisher's control list, as published"
   ],
   "fr": [
    "Glissez pour tourner la forme, puis tapez le cube à retirer",
    "L'ordre compte : taper au hasard ne révèle pas le motif",
    "La même chose marche à la souris sur ordinateur et au doigt sur téléphone",
-   "Liste de l'éditeur ; nous n'avons terminé aucun niveau nous-mêmes"
+   "Liste de l'éditeur, telle que publiée"
   ]
  },
  "meta": {
@@ -254,7 +254,7 @@
    ],
    [
     "Do the levels get harder?",
-    "The record says each level raises the difficulty and brings a new design."
+    "The publisher's description says each level raises the difficulty and brings a new design."
    ],
    [
     "Does it cost anything?",
@@ -280,7 +280,7 @@
    ],
    [
     "Les niveaux deviennent-ils plus durs ?",
-    "Le dossier dit que chaque niveau monte la difficulté et apporte un motif nouveau."
+    "La description de l'éditeur dit que chaque niveau monte la difficulté et apporte un motif nouveau."
    ],
    [
     "Le jeu est-il payant ?",

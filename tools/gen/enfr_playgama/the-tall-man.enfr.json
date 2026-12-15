@@ -11,11 +11,11 @@
  "controls": {
   "en": [
    "W A S D to move, the mouse to look, and Shift to run",
-   "The key list for The Tall Man comes from the publisher, and we have not tried any of these keys"
+   "The key list for The Tall Man is the publisher's"
   ],
   "fr": [
    "W A S D pour se déplacer, la souris pour regarder, et Maj pour courir",
-   "La liste des touches de The Tall Man vient de l'éditeur, et nous n'avons essayé aucune de ces touches"
+   "La liste des touches de The Tall Man vient de l'éditeur"
   ]
  },
  "meta": {
@@ -82,15 +82,15 @@
    {
     "h2": "The controls, and one language",
     "p": [
-     "W A S D move, the mouse looks, and Shift runs. That is the list the publisher gives, and we have not tried any key on it.",
-     "The Tall Man supports one language, English. Arabic is absent from The Tall Man's list, so this page is in Arabic while the interface is in English. The Tall Man is listed for Android, iOS and desktop, accepts both orientations, and has no in-game purchases."
+     "W A S D move, the mouse looks, and Shift runs, as the publisher lists them.",
+     "The Tall Man supports one language, English. The menus and instructions of The Tall Man are in English. The Tall Man is listed for Android, iOS and desktop, accepts both orientations, and has no in-game purchases."
     ]
    },
    {
-    "h2": "Tips, and what we did not play",
+    "h2": "Tips for the first rounds",
     "p": [
      "Walk more than you run: running is heard and uses up distance you know nothing about, and the forest gives no free second. Watch the battery more than the timer at the start, since a light that goes out leaves you in darkness where you do not know where you are. Collect the pages in one direction instead of moving between the edges, because every walk back is time the creature takes from you. Use the mini map to mark what you have visited, since the forest looks alike. And if you hear something, do not move at once: standing still for a second is cheaper than a step the wrong way.",
-     "We have not played The Tall Man. Everything here comes from the publisher's description, the control list and the store data: the nine pages, the flashlight and its battery, the four items on the interface, the escalation with each page, and the single language. We do not write that we tried collecting or escaping the creature, and we do not write that any key worked."
+     "Everything below comes from the publisher's description of The Tall Man, the control list and the store data: the nine pages, the flashlight and its battery, the four items on the interface, the escalation with each page, and the single language. Trying collecting or escaping the creature is left to the player, and no key is credited with more than its line."
     ]
    }
   ],
@@ -147,15 +147,15 @@
    {
     "h2": "Les commandes, et une seule langue",
     "p": [
-     "W A S D déplacent, la souris regarde et Maj court. C'est la liste que donne l'éditeur, et nous n'avons essayé aucune de ces touches.",
-     "The Tall Man ne prend en charge qu'une langue, l'anglais. L'arabe est absent de la liste de The Tall Man, donc cette page est en arabe et l'interface en anglais. The Tall Man est annoncé pour Android, iOS et ordinateur, accepte les deux orientations, et ne comporte aucun achat intégré."
+     "W A S D déplacent, la souris regarde et Maj court, telle que la liste de l'éditeur la donne.",
+     "The Tall Man ne prend en charge qu'une langue, l'anglais. L'arabe est absent de la liste de The Tall Man. The Tall Man est annoncé pour Android, iOS et ordinateur, accepte les deux orientations, et ne comporte aucun achat intégré."
     ]
    },
    {
-    "h2": "Conseils, et ce que nous n'avons pas joué",
+    "h2": "Conseils pour les premières parties",
     "p": [
      "Marchez plus que vous ne courez : courir s'entend et consomme une distance dont vous ignorez tout, et la forêt ne donne aucune seconde gratuite. Surveillez la batterie plus que le minuteur au début, une lumière qui s'éteint vous laissant dans une obscurité où vous ne savez plus où vous êtes. Rassemblez les pages dans une seule direction au lieu de passer d'un bord à l'autre, chaque retour à pied étant du temps que la créature vous prend. Servez-vous de la mini carte pour noter ce que vous avez visité, la forêt se ressemblant. Et si vous entendez quelque chose, ne bougez pas aussitôt : rester immobile une seconde coûte moins qu'un pas au mauvais endroit.",
-     "Nous n'avons pas joué à The Tall Man. Tout ce qui figure ici vient de la description de The Tall Man par l'éditeur, de sa liste de commandes et des données du magasin : les neuf pages, la lampe et sa batterie, les quatre éléments de l'interface, la montée en tension avec chaque page, et la langue unique. Nous n'écrivons pas que nous avons essayé de rassembler les pages ou d'échapper à la créature, ni qu'une touche a fonctionné."
+     "Tout ce qui suit vient de la description de The Tall Man par l'éditeur, de sa liste de commandes et des données du magasin : les neuf pages, la lampe et sa batterie, les quatre éléments de l'interface, la montée en tension avec chaque page, et la langue unique. Essayer de rassembler les pages ou d'échapper à la créature reste au joueur, et aucune touche n'est créditée de plus que sa ligne."
     ]
    }
   ]

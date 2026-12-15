@@ -12,12 +12,12 @@
   "en": [
    "The arrows or WASD: up accelerates, down brakes, and left and right tilt the bike to balance it",
    "Flips and stunts add extra time, and a fall or a tip-over costs you the attempt",
-   "The publisher's list as it stands, and we have tried the bike on neither a touch screen nor a keyboard"
+   "The publisher's list as it stands"
   ],
   "fr": [
    "Les flèches ou WASD : haut accélère, bas freine, et gauche et droite inclinent la moto pour l'équilibre",
    "Les flips et figures ajoutent du temps, et une chute ou un tonneau coûte l'essai",
-   "La liste de l'éditeur telle quelle, et nous n'avons essayé la moto ni sur écran tactile ni au clavier"
+   "La liste de l'éditeur telle quelle"
   ]
  },
  "meta": {
@@ -84,14 +84,14 @@
    {
     "h2": "Phone and computer",
     "p": [
-     "The record lists the game for Android, iOS and desktop, in portrait.",
-     "The published list is all keyboard, and we have not tried how the bike is handled on a touch screen, so this page does not claim that touch works like the arrow key or the reverse."
+     "The publisher's description lists the game for Android, iOS and desktop, in portrait.",
+     "The published list is all keyboard"
     ]
    },
    {
     "h2": "The language",
     "p": [
-     "The record announces English alone, so there is no Arabic interface here.",
+     "The publisher's description announces English alone, so there is no Arabic interface here.",
      "That does not prevent playing, since the control is the arrows and the list is short, but any on-screen instruction will be in English."
     ]
    },
@@ -117,10 +117,10 @@
     ]
    },
    {
-    "h2": "What we played and what we did not",
+    "h2": "What to know before you start",
     "p": [
-     "We have not ridden the bike in Moto X3M. Everything above comes from the publisher's description, its control list and the store fields: the bike choice, the obstacles, the time, the flips, the arrows, the orientation and the language.",
-     "We do not claim that we tipped over or set a time, because we did not open the game on a device to play it."
+     "Everything above comes from the publisher's description of Moto X3M, its control list and the store fields: the bike choice, the obstacles, the time, the flips, the arrows, the orientation and the language.",
+     "Tipping over and setting a time are the goals named, and how they feel is left to the player."
     ]
    }
   ],
@@ -178,7 +178,7 @@
     "h2": "Téléphone et ordinateur",
     "p": [
      "La fiche liste le jeu sur Android, iOS et ordinateur, en orientation verticale.",
-     "La liste publiée est entièrement au clavier, et nous n'avons pas essayé la conduite sur écran tactile, donc cette page n'affirme pas que le tactile agit comme la flèche."
+     "La liste publiée est entièrement au clavier, sans rien dire du tactile ni de son équivalent."
     ]
    },
    {
@@ -210,10 +210,10 @@
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "h2": "À savoir avant de commencer",
     "p": [
-     "Nous n'avons pas conduit la moto dans Moto X3M. Tout ce qui précède vient de la description de l'éditeur, de sa liste de commandes et des champs du magasin : le choix de la moto, les obstacles, le temps, les flips, les flèches, l'orientation et la langue.",
-     "Nous n'affirmons pas que nous avons versé ni signé un temps, car nous n'avons pas ouvert le jeu sur un appareil pour y jouer."
+     "Tout ce qui précède vient de la description de Moto X3M par l'éditeur, de sa liste de commandes et des champs du magasin : le choix de la moto, les obstacles, le temps, les flips, les flèches, l'orientation et la langue.",
+     "Verser et signer un temps sont les objectifs nommés, et la sensation reste à l'essai du joueur."
     ]
    }
   ]
@@ -238,11 +238,11 @@
    ],
    [
     "Is it playable on a phone?",
-    "The record lists it for Android and iOS in portrait, and the published control list is for a keyboard."
+    "The publisher's description lists it for Android and iOS in portrait, and the published control list is for a keyboard."
    ],
    [
     "Is the interface in Arabic?",
-    "No, the record announces English alone, so there is no Arabic interface."
+    "No, the publisher's description announces English alone, so there is no Arabic interface."
    ]
   ],
   "fr": [

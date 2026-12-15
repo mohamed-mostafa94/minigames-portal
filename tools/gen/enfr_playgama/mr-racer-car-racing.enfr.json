@@ -12,12 +12,12 @@
   "en": [
    "Driving described by the publisher as simple: accelerate and steer between the traffic",
    "Three cameras: inside the car, behind it, and from above",
-   "Publisher's control list; we have not driven it ourselves"
+   "The publisher's control list, as published"
   ],
   "fr": [
    "Une conduite que l'éditeur dit simple : accélérer et diriger entre la circulation",
    "Trois caméras : à l'intérieur, derrière la voiture et vue d'en haut",
-   "Liste de l'éditeur ; nous n'avons pas conduit nous-mêmes"
+   "Liste de l'éditeur, telle que publiée"
   ]
  },
  "meta": {
@@ -112,8 +112,8 @@
    {
     "h2": "Purchases",
     "p": [
-     "The record mentions in-game purchases without breaking down what is bought with money.",
-     "We report what was written and add nothing to it."
+     "The publisher's description mentions in-game purchases without breaking down what is bought with money.",
+     "Everything above follows the publisher's wording for MR RACER - Car Racing."
     ]
    },
    {
@@ -227,8 +227,8 @@
    {
     "h2": "Les achats",
     "p": [
-     "Le dossier mentionne des achats intégrés sans détailler ce qui s'achète avec de l'argent.",
-     "Nous rapportons ce qui a été écrit sans rien y ajouter."
+     "La description de l'éditeur mentionne des achats intégrés sans détailler ce qui s'achète avec de l'argent.",
+     "Tout ce qui précède suit la formulation de l'éditeur pour MR RACER - Car Racing."
     ]
    },
    {
@@ -286,7 +286,7 @@
    ],
    [
     "Is the interface in Arabic?",
-    "No: English is the only language the record declares."
+    "No: English is the only language the publisher's description declares."
    ]
   ],
   "fr": [
@@ -312,7 +312,7 @@
    ],
    [
     "L'interface est-elle en arabe ?",
-    "Non : l'anglais est la seule langue que le dossier déclare."
+    "Non : l'anglais est la seule langue que la description de l'éditeur déclare."
    ]
   ]
  },

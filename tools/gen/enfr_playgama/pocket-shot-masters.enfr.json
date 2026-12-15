@@ -13,13 +13,13 @@
    "On a computer: move with the mouse, drag the power slider on the right and release, or press the shot button",
    "The ball indicator sets spin, and the left-hand control sets cue elevation",
    "On a phone: tap and drag the same controls; in two-player mode you hand the device over at each turn",
-   "Publisher's control list; we have not taken a shot ourselves"
+   "The publisher's control list, as published"
   ],
   "fr": [
    "Sur ordinateur : la souris vise, on tire le curseur de puissance à droite puis on relâche, ou on appuie sur le bouton de tir",
    "L'indicateur de bille règle l'effet, et la commande de gauche règle le relevé de la queue",
    "Sur téléphone : on tape et on glisse les mêmes commandes ; en mode deux joueurs on passe l'appareil à chaque tour",
-   "Liste de l'éditeur ; nous n'avons pas joué un seul coup nous-mêmes"
+   "Liste de l'éditeur, telle que publiée"
   ]
  },
  "meta": {
@@ -112,15 +112,15 @@
    {
     "h2": "Language",
     "p": [
-     "English is the one language the record declares for the game.",
-     "There is no Arabic field anywhere in the record, so the interface is English throughout."
+     "English is the one language the publisher's description declares for the game.",
+     "There is no Arabic field anywhere in the publisher's description, so the interface is English throughout."
     ]
    },
    {
     "h2": "Purchases",
     "p": [
      "The purchase field is positive: the game carries in-app purchases.",
-     "We pass that on as written and add no description of what a purchase contains."
+     "That is the publisher's wording, and what a purchase contains is not described."
     ]
    },
    {
@@ -232,15 +232,15 @@
    {
     "h2": "La langue",
     "p": [
-     "L'anglais est la seule langue que le dossier déclare pour le jeu.",
-     "Aucun champ arabe n'apparaît dans le dossier, l'interface est donc entièrement en anglais."
+     "L'anglais est la seule langue que la description de l'éditeur déclare pour le jeu.",
+     "Aucun champ arabe n'apparaît dans la description de l'éditeur, l'interface est donc entièrement en anglais."
     ]
    },
    {
     "h2": "Les achats",
     "p": [
      "Le champ des achats est positif : le jeu comporte des achats intégrés.",
-     "Nous le transmettons tel quel et n'ajoutons aucune description du contenu d'un achat."
+     "C'est la formulation de l'éditeur, et le contenu d'un achat n'est pas décrit."
     ]
    },
    {
@@ -294,7 +294,7 @@
    ],
    [
     "Are there in-app purchases?",
-    "Yes, the purchase field in the record is positive."
+    "Yes, the purchase field in the publisher's description is positive."
    ],
    [
     "Is the game in Arabic?",

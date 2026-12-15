@@ -11,13 +11,13 @@
  "controls": {
   "en": [
    "On a computer: A and D to move right and left, as the publisher lists them",
-   "The publisher did not give the rest of the keys in the record available to us, so we do not write what we have not read",
-   "This is the publisher's list, and we have not tried these keys"
+   "The publisher's list stops at those keys",
+   "The publisher's list, as published"
   ],
   "fr": [
    "Sur ordinateur : A et D pour se déplacer à droite et à gauche, tels que l'éditeur les liste",
-   "L'éditeur n'a pas donné le reste des touches dans le relevé dont nous disposons, donc nous n'écrivons pas ce que nous n'avons pas lu",
-   "La liste des touches de Zombie Raid vient de l'éditeur, et nous n'avons essayé aucune de ces touches"
+   "L'éditeur ne donne pas le reste des touches",
+   "La liste des touches de Zombie Raid vient de l'éditeur"
   ]
  },
  "meta": {
@@ -64,7 +64,7 @@
     "h2": "The two currencies",
     "p": [
      "There are two currencies: gold and crystals. They are spent on buying and upgrading gear and on unlocking characters.",
-     "The publisher does not say how much each source gives or what anything costs, so this page puts no numbers in that gap."
+     "The publisher does not say how much each source gives or what anything costs, so the description of Zombie Raid puts no numbers in that gap."
     ]
    },
    {
@@ -83,22 +83,22 @@
    {
     "h2": "The controls",
     "p": [
-     "The record available to us names two keys on a computer only: A and D to move right and left.",
-     "It does not name the rest, so this page does not write keys of its own and does not say the controls are complete. We pass on what we read and nothing else."
+     "The published record names two keys on a computer only: A and D to move right and left.",
+     "It does not name the rest, so the key list stops where the description stops."
     ]
    },
    {
     "h2": "Two languages, and the phone",
     "p": [
-     "Zombie Raid supports two languages, English and Russian. Arabic is absent from that list of languages, so this page is Arabic while the interface of Zombie Raid is in English or Russian.",
+     "Zombie Raid supports two languages, English and Russian. The interface of Zombie Raid is in English or Russian.",
      "Zombie Raid is listed for Android, iOS and desktop, the screen is landscape only, and the publisher states there are no in-game purchases."
     ]
    },
    {
-    "h2": "Tips, who it suits, and what we did not play",
+    "h2": "Tips and who it suits",
     "p": [
      "Do not let the hordes surround you: the publisher says so outright, and it matters more than any weapon here. Pick the weapon by the mission and not by taste, since a running mission and a cleanup mission differ completely in tools. Upgrade one weapon to the end before buying a second, because a hard mission needs a strong weapon rather than a middling arsenal. And gather what you can before the next mission, since gear you did not buy cannot be bought in the middle of a horde.",
-     "It suits a player who wants fast action in short rounds with varied missions, and who likes seeing a weapon improve between one mission and the next. It does not suit a player who wants a connected story: the publisher says plainly there is no set story, and the goal is to hold off the zombies, finish the missions and develop the gear. We have not played this game, so nothing here describes a mission we ran, and we do not write that any key worked."
+     "It suits a player who wants fast action in short rounds with varied missions, and who likes seeing a weapon improve between one mission and the next. It does not suit a player who wants a connected story: the publisher says plainly there is no set story, and the goal is to hold off the zombies, finish the missions and develop the gear. The description carries no account of a played mission, and no key is credited with more than its line."
     ]
    }
   ],
@@ -135,7 +135,7 @@
     "h2": "Les deux monnaies",
     "p": [
      "Il y a deux monnaies : gold et crystals. Elles servent à acheter et améliorer l'équipement et à débloquer des personnages.",
-     "L'éditeur ne dit ni combien rapporte chaque source ni ce que coûte quoi que ce soit, donc cette page n'avance aucun chiffre."
+     "L'éditeur ne dit ni combien rapporte chaque source ni ce que coûte quoi que ce soit."
     ]
    },
    {
@@ -149,28 +149,28 @@
     "h2": "Les personnages",
     "p": [
      "Le jeu débloque de nouveaux personnages, et chacun a un style qui convient à un défi particulier, selon l'éditeur.",
-     "Le relevé ne donne ni les noms des personnages ni leur nombre, donc cette page n'écrit pas de liste."
+     "Le relevé ne donne ni les noms des personnages ni leur nombre."
     ]
    },
    {
     "h2": "Les commandes",
     "p": [
-     "Le relevé dont nous disposons ne nomme que deux touches sur ordinateur : A et D pour se déplacer à droite et à gauche.",
-     "Il ne nomme pas les autres, donc cette page n'écrit pas de touches et ne dit pas que les commandes sont complètes. Nous transmettons ce que nous avons lu et rien de plus."
+     "Le relevé publié ne nomme que deux touches sur ordinateur : A et D pour se déplacer à droite et à gauche.",
+     "Il ne nomme pas les autres, donc la liste de touches s'arrête là."
     ]
    },
    {
     "h2": "Deux langues, et le téléphone",
     "p": [
-     "Zombie Raid prend en charge deux langues, l'anglais et le russe. L'arabe manque à cette liste de langues, donc cette page est en arabe alors que l'interface de Zombie Raid est en anglais ou en russe.",
+     "Zombie Raid prend en charge deux langues, l'anglais et le russe. L'interface de Zombie Raid n'est pas en arabe.",
      "Zombie Raid est annoncé pour Android, iOS et ordinateur, l'écran est en paysage uniquement, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
     ]
    },
    {
-    "h2": "Conseils, à qui cela convient, et ce que nous n'avons pas joué",
+    "h2": "Conseils et à qui cela convient",
     "p": [
      "Ne laissez pas les hordes vous encercler : l'éditeur le dit franchement, et cela compte plus que n'importe quelle arme ici. Choisissez l'arme selon la mission et non selon le goût, une mission de course et une mission de nettoyage différant totalement par l'outillage. Améliorez une arme jusqu'au bout avant d'en acheter une seconde, une mission dure exigeant une arme forte plutôt qu'un arsenal moyen. Et ramassez ce que vous pouvez avant la mission suivante, un équipement non acheté ne s'achetant pas au milieu d'une horde.",
-     "Cela convient à qui veut de l'action rapide en manches courtes avec des missions variées, et qui aime voir son arme s'améliorer d'une mission à l'autre. Cela ne convient pas à qui veut une histoire suivie : l'éditeur dit clairement qu'il n'y a pas d'histoire définie, et que le but est de repousser les zombies, finir les missions et développer l'équipement. Nous n'avons pas joué à ce jeu, donc rien ici ne décrit une mission que nous aurions faite, et nous n'écrivons pas qu'une touche a fonctionné."
+     "Cela convient à qui veut de l'action rapide en manches courtes avec des missions variées, et qui aime voir son arme s'améliorer d'une mission à l'autre. Cela ne convient pas à qui veut une histoire suivie : l'éditeur dit clairement qu'il n'y a pas d'histoire définie, et que le but est de repousser les zombies, finir les missions et développer l'équipement. La description ne décrit aucune mission jouée, et aucune touche n'est créditée de plus que sa ligne."
     ]
    }
   ]
