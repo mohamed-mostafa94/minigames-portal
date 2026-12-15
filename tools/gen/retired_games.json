@@ -214,5 +214,11 @@
   "reason": "The 'Mai' portrait inside the game is a female face with make-up. A female face is a depiction of a woman.",
   "authorized": "main, 2026-12-15 08:42 - the woman-in-art rule: a game whose art shows a female character comes off the site",
   "evidence": "evidence: Main reviewed the in-game 'Mai' portrait 15 Dec 2026; page was 200 before retirement."
+ },
+ "hair-salon-3d": {
+  "date": "2026-12-15",
+  "reason": "Skipped before build: girls-category hair-styling game; the only available screenshot shows a customer from behind, so a female character in the game's own art cannot be ruled out.",
+  "authorized": "main, 2026-12-15 08:54",
+  "evidence": "Playgama categories include 'girls'; the sole screenshot (assets/shots/hair-salon-3d-1-v1.webp) shows a customer from behind with no face, so the rule cannot be cleared either way."
  }
 }
