@@ -319,6 +319,11 @@ def build(slug, lang, dest_root):
     embed = depth + 'play-ext/?' + urlencode({'u': tagged(b['embed']), 't': name, 'w': player_w, 'h': player_h, 'l': lang, 'nr': 1})
     s = re.sub(r'(<iframe id="gameFrame" data-src=")[^"]*(")', lambda m: m.group(1) + embed + m.group(2), s, count=1)
     s = re.sub(r'(<iframe[^>]*title=")[^"]*(")', lambda m: m.group(1) + html.escape(name) + m.group(2), s, count=1)
+    # A game's own fullscreen button needs the permissions policy, not only the legacy attribute:
+    # without allow="fullscreen" the nested frame cannot go fullscreen (Main, 15 Dec 2026).
+    s = re.sub(r'(<iframe id="gameFrame"[^>]*?)>',
+               lambda m: m.group(1) + ' allow="fullscreen; autoplay; gamepad; clipboard-write" allowfullscreen>'
+               if 'allow=' not in m.group(1) else m.group(1) + '>', s, count=1)
     from PIL import Image as _Im
     _shot = ROOT / b['og_image'].replace(BASE, '')
     _w, _h = _Im.open(_shot).size if _shot.exists() else (1600, 1200)
