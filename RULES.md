@@ -12,6 +12,13 @@ and every page that points at it is updated in the same commit. A new path canno
 cache that has never seen it. Purging the CDN is a per-case exception from the owner, not the routine
 fix.
 
+The same thing happened to three icons on 15 Dec 2026 and cost two deploys: `curve-free-kick`,
+`neo-traffic-rider-championship` and `stronghold-saladin-online` were rebuilt in place, the deploy
+landed, and the plain URL still served the 1652-byte grey placeholder while `?v=` served the new
+6992-byte file. The header says why: `cache-control: public, max-age=31536000, immutable`. The three
+now live at `-120.v2.webp` and the rails point there. A query string is a measurement trick, never a
+fix: a visitor never types one.
+
 ## How a publish-spacing audit is measured (Main, 15 Dec 2026 09:02)
 
 The floor is **14 minutes between two posts in the same language**, and **11 minutes between two
