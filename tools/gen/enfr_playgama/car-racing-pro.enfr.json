@@ -1,0 +1,345 @@
+{
+ "slug": "car-racing-pro",
+ "name": "Car Racing Pro",
+ "publisher": "Playgama",
+ "category": "Racing",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Car Racing Pro is a three-dimensional arcade racer where the opponent is traffic rather than other racing cars: you cut between lanes, the timing of a lane change is the skill, and the distance you cover before the car gives out is the score.",
+  "fr": "Car Racing Pro est un jeu de course arcade en trois dimensions ou l'adversaire est la circulation et non les autres bolides : on se faufile entre les voies, le moment du changement de file fait la competence, et la distance parcourue avant la panne fait le score."
+ },
+ "controls": {
+  "en": [
+   "Computer: WASD or the arrows to drive, C to change camera, Space for the handbrake, Shift for nitro",
+   "Phone: buttons on the screen or an on-screen steering wheel, chosen in the settings",
+   "Publisher's list; we have not driven a car in the game"
+  ],
+  "fr": [
+   "Ordinateur : WASD ou les fleches pour conduire, C pour la camera, Espace pour le frein a main, Maj pour le nitro",
+   "Telephone : des boutons a l'ecran ou un volant tactile, choisi dans les reglages",
+   "Liste de l'editeur ; nous n'avons conduit aucune voiture dans le jeu"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Car Racing Pro: racing in traffic",
+   "description": "A 3D arcade racer: cut through city traffic, bank bonuses for close passes and combos, use the nitro, and upgrade your car to go further."
+  },
+  "fr": {
+   "title": "Car Racing Pro : courir dans le trafic",
+   "description": "Course arcade 3D : faufilez-vous dans la circulation, empochez les bonus de depassements rapproches, utilisez le nitro et ameliorez la voiture."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Car Racing Pro is",
+    "p": [
+     "A three-dimensional arcade racer whose first opponent is not another driver but the flow of traffic.",
+     "The store data files it under racing, arcade and driving, tags it with cars, and names 102SQUAD as the developer."
+    ]
+   },
+   {
+    "h2": "The goal is distance, not position",
+    "p": [
+     "The publisher's list sets the aim: drive as far as you can down the highway and beat your own number.",
+     "There is no closed circuit and no finish line, only a road that continues as long as the car does."
+    ]
+   },
+   {
+    "h2": "Traffic is the opponent",
+    "p": [
+     "The description asks you to cut through the streets of a crowded city and to time your lane changes.",
+     "That is what separates it from ordinary racing: you are not competing with whoever is faster, but with whoever is sitting in your next space."
+    ]
+   },
+   {
+    "h2": "Close passes",
+    "p": [
+     "Passing near traffic pays extra points, and back-to-back overtakes build a combo.",
+     "So the game offers a clean trade: squeeze past and take more, or pass safely and last longer."
+    ]
+   },
+   {
+    "h2": "Nitro",
+    "p": [
+     "Nitro is picked up from the road and gives a burst of speed when the way opens.",
+     "The description ties it to open road: a burst in a jam may be the end of you, while a burst into space is the best thing in the run."
+    ]
+   },
+   {
+    "h2": "Upgrades",
+    "p": [
+     "What you earn goes into top speed to cover more ground, handling to slip through narrow gaps, or brakes for the moments when traffic closes.",
+     "Those are three different ways to play: speed, agility or safety."
+    ]
+   },
+   {
+    "h2": "Cars to unlock",
+    "p": [
+     "The description mentions new cars unlocked with the money you earn.",
+     "It never says a new car is faster than the old one, so we do not write that it improves performance."
+    ]
+   },
+   {
+    "h2": "Cockpit or chase camera",
+    "p": [
+     "You can switch to a camera inside the car to see a gap up close, or to a chase camera for a wider view of the road."
+    ]
+   },
+   {
+    "h2": "Controls on a computer",
+    "p": [
+     "Driving is on WASD or the arrows, the camera changes with C, the handbrake is Space and the nitro is Shift.",
+     "The handbrake is not decoration here."
+    ]
+   },
+   {
+    "h2": "Controls on a phone",
+    "p": [
+     "On a phone you get buttons on the screen or a steering wheel, and you can switch between them in the game's settings.",
+     "The choice matters: the wheel is smoother through a drift, the buttons are sharper for a quick correction."
+    ]
+   },
+   {
+    "h2": "Phone and orientation",
+    "p": [
+     "It runs on Android, iOS and desktop, held upright.",
+     "An upright screen shows you more road ahead, which is what a game needs when every decision rests on what arrives a second from now."
+    ]
+   },
+   {
+    "h2": "Languages",
+    "p": [
+     "Eleven languages are declared: English, German, Spanish, French, Indonesian, Italian, Polish, Portuguese, Russian, Turkish and Ukrainian, with no Arabic.",
+     "The text is thin, just numbers, upgrades and car names."
+    ]
+   },
+   {
+    "h2": "Tips for the first run",
+    "p": [
+     "Do not chase a combo in the first minute.",
+     "Use the nitro when the road ahead is empty for ten seconds, not when it narrows.",
+     "Upgrade handling before top speed, since speed without control means a shorter run."
+    ]
+   },
+   {
+    "h2": "Why a highway is harder than a circuit",
+    "p": [
+     "On a circuit you know the corners and memorise them.",
+     "Skill here is reaction rather than memory, and a player relying on learning the road loses on the run that differs."
+    ]
+   },
+   {
+    "h2": "The combo is a decision, not a reward",
+    "p": [
+     "Every overtake in a row raises what you earn, and it pushes you closer to the cars.",
+     "Chase the combo without counting and you end up in a jam with no way out."
+    ]
+   },
+   {
+    "h2": "When the run ends",
+    "p": [
+     "The run ends when the car is wrecked, not when a clock runs out.",
+     "So the end belongs to you: every close pass takes you toward a bigger number and toward the wreck at the same time."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who likes fast racing played in a short run and repeated to beat a number.",
+     "It does not suit a player after racing against other drivers, or a circuit with racing lines and technique."
+    ]
+   },
+   {
+    "h2": "What we tried and what we did not",
+    "p": [
+     "We have not played Car Racing Pro. Everything on the page comes from the publisher's description, its control list and the store fields: traffic as the opponent, the close passes and combos, the nitro, the upgrades, the cameras, the controls, the orientation and the languages.",
+     "We do not claim to have reached any distance or built a combo, because that is what we did not do."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Car Racing Pro",
+    "p": [
+     "Un jeu de course arcade en trois dimensions dont le premier adversaire n'est pas un autre pilote mais le flot de la circulation.",
+     "Les donnees du magasin le classent en course, arcade et conduite, avec l'etiquette voitures, et nomment 102SQUAD comme developpeur."
+    ]
+   },
+   {
+    "h2": "Le but est la distance, pas la place",
+    "p": [
+     "La liste de l'editeur fixe l'objectif : rouler le plus loin possible sur l'autoroute et battre son propre chiffre.",
+     "Il n'y a ni circuit ferme ni ligne d'arrivee, seulement une route qui continue tant que la voiture tient."
+    ]
+   },
+   {
+    "h2": "La circulation est l'adversaire",
+    "p": [
+     "La description demande de se faufiler dans les rues d'une ville dense et de minuter ses changements de file.",
+     "C'est ce qui le separe d'une course ordinaire : on n'affronte pas le plus rapide, mais celui qui occupe la place suivante."
+    ]
+   },
+   {
+    "h2": "Les depassements rapproches",
+    "p": [
+     "Passer pres du trafic rapporte des points en plus, et les depassements enchaines construisent un combo.",
+     "Le jeu propose donc un echange clair : frôler pour gagner davantage, ou passer large et tenir plus longtemps."
+    ]
+   },
+   {
+    "h2": "Le nitro",
+    "p": [
+     "Le nitro se ramasse sur la route et donne une poussee quand la voie s'ouvre.",
+     "La description le lie a la voie libre : une poussee dans un embouteillage peut etre votre fin, une poussee dans le vide est le meilleur moment de la partie."
+    ]
+   },
+   {
+    "h2": "Les ameliorations",
+    "p": [
+     "Ce que vous gagnez part dans la vitesse de pointe pour couvrir plus de terrain, dans la tenue de route pour glisser dans les ouvertures etroites, ou dans les freins pour les instants ou le trafic se resserre."
+    ]
+   },
+   {
+    "h2": "Des voitures a debloquer",
+    "p": [
+     "La description evoque de nouvelles voitures debloquees avec l'argent gagne.",
+     "Elle ne dit jamais qu'une nouvelle voiture est plus rapide, donc nous n'ecrivons pas qu'elle ameliore les performances."
+    ]
+   },
+   {
+    "h2": "Camera habitacle ou poursuite",
+    "p": [
+     "On peut passer a une camera dans l'habitacle pour voir une ouverture de pres, ou a une camera de poursuite pour une vue plus large."
+    ]
+   },
+   {
+    "h2": "Commandes sur ordinateur",
+    "p": [
+     "La conduite se fait a WASD ou aux fleches, la camera change avec C, le frein a main est sur Espace et le nitro sur Maj.",
+     "Le frein a main n'est pas decoratif."
+    ]
+   },
+   {
+    "h2": "Commandes sur telephone",
+    "p": [
+     "Sur telephone, des boutons a l'ecran ou un volant, et l'on passe de l'un a l'autre dans les reglages du jeu.",
+     "Le choix compte : le volant est plus doux en derive, les boutons plus vifs pour une correction rapide."
+    ]
+   },
+   {
+    "h2": "Telephone et orientation",
+    "p": [
+     "Le jeu tourne sur Android, iOS et ordinateur, tenu a la verticale.",
+     "Un ecran vertical montre plus de route devant, ce qu'exige un jeu ou chaque decision tient a ce qui arrive dans une seconde."
+    ]
+   },
+   {
+    "h2": "Langues",
+    "p": [
+     "Onze langues sont declarees : anglais, allemand, espagnol, francais, indonesien, italien, polonais, portugais, russe, turc et ukrainien, sans arabe.",
+     "Le texte reste mince, des chiffres, des ameliorations et des noms de voitures."
+    ]
+   },
+   {
+    "h2": "Conseils pour la premiere partie",
+    "p": [
+     "Ne cherchez pas le combo dans la premiere minute.",
+     "Servez-vous du nitro quand la route est libre devant vous pendant dix secondes, pas quand elle se resserre.",
+     "Ameliorez la tenue de route avant la vitesse de pointe, car la vitesse sans controle raccourcit la partie."
+    ]
+   },
+   {
+    "h2": "Pourquoi une autoroute est plus dure qu'un circuit",
+    "p": [
+     "Sur un circuit, on connait les virages et on les apprend par coeur.",
+     "La competence est donc une reaction et non une memoire, et qui compte sur la connaissance de la route perd la partie ou elle differe."
+    ]
+   },
+   {
+    "h2": "Le combo est une decision, pas une recompense",
+    "p": [
+     "Chaque depassement en serie augmente le gain, et il vous rapproche des voitures.",
+     "Courir apres le combo sans compter finit dans un embouteillage sans issue."
+    ]
+   },
+   {
+    "h2": "Quand la partie s'arrete",
+    "p": [
+     "La partie s'arrete quand la voiture est detruite, non quand le temps est ecoule.",
+     "La fin vous appartient donc : chaque passage pres vous rapproche d'un plus grand chiffre et de la casse en meme temps."
+    ]
+   },
+   {
+    "h2": "A qui cela convient",
+    "p": [
+     "A qui aime la course rapide jouee en parties courtes et repetee pour battre un chiffre.",
+     "Pas a qui cherche a courir contre d'autres pilotes, ou un circuit avec trajectoires et technique."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons essaye et ce que non",
+    "p": [
+     "Nous n'avons pas joue a Car Racing Pro. Tout ce qui figure ici vient de la description de l'editeur, de sa liste de commandes et des champs du magasin : la circulation comme adversaire, les passages rapproches et les combos, le nitro, les ameliorations, les cameras, les commandes, l'orientation et les langues.",
+     "Nous ne pretendons pas avoir atteint une distance ni construit un combo, puisque c'est ce que nous n'avons pas fait."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "What is the goal?",
+    "To drive as far as you can and beat your own number, with traffic as the opponent."
+   ],
+   [
+    "How do I score more?",
+    "With close passes and chained overtakes that build a combo, and with nitro when the road opens."
+   ],
+   [
+    "What can I upgrade?",
+    "Top speed, handling and brakes, each with a different effect on the run."
+   ],
+   [
+    "Can I change the camera?",
+    "Yes, between a cockpit camera and a chase camera."
+   ],
+   [
+    "How does it play on a phone?",
+    "With buttons on the screen or a steering wheel, switched in the settings."
+   ],
+   [
+    "Is the interface in Arabic?",
+    "No. Eleven languages are declared and Arabic is not among them."
+   ]
+  ],
+  "fr": [
+   [
+    "Quel est le but ?",
+    "Rouler le plus loin possible et battre son chiffre, avec la circulation comme adversaire."
+   ],
+   [
+    "Comment marquer plus ?",
+    "Par des passages rapproches et des depassements enchaines qui font un combo, et par le nitro quand la voie s'ouvre."
+   ],
+   [
+    "Que peut-on ameliorer ?",
+    "La vitesse de pointe, la tenue de route et les freins, chacun avec un effet different."
+   ],
+   [
+    "Peut-on changer de camera ?",
+    "Oui, entre une camera habitacle et une camera de poursuite."
+   ],
+   [
+    "Comment y jouer sur telephone ?",
+    "Avec des boutons a l'ecran ou un volant, que l'on change dans les reglages."
+   ],
+   [
+    "L'interface est-elle en arabe ?",
+    "Non. Onze langues sont declarees et l'arabe n'en fait pas partie."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for car-racing-pro. Facts mirror the Arabic block at tools/gen/ar_playgama/car-racing-pro.ar.json exactly, which comes from the Playgama catalogue record (102SQUAD): 3D arcade racing where traffic is the opponent, weave through city avenues and time lane changes, distance before the car gives out is the run, close passes give bonus points and back-to-back overtakes build a combo, nitro pickups, rewards unlock cars, upgrades for top speed, handling and brakes, cockpit or chase camera, desktop WASD/arrows, C camera, Space handbrake, Shift nitro, mobile on-screen buttons or steering wheel switchable in settings, portrait, 11 languages, no in-game purchases, Android/iOS/Desktop. The record does not say new cars improve performance, so the page does not claim it. Not played by us; the article says so."
+}
