@@ -10,7 +10,7 @@
   const words=messages[locale]||messages.en, prefix=locale==='ar'||locale==='fr'?'/'+locale:'';
   const isFrame=window.top!==window, hasGPC=()=>navigator.globalPrivacyControl===true;
   const readingNotice=/^\/(?:ar\/|fr\/)?(?:privacy|cookie-policy|contact)(?:\/index\.html|\/)?$/.test(location.pathname);
-  let didLoad=false, dialog, stateLabel, allowButton, withdrawButton, tag, focusBack;
+  let didLoad=false, dialog, stateLabel, allowButton, withdrawButton, tag, focusBack=null, openedAt=null, heading=null;
   // Until valid consent is read, put Google Analytics in opt-out mode even if another local script tries to reference it.
   window[disable]=true;
   function read(){
@@ -40,7 +40,14 @@
   function node(type,text,cl){const n=document.createElement(type);if(text)n.textContent=text;if(cl)n.className=cl;return n;}
   function paint(message){if(!dialog)return;const on=!hasGPC()&&read()?.analytics===true;stateLabel.textContent=hasGPC()?words[7]:message||(on?words[9]:words[8]);allowButton.hidden=hasGPC()||on;withdrawButton.hidden=!on;}
   function apply(){if(hasGPC()||read()?.analytics!==true)stop();else start();paint();}
-  function close(){if(dialog?.open)dialog.close();if(focusBack?.isConnected)focusBack.focus();}
+  function restoreOffset(at){if(at&&(scrollX!==at.x||scrollY!==at.y))window.scrollTo({left:at.x,top:at.y,behavior:'instant'});}
+  function quietFocus(el){if(el?.isConnected){try{el.focus({preventScroll:true});}catch(_){el.focus();}}}
+  function close(){
+    const at=openedAt, from=focusBack;
+    openedAt=null;focusBack=null;
+    if(dialog?.open)dialog.close();
+    quietFocus(from);restoreOffset(at);
+  }
   function save(analytics){
     const on=analytics&&!hasGPC();
     try{localStorage.setItem(key,JSON.stringify({version:1,at:Date.now(),analytics:on}));}catch(_){stop();paint(words[8]);close();return;}
@@ -48,14 +55,18 @@
     if(didLoad&&window[disable]){close();location.reload();return;}
     start();paint(words[6]);close();
   }
-  function open(source){if(isFrame||!dialog||dialog.open||typeof dialog.showModal!=='function')return;focusBack=source;paint();dialog.showModal();}
+  function open(source=null){
+    if(isFrame||!dialog||dialog.open||typeof dialog.showModal!=='function')return;
+    openedAt={x:scrollX,y:scrollY};focusBack=source;
+    paint();dialog.showModal();quietFocus(heading);restoreOffset(openedAt);
+  }
   if(isFrame)return;
   function mount(){
     const placement=document.querySelector('[data-bg-privacy-mount]')||document.querySelector('footer')||document.body;
     const tools=node('div',null,'bg-privacy-tools');
     const btn=node('button',words[0],'bg-privacy-open');btn.type='button';btn.addEventListener('click',()=>open(btn));tools.append(btn);placement.append(tools);
     dialog=node('dialog',null,'bg-privacy-dialog');dialog.id='bg-privacy-choice';dialog.setAttribute('aria-labelledby','bg-privacy-title');
-    const title=node('h2',words[0]);title.id='bg-privacy-title';
+    const title=node('h2',words[0]);title.id='bg-privacy-title';title.tabIndex=-1;heading=title;
     const link=node('a',words[5]);link.href=prefix+'/cookie-policy/';
     stateLabel=node('p',null,'bg-privacy-state');stateLabel.setAttribute('role','status');
     const actions=node('div',null,'bg-privacy-actions');
@@ -64,7 +75,7 @@
     dialog.append(title,node('p',words[1]),link,stateLabel,actions);document.body.append(dialog);
     document.addEventListener('click',event=>{const source=event.target?.closest?.('[data-bg-privacy-open]');if(source){event.preventDefault();open(source);}});
     dialog.addEventListener('cancel',e=>{e.preventDefault();close();});
-    apply();if(!readingNotice&&!read()&&!hasGPC())open(btn);
+    apply();if(!readingNotice&&!read()&&!hasGPC())open();
   }
   window.addEventListener('storage',e=>{if(e.key===key||e.key===null){const prior=didLoad;apply();if(prior&&window[disable])location.reload();}});
   window.addEventListener('pageshow',()=>{const prior=didLoad;apply();if(prior&&window[disable])location.reload();});
