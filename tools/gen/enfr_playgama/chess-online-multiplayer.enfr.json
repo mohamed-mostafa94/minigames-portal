@@ -1,334 +1,334 @@
 {
- "slug": "chess-online-multiplayer",
- "name": "Chess Online Multiplayer",
- "publisher": "Playgama",
- "category": "Board",
- "platform": "Phone and computer",
- "lede": {
-  "en": "Full chess that opens in the browser with no download and no account: you pick your opponent from the network, from the computer, or from the same screen, then play the moves and the rules everyone knows, unchanged.",
-  "fr": "Des echecs complets qui s'ouvrent dans le navigateur sans telechargement ni compte : on choisit son adversaire sur le reseau, contre l'ordinateur ou sur le meme ecran, puis on joue les coups et les regles connues, sans changement."
- },
- "controls": {
-  "en": [
-   "Before the first move, choose the kind of opponent: a player online, the computer, a friend, or one shared screen",
-   "Drag a piece or tap it and then tap the square, and show the legal moves before you move",
-   "Set the time control from the menu before you start, and take a hint when you are stuck"
-  ],
-  "fr": [
-   "Avant le premier coup, choisissez le type d'adversaire : un joueur en ligne, l'ordinateur, un ami, ou un seul ecran partage",
-   "Faites glisser une piece ou touchez-la puis touchez la case, et affichez les coups legaux avant de jouer",
-   "Reglez la cadence dans le menu avant de commencer, et demandez un indice quand vous bloquez"
-  ]
- },
- "meta": {
-  "en": {
-   "title": "Chess Online Multiplayer: chess with no account",
-   "description": "Browser chess with no sign-up: four ways to play, twenty-one levels, time controls from bullet to classic, and an Arabic interface."
+  "slug": "chess-online-multiplayer",
+  "name": "Chess Online Multiplayer",
+  "publisher": "Playgama",
+  "category": "Board",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Full chess that opens in the browser with no download and no account: you pick your opponent from the network, from the computer, or from the same screen, then play the moves and the rules everyone knows, unchanged.",
+    "fr": "Des echecs complets qui s'ouvrent dans le navigateur sans telechargement ni compte : on choisit son adversaire sur le reseau, contre l'ordinateur ou sur le meme ecran, puis on joue les coups et les regles connues, sans changement."
   },
-  "fr": {
-   "title": "Chess Online Multiplayer : echecs sans compte",
-   "description": "Echecs dans le navigateur sans inscription : quatre facons de jouer, vingt et un niveaux et des cadences de la bullet au classique."
-  }
- },
- "article": {
-  "en": [
-   {
-    "h2": "What Chess Online Multiplayer is",
-    "p": [
-     "A complete chess game that opens in the browser without a download or an account, and the rules are the chess rules everyone knows, unchanged.",
-     "The aim in every game is the same: trap the enemy king so that it has no legal move left to save it."
+  "controls": {
+    "en": [
+      "Before the first move, choose the kind of opponent: a player online, the computer, a friend, or one shared screen",
+      "Drag a piece or tap it and then tap the square, and show the legal moves before you move",
+      "Set the time control from the menu before you start, and take a hint when you are stuck"
+    ],
+    "fr": [
+      "Avant le premier coup, choisissez le type d'adversaire : un joueur en ligne, l'ordinateur, un ami, ou un seul ecran partage",
+      "Faites glisser une piece ou touchez-la puis touchez la case, et affichez les coups legaux avant de jouer",
+      "Reglez la cadence dans le menu avant de commencer, et demandez un indice quand vous bloquez"
     ]
-   },
-   {
-    "h2": "Four ways to start a game",
-    "p": [
-     "Before the first move you choose the kind of opponent: a player from the network, the computer, a friend in a private room, or someone sitting with you at the same machine.",
-     "Playing on one screen suits teaching more than competing, since both players see the same board."
+  },
+  "meta": {
+    "en": {
+      "title": "Chess Online Multiplayer: chess with no account",
+      "description": "Browser chess with no sign-up: four ways to play, twenty-one levels, time controls from bullet to classic, and an Arabic interface."
+    },
+    "fr": {
+      "title": "Chess Online Multiplayer : echecs sans compte",
+      "description": "Echecs dans le navigateur sans inscription : quatre facons de jouer, vingt et un niveaux et des cadences de la bullet au classique."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Chess Online Multiplayer is",
+        "p": [
+          "A complete chess game that opens in the browser without a download or an account, and the rules are the chess rules everyone knows, unchanged.",
+          "The aim in every game is the same: trap the enemy king so that it has no legal move left to save it."
+        ]
+      },
+      {
+        "h2": "Four ways to start a game",
+        "p": [
+          "Before the first move you choose the kind of opponent: a player from the network, the computer, a friend in a private room, or someone sitting with you at the same machine.",
+          "Playing on one screen suits teaching more than competing, since both players see the same board."
+        ]
+      },
+      {
+        "h2": "Twenty-one difficulty levels",
+        "p": [
+          "The computer offers twenty-one levels, running from beginner up to one the publisher calls world champion.",
+          "The middle levels are the useful ones for learning: the opponent errs enough for you to profit, without handing you free moves."
+        ]
+      },
+      {
+        "h2": "The five time controls",
+        "p": [
+          "You pick the pace before the start: no limit, bullet, blitz, rapid, or classic.",
+          "No limit suits a player who wants to think through every move, and the fast ones suit anyone who likes the pressure."
+        ]
+      },
+      {
+        "h2": "Tools on the board",
+        "p": [
+          "You can show a piece's legal moves before moving it, which cuts down errors that come from shaky knowledge of the rules.",
+          "After a wrong move the publisher mentions the ability to cancel it and step back."
+        ]
+      },
+      {
+        "h2": "Reviewing the game afterwards",
+        "p": [
+          "When the game ends the game lets you go through the moves and analyse them, which is the part a player learns from more than the play itself.",
+          "Reviewing one bad move after each game does more than ten quick games with no review."
+        ]
+      },
+      {
+        "h2": "The interface and Arabic",
+        "p": [
+          "Arabic (ar-EG) appears among the seventeen languages the publisher declares, so menus and buttons are shown in it.",
+          "Opening names and technical terms may stay in English on some screens, which is common in chess software."
+        ]
+      },
+      {
+        "h2": "Playing on a phone",
+        "p": [
+          "The game is listed for Android, iOS and desktop, and the declared orientation is upright only.",
+          "A board on an upright screen needs zooming at first, and the eye settles on the size after two games."
+        ]
+      },
+      {
+        "h2": "Purchases inside the game",
+        "p": [
+          "In-game purchases are part of the game."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "It suits anyone who wants a quick chess game on a phone without installing an app or creating an account.",
+          "It suits a beginner who wants an opponent with graded levels and tools that show the legal moves."
+        ]
+      },
+      {
+        "h2": "Tips before your first game",
+        "p": [
+          "Start once at a low level to learn the interface, then raise it after two games.",
+          "Play a slow control at the beginning, since speed hides mistakes instead of correcting them."
+        ]
+      },
+      {
+        "h2": "How it differs from an installed app",
+        "p": [
+          "An installed app usually works without a network and keeps your progress, while this one runs in the browser and needs a connection."
+        ]
+      },
+      {
+        "h2": "Choosing the right pace",
+        "p": [
+          "Someone starting at chess needs time to calculate each move, and the unlimited control gives it with no penalty.",
+          "Once the openings are familiar, blitz and rapid become practice in deciding under pressure.",
+          "Bullet gives each player a handful of seconds and is for amusement more than for learning."
+        ]
+      },
+      {
+        "h2": "The mistakes beginners repeat",
+        "p": [
+          "The most common is moving the small pieces for no clear reason early on, which leaves the king exposed.",
+          "The second is chasing captures instead of building a position, which loses a piece for nothing.",
+          "The third is ignoring the enemy king until every move becomes a late warning."
+        ]
+      },
+      {
+        "h2": "Two players on one screen",
+        "p": [
+          "This route needs no network and no room, and it works when you are teaching someone the rules in front of you.",
+          "Its drawback is that both players see the other's thinking, so there is no surprise in the opening."
+        ]
+      },
+      {
+        "h2": "Is it good for teaching yourself",
+        "p": [
+          "The learning here comes from the review after the game, not from lessons explained inside it.",
+          "Anyone wanting a course on openings needs an outside source to read, then comes back to apply it.",
+          "Anyone wanting daily practice in quick calculation will find the graded levels enough."
+        ]
+      },
+      {
+        "h2": "The short version",
+        "p": [
+          "Four ways in, twenty-one levels of computer and five time controls, all of it opening in a browser with no account to create.",
+          "Legal moves can be shown before you commit, a move can be taken back, and the game can be replayed afterwards to see where it turned."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Chess Online Multiplayer",
+        "p": [
+          "Un jeu d'echecs complet qui s'ouvre dans le navigateur sans telechargement ni compte, et les regles sont celles que tout le monde connait, sans changement.",
+          "Le but est le meme a chaque partie : enfermer le roi adverse pour qu'il n'ait plus aucun coup legal."
+        ]
+      },
+      {
+        "h2": "Quatre facons de commencer",
+        "p": [
+          "Avant le premier coup, on choisit le type d'adversaire : un joueur du reseau, l'ordinateur, un ami dans une salle privee, ou quelqu'un assis devant la meme machine.",
+          "Jouer sur un seul ecran convient a l'enseignement plus qu'a la competition, puisque les deux voient le meme echiquier."
+        ]
+      },
+      {
+        "h2": "Vingt et un niveaux",
+        "p": [
+          "L'ordinateur propose vingt et un niveaux, du debutant jusqu'a un niveau que l'editeur appelle champion du monde.",
+          "Les niveaux intermediaires sont les plus utiles pour apprendre : l'adversaire se trompe assez pour qu'on en profite, sans offrir de coups gratuits."
+        ]
+      },
+      {
+        "h2": "Les cinq cadences",
+        "p": [
+          "On choisit le rythme avant de commencer : sans limite, bullet, blitz, rapide ou classique.",
+          "Sans limite convient a qui veut reflechir a chaque coup, et les cadences vives a qui aime la pression.",
+          "Le choix faconne parfois la partie plus que la force de l'adversaire."
+        ]
+      },
+      {
+        "h2": "Les outils sur l'echiquier",
+        "p": [
+          "On peut afficher les coups legaux d'une piece avant de la bouger, ce qui reduit les erreurs venues d'une connaissance fragile des regles.",
+          "Apres un mauvais coup, l'editeur evoque la possibilite de l'annuler et de revenir en arriere."
+        ]
+      },
+      {
+        "h2": "Revoir la partie ensuite",
+        "p": [
+          "A la fin, le jeu permet de parcourir les coups et de les analyser, et c'est la partie ou l'on apprend davantage que pendant le jeu.",
+          "Revoir un mauvais coup apres chaque partie rapporte plus que dix parties rapides sans relecture."
+        ]
+      },
+      {
+        "h2": "L'interface et l'arabe",
+        "p": [
+          "L'arabe (ar-EG) figure parmi les dix-sept langues declarees par l'editeur, donc les menus et les boutons s'affichent dans cette langue.",
+          "Les noms d'ouvertures et les termes techniques peuvent rester en anglais sur certains ecrans, ce qui est courant dans les logiciels d'echecs."
+        ]
+      },
+      {
+        "h2": "Jouer sur telephone",
+        "p": [
+          "Le jeu est annonce sur Android, iOS et ordinateur, et l'orientation declaree est la verticale uniquement.",
+          "Un echiquier sur un ecran vertical demande un zoom au debut, et l'oeil s'habitue a la taille apres deux parties."
+        ]
+      },
+      {
+        "h2": "Les achats dans le jeu",
+        "p": [
+          "Des achats integres font partie du jeu."
+        ]
+      },
+      {
+        "h2": "A qui cela convient",
+        "p": [
+          "A qui veut une partie d'echecs rapide sur telephone sans installer d'application ni creer de compte.",
+          "Au debutant qui veut un adversaire a niveaux progressifs et des outils montrant les coups legaux."
+        ]
+      },
+      {
+        "h2": "Conseils avant la premiere partie",
+        "p": [
+          "Commencez une fois a un niveau bas pour apprendre l'interface, puis montez apres deux parties.",
+          "Jouez une cadence lente au debut, car la vitesse cache les fautes au lieu de les corriger."
+        ]
+      },
+      {
+        "h2": "La difference avec une application installee",
+        "p": [
+          "Une application installee fonctionne souvent sans reseau et garde votre progression, alors que celle-ci tourne dans le navigateur et demande une connexion.",
+          "L'avantage est de jouer depuis n'importe quel appareil sans rien installer, le cout est que votre historique ne vous suit pas aussi clairement."
+        ]
+      },
+      {
+        "h2": "Choisir la bonne cadence",
+        "p": [
+          "Qui debute aux echecs a besoin de temps pour calculer chaque coup, et la cadence sans limite le donne sans sanction.",
+          "Une fois les ouvertures connues, le blitz et le rapide deviennent un entrainement a decider sous pression."
+        ]
+      },
+      {
+        "h2": "Les fautes que les debutants repetent",
+        "p": [
+          "La plus frequente est de bouger les petites pieces sans raison claire au debut, ce qui laisse le roi expose.",
+          "La deuxieme est de courir apres les prises au lieu de construire une position, ce qui perd une piece pour rien."
+        ]
+      },
+      {
+        "h2": "Deux joueurs sur un ecran",
+        "p": [
+          "Cette voie ne demande ni reseau ni salle, et elle convient quand on enseigne les regles a quelqu'un devant soi.",
+          "Son defaut est que chacun voit la reflexion de l'autre, donc plus de surprise a l'ouverture."
+        ]
+      },
+      {
+        "h2": "Bon pour apprendre seul ?",
+        "p": [
+          "L'apprentissage vient ici de la relecture apres la partie, non de lecons expliquees a l'interieur.",
+          "Qui veut un cours sur les ouvertures devra lire une source exterieure, puis revenir l'appliquer.",
+          "Qui veut un entrainement quotidien au calcul rapide trouvera les niveaux progressifs suffisants."
+        ]
+      },
+      {
+        "h2": "La version courte",
+        "p": [
+          "Quatre entrees, vingt et un niveaux d'ordinateur et cinq cadences, le tout dans un navigateur sans compte a creer.",
+          "Les coups legaux s'affichent avant de jouer, un coup peut s'annuler, et la partie se rejoue ensuite pour voir ou elle a bascule."
+        ]
+      }
     ]
-   },
-   {
-    "h2": "Twenty-one difficulty levels",
-    "p": [
-     "The computer offers twenty-one levels, running from beginner up to one the publisher calls world champion.",
-     "The middle levels are the useful ones for learning: the opponent errs enough for you to profit, without handing you free moves."
+  },
+  "faq": {
+    "en": [
+      [
+        "Do I need an account to play?",
+        "No. The store data says you start playing without registering and without a password."
+      ],
+      [
+        "How many levels against the computer?",
+        "The publisher declares twenty-one, from beginner to a level it calls world champion."
+      ],
+      [
+        "Which time controls are there?",
+        "Five: no limit, bullet, blitz, rapid and classic."
+      ],
+      [
+        "Is the interface in Arabic?",
+        "Yes. Arabic (ar-EG) is one of seventeen declared languages, and the menus show in it."
+      ],
+      [
+        "Are there purchases?",
+        "Yes, Chess Online Multiplayer lists in-game purchases."
+      ],
+      [
+        "Will it work on a mobile?",
+        "Yes, listed for Android, iOS and desktop, with upright the declared orientation."
+      ]
+    ],
+    "fr": [
+      [
+        "Faut-il un compte pour jouer ?",
+        "Non. Les donnees du magasin indiquent qu'on joue sans inscription et sans mot de passe."
+      ],
+      [
+        "Combien de niveaux contre l'ordinateur ?",
+        "L'editeur en declare vingt et un, du debutant a un niveau qu'il appelle champion du monde."
+      ],
+      [
+        "Quelles cadences sont proposees ?",
+        "Cinq : sans limite, bullet, blitz, rapide et classique."
+      ],
+      [
+        "L'interface est-elle en arabe ?",
+        "Oui. L'arabe (ar-EG) est l'une des dix-sept langues declarees, et les menus s'y affichent."
+      ],
+      [
+        "Des achats sont-ils faits dans le jeu ?",
+        "Oui, Chess Online Multiplayer liste des achats intégrés."
+      ],
+      [
+        "Fonctionne-t-il sur telephone ?",
+        "Oui, annonce sur Android, iOS et ordinateur, avec la verticale comme orientation declaree."
+      ]
     ]
-   },
-   {
-    "h2": "The five time controls",
-    "p": [
-     "You pick the pace before the start: no limit, bullet, blitz, rapid, or classic.",
-     "No limit suits a player who wants to think through every move, and the fast ones suit anyone who likes the pressure."
-    ]
-   },
-   {
-    "h2": "Tools on the board",
-    "p": [
-     "You can show a piece's legal moves before moving it, which cuts down errors that come from shaky knowledge of the rules.",
-     "After a wrong move the publisher mentions the ability to cancel it and step back."
-    ]
-   },
-   {
-    "h2": "Reviewing the game afterwards",
-    "p": [
-     "When the game ends the game lets you go through the moves and analyse them, which is the part a player learns from more than the play itself.",
-     "Reviewing one bad move after each game does more than ten quick games with no review."
-    ]
-   },
-   {
-    "h2": "The interface and Arabic",
-    "p": [
-     "Arabic (ar-EG) appears among the seventeen languages the publisher declares, so menus and buttons are shown in it.",
-     "Opening names and technical terms may stay in English on some screens, which is common in chess software."
-    ]
-   },
-   {
-    "h2": "Playing on a phone",
-    "p": [
-     "The game is listed for Android, iOS and desktop, and the declared orientation is upright only.",
-     "A board on an upright screen needs zooming at first, and the eye settles on the size after two games."
-    ]
-   },
-   {
-    "h2": "Purchases inside the game",
-    "p": [
-     "In-game purchases are part of the game."
-    ]
-   },
-   {
-    "h2": "Who it suits",
-    "p": [
-     "It suits anyone who wants a quick chess game on a phone without installing an app or creating an account.",
-     "It suits a beginner who wants an opponent with graded levels and tools that show the legal moves."
-    ]
-   },
-   {
-    "h2": "Tips before your first game",
-    "p": [
-     "Start once at a low level to learn the interface, then raise it after two games.",
-     "Play a slow control at the beginning, since speed hides mistakes instead of correcting them."
-    ]
-   },
-   {
-    "h2": "How it differs from an installed app",
-    "p": [
-     "An installed app usually works without a network and keeps your progress, while this one runs in the browser and needs a connection."
-    ]
-   },
-   {
-    "h2": "Choosing the right pace",
-    "p": [
-     "Someone starting at chess needs time to calculate each move, and the unlimited control gives it with no penalty.",
-     "Once the openings are familiar, blitz and rapid become practice in deciding under pressure.",
-     "Bullet gives each player a handful of seconds and is for amusement more than for learning."
-    ]
-   },
-   {
-    "h2": "The mistakes beginners repeat",
-    "p": [
-     "The most common is moving the small pieces for no clear reason early on, which leaves the king exposed.",
-     "The second is chasing captures instead of building a position, which loses a piece for nothing.",
-     "The third is ignoring the enemy king until every move becomes a late warning."
-    ]
-   },
-   {
-    "h2": "Two players on one screen",
-    "p": [
-     "This route needs no network and no room, and it works when you are teaching someone the rules in front of you.",
-     "Its drawback is that both players see the other's thinking, so there is no surprise in the opening."
-    ]
-   },
-   {
-    "h2": "Is it good for teaching yourself",
-    "p": [
-     "The learning here comes from the review after the game, not from lessons explained inside it.",
-     "Anyone wanting a course on openings needs an outside source to read, then comes back to apply it.",
-     "Anyone wanting daily practice in quick calculation will find the graded levels enough."
-    ]
-   },
-   {
-    "h2": "The short version",
-    "p": [
-     "Four ways in, twenty-one levels of computer and five time controls, all of it opening in a browser with no account to create.",
-     "Legal moves can be shown before you commit, a move can be taken back, and the game can be replayed afterwards to see where it turned."
-    ]
-   }
-  ],
-  "fr": [
-   {
-    "h2": "Ce qu'est Chess Online Multiplayer",
-    "p": [
-     "Un jeu d'echecs complet qui s'ouvre dans le navigateur sans telechargement ni compte, et les regles sont celles que tout le monde connait, sans changement.",
-     "Le but est le meme a chaque partie : enfermer le roi adverse pour qu'il n'ait plus aucun coup legal."
-    ]
-   },
-   {
-    "h2": "Quatre facons de commencer",
-    "p": [
-     "Avant le premier coup, on choisit le type d'adversaire : un joueur du reseau, l'ordinateur, un ami dans une salle privee, ou quelqu'un assis devant la meme machine.",
-     "Jouer sur un seul ecran convient a l'enseignement plus qu'a la competition, puisque les deux voient le meme echiquier."
-    ]
-   },
-   {
-    "h2": "Vingt et un niveaux",
-    "p": [
-     "L'ordinateur propose vingt et un niveaux, du debutant jusqu'a un niveau que l'editeur appelle champion du monde.",
-     "Les niveaux intermediaires sont les plus utiles pour apprendre : l'adversaire se trompe assez pour qu'on en profite, sans offrir de coups gratuits."
-    ]
-   },
-   {
-    "h2": "Les cinq cadences",
-    "p": [
-     "On choisit le rythme avant de commencer : sans limite, bullet, blitz, rapide ou classique.",
-     "Sans limite convient a qui veut reflechir a chaque coup, et les cadences vives a qui aime la pression.",
-     "Le choix faconne parfois la partie plus que la force de l'adversaire."
-    ]
-   },
-   {
-    "h2": "Les outils sur l'echiquier",
-    "p": [
-     "On peut afficher les coups legaux d'une piece avant de la bouger, ce qui reduit les erreurs venues d'une connaissance fragile des regles.",
-     "Apres un mauvais coup, l'editeur evoque la possibilite de l'annuler et de revenir en arriere."
-    ]
-   },
-   {
-    "h2": "Revoir la partie ensuite",
-    "p": [
-     "A la fin, le jeu permet de parcourir les coups et de les analyser, et c'est la partie ou l'on apprend davantage que pendant le jeu.",
-     "Revoir un mauvais coup apres chaque partie rapporte plus que dix parties rapides sans relecture."
-    ]
-   },
-   {
-    "h2": "L'interface et l'arabe",
-    "p": [
-     "L'arabe (ar-EG) figure parmi les dix-sept langues declarees par l'editeur, donc les menus et les boutons s'affichent dans cette langue.",
-     "Les noms d'ouvertures et les termes techniques peuvent rester en anglais sur certains ecrans, ce qui est courant dans les logiciels d'echecs."
-    ]
-   },
-   {
-    "h2": "Jouer sur telephone",
-    "p": [
-     "Le jeu est annonce sur Android, iOS et ordinateur, et l'orientation declaree est la verticale uniquement.",
-     "Un echiquier sur un ecran vertical demande un zoom au debut, et l'oeil s'habitue a la taille apres deux parties."
-    ]
-   },
-   {
-    "h2": "Les achats dans le jeu",
-    "p": [
-     "Des achats integres font partie du jeu."
-    ]
-   },
-   {
-    "h2": "A qui cela convient",
-    "p": [
-     "A qui veut une partie d'echecs rapide sur telephone sans installer d'application ni creer de compte.",
-     "Au debutant qui veut un adversaire a niveaux progressifs et des outils montrant les coups legaux."
-    ]
-   },
-   {
-    "h2": "Conseils avant la premiere partie",
-    "p": [
-     "Commencez une fois a un niveau bas pour apprendre l'interface, puis montez apres deux parties.",
-     "Jouez une cadence lente au debut, car la vitesse cache les fautes au lieu de les corriger."
-    ]
-   },
-   {
-    "h2": "La difference avec une application installee",
-    "p": [
-     "Une application installee fonctionne souvent sans reseau et garde votre progression, alors que celle-ci tourne dans le navigateur et demande une connexion.",
-     "L'avantage est de jouer depuis n'importe quel appareil sans rien installer, le cout est que votre historique ne vous suit pas aussi clairement."
-    ]
-   },
-   {
-    "h2": "Choisir la bonne cadence",
-    "p": [
-     "Qui debute aux echecs a besoin de temps pour calculer chaque coup, et la cadence sans limite le donne sans sanction.",
-     "Une fois les ouvertures connues, le blitz et le rapide deviennent un entrainement a decider sous pression."
-    ]
-   },
-   {
-    "h2": "Les fautes que les debutants repetent",
-    "p": [
-     "La plus frequente est de bouger les petites pieces sans raison claire au debut, ce qui laisse le roi expose.",
-     "La deuxieme est de courir apres les prises au lieu de construire une position, ce qui perd une piece pour rien."
-    ]
-   },
-   {
-    "h2": "Deux joueurs sur un ecran",
-    "p": [
-     "Cette voie ne demande ni reseau ni salle, et elle convient quand on enseigne les regles a quelqu'un devant soi.",
-     "Son defaut est que chacun voit la reflexion de l'autre, donc plus de surprise a l'ouverture."
-    ]
-   },
-   {
-    "h2": "Bon pour apprendre seul ?",
-    "p": [
-     "L'apprentissage vient ici de la relecture apres la partie, non de lecons expliquees a l'interieur.",
-     "Qui veut un cours sur les ouvertures devra lire une source exterieure, puis revenir l'appliquer.",
-     "Qui veut un entrainement quotidien au calcul rapide trouvera les niveaux progressifs suffisants."
-    ]
-   },
-   {
-    "h2": "La version courte",
-    "p": [
-     "Quatre entrees, vingt et un niveaux d'ordinateur et cinq cadences, le tout dans un navigateur sans compte a creer.",
-     "Les coups legaux s'affichent avant de jouer, un coup peut s'annuler, et la partie se rejoue ensuite pour voir ou elle a bascule."
-    ]
-   }
-  ]
- },
- "faq": {
-  "en": [
-   [
-    "Do I need an account to play?",
-    "No. The store data says you start playing without registering and without a password."
-   ],
-   [
-    "How many levels against the computer?",
-    "The publisher declares twenty-one, from beginner to a level it calls world champion."
-   ],
-   [
-    "Which time controls are there?",
-    "Five: no limit, bullet, blitz, rapid and classic."
-   ],
-   [
-    "Is the interface in Arabic?",
-    "Yes. Arabic (ar-EG) is one of seventeen declared languages, and the menus show in it."
-   ],
-   [
-    "Are there purchases?",
-    "The store field says there is an in-game purchase, without saying what it buys or what it costs."
-   ],
-   [
-    "Will it work on a mobile?",
-    "Yes, listed for Android, iOS and desktop, with upright the declared orientation."
-   ]
-  ],
-  "fr": [
-   [
-    "Faut-il un compte pour jouer ?",
-    "Non. Les donnees du magasin indiquent qu'on joue sans inscription et sans mot de passe."
-   ],
-   [
-    "Combien de niveaux contre l'ordinateur ?",
-    "L'editeur en declare vingt et un, du debutant a un niveau qu'il appelle champion du monde."
-   ],
-   [
-    "Quelles cadences sont proposees ?",
-    "Cinq : sans limite, bullet, blitz, rapide et classique."
-   ],
-   [
-    "L'interface est-elle en arabe ?",
-    "Oui. L'arabe (ar-EG) est l'une des dix-sept langues declarees, et les menus s'y affichent."
-   ],
-   [
-    "Des achats sont-ils faits dans le jeu ?",
-    "Le champ du magasin signale un achat integre, sans dire ce qu'il donne ni son prix."
-   ],
-   [
-    "Fonctionne-t-il sur telephone ?",
-    "Oui, annonce sur Android, iOS et ordinateur, avec la verticale comme orientation declaree."
-   ]
-  ]
- },
- "notes": "EN and FR block for chess-online-multiplayer. Facts mirror the Arabic block at tools/gen/ar_playgama/chess-online-multiplayer.ar.json exactly, which comes from the Playgama catalogue record: online chess with four opponent routes (online players, computer, friend room, same-screen two-player), 21 difficulty levels from Beginner to World Champion, five time controls (Unlimited, Bullet, Blitz, Rapid, Classic), move highlighting, move cancel, interactive hints and post-game analysis, no registration required, 17 languages incl ar-EG (Arabic interface), in-game purchases listed as present without detail, Android/iOS/Desktop, vertical orientation only. The Arabic interface is a fact and the page states it. Not played by us; the article says so."
+  },
+  "notes": "EN and FR block for chess-online-multiplayer. Facts mirror the Arabic block at tools/gen/ar_playgama/chess-online-multiplayer.ar.json exactly, which comes from the Playgama catalogue record: online chess with four opponent routes (online players, computer, friend room, same-screen two-player), 21 difficulty levels from Beginner to World Champion, five time controls (Unlimited, Bullet, Blitz, Rapid, Classic), move highlighting, move cancel, interactive hints and post-game analysis, no registration required, 17 languages incl ar-EG (Arabic interface), in-game purchases listed as present without detail, Android/iOS/Desktop, vertical orientation only. The Arabic interface is a fact and the page states it. Not played by us; the article says so."
 }
