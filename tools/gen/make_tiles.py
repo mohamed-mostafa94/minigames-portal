@@ -44,12 +44,31 @@ SIZES = (120, 240)
 
 # Our own games have no publisher icon to fetch: their art is in the repo.
 OWN = {"alnaji": ROOT / "assets" / "own" / "alnaji-tile-src.png"}
+# A Playgama game has no GamePix icon: ICON_URL returns the same placeholder for every one of
+# them, which put one wrong picture on every Playgama card (measured 15 Dec 2026: eight slugs,
+# one src). Their own icon is already in the repo as icons/v2/<slug>-240.webp.
+PLAYGAMA_CATALOGUE = ROOT / "tools" / "gen" / "playgama_catalogue.json"
+
+
+def _playgama_slugs():
+    try:
+        data = json.loads(PLAYGAMA_CATALOGUE.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return set()
+    return {g["slug"] for g in data if isinstance(g, dict) and g.get("slug")}
+
+
+PLAYGAMA = _playgama_slugs()
 
 
 def raw(slug):
     """The publisher's icon bytes, cached so a rebuild does not need the network."""
     if slug in OWN:
         return OWN[slug].read_bytes()
+    if slug in PLAYGAMA:
+        local = ICONS / "v2" / ("%s-240.webp" % slug)
+        if local.exists():
+            return local.read_bytes()
     f = CACHE / ("%s.png" % slug)
     if f.exists():
         return f.read_bytes()
