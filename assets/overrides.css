@@ -305,3 +305,9 @@ html,body{overflow-x:clip;max-width:100%}
 .b2-bm.b2-bm{gap:0}
 .b2-bm .b2-bmk{width:34px!important;height:34px!important;flex:0 0 34px!important}
 @media(min-width:561px){.b2-bm .b2-bmk{width:40px!important;height:40px!important;flex:0 0 40px!important}}
+
+/* Main, 16 Dec 2026 01:48: the owner wants the wordmark back next to the mark. This restores the
+   original header exactly: 22px mark, 24px from 561px up, wordmark visible. The bigger logo is off. */
+.b2-bm.b2-bm{gap:8px}
+.b2-bm .b2-bmk{width:22px!important;height:22px!important;flex:0 0 22px!important}
+@media(min-width:561px){.b2-bm .b2-bmk{width:24px!important;height:24px!important;flex:0 0 24px!important}}
