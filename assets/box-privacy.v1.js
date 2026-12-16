@@ -7,17 +7,33 @@
   const key='bg_privacy_v1', measurement='G-VQQ0YD6HRC', disable='ga-disable-'+measurement, lifetime=180*24*60*60*1000;
   const locale=(document.documentElement.lang||'en').split('-')[0];
   const messages={
-    en:['Privacy settings','Analytics cookies only.','Allow','Reject','Withdraw','Cookie policy','Your choice was saved.','Your browser sent a privacy opt-out signal. Optional tracking stays off.','Analytics is off.','Analytics is allowed on this browser.'],
-    ar:['إعدادات الخصوصية','كوكيز القياس بس.','سماح','رفض','سحب الموافقة','سياسة الكوكيز','تم حفظ اختيارك.','المتصفح أرسل إشارة لرفض مشاركة البيانات. القياس الاختياري هيفضل مقفول.','قياس الزيارات مقفول.','قياس الزيارات مسموح على المتصفح ده.'],
-    fr:['Paramètres de confidentialité','Cookies de mesure uniquement.','Autoriser','Refuser','Retirer','Politique de cookies','Votre choix a été enregistré.','Votre navigateur a envoyé un signal de refus. Le suivi facultatif reste désactivé.','La mesure d’audience est désactivée.','La mesure d’audience est autorisée dans ce navigateur.']
+    en:['Privacy settings','Analytics cookies only.','Allow','Reject','Withdraw','Cookie policy','Your choice was saved.','Your browser sent a privacy opt-out signal. Optional tracking stays off.','Analytics is off.','Analytics is allowed on this browser.','This browser is not saving your choice.'],
+    ar:['إعدادات الخصوصية','كوكيز القياس بس.','سماح','رفض','سحب الموافقة','سياسة الكوكيز','تم حفظ اختيارك.','المتصفح أرسل إشارة لرفض مشاركة البيانات. القياس الاختياري هيفضل مقفول.','قياس الزيارات مقفول.','قياس الزيارات مسموح على المتصفح ده.','المتصفح ده مش بيحفظ اختيارك.'],
+    fr:['Paramètres de confidentialité','Cookies de mesure uniquement.','Autoriser','Refuser','Retirer','Politique de cookies','Votre choix a été enregistré.','Votre navigateur a envoyé un signal de refus. Le suivi facultatif reste désactivé.','La mesure d’audience est désactivée.','La mesure d’audience est autorisée dans ce navigateur.','Ce navigateur n’enregistre pas votre choix.']
   };
   const words=messages[locale]||messages.en, prefix=locale==='ar'||locale==='fr'?'/'+locale:'';
   const isFrame=window.top!==window, hasGPC=()=>navigator.globalPrivacyControl===true;
-  let didLoad=false, bar, stateLabel, allowButton, withdrawButton, tag;
+  let didLoad=false, bar, stateLabel, allowButton, withdrawButton, tag, unsaved=false;
   window[disable]=true;
+  function valid(v){const age=Date.now()-v?.at;return (v?.version===1&&Number.isSafeInteger(v.at)&&age>=0&&age<lifetime&&typeof v.analytics==='boolean')?v:null;}
+  function cookieRaw(){try{const m=document.cookie.match(/(?:^|;\s*)bg_privacy_v1=([^;]*)/);return m?m[1]:null;}catch(_){return null;}}
   function read(){
-    try {const v=JSON.parse(localStorage.getItem(key));const age=Date.now()-v?.at;return (v?.version===1&&Number.isSafeInteger(v.at)&&age>=0&&age<lifetime&&typeof v.analytics==='boolean')?v:null;}
-    catch(_){return null;}
+    let raw=null;
+    try{raw=localStorage.getItem(key);}catch(_){raw=null;}
+    if(raw){try{const v=valid(JSON.parse(raw));if(v)return v;}catch(_){}}
+    const c=cookieRaw();
+    if(c){try{return valid(JSON.parse(decodeURIComponent(c)));}catch(_){return null;}}
+    return null;
+  }
+  /* A phone browser that refuses site storage (in-app webviews, private tabs, "block all
+     cookies") throws on setItem. Until v1.2 that path hid the bar and saved nothing, so the bar
+     came back on every page. Now the choice goes to a first-party cookie as well, and if that is
+     refused too the bar stays and says so instead of disappearing. */
+  function writeCookie(payload){
+    try{
+      document.cookie='bg_privacy_v1='+encodeURIComponent(payload)+'; Max-Age='+Math.floor(lifetime/1000)+'; Path=/; SameSite=Lax'+(location.protocol==='https:'?'; Secure':'');
+      return cookieRaw()!==null;
+    }catch(_){return false;}
   }
   function purge(){
     const cookies=['_ga','_ga_'+measurement.split('-')[1]];
@@ -43,19 +59,23 @@
   function paint(){
     if(!bar)return;
     const on=!hasGPC()&&read()?.analytics===true;
-    if(stateLabel)stateLabel.textContent=hasGPC()?words[7]:(on?words[9]:words[8]);
+    if(stateLabel)stateLabel.textContent=unsaved?words[10]:(hasGPC()?words[7]:(on?words[9]:words[8]));
     if(allowButton)allowButton.hidden=hasGPC()||on;
     if(withdrawButton)withdrawButton.hidden=!on;
   }
   function apply(){if(hasGPC()||read()?.analytics!==true)stop();else start();paint();}
   function hide(){if(bar)bar.hidden=true;}
-  function show(){if(bar){bar.hidden=false;paint();}}
+  function show(){if(bar){bar.hidden=false;bar.classList.toggle('bg-privacy-unsaved',unsaved);paint();}}
   function save(analytics){
     const on=analytics&&!hasGPC();
-    try{localStorage.setItem(key,JSON.stringify({version:1,at:Date.now(),analytics:on}));}
-    catch(_){stop();hide();return;}
+    const payload=JSON.stringify({version:1,at:Date.now(),analytics:on});
+    let stored=false;
+    try{localStorage.setItem(key,payload);stored=true;}catch(_){stored=false;}
+    if(!stored)stored=writeCookie(payload);
     if(!on)stop(); else start();
-    hide();
+    unsaved=!stored;
+    if(bar)bar.classList.toggle('bg-privacy-unsaved',unsaved);
+    if(stored)hide(); else {if(bar)bar.hidden=false;paint();}
   }
   if(isFrame)return;
   function mount(){

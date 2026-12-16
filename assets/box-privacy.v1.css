@@ -24,3 +24,9 @@
   .bg-privacy-state{display:none}
   .bg-privacy-bar .bg-privacy-option{min-height:30px;padding:3px 9px;font-size:12px}
 }
+
+/* v1.2: the browser refused both localStorage and the cookie, so the bar stays and says the
+   choice cannot be saved. Only in that state does the status line show on a phone, and only
+   then may the bar grow past one line. */
+.bg-privacy-bar.bg-privacy-unsaved .bg-privacy-line{white-space:normal;overflow:visible;text-overflow:clip}
+.bg-privacy-bar.bg-privacy-unsaved .bg-privacy-state{display:inline;white-space:normal;color:#8a2f16}
