@@ -152,7 +152,9 @@ def check(slug):
             bad.append("%s: not rtl" % rel)
         if '<html lang="%s"' % lang not in s:
             bad.append("%s: html lang is not %s" % (rel, lang))
-    bad += cross_lang(slug)
+    extra = cross_lang(slug)
+    bad += [x for x in extra if not x.startswith(NOT_MEASURED)]
+    NOT_MEASURED_LIST.extend(x[len(NOT_MEASURED):] for x in extra if x.startswith(NOT_MEASURED))
     return bad
 
 
@@ -201,11 +203,19 @@ def tokens(text, table):
     live = " ".join(sentences)
     return {k for k, words in table.items() if any(w in live for w in words)}
 
+NOT_MEASURED = "__NOT_MEASURED__: "
+NOT_MEASURED_LIST = []
+
+
 def cross_lang(slug):
     bad = []
     allow_c, allow_p = allowance(slug)
     if allow_c is None:
-        return ["%s: no row in tools/gen/control-allowance.tsv, so nothing says what its page may claim" % slug]
+        # A missing row is missing DATA, not a broken page (Main, 16 Dec 09:29). It used to come
+        # back as an issue, so 440 of 515 pages read as "broken" and nobody trusted the gate.
+        # The marker is carried separately: not measured is neither a pass nor a fail.
+        return [NOT_MEASURED + "%s: no row in tools/gen/control-allowance.tsv, so nothing says "
+                               "what its page may claim" % slug]
     seen = {}
     for lang, base in LANGS.items():
         p = ROOT / base / slug / "index.html"
@@ -311,7 +321,14 @@ def cross_lang(slug):
 
 if __name__ == "__main__":
     issues = check(sys.argv[1])
+    # Three states, not two (Main, 16 Dec 09:29): wrong / not measured / clean.
     print("%d issues" % len(issues))
     for i in issues:
         print(" ", i)
+    if NOT_MEASURED_LIST:
+        print("%d not measured" % len(NOT_MEASURED_LIST))
+        for i in NOT_MEASURED_LIST:
+            print("  NOT MEASURED:", i)
+    if not issues and not NOT_MEASURED_LIST:
+        print("clean")
     sys.exit(1 if issues else 0)

@@ -391,11 +391,19 @@ html:has(.poster .play-req) .turn-cue,html.kbpage .stage .turn-cue{display:none!
   .stage-frame:has(> .poster:not([hidden])) > .poster{padding-top:10px!important;padding-bottom:10px!important}
 }
 
-/* Fullscreen button was outside the stage box on phones (desk measurement, 16 Dec 2026):
-   .stage and .b2-gcard clip with overflow:hidden, and at 390 the stage ran 86->419 while the
-   button box sat 427->471 - outside the clip, so it never painted and the tap went to the
-   parent. At 1280 it overhangs by only 8px, so its centre is inside and it worked. 56px of
-   bottom padding on phones puts the button box inside the stage. */
+/* the fullscreen button sits just below the stage frame, but .stage and .b2-gcard both clip
+   (overflow:hidden), so on a phone the button's box fell entirely outside the stage's padding box
+   and was painted nowhere: elementFromPoint returned the parent and a real click did nothing.
+   At 1280 only its bottom edge was outside, which is why desktop worked. Measured 16 December
+   2026 on traffic-tuners and on the untouched 2048-cube, so it was site-wide, not from the
+   caption work. 56px of bottom padding puts the button inside the box without moving it. */
 @media (max-width:820px){
   html body .stage{padding-bottom:56px!important}
+}
+
+/* the caption move clears the big overflow, but a few pages still had the poster content 3-7px
+   taller than the frame (in-space, measured at 390 on all three languages). Tightening the poster
+   gap by 4px on mobile clears it without touching the logo. */
+@media (max-width:820px){
+  .poster{gap:6px!important}
 }
