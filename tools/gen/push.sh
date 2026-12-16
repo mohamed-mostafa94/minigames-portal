@@ -96,6 +96,10 @@ fi
 # Evidence before hiding or un-hiding (Main, 15 Dec 2026): a hold needs a date and a written
 # reason, and a page may not leave noindex without a recent play test that reached play.
 # This is the gate that would have caught crown-guard going out on a wrong diagnosis.
+# a preload for a file that is not in the tree is a wasted request on every visit: the build copies
+# the template's poster preload into pages whose poster has another name (16 Dec 2026: 255 pages).
+python3 tools/gen/drop_missing_preload.py >/dev/null || true
+
 if ! python3 tools/gen/body_attr_gate.py; then
   echo "PUSH BLOCKED: a <body> attribute the stylesheet keys on matches no page (dead layout)."
   exit 1

@@ -10,7 +10,7 @@ Idempotent: pages without a dead preload are left alone.
 import pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-LINK = re.compile(r'\s*<link rel="preload" as="image" href="(/assets/[^"]+)"[^>]*>')
+LINK = re.compile(r'\s*<link rel="preload" as="image" href="([^"]+)"[^>]*>')
 
 
 def main():
@@ -23,7 +23,12 @@ def main():
         out = s
         for m in LINK.finditer(s):
             href = m.group(1)
-            if not (ROOT / href.lstrip("/")).exists():
+            # 16 Dec 2026: the first version only resolved root-relative hrefs, so the pages that
+            # preload ../../assets/... were never checked and kept 240 dead preloads alive.
+            if href.startswith(("http://", "https://", "data:")):
+                continue
+            target = (ROOT / href.lstrip("/")) if href.startswith("/") else (p.parent / href).resolve()
+            if not target.exists():
                 out = out.replace(m.group(0), "", 1)
         if out != s:
             changed += 1
