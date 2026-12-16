@@ -1,45 +1,52 @@
 {
-  "_note": "Measured ratios only, never a recorded guess. The play/ games have no size in any embed URL; 2048 and snake were measured from their own canvas (1080x1920) at two viewports, blocks at the phone viewport (same engine). jelly-mash, morphit and snow-mo-cannon-shooting-game were measured from their own canvas at two different viewports (1080x1920 and 390x802) and their recorded feed size was wrong. The owned builds (box-games-sudoku, box-games-jawahir) size their canvas to the viewport, so they stay on the old behaviour. An entry here overrides the embed URL. Never add a game whose ratio was not measured.",
-  "2048": {
-    "size": [
-      1080,
-      1920
-    ],
-    "measured": "canvas 1080x1920 at 390x844 and 616x753"
-  },
-  "blocks": {
-    "size": [
-      1080,
-      1920
-    ],
-    "measured": "canvas 1080x1920 at 390x844 (same engine as 2048)"
-  },
-  "snake": {
-    "size": [
-      1080,
-      1920
-    ],
-    "measured": "canvas 1080x1920 at 390x844 and 616x753"
-  },
-  "jelly-mash": {
-    "size": [
-      1080,
-      1920
-    ],
-    "measured": "canvas 390x693 at 390x844 and 455x808 at 1591x808 (feed said 390x844)"
-  },
-  "morphit": {
-    "size": [
-      1080,
-      1920
-    ],
-    "measured": "canvas 390x693 at 390x844 and 455x808 at 1591x808 (feed said 390x844)"
-  },
-  "snow-mo-cannon-shooting-game": {
-    "size": [
-      390,
-      802
-    ],
-    "measured": "canvas 390x802 at 390x844 and 366x753 at 616x753 (feed said 390x820)"
-  }
+ "_note": "Measured ratios only, never a recorded guess. The play/ games have no size in any embed URL; 2048 and snake were measured from their own canvas (1080x1920) at two viewports, blocks at the phone viewport (same engine). jelly-mash, morphit and snow-mo-cannon-shooting-game were measured from their own canvas at two different viewports (1080x1920 and 390x802) and their recorded feed size was wrong. The owned builds (box-games-sudoku, box-games-jawahir) size their canvas to the viewport, so they stay on the old behaviour. An entry here overrides the embed URL. Never add a game whose ratio was not measured.",
+ "2048": {
+  "size": [
+   1080,
+   1920
+  ],
+  "measured": "canvas 1080x1920 at 390x844 and 616x753"
+ },
+ "blocks": {
+  "size": [
+   1080,
+   1920
+  ],
+  "measured": "canvas 1080x1920 at 390x844 (same engine as 2048)"
+ },
+ "snake": {
+  "size": [
+   1080,
+   1920
+  ],
+  "measured": "canvas 1080x1920 at 390x844 and 616x753"
+ },
+ "jelly-mash": {
+  "size": [
+   1080,
+   1920
+  ],
+  "measured": "canvas 390x693 at 390x844 and 455x808 at 1591x808 (feed said 390x844)"
+ },
+ "morphit": {
+  "size": [
+   1080,
+   1920
+  ],
+  "measured": "canvas 390x693 at 390x844 and 455x808 at 1591x808 (feed said 390x844)"
+ },
+ "snow-mo-cannon-shooting-game": {
+  "size": [
+   390,
+   802
+  ],
+  "measured": "canvas 390x802 at 390x844 and 366x753 at 616x753 (feed said 390x820)"
+ },
+ "hatch-or-steal-online": {
+  "size": [
+   960,
+   540
+  ],
+  "note": "the embed URL declares w=1&h=6, which is not a shape a game can have; Playgama games on this site are 960x540 and this entry is a placeholder until a play measurement replaces it"
+ }
 }

@@ -112,14 +112,23 @@ LOCAL_SIZES = json.loads((GEN / "game_sizes.json").read_text(encoding="utf-8"))
 
 
 def embed_size(html, slug=None):
-    """The game's own size: a measured override first, then the size the embed URL declares."""
+    """The game's own size: the size the embed URL declares, then a measured override.
+
+    The URL first, because it is what the player is actually asked for: game_sizes.json carried
+    fifteen entries that disagreed with their own page (jelly-mash said 1080x1920 for a 390x844
+    embed), and an override that outranks the page it describes silently keeps a wrong box alive.
+    """
+    m = re.search(r'play-ext/\?u=[^"]*?[?&]w=(\d+)[^"]*?[?&]h=(\d+)', html)
+    if m:
+        w, h = int(m[1]), int(m[2])
+        # a provider can declare nonsense (hatch-or-steal-online asks for w=1&h=6); a box that shape
+        # is worse than the override, so only a plausible shape is taken from the URL
+        if w >= 200 and h >= 200 and 0.25 <= w / h <= 4:
+            return (w, h)
     entry = LOCAL_SIZES.get(slug) if slug else None
     if isinstance(entry, dict) and isinstance(entry.get("size"), list):
         w, h = entry["size"]
         return (int(w), int(h))
-    m = re.search(r'play-ext/\?u=[^"]*?[?&]w=(\d+)[^"]*?[?&]h=(\d+)', html)
-    if m:
-        return (int(m[1]), int(m[2]))
     return None
 
 
