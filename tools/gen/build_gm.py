@@ -2441,6 +2441,24 @@ SPECS = {
         control=("Keyboard or finger", "\u0644\u0648\u062d\u0629 \u0645\u0641\u0627\u062a\u064a\u062d \u0623\u0648 \u0625\u0635\u0628\u0639", "Clavier ou doigt"),
         control2=("Left and right arrows to steer, or a tap on either side of the screen", "\u0627\u0644\u0633\u0647\u0645 \u0627\u0644\u064a\u0645\u064a\u0646 \u0648\u0627\u0644\u0634\u0645\u0627\u0644 \u0644\u0644\u062a\u0648\u062c\u064a\u0647\u060c \u0623\u0648 \u0644\u0645\u0633\u0629 \u0639\u0644\u0649 \u0623\u064a \u062c\u0646\u0628 \u0645\u0646 \u0627\u0644\u0634\u0627\u0634\u0629", "Fl\u00e8ches gauche et droite pour diriger, ou une touche sur l'un des c\u00f4t\u00e9s de l'\u00e9cran"),
     ),
+    "escapethepolice": dict(
+        title="Escape the Police",
+        alt="escape the police",
+        category=("Racing", "\u0633\u0628\u0627\u0642\u0627\u062a", "Course"),
+        crumb_href="../../category/racing/",
+        embed="https://html5.gamemonetize.co/2lzr44fn0gin4uqxgjfqcbqt1ul43r6h/",
+        w=800, h=600,
+        poster=(1600, 1200),
+        fig=("Escape the Police in play: a three-lane road seen from above with blue tarmac, dashed white lane lines and solid yellow edges, green grass either side, a glowing cyan player car at the bottom with a red car and a purple car beside it, a red and a yellow car ahead, and the display reading Score: 70, a gold key at 0 and Speed: 7",
+             "Escape the Police في اللعب: طريق بتلات حارات منظور من فوق، أسفلت أزرق وخطوط بيضا متقطّعة وحدود صفرا، ونجيلة خضرا على الجناب، وعربية اللاعب سماوي مضوّية تحت في النص وجنبها عربية حمرا وموف، وقدامها حمرا وصفرا، وعلى الشاشة Score: 70 ومفتاح ذهبي عند 0 وSpeed: 7",
+             "Escape the Police en jeu : une route à trois voies vue de dessus, bitume bleu, lignes blanches discontinues et bords jaunes pleins, herbe verte de chaque côté, une voiture de joueur cyan lumineuse en bas avec une voiture rouge et une violette à côté, une rouge et une jaune devant, et l'affichage Score: 70, une clé dorée à 0 et Speed: 7"),
+        genre_en="Racing",
+        players=("1 player", "\u0644\u0627\u0639\u0628 \u0648\u0627\u062d\u062f", "1 joueur"),
+        platform=("Browser \u2013 desktop", "\u0627\u0644\u0645\u062a\u0635\u0641\u0651\u062d \u2013 \u062d\u0627\u0633\u0628", "Navigateur \u2013 ordinateur"),
+        price=("Completely free", "\u0645\u062c\u0627\u0646\u064a \u0628\u0627\u0644\u0643\u0627\u0645\u0644", "Enti\u00e8rement gratuit"),
+        control=("Keyboard", "\u0644\u0648\u062d\u0629 \u0645\u0641\u0627\u062a\u064a\u062d", "Clavier"),
+        control2=("WASD or the arrow keys to move", "WASD \u0623\u0648 \u0627\u0644\u0623\u0633\u0647\u0645 \u0644\u0644\u062d\u0631\u0643\u0629", "WASD ou les fl\u00e8ches pour se d\u00e9placer"),
+    ),
 }
 
 def lang_of(lang):

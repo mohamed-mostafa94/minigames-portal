@@ -172,6 +172,9 @@ STEPS = [
     # live without one because add_figures.py never ran for them.
     # Main, 16 Dec 2026: the exclusion lists must hold for the whole tree, not only for the
     # pages the build happens to touch. A held or excluded slug that is indexable fails here.
+    # Main, 16 Dec 2026: the keyboard gate is one block injected everywhere it is needed, not
+    # a hand copy on every keyboard-only page.
+    "keyboard_gate.py",
     "check_exclusions_indexable.py",
     "check_game_figures.py",
     "restore_thin_pages.py",
