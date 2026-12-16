@@ -45,11 +45,30 @@ def card(slug, name, label, lang):
             % (PRE[lang], slug, slug, name.replace("&", "&amp;"), label))
 
 
-def block(slug, lang, order):
+CATS = {"Action": "action", "Sports": "sports", "Puzzle": "puzzle", "Arcade": "arcade",
+        "Racing": "racing", "Shooting": "shooting", "Strategy": "strategy",
+        "Two player": "two-player", "Computer": "computer-games"}
+
+
+def cat_of(slug, order):
+    """The catalogue is one source; a page can also exist from a SPECS patch alone."""
     me = next((g for g in order if g["slug"] == slug), None)
-    if not me:
-        return None, "not in the catalogue"
-    cat = me["cat"]
+    if me:
+        return me["cat"]
+    try:
+        import build_gm  # noqa: WPS433
+        spec = build_gm.SPECS.get(slug)
+        if spec:
+            return CATS.get((spec.get("category") or [""])[0], "")
+    except Exception:
+        pass
+    return ""
+
+
+def block(slug, lang, order):
+    cat = cat_of(slug, order)
+    if not cat:
+        return None, "not in the catalogue and not in SPECS"
     label = b2.LABEL[cat][lang]
     pool = [g for g in order
             if g["cat"] == cat and g["slug"] != slug
