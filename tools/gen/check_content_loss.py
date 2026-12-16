@@ -24,6 +24,10 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 FLOOR = 0.95
 SKIP_PREFIXES = ("tools/", "tmpcopy/", "node_modules/", "dist/")
 TITLE = re.compile(r"<title[^>]*>(.*?)</title>", re.S | re.I)
+# Main, 16 Dec 2026: the game-list blocks are internal links, not decoration. A page that
+# loses one loses a path a crawler walks, which costs more than the words do. Count every
+# internal href (root-relative or on our own host) and fail on any decrease.
+LINK = re.compile(r'href="(?:https?://boxgames\.online)?(/[^"#?]*)"', re.I)
 SCRIPT = re.compile(r"<script.*?</script>|<style.*?</style>", re.S | re.I)
 
 
@@ -51,7 +55,7 @@ def head_text(path):
 
 
 def main():
-    lost, retitled, compared = [], [], 0
+    lost, retitled, unlinked, compared = [], [], [], 0
     for path in changed_pages():
         old = head_text(path)
         if old is None:
@@ -66,6 +70,9 @@ def main():
             lost.append((path, wo, wn, round(100.0 * (wo - wn) / wo, 1)))
         if title(old) != title(new):
             retitled.append((path, title(old)[:60], title(new)[:60]))
+        lo, ln = len(set(LINK.findall(old))), len(set(LINK.findall(new)))
+        if ln < lo:
+            unlinked.append((path, lo, ln))
     if lost:
         print("check_content_loss: %d page(s) lost more than %d%% of their words"
               % (len(lost), round((1 - FLOOR) * 100)))
@@ -75,9 +82,13 @@ def main():
         print("check_content_loss: %d page(s) had their title changed" % len(retitled))
         for p, a, b in retitled[:10]:
             print("  %s  %r -> %r" % (p, a, b))
-    if lost or retitled:
+    if unlinked:
+        print("check_content_loss: %d page(s) lost internal links" % len(unlinked))
+        for p, lo, ln in sorted(unlinked, key=lambda x: x[1] - x[2], reverse=True)[:20]:
+            print("  %s  %d -> %d internal links" % (p, lo, ln))
+    if lost or retitled or unlinked:
         return 1
-    print("check_content_loss: %d page(s) compared, none lost text, no title moved" % compared)
+    print("check_content_loss: %d page(s) compared, none lost text or internal links, no title moved" % compared)
     return 0
 
 
