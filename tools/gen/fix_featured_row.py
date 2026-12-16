@@ -21,7 +21,7 @@ HEAD = {"en": "Featured", "ar": "مميزة", "fr": "À la une"}
 # row is full and the order only changes when a game is added. A row that stops at four leaves
 # six empty columns on a desktop and reads as broken.
 OWN = ["alnaji", "arrowmiz"]
-HREF = {"alnaji": "/game/alnaji/", "arrowmiz": "/from-box-games/arrowmiz/"}
+HREF = {"alnaji": "/game/alnaji/", "arrowmiz": "/game/arrowmiz/"}  # Mohamed, 16 Dec 2026: the tile goes to the game page, not the studio page
 ICON = {"alnaji": "/assets/icons/alnaji-480.v3.webp", "arrowmiz": "/assets/icons/arrowmiz-480.v13.webp"}
 ROW = 10
 
