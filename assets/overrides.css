@@ -343,20 +343,13 @@ body[data-poki] .b2-play{margin-top:0!important;padding-top:0!important}
 body[data-poki] main{padding-top:0!important}
 body[data-poki] .crumbs{margin-bottom:8px!important}
 
-/* Main, 16 Dec 2026: on a desktop card the poster overlay stacked five lines of text on top of
-   the game's own art, and the last one was cut off by the card edge. Two lines stay - the
-   keyboard state and "Play now". The free/no-download line and the press-play hint are not
-   needed over the art; the facts table under the card already carries them. */
-/* Two lines at most over the poster, on every width: the keyboard or tap state and Play now.
-   The free/no-download line and the press-play hint live in the facts table under the card. */
-.poster .play-sub,
-.poster .play-hint{display:none!important}
-@media (min-width:821px){
-  .poster .play-req{max-width:44ch;margin-top:0}
-}
+/* The stage shows one picture. The publisher icon was a second image drawn over the poster, in the
+   middle of the play button's column; it belongs in the cards and the breadcrumb, not on the stage. */
+.poster .poster-logo{display:none!important}
 
 /* A keyboard-only page on a phone promised "turn the phone sideways", which hands nobody a keyboard.
-   The poster already says the true line in the page's own language, so the false banner goes. */
+   The poster already says the true line in the page's own language, so the false banner goes, and
+   four games that do run on a phone sit under the card. Nothing here touches the stage box. */
 html:has(.poster .play-req) .turn-cue,html.kbpage .stage .turn-cue{display:none!important}
 .kbpicks{margin:16px 0 6px;padding:0 2px}
 .kbpicks-h{margin:0 0 8px;font-size:13.5px;line-height:1.35;font-weight:700;color:var(--txt)}
@@ -364,16 +357,3 @@ html:has(.poster .play-req) .turn-cue,html.kbpage .stage .turn-cue{display:none!
 .kbpick{display:flex;flex-direction:column;min-width:0;text-decoration:none;color:var(--txt);background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .kbpick img{width:100%;aspect-ratio:1/1;height:auto;object-fit:cover;display:block;flex:0 0 auto}
 .kbpick span{font-size:11px;line-height:1.25;padding:5px 6px 7px;color:var(--dim);overflow:hidden;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;min-height:3.9em;text-overflow:ellipsis}
-
-/* The stage shows one picture. The publisher icon was a second image drawn over the poster, in the
-   middle of the play button's column; it belongs in the cards and the breadcrumb, not on the stage. */
-.poster .poster-logo{display:none!important}
-
-/* The stage takes the poster's own ratio instead of a fixed portrait box. 653 of the 662 pages that
-   declare both ratios carry a poster whose ratio is not the game's, so a fixed box either cropped
-   the art or left a black band beside it. With the box following the picture there is nothing to
-   crop and nothing to fill. */
-.stage,.stage-frame{aspect-ratio:var(--posr,16/9)!important;height:auto!important;min-height:0!important}
-.stage .poster,.stage .poster-bg{aspect-ratio:var(--posr,16/9)!important}
-.poster .poster-bg{object-fit:cover!important;height:100%!important;width:100%!important}
-.stage .poster{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;aspect-ratio:auto!important}
