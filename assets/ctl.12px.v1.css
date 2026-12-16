@@ -1,0 +1,20 @@
+/* 12px from the real screen edge for the two player controls, in fullscreen and in the expanded
+   fallback. Loaded with a <link> placed after the page's own styles so it wins the cascade:
+   the 10px/8px rules the pages already carry are written later in the document than the
+   fs-screen block, and a stylesheet rule from that block loses to them. */
+#stage:fullscreen #closeBtn,
+body.expanded #closeBtn{
+  position:fixed!important;
+  top:calc(env(safe-area-inset-top, 12px) + 12px)!important;
+  right:calc(env(safe-area-inset-right, 12px) + 12px)!important;
+  left:auto!important;bottom:auto!important;z-index:95!important;
+  width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important;
+}
+#stage:fullscreen #expandBtn,
+body.expanded #expandBtn{
+  position:fixed!important;
+  top:calc(env(safe-area-inset-top, 12px) + 12px)!important;
+  left:calc(env(safe-area-inset-left, 12px) + 12px)!important;
+  right:auto!important;bottom:auto!important;z-index:95!important;
+  width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important;
+}
