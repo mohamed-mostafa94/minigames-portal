@@ -132,6 +132,7 @@ EMBED_PAGE = """<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,follow">
 <meta name="color-scheme" content="dark light">
+<script src="/assets/box-privacy.v1.js?v=7ba3f6db4a" defer></script>
 <title>{title}</title>
 <style>
   html,body{{margin:0;height:100%;background:#0d0b1e;overflow:hidden}}
@@ -143,6 +144,12 @@ EMBED_PAGE = """<!DOCTYPE html>
     color:#fff;font-size:12px;font-weight:700;text-decoration:none;opacity:.9}}
   .bg-credit:hover{{opacity:1}}
   .bg-credit svg{{width:14px;height:14px;flex:0 0 auto}}
+  /* the consent script mounts its "privacy settings" button here, and the visitor must be
+     able to reach it after choosing: fixed, so the centred frame keeps the whole screen */
+  .bg-foot{{position:fixed;inset-block-end:8px;{inset_end}:8px;z-index:6;display:flex;gap:8px;
+    align-items:center;font-size:12px}}
+  .bg-foot button,.bg-foot a{{font:inherit;color:#fff;background:rgba(13,11,30,.82);
+    border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 11px;cursor:pointer}}
 </style>
 </head>
 <body>
@@ -151,6 +158,7 @@ EMBED_PAGE = """<!DOCTYPE html>
 </div>
 <a class="bg-credit" href="{game_url}" target="_blank" rel="noopener">
 <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>{badge}</a>
+<footer class="bg-foot" data-bg-privacy-mount></footer>
 <script>
 (function(){{var l=new URLSearchParams(location.search).get('l');if(!l)return;
 var f=document.querySelector('iframe');if(!f)return;
