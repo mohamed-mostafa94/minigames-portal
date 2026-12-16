@@ -11,12 +11,12 @@
   "two-player"
  ],
  "counts": {
-  "published": 570,
-  "available": 85,
-  "written": 9,
+  "published": 659,
+  "available": 12,
+  "controls-unverified-by-tooling": 2,
   "rejected": 27,
   "removed": 23,
-  "controls-unverified-by-tooling": 2
+  "written": 1
  },
  "games": [
   {
@@ -14132,6 +14132,22 @@
    "published_at": "2026-12-16T13:31:49+02:00",
    "reason": null,
    "note": null,
+   "source": "gamepix"
+  },
+  {
+   "slug": "hoop-world",
+   "title": "Hoop World",
+   "category": "sports",
+   "assigned_at": null,
+   "backfilled": null,
+   "status": "written",
+   "assigned_to": null,
+   "tested_at": "2026-12-16T13:50:00+02:00",
+   "tested_by": "production agent - played in the cloud browser, one tap, 16:9 stage",
+   "input": "mouse",
+   "published_at": null,
+   "reason": null,
+   "note": "Built and measured 16 Dec; awaiting deploy.",
    "source": "gamepix"
   }
  ]
