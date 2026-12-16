@@ -1,41 +1,14 @@
 {
  "note": "Already-published pages whose Arabic body is under 550 words. They pass a technical change and stay content debt until the Arabic batch reaches them. The list only shrinks.",
  "pages": {
-  "andys-factory": {
-   "ar": 535
-  },
-  "bouncing-blob": {
-   "ar": 470
-  },
-  "candy-buff": {
-   "ar": 522
-  },
   "cartoon-flight": {
    "ar": 487
   },
   "cerkio": {
    "ar": 485
   },
-  "chief-joust": {
-   "ar": 512
-  },
-  "christmas-fishing": {
-   "ar": 485
-  },
   "coin-merge-machine": {
    "ar": 506
-  },
-  "counter-vs-terrorist-strike": {
-   "ar": 498
-  },
-  "crowd-enhance": {
-   "ar": 463
-  },
-  "dodge-the-bull": {
-   "ar": 475
-  },
-  "exit-puzzle": {
-   "ar": 466
   },
   "fail-run-online": {
    "ar": 0
@@ -43,89 +16,8 @@
   "fish-evolution1": {
    "ar": 0
   },
-  "flappy-blob": {
-   "ar": 487
-  },
-  "flight-in-rain": {
-   "ar": 477
-  },
-  "floppy-paper": {
-   "ar": 512
-  },
-  "fruit-chef": {
-   "ar": 513
-  },
-  "geom-etrys": {
-   "ar": 430
-  },
   "grass-cutting-puzzle": {
    "ar": 0
-  },
-  "grow-a-garden-obby": {
-   "ar": 0
-  },
-  "guilty-sniper": {
-   "ar": 417
-  },
-  "jelly-mash": {
-   "ar": 458
-  },
-  "jump-up-arcade": {
-   "ar": 0
-  },
-  "jumper-bot": {
-   "ar": 456
-  },
-  "king-of-majesty": {
-   "ar": 478
-  },
-  "knight-bridge": {
-   "ar": 0
-  },
-  "landmine-cube": {
-   "ar": 0
-  },
-  "mannequin-head-jumping-challenge": {
-   "ar": 457
-  },
-  "mini-train-io": {
-   "ar": 0
-  },
-  "mob-control": {
-   "ar": 518
-  },
-  "neon-blitz": {
-   "ar": 441
-  },
-  "ninja-vs-pirate": {
-   "ar": 0
-  },
-  "nuts-and-bolts-screw-puzzle": {
-   "ar": 0
-  },
-  "off-the-track": {
-   "ar": 0
-  },
-  "parmesan-partisan": {
-   "ar": 449
-  },
-  "pigeons-pigeons": {
-   "ar": 537
-  },
-  "portal-slingshot": {
-   "ar": 0
-  },
-  "pull-the-thread-puzzle": {
-   "ar": 436
-  },
-  "pulse-arcade": {
-   "ar": 473
-  },
-  "rolling-ball-runner": {
-   "ar": 456
-  },
-  "sand-truck": {
-   "ar": 476
   },
   "santa-gift-breaker": {
    "ar": 456
@@ -136,59 +28,8 @@
   "santa-run": {
    "ar": 519
   },
-  "save-the-earth-with-slaps": {
-   "ar": 0
-  },
-  "sea-rush": {
-   "ar": 543
-  },
-  "sheep-vs-wolf": {
-   "ar": 0
-  },
-  "skeleton-knight-game": {
-   "ar": 460
-  },
-  "slime-color": {
-   "ar": 536
-  },
-  "sorting-balls-puzzle": {
-   "ar": 454
-  },
-  "space-cord": {
-   "ar": 513
-  },
-  "space-miner": {
-   "ar": 505
-  },
-  "stick-man-hook": {
-   "ar": 502
-  },
-  "sticky-balls-match-3-bubble-shooter": {
-   "ar": 482
-  },
-  "the-tribal-warrior-of-fortune": {
-   "ar": 0
-  },
-  "the-visitor": {
-   "ar": 0
-  },
   "timber-guy": {
    "ar": 537
-  },
-  "time-dungeon": {
-   "ar": 507
-  },
-  "tower-mania": {
-   "ar": 529
-  },
-  "triangle-trip-flappybird": {
-   "ar": 472
-  },
-  "tribe-escape": {
-   "ar": 0
-  },
-  "undead-crate-boy": {
-   "ar": 520
   },
   "valiant-knight-save-the-princess": {
    "ar": 542

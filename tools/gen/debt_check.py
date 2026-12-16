@@ -89,7 +89,9 @@ def main():
     if HOLD.exists():
         data = json.loads(HOLD.read_text(encoding="utf-8"))
         markers = ("until", "pending", "waiting", "once ", "as soon as", "لحد", "حتى", "بانتظار")
-        for slug, reason in sorted((data.get("held") or {}).items()):
+        for slug, entry in sorted((data.get("held") or {}).items()):
+            # every entry is {date, reason, evidence, recheck} since 16 Dec 2026
+            reason = entry.get("reason", "") if isinstance(entry, dict) else str(entry)
             low = reason.lower()
             if any(m in low for m in markers):
                 print("debt CONDITIONAL: %s is held as a decision but its reason names a "
