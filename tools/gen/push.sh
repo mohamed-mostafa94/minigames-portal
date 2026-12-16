@@ -121,6 +121,15 @@ if ! python3 tools/gen/desk_collision_guard.py; then
   exit 1
 fi
 
+# The URL is the version of an image. /assets/* is served immutable for a year, so an image
+# replaced under the same name never reaches a browser that already has it: by 16 Dec 2026
+# that had happened to 2476 files, and a reviewer kept seeing a figure the site had replaced.
+# A push may add, delete or rename an image; it may not modify one in place (Main, 16 Dec 2026).
+if ! python3 tools/gen/check_asset_names.py --changed; then
+  echo "PUSH BLOCKED: an image changed in place - give it a new name with tools/gen/rehash_asset.py."
+  exit 1
+fi
+
 # No poster goes out with its own title cut by the top edge (Main, 15 Dec 2026).
 if ! python3 tools/gen/poster_gate.py --changed; then
   echo "PUSH BLOCKED: a poster has its title on the image's first row (see FLAG above)."
