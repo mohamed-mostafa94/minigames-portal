@@ -231,7 +231,7 @@ body.expanded .stage>.stage-bar{border-top:1px solid var(--line)}
 /* 16 Dec 2026 10:35 (Mohamed, via Main): the expand button sat under the game and, when it grew the
    frame, ended up off the screen. It is ABOVE the game now - bottom:calc(100% + 8px) puts the row just
    above the frame, still outside the iframe box so it never covers the provider's ad close button. */
-.stage-frame:has(>.stage-ctl){margin-top:52px;margin-bottom:0}
+.stage-frame:has(>.stage-ctl){margin-top:46px;margin-bottom:0}
 /* Main, 16 Dec 2026 00:04 (item 2, black bars in fullscreen): expanded mode was only as wide as the
    card and the frame was width-limited, so the game sat in a box with bars on both sides. Expanded
    now fills the viewport, the frame is sized by the game's own ratio against 100dvh, and any bar is
