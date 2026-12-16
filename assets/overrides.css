@@ -421,3 +421,21 @@ html:has(.poster .play-req) .turn-cue,html.kbpage .stage .turn-cue{display:none!
   .poster{gap:6px!important}
 }
 
+
+/* landscape phone (wide but short): the page kept its desktop grid and sized the card from 88vh x
+   ratio, so at 844x390 the stage was 191 wide on an 844 screen with a 100x178 frame inside it. The
+   stage takes the screen height here, the card hugs the frame, and the player-fit script derives the
+   frame from that definite height (see tools/gen/player_fit.py). */
+@media (min-width:700px) and (max-height:520px){
+  html body .b2-play{grid-template-columns:1fr!important;padding:0 8px!important}
+  html body .b2-play .b2-gcard.b2-gcard-narrow,
+  html body .b2-play[data-por] .b2-gcard.b2-gcard-narrow{max-width:calc(100vw - 16px)!important;margin:0 auto!important}
+  /* 4px short of the screen: the privacy consent bar is fixed over the bottom of the viewport and
+     the frame's last 2px sat under it (measured frame bottom 347 vs bar top 345) */
+  html body .b2-play .b2-gcard.b2-gcard-narrow .stage{
+    height:calc(100dvh - 4px)!important;width:100%!important;max-height:calc(100dvh - 4px)!important}
+  /* the caption line sits inside the stage and costs the game 32px of height; in landscape the game
+     gets that space back (measured on /ar/game/8bit-classic-pingpong/: frame 385x178 with it, 38px
+     taller without). Portrait and desktop keep it. */
+  html body .b2-play .b2-gcard.b2-gcard-narrow .stage-cap{display:none!important}
+}
