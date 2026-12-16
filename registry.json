@@ -13,8 +13,8 @@
  "counts": {
   "available": 10,
   "controls-unverified-by-tooling": 2,
-  "published": 658,
-  "rejected": 30,
+  "published": 657,
+  "rejected": 31,
   "removed": 24
  },
  "games": [
@@ -7853,21 +7853,22 @@
    "category": "arcade",
    "assigned_at": null,
    "backfilled": null,
-   "status": "published",
+   "status": "rejected",
    "assigned_to": null,
    "tested_at": null,
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
-   "reason": null,
-   "note": null,
+   "reason": "image rule (permanent): a statue of a woman stands on the playfield in the middle of the arena, seen in two frames 25 seconds apart, so the female figure is inside the gameplay and not only on the cover. A clean cover does not clear it. The page stays out of the index and the sitemap for good. Reviewer verdict via Main, 16 Dec 2026.",
+   "note": "Rejected permanently on the image rule 2026-12-16: the reviewer found the figure in the gameplay (two frames, 25 s apart), not just the cover. Page stays live at noindex,follow and out of sitemap-games.xml; the rebuilt cover stays uploaded and the caption says it is the game's own title logo.",
    "source": "gamepix",
    "source_evidence": {
     "from": "embed URL on the game page",
     "embed": "https://play.gamepix.com/medieval-pong/embed?sid=99N79",
     "previous_source": "gamemonetize",
     "checked_at": "2026-12-16"
-   }
+   },
+   "permanent": true
   },
   {
    "slug": "merge-3d-match-3-balloons",
