@@ -1401,44 +1401,6 @@
    "pack": "15"
   },
   {
-   "slug": "christmas-candy-cane",
-   "cat": "arcade",
-   "label": null,
-   "name": {
-    "en": "Christmas Candy Cane",
-    "ar": "Christmas Candy Cane",
-    "fr": "Christmas Candy Cane"
-   },
-   "title": {
-    "en": "Christmas Candy Cane",
-    "ar": "Christmas Candy Cane",
-    "fr": "Christmas Candy Cane"
-   },
-   "listed_in": [
-    "arcade"
-   ],
-   "pack": "14"
-  },
-  {
-   "slug": "christmas-fishing",
-   "cat": "arcade",
-   "label": null,
-   "name": {
-    "en": "Christmas Fishing",
-    "ar": "Christmas Fishing",
-    "fr": "Christmas Fishing"
-   },
-   "title": {
-    "en": "Christmas Fishing",
-    "ar": "Christmas Fishing",
-    "fr": "Christmas Fishing"
-   },
-   "listed_in": [
-    "arcade"
-   ],
-   "pack": "14"
-  },
-  {
    "slug": "circle-fish",
    "cat": "arcade",
    "label": null,
@@ -6454,82 +6416,6 @@
    }
   },
   {
-   "slug": "santa-gift-breaker",
-   "cat": "puzzle",
-   "label": null,
-   "name": {
-    "en": "Santa Gift Breaker",
-    "ar": "Santa Gift Breaker",
-    "fr": "Santa Gift Breaker"
-   },
-   "title": {
-    "en": "Santa Gift Breaker",
-    "ar": "Santa Gift Breaker",
-    "fr": "Santa Gift Breaker"
-   },
-   "listed_in": [
-    "puzzle"
-   ],
-   "pack": "14"
-  },
-  {
-   "slug": "santa-gravity",
-   "cat": "arcade",
-   "label": null,
-   "name": {
-    "en": "Santa Gravity",
-    "ar": "Santa Gravity",
-    "fr": "Santa Gravity"
-   },
-   "title": {
-    "en": "Santa Gravity",
-    "ar": "Santa Gravity",
-    "fr": "Santa Gravity"
-   },
-   "listed_in": [
-    "arcade"
-   ],
-   "pack": "16"
-  },
-  {
-   "slug": "santa-run",
-   "cat": "arcade",
-   "label": null,
-   "name": {
-    "en": "Santa Run",
-    "ar": "Santa Run",
-    "fr": "Santa Run"
-   },
-   "title": {
-    "en": "Santa Run",
-    "ar": "Santa Run",
-    "fr": "Santa Run"
-   },
-   "listed_in": [
-    "arcade"
-   ],
-   "pack": "14"
-  },
-  {
-   "slug": "santas-secret-gift",
-   "cat": "arcade",
-   "label": null,
-   "name": {
-    "en": "Santas Secret Gift",
-    "ar": "Santas Secret Gift",
-    "fr": "Santas Secret Gift"
-   },
-   "title": {
-    "en": "Santas Secret Gift",
-    "ar": "Santas Secret Gift",
-    "fr": "Santas Secret Gift"
-   },
-   "listed_in": [
-    "arcade"
-   ],
-   "pack": "15"
-  },
-  {
    "slug": "save-the-earth-with-slaps",
    "cat": "arcade",
    "label": null,
@@ -8642,25 +8528,6 @@
    "pack": "14"
   },
   {
-   "slug": "wizard-santa-jump",
-   "cat": "arcade",
-   "label": null,
-   "name": {
-    "en": "Wizard Santa Jump",
-    "ar": "Wizard Santa Jump",
-    "fr": "Wizard Santa Jump"
-   },
-   "title": {
-    "en": "Wizard Santa Jump",
-    "ar": "Wizard Santa Jump",
-    "fr": "Wizard Santa Jump"
-   },
-   "listed_in": [
-    "arcade"
-   ],
-   "pack": "b1b2"
-  },
-  {
    "slug": "world-cup-flag-match",
    "cat": "puzzle",
    "label": null,
@@ -8820,24 +8687,6 @@
     "en": "Zombie Fortress Defense Empire",
     "ar": "Zombie Fortress Defense Empire",
     "fr": "Zombie Fortress Defense Empire"
-   }
-  },
-  {
-   "slug": "christmas-block-collapse",
-   "cat": "puzzle",
-   "label": null,
-   "title": {
-    "en": "Christmas Block Collapse: collect the groups, clear the board",
-    "ar": "Christmas Block Collapse: اجمع المجموعات وأفرغ اللوحة",
-    "fr": "Christmas Block Collapse : ramasser les groupes, vider le plateau"
-   },
-   "listed_in": [
-    "puzzle"
-   ],
-   "name": {
-    "en": "Christmas Block Collapse",
-    "ar": "Christmas Block Collapse",
-    "fr": "Christmas Block Collapse"
    }
   },
   {

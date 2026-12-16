@@ -5,33 +5,33 @@
  "games": [
   {
    "slug": "christmas-block-collapse",
-   "noindex_in": [
+   "noindex_in": [],
+   "no_page_in": [
     "ar",
     "en",
     "fr"
    ],
-   "no_page_in": [],
-   "reason": "the page itself asks not to be indexed: it carries no written article in that language"
+   "reason": "no page exists in that language"
   },
   {
    "slug": "christmas-candy-cane",
-   "noindex_in": [
+   "noindex_in": [],
+   "no_page_in": [
     "ar",
     "en",
     "fr"
    ],
-   "no_page_in": [],
-   "reason": "the page itself asks not to be indexed: it carries no written article in that language"
+   "reason": "no page exists in that language"
   },
   {
    "slug": "christmas-fishing",
-   "noindex_in": [
+   "noindex_in": [],
+   "no_page_in": [
     "ar",
     "en",
     "fr"
    ],
-   "no_page_in": [],
-   "reason": "the page itself asks not to be indexed: it carries no written article in that language"
+   "reason": "no page exists in that language"
   },
   {
    "slug": "fail-run-online",
@@ -75,43 +75,43 @@
   },
   {
    "slug": "santa-gift-breaker",
-   "noindex_in": [
+   "noindex_in": [],
+   "no_page_in": [
     "ar",
     "en",
     "fr"
    ],
-   "no_page_in": [],
-   "reason": "the page itself asks not to be indexed: it carries no written article in that language"
+   "reason": "no page exists in that language"
   },
   {
    "slug": "santa-gravity",
-   "noindex_in": [
+   "noindex_in": [],
+   "no_page_in": [
     "ar",
     "en",
     "fr"
    ],
-   "no_page_in": [],
-   "reason": "the page itself asks not to be indexed: it carries no written article in that language"
+   "reason": "no page exists in that language"
   },
   {
    "slug": "santa-run",
-   "noindex_in": [
+   "noindex_in": [],
+   "no_page_in": [
     "ar",
     "en",
     "fr"
    ],
-   "no_page_in": [],
-   "reason": "the page itself asks not to be indexed: it carries no written article in that language"
+   "reason": "no page exists in that language"
   },
   {
    "slug": "santas-secret-gift",
-   "noindex_in": [
+   "noindex_in": [],
+   "no_page_in": [
     "ar",
     "en",
     "fr"
    ],
-   "no_page_in": [],
-   "reason": "the page itself asks not to be indexed: it carries no written article in that language"
+   "reason": "no page exists in that language"
   },
   {
    "slug": "sky-color-online-game",
@@ -135,13 +135,13 @@
   },
   {
    "slug": "wizard-santa-jump",
-   "noindex_in": [
+   "noindex_in": [],
+   "no_page_in": [
     "ar",
     "en",
     "fr"
    ],
-   "no_page_in": [],
-   "reason": "the page itself asks not to be indexed: it carries no written article in that language"
+   "reason": "no page exists in that language"
   }
  ]
 }

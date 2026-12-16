@@ -371,15 +371,6 @@
  "choosethecolor": {
   "src": "c159252fbaafc1fe2b26ad0747dd682115cf05ad"
  },
- "christmas-block-collapse": {
-  "src": "c4d1420a69ddae5f757a8a94819ee72b74933824"
- },
- "christmas-candy-cane": {
-  "src": "f5e9d32945d84f5cd3e3c522b157516f0664e588"
- },
- "christmas-fishing": {
-  "src": "e641c9889f5943652d3c7e7b7fca38782b846d7a"
- },
  "circle-fish": {
   "src": "e895058fbc34ff56bf684c40f895f263624c1485"
  },
@@ -1592,18 +1583,6 @@
   "240": 1,
   "src": "12bac6e83dce49fe38bb1442fa7c47a6dccbf2e6"
  },
- "santa-gift-breaker": {
-  "src": "4dfd1488e0e15b75bc5a90c2d9a0e3806d302987"
- },
- "santa-gravity": {
-  "src": "d6abe5ef6645ebb6fb532cdb4248aaf2fb3c0856"
- },
- "santa-run": {
-  "src": "56ad5224514af820eaf18721485ca5b0256fb613"
- },
- "santas-secret-gift": {
-  "src": "42d7d7771a7f0b56722dc261310125758399fe94"
- },
  "save-the-earth-with-slaps": {
   "src": "0a8c0f6292fbe26eede26abb687a47d9ef327e19"
  },
@@ -2086,9 +2065,6 @@
  },
  "within-the-borders": {
   "src": "fa4090f15203f74022439e103bc9b83f164d91af"
- },
- "wizard-santa-jump": {
-  "src": "c62a3f887edde33f822212f8fbe93856b8646b6e"
  },
  "wood-blocks-jam": {
   "src": "b91ad72d3e3f2b2f3d71e92608b2ed04b5c29769"
