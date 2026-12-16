@@ -485,3 +485,11 @@ body.playing #expandBtn{z-index:96 !important}
 .kh-nogl-box{max-width:460px;font:600 18px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .kh-nogl-link{display:inline-block;margin-top:14px;padding:12px 24px;border-radius:999px;border:1px solid rgba(255,255,255,.5);
   color:#fff;text-decoration:none;font-weight:600}
+
+/* kh-shot-portrait 2026-12-16 (Main): the article shot on a game page can be a portrait
+   screenshot (390x844). On desktop it filled the 720px column at 617x1332 and made the page
+   6738px tall; on mobile a full-width portrait is the normal shape, so the cap is desktop only. */
+@media (min-width:821px){
+  .article figure.kh-shot img{max-width:420px;width:100%;margin-inline:auto;display:block}
+  .article figure.kh-shot figcaption{max-width:420px;margin-inline:auto}
+}
