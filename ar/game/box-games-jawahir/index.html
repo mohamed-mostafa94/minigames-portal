@@ -619,6 +619,15 @@ body.expanded .stage-frame,body.playing .stage-frame,.stage:fullscreen .stage-fr
    depend on that timing: the iframe takes the full height of the frame and derives its width. */
 body.expanded .stage-frame,body.playing .stage-frame,.stage:fullscreen .stage-frame{display:flex!important;align-items:center!important;justify-content:center!important;overflow:hidden!important}
 body.expanded .stage-frame>iframe,body.playing .stage-frame>iframe,.stage:fullscreen .stage-frame>iframe{position:relative!important;inset:auto!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;transform:none!important;width:min(100%,calc(100dvh * var(--garr,1.3333)))!important;height:auto!important;aspect-ratio:var(--gar,16/9)!important;max-width:100%!important;max-height:100%!important;margin:auto!important;flex:0 0 auto!important}
+/* Anything that is not the game must be an overlay, never a flex item. `.stage-frame` becomes a
+   centred flex row while playing, so a static child of any width moves the iframe by half that
+   width and the frame clips the overflow. Measured 16 Dec 2026 on a 390x844 phone: a 284px
+   `.bg-load` backdrop put the iframe at x=+142 with its right 142px cut off, and a 284px load cue
+   did the same. Both are pinned to the frame's box instead of the row. */
+body.playing .stage-frame>.bg-load,body.expanded .stage-frame>.bg-load,.stage:fullscreen .stage-frame>.bg-load{position:absolute!important;inset:0!important;width:100%!important;max-width:100%!important;height:100%!important;margin:0!important;flex:0 0 auto!important;z-index:0!important;pointer-events:none!important}
+body.playing .stage-frame>div[id$="-status"],body.expanded .stage-frame>div[id$="-status"],.stage:fullscreen .stage-frame>div[id$="-status"]{position:absolute!important;left:0!important;right:0!important;top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;width:auto!important;max-width:100%!important;margin:0!important;flex:0 0 auto!important;z-index:4!important;pointer-events:none!important}
+body.playing .stage-frame>div[id$="-status"]>*,body.expanded .stage-frame>div[id$="-status"]>*,.stage:fullscreen .stage-frame>div[id$="-status"]>*{pointer-events:auto!important}
+body.playing .stage-frame>iframe,body.expanded .stage-frame>iframe,.stage:fullscreen .stage-frame>iframe{position:relative!important;z-index:1!important}
 body.pf-up .stage .up-cue{display:flex!important}
 </style>
 <script data-fx="playerfit">
