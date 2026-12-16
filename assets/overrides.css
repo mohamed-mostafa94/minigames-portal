@@ -318,3 +318,27 @@ html,body{overflow-x:clip;max-width:100%}
 body.expanded #expandBtn{top:10px!important;bottom:auto!important;left:calc(50% - 22px)!important;
   right:auto!important;inset-inline-start:auto!important;inset-inline-end:auto!important;
   transform:none!important}
+
+/* PROTOTYPE (Main, 16 Dec 2026 02:18): one page, /game/fragen/, laid out like a Poki game page -
+   the frame runs the width of the page, the rails become two even rows of eight 132px tiles under
+   it, and the content keeps every word. Nothing here applies to any other page. */
+@media(min-width:900px){
+  body[data-poki] .b2-play{display:flex!important;flex-direction:column!important;align-items:center;gap:16px}
+  body[data-poki] .b2-play>.b2-gcard{order:1;width:100%!important;max-width:100%!important}
+  body[data-poki] .b2-play>.b2-gcard .stage{width:100%!important;max-width:none!important}
+  body[data-poki] .b2-play>.b2-rail{order:2;display:grid!important;grid-template-columns:repeat(8,132px)!important;
+    gap:16px!important;justify-content:center!important;width:100%!important;max-height:none!important;overflow:visible!important}
+  body[data-poki] .b2-play>.b2-rail-l{order:2}
+  body[data-poki] .b2-play>.b2-rail-r{order:3}
+  body[data-poki] .b2-play>.pg-adcol{order:4;flex-direction:row!important;justify-content:center;gap:16px}
+  body[data-poki] .b2-strip.b2-strip{order:5}
+}
+body[data-poki] .b2-gcard .stage{width:100%!important;max-width:none!important;margin:0!important;padding:0!important}
+body[data-poki] .b2-gcard{padding:0!important}
+body[data-poki] .b2-play>.pg-ad-1{order:4!important;margin:16px auto!important}
+body[data-poki] .b2-play>.b2-gcard{order:1!important}
+body[data-poki] .b2-play>.b2-rail-l{order:2!important}
+body[data-poki] .b2-play>.b2-rail-r{order:3!important}
+body[data-poki] .b2-play{margin-top:0!important;padding-top:0!important}
+body[data-poki] main{padding-top:0!important}
+body[data-poki] .crumbs{margin-bottom:8px!important}

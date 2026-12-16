@@ -255,6 +255,14 @@
     if(document.body.classList.contains('expanded')){
       ['margin-left','margin-right','width','max-width'].forEach(function(pp){ stage.style.removeProperty(pp); });
     }
+    // PROTOTYPE (Main, 16 Dec 2026): one page laid out like a Poki game page - the stage runs the
+    // full width of its card instead of the phone-bleed width the layout code sets inline.
+    if(document.body.dataset && document.body.dataset.poki){
+      stage.style.setProperty('width','100%','important');
+      stage.style.setProperty('max-width','none','important');
+      stage.style.setProperty('margin-left','0','important');
+      stage.style.setProperty('margin-right','0','important');
+    }
     sizeStage();
     var fr=stage.querySelector('.stage-frame'); if(!fr) return;
     var bar=stage.querySelector('.stage-bar'), foot=stage.querySelector('.stage-foot');
