@@ -107,8 +107,13 @@ def targets(slug):
 
 
 def grid_slugs():
-    s = (ROOT / "games/index.html").read_text(encoding="utf-8")
-    return list(dict.fromkeys(re.findall(r'href="/game/([a-z0-9-]+)/"', s)))
+    # Main, 16 Dec 2026: the list came from /games/index.html alone, so a game the catalogue
+    # holds but that page has not linked yet (a brand-new one) was never given a card anywhere
+    # and the section count stayed behind. The catalogue is the source; the page is a projection.
+    out = [g["slug"] for g in CAT.values() if g.get("listed_in")]
+    page = (ROOT / "games/index.html").read_text(encoding="utf-8")
+    out += re.findall(r'href="/game/([a-z0-9-]+)/"', page)
+    return list(dict.fromkeys(out))
 
 
 def main(argv):
@@ -127,7 +132,9 @@ def main(argv):
                 print("   %-34s MISSING PAGE" % path)
                 continue
             s = p.read_text(encoding="utf-8")
-            if ('%sgame/%s/"' % (prefix, slug)) in s:
+            # a card can be written root-relative or relative on the ar/fr pages; both mean the
+            # card is already there, and only checking the first form added it a second time.
+            if ('%sgame/%s/"' % (prefix, slug)) in s or ('"%sgame/%s/"' % (prefix.lstrip('/'), slug)) in s:
                 continue
             a, b = grid_span(s, anchor)
             p.write_text(s[:b] + card(slug, lang, prefix, ver) + s[b:], encoding="utf-8")

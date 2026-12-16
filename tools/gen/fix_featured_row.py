@@ -63,6 +63,11 @@ def names():
 def section(lang, N):
     cards = []
     for slug, href, icon in plan():
+        # Main, 16 Dec 2026: the row was written with the English path on every language, so the
+        # Arabic and French home pages linked a visitor to the English page and the same game
+        # appeared twice in the page (once in this row, once in the grid below).
+        if lang != 'en' and href.startswith('/game/'):
+            href = '/' + lang + href
         nm = N[slug][lang]
         long = ' long' if len(nm) > 14 else ''
         cards.append(
@@ -111,6 +116,16 @@ def main():
         if anchor not in s:
             raise SystemExit("no grid on %s" % rel)
         s = s.replace(anchor, block + anchor, 1)
+        # Main, 16 Dec 2026: a game shown in the featured row is not repeated in the grid under
+        # it. The same page carried the same game twice, which inflates every count taken from
+        # the page and gives a reader two doors to one room.
+        row_slugs = re.findall(r'<a class="b2-c" href="/(?:ar/|fr/)?game/([a-z0-9-]+)/"', block)
+        for slug in row_slugs:
+            grid_start = s.find(anchor)
+            head, grid = s[:grid_start], s[grid_start:]
+            grid = re.sub(r'<a class="b2-c" href="/(?:ar/|fr/)?game/%s/">.*?</a>' % re.escape(slug),
+                          '', grid, count=1, flags=re.S)
+            s = head + grid
         p.write_text(s, encoding="utf-8")
         changed += 1
     print("featured row on %d homepages" % changed)

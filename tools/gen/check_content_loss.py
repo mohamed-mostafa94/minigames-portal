@@ -23,6 +23,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 FLOOR = 0.95
 SKIP_PREFIXES = ("tools/", "tmpcopy/", "node_modules/", "dist/")
+ALLOW = pathlib.Path(__file__).resolve().parent / "link_loss_allow.txt"
 TITLE = re.compile(r"<title[^>]*>(.*?)</title>", re.S | re.I)
 # Main, 16 Dec 2026: the game-list blocks are internal links, not decoration. A page that
 # loses one loses a path a crawler walks, which costs more than the words do. Count every
@@ -54,8 +55,23 @@ def head_text(path):
     return r.stdout if r.returncode == 0 else None
 
 
+def allowances():
+    """Pages where fewer internal links is the fix. path -> reason."""
+    out = {}
+    if ALLOW.is_file():
+        for line in ALLOW.read_text(encoding="utf-8").splitlines():
+            line = line.strip()
+            if not line or line.startswith("#"):
+                continue
+            path, _, reason = line.partition("|")
+            out[path.strip()] = reason.strip()
+    return out
+
+
 def main():
     lost, retitled, unlinked, compared = [], [], [], 0
+    allow = allowances()
+    honoured = []
     for path in changed_pages():
         old = head_text(path)
         if old is None:
@@ -72,7 +88,10 @@ def main():
             retitled.append((path, title(old)[:60], title(new)[:60]))
         lo, ln = len(set(LINK.findall(old))), len(set(LINK.findall(new)))
         if ln < lo:
-            unlinked.append((path, lo, ln))
+            if path in allow:
+                honoured.append((path, lo, ln, allow[path]))
+            else:
+                unlinked.append((path, lo, ln))
     if lost:
         print("check_content_loss: %d page(s) lost more than %d%% of their words"
               % (len(lost), round((1 - FLOOR) * 100)))
@@ -82,6 +101,10 @@ def main():
         print("check_content_loss: %d page(s) had their title changed" % len(retitled))
         for p, a, b in retitled[:10]:
             print("  %s  %r -> %r" % (p, a, b))
+    if honoured:
+        print("check_content_loss: %d page(s) allowed to carry fewer links" % len(honoured))
+        for p, lo, ln, why in honoured:
+            print("  %s  %d -> %d  (%s)" % (p, lo, ln, why))
     if unlinked:
         print("check_content_loss: %d page(s) lost internal links" % len(unlinked))
         for p, lo, ln in sorted(unlinked, key=lambda x: x[1] - x[2], reverse=True)[:20]:

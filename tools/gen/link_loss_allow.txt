@@ -1,0 +1,8 @@
+# Pages where losing internal links is the fix, not a regression. One path per line, then a
+# reason after the pipe. The gate prints every allowance it honours so the list stays visible.
+# 16 Dec 2026 (Main): the home grid carried the same game twice, once with the English path on
+# the Arabic and French pages. The duplicate cards were removed and the featured row keeps the
+# correct-language link, so the distinct href count falls by the wrong-language copies.
+index.html | duplicate card with the English path removed from the featured row's games
+ar/index.html | duplicate English-path cards removed; the Arabic cards remain
+fr/index.html | duplicate English-path cards removed; the French cards remain
