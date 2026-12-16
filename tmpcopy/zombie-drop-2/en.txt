@@ -1,0 +1,47 @@
+==TITLE
+Zombie Drop 2 - Break the Blocks and Land the Zombie
+
+==DESC
+A cartoon zombie stands on a stack of crates above a metal platform. Tap the blocks away, keep him from dropping early, and finish the level. Free in the browser.
+
+==LEDE
+The goal is written on the level: break the blocks, land on the metal platform, remove every block. One zombie, seven blocks, and gravity doing the rest.
+
+==ALT
+Zombie Drop 2 on level one: a green cartoon zombie in a red shirt standing on top of a stack of wooden crates, a purple bone-shaped block inside the stack, a teal metal platform with a gauge below, three speech bubbles reading TAP BLOCKS TO BREAK THEM, LAND ON THE METAL PLATFORM and REMOVE EVERY BLOCK, a BLOCKS 7 counter and three stars at the top left, a TAP TO SHOCK THE ZOMBIE button at the top right, pause and home buttons at the bottom left, and LEVEL 1 in the middle
+
+==ARTICLE
+<h2 class="sec">What Zombie Drop 2 is</h2>
+<p>A physics puzzle built on one idea: a cartoon zombie is standing on a pile of blocks, and you take the blocks away without dropping him anywhere except the platform underneath.</p>
+<p>It is played with taps, the art is bright and hand-drawn, and the level tells you its own rules in speech bubbles the first time you see it.</p>
+<h2 class="sec">The title screen</h2>
+<p>The game opens on a drawn scene: three zombies around a metal hatch, lightning, a clock tower and a full moon, with the logo Zombie Drop 2 across the top and the line click or tap to play at the bottom.</p>
+<p>One tap moves on to world select, and nothing is asked of you before that.</p>
+<h2 class="sec">Worlds</h2>
+<p>World select shows three cards. World 1 is open with a star count of 0 out of 90; World 2 and World 3 are drawn with a padlock across the middle and the word locked under them. A total of 0 out of 270 stars sits next to the play button.</p>
+<p>Small round buttons in the corners carry music, sound and fullscreen toggles, and a reset arrow sits on the right.</p>
+<h2 class="sec">Level one</h2>
+<p>The first level is a castle wall at night: two towers, lanterns, a moon behind clouds, and in the middle a stack of wooden crates about four rows high with a zombie standing on top.</p>
+<p>Inside the stack one crate holds a purple bone-shaped piece, and the bottom row sits on a teal metal platform with a round gauge on its face. The counter in the top left reads Blocks 7, with three empty stars beside it.</p>
+<h2 class="sec">The three rules on screen</h2>
+<p>The level prints its own instructions in bubbles: tap blocks to break them, land on the metal platform, remove every block. A fourth bubble in the top right reads tap to shock the zombie.</p>
+<p>Put together, they describe the whole game: every block has to go, the zombie has to come down, and where he lands is the difference between finishing and failing.</p>
+<h2 class="sec">How you play it</h2>
+<p>You tap. There is no keyboard control: we pressed the arrow keys and the WASD keys in the level and nothing moved, while taps are the only input the game asks for anywhere on screen.</p>
+<p>Pause, home, restart and the previous and next level arrows are drawn as buttons in the bottom corners, so the whole game is reachable with one finger or one mouse button.</p>
+<h2 class="sec">Where the puzzle is</h2>
+<p>The stack is not a single tower. Blocks sit side by side, one of them is a different shape, and the platform below is narrower than the pile, so the order you remove things in changes what the zombie falls onto.</p>
+<p>Seven blocks and three stars suggest each level is short and meant to be replayed: a clean finish is worth more than a finish.</p>
+<h2 class="sec">Phone and computer</h2>
+<p>Because everything is a tap, the game suits a phone as well as a computer, and the level is drawn in a landscape frame 1280 by 720. The buttons are large and sit in the corners, away from the blocks you are aiming at.</p>
+<h2 class="sec">What we tested and what we did not</h2>
+<p>We opened the game, tapped through the title screen to world select, saw the locked worlds and the star counts, pressed play and loaded level one, and took the frame above from it.</p>
+<p>We did not break a block, did not land the zombie on the platform, did not earn a star, did not open worlds two or three, and did not press the shock-the-zombie button. We also did not test it on a phone.</p>
+
+==FAQ
+<details><summary>Is Zombie Drop 2 free?</summary><p>Yes. It runs in the browser with nothing to install and no account.</p></details>
+<details><summary>How do I play?</summary><p>Tap the blocks to break them, get the zombie down onto the metal platform, and remove every block. The level prints those three rules on screen.</p></details>
+<details><summary>Does it work with a keyboard?</summary><p>No. We pressed the arrow keys and WASD in level one and nothing moved; taps are the only input the game shows.</p></details>
+<details><summary>How many worlds are there?</summary><p>Three cards on the world select screen. World 1 is open with 0 of 90 stars, and worlds 2 and 3 are locked, with 270 stars in total.</p></details>
+<details><summary>What is the purple piece in the stack?</summary><p>A bone-shaped block inside the pile. We did not break it, so we describe what it looks like and not what it does.</p></details>
+<details><summary>Is it playable on a phone?</summary><p>Everything is a tap and the buttons are large, so it should suit a phone, but we played on a desktop and did not test a phone.</p></details>

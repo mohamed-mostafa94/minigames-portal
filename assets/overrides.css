@@ -347,9 +347,11 @@ body[data-poki] .crumbs{margin-bottom:8px!important}
    the game's own art, and the last one was cut off by the card edge. Two lines stay - the
    keyboard state and "Play now". The free/no-download line and the press-play hint are not
    needed over the art; the facts table under the card already carries them. */
+/* Two lines at most over the poster, on every width: the keyboard or tap state and Play now.
+   The free/no-download line and the press-play hint live in the facts table under the card. */
+.poster .play-sub,
+.poster .play-hint{display:none!important}
 @media (min-width:821px){
-  .poster .play-sub,
-  .poster .play-hint{display:none!important}
   .poster .play-req{max-width:44ch;margin-top:0}
 }
 

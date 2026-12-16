@@ -2493,6 +2493,24 @@ SPECS = {
         control=("Keyboard", "\u0644\u0648\u062d\u0629 \u0645\u0641\u0627\u062a\u064a\u062d", "Clavier"),
         control2=("WASD or the arrow keys to move, R to restart, Escape to pause", "WASD \u0623\u0648 \u0627\u0644\u0623\u0633\u0647\u0645 \u0644\u0644\u062d\u0631\u0643\u0629\u060c \u0648R \u0644\u0644\u0625\u0639\u0627\u062f\u0629\u060c \u0648Escape \u0644\u0644\u0625\u064a\u0642\u0627\u0641", "WASD ou les fl\u00e8ches pour bouger, R pour recommencer, \u00c9chap pour la pause"),
     ),
+    "zombie-drop-2": dict(
+        title="Zombie Drop 2",
+        alt="zombie drop 2",
+        category=("Puzzle", "\u0623\u0644\u063a\u0627\u0632", "Puzzle"),
+        crumb_href="../../category/puzzle/",
+        embed="https://html5.gamemonetize.co/1vw7b9870yqbvqlay8ul0jvidy9gf25w/",
+        w=1280, h=720,
+        poster=(1280, 720),
+        fig=("Zombie Drop 2 on level one: a green cartoon zombie in a red shirt standing on top of a stack of wooden crates, a purple bone-shaped block inside the stack, a teal metal platform with a gauge below, three speech bubbles reading TAP BLOCKS TO BREAK THEM, LAND ON THE METAL PLATFORM and REMOVE EVERY BLOCK, a BLOCKS 7 counter and three stars at the top left, a TAP TO SHOCK THE ZOMBIE button at the top right, pause and home buttons at the bottom left, and LEVEL 1 in the middle",
+             "Zombie Drop 2 \u0641\u064a \u0627\u0644\u0645\u0633\u062a\u0648\u0649 \u0627\u0644\u0623\u0648\u0644: \u0632\u0648\u0645\u0628\u064a \u0643\u0631\u062a\u0648\u0646\u064a \u0623\u062e\u0636\u0631 \u0628\u0642\u0645\u064a\u0635 \u0623\u062d\u0645\u0631 \u0648\u0627\u0642\u0641 \u0641\u0648\u0642 \u0643\u0648\u0645 \u0628\u0644\u0648\u0643\u0627\u062a \u062e\u0634\u0628\u064a\u0629\u060c \u0648\u062c\u0648\u0647 \u0627\u0644\u0643\u0648\u0645\u0629 \u0628\u0644\u0648\u0643\u0629 \u0628\u0646\u0641\u0633\u062c\u064a\u0629 \u0639\u0644\u0649 \u0634\u0643\u0644 \u0639\u0638\u0645\u0629\u060c \u0648\u062a\u062d\u062a\u0647\u0627 \u0645\u0646\u0635\u0629 \u0645\u0639\u062f\u0646\u064a\u0629 \u062a\u064a\u0631\u0643\u0648\u0627\u0632 \u0641\u064a\u0647\u0627 \u0639\u062f\u0651\u0627\u062f\u060c \u0648\u062a\u0644\u0627\u062a \u0641\u0642\u0627\u0639\u0627\u062a \u0645\u0643\u062a\u0648\u0628 \u0641\u064a\u0647\u0627 \u0643\u0633\u0651\u0631 \u0627\u0644\u0628\u0644\u0648\u0643\u0627\u062a \u0648\u0646\u0632\u0651\u0644 \u0627\u0644\u0632\u0648\u0645\u0628\u064a \u0639\u0644\u0649 \u0627\u0644\u0645\u0646\u0635\u0629 \u0648\u0634\u064a\u0644 \u0643\u0644 \u0627\u0644\u0628\u0644\u0648\u0643\u0627\u062a\u060c \u0648\u0641\u0648\u0642 \u0639\u0644\u0649 \u0627\u0644\u0634\u0645\u0627\u0644 \u0639\u062f\u0651\u0627\u062f BLOCKS 7 \u0648\u062a\u0644\u0627\u062a \u0646\u062c\u0648\u0645\u060c \u0648\u0641\u0648\u0642 \u0639\u0644\u0649 \u0627\u0644\u064a\u0645\u064a\u0646 \u0632\u0631 TAP TO SHOCK THE ZOMBIE\u060c \u0648\u062a\u062d\u062a \u0639\u0644\u0649 \u0627\u0644\u0634\u0645\u0627\u0644 \u0623\u0632\u0631\u0627\u0631 \u0627\u0644\u0625\u064a\u0642\u0627\u0641 \u0648\u0627\u0644\u0631\u0626\u064a\u0633\u064a\u0629\u060c \u0648\u0641\u064a \u0627\u0644\u0646\u0635 LEVEL 1",
+             "Zombie Drop 2 au niveau un : un zombie cartoon vert en chemise rouge debout sur une pile de caisses en bois, un bloc violet en forme d'os dans la pile, une plateforme m\u00e9tallique bleu canard avec une jauge en dessous, trois bulles indiquant TAP BLOCKS TO BREAK THEM, LAND ON THE METAL PLATFORM et REMOVE EVERY BLOCK, un compteur BLOCKS 7 et trois \u00e9toiles en haut \u00e0 gauche, un bouton TAP TO SHOCK THE ZOMBIE en haut \u00e0 droite, pause et accueil en bas \u00e0 gauche, et LEVEL 1 au milieu"),
+        genre_en="Puzzle",
+        players=("1 player", "\u0644\u0627\u0639\u0628 \u0648\u0627\u062d\u062f", "1 joueur"),
+        platform=("Browser \u2013 mobile and desktop", "\u0627\u0644\u0645\u062a\u0635\u0641\u0651\u062d \u2013 \u0647\u0627\u062a\u0641 \u0648\u062d\u0627\u0633\u0628", "Navigateur \u2013 mobile et ordinateur"),
+        price=("Completely free", "\u0645\u062c\u0627\u0646\u064a \u0628\u0627\u0644\u0643\u0627\u0645\u0644", "Enti\u00e8rement gratuit"),
+        control=("Tap or click", "\u062f\u0648\u0633 \u0623\u0648 \u0646\u0642\u0631\u0629 \u0628\u0627\u0644\u0645\u0627\u0648\u0633", "Tap ou clic"),
+        control2=("Tap the blocks to break them; pause, home, restart and the level arrows are buttons on screen", "\u062f\u0648\u0633 \u0639\u0644\u0649 \u0627\u0644\u0628\u0644\u0648\u0643\u0627\u062a \u0639\u0634\u0627\u0646 \u062a\u062a\u0643\u0633\u0631\u061b \u0648\u0627\u0644\u0625\u064a\u0642\u0627\u0641 \u0648\u0627\u0644\u0631\u0626\u064a\u0633\u064a\u0629 \u0648\u0627\u0644\u0625\u0639\u0627\u062f\u0629 \u0648\u0623\u0633\u0647\u0645 \u0627\u0644\u0645\u0633\u062a\u0648\u0649 \u0623\u0632\u0631\u0627\u0631 \u0639\u0644\u0649 \u0627\u0644\u0634\u0627\u0634\u0629", "Tapez les blocs pour les casser ; pause, accueil, recommencer et les fl\u00e8ches de niveau sont des boutons \u00e0 l'\u00e9cran"),
+    ),
 }
 
 def lang_of(lang):
@@ -2882,6 +2900,12 @@ def _land_copy(slug, lang, path):
     return path
 
 
+def _input_emoji(text):
+    """A touch claim gets the finger, anything else the keyboard, so the Controls box matches the row."""
+    touch = ("tap", "doigt", "finger", "touch", "دوس", "لمس", "إصبع")
+    return "\U0001F446" if any(k in text.lower() for k in touch) else "\u2328\ufe0f"
+
+
 def build(slug, lang, dry=False):
     """Build one page on the new shell.
 
@@ -2900,8 +2924,16 @@ def build(slug, lang, dry=False):
         raise SystemExit("REFUSED: %s is excluded (%s) - no page is written" % (slug, why))
     spec = SPECS[slug]
     dest = ROOT / OUT[lang] / slug / "index.html"
+    # build_pack_pages refuses a row without controls/platform (Main, 16 Dec 2026), and the
+    # spec already holds both per language: pass them through instead of letting the shell
+    # inherit the donor's Controls box.
+    _lg = (("en", 0), ("ar", 1), ("fr", 2))
     row = {"slug": slug, "cat": _cat(slug, dest), "u": spec["embed"], "title": spec["title"],
-           "w": spec["w"], "h": spec["h"], "host": spec.get("host", "")}
+           "w": spec["w"], "h": spec["h"], "host": spec.get("host", ""),
+           "controls": {lg: [(_input_emoji(spec["control"][i]), spec["control"][i]),
+                             (_input_emoji(spec["control2"][i]), spec["control2"][i])]
+                        for lg, i in _lg},
+           "platform": {lg: spec["platform"][i] for lg, i in _lg}}
     import shell_page
     if dest.exists():
         out = shell_page.build(slug, lang, ROOT, row=row, source=dest)

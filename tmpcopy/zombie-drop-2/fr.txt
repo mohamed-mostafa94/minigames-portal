@@ -1,0 +1,47 @@
+==TITLE
+Zombie Drop 2 : casse les blocs et fais tomber le zombie
+
+==DESC
+Un zombie cartoon debout sur une pile de caisses au-dessus d'une plateforme métallique. Casse les blocs, fais-le descendre au bon endroit et termine le niveau. Gratuit dans le navigateur.
+
+==LEDE
+Le but est écrit sur le niveau : casser les blocs, poser le zombie sur la plateforme métallique, retirer tous les blocs. Un zombie, sept blocs, et la gravité fait le reste.
+
+==ALT
+Zombie Drop 2 au niveau un : un zombie cartoon vert en chemise rouge debout sur une pile de caisses en bois, un bloc violet en forme d'os dans la pile, une plateforme métallique bleu canard avec une jauge en dessous, trois bulles indiquant TAP BLOCKS TO BREAK THEM, LAND ON THE METAL PLATFORM et REMOVE EVERY BLOCK, un compteur BLOCKS 7 et trois étoiles en haut à gauche, un bouton TAP TO SHOCK THE ZOMBIE en haut à droite, pause et accueil en bas à gauche, et LEVEL 1 au milieu
+
+==ARTICLE
+<h2 class="sec">Ce qu'est Zombie Drop 2</h2>
+<p>Un puzzle de physique bâti sur une seule idée : un zombie cartoon se tient sur une pile de blocs, et vous retirez les blocs sans le faire tomber ailleurs que sur la plateforme en dessous.</p>
+<p>Tout se joue au tap, le dessin est fait main et coloré, et le niveau annonce ses règles lui-même dans des bulles dès qu'on le découvre.</p>
+<h2 class="sec">L'écran de titre</h2>
+<p>Le jeu s'ouvre sur une scène dessinée : trois zombies autour d'une trappe métallique, des éclairs, une tour d'horloge et une pleine lune, avec le logo Zombie Drop 2 en haut et la ligne click or tap to play en bas.</p>
+<p>Un tap mène à l'écran des mondes, et rien n'est demandé avant cela.</p>
+<h2 class="sec">Les mondes</h2>
+<p>L'écran des mondes montre trois cartes. Le monde 1 est ouvert avec 0 étoile sur 90 ; les mondes 2 et 3 portent un cadenas au milieu et le mot locked en dessous. Un total de 0 sur 270 étoiles s'affiche à côté du bouton de jeu.</p>
+<p>De petits boutons ronds dans les coins portent la musique, le son et le plein écran, et une flèche de réinitialisation se tient à droite.</p>
+<h2 class="sec">Le niveau un</h2>
+<p>Le premier niveau est une muraille de château la nuit : deux tours, des lanternes, une lune derrière les nuages, et au milieu une pile de caisses en bois haute d'environ quatre rangées avec le zombie debout dessus.</p>
+<p>Dans la pile, une caisse contient une pièce violette en forme d'os, et la rangée du bas repose sur une plateforme métallique bleu canard avec une jauge ronde sur sa face. Le compteur en haut à gauche indique Blocks 7, avec trois étoiles vides à côté.</p>
+<h2 class="sec">Les trois règles à l'écran</h2>
+<p>Le niveau imprime ses consignes dans des bulles : casser les blocs, poser le zombie sur la plateforme métallique, retirer tous les blocs. Une quatrième bulle en haut à droite indique tap to shock the zombie.</p>
+<p>Ensemble, elles décrivent tout le jeu : chaque bloc doit partir, le zombie doit descendre, et l'endroit où il atterrit fait la différence entre finir et échouer.</p>
+<h2 class="sec">Comment on y joue</h2>
+<p>Au tap. Il n'y a pas de commande au clavier : nous avons appuyé sur les flèches et sur WASD dans le niveau et rien n'a bougé, alors que le tap est la seule entrée que le jeu demande n'importe où à l'écran.</p>
+<p>Pause, accueil, recommencer et les flèches de niveau précédent et suivant sont dessinés en boutons dans les coins du bas, donc tout le jeu est accessible à un doigt ou à un bouton de souris.</p>
+<h2 class="sec">Où est le puzzle</h2>
+<p>La pile n'est pas une tour unique. Les blocs sont côte à côte, l'un d'eux a une autre forme, et la plateforme du dessous est plus étroite que le tas, donc l'ordre dans lequel vous retirez les blocs change ce sur quoi le zombie tombe.</p>
+<p>Sept blocs et trois étoiles suggèrent des niveaux courts et faits pour être rejoués : une fin propre vaut mieux qu'une fin.</p>
+<h2 class="sec">Téléphone et ordinateur</h2>
+<p>Comme tout est un tap, le jeu convient à un téléphone autant qu'à un ordinateur, et le niveau est dessiné dans un cadre paysage de 1280 par 720. Les boutons sont grands et placés dans les coins, loin des blocs que l'on vise.</p>
+<h2 class="sec">Ce que nous avons testé, et ce que nous n'avons pas testé</h2>
+<p>Nous avons ouvert le jeu, tapé depuis l'écran de titre jusqu'au choix des mondes, vu les mondes verrouillés et les compteurs d'étoiles, appuyé sur play, chargé le niveau un, et pris l'image ci-dessus de ce niveau.</p>
+<p>Nous n'avons pas cassé un bloc, pas posé le zombie sur la plateforme, pas gagné d'étoile, pas ouvert les mondes deux ou trois, et pas appuyé sur le bouton shock the zombie. Nous ne l'avons pas testé sur téléphone non plus.</p>
+
+==FAQ
+<details><summary>Zombie Drop 2 est-il gratuit ?</summary><p>Oui. Il tourne dans le navigateur sans installation ni compte.</p></details>
+<details><summary>Comment jouer ?</summary><p>Tapez les blocs pour les casser, faites descendre le zombie sur la plateforme métallique et retirez tous les blocs. Le niveau imprime ces trois règles à l'écran.</p></details>
+<details><summary>Est-ce que ça marche au clavier ?</summary><p>Non. Nous avons appuyé sur les flèches et sur WASD dans le niveau un et rien n'a bougé ; le tap est la seule entrée que le jeu montre.</p></details>
+<details><summary>Combien y a-t-il de mondes ?</summary><p>Trois cartes sur l'écran des mondes. Le monde 1 est ouvert avec 0 étoile sur 90, les mondes 2 et 3 sont verrouillés, et il y a 270 étoiles en tout.</p></details>
+<details><summary>C'est quoi la pièce violette dans la pile ?</summary><p>Un bloc en forme d'os à l'intérieur du tas. Nous ne l'avons pas cassé, donc nous décrivons son apparence et pas son effet.</p></details>
+<details><summary>Est-ce jouable sur téléphone ?</summary><p>Tout est un tap et les boutons sont grands, donc cela devrait convenir à un téléphone, mais nous avons joué sur ordinateur et pas testé de téléphone.</p></details>
