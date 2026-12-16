@@ -2405,6 +2405,24 @@ SPECS = {
             "ar": "صلاح الدين اون لاين: جيشين وست دقايق ورصيد إمداد بيحدد المعركة",
             "fr": "Stronghold Saladin Online : deux armées, six minutes, et une réserve d'approvisionnement qui décide du combat"},
     ),
+    "traffic-tuners": dict(
+        title="Traffic Tuners",
+        alt="traffic tuners",
+        category=("Racing", "\u0633\u0628\u0627\u0642", "Course"),
+        crumb_href="../../category/racing/",
+        embed="https://html5.gamemonetize.co/iisu1u5h78nrg3t6ep756sl3i6slnlyw/",
+        w=1280, h=720,
+        poster=(1280, 720),
+        fig=("Traffic Tuners in a run on Sunset Highway: an orange sports car in the centre lane at 179 km/h, a blue sedan and a grey van in the traffic ahead, palm trees along both sides of the road, the sun setting over the water behind them, and the heads-up display reading 193 metres, 364 coins and level 1 of 5",
+             "Traffic Tuners في جولة على طريق الغروب: عربية رياضية برتقالية في الحارة الوسطى على سرعة 179 كم/س، وأمامها سيدان أزرق وفان رمادي وسط الزحام، ونخل على جنبي الطريق، والشمس غاربة فوق المية وراهم، وعلى الشاشة 193 مترًا و364 عملة والمستوى 1 من 5",
+             "Traffic Tuners pendant une course sur Sunset Highway : une voiture de sport orange dans la voie centrale à 179 km/h, une berline bleue et une camionnette grise dans le trafic devant, des palmiers de chaque côté de la route, le soleil couchant sur l'eau derrière eux, et l'affichage indiquant 193 mètres, 364 pièces et le niveau 1 sur 5"),
+        genre_en="Racing",
+        players=("1 player", "\u0644\u0627\u0639\u0628 \u0648\u0627\u062d\u062f", "1 joueur"),
+        platform=("Browser \u2013 mobile and desktop", "\u0627\u0644\u0645\u062a\u0635\u0641\u0651\u062d \u2013 \u0647\u0627\u062a\u0641 \u0648\u062d\u0627\u0633\u0628", "Navigateur \u2013 mobile et ordinateur"),
+        price=("Completely free", "\u0645\u062c\u0627\u0646\u064a \u0628\u0627\u0644\u0643\u0627\u0645\u0644", "Enti\u00e8rement gratuit"),
+        control=("Keyboard or finger", "\u0644\u0648\u062d\u0629 \u0645\u0641\u0627\u062a\u064a\u062d \u0623\u0648 \u0625\u0635\u0628\u0639", "Clavier ou doigt"),
+        control2=("Arrows or WASD to drive and steer, Space to brake", "\u0627\u0644\u0623\u0633\u0647\u0645 \u0623\u0648 WASD \u0644\u0644\u0642\u064a\u0627\u062f\u0629 \u0648\u0627\u0644\u062a\u0648\u062c\u064a\u0647\u060c \u0648\u0627\u0644\u0645\u0633\u0627\u0641\u0629 \u0644\u0644\u0641\u0631\u0645\u0644\u0629", "Fl\u00e8ches ou WASD pour conduire et diriger, Espace pour freiner"),
+    ),
 }
 
 def lang_of(lang):

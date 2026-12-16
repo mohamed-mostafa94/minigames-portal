@@ -1,0 +1,51 @@
+==TITLE
+Traffic Tuners - Build a Car and Dodge Traffic in Your Browser
+
+==DESC
+Build your car in the garage, pick Sunset Highway or Neon City, then dodge traffic for coins and missions. Free in the browser, no install, keyboard or touch.
+
+==LEDE
+The garage opens before the road does: twelve paint swatches, a set of wheels, a spoiler, a window tint, and a car that turns when you drag it. Only then does the menu hand you a route.
+
+==ALT
+Traffic Tuners in the middle of a run on Sunset Highway: an orange sports car in the centre lane at 179 km/h, a blue sedan and a grey van ahead of it, palm trees along both sides of the road, the sun setting over the water, and the HUD reading 193 metres, 364 coins and level 1 of 5
+
+==ARTICLE
+<h2 class="sec">What Traffic Tuners is</h2>
+<p>A 3D driving game where the car is yours before the road is. The start screen carries four doors, Drive, Garage, Vehicles and Missions, plus your best run in metres and a coin purse, which read 0 m and 1,000 coins the first time we opened it. The car waiting in the service bay was named Street S1.</p>
+<p>The publisher describes the game as building a dream car and hitting the road: three vehicles to customise, with colours, wheels and performance upgrades, two routes, twelve missions, traffic that gets harder, and progress that saves itself.</p>
+<h2 class="sec">The garage is the first game</h2>
+<p>Garage is not a shop window you walk past once. Its left column lists the parts: Paint, Wheels, Suspension, Front Bumper, Spoiler, Window Tint and Headlights. Paint opens a row of twelve colour swatches, the fitted one marked with a tick and named in the corner, Solar flare on our Street S1, while the car turns as you drag it and two numbered service bays sit behind it.</p>
+<p>So the first decision in the game is not a lane change. It is a colour, then a wheel, then whatever the performance parts cost, because the coins you earn on the road are the same coins the garage asks for.</p>
+<h2 class="sec">Two routes, not one endless road</h2>
+<p>Drive leads to a route select with exactly two cards. Sunset Highway shows a lit sky over mountains and water, Neon City a purple night skyline under a full moon, and each card carries its own Drive button.</p>
+<p>That is a real fork and not menu decoration, since the two routes are drawn and lit differently, and the traffic you meet is what changes a run.</p>
+<h2 class="sec">What the road asks of you</h2>
+<p>On Sunset Highway the car sits low in the frame with the road running out to the horizon, and the traffic comes at you in the lanes ahead: a blue sedan, a grey van, cars strung out towards the vanishing point. The job is the gap between them.</p>
+<p>The heads-up display is tight. Distance in metres sits top left, coins beside it, the level in a small badge, a mission bar under them reading First kilometer, 193 of 1000 m, and the speedometer bottom left, which showed 179 km/h in our run with a bar beneath it that fills as you go.</p>
+<h2 class="sec">Missions arrive while you drive</h2>
+<p>A toast dropped in mid-run: Mission complete, Redline, plus 180 coins. The publisher puts the count at twelve missions, and the one we met was earned by what the car did at speed rather than by reaching a place.</p>
+<p>The purse read 364 coins in the frame we kept, against 1,000 at the start, which is the same purse being spent and earned: a mission pays out, and a new car or a part takes it back.</p>
+<h2 class="sec">Controls</h2>
+<p>The publisher's list reads: arrow keys or WASD to drive and steer, Space to brake, Escape to pause, and with a mouse you steer by moving it and accelerate by holding the left button. On a phone the game draws its own touch controls, including the Brake button we saw bottom right.</p>
+<p>We played it on a keyboard. Holding the up arrow took the car to 179 km/h, and the game printed its own hint on screen, arrow keys to drive and space to brake, with a Skip button to clear it.</p>
+<h2 class="sec">Levels, coins and the long game</h2>
+<p>Level 1 of 5 sat in the corner of the display while the first kilometre bar filled, so a run is not one flat stretch: the level climbs, and the publisher says the traffic grows more difficult as it does.</p>
+<p>What you earn is kept. The publisher promises automatic progress saving, which in a browser game is the difference between five idle minutes and something you return to.</p>
+<h2 class="sec">Phone and computer</h2>
+<p>The publisher ships it for both, keyboard on desktop and on-screen controls on touch, and the stage is 1280 by 720, so it is a landscape game either way.</p>
+<h2 class="sec">What we tested and what we did not</h2>
+<p>We opened the garage, changed nothing, chose Sunset Highway and drove: the car accelerated, traffic appeared, the distance and speed counters moved and a mission paid out. We did not buy a part, did not unlock a second car, did not reach Neon City and did not try a phone.</p>
+<p>Everything above about upgrades, twelve missions and saving is the publisher's description. The parts list, the two routes, the counters and the mission toast are what the game itself showed us.</p>
+
+<h2 class="sec">The rhythm of a run</h2>
+<p>A run opens with the counters at zero, and the first named target on screen is the first kilometre, its bar filling metre by metre. There is a declared distance to measure yourself against, not only a speed number that rises and falls.</p>
+<p>When we completed a mission at speed the game paid 180 coins immediately and the counters kept running, and the purse built that way is the one the garage spends, since the publisher says progress saves itself.</p>
+
+==FAQ
+<details><summary>Is Traffic Tuners free?</summary><p>Yes. It runs in the browser with no install and no account, and the publisher lists no purchase.</p></details>
+<details><summary>Do I have to build a car before I can drive?</summary><p>No. Drive sits on the start screen beside Garage, and the car in the bay is already fitted out.</p></details>
+<details><summary>How do I steer?</summary><p>Arrow keys or WASD, Space to brake, or move the mouse to steer and hold the left button to accelerate. On a phone the game draws touch controls with a brake button.</p></details>
+<details><summary>What are the two routes?</summary><p>Sunset Highway, a sunset over mountains and water, and Neon City, a purple night skyline under a full moon.</p></details>
+<details><summary>Does it save my progress?</summary><p>The publisher says progress saves automatically, and the coins you earn on the road carry into the garage.</p></details>
+<details><summary>Can I play it on a phone?</summary><p>The publisher lists on-screen touch controls, so yes, and the stage is landscape.</p></details>
