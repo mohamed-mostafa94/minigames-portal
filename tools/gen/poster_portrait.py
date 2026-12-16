@@ -62,8 +62,32 @@ def patch_page(slug, dims):
     return "patched %d tag(s)" % n
 
 
+def wire_existing():
+    """توصيل أي صفحة إطارها بورتريه وفيها -p بنسبة مطابقة (بدون توليد)."""
+    n = 0
+    for d in sorted(GAME.glob("*/index.html")):
+        slug = d.parent.name
+        h = d.read_text(encoding="utf-8")
+        gar = gar_of(h)
+        if not gar or gar >= 1:
+            continue
+        pp = POSTERS / ("%s-p.webp" % slug)
+        if not pp.exists():
+            continue
+        w, hh = Image.open(pp).size
+        if abs(w / hh - gar) >= 0.01:
+            continue
+        if "/assets/posters/%s-p.webp" % slug in h:
+            continue
+        print("%-34s %s" % (slug, patch_page(slug, (w, hh))))
+        n += 1
+    print("wired", n)
+
+
 def main():
     args = sys.argv[1:]
+    if args and args[0] == "--wire-existing":
+        wire_existing(); return
     if not args or args[0] == "--report":
         for d in sorted(GAME.glob("*/index.html")):
             slug = d.parent.name
