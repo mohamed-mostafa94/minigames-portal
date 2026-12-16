@@ -39,3 +39,38 @@ colour difference between v12 and v14 is not visible and the home page is not wo
 **Same trap elsewhere:** any plain `/assets/` name can be the old broken build of a versioned file.
 Before copying a plain name as the source of a new version, compare `git hash-object` against the
 hash the change expects.
+
+---
+
+## A redirect rule that points a build tree at `/` breaks the iframe that frames it (16 Dec 2026)
+
+**What happened.** Three rules added on 16 Dec 2026 01:59 (commit `8ffa35562d`) sent the Godot build
+trees to the home page:
+
+    /from-box-games/jawahir/build-v1/*      / 301
+    /from-box-games/owned-sudoku/build-v1/* / 301
+    /from-box-games/snake-classic/build/*   / 301
+
+`/game/box-games-jawahir/` and `/game/box-games-sudoku/` frame exactly those paths. A 301 does not
+fail the frame - it loads the home page **inside** it. The game never started, and what a reader saw
+looked like a broken game, not a redirect. Removed in `927160bd3d`.
+
+**The rule.** Before a `_redirects` rule closes a path, check whether an iframe, a poster, a
+stylesheet or a fetch points at it. A path that only exists to be framed is a path visitors must be
+able to load. The redirect that hides an internal tree also hides the working game.
+
+**And the corollary for measuring:** a missing file and a redirected file look the same in a browser
+(a page appears either way). The measurement that separates them is the status code, not the render.
+
+## A local server is not the site, so a local failure is not proof the build is broken (16 Dec 2026)
+
+The same morning, the same outage was first diagnosed as "the build folders are missing
+`index.wasm`". The reasoning was sound and the local reproduction worked: copy `shared/index.wasm`
+next to the `.pck` and the game boots. But `from-box-games/jawahir/build-v1/index.html` already
+rewrites its own wasm request to `/shared/index.wasm.br`, and a local `python3 -m http.server` has no
+`/shared/` - so the local run could only ever fail, and adding the file locally could only ever
+"fix" it. On the live host the same URL answers `200`, `application/wasm`, `content-encoding: br`.
+
+**The rule.** "The file is missing" is a claim about the server, so check it on the server. A local
+run proves what a local run does. When a local reproduction and the live host disagree, the live
+host is the evidence and the local environment is the suspect.
