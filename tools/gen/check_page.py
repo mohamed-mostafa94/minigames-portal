@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Checks one built game page in all three languages against the page rules."""
-import re, sys, json, pathlib
+import collections, re, sys, json, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -216,6 +216,10 @@ def cross_lang(slug):
         rel = p.relative_to(ROOT)
         seen[lang] = {
             "sections": len(re.findall(r'<h2 class="sec">', s)),
+            "words": len(re.sub(r"<[^>]+>", " ", s).split()),
+            "dup_headings": [h for h, n in collections.Counter(
+                re.sub(r"<[^>]+>", "", m).strip().lower()
+                for m in re.findall(r'<h2 class="sec">(.*?)</h2>', s, re.S)).items() if n > 1],
             "faq": len(re.findall(r"<details><summary>", s)),
         }
         ctrl = re.findall(r'<div class="ctrl"><span>[^<]*</span><span>(.*?)</span></div>', s)
@@ -287,10 +291,22 @@ def cross_lang(slug):
                 bad.append("%s: a FAQ answer claims %r, which the Controls line and the verdict do not allow"
                            % (rel, t))
     if len(seen) == len(LANGS):
-        for key in ("sections", "faq"):
-            vals = {lang: v[key] for lang, v in seen.items()}
-            if len(set(vals.values())) != 1:
-                bad.append("%s: %s differ by language %s" % (slug, key, vals))
+        # 16 Dec 2026 (Main): equal section counts assumed every language is a copy of the English
+        # article. It is not: fragen's Arabic piece is 4,542 words in 23 Arabic sections against 11
+        # in English and French. What matters is that no language is a stub and none is a copy:
+        # word counts within 15% of each other, at least 8 sections each, no repeated heading.
+        words = {lang: v["words"] for lang, v in seen.items()}
+        hi, lo = max(words.values()), min(words.values())
+        if lo and (hi - lo) / lo > 0.15:
+            bad.append("%s: word counts differ by more than 15%% %s" % (slug, words))
+        for lang, v in seen.items():
+            if v["sections"] < 8:
+                bad.append("%s: %s has %d sections, minimum is 8" % (slug, lang, v["sections"]))
+            if v["dup_headings"]:
+                bad.append("%s: %s repeats a heading %s" % (slug, lang, v["dup_headings"][:3]))
+        faq = {lang: v["faq"] for lang, v in seen.items()}
+        if len(set(faq.values())) != 1:
+            bad.append("%s: faq differ by language %s" % (slug, faq))
     return bad
 
 if __name__ == "__main__":

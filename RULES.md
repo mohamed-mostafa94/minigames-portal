@@ -86,3 +86,13 @@ So, for any change that touches more than a handful of pages:
 3. **The watch is a precondition, not an option.** `tools/gen/deploy_watch.py` polls a 10-page
    sample every 10 s from before the push, and exits 3 on any 5xx. If it reports a 5xx, stop and
    roll back - do not push the next batch on top of a broken window.
+
+## A language is not a copy of the English article (Main, 16 Dec 2026 08:24)
+
+`check_page.py` required the same number of sections in every language, which assumed each
+translation mirrors the English one. Measured on fragen: English 4,560 words in 11 sections,
+French 4,608 in 11, **Arabic 4,542 words in 23 Arabic sections that are not translations of the
+English ones**. The Arabic piece is a real article, not a stub, and Google does not ask for equal
+section counts. The gate now requires word counts within 15% of each other, at least 8 sections per
+language, no repeated heading, and equal FAQ counts - and the content itself is left alone.
+Unifying section structure across languages is an editor's job, not a script's.
