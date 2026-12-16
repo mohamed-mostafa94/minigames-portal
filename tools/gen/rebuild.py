@@ -163,6 +163,10 @@ STEPS = [
     # copy the edge cached under that URL. 10,350 of 12,347 refs were stale, which is how a fixed
     # page kept looking unfixed. The fingerprints are generated here, last, and the gate below
     # fails the build if any ref still disagrees with its file.
+    # Main, 16 Dec 2026: the build may not publish a page with less text than the one it
+    # replaces, and may not move a frozen title. Checked against HEAD, last, before the
+    # fingerprints are stamped.
+    "check_content_loss.py",
     "version_assets.py",
     "check_asset_fingerprints.py",
 ]

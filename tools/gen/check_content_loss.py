@@ -1,0 +1,85 @@
+#!/usr/bin/env python3
+"""No page may publish with less text than the one it replaces.
+
+Main, 16 Dec 2026: a full build changed 4,120 pages, 953 of them with fewer words, and
+nothing in the build said so. A page that loses its own prose is the worst outcome this
+repo can ship - it hands Google a thinner page than the one already indexed.
+
+The comparison is the working tree against HEAD, page by page:
+  * words: the visible text with scripts and styles removed. A page below 95% of its
+    committed word count fails the build and is named with both numbers.
+  * title: a changed <title> fails too, unless the page is new (no HEAD version). Titles
+    are frozen for the SEO batches, so a build must never move one on its own.
+
+Run last, after every step that writes pages. Exit 0 when nothing lost text, 1 otherwise.
+Nothing here rewrites a page.
+"""
+import html
+import pathlib
+import re
+import subprocess
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+FLOOR = 0.95
+SKIP_PREFIXES = ("tools/", "tmpcopy/", "node_modules/", "dist/")
+TITLE = re.compile(r"<title[^>]*>(.*?)</title>", re.S | re.I)
+SCRIPT = re.compile(r"<script.*?</script>|<style.*?</style>", re.S | re.I)
+
+
+def words(text):
+    text = SCRIPT.sub(" ", text)
+    return len(re.findall(r"\S+", re.sub(r"<[^>]+>", " ", text)))
+
+
+def title(text):
+    m = TITLE.search(text)
+    if not m:
+        return ""
+    return html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", m.group(1)))).strip()
+
+
+def changed_pages():
+    out = subprocess.run(["git", "diff", "--name-only", "HEAD", "--", "*.html"],
+                         capture_output=True, text=True, cwd=str(ROOT)).stdout
+    return [f for f in out.split() if not f.startswith(SKIP_PREFIXES)]
+
+
+def head_text(path):
+    r = subprocess.run(["git", "show", "HEAD:" + path], capture_output=True, text=True, cwd=str(ROOT))
+    return r.stdout if r.returncode == 0 else None
+
+
+def main():
+    lost, retitled, compared = [], [], 0
+    for path in changed_pages():
+        old = head_text(path)
+        if old is None:
+            continue
+        f = ROOT / path
+        if not f.is_file():
+            continue
+        new = f.read_text(encoding="utf-8", errors="ignore")
+        compared += 1
+        wo, wn = words(old), words(new)
+        if wo and wn < wo * FLOOR:
+            lost.append((path, wo, wn, round(100.0 * (wo - wn) / wo, 1)))
+        if title(old) != title(new):
+            retitled.append((path, title(old)[:60], title(new)[:60]))
+    if lost:
+        print("check_content_loss: %d page(s) lost more than %d%% of their words"
+              % (len(lost), round((1 - FLOOR) * 100)))
+        for p, wo, wn, pct in sorted(lost, key=lambda x: -x[3])[:20]:
+            print("  %s  %d -> %d  (-%s%%)" % (p, wo, wn, pct))
+    if retitled:
+        print("check_content_loss: %d page(s) had their title changed" % len(retitled))
+        for p, a, b in retitled[:10]:
+            print("  %s  %r -> %r" % (p, a, b))
+    if lost or retitled:
+        return 1
+    print("check_content_loss: %d page(s) compared, none lost text, no title moved" % compared)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
