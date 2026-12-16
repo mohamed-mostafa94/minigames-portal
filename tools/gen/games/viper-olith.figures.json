@@ -1,0 +1,23 @@
+{
+ "en": {
+  "0": {
+   "tag": "olith-1",
+   "alt": "Viper Olith at level 1, First light: the Viper Olith logo with a snake's head curled into the letter O, Level 1 and First light under it with three red hearts, a coin counter reading 20 beside a back arrow at the top left and a settings gear at the top right, a stone cube standing on a cracked pedestal in a jungle, its faces carved with grooves holding snakes in yellow, green, light green, blue and red, stone carvings in the background, the footer reading Rotate the cube to find clear paths with Drag to rotate under it, and the buttons Undo, Hint and Restart along the bottom",
+   "cap": ""
+  }
+ },
+ "ar": {
+  "0": {
+   "tag": "olith-1",
+   "alt": "Viper Olith في المستوى الأول First light: شعار Viper Olith وراس تعبان ملتفّة جوّه حرف الـO، وتحته Level 1 وFirst light وتلات قلوب حمرا، وعداد عملات مكتوب فيه 20 جنب سهم رجوع فوق على الشمال وجير إعدادات فوق على اليمين، ومكعب حجر واقف على قاعدة مشقّقة في الغابة، ووشوشه محفورة بمجاري فيها تعابين أصفر وأخضر وأخضر فاتح وأزرق وأحمر، ونقش حجر في الخلفية، وفي الآخر مكتوب Rotate the cube to find clear paths وتحتها Drag to rotate، والأزرار Undo وHint وRestart على طول تحت",
+   "cap": ""
+  }
+ },
+ "fr": {
+  "0": {
+   "tag": "olith-1",
+   "alt": "Viper Olith au niveau 1, First light : le logo Viper Olith avec une tête de serpent enroulée dans la lettre O, Level 1 et First light en dessous avec trois cœurs rouges, un compteur de pièces à 20 près d'une flèche de retour en haut à gauche et un engrenage de réglages en haut à droite, un cube de pierre posé sur un socle fissuré dans la jungle, ses faces creusées de rainures où dorment des serpents jaune, vert, vert clair, bleu et rouge, des sculptures de pierre en arrière-plan, la ligne Rotate the cube to find clear paths avec Drag to rotate juste en dessous, et les boutons Undo, Hint et Restart en bas",
+   "cap": ""
+  }
+ }
+}

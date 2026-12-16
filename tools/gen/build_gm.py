@@ -2511,6 +2511,44 @@ SPECS = {
         control=("Tap or click", "\u062f\u0648\u0633 \u0623\u0648 \u0646\u0642\u0631\u0629 \u0628\u0627\u0644\u0645\u0627\u0648\u0633", "Tap ou clic"),
         control2=("Tap the blocks to break them; pause, home, restart and the level arrows are buttons on screen", "\u062f\u0648\u0633 \u0639\u0644\u0649 \u0627\u0644\u0628\u0644\u0648\u0643\u0627\u062a \u0639\u0634\u0627\u0646 \u062a\u062a\u0643\u0633\u0631\u061b \u0648\u0627\u0644\u0625\u064a\u0642\u0627\u0641 \u0648\u0627\u0644\u0631\u0626\u064a\u0633\u064a\u0629 \u0648\u0627\u0644\u0625\u0639\u0627\u062f\u0629 \u0648\u0623\u0633\u0647\u0645 \u0627\u0644\u0645\u0633\u062a\u0648\u0649 \u0623\u0632\u0631\u0627\u0631 \u0639\u0644\u0649 \u0627\u0644\u0634\u0627\u0634\u0629", "Tapez les blocs pour les casser ; pause, accueil, recommencer et les fl\u00e8ches de niveau sont des boutons \u00e0 l'\u00e9cran"),
     ),
+    "viper-olith": dict(
+        title="Viper Olith",
+        alt="viper olith",
+        category=("Puzzle", "ألغاز", "Puzzle"),
+        crumb_href="../../category/puzzle/",
+        cat_slug="puzzle",
+        embed="https://html5.gamemonetize.co/64cosd40hqlrlzb4zdc9qcgdzpxbg3p0/",
+        w=800, h=600,
+        poster=(1200, 900),
+        fig=("Viper Olith at level 1, First light: the Viper Olith logo with a snake's head curled into the letter O, Level 1 and First light under it with three red hearts, a coin counter reading 20 beside a back arrow at the top left and a settings gear at the top right, a stone cube standing on a cracked pedestal in a jungle, its faces carved with grooves holding snakes in yellow, green, light green, blue and red, stone carvings in the background, the footer reading Rotate the cube to find clear paths with Drag to rotate under it, and the buttons Undo, Hint and Restart along the bottom",
+             "Viper Olith في المستوى الأول First light: شعار Viper Olith وراس تعبان ملتفّة جوّه حرف الـO، وتحته Level 1 وFirst light وتلات قلوب حمرا، وعداد عملات مكتوب فيه 20 جنب سهم رجوع فوق على الشمال وجير إعدادات فوق على اليمين، ومكعب حجر واقف على قاعدة مشقّقة في الغابة، ووشوشه محفورة بمجاري فيها تعابين أصفر وأخضر وأخضر فاتح وأزرق وأحمر، ونقش حجر في الخلفية، وفي الآخر مكتوب Rotate the cube to find clear paths وتحتها Drag to rotate، والأزرار Undo وHint وRestart على طول تحت",
+             "Viper Olith au niveau 1, First light : le logo Viper Olith avec une tête de serpent enroulée dans la lettre O, Level 1 et First light en dessous avec trois cœurs rouges, un compteur de pièces à 20 près d'une flèche de retour en haut à gauche et un engrenage de réglages en haut à droite, un cube de pierre posé sur un socle fissuré dans la jungle, ses faces creusées de rainures où dorment des serpents jaune, vert, vert clair, bleu et rouge, des sculptures de pierre en arrière-plan, la ligne Rotate the cube to find clear paths avec Drag to rotate juste en dessous, et les boutons Undo, Hint et Restart en bas"),
+        genre_en="Puzzle",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – computer, drag with the mouse", "المتصفّح – حاسوب، والسحب بالفأرة", "Navigateur – ordinateur, glissement à la souris"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Mouse", "فأرة", "Souris"),
+        control2=("Drag across the cube to rotate it, and Undo, Hint and Restart sit along the bottom", "اسحب على المكعب عشان تلفّه، وUndo وHint وRestart تحت الشاشة", "Faites glisser sur le cube pour le tourner ; Undo, Hint et Restart tiennent le bas de l'écran"),
+    ),
+    "liquid-sort-loop-puzzle": dict(
+        title="Liquid Loop: Color Sort",
+        alt="liquid sort loop puzzle",
+        category=("Puzzle", "ألغاز", "Puzzle"),
+        crumb_href="../../category/puzzle/",
+        cat_slug="puzzle",
+        embed="https://html5.gamemonetize.co/lp90c9pvy5hevxosrahge3ex6cxdd4j6/",
+        w=720, h=1234,
+        poster=(720, 1234),
+        fig=("Liquid Loop: Color Sort at level 1: a dark blue screen with Level 1 and Tutorial at the top left, a water drop counter reading 0/6 beside it and a pause button at the top right, a rounded conveyor loop drawn with arrows all the way round it, two glass bottles standing on the belt with red liquid over a dark layer, the line Tap a bottle to pour! with a pointing hand under the bottles, and four round booster buttons along the bottom with small +1, +1, +2 and +1 badges",
+             "Liquid Loop: Color Sort في المستوى الأول: شاشة كحلي غامق وفيها Level 1 وTutorial فوق على الشمال، وعداد نقط ميّة مكتوب فيه 0/6 جنبه، وزرار إيقاف فوق على اليمين، وسير متحرك على شكل مستطيل بحواف مدوّرة وعليه أسهم حوالي كل الطريق، وإزازتين زجاج واقفين على السير فيهم أحمر فوق طبقة غامقة، وتحتهم مكتوب Tap a bottle to pour! مع إيد بتشاور، وتحت على طول أربع أزرار مدوّرة وعليها شارات صغيرة +1 و+1 و+2 و+1",
+             "Liquid Loop : Color Sort au niveau 1 : un écran bleu sombre avec Level 1 et Tutorial en haut à gauche, un compteur de gouttes à 0/6 à côté et un bouton pause en haut à droite, une boucle de tapis roulant dessinée avec des flèches sur tout le tour, deux flacons de verre posés sur le tapis avec du liquide rouge au-dessus d'une couche sombre, la ligne Tap a bottle to pour! avec une main qui pointe sous les flacons, et quatre boutons ronds en bas avec de petits badges +1, +1, +2 et +1"),
+        genre_en="Puzzle",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – computer, click with the mouse", "المتصفّح – حاسوب، والنقر بالفأرة", "Navigateur – ordinateur, clic à la souris"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Mouse", "فأرة", "Souris"),
+        control2=("Click a bottle to pour it and its top layer rides the belt; a pause button sits at the top right", "دوس على إزازة عشان تسكبها وطبقتها اللي فوق بتمشي على السير، وزرار إيقاف فوق على اليمين", "Cliquez un flacon pour le verser, sa couche du dessus roule sur le tapis ; un bouton pause est en haut à droite"),
+    ),
 }
 
 def lang_of(lang):
@@ -2782,6 +2820,9 @@ def _cat(slug, dest):
     its spec's own label, and says so rather than filing it somewhere silent.
     """
     global CATS
+    spec = SPECS.get(slug) or {}
+    if spec.get("cat_slug"):
+        return spec["cat_slug"]
     if dest.exists():
         m = re.search(r"/category/([a-z-]+)/", dest.read_text(encoding="utf-8"))
         if m:

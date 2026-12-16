@@ -1,0 +1,51 @@
+==TITLE
+Liquid Loop : Color Sort - verser des flacons sur un tapis roulant
+
+==DESC
+Deux flacons de verre sur un tapis qui tourne en boucle, et la couleur doit finir dans le bon flacon. Touchez un flacon, la goutte suit le tapis, triez avant que la boucle l'emporte. Portrait, sans minuteur.
+
+==LEDE
+Liquid Loop pose les flacons sur un tapis qui tourne au lieu d'une étagère : on touche un flacon, sa couche du dessus se verse sur la boucle, et la goutte roule jusqu'au flacon de la même couleur.
+
+==ALT
+Liquid Loop : Color Sort au niveau 1 : un écran bleu sombre avec Level 1 et Tutorial en haut à gauche, un compteur de gouttes à 0/6 à côté et un bouton pause en haut à droite, une boucle de tapis roulant dessinée avec des flèches sur tout le tour, deux flacons de verre posés sur le tapis avec du liquide rouge au-dessus d'une couche sombre, la ligne Tap a bottle to pour! avec une main qui pointe sous les flacons, et quatre boutons ronds en bas avec de petits badges +1, +1, +2 et +1
+
+==ARTICLE
+<h2 class="sec">Ce qu'est Liquid Loop</h2>
+<p>Un puzzle de tri de couleurs en portrait, bâti sur un seul changement : les flacons ne sont pas alignés sur une étagère, ils roulent sur un tapis qui forme une boucle fermée.</p>
+<p>L'éditeur le présente comme un puzzle de tri relaxant avec une torsion, et décrit exactement cette boucle : on touche un flacon, sa couche du dessus se verse sur le tapis, et les gouttes roulent jusqu'à un flacon qui contient la même couleur.</p>
+<h2 class="sec">L'écran de titre et le laboratoire</h2>
+<p>Le jeu s'ouvre sur un atelier de potions : des étagères de flacons colorés des deux côtés, une fenêtre ronde derrière, une boîte cadeau marquée Daily en haut à gauche et un compteur d'étoiles à zéro en haut à droite.</p>
+<p>Le logo affiche Liquid Loop avec Color Sort en dessous, et trois boutons se tiennent au milieu : Play avec Level 1 écrit dessous, Settings, et Exit.</p>
+<h2 class="sec">La récompense du jour</h2>
+<p>À la première ouverture dans un navigateur neuf, une carte Daily Reward se pose sur le laboratoire : sept jours de pièces, le premier déjà pris, un bouton Claim et une ligne qui invite à revenir chaque jour pour de plus gros cadeaux.</p>
+<p>Une fois la récompense prise, la carte revient avec Come back tomorrow : c'est un cadeau quotidien, pas un menu. Nous l'avons fermée avec la croix dans son coin.</p>
+<h2 class="sec">L'écran des niveaux</h2>
+<p>Play ouvre une carte de niveaux plutôt qu'un plateau : un en-tête Levels avec une flèche de retour et le compteur d'étoiles, une bannière rouge Juice Bar et la ligne chapter 1 levels 1-20.</p>
+<p>Le niveau un est une goutte jaune allumée sur laquelle on peut appuyer. Les niveaux deux à cinq suivent sur le même chemin, chacun derrière un cadenas : la carte est une chaîne qu'on débloque en avançant.</p>
+<h2 class="sec">Le niveau 1 : le tutoriel</h2>
+<p>Le premier plateau porte Level 1 avec Tutorial dessous. Un compteur de gouttes en haut à gauche affiche 0/6, un bouton pause se tient en haut à droite, et la zone de jeu est une boucle de tapis arrondie, dessinée avec des flèches sur tout le tour.</p>
+<p>Deux flacons de verre sont posés sur le tapis, chacun avec une couche rouge au-dessus d'une sombre, et le jeu imprime sa règle entière en bas : Tap a bottle to pour, avec une main qui pointe sous les flacons.</p>
+<h2 class="sec">La boucle et les flacons</h2>
+<p>Le tapis est le puzzle. Le flacon d'où l'on verse ne reste pas à sa place, et la goutte ne tombe pas droit : les deux suivent la boucle, donc l'endroit où une couleur atterrit dépend de la position des flacons à son arrivée.</p>
+<p>Entre nos deux images prises à cinq secondes d'écart, le plateau a bougé de vingt et un mille pixels sans qu'on touche à rien : c'est le tapis qui emporte les flacons.</p>
+<h2 class="sec">Le compteur et la pause</h2>
+<p>Le compteur de gouttes affiche 0/6 au premier niveau, ce qui se lit comme six couches à trier.</p>
+<p>Il n'y a ni horloge ni limite de coups : la pression vient du tapis qui avance.</p>
+<h2 class="sec">Les quatre boutons du bas</h2>
+<p>Quatre boutons ronds tiennent sous le plateau, chacun avec un petit badge : une flèche de retour avec +1, deux flèches croisées avec +1, trois points avec +2, et un flacon avec +1.</p>
+<p>Ces badges se lisent comme des quantités plutôt que des prix, mais nous n'avons appuyé sur aucun d'eux, donc nous ne dirons pas ce que chacun fait ni si ces nombres sont des pièces, des usages ou autre chose.</p>
+<h2 class="sec">Ce que nous avons testé et ce que nous n'avons pas testé</h2>
+<p>Nous avons ouvert le jeu, pris la récompense, fermé la carte, appuyé sur Play et atteint le plateau du tutoriel. Nous avons touché le flacon de gauche avec un vrai clic de souris et il a versé : ses couches ont changé et la main indicatrice a disparu.</p>
+<p>Nous n'avons pas terminé le niveau un, pas débloqué le niveau deux, pas appuyé sur les quatre boutons, pas ouvert Settings et pas essayé de téléphone. Deux publicités de l'éditeur ont passé avant le jeu, une après Play et une après le choix du niveau.</p>
+<h2 class="sec">À qui il convient</h2>
+<p>À qui veut un puzzle de tri avec une petite torsion plutôt qu'un minuteur : la règle tient en une ligne, et c'est le tapis qui en fait un puzzle au lieu d'une corvée.</p>
+<p>Il est fait pour un téléphone tenu droit : le plateau entier tient sur un écran.</p>
+
+==FAQ
+<details><summary>Liquid Loop est-il gratuit ?</summary><p>Il a tourné dans le navigateur sans installation ni compte quand nous l'avons joué.</p></details>
+<details><summary>Comment joue-t-on ?</summary><p>On touche un flacon : sa couche du dessus se verse sur le tapis et roule jusqu'à un flacon de la même couleur, comme l'écrit le jeu.</p></details>
+<details><summary>Y a-t-il un minuteur ?</summary><p>Aucune horloge n'apparaît sur le niveau. Ce qui pousse, c'est le tapis qui déplace les flacons.</p></details>
+<details><summary>Que font les quatre boutons du bas ?</summary><p>Nous n'en avons pressé aucun. Leurs badges se lisent comme des quantités (+1, +1, +2, +1), pas comme des prix.</p></details>
+<details><summary>Fonctionne-t-il sur téléphone ?</summary><p>Le plateau est en portrait et prenait la taille de notre fenêtre, mais nous avons joué dans un navigateur d'ordinateur et pas essayé de téléphone.</p></details>
+<details><summary>Combien y a-t-il de niveaux ?</summary><p>La carte montre le chapitre 1 avec les niveaux 1 à 20. Nous avons vu le niveau un ouvert et les quatre suivants verrouillés, sans total.</p></details>

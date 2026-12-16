@@ -1,0 +1,23 @@
+{
+ "en": {
+  "0": {
+   "tag": "sort-loop-puzzle-1",
+   "alt": "Liquid Loop: Color Sort at level 1: a dark blue screen with Level 1 and Tutorial at the top left, a water drop counter reading 0/6 beside it and a pause button at the top right, a rounded conveyor loop drawn with arrows all the way round it, two glass bottles standing on the belt with red liquid over a dark layer, the line Tap a bottle to pour! with a pointing hand under the bottles, and four round booster buttons along the bottom with small +1, +1, +2 and +1 badges",
+   "cap": ""
+  }
+ },
+ "ar": {
+  "0": {
+   "tag": "sort-loop-puzzle-1",
+   "alt": "Liquid Loop: Color Sort في المستوى الأول: شاشة كحلي غامق وفيها Level 1 وTutorial فوق على الشمال، وعداد نقط ميّة مكتوب فيه 0/6 جنبه، وزرار إيقاف فوق على اليمين، وسير متحرك على شكل مستطيل بحواف مدوّرة وعليه أسهم حوالي كل الطريق، وإزازتين زجاج واقفين على السير فيهم أحمر فوق طبقة غامقة، وتحتهم مكتوب Tap a bottle to pour! مع إيد بتشاور، وتحت على طول أربع أزرار مدوّرة وعليها شارات صغيرة +1 و+1 و+2 و+1",
+   "cap": ""
+  }
+ },
+ "fr": {
+  "0": {
+   "tag": "sort-loop-puzzle-1",
+   "alt": "Liquid Loop : Color Sort au niveau 1 : un écran bleu sombre avec Level 1 et Tutorial en haut à gauche, un compteur de gouttes à 0/6 à côté et un bouton pause en haut à droite, une boucle de tapis roulant dessinée avec des flèches sur tout le tour, deux flacons de verre posés sur le tapis avec du liquide rouge au-dessus d'une couche sombre, la ligne Tap a bottle to pour! avec une main qui pointe sous les flacons, et quatre boutons ronds en bas avec de petits badges +1, +1, +2 et +1",
+   "cap": ""
+  }
+ }
+}

@@ -153,7 +153,7 @@ def build(row, lang):
     s = s.replace("1941 Frozen Front", title)
     # the breadcrumb and the spec table still named the SHELL's category (Shooting/Arcade), so one
     # page said Shooting, Arcade and Racing at once, and "More in Shooting" listed the wrong games
-    lab_crumb = {"en": CAT_LABEL, "ar": CAT_LABEL_AR, "fr": CAT_LABEL_FR}[lang][row["cat"]]
+    lab_crumb = category_label(lang, row["cat"])
     s = re.sub(r'(<nav class="crumbs".*?/category/)[a-z-]+(/[^"]*">)[^<]*(</a>)',
                lambda m: m.group(1) + row["cat"] + m.group(2) + lab_crumb + m.group(3), s, count=1, flags=re.S)
     for rowlab in ("Genre", "الفئة", "Catégorie", "Category"):
@@ -232,7 +232,7 @@ def build(row, lang):
     new_src = "../../play-ext/?u=%s&t=%s&w=%d&h=%d&l=%s&nr=1" % (quote(tagged(embed), safe=""), quote(title, safe=""), w, h, lang)
     s = re.sub(r'data-src="[^"]*play-ext[^"]*"', 'data-src="%s"' % new_src, s, count=1)
     # title, meta, canonical
-    label = {"en": CAT_LABEL, "ar": CAT_LABEL_AR, "fr": CAT_LABEL_FR}[lang][row["cat"]]
+    label = category_label(lang, row["cat"])
     s = re.sub(r"<title>.*?</title>", "<title>%s</title>" % title.replace("&", "&amp;"), s, count=1, flags=re.S)
     # The pattern stops before the tag's own closing ">", so the replacement must not add a
     # second one: a doubled ">" ends the head early and every following <link> lands in the
