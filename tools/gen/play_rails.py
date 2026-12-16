@@ -128,7 +128,15 @@ def _pool(lang, slug, page_slugs, games):
     def add(sl):
         if sl in EXCLUDE:
             return
-        if sl in seen or not (ICONS / ("%s-120.webp" % sl)).is_file():
+        # Main, 16 Dec 2026: a game whose icon was regenerated carries a version in its name
+        # (slug-120.v12.webp), so the plain-name test skipped every one of them. The rail then
+        # filled with whatever else had an unversioned icon - puzzle games beside a shooting
+        # game - instead of the game's own shelf.
+        if sl in seen:
+            return
+        if not ((ICONS / ("%s-120.webp" % sl)).is_file()
+                or (ICONS / ("%s-120.v2.webp" % sl)).is_file()
+                or any(ICONS.glob("%s-120.v*.webp" % sl))):
             return
         seen.add(sl)
         out.append(sl)
@@ -172,7 +180,25 @@ def _icon(lang, slug, name, i, eager=True):
 
 def wrap(s, lang, slug, games):
     if 'class="b2-play"' in s:
-        return s, "already"
+        # Main, 16 Dec 2026: a page built on the shell already carries the donor's rails, so the
+        # step reported "already" and the pool was never rebuilt - a shooting game showed puzzle
+        # tiles on its left rail. Rebuild the three rails from this page's own pool instead.
+        pool = _pool(lang, slug, _related(s), games)
+        if len(pool) < LEFT_N + RIGHT_N + STRIP_N:
+            return s, "pool %d too small" % len(pool)
+        label = RAIL_LABEL[lang]
+        left = "".join(_icon(lang, sl, _name(lang, sl, games), i) for i, sl in enumerate(pool[:LEFT_N]))
+        right = "".join(_icon(lang, sl, _name(lang, sl, games), i)
+                        for i, sl in enumerate(pool[LEFT_N:LEFT_N + RIGHT_N]))
+        strip = "".join(_icon(lang, sl, _name(lang, sl, games), i, eager=False)
+                        for i, sl in enumerate(pool[LEFT_N + RIGHT_N:LEFT_N + RIGHT_N + STRIP_N]))
+        s2 = re.sub(r'(<aside class="b2-rail b2-rail-l"[^>]*>)(.*?)(</aside>)',
+                    lambda m: m.group(1) + left + m.group(3), s, count=1, flags=re.S)
+        s2 = re.sub(r'(<aside class="b2-rail b2-rail-r"[^>]*>)(.*?)(</aside>)',
+                    lambda m: m.group(1) + right + m.group(3), s2, count=1, flags=re.S)
+        s2 = re.sub(r'(<div class="b2-strip"[^>]*>)(.*?)(</div>)',
+                    lambda m: m.group(1) + strip + m.group(3), s2, count=1, flags=re.S)
+        return s2, "rails rebuilt" if s2 != s else "already"
     m = re.search(r'<div class="b2-gcard', s)
     if not m:
         return s, "no gcard"
@@ -241,7 +267,7 @@ def main():
         s = path.read_text(encoding="utf-8")
         out, why = wrap(s, lang, slug, games)
         counts[why] = counts.get(why, 0) + 1
-        if why == "wrapped" and not dry:
+        if why in ("wrapped", "rails rebuilt") and not dry:
             path.write_text(out, encoding="utf-8")
         if why not in ("wrapped", "already"):
             print("%s %s: %s" % (lang, slug, why))

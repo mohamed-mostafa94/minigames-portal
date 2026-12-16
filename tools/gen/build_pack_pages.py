@@ -182,7 +182,14 @@ def build(row, lang):
     # the publisher row names the provider that serves this game, not the shell's own
     PUB = {"play.gamepix.com": "GamePix", "html5.gamemonetize.co": "GameMonetize",
            "html5.gamemonetize.games": "GameMonetize", "boxgames.online": "Box Games"}
-    pub = PUB.get(row.get("host", "").replace("https://", "").replace("http://", "").rstrip("/"))
+    # Main, 16 Dec 2026: the row carries the embed URL; the host field can be missing, and when
+    # it was, the publisher fell back to whatever the shell said. Read the host from the embed
+    # itself so the row names the provider that actually serves the game.
+    _host = (row.get("host") or "").replace("https://", "").replace("http://", "").rstrip("/")
+    if not _host:
+        from urllib.parse import urlparse
+        _host = urlparse(row.get("u") or "").netloc
+    pub = PUB.get(_host)
     if pub:
         s = re.sub(r'(<th scope="row"[^>]*>(?:Publisher|Éditeur|الناشر)</th><td[^>]*>)(.*?)(</td>)',
                    lambda mm: mm.group(1) + pub + mm.group(3), s)

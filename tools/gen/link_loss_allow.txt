@@ -6,3 +6,12 @@
 index.html | duplicate card with the English path removed from the featured row's games
 ar/index.html | duplicate English-path cards removed; the Arabic cards remain
 fr/index.html | duplicate English-path cards removed; the French cards remain
+# 16 Dec 2026 (Main): the rails on the six new pages were rebuilt from the game's own shelf.
+# They used to show the shell donor's puzzle pool; the shooting pool repeats games the page
+# already links in its "next up" list, so the distinct href count falls by 7.
+game/huntingfrog/index.html | rails rebuilt from the game's own shelf
+ar/game/huntingfrog/index.html | rails rebuilt from the game's own shelf
+fr/game/huntingfrog/index.html | rails rebuilt from the game's own shelf
+game/gunshipshootingattackgame3d/index.html | rails rebuilt from the game's own shelf
+ar/game/gunshipshootingattackgame3d/index.html | rails rebuilt from the game's own shelf
+fr/game/gunshipshootingattackgame3d/index.html | rails rebuilt from the game's own shelf
