@@ -96,6 +96,11 @@ fi
 # Evidence before hiding or un-hiding (Main, 15 Dec 2026): a hold needs a date and a written
 # reason, and a page may not leave noindex without a recent play test that reached play.
 # This is the gate that would have caught crown-guard going out on a wrong diagnosis.
+if ! python3 tools/gen/body_attr_gate.py; then
+  echo "PUSH BLOCKED: a <body> attribute the stylesheet keys on matches no page (dead layout)."
+  exit 1
+fi
+
 if ! python3 tools/gen/noindex_evidence_gate.py; then
   echo "PUSH BLOCKED: noindex evidence gate (see the violations above)."
   exit 1
