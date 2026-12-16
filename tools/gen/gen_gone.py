@@ -21,22 +21,21 @@ SLUGS = ROOT / "tools" / "gen" / "removed_slugs.json"
 LINE = re.compile(r'^const GONE = new Set\(\[.*?\]\);$', re.S | re.M)
 
 
-def game_paths(slug):
-    return ["/game/%s/" % slug, "/ar/game/%s/" % slug, "/fr/game/%s/" % slug]
-
-
 def projected(slugs):
-    """The two file bodies these slugs imply, keyed by path."""
+    """The two file bodies these slugs imply, keyed by path.
+
+    _routes.json caps out at 100 rules and 37 retired slugs need 111 paths, so the routes are the
+    three game wildcards rather than one entry per retired page: Pages runs the Function for every
+    game page and the middleware answers from its own literal set, which is also what keeps a
+    future retirement from needing a routes change at all.
+    """
     src = MW.read_text()
     if not LINE.search(src):
         raise SystemExit("no GONE line in %s" % MW)
     new = "const GONE = new Set(%s);" % json.dumps(sorted(slugs), ensure_ascii=False)
     routes = json.loads(ROUTES.read_text())
-    keep = [p for p in routes["include"] if not re.match(r'^/(?:ar/|fr/)?game/[^/]+/$', p)]
-    keep += [p for p in routes["include"] if re.match(r'^/(?:ar/|fr/)?game/[^/]+/$', p)]
-    have = set(routes["include"])
-    added = [p for s in sorted(slugs) for p in game_paths(s) if p not in have]
-    routes["include"] = keep + added
+    keep = [p for p in routes["include"] if not re.match(r'^/(?:ar/|fr/)?game/', p)]
+    routes["include"] = keep + ["/game/*", "/ar/game/*", "/fr/game/*"]
     return {MW: LINE.sub(lambda m: new, src, count=1),
             ROUTES: json.dumps(routes, indent=0) + "\n"}
 
@@ -47,7 +46,7 @@ def main():
     todo = {p: t for p, t in projected(slugs).items() if p.read_text() != t}
     for p in todo:
         print("%s %s" % ("stale:" if check else "rewritten:", p.relative_to(ROOT)))
-    print("removed slugs: %d   routes for them: %d" % (len(slugs), 3 * len(slugs)))
+    print("removed slugs: %d   route rules: %d (cap is 100)" % (len(slugs), len(json.loads(ROUTES.read_text())["include"])))
     if check and todo:
         print("FAIL: the 410 list and its routes must be the projection of removed_slugs.json")
         return 1
