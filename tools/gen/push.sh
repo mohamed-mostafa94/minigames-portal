@@ -135,3 +135,9 @@ if [ "$rc" -ne 0 ]; then
   exit "$rc"
 fi
 echo "PUSHED $(git rev-parse --short HEAD)"
+
+# 16 Dec 2026 (Main): fifteen pages went live in one day and the registry recorded none of them,
+# so every audit that reads it was reading a book that stopped at the last manual edit. This runs
+# only after a successful push - a failed push exits above - and takes published_at from the commit
+# that added the page, never from the clock. The change it makes rides along with the next commit.
+python3 tools/gen/sync_registry_publish.py || echo "registry sync: failed (see above)"
