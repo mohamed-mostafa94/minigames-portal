@@ -311,3 +311,10 @@ html,body{overflow-x:clip;max-width:100%}
 .b2-bm.b2-bm{gap:8px}
 .b2-bm .b2-bmk{width:22px!important;height:22px!important;flex:0 0 22px!important}
 @media(min-width:561px){.b2-bm .b2-bmk{width:24px!important;height:24px!important;flex:0 0 24px!important}}
+
+/* Main, 16 Dec 2026 01:59 (from Mohamed's screenshot): in fullscreen our collapse control sat at the
+   bottom centre, right on top of the ad's PLAY NOW button. It moves to the top centre, away from the
+   ad's four corner X marks and from our own Close (top left). */
+body.expanded #expandBtn{top:10px!important;bottom:auto!important;left:calc(50% - 22px)!important;
+  right:auto!important;inset-inline-start:auto!important;inset-inline-end:auto!important;
+  transform:none!important}
