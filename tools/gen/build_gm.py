@@ -3113,9 +3113,19 @@ def _legacy_build(slug, lang, dry=False):
     pp = "../../../play-ext" if lang in ("ar", "fr") else "../../play-ext"
     # the whole embed URL is one value: encode ? and & inside it as well, or play-ext reads the
     # tail of the game's own query as its own parameters (107 pages carried that defect).
+    # A provider can report a nonsense box: Playgama's export for steal-a-bird says w=1&h=10,
+    # which squeezed the whole page into a 1:10 strip on a phone. Trust the declared size only
+    # when it is plausible; otherwise fall back to 16:9.
+    _w, _h = int(spec["w"]), int(spec["h"])
+    if _w <= 0 or _h <= 0 or not (0.25 <= _w / _h <= 4.0):
+        # Never silent: an implausible declared box is printed so it can be checked against the
+        # provider's own page, and the page is built 16:9 meanwhile (Main, 16 Dec 11:06).
+        print('WARN %s/%s: provider declares %dx%d (ratio %.3f) - implausible, built 16:9; '
+              'check the game before trusting either.' % (slug, lang, _w, _h, _w / float(_h)))
+        _w, _h = 16, 9
     src = ("%s/?u=%s&t=%s&w=%d&h=%d&l=%s&nr=1"
            % (pp, quote(spec["embed"], safe=""), quote_plus(spec["title"]),
-              spec["w"], spec["h"], lang))
+              _w, _h, lang))
     once(r'data-src="[^"]*play-ext[^"]*"', 'data-src="%s"' % src, "embed")
     once(r'(<iframe id="gameFrame"[^>]*?title=")[^"]*(")', lambda m: m.group(1) + spec["title"] + m.group(2), "frame title")
     # copy blocks
