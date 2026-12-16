@@ -2475,7 +2475,7 @@ SPECS = {
         platform=("Browser \u2013 mobile and desktop", "\u0627\u0644\u0645\u062a\u0635\u0641\u0651\u062d \u2013 \u0647\u0627\u062a\u0641 \u0648\u062d\u0627\u0633\u0628", "Navigateur \u2013 mobile et ordinateur"),
         price=("Completely free", "\u0645\u062c\u0627\u0646\u064a \u0628\u0627\u0644\u0643\u0627\u0645\u0644", "Enti\u00e8rement gratuit"),
         control=("Mouse, finger or keyboard", "\u0641\u0623\u0631\u0629 \u0623\u0648 \u0625\u0635\u0628\u0639 \u0623\u0648 \u0644\u0648\u062d\u0629 \u0645\u0641\u0627\u062a\u064a\u062d", "Souris, doigt ou clavier"),
-        control2=("The publisher lists no control scheme for this game", "\u0627\u0644\u0646\u0627\u0634\u0631 \u0644\u0627 \u064a\u0630\u0643\u0631 \u0642\u0627\u0626\u0645\u0629 \u062a\u062d\u0643\u0645 \u0644\u0647\u0630\u0647 \u0627\u0644\u0644\u0639\u0628\u0629", "L'\u00e9diteur ne liste aucune commande pour ce jeu"),
+        control2=("WASD or the arrow keys to drive and steer, measured in play", "WASD \u0623\u0648 \u0627\u0644\u0623\u0633\u0647\u0645 \u0644\u0644\u0642\u064a\u0627\u062f\u0629 \u0648\u0627\u0644\u062a\u0648\u062c\u064a\u0647\u060c \u0645\u0642\u064a\u0633 \u0641\u064a \u0627\u0644\u0644\u0639\u0628", "WASD ou les fl\u00e8ches pour conduire et diriger, mesur\u00e9 en jeu"),
     ),
     "light-heist-laser-lab": dict(
         title="Light Heist: Laser Lab",
