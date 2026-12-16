@@ -166,6 +166,9 @@ STEPS = [
     # Main, 16 Dec 2026: the build may not publish a page with less text than the one it
     # replaces, and may not move a frozen title. Checked against HEAD, last, before the
     # fingerprints are stamped.
+    # Pages whose source is thinner than the live page are left untouched and named, then the
+    # gate below proves nothing thinner is left to publish.
+    "restore_thin_pages.py",
     "check_content_loss.py",
     "version_assets.py",
     "check_asset_fingerprints.py",

@@ -380,5 +380,573 @@
   "120": 12,
   "240": 1,
   "src": "d1ddaafcfcc055147157bcf006932ce894963a1c"
+ },
+ "curve-free-kick": {
+  "src": "c4d1420a69ddae5f757a8a94819ee72b74933824"
+ },
+ "cut-the-rope": {
+  "src": "79fab3560e20ddcbb9b812f19ee38cca6bad4f6f"
+ },
+ "cut-the-rope-experiments": {
+  "src": "aab199d2559c93a9e2759514c7796f1331777686"
+ },
+ "cut-the-rope-magic": {
+  "src": "91837cda771e48273c015d13822f6ab6e7bb92cb"
+ },
+ "cycle-extreme": {
+  "src": "7013bb0c61dc7c49f0dce5e41aa075faa64a64e2"
+ },
+ "daruma-matching": {
+  "src": "4ae4eb830def7917568223e352f3033be5b86af4"
+ },
+ "dash-heroes-labyrinth": {
+  "src": "04c103857aa9855239974225acfa0ab001c6b63f"
+ },
+ "dd-blocky": {
+  "src": "700bed3fb0670eae549f4c173e6f07da64cafbb6"
+ },
+ "defend-the-castle": {
+  "src": "ce17bde2776a72ef530abb50e33dbe9005074a31"
+ },
+ "desert-block-puzzle": {
+  "src": "cd45862f24d02f521e1bd75d31d63f0c5a47daeb"
+ },
+ "dinosaurs-vs-asteroids": {
+  "src": "8b53ea04b353db1c817f620d676f1dcaf90eb157"
+ },
+ "dispatch-panic": {
+  "120": 12,
+  "240": 1,
+  "src": "10ebba6b056872a043d83307f144cad2aea3d63c"
+ },
+ "dodge-the-bull": {
+  "120": 12,
+  "240": 1,
+  "src": "9fdfd2c8f6b9efddfeb20d413cf378f4d4e0adef"
+ },
+ "don-t-drop-the-cup": {
+  "src": "f0ae92c8064d0345e9df43fb18b17799335f7ad8"
+ },
+ "don-t-press-it": {
+  "src": "a7c2c2521ea122f01b7cf76b48320e5dbcd27663"
+ },
+ "don-t-spill-the-water": {
+  "src": "5a22ab872ffc7b03ad216b6ffb52730b7de57d54"
+ },
+ "dot-link-puzzle-game-connect-the-dots": {
+  "src": "f62e0815e0f436e00612e24c10cd48a356b1fd87"
+ },
+ "dots-and-boxes-deluxe": {
+  "120": 12,
+  "240": 1,
+  "src": "04fbcaea30d60e7d449e64d8426bb210b7475bb4"
+ },
+ "drag-racing-club": {
+  "120": 12,
+  "240": 1,
+  "src": "a68a04d4f6e016f6690630b73d166764e3d86d46"
+ },
+ "draw-save-puzzle": {
+  "120": 12,
+  "240": 1,
+  "src": "e67f1a4a108101c4810e90ccf16f0b751e9f0e96"
+ },
+ "draw-the-bridge": {
+  "src": "42d1d012e14d01f6c7897ff32453ff5262b0d748"
+ },
+ "draw-the-path-puzzle": {
+  "120": 12,
+  "240": 1,
+  "src": "9613412901e7e486a0474b3c5826cc96f8383583"
+ },
+ "drift-avenue": {
+  "src": "2b2535e3a1434c4c9a77b20985c1d2a626700c3e"
+ },
+ "drop-planets": {
+  "120": 12,
+  "240": 1,
+  "src": "3535bd48fde54649ca4f564ffbed76d53810c430"
+ },
+ "drop-the-number-merge-game": {
+  "120": 12,
+  "240": 1,
+  "src": "a001aec9b272108b7c7788eed2735e70eacc2083"
+ },
+ "droppy-world": {
+  "src": "c4d1420a69ddae5f757a8a94819ee72b74933824"
+ },
+ "drunken-duel": {
+  "src": "42401b48bc2ae1a07ffc52805d6bda3f988ee4e0"
+ },
+ "duck-escape": {
+  "src": "a5ccc59c20a55a76f05d73adf315363af73d660d"
+ },
+ "eatable-fishes": {
+  "src": "9ee06b687270fd7c69a95ca1ee3057f14eacc16c"
+ },
+ "epic-duck": {
+  "120": 12,
+  "240": 1,
+  "src": "bfb59949ee65a28c4a0cecb0dd41c1e4d90f54b9"
+ },
+ "epic-gaul": {
+  "src": "7b8e28681da2ddc4ff7e3abd68bd11ea5ef293d6"
+ },
+ "escape-the-temple": {
+  "src": "bd727f1fe700b83f20f709fe189c36d7314aaad2"
+ },
+ "escape-tunnle-room": {
+  "src": "3e65bb5af35dfb1884ab0f2842fac431f6801b53"
+ },
+ "everything-forge": {
+  "120": 12,
+  "240": 1,
+  "src": "e956d14c2e948ec1a09af93d50b9d6a90d8b8abf"
+ },
+ "evil-invader": {
+  "120": 12,
+  "240": 1,
+  "src": "7514c3b91e68597fbd376452d10d15c23b64ae42"
+ },
+ "exit-puzzle": {
+  "src": "9a11dbb45ff5fb9c851a5a4c3129738f602b9281"
+ },
+ "explainable-minesweeper": {
+  "120": 12,
+  "240": 1,
+  "src": "d60d2d0f3137a225b72d05dcf9204c89456ead6a"
+ },
+ "fail-run-online": {
+  "src": "6710f410b3112682284f6a97610ab72626884ecd"
+ },
+ "faily-skater": {
+  "120": 12,
+  "240": 1,
+  "src": "a5cc7390fede03ed020bcda5411299cd2bdd128e"
+ },
+ "fall-pumpkin": {
+  "src": "e2e8377a66b3937ad396e5d8b7f5c10dfc0d48fd"
+ },
+ "falling-blocks-2048": {
+  "src": "4fb9b292e097c00aecf047af11518f762c545700"
+ },
+ "falling-fruits": {
+  "120": 12,
+  "240": 1,
+  "src": "3737bd98c8a0e9b3499a9fb0093b4d738377183b"
+ },
+ "fast-finders-io": {
+  "src": "8afb91eca4feb6c97685e83b8d3d6033021c7f06"
+ },
+ "fidget-spinner-mania": {
+  "120": 12,
+  "240": 1,
+  "src": "d71f6d9c4902ea7384169bc256f17b7ae33b4c2e"
+ },
+ "fire-and-water-stickman": {
+  "120": 12,
+  "240": 1,
+  "src": "457d9c7c6be635cc8afd82b77dc2e1938cb58f26"
+ },
+ "fireball-vs-ice-cream": {
+  "src": "7d47de95bc55889ab56b6b191c29e1ec7378de7c"
+ },
+ "fireboy-and-watergirl-online": {
+  "src": "9decd3397b8cf6dd72a44e6bb6c8105eff047d7a"
+ },
+ "fish-evolution1": {
+  "src": "13b3769c72823665848316c166ae444b14985cab"
+ },
+ "fish-rain": {
+  "src": "03731be83d085ac59f866e2d4498d52ba6d02a71"
+ },
+ "fit-cats": {
+  "120": 12,
+  "240": 1,
+  "src": "fb78fe6768432eae397b3547c7112ac42565b713"
+ },
+ "flappy-blob": {
+  "src": "fc7c083b141c4840d3a2c358a9470a3eee15aba5"
+ },
+ "flight-in-rain": {
+  "src": "54889269c9b737829301ac0c7cb238d0bcaec07e"
+ },
+ "flip-bird-online-game": {
+  "src": "be5010371ea2eb6a8c937a2ee37cf28c762aa905"
+ },
+ "flip-match": {
+  "120": 12,
+  "240": 1,
+  "src": "1c2a1d44e7ed2c19ad9f2e4b43d3ea6743385fb7"
+ },
+ "flip-trickster-parkour-simulator": {
+  "120": 12,
+  "240": 1,
+  "src": "d0e5ec39d0ca5464a9c978b23d61494013acac60"
+ },
+ "floppy-paper": {
+  "src": "0f02f7959982f3d9fbfad84dba76c821f7901c2c"
+ },
+ "fluffy-rush": {
+  "src": "cff474c9965d0ab6a596c31a131b3d87473be500"
+ },
+ "fly-arcade": {
+  "src": "2b83adda397bf8961e76f2b2a9d06e96cafb0489"
+ },
+ "flying-bat": {
+  "src": "65d564c0b51919b7288dee4638300e5c6087c4d3"
+ },
+ "flying-triangle": {
+  "src": "04c22a3bfaafe5aedc510352f0ec56d58a0bb407"
+ },
+ "foot-chinko": {
+  "120": 12,
+  "240": 1,
+  "src": "e57f7a2fa885c1ec19855304b43615121710466e"
+ },
+ "football-heads": {
+  "src": "3adc5904fbd161363034e216d7db74494f9711a7"
+ },
+ "football-masters": {
+  "120": 12,
+  "240": 1,
+  "src": "d9bd63ae2478c74235c093ae0ea15d77a381d0c2"
+ },
+ "football-panda": {
+  "120": 12,
+  "240": 1,
+  "src": "2ac292072e6c9bdf00b8982d54b778560aa06c9a"
+ },
+ "fps-sniper-shooting": {
+  "120": 12,
+  "240": 1,
+  "src": "69159b6dcdb3d4e93dee96fcd5461b1056626b7d"
+ },
+ "frontline-assault": {
+  "src": "bd842d88def3468317b9482c16ccb3c2e4125183"
+ },
+ "fruit-chef": {
+  "src": "2be0e48b82b53bd21ee31710e732713b3f8b5fa9"
+ },
+ "fruit-merge-pro": {
+  "src": "29eae0e66b37542cd3efb230526dfbaa5a6827f2"
+ },
+ "fruit-merge-reloaded": {
+  "120": 12,
+  "240": 1,
+  "src": "e5e95a30741e5837a775a298ff1887983e18373a"
+ },
+ "fruitmaster": {
+  "120": 12,
+  "240": 1,
+  "src": "d0812e04ace2e90adf8c3fcb6771d840bee89c3c"
+ },
+ "galactic-pixel-storm": {
+  "120": 12,
+  "240": 1,
+  "src": "f93d3ff7f4f0a4fbf8763695857544bc0d5cf1ea"
+ },
+ "galaxy-bricks-breaker": {
+  "src": "0e9d3709d3ae2e83d7f71e4ee6c1bdd66d4ca800"
+ },
+ "galaxy-bricks-neon-brick-breaker": {
+  "src": "9b9853493dce117eeec550445f20ad47b55b7109"
+ },
+ "galaxy-challenge": {
+  "src": "1a93814aba99a0f2c3143a0c896d1f01b6112cca"
+ },
+ "galaxy-wars": {
+  "src": "7da97f5dfcd646e58ceb95738d5d4d59420be5e2"
+ },
+ "gelatino": {
+  "120": 12,
+  "240": 1,
+  "src": "0f9b379209a8e2b9c16273eeb84ce3a2a7da1f64"
+ },
+ "gemcrafter": {
+  "120": 12,
+  "240": 1,
+  "src": "26021d5049ba1be58be5b3eb018279d9449eceea"
+ },
+ "geom-etrys": {
+  "120": 12,
+  "240": 1,
+  "src": "2ac895ef552a0b7d1a218d7cf013ce97b5560292"
+ },
+ "geometry-maze-maps": {
+  "src": "b8e3278b9cfc2f12695e123b87e2de1dd3f77de2"
+ },
+ "gerrymandering-master": {
+  "src": "fc7b4eb7af7daca15ea2c81e2edd370f053674c3"
+ },
+ "get-10": {
+  "120": 12,
+  "240": 1,
+  "src": "032339623410826cd2bcdc22c717a3fca6f006c8"
+ },
+ "ghost-float": {
+  "src": "60da3c7824b054b80e6e0c0b6c0520ca3d6782da"
+ },
+ "glass-quest": {
+  "src": "caedd8f95aaa386c078d6108d9c2f901e74fa5d7"
+ },
+ "go-chicken-go": {
+  "120": 12,
+  "240": 1,
+  "src": "2b81ee8039972727f24377273cd096d798742e82"
+ },
+ "gold-miner": {
+  "120": 12,
+  "240": 1,
+  "src": "3c9f418e94d2d7da40f850bbf80ee183e8a52d77"
+ },
+ "golf-orbit": {
+  "120": 12,
+  "240": 1,
+  "src": "2f647feace97fac28e24140f02d335d55cf8c98f"
+ },
+ "good-flower-master": {
+  "120": 12,
+  "240": 1,
+  "src": "0f5e1b5b7b2192cfea26e2c613da7e8ce505af18"
+ },
+ "goods-sort-puzzle": {
+  "src": "3f70daa1550d36ef2b14cde0998a600d173dc1bb"
+ },
+ "grass-cutting-puzzle": {
+  "src": "89d19e38ff8091ea699381896b7f3be14d36848f"
+ },
+ "gravity-merge": {
+  "120": 12,
+  "240": 1,
+  "src": "aafbc2a0f61d0dfd41f069665836e469e945356f"
+ },
+ "green-slaughter": {
+  "120": 12,
+  "240": 1,
+  "src": "0a4395cfdf0502c075d6b7553d581f56e6adb331"
+ },
+ "grim-spell": {
+  "src": "4ee7d7fd897c8838054c336dc47466d3e7933cdb"
+ },
+ "grow-a-garden-obby": {
+  "src": "19947ad1ebfe1e83e0ae0a7563069db5179f033c"
+ },
+ "guilty-sniper": {
+  "120": 12,
+  "240": 1,
+  "src": "fcec7e86aa28532c061ede06a4e39f2c38bdd66b"
+ },
+ "happy-color-sort-puzzle": {
+  "120": 12,
+  "240": 1,
+  "src": "9e1ea549192fd7f8067f6141fea13bdcb23ff554"
+ },
+ "happy-fruit-game": {
+  "src": "6fbdb0f084b0dc3e2e51d45dfc7bae697b463b6d"
+ },
+ "head-ball-hyper-casual-game": {
+  "src": "56a7c02230d8801187f6d767b0a52fc6b3a5bd94"
+ },
+ "head-the-ball": {
+  "src": "a3ca396634db2573037f731ceb209186de6cf8a0"
+ },
+ "helix-blitz": {
+  "120": 12,
+  "240": 1,
+  "src": "9a7195e817be86f574ee3f7ede12b53bd53f548c"
+ },
+ "hero-vs-traps": {
+  "src": "00525ef95b3856d35754f6524ebf96675f035f2e"
+ },
+ "hexa-stack-sort": {
+  "src": "1cda086607caff664d8c9c650e23c4996d2ebf24"
+ },
+ "highway-rush-overtake-racing": {
+  "src": "885c68c49a0706b8d5b5e4566a92995c37f32484"
+ },
+ "hoop-sort-fever": {
+  "src": "85366229fe19661d1ac4d06c05ff0705341007c7"
+ },
+ "hop-ball": {
+  "src": "b54e0b86f7bd0f64b2c6aa9207e881373ab778c4"
+ },
+ "house-design-match-3": {
+  "120": 12,
+  "240": 1,
+  "src": "9077e604c84a285e4824d9ffdbf99c447df57382"
+ },
+ "hungry-sheep": {
+  "120": 12,
+  "240": 1,
+  "src": "9612432c0726f88a599f0f7e3bda0f7634d0388a"
+ },
+ "ice-ball-run": {
+  "120": 12,
+  "240": 1,
+  "src": "d825dad7a1c8a2ad6f54d83c51d5e8afd32a715f"
+ },
+ "ice-cream-truck": {
+  "src": "d30b86b3686fb38c914a84f1f522eb024b5f4880"
+ },
+ "iceberg": {
+  "src": "993e412518ccf24ec631250ff796a6d091378476"
+ },
+ "icy-purple-head": {
+  "120": 12,
+  "240": 1,
+  "src": "9dbb07c16d12cba1e392ffd2bec9d873eceb7ad0"
+ },
+ "idle-gold-miner": {
+  "120": 12,
+  "240": 1,
+  "src": "fd3e2e95300d109e172208d6641ba7c97ac6ac10"
+ },
+ "in-space": {
+  "120": 12,
+  "240": 1,
+  "src": "ce278e2b30df4f27e18f14647864034b99de854c"
+ },
+ "injection-invasion": {
+  "120": 12,
+  "240": 1,
+  "src": "e8df42db8204e21f88b909f4048baca8f46eec96"
+ },
+ "invaders-destruction": {
+  "src": "fefc79427c439a43fca9b81f0fbe133e003c9dd0"
+ },
+ "jelly-mash": {
+  "120": 12,
+  "240": 1,
+  "src": "de53a6014d9e50942bbffda4ead9faa4acd8f932"
+ },
+ "jelly-mix-up": {
+  "120": 12,
+  "240": 1,
+  "src": "ebed527e4b50c98065ace703269b6583858c1f6a"
+ },
+ "jewel-aquarium": {
+  "120": 12,
+  "240": 1,
+  "src": "14da5dfbe0a125989dfa739603c27459879743f2"
+ },
+ "jewel-blocks": {
+  "120": 12,
+  "240": 1,
+  "src": "3ec9659e78a60f2e863bd47746a45855fb7f8af8"
+ },
+ "jewel-legend": {
+  "120": 12,
+  "240": 1,
+  "src": "02be88f45adf8a4bfdc4e199d95acecd5567238a"
+ },
+ "jump-drop-shell": {
+  "src": "89f2d58f83564fe3b4b9be125a02192d5ce19133"
+ },
+ "jump-jump-arcade": {
+  "src": "04a4e78b6ad032c07f32c99d324f8a9ff1638020"
+ },
+ "jump-the-block": {
+  "src": "0ffad1253bc837896213c902c998f06d4862434a"
+ },
+ "jump-up-arcade": {
+  "src": "05f478cccd24919e96215427dd3182ce7d567ca3"
+ },
+ "jumper-bot": {
+  "src": "b97004e0b12892bc9b85491240aeed41b70a9e6d"
+ },
+ "jumpy-noob": {
+  "src": "07b34fdc98ab88e688869742ec6326df77f1119a"
+ },
+ "jungle-run": {
+  "src": "593233781d5eaf642107986325b46feffb60812c"
+ },
+ "just-bubbles": {
+  "src": "900c8b072982de494e6046bb82ba52de27412a6c"
+ },
+ "just-golf": {
+  "120": 12,
+  "240": 1,
+  "src": "9fd0437313fa73820c6f60a77c4f05379acc09d4"
+ },
+ "kaiten-sushi": {
+  "src": "078566d4d38b18c012c5d789f7eccc0019dedbf6"
+ },
+ "katana-fruits": {
+  "src": "ca69fbae6175ac16a4c3ececf04a4d87f91cecdd"
+ },
+ "king-of-majesty": {
+  "src": "eadcdf0db5a39dc09a01e8d1024b26724d5b2e0e"
+ },
+ "knight-bridge": {
+  "src": "2eee6fd08ee8efe39b6854e778dddfc8a8f73632"
+ },
+ "knockback-knights": {
+  "120": 12,
+  "240": 1,
+  "src": "2e71d2c6c262fd9fcbbda34f7625e554783a26af"
+ },
+ "kobadoo-flags": {
+  "120": 12,
+  "240": 1,
+  "src": "6b334740730785888b8fec68c69c58ed0f19a6c0"
+ },
+ "kobadoo-shapes": {
+  "120": 12,
+  "240": 1,
+  "src": "e8261074c7fee56d9da753798111e654d2e7ddfa"
+ },
+ "labyrinth": {
+  "src": "38838213117812ff863409f64d8529eec6a3c870"
+ },
+ "landmine-cube": {
+  "src": "ef5d5b35f452f2909a0cb54393ccdba8104f2a7b"
+ },
+ "laser-maze": {
+  "120": 12,
+  "240": 1,
+  "src": "3c4abf1c2896e910be328e7f99467a46d4787452"
+ },
+ "lasers-and-slimes": {
+  "src": "ed0df929c665db93e04b792c6d1dd01b80677985"
+ },
+ "lawn-mower-puzzle": {
+  "src": "cc1c9ecf0826588303a6adfc57b0d5b257f7d1c9"
+ },
+ "line-creator-match-3-puzzle": {
+  "src": "01c18b51aa738b5bd6d7f5e349ed20d6ed0065cb"
+ },
+ "lipuzz-water-sort-puzzle": {
+  "120": 12,
+  "240": 1,
+  "src": "597d8f31831be7a66b67109bcb98ebc642901013"
+ },
+ "lollipop-match": {
+  "src": "8dfa4e36e10b9811dd8727408d8ac19dc6eb4a6d"
+ },
+ "lunar-scrub": {
+  "src": "c4d1420a69ddae5f757a8a94819ee72b74933824"
+ },
+ "mad-racing-hill-climb": {
+  "120": 12,
+  "240": 1,
+  "src": "24709d91801328320d73a1831ee4f35e9417e6e7"
+ },
+ "magic-15-puzzle": {
+  "src": "7ee6c7309a163263fe83828d84a2b3462c1843ee"
+ },
+ "magic-circle-online": {
+  "src": "4463a880826b04973e8bd0ae19c4eed38052ecca"
+ },
+ "magic-kingdom-hex-match": {
+  "src": "03355f3a41721914fec295aecfe3d3e8ebad5d3d"
+ },
+ "mahjong-master-2": {
+  "120": 12,
+  "240": 1,
+  "src": "936bba8e22d144d1389c540a8f5c31b66a9c92d2"
+ },
+ "mannequin-head-jumping-challenge": {
+  "src": "04a2d21db05263af54c60ffe0a9dddd44a5108fd"
  }
 }
