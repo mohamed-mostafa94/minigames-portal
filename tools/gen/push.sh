@@ -42,6 +42,26 @@ chmod +x "$ASKPASS"
 export BOXGAMES_USER="$U" BOXGAMES_PASS="$P" GIT_ASKPASS="$ASKPASS" GIT_TERMINAL_PROMPT=0
 trap 'rm -f "$ASKPASS"' EXIT
 
+# The counters on every page come from the pages' own grids, and more than one desk writes at the
+# same time: a number fixed by hand goes stale on the next push. Run it here, on the tree being
+# pushed, and refuse to push a tree whose counters still disagree (Main, 16 Dec 2026).
+if ! python3 tools/gen/category_counts.py >/dev/null; then
+  echo "PUSH BLOCKED: category_counts could not rewrite the category headings."
+  exit 1
+fi
+if ! python3 tools/gen/sync_counts.py >/dev/null; then
+  echo "PUSH BLOCKED: sync_counts could not rewrite the game counters."
+  exit 1
+fi
+if ! python3 tools/gen/category_counts.py --check >/dev/null; then
+  echo "PUSH BLOCKED: a category heading still disagrees with its own grid after the rewrite."
+  exit 1
+fi
+if ! python3 tools/gen/sync_counts.py --check >/dev/null; then
+  echo "PUSH BLOCKED: a game counter still disagrees with its own page after the rewrite."
+  exit 1
+fi
+
 if ! python3 tools/gen/preflight.py --changed; then
   echo "PUSH BLOCKED: preflight rejected one or more games (see report above)."
   exit 1
