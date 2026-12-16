@@ -159,9 +159,9 @@
   },
   "idle-game-dev-simulator": {
    "date": "2026-12-16",
-   "reason": "Image rule, permanent: the cover poster carries a large female face and the game's own staff and customer characters are women, so no cover replacement can clear it. The page stays out of the index and the sitemap permanently. Supersedes the earlier no-input play-test reason.",
-   "evidence": "Main confirmed the poster and the in-game characters on 16 Dec 2026. Poster asset: assets/posters/idle-game-dev-simulator-l.webp. Registry row set to rejected + permanent in the same patch.",
-   "recheck": "never: permanent image exclusion. Do not lift this when a play test starts working."
+   "reason": "play-test record says no-input: the game does not answer the arrow keys, so a visitor lands on a board that never moves. Indexed with a failing play test is worse than no page (Main, 16 Dec 2026).",
+   "evidence": "tools/gen/play_tests.json entry for idle-game-dev-simulator records result no-input; noindex_evidence_gate.py flagged it as 'play-test record says no-input but the page is index' on 16 Dec 2026.",
+   "recheck": "when a play test reaches a working round, lift this and the page returns to the index and the sitemap"
   },
   "trap-the-convoy": {
    "date": "2026-12-16",

@@ -11,11 +11,11 @@
   "two-player"
  ],
  "counts": {
-  "published": 658,
-  "rejected": 30,
+  "available": 11,
+  "controls-unverified-by-tooling": 2,
+  "published": 659,
+  "rejected": 28,
   "removed": 24,
-  "available": 10,
-  "controls-unverified": 2,
   "rows": 724
  },
  "games": [
@@ -13942,20 +13942,19 @@
    "slug": "idle-game-dev-simulator",
    "title": "Idle Game Dev Simulator",
    "category": "strategy",
-   "status": "rejected",
+   "status": "published",
    "assigned_to": null,
    "assigned_at": null,
    "tested_at": "2026-12-15",
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-15T06:16:34+02:00",
-   "reason": "image rule (permanent): the cover poster shows a large female face on the right, and the game is an office simulator whose staff and customer characters are women, so no cover replacement can fix it. The page stays out of the index and the sitemap for good. Decision by Main, 16 Dec 2026.",
-   "note": "Rejected permanently on the image rule 2026-12-16 (Main, from the live poster and the in-game characters). Page stays live at noindex,follow and out of sitemap-games.xml. Supersedes the earlier no-input play-test hold.",
+   "reason": "اللعبة متجمّدة عند المزوّد — العداد والوقت ما بيتحركوش، والمودال مش بيقبل أي إدخال. مش متحققة (١٥ ديسمبر ٢٢:٢٨)",
+   "note": null,
    "provider_id": null,
    "embed": "https://playgama.com/export/game/idle-game-dev-simulator?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
    "source": "playgama",
-   "orphan": true,
-   "permanent": true
+   "orphan": true
   },
   {
    "slug": "rocket-balance",
