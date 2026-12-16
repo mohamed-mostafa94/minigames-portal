@@ -362,3 +362,7 @@ html:has(.poster .play-req) .turn-cue,html.kbpage .stage .turn-cue{display:none!
 .kbpick{display:flex;flex-direction:column;min-width:0;text-decoration:none;color:var(--txt);background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .kbpick img{width:100%;aspect-ratio:1/1;height:auto;object-fit:cover;display:block;flex:0 0 auto}
 .kbpick span{font-size:11px;line-height:1.25;padding:5px 6px 7px;color:var(--dim);overflow:hidden;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;min-height:3.9em;text-overflow:ellipsis}
+
+/* The stage shows one picture. The publisher icon was a second image drawn over the poster, in the
+   middle of the play button's column; it belongs in the cards and the breadcrumb, not on the stage. */
+.poster .poster-logo{display:none!important}
