@@ -166,6 +166,12 @@
   "trap-the-convoy": {
    "date": "2026-12-16",
    "evidence": "Excluded from the GamePix content batch by Main's decision on 16 Dec 2026 (final; not to be counted in any counter). No reason was given with the decision, so none is recorded here. The Arabic copy written for it was removed the same day and no page, catalogue record or sitemap line was ever created."
+  },
+  "medieval-pong": {
+   "date": "2026-12-16",
+   "reason": "Image rule: the cover carried a statue of a woman and the page was live with index,follow. Indexing closed on 16 Dec 2026 as a preventive step while the reviewer decides whether the same figure appears inside the gameplay. The clean cover is already built and uploaded; the indexing decision waits for that verdict.",
+   "evidence": "Live read 2026-12-16 without a cache-buster: en/ar/fr all served index,follow and sitemap-games.xml carried 3 medieval-pong lines. Main, 16 Dec 2026: close the index now, do not wait.",
+   "recheck": "only after the reviewer says whether the figure appears in the gameplay; if it does not, restore index,follow with the new cover and a play_tests record"
   }
  },
  "content_holds": {},
