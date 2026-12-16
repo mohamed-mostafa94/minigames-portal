@@ -342,3 +342,13 @@ body[data-poki] .b2-play>.b2-rail-r{order:3!important}
 body[data-poki] .b2-play{margin-top:0!important;padding-top:0!important}
 body[data-poki] main{padding-top:0!important}
 body[data-poki] .crumbs{margin-bottom:8px!important}
+
+/* Main, 16 Dec 2026: on a desktop card the poster overlay stacked five lines of text on top of
+   the game's own art, and the last one was cut off by the card edge. Two lines stay - the
+   keyboard state and "Play now". The free/no-download line and the press-play hint are not
+   needed over the art; the facts table under the card already carries them. */
+@media (min-width:821px){
+  .poster .play-sub,
+  .poster .play-hint{display:none!important}
+  .poster .play-req{max-width:44ch;margin-top:0}
+}
