@@ -411,11 +411,11 @@ if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded'
 var mq=window.matchMedia("(max-width:820px)");
 function apply(){var b=document.getElementById("poster");if(!b)return;
  if(mq.matches){b.setAttribute("aria-disabled","true");}else{b.removeAttribute("aria-disabled");}}
-apply();
-if(mq.addEventListener){mq.addEventListener("change",apply);}else if(mq.addListener){mq.addListener(apply);}
+function boot(){apply();if(mq.addEventListener){mq.addEventListener("change",apply);}else if(mq.addListener){mq.addListener(apply);}
 document.addEventListener("click",function(e){var t=e.target;
  while(t&&t!==document.body){if(t.id==="poster"){if(t.getAttribute("aria-disabled")==="true"){
- e.preventDefault();e.stopPropagation();}return;}t=t.parentNode;}},true);
+ e.preventDefault();e.stopPropagation();}return;}t=t.parentNode;}},true);}
+if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",boot);}else{boot();}
 })();
 </script>
 </head>

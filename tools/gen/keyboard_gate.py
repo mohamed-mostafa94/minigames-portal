@@ -39,11 +39,11 @@ SCRIPT = '''<script data-fx="keygate">
 var mq=window.matchMedia("(max-width:820px)");
 function apply(){var b=document.getElementById("poster");if(!b)return;
  if(mq.matches){b.setAttribute("aria-disabled","true");}else{b.removeAttribute("aria-disabled");}}
-apply();
-if(mq.addEventListener){mq.addEventListener("change",apply);}else if(mq.addListener){mq.addListener(apply);}
+function boot(){apply();if(mq.addEventListener){mq.addEventListener("change",apply);}else if(mq.addListener){mq.addListener(apply);}
 document.addEventListener("click",function(e){var t=e.target;
  while(t&&t!==document.body){if(t.id==="poster"){if(t.getAttribute("aria-disabled")==="true"){
- e.preventDefault();e.stopPropagation();}return;}t=t.parentNode;}},true);
+ e.preventDefault();e.stopPropagation();}return;}t=t.parentNode;}},true);}
+if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",boot);}else{boot();}
 })();
 </script>'''
 
@@ -52,6 +52,7 @@ BLOCK = CSS + "\n" + SCRIPT
 OLD_SCRIPT = re.compile(
     r'<script>\s*\(function\(\)\{var mq=window\.matchMedia\("\(max-width:820px\)"\).*?</script>', re.S)
 HAVE = re.compile(r'data-fx="keygate"')
+BLOCK_RE = re.compile(r'<style data-fx="keygate">.*?</style>\s*<script data-fx="keygate">.*?</script>', re.S)
 NEEDS = re.compile(r'class="(?:gate|play-req)"')
 
 
@@ -86,16 +87,23 @@ def main():
             skipped += 1
             continue
         if HAVE.search(s):
-            already += 1
+            if BLOCK_RE.search(s) and BLOCK_RE.search(s).group(0) == BLOCK:
+                already += 1
+                continue
+            if check:
+                problems.append(str(p.relative_to(ROOT)) + " (stale gate block)")
+                continue
+            p.write_text(BLOCK_RE.sub(BLOCK, s, count=1), encoding="utf-8")
+            wrote += 1
             continue
         if check:
             problems.append(str(p.relative_to(ROOT)))
             continue
         s2 = OLD_SCRIPT.sub("", s)
-        if "</head>" in s2:
-            s2 = s2.replace("</head>", BLOCK + "\n</head>", 1)
+        if "</body>" in s2:
+            s2 = s2.replace("</body>", BLOCK + "\n</body>", 1)
         else:
-            s2 = s2.replace("<body", BLOCK + "\n<body", 1)
+            s2 = s2.replace("</head>", BLOCK + "\n</head>", 1)
         p.write_text(s2, encoding="utf-8")
         wrote += 1
 
