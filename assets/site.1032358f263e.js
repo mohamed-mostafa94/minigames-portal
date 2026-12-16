@@ -221,7 +221,7 @@
       // a frame that never loads is a stuck player, not a slow game: one retry, then leave it alone
       loadWatch=setTimeout(function(){ loadWatch=0;
         if(!fLoaded && document.body.classList.contains('playing')){ try{ frame.src=src; }catch(e0){}
-          setTimeout(function(){ if(!fLoaded && document.body.classList.contains('playing') && window.__khNoGL){ khNoGL(); } },6000); } }, 4000);
+          setTimeout(function(){ if(!fLoaded && document.body.classList.contains('playing')){ khNoGL(); } },11000); } }, 4000);
     }
     poster.hidden=true;
     showLoad();
@@ -400,20 +400,21 @@
   }catch(e){ __khGL2=true; return true; } }
   function khNoGL(){
     var l=(document.documentElement.getAttribute('lang')||'ar').slice(0,2);
-    var T={ ar:{m:'اللعبة دي محتاجة متصفح بيشغّل الرسومات. جرّب تحديث المتصفح، أو افتح لعبة تانية.', o:'ألعاب تانية'},
-            en:{m:'This game needs a browser with graphics acceleration. Try updating your browser, or open another game.', o:'Other games'},
-            fr:{m:'Ce jeu nécessite un navigateur avec accélération graphique. Mettez votre navigateur à jour ou ouvrez un autre jeu.', o:'Autres jeux'} }[l] || null;
-    if(!T){ T={m:'اللعبة دي محتاجة متصفح بيشغّل الرسومات. جرّب تحديث المتصفح، أو افتح لعبة تانية.', o:'ألعاب تانية'}; }
+    var T={ ar:{m:'اللعبة لسه بتفتح. لو مفيش حاجة ظهرت، جرّب تفتحها تاني.', o:'ألعاب تانية', r:'إعادة المحاولة'},
+            en:{m:'The game is still opening. If nothing shows, try opening it again.', o:'Other games', r:'Try again'},
+            fr:{m:'Le jeu est encore en train de s\'ouvrir. Si rien ne s\'affiche, essayez de le relancer.', o:'Autres jeux', r:'Réessayer'} }[l] || null;
+    if(!T){ T={m:'اللعبة لسه بتفتح. لو مفيش حاجة ظهرت، جرّب تفتحها تاني.', o:'ألعاب تانية', r:'إعادة المحاولة'}; }
     var d=document.getElementById('kh-nogl');
     if(!d){ d=document.createElement('div'); d.id='kh-nogl'; d.className='kh-nogl';
-      d.innerHTML='<div class="kh-nogl-box"><p></p><a class="kh-nogl-link" href="/games/"></a></div>';
+      d.innerHTML='<div class="kh-nogl-box"><p></p><a class="kh-nogl-link" href="/games/"></a><button type="button" class="kh-nogl-retry"></button></div>';
       document.body.appendChild(d);
       d.querySelector('a').addEventListener('click', function(){ d.style.display='none'; });
     }
     d.querySelector('p').textContent=T.m; d.querySelector('a').textContent=T.o;
-    /* kh-nogl v2: شيل الـiframe من الـDOM خالص - الرسالة كانت بتترسم فوق بوكس الخطأ وبيبان من وراها */
-    try{ var fr=document.getElementById('gameFrame'); if(fr){ fr.style.visibility='hidden'; } }catch(eB){}
-    try{ var po=document.getElementById('poster'); if(po){ po.hidden=true; } }catch(eP){}
+    /* the frame is never hidden and never removed: the message sits over it and a retry is offered */
+    var rb=d.querySelector('.kh-nogl-retry');
+    if(rb){ rb.textContent=T.r; rb.onclick=function(){ d.style.display='none';
+      try{ var f=document.getElementById('gameFrame'); if(f){ var s0=f.getAttribute('data-src')||''; if(s0){ f.src=s0; } } }catch(eR){} }; }
     d.style.display='flex';
   }
   function khOvlText(){
