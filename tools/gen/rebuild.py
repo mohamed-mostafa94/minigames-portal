@@ -176,6 +176,9 @@ STEPS = [
     # a hand copy on every keyboard-only page.
     # Main, 16 Dec 2026: the pre-push half of the image check. A page that names an asset the
     # tree does not have fails here; whether the live host serves it is scan_images_live.py.
+    # Main, 16 Dec 2026: a page may only say what its own source file says. A new game shipped
+    # with the donor shell's FAQ and JSON-LD; this refuses it, for the pages this build touched.
+    "check_page_from_source.py --changed",
     "check_asset_refs.py",
     "keyboard_gate.py",
     "check_exclusions_indexable.py",
