@@ -3,7 +3,7 @@
    middle of the screen, and choosing does not move the page. */
 .bg-privacy-tools{display:flex;justify-content:center;padding:12px 12px 16px;position:relative;z-index:0}
 .bg-privacy-tools .bg-privacy-open{box-sizing:border-box;min-height:36px;padding:6px 12px;font:600 13px/1.3 system-ui,sans-serif;border:1px solid #50688f;border-radius:7px;color:#1b417d;background:#fff;cursor:pointer}
-.bg-privacy-bar{position:fixed;left:0;right:0;bottom:0;z-index:120;display:flex;align-items:center;gap:8px;
+.bg-privacy-bar{position:fixed;left:0;right:0;bottom:0;z-index:120;display:flex;align-items:flex-start;gap:8px;
   box-sizing:border-box;padding:6px 10px;background:#fff;color:#18243a;border-top:1px solid #dce5f2;
   font:500 12.5px/1.3 system-ui,sans-serif;box-shadow:0 -2px 12px #11193222;
   padding-bottom:calc(6px + env(safe-area-inset-bottom,0px))}
@@ -21,6 +21,10 @@
 @media(max-width:520px){
   .bg-privacy-bar{padding:5px 8px;padding-bottom:calc(5px + env(safe-area-inset-bottom,0px));gap:6px;font-size:12px}
   .bg-privacy-line{font-size:12px}
+  /* the disclosure must be readable in full on a phone: it wraps to two lines instead of being
+     cut with an ellipsis (measured 16 Dec 2026 at 390: FR needed 318px in a 158-207px slot) */
+  .bg-privacy-line{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.25}
+  .bg-privacy-actions{align-self:center}
   .bg-privacy-state{display:none}
   .bg-privacy-bar .bg-privacy-option{min-height:30px;padding:3px 9px;font-size:12px}
 }
