@@ -604,3 +604,12 @@ for every other game; this is a decision about this one game.
 What came back: the three pages (EN/AR/FR), the catalogue entry, the listing cards on the
 home page, /games/, /category/arcade/ and the computer-games pages, the tag pages, the
 search data, live-slugs, the sitemap entries, and the icon rails.
+
+## trap-the-convoy is out of the GamePix batch
+
+Main excluded `trap-the-convoy` from the six-game GamePix content batch on 16 Dec 2026 and called
+it final: it is not to be counted in any counter, and no reason came with the decision. The Arabic
+copy written for it that morning was deleted in the same commit, no page or catalogue record ever
+existed, and the slug now sits in `noindex_hold.json` under `held` so no later build or publish run
+can pick it up by name. The other five (billiards-on-ice, sumo-shove, jump-rally, funny-shooter-2,
+racing-ball-3d) stand.
