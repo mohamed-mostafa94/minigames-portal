@@ -223,12 +223,15 @@ body.expanded .stage>.stage-bar{border-top:1px solid var(--line)}
 .stage>.stage-ctl .bar-btn[hidden]{display:none!important}
 /* The controls sit inside .stage-frame, absolutely at top:8px right:8px - over the provider's ad close
    button. They move out of the iframe box entirely: a centred row under the frame, always ours. */
-.stage-frame>.stage-ctl{position:absolute!important;top:calc(100% + 8px)!important;left:50%!important;
-  right:auto!important;inset-inline-end:auto!important;transform:translateX(-50%)!important;
+.stage-frame>.stage-ctl{position:absolute!important;top:auto!important;bottom:calc(100% + 8px)!important;
+  left:50%!important;right:auto!important;inset-inline-end:auto!important;transform:translateX(-50%)!important;
   display:flex!important;gap:8px!important;z-index:5!important}
 .stage-frame>.stage-ctl .bar-btn{position:static!important;background:var(--glass)!important;
   color:var(--txt)!important;border:1px solid var(--line)!important;opacity:1!important}
-.stage-frame:has(>.stage-ctl){margin-bottom:46px}
+/* 16 Dec 2026 10:35 (Mohamed, via Main): the expand button sat under the game and, when it grew the
+   frame, ended up off the screen. It is ABOVE the game now - bottom:calc(100% + 8px) puts the row just
+   above the frame, still outside the iframe box so it never covers the provider's ad close button. */
+.stage-frame:has(>.stage-ctl){margin-top:52px;margin-bottom:0}
 /* Main, 16 Dec 2026 00:04 (item 2, black bars in fullscreen): expanded mode was only as wide as the
    card and the frame was width-limited, so the game sat in a box with bars on both sides. Expanded
    now fills the viewport, the frame is sized by the game's own ratio against 100dvh, and any bar is
