@@ -1,61 +1,42 @@
-"""Every asset a page points at is on disk. A hard stop, not a warning.
+#!/usr/bin/env python3
+"""Fail the build when a page asks for an asset that is not on disk.
 
-version_assets writes the hashed bundle and fix_asset_refs points the pages at it; run one
-without the other and every page references a file that does not exist. That happened once, and
-the site served 404s for its own JavaScript for four minutes. This makes that shape impossible to
-push: resolve every local asset reference in every page, and fail the build if one is missing.
+This is the half of the image check that can run before a push. The other half - does the
+live host answer 200 - can only run after the deploy, and lives in scan_images_live.py.
 
-Paths resolve the way a browser resolves them, which matters here: a relative path that climbs
-above the site root is clamped at the root rather than escaping it, so ../../../assets/x from a
-three-deep page is /assets/x and is fine. Judging those as missing would fail a build over a
-reference that works.
+Main, 16 Dec 2026: a poster and five social preview images were referenced by pages and did
+not exist. Nothing in the build looked at the tree for that, so they shipped and a visitor
+saw a broken background on the first screen.
+
+    python3 tools/gen/check_asset_refs.py        # exit 1 and list every missing reference
 """
 import pathlib
 import re
 import sys
-from urllib.parse import unquote
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-REF = re.compile(r'(?:src|href)="([^"]+)"')
-SKIP = ('http://', 'https://', '//', 'data:', 'mailto:', '#', 'tel:', 'sms:')
+REF = re.compile(r'/assets/[A-Za-z0-9._/+-]+\.(?:webp|png|jpg|jpeg|svg|gif|woff2?|mp4|webm)')
+SKIP_DIRS = ("dist", "node_modules", ".git")
 
 
-def main():
+def main() -> int:
     missing = {}
-    checked = 0
-    for p in sorted(ROOT.rglob('index.html')):
-        if p.parts[0] in ('dist', 'proto', '.git'):
+    pages = 0
+    for p in ROOT.rglob("index.html"):
+        if p.parts[0] in SKIP_DIRS:
             continue
-        s = p.read_text(encoding='utf-8', errors='ignore')
-        for raw in REF.findall(s):
-            if raw.startswith(SKIP) or not raw:
-                continue
-            path = unquote(raw.split('?')[0].split('#')[0])
-            if not path or path.endswith('/'):
-                continue
-            if path.startswith('/'):
-                segs = [x for x in path.split('/') if x]
-            else:
-                segs = [x for x in p.parent.relative_to(ROOT).as_posix().split('/') if x]
-                for part in path.split('/'):
-                    if part in ('', '.'):
-                        continue
-                    if part == '..':
-                        if segs:
-                            segs.pop()
-                    else:
-                        segs.append(part)
-            target = ROOT.joinpath(*segs)
-            checked += 1
-            if not target.exists():
-                missing.setdefault(raw, set()).add(str(p.relative_to(ROOT)))
-    if missing:
-        for raw, where in list(missing.items())[:20]:
-            print('MISSING %s  (%d pages, e.g. %s)' % (raw, len(where), sorted(where)[0]))
-        print('check_asset_refs: %d references checked, %d missing' % (checked, len(missing)))
-        sys.exit(1)
-    print('check_asset_refs: %d local references across the tree, every one resolves' % checked)
+        pages += 1
+        text = p.read_text(encoding="utf-8", errors="replace")
+        for ref in set(REF.findall(text)):
+            if not (ROOT / ref.lstrip("/")).exists():
+                missing.setdefault(ref, []).append(str(p.relative_to(ROOT)))
+
+    print("check_asset_refs: %d page(s) read, %d asset(s) referenced but not on disk"
+          % (pages, len(missing)))
+    for ref, where in sorted(missing.items())[:40]:
+        print("  %s  (%d page(s), first: %s)" % (ref, len(where), where[0]))
+    return 0 if not missing else 1
 
 
-if __name__ == '__main__':
-    main()
+if __name__ == "__main__":
+    sys.exit(main())

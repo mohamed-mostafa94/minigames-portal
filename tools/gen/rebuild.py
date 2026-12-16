@@ -174,6 +174,9 @@ STEPS = [
     # pages the build happens to touch. A held or excluded slug that is indexable fails here.
     # Main, 16 Dec 2026: the keyboard gate is one block injected everywhere it is needed, not
     # a hand copy on every keyboard-only page.
+    # Main, 16 Dec 2026: the pre-push half of the image check. A page that names an asset the
+    # tree does not have fails here; whether the live host serves it is scan_images_live.py.
+    "check_asset_refs.py",
     "keyboard_gate.py",
     "check_exclusions_indexable.py",
     "check_game_figures.py",
