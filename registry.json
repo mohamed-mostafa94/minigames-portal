@@ -11,12 +11,12 @@
   "two-player"
  ],
  "counts": {
-  "published": 659,
-  "available": 12,
+  "available": 11,
   "controls-unverified-by-tooling": 2,
-  "rejected": 27,
-  "removed": 23,
-  "written": 1
+  "published": 659,
+  "rejected": 28,
+  "removed": 24,
+  "rows": 724
  },
  "games": [
   {
@@ -1095,15 +1095,16 @@
    "category": "shooting",
    "assigned_at": 1797285600,
    "backfilled": null,
-   "status": "published",
+   "status": "rejected",
    "assigned_to": null,
    "tested_at": "2026-12-14T15:26:00+02:00",
    "tested_by": "boxgames QA reviewer + independent second tester (report to main 2026-12-14)",
    "input": "mouse|keyboard",
    "published_at": "2026-12-14T15:45:45+02:00",
    "reason": "not mobile-ready (Main, 15 Dec 2026). Held out of the index and the sitemap for good: it came back once through a rebuild, and this file is the one place every writer has to read.",
-   "note": "Verification report 2026-12-14. Playable: a click then Tab moved ammo from 30/30 to 29/30. Controls: mouse and keyboard. Ads: one, with Skip. Defect: it sat on \"Building the arena... 0%\" for about 70 s, which is a slow load the page should mention, not a reason to refuse it. Short verification session, basic controls only, not a full review: levels, difficulty and the end of the game are not covered.",
-   "source": "gamemonetize"
+   "note": "Verification report 2026-12-14. Playable: a click then Tab moved ammo from 30/30 to 29/30. Controls: mouse and keyboard. Ads: one, with Skip. Defect: it sat on \"Building the arena... 0%\" for about 70 s, which is a slow load the page should mention, not a reason to refuse it. Short verification session, basic controls only, not a full review: levels, difficulty and the end of the game are not covered. | Status corrected 2026-12-16 (main: option b): the page stays live and playable but held out of the index and the sitemap by decision, so `published` was the wrong word for it. `rejected` is the closest state the registry already uses for a page that is kept but not offered to search; there is no separate `held` value and inventing one would break the status counts.",
+   "source": "gamemonetize",
+   "permanent": true
   },
   {
    "slug": "paintballzio",
@@ -13435,7 +13436,7 @@
    "tested_by": null,
    "input": null,
    "published_at": null,
-   "reason": "content rule: the game's core mechanic is making music (a Sprunki/Incredibox-style music mixer), and music and dance are on the site's banned list (Mohamed, 15 Dec 2026). Hidden the same day: noindex on all three languages, out of the sitemap and out of the listing cards. The page is kept, not deleted.",
+   "reason": "content rule: the game's core mechanic is making music (a Sprunki/Incredibox-style music mixer), and music and dance are on the site's banned list (Mohamed, 15 Dec 2026). Hidden the same day: noindex on all three languages, out of the sitemap and out of the listing cards. The page is kept, not deleted. Second, independent reason: the poster shows a female-coded character (pink hair bow and long lashes on a large, clearly readable figure), which breaks the image rule, and the game is Sprunki horror-flavoured content, which does not belong on a family game site. Permanent.",
    "note": null,
    "source": "playgama",
    "source_evidence": {
@@ -13443,7 +13444,8 @@
     "embed": "https://playgama.com/export/game/sprunki-2c27-1?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
     "previous_source": "gamemonetize",
     "checked_at": "2026-12-16"
-   }
+   },
+   "permanent": true
   },
   {
    "slug": "sunleaf",
