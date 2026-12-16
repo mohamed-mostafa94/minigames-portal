@@ -122,7 +122,7 @@ def check(slug):
                 bad.append("%s: breadcrumb crumb is not %s" % (rel, want))
         if spec and 'src="%sassets/shots/%s-1-v1.webp"' % (pre, slug) not in s:
             bad.append("%s: figure/poster asset path is not %sassets" % (rel, pre))
-        figm = re.search(r"<figure>.*?</figure>", s, re.S)
+        figm = re.search(r"<figure[^>]*>.*?</figure>", s, re.S)
         if not figm or 'alt=""' in figm.group(0):
             bad.append("%s: figure missing or empty alt" % rel)
         pm = re.search(r'<img class="poster-bg"[^>]*>', s)
@@ -223,12 +223,12 @@ def cross_lang(slug):
             "faq": len(re.findall(r"<details><summary>", s)),
         }
         ctrl = re.findall(r'<div class="ctrl"><span>[^<]*</span><span>(.*?)</span></div>', s)
-        plat = re.findall(r'<b>(?:Platform|الجهاز|Plateforme)</b><span>(.*?)</span>', s)
+        plat = re.findall(r'<b>(?:Platform|الجهاز|المنصة|Plateforme)</b><span>(.*?)</span>', s)
         if not plat:
             # a page that carries the platform claim only in its info table (the standalone
             # Platform line duplicated the "Plays on" row and was removed, 16 December 2026)
             plat = re.findall(
-                r'<th scope="row"[^>]*>(?:Plays on|Fonctionne sur|يعمل على)</th><td[^>]*>(.*?)</td>', s)
+                r'<th scope="row"[^>]*>(?:Plays on|Fonctionne sur|يعمل على|المنصة)</th><td[^>]*>(.*?)</td>', s)
         if not ctrl or not plat:
             bad.append("%s: could not read the Controls or Platform line" % rel)
             continue
