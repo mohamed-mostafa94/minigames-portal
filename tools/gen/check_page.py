@@ -220,6 +220,11 @@ def cross_lang(slug):
         }
         ctrl = re.findall(r'<div class="ctrl"><span>[^<]*</span><span>(.*?)</span></div>', s)
         plat = re.findall(r'<b>(?:Platform|الجهاز|Plateforme)</b><span>(.*?)</span>', s)
+        if not plat:
+            # a page that carries the platform claim only in its info table (the standalone
+            # Platform line duplicated the "Plays on" row and was removed, 16 December 2026)
+            plat = re.findall(
+                r'<th scope="row"[^>]*>(?:Plays on|Fonctionne sur|يعمل على)</th><td[^>]*>(.*?)</td>', s)
         if not ctrl or not plat:
             bad.append("%s: could not read the Controls or Platform line" % rel)
             continue
