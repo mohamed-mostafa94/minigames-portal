@@ -366,10 +366,10 @@ html body .stage-ctl #closeBtn::before{font-size:19px!important}
 <style data-fx="posterpos">/* 14 Dec 2026: the poster is pinned to its top on every breakpoint, phone included. */.stage-port .poster-bg{object-position:50% 0!important}body:not(.playing) .stage-port .poster-bg{object-position:50% 0!important}@media (max-width:759px){body:not(.playing) .stage-port .poster-bg{object-position:50% 0!important}}@media (max-width:820px){.poster-bg{object-position:50% 0!important}}</style><style data-fx="kh-open">
 .kh-open{max-width:70ch;margin:0 auto;padding:.4rem 1rem .2rem}
 .kh-open h1{margin:.2rem 0 .45rem;font-size:1.55rem;line-height:1.25}
-.article .kh-desc{display:-webkit-box!important;-webkit-line-clamp:3!important;-webkit-box-orient:vertical!important;overflow:hidden!important;margin:.35rem 0}
-.article .kh-desc.rm-open{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important}
-.kh-more{margin:.35rem 0 0;background:none;border:0;padding:0;font:inherit;font-weight:700;color:#1a5fd0;cursor:pointer;text-decoration:underline}
-.kh-more[hidden]{display:none}
+
+
+
+
 @media (min-width:900px){.kh-open{padding:0 0 .2rem}}
 </style>
 <style>.b2-play{display:grid;grid-template-columns:80px auto 80px;gap:14px;justify-content:center;align-items:start;max-width:1360px;margin:10px auto 0;padding:0 12px}.b2-play .b2-gcard{margin:0;width:min(100%,calc((100dvh - 190px) * var(--gcardr,1.4)));margin-inline:auto}.b2-rail{display:flex;flex-direction:column;gap:8px;max-height:min(calc(100dvh - 130px),800px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;-ms-overflow-style:none;padding:0}.b2-rail::-webkit-scrollbar{display:none}.b2-ic{display:block;width:80px;height:80px;flex:0 0 auto;border-radius:15px;overflow:hidden;background:var(--card);border:1px solid var(--line);box-shadow:0 2px 10px rgba(0,0,0,.18)}.b2-ic img{display:block;width:100%;height:100%;object-fit:cover;border:0}.b2-strip{display:flex;gap:10px;justify-content:space-between;width:fit-content;max-width:100%;margin:12px auto 0;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;scrollbar-width:none;padding:0}.b2-strip::-webkit-scrollbar{display:none}.b2-strip .b2-ic{flex:0 0 auto;scroll-snap-align:start}@media (max-width:1099px){.b2-play{grid-template-columns:minmax(0,1fr);padding:0 10px}.b2-rail{display:none}.b2-play .b2-gcard{width:100%}.b2-strip{gap:9px}.b2-strip .b2-ic{width:84px;height:84px}}</style><link rel="stylesheet" href="/assets/box-privacy.v1.css?v=ed63af6122">
@@ -432,7 +432,7 @@ html body .stage-ctl #closeBtn::before{font-size:19px!important}
 <p class="kh-desc">A block puzzle with a plain rule: an eight by eight board, and three shapes in every turn.</p>
 <p class="kh-desc">The publisher is Big Game Freaks, the rating sits at 4.4 from 174 reviews, and the screen is portrait.</p><div class="pg-ad pg-ad-sq" data-ad="banner_3" aria-hidden="true"><div id="pgadsq"></div></div>
 <p class="kh-desc">And the name states the idea, blocks and nothing else: no clock, no opponent, and the board is the only thing against you.</p>
-<button class="kh-more" type="button" aria-expanded="false" hidden>Read more</button>
+
 <h2>The turn</h2>
 <p>Each turn hands you three shapes, and you place them one at a time into empty squares.</p>
 <p>Once the three are down a new set of three appears, so no old shape stays behind to wait with.</p>
@@ -685,17 +685,7 @@ window.addEventListener('load',function(){ [0,120,400].forEach(function(t){ setT
 watch();
 })();
 </script>
-<script data-fx="kh-open">
-(function(){var ps=document.querySelectorAll('.kh-desc'),b=document.querySelector('.kh-more');
-if(!ps.length||!b)return;
-function anyClamped(){for(var i=0;i<ps.length;i++){if(ps[i].scrollHeight-ps[i].clientHeight>2)return true}return false}
-function sync(){if(ps[0].classList.contains('rm-open')){b.hidden=false;return}b.hidden=!anyClamped()}
-b.addEventListener('click',function(){var open=!ps[0].classList.contains('rm-open');
-for(var i=0;i<ps.length;i++){ps[i].classList.toggle('rm-open',open)}
-b.textContent=open?"Read less":"Read more";b.setAttribute('aria-expanded',open?'true':'false');b.hidden=false});
-if(document.readyState!=='loading'){sync()}else{document.addEventListener('DOMContentLoaded',sync)}
-window.addEventListener('load',sync);setTimeout(sync,150);})();
-</script>
+
 <!--fit_strip--><script>(function(){function fit(){var f=document.querySelector('.b2-play .stage-frame'),s=document.querySelector('.b2-strip');if(!f||!s)return;var w=Math.round(f.getBoundingClientRect().width),cap=document.documentElement.clientWidth-20;if(w<=0)return;if(w>cap)w=cap;if(Math.abs(s.getBoundingClientRect().width-w)>1){s.style.width=w+'px';}}fit();window.addEventListener('resize',fit);window.addEventListener('load',fit);})();</script>
 <style data-fx="fs-screen">
 /* expanded = fullscreen, also where the Fullscreen API does not exist (iOS Safari) */
