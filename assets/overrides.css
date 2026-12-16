@@ -441,3 +441,10 @@ html:has(.poster .play-req) .turn-cue,html.kbpage .stage .turn-cue{display:none!
      taller without). Portrait and desktop keep it. */
   html body .b2-play .b2-gcard.b2-gcard-narrow .stage-cap{display:none!important}
 }
+
+/* 16 Dec 2026 (Main): the "press play again" line was clipped by .poster's overflow:hidden - measured
+   on /game/sumo-shove/ at 390 the line's bottom was 462 against the poster's 453 (9px cut), at 1280
+   571 against 559 (12px), French 469 against 453 (16px). The poster centres its children in a fixed
+   box, so a line that does not fit is simply cut. Pinning the line to the bottom of the poster keeps
+   it inside the box at every width and in every language, and leaves the play button centred. */
+.poster .play-hint{position:absolute;left:0;right:0;bottom:10px;margin:0 auto;width:auto}
