@@ -275,6 +275,16 @@
   function layoutFrame(){
     sizeStage();
     var fr=stage.querySelector('.stage-frame'); if(!fr) return;
+    if(stage.classList.contains('stage-fill') && document.fullscreenElement===stage){
+      var _w=window.innerWidth,_h=window.innerHeight;
+      fr.style.setProperty('width',_w+'px','important');fr.style.setProperty('height',_h+'px','important');
+      fr.style.setProperty('max-width','none','important');fr.style.setProperty('max-height','none','important');
+      fr.style.setProperty('aspect-ratio','auto','important');
+      var _i=document.getElementById('gameFrame');
+      if(_i){_i.style.setProperty('width',_w+'px','important');_i.style.setProperty('height',_h+'px','important');
+        _i.style.setProperty('max-width','none','important');_i.style.setProperty('max-height','none','important');
+        try{var _cw=_i.contentWindow;if(_cw)_cw.dispatchEvent(new Event('resize'));}catch(e){}}
+      return; }
     var bar=stage.querySelector('.stage-bar'), foot=stage.querySelector('.stage-foot');
     var bh=bar?bar.offsetHeight:0, fh=foot?foot.offsetHeight:0;
     if(document.body.classList.contains('playing')) bh=0; // the bar overlays the frame, it must not eat height
