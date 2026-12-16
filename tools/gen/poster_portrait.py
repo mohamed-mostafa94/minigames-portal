@@ -35,7 +35,9 @@ def build(slug, gar):
         return None, "no source"
     shot = Image.open(src).convert("RGB")
     ch = max(1, round(CW / gar))
-    s = min(CW / shot.width, ch / shot.height)
+    # حد أدنى للهامش: الأرت ما يلمسش حرف الكانفس، وإلا عنوان اللعبة يجي على أول صف
+    # (poster_gate: "a title sits on row 0"). 6% فوق و6% تحت و3% يمين وشمال.
+    s = min(CW * 0.94 / shot.width, ch * 0.88 / shot.height)
     fg = shot.resize((max(1, round(shot.width * s)), max(1, round(shot.height * s))), Image.LANCZOS)
     cs = max(CW / shot.width, ch / shot.height)
     bg = shot.resize((max(1, round(shot.width * cs)), max(1, round(shot.height * cs))), Image.LANCZOS)
