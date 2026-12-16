@@ -376,4 +376,4 @@ html:has(.poster .play-req) .turn-cue,html.kbpage .stage .turn-cue{display:none!
 .stage,.stage-frame{aspect-ratio:var(--posr,16/9)!important;height:auto!important;min-height:0!important}
 .stage .poster,.stage .poster-bg{aspect-ratio:var(--posr,16/9)!important}
 .poster .poster-bg{object-fit:cover!important;height:100%!important;width:100%!important}
-.stage .poster{height:100%!important}
+.stage .poster{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;aspect-ratio:auto!important}
