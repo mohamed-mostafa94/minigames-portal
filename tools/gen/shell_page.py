@@ -30,6 +30,22 @@ def grab(pat, text, what):
     return m
 
 
+def _article_span(source):
+    """Start and end offsets of the first <div class="article"> element, nested divs counted."""
+    i = source.find('<div class="article"')
+    if i < 0:
+        return None
+    m = re.match(r'<div\b[^>]*>', source[i:], re.I)
+    if not m:
+        return None
+    depth = 1
+    body = i + m.end()
+    for t in re.finditer(r'<(/?)div\b[^>]*>', source[body:], re.I):
+        depth += -1 if t.group(1) else 1
+        if depth == 0:
+            return i, body + t.end()
+    return None
+
 DUPES = []
 
 
@@ -143,8 +159,14 @@ def build(slug, lang, dest_root, row=None, source=None):
     # ---------- prose ----------
     s = re.sub(r'<h1[^>]*>.*?</h1>', lambda m: '<h1>%s</h1>' % h1, s, count=1, flags=re.S)
     s = re.sub(r'<p class="b2-glede">.*?</p>', lambda m: '<p class="b2-glede">%s</p>' % lede, s, count=1, flags=re.S)
-    s = re.sub(r'<div class="article">.*?</div>\s*(?=<div class="faq")',
-               lambda m: '<div class="article">%s</div>\n' % article, s, count=1, flags=re.S)
+    # Main, 16 Dec 2026: the article was swapped with a regex that stopped at the first
+    # </div>, so every section the donor carried after that point (its own "about", "tips",
+    # "who it suits" blocks) survived into the new page and tripped the donor guard. Replace
+    # the whole element, counting nested divs, the way article_block.extract already reads it.
+    span = _article_span(s)
+    if span is None:
+        raise SystemExit('shell has no article block')
+    s = s[:span[0]] + '<div class="article">%s</div>' % article + s[span[1]:]
     s = re.sub(r'<div class="faq">.*?</details>', lambda m: '<div class="faq">%s' % faq, s, count=1, flags=re.S)
 
     # ---------- identity ----------
@@ -230,6 +252,17 @@ def build(slug, lang, dest_root, row=None, source=None):
     s = s.replace('1941 FROZEN FRONT', name).replace('1941 frozen front', name)
     # Share links and the embed URL carry the title form-encoded with plus signs.
     s = s.replace('1941+Frozen+Front', name.replace(' ', '+'))
+    # The localized donor title (Arabic, French) is not the English string above: it is the
+    # shell's own <h1> and <title>, and it also appears in the iframe title, the share URLs and
+    # the FAQ answers. Replace those exact strings with this page's own, in plain and
+    # plus-encoded form, so nothing of the donor's language survives.
+    _shell_src = SHELL[lang].read_text(encoding='utf-8')
+    _m = re.search(r'<h1[^>]*>(.*?)</h1>', _shell_src, re.S)
+    _t = re.search(r'<title>(.*?)</title>', _shell_src, re.S)
+    for _donor in [x.strip() for x in ((_m.group(1) if _m else ''), (_t.group(1) if _t else '')) if x.strip()]:
+        s = s.replace(_donor, h1.strip())
+        s = s.replace(quote(_donor, safe=''), quote(h1.strip(), safe=''))
+        s = s.replace(_donor.replace(' ', '+'), h1.strip().replace(' ', '+'))
 
     s = share_tags(s, f"{OUT[lang]}/{slug}/index.html")
 
