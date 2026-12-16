@@ -1,0 +1,165 @@
+{
+  "slug": "billiards-on-ice",
+  "name": "Billiards on Ice",
+  "publisher": "GamePix",
+  "category": "",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Billiards on Ice is a two-net table game on ice. The aim is to move small disks into your rival's net, while keeping them out of yours.",
+    "fr": "Billiards on Ice est un jeu de table à deux filets, sur la glace. Il faut envoyer les petits palets dans le filet adverse, sans les laisser entrer dans le vôtre."
+  },
+  "controls": {
+    "en": [
+      "Arrow keys fine-tune the aim and the power of the shot.",
+      "Hold Space to charge a shot and release to strike.",
+      "P pauses and resumes, M mutes, and R retries after a loss."
+    ],
+    "fr": [
+      "Les flèches règlent finement la visée et la puissance du tir.",
+      "Maintenez Espace pour charger le tir, puis relâchez pour frapper.",
+      "P met en pause, M coupe le son et R relance après une défaite."
+    ]
+  },
+  "meta": {
+    "en": {
+      "title": "Billiards on Ice, ten opponents on a rink that keeps changing",
+      "description": "Clear ten rivals on shifting ice arenas in Billiards on Ice, where a shot that looks safe can send a disk into your own net and hand over the point."
+    },
+    "fr": {
+      "title": "Billiards on Ice, dix adversaires sur une glace qui change",
+      "description": "Affrontez dix rivaux sur des patinoires qui évoluent dans Billiards on Ice, où un tir trop fort peut envoyer un palet dans votre propre filet."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "Learn what scores for whom",
+        "p": [
+          "The big disk is the one you strike. The smaller disks are what actually score. Push them into your rival's net and the point is yours. The trap is that the ice does not care which net a disk belongs to: any small disk that slides into your own net gives the point to the other side.",
+          "That single rule decides how you aim, and it is worth reading twice before your first shot. A direct line at a cluster near the middle can be worth less than a softer shot that moves one disk without sending another drifting behind you. Before you charge a shot, look past the disk you are hitting and check where the ones around it will travel."
+        ]
+      },
+      {
+        "h2": "Treat a soft shot as a real option",
+        "p": [
+          "Charging a shot to full power feels like progress, but the publisher's own advice points the other way: a soft shot can prevent unintended consequences, including disks ending up in your own net. Power is a choice you make with Space, not a fixed setting, so treat a light tap as a full move rather than a warm-up.",
+          "A soft shot is also easier to repeat. If a gentle push moves one disk toward the rival's net without disturbing the rest, you have found a line you can use again on a similar layout. Hard shots are harder to read in advance and leave the rink harder to judge on the next turn."
+        ]
+      },
+      {
+        "h2": "Read each arena before the first shot",
+        "p": [
+          "There are ten opponents to face, and the arenas change as you go. A layout that gave you an easy angle in one arena may offer nothing in the next. Use the first shot of a round to see how the ice carries the disks, then decide whether your plan needs a different line.",
+          "Watch the edges as well as the middle. A disk near the rail has less room to travel and fewer ways to escape your own net, while a disk in open ice can slide further than you expect. That difference decides whether a soft push is enough or whether the shot needs more force behind it."
+        ]
+      },
+      {
+        "h2": "Handle the big disk going in",
+        "p": [
+          "If the big disk itself slides into a net, the round does not end and the point is not scored. It returns to the middle of the ice and play continues. That makes the big disk the safest thing on the rink to move: you can send it after a small disk without worrying that it will cost you the round.",
+          "Knowing that changes what you attempt. A shot that uses the big disk to nudge a small disk toward the rival's net is worth trying, because the big disk cannot be punished for following it. Check where it settles, though, since it returns to the middle rather than staying where it stopped, and the next shot starts from whatever the small disks left behind."
+        ]
+      },
+      {
+        "h2": "Play on the device in front of you",
+        "p": [
+          "Billiards on Ice runs in a browser on desktop and mobile, in landscape or portrait. On a keyboard, the arrow keys set the line and the power, and Space charges the shot. On a touchscreen, drag back to aim and set the power, then release to shoot.",
+          "The retry key matters more than it looks. When a round ends badly, R starts it again so you can try a different line without waiting. Use that to test one change at a time, such as a softer push from the same starting position, so the next result tells you something."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Comprenez ce qui marque et pour qui",
+        "p": [
+          "Le grand palet est celui que vous frappez. Ce sont les petits palets qui marquent. Poussez-les dans le filet adverse et le point est à vous. Le piège, c'est que la glace ne fait pas la différence : un petit palet qui glisse dans votre propre filet donne le point à l'adversaire.",
+          "Cette règle décide de votre visée, et elle mérite une seconde lecture avant le premier tir. Un tir direct vers un groupe au centre peut rapporter moins qu'une poussée douce qui déplace un seul palet sans en laisser dériver un autre derrière vous. Avant de charger, regardez au-delà du palet frappé et vérifiez où iront ceux qui l'entourent."
+        ]
+      },
+      {
+        "h2": "Considérez le tir doux comme un vrai choix",
+        "p": [
+          "Charger à fond donne l'impression d'avancer, mais l'éditeur conseille l'inverse : un tir doux évite des conséquences inattendues, notamment les palets qui finissent dans votre filet. La puissance se choisit avec Espace, donc une petite poussée compte comme un coup à part entière.",
+          "Un tir doux se répète aussi plus facilement qu'un tir puissant. Si une poussée légère envoie un palet vers le filet adverse sans déranger les autres, vous avez une ligne réutilisable sur une disposition proche. Les tirs forts sont plus difficiles à anticiper et laissent la patinoire plus difficile à lire au tour suivant."
+        ]
+      },
+      {
+        "h2": "Lisez chaque patinoire avant le premier tir",
+        "p": [
+          "Il y a dix adversaires à affronter et les patinoires changent en cours de route. Une disposition qui offrait un bon angle à un endroit peut n'offrir aucune solution au suivant. Servez-vous du premier tir pour voir comment la glace porte les palets, puis décidez si votre plan demande une autre ligne.",
+          "Surveillez les bords autant que le centre. Un palet près de la rambarde a moins de chemin à parcourir et moins d'occasions de finir dans votre filet, alors qu'un palet au milieu peut glisser plus loin que prévu. Cette différence indique si une poussée douce suffit ou s'il faut plus de force."
+        ]
+      },
+      {
+        "h2": "Quand le grand palet entre dans un filet",
+        "p": [
+          "Si le grand palet glisse dans un filet, la manche ne s'arrête pas et aucun point n'est compté. Il revient au centre de la glace et le jeu continue. C'est donc l'élément le plus sûr à déplacer : vous pouvez l'envoyer derrière un petit palet sans risquer la manche.",
+          "Cela change ce que vous tentez. Un tir qui utilise le grand palet pour pousser un petit vers le filet adverse vaut la peine, puisque le grand palet ne peut pas être puni de suivre. Regardez tout de même où il s'arrête : il revient au centre et ne reste pas sur place, et le tir suivant part de ce que les petits palets ont laissé derrière eux.",
+          "Un palet isolé près du bord se joue différemment d'un groupe serré au milieu. Prenez le temps de repérer les groupes avant de viser, puis choisissez celui dont la sortie vous semble la plus sûre."
+        ]
+      },
+      {
+        "h2": "Jouez sur l'appareil que vous avez",
+        "p": [
+          "Billiards on Ice se joue dans un navigateur, sur ordinateur et sur mobile, en paysage comme en portrait. Au clavier, les flèches fixent la ligne et la puissance, et Espace charge le tir. Sur écran tactile, faites glisser vers l'arrière pour viser et doser, puis relâchez pour tirer.",
+          "La touche de reprise compte plus qu'elle n'en a l'air. Quand une manche tourne mal, R la relance pour essayer une autre ligne sans attendre. Servez-vous-en pour tester un seul changement à la fois, comme une poussée plus douce depuis la même position."
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "en": [
+      [
+        "What do I strike?",
+        "The big disk, which then pushes the smaller disks around the ice."
+      ],
+      [
+        "How does a point get scored?",
+        "A small disk that goes into your rival's net scores for you, and one that goes into your own net scores for the rival."
+      ],
+      [
+        "What happens if the big disk goes into a net?",
+        "Nothing is scored. It returns to the middle of the ice and the round continues."
+      ],
+      [
+        "Can I control the shot's power?",
+        "Yes. Hold Space to charge the shot and release it, or drag back and release on a touchscreen."
+      ],
+      [
+        "How many opponents are there?",
+        "Ten opponents stand between you and the Ice Cup."
+      ],
+      [
+        "What does the publisher suggest about power?",
+        "A soft shot can avoid accidents such as disks sliding into your own net."
+      ]
+    ],
+    "fr": [
+      [
+        "Que frappe-t-on ?",
+        "Le grand palet, qui pousse ensuite les petits palets sur la glace."
+      ],
+      [
+        "Comment marque-t-on un point ?",
+        "Un petit palet envoyé dans le filet adverse marque pour vous, et un palet dans votre propre filet marque pour le rival."
+      ],
+      [
+        "Que se passe-t-il si le grand palet entre dans un filet ?",
+        "Aucun point n'est compté : il revient au centre de la glace et la manche continue."
+      ],
+      [
+        "Peut-on doser la puissance du tir ?",
+        "Oui, en maintenant Espace pour charger puis en relâchant, ou en faisant glisser vers l'arrière sur écran tactile."
+      ],
+      [
+        "Combien d'adversaires faut-il affronter ?",
+        "Dix adversaires séparent le joueur de la Ice Cup."
+      ],
+      [
+        "Que conseille l'éditeur sur la puissance ?",
+        "Un tir doux évite les accidents, comme un palet qui glisse dans votre propre filet."
+      ]
+    ]
+  },
+  "notes": "GamePix record: https://www.gamepix.com/play/billiards-on-ice/ . Facts come from the publisher description, its how-to-play note and its own FAQ answers. Ten opponents and an Ice Cup, with a big disk that can score for either side."
+}
