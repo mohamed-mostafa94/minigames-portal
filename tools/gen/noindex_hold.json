@@ -199,6 +199,12 @@
    "reason": "Christmas/Santa game. Mohamed: no Christmas or Santa games on the site at all, and exclusions.py already refuses the theme (16 Dec 2026, Main). Held, not deleted: the page stays and plays, it just does not go into the index or the sitemap.",
    "evidence": "Read the three pages on 16 Dec 2026: they carried index,follow and were in sitemap-games.xml, and exclusions.py already refuses the christmas/santa theme (noindex_hold.json note on christmas-block-collapse names that rule). Mohamed: no Christmas or Santa games on the site at all (Main, 16 Dec 2026). Both pages also had no play figure in any language before this.",
    "recheck": "never - the theme stays refused; only Mohamed can lift it"
+  },
+  "idle-game-dev-simulator": {
+   "date": "2026-12-16",
+   "reason": "play-test record says no-input: the game does not answer the arrow keys, so a visitor lands on a board that never moves. Indexed with a failing play test is worse than no page (Main, 16 Dec 2026).",
+   "evidence": "tools/gen/play_tests.json entry for idle-game-dev-simulator records result no-input; noindex_evidence_gate.py flagged it as 'play-test record says no-input but the page is index' on 16 Dec 2026.",
+   "recheck": "when a play test reaches a working round, lift this and the page returns to the index and the sitemap"
   }
  },
  "content_holds": {},
