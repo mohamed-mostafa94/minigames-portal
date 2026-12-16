@@ -13,6 +13,24 @@
  },
  "games": [
   {
+   "slug": "stronghold-saladin-online",
+   "cat": "strategy",
+   "label": null,
+   "title": {
+    "en": "Stronghold Saladin Online: two armies, six minutes, and a supply pool that decides the fight",
+    "ar": "صلاح الدين أونلاين: جيشان وست دقائق ورصيد إمداد يحدد المعركة",
+    "fr": "Stronghold Saladin Online : deux armées, six minutes, et une réserve d'approvisionnement qui décide du combat"
+   },
+   "listed_in": [
+    "strategy"
+   ],
+   "name": {
+    "en": "Stronghold Saladin Online",
+    "ar": "صلاح الدين أونلاين",
+    "fr": "Stronghold Saladin Online"
+   }
+  },
+  {
    "slug": "alnaji",
    "cat": "action",
    "label": null,
@@ -7230,24 +7248,6 @@
     "en": "Strike Galaxy Attack",
     "ar": "Strike Galaxy Attack",
     "fr": "Strike Galaxy Attack"
-   }
-  },
-  {
-   "slug": "stronghold-saladin-online",
-   "cat": "strategy",
-   "label": null,
-   "title": {
-    "en": "Stronghold Saladin Online: two armies, six minutes, and a supply pool that decides the fight",
-    "ar": "صلاح الدين أونلاين: جيشان وست دقائق ورصيد إمداد يحدد المعركة",
-    "fr": "Stronghold Saladin Online : deux armées, six minutes, et une réserve d'approvisionnement qui décide du combat"
-   },
-   "listed_in": [
-    "strategy"
-   ],
-   "name": {
-    "en": "Stronghold Saladin Online",
-    "ar": "صلاح الدين أونلاين",
-    "fr": "Stronghold Saladin Online"
    }
   },
   {
