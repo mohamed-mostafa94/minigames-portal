@@ -62,6 +62,20 @@ if ! python3 tools/gen/sync_counts.py --check >/dev/null; then
   exit 1
 fi
 
+# registry.json's counts block is derived from its own games list, never typed (Main, 16 Dec 2026):
+# the block sat one row behind the rows it described, so every report built on it was suspect.
+# The rewrite is refused as a push: if the block was stale it is rewritten on disk and the push
+# stops, so a stale count can never reach main - commit the rewritten file and push again.
+if ! python3 tools/gen/sync_registry_counts.py >/dev/null; then
+  echo "PUSH BLOCKED: registry counts could not be derived from the games list."
+  exit 1
+fi
+if ! git diff --quiet -- registry.json; then
+  echo "PUSH BLOCKED: registry.json counts were stale; they have just been rewritten from the games list."
+  echo "  Commit registry.json and push again."
+  exit 1
+fi
+
 if ! python3 tools/gen/preflight.py --changed; then
   echo "PUSH BLOCKED: preflight rejected one or more games (see report above)."
   exit 1
