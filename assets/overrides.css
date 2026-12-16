@@ -368,3 +368,8 @@ html:has(.poster .play-req) .turn-cue,html.kbpage .stage .turn-cue{display:none!
 /* The stage shows one picture. The publisher icon was a second image drawn over the poster, in the
    middle of the play button's column; it belongs in the cards and the breadcrumb, not on the stage. */
 .poster .poster-logo{display:none!important}
+
+/* The poster shows the whole picture, never a magnified corner of it. 653 of 662 pages carry a
+   poster whose ratio is not the game's, so cover was cropping the art on almost every stage; the
+   blurred halo behind already fills the space the picture does not use. */
+.poster .poster-bg{object-fit:contain!important}
