@@ -465,5 +465,5 @@ body.playing .stage{background:#0b1020 !important}
   background:#0b1020;color:#f8fafc;font:600 18px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   text-align:center;padding:28px}
 /* kh-orient v1: الـoverlay لازم ما يغطّيش زرار الإغلاق - اللاعب لازم يقدر يخرج دايماً */
-body.playing #closeBtn{position:fixed !important;top:10px;left:10px;z-index:96 !important;display:inline-flex}
+body.playing #closeBtn{position:fixed !important;top:10px;left:10px;z-index:9999 !important;display:inline-flex !important;visibility:visible !important;opacity:1 !important}
 body.playing #expandBtn{z-index:96 !important}
