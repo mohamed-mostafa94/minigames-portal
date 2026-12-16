@@ -30,6 +30,23 @@ def grab(pat, text, what):
     return m
 
 
+def _block_span(source, opener):
+    """Start and end offsets of the first element that starts with `opener`, nested divs counted."""
+    i = source.find(opener)
+    if i < 0:
+        return None
+    m = re.match(r'<div\b[^>]*>', source[i:], re.I)
+    if not m:
+        return None
+    depth = 1
+    body = i + m.end()
+    for t in re.finditer(r'<(/?)div\b[^>]*>', source[body:], re.I):
+        depth += -1 if t.group(1) else 1
+        if depth == 0:
+            return i, body + t.end()
+    return None
+
+
 def _article_span(source):
     """Start and end offsets of the first <div class="article"> element, nested divs counted."""
     i = source.find('<div class="article"')
@@ -163,6 +180,16 @@ def build(slug, lang, dest_root, row=None, source=None):
     # </div>, so every section the donor carried after that point (its own "about", "tips",
     # "who it suits" blocks) survived into the new page and tripped the donor guard. Replace
     # the whole element, counting nested divs, the way article_block.extract already reads it.
+    # Main, 16 Dec 2026: div.b2-nx is the page's own list of neighbouring games - internal links
+    # a crawler walks. The shell carries the donor's list, and rebuilding without the old page's
+    # block dropped up to 150 links from one page. Keep the old page's block whenever it has one.
+    if old:
+        old_nx = _block_span(old, '<div class="b2-nx">')
+        new_nx = _block_span(s, '<div class="b2-nx">')
+        if old_nx and new_nx:
+            old_block = old[old_nx[0]:old_nx[1]]
+            if old_block.count('<a ') > s[new_nx[0]:new_nx[1]].count('<a '):
+                s = s[:new_nx[0]] + old_block + s[new_nx[1]:]
     span = _article_span(s)
     if span is None:
         raise SystemExit('shell has no article block')
