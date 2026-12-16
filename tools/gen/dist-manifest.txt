@@ -167,6 +167,7 @@ ar/terms/index.html
 arena/index.html
 arena/index.pck
 arena/index.pck.gz
+arena/index.wasm.br
 assets/card-10x10-block-puzzle-classic-v1.webp
 assets/card-2048-x2-merge-blocks-v1.webp
 assets/card-2048.webp
@@ -1221,6 +1222,7 @@ play-ext/index.html
 play/index.html
 play/index.pck
 play/index.pck.gz
+play/index.wasm.br
 play/saladin/img/logo-ar.jpg
 play/saladin/img/logo-en.jpg
 play/saladin/sfx/LICENSE-fastmotion-sfx-CC0.txt
