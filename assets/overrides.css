@@ -352,3 +352,13 @@ body[data-poki] .crumbs{margin-bottom:8px!important}
   .poster .play-hint{display:none!important}
   .poster .play-req{max-width:44ch;margin-top:0}
 }
+
+/* A keyboard-only page on a phone promised "turn the phone sideways", which hands nobody a keyboard.
+   The poster already says the true line in the page's own language, so the false banner goes. */
+html:has(.poster .play-req) .turn-cue,html.kbpage .stage .turn-cue{display:none!important}
+.kbpicks{margin:16px 0 6px;padding:0 2px}
+.kbpicks-h{margin:0 0 8px;font-size:13.5px;line-height:1.35;font-weight:700;color:var(--txt)}
+.kbpicks-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.kbpick{display:flex;flex-direction:column;min-width:0;text-decoration:none;color:var(--txt);background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.kbpick img{width:100%;aspect-ratio:1/1;height:auto;object-fit:cover;display:block;flex:0 0 auto}
+.kbpick span{font-size:11px;line-height:1.25;padding:5px 6px 7px;color:var(--dim);overflow:hidden;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;min-height:3.9em;text-overflow:ellipsis}

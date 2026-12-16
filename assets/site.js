@@ -514,3 +514,46 @@
     })
     .catch(function(){ /* no store yet: the widget stays hidden */ });
 })();
+
+/* A keyboard-only game cannot be played on a phone, so a phone visitor gets the true line the poster
+   already carries and four games from the same category that do run there. */
+(function () {
+  function start() {
+    if (!document.querySelector('.poster .play-req')) return;
+    document.documentElement.classList.add('kbpage');
+    var cue = document.querySelector('.turn-cue');
+    if (cue) cue.style.setProperty('display', 'none', 'important');
+    var stage = document.querySelector('.stage');
+    if (!stage || document.querySelector('.kbpicks')) return;
+    var crumb = document.querySelectorAll('.crumbs a[href*="/category/"]');
+    var cat = crumb.length ? crumb[crumb.length - 1].getAttribute('href').replace(/\/+$/, '').split('/').pop() : '';
+    var lang = (document.documentElement.lang || 'en').slice(0, 2);
+    var HEAD = { en: 'Games you can play on this phone', ar: '\u0623\u0644\u0639\u0627\u0628 \u062a\u0634\u062a\u063a\u0644 \u0639\u0644\u0649 \u0627\u0644\u0645\u0648\u0628\u0627\u064a\u0644', fr: 'Des jeux qui marchent sur ce telephone' };
+    fetch('/assets/mobile-picks.json').then(function (r) { return r.json(); }).then(function (m) {
+      var list = m[cat] || m.puzzle || [];
+      if (!list.length) return;
+      var wrap = document.createElement('div');
+      wrap.className = 'kbpicks';
+      var h = document.createElement('p');
+      h.className = 'kbpicks-h';
+      h.textContent = HEAD[lang] || HEAD.en;
+      wrap.appendChild(h);
+      var row = document.createElement('div');
+      row.className = 'kbpicks-row';
+      list.slice(0, 4).forEach(function (g) {
+        var a = document.createElement('a');
+        a.className = 'kbpick';
+        a.href = '/' + (lang === 'en' ? '' : lang + '/') + 'game/' + g.slug + '/';
+        var im = document.createElement('img');
+        im.src = '/assets/icons/v2/' + g.slug + '-120.webp';
+        im.alt = g.title; im.width = 120; im.height = 120; im.loading = 'lazy';
+        var nm = document.createElement('span');
+        nm.textContent = g.title;
+        a.appendChild(im); a.appendChild(nm); row.appendChild(a);
+      });
+      wrap.appendChild(row);
+      (document.querySelector('.b2-gcard') || stage).insertAdjacentElement('afterend', wrap);
+    }).catch(function () {});
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
