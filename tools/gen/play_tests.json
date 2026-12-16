@@ -12,11 +12,11 @@
  },
  "tests": {
   "block-blast-2048": {
-    "date": "2026-12-16",
-    "result": "plays",
-    "where": "site player",
-    "preroll": "yes - the provider export page showed a Let's Play button, then a video ad with a Close Ad button, before the game frame appeared",
-    "evidence": "Read in Chromium at 1280x720 on 2026-12-16: after closing the ad the game frame showed the 2048 board (5x5 blocks with 2,4,8,16,32,64) and the hint 'Tap a block to merge it with another block of the same number', score 0, with hammer and shuffle boosters at 3. Four clicks at spread points inside the frame left the title screen and produced 3 distinct frames of the board. Two earlier attempts reached no canvas at all (the ad did not clear), which is why the verdict needed a third attempt."
+   "date": "2026-12-16",
+   "result": "plays",
+   "where": "site player",
+   "preroll": "yes - the provider export page showed a Let's Play button, then a video ad with a Close Ad button, before the game frame appeared",
+   "evidence": "Read in Chromium at 1280x720 on 2026-12-16: after closing the ad the game frame showed the 2048 board (5x5 blocks with 2,4,8,16,32,64) and the hint 'Tap a block to merge it with another block of the same number', score 0, with hammer and shuffle boosters at 3. Four clicks at spread points inside the frame left the title screen and produced 3 distinct frames of the board. Two earlier attempts reached no canvas at all (the ad did not clear), which is why the verdict needed a third attempt."
   },
   "bolts-and-nuts": {
    "date": "2026-12-15",
@@ -713,6 +713,13 @@
    "result": "plays",
    "where": "site player: https://boxgames.online/play/saladin/castle (self-hosted copy; the game page embeds it through play-ext/)",
    "evidence": "Quick battle: Saladin vs Richard the Lionheart, River valley, Normal, 1 enemy army. Skipped the intro, clicked Quick battle then Start the battle. The six-minute clock ran 6:00 to 4:43, resources moved 101 to 550, three barracks trained units (Spear 137, Archers 91, Sword 61, Slingers 137, Horsemen 39, Fire throwers 64, Dagger men 55), soldiers appeared on the field and moved on order, siege engines appeared on the right. The HUD worked: minimap with My castle / Enemy, resource bar, timer, Army/Siege panels, unit cards, Speed x4. No provider embed exists for this slug - provider-ids.tsv row 383 is empty and the page serves the self-hosted copy - so the test and the cover shot are from the game itself on our own domain."
+  },
+  "speedline-racer": {
+   "date": "2026-12-16",
+   "result": "plays",
+   "where": "site player, cloud browser",
+   "preroll": "yes - an ad frame appeared inside the game frame before the garage screen",
+   "evidence": "Played in a cloud browser session on 2026-12-16 between 15:17 and 15:23 (reported to main the same afternoon): the game opened and the race started. A second read of the same game at 1280x720 showed the garage: an orange 3D sports car, green arrows on both sides, a 0/6 car counter, three stat bars (Engine, Handling, Max Speed), Play / Share / Rate Us at the bottom right and Leader Board at the top right. That second session pressed Play and the screen stayed on the garage, so the driving controls are still unverified there and the page states that under 'what we did not test'."
   }
  },
  "batch_notes": [
