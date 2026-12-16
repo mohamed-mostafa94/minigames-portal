@@ -1,0 +1,29 @@
+{
+ "en": {
+  "4": {
+   "tag": "scene",
+   "w": 550,
+   "h": 340,
+   "alt": "The Visitor's shore at night: a full moon low over the water on the left, a big tree leaning out over the bank with its leaves hanging down, a dark house behind it with one square window lit yellow, a worm with a red head standing on the grass, a fishing rod lying in the grass with a blue reel, a line of cattails along the water's edge, and a pale creature resting on a rock in the water on the left",
+   "cap": "The opening scene as it settles: the moon, the leaning tree, the one lit window, and the two small figures that share the bank."
+  }
+ },
+ "ar": {
+  "4": {
+   "tag": "scene",
+   "w": 550,
+   "h": 340,
+   "alt": "شط The Visitor بالليل: قمر كامل واطي فوق المية على الشمال، وشجرة كبيرة مايلة على الشط وورقها متهدّل، ووراها بيت غامق فيه شبّاك مربع واحد مضوّي أصفر، ودودة واقفة على النجيل براس حمرا، وصنارة صيد مرمية على النجيل ببكرة زرقا، وصف بوط على حرف المية، وعلى الشمال كائن باهت قاعد على صخرة في المية",
+   "cap": "مشهد الافتتاحية بعد ما الكاميرا تستقر: القمر، والشجرة المايلة، والشبّاك المضوّي الوحيد، والاتنين الصغيرين اللي بيشاركوا الشط."
+  }
+ },
+ "fr": {
+  "4": {
+   "tag": "scene",
+   "w": 550,
+   "h": 340,
+   "alt": "La rive de The Visitor, la nuit : une pleine lune basse au-dessus de l'eau a gauche, un grand arbre penche sur la berge dont le feuillage retombe, une maison sombre derriere lui avec une seule fenetre carree eclairee en jaune, un ver a tete rouge debout dans l'herbe, une canne a peche couchee dans l'herbe avec un moulinet bleu, une ligne de massettes au bord de l'eau, et une creature pale posee sur un rocher dans l'eau a gauche",
+   "cap": "La scene d'ouverture une fois posee : la lune, l'arbre penche, l'unique fenetre eclairee, et les deux petites figures qui partagent la rive."
+  }
+ }
+}

@@ -51,8 +51,8 @@
 
 document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getItem('bg_engine_ok')==='1'){Array.prototype.forEach.call(document.querySelectorAll('.sz[data-cached]'),function(e){e.textContent=e.dataset.cached;});}}catch(e){}});
 </script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-VQQ0YD6HRC"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-VQQ0YD6HRC");</script>
+
+
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Jouez à Box Tower gratuitement en ligne">
@@ -118,7 +118,9 @@ if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded'
  --line:#25304A;--txt:#E8ECF5;--dim:#93A0B8;--mut:#93A0B8;--acc:#C6F94D;--onacc:#0A0A0B;--teal:#2DD4BF;
  --glass:var(--glass);color-scheme:dark}
 :root[data-theme="light"]{--bg1:#F4F5F7;--bg2:#FFFFFF;--bg:#F4F5F7;--card:#FFFFFF;--sf:#FFFFFF;
- --line:#DDE1E8;--txt:#15181D;--dim:#5A6270;--mut:#5A6270;--acc:#4C7A00;--onacc:#FFFFFF;--teal:#0F766E;color-scheme:light}</style></head>
+ --line:#DDE1E8;--txt:#15181D;--dim:#5A6270;--mut:#5A6270;--acc:#4C7A00;--onacc:#FFFFFF;--teal:#0F766E;color-scheme:light}</style><link rel="stylesheet" href="/assets/box-privacy.v1.css">
+<script src="/assets/box-privacy.v1.js" defer></script>
+</head>
 <body data-lang="fr" data-ar="https://boxgames.online/ar/game/box-tower/" data-fr="https://boxgames.online/fr/game/box-tower/"><div class="b2-pageveil" aria-hidden="true"></div>
 <div class="wrap">
 <header class="hdr">

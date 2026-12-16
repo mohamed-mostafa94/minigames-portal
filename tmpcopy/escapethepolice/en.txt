@@ -1,0 +1,47 @@
+==TITLE
+Escape the Police - Dodge the Law on a Three-Lane Road in Your Browser
+
+==DESC
+Drive a wanted man's car down a three-lane road, dodge the traffic and keep the police away. Free in the browser, no install, arrow keys or WASD.
+
+==LEDE
+You are mr. X, the police want you, and the road has three lanes. The game's own subtitle says what to do about it: collect coins and escape from the law.
+
+==ALT
+Escape the Police in play: a three-lane road seen from above with blue tarmac, dashed white lane lines and solid yellow edges, green grass either side, a glowing cyan player car at the bottom with a red car and a purple car beside it, a red and a yellow car ahead, and the display reading Score: 70, a gold key at 0 and Speed: 7
+
+==ARTICLE
+<h2 class="sec">What Escape the Police is</h2>
+<p>A top-down driving game about being chased. You are a wanted man, the police want to get near you, and the road runs away from you with traffic on it. The publisher's own two lines describe it exactly that way and add that FLGames built it in 2025 as a simple HTML game.</p>
+<p>The store files it under Racing with Adventure and Police tags: a driving game with a chase in it, not a police simulation.</p>
+<h2 class="sec">The title screen</h2>
+<p>The title is written in purple across a black screen, with a subtitle underneath: collect coins and escape from the law. Three things sit under it: a Start Game button, a How to Play button, and a gold key counter reading 0.</p>
+<p>Below those is a panel headed Select Boosters, holding one entry called Double Coins, described as 2x coins for this game, with an AD button and a line reading Active: No. A booster you switch on before the run, not something bought mid-game.</p>
+<h2 class="sec">The road in the frame</h2>
+<p>In play the screen is a road: three lanes of blue tarmac, dashed white lines between them, solid yellow lines on the outside edges, and green grass on both sides. The road runs the full height of the frame. Your car is the cyan one near the bottom with a pale glow around it, and the traffic ahead is red, purple and yellow across the three lanes.</p>
+<p>Three counters sit top left in small dark boxes: Score, a gold key with its count, and Speed. In the frame we kept they read 70, 0 and 7.</p>
+<h2 class="sec">Steering</h2>
+<p>The publisher's control line is one sentence: WASD or the arrow keys to move. There is no brake and no accelerator listed, so the speed is the game's and the player's job is the lane.</p>
+<p>We pressed the arrow keys during a run and the car stayed in the middle lane in the frames we kept, so we are not going to claim more than that: the list says the arrows move the car, and our own capture does not prove how far.</p>
+<h2 class="sec">The three counters</h2>
+<p>Score is the distance you have survived, the key counter is the coin you are collecting towards the next run, and Speed is a number the game reports rather than one you set. A speed of 7 with a score of 70 is what the road looked like in our frame.</p>
+<h2 class="sec">How a run ends</h2>
+<p>When the police reach you the game stops and says so plainly: Game Over, and under it the sentence the police caught you. Our run ended at Score 150, Coins +0, Best 150, so the best score is kept and the coins are the ones you failed to bring home.</p>
+<h2 class="sec">What the game offers after a crash</h2>
+<p>The game-over screen carries more than a score. It offers Double Coins Earned with a Watch Ad button, a Continue Playing panel that asks for 25 keys or an ad, and two plain buttons, Play Again and Main Menu.</p>
+<p>So the keys in the corner are the currency of a second chance, and the ad is the other way to pay for it. Neither is required to play again.</p>
+<h2 class="sec">The ad before the game</h2>
+<p>The publisher's wrapper runs a preroll before the game itself starts: a black screen counting down about twenty-five seconds with a Skip button in the bottom right corner. It is the provider's ad, not the game's, and it plays whatever the page around it does.</p>
+<h2 class="sec">Phone and computer</h2>
+<p>The publisher lists WASD or arrows, which is a keyboard, and the game is built at 800 by 600, a landscape shape. A phone held sideways would fit the shape, but the publisher lists no touch control and we did not try one.</p>
+<h2 class="sec">What we tested and what we did not</h2>
+<p>We opened it, read the title screen, pressed Start Game, waited out the preroll ad, and played until the police caught the car: Score 70 and Speed 7 in the frame we kept, and a Game Over at 150 with the best score recorded.</p>
+<p>We did not switch on Double Coins, did not spend keys on a continue, did not open How to Play, and did not try the touch build. Everything above about the boosters, the keys and the continue is what the screens showed us, and the description of the chase is the publisher's.</p>
+
+==FAQ
+<details><summary>Is Escape the Police free?</summary><p>Yes. It runs in the browser with no install and no account.</p></details>
+<details><summary>How do I control the car?</summary><p>WASD or the arrow keys to move, as the publisher lists it. No brake or accelerator is listed.</p></details>
+<details><summary>What are the keys in the corner for?</summary><p>The key counter is the currency for a second chance: the game-over screen asks 25 keys, or an ad, to continue playing.</p></details>
+<details><summary>Why did my run end so fast?</summary><p>The police catch the car and the run stops there. Our own run ended at a score of 150, and the best score is kept on the game-over screen.</p></details>
+<details><summary>Is there an ad before the game?</summary><p>Yes. The publisher's wrapper plays a preroll of about twenty-five seconds with a Skip button before the game starts.</p></details>
+<details><summary>Does it work on a phone?</summary><p>The publisher lists only WASD or arrow keys, and the game is 800 by 600 landscape. We did not try a touch build.</p></details>

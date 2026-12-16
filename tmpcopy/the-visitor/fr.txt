@@ -1,0 +1,31 @@
+==TITLE
+The Visitor - une scene de nuit en Flash qui tourne encore dans le navigateur
+==DESC
+Un jeu Flash dessine a la main par Zeebarf, qui s'ouvre sur un lac la nuit : une lune au-dessus de l'eau, une fenetre eclairee dans le noir, et quelque chose de petit arrive sur un rocher.
+==LEDE
+Deux cartons de studio, un lent travelling sur une eau noire, et une rive eclairee par une seule fenetre. Un court jeu Flash encore jouable dans un navigateur aujourd'hui.
+==ALT
+the visitor
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>The Visitor est un court jeu dessine a la main qui s'ouvre sur un lac, la nuit. Il a ete fait en Flash, et il tourne encore dans un navigateur parce que la page le lance dans un emulateur : rien a installer, aucun compte a creer. On appuie sur le bouton de la page, puis sur play dans le cadre, et le jeu demarre tout seul.</p>
+<h2 class="sec">Avant la scene</h2>
+<p>Le jeu ne commence pas sur le lac. Il commence par deux cartons de studio : un carre jaune avec un char pour Newgrounds, puis un trait de pinceau rouge sur un ecran noir avec le nom Zeebarf en dessous. Les deux sont brefs, et ils valent le coup d'oeil une fois parce qu'ils donnent le ton : c'est un petit dessin anime independant, pas une grosse production, et il le sait.</p>
+<h2 class="sec">Le lac</h2>
+<p>Ensuite, l'eau. La camera part au-dessus d'une eau libre, la nuit, avec une lune basse posee juste au-dessus de la surface qui se casse en fines lignes claires en dessous. Le ciel derriere est d'un violet plat, avec des etoiles dispersees, et la rive d'en face est une silhouette noire de sapins. Rien ne bouge sauf l'eau, et la vue glisse lentement vers la rive au lieu de couper : voila toute l'ouverture, sans texte, sans menu, sans consigne.</p>
+<h2 class="sec">La rive</h2>
+<p>C'est sur la rive que le jeu se pose. Un grand arbre se penche au-dessus de l'eau, son tronc se separe en deux branches epaisses et son feuillage retombe sur la berge en une large canopee sombre. Derriere lui se tient une maison, presque entierement noire contre les arbres, avec une seule fenetre carree eclairee en jaune. Sous l'arbre, la berge est dessinee en verts moussus : de l'herbe, de petits cailloux, un buisson, et une ligne de massettes le long de l'eau sur la droite. Une canne a peche est couchee dans l'herbe, pointee vers l'eau, avec un moulinet bleu et un fil fin qui part vers les roseaux.</p>
+<p>Deux figures partagent la berge. L'une est un ver debout dans l'herbe vers le milieu de la scene, un corps gris et fin avec une tete rouge, immobile et petit devant l'arbre. L'autre est dans l'eau, a gauche : une forme pale et bosselee posee sur un rocher bas, entouree d'ondulations la ou l'eau a ete remuee. La composition met ces deux choses aux deux extremites du cadre et laisse le milieu a l'arbre et a la fenetre eclairee, la ou l'oeil va en premier.</p>
+<h2 class="sec">Le style</h2>
+<p>Le dessin est du vectoriel cartoon a plat, avec des bords nets et sans degrade sauf sur la lune et sur l'eau. La palette est minuscule : ciel violet, eau gris-vert, noir pour tout ce qui est en silhouette, et une poignee de verts et de bruns pour la berge. Tout est dessine a distance, depuis l'autre rive, donc la scene se lit comme un endroit qu'on regarde plutot qu'un endroit ou l'on se tient. Il tient bien sur un grand ecran : les formes sont assez simples pour que l'agrandissement ne les transforme pas en bouillie.</p>
+<h2 class="sec">Y jouer aujourd'hui</h2>
+<p>Flash n'existe plus, donc le jeu tourne sur Ruffle, un emulateur qui joue le fichier d'origine dans la page. C'est pour ca que la premiere pression fait deux choses : elle lance le lecteur, et elle debloque le son et l'animation a l'interieur. Ensuite, le jeu se comporte comme avant. La souris est le seul controle, il n'y a aucune touche a apprendre, et la scene ci-dessus est tout l'ecran qu'il vous donne.</p>
+<h2 class="sec">Les limites, franchement</h2>
+<p>C'est un jeu ancien et petit, et la page ne pretend pas le contraire. Le cadre est une seule scene illustree, pas un monde que l'on traverse, le dessin date de l'epoque ou il a ete fait, et le tout se termine vite. Si vous cherchez une scene de nuit avec un peu de patience dedans et un trait dessine a la main qui a bien vieilli, c'est exactement ca.</p>
+==FAQ
+<details><summary>Faut-il Flash pour y jouer ?</summary><p>Non. La page lance le fichier d'origine dans Ruffle, un emulateur qui joue le Flash dans le navigateur, donc rien a installer.</p></details>
+<details><summary>Pourquoi faut-il deux clics pour demarrer ?</summary><p>La premiere pression lance le lecteur dans la page, et le bouton play dans le cadre demarre le jeu et debloque son son.</p></details>
+<details><summary>Que sont les deux cartons du debut ?</summary><p>Un carton Newgrounds, puis une carte Zeebarf presents. Les deux passent avant que le lac apparaisse.</p></details>
+<details><summary>Y a-t-il quelque chose a installer ?</summary><p>Non. Il se joue dans la page, gratuitement, sans compte.</p></details>
+<details><summary>Ca marche sur telephone ?</summary><p>C'est un jeu a la souris de l'epoque Flash, donc un ordinateur est la facon naturelle d'y jouer.</p></details>
+<details><summary>Combien de temps ca dure ?</summary><p>Peu. C'est une scene, pas un long jeu, et l'ouverture prend moins d'une minute.</p></details>

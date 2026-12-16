@@ -1,0 +1,46 @@
+==TITLE
+Road Racer 2 : éviter le trafic sur une route sans fin, dans le navigateur
+
+==DESC
+Conduisez sur une route à deux voies, évitez le trafic et laissez le score monter. Sans fin, gratuit dans le navigateur, sans installation, aux flèches ou d'une touche sur le côté.
+
+==LEDE
+Une route, deux voies, et le trafic qui arrive vers vous. La seule commande est gauche et droite, et la seule question que pose le jeu est combien de temps vous tenez.
+
+==ALT
+Road Racer 2 en jeu : une voiture bleue près du bas d'une route à deux voies vue de dessus, deux voitures rouges devant elle dans le trafic, une ligne blanche discontinue au centre, des bandes rouges et blanches le long des deux bords, et l'affichage SCORE: 202 en haut à gauche et HIGH SCORE: 0 en haut à droite
+
+==ARTICLE
+<h2 class="sec">Ce qu'est Road Racer 2</h2>
+<p>Un jeu de conduite sans fin vu d'aplomb. Votre voiture se tient près du bas de l'écran, la route s'éloigne et le trafic descend vers vous. Vous n'accélérez pas et vous ne freinez pas : c'est la route qui avance, et la seule chose que vous décidez est la voie où vous êtes.</p>
+<p>La boutique le liste sous Road Racer 2, et son propre panneau de titre affiche simplement Road Racer, avec une voiture bleue au milieu et trois boutons : Start Game, Options et Help.</p>
+<h2 class="sec">L'écran de départ</h2>
+<p>Derrière ce panneau s'étend un fond sombre de voitures dessinées, d'étoiles et de planètes, posées à plat et dispersées sur l'écran, le panneau étant une carte au liseré cyan au centre. C'est un écran de titre sans rien à lire et rien à régler avant de jouer.</p>
+<h2 class="sec">La route dans l'image</h2>
+<p>Une fois lancé, l'écran est une route : deux voies de bitume sombre, une ligne blanche discontinue au milieu, une bordure rayée de rouge et de blanc de chaque côté, et un fin quadrillage de points sur le sol sombre alentour. Un lampadaire gris vu de dessus se tient en dehors du bord gauche.</p>
+<h2 class="sec">Pourquoi deux voies</h2>
+<p>Deux voies et une ligne au milieu réduisent tout à un choix binaire : à gauche ou à droite. Le trafic arrive dans les deux, donc la décision n'est jamais de trouver un espace libre mais de choisir celui qui le restera le temps d'arriver.</p>
+<h2 class="sec">La direction</h2>
+<p>La liste de l'éditeur tient en deux lignes : sur ordinateur les flèches gauche et droite dirigent, et sur téléphone on touche le côté gauche ou droit de l'écran. Nous avons joué aux flèches, la voiture a changé de voie et y est restée quand la touche a été relâchée, donc la direction est une impulsion et non un maintien.</p>
+<h2 class="sec">Le score, et rester en vie</h2>
+<p>Deux nombres occupent les coins : Score à gauche et High Score à droite. Pendant notre partie le score est monté de 94 à 202 tant que la voiture restait sur la route et que le trafic passait, ce qui fait de la distance la chose comptée, et non un tour ou un niveau.</p>
+<p>Voilà toute la boucle de récompense. Il n'y a pas de ligne d'arrivée, donc le score est la seule mesure d'une partie, et il s'arrête quand la voiture s'arrête.</p>
+<h2 class="sec">Le rythme d'une partie</h2>
+<p>Rien à ramasser, rien à débloquer dans l'image : le compteur monte tout seul tant que vous tenez, et chaque manœuvre réussie est invisible sauf dans le chiffre. La pression vient donc du trafic qui continue d'arriver, jamais d'une horloge.</p>
+<h2 class="sec">Comment une partie se termine</h2>
+<p>La phrase de l'éditeur est la question sur laquelle le jeu est bâti : jusqu'où pouvez-vous aller sans percuter ? Un choc contre le trafic met fin à l'essai, et le meilleur score est là pour dire si le suivant a fait mieux que le précédent.</p>
+<h2 class="sec">Jour et nuit</h2>
+<p>L'éditeur décrit un cycle de jour et de nuit avec un éclairage public qui change pendant la conduite, avec une direction souple et des effets visuels. Dans les images que nous avons prises, la route était nocturne et les lampadaires allumés, et nous n'avons pas roulé assez longtemps pour voir la lumière changer.</p>
+<h2 class="sec">Téléphone et ordinateur</h2>
+<p>L'éditeur le livre pour les deux, les flèches sur ordinateur et une touche sur l'une des moitiés de l'écran sur téléphone, et le jeu est construit en 800 sur 600, une forme paysage qui remplit un téléphone tenu de côté.</p>
+<h2 class="sec">Ce que nous avons testé et ce que nous n'avons pas testé</h2>
+<p>Nous l'avons ouvert, pressé Start Game et conduit aux flèches : la voiture a changé de voie, le trafic est descendu, et le score est monté de 94 à 202 avant que nous arrêtions. Nous n'avons pas percuté une voiture exprès, pas atteint un record qui survive à la partie, et pas essayé la version téléphone.</p>
+<p>La direction, la route à deux voies, le trafic, les compteurs et la montée du score sont donc ce que le jeu nous a montré. Le cycle jour et nuit, l'éclairage et les commandes tactiles viennent de la description de l'éditeur.</p>
+
+==FAQ
+<details><summary>Road Racer 2 est-il gratuit ?</summary><p>Oui. Il tourne dans le navigateur sans installation ni compte.</p></details>
+<details><summary>Comment dirige-t-on ?</summary><p>Avec les flèches gauche et droite sur ordinateur, ou en touchant le côté gauche ou droit de l'écran sur téléphone, comme l'indique l'éditeur.</p></details>
+<details><summary>Est-ce moi qui contrôle la vitesse ?</summary><p>Non. La route avance et la voiture garde sa place ; la seule commande est gauche et droite.</p></details>
+<details><summary>Que compte le score ?</summary><p>Le score monte tant que la voiture reste sur la route et que le trafic passe : il mesure la distance parcourue et s'arrête au choc.</p></details>
+<details><summary>La route a-t-elle une fin ?</summary><p>Non. L'éditeur la dit sans fin, et la partie se termine sur un choc, pas sur une ligne d'arrivée.</p></details>
+<details><summary>Pourquoi le titre affiche-t-il Road Racer ?</summary><p>La boutique liste le jeu sous Road Racer 2, et son panneau de titre affiche Road Racer. Nous décrivons le panneau tel qu'il apparaît.</p></details>

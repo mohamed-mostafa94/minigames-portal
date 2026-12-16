@@ -1,131 +1,32 @@
-// 15 Dec 2026: the 19 removed game pages kept being served from the Pages asset layer after a
-// full zone purge, a narrow cache-bypass rule and a fresh deployment. A Function is answered
-// before a static asset, so these exact paths answer 410 Gone here. Literal paths only - no
-// pattern, no wildcard: the 5000 healthy pages must never reach this file's branch.
-const GONE = new Set([
-  "/game/avatar-maker/",
-  "/game/avatar-maker",
-  "/ar/game/avatar-maker/",
-  "/ar/game/avatar-maker",
-  "/fr/game/avatar-maker/",
-  "/fr/game/avatar-maker",
-  "/game/boca-moca-freelancer/",
-  "/game/boca-moca-freelancer",
-  "/ar/game/boca-moca-freelancer/",
-  "/ar/game/boca-moca-freelancer",
-  "/fr/game/boca-moca-freelancer/",
-  "/fr/game/boca-moca-freelancer",
-  "/game/cartoon-flight/",
-  "/game/cartoon-flight",
-  "/ar/game/cartoon-flight/",
-  "/ar/game/cartoon-flight",
-  "/fr/game/cartoon-flight/",
-  "/fr/game/cartoon-flight",
-  "/game/crime-detective-spot-differencs/",
-  "/game/crime-detective-spot-differencs",
-  "/ar/game/crime-detective-spot-differencs/",
-  "/ar/game/crime-detective-spot-differencs",
-  "/fr/game/crime-detective-spot-differencs/",
-  "/fr/game/crime-detective-spot-differencs",
-  "/game/draw-to-home-draw-the-line/",
-  "/game/draw-to-home-draw-the-line",
-  "/ar/game/draw-to-home-draw-the-line/",
-  "/ar/game/draw-to-home-draw-the-line",
-  "/fr/game/draw-to-home-draw-the-line/",
-  "/fr/game/draw-to-home-draw-the-line",
-  "/game/fractal-combat-x/",
-  "/game/fractal-combat-x",
-  "/ar/game/fractal-combat-x/",
-  "/ar/game/fractal-combat-x",
-  "/fr/game/fractal-combat-x/",
-  "/fr/game/fractal-combat-x",
-  "/game/merge-cooking-game/",
-  "/game/merge-cooking-game",
-  "/ar/game/merge-cooking-game/",
-  "/ar/game/merge-cooking-game",
-  "/fr/game/merge-cooking-game/",
-  "/fr/game/merge-cooking-game",
-  "/game/princess-rescue-fruit-connect/",
-  "/game/princess-rescue-fruit-connect",
-  "/ar/game/princess-rescue-fruit-connect/",
-  "/ar/game/princess-rescue-fruit-connect",
-  "/fr/game/princess-rescue-fruit-connect/",
-  "/fr/game/princess-rescue-fruit-connect",
-  "/game/princess-vs-shark/",
-  "/game/princess-vs-shark",
-  "/ar/game/princess-vs-shark/",
-  "/ar/game/princess-vs-shark",
-  "/fr/game/princess-vs-shark/",
-  "/fr/game/princess-vs-shark",
-  "/game/queen-of-the-maze/",
-  "/game/queen-of-the-maze",
-  "/ar/game/queen-of-the-maze/",
-  "/ar/game/queen-of-the-maze",
-  "/fr/game/queen-of-the-maze/",
-  "/fr/game/queen-of-the-maze",
-  "/game/roll-rush-ice-cream-tycoon/",
-  "/game/roll-rush-ice-cream-tycoon",
-  "/ar/game/roll-rush-ice-cream-tycoon/",
-  "/ar/game/roll-rush-ice-cream-tycoon",
-  "/fr/game/roll-rush-ice-cream-tycoon/",
-  "/fr/game/roll-rush-ice-cream-tycoon",
-  "/game/santa-vs-zomby-2/",
-  "/game/santa-vs-zomby-2",
-  "/ar/game/santa-vs-zomby-2/",
-  "/ar/game/santa-vs-zomby-2",
-  "/fr/game/santa-vs-zomby-2/",
-  "/fr/game/santa-vs-zomby-2",
-  "/game/solitaire-master/",
-  "/game/solitaire-master",
-  "/ar/game/solitaire-master/",
-  "/ar/game/solitaire-master",
-  "/fr/game/solitaire-master/",
-  "/fr/game/solitaire-master",
-  "/game/spin-unlock/",
-  "/game/spin-unlock",
-  "/ar/game/spin-unlock/",
-  "/ar/game/spin-unlock",
-  "/fr/game/spin-unlock/",
-  "/fr/game/spin-unlock",
-  "/game/sunleaf/",
-  "/game/sunleaf",
-  "/ar/game/sunleaf/",
-  "/ar/game/sunleaf",
-  "/fr/game/sunleaf/",
-  "/fr/game/sunleaf",
-  "/game/timber-guy/",
-  "/game/timber-guy",
-  "/ar/game/timber-guy/",
-  "/ar/game/timber-guy",
-  "/fr/game/timber-guy/",
-  "/fr/game/timber-guy",
-  "/game/underwater/",
-  "/game/underwater",
-  "/ar/game/underwater/",
-  "/ar/game/underwater",
-  "/fr/game/underwater/",
-  "/fr/game/underwater",
-  "/game/valiant-knight-save-the-princess/",
-  "/game/valiant-knight-save-the-princess",
-  "/ar/game/valiant-knight-save-the-princess/",
-  "/ar/game/valiant-knight-save-the-princess",
-  "/fr/game/valiant-knight-save-the-princess/",
-  "/fr/game/valiant-knight-save-the-princess",
-  "/game/xmas-furious/",
-  "/game/xmas-furious",
-  "/ar/game/xmas-furious/",
-  "/ar/game/xmas-furious",
-  "/fr/game/xmas-furious/",
-  "/fr/game/xmas-furious"
-]);
+// 16 Dec 2026: 410 Gone for a game page we retired on purpose.
+//
+// Two defects made this dead since 15 Dec 18:07 (commit fed9113244), and both are fixed here:
+//   1. the set held bare slugs ("solitaire-master") while the code compared the whole pathname
+//      ("/game/solitaire-master/"), so no path ever matched and every retired page fell through
+//      to the Pages asset layer, which still answers 200 for 27 of them;
+//   2. _routes.json routed only 18 of the 34 slugs to this Function, so 16 never got here at all.
+// The slug is now taken out of /game/<slug>/, /ar/game/<slug>/ or /fr/game/<slug>/ (trailing
+// slash optional) and matched against a literal set. Nothing else reaches the branch, and the
+// set plus the routes are generated from removed_slugs.json by tools/gen/gen_gone.py - never
+// hand-edited.
+const GONE = new Set(["avatar-maker", "boca-moca-freelancer", "burger-restaurant-simulator-3d", "card-pyramid-solitaire-classic", "cartoon-flight", "christmas-fishing", "crime-detective-spot-differencs", "domino-legend", "draw-to-home-draw-the-line", "emoji-solitaire", "four-colors", "fractal-combat-x", "hair-salon-3d", "jigpic-solitaire", "klondike-classic-1-or-3-cards", "laser-survivor", "meow-captcha", "merge-cooking-game", "midnight-house", "princess-rescue-fruit-connect", "princess-vs-shark", "queen-of-the-maze", "rope-chef", "santa-run", "santa-vs-zomby-2", "solitaire-master", "solitaire-the-collection", "spider-solitaire", "spin-unlock", "sunleaf", "teleport-blade-ninja-strike", "timber-guy", "underwater", "valiant-knight-save-the-princess", "veg2f874uzu82mvtikks8arw746amvwa", "wizard-santa-jump", "xmas-furious"]);
+
+const GAME_PATH = /^\/(?:(?:ar|fr)\/)?game\/([^/]+)\/?$/;
 
 export async function onRequest(context) {
-  const url = new URL(context.request.url);
-  if (GONE.has(url.pathname)) {
-    return new Response("410 Gone", {
-      status: 410,
-      headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "no-store" },
-    });
+  const { pathname } = new URL(context.request.url);
+  if (pathname.indexOf('/game/') === -1) return context.next();
+  const m = GAME_PATH.exec(pathname);
+  if (m) {
+    let slug = m[1];
+    try { slug = decodeURIComponent(slug); } catch (e) { /* keep the raw segment */ }
+    if (GONE.has(slug)) {
+      return new Response('410 Gone', {
+        status: 410,
+        // Cached at the edge so a repeat visit to a retired page costs no Workers request.
+        headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'public, s-maxage=86400' },
+      });
+    }
   }
   return context.next();
 }

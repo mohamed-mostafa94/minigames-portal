@@ -47,3 +47,377 @@ body.expanded .stage-frame .stage-ctl{
   flex-direction:column;gap:6px;align-items:center;
   z-index:80;
 }
+
+/* pg-ads 2026-12-15: the box is reserved before the ad arrives, and the box is exactly the
+   size we ask for - a 300x250 creative in a 390px box sat left-aligned with a dark gap on the
+   right (measured on 390: iframe x=0 w=300 inside a 390 box), and a 728x90 in a 760 box sat
+   16px left of centre. Three placements: banner_1 under the games rail, banner_3 square in the
+   article text, banner_4 in the header under the nav bar. */
+.pg-ad{display:block;margin:18px auto;width:100%;max-width:728px;min-height:90px}
+.pg-ad>div{min-height:90px;width:100%}
+@media(max-width:759px){.pg-ad{max-width:300px;min-height:250px}.pg-ad>div{min-height:250px}}
+
+/* square unit in the middle of the article text: 336x280 desktop, 300x250 phone (Main, 22:09) */
+.pg-ad-sq{max-width:300px;min-height:250px;margin:22px auto}
+.pg-ad-sq>div{min-height:250px;width:100%}
+@media(min-width:760px){.pg-ad-sq{max-width:300px;min-height:250px}.pg-ad-sq>div{min-height:250px}}
+
+/* header unit under the nav bar: 728x90 desktop, a 320x50 strip on a phone (Main, 22:11) */
+.pg-ad-hd{max-width:728px;min-height:90px;margin:16px auto 18px}
+.pg-ad-hd>div{min-height:90px;width:100%}
+@media(max-width:759px){.pg-ad-hd{max-width:320px;min-height:50px;margin:16px auto 16px}.pg-ad-hd>div{min-height:50px}}
+
+/* portrait games on a desktop (Main, 15 Dec 2026 22:18, from Mohamed): the frame was about 240px
+   wide in the middle of a 1280px page with white either side. A portrait game now takes
+   min(46vw, 520px) and at least 70vh, and the wide space beside it carries other games as an
+   icon grid with their names - not a thin rail. The blurred copy of the game's own poster stays,
+   but only under the game frame itself. Phone is untouched: desktop rules only. */
+@media(min-width:640px){
+  .b2-play[data-por]{grid-template-columns:280px minmax(0,1fr) 280px;gap:22px;max-width:1680px}
+  /* Main, 15 Dec 2026 22:21 (from Mohamed): as big as it can be - the game fills 85-90% of the
+     screen height (88vh; 792px at 1440x900), the width comes out of the game's own ratio, and the
+     one hard limit is that it never takes more than 60% of the page width. */
+  .b2-play[data-por] .b2-gcard.b2-gcard-narrow,
+  .b2-play[data-por] .b2-gcard{background:transparent!important;width:calc(88vh * var(--pr,var(--gcardr,1)))!important;
+    max-width:min(60vw,100%)!important;height:88vh!important;min-height:0;margin-inline:auto;
+    position:relative;isolation:isolate}
+  .b2-play[data-por] .b2-gcard::before{content:"";position:absolute;inset:-22px;z-index:-1;
+    background-image:var(--pb);background-size:cover;background-position:center;
+    filter:blur(40px) saturate(1.05);transform:scale(1.05);opacity:.55;
+    border-radius:20px;pointer-events:none}
+  .b2-play[data-por] .b2-gcard .stage,
+  .b2-play[data-por] .b2-gcard .stage-frame,
+  .b2-play[data-por] .b2-gcard .poster,
+  .b2-play[data-por] .b2-gcard .poster-bg{background:transparent!important}
+  .b2-play[data-por] .b2-rail{max-height:none;overflow:visible}
+  .b2-play[data-por] .b2-ic{display:flex;flex-direction:column;align-items:center;gap:7px;
+    width:100%;height:auto;border:0;background:none;box-shadow:none;border-radius:0;overflow:visible}
+  .b2-play[data-por] .b2-ic img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;
+    border-radius:15px;border:1px solid var(--line);box-shadow:0 2px 10px rgba(0,0,0,.18)}
+  .b2-play[data-por] .b2-ic::after{content:attr(title);display:block;font-size:12px;line-height:1.3;
+    text-align:center;color:var(--txt);opacity:.85}
+}
+
+/* banner_1 under the games rail is a square at every width (Mohamed, 15 Dec 2026 22:45): it was
+   728x90 on a desktop. banner_2 at the end of the lists keeps its shape. */
+.pg-ad-1{max-width:300px;min-height:250px}
+.pg-ad-1>div{min-height:250px}
+/* 16 Dec 2026: the reserved box is right for a slot that fills, but on a phone a slot that
+   never fills leaves a 250px hole between the stage and the listing on every game page. An
+   empty slot takes no space; the moment the ad code puts anything inside, it comes back at
+   its reserved size. */
+.pg-ad:has(>div:empty){display:none!important}
+.pg-ad-hd:has(>div:empty){display:none!important}
+/* 16 Dec 2026: .b2-facts was written by the new shell with no styling anywhere, so 18 pages
+   printed "PlatformBrowser - computer, drag with the mouse" as one run-together line. */
+.b2-facts{margin:14px 0 0;font-size:13px;line-height:1.45;color:var(--dim)}
+.b2-facts>div{display:flex;gap:6px;flex-wrap:wrap;align-items:baseline}
+.b2-facts b{font-weight:600;color:var(--txt)}
+.b2-facts b::after{content:":"}
+@media(min-width:760px){.pg-ad-1{max-width:300px;min-height:250px}.pg-ad-1>div{min-height:250px}}
+
+/* The games rail beside a game page is 132px on a desktop, not 80 (Main, 15 Dec 2026 22:54, from
+   Mohamed: the 80px tiles read as "small"). The phone hides the rails already, so it is desktop
+   only. Portrait pages keep their own grid rule below. */
+@media(min-width:640px){
+  .b2-play .b2-rail .b2-ic{width:132px;height:132px;border-radius:18px}
+  /* .b2-play.b2-play: the page carries its own .b2-play rule later in the head, and a plain
+     .b2-play here lost to it - measured at 1280 the columns stayed 80px 1068px 80px while the
+     rails were 280 wide, so the left rail sat at x=-188 and the right one ran off the page. */
+  /* the rail columns are a fixed 280px (two 132px tiles + 16px) so they can never overflow:
+     with an auto middle column the landscape card took every pixel and pushed the left rail to
+     x=-188, off the screen. The card centres inside the middle column instead. */
+  .b2-play.b2-play{grid-template-columns:132px minmax(0,1fr) 132px;gap:14px}
+  .b2-play.b2-play .b2-gcard{max-width:100%!important}
+  .b2-play.b2-play .b2-gcard{max-width:100%}
+  /* The rail is a grid, not one column (Main, 15 Dec 2026 22:56, from Mohamed: two 80px columns
+     and a huge dark gap made the page look empty). Two 132px tiles across on 1280 and up, one
+     below that, 16px between them, and the grid runs from the frame to the page edge. */
+  .b2-play .b2-rail{display:grid!important;grid-template-columns:132px;gap:12px;max-height:none;overflow:visible;
+    align-content:start;padding-top:4px}
+  .b2-play .b2-rail-l{justify-self:end}
+  .b2-play .b2-rail-r{justify-self:start}
+}
+@media(min-width:900px){
+  /* Main, 15 Dec 2026 23:24 (from Mohamed): the number of columns follows the GAME's shape, not the
+     screen width - a wide game leaves room for one rail each side, a portrait game leaves room for
+     two. A wide game's single rail grows to 160px rather than leaving a gap. */
+  .b2-play.b2-play{grid-template-columns:160px minmax(0,1fr) 160px;gap:18px}
+  .b2-play .b2-rail{grid-template-columns:160px;gap:16px}
+  .b2-play .b2-rail .b2-ic{width:160px;height:160px}
+  .b2-play[data-por]{grid-template-columns:280px minmax(0,1fr) 280px;gap:20px}
+  .b2-play[data-por] .b2-rail{grid-template-columns:repeat(2,132px);gap:16px}
+  .b2-play[data-por] .b2-rail .b2-ic{width:132px;height:132px}
+}
+
+/* Main, 15 Dec 2026 23:27 (from Mohamed, alnaji screenshot): one tile size across the page. The
+   "More games" strip under the frame now uses the same 132px tiles as the side rails, 16px gaps,
+   starts on the frame's left edge and wraps instead of clipping. Two games or fewer grow to 160px
+   rather than leaving a gap, and the strip keeps 22px of air above the ad under it. */
+.b2-strip.b2-strip{display:flex!important;gap:16px!important;justify-content:flex-start!important;
+  margin:16px auto 22px!important;width:min(1100px,calc(100% - 20px))!important;flex-wrap:nowrap!important;
+  overflow-x:auto!important;overscroll-behavior-x:contain;scroll-snap-type:x proximity;
+  scrollbar-width:none;padding:0}
+.b2-strip.b2-strip::-webkit-scrollbar{display:none}
+@media(min-width:900px){
+  .b2-strip.b2-strip{flex-wrap:wrap!important;overflow:visible!important;scroll-snap-type:none;
+    margin:18px auto 22px!important;width:min(1100px,calc(100% - 48px))!important}
+}
+.b2-strip.b2-strip .b2-ic{width:132px!important;height:132px!important;border-radius:18px}
+.b2-strip.b2-strip .b2-ic img{width:100%!important;height:100%!important;object-fit:cover;border-radius:inherit}
+.b2-strip.b2-strip:not(:has(>a:nth-child(3))) .b2-ic{width:160px!important;height:160px!important}
+
+/* Main, 15 Dec 2026 23:39 (from Mohamed): on a portrait game page the space beside the frame is
+   dead. At 1280 and up the 300x250 square sits inside the play band, vertically centred beside the
+   frame, the rails keep their pairs, and the content starts under the band instead of leaving a
+   white hole. Below 1280 the ad keeps its own centred row. */
+@media(min-width:1280px){
+  .b2-play[data-por]{grid-template-columns:280px minmax(0,1fr) 300px 280px}
+  .b2-play[data-por]>.b2-rail-l{grid-column:1;grid-row:1}
+  .b2-play[data-por]>.b2-gcard{grid-column:2;grid-row:1}
+  .b2-play[data-por]>.pg-ad-1{grid-column:3;grid-row:1;align-self:center;justify-self:center;margin:0;display:block;width:300px;height:250px}
+  .b2-play[data-por]>.b2-rail-r{grid-column:4;grid-row:1}
+}
+@media(max-width:1279px){
+  .b2-play>.pg-ad-1{grid-column:1/-1;justify-self:center;margin:16px auto 0}
+}
+
+/* Main, 15 Dec 2026 23:43 (from Mohamed's 12s phone video): the game must never leave boxgames.
+   The provider's player is sandboxed without top-navigation, so its own fullscreen button can no
+   longer push the whole site to playgama.com. Expanded mode fills 100dvh and centres the frame, so
+   any letterbox is split top and bottom instead of stacking as one black slab under the game. */
+body.expanded{background:#0A0A0B}
+body.expanded .stage{height:100dvh!important;max-height:100dvh!important}
+body.expanded .stage-frame{margin:auto!important;max-height:calc(100dvh - 44px)!important}
+
+/* Main, 15 Dec 2026 23:45 (from Mohamed, cold-iron-last-extraction at 1280): one tile size, no
+   third size. A wide game's rails are the same 132px pairs as everywhere else instead of one 160px
+   column, and the 300x250 square drops into the dead space under the frame, inside the play band -
+   ad first, then the icon strip, then the content. */
+@media(min-width:900px){
+  .b2-play:not([data-por]){grid-template-columns:280px minmax(0,1fr) 280px}
+  .b2-play:not([data-por])>.b2-rail{grid-template-columns:repeat(2,132px);gap:16px}
+  .b2-play:not([data-por])>.b2-rail .b2-ic{width:132px!important;height:132px!important}
+  .b2-play:not([data-por])>.b2-gcard{grid-column:2;grid-row:1}
+  .b2-play:not([data-por])>.pg-ad-1{grid-column:2;grid-row:2;justify-self:center;align-self:start;margin:16px auto 0;display:block}
+}
+
+/* Main, 15 Dec 2026 23:51 (from Mohamed): our expand button sat fixed in the top-right corner, on top
+   of the provider's ad close button, so a visitor could not close the ad. The stage bar is now a real
+   bar below the frame - our own controls live outside the iframe, in no corner of it. */
+.stage{display:flex!important;flex-direction:column!important}
+.stage>.stage-frame{order:1}
+.stage>.stage-bar{order:3;display:flex!important;align-items:center;gap:10px;height:auto!important;
+  min-height:44px!important;padding:8px 10px!important;margin:0!important;overflow:visible!important;
+  border-top:1px solid var(--line);border-bottom:0!important;background:var(--glass)!important;position:static!important}
+.stage>.stage-bar .bar-btn,.stage>.stage-bar .mute-btn,.stage>.stage-bar .expand-btn{
+  position:static!important;top:auto!important;inset-inline-end:auto!important;z-index:auto!important;opacity:1!important}
+body.expanded .stage>.stage-bar{border-top:1px solid var(--line)}
+/* The controls actually live in .stage-ctl, not .stage-bar: give that its own bar under the frame. */
+.stage>.stage-ctl{order:3;position:static!important;display:flex!important;align-items:center;gap:8px;
+  padding:8px 10px!important;margin:0!important;border-top:1px solid var(--line);background:var(--glass);
+  width:100%!important;box-sizing:border-box}
+.stage>.stage-ctl .bar-btn,.stage>.stage-ctl .expand-btn{position:static!important;top:auto!important;
+  inset-inline-end:auto!important;inset-inline-start:auto!important;z-index:auto!important;opacity:1!important;
+  background:var(--glass)!important;color:var(--txt)!important;border:1px solid var(--line)!important}
+.stage>.stage-ctl .bar-btn[hidden]{display:none!important}
+/* The controls sit inside .stage-frame, absolutely at top:8px right:8px - over the provider's ad close
+   button. They move out of the iframe box entirely: a centred row under the frame, always ours. */
+.stage-frame{position:relative}
+/* 16 Dec 2026 (Mohamed, via Main): the control sits ON the game, in the frame's top-LEFT corner.
+   Above or below the frame it added to the page height and pushed the frame past the screen.
+   LEFT in every language, not inset-inline-end: arrowmiz has a counter in the game's top-right and
+   a logical end would put the button on top of it in en and fr. */
+.stage-frame>.stage-ctl{position:absolute!important;top:8px!important;bottom:auto!important;
+  left:8px!important;right:auto!important;inset-inline-start:auto!important;inset-inline-end:auto!important;
+  transform:none!important;display:flex!important;gap:8px!important;z-index:5!important}
+.stage-frame>.stage-ctl .bar-btn{position:static!important;
+  /* 16 Dec 2026 10:47 (Mohamed: "الزرار شبه مش باين"): a dark glass chip on a dark game is
+     invisible. Solid dark fill, a bright ring and a shadow separate it from any game art. */
+  background:rgba(8,12,20,.88)!important;color:#fff!important;
+  border:1.5px solid rgba(255,255,255,.6)!important;
+  box-shadow:0 4px 14px rgba(0,0,0,.6),0 0 0 1px rgba(0,0,0,.35)!important;
+  opacity:1!important}
+/* 16 Dec 2026 10:35 (Mohamed, via Main): the expand button sat under the game and, when it grew the
+   frame, ended up off the screen. It is ABOVE the game now - bottom:calc(100% + 8px) puts the row just
+   above the frame, still outside the iframe box so it never covers the provider's ad close button. */
+.stage-frame:has(>.stage-ctl){margin-top:0;margin-bottom:0}
+/* Main, 16 Dec 2026 00:04 (item 2, black bars in fullscreen): expanded mode was only as wide as the
+   card and the frame was width-limited, so the game sat in a box with bars on both sides. Expanded
+   now fills the viewport, the frame is sized by the game's own ratio against 100dvh, and any bar is
+   the genuine ratio difference split evenly - never a slab under the game. */
+body.expanded{overflow:hidden!important}
+body.expanded .stage{position:fixed!important;inset:0!important;width:100vw!important;max-width:100vw!important;
+  height:100dvh!important;max-height:100dvh!important;padding:0!important;margin:0!important;
+  display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;
+  background:#0A0A0B!important}
+body.expanded .stage-frame{width:min(100vw,calc((100dvh - 44px) * var(--garr,0.5625)))!important;
+  height:auto!important;max-height:calc(100dvh - 44px)!important;aspect-ratio:var(--gar,540/960)!important;
+  margin:auto!important;flex:0 0 auto!important}
+body.expanded .stage>.stage-ctl{position:absolute!important;bottom:0!important;left:50%!important;
+  transform:translateX(-50%)!important;top:auto!important;margin:0!important}
+/* Main, 16 Dec 2026 00:06 (fullscreen screenshot): in expanded mode the control row was still parked
+   in the top-right, over the provider's ad close X, and Close + Collapse showed together. Expanded
+   keeps one control, bottom centre, clear of the game and the ad. */
+body.expanded .stage-frame>.stage-ctl{position:absolute!important;top:auto!important;bottom:10px!important;
+  left:50%!important;right:auto!important;inset-inline-end:auto!important;transform:translateX(-50%)!important;
+  z-index:9!important;display:flex!important;gap:8px!important}
+body.expanded .stage-frame>.stage-ctl .bar-btn{position:static!important;background:rgba(13,11,30,.86)!important;
+  color:#fff!important;border:1px solid rgba(255,255,255,.35)!important}
+body.expanded .stage-frame>.stage-ctl #closeBtn{display:none!important}
+/* Main, 16 Dec 2026 00:07 (from Mohamed, verbatim): "انقلو الجمب التاني" - in fullscreen our close
+   control moves to the TOP-LEFT corner, alone, away from everything Playgama draws. Collapse stays
+   bottom centre, so no two controls ever share a corner. */
+body.expanded .stage-frame>.stage-ctl{display:contents!important;position:static!important;top:auto!important;
+  bottom:auto!important;left:auto!important;right:auto!important;transform:none!important}
+body.expanded #closeBtn{position:fixed!important;top:10px!important;left:10px!important;right:auto!important;
+  bottom:auto!important;inset-inline-start:10px!important;inset-inline-end:auto!important;z-index:2147483000!important;
+  display:inline-flex!important;padding:8px 14px!important;background:rgba(13,11,30,.86)!important;color:#fff!important;
+  border:1px solid rgba(255,255,255,.35)!important;border-radius:999px!important;opacity:1!important}
+body.expanded #expandBtn{position:fixed!important;bottom:12px!important;top:auto!important;left:50%!important;
+  right:auto!important;inset-inline-start:auto!important;inset-inline-end:auto!important;transform:translateX(-50%)!important;
+  z-index:2147483000!important;background:rgba(13,11,30,.86)!important;color:#fff!important;
+  border:1px solid rgba(255,255,255,.35)!important;border-radius:999px!important;opacity:1!important}
+
+/* Main, 16 Dec 2026 00:08-00:09 (from Mohamed): even tile counts only - 8 tiles per rail (4 full rows
+   of two), the strip in even rows of six on desktop and four on smaller screens - and the vertical
+   gaps on a wide game tightened to the same 16px rhythm as the tiles. */
+.b2-rail .b2-ic:nth-child(n+9){display:none!important}
+.b2-strip.b2-strip{display:grid!important;grid-template-columns:repeat(4,132px)!important;gap:16px!important;
+  justify-content:center!important}
+@media(min-width:900px){.b2-strip.b2-strip{grid-template-columns:repeat(6,132px)!important;justify-content:center!important}}
+.b2-play:not([data-por]){align-items:start}
+.b2-play:not([data-por])>.pg-ad-1{margin:16px auto 0!important}
+.b2-strip.b2-strip{margin-top:16px!important}
+/* The rails span both rows so the frame row is only as tall as the frame: the ad sits 16px under it
+   instead of being pushed down to the bottom of a tall rail. */
+@media(min-width:900px){
+  .b2-play:not([data-por])>.b2-rail{grid-row:1}
+  .b2-play:not([data-por])>.b2-gcard{grid-row:1}
+  .b2-play:not([data-por])>.pg-ad-1{grid-row:2;margin-top:16px!important}
+}
+
+/* Main, 16 Dec 2026 00:47 (from Mohamed): a 300x600 skyscraper sits beside the game in the vertical
+   space on portrait pages. The square stays exactly where it was - the tall unit stacks under it in
+   the same column, and the band grows only as much as the two units need. */
+@media(min-width:1280px){
+  .b2-play[data-por]{align-items:start}
+  .b2-play[data-por]>.pg-adcol{grid-column:3;grid-row:1;align-self:start;justify-self:center;
+    display:flex;flex-direction:column;gap:16px;align-items:center;width:300px}
+  .b2-play[data-por]>.pg-adcol>.pg-ad-1{width:300px;height:250px;margin:0}
+  .b2-play[data-por]>.pg-adcol>.pg-ad-tall{width:300px;height:600px;margin:0;display:block}
+  .b2-play[data-por]>.b2-rail{grid-row:1}
+  .b2-play[data-por]>.b2-gcard{grid-row:1}
+}
+@media(max-width:1279px){.b2-play>.pg-ad-tall{display:none!important}}
+
+/* Main, 16 Dec 2026 01:04 (from Mohamed's 390 phone video, /game/fragen/): nothing may run past the
+   viewport edge on a phone. Below 900px the tile strip is a fluid three-column grid sized by the
+   screen instead of fixed 132px columns that stick out, and the page reserves room for the fixed
+   bottom bar plus the safe-area inset so the last element is reachable. */
+html,body{overflow-x:clip;max-width:100%}
+@media(max-width:899px){
+  .b2-strip.b2-strip{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    gap:12px!important;width:calc(100% - 20px)!important;max-width:100%!important;box-sizing:border-box!important;
+    overflow:visible!important;margin:16px auto 22px!important}
+  .b2-strip.b2-strip .b2-ic{width:100%!important;height:auto!important;aspect-ratio:1/1!important}
+  body{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))!important}
+}
+
+/* Main, 16 Dec 2026 01:32 (from Mohamed): the header mark is the logo - bigger, and the wordmark is
+   gone. The link keeps an accessible name (aria-label on the link, alt on the image) so the page is
+   still "Box Games" to a reader and to search. */
+.b2-bm.b2-bm{gap:0}
+.b2-bm .b2-bmk{width:34px!important;height:34px!important;flex:0 0 34px!important}
+@media(min-width:561px){.b2-bm .b2-bmk{width:40px!important;height:40px!important;flex:0 0 40px!important}}
+
+/* Main, 16 Dec 2026 01:48: the owner wants the wordmark back next to the mark. This restores the
+   original header exactly: 22px mark, 24px from 561px up, wordmark visible. The bigger logo is off. */
+.b2-bm.b2-bm{gap:8px}
+.b2-bm .b2-bmk{width:22px!important;height:22px!important;flex:0 0 22px!important}
+@media(min-width:561px){.b2-bm .b2-bmk{width:24px!important;height:24px!important;flex:0 0 24px!important}}
+
+/* Main, 16 Dec 2026 01:59 (from Mohamed's screenshot): in fullscreen our collapse control sat at the
+   bottom centre, right on top of the ad's PLAY NOW button. It moves to the top centre, away from the
+   ad's four corner X marks and from our own Close (top left). */
+body.expanded #expandBtn{top:10px!important;bottom:auto!important;left:calc(50% - 22px)!important;
+  right:auto!important;inset-inline-start:auto!important;inset-inline-end:auto!important;
+  transform:none!important}
+
+/* PROTOTYPE (Main, 16 Dec 2026 02:18): one page, /game/fragen/, laid out like a Poki game page -
+   the frame runs the width of the page, the rails become two even rows of eight 132px tiles under
+   it, and the content keeps every word. Nothing here applies to any other page. */
+@media(min-width:900px){
+  body[data-poki] .b2-play{display:flex!important;flex-direction:column!important;align-items:center;gap:16px}
+  body[data-poki] .b2-play>.b2-gcard{order:1;width:100%!important;max-width:100%!important}
+  body[data-poki] .b2-play>.b2-gcard .stage{width:100%!important;max-width:none!important}
+  body[data-poki] .b2-play>.b2-rail{order:2;display:grid!important;grid-template-columns:repeat(8,132px)!important;
+    gap:16px!important;justify-content:center!important;width:100%!important;max-height:none!important;overflow:visible!important}
+  body[data-poki] .b2-play>.b2-rail-l{order:2}
+  body[data-poki] .b2-play>.b2-rail-r{order:3}
+  body[data-poki] .b2-play>.pg-adcol{order:4;flex-direction:row!important;justify-content:center;gap:16px}
+  body[data-poki] .b2-strip.b2-strip{order:5}
+}
+body[data-poki] .b2-gcard .stage{width:100%!important;max-width:none!important;margin:0!important;padding:0!important}
+body[data-poki] .b2-gcard{padding:0!important}
+body[data-poki] .b2-play>.pg-ad-1{order:4!important;margin:16px auto!important}
+body[data-poki] .b2-play>.b2-gcard{order:1!important}
+body[data-poki] .b2-play>.b2-rail-l{order:2!important}
+body[data-poki] .b2-play>.b2-rail-r{order:3!important}
+body[data-poki] .b2-play{margin-top:0!important;padding-top:0!important}
+body[data-poki] main{padding-top:0!important}
+body[data-poki] .crumbs{margin-bottom:8px!important}
+
+/* A keyboard-only page on a phone promised "turn the phone sideways", which hands nobody a keyboard.
+   The poster already says the true line in the page's own language, so the false banner goes, and
+   four games that do run on a phone sit under the card. Nothing here touches the stage box. */
+html:has(.poster .play-req) .turn-cue,html.kbpage .stage .turn-cue{display:none!important}
+.kbpicks{margin:16px 0 6px;padding:0 2px}
+.kbpicks-h{margin:0 0 8px;font-size:13.5px;line-height:1.35;font-weight:700;color:var(--txt)}
+.kbpicks-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.kbpick{display:flex;flex-direction:column;min-width:0;text-decoration:none;color:var(--txt);background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.kbpick img{width:100%;aspect-ratio:1/1;height:auto;object-fit:cover;display:block;flex:0 0 auto}
+.kbpick span{font-size:11px;line-height:1.25;padding:5px 6px 7px;color:var(--dim);overflow:hidden;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;min-height:3.9em;text-overflow:ellipsis}
+/* 16 Dec 2026: the phone picks block is a phone recommendation; on desktop it stretched a four-column grid across 1280 and left a hole under it. */
+@media(min-width:760px){.kbpicks{display:none!important}}
+@media(min-width:760px){.b2-play > .b2-gcard.b2-gcard-narrow.b2-gcard-cover{height:auto!important;align-self:start!important}}
+
+/* VARIANT B: the poster caption and the press-play hint live under the stage as plain text instead
+   of inside the poster, where they were the reason the poster content did not fit the frame and the
+   logo was clipped under the turn-the-phone cue. Markup move only: the frame keeps its own height
+   rule and the poster keeps its padding, so nothing else shifts. Desktop keeps the old line too -
+   the caption is still shown, just below the stage. */
+.stage-cap{margin:6px auto 0;max-width:min(100% - 24px,760px);text-align:center;font-size:11px;line-height:1.4;color:var(--dim)}
+.stage-cap .cap-hint{display:block;font-size:10.5px;opacity:.85;margin-top:2px}
+
+/* the game logo on the poster was sized as a percentage of the stage, so it grew with the phone
+   width and pushed the poster content past the frame on 412-430px Androids (measured 15px clipped
+   at 420). A pixel cap keeps the same size from 390 up and still scales down on narrow phones. */
+@media (max-width:820px){
+  .poster .poster-logo{max-width:118px!important}
+}
+
+/* a few px of headroom: on 412-430px phones the capped logo still left 5px of the poster content
+   past the bottom of the frame. Trimming the poster's vertical padding (16 -> 10) covers it and
+   keeps 360 and 390 clear. */
+@media (max-width:820px){
+  .stage-frame:has(> .poster:not([hidden])) > .poster{padding-top:10px!important;padding-bottom:10px!important}
+}
+
+/* the fullscreen button sits just below the stage frame, but .stage and .b2-gcard both clip
+   (overflow:hidden), so on a phone the button's box fell entirely outside the stage's padding box
+   and was painted nowhere: elementFromPoint returned the parent and a real click did nothing.
+   At 1280 only its bottom edge was outside, which is why desktop worked. Measured 16 December
+   2026 on traffic-tuners and on the untouched 2048-cube, so it was site-wide, not from the
+   caption work. 56px of bottom padding puts the button inside the box without moving it. */
+@media (max-width:820px){
+  html body .stage{padding-bottom:56px!important}
+}
+
+/* the caption move clears the big overflow, but a few pages still had the poster content 3-7px
+   taller than the frame (in-space, measured at 390 on all three languages). Tightening the poster
+   gap by 4px on mobile clears it without touching the logo. */
+@media (max-width:820px){
+  .poster{gap:6px!important}
+}
+

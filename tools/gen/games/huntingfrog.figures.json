@@ -1,0 +1,29 @@
+{
+ "en": {
+  "3": {
+   "tag": "round",
+   "w": 533,
+   "h": 800,
+   "alt": "Hunting Frog in the middle of a round: the green frog sits on a large lily pad near the bottom of a turquoise pond, its long pink tongue stretched out in a straight line towards a small red and black ladybird, with a blue fly and a dragonfly over the water and orange flowers on the lily pads, a star counter and a crown counter both at zero plus a round pause button at the top, and a green bar along the bottom edge",
+   "cap": "A round in progress: the tongue goes out as a straight line to wherever you clicked, and the insects keep moving."
+  }
+ },
+ "ar": {
+  "3": {
+   "tag": "round",
+   "w": 533,
+   "h": 800,
+   "alt": "Hunting Frog في وسط جولة: الضفدع الأخضر قاعد على ورقة لوتس كبيرة قريب من تحت في بركة تركوازية، ولسانه الوردي الطويل ممدود في خط مستقيم ناحية دعيبة صغيرة حمرا وسودا، وفوق المية ذبابة زرقا ويعسوب، وزهور برتقالية على أوراق اللوتس، وفوق عدّاد نجوم وعدّاد تيجان الاتنين على صفر وجنبهم زرار إيقاف مؤقت مستدير، وشريط أخضر على طول الحرف اللي تحت",
+   "cap": "جولة شغالة: اللسان بيطلع خط مستقيم للمكان اللي دُست عليه، والحشرات بتفضل تتحرك."
+  }
+ },
+ "fr": {
+  "3": {
+   "tag": "round",
+   "w": 533,
+   "h": 800,
+   "alt": "Hunting Frog au milieu d'une manche : la grenouille verte est posée sur un grand nénuphar vers le bas d'un étang turquoise, sa longue langue rose tendue en ligne droite vers une petite coccinelle rouge et noire, avec une mouche bleue et une libellule au-dessus de l'eau et des fleurs orange sur les nénuphars, un compteur d'étoiles et un compteur de couronnes tous deux à zéro et un bouton de pause rond en haut, et une barre verte le long du bord inférieur",
+   "cap": "Une manche en cours : la langue part en ligne droite vers l'endroit cliqué, et les insectes continuent de bouger."
+  }
+ }
+}

@@ -24,6 +24,7 @@ def esc(s):
 def main():
     changed = 0
     missing = []
+    skipped = []
     for row in ROWS:
         p = ROOT / row["path"]
         if not p.exists():
@@ -38,14 +39,20 @@ def main():
         s, n_p = re.subn(r'(<p class="%s">).*?(</p>)' % row["intro_class"],
                          lambda m: m.group(1) + esc(row["intro_text"]) + m.group(2),
                          s, count=1, flags=re.S)
-        for name, n in (("title", n_t), ("h1", n_h), ("intro", n_p)):
-            if n != 1:
-                raise SystemExit("%s: %s not found exactly once" % (row["path"], name))
+        # kh-safe 2026-12-16 (Main): a repair step must be safe to run on a page that is already
+        # right. A slot that is not there exactly once is reported, not fatal: the page is left
+        # untouched and the build continues.
+        absent = [name for name, n in (("title", n_t), ("h1", n_h), ("intro", n_p)) if n != 1]
+        if absent:
+            skipped.append("%s (%s)" % (row["path"], ", ".join(absent)))
+            continue
         if s != old:
             p.write_text(s, encoding="utf-8")
             changed += 1
     if missing:
         raise SystemExit("REFUSED: pages absent: %s" % ", ".join(missing))
+    if skipped:
+        print("kw rows: skipped %d page(s) with no matching slot: %s" % (len(skipped), ", ".join(skipped[:5])))
     print("kw rows: %d pages, %d changed" % (len(ROWS), changed))
 
 

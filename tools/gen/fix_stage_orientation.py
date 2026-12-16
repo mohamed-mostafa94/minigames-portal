@@ -1,62 +1,86 @@
-"""The stage takes the game's own shape on a phone.
+#!/usr/bin/env python3
+"""The stage's orientation and poster come from the game, not from the shell.
 
-A portrait game was rendering in a box that did not follow its aspect: measured at 390,
-/game/queens/ (declared 600x800) and /game/counter-vs-terrorist-strike/ (declared 800x600)
-both came back 388x485. The frame's aspect-ratio was already declared from the page's own
---gpos pair; a height left over from the flex chain was beating it. With the height released
-the same two pages measure 388x517 and 388x291.
+Main, 16 Dec 2026: Light Heist Laser Lab is a 960x600 landscape game and its page carried
+data-por="1" with --pr:0.56250, both inherited from the page it was built on. The portrait card
+is 88vh tall with a blurred poster behind it, so a landscape game got a tall empty card with a
+blurred bar running down the page. The same page also pointed --pb at another game's poster.
 
-Portrait: full content width, height from the aspect, no gutters either side.
-Landscape: full width at its own aspect, so it letterboxes like a game frame.
-Scoped to phones; the desktop stage keeps the rules it already had.
+Both are read from build_gm.SPECS for that slug:
 
-Idempotent.
+    data-por   present only when the game is taller than it is wide
+    --pr       width/height of the game
+    --pb       that game's own poster
+
+    python3 tools/gen/fix_stage_orientation.py            # every page with a spec
+    python3 tools/gen/fix_stage_orientation.py --slug x
+    python3 tools/gen/fix_stage_orientation.py --check     # exit 1 when a page is wrong
 """
+import argparse
 import pathlib
 import re
+import sys
 
-CSS = ('<style data-fx="stageori">'
- '/* the frame follows the game, not the flex chain: height comes from the aspect */'
- '@media (max-width:820px){'
- 'html body .b2-gcard .stage-frame,html body .b2-gcard.b2-gcard-cover .stage-frame,'
- 'html body .b2-gcard.b2-gcard-narrow .stage-frame,html body.playing .b2-gcard .stage-frame{'
- 'height:auto!important;max-height:none!important;width:100%!important;'
- 'aspect-ratio:var(--garp,var(--gar,4/3))!important}'
- '}'
- '</style>')
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "tools" / "gen"))
+import build_gm  # noqa: E402
 
-OLD = re.compile(r'<style data-fx="stageori">.*?</style>', re.S)
-
-
-def slug_of(p):
-    parts = p.parts
-    if 'game' in parts:
-        i = parts.index('game')
-        if i + 1 < len(parts):
-            return parts[i + 1]
-    return None
+SPECS = build_gm.SPECS
+LANGS = (("game", "en"), ("ar/game", "ar"), ("fr/game", "fr"))
+PLAY = re.compile(r'<div class="b2-play"([^>]*)>')
 
 
 def main():
-    added = replaced = 0
-    for p in sorted(pathlib.Path('.').rglob('index.html')):
-        if p.parts[0] == 'dist':
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--slug", default="")
+    ap.add_argument("--check", action="store_true")
+    a = ap.parse_args()
+
+    changed, wrong, skipped = 0, [], 0
+    for base, lang in LANGS:
+        d = ROOT / base
+        if not d.is_dir():
             continue
-        if slug_of(p) is None:
-            continue
-        s = p.read_text(encoding='utf-8')
-        if 'class="stage-frame"' not in s:
-            continue
-        if OLD.search(s):
-            new = OLD.sub(lambda m: CSS, s, count=1)
-            if new != s:
-                p.write_text(new, encoding='utf-8')
-                replaced += 1
-        else:
-            p.write_text(s.replace('</body>', CSS + '</body>', 1), encoding='utf-8')
-            added += 1
-    print('stage orientation rule added:', added, 'replaced:', replaced)
+        for p in sorted(d.glob("*/index.html")):
+            slug = p.parent.name
+            if a.slug and slug != a.slug:
+                continue
+            spec = SPECS.get(slug)
+            if not spec or not spec.get("w") or not spec.get("h"):
+                skipped += 1
+                continue
+            w, h = int(spec["w"]), int(spec["h"])
+            page = p.read_text(encoding="utf-8")
+            m = PLAY.search(page)
+            if not m:
+                continue
+            attrs = m.group(1)
+            poster = "/assets/posters/%s-l.webp" % slug
+            want_por = h > w
+            pr = "%.5f" % (w / h)
+            new = ' data-por="1"' if want_por else ""
+            new += ' style="--pr:%s;--pb:url(\'%s\')"' % (pr, poster)
+            have_por = 'data-por="1"' in attrs
+            have_pr = ("--pr:%s" % pr) in attrs
+            have_pb = poster in attrs
+            if have_por == want_por and have_pr and have_pb:
+                continue
+            rel = str(p.relative_to(ROOT))
+            if a.check:
+                wrong.append(rel)
+                continue
+            page = page[:m.start()] + '<div class="b2-play"' + new + '>' + page[m.end():]
+            p.write_text(page, encoding="utf-8")
+            changed += 1
+
+    print("fix_stage_orientation: %d page(s) corrected, %d wrong, %d skipped (no spec)"
+          % (changed, len(wrong), skipped))
+    for x in wrong[:20]:
+        print("  " + x)
+    if a.check and wrong:
+        return 1
+    return 0
 
 
-if __name__ == '__main__':
-    main()
+if __name__ == "__main__":
+    sys.exit(main())

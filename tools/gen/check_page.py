@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Checks one built game page in all three languages against the page rules."""
-import re, sys, json, pathlib
+import collections, re, sys, json, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -122,7 +122,7 @@ def check(slug):
                 bad.append("%s: breadcrumb crumb is not %s" % (rel, want))
         if spec and 'src="%sassets/shots/%s-1-v1.webp"' % (pre, slug) not in s:
             bad.append("%s: figure/poster asset path is not %sassets" % (rel, pre))
-        figm = re.search(r"<figure>.*?</figure>", s, re.S)
+        figm = re.search(r"<figure[^>]*>.*?</figure>", s, re.S)
         if not figm or 'alt=""' in figm.group(0):
             bad.append("%s: figure missing or empty alt" % rel)
         pm = re.search(r'<img class="poster-bg"[^>]*>', s)
@@ -152,7 +152,9 @@ def check(slug):
             bad.append("%s: not rtl" % rel)
         if '<html lang="%s"' % lang not in s:
             bad.append("%s: html lang is not %s" % (rel, lang))
-    bad += cross_lang(slug)
+    extra = cross_lang(slug)
+    bad += [x for x in extra if not x.startswith(NOT_MEASURED)]
+    NOT_MEASURED_LIST.extend(x[len(NOT_MEASURED):] for x in extra if x.startswith(NOT_MEASURED))
     return bad
 
 
@@ -201,11 +203,19 @@ def tokens(text, table):
     live = " ".join(sentences)
     return {k for k, words in table.items() if any(w in live for w in words)}
 
+NOT_MEASURED = "__NOT_MEASURED__: "
+NOT_MEASURED_LIST = []
+
+
 def cross_lang(slug):
     bad = []
     allow_c, allow_p = allowance(slug)
     if allow_c is None:
-        return ["%s: no row in tools/gen/control-allowance.tsv, so nothing says what its page may claim" % slug]
+        # A missing row is missing DATA, not a broken page (Main, 16 Dec 09:29). It used to come
+        # back as an issue, so 440 of 515 pages read as "broken" and nobody trusted the gate.
+        # The marker is carried separately: not measured is neither a pass nor a fail.
+        return [NOT_MEASURED + "%s: no row in tools/gen/control-allowance.tsv, so nothing says "
+                               "what its page may claim" % slug]
     seen = {}
     for lang, base in LANGS.items():
         p = ROOT / base / slug / "index.html"
@@ -216,10 +226,19 @@ def cross_lang(slug):
         rel = p.relative_to(ROOT)
         seen[lang] = {
             "sections": len(re.findall(r'<h2 class="sec">', s)),
+            "words": len(re.sub(r"<[^>]+>", " ", s).split()),
+            "dup_headings": [h for h, n in collections.Counter(
+                re.sub(r"<[^>]+>", "", m).strip().lower()
+                for m in re.findall(r'<h2 class="sec">(.*?)</h2>', s, re.S)).items() if n > 1],
             "faq": len(re.findall(r"<details><summary>", s)),
         }
         ctrl = re.findall(r'<div class="ctrl"><span>[^<]*</span><span>(.*?)</span></div>', s)
-        plat = re.findall(r'<b>(?:Platform|الجهاز|Plateforme)</b><span>(.*?)</span>', s)
+        plat = re.findall(r'<b>(?:Platform|الجهاز|المنصة|Plateforme)</b><span>(.*?)</span>', s)
+        if not plat:
+            # a page that carries the platform claim only in its info table (the standalone
+            # Platform line duplicated the "Plays on" row and was removed, 16 December 2026)
+            plat = re.findall(
+                r'<th scope="row"[^>]*>(?:Plays on|Fonctionne sur|يعمل على|المنصة)</th><td[^>]*>(.*?)</td>', s)
         if not ctrl or not plat:
             bad.append("%s: could not read the Controls or Platform line" % rel)
             continue
@@ -282,15 +301,34 @@ def cross_lang(slug):
                 bad.append("%s: a FAQ answer claims %r, which the Controls line and the verdict do not allow"
                            % (rel, t))
     if len(seen) == len(LANGS):
-        for key in ("sections", "faq"):
-            vals = {lang: v[key] for lang, v in seen.items()}
-            if len(set(vals.values())) != 1:
-                bad.append("%s: %s differ by language %s" % (slug, key, vals))
+        # 16 Dec 2026 (Main): equal section counts assumed every language is a copy of the English
+        # article. It is not: fragen's Arabic piece is 4,542 words in 23 Arabic sections against 11
+        # in English and French. What matters is that no language is a stub and none is a copy:
+        # word counts within 15% of each other, at least 8 sections each, no repeated heading.
+        words = {lang: v["words"] for lang, v in seen.items()}
+        hi, lo = max(words.values()), min(words.values())
+        if lo and (hi - lo) / lo > 0.15:
+            bad.append("%s: word counts differ by more than 15%% %s" % (slug, words))
+        for lang, v in seen.items():
+            if v["sections"] < 8:
+                bad.append("%s: %s has %d sections, minimum is 8" % (slug, lang, v["sections"]))
+            if v["dup_headings"]:
+                bad.append("%s: %s repeats a heading %s" % (slug, lang, v["dup_headings"][:3]))
+        faq = {lang: v["faq"] for lang, v in seen.items()}
+        if len(set(faq.values())) != 1:
+            bad.append("%s: faq differ by language %s" % (slug, faq))
     return bad
 
 if __name__ == "__main__":
     issues = check(sys.argv[1])
+    # Three states, not two (Main, 16 Dec 09:29): wrong / not measured / clean.
     print("%d issues" % len(issues))
     for i in issues:
         print(" ", i)
+    if NOT_MEASURED_LIST:
+        print("%d not measured" % len(NOT_MEASURED_LIST))
+        for i in NOT_MEASURED_LIST:
+            print("  NOT MEASURED:", i)
+    if not issues and not NOT_MEASURED_LIST:
+        print("clean")
     sys.exit(1 if issues else 0)

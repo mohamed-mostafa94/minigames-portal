@@ -1,0 +1,321 @@
+{
+ "slug": "war-tank-strategy-game",
+ "name": "War Tank Strategy Game",
+ "publisher": "FBG Network",
+ "source": "gamemonetize",
+ "category": "Action",
+ "platform": "computer",
+ "player_size": [
+  1,
+  1
+ ],
+ "embed": "https://html5.gamemonetize.co/pi8d420dgd3gin6po7ftf2a31o08eai3/",
+ "og_image": "/assets/shots/war-tank-strategy-game-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/war-tank-strategy-game-240.v1.webp",
+  "120": "/assets/icons/war-tank-strategy-game-120.v1.webp"
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ],
+ "lede": {
+  "en": "A desert map game where you buy tanks and fuel, drop the tanks where you want them, and send them at an enemy base instead of driving them yourself.",
+  "ar": "لعبة خريطة صحراوية تشتري فيها دبابات ووقودًا، وتنزل الدبابات في المكان اللي تختاره، وتبعتهم على قاعدة العدو بدل ما تسوقهم بنفسك.",
+  "fr": "Un jeu de carte dans le désert : vous achetez des chars et du carburant, vous les posez où vous voulez, puis vous les envoyez contre une base ennemie au lieu de les piloter vous-même."
+ },
+ "meta": {
+  "en": {
+   "title": "War Tank Strategy Game - Play Free in Your Browser",
+   "description": "Buy tanks and fuel, place them on the desert map and send them at the enemy base. A slow browser strategy game, free and without download."
+  },
+  "ar": {
+   "title": "War Tank Strategy Game - العب مجانًا في المتصفح",
+   "description": "اشتري دبابات ووقودًا، ونزّلهم على خريطة الصحراء، وابعتهم على قاعدة العدو. لعبة استراتيجية هادية في المتصفح، مجانًا وبدون تحميل."
+  },
+  "fr": {
+   "title": "War Tank Strategy Game - Jouez gratuitement dans le navigateur",
+   "description": "Achetez des chars et du carburant, posez-les sur la carte du désert et lancez-les contre la base ennemie. Un jeu de stratégie tranquille, gratuit."
+  }
+ },
+ "controls": {
+  "en": [
+   "Mouse: drag a tank from the bottom bar onto the desert to place it",
+   "Click a button or a tool to choose it",
+   "On a phone, the same actions with a finger tap and drag",
+   "The tanks move and fight on their own once they are on the map"
+  ],
+  "ar": [
+   "الفأرة: اسحب الدبابة من الشريط السفلي وانزلها على الصحراء عشان تحطها",
+   "كليك على أي زر أو أداة عشان تختارها",
+   "على الهاتف نفس الحركات بإصبع واحد: لمسة وسحب",
+   "الدبابات بتتحرك وبتضرب لوحدها بعد ما تنزل على الخريطة"
+  ],
+  "fr": [
+   "Souris : faites glisser un char depuis la barre du bas vers le désert pour le poser",
+   "Cliquez sur un bouton ou un outil pour le choisir",
+   "Sur téléphone, les mêmes gestes au doigt : un appui et un glissement",
+   "Les chars se déplacent et tirent seuls une fois posés sur la carte"
+  ]
+ },
+ "figure": {
+  "path": "/assets/shots/war-tank-strategy-game-shot-v1.webp"
+ },
+ "figure_caption": {
+  "en": "War Tank Strategy Game, a screenshot from our own play session: the mission map, the enemy base top right and the tank we dragged into place",
+  "ar": "War Tank Strategy Game، لقطة من جلسة لعبنا: خريطة المهمة، وقاعدة العدو فوق على اليمين، والدبابة اللي سحبناها وحطّناها",
+  "fr": "War Tank Strategy Game, une capture de notre propre session : la carte de la mission, la base ennemie en haut à droite et le char que nous avons posé"
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What War Tank Strategy Game is",
+    "p": [
+     "War Tank Strategy Game is a small browser strategy game from FBG Network, published in March 2020. You get a desert map, a few tanks, a fuel counter and a mission to break an enemy base. There is no campaign to download and no account to make: the whole game is one page.",
+     "It sits closer to a puzzle than to an action game. You do not drive the tanks yourself. You buy them, you drop them where you want them, and they do the rest. The thinking is in the position and in how much fuel you can afford to spend on it."
+    ]
+   },
+   {
+    "h2": "The base screen and what it counts",
+    "p": [
+     "The game opens on a desert with a helicopter parked on a landing pad marked H, and a bar of resources across the top: tanks, a fuel can and money. In our session the numbers read one tank out of ten, 100 out of 100 fuel, and 1000 out of 1000 money.",
+     "A green plus sits on the fuel icon, and that is where the buying happens. The publisher's description says every level starts with a purchase of tanks and fuel, and the counters on that bar are what you are spending from. A Start Mission button waits at the bottom right of the screen."
+    ]
+   },
+   {
+    "h2": "A mission, from the map to the enemy base",
+    "p": [
+     "Start Mission takes you to the battlefield. We saw a desert with an enemy base in the top right: a two-part building with smoke coming out of its chimneys, ringed by small teal turrets, with a doorway at the front and a wall of dark trees at the edge of the map.",
+     "A bar along the bottom counts both sides. It shows Tank and Destroy for you, then the same two counters for the enemy. In our first mission both sides started at one tank and nothing destroyed. Next to the counters sit a cursor tool and a Cancel button.",
+     "Placing a tank is a drag. We picked the tank up from the bottom bar, dragged it onto the desert and let go, and the tank appeared where we dropped it inside a green selection box. That is as far as we took the mission in our test, so we cannot tell you how the shooting plays out. What we can tell you is that the deployment works and that the map is where the game happens."
+    ]
+   },
+   {
+    "h2": "Controls",
+    "p": [
+     "The publisher lists one instruction: use your mouse, or tap on the screen. In practice that means drag to place and click to choose. There is no keyboard control to learn and nothing to memorise between sessions.",
+     "On a phone the same two gestures work with one finger. The game is built for landscape, 1920 by 1080, so a phone held sideways is the better way to play it."
+    ]
+   },
+   {
+    "h2": "How it looks",
+    "p": [
+     "The map is flat sand with brown dust clouds, low mountains and a border of dark tree roots. The enemy base is drawn in wood and glass tones so it stands out against the sand, and the turrets are a bright teal that reads at a glance.",
+     "The interface stays out of the way. Resources sit in a beige panel at the top, the mission counters in a beige bar at the bottom, and the rest of the screen is the map. Nothing flashes and nothing rushes you."
+    ]
+   },
+   {
+    "h2": "What the publisher says, and what we saw",
+    "p": [
+     "The description on the publisher's page says each level begins with buying tanks and fuel, that you place your tanks in strategic positions and attack the enemy, and that the best way to win is to attack first.",
+     "We can confirm the buying screen, the fuel counter, the mission map and placing a tank by drag. We did not finish a level, so the advice to attack first is the publisher's, not something we tested ourselves.",
+     "We also could not confirm how many levels there are, whether a mission can be lost, or how the money grows between missions. If those matter to you, the safe reading is that the game is short and simple: it was made in 2020 as a small HTML5 title, not as a long campaign."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits someone who wants a slow map game for a few minutes rather than a reflex test. If you came looking for a tank game where you aim and fire yourself, this is not that game; the tanks move and fight on their own once they are on the map.",
+     "It is free, it needs no download, and it opens straight into the desert. That makes it a reasonable thing to try when you have a short break and want to think about a position instead of reacting to one."
+    ]
+   },
+   {
+    "h2": "Before you start, one practical note",
+    "p": [
+     "Watch the fuel counter before you drag anything. Every tank on the map is a tank you paid for, and the bar tells you what is left, so the first mission is a good place to place a single tank, watch what it does and only then spend on a second one.",
+     "The Cancel button on the mission screen is the way back if a placement feels wrong. It sits next to the counters, and it is the only undo the interface offers."
+    ]
+   }
+  ],
+  "ar": [
+   {
+    "h2": "ما هي War Tank Strategy Game",
+    "p": [
+     "War Tank Strategy Game لعبة استراتيجية صغيرة في المتصفح من FBG Network، نُشرت في مارس 2020. بتاخد خريطة صحراء، وكام دبابة، وعدّاد وقود، ومهمة تهدم قاعدة العدو. مافيش حمل ولا حساب تعمله: اللعبة كلها صفحة واحدة.",
+     "وهي أقرب لأحجية منها للعبة أكشن. إنت مابتسوقش الدبابات بنفسك؛ بتشتريها، وبتنزّلها في المكان اللي تختاره، وهي بتكمل الباقي. التفكير كله في المكان، وفي قد إيه وقود تقدر تصرفه عليه."
+    ]
+   },
+   {
+    "h2": "شاشة القاعدة والأرقام اللي فيها",
+    "p": [
+     "اللعبة بتفتح على صحراء، وهليكوبتر واقفة على مهبط مكتوب عليه H، وشريط موارد فوق: دبابات، وكنكة وقود، وفلوس. في جلستنا كانت الأرقام: دبابة واحدة من عشرة، ووقود 100 من 100، وفلوس 1000 من 1000.",
+     "فيه علامة زائد خضراء على أيقونة الوقود، ومن هناك بيحصل الشراء. وصف الناشر بيقول إن كل مستوى بيبدأ بشراء دبابات ووقود، والعدّادات اللي على الشريط هي اللي بتصرف منها. وزر Start Mission مستني في آخر الشاشة على اليمين."
+    ]
+   },
+   {
+    "h2": "المهمة، من الخريطة لقاعدة العدو",
+    "p": [
+     "زر Start Mission بينقلك لأرض المعركة. شفنا صحراء وقاعدة العدو فوق على اليمين: مبنى من جزئين وطالع دخان من المداخن، وحواليه أبراج صغيرة بلون تركواز، وباب في وش المبنى، وسور من جذور شجر غامق على حدود الخريطة.",
+     "وفي شريط تحت بيعدّ للطرفين: Tank و Destroy بتوعك، وتحتهما نفس العدّادين للعدو. في أول مهمة عندنا الطرفين بدأوا بدبابة واحدة وصفر تدمير. وجنب العدّادات أداة مؤشر، وزر Cancel.",
+     "تنزيل الدبابة سحب: شلنا الدبابة من الشريط السفلي، سحبناها على الصحراء، وسيبناها، فنزلت في نفس المكان جوه مربع اختيار أخضر. وده آخر ما وصلناه في تجربتنا، فمش هنقدر نقول لك الضرب بيحصل إزاي. اللي نقدر نقوله إن التنزيل بيشتغل، وإن الخريطة هي مكان اللعب."
+    ]
+   },
+   {
+    "h2": "التحكّم",
+    "p": [
+     "الناشر كاتب تعليمة واحدة: استخدم الفأرة، أو المس الشاشة. عمليًا يعني اسحب عشان تحط، وكليك عشان تختار. مافيش تحكم كيبورد تتعلمه، ومافيش حاجة تحفظها بين الجلسات.",
+     "وعلى الهاتف نفس الحركتين بإصبع واحد. اللعبة معمولة للوضع الأفقي بمقاس 1920 في 1080، فالهاتف المقلوب على جنبه أفضل طريقة تلعب بيها."
+    ]
+   },
+   {
+    "h2": "شكلها",
+    "p": [
+     "الخريطة رملة مفرودة بسُحُب تراب بنّية، وجبال واطية، وحواف فيها جذور شجر غامقة. قاعدة العدو مرسومة بألوان الخشب والزجاج عشان تبان على الرملة، والأبراج بلون تركواز فاتح بيتشاف من نظرة.",
+     "والواجهة مابتزحمش الشاشة. الموارد في لوحة بيج فوق، وعدّادات المهمة في شريط بيج تحت، والباقي كله خريطة. مافيش حاجة بتلمع ولا بتستعجلك."
+    ]
+   },
+   {
+    "h2": "كلام الناشر، واللي شفناه",
+    "p": [
+     "وصف صفحة الناشر بيقول إن كل مستوى بيبدأ بشراء دبابات ووقود، وإنك بتحط الدبابات في مواقع استراتيجية وتهجم على العدو، وإن أفضل طريقة تكسب بيها هي إنك تهجم الأول.",
+     "إحنا نقدر نأكد شاشة الشراء، وعدّاد الوقود، وخريطة المهمة، وتنزيل الدبابة بالسحب. بس مانتهناش مستوى، فنصيحة «اهجم الأول» دي كلام الناشر، مش حاجة جربناها بنفسنا.",
+     "وكمان ماعرفناش عدد المستويات، ولا إذا كان ممكن تخسر مهمة، ولا الفلوس بتزيد إزاي بين المهام. لو الحاجات دي مهمة لك، فالقراءة الآمنة إن اللعبة قصيرة وبسيطة: اتعملت سنة 2020 كعنوان HTML5 صغير، مش حملة طويلة."
+    ]
+   },
+   {
+    "h2": "تناسب مين",
+    "p": [
+     "تناسب اللي عايز لعبة خريطة هادية لكام دقيقة، مش اختبار سرعة رد فعل. ولو إنت جاي تدور على لعبة دبابات بتصوّب وتضرب فيها بنفسك، دي مش اللعبة دي؛ الدبابات بتتحرك وبتضرب لوحدها بعد ما تنزل على الخريطة.",
+     "وهي مجانية، وبدون تحميل، وبتفتح على الصحراء على طول. وده بيخليها حاجة معقولة تجربها في فاصل قصير وتحب تفكر في موقع بدل ما ترد فعل."
+    ]
+   },
+   {
+    "h2": "قبل ما تبدأ، ملاحظة عملية",
+    "p": [
+     "بص على عدّاد الوقود قبل ما تسحب أي حاجة. كل دبابة على الخريطة هي دبابة دفعت تمنها، والشريط بيقول لك فاضل إيه، فأول مهمة مكان كويس إنك تنزّل دبابة واحدة، وتشوف بتعمل إيه، وبعد كده تصرف على التانية.",
+     "وزر Cancel في شاشة المهمة هو طريق الرجوع لو حسيت إن التنزيل غلط. مكانه جنب العدّادات، وهو التراجع الوحيد اللي الواجهة بتقدمه."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est War Tank Strategy Game",
+    "p": [
+     "War Tank Strategy Game est un petit jeu de stratégie dans le navigateur, signé FBG Network et publié en mars 2020. Vous disposez d'une carte du désert, de quelques chars, d'un compteur de carburant et d'une mission : casser une base ennemie. Aucune campagne à télécharger, aucun compte à créer : tout le jeu tient sur une page.",
+     "Il est plus proche d'un casse-tête que d'un jeu d'action. Vous ne pilotez pas les chars. Vous les achetez, vous les posez où vous voulez, et ils font le reste. La réflexion porte sur la position et sur le carburant que vous pouvez y consacrer."
+    ]
+   },
+   {
+    "h2": "L'écran de base et ce qu'il compte",
+    "p": [
+     "Le jeu s'ouvre sur un désert avec un hélicoptère garé sur une plateforme marquée H, et une barre de ressources en haut : chars, bidon de carburant et argent. Dans notre session, les chiffres affichaient un char sur dix, 100 sur 100 de carburant et 1000 sur 1000 d'argent.",
+     "Un plus vert se trouve sur l'icône de carburant, et c'est là que se font les achats. La description de l'éditeur indique que chaque niveau commence par l'achat de chars et de carburant, et les compteurs de cette barre sont ceux que vous dépensez. Un bouton Start Mission attend en bas à droite."
+    ]
+   },
+   {
+    "h2": "Une mission, de la carte à la base ennemie",
+    "p": [
+     "Start Mission vous emmène sur le champ de bataille. Nous avons vu un désert avec la base ennemie en haut à droite : un bâtiment en deux parties dont les cheminées fument, entouré de petites tourelles turquoise, avec une porte à l'avant et une bordure de racines sombres au bord de la carte.",
+     "Une barre en bas compte pour les deux camps. Elle affiche Tank et Destroy pour vous, puis les deux mêmes compteurs pour l'ennemi. Dans notre première mission, les deux côtés partaient d'un char et de zéro destruction. À côté des compteurs se trouvent un outil curseur et un bouton Cancel.",
+     "Poser un char se fait par glissement. Nous avons pris le char dans la barre du bas, l'avons fait glisser sur le désert et relâché, et le char est apparu là où nous l'avons déposé, dans un cadre de sélection vert. C'est aussi loin que nous sommes allés pendant notre test : nous ne pouvons donc pas vous dire comment se passe le tir. Ce que nous pouvons dire, c'est que le déploiement fonctionne et que la carte est l'endroit où le jeu se joue."
+    ]
+   },
+   {
+    "h2": "Commandes",
+    "p": [
+     "L'éditeur ne donne qu'une instruction : utilisez la souris, ou touchez l'écran. En pratique, cela veut dire glisser pour poser et cliquer pour choisir. Il n'y a aucun clavier à apprendre et rien à mémoriser d'une session à l'autre.",
+     "Sur téléphone, les deux mêmes gestes se font avec un doigt. Le jeu est prévu pour le paysage, en 1920 par 1080 : un téléphone tenu sur le côté est la meilleure façon d'y jouer."
+    ]
+   },
+   {
+    "h2": "À quoi ça ressemble",
+    "p": [
+     "La carte est un sable plat avec des nuages de poussière brune, des montagnes basses et une bordure de racines sombres. La base ennemie est dessinée dans des tons de bois et de verre pour ressortir sur le sable, et les tourelles sont d'un turquoise franc qui se lit d'un coup d'œil.",
+     "L'interface reste discrète. Les ressources occupent un panneau beige en haut, les compteurs de mission une barre beige en bas, et tout le reste de l'écran est la carte. Rien ne clignote et rien ne vous presse."
+    ]
+   },
+   {
+    "h2": "Ce que dit l'éditeur, et ce que nous avons vu",
+    "p": [
+     "La description de la page de l'éditeur indique que chaque niveau commence par l'achat de chars et de carburant, qu'on place ses chars à des positions stratégiques et qu'on attaque l'ennemi, et que le meilleur moyen de gagner est d'attaquer le premier.",
+     "Nous pouvons confirmer l'écran d'achat, le compteur de carburant, la carte de mission et la pose d'un char par glissement. Nous n'avons pas terminé un niveau : le conseil d'attaquer le premier vient donc de l'éditeur, pas de notre test.",
+     "Nous n'avons pas pu confirmer non plus le nombre de niveaux, la possibilité de perdre une mission, ni la façon dont l'argent augmente entre les missions. Si cela compte pour vous, la lecture prudente est que le jeu est court et simple : il a été fait en 2020 comme petit titre HTML5, pas comme une longue campagne."
+    ]
+   },
+   {
+    "h2": "Pour qui c'est",
+    "p": [
+     "C'est pour quelqu'un qui veut un jeu de carte tranquille pour quelques minutes, pas un test de réflexes. Si vous cherchiez un jeu de chars où l'on vise et tire soi-même, ce n'est pas celui-là : les chars se déplacent et combattent seuls une fois posés sur la carte.",
+     "Il est gratuit, sans téléchargement, et il s'ouvre directement sur le désert. C'est donc une chose raisonnable à essayer pendant une courte pause, quand on a envie de réfléchir à une position plutôt que d'y réagir."
+    ]
+   },
+   {
+    "h2": "Avant de commencer, une note pratique",
+    "p": [
+     "Surveillez le compteur de carburant avant de faire glisser quoi que ce soit. Chaque char sur la carte est un char payé, et la barre indique ce qu'il reste : la première mission est donc le bon moment pour poser un seul char, regarder ce qu'il fait, et ne dépenser pour un deuxième qu'ensuite.",
+     "Le bouton Cancel de l'écran de mission est le chemin de retour si une pose vous semble mauvaise. Il se trouve à côté des compteurs, et c'est le seul retour en arrière que propose l'interface."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "Is War Tank Strategy Game free?",
+    "Yes. It runs in the browser with no download and no account."
+   ],
+   [
+    "Who made it?",
+    "FBG Network. The publisher's page dates it to March 2020."
+   ],
+   [
+    "Do I drive the tanks?",
+    "No. You buy them, drag them onto the map, and they move and fight on their own."
+   ],
+   [
+    "How do I place a tank?",
+    "Drag it from the bar at the bottom of the mission screen and drop it on the desert."
+   ],
+   [
+    "Does it work on a phone?",
+    "Yes, with a finger drag and tap. The game is landscape, 1920 by 1080."
+   ]
+  ],
+  "ar": [
+   [
+    "هل War Tank Strategy Game مجانية؟",
+    "أيوه. بتشتغل في المتصفح بدون تحميل وبدون حساب."
+   ],
+   [
+    "مين اللي عملها؟",
+    "FBG Network. صفحة الناشر بتقول إنها من مارس 2020."
+   ],
+   [
+    "هل أنا بسوق الدبابات؟",
+    "لأ. إنت بتشتريها، وبتسحبها على الخريطة، وهي بتتحرك وبتضرب لوحدها."
+   ],
+   [
+    "إزاي أحط دبابة؟",
+    "اسحبها من الشريط اللي تحت في شاشة المهمة، وسيبها على الصحراء."
+   ],
+   [
+    "هل بتشتغل على الهاتف؟",
+    "أيوه، بسحب ولمس بالإصبع. اللعبة أفقية بمقاس 1920 في 1080."
+   ]
+  ],
+  "fr": [
+   [
+    "War Tank Strategy Game est-il gratuit ?",
+    "Oui. Il tourne dans le navigateur, sans téléchargement ni compte."
+   ],
+   [
+    "Qui l'a fait ?",
+    "FBG Network. La page de l'éditeur le date de mars 2020."
+   ],
+   [
+    "Est-ce que je pilote les chars ?",
+    "Non. Vous les achetez, vous les faites glisser sur la carte, et ils se déplacent et combattent seuls."
+   ],
+   [
+    "Comment poser un char ?",
+    "Faites-le glisser depuis la barre en bas de l'écran de mission et déposez-le sur le désert."
+   ],
+   [
+    "Est-ce que ça marche sur téléphone ?",
+    "Oui, au doigt, par glissement et appui. Le jeu est en paysage, 1920 par 1080."
+   ]
+  ]
+ },
+ "indexable": true
+}

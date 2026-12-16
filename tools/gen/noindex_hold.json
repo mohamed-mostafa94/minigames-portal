@@ -2,62 +2,164 @@
  "_note": "Slugs that must stay noindex even when they pass the content gate. The gate measures whether enough is written; this file records the separate decision that a page should not be shown. Reason is required. A held page is also kept out of sitemap-games.xml, because the sitemap is built from each page's own robots meta.",
  "how_to_read": "held = a decision that the page should not be shown, whatever its text says (the game does not start, too many ads, desktop only). content_holds = the page is hidden only because it is short or missing a language; debt_check.py releases one automatically once the page passes the content gate in every published language.",
  "held": {
-  "christmas-block-collapse": "three self-closing pre-rolls before the first move, and the board resets (14 Dec 2026). Hidden, not deleted: the page stays and plays, it just does not go into the index or the sitemap. Same treatment as sky-color-online-game.",
-  "sky-color-online-game": "three or more ads before the first move and the board resets (14 Dec 2026). Hidden, not deleted: the page stays and plays, it just does not go into the index or the sitemap.",
-  "sunleaf": "no page exists: /game/sunleaf/ returns 410 Gone in en, ar and fr, and the game was never published. The registry entry is status=rejected by the owner's rule (the game's protagonist is a girl), so this is a settled rejection, not an ads problem. Checked 15 Dec 2026: sunleaf appears in no sitemap and on no listing page. The earlier reason here (three ads back to back inside our own embed) was wrong for this slug. Nothing is deleted; the registry record and its rejection reason stay.",
-  "paintball-squad": "not mobile-ready (Main, 15 Dec 2026). Held out of the index and the sitemap for good: it came back once through a rebuild, and this file is the one place every writer has to read.",
-  "doodle-halloween-momo-cat-academy": "Halloween game. Mohamed asked for religious-occasion games to be off the site (15 Dec 2026); exclusions.py also refuses any slug carrying christmas/santa/easter/halloween/diwali/hanukkah/ramadan/eid.",
-  "idol-livestream-doll-dress-up": "images show female characters - the owner excludes women in pictures and video (Main, 15 Dec 2026)",
-  "my-town-home-family-playhouse": "images show female characters - the owner excludes women in pictures and video (Main, 15 Dec 2026)",
-  "numicolor": "images show female characters - the owner excludes women in pictures and video (Main, 15 Dec 2026)",
-  "hidden-object-street-of-secrets": "images show female characters - the owner excludes women in pictures and video (Main, 15 Dec 2026)",
-  "night-shift": "a woman is in the game's own art (15 Dec 2026, Main). Mohamed's rule: a game with a female character comes off the site entirely, not just its icon. Held by name so no language can build it; the catalogue record and its assets were removed the same day.",
-  "steal-a-bird": "stealing mechanic - needs Mohamed's decision (Main, 15 Dec 2026 13:33: the two games share the same mechanic, so one cannot stay indexed while the other is held for the same reason). الصفحة تفضل موجودة ومخبأة لحد قرار محمد.",
-  "emoji-solitaire": "a card game (solitaire); card games are off the site (15 Dec 2026, Main). Mahjong is not a card game and is not covered.",
-  "midnight-house": "the game is gone from Playgama (API and page 404, 15 Dec 2026); retired.",
-  "rope-chef": "the game is gone from Playgama (API and page 404, 15 Dec 2026); retired.",
-  "spin-unlock": "the game is gone from Playgama (API and page 404, 15 Dec 2026); retired.",
-  "teleport-blade-ninja-strike": "the game is gone from Playgama (API and page 404, 15 Dec 2026); retired.",
-  "princess-rescue-fruit-connect": "a female character is in the game's own art (15 Dec 2026, Main); retired under Mohamed's rule.",
-  "valiant-knight-save-the-princess": "a female character is in the game's own art (15 Dec 2026, Main); retired under Mohamed's rule.",
-  "underwater": "a female character is in the game's own art (15 Dec 2026, Main); retired under Mohamed's rule.",
-  "fractal-combat-x": "a female character is in the game's own art (15 Dec 2026, Main); retired under Mohamed's rule.",
-  "hair-salon-3d": "girls-category hair-styling game; a female character in its own art cannot be ruled out (15 Dec 2026, Main).",
-  "classic-ludo-dice-game": "a dice game: its own copy is \"roll the dice, move a token\" and it names Pachisi and Snake & Ladder, and its thumb is a die (checked here 15 Dec 2026). Content policy rule 2 - no dice, the whole family out. Held by name so no language builds it; the EN/FR texts and the art are kept.",
-  "greedy-chicken-simulator": "the mechanic is theft: its own copy makes stealing cars the chicken's only career and pays for it, with the police as the chase (checked here 15 Dec 2026). Content policy rule 6 - no theft presented as something to emulate. Held by name so no language builds it; the EN/FR texts and the art are kept.",
+  "sky-color-online-game": {
+   "date": "2026-12-14",
+   "reason": "three or more ads before the first move and the board resets (14 Dec 2026). Hidden, not deleted: the page stays and plays, it just does not go into the index or the sitemap.",
+   "evidence": "",
+   "recheck": ""
+  },
+  "sunleaf": {
+   "date": "2026-12-15",
+   "reason": "no page exists: /game/sunleaf/ returns 410 Gone in en, ar and fr, and the game was never published. The registry entry is status=rejected by the owner's rule (the game's protagonist is a girl), so this is a settled rejection, not an ads problem. Checked 15 Dec 2026: sunleaf appears in no sitemap and on no listing page. The earlier reason here (three ads back to back inside our own embed) was wrong for this slug. Nothing is deleted; the registry record and its rejection reason stay.",
+   "evidence": "",
+   "recheck": ""
+  },
+  "paintball-squad": {
+   "date": "2026-12-15",
+   "reason": "not mobile-ready (Main, 15 Dec 2026). Held out of the index and the sitemap for good: it came back once through a rebuild, and this file is the one place every writer has to read.",
+   "evidence": "",
+   "recheck": ""
+  },
+  "doodle-halloween-momo-cat-academy": {
+   "date": "2026-12-15",
+   "reason": "Halloween game. Mohamed asked for religious-occasion games to be off the site (15 Dec 2026); exclusions.py also refuses any slug carrying christmas/santa/easter/halloween/diwali/hanukkah/ramadan/eid.",
+   "evidence": "",
+   "recheck": ""
+  },
+  "idol-livestream-doll-dress-up": {
+   "date": "2026-12-15",
+   "reason": "images show female characters - the owner excludes women in pictures and video (Main, 15 Dec 2026)",
+   "evidence": "",
+   "recheck": ""
+  },
+  "my-town-home-family-playhouse": {
+   "date": "2026-12-15",
+   "reason": "images show female characters - the owner excludes women in pictures and video (Main, 15 Dec 2026)",
+   "evidence": "",
+   "recheck": ""
+  },
+  "numicolor": {
+   "date": "2026-12-15",
+   "reason": "images show female characters - the owner excludes women in pictures and video (Main, 15 Dec 2026)",
+   "evidence": "",
+   "recheck": ""
+  },
+  "hidden-object-street-of-secrets": {
+   "date": "2026-12-15",
+   "reason": "images show female characters - the owner excludes women in pictures and video (Main, 15 Dec 2026)",
+   "evidence": "",
+   "recheck": ""
+  },
+  "night-shift": {
+   "date": "2026-12-15",
+   "reason": "a woman is in the game's own art (15 Dec 2026, Main). Mohamed's rule: a game with a female character comes off the site entirely, not just its icon. Held by name so no language can build it; the catalogue record and its assets were removed the same day.",
+   "evidence": "",
+   "recheck": ""
+  },
+  "steal-a-bird": {
+   "date": "2026-12-15",
+   "reason": "stealing mechanic - needs Mohamed's decision (Main, 15 Dec 2026 13:33: the two games share the same mechanic, so one cannot stay indexed while the other is held for the same reason). الصفحة تفضل موجودة ومخبأة لحد قرار محمد.",
+   "evidence": "",
+   "recheck": ""
+  },
+  "emoji-solitaire": {
+   "date": "2026-12-15",
+   "reason": "a card game (solitaire); card games are off the site (15 Dec 2026, Main). Mahjong is not a card game and is not covered.",
+   "evidence": "",
+   "recheck": ""
+  },
+  "midnight-house": {
+   "date": "2026-12-15",
+   "reason": "the game is gone from Playgama (API and page 404, 15 Dec 2026); retired.",
+   "evidence": "",
+   "recheck": ""
+  },
+  "rope-chef": {
+   "date": "2026-12-15",
+   "reason": "the game is gone from Playgama (API and page 404, 15 Dec 2026); retired.",
+   "evidence": "",
+   "recheck": ""
+  },
+  "spin-unlock": {
+   "date": "2026-12-15",
+   "reason": "the game is gone from Playgama (API and page 404, 15 Dec 2026); retired.",
+   "evidence": "",
+   "recheck": ""
+  },
+  "teleport-blade-ninja-strike": {
+   "date": "2026-12-15",
+   "reason": "the game is gone from Playgama (API and page 404, 15 Dec 2026); retired.",
+   "evidence": "",
+   "recheck": ""
+  },
+  "princess-rescue-fruit-connect": {
+   "date": "2026-12-15",
+   "reason": "a female character is in the game's own art (15 Dec 2026, Main); retired under Mohamed's rule.",
+   "evidence": "",
+   "recheck": ""
+  },
+  "valiant-knight-save-the-princess": {
+   "date": "2026-12-15",
+   "reason": "a female character is in the game's own art (15 Dec 2026, Main); retired under Mohamed's rule.",
+   "evidence": "",
+   "recheck": ""
+  },
+  "underwater": {
+   "date": "2026-12-15",
+   "reason": "a female character is in the game's own art (15 Dec 2026, Main); retired under Mohamed's rule.",
+   "evidence": "",
+   "recheck": ""
+  },
+  "fractal-combat-x": {
+   "date": "2026-12-15",
+   "reason": "a female character is in the game's own art (15 Dec 2026, Main); retired under Mohamed's rule.",
+   "evidence": "",
+   "recheck": ""
+  },
+  "hair-salon-3d": {
+   "date": "2026-12-15",
+   "reason": "girls-category hair-styling game; a female character in its own art cannot be ruled out (15 Dec 2026, Main).",
+   "evidence": "",
+   "recheck": ""
+  },
+  "classic-ludo-dice-game": {
+   "date": "2026-12-15",
+   "reason": "a dice game: its own copy is \"roll the dice, move a token\" and it names Pachisi and Snake & Ladder, and its thumb is a die (checked here 15 Dec 2026). Content policy rule 2 - no dice, the whole family out. Held by name so no language builds it; the EN/FR texts and the art are kept.",
+   "evidence": "",
+   "recheck": ""
+  },
+  "greedy-chicken-simulator": {
+   "date": "2026-12-15",
+   "reason": "the mechanic is theft: its own copy makes stealing cars the chicken's only career and pays for it, with the police as the chase (checked here 15 Dec 2026). Content policy rule 6 - no theft presented as something to emulate. Held by name so no language builds it; the EN/FR texts and the art are kept.",
+   "evidence": "",
+   "recheck": ""
+  },
   "hatch-or-steal-online": {
    "date": "2026-12-15",
-   "evidence": "stealing mechanic - needs Mohamed's decision (Main, 15 Dec 2026 13:33: the two games share the same mechanic, so one cannot stay indexed while the other is held for the same reason). الصفحة تفضل موجودة ومخبأة لحد قرار محمد."
-  },
-  "santa-gift-breaker": {
-   "date": "2026-12-15",
-   "evidence": "Christmas theme - needs Mohamed's decision (Main, 15 Dec 2026 13:42: the no-religious-symbols and no-religious-occasions rule applied to covers applies to the games too; Santa is a Christmas game). Page kept, hidden from the index and the sitemap."
-  },
-  "santa-gravity": {
-   "date": "2026-12-15",
-   "evidence": "Christmas theme - needs Mohamed's decision (Main, 15 Dec 2026 13:42: the no-religious-symbols and no-religious-occasions rule applied to covers applies to the games too; Santa is a Christmas game). Page kept, hidden from the index and the sitemap."
-  },
-  "santa-run": {
-   "date": "2026-12-15",
-   "evidence": "Christmas theme - needs Mohamed's decision (Main, 15 Dec 2026 13:42: the no-religious-symbols and no-religious-occasions rule applied to covers applies to the games too; Santa is a Christmas game). Page kept, hidden from the index and the sitemap."
-  },
-  "santas-secret-gift": {
-   "date": "2026-12-15",
-   "evidence": "Christmas theme - needs Mohamed's decision (Main, 15 Dec 2026 13:42: the no-religious-symbols and no-religious-occasions rule applied to covers applies to the games too; Santa is a Christmas game). Page kept, hidden from the index and the sitemap."
-  },
-  "wizard-santa-jump": {
-   "date": "2026-12-15",
-   "evidence": "Christmas theme - needs Mohamed's decision (Main, 15 Dec 2026 13:42: the no-religious-symbols and no-religious-occasions rule applied to covers applies to the games too; Santa is a Christmas game). Page kept, hidden from the index and the sitemap."
+   "reason": "stealing mechanic - needs Mohamed's decision (Main, 15 Dec 2026 13:33: the two games share the same mechanic, so one cannot stay indexed while the other is held for the same reason). الصفحة تفضل موجودة ومخبأة لحد قرار محمد.",
+   "evidence": "stealing mechanic - needs Mohamed's decision (Main, 15 Dec 2026 13:33: the two games share the same mechanic, so one cannot stay indexed while the other is held for the same reason). الصفحة تفضل موجودة ومخبأة لحد قرار محمد.",
+   "recheck": ""
   },
   "nuts-and-bolts-screw-puzzle": {
    "date": "2026-12-15",
-   "evidence": "Read at https://boxgames.online/game/nuts-and-bolts-screw-puzzle/ in the site player, config-a, 13:40-13:48 EET. Load 1: the game's own NUTS AND BOLTS SCREW PUZZLE loader counted 1% then 2% over about 3.5 minutes and never advanced; clicks changed nothing. Load 2 (reload): after about 60 seconds its own title screen appeared with a Play now button and the puzzle board behind it; pressing Play restarted the same loader at 1% and it stayed at 1% for more than four minutes with a second click. The puzzle never started. Hidden temporarily, not deleted: the page stays and the hold lifts on a retest that reaches the puzzle."
+   "reason": "Read at https://boxgames.online/game/nuts-and-bolts-screw-puzzle/ in the site player, config-a, 13:40-13:48 EET. Load 1: the game's own NUTS AND BOLTS SCREW PUZZLE loader counted 1% then 2% over about 3.5 minutes and never advanced; clicks changed nothing. Load 2 (reload): after about 60 seconds its own title screen appeared with a Play now button and the puzzle board behind it; pressing Play restarted the same loader at 1% and it stayed at 1% for more than four minutes with a second click. The puzzle never started. Hidden temporarily, not deleted: the page stays and the hold lifts on a retest that reaches the puzzle.",
+   "evidence": "Read at https://boxgames.online/game/nuts-and-bolts-screw-puzzle/ in the site player, config-a, 13:40-13:48 EET. Load 1: the game's own NUTS AND BOLTS SCREW PUZZLE loader counted 1% then 2% over about 3.5 minutes and never advanced; clicks changed nothing. Load 2 (reload): after about 60 seconds its own title screen appeared with a Play now button and the puzzle board behind it; pressing Play restarted the same loader at 1% and it stayed at 1% for more than four minutes with a second click. The puzzle never started. Hidden temporarily, not deleted: the page stays and the hold lifts on a retest that reaches the puzzle.",
+   "recheck": ""
+  },
+  "fail-run-online": {
+   "date": "2026-12-15",
+   "reason": "The loader never finished: the game's own title screen (name, character, progress bar) stayed with the bar empty for more than two minutes, on both the site embed and the publisher's own frame opened directly (games.builds.gamepix.com/1GLJJ0/...), and a click on the screen changed nothing. No round was ever reached (15 Dec 2026, real Chrome, config-h). Hidden, not deleted: the page stays, it just does not go into the index or the sitemap. RE-CHECK LIST: retest the embed; when a round starts, remove this entry and the page returns to the index and the sitemap on the next build.",
+   "evidence": "",
+   "recheck": "RE-CHECK LIST: retest the embed; when a round starts, remove this entry and the page returns to the index and the sitemap on the next build."
+  },
+  "idle-game-dev-simulator": {
+   "date": "2026-12-16",
+   "reason": "play-test record says no-input: the game does not answer the arrow keys, so a visitor lands on a board that never moves. Indexed with a failing play test is worse than no page (Main, 16 Dec 2026).",
+   "evidence": "tools/gen/play_tests.json entry for idle-game-dev-simulator records result no-input; noindex_evidence_gate.py flagged it as 'play-test record says no-input but the page is index' on 16 Dec 2026.",
+   "recheck": "when a play test reaches a working round, lift this and the page returns to the index and the sitemap"
   }
  },
- "content_holds": {
-  "save-the-earth-with-slaps": "shell page with no written body in any language (14 Dec 2026): held out of the index and the sitemap until its text exists. Content work, not a design decision.",
-  "the-tribal-warrior-of-fortune": "no English or French body yet (14 Dec 2026). Not a decision hold: the Arabic page was written from play in the same session (commit a10dea4 - PLAY opens the first challenge), so the game does start and this is content work."
- },
+ "content_holds": {},
  "released_by_decision": [
   {
    "slug": "chicago-mayhem",

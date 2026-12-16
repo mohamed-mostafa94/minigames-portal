@@ -111,20 +111,6 @@
   "verdict_reason": "provider privacy-consent overlay reached; embed alive; game behind overlay not gameplay-verified",
   "consent_gated_unplayed": true
  },
- "wizard-santa-jump": {
-  "slug": "wizard-santa-jump",
-  "cat": "arcade",
-  "host": "play.gamepix.com",
-  "u": "https://play.gamepix.com/wizard-santa-jump/embed?sid=99N79",
-  "title": "Wizard Santa Jump",
-  "w": 800,
-  "h": 600,
-  "provider_url_checked": "https://play.gamepix.com/wizard-santa-jump/embed?sid=99N79",
-  "checked_at": "2026-12-09T21:35:01.879Z",
-  "verdict": "CONSENT-GATED",
-  "verdict_reason": "provider privacy-consent overlay reached; embed alive; game behind overlay not gameplay-verified",
-  "consent_gated_unplayed": true
- },
  "galaxy-bricks-neon-brick-breaker": {
   "slug": "galaxy-bricks-neon-brick-breaker",
   "cat": "arcade",
@@ -571,19 +557,6 @@
   "verdict": "PASS",
   "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded"
  },
- "christmas-fishing": {
-  "slug": "christmas-fishing",
-  "cat": "arcade",
-  "host": "play.gamepix.com",
-  "u": "https://play.gamepix.com/christmas-fishing/embed?sid=99N79",
-  "title": "Christmas Fishing",
-  "w": 600,
-  "h": 800,
-  "provider_url_checked": "https://play.gamepix.com/christmas-fishing/embed?sid=99N79",
-  "checked_at": "2026-12-09T22:03:25.093Z",
-  "verdict": "PASS",
-  "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded"
- },
  "king-of-majesty": {
   "slug": "king-of-majesty",
   "cat": "arcade",
@@ -659,19 +632,6 @@
   "h": 600,
   "provider_url_checked": "https://play.gamepix.com/christmas-candy-cane/embed?sid=99N79",
   "checked_at": "2026-12-09T22:03:25.099Z",
-  "verdict": "PASS",
-  "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded"
- },
- "santa-run": {
-  "slug": "santa-run",
-  "cat": "arcade",
-  "host": "play.gamepix.com",
-  "u": "https://play.gamepix.com/santa-run/embed?sid=99N79",
-  "title": "Santa Run",
-  "w": 600,
-  "h": 800,
-  "provider_url_checked": "https://play.gamepix.com/santa-run/embed?sid=99N79",
-  "checked_at": "2026-12-09T22:03:25.102Z",
   "verdict": "PASS",
   "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded"
  },

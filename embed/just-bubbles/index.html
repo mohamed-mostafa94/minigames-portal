@@ -17,6 +17,19 @@
   .bg-credit:hover{opacity:1}
   .bg-credit svg{width:14px;height:14px;flex:0 0 auto}
 </style>
+<style data-fx="dayframe">/* day theme: the page is a tinted off-white so a white card reads as a card, and every tile and   stage carries a line heavy enough to survive a phone screen at arm's length */html[data-theme="light"]{--bg:#E6E9EF}[data-theme="light"] .stage{background:#fff;border-color:#AEB7C6;box-shadow:0 10px 28px rgba(16,24,40,.12)}[data-theme="light"] .stage-frame{background:#fff}[data-theme="light"] .b2-c .b2-art{background:#fff;border:2px solid #AEB7C6}/* text that was hardcoded for a dark card and went invisible on a white one: measured at a   contrast ratio of 1.59 on a game page and 1.69 on the active category chip */[data-theme="light"] .b2-ctl .ctrl{color:#2A2F3A}[data-theme="light"] .b2-ch.on b{color:inherit}/* the stage bar sits on a dark gradient in both themes, so its text is light in both */.stage-bar .stage-title,.stage-bar .chip{color:#F2EFFA}</style><link rel="stylesheet" href="/assets/box-privacy.v1.css?v=51d08d0f50">
+<script src="/assets/box-privacy.v1.js?v=7ba3f6db4a" defer></script>
+<style data-fx="bgprivacy">
+  /* the consent script mounts its "privacy settings" button here, and the visitor must be able
+     to reach it after choosing: fixed, so the centred frame keeps the whole screen */
+  /* above the consent bar, which owns the bottom 41px, so the two never overlap */
+  .bg-foot{position:fixed;inset-block-end:72px;inset-inline-start:8px;z-index:6;display:flex;gap:8px;
+    align-items:center;font-size:12px}
+  .bg-foot button,.bg-foot a{font:inherit;color:#fff;background:rgba(13,11,30,.82);
+    border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:10px 14px;min-height:44px;cursor:pointer}
+  /* a finger-sized target on the consent bar itself */
+  .bg-privacy-option,.bg-privacy-open{min-height:44px!important;padding:10px 14px!important;font-size:15px!important}
+</style>
 </head>
 <body>
 <div class="frame">
@@ -24,6 +37,7 @@
 </div>
 <a class="bg-credit" href="https://boxgames.online/game/just-bubbles/" target="_blank" rel="noopener">
 <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>Just Bubbles online – play free, no download on Box Games</a>
+<footer class="bg-foot" data-bg-privacy-mount></footer>
 <script>
 (function(){var l=new URLSearchParams(location.search).get('l');if(!l)return;
 var f=document.querySelector('iframe');if(!f)return;

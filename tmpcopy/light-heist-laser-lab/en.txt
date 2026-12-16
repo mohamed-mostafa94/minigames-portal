@@ -1,0 +1,45 @@
+==TITLE
+Light Heist: Laser Lab - Sneak Past the Beams in Your Browser
+
+==DESC
+A neon lab, a golden crystal, two red laser beams and a guard. Walk the robot past the light, take the crystal and reach the portal. Free in the browser.
+
+==LEDE
+Lab 01 is called the quiet job: get past the beams, take the golden crystal and bring it to the portal. The tutorial prints the whole rule on the wall.
+
+==ALT
+Light Heist: Laser Lab in its tutorial level: a dark panel grid lit in cyan, a golden crystal floating in the middle with a glow under it, two vertical red laser beams crossing the room, a small robot guard with a glowing eye at the bottom left, a portal with a yellow diamond at the top right, and the controls WASD or arrows to move, R to restart, ESC to pause
+
+==ARTICLE
+<h2 class="sec">What Light Heist: Laser Lab is</h2>
+<p>A stealth puzzle in a neon laboratory, played from above. You are a small robot in a room of dark panels, and the room is guarded by laser beams, a patrolling machine and a door you have to reach.</p>
+<p>The publisher describes it as a light puzzle where you rotate mirrors and redirect beams into energy receivers. The level we played did not work that way: it was a sneak past two beams to a crystal and a portal. Both descriptions are below, and the difference is worth knowing before you start.</p>
+<h2 class="sec">The title card</h2>
+<p>The game opens on a card that names the job: Lab 01, The Quiet Job, over the logo Light Heist: Laser Lab and the line steal the crystal. Under it, three lines of instructions: slip past the beams, steal the golden crystal, bring it to the portal and disappear.</p>
+<p>Three buttons sit under the text: Play, Level Select and Replay Tutorial. Two toggles in the corners read Music: On and SFX: On, and the lab itself is visible behind the card, so the room is not a surprise.</p>
+<h2 class="sec">The room</h2>
+<p>The tutorial level is a grid of dark wall panels outlined in cyan light, with a lit border running around the floor. The golden crystal floats in the middle of the room over a glow, and two red laser beams stand vertically between the crystal and the portal.</p>
+<p>At the bottom left a small robot guard sits with a glowing blue eye and a turret beside it. At the top right the portal waits in a green-lit frame with a yellow diamond in the middle, which is the thing the card calls the way out.</p>
+<h2 class="sec">The controls on the wall</h2>
+<p>The game does not hide its controls: WASD or the arrow keys move, R restarts, Escape pauses, and the same line is printed along the bottom of the screen as a reminder. Restart and Pause are also buttons in the top right corner, and Skip Tutorial sits in the top left.</p>
+<h2 class="sec">What the job asks</h2>
+<p>Put the three instructions together with the room and the shape of a level is clear: the crystal is on one side of the beams, the portal on the other, and the guard sits between the two. So the puzzle is a route, and the beams are the rule that route has to respect.</p>
+<p>The card calls it the quiet job, which is the right tone for a room where the danger is a beam you walked into rather than anything chasing you.</p>
+<h2 class="sec">Mirrors, and what the publisher says</h2>
+<p>The publisher's description is a different game: rotate mirrors, redirect light, activate energy receivers, in neon-lit environments built to test logical thinking. That may be a later lab rather than this one, since lab 01 is numbered and the tutorial is a movement room.</p>
+<p>We are not going to describe mirror mechanics we have not seen. What we can say is that the title card, the tutorial and the room are all about getting a robot from one side of a beam to the other.</p>
+<h2 class="sec">How it is built</h2>
+<p>The game is a Unity WebGL build, 960 by 600, and it loaded in the browser without an install. That size is a landscape rectangle, which suits a computer and a phone held sideways.</p>
+<h2 class="sec">Phone and computer</h2>
+<p>The control list is a keyboard: WASD or arrows, R and Escape. No touch control is printed on the screen, so a phone would need one the game does not show. We played on a desktop.</p>
+<h2 class="sec">What we tested and what we did not</h2>
+<p>We opened it, read the title card, pressed Play and watched the tutorial load with the crystal, the two beams, the guard and the portal on screen, and took the frame above from that room.</p>
+<p>We did not walk the robot, did not pick up the crystal, did not reach the portal, did not open Level Select or Replay Tutorial, and did not try a phone. The mirror puzzle in the publisher's description is theirs, not something we saw.</p>
+
+==FAQ
+<details><summary>Is Light Heist: Laser Lab free?</summary><p>Yes. It runs in the browser as a Unity WebGL build, with no install and no account.</p></details>
+<details><summary>How do I move?</summary><p>WASD or the arrow keys, as printed on the tutorial screen. R restarts and Escape pauses.</p></details>
+<details><summary>What is the goal?</summary><p>The card says it: slip past the beams, steal the golden crystal, bring it to the portal and disappear.</p></details>
+<details><summary>Is it a mirror puzzle?</summary><p>The publisher describes rotating mirrors and redirecting light. The tutorial level we played was a robot sneaking past two beams to a crystal and a portal, so we describe that and claim no mirror mechanics.</p></details>
+<details><summary>Does it work on a phone?</summary><p>The controls printed on screen are a keyboard, and no touch control is shown. We played on a desktop and did not try a phone.</p></details>
+<details><summary>What are the buttons in the corner?</summary><p>Restart and Pause in the top right, Skip Tutorial in the top left, and Music and SFX toggles on the title card.</p></details>

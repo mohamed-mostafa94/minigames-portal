@@ -1,0 +1,164 @@
+{
+  "slug": "sumo-shove",
+  "name": "Sumo Shove",
+  "publisher": "GamePix",
+  "category": "",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Sumo Shove is a pushing game with a simple loss condition: stay inside the ring, and make the other wrestler leave it first.",
+    "fr": "Sumo Shove est un jeu de poussée avec une condition de défaite simple : rester dans le ring et faire sortir l'autre lutteur avant soi. Chaque coup peut aussi vous faire reculer."
+  },
+  "controls": {
+    "en": [
+      "Arrow keys shove in the direction you choose.",
+      "Space uses full shove strength.",
+      "On a touchscreen, drag to move and set the strength of the shove."
+    ],
+    "fr": [
+      "Les flèches poussent dans la direction choisie.",
+      "Espace utilise toute la force de poussée.",
+      "Sur écran tactile, faites glisser pour vous déplacer et doser la poussée."
+    ]
+  },
+  "meta": {
+    "en": {
+      "title": "Sumo Shove, keep your hippo inside the ring",
+      "description": "Shove animal wrestlers out of the sumo ring in Sumo Shove, one arena and one rival at a time, without letting your hippo cross the rope yourself."
+    },
+    "fr": {
+      "title": "Sumo Shove, gardez votre hippopotame dans le ring",
+      "description": "Dans Sumo Shove, poussez des lutteurs animaux hors du ring, une arène et un rival à la fois, sans franchir la corde soi-même."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "Choose between a nudge and a full shove",
+        "p": [
+          "Sumo Shove gives you two kinds of push: a directional shove and a full-strength one on Space. A full shove moves the rival further, but it also moves you. In a ring with a rope behind you, that recoil is the thing that ends runs, so the choice is not only about how far the rival travels.",
+          "Watch where your own feet are before you commit to the strong option. If your hippo is close to the rope, a normal shove that keeps you planted is the better move even when the rival looks ready to go out. The point is to be the last one inside, not to hit hardest. Watch the rope behind you before every exchange, because the ring keeps getting shorter as both wrestlers drift toward the edge."
+        ]
+      },
+      {
+        "h2": "Read the rival before you push",
+        "p": [
+          "Every level brings a new arena and a new opponent. The publisher describes a range from a hopping frog to a stone guardian that blocks your way home. Those two already ask for different approaches: something that hops will not be where you aimed when the shove lands, while something heavy needs to be moved by force rather than timing.",
+          "Spend the first exchange watching rather than attacking. Notice whether the rival comes at you directly or circles, and how quickly it recovers after a push. Then decide whether you want to meet it in the middle of the ring or let it come to the edge. Meeting a rival in the middle costs you ground; letting it come to the edge keeps the rope behind it instead of behind you."
+        ]
+      },
+      {
+        "h2": "Do not stand still",
+        "p": [
+          "The description is explicit that standing still lets them shove you out. There is no safe position on the ring, only positions that are temporarily better. Keep moving even when you are waiting for an opening, because a stationary hippo gives the rival a free target.",
+          "Movement is also how you set up a shove. Getting to the side of a rival puts the rope behind it and open ice behind you. That is a much better arrangement than pushing from the middle, where a miss leaves both of you with room to recover."
+        ]
+      },
+      {
+        "h2": "Handle the tengu and the oni",
+        "p": [
+          "Two rivals need specific answers. The tengu grabs and drags you toward the edge; the publisher's advice is to flick the stick hard the other way to break the grip, or to shove it into another rival. Breaking the grip is a reaction, so it needs to be quick rather than careful.",
+          "The oni pushes back harder when you hit it face on. Come at it from the side or from behind instead. Both cases are about the same idea: the direct approach is not always the strongest, and a rival that punishes a head-on push is telling you where to stand rather than how hard to hit."
+        ]
+      },
+      {
+        "h2": "Treat each level as a new ring",
+        "p": [
+          "A new arena per level means the rope is not always where you left it in your head. Look at the shape of the ring before the first shove and note which side leaves you the most room to retreat. A smaller ring shortens every exchange, which makes the strong shove riskier and the small nudge more useful. On a wide ring you have room to circle a rival twice before committing, and that extra lap is often what puts the rope behind it.",
+          "On a touchscreen, dragging sets both the direction and the strength, so the control is one gesture rather than two keys. On a keyboard, the arrows pick the direction and Space adds the force. Learn one device's rhythm rather than switching between them mid-level."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Choisissez entre une poussée et un coup plein",
+        "p": [
+          "Sumo Shove propose deux types de poussée : une poussée directionnelle et une poussée à pleine force avec Espace. Le coup plein déplace le rival plus loin, mais il vous déplace aussi. Dans un ring avec une corde derrière vous, ce recul est ce qui termine les parties : le choix ne porte donc pas seulement sur la distance parcourue par l'adversaire.",
+          "Regardez où sont vos propres pieds avant d'utiliser la force maximale. Si votre hippopotame est près de la corde, une poussée normale qui vous garde en place est plus utile, même quand le rival semble prêt à sortir. Le but est de rester le dernier dans le ring, pas de frapper le plus fort. Surveillez la corde derrière vous avant chaque échange, car le ring se raccourcit à mesure que les deux lutteurs dérivent vers le bord."
+        ]
+      },
+      {
+        "h2": "Observez le rival avant de pousser",
+        "p": [
+          "Chaque niveau apporte une arène et un adversaire différents. L'éditeur décrit une série allant d'une grenouille qui saute à un gardien de pierre qui bloque le passage. Ces deux cas demandent déjà des approches différentes : ce qui saute ne sera pas là où vous visiez, tandis que ce qui est lourd se déplace par la force plutôt que par le timing.",
+          "Consacrez le premier échange à observer. Notez si le rival vient droit sur vous ou s'il tourne, et à quelle vitesse il se remet d'une poussée. Décidez ensuite si vous voulez le rejoindre au centre du ring ou le laisser venir vers le bord. Aller au-devant de lui au centre vous coûte du terrain, tandis que le laisser venir garde la corde derrière lui plutôt que derrière vous."
+        ]
+      },
+      {
+        "h2": "Ne restez pas immobile",
+        "p": [
+          "La description est claire : rester immobile permet à l'adversaire de vous pousser dehors. Il n'y a pas de position sûre sur le ring, seulement des positions temporairement meilleures. Continuez à bouger même en attendant une ouverture, car un hippopotame à l'arrêt offre une cible facile.",
+          "Le déplacement sert aussi à préparer une poussée. Se placer sur le côté d'un rival met la corde derrière lui et la glace libre derrière vous. C'est un bien meilleur arrangement qu'une poussée depuis le centre, où un échec laisse à chacun de la place pour se reprendre."
+        ]
+      },
+      {
+        "h2": "Face au tengu et à l'oni",
+        "p": [
+          "Deux rivaux demandent des réponses précises. Le tengu vous attrape et vous tire vers le bord ; l'éditeur conseille de donner un coup de stick franc dans l'autre sens pour briser la prise, ou de le pousser contre un autre rival. Briser la prise est une réaction : elle doit être rapide plutôt que réfléchie.",
+          "L'oni repousse plus fort quand on le frappe de face. Attaquez-le par le côté ou par derrière. Les deux cas reposent sur la même idée : l'approche directe n'est pas toujours la plus forte, et un rival qui punit la poussée frontale indique surtout où se placer."
+        ]
+      },
+      {
+        "h2": "Chaque niveau est un nouveau ring",
+        "p": [
+          "Une arène par niveau signifie que la corde n'est pas toujours là où vous l'imaginez. Regardez la forme du ring avant la première poussée et repérez le côté qui vous laisse le plus de place pour reculer. Un ring plus petit raccourcit chaque échange, ce qui rend le coup plein plus risqué et la petite poussée plus utile. Sur un grand ring, vous avez la place de tourner deux fois autour d'un rival avant de vous engager, et ce tour supplémentaire suffit souvent à placer la corde derrière lui.",
+          "Sur écran tactile, le glissement fixe à la fois la direction et la force : la commande est un geste unique. Au clavier, les flèches choisissent la direction et Espace ajoute la puissance. Apprenez le rythme d'un seul appareil plutôt que de changer en cours de niveau."
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "en": [
+      [
+        "How do I push a rival?",
+        "Use the arrow keys to shove in a direction, and Space for a full-strength shove."
+      ],
+      [
+        "What happens if my hippo leaves the ring?",
+        "The rival wins the exchange, so you have to keep your own hippo inside the rope."
+      ],
+      [
+        "How do I play on a phone?",
+        "Drag to move and set the shove strength, then release to push."
+      ],
+      [
+        "What should I do about the tengu?",
+        "Flick the stick hard in the opposite direction to break its grip, or shove it into another rival."
+      ],
+      [
+        "How do I beat the oni?",
+        "Approach from the side or from behind, because it pushes back harder against a head-on shove."
+      ],
+      [
+        "Why should I keep moving?",
+        "Standing still lets the rival shove you out, so a still hippo is an easy target."
+      ]
+    ],
+    "fr": [
+      [
+        "Comment pousser un rival ?",
+        "Utilisez les flèches pour pousser dans une direction et Espace pour une poussée à pleine force."
+      ],
+      [
+        "Que se passe-t-il si mon hippopotame sort du ring ?",
+        "Le rival gagne l'échange : il faut garder son propre hippopotame à l'intérieur de la corde."
+      ],
+      [
+        "Comment jouer sur téléphone ?",
+        "Faites glisser pour vous déplacer et doser la poussée, puis relâchez pour pousser."
+      ],
+      [
+        "Que faire contre le tengu ?",
+        "Donnez un coup de stick franc dans le sens opposé pour briser sa prise, ou poussez-le contre un autre rival."
+      ],
+      [
+        "Comment vaincre l'oni ?",
+        "Approchez par le côté ou par derrière, car il repousse plus fort une poussée frontale."
+      ],
+      [
+        "Pourquoi faut-il bouger sans arrêt ?",
+        "Rester immobile laisse le rival vous pousser dehors, ce qui en fait une cible facile."
+      ]
+    ]
+  },
+  "notes": "GamePix record: https://www.gamepix.com/play/sumo-shove/ . Facts come from the publisher description, its how-to-play note and its own FAQ answers. A hippo in a sumo ring, one rival per arena, and a rope you must not cross."
+}

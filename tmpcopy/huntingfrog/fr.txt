@@ -1,0 +1,30 @@
+==TITLE
+Hunting Frog - attraper des insectes sur un nénuphar dans le navigateur
+==DESC
+Un jeu d'arcade sur un seul écran : une grenouille sur son nénuphar, des insectes qui traversent l'étang, une langue qui part là où vous cliquez, et une abeille à laisser tranquille.
+==LEDE
+Une grenouille, un nénuphar et un étang plein d'insectes. Cliquez là où la langue doit arriver, attrapez ce que vous pouvez et évitez l'abeille.
+==ALT
+hunting frog
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Hunting Frog est un petit jeu d'arcade qui tient sur un seul écran. Une grenouille verte est posée sur un nénuphar au milieu d'un étang, des insectes passent au-dessus de l'eau, et il faut les attraper avec la langue de la grenouille. Il n'y a ni carte, ni menu à parcourir, ni histoire : l'étang est tout le jeu, et la partie commence dès qu'on appuie sur le bouton vert de l'écran titre.</p>
+<h2 class="sec">L'étang</h2>
+<p>Le dessin est vif et plat, et toute la scène est vue de dessus : une eau turquoise traversée de lignes claires qui ressemblent à des courants, des nénuphars de tailles différentes, de petites fleurs orange posées sur l'eau, et la grenouille installée sur le plus grand nénuphar, en bas de l'écran. Les insectes arrivent par le haut et dérivent au-dessus de l'eau. Dans les parties que j'ai regardées, il y avait de petites mouches rouges et noires qui se déplaçaient par deux, et une libellule au corps bleu et aux ailes blanches qui volait seule. Une abeille apparaît aussi, et le jeu insiste sur ce point, expliqué plus bas.</p>
+<h2 class="sec">Comment on joue</h2>
+<p>La grenouille ne se déplace pas. On clique ou on tape quelque part au-dessus de l'eau et la grenouille projette sa longue langue rose jusqu'à cet endroit, puis la ramène. C'est toute l'interaction : viser un insecte, cliquer, et la langue part. Comme les insectes bougent sans arrêt, la difficulté est d'estimer où l'insecte sera quand la langue arrivera, pas où il est au moment du clic. La langue est dessinée comme une ligne droite entre la bouche de la grenouille et le point choisi, donc un raté se lit tout de suite : la ligne part et revient avec rien au bout.</p>
+<h2 class="sec">L'abeille</h2>
+<p>Avant que la première partie commence vraiment, le jeu affiche une carte au milieu de l'écran avec une abeille, un panneau d'interdiction rouge dessiné par-dessus et un bouton vert Ok en dessous. C'est un avertissement plus qu'un mode d'emploi : l'abeille n'est pas de la nourriture, il faut la laisser tranquille. On appuie sur Ok, la carte disparaît et l'étang est à vous. C'est la seule consigne du jeu, et elle vaut la peine d'être lue, parce que tout le reste s'apprend en jouant.</p>
+<h2 class="sec">Ce qu'il y a à l'écran</h2>
+<p>Le haut de l'écran porte le score en deux compteurs, chacun une petite barre avec une icône à gauche : une étoile jaune sur la première et une couronne dorée sur la seconde, toutes deux à zéro au départ. À leur droite se trouve un bouton de pause rond. Le long du bord inférieur de la zone de jeu court une longue barre verte qui se remplit au fil de la partie. La grenouille est sous l'eau, ses pattes avant posées sur la feuille, et la scène reste immobile pendant que les insectes bougent, ce qui garde l'œil sur ce qui compte.</p>
+<h2 class="sec">Une partie</h2>
+<p>Une partie est courte et complète en elle-même. On ouvre le jeu, on appuie sur play, on ferme la carte de l'abeille et on attrape. Il n'y a rien à débloquer ni à régler avant, et à la fin d'une manche on retrouve le même étang. C'est donc un bon jeu pour deux minutes entre deux choses : assez petit pour être compris d'un coup d'œil, assez rapide pour qu'une manche perdue ne coûte presque rien.</p>
+<h2 class="sec">Les limites, franchement</h2>
+<p>C'est un jeu de navigateur léger, pas un jeu profond. Il y a un étang, une grenouille et une mécanique, et si vous cherchez de la progression, des améliorations ou une histoire, vous ne les trouverez pas ici. Il demande aussi un pointeur : la langue part là où vous cliquez, et tout le jeu est construit autour de ça. Si vous voulez quelques minutes à viser des cibles mobiles dans une scène claire et colorée, il fait ce travail correctement.</p>
+==FAQ
+<details><summary>Comment attraper un insecte ?</summary><p>Cliquez ou tapez au-dessus de l'eau et la grenouille projette sa langue à cet endroit. La grenouille elle-même ne se déplace pas.</p></details>
+<details><summary>Pourquoi le jeu parle-t-il d'une abeille ?</summary><p>Une carte au début montre une abeille barrée d'un panneau rouge. L'abeille n'est pas de la nourriture : laissez-la et attrapez les mouches et les libellules.</p></details>
+<details><summary>Y a-t-il quelque chose à débloquer ?</summary><p>Non. Il y a un étang et un jeu. On appuie sur play, on ferme la carte et on commence.</p></details>
+<details><summary>Est-ce jouable sur téléphone ?</summary><p>La commande est un tap ou un clic, donc un téléphone convient bien, et l'étang est dessiné en portrait.</p></details>
+<details><summary>À quoi servent les deux compteurs en haut ?</summary><p>Un compteur d'étoiles et un compteur de couronnes, tous deux à zéro au départ, avec un bouton de pause à côté.</p></details>
+<details><summary>C'est gratuit ?</summary><p>Oui. Le jeu tourne dans la page, sans compte, sans paiement et sans installation.</p></details>

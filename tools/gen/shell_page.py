@@ -30,10 +30,43 @@ def grab(pat, text, what):
     return m
 
 
+def _block_span(source, opener):
+    """Start and end offsets of the first element that starts with `opener`, nested divs counted."""
+    i = source.find(opener)
+    if i < 0:
+        return None
+    m = re.match(r'<div\b[^>]*>', source[i:], re.I)
+    if not m:
+        return None
+    depth = 1
+    body = i + m.end()
+    for t in re.finditer(r'<(/?)div\b[^>]*>', source[body:], re.I):
+        depth += -1 if t.group(1) else 1
+        if depth == 0:
+            return i, body + t.end()
+    return None
+
+
+def _article_span(source):
+    """Start and end offsets of the first <div class="article"> element, nested divs counted."""
+    i = source.find('<div class="article"')
+    if i < 0:
+        return None
+    m = re.match(r'<div\b[^>]*>', source[i:], re.I)
+    if not m:
+        return None
+    depth = 1
+    body = i + m.end()
+    for t in re.finditer(r'<(/?)div\b[^>]*>', source[body:], re.I):
+        depth += -1 if t.group(1) else 1
+        if depth == 0:
+            return i, body + t.end()
+    return None
+
 DUPES = []
 
 
-def build(slug, lang, dest_root, row=None, source=None):
+def build(slug, lang, dest_root, row=None, source=None, orient=None):
     src_path = pathlib.Path(source) if source else (ROOT / OUT[lang] / slug / 'index.html')
     old = src_path.read_text(encoding='utf-8') if src_path.exists() else None
     s = SHELL[lang].read_text(encoding='utf-8')
@@ -67,7 +100,16 @@ def build(slug, lang, dest_root, row=None, source=None):
     rows = re.findall(r'<div class="info-row"><b>([^<]*)</b><span>(.*?)</span></div>', old, re.S)
     facts = {k.strip(): re.sub(r'\s+', ' ', v).strip() for k, v in rows}
     ctrls = re.findall(r'<div class="ctrl"><span>([^<]*)</span><span>(.*?)</span></div>', old, re.S)
-    orient = ORIENT[lang][0 if pw >= ph else 1]
+    # The poster is always 1600x1200, so its pixel size says nothing about how the game
+    # actually renders: every page built from it used to come out 'Landscape'. The row
+    # carries the game's own declared size, which is the ratio the frame renders at.
+    if orient not in ('portrait', 'landscape'):
+        rw, rh = (row or {}).get('w'), (row or {}).get('h')
+        if rw and rh:
+            orient = 'portrait' if rw < rh else 'landscape'
+        else:
+            orient = 'portrait' if pw < ph else 'landscape'
+    orient = ORIENT[lang][0 if orient == 'landscape' else 1]
 
     # ---------- poster, logo, embed ----------
     s = s.replace('/assets/posters/1941-frozen-front-l.webp', psrc)
@@ -77,7 +119,7 @@ def build(slug, lang, dest_root, row=None, source=None):
         s = re.sub(r'(class="poster-logo"[^>]*?)src="[^"]*"', lambda m: '%ssrc="%s"' % (m.group(1), lsrc), s)
     else:
         s = re.sub(r'<img[^>]*class="poster-logo"[^>]*>', '', s)
-    s = re.sub(r'data-src="[^"]*play-ext[^"]*"', lambda m: 'data-src="%s"' % embed, s, count=1)
+    s = re.sub(r'data-src="[^"]*play-ext[^"]*"', lambda m: 'data-src="%s"' % embed, s)
     s = re.sub(r'--posr:\d+/\d+', '--posr:%d/%d' % (pw, ph), s, count=1)
 
     # ---------- facts table: labels stay as the shell writes them, values come from the old page ----------
@@ -143,8 +185,24 @@ def build(slug, lang, dest_root, row=None, source=None):
     # ---------- prose ----------
     s = re.sub(r'<h1[^>]*>.*?</h1>', lambda m: '<h1>%s</h1>' % h1, s, count=1, flags=re.S)
     s = re.sub(r'<p class="b2-glede">.*?</p>', lambda m: '<p class="b2-glede">%s</p>' % lede, s, count=1, flags=re.S)
-    s = re.sub(r'<div class="article">.*?</div>\s*(?=<div class="faq")',
-               lambda m: '<div class="article">%s</div>\n' % article, s, count=1, flags=re.S)
+    # Main, 16 Dec 2026: the article was swapped with a regex that stopped at the first
+    # </div>, so every section the donor carried after that point (its own "about", "tips",
+    # "who it suits" blocks) survived into the new page and tripped the donor guard. Replace
+    # the whole element, counting nested divs, the way article_block.extract already reads it.
+    # Main, 16 Dec 2026: div.b2-nx is the page's own list of neighbouring games - internal links
+    # a crawler walks. The shell carries the donor's list, and rebuilding without the old page's
+    # block dropped up to 150 links from one page. Keep the old page's block whenever it has one.
+    if old:
+        old_nx = _block_span(old, '<div class="b2-nx">')
+        new_nx = _block_span(s, '<div class="b2-nx">')
+        if old_nx and new_nx:
+            old_block = old[old_nx[0]:old_nx[1]]
+            if old_block.count('<a ') > s[new_nx[0]:new_nx[1]].count('<a '):
+                s = s[:new_nx[0]] + old_block + s[new_nx[1]:]
+    span = _article_span(s)
+    if span is None:
+        raise SystemExit('shell has no article block')
+    s = s[:span[0]] + '<div class="article">%s</div>' % article + s[span[1]:]
     s = re.sub(r'<div class="faq">.*?</details>', lambda m: '<div class="faq">%s' % faq, s, count=1, flags=re.S)
 
     # ---------- identity ----------
@@ -224,6 +282,36 @@ def build(slug, lang, dest_root, row=None, source=None):
     # ---------- last: donor identity ----------
     s = s.replace('1941-frozen-front', slug).replace('1941 Frozen Front', name)
     s = s.replace('1941%20Frozen%20Front', quote(name, safe=''))
+    # The donor's own art carries its title in other cases: alt="1941 frozen front" and the
+    # poster figure's "1941 FROZEN FRONT" logo caption. Those three forms were not replaced, so
+    # every build that uses this shell stopped at the donor-string guard (arrowmiz, 16 Dec 2026).
+    s = s.replace('1941 FROZEN FRONT', name).replace('1941 frozen front', name)
+    # Share links and the embed URL carry the title form-encoded with plus signs.
+    s = s.replace('1941+Frozen+Front', name.replace(' ', '+'))
+    # The localized donor title (Arabic, French) is not the English string above: it is the
+    # shell's own <h1> and <title>, and it also appears in the iframe title, the share URLs and
+    # the FAQ answers. Replace those exact strings with this page's own, in plain and
+    # plus-encoded form, so nothing of the donor's language survives.
+    _shell_src = SHELL[lang].read_text(encoding='utf-8')
+    _m = re.search(r'<h1[^>]*>(.*?)</h1>', _shell_src, re.S)
+    _t = re.search(r'<title>(.*?)</title>', _shell_src, re.S)
+    for _donor in [x.strip() for x in ((_m.group(1) if _m else ''), (_t.group(1) if _t else '')) if x.strip()]:
+        s = s.replace(_donor, h1.strip())
+        s = s.replace(quote(_donor, safe=''), quote(h1.strip(), safe=''))
+        s = s.replace(_donor.replace(' ', '+'), h1.strip().replace(' ', '+'))
+    # From the production agent's patch (16 Dec 2026): the share links and the embed box
+    # carry the donor's name in their own encodings, which the plain replaces never reach.
+    # the ar shell carries the donor's own Arabic title inside its fallback FAQ answer
+    s = s.replace('\u0644\u0639\u0628\u0629 \u062d\u0631\u0628 1941 \u2014 \u0627\u0644\u062c\u0628\u0647\u0629 \u0627\u0644\u0645\u062a\u062c\u0645\u062f\u0629', name)
+    # the share links carry the donor's headline in text=, written as &amp;text=, so a
+    # lookbehind on [?&]text= never matched it and every rebuilt page shared '1941 Frozen
+    # Front online'. The same fix build_pack_pages.py already carries.
+    s = re.sub(r'([?&](?:amp;)?text=)[^"&]*', lambda m: m.group(1) + quote(name, safe=''), s)
+    # the "Embed this game" box quotes a whole iframe, escaped with &quot;, and its
+    # title attribute still held the donor's own name in the ar and fr shells, which the
+    # plain donor replaces never touch.
+    s = re.sub(r'(<textarea[^>]*>(?:(?!</textarea>).)*?title=&quot;)[^&]*(&quot;)',
+               lambda m: m.group(1) + name + ' - Box Games' + m.group(2), s, flags=re.S)
 
     s = share_tags(s, f"{OUT[lang]}/{slug}/index.html")
 

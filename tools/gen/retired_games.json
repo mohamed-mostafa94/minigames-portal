@@ -1,242 +1,259 @@
 {
- "card-pyramid-solitaire-classic": {
-  "date": null,
-  "recorded": "2026-12-12",
-  "reason": "Previously removed after gameplay could not be verified."
- },
- "domino-legend": {
-  "date": null,
-  "recorded": "2026-12-12",
-  "reason": "Previously removed; duplicate of Domino Battle."
- },
- "four-colors": {
-  "date": null,
-  "recorded": "2026-12-12",
-  "reason": "Previously removed after gameplay could not be verified."
- },
- "spider-solitaire": {
-  "date": null,
-  "recorded": "2026-12-12",
-  "reason": "Previously removed after gameplay could not be verified."
- },
- "santa-runner-online": {
-  "date": "2026-12-13",
-  "reason": "Retired by owner; out of scope under the site's holiday-content policy.",
-  "redirect": "/category/arcade/"
- },
- "snaklaus": {
-  "date": "2026-12-13",
-  "reason": "Owner decision: removed from the site together with the other holiday-themed games.",
-  "redirect": "/category/arcade/"
- },
- "veg2f874uzu82mvtikks8arw746amvwa": {
-  "date": "2026-12-14",
-  "reason": "Renamed to sunleaf before the page was ever reachable: the slug was the GameMonetize hash, not the game name. Same game, same block, new address; the hash URL was never live."
- },
- "soccerlat-3d-football-online": {
-  "date": "2026-12-15",
-  "reason": "Owner decision: store art shows Santa and a Christmas tree; holiday imagery is not allowed on the site, whatever the game itself is about.",
-  "redirect": "/category/arcade/",
-  "evidence": "Removed in this commit: the three built pages (game/, ar/game/, fr/game/) are deleted, the slug's line is gone from sitemap-games.xml, its row is gone from tools/gen/catalogue.json, and the three 301 redirects are in _redirects. Live check on 2026-12-15 before this push: https://boxgames.online/game/soccerlat-3d-football-online/ returned 200, so the 301 takes effect when this commit deploys; python3 tools/gen/retire_games.py reports OK on this tree."
- },
- "your-obby-labyrinth": {
-  "date": "2026-12-15",
-  "reason": "Owner rule: store art shows a woman chained in a cell; women in images are not allowed on the site.",
-  "redirect": "/category/arcade/",
-  "evidence": "Removed in this commit: the three built pages (game/, ar/game/, fr/game/) are deleted, the slug's line is gone from sitemap-games.xml, its row is gone from tools/gen/catalogue.json, and the three 301 redirects are in _redirects; python3 tools/gen/retire_games.py reports OK on this tree."
- },
- "shadow-duel": {
-  "date": "2026-12-15",
-  "reason": "Owner rule: store art shows a woman warrior in a red dress; women in images are not allowed on the site.",
-  "redirect": "/category/arcade/",
-  "evidence": "Removed in this commit: the three built pages (game/, ar/game/, fr/game/) are deleted, the slug's line is gone from sitemap-games.xml, its row is gone from tools/gen/catalogue.json, and the three 301 redirects are in _redirects; python3 tools/gen/retire_games.py reports OK on this tree."
- },
- "boca-moca-freelancer": {
-  "date": "2026-12-15",
-  "recorded": "2026-12-15",
-  "reason": "Owner rule: the game's own subject is female (a woman's wardrobe/lifestyle sim). No picture can fix a subject.",
-  "evidence": "No page is published for this slug: /game/, /ar/game/ and /fr/game/ answer 404 and it is absent from sitemap-games.xml after retire_apply."
- },
- "princess-vs-shark": {
-  "date": "2026-12-15",
-  "recorded": "2026-12-15",
-  "reason": "Owner rule: the game's subject is female (a princess character).",
-  "evidence": "No page is published for this slug: /game/, /ar/game/ and /fr/game/ answer 404 and it is absent from sitemap-games.xml after retire_apply."
- },
- "queen-of-the-maze": {
-  "date": "2026-12-15",
-  "recorded": "2026-12-15",
-  "reason": "Owner rule: the game's subject is female (a queen character).",
-  "evidence": "No page is published for this slug: /game/, /ar/game/ and /fr/game/ answer 404 and it is absent from sitemap-games.xml after retire_apply."
- },
- "sunleaf": {
-  "date": "2026-12-15",
-  "recorded": "2026-12-15",
-  "reason": "Owner rule: the game's protagonist is a girl. It was available, never published, and comes out of the queue.",
-  "evidence": "No page is published for this slug: /game/, /ar/game/ and /fr/game/ answer 404 and it is absent from sitemap-games.xml after retire_apply."
- },
- "laser-survivor": {
-  "date": "2026-12-15",
-  "recorded": "2026-12-15",
-  "reason": "Already rejected; recorded here so no build or listing can bring it back.",
-  "evidence": "No page is published for this slug: /game/, /ar/game/ and /fr/game/ answer 404 and it is absent from sitemap-games.xml after retire_apply."
- },
- "meow-captcha": {
-  "date": "2026-12-15",
-  "reason": "Owner decision: store art caricatures a public figure (an orange cat with blond hair and a suit); celebrity likenesses are not allowed on the site.",
-  "evidence": "Never published: no Arabic, English or French page, no sitemap entry and no catalogue row ever existed for this slug; recorded here so intake rejects it if it is offered again."
- },
- "burger-restaurant-simulator-3d": {
-  "date": "2026-12-15",
-  "recorded": "2026-12-15",
-  "reason": "A woman is in the game's own art: the store image and the in-game scenes both show her holding a tray.",
-  "authorized": "main, 2026-12-15 07:15 - if the woman is in the game itself, the game comes off",
-  "evidence": "live page 200 and 301s added on retirement"
- },
- "solitaire-master": {
-  "date": "2026-12-15",
-  "recorded": "2026-12-15",
-  "reason": "موقوفة بانتظار قرار محمد — القاعدة غير مثبتة. The earlier record cited a card-game rule as Mohamed's; no message of his carries it, so the rule is not established and this record no longer claims one.",
-  "authorized": "main, 2026-12-15 09:30 - hold until Mohamed decides; the rule is not proven",
-  "evidence": "evidence: searched every message from Mohamed - no mention of card games, solitaire, playing cards or poker. Held, not restored, until Main relays his decision."
- },
- "solitaire-the-collection": {
-  "date": "2026-12-15",
-  "recorded": "2026-12-15",
-  "reason": "موقوفة بانتظار قرار محمد — القاعدة غير مثبتة. The earlier record cited a card-game rule as Mohamed's; no message of his carries it, so the rule is not established and this record no longer claims one.",
-  "authorized": "main, 2026-12-15 09:30 - hold until Mohamed decides; the rule is not proven",
-  "evidence": "evidence: searched every message from Mohamed - no mention of card games, solitaire, playing cards or poker. Held, not restored, until Main relays his decision."
- },
- "klondike-classic-1-or-3-cards": {
-  "date": "2026-12-15",
-  "recorded": "2026-12-15",
-  "reason": "موقوفة بانتظار قرار محمد — القاعدة غير مثبتة. The earlier record cited a card-game rule as Mohamed's; no message of his carries it, so the rule is not established and this record no longer claims one.",
-  "authorized": "main, 2026-12-15 09:30 - hold until Mohamed decides; the rule is not proven",
-  "evidence": "evidence: searched every message from Mohamed - no mention of card games, solitaire, playing cards or poker. Held, not restored, until Main relays his decision."
- },
- "jigpic-solitaire": {
-  "date": "2026-12-15",
-  "recorded": "2026-12-15",
-  "reason": "موقوفة بانتظار قرار محمد — القاعدة غير مثبتة. The earlier record cited a card-game rule as Mohamed's; no message of his carries it, so the rule is not established and this record no longer claims one.",
-  "authorized": "main, 2026-12-15 09:30 - hold until Mohamed decides; the rule is not proven",
-  "evidence": "evidence: searched every message from Mohamed - no mention of card games, solitaire, playing cards or poker. Held, not restored, until Main relays his decision."
- },
- "cartoon-flight": {
-  "date": "2026-12-15",
-  "recorded": "2026-12-15",
-  "reason": "A cartoon woman with red hair and a bare midriff is the game's own cover art.",
-  "authorized": "main, 2026-12-15 07:15 - if the woman is in the game's own art, the game comes off",
-  "evidence": "live page 200 before retirement; art reviewed at 07:20"
- },
- "crime-detective-spot-differencs": {
-  "date": "2026-12-15",
-  "recorded": "2026-12-15",
-  "reason": "The game's cover art is a woman detective.",
-  "authorized": "main, 2026-12-15 07:15 - if the woman is in the game's own art, the game comes off",
-  "evidence": "live page 200 before retirement; art reviewed at 07:20"
- },
- "draw-to-home-draw-the-line": {
-  "date": "2026-12-15",
-  "recorded": "2026-12-15",
-  "reason": "The game's cover art is a woman with a ponytail in a pink dress.",
-  "authorized": "main, 2026-12-15 07:15 - if the woman is in the game's own art, the game comes off",
-  "evidence": "live page 200 before retirement; art reviewed at 07:20"
- },
- "merge-cooking-game": {
-  "date": "2026-12-15",
-  "recorded": "2026-12-15",
-  "reason": "A woman in a pink apron is part of the game's own cover art.",
-  "authorized": "main, 2026-12-15 07:15 - if the woman is in the game's own art, the game comes off",
-  "evidence": "live page 200 before retirement; art reviewed at 07:20"
- },
- "roll-rush-ice-cream-tycoon": {
-  "date": "2026-12-15",
-  "recorded": "2026-12-15",
-  "reason": "The game's cover art is a girl with a ponytail and a chef hat.",
-  "authorized": "main, 2026-12-15 07:15 - if the woman is in the game's own art, the game comes off",
-  "evidence": "live page 200 before retirement; art reviewed at 07:20"
- },
- "emoji-solitaire": {
-  "date": "2026-12-15",
-  "reason": "A card game (solitaire). Mohamed's rule: card games are off the site entirely. Removed 15 Dec 2026; answers 410 in all three languages.",
-  "evidence": "page deleted in this commit at game/emoji-solitaire/, ar/game/emoji-solitaire/ and fr/game/emoji-solitaire/; slug is in the functions/_middleware.js GONE set (410); no entry in sitemap-games.xml; tools/gen/retire_games.py gate reports OK."
- },
- "midnight-house": {
-  "date": "2026-12-15",
-  "reason": "Removed from Playgama itself: both the games API and the game page answer 404. A page whose game does not load is worse than no page.",
-  "evidence": "playgama.com/api/v1/games/<slug> returns 404 and https://playgama.com/game/<slug> returns 404 (checked 15 Dec 2026, Main confirmed independently); the page is deleted in this commit and the slug is in the middleware GONE set."
- },
- "rope-chef": {
-  "date": "2026-12-15",
-  "reason": "Removed from Playgama itself: both the games API and the game page answer 404. A page whose game does not load is worse than no page.",
-  "evidence": "playgama.com/api/v1/games/<slug> returns 404 and https://playgama.com/game/<slug> returns 404 (checked 15 Dec 2026, Main confirmed independently); the page is deleted in this commit and the slug is in the middleware GONE set."
- },
- "spin-unlock": {
-  "date": "2026-12-15",
-  "reason": "Removed from Playgama itself: both the games API and the game page answer 404. A page whose game does not load is worse than no page.",
-  "evidence": "playgama.com/api/v1/games/<slug> returns 404 and https://playgama.com/game/<slug> returns 404 (checked 15 Dec 2026, Main confirmed independently); the page is deleted in this commit and the slug is in the middleware GONE set."
- },
- "teleport-blade-ninja-strike": {
-  "date": "2026-12-15",
-  "reason": "Removed from Playgama itself: both the games API and the game page answer 404. A page whose game does not load is worse than no page.",
-  "evidence": "playgama.com/api/v1/games/<slug> returns 404 and https://playgama.com/game/<slug> returns 404 (checked 15 Dec 2026, Main confirmed independently); the page is deleted in this commit and the slug is in the middleware GONE set."
- },
- "princess-rescue-fruit-connect": {
-  "date": "2026-12-15",
-  "reason": "A woman with a braid, a short turquoise dress, bare legs and high heels is in the game's own screenshot.",
-  "authorized": "main, 2026-12-15 08:42 - the woman-in-art rule: a game whose art shows a female character comes off the site",
-  "evidence": "evidence: Main reviewed the live art 15 Dec 2026 - the game screenshot shows her; page was 200 before retirement."
- },
- "valiant-knight-save-the-princess": {
-  "date": "2026-12-15",
-  "reason": "A princess with a tiara, eyelashes and red lips is the game's cover art.",
-  "authorized": "main, 2026-12-15 08:42 - the woman-in-art rule: a game whose art shows a female character comes off the site",
-  "evidence": "evidence: Main reviewed the cover art 15 Dec 2026 - tiara, eyelashes and red lips visible; page was 200 before retirement."
- },
- "underwater": {
-  "date": "2026-12-15",
-  "reason": "A girl with turquoise and purple hair, a short top showing her midriff and tight trousers is the game's own art (Underwater Adventures: Match 3).",
-  "authorized": "main, 2026-12-15 08:42 - the woman-in-art rule: a game whose art shows a female character comes off the site",
-  "evidence": "evidence: Main reviewed the game art 15 Dec 2026 - the girl is in the game's own art; page was 200 before retirement."
- },
- "fractal-combat-x": {
-  "date": "2026-12-15",
-  "reason": "The 'Mai' portrait inside the game is a female face with make-up. A female face is a depiction of a woman.",
-  "authorized": "main, 2026-12-15 08:42 - the woman-in-art rule: a game whose art shows a female character comes off the site",
-  "evidence": "evidence: Main reviewed the in-game 'Mai' portrait 15 Dec 2026; page was 200 before retirement."
- },
- "hair-salon-3d": {
-  "date": "2026-12-15",
-  "reason": "Skipped before build: girls-category hair-styling game; the only available screenshot shows a customer from behind, so a female character in the game's own art cannot be ruled out.",
-  "authorized": "main, 2026-12-15 08:54",
-  "evidence": "Playgama categories include 'girls'; the sole screenshot (assets/shots/hair-salon-3d-1-v1.webp) shows a customer from behind with no face, so the rule cannot be cleared either way."
- },
- "avatar-maker": {
-  "date": "2026-12-15",
-  "reason": "The game's own art is an avatar grid, and three of the nine avatars are women: one with a blonde bob, make-up and red lips; one female face with a pink bow and lipstick; one with long brown hair and lipstick. They are the same image on the live page's play card (assets/shots/avatar-maker-1-v1.webp) and its og:image (assets/og/avatar-maker.jpg).",
-  "authorized": "main, 2026-12-15 09:10 - Mohamed's standing rule: no women in any image or video on the site, and a game with a girl in it comes off whole",
-  "evidence": "evidence: pixels read 15 Dec 2026 - the three female avatars are visible in both the shot and the og image; the page was live (published 2026-12-11T05:22Z) before retirement.",
-  "source": "banned list: women in images (standing rule)"
- },
- "xmas-furious": {
-  "date": "2026-12-15",
-  "reason": "Christmas game: Mohamed rejected Christmas games in his own voice message of 13 Dec 2026 01:38 (content policy rule 7).",
-  "authorized": "main, 2026-12-15 10:21",
-  "evidence": "evidence: the original voice message was found by the production agent; rule 7 of CONTENT_POLICY.md is confirmed by it.",
-  "source": "banned list: content policy rule 7 (Christmas) / women in images"
- },
- "santa-vs-zomby-2": {
-  "date": "2026-12-15",
-  "reason": "Christmas game: Mohamed rejected Christmas games in his own voice message of 13 Dec 2026 01:38 (content policy rule 7).",
-  "authorized": "main, 2026-12-15 10:21",
-  "evidence": "evidence: the original voice message was found by the production agent; rule 7 of CONTENT_POLICY.md is confirmed by it.",
-  "source": "banned list: content policy rule 7 (Christmas) / women in images"
- },
- "timber-guy": {
-  "date": "2026-12-15",
-  "reason": "A female character is in the game's own art: the screenshot, the social preview and all three languages. Women in images (Mohamed's standing rule).",
-  "authorized": "main, 2026-12-15 10:21",
-  "evidence": "evidence: the production agent's art review 15 Dec 2026; the figure is in the shot and the social preview.",
-  "source": "banned list: content policy rule 7 (Christmas) / women in images"
- }
+  "card-pyramid-solitaire-classic": {
+    "date": null,
+    "recorded": "2026-12-12",
+    "reason": "Previously removed after gameplay could not be verified."
+  },
+  "domino-legend": {
+    "date": null,
+    "recorded": "2026-12-12",
+    "reason": "Previously removed; duplicate of Domino Battle."
+  },
+  "four-colors": {
+    "date": null,
+    "recorded": "2026-12-12",
+    "reason": "Previously removed after gameplay could not be verified."
+  },
+  "spider-solitaire": {
+    "date": null,
+    "recorded": "2026-12-12",
+    "reason": "Previously removed after gameplay could not be verified."
+  },
+  "santa-runner-online": {
+    "date": "2026-12-13",
+    "reason": "Retired by owner; out of scope under the site's holiday-content policy.",
+    "redirect": "/category/arcade/"
+  },
+  "snaklaus": {
+    "date": "2026-12-13",
+    "reason": "Owner decision: removed from the site together with the other holiday-themed games.",
+    "redirect": "/category/arcade/"
+  },
+  "veg2f874uzu82mvtikks8arw746amvwa": {
+    "date": "2026-12-14",
+    "reason": "Renamed to sunleaf before the page was ever reachable: the slug was the GameMonetize hash, not the game name. Same game, same block, new address; the hash URL was never live."
+  },
+  "soccerlat-3d-football-online": {
+    "date": "2026-12-15",
+    "reason": "Owner decision: store art shows Santa and a Christmas tree; holiday imagery is not allowed on the site, whatever the game itself is about.",
+    "redirect": "/category/arcade/",
+    "evidence": "Removed in this commit: the three built pages (game/, ar/game/, fr/game/) are deleted, the slug's line is gone from sitemap-games.xml, its row is gone from tools/gen/catalogue.json, and the three 301 redirects are in _redirects. Live check on 2026-12-15 before this push: https://boxgames.online/game/soccerlat-3d-football-online/ returned 200, so the 301 takes effect when this commit deploys; python3 tools/gen/retire_games.py reports OK on this tree."
+  },
+  "your-obby-labyrinth": {
+    "date": "2026-12-15",
+    "reason": "Owner rule: store art shows a woman chained in a cell; women in images are not allowed on the site.",
+    "redirect": "/category/arcade/",
+    "evidence": "Removed in this commit: the three built pages (game/, ar/game/, fr/game/) are deleted, the slug's line is gone from sitemap-games.xml, its row is gone from tools/gen/catalogue.json, and the three 301 redirects are in _redirects; python3 tools/gen/retire_games.py reports OK on this tree."
+  },
+  "shadow-duel": {
+    "date": "2026-12-15",
+    "reason": "Owner rule: store art shows a woman warrior in a red dress; women in images are not allowed on the site.",
+    "redirect": "/category/arcade/",
+    "evidence": "Removed in this commit: the three built pages (game/, ar/game/, fr/game/) are deleted, the slug's line is gone from sitemap-games.xml, its row is gone from tools/gen/catalogue.json, and the three 301 redirects are in _redirects; python3 tools/gen/retire_games.py reports OK on this tree."
+  },
+  "boca-moca-freelancer": {
+    "date": "2026-12-15",
+    "recorded": "2026-12-15",
+    "reason": "Owner rule: the game's own subject is female (a woman's wardrobe/lifestyle sim). No picture can fix a subject.",
+    "evidence": "No page is published for this slug: /game/, /ar/game/ and /fr/game/ answer 404 and it is absent from sitemap-games.xml after retire_apply."
+  },
+  "princess-vs-shark": {
+    "date": "2026-12-15",
+    "recorded": "2026-12-15",
+    "reason": "Owner rule: the game's subject is female (a princess character).",
+    "evidence": "No page is published for this slug: /game/, /ar/game/ and /fr/game/ answer 404 and it is absent from sitemap-games.xml after retire_apply."
+  },
+  "queen-of-the-maze": {
+    "date": "2026-12-15",
+    "recorded": "2026-12-15",
+    "reason": "Owner rule: the game's subject is female (a queen character).",
+    "evidence": "No page is published for this slug: /game/, /ar/game/ and /fr/game/ answer 404 and it is absent from sitemap-games.xml after retire_apply."
+  },
+  "sunleaf": {
+    "date": "2026-12-15",
+    "recorded": "2026-12-15",
+    "reason": "Owner rule: the game's protagonist is a girl. It was available, never published, and comes out of the queue.",
+    "evidence": "No page is published for this slug: /game/, /ar/game/ and /fr/game/ answer 404 and it is absent from sitemap-games.xml after retire_apply."
+  },
+  "laser-survivor": {
+    "date": "2026-12-15",
+    "recorded": "2026-12-15",
+    "reason": "Already rejected; recorded here so no build or listing can bring it back.",
+    "evidence": "No page is published for this slug: /game/, /ar/game/ and /fr/game/ answer 404 and it is absent from sitemap-games.xml after retire_apply."
+  },
+  "meow-captcha": {
+    "date": "2026-12-15",
+    "reason": "Owner decision: store art caricatures a public figure (an orange cat with blond hair and a suit); celebrity likenesses are not allowed on the site.",
+    "evidence": "Never published: no Arabic, English or French page, no sitemap entry and no catalogue row ever existed for this slug; recorded here so intake rejects it if it is offered again."
+  },
+  "burger-restaurant-simulator-3d": {
+    "date": "2026-12-15",
+    "recorded": "2026-12-15",
+    "reason": "A woman is in the game's own art: the store image and the in-game scenes both show her holding a tray.",
+    "authorized": "main, 2026-12-15 07:15 - if the woman is in the game itself, the game comes off",
+    "evidence": "live page 200 and 301s added on retirement"
+  },
+  "solitaire-master": {
+    "date": "2026-12-15",
+    "recorded": "2026-12-15",
+    "reason": "موقوفة بانتظار قرار محمد — القاعدة غير مثبتة. The earlier record cited a card-game rule as Mohamed's; no message of his carries it, so the rule is not established and this record no longer claims one.",
+    "authorized": "main, 2026-12-15 09:30 - hold until Mohamed decides; the rule is not proven",
+    "evidence": "evidence: searched every message from Mohamed - no mention of card games, solitaire, playing cards or poker. Held, not restored, until Main relays his decision."
+  },
+  "solitaire-the-collection": {
+    "date": "2026-12-15",
+    "recorded": "2026-12-15",
+    "reason": "موقوفة بانتظار قرار محمد — القاعدة غير مثبتة. The earlier record cited a card-game rule as Mohamed's; no message of his carries it, so the rule is not established and this record no longer claims one.",
+    "authorized": "main, 2026-12-15 09:30 - hold until Mohamed decides; the rule is not proven",
+    "evidence": "evidence: searched every message from Mohamed - no mention of card games, solitaire, playing cards or poker. Held, not restored, until Main relays his decision."
+  },
+  "klondike-classic-1-or-3-cards": {
+    "date": "2026-12-15",
+    "recorded": "2026-12-15",
+    "reason": "موقوفة بانتظار قرار محمد — القاعدة غير مثبتة. The earlier record cited a card-game rule as Mohamed's; no message of his carries it, so the rule is not established and this record no longer claims one.",
+    "authorized": "main, 2026-12-15 09:30 - hold until Mohamed decides; the rule is not proven",
+    "evidence": "evidence: searched every message from Mohamed - no mention of card games, solitaire, playing cards or poker. Held, not restored, until Main relays his decision."
+  },
+  "jigpic-solitaire": {
+    "date": "2026-12-15",
+    "recorded": "2026-12-15",
+    "reason": "موقوفة بانتظار قرار محمد — القاعدة غير مثبتة. The earlier record cited a card-game rule as Mohamed's; no message of his carries it, so the rule is not established and this record no longer claims one.",
+    "authorized": "main, 2026-12-15 09:30 - hold until Mohamed decides; the rule is not proven",
+    "evidence": "evidence: searched every message from Mohamed - no mention of card games, solitaire, playing cards or poker. Held, not restored, until Main relays his decision."
+  },
+  "cartoon-flight": {
+    "date": "2026-12-15",
+    "recorded": "2026-12-15",
+    "reason": "A cartoon woman with red hair and a bare midriff is the game's own cover art.",
+    "authorized": "main, 2026-12-15 07:15 - if the woman is in the game's own art, the game comes off",
+    "evidence": "live page 200 before retirement; art reviewed at 07:20"
+  },
+  "crime-detective-spot-differencs": {
+    "date": "2026-12-15",
+    "recorded": "2026-12-15",
+    "reason": "The game's cover art is a woman detective.",
+    "authorized": "main, 2026-12-15 07:15 - if the woman is in the game's own art, the game comes off",
+    "evidence": "live page 200 before retirement; art reviewed at 07:20"
+  },
+  "draw-to-home-draw-the-line": {
+    "date": "2026-12-15",
+    "recorded": "2026-12-15",
+    "reason": "The game's cover art is a woman with a ponytail in a pink dress.",
+    "authorized": "main, 2026-12-15 07:15 - if the woman is in the game's own art, the game comes off",
+    "evidence": "live page 200 before retirement; art reviewed at 07:20"
+  },
+  "merge-cooking-game": {
+    "date": "2026-12-15",
+    "recorded": "2026-12-15",
+    "reason": "A woman in a pink apron is part of the game's own cover art.",
+    "authorized": "main, 2026-12-15 07:15 - if the woman is in the game's own art, the game comes off",
+    "evidence": "live page 200 before retirement; art reviewed at 07:20"
+  },
+  "emoji-solitaire": {
+    "date": "2026-12-15",
+    "reason": "A card game (solitaire). Mohamed's rule: card games are off the site entirely. Removed 15 Dec 2026; answers 410 in all three languages.",
+    "evidence": "page deleted in this commit at game/emoji-solitaire/, ar/game/emoji-solitaire/ and fr/game/emoji-solitaire/; slug is in the functions/_middleware.js GONE set (410); no entry in sitemap-games.xml; tools/gen/retire_games.py gate reports OK."
+  },
+  "midnight-house": {
+    "date": "2026-12-15",
+    "reason": "Removed from Playgama itself: both the games API and the game page answer 404. A page whose game does not load is worse than no page.",
+    "evidence": "playgama.com/api/v1/games/<slug> returns 404 and https://playgama.com/game/<slug> returns 404 (checked 15 Dec 2026, Main confirmed independently); the page is deleted in this commit and the slug is in the middleware GONE set."
+  },
+  "rope-chef": {
+    "date": "2026-12-15",
+    "reason": "Removed from Playgama itself: both the games API and the game page answer 404. A page whose game does not load is worse than no page.",
+    "evidence": "playgama.com/api/v1/games/<slug> returns 404 and https://playgama.com/game/<slug> returns 404 (checked 15 Dec 2026, Main confirmed independently); the page is deleted in this commit and the slug is in the middleware GONE set."
+  },
+  "spin-unlock": {
+    "date": "2026-12-15",
+    "reason": "Removed from Playgama itself: both the games API and the game page answer 404. A page whose game does not load is worse than no page.",
+    "evidence": "playgama.com/api/v1/games/<slug> returns 404 and https://playgama.com/game/<slug> returns 404 (checked 15 Dec 2026, Main confirmed independently); the page is deleted in this commit and the slug is in the middleware GONE set."
+  },
+  "teleport-blade-ninja-strike": {
+    "date": "2026-12-15",
+    "reason": "Removed from Playgama itself: both the games API and the game page answer 404. A page whose game does not load is worse than no page.",
+    "evidence": "playgama.com/api/v1/games/<slug> returns 404 and https://playgama.com/game/<slug> returns 404 (checked 15 Dec 2026, Main confirmed independently); the page is deleted in this commit and the slug is in the middleware GONE set."
+  },
+  "princess-rescue-fruit-connect": {
+    "date": "2026-12-15",
+    "reason": "A woman with a braid, a short turquoise dress, bare legs and high heels is in the game's own screenshot.",
+    "authorized": "main, 2026-12-15 08:42 - the woman-in-art rule: a game whose art shows a female character comes off the site",
+    "evidence": "evidence: Main reviewed the live art 15 Dec 2026 - the game screenshot shows her; page was 200 before retirement."
+  },
+  "valiant-knight-save-the-princess": {
+    "date": "2026-12-15",
+    "reason": "A princess with a tiara, eyelashes and red lips is the game's cover art.",
+    "authorized": "main, 2026-12-15 08:42 - the woman-in-art rule: a game whose art shows a female character comes off the site",
+    "evidence": "evidence: Main reviewed the cover art 15 Dec 2026 - tiara, eyelashes and red lips visible; page was 200 before retirement."
+  },
+  "underwater": {
+    "date": "2026-12-15",
+    "reason": "A girl with turquoise and purple hair, a short top showing her midriff and tight trousers is the game's own art (Underwater Adventures: Match 3).",
+    "authorized": "main, 2026-12-15 08:42 - the woman-in-art rule: a game whose art shows a female character comes off the site",
+    "evidence": "evidence: Main reviewed the game art 15 Dec 2026 - the girl is in the game's own art; page was 200 before retirement."
+  },
+  "fractal-combat-x": {
+    "date": "2026-12-15",
+    "reason": "The 'Mai' portrait inside the game is a female face with make-up. A female face is a depiction of a woman.",
+    "authorized": "main, 2026-12-15 08:42 - the woman-in-art rule: a game whose art shows a female character comes off the site",
+    "evidence": "evidence: Main reviewed the in-game 'Mai' portrait 15 Dec 2026; page was 200 before retirement."
+  },
+  "hair-salon-3d": {
+    "date": "2026-12-15",
+    "reason": "Skipped before build: girls-category hair-styling game; the only available screenshot shows a customer from behind, so a female character in the game's own art cannot be ruled out.",
+    "authorized": "main, 2026-12-15 08:54",
+    "evidence": "Playgama categories include 'girls'; the sole screenshot (assets/shots/hair-salon-3d-1-v1.webp) shows a customer from behind with no face, so the rule cannot be cleared either way."
+  },
+  "avatar-maker": {
+    "date": "2026-12-15",
+    "reason": "The game's own art is an avatar grid, and three of the nine avatars are women: one with a blonde bob, make-up and red lips; one female face with a pink bow and lipstick; one with long brown hair and lipstick. They are the same image on the live page's play card (assets/shots/avatar-maker-1-v1.webp) and its og:image (assets/og/avatar-maker.jpg).",
+    "authorized": "main, 2026-12-15 09:10 - Mohamed's standing rule: no women in any image or video on the site, and a game with a girl in it comes off whole",
+    "evidence": "evidence: pixels read 15 Dec 2026 - the three female avatars are visible in both the shot and the og image; the page was live (published 2026-12-11T05:22Z) before retirement.",
+    "source": "banned list: women in images (standing rule)"
+  },
+  "xmas-furious": {
+    "date": "2026-12-15",
+    "reason": "Christmas game: Mohamed rejected Christmas games in his own voice message of 13 Dec 2026 01:38 (content policy rule 7).",
+    "authorized": "main, 2026-12-15 10:21",
+    "evidence": "evidence: the original voice message was found by the production agent; rule 7 of CONTENT_POLICY.md is confirmed by it.",
+    "source": "banned list: content policy rule 7 (Christmas) / women in images"
+  },
+  "santa-vs-zomby-2": {
+    "date": "2026-12-15",
+    "reason": "Christmas game: Mohamed rejected Christmas games in his own voice message of 13 Dec 2026 01:38 (content policy rule 7).",
+    "authorized": "main, 2026-12-15 10:21",
+    "evidence": "evidence: the original voice message was found by the production agent; rule 7 of CONTENT_POLICY.md is confirmed by it.",
+    "source": "banned list: content policy rule 7 (Christmas) / women in images"
+  },
+  "timber-guy": {
+    "date": "2026-12-15",
+    "reason": "A female character is in the game's own art: the screenshot, the social preview and all three languages. Women in images (Mohamed's standing rule).",
+    "authorized": "main, 2026-12-15 10:21",
+    "evidence": "evidence: the production agent's art review 15 Dec 2026; the figure is in the shot and the social preview.",
+    "source": "banned list: content policy rule 7 (Christmas) / women in images"
+  },
+  "santa-run": {
+    "date": "2026-12-16",
+    "recorded": "2026-12-16",
+    "reason": "Christmas game: Mohamed rejected Christmas games in his own voice message of 13 Dec 2026 01:38 (content policy rule 7). The page was removed from the repo and the catalogue in the christmas/santa batch (commit 9797f8f162, 16 Dec 2026) but the Pages asset layer kept answering 200 for it, so it needed a retirement record of its own.",
+    "authorized": "main, 2026-12-16",
+    "evidence": "no page, no catalogue row, no icon and no sitemap entry since 9797f8f162; live https://boxgames.online/game/<slug>/ still answered 200 on 16 Dec 2026 07:34 EET",
+    "source": "banned list: content policy rule 7 (Christmas) / women in images"
+  },
+  "christmas-fishing": {
+    "date": "2026-12-16",
+    "recorded": "2026-12-16",
+    "reason": "Christmas game: Mohamed rejected Christmas games in his own voice message of 13 Dec 2026 01:38 (content policy rule 7). The page was removed from the repo and the catalogue in the christmas/santa batch (commit 9797f8f162, 16 Dec 2026) but the Pages asset layer kept answering 200 for it, so it needed a retirement record of its own.",
+    "authorized": "main, 2026-12-16",
+    "evidence": "no page, no catalogue row, no icon and no sitemap entry since 9797f8f162; live https://boxgames.online/game/<slug>/ still answered 200 on 16 Dec 2026 07:34 EET",
+    "source": "banned list: content policy rule 7 (Christmas) / women in images"
+  },
+  "wizard-santa-jump": {
+    "date": "2026-12-16",
+    "recorded": "2026-12-16",
+    "reason": "Christmas game: Mohamed rejected Christmas games in his own voice message of 13 Dec 2026 01:38 (content policy rule 7). The page was removed from the repo and the catalogue in the christmas/santa batch (commit 9797f8f162, 16 Dec 2026) but the Pages asset layer kept answering 200 for it, so it needed a retirement record of its own.",
+    "authorized": "main, 2026-12-16",
+    "evidence": "no page, no catalogue row, no icon and no sitemap entry since 9797f8f162; live https://boxgames.online/game/<slug>/ still answered 200 on 16 Dec 2026 07:34 EET",
+    "source": "banned list: content policy rule 7 (Christmas) / women in images"
+  }
 }

@@ -1,0 +1,30 @@
+==TITLE
+Hunting Frog - Catch Flies on a Lily Pad in the Browser
+==DESC
+A one-screen arcade game about a frog on a lily pad: insects cross the pond, the tongue snaps out where you click, and the bee is the one to leave alone.
+==LEDE
+A frog, a lily pad and a pond full of insects. Click where you want the tongue to land, catch what you can, and keep away from the bee.
+==ALT
+hunting frog
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>Hunting Frog is a small arcade game that fits on one screen. A green frog sits on a lily pad in the middle of a pond, insects cross the water above it, and your job is to catch them with the frog's tongue. There is no map, no menu to work through and no story: the pond is the whole game, and the round starts as soon as you press the round green play button on the title screen.</p>
+<h2 class="sec">The pond</h2>
+<p>The art is bright and flat, and the whole scene is drawn from above: turquoise water with pale lines running through it like currents, lily pads of different sizes scattered around, small orange flowers floating on the surface, and the frog sitting on the biggest pad near the bottom of the screen. The insects come in from the top and drift across the water. In the rounds I watched there were small red and black flies that travelled in pairs, and a blue-bodied dragonfly with white wings that moved on its own. A bee appears too, and the game makes a point about it, which is covered below.</p>
+<h2 class="sec">How you play</h2>
+<p>The frog does not move. You click or tap somewhere over the water and the frog flicks its long pink tongue out to that spot, then pulls it back. That is the whole interaction: point at an insect, click, and the tongue goes there. Because the insects keep moving, the skill is in judging where one will be when the tongue arrives rather than where it is when you click. The tongue is drawn as a straight line from the frog's mouth to the point you chose, so a miss is easy to read: the line goes out and comes back with nothing on the end of it.</p>
+<h2 class="sec">The bee</h2>
+<p>Before the first round really begins, the game puts a card in the middle of the screen with a bee on it and a red no-entry sign drawn over the bee, and a green Ok button underneath. It is a warning rather than a rule book: the bee is not food, so leave it alone. Tap Ok and the card goes away and the pond is yours. It is the only instruction the game gives, and it is worth reading, because everything else you learn by doing.</p>
+<h2 class="sec">What is on the screen</h2>
+<p>The top of the screen carries the score in two counters, each a small bar with an icon on its left: a yellow star on the first and a gold crown on the second, both starting at zero. To their right sits a round pause button. Along the bottom edge of the play area there is a long green bar that fills as the round goes on. The frog itself sits on its pad below the water, with its front legs resting on the leaf, and the whole scene stays still while the insects move, which keeps your eye on the part that matters.</p>
+<h2 class="sec">How a session goes</h2>
+<p>A session is short and self-contained. You open the game, press play, dismiss the bee card, and start catching. There is nothing to unlock and nothing to configure first, and when a round ends you are back at the same pond. That makes it a good fit for a couple of minutes between other things: the game is small enough to understand in one look and quick enough that losing a round costs you very little.</p>
+<h2 class="sec">Honest limits</h2>
+<p>This is a light browser game, not a deep one. There is one pond, one frog and one mechanic, and if you want progression systems, upgrades or a story you will not find them here. It also wants a pointer: the tongue goes where you click, and the game is built around that. If you are after a few minutes of aiming at moving targets in a bright, uncluttered scene, this does that job well.</p>
+==FAQ
+<details><summary>How do I catch an insect?</summary><p>Click or tap over the water and the frog flicks its tongue to that spot. You do not move the frog itself.</p></details>
+<details><summary>Why does the game warn me about a bee?</summary><p>A card at the start shows a bee with a red no-entry sign over it. The bee is not food, so leave it alone and catch the flies and dragonflies.</p></details>
+<details><summary>Is there anything to unlock?</summary><p>No. There is one pond and one game. You press play, dismiss the bee card and start catching.</p></details>
+<details><summary>Does it work on a phone?</summary><p>The control is a tap or a click, so a phone is a natural way to play it, and the pond is drawn in portrait.</p></details>
+<details><summary>What are the two counters at the top?</summary><p>A star counter and a crown counter, both starting at zero, with a pause button beside them.</p></details>
+<details><summary>Is it free?</summary><p>Yes. It plays in the page with no account, no payment and nothing to install.</p></details>

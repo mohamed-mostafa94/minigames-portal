@@ -64,8 +64,43 @@ def icon_base(slug, lang):
     return slug
 
 
+def v2_icon(slug, lang):
+    """The tile art under assets/icons/v2/, which is where the batches put it.
+
+    Two layouts live on disk: the old versioned one (icons/<slug>-240.v3.png) and the v2
+    folder the new patches write (icons/v2/<slug>-240.webp, sometimes with a -v3 suffix).
+    The card has to point at the file that exists, so this returns the exact basename or
+    None."""
+    d = ROOT / "assets" / "icons" / "v2"
+    b = icon_base(slug, lang)
+    if not d.is_dir():
+        return None
+    best = None
+    for f in d.glob("%s-240*.webp" % b):
+        m = re.search(r"-(\d+)(?:-v(\d+))?\.webp$", f.name)
+        if not m:
+            continue
+        ver = int(m.group(2) or 0)
+        if best is None or ver > best[0]:
+            best = (ver, f.name)
+    if best is None:
+        return None
+    return best[1][:-len("-240" + best[1].split("-240", 1)[1])] or None
+
+
 def card(slug, lang, prefix, ver):
     b = icon_base(slug, lang)
+    base = v2_icon(slug, lang)
+    if base:
+        stem = base + "-240" + ("" if base.endswith("-240") else "")
+        return ('<a class="b2-c" href="%sgame/%s/"><span class="b2-art">'
+                '<img loading="lazy" fetchpriority="low" src="/assets/icons/v2/%s.webp" '
+                'srcset="/assets/icons/v2/%s-120%s.webp 120w, /assets/icons/v2/%s.webp 240w" '
+                'sizes="(min-width:760px) 9vw, 30vw" alt="%s" width="240" height="240" '
+                'decoding="async"></span><span class="b2-nm">%s</span></a>'
+                % (prefix, slug, stem,
+                   base, stem.split("-240", 1)[1] if "-240" in stem else "",
+                   stem, name(slug, lang), name(slug, lang)))
     ver = icon_ver(b)
     return ('<a class="b2-c" href="%sgame/%s/"><span class="b2-art">'
             '<img loading="lazy" fetchpriority="low" src="/assets/icons/%s-240.%s.png" '
@@ -107,8 +142,13 @@ def targets(slug):
 
 
 def grid_slugs():
-    s = (ROOT / "games/index.html").read_text(encoding="utf-8")
-    return list(dict.fromkeys(re.findall(r'href="/game/([a-z0-9-]+)/"', s)))
+    # Main, 16 Dec 2026: the list came from /games/index.html alone, so a game the catalogue
+    # holds but that page has not linked yet (a brand-new one) was never given a card anywhere
+    # and the section count stayed behind. The catalogue is the source; the page is a projection.
+    out = [g["slug"] for g in CAT.values() if g.get("listed_in")]
+    page = (ROOT / "games/index.html").read_text(encoding="utf-8")
+    out += re.findall(r'href="/game/([a-z0-9-]+)/"', page)
+    return list(dict.fromkeys(out))
 
 
 def main(argv):
@@ -119,7 +159,8 @@ def main(argv):
         want = grid_slugs()
     added = 0
     for slug in want:
-        ver = icon_ver(slug)
+        # a slug whose art is only in assets/icons/v2/ needs no old-layout version
+        ver = "v2" if v2_icon(slug, "en") else icon_ver(slug)
         touched = []
         for path, lang, prefix, anchor in targets(slug):
             p = ROOT / path
@@ -127,7 +168,9 @@ def main(argv):
                 print("   %-34s MISSING PAGE" % path)
                 continue
             s = p.read_text(encoding="utf-8")
-            if ('%sgame/%s/"' % (prefix, slug)) in s:
+            # a card can be written root-relative or relative on the ar/fr pages; both mean the
+            # card is already there, and only checking the first form added it a second time.
+            if ('%sgame/%s/"' % (prefix, slug)) in s or ('"%sgame/%s/"' % (prefix.lstrip('/'), slug)) in s:
                 continue
             a, b = grid_span(s, anchor)
             p.write_text(s[:b] + card(slug, lang, prefix, ver) + s[b:], encoding="utf-8")

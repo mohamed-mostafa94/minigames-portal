@@ -1,0 +1,51 @@
+==TITLE
+Liquid Loop: Color Sort - Pour Bottles on a Moving Belt
+
+==DESC
+Two glass bottles ride a conveyor loop and the colour has to end up in the right one. Tap a bottle, watch the drop travel the belt, and sort it before the loop carries it away. Portrait, no timer.
+
+==LEDE
+Liquid Loop puts the bottles on a moving belt instead of a shelf: you tap one, its top layer pours onto the loop, and the drop rides round to the bottle it belongs in.
+
+==ALT
+Liquid Loop: Color Sort at level 1: a dark blue screen with Level 1 and Tutorial at the top left, a water drop counter reading 0/6 beside it and a pause button at the top right, a rounded conveyor loop drawn with arrows all the way round it, two glass bottles standing on the belt with red liquid over a dark layer, the line Tap a bottle to pour! with a pointing hand under the bottles, and four round booster buttons along the bottom with small +1, +1, +2 and +1 badges
+
+==ARTICLE
+<h2 class="sec">What Liquid Loop is</h2>
+<p>A colour sorting puzzle in portrait, built around one change: the bottles are not standing in a row on a shelf, they ride a conveyor belt that runs in a closed loop.</p>
+<p>The publisher calls it a relaxing colour sorting puzzle with a twist, and describes exactly that loop: you tap a bottle, its top layer pours onto the belt, and the drops travel round until they reach a bottle holding the same colour.</p>
+<h2 class="sec">The title screen and the lab</h2>
+<p>The game opens on a potion workshop: shelves of coloured bottles on both sides, a round window behind, a gift box marked Daily at the top left, and a star counter at zero at the top right.</p>
+<p>The logo reads Liquid Loop with Color Sort under it, and three buttons stand in the middle: Play with Level 1 written under it, Settings, and Exit.</p>
+<h2 class="sec">The daily reward</h2>
+<p>The first time the game opens on a fresh browser it puts a Daily Reward card over the lab: seven days of coins, the first already marked done, a Claim button and a line reading come back every day for bigger gifts.</p>
+<p>After claiming, the same card returns with Come back tomorrow, so it is a once-a-day gift rather than a menu. We closed it with the cross in its corner.</p>
+<h2 class="sec">The levels screen</h2>
+<p>Play opens a level map rather than a board: a header reading Levels with a back arrow and the star counter, a red banner saying Juice Bar, and the line chapter 1 levels 1-20.</p>
+<p>Level one is a lit yellow drop you can press. Levels two to five sit below it on the same path, each behind a padlock, so the map is a chain you unlock as you go.</p>
+<h2 class="sec">Level 1: the tutorial</h2>
+<p>The first board is labelled Level 1 with Tutorial under it. A water drop counter at the top left reads 0/6, a pause button sits at the top right, and the play area is a rounded conveyor loop drawn with arrows all the way round it.</p>
+<p>Two glass bottles stand on the belt, each holding a red layer over a dark one, and the game prints its whole rule along the bottom: Tap a bottle to pour, with a pointing hand under the bottles.</p>
+<h2 class="sec">The loop and the bottles</h2>
+<p>The belt is the puzzle. A bottle that is poured from does not stay where it was, and the drop does not fall straight down: both travel the loop, so where a colour lands depends on where the bottles are when it arrives.</p>
+<p>In our two frames five seconds apart the board moved by twenty-one thousand pixels with nothing pressed, which is the belt carrying the bottles round.</p>
+<h2 class="sec">The counter and the pause</h2>
+<p>The drop counter reads 0/6 on the first level, which reads as six layers to sort. The pause button is the only other control in the header.</p>
+<p>There is no clock and no move limit on the screen, so the pressure in the level comes from the belt moving rather than from a timer counting down.</p>
+<h2 class="sec">The four buttons at the bottom</h2>
+<p>Four round buttons sit under the board, each carrying a small badge: an undo arrow with +1, crossed arrows with +1, three dots with +2, and a flask with +1.</p>
+<p>Those badges read as counts rather than prices, but we did not press any of them, so we will not say what each one does or whether the numbers are coins, uses or something else.</p>
+<h2 class="sec">What we tested and what we did not</h2>
+<p>We opened the game, claimed the daily reward, closed the card, pressed Play, chose level one and reached the tutorial board. We tapped the left bottle with a real mouse click and it poured: its layers changed and the hand hint disappeared.</p>
+<p>We did not finish level one, did not unlock level two, did not press any of the four buttons, did not open Settings, and did not try a phone. Two provider adverts played in front of the game, one after Play and one after choosing the level.</p>
+<h2 class="sec">Who it suits</h2>
+<p>It suits someone who wants a sorting puzzle with a small twist rather than a timer: the rule is one line, and the belt is what makes it a puzzle instead of a chore.</p>
+<p>It is built for a phone held upright: the whole board fits one screen.</p>
+
+==FAQ
+<details><summary>Is Liquid Loop free?</summary><p>It ran in the browser with no install and no account when we played it.</p></details>
+<details><summary>How do I play?</summary><p>Tap a bottle: its top layer pours onto the belt and travels round to a bottle holding the same colour, as the game's own line says.</p></details>
+<details><summary>Is there a timer?</summary><p>No clock appears on the level. What pushes you is the belt, which keeps moving the bottles.</p></details>
+<details><summary>What do the four buttons at the bottom do?</summary><p>We did not press any of them. Their badges read as counts (+1, +1, +2, +1), not as prices.</p></details>
+<details><summary>Does it work on a phone?</summary><p>The board is portrait and sized itself to our window, but we played in a desktop browser and did not try a phone.</p></details>
+<details><summary>How many levels are there?</summary><p>The map shows chapter 1 with levels 1 to 20. We saw level one open and the next four locked, and did not see a total.</p></details>

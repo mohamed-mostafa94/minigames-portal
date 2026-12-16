@@ -3,11 +3,11 @@
 <head><script data-fx="themeboot">try{var m=localStorage.getItem('bg_theme');if(m!=='light'&&m!=='dark'){m=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',m);}catch(e){}</script>
 <script>try{var bgT=localStorage.getItem('bg_theme');if(bgT!=='light'&&bgT!=='dark'){bgT=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',bgT);}catch(e){}</script>
 <!--BOXGUARD--><script>if(!/[?&]g=/.test(location.search)){location.replace("/games/");}</script>
-<meta charset="utf-8">
+<meta charset="utf-8"><meta name="description" content="بوكس جيمز: ألعاب خفيفة تعمل فورًا في المتصفح على الموبايل والكمبيوتر، بدون تحميل.">
 <meta name="build" content="0f537b2f4d32">
 <meta name="deploy-commit" content="caa5df6c6531">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-<title>بوكس جيمز</title>
+<title>بوكس جيمز — free browser game</title>
 <style>
 :root { --c1:#FF7043; --c2:#FFCA28; --bar:52px; }
 html, body, #canvas { margin:0; padding:0; border:0; }
@@ -57,8 +57,8 @@ body { height:calc(100% - var(--bar)); position:relative; }
   color:#e0e0e0; border-radius:.5rem; margin:0 2rem; padding:1rem;
   text-align:center; line-height:1.5; direction:ltr; }
 </style>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-VQQ0YD6HRC"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-VQQ0YD6HRC");</script>
+
+
 <meta property="og:image" content="https://boxgames.online/assets/og/default.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -79,7 +79,9 @@ body { height:calc(100% - var(--bar)); position:relative; }
 .thm[data-open="1"] .thm-b[data-t="light"]{top:calc(100% + 48px)}
 .thm[data-open="1"] .thm-b[data-t="dark"]{top:calc(100% + 94px)}
 .thm[data-open="1"] .thm-b + .thm-b{box-shadow:0 -1px 0 var(--line,#DDE1E8)}
-@media(max-width:759px){.thm{min-width:44px;min-height:44px}.thm .thm-b[aria-pressed="true"]{width:44px;height:44px}.thm .thm-b[aria-pressed="true"] svg{width:20px;height:20px}}</style><style data-fx="cardframe">.b2-c .b2-art{border:0!important}.b2-c .b2-art::after{box-shadow:none!important}.b2-c .b2-art img{transform:none!important}</style><style data-fx="dayframe">/* day theme: the page is a tinted off-white so a white card reads as a card, and every tile and   stage carries a line heavy enough to survive a phone screen at arm's length */html[data-theme="light"]{--bg:#E6E9EF}[data-theme="light"] .stage{background:#fff;border-color:#AEB7C6;box-shadow:0 10px 28px rgba(16,24,40,.12)}[data-theme="light"] .stage-frame{background:#fff}[data-theme="light"] .b2-c .b2-art{background:#fff;border:2px solid #AEB7C6}/* text that was hardcoded for a dark card and went invisible on a white one: measured at a   contrast ratio of 1.59 on a game page and 1.69 on the active category chip */[data-theme="light"] .b2-ctl .ctrl{color:#2A2F3A}[data-theme="light"] .b2-ch.on b{color:inherit}/* the stage bar sits on a dark gradient in both themes, so its text is light in both */.stage-bar .stage-title,.stage-bar .chip{color:#F2EFFA}</style></head>
+@media(max-width:759px){.thm{min-width:44px;min-height:44px}.thm .thm-b[aria-pressed="true"]{width:44px;height:44px}.thm .thm-b[aria-pressed="true"] svg{width:20px;height:20px}}</style><style data-fx="cardframe">.b2-c .b2-art{border:0!important}.b2-c .b2-art::after{box-shadow:none!important}.b2-c .b2-art img{transform:none!important}</style><link rel="stylesheet" href="/assets/box-privacy.v1.css?v=51d08d0f50">
+<script src="/assets/box-privacy.v1.js?v=7ba3f6db4a" defer></script>
+<style data-fx="dayframe">/* day theme: the page is a tinted off-white so a white card reads as a card, and every tile and   stage carries a line heavy enough to survive a phone screen at arm's length */html[data-theme="light"]{--bg:#E6E9EF}[data-theme="light"] .stage{background:#fff;border-color:#AEB7C6;box-shadow:0 10px 28px rgba(16,24,40,.12)}[data-theme="light"] .stage-frame{background:#fff}[data-theme="light"] .b2-c .b2-art{background:#fff;border:2px solid #AEB7C6}/* text that was hardcoded for a dark card and went invisible on a white one: measured at a   contrast ratio of 1.59 on a game page and 1.69 on the active category chip */[data-theme="light"] .b2-ctl .ctrl{color:#2A2F3A}[data-theme="light"] .b2-ch.on b{color:inherit}/* the stage bar sits on a dark gradient in both themes, so its text is light in both */.stage-bar .stage-title,.stage-bar .chip{color:#F2EFFA}</style></head>
 <body>
 <script>
 (function(){
@@ -261,7 +263,71 @@ document.documentElement.style.setProperty('--c2', meta.c2);
 }());
 </script>
 <script>(function(){var b=document.getElementById('themeBtn');if(!b)return;var L=['system','light','dark'],N={system:'System',light:'Light',dark:'Dark'};function cur(){try{return localStorage.getItem('bg_theme')||'system'}catch(e){return 'system'}}function paint(){b.textContent='Theme: '+N[cur()]}b.addEventListener('click',function(){var c=cur(),n=L[(L.indexOf(c)+1)%3];try{if(n==='system')localStorage.removeItem('bg_theme');else localStorage.setItem('bg_theme',n)}catch(e){}if(n==='system')document.documentElement.removeAttribute('data-theme');else document.documentElement.setAttribute('data-theme',n);paint();});paint();})();</script>
-<style data-fx="tileframe">/* the frame belongs to the card, not to the artwork */.b2-c .b2-art{position:relative;container-type:inline-size}.b2-c .b2-art::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 calc(4.6cqw) #FAF4E1;pointer-events:none;z-index:3}/* the art is cropped inside the card so a border a publisher painted into the image falls   outside the visible box: without this a GamePix cover shows its own white edge plus the   cream band and reads twice as thick as our full-bleed art */.b2-c .b2-art img{transform:scale(1.1);transform-origin:center}</style><style data-fx="density">@media(min-width:760px){.b2-g{grid-template-columns:repeat(6,minmax(0,1fr));gap:12px 10px;padding:0 12px 16px}.b2-g .b2-c .b2-nm{font-size:11.5px}}@media(min-width:1024px){.b2-g{grid-template-columns:repeat(8,minmax(0,1fr))}}@media(min-width:1280px){.b2-g{grid-template-columns:repeat(10,minmax(0,1fr));gap:14px 10px;padding:0 24px 24px}}</style><script data-fx="themesync">(function(){var K='bg_theme';
+<style data-fx="tileframe">/* the frame belongs to the card, not to the artwork */.b2-c .b2-art{position:relative;container-type:inline-size}.b2-c .b2-art::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 calc(4.6cqw) #FAF4E1;pointer-events:none;z-index:3}/* the art is cropped inside the card so a border a publisher painted into the image falls   outside the visible box: without this a GamePix cover shows its own white edge plus the   cream band and reads twice as thick as our full-bleed art */.b2-c .b2-art img{transform:scale(1.1);transform-origin:center}</style><style data-fx="density">@media(min-width:760px){.b2-g{grid-template-columns:repeat(6,minmax(0,1fr));gap:12px 10px;padding:0 12px 16px}.b2-g .b2-c .b2-nm{font-size:11.5px}}@media(min-width:1024px){.b2-g{grid-template-columns:repeat(8,minmax(0,1fr))}}@media(min-width:1280px){.b2-g{grid-template-columns:repeat(10,minmax(0,1fr));gap:14px 10px;padding:0 24px 24px}}</style><script data-fx="adbreak">/* Interstitial at a natural break, for our own games.
+   OFF by default: PG_AD_BREAK.enabled stays false until Playgama opens interstitial access for
+   this site in writing. Nothing here shows an ad while the flag is closed.
+   The ad itself is requested through the page that embeds this shell (same origin, so window.parent
+   holds the one Playgama Ad SDK instance). A full-screen ad must come from the top document, and a
+   second SDK inside this iframe would double-request.
+   Rules this obeys: never cut a live round (it only runs when asked, at a break), never hang the
+   game (every state resolves, with a hard timeout), and no ad more often than the cooldown. */
+(function () {
+  var PG_AD_BREAK = {
+    enabled: false,          // flip to true only after Playgama enables access in writing
+    minGapMs: 180000,        // at least three minutes between two breaks in one session
+    requestTimeoutMs: 8000,  // if the ad is not ready in this long, carry on without it
+    lastShownAt: 0,
+    inFlight: false
+  };
+  window.PG_AD_BREAK = PG_AD_BREAK;
+
+  function adsApi() {
+    try { if (window.parent && window.parent !== window && window.parent.pgAds) return window.parent.pgAds; } catch (e) {}
+    return window.pgAds || null;
+  }
+
+  function done(why) {
+    PG_AD_BREAK.inFlight = false;
+    try { window.dispatchEvent(new CustomEvent('bgadbreak', { detail: { state: why } })); } catch (e) {}
+  }
+
+  // why: 'round-end' | 'replay' | 'return' - a label for the log, never a trigger by itself.
+  window.bgAdBreak = function (why) {
+    if (!PG_AD_BREAK.enabled || PG_AD_BREAK.inFlight) return Promise.resolve('skipped');
+    var now = Date.now();
+    if (now - PG_AD_BREAK.lastShownAt < PG_AD_BREAK.minGapMs) return Promise.resolve('cooldown');
+    var api = adsApi();
+    if (!api || typeof api.requestOutOfPageAd !== 'function') return Promise.resolve('no-sdk');
+    PG_AD_BREAK.inFlight = true;
+    return new Promise(function (resolve) {
+      var settled = false;
+      function finish(state) {
+        if (settled) return; settled = true;
+        if (state === 'closed' || state === 'shown') PG_AD_BREAK.lastShownAt = Date.now();
+        done(state); resolve(state);
+      }
+      var timer = setTimeout(function () { finish('timeout'); }, PG_AD_BREAK.requestTimeoutMs);
+      Promise.resolve()
+        .then(function () { return api.init ? api.init() : null; })
+        .then(function () { return api.requestOutOfPageAd('interstitial'); })
+        .then(function (banner) {
+          if (!banner) { clearTimeout(timer); return finish('empty'); }
+          banner.addEventListener('ready', function () {
+            try { banner.show(); } catch (e) { clearTimeout(timer); finish('error'); }
+          });
+          banner.addEventListener('closed', function () { clearTimeout(timer); finish('closed'); });
+          banner.addEventListener('empty', function () { clearTimeout(timer); finish('empty'); });
+        })
+        .catch(function () { clearTimeout(timer); finish('error'); });
+    });
+  };
+
+  // The embedding page may ask for a break at its own natural point (for example its Play again
+  // button) with postMessage({ bg: 'adbreak' }); nothing fires unless the flag above is open.
+  window.addEventListener('message', function (e) {
+    if (e && e.data && e.data.bg === 'adbreak') window.bgAdBreak('requested');
+  }, false);
+})();</script><script data-fx="themesync">(function(){var K='bg_theme';
 function groups(){return [].slice.call(document.querySelectorAll('#thmSeg,#themeSeg'))}
 function mode(){try{var v=localStorage.getItem(K);return (v==='light'||v==='dark')?v:'system'}catch(e){return 'system'}}
 function resolve(m){if(m==='light'||m==='dark')return m;return (window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light'}

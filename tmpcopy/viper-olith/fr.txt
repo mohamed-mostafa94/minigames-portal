@@ -1,0 +1,51 @@
+==TITLE
+Viper Olith : un puzzle de serpents en 3D sur un cube de jungle
+
+==DESC
+Un cube de pierre creusé de rainures, des serpents de cinq couleurs couchés dedans, et une sortie qui ne se voit que d'un autre côté. Faites tourner le cube, trouvez le passage et libérez chaque serpent. Sans minuteur.
+
+==LEDE
+Viper Olith place un seul objet devant vous : un vieux cube de jungle avec des serpents couchés dans ses rainures. La sortie est là, mais pas depuis l'endroit où vous êtes.
+
+==ALT
+Viper Olith au niveau 1, First light : le logo Viper Olith avec une tête de serpent enroulée dans la lettre O, Level 1 et First light en dessous avec trois cœurs rouges, un compteur de pièces à 20 près d'une flèche de retour en haut à gauche et un engrenage de réglages en haut à droite, un cube de pierre posé sur un socle fissuré dans la jungle, ses faces creusées de rainures où dorment des serpents jaune, vert, vert clair, bleu et rouge, des sculptures de pierre en arrière-plan, la ligne Rotate the cube to find clear paths avec Drag to rotate juste en dessous, et les boutons Undo, Hint et Restart en bas
+
+==ARTICLE
+<h2 class="sec">Ce qu'est Viper Olith</h2>
+<p>Viper Olith est un puzzle bâti sur un seul objet : un cube de pierre creusé de rainures, posé sur un socle au milieu de la jungle.</p>
+<p>Des serpents de couleurs différentes dorment dans ces rainures, chacun enroulé en une forme qui n'a pas d'issue là où il se trouve. Tournez le cube et le passage s'ouvre d'un autre côté.</p>
+<h2 class="sec">Le niveau 1 : First light</h2>
+<p>Le premier niveau s'appelle First light et s'ouvre sur le cube entier, tourné aux trois quarts vers vous, deux faces et une arête visibles en même temps.</p>
+<p>Les serpents sont déjà en place : jaune et vert sur la face du dessus, orange et vert clair à gauche, rouge et bleu à droite.</p>
+<h2 class="sec">Le cube et ses rainures</h2>
+<p>Tout se passe à la surface du cube. Les rainures sont des canaux creusés et les serpents reposent dedans, donc le plateau est un seul objet lu sur six faces.</p>
+<p>C'est ce qui rend la lecture difficile : un chemin qui semble fermé sur la face devant vous peut être ouvert dès que cette face s'écarte. Les serpents ne bougent jamais, c'est votre point de vue qui bouge.</p>
+<h2 class="sec">Tourner, c'est tout le jeu</h2>
+<p>Nous avons fait glisser la souris sur le cube et il a tourné : les deux faces visibles sont devenues une seule face à plat et l'arête est sortie du cadre.</p>
+<p>L'image d'avant et celle d'après diffèrent de plus de trois cent mille pixels, et le bouton Undo s'est allumé après ce premier glissement, donc une rotation compte comme un coup.</p>
+<h2 class="sec">Les trois cœurs</h2>
+<p>Trois cœurs rouges se trouvent sous le nom du niveau. Nous n'en avons pas vu un disparaître, donc nous ne dirons pas ce qu'un cœur coûte.</p>
+<p>Le compteur de pièces affichait vingt à l'ouverture, et le bouton Hint porte un petit badge de pièce, ce qui laisse penser que les indices se paient dans cette bourse. Nous ne l'avons pas pressé pour vérifier.</p>
+<h2 class="sec">Undo, Hint et Restart</h2>
+<p>Trois boutons tiennent le bas de l'écran : Undo avec une flèche circulaire, Hint avec une ampoule, Restart avec une flèche dans le sens inverse des aiguilles.</p>
+<p>Undo est celui que nous avons regardé, puisqu'il s'est allumé après la première rotation. Un point d'interrogation en bas à gauche ouvre l'aide et un haut-parleur en bas à droite coupe le son.</p>
+<h2 class="sec">Trente niveaux, aucun minuteur</h2>
+<p>L'éditeur annonce trente niveaux de difficulté croissante et précise qu'il n'y a pas de minuteur : on prend son temps et on prépare chaque coup.</p>
+<p>L'écran le confirme, car il n'y a aucune horloge sur le niveau, seulement le nom du niveau, les cœurs et les pièces. On peut donc quitter un niveau et revenir plus tard sans que la solution s'efface.</p>
+<h2 class="sec">Souris et doigt</h2>
+<p>La seule commande imprimée à l'écran est un glissement. Le bas de l'écran indique Rotate the cube to find clear paths, puis Drag to rotate juste en dessous.</p>
+<p>Un glissement est le même geste à la souris et au doigt, donc rien à l'écran n'exclut un téléphone. Le cadre est en quatre tiers, un téléphone tenu de côté montre donc le cube en entier.</p>
+<h2 class="sec">Ce que nous avons testé et ce que nous n'avons pas testé</h2>
+<p>Nous avons ouvert le jeu, attendu le chargement de l'éditeur et atteint le niveau un avec le cube en vue.</p>
+<p>Nous avons fait glisser le cube à la souris, il a tourné et Undo s'est allumé. Nous n'avons pas pressé Hint, pas relancé avec Restart, pas terminé le niveau, pas vu de deuxième niveau et pas essayé de téléphone. Ce qu'un cœur coûte et ce que les pièces achètent ne figurent pas dans la description de l'éditeur et nous ne l'avons pas découvert.</p>
+<h2 class="sec">À qui il convient</h2>
+<p>À qui aime un puzzle spatial tranquille : pas de minuteur, pas d'adversaire, un seul objet à lire sous tous les angles jusqu'à ce qu'il cède.</p>
+<p>Tout le jeu tient dans un cube de pierre au milieu de la jungle, des serpents dans les rainures, et un tour de poignet entre un chemin fermé et un chemin ouvert.</p>
+
+==FAQ
+<details><summary>Viper Olith est-il gratuit ?</summary><p>Il a tourné dans le navigateur sans installation ni compte quand nous l'avons joué, et la page n'affiche aucun prix.</p></details>
+<details><summary>Comment tourner le cube ?</summary><p>En glissant dessus. Drag to rotate est la seule commande imprimée à l'écran, et elle a fonctionné à la souris quand nous avons joué.</p></details>
+<details><summary>Quel est le but ?</summary><p>L'éditeur le dit : tourner le cube, trouver les passages libres et libérer chaque serpent, sur trente niveaux.</p></details>
+<details><summary>Y a-t-il un minuteur ?</summary><p>Non. L'éditeur annonce l'absence de minuteur, et aucune horloge n'apparaît sur le niveau.</p></details>
+<details><summary>Que veulent dire les trois cœurs ?</summary><p>Nous ne l'avons pas découvert. Ils sont sous le nom du niveau et nous n'en avons jamais vu un disparaître, donc nous ne devinerons pas.</p></details>
+<details><summary>Fonctionne-t-il sur téléphone ?</summary><p>Nous avons joué sur ordinateur seulement. La seule commande imprimée est un glissement, le même geste au doigt, mais nous n'avons pas essayé de téléphone.</p></details>

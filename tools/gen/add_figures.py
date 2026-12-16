@@ -7,7 +7,8 @@ per entry at the end of the section with that index (0 = first <h2> of the artic
 
     {"ar": {"1": {"tag": "level1", "alt": "...", "cap": "..."}}, "en": {...}, "fr": {...}}
 
-Images are /assets/play/<slug>-<tag>-v1.webp, width 800 height 600. Idempotent: a figure
+Images are /assets/play/<slug>-<tag>-v1.webp, width 800 height 600 unless the entry
+carries its own "w"/"h" - a portrait capture is not 800x600. Idempotent: a figure
 whose src is already in the page is skipped, so a rerun never doubles a capture.
 """
 import json, pathlib, re, sys
@@ -33,7 +34,9 @@ def main():
         art = article_block.extract(s)
         if not art:
             sys.exit('%s/%s: no article block' % (slug, lang))
-        parts = re.split(r'(?=<h2>)', art)
+        # the section headings on these pages are <h2 class="sec">, not a bare <h2>, so a
+        # split on '<h2>' found no section at all and every figure was silently skipped.
+        parts = re.split(r'(?=<h2[\s>])', art)
         out = parts[0]
         added = 0
         for i, chunk in enumerate(parts[1:]):
@@ -51,10 +54,17 @@ def main():
                 elif src in s:
                     pass
                 else:
-                    out += figure(slug, e['tag'], e['alt'], e['cap'])
+                    out += figure(slug, e['tag'], e['alt'], e['cap'],
+                                    int(e.get('w', 800)), int(e.get('h', 600)))
                     added += 1
             out += '\n'
-        p.write_text(s[:m.start(1)] + out + s[m.end(1):], encoding='utf-8')
+        # article_block returns the inner HTML only, so the write is a splice around that
+        # exact substring: the block a regex cannot balance is never re-parsed here.
+        body = art
+        at = s.find(body)
+        if at < 0:
+            sys.exit('%s/%s: article block not found verbatim in the page' % (slug, lang))
+        p.write_text(s[:at] + out + s[at + len(body):], encoding='utf-8')
         print('%s/%s: +%d figures, %d now' % (slug, lang, added, p.read_text(encoding='utf-8').count('<figure')))
     return missing
 

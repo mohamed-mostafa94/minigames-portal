@@ -42,6 +42,9 @@ import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 STEPS = [
+    # Main, 16 Dec 2026: a catalogue row missing name or title stopped three repair steps with
+    # KeyError. The gap is data, so it is caught first and named, before anything is written.
+    "check_catalogue_fields.py",
     # The model: one canonical skeleton per language, named-field rows, drawer counts from
     # catalogue.json, and a gate that refuses any page that would lose a word.
     "unify_all.py",
@@ -113,6 +116,14 @@ STEPS = [
     "new_game_tiles.py",
     "add_listing_cards.py",
     "fix_game_counts.py",
+    # The number in a category heading is counted from that page's own grid, in words, three
+    # languages. It went stale on five of six categories by 16 Dec 2026 because it was typed by
+    # hand; this step keeps it true after every batch of cards.
+    "category_counts.py",
+    # One card per game per grid: a duplicate card inflates every count taken from the page.
+    "card_dup_guard.py",
+    # A card whose icon 404s is a game with no picture: the icon is a condition of publishing.
+    "icon_gate.py",
     # The PC-only badge and the noscript fallback links are both generated facts: the class
     # comes from control-allowance.tsv, the href has to be absolute to work from a shelf URL.
     "fix_kb_badge.py",
@@ -148,6 +159,37 @@ STEPS = [
     # exists, so a page without one is not touched at all. Both are idempotent.
     "fix_title_before_table.py",
     "add_video_slot.py",
+    # Main, 16 Dec 2026: a ?v= that is not the hash of the file it points at serves visitors the
+    # copy the edge cached under that URL. 10,350 of 12,347 refs were stale, which is how a fixed
+    # page kept looking unfixed. The fingerprints are generated here, last, and the gate below
+    # fails the build if any ref still disagrees with its file.
+    # Main, 16 Dec 2026: the build may not publish a page with less text than the one it
+    # replaces, and may not move a frozen title. Checked against HEAD, last, before the
+    # fingerprints are stamped.
+    # Pages whose source is thinner than the live page are left untouched and named, then the
+    # gate below proves nothing thinner is left to publish.
+    # Main, 16 Dec 2026: every game page shows a real screenshot of the game. Two pages went
+    # live without one because add_figures.py never ran for them.
+    # Main, 16 Dec 2026: the exclusion lists must hold for the whole tree, not only for the
+    # pages the build happens to touch. A held or excluded slug that is indexable fails here.
+    # Main, 16 Dec 2026: the keyboard gate is one block injected everywhere it is needed, not
+    # a hand copy on every keyboard-only page.
+    # Main, 16 Dec 2026: the pre-push half of the image check. A page that names an asset the
+    # tree does not have fails here; whether the live host serves it is scan_images_live.py.
+    # Main, 16 Dec 2026: a page may only say what its own source file says. A new game shipped
+    # with the donor shell's FAQ and JSON-LD; this refuses it, for the pages this build touched.
+    # Main, 16 Dec 2026: the stage orientation and the poster var come from the game, not the shell.
+    "fix_stage_orientation.py",
+    "check_page_facts.py --changed",
+    "check_page_from_source.py --changed",
+    "check_asset_refs.py",
+    "keyboard_gate.py",
+    "check_exclusions_indexable.py",
+    "check_game_figures.py",
+    "restore_thin_pages.py",
+    "check_content_loss.py",
+    "version_assets.py",
+    "check_asset_fingerprints.py",
 ]
 
 

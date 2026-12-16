@@ -29,8 +29,14 @@ W, H = 1200, 630
 GAME = re.compile(r"^(?:ar/|fr/)?game/([a-z0-9-]+)/index\.html$")
 
 
+# Versioned share images keep changed artwork separate from cached older cards.
+SHARE_CARD_OVERRIDES = {"alnaji": "assets/og/alnaji-commander-share-04da53df5ca1.jpg", "arrowmiz": "assets/og/arrowmiz-open-path-share-799c6333710c.jpg"}
+
+
 def card_for(path):
     m = GAME.match(path)
+    if m and m.group(1) in SHARE_CARD_OVERRIDES:
+        return SHARE_CARD_OVERRIDES[m.group(1)]
     if m and (OG / ("%s.jpg" % m.group(1))).exists():
         return "assets/og/%s.jpg" % m.group(1)
     return "assets/og/default.jpg"

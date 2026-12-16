@@ -1,0 +1,42 @@
+# Pages where losing internal links is the fix, not a regression. One path per line, then a
+# reason after the pipe. The gate prints every allowance it honours so the list stays visible.
+# 16 Dec 2026 (Main): the home grid carried the same game twice, once with the English path on
+# the Arabic and French pages. The duplicate cards were removed and the featured row keeps the
+# correct-language link, so the distinct href count falls by the wrong-language copies.
+index.html | duplicate card with the English path removed from the featured row's games
+ar/index.html | duplicate English-path cards removed; the Arabic cards remain
+fr/index.html | duplicate English-path cards removed; the French cards remain
+# 16 Dec 2026 (Main): the rails on the six new pages were rebuilt from the game's own shelf.
+# They used to show the shell donor's puzzle pool; the shooting pool repeats games the page
+# already links in its "next up" list, so the distinct href count falls by 7.
+game/huntingfrog/index.html | rails rebuilt from the game's own shelf
+ar/game/huntingfrog/index.html | rails rebuilt from the game's own shelf
+fr/game/huntingfrog/index.html | rails rebuilt from the game's own shelf
+game/gunshipshootingattackgame3d/index.html | rails rebuilt from the game's own shelf
+ar/game/gunshipshootingattackgame3d/index.html | rails rebuilt from the game's own shelf
+fr/game/gunshipshootingattackgame3d/index.html | rails rebuilt from the game's own shelf
+
+# 16 Dec 2026: 15 held or excluded slugs (Christmas/Santa, held by name, and the renamed
+# grass-cutting-puzzle) came off the listing grids. Each page below loses exactly the cards
+# for those games - a deliberate removal, not a build fault.
+ar/games/index.html | cards for held games removed
+fr/games/index.html | cards for held games removed
+games/index.html | cards for held games removed
+ar/tag/runners-and-jumpers/index.html | cards for held games removed
+ar/tag/stack-and-drop/index.html | cards for held games removed
+fr/tag/runners-and-jumpers/index.html | cards for held games removed
+fr/tag/stack-and-drop/index.html | cards for held games removed
+tag/runners-and-jumpers/index.html | cards for held games removed
+tag/stack-and-drop/index.html | cards for held games removed
+ar/category/action/index.html | cards for held games removed
+ar/category/arcade/index.html | cards for held games removed
+ar/category/puzzle/index.html | cards for held games removed
+ar/category/shooting/index.html | cards for held games removed
+category/action/index.html | cards for held games removed
+category/arcade/index.html | cards for held games removed
+category/puzzle/index.html | cards for held games removed
+category/shooting/index.html | cards for held games removed
+fr/category/action/index.html | cards for held games removed
+fr/category/arcade/index.html | cards for held games removed
+fr/category/puzzle/index.html | cards for held games removed
+fr/category/shooting/index.html | cards for held games removed

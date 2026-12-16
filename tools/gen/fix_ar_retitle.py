@@ -80,8 +80,11 @@ def main():
         if s != old:
             p.write_text(s, encoding="utf-8")
             changed += 1
+    # kh-safe 2026-12-16 (Main): a catalogue row with no Arabic page yet is a data gap for the
+    # desk, not a reason to stop the build. The row is named, the rest of the pass completes.
     if missing:
-        raise SystemExit("REFUSED: pages absent: %s" % ", ".join(missing))
+        print("ar retitle: %d catalogue row(s) with no Arabic page: %s"
+              % (len(missing), ", ".join(missing[:8])))
     print("ar retitle: %d pages, %d changed" % (len(ROWS), changed))
 
 

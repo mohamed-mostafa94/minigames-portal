@@ -97,7 +97,35 @@ def build(row, lang):
     # drop the donor's facts and instructions: we did not check this game's players or controls
     for lab in ("Players", "Controls", "Joueurs", "Commandes", "اللاعبون", "التحكّم", "التحكم"):
         s = re.sub(r'<div><b>%s</b><span>[^<]*</span></div>' % lab, '', s)
-    s = strip(s, r'<div class="b2-ctl">.*?</div>\s*(?=<div class="b2-nxhead")')
+    # the donor's Controls box goes whatever follows it: the old strip only fired when the box sat
+    # directly above b2-nxhead, so on the rest of the shells it stayed and the page carried two
+    # Controls boxes - the donor's claim and the game's own.
+    while True:
+        s, n = drop_block(s, "b2-ctl")
+        if not n:
+            break
+    # Main, 16 Dec 2026: the page must carry its own Controls box and Platform line. They used to
+    # be added by hand on every page because the generator wrote an empty box and no Platform row.
+    # Both come from the row now, and a row without them stops the build instead of shipping a
+    # page whose Controls line is the donor's.
+    controls = row.get("controls")
+    platform = row.get("platform")
+    if not controls or not platform or lang not in controls or lang not in platform:
+        raise SystemExit(
+            "PACK ROW %s has no controls/platform for %s: add row['controls'] and "
+            "row['platform'] (one entry per language) - the page may not ship an empty Controls "
+            "box or a missing Platform line" % (slug, lang))
+    h2 = {"en": "Controls", "ar": "التحكّم", "fr": "Commandes"}[lang]
+    rows = "".join('<div class="ctrl"><span>%s</span><span>%s</span></div>' % (e, t)
+                   for e, t in controls[lang])
+    ctlbox = '<div class="b2-ctl"><h2>%s</h2>%s</div>' % (h2, rows)
+    plat_label = {"en": "Platform", "ar": "الجهاز", "fr": "Plateforme"}[lang]
+    facts = '<div class="b2-facts"><div><b>%s</b><span>%s</span></div></div>' % (
+        plat_label, platform[lang])
+    if '<div class="article"' in s:
+        s = s.replace('<div class="article"', ctlbox + facts + '\n<div class="article"', 1)
+    else:
+        raise SystemExit("PACK ROW %s: no article to hang the Controls box above" % slug)
     s = strip(s, r'<a class="b2-bk"[^>]*>.*?</a>')
     # drop the prose we do not have
     s = strip(s, r'<p class="b2-glede">.*?</p>')
@@ -109,9 +137,15 @@ def build(row, lang):
                 break
     # stage shape and poster
     s = s.replace("stage-land", "stage-land" if w >= h else "stage-port")
+    # the embed frame carries the game's declared size in data-gw/data-gh, and the page's own
+    # script sets --gar from it at runtime: left at the shell's 480x320 it overrode the geometry
+    # written below, so a portrait game still got a landscape stage.
+    s = re.sub(r'data-gw="\d+" data-gh="\d+"', 'data-gw="%d" data-gh="%d"' % (w, h), s)
+    s = re.sub(r'width=&quot;\d+&quot; height=&quot;\d+&quot;',
+               'width=&quot;%d&quot; height=&quot;%d&quot;' % (w, h), s)
     s = re.sub(r'--gar:\d+/\d+;--garr:[\d.]+;--garp:[\d.]+;--gpos:\d+/\d+;--gposr:[\d.]+',
                "--gar:%d/%d;--garr:%.5f;--garp:%.5f;--gpos:%d/%d;--gposr:%.5f"
-               % (w, h, w / h, h / w, w, h, w / h), s, count=1)
+               % (w, h, h / w, w / h, w, h, h / w), s, count=1)
     s = s.replace("assets/shots/1941-frozen-front-1-v1.webp", "assets/shots/%s-1-v1.webp" % slug)
     s = re.sub(r'(<img class="poster-bg"[^>]*?)width="\d+" height="\d+"', r'\1width="%d" height="%d"' % (w, h), s, count=1)
     s = s.replace('alt="1941 Frozen Front"', 'alt="%s"' % title)
@@ -119,12 +153,24 @@ def build(row, lang):
     s = s.replace("1941 Frozen Front", title)
     # the breadcrumb and the spec table still named the SHELL's category (Shooting/Arcade), so one
     # page said Shooting, Arcade and Racing at once, and "More in Shooting" listed the wrong games
-    lab_crumb = {"en": CAT_LABEL, "ar": CAT_LABEL_AR, "fr": CAT_LABEL_FR}[lang][row["cat"]]
+    lab_crumb = category_label(lang, row["cat"])
     s = re.sub(r'(<nav class="crumbs".*?/category/)[a-z-]+(/[^"]*">)[^<]*(</a>)',
                lambda m: m.group(1) + row["cat"] + m.group(2) + lab_crumb + m.group(3), s, count=1, flags=re.S)
     for rowlab in ("Genre", "الفئة", "Catégorie", "Category"):
         s = re.sub(r'(<th scope="row"[^>]*>%s</th><td[^>]*>)(.*?)(</td>)' % re.escape(rowlab),
                    lambda m: m.group(1) + lab_crumb + m.group(3), s, count=1)
+    # the Screen cell was the SHELL's own value, so every page built from it said Landscape
+    # whatever the game does; the game's declared size is the ratio the stage renders at.
+    scr = {"en": ("Landscape", "Portrait"), "ar": ("أفقي", "عمودي"),
+           "fr": ("Paysage", "Portrait")}[lang][0 if w >= h else 1]
+    for rowlab in ("Screen", "الشاشة", "Écran"):
+        s = re.sub(r'(<th scope="row"[^>]*>%s</th><td[^>]*>)(.*?)(</td>)' % re.escape(rowlab),
+                   lambda m: m.group(1) + scr + m.group(3), s, count=1)
+    # and the stage's baked ratio constants stayed at the shell's own 1.50000, so a portrait
+    # game got a landscape frame with the poster cropped inside it
+    ratio = "%.5f" % (w / h)
+    s = re.sub(r'(\* )1\.50000(\)\))', lambda m: m.group(1) + ratio + m.group(2), s)
+    s = re.sub(r'(aspect-ratio:var\(--gar,)1\.50000(\))', lambda m: m.group(1) + ratio + m.group(2), s)
     s = re.sub(r'(More in|المزيد في|Plus de)\s*[A-Za-z\u0600-\u06FF]+',
                lambda m: m.group(1) + " " + lab_crumb, s)
     # the related cards were the SHELL's neighbours: a Racing page listed 8 Shooting games.
@@ -164,20 +210,29 @@ def build(row, lang):
     # the publisher row names the provider that serves this game, not the shell's own
     PUB = {"play.gamepix.com": "GamePix", "html5.gamemonetize.co": "GameMonetize",
            "html5.gamemonetize.games": "GameMonetize", "boxgames.online": "Box Games"}
-    pub = PUB.get(row.get("host", "").replace("https://", "").replace("http://", "").rstrip("/"))
+    # Main, 16 Dec 2026: the row carries the embed URL; the host field can be missing, and when
+    # it was, the publisher fell back to whatever the shell said. Read the host from the embed
+    # itself so the row names the provider that actually serves the game.
+    _host = (row.get("host") or "").replace("https://", "").replace("http://", "").rstrip("/")
+    if not _host:
+        from urllib.parse import urlparse
+        _host = urlparse(row.get("u") or "").netloc
+    pub = PUB.get(_host)
     if pub:
         s = re.sub(r'(<th scope="row"[^>]*>(?:Publisher|Éditeur|الناشر)</th><td[^>]*>)(.*?)(</td>)',
                    lambda mm: mm.group(1) + pub + mm.group(3), s)
 
     # the share links carry the donor's headline encoded in text=; the new page must not
     from urllib.parse import quote as _q
-    s = re.sub(r'(?<=[?&]text=)[^"&]*(?=["&])', _q(title, safe=""), s)
+    # the share URLs write the parameter as &amp;text=, so a lookbehind on [?&]text= never
+    # matched them and every share still posted the DONOR's title ("1941 Frozen Front online").
+    s = re.sub(r'([?&](?:amp;)?text=)[^"&]*', lambda m: m.group(1) + _q(title, safe=""), s)
     # embed
     embed = row["u"]
     new_src = "../../play-ext/?u=%s&t=%s&w=%d&h=%d&l=%s&nr=1" % (quote(tagged(embed), safe=""), quote(title, safe=""), w, h, lang)
     s = re.sub(r'data-src="[^"]*play-ext[^"]*"', 'data-src="%s"' % new_src, s, count=1)
     # title, meta, canonical
-    label = {"en": CAT_LABEL, "ar": CAT_LABEL_AR, "fr": CAT_LABEL_FR}[lang][row["cat"]]
+    label = category_label(lang, row["cat"])
     s = re.sub(r"<title>.*?</title>", "<title>%s</title>" % title.replace("&", "&amp;"), s, count=1, flags=re.S)
     # The pattern stops before the tag's own closing ">", so the replacement must not add a
     # second one: a doubled ">" ends the head early and every following <link> lands in the

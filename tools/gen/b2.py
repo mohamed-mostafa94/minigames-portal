@@ -365,12 +365,6 @@ a{color:inherit;text-decoration:none}
 """
 
 
-GTAG_SRC = '<script async src="https://www.googletagmanager.com/gtag/js?id=G-VQQ0YD6HRC"></script>'
-GTAG_DEFERRED = ('<script>(function(){function l(){var s=document.createElement("script");s.async=true;'
-                 's.src="https://www.googletagmanager.com/gtag/js?id=G-VQQ0YD6HRC";'
-                 'document.head.appendChild(s);}'
-                 'if(document.readyState==="complete"){setTimeout(l,0);}'
-                 'else{window.addEventListener("load",l,{once:true});}})();</script>')
 EXTRA_CSS = ("\n.b2-c{content-visibility:visible}\n"
              "\n/* 14 Dec 2026: the six cards inside .ends sat in a flex row and took half the width;\n   they are in a grid now, like every other card row, and .b2-c itself is untouched. */\n"
              ".ends>.b2-g{flex:1 1 100%}.ends .b2-c{max-width:none}\n"
@@ -527,12 +521,10 @@ EXTRA_JS = ("<script>(function(){function run(){"
 
 
 def defer_gtag(head):
-    """Load gtag after the load event so it is off the critical path.
-
-    The inline dataLayer + config stay inline, so the pageview is queued and sent
-    the moment the library arrives; only the 180 KB download moves.
-    """
-    return head.replace(GTAG_SRC, GTAG_DEFERRED)
+    # Templates already include the first-party privacy bootstrap, never a Google tag.
+    if 'googletagmanager.com/gtag/js' in head:
+        raise ValueError('Unconsented analytics tag in generator input')
+    return head
 
 
 def esc(s):

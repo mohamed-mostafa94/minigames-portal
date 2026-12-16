@@ -592,3 +592,15 @@ the violence section in RULES.md). None of the three has an `index.html` in any 
 held from generation, not hidden after being built. So nothing was flipped and nothing entered the
 sitemap on that commit — the pages still have to be generated, three languages each, before the
 ruling shows on the site. Do not read their absence from the sitemap as the hold still standing.
+
+## 15 December 2026, 18:01 - roll-rush-ice-cream-tycoon is back
+
+Retired at 07:15 the same day because a girl with a chef hat is in its own art. Mohamed
+brought it back himself at 18:01 and the retirement record is gone from
+`retired_games.json`; `restored_games.json` carries the date, who decided and what was
+applied. The general rule - a woman in a game's own art takes the game off - is unchanged
+for every other game; this is a decision about this one game.
+
+What came back: the three pages (EN/AR/FR), the catalogue entry, the listing cards on the
+home page, /games/, /category/arcade/ and the computer-games pages, the tag pages, the
+search data, live-slugs, the sitemap entries, and the icon rails.

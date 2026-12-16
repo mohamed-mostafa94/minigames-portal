@@ -1,0 +1,31 @@
+==TITLE
+The Visitor - A Flash Night Scene That Still Runs in the Browser
+==DESC
+A hand-drawn Flash game by Zeebarf that opens on a lake at night: a moon over the water, a lit window in the dark, and something small arriving on a rock.
+==LEDE
+Two studio titles, a slow move across black water, and a shore lit by one window. A short Flash game you can still play in a browser today.
+==ALT
+the visitor
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>The Visitor is a short hand-drawn game that opens on a lake at night. It was made in Flash, and it still runs in a browser because the page plays it through an emulator, so there is nothing to install and no account to make. Press the play button, press play once more inside the frame, and the game starts on its own.</p>
+<h2 class="sec">Before the scene</h2>
+<p>The game does not open on the lake. It opens on two studio titles: a yellow square with a tank in it for Newgrounds, then a red brush stroke drawn across a black screen with the name Zeebarf under it. Both are brief, and both are worth watching once because they set the tone: this is a small independent cartoon, not a big production, and it knows it.</p>
+<h2 class="sec">The lake</h2>
+<p>Then the water. The camera starts out over open water at night, with a low moon sitting just above the surface and breaking up into pale horizontal ripples underneath. The sky behind it is a flat purple with stars scattered across it, and the far bank is a black silhouette of pines. Nothing moves except the water, and the view drifts slowly across it toward the shore rather than cutting there, which is the whole of the opening: no text, no menu, no instructions.</p>
+<h2 class="sec">The shore</h2>
+<p>The shore is where the game settles. A big tree leans out over the water, its trunk splitting into two thick branches and its leaves hanging down over the bank in a wide dark canopy. Behind it stands a house, almost entirely black against the trees, with a single square window lit in yellow. Below the tree the bank is drawn in mossy greens: grass, small rocks, a bush, and a line of cattails standing along the water's edge on the right. A fishing rod lies in the grass pointing out over the water, with a blue reel and a thin line running off toward the reeds.</p>
+<p>Two figures share the bank. One is a worm standing upright on the grass near the middle of the scene, a thin grey body with a red head, still and small against the tree. The other is out in the water on the left: a pale, lumpy shape resting on a low rock, with a ring of ripples around it where the water has been disturbed. The composition puts those two things at opposite ends of the frame and leaves the middle to the tree and the lit window, which is where the eye goes first.</p>
+<h2 class="sec">How it looks</h2>
+<p>The art is flat vector cartoon work with hard edges and no gradients except on the moon and the water. The palette is tiny: purple sky, teal-grey water, black for anything in silhouette, and a handful of greens and browns for the bank. Everything is drawn at a distance, from the far side of the water, so the scene reads as a place you are looking at rather than standing in. It holds up well on a large screen: the shapes are simple enough that scaling the frame up does not turn it into mush.</p>
+<h2 class="sec">Playing it today</h2>
+<p>Flash is gone, so the game runs on Ruffle, an emulator that plays the original file in the page. That is why the first press does two things: it starts the player, and it unlocks the sound and the animation inside it. After that the game behaves the way it always did. The mouse is the only control, there are no keys to learn, and the scene above is the whole of the screen it gives you.</p>
+<h2 class="sec">Honest limits</h2>
+<p>This is an old, small game, and the page does not pretend otherwise. The frame is a single illustrated scene rather than a world you travel through, the art is from the era it was drawn in, and the whole thing is over quickly. If you want a night scene with a bit of patience in it and a hand-drawn look that has aged well, it is exactly that.</p>
+==FAQ
+<details><summary>Do I need Flash to play it?</summary><p>No. The page runs the original file through Ruffle, an emulator that plays Flash in the browser, so nothing needs installing.</p></details>
+<details><summary>Why does it need two clicks to start?</summary><p>The first press starts the player in the page, and the play button inside the frame starts the game itself and unlocks its sound.</p></details>
+<details><summary>What are the two titles at the beginning?</summary><p>A Newgrounds ident, then a Zeebarf presents card. Both play before the lake appears.</p></details>
+<details><summary>Is there anything to install?</summary><p>No. It plays in the page, free, with no account.</p></details>
+<details><summary>Does it work on a phone?</summary><p>It is a mouse game from the Flash era, so a computer is the natural way to play it.</p></details>
+<details><summary>How long is it?</summary><p>Short. It is one scene, not a long game, and the opening takes under a minute.</p></details>

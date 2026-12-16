@@ -1,0 +1,51 @@
+==TITLE
+Traffic Tuners : construisez votre voiture et évitez le trafic dans le navigateur
+
+==DESC
+Réglez votre voiture au garage, choisissez Sunset Highway ou Neon City, puis évitez le trafic pour gagner pièces et missions. Gratuit dans le navigateur, sans installation.
+
+==LEDE
+Le garage ouvre avant la route : douze teintes, un jeu de jantes, un aileron, un film teinté, et une voiture qui tourne quand on la fait glisser. Ensuite seulement, le menu propose un trajet.
+
+==ALT
+Traffic Tuners au milieu d'une course sur Sunset Highway : une voiture de sport orange dans la voie centrale à 179 km/h, une berline bleue et une camionnette grise devant elle, des palmiers de chaque côté de la route, le soleil couchant sur l'eau, et l'affichage indiquant 193 mètres, 364 pièces et le niveau 1 sur 5
+
+==ARTICLE
+<h2 class="sec">Ce qu'est Traffic Tuners</h2>
+<p>Un jeu de conduite en 3D où la voiture est à vous avant que la route n'existe. L'écran de départ porte quatre portes, Conduire, Garage, Véhicules et Missions, avec votre meilleure distance en mètres et une bourse de pièces qui affichaient 0 m et 1 000 pièces à notre première ouverture. La voiture garée dans l'atelier s'appelait Street S1.</p>
+<p>L'éditeur le présente comme une voiture de rêve à construire avant de prendre la route : trois véhicules à personnaliser, avec teintes, jantes et améliorations de performances, deux trajets, douze missions, un trafic qui se durcit, et une progression qui s'enregistre d'elle-même.</p>
+<h2 class="sec">Le garage est le premier jeu</h2>
+<p>Le garage n'est pas une vitrine qu'on traverse une fois. Sa colonne de gauche liste les pièces : peinture, jantes, suspension, pare-chocs avant, aileron, film teinté et phares. La peinture ouvre une rangée de douze teintes, celle qui est montée cochée et nommée dans le coin, Solar flare sur notre Street S1, pendant que la voiture tourne quand on la fait glisser devant deux ateliers numérotés.</p>
+<p>La première décision du jeu n'est donc pas un changement de voie. C'est une couleur, puis une jante, puis le prix des pièces de performance, car les pièces gagnées sur la route sont celles que le garage réclame.</p>
+<h2 class="sec">Deux trajets, pas une route sans fin</h2>
+<p>Conduire mène à un choix de trajet avec exactement deux cartes. Sunset Highway montre un ciel éclairé au-dessus de montagnes et d'eau, Neon City une silhouette nocturne violette sous une pleine lune, et chaque carte a son propre bouton Conduire.</p>
+<p>C'est un vrai embranchement et non un décor de menu, puisque les deux trajets sont dessinés et éclairés différemment, et que le trafic rencontré est ce qui change une course.</p>
+<h2 class="sec">Ce que la route demande</h2>
+<p>Sur Sunset Highway, la voiture est basse dans le cadre et la route file vers l'horizon, tandis que le trafic arrive dans les voies devant : une berline bleue, une camionnette grise, des voitures étirées vers le point de fuite. Le travail, c'est l'espace entre elles.</p>
+<p>L'affichage est serré. La distance en mètres en haut à gauche, les pièces à côté, le niveau dans une petite pastille, une barre de mission en dessous, First kilometer, 193 sur 1 000 m, et le compteur de vitesse en bas à gauche, qui indiquait 179 km/h pendant notre course avec une barre qui se remplit sous lui.</p>
+<h2 class="sec">Les missions arrivent en roulant</h2>
+<p>Une annonce est tombée en pleine course : Mission complete, Redline, plus 180 pièces. L'éditeur annonce douze missions, et celle que nous avons vue s'est gagnée par ce que la voiture a fait à vive allure, non en atteignant un lieu.</p>
+<p>La bourse indiquait 364 pièces sur l'image que nous avons gardée, contre 1 000 au départ, et c'est la même bourse qui se dépense et se remplit : une mission paie, et une voiture ou une pièce reprend l'argent.</p>
+<h2 class="sec">Les commandes</h2>
+<p>La liste de l'éditeur : les flèches ou WASD pour conduire et diriger, Espace pour freiner, Échap pour la pause, et à la souris on dirige en la déplaçant et on accélère en maintenant le bouton gauche. Sur téléphone, le jeu dessine ses propres commandes tactiles, dont le bouton Brake que nous avons vu en bas à droite.</p>
+<p>Nous y avons joué au clavier. La flèche haut maintenue a porté la voiture à 179 km/h, et le jeu a affiché son propre rappel à l'écran, les flèches pour conduire et Espace pour freiner, avec un bouton Skip pour l'effacer.</p>
+<h2 class="sec">Niveaux, pièces et longue partie</h2>
+<p>Le niveau 1 sur 5 restait dans le coin de l'écran pendant que la barre du premier kilomètre se remplissait, donc une course n'est pas un ruban plat : le niveau monte, et l'éditeur dit que le trafic se complique avec lui.</p>
+<p>Ce que vous gagnez est gardé. L'éditeur promet un enregistrement automatique de la progression, ce qui, dans un jeu de navigateur, sépare cinq minutes d'occupation d'un jeu auquel on revient.</p>
+<h2 class="sec">Téléphone et ordinateur</h2>
+<p>L'éditeur le livre pour les deux, clavier sur ordinateur et commandes à l'écran au toucher, et la scène mesure 1280 sur 720, donc c'est un jeu en paysage dans les deux cas.</p>
+<h2 class="sec">Ce que nous avons testé et ce que nous n'avons pas testé</h2>
+<p>Nous avons ouvert le garage, rien changé, choisi Sunset Highway et roulé : la voiture a accéléré, le trafic est apparu, les compteurs de distance et de vitesse ont bougé et une mission a payé. Nous n'avons pas acheté de pièce, pas débloqué de seconde voiture, pas atteint Neon City et pas essayé de téléphone.</p>
+<p>Tout ce qui précède sur les améliorations, les douze missions et la sauvegarde vient de la description de l'éditeur. La liste des pièces, les deux trajets, les compteurs et l'annonce de mission sont ce que le jeu lui-même nous a montré.</p>
+
+<h2 class="sec">Le rythme d'une course</h2>
+<p>Une course s'ouvre avec les compteurs à zéro, et le premier objectif nommé à l'écran est le premier kilomètre, dont la barre se remplit mètre après mètre. Il y a donc une distance annoncée pour se mesurer, et pas seulement un chiffre de vitesse qui monte et descend.</p>
+<p>Quand nous avons terminé une mission à vive allure, le jeu a versé 180 pièces aussitôt et les compteurs ont continué, et la bourse ainsi formée est celle que le garage dépense, puisque l'éditeur annonce une sauvegarde automatique.</p>
+
+==FAQ
+<details><summary>Traffic Tuners est-il gratuit ?</summary><p>Oui. Il tourne dans le navigateur sans installation ni compte, et l'éditeur ne mentionne aucun achat.</p></details>
+<details><summary>Faut-il construire une voiture avant de conduire ?</summary><p>Non. Conduire se trouve sur l'écran de départ à côté du Garage, et la voiture de l'atelier est déjà équipée.</p></details>
+<details><summary>Comment dirige-t-on ?</summary><p>Les flèches ou WASD, Espace pour freiner, ou la souris pour diriger et le bouton gauche maintenu pour accélérer. Sur téléphone, le jeu dessine des commandes tactiles avec un bouton de frein.</p></details>
+<details><summary>Quels sont les deux trajets ?</summary><p>Sunset Highway, un coucher de soleil sur des montagnes et de l'eau, et Neon City, une silhouette nocturne violette sous une pleine lune.</p></details>
+<details><summary>La progression est-elle sauvegardée ?</summary><p>L'éditeur annonce une sauvegarde automatique, et les pièces gagnées sur la route entrent au garage.</p></details>
+<details><summary>Peut-on y jouer sur téléphone ?</summary><p>L'éditeur mentionne des commandes tactiles, donc oui, en paysage.</p></details>

@@ -1,0 +1,46 @@
+==TITLE
+Car Parking: ParkVerse - Park a 3D Car in Your Browser, Free
+
+==DESC
+A 3D parking game: pick a car in the garage, choose a mode and park it in a city lot. Free in the browser, no install, six modes listed.
+
+==LEDE
+The garage comes first, then the modes, then a city car park with a Mini in it. ParkVerse asks for one thing: put the car where the space is.
+
+==ALT
+Car Parking: ParkVerse on level one: an orange Mini Cooper S seen from behind in the middle of a paved city car park, a red and a teal car parked in marked bays beside it, palms and lamp posts at the edge of the lot, and towers behind
+
+==ARTICLE
+<h2 class="sec">What Car Parking: ParkVerse is</h2>
+<p>A 3D parking game in a city. The publisher calls it a test of driving and parking skills, names five modes plus a time trial, and lists what it says the player meets: obstacles, pedestrians, marked bays and a car to put in one.</p>
+<p>It is a parking game and not a race: there is no lap and no rival, and the job is the manoeuvre.</p>
+<h2 class="sec">The main menu</h2>
+<p>The first screen is a garage with a car under a soft light, the ParkVerse logo on the left, and one big orange button in the corner reading Park Now, Let's Play, click to start the challenge. Settings sits in the opposite corner.</p>
+<p>A coin purse reads 100 at the top right, and beside it a purple offer button: watch an ad, get 500 free coins. The header bar above says Main Menu and, under it, welcome to Car Parking game-ParkVerse.</p>
+<h2 class="sec">The garage</h2>
+<p>Let's Play leads to a car showroom outdoors: containers, a tower, palms and a blue sky, with one car on the floor and a Specifications panel on the left. The panel rates four things with bars, top speed, engine power, handling and brakes, and under them a price, which read 0 on the car we were given.</p>
+<p>Prev and Next step through the cars and Select confirms one. Exit returns to the menu, and the same purse of 100 coins sits in the corner.</p>
+<h2 class="sec">The modes</h2>
+<p>Select opens a grid of six cards: City Parking Mode, Challenge Mode, Hard Parking Mode, One Touch Mode and Time Trial, plus a Stunt Mode card marked Coming Soon, which does not open.</p>
+<p>So the shape of the game is decided before the driving starts: a mode, then a car, then the bay.</p>
+<h2 class="sec">Level one, on the ground</h2>
+<p>City Parking Mode opened level one: a paved lot between city blocks, bays painted on the ground, cars already parked around the edge, palms and a row of towers behind, and an orange Mini Cooper S sitting in the middle of the frame with its roof and rear in view.</p>
+<p>The display is spare. Top left, a car icon with 3 over 3, which reads as three of three something, and top right the words Level No. 1 beside three round buttons for camera, restart and pause.</p>
+<h2 class="sec">Coins</h2>
+<p>The purse is the one economy the screens show: 100 at the start, an ad offer that pays 500, and a price on each car in the garage. The car we were handed cost nothing, so the coins are for the ones after it.</p>
+<h2 class="sec">Driving and controls</h2>
+<p>The publisher publishes no control list for this game, so we will not invent one. We pressed the arrow keys on the level and the car had not visibly moved in the frames we kept, which proves nothing either way about how it drives.</p>
+<p>What we can say is what the screens offer: a camera button, a restart button and a pause button, which is the shape of a game that expects you to line a car up and try again.</p>
+<h2 class="sec">Phone and computer</h2>
+<p>The game is built at 800 by 600, a landscape shape that fills a phone held sideways. The interface is drawn for touch as much as for a mouse, with big round buttons, but we played it on a desktop and did not try a phone.</p>
+<h2 class="sec">What we tested and what we did not</h2>
+<p>We opened it, read the main menu, went through the garage, opened the modes and started City Parking Mode at level one, and took the frame above from that level.</p>
+<p>We did not park the car, did not finish or fail a level, did not open Settings, Challenge Mode, Hard Parking, One Touch or Time Trial, did not buy a car, and did not watch the ad. The five mode names, the coming-soon Stunt Mode and the coin offer are what the screens showed us; the description of obstacles and pedestrians is the publisher's.</p>
+
+==FAQ
+<details><summary>Is Car Parking: ParkVerse free?</summary><p>Yes. It runs in the browser with no install and no account.</p></details>
+<details><summary>How many modes are there?</summary><p>Six cards on the mode screen: City Parking, Challenge, Hard Parking, One Touch and Time Trial, plus Stunt Mode marked Coming Soon.</p></details>
+<details><summary>Do I have to buy a car?</summary><p>The first car in the garage had a price of 0, so no. The purse starts at 100 coins and other cars carry a price.</p></details>
+<details><summary>What do the coins do?</summary><p>They are the garage's money. The purse starts at 100, and an offer button pays 500 for watching an ad.</p></details>
+<details><summary>What are the 3 over 3 at the top left?</summary><p>A counter with a car icon reading three of three on level one. We did not finish the level, so we do not claim what it counts.</p></details>
+<details><summary>Does it work on a phone?</summary><p>The game is 800 by 600 landscape and the buttons are drawn round and large, which suits touch, but we did not try a phone.</p></details>

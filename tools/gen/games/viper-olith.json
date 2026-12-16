@@ -1,0 +1,371 @@
+{
+ "slug": "viper-olith",
+ "name": "Viper Olith",
+ "publisher": "",
+ "category": "puzzle",
+ "platform": "Computer",
+ "player_size": [
+  800,
+  600
+ ],
+ "embed": "https://html5.gamemonetize.co/64cosd40hqlrlzb4zdc9qcgdzpxbg3p0/?gamedomain=https://boxgames.online/",
+ "og_image": "https://boxgames.online/assets/shots/viper-olith-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/viper-olith-240.webp",
+  "120": "/assets/icons/v2/viper-olith-120.webp"
+ },
+ "lede": {
+  "en": "Viper Olith puts one object in front of you: an ancient jungle cube with snakes lying in its carved channels. The path out is there, but not from where you are standing.",
+  "ar": "Viper Olith بتحط قدامك حاجة واحدة: مكعب قديم في الغابة والتعابين راقدة في مجاريه المحفورة. الطريق موجود، بس مش من المكان اللي انت واقف فيه.",
+  "fr": "Viper Olith place un seul objet devant vous : un vieux cube de jungle avec des serpents couchés dans ses rainures. La sortie est là, mais pas depuis l'endroit où vous êtes."
+ },
+ "controls": {
+  "en": [
+   "The frame before and the frame after differ by more than three hundred thousand pixels, and the Undo button lit up after that first drag, so a rotation counts as a move.",
+   "The only control printed on the screen is a drag. The footer reads Rotate the cube to find clear paths, and under it Drag to rotate."
+  ],
+  "ar": [
+   "تلات قلوب حمرا تحت اسم المستوى. ما شفناش قلب اتشال، فمش هنخمّن إيه اللي بياخد قلب.",
+   "وعداد العملات كان مكتوب فيه عشرين أول ما المستوى فتح، وزرار Hint عليه شارة عملة صغيرة، وده بيقول إن التلميحات بتتدفع من الكيس ده. ما ضغطناهوش عشان نتأكد."
+  ],
+  "fr": [
+   "Nous avons fait glisser la souris sur le cube et il a tourné : les deux faces visibles sont devenues une seule face à plat et l'arête est sortie du cadre.",
+   "La seule commande imprimée à l'écran est un glissement. Le bas de l'écran indique Rotate the cube to find clear paths, puis Drag to rotate juste en dessous."
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Viper Olith: a 3D Snake Puzzle on a Jungle Cube",
+   "description": "A stone cube carved with grooves, snakes of five colours lying inside them, and a way out that only shows from another side. Rotate the cube, find the clear path, free every snake. No timer."
+  },
+  "ar": {
+   "title": "Viper Olith: لغز تعابين ثلاثي الأبعاد على مكعب في الغابة",
+   "description": "مكعب حجر محفور بمجاري، وتعابين بخمس ألوان راقدة جوه، ومخرج ما يبانش غير من ناحية تانية. لف المكعب، لاقي الطريق المفتوح، وفكّ كل تعبان. مفيش مؤقت."
+  },
+  "fr": {
+   "title": "Viper Olith : un puzzle de serpents en 3D sur un cube de jungle",
+   "description": "Un cube de pierre creusé de rainures, des serpents de cinq couleurs couchés dedans, et une sortie qui ne se voit que d'un autre côté. Faites tourner le cube, trouvez le passage et libérez chaque serpent. Sans minuteur."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "",
+    "p": []
+   },
+   {
+    "h2": "What Viper Olith is",
+    "p": [
+     "Viper Olith is a puzzle built on one object: a stone cube carved with channels, standing on a pedestal in the middle of a jungle.",
+     "Snakes of different colours lie in those channels, each curled into a shape with no way out where it sits. Turn the cube and the way opens from another side."
+    ]
+   },
+   {
+    "h2": "Level 1: First light",
+    "p": [
+     "The first level is called First light, and it opens with the whole cube in view, turned three quarters towards you so two faces and a corner are visible at once.",
+     "The snakes are already lying in place: yellow and green on the top face, orange and light green on the left, red and blue on the right."
+    ]
+   },
+   {
+    "h2": "The cube and its grooves",
+    "p": [
+     "Everything happens on the surface of the cube. The grooves are carved channels and the snakes lie inside them, so the board is one object read from six sides.",
+     "That is what makes it hard to read: a path that looks shut on the face in front of you can be open once that face turns away. The snakes never move; what moves is your view of them."
+    ]
+   },
+   {
+    "h2": "Rotating is the whole game",
+    "p": [
+     "We dragged across the cube and it turned. The two faces we could see became one flat face and the corner went out of sight.",
+     "The frame before and the frame after differ by more than three hundred thousand pixels, and the Undo button lit up after that first drag, so a rotation counts as a move."
+    ]
+   },
+   {
+    "h2": "The three hearts",
+    "p": [
+     "Three red hearts sit under the level name. We did not see one taken away, so we will not guess what costs a heart.",
+     "The coin counter read twenty when the level opened, and the Hint button carries a small coin badge, which suggests hints are paid from that purse. We did not press it to find out."
+    ]
+   },
+   {
+    "h2": "Undo, Hint and Restart",
+    "p": [
+     "Three buttons sit along the bottom: Undo with a circular arrow, Hint with a lightbulb, Restart with a counter-clockwise arrow.",
+     "Undo is the one we watched, since it lit up after the first rotation. A question mark in the bottom left opens the help, and a speaker in the bottom right turns the sound off."
+    ]
+   },
+   {
+    "h2": "Thirty levels, no timer",
+    "p": [
+     "The publisher lists thirty levels of rising difficulty and says there is no timer, so you take your time and plan each move.",
+     "The screen agrees: there is no clock anywhere on the level, only the level name, the hearts and the coins."
+    ]
+   },
+   {
+    "h2": "Mouse and finger",
+    "p": [
+     "The only control printed on the screen is a drag. The footer reads Rotate the cube to find clear paths, and under it Drag to rotate.",
+     "A drag is the same gesture with a mouse and with a finger, so nothing on the screen rules out a phone. The frame is four by three, so a phone held sideways shows the cube whole."
+    ]
+   },
+   {
+    "h2": "What we tested and what we did not",
+    "p": [
+     "We opened the game, waited out the provider's loading, and reached level one with the cube in view.",
+     "We dragged the cube with the mouse and it turned, and Undo lit up. We did not press Hint, did not restart, did not finish the level, did not see a second level and did not try a phone. What a heart costs and what the coins buy are not in the publisher's description and we did not find out."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who likes a quiet spatial puzzle: no timer, no opponent, one object to read from every side until it gives.",
+     "The whole game is a stone cube in a jungle, snakes in the grooves, and a turn of the wrist between a path that is shut and one that is open."
+    ]
+   }
+  ],
+  "ar": [
+   {
+    "h2": "",
+    "p": []
+   },
+   {
+    "h2": "يعني إيه Viper Olith",
+    "p": [
+     "Viper Olith لغز مبني على حاجة واحدة: مكعب حجر محفور بمجاري، واقف على قاعدة في نص الغابة.",
+     "وفي المجاري دي راقدة تعابين بألوان مختلفة، كل واحد ملفوف في شكل مالوش مخرج وهو واقف مكانه. تلف المكعب، والطريق يفتح من ناحية تانية.",
+     "والاسم نفسه مركّب من كلمتين: viper يعني الأفعى، وolith يعني الحجر. حجر وأفاعي، وده اللي على الشاشة بالظبط."
+    ]
+   },
+   {
+    "h2": "المستوى الأول: First light",
+    "p": [
+     "أول مستوى اسمه First light، وبيبدأ والمكعب كله في الكادر، مايل عليك تلات ترباع فبتشوف وشّين وحرف في نفس الوقت.",
+     "والتعابين راقدة في مكانها خلاص: أصفر وأخضر على الوش العلوي، وبرتقالي وأخضر فاتح على الشمال، وأحمر وأزرق على اليمين."
+    ]
+   },
+   {
+    "h2": "المكعب والمجاري اللي فيه",
+    "p": [
+     "كل حاجة بتحصل على سطح المكعب. المجاري قنوات محفورة والتعابين جواها، فاللوح حاجة واحدة بتتقري من ست وشوش.",
+     "وده اللي بيخلي اللغز صعب: طريق باين مقفول على الوش اللي قدامك ممكن يكون مفتوح أول ما الوش ده يلف بعيد. التعابين ما بتتحركش، اللي بيتحرك نظرتك ليها.",
+     "ولو خدت بالك من الخلفية، على الشمال راس وحش محفورة في الطوب، وعلى اليمين عمود حجر واقف. الغابة حوالين المكعب، مش جواه."
+    ]
+   },
+   {
+    "h2": "اللفّة هي اللعبة كلها",
+    "p": [
+     "سحبنا بإيدنا على المكعب ولف. الوشّين اللي كنا شايفينهم بقوا وش واحد مسطّح، والحرف خرج بره الكادر.",
+     "والفريم قبل والفريم بعد مختلفين بأكتر من تلتميت ألف بكسل، وزرار Undo ولّع بعد أول سحبة، يعني اللفّة نفسها بتتحسب حركة في اللعبة.",
+     "ولاحظنا كمان إن اللفّة بتقف على وش مستقيم قدامك، فبتشوف الوش كامل بدل ما تشوفه مايل."
+    ]
+   },
+   {
+    "h2": "القلوب التلاتة",
+    "p": [
+     "تلات قلوب حمرا تحت اسم المستوى. ما شفناش قلب اتشال، فمش هنخمّن إيه اللي بياخد قلب.",
+     "وعداد العملات كان مكتوب فيه عشرين أول ما المستوى فتح، وزرار Hint عليه شارة عملة صغيرة، وده بيقول إن التلميحات بتتدفع من الكيس ده. ما ضغطناهوش عشان نتأكد.",
+     "والاستنتاج إن التلميح بيتدفع من العملات، بس ده استنتاج من الشارة اللي على الزرار، مش حاجة اللعبة قالتهالنا."
+    ]
+   },
+   {
+    "h2": "Undo وHint وRestart",
+    "p": [
+     "تلات أزرار تحت: Undo بسهم دايرة، وHint بلمبة، وRestart بسهم عكس عقارب الساعة.",
+     "Undo هو اللي شفناه بعنينا، لأنه ولّع بعد أول لفّة. وفي تحت على الشمال علامة سؤال بتفتح المساعدة، وفي تحت على اليمين سمّاعة بتقفل الصوت.",
+     "والأزرار التلاتة قاعدين تحت الشاشة بره المكعب، فمش بيتلفّوا معاه."
+    ]
+   },
+   {
+    "h2": "تلاتين مستوى ومفيش مؤقت",
+    "p": [
+     "الناشر بيقول تلاتين مستوى صعوبتهم بتزيد، وبيقول مفيش مؤقت، فبتاخد وقتك وتخطّط كل حركة.",
+     "والشاشة بتوافق على ده: مفيش ساعة في أي حتة في المستوى، بس اسم المستوى والقلوب والعملات.",
+     "والمعنى العملي إنك تقدر تسيب المستوى وتيجي بعدين والحل مستنيك زي ما هو، وده مش حال معظم الألعاب اللي على الموقع."
+    ]
+   },
+   {
+    "h2": "الفأرة والصباع",
+    "p": [
+     "التحكم الوحيد المكتوب على الشاشة هو السحب. في الآخر مكتوب Rotate the cube to find clear paths، وتحتها Drag to rotate.",
+     "والسحب نفس الحركة بالفأرة وبالصباع، فمفيش حاجة على الشاشة بتمنع الموبايل. والفريم أربعة في تلاتة، فالموبايل بالعرض بيوري المكعب كله.",
+     "وعلى الحاسوب الفأرة هي اللي بتلف، وعلى الموبايل الصباع. وإحنا جربنا على الحاسوب بس."
+    ]
+   },
+   {
+    "h2": "اللي جربناه واللي مجربناهوش",
+    "p": [
+     "فتحنا اللعبة، واستنينا التحميل بتاع المزوّد، ووصلنا للمستوى الأول والمكعب قدامنا.",
+     "سحبنا المكعب بالفأرة ولف، وUndo ولّع. ما ضغطناش Hint، وما عملناش Restart، وما خلّصناش المستوى، وما شفناش مستوى تاني، وما جربناش موبايل. وإيه اللي بياخد قلب وإيه اللي بتشتريه العملات مش موجود في وصف الناشر وما عرفناهوش.",
+     "والفريمات محفوظة عندنا وفيها اسم المستوى والقلوب والعداد، فأي حد يراجع بعدنا يشوف نفس الحاجة."
+    ]
+   },
+   {
+    "h2": "لمين تنفع",
+    "p": [
+     "تنفع اللي بيحب لغز مكاني هادي: مفيش مؤقت، مفيش خصم، وحاجة واحدة تتقري من كل ناحية لحد ما تفتح.",
+     "اللعبة كلها مكعب حجر في الغابة، وتعابين في المجاري، ولفّة معصم بين طريق مقفول وطريق مفتوح.",
+     "ولو عايز سرعة ومطاردة، دي اللعبة الغلط. ولو عايز تقعد مع شكل لحد ما يفتح، دي اللعبة الصح."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "",
+    "p": []
+   },
+   {
+    "h2": "Ce qu'est Viper Olith",
+    "p": [
+     "Viper Olith est un puzzle bâti sur un seul objet : un cube de pierre creusé de rainures, posé sur un socle au milieu de la jungle.",
+     "Des serpents de couleurs différentes dorment dans ces rainures, chacun enroulé en une forme qui n'a pas d'issue là où il se trouve. Tournez le cube et le passage s'ouvre d'un autre côté."
+    ]
+   },
+   {
+    "h2": "Le niveau 1 : First light",
+    "p": [
+     "Le premier niveau s'appelle First light et s'ouvre sur le cube entier, tourné aux trois quarts vers vous, deux faces et une arête visibles en même temps.",
+     "Les serpents sont déjà en place : jaune et vert sur la face du dessus, orange et vert clair à gauche, rouge et bleu à droite."
+    ]
+   },
+   {
+    "h2": "Le cube et ses rainures",
+    "p": [
+     "Tout se passe à la surface du cube. Les rainures sont des canaux creusés et les serpents reposent dedans, donc le plateau est un seul objet lu sur six faces.",
+     "C'est ce qui rend la lecture difficile : un chemin qui semble fermé sur la face devant vous peut être ouvert dès que cette face s'écarte. Les serpents ne bougent jamais, c'est votre point de vue qui bouge."
+    ]
+   },
+   {
+    "h2": "Tourner, c'est tout le jeu",
+    "p": [
+     "Nous avons fait glisser la souris sur le cube et il a tourné : les deux faces visibles sont devenues une seule face à plat et l'arête est sortie du cadre.",
+     "L'image d'avant et celle d'après diffèrent de plus de trois cent mille pixels, et le bouton Undo s'est allumé après ce premier glissement, donc une rotation compte comme un coup."
+    ]
+   },
+   {
+    "h2": "Les trois cœurs",
+    "p": [
+     "Trois cœurs rouges se trouvent sous le nom du niveau. Nous n'en avons pas vu un disparaître, donc nous ne dirons pas ce qu'un cœur coûte.",
+     "Le compteur de pièces affichait vingt à l'ouverture, et le bouton Hint porte un petit badge de pièce, ce qui laisse penser que les indices se paient dans cette bourse. Nous ne l'avons pas pressé pour vérifier."
+    ]
+   },
+   {
+    "h2": "Undo, Hint et Restart",
+    "p": [
+     "Trois boutons tiennent le bas de l'écran : Undo avec une flèche circulaire, Hint avec une ampoule, Restart avec une flèche dans le sens inverse des aiguilles.",
+     "Undo est celui que nous avons regardé, puisqu'il s'est allumé après la première rotation. Un point d'interrogation en bas à gauche ouvre l'aide et un haut-parleur en bas à droite coupe le son."
+    ]
+   },
+   {
+    "h2": "Trente niveaux, aucun minuteur",
+    "p": [
+     "L'éditeur annonce trente niveaux de difficulté croissante et précise qu'il n'y a pas de minuteur : on prend son temps et on prépare chaque coup.",
+     "L'écran le confirme, car il n'y a aucune horloge sur le niveau, seulement le nom du niveau, les cœurs et les pièces. On peut donc quitter un niveau et revenir plus tard sans que la solution s'efface."
+    ]
+   },
+   {
+    "h2": "Souris et doigt",
+    "p": [
+     "La seule commande imprimée à l'écran est un glissement. Le bas de l'écran indique Rotate the cube to find clear paths, puis Drag to rotate juste en dessous.",
+     "Un glissement est le même geste à la souris et au doigt, donc rien à l'écran n'exclut un téléphone. Le cadre est en quatre tiers, un téléphone tenu de côté montre donc le cube en entier."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons testé et ce que nous n'avons pas testé",
+    "p": [
+     "Nous avons ouvert le jeu, attendu le chargement de l'éditeur et atteint le niveau un avec le cube en vue.",
+     "Nous avons fait glisser le cube à la souris, il a tourné et Undo s'est allumé. Nous n'avons pas pressé Hint, pas relancé avec Restart, pas terminé le niveau, pas vu de deuxième niveau et pas essayé de téléphone. Ce qu'un cœur coûte et ce que les pièces achètent ne figurent pas dans la description de l'éditeur et nous ne l'avons pas découvert."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "À qui aime un puzzle spatial tranquille : pas de minuteur, pas d'adversaire, un seul objet à lire sous tous les angles jusqu'à ce qu'il cède.",
+     "Tout le jeu tient dans un cube de pierre au milieu de la jungle, des serpents dans les rainures, et un tour de poignet entre un chemin fermé et un chemin ouvert."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "Is Viper Olith free?",
+    "It ran in the browser with no install and no account when we played it, and the page carries no price."
+   ],
+   [
+    "How do I rotate the cube?",
+    "Drag across it. Drag to rotate is the only control printed on the screen, and it worked with the mouse in our test."
+   ],
+   [
+    "What is the goal?",
+    "The publisher says it: rotate the cube, find clear escape paths and free every snake across thirty levels."
+   ],
+   [
+    "Is there a timer?",
+    "No. The publisher says there is no timer, and no clock appears anywhere on the level."
+   ],
+   [
+    "What do the three hearts mean?",
+    "We did not find out. They sit under the level name and we never saw one taken away, so we will not guess."
+   ],
+   [
+    "Does it work on a phone?",
+    "We played on a desktop only. The only control printed is a drag, which is the same gesture with a finger, but we did not try a phone."
+   ]
+  ],
+  "ar": [
+   [
+    "هل Viper Olith مجانية؟",
+    "اشتغلت في المتصفح من غير تحميل ومن غير حساب لما لعبناها، والصفحة ما فيهاش سعر."
+   ],
+   [
+    "إزاي ألف المكعب؟",
+    "اسحب عليه. Drag to rotate هو التحكم الوحيد المكتوب على الشاشة، واشتغل بالفأرة في تجربتنا."
+   ],
+   [
+    "الهدف إيه؟",
+    "الناشر بيقوله: لف المكعب، لاقي طرق الخروج المفتوحة، وفكّ كل تعبان في تلاتين مستوى."
+   ],
+   [
+    "في مؤقت؟",
+    "لأ. الناشر بيقول مفيش مؤقت، ومافيش ساعة ظاهرة في أي حتة في المستوى."
+   ],
+   [
+    "القلوب التلاتة معناها إيه؟",
+    "ما عرفناهوش. قاعدين تحت اسم المستوى وما شفناش قلب اتشال، فمش هنخمّن."
+   ],
+   [
+    "بتشتغل على الموبايل؟",
+    "جربنا على حاسوب بس. التحكم الوحيد المكتوب هو السحب، وهو نفس الحركة بالصباع، بس ما جربناش موبايل."
+   ]
+  ],
+  "fr": [
+   [
+    "Viper Olith est-il gratuit ?",
+    "Il a tourné dans le navigateur sans installation ni compte quand nous l'avons joué, et la page n'affiche aucun prix."
+   ],
+   [
+    "Comment tourner le cube ?",
+    "En glissant dessus. Drag to rotate est la seule commande imprimée à l'écran, et elle a fonctionné à la souris quand nous avons joué."
+   ],
+   [
+    "Quel est le but ?",
+    "L'éditeur le dit : tourner le cube, trouver les passages libres et libérer chaque serpent, sur trente niveaux."
+   ],
+   [
+    "Y a-t-il un minuteur ?",
+    "Non. L'éditeur annonce l'absence de minuteur, et aucune horloge n'apparaît sur le niveau."
+   ],
+   [
+    "Que veulent dire les trois cœurs ?",
+    "Nous ne l'avons pas découvert. Ils sont sous le nom du niveau et nous n'en avons jamais vu un disparaître, donc nous ne devinerons pas."
+   ],
+   [
+    "Fonctionne-t-il sur téléphone ?",
+    "Nous avons joué sur ordinateur seulement. La seule commande imprimée est un glissement, le même geste au doigt, mais nous n'avons pas essayé de téléphone."
+   ]
+  ]
+ },
+ "indexable": true,
+ "notes": "Carried over from the live page by block_from_page.py on 2026-12-14; no new claims."
+}

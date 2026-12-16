@@ -1,0 +1,46 @@
+==TITLE
+Car Parking: ParkVerse - garer une voiture 3D dans le navigateur, gratuitement
+
+==DESC
+Un jeu de stationnement en 3D : choisissez une voiture au garage, un mode, et garez-la dans un parking de ville. Gratuit dans le navigateur, sans installation.
+
+==LEDE
+Le garage d'abord, les modes ensuite, puis un parking de ville avec une Mini dedans. ParkVerse ne demande qu'une chose : mettre la voiture là où la place est.
+
+==ALT
+Car Parking: ParkVerse au niveau un : une Mini Cooper S orange vue de derrière au milieu d'un parking de ville bitumé, une voiture rouge et une bleu canard garées dans des places tracées à côté, des palmiers et des lampadaires au bord du parking, et des tours derrière
+
+==ARTICLE
+<h2 class="sec">Ce qu'est Car Parking: ParkVerse</h2>
+<p>Un jeu de stationnement en 3D dans une ville. L'éditeur le présente comme un test des compétences de conduite et de stationnement, nomme cinq modes plus un contre-la-montre, et annonce ce que le joueur rencontre : des obstacles, des piétons, des places tracées et une voiture à y mettre.</p>
+<p>C'est un jeu de stationnement et non une course : pas de tour, pas de rival, et le travail est la manœuvre.</p>
+<h2 class="sec">Le menu principal</h2>
+<p>Le premier écran est un garage avec une voiture sous une lumière douce, le logo ParkVerse à gauche, et un grand bouton orange dans le coin qui affiche Park Now, Let's Play, click to start the challenge. Settings occupe le coin opposé.</p>
+<p>Une bourse de pièces indique 100 en haut à droite, et à côté un bouton violet : regarder une publicité, recevoir 500 pièces. La barre du haut dit Main Menu et, en dessous, welcome to Car Parking game-ParkVerse.</p>
+<h2 class="sec">Le garage</h2>
+<p>Let's Play mène à un showroom en plein air : des conteneurs, une tour, des palmiers et un ciel bleu, une voiture au sol et un panneau Specifications à gauche. Le panneau note quatre choses par des barres, top speed, engine power, handling et brakes, avec un prix en dessous, qui indiquait 0 sur la voiture qui nous était donnée.</p>
+<p>Prev et Next passent d'une voiture à l'autre et Select confirme. Exit revient au menu, et la même bourse de 100 pièces reste dans le coin.</p>
+<h2 class="sec">Les modes</h2>
+<p>Select ouvre une grille de six cartes : City Parking Mode, Challenge Mode, Hard Parking Mode, One Touch Mode et Time Trial, plus une carte Stunt Mode marquée Coming Soon, qui ne s'ouvre pas.</p>
+<p>La forme du jeu est donc décidée avant que la conduite commence : un mode, puis une voiture, puis la place. Un mode One Touch à côté d'un Time Trial annonce un jeu qui change sa façon de jouer d'un mode à l'autre.</p>
+<h2 class="sec">Le niveau un, sur le terrain</h2>
+<p>City Parking Mode a ouvert le niveau un : un parking bitumé entre des pâtés de maisons, des places tracées au sol, des voitures déjà garées sur les bords, des palmiers et une rangée de tours derrière, et une Mini Cooper S orange au milieu de l'image, toit et arrière visibles.</p>
+<p>L'affichage est sobre : en haut à gauche une icône de voiture avec 3 sur 3, en haut à droite les mots Level No. 1 à côté de trois boutons ronds pour la caméra, le redémarrage et la pause. Aucun chrono ni barre de vitesse à l'écran.</p>
+<h2 class="sec">Les pièces</h2>
+<p>La bourse est la seule économie que les écrans montrent : 100 au départ, une offre publicitaire qui paie 500, et un prix sur chaque voiture du garage. Celle qui nous était donnée coûtait zéro, donc les pièces servent aux suivantes, et le garage n'est pas décoratif : chaque voiture a sa propre note dans le panneau.</p>
+<h2 class="sec">La conduite et les commandes</h2>
+<p>L'éditeur ne publie aucune liste de commandes pour ce jeu, nous n'en inventerons donc pas. Nous avons pressé les flèches sur le niveau et la voiture n'avait pas visiblement bougé sur les images gardées, ce qui ne prouve rien dans un sens ou dans l'autre.</p>
+<p>Les écrans offrent un bouton caméra, un bouton de redémarrage et un bouton de pause, la forme d'un jeu qui attend qu'on aligne une voiture et qu'on recommence. La caméra se tient derrière la voiture, donc ce qu'on voit est la direction dans laquelle elle ira.</p>
+<h2 class="sec">Téléphone et ordinateur</h2>
+<p>Le jeu est construit en 800 sur 600, une forme paysage qui remplit un téléphone tenu de côté. Les boutons sont ronds et grands, ce qui convient au toucher, mais nous y avons joué sur ordinateur.</p>
+<h2 class="sec">Ce que nous avons testé et ce que nous n'avons pas testé</h2>
+<p>Nous l'avons ouvert, lu le menu principal, traversé le garage, ouvert les modes et lancé City Parking Mode au niveau un, et pris l'image ci-dessus de ce niveau.</p>
+<p>Nous n'avons pas garé la voiture, pas terminé ni échoué un niveau, pas ouvert Settings, Challenge Mode, Hard Parking, One Touch ni Time Trial, pas acheté de voiture et pas regardé la publicité. Les cinq noms de modes, le Stunt Mode à venir et l'offre de pièces sont ce que les écrans ont montré ; la description des obstacles et des piétons est celle de l'éditeur.</p>
+
+==FAQ
+<details><summary>Car Parking: ParkVerse est-il gratuit ?</summary><p>Oui. Il tourne dans le navigateur sans installation ni compte.</p></details>
+<details><summary>Combien de modes y a-t-il ?</summary><p>Six cartes sur l'écran des modes : City Parking, Challenge, Hard Parking, One Touch et Time Trial, plus Stunt Mode marqué Coming Soon.</p></details>
+<details><summary>Faut-il acheter une voiture ?</summary><p>La première voiture du garage affichait un prix de 0, donc non. La bourse commence à 100 pièces et les autres voitures ont un prix.</p></details>
+<details><summary>À quoi servent les pièces ?</summary><p>C'est l'argent du garage. La bourse commence à 100, et une offre paie 500 contre une publicité.</p></details>
+<details><summary>Que sont les 3 sur 3 en haut à gauche ?</summary><p>Un compteur avec une icône de voiture indiquant trois sur trois au niveau un. Nous n'avons pas fini le niveau, donc nous ne dirons pas ce qu'il compte.</p></details>
+<details><summary>Fonctionne-t-il sur téléphone ?</summary><p>Le jeu est en 800 sur 600 paysage et les boutons sont ronds et grands, ce qui convient au toucher, mais nous n'avons pas essayé de téléphone.</p></details>

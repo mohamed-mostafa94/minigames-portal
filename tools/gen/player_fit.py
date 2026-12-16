@@ -37,6 +37,15 @@ body.expanded .stage-frame,body.playing .stage-frame,.stage:fullscreen .stage-fr
    depend on that timing: the iframe takes the full height of the frame and derives its width. */
 body.expanded .stage-frame,body.playing .stage-frame,.stage:fullscreen .stage-frame{display:flex!important;align-items:center!important;justify-content:center!important;overflow:hidden!important}
 body.expanded .stage-frame>iframe,body.playing .stage-frame>iframe,.stage:fullscreen .stage-frame>iframe{position:relative!important;inset:auto!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;transform:none!important;width:min(100%,calc(100dvh * var(--garr,1.3333)))!important;height:auto!important;aspect-ratio:var(--gar,16/9)!important;max-width:100%!important;max-height:100%!important;margin:auto!important;flex:0 0 auto!important}
+/* Anything that is not the game must be an overlay, never a flex item. `.stage-frame` becomes a
+   centred flex row while playing, so a static child of any width moves the iframe by half that
+   width and the frame clips the overflow. Measured 16 Dec 2026 on a 390x844 phone: a 284px
+   `.bg-load` backdrop put the iframe at x=+142 with its right 142px cut off, and a 284px load cue
+   did the same. Both are pinned to the frame's box instead of the row. */
+body.playing .stage-frame>.bg-load,body.expanded .stage-frame>.bg-load,.stage:fullscreen .stage-frame>.bg-load{position:absolute!important;inset:0!important;width:100%!important;max-width:100%!important;height:100%!important;margin:0!important;flex:0 0 auto!important;z-index:0!important;pointer-events:none!important}
+body.playing .stage-frame>div[id$="-status"],body.expanded .stage-frame>div[id$="-status"],.stage:fullscreen .stage-frame>div[id$="-status"]{position:absolute!important;left:0!important;right:0!important;top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;width:auto!important;max-width:100%!important;margin:0!important;flex:0 0 auto!important;z-index:4!important;pointer-events:none!important}
+body.playing .stage-frame>div[id$="-status"]>*,body.expanded .stage-frame>div[id$="-status"]>*,.stage:fullscreen .stage-frame>div[id$="-status"]>*{pointer-events:auto!important}
+body.playing .stage-frame>iframe,body.expanded .stage-frame>iframe,.stage:fullscreen .stage-frame>iframe{position:relative!important;z-index:1!important}
 body.pf-up .stage .up-cue{display:flex!important}
 </style>
 <script data-fx="playerfit">
@@ -51,7 +60,7 @@ var src=ifr.getAttribute('data-src')||ifr.getAttribute('src')||'';
 var gw=parseFloat(ifr.getAttribute('data-gw')||stage.getAttribute('data-gw'))||0;
 var gh=parseFloat(ifr.getAttribute('data-gh')||stage.getAttribute('data-gh'))||0;
 var m=/[?&]w=(\d+)[^&"]*&h=(\d+)/.exec(src);
-var w=gw||(m?+m[1]:0),h=gh||(m?+m[2]:0);
+var w=(m?+m[1]:0)||gw,h=(m?+m[2]:0)||gh;
 if(!(w>0)||!(h>0)){return}
 var r=w/h;
 stage.style.setProperty('--gar',w+'/'+h);
@@ -112,14 +121,23 @@ LOCAL_SIZES = json.loads((GEN / "game_sizes.json").read_text(encoding="utf-8"))
 
 
 def embed_size(html, slug=None):
-    """The game's own size: a measured override first, then the size the embed URL declares."""
+    """The game's own size: the size the embed URL declares, then a measured override.
+
+    The URL first, because it is what the player is actually asked for: game_sizes.json carried
+    fifteen entries that disagreed with their own page (jelly-mash said 1080x1920 for a 390x844
+    embed), and an override that outranks the page it describes silently keeps a wrong box alive.
+    """
+    m = re.search(r'play-ext/\?u=[^"]*?[?&]w=(\d+)[^"]*?[?&]h=(\d+)', html)
+    if m:
+        w, h = int(m[1]), int(m[2])
+        # a provider can declare nonsense (hatch-or-steal-online asks for w=1&h=6); a box that shape
+        # is worse than the override, so only a plausible shape is taken from the URL
+        if w >= 200 and h >= 200 and 0.25 <= w / h <= 4:
+            return (w, h)
     entry = LOCAL_SIZES.get(slug) if slug else None
     if isinstance(entry, dict) and isinstance(entry.get("size"), list):
         w, h = entry["size"]
         return (int(w), int(h))
-    m = re.search(r'play-ext/\?u=[^"]*?[?&]w=(\d+)[^"]*?[?&]h=(\d+)', html)
-    if m:
-        return (int(m[1]), int(m[2]))
     return None
 
 

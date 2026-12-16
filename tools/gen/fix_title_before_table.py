@@ -54,7 +54,10 @@ def fix(s):
     if block.count("<div") != 2 or block.count("</div>") != 2:
         return s, "skip"
     rest = s[g.end():]
-    if not rest.startswith('<style id="shr-css">'):
+    # The share-style tag after the title block comes in two shapes on the live pages
+    # (id="shr-css" and data-fx="share"); both are that same block. Requiring only the first
+    # skipped two French pages that were otherwise in the shape this step repairs.
+    if not (rest.startswith('<style id="shr-css">') or rest.startswith('<style data-fx="share">')):
         return s, "skip"
     return s[:t.start()] + block + t.group(0) + rest, "moved"
 

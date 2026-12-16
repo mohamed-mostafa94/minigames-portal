@@ -1,5 +1,5 @@
 // Sound for the battle: synthesised hooves and marching keyed to the animation phase,
-// recorded sounds for blades, arrows and the approach drums. Everything runs through one
+// recorded effects for blades and arrows. Everything runs through one
 // master gain into a compressor used as a safety limiter, so nothing can clip the mix.
 
 const SFX = 'sfx/';
@@ -185,10 +185,6 @@ export function createSound() {
         source.start(t); source.stop(t + 0.24);
     }
     const cueTimeline = () => JSON.parse(JSON.stringify(cues));
-    const drumReady = fetch(SFX + 'drums_horde.ogg').then(r => {
-        if (!r.ok) return null;
-        return r.arrayBuffer().then(a => ctx.decodeAudioData(a));
-    }).catch(() => null);
     function resetDrums() {
         drumRound++;
         drumOpen = false;
@@ -197,29 +193,11 @@ export function createSound() {
         cues.approach = {}; cues.battle = {};
         if (drum) { try { drum.source.stop(); } catch {} drum = null; }
     }
-    function startDrums(getSimTime) {
+    // Unlock approach and battle cues without a music track.
+    function startDrums() {
         if (drumOpen) return;
         drumOpen = true;
         drumLocked = false;
-        const token = {};
-        const round = drumRound;
-        drum = token;
-        drumReady.then(buffer => {
-            if (round !== drumRound || drum !== token || !drumOpen || drumLocked || !buffer) return;
-            const source = ctx.createBufferSource(), gain = ctx.createGain();
-            const t = ctx.currentTime;
-            source.buffer = buffer; source.loop = true;
-            gain.gain.setValueAtTime(0, t);
-            gain.gain.linearRampToValueAtTime(0.50, t + 0.09);
-            source.connect(gain).connect(master);
-            token.source = source; token.gain = gain;
-            source.onended = () => {
-                if (drum === token) drum = null;
-                source.disconnect(); gain.disconnect();
-            };
-            source.start(t);
-            drumEvents.push({ event: 'drum-start', audio: t, sim: getSimTime() });
-        });
     }
     function cutoffDrums(simTime, reason = 'first-contact') {
         if (drumLocked) return;
@@ -250,5 +228,5 @@ export function createSound() {
         return d.stream;
     }
 
-    return { ctx, ready, drumReady, resetDrums, startDrums, cutoffDrums, drumState, bird, horseShift, cueTimeline, resume, hoof, boot, bow, thud, bite, play, tap, setMuted, isMuted: () => muted, falloff };
+    return { ctx, ready, resetDrums, startDrums, cutoffDrums, drumState, bird, horseShift, cueTimeline, resume, hoof, boot, bow, thud, bite, play, tap, setMuted, isMuted: () => muted, falloff };
 }

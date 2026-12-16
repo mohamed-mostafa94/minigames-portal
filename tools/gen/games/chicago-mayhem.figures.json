@@ -1,0 +1,29 @@
+{
+ "en": {
+  "1": {
+   "tag": "play",
+   "w": 800,
+   "h": 600,
+   "alt": "Gameplay in Chicago Mayhem: the player's grey sedan stopped on a white crosswalk in the middle of a city street, a yellow taxi and two other cars ahead, brick and stone buildings on both sides, a health bar at the bottom left, a pistol with 17 of 50 rounds at the bottom right, and the kill counter and the clock at the top right",
+   "cap": "The street as it opens: the car on the crosswalk, the pistol at 17 of 50 rounds, and the clock running at the top right."
+  }
+ },
+ "ar": {
+  "1": {
+   "tag": "play",
+   "w": 800,
+   "h": 600,
+   "alt": "لقطة لعب من Chicago Mayhem: سيارة اللاعب الرمادية واقفة على معبر مشاة أبيض في وسط شارع مدينة، وأمامها تاكسي أصفر وعربيتان، وعمارات طوب وحجر على الجانبين، وشريط صحة أسفل اليسار، ومسدس فيه 17 من 50 طلقة أسفل اليمين، وعدّاد القتل والساعة أعلى اليمين",
+   "cap": "الشارع كما يبدأ: العربية على معبر المشاة، والمسدس على 17 من 50 طلقة، والساعة بتعدّي أعلى اليمين."
+  }
+ },
+ "fr": {
+  "1": {
+   "tag": "play",
+   "w": 800,
+   "h": 600,
+   "alt": "Capture de jeu de Chicago Mayhem : la berline grise du joueur arrêtée sur un passage piéton blanc au milieu d'une rue de la ville, un taxi jaune et deux autres voitures devant, des immeubles en brique et en pierre de chaque côté, une barre de vie en bas à gauche, un pistolet avec 17 balles sur 50 en bas à droite, et le compteur d'éliminations avec l'horloge en haut à droite",
+   "cap": "La rue à l'ouverture : la voiture sur le passage piéton, le pistolet à 17 balles sur 50, et l'horloge qui tourne en haut à droite."
+  }
+ }
+}

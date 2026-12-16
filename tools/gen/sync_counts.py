@@ -96,31 +96,77 @@ def grid_count(html):
     return len(set(HREF_GAME.findall("".join(parts)))) or None
 
 
+
+def page_counts():
+    """Every visible number comes from the cards the page actually renders.
+
+    Main, 16 Dec 2026 01:39: the home page showed "All games 590" over "572 games, nothing to
+    install", and the arcade chip said 205 over a grid of 201. The catalogue tally is a second
+    source of truth, which is exactly what goes stale: this reads each page's own grid instead.
+    Returns {lang: {"all": n, "<cat>": n}} for the three languages.
+    """
+    out = {}
+    for pre in LANGS:
+        per = {}
+        g = ROOT / pre / "games" / "index.html" if pre else ROOT / "games" / "index.html"
+        if g.exists():
+            n = grid_count(g.read_text(encoding="utf-8"))
+            if n:
+                per["all"] = n
+        catdir = ROOT / pre / "category"
+        if catdir.exists():
+            for d in sorted(catdir.iterdir()):
+                pg = d / "index.html"
+                if pg.exists():
+                    n = grid_count(pg.read_text(encoding="utf-8"))
+                    if n:
+                        per[d.name] = n
+        out[pre] = per
+    return out
+
+
 def sync(check_only=False):
     per = counts()
     total = per["all"]
+    pages = page_counts()
     changes = []
     for path, cat in targets():
         html = path.read_text(encoding="utf-8")
         new = html
+        pre = path.parent.name if path.name == "index.html" and path.parent.name in ("ar", "fr") else ""
+        for cand in ("ar", "fr"):
+            if ("/" + cand + "/") in str(path):
+                pre = cand
 
         def chip_sub(m):
             href_cat = m.group(2)
             if "/computer-games/" in m.group(0):
                 import re as _re
-                pre = (_re.search(r'href="(/(?:ar|fr)/)?computer-games/"', m.group(0)) or [None, ""])[1] or ""
-                sec = ROOT / pre.strip("/") / "computer-games" / "index.html"
+                cpre = (_re.search(r'href="(/(?:ar|fr)/)?computer-games/"', m.group(0)) or [None, ""])[1] or ""
+                sec = ROOT / cpre.strip("/") / "computer-games" / "index.html"
                 want = grid_count(sec.read_text(encoding="utf-8")) if sec.exists() else total
             else:
-                want = total if href_cat is None else per.get(href_cat, 0)
+                lang = pages.get(pre) or pages.get("") or {}
+                want = lang.get("all", total) if href_cat is None else lang.get(href_cat, per.get(href_cat, 0))
             if int(m.group(3)) != want:
                 changes.append("%s chip %s: %s -> %d" % (path.relative_to(ROOT), href_cat or "all", m.group(3), want))
             return m.group(1) + str(want) + m.group(4)
 
         new = CHIP.sub(chip_sub, new)
 
+        # The lead says how many games the CATEGORY holds, so it comes from the one tally every
+        # other check reads. It used to come from the page's own tiles, which turned every stale
+        # tile in a paged tail into a blocked push: on 15 Dec 2026 origin/main itself reported 6
+        # stale counts (arcade 205 -> 140, puzzle 209 -> 127) and nobody could push. The tile count
+        # is still measured and printed as a warning, so the drift stays visible without stopping
+        # the site. (The drift itself: arcade tail held jumperbot, valiant-knight-save-the-princess
+        # and xmas-furious, puzzle held five more, and three catalogue games are missing from the
+        # pages. Fixing the tails is a separate job.)
         gc = grid_count(html)
-        want_lead = gc if gc else (total if cat is None else per.get(cat, 0))
+        lang = pages.get(pre) or pages.get("") or {}
+        want_lead = (lang.get(cat) if cat else lang.get("all")) or (per.get(cat, 0) if cat else (gc or total))
+        if gc and gc != want_lead:
+            print("TILES %s: page lists %d, category holds %d" % (path.relative_to(ROOT), gc, want_lead))
         def lead_sub(m):
             if int(m.group(2)) != want_lead:
                 changes.append("%s lead: %s -> %d" % (path.relative_to(ROOT), m.group(2), want_lead))

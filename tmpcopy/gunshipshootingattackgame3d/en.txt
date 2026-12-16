@@ -1,0 +1,30 @@
+==TITLE
+GunShip Shooting Attack Game 3D - Helicopter Combat in the Browser
+==DESC
+A 3D helicopter combat game you open in the browser: a gunner, a gunship, and missions that start the moment you press the red button.
+==LEDE
+A gunner, a helicopter and a city full of targets. A 3D gunship shooter you play in the browser with a mouse and a left click, no download and no account.
+==ALT
+gunship shooting attack game 3d
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>GunShip Shooting Attack Game 3D is a helicopter combat game that runs in the browser. The publisher describes it as a gunship game where you sit in the gunner's seat of a combat helicopter and use machine guns and missiles on enemies across different parts of the world. The build on this page is a Unity WebGL game, which means the whole thing loads into the browser tab and runs there, with no install and no store page in between.</p>
+<h2 class="sec">The first screen</h2>
+<p>The game opens on a single scene: a soldier standing with a rifle in front of a blue and orange helicopter, supply crates with question marks painted on them, a red gun mounted on a tripod, and grey city blocks behind it all. MISSION 1 sits in the top left corner and the game's own logo, D.COPTER RELOADED, sits in the top right. There is one button that matters, the red START at the bottom right, and pressing it begins the first mission. A progress bar fills while the level loads.</p>
+<h2 class="sec">The controls</h2>
+<p>The game explains its own controls on the first mission instead of hiding them in a menu. An overlay shows a mouse with arrows pointing left and right and the word AIM, then a second mouse with the left button lit and the word FIRE. That is the whole scheme: move the mouse to aim, click the left button to shoot. The same overlay shows a READY? panel, and behind it the in-game HUD is already up, with MISSION 1 in the corner and a HEALTH bar in the other. Close the overlay and the mission is live.</p>
+<h2 class="sec">What the publisher says about it</h2>
+<p>The publisher's own description calls it an immersive and realistic 3D helicopter battle game and says it was built for Google Play, which tells you what this browser build is: a mobile gunship game moved onto the web. The pitch is straightforward. You are the gunner, not the pilot. Your job is the weapons, and the description promises machine guns and missiles against hordes of enemies in different locations. It does not promise a flight simulation, and the art on the opening screen backs that up: bright, chunky, cartoon-shaped, closer to an arcade cabinet than to a cockpit.</p>
+<h2 class="sec">How it loads</h2>
+<p>This one is a real 3D engine in a browser tab, so the first mission does not appear instantly. The opening screen comes up quickly, then pressing START puts a progress bar on the screen while the level is prepared. On a normal desktop with hardware graphics that wait is short. On an older laptop, or on a machine without graphics acceleration, the bar can take a while, so give it the time rather than clicking around and wondering whether it worked. After the first load, restarting a mission is quicker because the heavy files are already in the tab.</p>
+<h2 class="sec">Who it suits</h2>
+<p>It suits a short break. There is nothing to install, nothing to sign up for and no story to follow before the shooting starts: one button, one mission, one helicopter. If what you want from a browser game is a few minutes of aiming at things from the air, this is that game. If you want a flight simulator with rotor physics, or a campaign with a plot and a squad to manage, this is not it, and the game never pretends otherwise.</p>
+<h2 class="sec">Playing it here</h2>
+<p>The game runs in the frame at the top of this page, in landscape, and it wants a mouse: aim with the pointer, fire with the left button. Nothing on this page is required to play it, and the page stays the same in English, Arabic and French, so you can send the same link to someone who does not read English. The game itself is in English, and its on-screen labels are short: MISSION, HEALTH, READY, AIM and FIRE.</p>
+==FAQ
+<details><summary>Do I need to download anything?</summary><p>No. The game runs in the browser tab. The first mission loads behind a progress bar, and after that the files are already there.</p></details>
+<details><summary>What are the controls?</summary><p>Move the mouse to aim and click the left button to fire. The game shows exactly this on the first mission.</p></details>
+<details><summary>Can I play it on a phone?</summary><p>The control scheme the game teaches is a mouse, so a desktop or laptop is the natural way to play it. The publisher built the original for mobile, but this browser build asks for a pointer.</p></details>
+<details><summary>Is it free?</summary><p>Yes. It plays in the page with no account, no payment and no install.</p></details>
+<details><summary>Is it a flight simulator?</summary><p>No. You are the gunner, and the game is an arcade shooter with bright cartoon art, not a simulation of flying a helicopter.</p></details>
+<details><summary>Why does the first mission take a moment to start?</summary><p>It is a 3D Unity build loading into the tab. The progress bar is that work happening, and it is quickest on a machine with hardware graphics.</p></details>

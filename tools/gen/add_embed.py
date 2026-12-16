@@ -330,12 +330,12 @@ def main():
                 out.parent.mkdir(parents=True, exist_ok=True)
                 out.write_text(embed_page, encoding="utf-8")
             written["embed_pages"] += 1
-            code = snippet(lang, slug, name, gw, gh)
-            block = BLOCK.format(start=START, end=END, sec=html.escape(COPY[lang]["sec"].format(name=name)),
-                                 body=COPY[lang]["body"], code=html.escape(code),
-                                 btn=COPY[lang]["btn"], copied=COPY[lang]["copied"],
-                                 more=COPY[lang]["more"], more_href=("/embed/" if lang == "en" else "/%s/embed/" % lang))
-            new = insert_block(page, block)
+            # 2026-12-15 (Main, on Mohamed's call): the per-game "Embed X on your site" block is
+            # retired. It took space on every game page, nobody lifts code from a site that is still
+            # building its audience, and it pulled the eye away from Play. The code generator stays
+            # available on the standalone /embed/ page in the three languages. This script no longer
+            # writes the block, and it strips any block it finds, so a rebuild cleans instead of re-adding.
+            new = insert_block(page, "")
             if new is None:
                 written["skipped"].append(str(p.relative_to(ROOT)) + " (no </main>)")
                 continue
@@ -343,7 +343,7 @@ def main():
                 p.write_text(new, encoding="utf-8")
             written["game_pages"] += 1
             if hub_example is None and lang == "en" and slug in ("2048", "fish-rain"):
-                hub_example = code
+                hub_example = snippet(lang, slug, name, gw, gh)   # the /embed/ page still shows one
     for lang in LANGS:
         c = HUB_COPY[lang]
         rel = "/embed/" if lang == "en" else "/%s/embed/" % lang
@@ -354,7 +354,7 @@ def main():
             out.parent.mkdir(parents=True, exist_ok=True)
             out.write_text(body, encoding="utf-8")
     print("embed pages: %d" % written["embed_pages"])
-    print("game pages with the block: %d" % written["game_pages"])
+    print("game pages cleaned of the block: %d" % written["game_pages"])
     print("skipped: %d" % len(written["skipped"]))
     for s in written["skipped"][:10]:
         print("  " + s)

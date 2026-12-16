@@ -250,6 +250,19 @@
     if(typeof window.__playScrollY==='number'){ (function(y){ [0,60,200,420].forEach(function(t){ setTimeout(function(){ window.scrollTo(0,y); }, t); }); })(window.__playScrollY); window.__playScrollY=undefined; }
   }
   function layoutFrame(){
+    // Expanded is the whole viewport: the phone bleed below sets inline !important width/margins that
+    // would otherwise outrank the stylesheet and leave the stage card-width with bars either side.
+    if(document.body.classList.contains('expanded')){
+      ['margin-left','margin-right','width','max-width'].forEach(function(pp){ stage.style.removeProperty(pp); });
+    }
+    // PROTOTYPE (Main, 16 Dec 2026): one page laid out like a Poki game page - the stage runs the
+    // full width of its card instead of the phone-bleed width the layout code sets inline.
+    if(document.body.dataset && document.body.dataset.poki){
+      stage.style.setProperty('width','100%','important');
+      stage.style.setProperty('max-width','none','important');
+      stage.style.setProperty('margin-left','0','important');
+      stage.style.setProperty('margin-right','0','important');
+    }
     sizeStage();
     var fr=stage.querySelector('.stage-frame'); if(!fr) return;
     var bar=stage.querySelector('.stage-bar'), foot=stage.querySelector('.stage-foot');

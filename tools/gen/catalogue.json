@@ -1,17 +1,71 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "puzzle": 209,
-  "shooting": 35,
-  "two-player": 14,
-  "arcade": 204,
   "action": 55,
+  "puzzle": 209,
+  "shooting": 37,
+  "two-player": 14,
+  "arcade": 199,
   "sports": 33,
   "racing": 26,
-  "strategy": 16,
-  "all": 589
+  "strategy": 17,
+  "all": 587
  },
  "games": [
+  {
+   "slug": "stronghold-saladin-online",
+   "cat": "strategy",
+   "label": null,
+   "title": {
+    "en": "Stronghold Saladin Online: two armies, six minutes, and a supply pool that decides the fight",
+    "ar": "صلاح الدين أونلاين: جيشان وست دقائق ورصيد إمداد يحدد المعركة",
+    "fr": "Stronghold Saladin Online : deux armées, six minutes, et une réserve d'approvisionnement qui décide du combat"
+   },
+   "listed_in": [
+    "strategy"
+   ],
+   "name": {
+    "en": "Stronghold Saladin Online",
+    "ar": "صلاح الدين أونلاين",
+    "fr": "Stronghold Saladin Online"
+   }
+  },
+  {
+   "slug": "alnaji",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Zombie War 2026, play our zombie survival game in your browser",
+    "ar": "حرب الزومبي، العب لعبة النجاة من الزومبي في متصفحك",
+    "fr": "Guerre des zombies 2026, jouez à notre jeu de survie zombie dans votre navigateur"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Zombie War 2026",
+    "ar": "حرب الزومبي",
+    "fr": "Guerre des zombies 2026"
+   }
+  },
+  {
+   "slug": "arrowmiz",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Arrow Maze 2026 - a browser arrow puzzle",
+    "ar": "أروميز 2026، لغز أسهم في المتصفح",
+    "fr": "Labyrinthe des flèches 2026, un puzzle de flèches dans le navigateur"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Arrow Maze 2026",
+    "ar": "أروميز 2026",
+    "fr": "Labyrinthe des flèches 2026"
+   }
+  },
   {
    "slug": "100-doors-escape-puzzle",
    "cat": "puzzle",
@@ -237,24 +291,6 @@
    "pack": "b1b2"
   },
   {
-   "slug": "alnaji",
-   "cat": "action",
-   "label": null,
-   "title": {
-    "en": "Zombie War 2026, play our zombie survival game in your browser",
-    "ar": "حرب الزومبي، العب لعبة النجاة من الزومبي في متصفحك",
-    "fr": "Guerre des zombies 2026, jouez à notre jeu de survie zombie dans votre navigateur"
-   },
-   "listed_in": [
-    "action"
-   ],
-   "name": {
-    "en": "Zombie War 2026",
-    "ar": "حرب الزومبي",
-    "fr": "Guerre des zombies 2026"
-   }
-  },
-  {
    "slug": "andys-factory",
    "cat": "arcade",
    "label": null,
@@ -364,24 +400,6 @@
     "arcade"
    ],
    "pack": "15"
-  },
-  {
-   "slug": "arrowmiz",
-   "cat": "puzzle",
-   "label": null,
-   "title": {
-    "en": "Arrow Maze 2026 - a browser arrow puzzle",
-    "ar": "أروميز 2026، لغز أسهم في المتصفح",
-    "fr": "Labyrinthe des flèches 2026, un puzzle de flèches dans le navigateur"
-   },
-   "listed_in": [
-    "puzzle"
-   ],
-   "name": {
-    "en": "Arrow Maze 2026",
-    "ar": "أروميز 2026",
-    "fr": "Labyrinthe des flèches 2026"
-   }
   },
   {
    "slug": "ball-sort-puzzle-game",
@@ -1399,44 +1417,6 @@
     "puzzle"
    ],
    "pack": "15"
-  },
-  {
-   "slug": "christmas-candy-cane",
-   "cat": "arcade",
-   "label": null,
-   "name": {
-    "en": "Christmas Candy Cane",
-    "ar": "Christmas Candy Cane",
-    "fr": "Christmas Candy Cane"
-   },
-   "title": {
-    "en": "Christmas Candy Cane",
-    "ar": "Christmas Candy Cane",
-    "fr": "Christmas Candy Cane"
-   },
-   "listed_in": [
-    "arcade"
-   ],
-   "pack": "14"
-  },
-  {
-   "slug": "christmas-fishing",
-   "cat": "arcade",
-   "label": null,
-   "name": {
-    "en": "Christmas Fishing",
-    "ar": "Christmas Fishing",
-    "fr": "Christmas Fishing"
-   },
-   "title": {
-    "en": "Christmas Fishing",
-    "ar": "Christmas Fishing",
-    "fr": "Christmas Fishing"
-   },
-   "listed_in": [
-    "arcade"
-   ],
-   "pack": "14"
   },
   {
    "slug": "circle-fish",
@@ -6454,82 +6434,6 @@
    }
   },
   {
-   "slug": "santa-gift-breaker",
-   "cat": "puzzle",
-   "label": null,
-   "name": {
-    "en": "Santa Gift Breaker",
-    "ar": "Santa Gift Breaker",
-    "fr": "Santa Gift Breaker"
-   },
-   "title": {
-    "en": "Santa Gift Breaker",
-    "ar": "Santa Gift Breaker",
-    "fr": "Santa Gift Breaker"
-   },
-   "listed_in": [
-    "puzzle"
-   ],
-   "pack": "14"
-  },
-  {
-   "slug": "santa-gravity",
-   "cat": "arcade",
-   "label": null,
-   "name": {
-    "en": "Santa Gravity",
-    "ar": "Santa Gravity",
-    "fr": "Santa Gravity"
-   },
-   "title": {
-    "en": "Santa Gravity",
-    "ar": "Santa Gravity",
-    "fr": "Santa Gravity"
-   },
-   "listed_in": [
-    "arcade"
-   ],
-   "pack": "16"
-  },
-  {
-   "slug": "santa-run",
-   "cat": "arcade",
-   "label": null,
-   "name": {
-    "en": "Santa Run",
-    "ar": "Santa Run",
-    "fr": "Santa Run"
-   },
-   "title": {
-    "en": "Santa Run",
-    "ar": "Santa Run",
-    "fr": "Santa Run"
-   },
-   "listed_in": [
-    "arcade"
-   ],
-   "pack": "14"
-  },
-  {
-   "slug": "santas-secret-gift",
-   "cat": "arcade",
-   "label": null,
-   "name": {
-    "en": "Santas Secret Gift",
-    "ar": "Santas Secret Gift",
-    "fr": "Santas Secret Gift"
-   },
-   "title": {
-    "en": "Santas Secret Gift",
-    "ar": "Santas Secret Gift",
-    "fr": "Santas Secret Gift"
-   },
-   "listed_in": [
-    "arcade"
-   ],
-   "pack": "15"
-  },
-  {
    "slug": "save-the-earth-with-slaps",
    "cat": "arcade",
    "label": null,
@@ -7344,24 +7248,6 @@
     "en": "Strike Galaxy Attack",
     "ar": "Strike Galaxy Attack",
     "fr": "Strike Galaxy Attack"
-   }
-  },
-  {
-   "slug": "stronghold-saladin-online",
-   "cat": "strategy",
-   "label": null,
-   "title": {
-    "en": "Stronghold Saladin Online: two armies, six minutes, and a supply pool that decides the fight",
-    "ar": "صلاح الدين أونلاين: جيشان وست دقائق ورصيد إمداد يحدد المعركة",
-    "fr": "Stronghold Saladin Online : deux armées, six minutes, et une réserve d'approvisionnement qui décide du combat"
-   },
-   "listed_in": [
-    "strategy"
-   ],
-   "name": {
-    "en": "Stronghold Saladin Online",
-    "ar": "صلاح الدين أونلاين",
-    "fr": "Stronghold Saladin Online"
    }
   },
   {
@@ -8642,25 +8528,6 @@
    "pack": "14"
   },
   {
-   "slug": "wizard-santa-jump",
-   "cat": "arcade",
-   "label": null,
-   "name": {
-    "en": "Wizard Santa Jump",
-    "ar": "Wizard Santa Jump",
-    "fr": "Wizard Santa Jump"
-   },
-   "title": {
-    "en": "Wizard Santa Jump",
-    "ar": "Wizard Santa Jump",
-    "fr": "Wizard Santa Jump"
-   },
-   "listed_in": [
-    "arcade"
-   ],
-   "pack": "b1b2"
-  },
-  {
    "slug": "world-cup-flag-match",
    "cat": "puzzle",
    "label": null,
@@ -8820,24 +8687,6 @@
     "en": "Zombie Fortress Defense Empire",
     "ar": "Zombie Fortress Defense Empire",
     "fr": "Zombie Fortress Defense Empire"
-   }
-  },
-  {
-   "slug": "christmas-block-collapse",
-   "cat": "puzzle",
-   "label": null,
-   "title": {
-    "en": "Christmas Block Collapse: collect the groups, clear the board",
-    "ar": "Christmas Block Collapse: اجمع المجموعات وأفرغ اللوحة",
-    "fr": "Christmas Block Collapse : ramasser les groupes, vider le plateau"
-   },
-   "listed_in": [
-    "puzzle"
-   ],
-   "name": {
-    "en": "Christmas Block Collapse",
-    "ar": "Christmas Block Collapse",
-    "fr": "Christmas Block Collapse"
    }
   },
   {
@@ -10836,6 +10685,111 @@
     "en": "Help Me: Brain Tricky Story",
     "ar": "Help Me: Brain Tricky Story",
     "fr": "Help Me: Brain Tricky Story"
+   }
+  },
+  {
+   "slug": "roll-rush-ice-cream-tycoon",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Roll Rush: Ice Cream Tycoon: scrape the rolls and serve the queue",
+    "ar": "رول راش (Roll Rush: Ice Cream Tycoon): لُفّ الرولات واخدم الطابور",
+    "fr": "Roll Rush: Ice Cream Tycoon : roulez les glaces et servez la file"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Roll Rush: Ice Cream Tycoon",
+    "ar": "رول راش",
+    "fr": "Roll Rush: Ice Cream Tycoon"
+   }
+  },
+  {
+   "slug": "war-tank-strategy-game",
+   "cat": "strategy",
+   "listed_in": [
+    "strategy"
+   ],
+   "name": {
+    "en": "War Tank Strategy Game",
+    "ar": "War Tank Strategy Game",
+    "fr": "War Tank Strategy Game"
+   },
+   "title": {
+    "en": "War Tank Strategy Game - Play Free in Your Browser",
+    "ar": "War Tank Strategy Game - العب مجانًا في المتصفح",
+    "fr": "War Tank Strategy Game - Jouez gratuitement dans le navigateur"
+   }
+  },
+  {
+   "slug": "gunshipshootingattackgame3d",
+   "cat": "shooting",
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "GunShip Shooting Attack Game 3D",
+    "ar": "GunShip Shooting Attack Game 3D",
+    "fr": "GunShip Shooting Attack Game 3D"
+   },
+   "title": {
+    "en": "GunShip Shooting Attack Game 3D - Helicopter Combat in the Browser",
+    "ar": "GunShip Shooting Attack Game 3D - قتال الهليكوبتر في المتصفّح",
+    "fr": "GunShip Shooting Attack Game 3D - le combat en hélicoptère dans le navigateur"
+   }
+  },
+  {
+   "slug": "huntingfrog",
+   "cat": "shooting",
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "Hunting Frog",
+    "ar": "Hunting Frog",
+    "fr": "Hunting Frog"
+   },
+   "title": {
+    "en": "Hunting Frog - Catch Flies on a Lily Pad in the Browser",
+    "ar": "Hunting Frog - اصطاد الحشرات على ورقة اللوتس في المتصفّح",
+    "fr": "Hunting Frog - attraper des insectes sur un nénuphar dans le navigateur"
+   }
+  },
+  {
+   "slug": "viper-olith",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Viper Olith: a 3D Snake Puzzle on a Jungle Cube",
+    "ar": "Viper Olith: لغز تعابين ثلاثي الأبعاد على مكعب في الغابة",
+    "fr": "Viper Olith : un puzzle de serpents en 3D sur un cube de jungle"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Viper Olith",
+    "ar": "Viper Olith",
+    "fr": "Viper Olith"
+   }
+  },
+  {
+   "slug": "liquid-sort-loop-puzzle",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Liquid Loop: Color Sort - Pour Bottles on a Moving Belt",
+    "ar": "Liquid Loop: Color Sort — اسكب الأزايز على سير متحرك",
+    "fr": "Liquid Loop : Color Sort - verser des flacons sur un tapis roulant"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Liquid Loop: Color Sort",
+    "ar": "Liquid Loop: Color Sort",
+    "fr": "Liquid Loop: Color Sort"
    }
   }
  ]

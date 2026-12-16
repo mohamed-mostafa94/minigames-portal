@@ -30,7 +30,10 @@ import re
 import subprocess
 
 SRC = pathlib.Path("assets/site.js")
-REF = re.compile(r'assets/site\.[0-9a-f]{10}\.js(\?v=\d+)?')
+# The bundle's own name carries its hash; any query on it is noise, and a query written as a
+# hash (not a number) used to survive the rewrite and land twice in the URL
+# (site.65fa2d8732.jsccc1ab, 16 Dec 2026). Match both forms so neither survives.
+REF = re.compile(r'assets/site(?:\.[0-9a-f]{10})?\.js(?:\?v=[0-9a-f]+)?')
 SKIP_PREFIXES = ("tools/", "tmpcopy/", "node_modules/")
 
 
@@ -104,6 +107,10 @@ def main():
                 missed.add(ref)
                 return m.group(0)
             refs[disk] = h
+            # The site bundle's name already is its fingerprint and _headers caches it immutable;
+            # a query on top of it is what produced the doubled fingerprint. Leave it bare.
+            if re.search(r"(^|/)site\.[0-9a-f]{10}\.js$", disk):
+                return "%s%s%s" % (m.group(1), ref, m.group(3))
             return "%s%s?v=%s%s" % (m.group(1), ref, h, m.group(3))
 
         new = ASSET_REF.sub(sub, s)

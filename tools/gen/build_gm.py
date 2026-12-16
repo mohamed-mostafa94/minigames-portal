@@ -41,6 +41,59 @@ def poster_px(slug):
 #   --gar / --garr / --garp  aspect ratio for the frame
 #   --gpos / --gposr         poster crop ratio
 SPECS = {
+    "the-visitor": dict(
+        title="The Visitor",
+        alt="the visitor",
+        category=("Puzzle & Brain", "\u0623\u0644\u063a\u0627\u0632 \u0648\u0630\u0643\u0627\u0621", "R\u00e9flexion"),
+        crumb_href="../../category/puzzle/",
+        embed="https://play.gamepix.com/the-visitor/embed?sid=99N79",
+        w=550, h=340,
+        poster=(800, 500),
+        fig=("The Visitor's opening scene: a night lake with a full moon low over the water, a big tree leaning out over the bank with its leaves hanging down, a dark house behind it with one square window lit yellow, a worm with a red head standing on the grass, a fishing rod lying in the grass with a blue reel, a line of cattails along the water's edge, and a pale creature resting on a rock in the water on the left",
+             "مشهد البداية في The Visitor: بحيرة بالليل وقمر كامل واطي فوق المية، وشجرة كبيرة مايلة على الشط وورقها متهدّل، ووراها بيت غامق فيه شبّاك مربع واحد مضوّي أصفر، ودودة واقفة على النجيل براس حمرا، وصنارة صيد مرمية على النجيل ببكرة زرقا، وصف بوط على حرف المية، وعلى الشمال كائن باهت قاعد على صخرة في المية",
+             "La scene d'ouverture de The Visitor : un lac de nuit avec une pleine lune basse au-dessus de l'eau, un grand arbre penche sur la rive dont le feuillage retombe, une maison sombre derriere lui avec une seule fenetre carree eclairee en jaune, un ver a tete rouge debout dans l'herbe, une canne a peche couchee dans l'herbe avec un moulinet bleu, une ligne de massettes au bord de l'eau, et une creature pale posee sur un rocher dans l'eau a gauche"),
+        genre_en="Puzzle & Brain",
+        players=("1 player", "\u0644\u0627\u0639\u0628 \u0648\u0627\u062d\u062f", "1 joueur"),
+        platform=("Browser \u2013 desktop", "\u0627\u0644\u0645\u062a\u0635\u0641\u0651\u062d \u2013 \u062d\u0627\u0633\u0628", "Navigateur \u2013 ordinateur"),
+        price=("Completely free", "\u0645\u062c\u0627\u0646\u064a \u0628\u0627\u0644\u0643\u0627\u0645\u0644", "Enti\u00e8rement gratuit"),
+        control=("Mouse", "\u0641\u0623\u0631\u0629", "Souris"),
+        control2=("Click on things in the scene", "\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0623\u0634\u064a\u0627\u0621 \u0641\u064a \u0627\u0644\u0645\u0634\u0647\u062f", "Cliquez sur les objets de la scene"),
+    ),
+    "huntingfrog": dict(
+        title="Hunting Frog",
+        alt="hunting frog",
+        category=("Shooting", "\u062a\u0635\u0648\u064a\u0628", "Tir"),
+        crumb_href="../../category/shooting/",
+        embed="https://html5.gamemonetize.co/o6k4n2c396fmk1i5dkg8mqz7kw8ask0v/",
+        w=533, h=800,
+        poster=(533, 800),
+        fig=("Hunting Frog in the middle of a round: the green frog sits on a large lily pad near the bottom of a turquoise pond, its long pink tongue stretched out in a straight line towards a small red and black ladybird, with a blue fly and a dragonfly over the water and orange flowers on the lily pads, a star counter and a crown counter both at zero plus a round pause button at the top, and a green bar along the bottom edge",
+             "Hunting Frog في وسط جولة: الضفدع الأخضر قاعد على ورقة لوتس كبيرة قريب من تحت في بركة تركوازية، ولسانه الوردي الطويل ممدود في خط مستقيم ناحية دعيبة صغيرة حمرا وسودا، وفوق المية ذبابة زرقا ويعسوب، وزهور برتقالية على أوراق اللوتس، وفوق عدّاد نجوم وعدّاد تيجان الاتنين على صفر وجنبهم زرار إيقاف مؤقت مستدير، وشريط أخضر على طول الحرف اللي تحت",
+             "Hunting Frog au milieu d'une manche : la grenouille verte est posée sur un grand nénuphar vers le bas d'un étang turquoise, sa longue langue rose tendue en ligne droite vers une petite coccinelle rouge et noire, avec une mouche bleue et une libellule au-dessus de l'eau et des fleurs orange sur les nénuphars, un compteur d'étoiles et un compteur de couronnes tous deux à zéro et un bouton de pause rond en haut, et une barre verte le long du bord inférieur"),
+        genre_en="Shooting",
+        players=("1 player", "\u0644\u0627\u0639\u0628 \u0648\u0627\u062d\u062f", "1 joueur"),
+        platform=("Browser \u2013 mobile and desktop", "\u0627\u0644\u0645\u062a\u0635\u0641\u0651\u062d \u2013 \u0647\u0627\u062a\u0641 \u0648\u062d\u0627\u0633\u0628", "Navigateur \u2013 mobile et ordinateur"),
+        price=("Completely free", "\u0645\u062c\u0627\u0646\u064a \u0628\u0627\u0644\u0643\u0627\u0645\u0644", "Enti\u00e8rement gratuit"),
+        control=("Mouse or finger", "\u0641\u0623\u0631\u0629 \u0623\u0648 \u0625\u0635\u0628\u0639", "Souris ou doigt"),
+        control2=("Click or tap where the tongue should land", "\u062f\u0648\u0633 \u0623\u0648 \u0627\u0644\u0645\u0633 \u0627\u0644\u0645\u0643\u0627\u0646 \u0627\u0644\u0644\u064a \u0639\u0627\u064a\u0632 \u0627\u0644\u0644\u0633\u0627\u0646 \u064a\u0637\u0644\u0639 \u0644\u0647", "Cliquez ou touchez l'endroit o\u00f9 la langue doit arriver"),
+    ),
+    "gunshipshootingattackgame3d": dict(
+        title="GunShip Shooting Attack Game 3D",
+        alt="gunship shooting attack game 3d",
+        category=("Shooting", "\u062a\u0635\u0648\u064a\u0628", "Tir"),
+        crumb_href="../../category/shooting/",
+        embed="https://html5.gamemonetize.co/vxpxovxs5r64zrvrrjfz60mgxauv8ou1/",
+        w=1600, h=900,
+        fig=("GunShip Shooting Attack Game 3D opening screen: MISSION 1 in the top left, the D.COPTER RELOADED logo in the top right, a soldier in a cap holding a rifle in front of a blue and orange helicopter, question-mark supply crates and a red gun on a tripod around him, grey city blocks behind, and a red START button at the bottom right",
+             "GunShip Shooting Attack Game 3D شاشة البداية: MISSION 1 في أعلى اليسار، وشعار D.COPTER RELOADED في أعلى اليمين، وعسكري بكاب ماسك بندقية واقف قدام هليكوبتر أزرق وبرتقالي، وحواليه صناديق إمداد بعلامة استفهام ومدفع أحمر على حامل ثلاثي، وفي الخلفية عمارات رمادية، وزرار START أحمر أسفل اليمين",
+             "GunShip Shooting Attack Game 3D, écran d'ouverture : MISSION 1 en haut à gauche, le logo D.COPTER RELOADED en haut à droite, un soldat en casquette tenant un fusil devant un hélicoptère bleu et orange, des caisses de ravitaillement marquées d'un point d'interrogation et une arme rouge sur trépied autour de lui, des immeubles gris derrière, et un bouton START rouge en bas à droite"),
+        genre_en="Shooting",
+        players=("1 player", "\u0644\u0627\u0639\u0628 \u0648\u0627\u062d\u062f", "1 joueur"),
+        platform=("Browser \u2013 desktop", "\u0627\u0644\u0645\u062a\u0635\u0641\u0651\u062d \u2013 \u062d\u0627\u0633\u0628", "Navigateur \u2013 ordinateur"),
+        price=("Completely free", "\u0645\u062c\u0627\u0646\u064a \u0628\u0627\u0644\u0643\u0627\u0645\u0644", "Enti\u00e8rement gratuit"),
+        control=("Mouse", "\u0641\u0623\u0631\u0629", "Souris"),
+        control2=("Mouse aims, left click fires", "\u0627\u0644\u0641\u0623\u0631\u0629 \u062a\u0635\u0648\u0651\u0628 \u0648\u0627\u0644\u0632\u0631 \u0627\u0644\u0634\u0645\u0627\u0644 \u064a\u0637\u0644\u0642", "La souris vise, le clic gauche tire"),
+    ),
     "ramp-racing": dict(
         title="Ramp Racing",
         alt="ramp racing",
@@ -734,10 +787,8 @@ SPECS = {
         players=("Single player or online matches", "\u0644\u0627\u0639\u0628 \u0648\u0627\u062d\u062f \u0623\u0648 \u0645\u0628\u0627\u0631\u064a\u0627\u062a \u0639\u0628\u0631 \u0627\u0644\u0625\u0646\u062a\u0631\u0646\u062a", "Solo ou parties en ligne"),
         platform=("Browser \u2013 desktop with a keyboard", "\u0627\u0644\u0645\u062a\u0635\u0641\u0651\u062d \u2013 \u062d\u0627\u0633\u0648\u0628 \u0628\u0644\u0648\u062d\u0629 \u0645\u0641\u0627\u062a\u064a\u062d", "Navigateur \u2013 ordinateur avec clavier"),
         price=("Completely free", "\u0645\u062c\u0627\u0646\u064a \u0628\u0627\u0644\u0643\u0627\u0645\u0644", "Enti\u00e8rement gratuit"),
-        control=("Mouse and keyboard: look, fire, WASD to move", "\u0641\u0623\u0631\u0629 \u0648\u0644\u0648\u062d\u0629 \u0645\u0641\u0627\u062a\u064a\u062d: \u0646\u0638\u0631 \u0648\u0625\u0637\u0644\u0627\u0642 \u0648WASD \u0644\u0644\u062d\u0631\u0643\u0629", "Souris et clavier : viser, tirer, WASD pour bouger"),
-        control2=("Press on a menu button and move the mouse a few pixels before you let go, then the match opens; a dead-still click does nothing",
-                  "اضغط على زر في القائمة وحرّك الفأرة بضع بكسل قبل أن تترك، فتُفتح المباراة؛ والنقرة الساكنة تمامًا لا تفعل شيئًا",
-                  "Appuyez sur un bouton du menu et d\u00e9placez la souris de quelques pixels avant de rel\u00e2cher, la partie s'ouvre ; un clic immobile ne fait rien"),
+        control=("WASD to move, Space to jump and C to crouch", "على الحاسوب: WASD للحركة، وSpace للقفز، وC للانخفاض، وR لإعادة التلقيم", "WASD pour se déplacer, Espace pour sauter et C pour s'accroupir"),
+        control2=("Left mouse button to aim, right mouse button to shoot, scroll wheel to change weapon", "زر الفأرة الأيسر للتصويب والأيمن للإطلاق، وعجلة الفأرة لتبديل السلاح، و1 و2 للسلاحين الأساسي والثانوي", "Bouton gauche pour viser, bouton droit pour tirer, molette pour changer d'arme"),
     ),
     "fps-sniper-shooting": dict(
         title="FPS Sniper Shooting: Production Facility",
@@ -1100,10 +1151,10 @@ SPECS = {
              "Dodge the Bull : une arène de taureaux vue d'en haut, du sable au centre et un mur de barils peints autour, un minuscule clown bleu sur le sable, un taureau furieux qui charge sur lui le long d'une ligne pointillée, et le score, les cœurs et le bouton pause en haut"),
         genre_en="Arcade",
         players=("Not listed by the publisher", "غير مذكور من الناشر", "Non précisé par l'éditeur"),
-        platform=("Browser – desktop with a keyboard", "المتصفّح – حاسوب بلوحة مفاتيح", "Navigateur – ordinateur avec clavier"),
+        platform=("Browser – desktop and mobile", "المتصفّح – حاسوب وهاتف", "Navigateur – ordinateur et mobile"),
         price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
-        control=("Arrow keys move one step", "الأسهم تحرّك خطوة واحدة", "Les flèches déplacent d'un pas"),
-        control2=("Make the bull hit the fence, or the yellow gate for bonus points", "اجعل الثور يصطدم بالسياج، أو بالبوابة الصفراء لنقاط إضافية", "Faites foncer le taureau dans la barrière, ou dans la porte jaune pour des points bonus"),
+        control=("Arrow keys move one step; P pauses and M mutes", "الأسهم تحرّك خطوة واحدة؛ وP للإيقاف وM لكتم الصوت", "Les flèches déplacent d'un pas ; P met en pause et M coupe le son"),
+        control2=("On a phone, tap inside the ring and the clown steps toward that spot", "على الموبايل، دوس جوه الحلقة والكلاون يخطو ناحية المكان ده", "Sur un téléphone, touchez dans le cercle et le clown avance vers ce point"),
     ),
     "geom-etrys": dict(
         title="Geom-etrys",
@@ -2352,6 +2403,152 @@ SPECS = {
             "ar": "صلاح الدين اون لاين: جيشين وست دقايق ورصيد إمداد بيحدد المعركة",
             "fr": "Stronghold Saladin Online : deux armées, six minutes, et une réserve d'approvisionnement qui décide du combat"},
     ),
+    "traffic-tuners": dict(
+        title="Traffic Tuners",
+        alt="traffic tuners",
+        category=("Racing", "\u0633\u0628\u0627\u0642", "Course"),
+        crumb_href="../../category/racing/",
+        embed="https://html5.gamemonetize.co/iisu1u5h78nrg3t6ep756sl3i6slnlyw/",
+        w=1280, h=720,
+        poster=(1280, 720),
+        fig=("Traffic Tuners in a run on Sunset Highway: an orange sports car in the centre lane at 179 km/h, a blue sedan and a grey van in the traffic ahead, palm trees along both sides of the road, the sun setting over the water behind them, and the heads-up display reading 193 metres, 364 coins and level 1 of 5",
+             "Traffic Tuners في جولة على طريق الغروب: عربية رياضية برتقالية في الحارة الوسطى على سرعة 179 كم/س، وأمامها سيدان أزرق وفان رمادي وسط الزحام، ونخل على جنبي الطريق، والشمس غاربة فوق المية وراهم، وعلى الشاشة 193 مترًا و364 عملة والمستوى 1 من 5",
+             "Traffic Tuners pendant une course sur Sunset Highway : une voiture de sport orange dans la voie centrale à 179 km/h, une berline bleue et une camionnette grise dans le trafic devant, des palmiers de chaque côté de la route, le soleil couchant sur l'eau derrière eux, et l'affichage indiquant 193 mètres, 364 pièces et le niveau 1 sur 5"),
+        genre_en="Racing",
+        players=("1 player", "\u0644\u0627\u0639\u0628 \u0648\u0627\u062d\u062f", "1 joueur"),
+        platform=("Browser \u2013 mobile and desktop", "\u0627\u0644\u0645\u062a\u0635\u0641\u0651\u062d \u2013 \u0647\u0627\u062a\u0641 \u0648\u062d\u0627\u0633\u0628", "Navigateur \u2013 mobile et ordinateur"),
+        price=("Completely free", "\u0645\u062c\u0627\u0646\u064a \u0628\u0627\u0644\u0643\u0627\u0645\u0644", "Enti\u00e8rement gratuit"),
+        control=("Keyboard or finger", "\u0644\u0648\u062d\u0629 \u0645\u0641\u0627\u062a\u064a\u062d \u0623\u0648 \u0625\u0635\u0628\u0639", "Clavier ou doigt"),
+        control2=("Arrows or WASD to drive and steer, Space to brake", "\u0627\u0644\u0623\u0633\u0647\u0645 \u0623\u0648 WASD \u0644\u0644\u0642\u064a\u0627\u062f\u0629 \u0648\u0627\u0644\u062a\u0648\u062c\u064a\u0647\u060c \u0648\u0627\u0644\u0645\u0633\u0627\u0641\u0629 \u0644\u0644\u0641\u0631\u0645\u0644\u0629", "Fl\u00e8ches ou WASD pour conduire et diriger, Espace pour freiner"),
+    ),
+    "roadracer2": dict(
+        title="Road Racer 2",
+        alt="road racer 2",
+        category=("Racing", "\u0633\u0628\u0627\u0642\u0627\u062a", "Course"),
+        crumb_href="../../category/racing/",
+        embed="https://html5.gamemonetize.co/zru2a1xcmbfoa11pq8nqlce2dzfes58a/",
+        w=800, h=600,
+        poster=(1600, 1200),
+        fig=("Road Racer 2 in play: a blue car near the bottom of a two-lane road seen from above, two red traffic cars ahead of it, a dashed white centre line, red and white kerb stripes along both edges, a faint dot grid on the dark ground either side, and the display reading SCORE: 202 top left and HIGH SCORE: 0 top right",
+             "Road Racer 2 في اللعب: عربية زرقا قريب من تحت طريق بحارتين منظور من فوق، وقدامها عربيتان حمراوان وسط الزحام، وخط أبيض متقطّع في النص، وشرايط حمرا وبيضا على جنبي الطريق، وشبكة نقط باهتة على الأرض الغامقة على الجناب، وعلى الشاشة SCORE: 202 فوق على الشمال وHIGH SCORE: 0 فوق على اليمين",
+             "Road Racer 2 en jeu : une voiture bleue près du bas d'une route à deux voies vue de dessus, deux voitures rouges devant elle dans le trafic, une ligne blanche discontinue au centre, des bandes rouges et blanches le long des deux bords, un fin quadrillage de points sur le sol sombre alentour, et l'affichage SCORE: 202 en haut à gauche et HIGH SCORE: 0 en haut à droite"),
+        genre_en="Racing",
+        players=("1 player", "\u0644\u0627\u0639\u0628 \u0648\u0627\u062d\u062f", "1 joueur"),
+        platform=("Browser \u2013 mobile and desktop", "\u0627\u0644\u0645\u062a\u0635\u0641\u0651\u062d \u2013 \u0647\u0627\u062a\u0641 \u0648\u062d\u0627\u0633\u0628", "Navigateur \u2013 mobile et ordinateur"),
+        price=("Completely free", "\u0645\u062c\u0627\u0646\u064a \u0628\u0627\u0644\u0643\u0627\u0645\u0644", "Enti\u00e8rement gratuit"),
+        control=("Keyboard or finger", "\u0644\u0648\u062d\u0629 \u0645\u0641\u0627\u062a\u064a\u062d \u0623\u0648 \u0625\u0635\u0628\u0639", "Clavier ou doigt"),
+        control2=("Left and right arrows to steer, or a tap on either side of the screen", "\u0627\u0644\u0633\u0647\u0645 \u0627\u0644\u064a\u0645\u064a\u0646 \u0648\u0627\u0644\u0634\u0645\u0627\u0644 \u0644\u0644\u062a\u0648\u062c\u064a\u0647\u060c \u0623\u0648 \u0644\u0645\u0633\u0629 \u0639\u0644\u0649 \u0623\u064a \u062c\u0646\u0628 \u0645\u0646 \u0627\u0644\u0634\u0627\u0634\u0629", "Fl\u00e8ches gauche et droite pour diriger, ou une touche sur l'un des c\u00f4t\u00e9s de l'\u00e9cran"),
+    ),
+    "escapethepolice": dict(
+        title="Escape the Police",
+        alt="escape the police",
+        category=("Racing", "\u0633\u0628\u0627\u0642\u0627\u062a", "Course"),
+        crumb_href="../../category/racing/",
+        embed="https://html5.gamemonetize.co/2lzr44fn0gin4uqxgjfqcbqt1ul43r6h/",
+        w=800, h=600,
+        poster=(1600, 1200),
+        fig=("Escape the Police in play: a three-lane road seen from above with blue tarmac, dashed white lane lines and solid yellow edges, green grass either side, a glowing cyan player car at the bottom with a red car and a purple car beside it, a red and a yellow car ahead, and the display reading Score: 70, a gold key at 0 and Speed: 7",
+             "Escape the Police في اللعب: طريق بتلات حارات منظور من فوق، أسفلت أزرق وخطوط بيضا متقطّعة وحدود صفرا، ونجيلة خضرا على الجناب، وعربية اللاعب سماوي مضوّية تحت في النص وجنبها عربية حمرا وموف، وقدامها حمرا وصفرا، وعلى الشاشة Score: 70 ومفتاح ذهبي عند 0 وSpeed: 7",
+             "Escape the Police en jeu : une route à trois voies vue de dessus, bitume bleu, lignes blanches discontinues et bords jaunes pleins, herbe verte de chaque côté, une voiture de joueur cyan lumineuse en bas avec une voiture rouge et une violette à côté, une rouge et une jaune devant, et l'affichage Score: 70, une clé dorée à 0 et Speed: 7"),
+        genre_en="Racing",
+        players=("1 player", "\u0644\u0627\u0639\u0628 \u0648\u0627\u062d\u062f", "1 joueur"),
+        platform=("Browser \u2013 desktop", "\u0627\u0644\u0645\u062a\u0635\u0641\u0651\u062d \u2013 \u062d\u0627\u0633\u0628", "Navigateur \u2013 ordinateur"),
+        price=("Completely free", "\u0645\u062c\u0627\u0646\u064a \u0628\u0627\u0644\u0643\u0627\u0645\u0644", "Enti\u00e8rement gratuit"),
+        control=("Keyboard", "\u0644\u0648\u062d\u0629 \u0645\u0641\u0627\u062a\u064a\u062d", "Clavier"),
+        control2=("WASD or the arrow keys to move", "WASD \u0623\u0648 \u0627\u0644\u0623\u0633\u0647\u0645 \u0644\u0644\u062d\u0631\u0643\u0629", "WASD ou les fl\u00e8ches pour se d\u00e9placer"),
+    ),
+    "car-parking-parkverse": dict(
+        title="Car Parking: ParkVerse",
+        alt="car parking parkverse",
+        category=("Racing", "\u0633\u0628\u0627\u0642\u0627\u062a", "Course"),
+        crumb_href="../../category/racing/",
+        embed="https://html5.gamemonetize.co/qgl6l10121ydiwvsjdrxa6tmy93yn2xn/",
+        w=800, h=600,
+        poster=(1600, 1200),
+        fig=("Car Parking: ParkVerse on level one: an orange Mini Cooper S seen from behind in the middle of a paved city car park, a red and a teal car parked in marked bays beside it, palms and lamp posts at the edge of the lot, and towers behind",
+             "Car Parking: ParkVerse في المستوى الأول: ميني كوبر S برتقالية منظور من ورا في وسط جراج مدينة مفروش، وجنبها عربية حمرا وتيركواز مركونة في خانات مرسومة، ونخل وأعمدة نور على حرف الجراج، وأبراج ورا",
+             "Car Parking: ParkVerse au niveau un : une Mini Cooper S orange vue de derri\u00e8re au milieu d'un parking de ville bitum\u00e9, une voiture rouge et une bleu canard gar\u00e9es dans des places trac\u00e9es \u00e0 c\u00f4t\u00e9, des palmiers et des lampadaires au bord du parking, et des tours derri\u00e8re"),
+        genre_en="Racing",
+        players=("1 player", "\u0644\u0627\u0639\u0628 \u0648\u0627\u062d\u062f", "1 joueur"),
+        platform=("Browser \u2013 mobile and desktop", "\u0627\u0644\u0645\u062a\u0635\u0641\u0651\u062d \u2013 \u0647\u0627\u062a\u0641 \u0648\u062d\u0627\u0633\u0628", "Navigateur \u2013 mobile et ordinateur"),
+        price=("Completely free", "\u0645\u062c\u0627\u0646\u064a \u0628\u0627\u0644\u0643\u0627\u0645\u0644", "Enti\u00e8rement gratuit"),
+        control=("Mouse, finger or keyboard", "\u0641\u0623\u0631\u0629 \u0623\u0648 \u0625\u0635\u0628\u0639 \u0623\u0648 \u0644\u0648\u062d\u0629 \u0645\u0641\u0627\u062a\u064a\u062d", "Souris, doigt ou clavier"),
+        control2=("WASD or the arrow keys to drive and steer, measured in play", "WASD \u0623\u0648 \u0627\u0644\u0623\u0633\u0647\u0645 \u0644\u0644\u0642\u064a\u0627\u062f\u0629 \u0648\u0627\u0644\u062a\u0648\u062c\u064a\u0647\u060c \u0645\u0642\u064a\u0633 \u0641\u064a \u0627\u0644\u0644\u0639\u0628", "WASD ou les fl\u00e8ches pour conduire et diriger, mesur\u00e9 en jeu"),
+    ),
+    "light-heist-laser-lab": dict(
+        title="Light Heist: Laser Lab",
+        alt="light heist laser lab",
+        category=("Puzzle", "\u0623\u0644\u063a\u0627\u0632", "Puzzle"),
+        crumb_href="../../category/puzzle/",
+        embed="https://html5.gamemonetize.co/xmsanq03dlcckj3sqa9i6t1a08udrfqk/",
+        w=960, h=600,
+        poster=(960, 600),
+        fig=("Light Heist: Laser Lab in its tutorial level: a grid of dark wall panels edged in cyan light, a golden crystal floating in the middle over a glow, two vertical red laser beams across the room, a small robot guard with a glowing blue eye at the bottom left, a portal with a yellow diamond in the top right, and the screen reading LAB 01 / THE QUIET JOB with WASD / ARROWS MOVE at the top left and RESTART and PAUSE at the top right",
+             "Light Heist: Laser Lab \u0641\u064a \u0645\u0633\u062a\u0648\u0649 \u0627\u0644\u0634\u0631\u062d: \u0634\u0628\u0643\u0629 \u0623\u0644\u0648\u0627\u062d \u062d\u064a\u0637\u0629 \u063a\u0627\u0645\u0642\u0629 \u0645\u062d\u062f\u0651\u062f\u0629 \u0628\u0636\u0648\u0621 \u0633\u0645\u0627\u0648\u064a\u060c \u0648\u0643\u0631\u064a\u0633\u062a\u0627\u0644\u0629 \u0630\u0647\u0628\u064a\u0629 \u0639\u0627\u064a\u0645\u0629 \u0641\u064a \u0627\u0644\u0646\u0635 \u0641\u0648\u0642 \u0648\u0647\u062c\u060c \u0648\u0634\u0639\u0627\u0639\u0627 \u0644\u064a\u0632\u0631 \u0623\u062d\u0645\u0631\u0627\u0646 \u0648\u0627\u0642\u0641\u0627\u0646 \u0641\u064a \u0627\u0644\u0623\u0648\u0636\u0629\u060c \u0648\u0631\u0648\u0628\u0648\u062a \u062d\u0627\u0631\u0633 \u0635\u063a\u064a\u0631 \u0628\u0639\u064a\u0646 \u0632\u0631\u0642\u0627 \u0645\u0636\u0648\u0651\u064a\u0629 \u062a\u062d\u062a \u0639\u0644\u0649 \u0627\u0644\u0634\u0645\u0627\u0644\u060c \u0648\u0628\u0648\u0627\u0628\u0629 \u0641\u064a\u0647\u0627 \u0645\u0639\u064a\u0651\u0646 \u0623\u0635\u0641\u0631 \u0641\u0648\u0642 \u0639\u0644\u0649 \u0627\u0644\u064a\u0645\u064a\u0646\u060c \u0648\u0639\u0644\u0649 \u0627\u0644\u0634\u0627\u0634\u0629 LAB 01 / THE QUIET JOB \u0648WASD / ARROWS MOVE \u0641\u0648\u0642 \u0639\u0644\u0649 \u0627\u0644\u0634\u0645\u0627\u0644 \u0648RESTART \u0648PAUSE \u0641\u0648\u0642 \u0639\u0644\u0649 \u0627\u0644\u064a\u0645\u064a\u0646",
+             "Light Heist: Laser Lab dans son niveau tutoriel : une grille de panneaux muraux sombres cern\u00e9s de lumi\u00e8re cyan, un cristal dor\u00e9 qui flotte au centre au-dessus d'une lueur, deux faisceaux laser rouges verticaux dans la salle, un petit robot garde \u00e0 l'\u0153il bleu lumineux en bas \u00e0 gauche, un portail au losange jaune en haut \u00e0 droite, et l'\u00e9cran indiquant LAB 01 / THE QUIET JOB avec WASD / ARROWS MOVE en haut \u00e0 gauche et RESTART et PAUSE en haut \u00e0 droite"),
+        genre_en="Puzzle",
+        players=("1 player", "\u0644\u0627\u0639\u0628 \u0648\u0627\u062d\u062f", "1 joueur"),
+        platform=("Browser \u2013 desktop with a keyboard", "\u0627\u0644\u0645\u062a\u0635\u0641\u0651\u062d \u2013 \u062d\u0627\u0633\u0648\u0628 \u0628\u0644\u0648\u062d\u0629 \u0645\u0641\u0627\u062a\u064a\u062d", "Navigateur \u2013 ordinateur avec clavier"),
+        price=("Completely free", "\u0645\u062c\u0627\u0646\u064a \u0628\u0627\u0644\u0643\u0627\u0645\u0644", "Enti\u00e8rement gratuit"),
+        control=("Keyboard", "\u0644\u0648\u062d\u0629 \u0645\u0641\u0627\u062a\u064a\u062d", "Clavier"),
+        control2=("WASD or the arrow keys to move, R to restart, Escape to pause", "WASD \u0623\u0648 \u0627\u0644\u0623\u0633\u0647\u0645 \u0644\u0644\u062d\u0631\u0643\u0629\u060c \u0648R \u0644\u0644\u0625\u0639\u0627\u062f\u0629\u060c \u0648Escape \u0644\u0644\u0625\u064a\u0642\u0627\u0641", "WASD ou les fl\u00e8ches pour bouger, R pour recommencer, \u00c9chap pour la pause"),
+    ),
+    "zombie-drop-2": dict(
+        title="Zombie Drop 2",
+        alt="zombie drop 2",
+        category=("Puzzle", "\u0623\u0644\u063a\u0627\u0632", "Puzzle"),
+        crumb_href="../../category/puzzle/",
+        embed="https://html5.gamemonetize.co/1vw7b9870yqbvqlay8ul0jvidy9gf25w/",
+        w=1280, h=720,
+        poster=(1280, 720),
+        fig=("Zombie Drop 2 on level one: a green cartoon zombie in a red shirt standing on top of a stack of wooden crates, a purple bone-shaped block inside the stack, a teal metal platform with a gauge below, three speech bubbles reading TAP BLOCKS TO BREAK THEM, LAND ON THE METAL PLATFORM and REMOVE EVERY BLOCK, a BLOCKS 7 counter and three stars at the top left, a TAP TO SHOCK THE ZOMBIE button at the top right, pause and home buttons at the bottom left, and LEVEL 1 in the middle",
+             "Zombie Drop 2 \u0641\u064a \u0627\u0644\u0645\u0633\u062a\u0648\u0649 \u0627\u0644\u0623\u0648\u0644: \u0632\u0648\u0645\u0628\u064a \u0643\u0631\u062a\u0648\u0646\u064a \u0623\u062e\u0636\u0631 \u0628\u0642\u0645\u064a\u0635 \u0623\u062d\u0645\u0631 \u0648\u0627\u0642\u0641 \u0641\u0648\u0642 \u0643\u0648\u0645 \u0628\u0644\u0648\u0643\u0627\u062a \u062e\u0634\u0628\u064a\u0629\u060c \u0648\u062c\u0648\u0647 \u0627\u0644\u0643\u0648\u0645\u0629 \u0628\u0644\u0648\u0643\u0629 \u0628\u0646\u0641\u0633\u062c\u064a\u0629 \u0639\u0644\u0649 \u0634\u0643\u0644 \u0639\u0638\u0645\u0629\u060c \u0648\u062a\u062d\u062a\u0647\u0627 \u0645\u0646\u0635\u0629 \u0645\u0639\u062f\u0646\u064a\u0629 \u062a\u064a\u0631\u0643\u0648\u0627\u0632 \u0641\u064a\u0647\u0627 \u0639\u062f\u0651\u0627\u062f\u060c \u0648\u062a\u0644\u0627\u062a \u0641\u0642\u0627\u0639\u0627\u062a \u0645\u0643\u062a\u0648\u0628 \u0641\u064a\u0647\u0627 \u0643\u0633\u0651\u0631 \u0627\u0644\u0628\u0644\u0648\u0643\u0627\u062a \u0648\u0646\u0632\u0651\u0644 \u0627\u0644\u0632\u0648\u0645\u0628\u064a \u0639\u0644\u0649 \u0627\u0644\u0645\u0646\u0635\u0629 \u0648\u0634\u064a\u0644 \u0643\u0644 \u0627\u0644\u0628\u0644\u0648\u0643\u0627\u062a\u060c \u0648\u0641\u0648\u0642 \u0639\u0644\u0649 \u0627\u0644\u0634\u0645\u0627\u0644 \u0639\u062f\u0651\u0627\u062f BLOCKS 7 \u0648\u062a\u0644\u0627\u062a \u0646\u062c\u0648\u0645\u060c \u0648\u0641\u0648\u0642 \u0639\u0644\u0649 \u0627\u0644\u064a\u0645\u064a\u0646 \u0632\u0631 TAP TO SHOCK THE ZOMBIE\u060c \u0648\u062a\u062d\u062a \u0639\u0644\u0649 \u0627\u0644\u0634\u0645\u0627\u0644 \u0623\u0632\u0631\u0627\u0631 \u0627\u0644\u0625\u064a\u0642\u0627\u0641 \u0648\u0627\u0644\u0631\u0626\u064a\u0633\u064a\u0629\u060c \u0648\u0641\u064a \u0627\u0644\u0646\u0635 LEVEL 1",
+             "Zombie Drop 2 au niveau un : un zombie cartoon vert en chemise rouge debout sur une pile de caisses en bois, un bloc violet en forme d'os dans la pile, une plateforme m\u00e9tallique bleu canard avec une jauge en dessous, trois bulles indiquant TAP BLOCKS TO BREAK THEM, LAND ON THE METAL PLATFORM et REMOVE EVERY BLOCK, un compteur BLOCKS 7 et trois \u00e9toiles en haut \u00e0 gauche, un bouton TAP TO SHOCK THE ZOMBIE en haut \u00e0 droite, pause et accueil en bas \u00e0 gauche, et LEVEL 1 au milieu"),
+        genre_en="Puzzle",
+        players=("1 player", "\u0644\u0627\u0639\u0628 \u0648\u0627\u062d\u062f", "1 joueur"),
+        platform=("Browser \u2013 mobile and desktop", "\u0627\u0644\u0645\u062a\u0635\u0641\u0651\u062d \u2013 \u0647\u0627\u062a\u0641 \u0648\u062d\u0627\u0633\u0628", "Navigateur \u2013 mobile et ordinateur"),
+        price=("Completely free", "\u0645\u062c\u0627\u0646\u064a \u0628\u0627\u0644\u0643\u0627\u0645\u0644", "Enti\u00e8rement gratuit"),
+        control=("Tap or click", "\u062f\u0648\u0633 \u0623\u0648 \u0646\u0642\u0631\u0629 \u0628\u0627\u0644\u0645\u0627\u0648\u0633", "Tap ou clic"),
+        control2=("Tap the blocks to break them; pause, home, restart and the level arrows are buttons on screen", "\u062f\u0648\u0633 \u0639\u0644\u0649 \u0627\u0644\u0628\u0644\u0648\u0643\u0627\u062a \u0639\u0634\u0627\u0646 \u062a\u062a\u0643\u0633\u0631\u061b \u0648\u0627\u0644\u0625\u064a\u0642\u0627\u0641 \u0648\u0627\u0644\u0631\u0626\u064a\u0633\u064a\u0629 \u0648\u0627\u0644\u0625\u0639\u0627\u062f\u0629 \u0648\u0623\u0633\u0647\u0645 \u0627\u0644\u0645\u0633\u062a\u0648\u0649 \u0623\u0632\u0631\u0627\u0631 \u0639\u0644\u0649 \u0627\u0644\u0634\u0627\u0634\u0629", "Tapez les blocs pour les casser ; pause, accueil, recommencer et les fl\u00e8ches de niveau sont des boutons \u00e0 l'\u00e9cran"),
+    ),
+    "viper-olith": dict(
+        title="Viper Olith",
+        alt="viper olith",
+        category=("Puzzle", "ألغاز", "Puzzle"),
+        crumb_href="../../category/puzzle/",
+        cat_slug="puzzle",
+        embed="https://html5.gamemonetize.co/64cosd40hqlrlzb4zdc9qcgdzpxbg3p0/",
+        w=800, h=600,
+        poster=(1200, 900),
+        fig=("Viper Olith at level 1, First light: the Viper Olith logo with a snake's head curled into the letter O, Level 1 and First light under it with three red hearts, a coin counter reading 20 beside a back arrow at the top left and a settings gear at the top right, a stone cube standing on a cracked pedestal in a jungle, its faces carved with grooves holding snakes in yellow, green, light green, blue and red, stone carvings in the background, the footer reading Rotate the cube to find clear paths with Drag to rotate under it, and the buttons Undo, Hint and Restart along the bottom",
+             "Viper Olith في المستوى الأول First light: شعار Viper Olith وراس تعبان ملتفّة جوّه حرف الـO، وتحته Level 1 وFirst light وتلات قلوب حمرا، وعداد عملات مكتوب فيه 20 جنب سهم رجوع فوق على الشمال وجير إعدادات فوق على اليمين، ومكعب حجر واقف على قاعدة مشقّقة في الغابة، ووشوشه محفورة بمجاري فيها تعابين أصفر وأخضر وأخضر فاتح وأزرق وأحمر، ونقش حجر في الخلفية، وفي الآخر مكتوب Rotate the cube to find clear paths وتحتها Drag to rotate، والأزرار Undo وHint وRestart على طول تحت",
+             "Viper Olith au niveau 1, First light : le logo Viper Olith avec une tête de serpent enroulée dans la lettre O, Level 1 et First light en dessous avec trois cœurs rouges, un compteur de pièces à 20 près d'une flèche de retour en haut à gauche et un engrenage de réglages en haut à droite, un cube de pierre posé sur un socle fissuré dans la jungle, ses faces creusées de rainures où dorment des serpents jaune, vert, vert clair, bleu et rouge, des sculptures de pierre en arrière-plan, la ligne Rotate the cube to find clear paths avec Drag to rotate juste en dessous, et les boutons Undo, Hint et Restart en bas"),
+        genre_en="Puzzle",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – computer, drag with the mouse", "المتصفّح – حاسوب، والسحب بالفأرة", "Navigateur – ordinateur, glissement à la souris"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Mouse", "فأرة", "Souris"),
+        control2=("Drag across the cube to rotate it, and Undo, Hint and Restart sit along the bottom", "اسحب على المكعب عشان تلفّه، وUndo وHint وRestart تحت الشاشة", "Faites glisser sur le cube pour le tourner ; Undo, Hint et Restart tiennent le bas de l'écran"),
+    ),
+    "liquid-sort-loop-puzzle": dict(
+        title="Liquid Loop: Color Sort",
+        alt="liquid sort loop puzzle",
+        category=("Puzzle", "ألغاز", "Puzzle"),
+        crumb_href="../../category/puzzle/",
+        cat_slug="puzzle",
+        embed="https://html5.gamemonetize.co/lp90c9pvy5hevxosrahge3ex6cxdd4j6/",
+        w=720, h=1234,
+        poster=(720, 1234),
+        fig=("Liquid Loop: Color Sort at level 1: a dark blue screen with Level 1 and Tutorial at the top left, a water drop counter reading 0/6 beside it and a pause button at the top right, a rounded conveyor loop drawn with arrows all the way round it, two glass bottles standing on the belt with red liquid over a dark layer, the line Tap a bottle to pour! with a pointing hand under the bottles, and four round booster buttons along the bottom with small +1, +1, +2 and +1 badges",
+             "Liquid Loop: Color Sort في المستوى الأول: شاشة كحلي غامق وفيها Level 1 وTutorial فوق على الشمال، وعداد نقط ميّة مكتوب فيه 0/6 جنبه، وزرار إيقاف فوق على اليمين، وسير متحرك على شكل مستطيل بحواف مدوّرة وعليه أسهم حوالي كل الطريق، وإزازتين زجاج واقفين على السير فيهم أحمر فوق طبقة غامقة، وتحتهم مكتوب Tap a bottle to pour! مع إيد بتشاور، وتحت على طول أربع أزرار مدوّرة وعليها شارات صغيرة +1 و+1 و+2 و+1",
+             "Liquid Loop : Color Sort au niveau 1 : un écran bleu sombre avec Level 1 et Tutorial en haut à gauche, un compteur de gouttes à 0/6 à côté et un bouton pause en haut à droite, une boucle de tapis roulant dessinée avec des flèches sur tout le tour, deux flacons de verre posés sur le tapis avec du liquide rouge au-dessus d'une couche sombre, la ligne Tap a bottle to pour! avec une main qui pointe sous les flacons, et quatre boutons ronds en bas avec de petits badges +1, +1, +2 et +1"),
+        genre_en="Puzzle",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – computer, click with the mouse", "المتصفّح – حاسوب، والنقر بالفأرة", "Navigateur – ordinateur, clic à la souris"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Mouse", "فأرة", "Souris"),
+        control2=("Click a bottle to pour it and its top layer rides the belt; a pause button sits at the top right", "دوس على إزازة عشان تسكبها وطبقتها اللي فوق بتمشي على السير، وزرار إيقاف فوق على اليمين", "Cliquez un flacon pour le verser, sa couche du dessus roule sur le tapis ; un bouton pause est en haut à droite"),
+    ),
 }
 
 def lang_of(lang):
@@ -2623,6 +2820,9 @@ def _cat(slug, dest):
     its spec's own label, and says so rather than filing it somewhere silent.
     """
     global CATS
+    spec = SPECS.get(slug) or {}
+    if spec.get("cat_slug"):
+        return spec["cat_slug"]
     if dest.exists():
         m = re.search(r"/category/([a-z-]+)/", dest.read_text(encoding="utf-8"))
         if m:
@@ -2637,6 +2837,114 @@ def _cat(slug, dest):
         return CAT_SLUG[label]
     print(f"  {slug}: no category on a page or in the catalogue, filing it under arcade")
     return "arcade"
+
+
+PROSE_FLOOR = 550
+
+
+def _article_words(html):
+    import article_block
+    art = article_block.extract(html)
+    if art is None:
+        return 0
+    ps = re.findall(r"<p[^>]*>(.*?)</p>", art, re.S)
+    return sum(len(re.sub(r"<[^>]+>", " ", x).split()) for x in ps)
+
+
+def _replace_div(html, cls, new_html):
+    """Swap one <div class="cls"> element for new_html, counting nested divs.
+
+    A regex stops at the first inner </div>, which on these pages would cut the controls
+    box in half and leave its second row behind.
+    """
+    m = re.search(r'<div class="%s"[^>]*>' % re.escape(cls), html)
+    if not m:
+        return html
+    depth = 0
+    for d in re.finditer(r"<div\b|</div>", html[m.start():]):
+        depth += -1 if d.group(0) == "</div>" else 1
+        if depth == 0:
+            end = m.start() + d.end()
+            return html[:m.start()] + new_html + html[end:]
+    return html
+
+
+def _land_copy(slug, lang, path):
+    """Land tmpcopy/<slug>/<lang>.txt in the shell the pack builder just wrote.
+
+    build_pack_pages leaves the article and the FAQ out on purpose, because a pack row
+    carries no prose. A page that ships like that is a page with nothing on it, which is
+    worse than a page that is late, so this step is not optional: no copy file means the
+    build stops, and a landed article under PROSE_FLOOR stops it too.
+
+    Main, 16 Dec 2026: "صفحة فاضية تتنشر = عيب أخطر من أي تأخير."
+    """
+    copy = parse_copy(slug, lang)
+    if copy is None:
+        raise SystemExit("REFUSED: %s/%s has no copy file in tmpcopy/ - a page with no prose does not ship" % (slug, lang))
+    p = pathlib.Path(path)
+    s = p.read_text(encoding="utf-8")
+    if '<div class="article">' in s:
+        # a page that already carries prose keeps it; this step only fills an empty shell
+        pass
+    else:
+        block = '<div class="article">%s</div>\n<div class="faq">%s</div>\n' % (copy["ARTICLE"], copy["FAQ"])
+        i = s.find('<div class="faq">')
+        if i < 0:
+            i = s.rfind("</main>")
+        if i < 0:
+            raise SystemExit("REFUSED: %s/%s has no anchor for the article" % (slug, lang))
+        s = s[:i] + block + s[i:]
+        if '<p class="b2-glede">' not in s:
+            m = re.search(r"</h1>", s)
+            if m:
+                s = s[:m.end()] + '<p class="b2-glede">%s</p>' % copy["LEDE"] + s[m.end():]
+    # the info card came from the donor page, so it claimed the donor's platform and the
+    # donor's publisher: "Phone and computer" on a game that needs a mouse, and GamePix on a
+    # GameMonetize embed. Both are facts about THIS game and come from its spec and its URL.
+    idx = {"en": 0, "ar": 1, "fr": 2}[lang]
+    plat = (SPECS[slug].get("platform") or (None, None, None))[idx]
+    if plat:
+        for lab in ("Plays on", "\u064a\u0639\u0645\u0644 \u0639\u0644\u0649", "Fonctionne sur"):
+            s = re.sub(r'(<th scope="row"[^>]*>%s</th><td[^>]*>)(.*?)(</td>)' % re.escape(lab),
+                       lambda m: m.group(1) + plat + m.group(3), s, count=1)
+    spec = SPECS[slug]
+    # the facts grid and the controls box are the donor's too: one said the game runs on
+    # "mobile and desktop" while the card said desktop, and the controls told the reader to
+    # "Pick Campaigns or Pass & Play", which is the donor's title screen, not this game's.
+    fxplat = (spec.get("platform") or (None, None, None))[idx]
+    if fxplat:
+        s = re.sub(r'(<div><b>(?:Platform|Plateforme|\u0627\u0644\u0645\u0646\u0635\u0629)</b><span>)[^<]*(</span></div>)',
+                   lambda m: m.group(1) + fxplat + m.group(2), s, count=1)
+    ctl = (spec.get("control") or (None, None, None))[idx]
+    ctl2 = (spec.get("control2") or (None, None, None))[idx]
+    if ctl and ctl2:
+        head = {"en": "Controls", "ar": "\u0627\u0644\u062a\u062d\u0643\u0651\u0645", "fr": "Commandes"}[lang]
+        box = ('<div class="b2-ctl"><h2>%s</h2>\n      <div class="ctrl"><span>\U0001f5b1\ufe0f</span><span>%s</span></div>\n'
+               '      <div class="ctrl"><span>\U0001f5b1\ufe0f</span><span>%s</span></div></div>\n') % (head, ctl, ctl2)
+        s = _replace_div(s, "b2-ctl", box)
+    host = re.sub(r"^https?://", "", SPECS[slug].get("embed", "")).split("/")[0]
+    pub = {"play.gamepix.com": "GamePix", "html5.gamemonetize.co": "GameMonetize",
+           "html5.gamemonetize.games": "GameMonetize", "boxgames.online": "Box Games"}.get(host)
+    if pub:
+        for lab in ("Publisher", "\u0627\u0644\u0646\u0627\u0634\u0631", "\u00c9diteur"):
+            s = re.sub(r'(<th scope="row"[^>]*>%s</th><td[^>]*>)(.*?)(</td>)' % re.escape(lab),
+                       lambda m: m.group(1) + pub + m.group(3), s, count=1)
+    s = re.sub(r"<title>.*?</title>", lambda m: "<title>%s</title>" % copy["TITLE"].replace("&", "&amp;"), s, count=1, flags=re.S)
+    s = re.sub(r'<meta name="description" content="[^"]*"(?=>)',
+               lambda m: '<meta name="description" content="%s"' % copy["DESC"].replace('"', "&quot;"), s, count=1)
+    p.write_text(s, encoding="utf-8")
+    words = _article_words(s)
+    if words < PROSE_FLOOR:
+        raise SystemExit("REFUSED: %s/%s landed %d article words, the floor is %d" % (slug, lang, words, PROSE_FLOOR))
+    print("    %s words %d" % (lang, words))
+    return path
+
+
+def _input_emoji(text):
+    """A touch claim gets the finger, anything else the keyboard, so the Controls box matches the row."""
+    touch = ("tap", "doigt", "finger", "touch", "دوس", "لمس", "إصبع")
+    return "\U0001F446" if any(k in text.lower() for k in touch) else "\u2328\ufe0f"
 
 
 def build(slug, lang, dry=False):
@@ -2657,8 +2965,16 @@ def build(slug, lang, dry=False):
         raise SystemExit("REFUSED: %s is excluded (%s) - no page is written" % (slug, why))
     spec = SPECS[slug]
     dest = ROOT / OUT[lang] / slug / "index.html"
+    # build_pack_pages refuses a row without controls/platform (Main, 16 Dec 2026), and the
+    # spec already holds both per language: pass them through instead of letting the shell
+    # inherit the donor's Controls box.
+    _lg = (("en", 0), ("ar", 1), ("fr", 2))
     row = {"slug": slug, "cat": _cat(slug, dest), "u": spec["embed"], "title": spec["title"],
-           "w": spec["w"], "h": spec["h"], "host": spec.get("host", "")}
+           "w": spec["w"], "h": spec["h"], "host": spec.get("host", ""),
+           "controls": {lg: [(_input_emoji(spec["control"][i]), spec["control"][i]),
+                             (_input_emoji(spec["control2"][i]), spec["control2"][i])]
+                        for lg, i in _lg},
+           "platform": {lg: spec["platform"][i] for lg, i in _lg}}
     import shell_page
     if dest.exists():
         out = shell_page.build(slug, lang, ROOT, row=row, source=dest)
@@ -2666,8 +2982,20 @@ def build(slug, lang, dry=False):
         return out
     import build_pack_pages
     out = build_pack_pages.build(row, lang)
-    print(f"  {lang}: {out} (new shell, no prose)")
+    out = _land_copy(slug, lang, out)
+    print(f"  {lang}: {out} (new shell, prose landed)")
     return out
+
+
+# A provider that declares a box no game has. Each entry is a size verified by hand against the
+# game itself (orientation from the provider's own API, aspect from its own screenshots), never a
+# guess: the build refuses an implausible box unless the slug is listed here (Main, 16 Dec 11:11).
+IMPLAUSIBLE_BOX_FIX = {
+    # Playgama says w=1&h=10 for steal-a-bird. Its API says orientation=landscape and its own
+    # screenshot is 1877x991 (1.894); 16:9 is also the house norm (213 of 643 pages). Verified and
+    # fixed 16 Dec 2026 - do not send this page back to the declared size.
+    'steal-a-bird': (16, 9),
+}
 
 
 def _legacy_build(slug, lang, dry=False):
@@ -2796,9 +3124,24 @@ def _legacy_build(slug, lang, dry=False):
     pp = "../../../play-ext" if lang in ("ar", "fr") else "../../play-ext"
     # the whole embed URL is one value: encode ? and & inside it as well, or play-ext reads the
     # tail of the game's own query as its own parameters (107 pages carried that defect).
+    # A provider can report a nonsense box: Playgama's export for steal-a-bird says w=1&h=10, which
+    # squeezed the whole page into a 1:10 strip on a phone (Mohamed, 16 Dec). An implausible box is
+    # NEVER generalised into 16:9: it stops the build for that page until someone reviews the
+    # orientation and records the verified size below (Main, 16 Dec 11:11).
+    _w, _h = int(spec["w"]), int(spec["h"])
+    if _w <= 0 or _h <= 0 or not (0.25 <= _w / _h <= 4.0):
+        fixed = IMPLAUSIBLE_BOX_FIX.get(slug)
+        if not fixed:
+            raise SystemExit(
+                '%s/%s: the provider declares %dx%d (ratio %.3f), which is implausible. Refusing '
+                'to build this page - check the game and add its verified size to '
+                'IMPLAUSIBLE_BOX_FIX before publishing.' % (slug, lang, _w, _h, _w / float(_h)))
+        print('BOX %s/%s: provider declares %dx%d, using the recorded %dx%d'
+              % (slug, lang, _w, _h, fixed[0], fixed[1]))
+        _w, _h = fixed
     src = ("%s/?u=%s&t=%s&w=%d&h=%d&l=%s&nr=1"
            % (pp, quote(spec["embed"], safe=""), quote_plus(spec["title"]),
-              spec["w"], spec["h"], lang))
+              _w, _h, lang))
     once(r'data-src="[^"]*play-ext[^"]*"', 'data-src="%s"' % src, "embed")
     once(r'(<iframe id="gameFrame"[^>]*?title=")[^"]*(")', lambda m: m.group(1) + spec["title"] + m.group(2), "frame title")
     # copy blocks

@@ -1,0 +1,36 @@
+/* Consent bar v1.1 (Main, 15 Dec 2026 22:54, from Mohamed): a small strip at the bottom, one
+   line, two small buttons, under 60px tall on a phone. It never covers the game, never takes the
+   middle of the screen, and choosing does not move the page. */
+.bg-privacy-tools{display:flex;justify-content:center;padding:12px 12px 16px;position:relative;z-index:0}
+.bg-privacy-tools .bg-privacy-open{box-sizing:border-box;min-height:36px;padding:6px 12px;font:600 13px/1.3 system-ui,sans-serif;border:1px solid #50688f;border-radius:7px;color:#1b417d;background:#fff;cursor:pointer}
+.bg-privacy-bar{position:fixed;left:0;right:0;bottom:0;z-index:120;display:flex;align-items:flex-start;gap:8px;
+  box-sizing:border-box;padding:6px 10px;background:#fff;color:#18243a;border-top:1px solid #dce5f2;
+  font:500 12.5px/1.3 system-ui,sans-serif;box-shadow:0 -2px 12px #11193222;
+  padding-bottom:calc(6px + env(safe-area-inset-bottom,0px))}
+.bg-privacy-bar[hidden]{display:none}
+.bg-privacy-line{margin:0;flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bg-privacy-line a{color:#1b417d;text-decoration:underline}
+.bg-privacy-state{color:#4b5b74;font-size:11.5px;white-space:nowrap}
+.bg-privacy-state:empty{display:none}
+.bg-privacy-actions{display:flex;gap:6px;flex:0 0 auto}
+.bg-privacy-bar .bg-privacy-option{box-sizing:border-box;min-height:32px;padding:4px 10px;font:600 12.5px/1.2 system-ui,sans-serif;
+  border:1px solid #50688f;border-radius:7px;background:#fff;color:#1b417d;cursor:pointer;white-space:nowrap}
+.bg-privacy-bar .bg-privacy-option[data-choice=allow]{background:#204a8f;color:#fff;border-color:#204a8f}
+.bg-privacy-bar .bg-privacy-option[hidden]{display:none}
+.bg-privacy-bar :is(button,a):focus-visible{outline:3px solid #cf7e23;outline-offset:2px}
+@media(max-width:520px){
+  .bg-privacy-bar{padding:5px 8px;padding-bottom:calc(5px + env(safe-area-inset-bottom,0px));gap:6px;font-size:12px}
+  .bg-privacy-line{font-size:12px}
+  /* the disclosure must be readable in full on a phone: it wraps to two lines instead of being
+     cut with an ellipsis (measured 16 Dec 2026 at 390: FR needed 318px in a 158-207px slot) */
+  .bg-privacy-line{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.25}
+  .bg-privacy-actions{align-self:center}
+  .bg-privacy-state{display:none}
+  .bg-privacy-bar .bg-privacy-option{min-height:30px;padding:3px 9px;font-size:12px}
+}
+
+/* v1.2: the browser refused both localStorage and the cookie, so the bar stays and says the
+   choice cannot be saved. Only in that state does the status line show on a phone, and only
+   then may the bar grow past one line. */
+.bg-privacy-bar.bg-privacy-unsaved .bg-privacy-line{white-space:normal;overflow:visible;text-overflow:clip}
+.bg-privacy-bar.bg-privacy-unsaved .bg-privacy-state{display:inline;white-space:normal;color:#8a2f16}

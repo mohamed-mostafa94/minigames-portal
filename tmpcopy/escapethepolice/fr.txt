@@ -1,0 +1,47 @@
+==TITLE
+Escape the Police : échapper à la police sur une route à trois voies
+
+==DESC
+Conduisez la voiture d'un homme recherché sur une route à trois voies, évitez le trafic et gardez la police à distance. Gratuit dans le navigateur, sans installation.
+
+==LEDE
+Vous êtes monsieur X, la police vous veut, et la route a trois voies. Le sous-titre du jeu dit quoi en faire : ramasser des pièces et échapper à la loi.
+
+==ALT
+Escape the Police en jeu : une route à trois voies vue de dessus, bitume bleu, lignes blanches discontinues et bords jaunes pleins, herbe verte de chaque côté, une voiture de joueur cyan lumineuse en bas avec une voiture rouge et une violette à côté, une rouge et une jaune devant, et l'affichage Score: 70, une clé dorée à 0 et Speed: 7
+
+==ARTICLE
+<h2 class="sec">Ce qu'est Escape the Police</h2>
+<p>Un jeu de conduite vu de dessus où l'on est poursuivi. Vous êtes un homme recherché, la police cherche à s'approcher, et la route s'éloigne avec du trafic dessus. L'éditeur le décrit en deux lignes exactement ainsi, et ajoute que FLGames l'a fait en 2025 comme un jeu HTML simple.</p>
+<p>La boutique le classe en course avec les étiquettes Adventure et Police, ce qui est honnête : un jeu de conduite avec une poursuite, pas une simulation de police.</p>
+<h2 class="sec">L'écran de titre</h2>
+<p>Le titre s'écrit en violet sur un écran noir, avec un sous-titre en dessous : ramassez des pièces et échappez à la loi. Trois choses suivent : un bouton Start Game, un bouton How to Play, et un compteur de clés dorées à 0.</p>
+<p>En dessous se trouve un panneau intitulé Select Boosters, avec une seule entrée, Double Coins, décrite comme 2x coins for this game, un bouton AD et la ligne Active: No. Un bonus qu'on active avant la partie, et le panneau ne propose qu'une entrée.</p>
+<h2 class="sec">La route dans l'image</h2>
+<p>En jeu, l'écran est une route : trois voies de bitume bleu, des lignes blanches discontinues entre elles, des lignes jaunes pleines sur les bords, et de l'herbe verte de chaque côté. La route occupe toute la hauteur, votre voiture est la cyan près du bas, entourée d'une lueur pâle, et le trafic devant est rouge, violet et jaune sur les trois voies.</p>
+<p>Trois compteurs occupent le coin haut gauche dans de petites cases sombres : Score, une clé dorée avec son compte, et Speed. Dans l'image que nous avons gardée, ils indiquaient 70, 0 et 7.</p>
+<h2 class="sec">La direction</h2>
+<p>La ligne de commande de l'éditeur tient en une phrase : WASD ou les flèches pour se déplacer. Aucun frein ni accélérateur n'est listé, donc la vitesse est celle du jeu et le travail du joueur est la voie.</p>
+<p>Nous avons pressé les flèches pendant une partie et la voiture est restée dans la voie du milieu sur les images gardées, donc nous n'en dirons pas plus : la liste dit que les flèches déplacent la voiture, et notre capture ne prouve pas de combien.</p>
+<h2 class="sec">Les trois compteurs</h2>
+<p>Score est la distance survécue, le compteur de clés est la monnaie qu'on réunit pour la partie suivante, et Speed est un nombre que le jeu rapporte et non que l'on règle. Une vitesse de 7 avec un score de 70, voilà à quoi ressemblait la route dans notre image.</p>
+<h2 class="sec">Comment une partie se termine</h2>
+<p>Quand la police vous atteint, le jeu s'arrête et le dit clairement : Game Over, avec en dessous la phrase the police caught you. Notre partie s'est arrêtée à Score 150, Coins +0, Best 150 : le meilleur score est conservé, et les pièces sont celles que vous n'avez pas ramenées.</p>
+<h2 class="sec">Ce que le jeu propose après un choc</h2>
+<p>L'écran de fin porte plus qu'un score. Il propose Double Coins Earned avec un bouton Watch Ad, un panneau Continue Playing qui demande 25 clés ou une publicité, et deux boutons simples, Play Again et Main Menu.</p>
+<p>Les clés du coin sont donc la monnaie d'une seconde chance, et la publicité l'autre façon de la payer. Aucune des deux n'est obligatoire : Play Again est à côté et relance aussitôt.</p>
+<h2 class="sec">La publicité avant le jeu</h2>
+<p>L'enveloppe de l'éditeur lance une publicité avant que le jeu commence : un écran noir qui décompte environ vingt-cinq secondes, avec un bouton Skip en bas à droite. C'est la publicité du fournisseur, pas celle du jeu, et elle passe quoi que fasse la page autour.</p>
+<h2 class="sec">Téléphone et ordinateur</h2>
+<p>L'éditeur liste WASD ou les flèches, donc un clavier, et le jeu est construit en 800 sur 600, une forme paysage. Un téléphone tenu de côté conviendrait à la forme, mais l'éditeur ne liste aucune commande tactile et nous n'avons pas essayé.</p>
+<h2 class="sec">Ce que nous avons testé et ce que nous n'avons pas testé</h2>
+<p>Nous l'avons ouvert, lu l'écran de titre, pressé Start Game, attendu la publicité, et joué jusqu'à ce que la police atteigne la voiture : 70 points et une vitesse de 7 dans l'image gardée, et une fin à 150 avec le meilleur score enregistré.</p>
+<p>Nous n'avons pas activé Double Coins, pas dépensé de clés pour continuer, pas ouvert How to Play, et pas essayé la version tactile. Tout ce qui précède sur les bonus, les clés et la reprise vient de ce que les écrans ont montré, et la description de la poursuite est celle de l'éditeur.</p>
+
+==FAQ
+<details><summary>Escape the Police est-il gratuit ?</summary><p>Oui. Il tourne dans le navigateur sans installation ni compte.</p></details>
+<details><summary>Comment contrôle-t-on la voiture ?</summary><p>WASD ou les flèches pour se déplacer, comme l'indique l'éditeur. Aucun frein ni accélérateur n'est listé.</p></details>
+<details><summary>À quoi servent les clés dans le coin ?</summary><p>Le compteur de clés est la monnaie d'une seconde chance : l'écran de fin demande 25 clés, ou une publicité, pour continuer.</p></details>
+<details><summary>Pourquoi ma partie finit-elle si vite ?</summary><p>La police atteint la voiture et la partie s'arrête là. Notre partie s'est arrêtée à 150, et le meilleur score reste affiché.</p></details>
+<details><summary>Y a-t-il une publicité avant le jeu ?</summary><p>Oui. L'enveloppe de l'éditeur lance une publicité d'environ vingt-cinq secondes avec un bouton Skip avant le début.</p></details>
+<details><summary>Fonctionne-t-il sur téléphone ?</summary><p>L'éditeur ne liste que WASD ou les flèches, et le jeu est en 800 sur 600 paysage. Nous n'avons pas essayé de version tactile.</p></details>
