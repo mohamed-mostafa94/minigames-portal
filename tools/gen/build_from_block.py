@@ -40,11 +40,19 @@ EMBED_SEC = {"en": "Embed %s on your site", "ar": "ضمّن %s في موقعك",
 
 
 def _players_label(b):
-    ps = b.get('player_size') or []
-    if isinstance(ps, (list, tuple)) and len(ps) == 2 and ps[0] != ps[1]:
-        return '%d\u2013%d' % (ps[0], ps[1])
-    if isinstance(ps, (list, tuple)) and ps:
-        return str(ps[0])
+    """How many people can play, from the block - never the frame size.
+
+    This used to read player_size and print it in the PLAYERS cell, so every page built from a
+    block whose box was not square said "PLAYERS 1280-720" (found on the live GamePix pages,
+    16 Dec 2026). A player count is a fact about the game; the box is a fact about the frame.
+    """
+    p = b.get('players')
+    if isinstance(p, str) and p.strip():
+        return p.strip()
+    if isinstance(p, (list, tuple)) and len(p) == 2:
+        return '%d\u2013%d' % (p[0], p[1])
+    if isinstance(p, (list, tuple)) and len(p) == 1:
+        return str(p[0])
     return '1'
 
 
