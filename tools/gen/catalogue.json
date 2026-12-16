@@ -1,15 +1,15 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "strategy": 17,
-  "action": 55,
-  "puzzle": 209,
-  "shooting": 37,
-  "two-player": 14,
-  "arcade": 199,
-  "sports": 34,
-  "racing": 26,
-  "all": 588
+  "strategy": 27,
+  "action": 72,
+  "puzzle": 227,
+  "shooting": 40,
+  "two-player": 15,
+  "arcade": 206,
+  "sports": 38,
+  "racing": 39,
+  "all": 661
  },
  "games": [
   {
@@ -10808,6 +10808,1320 @@
     "en": "Hoop World",
     "ar": "هوب وورلد",
     "fr": "Hoop World"
+   }
+  },
+  {
+   "slug": "3d-chess--arcane-edition",
+   "cat": "strategy",
+   "label": null,
+   "title": {
+    "en": "3D Chess - Arcane Edition: chess in an enchanted garden",
+    "ar": "3D Chess - Arcane Edition: شطرنج ثلاثي الأبعاد على لوح سحري",
+    "fr": "3D Chess - Arcane Edition : les échecs dans un jardin enchanté"
+   },
+   "listed_in": [
+    "strategy"
+   ],
+   "name": {
+    "en": "3D Chess - Arcane Edition",
+    "ar": "3D Chess - Arcane Edition",
+    "fr": "3D Chess - Arcane Edition"
+   }
+  },
+  {
+   "slug": "age-of-heroes",
+   "cat": "strategy",
+   "label": null,
+   "title": {
+    "en": "Age of Heroes: six eras, one squad",
+    "ar": "Age of Heroes: دفاع الأبراج عبر العصور",
+    "fr": "Age of Heroes : six époques, une escouade"
+   },
+   "listed_in": [
+    "strategy"
+   ],
+   "name": {
+    "en": "Age of Heroes Tower Defense Strategy Game",
+    "ar": "Age of Heroes Tower Defense Strategy Game",
+    "fr": "Age of Heroes Tower Defense Strategy Game"
+   }
+  },
+  {
+   "slug": "arrow-exit-puzzle",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Arrow Exit Puzzle: three points and one order",
+    "ar": "Arrow Exit Puzzle: أخرج كل سهم بترتيبه",
+    "fr": "Arrow Exit Puzzle : trois points et un ordre"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Arrow Exit Puzzle",
+    "ar": "Arrow Exit Puzzle",
+    "fr": "Arrow Exit Puzzle"
+   }
+  },
+  {
+   "slug": "avocado-yard-ragdoll-sandbox",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Avocado Yard: a ragdoll sandbox with no losing",
+    "ar": "Avocado Yard: رمل بالفيزياء",
+    "fr": "Avocado Yard : un bac à sable ragdoll sans défaite"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Avocado Yard: Ragdoll Sandbox",
+    "ar": "Avocado Yard: Ragdoll Sandbox",
+    "fr": "Avocado Yard: Ragdoll Sandbox"
+   }
+  },
+  {
+   "slug": "ball-eating-simulator",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Ball Eating Simulator: grow, eat, avoid",
+    "ar": "Ball Eating Simulator: ساحة الكرات",
+    "fr": "Ball Eating Simulator : grandir, manger, éviter"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Ball Eating Simulator: Arena Growth Game",
+    "ar": "Ball Eating Simulator: Arena Growth Game",
+    "fr": "Ball Eating Simulator: Arena Growth Game"
+   }
+  },
+  {
+   "slug": "battlecross",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Battlecross: an action RPG where the hero attacks on his own",
+    "ar": "Battlecross: أكشن وأدوار بقرارات",
+    "fr": "Battlecross : un jeu de rôle d'action où le héros frappe seul"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Battlecross Action RPG",
+    "ar": "Battlecross Action RPG",
+    "fr": "Battlecross Action RPG"
+   }
+  },
+  {
+   "slug": "blobzio",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Blobz.io: split, bait and dominate the ring",
+    "ar": "Blobz.io: ساحة كتل تنشقّ",
+    "fr": "Blobz.io : se diviser, appâter, dominer l'anneau"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Blobz.io: Competitive Arena io Game",
+    "ar": "Blobz.io: Competitive Arena io Game",
+    "fr": "Blobz.io: Competitive Arena io Game"
+   }
+  },
+  {
+   "slug": "block-blast-2048",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Block Blast 2048: merge the numbers, keep the space",
+    "ar": "Block Blast 2048: دمج المكعبات",
+    "fr": "Block Blast 2048 : fusionner les nombres et garder la place"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Block Blast 2048 Merge Puzzle",
+    "ar": "Block Blast 2048 Merge Puzzle",
+    "fr": "Block Blast 2048 Merge Puzzle"
+   }
+  },
+  {
+   "slug": "blockibo-color-blocks",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Blockibo: gates, blocks and one order",
+    "ar": "Blockibo: Color Blocks: لغز كتل ملوّنة وبوابات",
+    "fr": "Blockibo : portes, blocs et un ordre"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Blockibo: Color Blocks",
+    "ar": "Blockibo: Color Blocks",
+    "fr": "Blockibo: Color Blocks"
+   }
+  },
+  {
+   "slug": "blocks-and-thats-it",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Blocks and that's it: three shapes, one board",
+    "ar": "Blocks and that's it: لغز كتل على لوحة 8×8",
+    "fr": "Blocks and that's it : trois formes, un plateau"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Blocks and that's it: Relaxing Puzzle Game",
+    "ar": "Blocks and that's it: Relaxing Puzzle Game",
+    "fr": "Blocks and that's it: Relaxing Puzzle Game"
+   }
+  },
+  {
+   "slug": "bottle-jump-3d",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Bottle Jump 3D: flip it and land it standing",
+    "ar": "Bottle Jump 3D: قفز الزجاجة",
+    "fr": "Bottle Jump 3D : la retourner et la poser debout"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Bottle Jump 3D: Skill Challenge Game",
+    "ar": "Bottle Jump 3D: Skill Challenge Game",
+    "fr": "Bottle Jump 3D: Skill Challenge Game"
+   }
+  },
+  {
+   "slug": "candy-mahjong-3d",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Candy Mahjong 3D: turn the board",
+    "ar": "Candy Mahjong 3D: ماه جونغ الحلوى",
+    "fr": "Candy Mahjong 3D : tournez le plateau"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Candy Mahjong 3D Matching Puzzle",
+    "ar": "Candy Mahjong 3D Matching Puzzle",
+    "fr": "Candy Mahjong 3D Matching Puzzle"
+   }
+  },
+  {
+   "slug": "cannon-basket",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Cannon Basket: aim with platforms, not with the cannon",
+    "ar": "Cannon Basket: ألغاز المدفع والسلّة",
+    "fr": "Cannon Basket : viser avec les plateformes, pas avec le canon"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Cannon Basket Physics Puzzle Game",
+    "ar": "Cannon Basket Physics Puzzle Game",
+    "fr": "Cannon Basket Physics Puzzle Game"
+   }
+  },
+  {
+   "slug": "car-parking-parkverse",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Car Parking: ParkVerse - Park a 3D Car in Your Browser, Free",
+    "ar": "Car Parking: ParkVerse: اركن عربية ثلاثية الأبعاد مجانًا في المتصفح",
+    "fr": "Car Parking: ParkVerse - garer une voiture 3D dans le navigateur, gratuitement"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Car Parking: ParkVerse",
+    "ar": "Car Parking: ParkVerse",
+    "fr": "Car Parking: ParkVerse"
+   }
+  },
+  {
+   "slug": "car-racing-pro",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Car Racing Pro: racing in traffic",
+    "ar": "Car Racing Pro: سباق في المرور",
+    "fr": "Car Racing Pro : courir dans le trafic"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Car Racing Pro: 3D Arcade Driving Game",
+    "ar": "Car Racing Pro: 3D Arcade Driving Game",
+    "fr": "Car Racing Pro: 3D Arcade Driving Game"
+   }
+  },
+  {
+   "slug": "car-stunt-races-mega-ramps",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Car Stunt Races: ramps and supercars",
+    "ar": "Car Stunt Races: منحدرات وسيارات",
+    "fr": "Car Stunt Races : rampes et supercars"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Car Stunt Races: Mega Ramps",
+    "ar": "Car Stunt Races: Mega Ramps",
+    "fr": "Car Stunt Races: Mega Ramps"
+   }
+  },
+  {
+   "slug": "chess-online-multiplayer",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Chess Online Multiplayer: chess with no account",
+    "ar": "Chess Online Multiplayer: شطرنج أونلاين بلا حساب",
+    "fr": "Chess Online Multiplayer : echecs sans compte"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Chess Online Multiplayer",
+    "ar": "Chess Online Multiplayer",
+    "fr": "Chess Online Multiplayer"
+   }
+  },
+  {
+   "slug": "city-bus-simulator-driving-games",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "City Bus Simulator: the city line",
+    "ar": "City Bus Simulator: قيادة حافلة المدينة",
+    "fr": "City Bus Simulator : la ligne de ville"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "City Bus Simulator Driving Games",
+    "ar": "City Bus Simulator Driving Games",
+    "fr": "City Bus Simulator Driving Games"
+   }
+  },
+  {
+   "slug": "city-pop-drive",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "City Pop Drive: arcade driving with near misses and no throttle",
+    "ar": "City Pop Drive: قيادة أركيد بإصبع",
+    "fr": "City Pop Drive : une course arcade sans accélérateur"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "City Pop Drive Arcade Racing Game",
+    "ar": "City Pop Drive Arcade Racing Game",
+    "fr": "City Pop Drive Arcade Racing Game"
+   }
+  },
+  {
+   "slug": "clash-of-skulls",
+   "cat": "strategy",
+   "label": null,
+   "title": {
+    "en": "Clash of Skulls: cards, mana and one lane to the tower",
+    "ar": "Clash of Skulls: دفاع الهياكل",
+    "fr": "Clash of Skulls : des cartes, de la mana et un couloir jusqu'à"
+   },
+   "listed_in": [
+    "strategy"
+   ],
+   "name": {
+    "en": "Clash of Skulls: Tower Defense Strategy Game",
+    "ar": "Clash of Skulls: Tower Defense Strategy Game",
+    "fr": "Clash of Skulls: Tower Defense Strategy Game"
+   }
+  },
+  {
+   "slug": "color-sort-puzzle-milk-tea-sorting",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Color Sort Puzzle: pour, match, sort the colours",
+    "ar": "Color Sort Puzzle: فرز السوائل",
+    "fr": "Color Sort Puzzle : verser, assortir, trier les couleurs"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Color Sort Puzzle Milk Tea Sorting",
+    "ar": "Color Sort Puzzle Milk Tea Sorting",
+    "fr": "Color Sort Puzzle Milk Tea Sorting"
+   }
+  },
+  {
+   "slug": "crash-test-simulator-3d",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Car Crash Test Simulator 3D: seven maps of damage",
+    "ar": "Car Crash Test Simulator 3D: اختبار تصادم السيارات",
+    "fr": "Car Crash Test Simulator 3D : sept cartes de dégâts"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Crash Test Simulator 3d: Realistic Car Destruction",
+    "ar": "Crash Test Simulator 3d: Realistic Car Destruction",
+    "fr": "Crash Test Simulator 3d: Realistic Car Destruction"
+   }
+  },
+  {
+   "slug": "drive-quest",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Drive Quest: an open world on three keys",
+    "ar": "Drive Quest: عالم مفتوح بلا مسار",
+    "fr": "Drive Quest : un monde ouvert sur trois touches"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Drive Quest: Open-World Driving Adventure",
+    "ar": "Drive Quest: Open-World Driving Adventure",
+    "fr": "Drive Quest: Open-World Driving Adventure"
+   }
+  },
+  {
+   "slug": "epic-battle-simulator-2",
+   "cat": "strategy",
+   "label": null,
+   "title": {
+    "en": "Epic Battle Simulator 2: place them and watch",
+    "ar": "Epic Battle Simulator 2: محاكي معارك الجيوش",
+    "fr": "Epic Battle Simulator 2 : placez et regardez"
+   },
+   "listed_in": [
+    "strategy"
+   ],
+   "name": {
+    "en": "Epic Battle Simulator 2: Tactical Strategy Game",
+    "ar": "Epic Battle Simulator 2: Tactical Strategy Game",
+    "fr": "Epic Battle Simulator 2: Tactical Strategy Game"
+   }
+  },
+  {
+   "slug": "escape-school-duel",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Escape School Duel: out of the school, fastest time wins",
+    "ar": "Escape School Duel: هروب من المدرسة",
+    "fr": "Escape School Duel : sortir de l'école le plus vite possible"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Escape School Duel",
+    "ar": "Escape School Duel",
+    "fr": "Escape School Duel"
+   }
+  },
+  {
+   "slug": "evolution-survival",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Evolution Survival: from cell to creature",
+    "ar": "Evolution: Survival: من خلية إلى وحش",
+    "fr": "Evolution Survival : de la cellule à la créature"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Evolution: Survival",
+    "ar": "Evolution: Survival",
+    "fr": "Evolution: Survival"
+   }
+  },
+  {
+   "slug": "expandio",
+   "cat": "strategy",
+   "label": null,
+   "title": {
+    "en": "Expand.io: the ground you cross is yours",
+    "ar": "Expand.io: وسّع أرضك قبل خصومك",
+    "fr": "Expand.io : le sol que vous traversez est à vous"
+   },
+   "listed_in": [
+    "strategy"
+   ],
+   "name": {
+    "en": "Expand.io Survival Arena Game",
+    "ar": "Expand.io Survival Arena Game",
+    "fr": "Expand.io Survival Arena Game"
+   }
+  },
+  {
+   "slug": "extreme-motorcycle-simulator",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Extreme Motorcycle Simulator: a city, an airport, one machine",
+    "ar": "Extreme Motorcycle Simulator: مدينة ومطار",
+    "fr": "Extreme Motorcycle Simulator : une ville, un aéroport, une machine"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Extreme Motorcycle Simulator: 3D Driving Game",
+    "ar": "Extreme Motorcycle Simulator: 3D Driving Game",
+    "fr": "Extreme Motorcycle Simulator: 3D Driving Game"
+   }
+  },
+  {
+   "slug": "find-the-pets",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Find The Pets: a collecting adventure",
+    "ar": "Find The Pets: مغامرة البحث",
+    "fr": "Find The Pets : aventure de collecte"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Find The Pets: 3D Obby Platformer",
+    "ar": "Find The Pets: 3D Obby Platformer",
+    "fr": "Find The Pets: 3D Obby Platformer"
+   }
+  },
+  {
+   "slug": "football-free-kick",
+   "cat": "sports",
+   "label": null,
+   "title": {
+    "en": "Football Free Kick: the swipe is the shot",
+    "ar": "Football Free Kick: ركلات حرة على المرمى",
+    "fr": "Football Free Kick : le geste est le tir"
+   },
+   "listed_in": [
+    "sports"
+   ],
+   "name": {
+    "en": "Football Free Kick: 3D Skill Soccer Game",
+    "ar": "Football Free Kick: 3D Skill Soccer Game",
+    "fr": "Football Free Kick: 3D Skill Soccer Game"
+   }
+  },
+  {
+   "slug": "fruit-fusion",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Fruit Fusion: merge the fruit before the board fills",
+    "ar": "Fruit Fusion: دمج الفواكه",
+    "fr": "Fruit Fusion : fusionner les fruits avant que le plateau ne se"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Fruit Fusion Merge Puzzle Game",
+    "ar": "Fruit Fusion Merge Puzzle Game",
+    "fr": "Fruit Fusion Merge Puzzle Game"
+   }
+  },
+  {
+   "slug": "geometry-vibes-monster",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Geometry Vibes Monster: hold to climb, release to dive",
+    "ar": "Geometry Vibes Monster: أركيد الهروب",
+    "fr": "Geometry Vibes Monster : maintenir pour monter, relâcher pour plonger"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Geometry Vibes Monster: Skill-Based Arcade Game",
+    "ar": "Geometry Vibes Monster: Skill-Based Arcade Game",
+    "fr": "Geometry Vibes Monster: Skill-Based Arcade Game"
+   }
+  },
+  {
+   "slug": "hatch-or-steal-online",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Hatch or Steal: Online - Play Free in Your Browser",
+    "ar": "هاتش أور ستيل أونلاين - العب مجانًا في المتصفح",
+    "fr": "Hatch or Steal: Online - Jouez gratuitement dans le navigateur"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Hatch or Steal: Online",
+    "ar": "Hatch or Steal: Online",
+    "fr": "Hatch or Steal: Online"
+   }
+  },
+  {
+   "slug": "hedgies",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Hedgies: one hedgehog, one valley",
+    "ar": "Hedgies: قنفذ يبني مزرعة في وادٍ مهجور",
+    "fr": "Hedgies : un hérisson, une vallée"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Hedgies",
+    "ar": "Hedgies",
+    "fr": "Hedgies"
+   }
+  },
+  {
+   "slug": "hexa-master-3d-sort-puzzle",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Hexa Master 3D: sorting hexagons",
+    "ar": "Hexa Master 3D: Sort Puzzle: ترتيب السداسيات",
+    "fr": "Hexa Master 3D : ranger les hexagones"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Hexa Master 3D: Sort Puzzle",
+    "ar": "Hexa Master 3D: Sort Puzzle",
+    "fr": "Hexa Master 3D: Sort Puzzle"
+   }
+  },
+  {
+   "slug": "idle-train-empire",
+   "cat": "strategy",
+   "label": null,
+   "title": {
+    "en": "Idle Train Empire Tycoon: run the station",
+    "ar": "Idle Train Empire: إدارة محطة",
+    "fr": "Idle Train Empire Tycoon : gérer la gare"
+   },
+   "listed_in": [
+    "strategy"
+   ],
+   "name": {
+    "en": "Idle Train Empire Tycoon: Build Your Railway Station",
+    "ar": "Idle Train Empire Tycoon: Build Your Railway Station",
+    "fr": "Idle Train Empire Tycoon: Build Your Railway Station"
+   }
+  },
+  {
+   "slug": "im-a-monkey",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "I'm a Monkey: the zoo enclosure",
+    "ar": "I'm a Monkey: قرد في حديقة حيوان",
+    "fr": "I'm a Monkey : l'enclos du zoo"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "I'm a Monkey",
+    "ar": "I'm a Monkey",
+    "fr": "I'm a Monkey"
+   }
+  },
+  {
+   "slug": "island-expander",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Island Expander: an island that grows",
+    "ar": "Island Expander: جزيرة تتوسّع بالمناورة",
+    "fr": "Island Expander : une ile qui grandit"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Island Expander: Crafting and Territory Building",
+    "ar": "Island Expander: Crafting and Territory Building",
+    "fr": "Island Expander: Crafting and Territory Building"
+   }
+  },
+  {
+   "slug": "janggi-9-dan-korean-chess",
+   "cat": "strategy",
+   "label": null,
+   "title": {
+    "en": "Janggi 9 Dan: Korean chess, from 18 kyu to 9 dan",
+    "ar": "Janggi 9 Dan: الشطرنج الكوري",
+    "fr": "Janggi 9 Dan : les échecs coréens, du 18 kyu au 9 dan"
+   },
+   "listed_in": [
+    "strategy"
+   ],
+   "name": {
+    "en": "Janggi 9 Dan: Korean Chess",
+    "ar": "Janggi 9 Dan: Korean Chess",
+    "fr": "Janggi 9 Dan: Korean Chess"
+   }
+  },
+  {
+   "slug": "jelly-gobble",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Jelly Gobble: a jelly eats a town",
+    "ar": "Jelly Gobble: هلام يبلع بلدة",
+    "fr": "Jelly Gobble : une gelatine avale la ville"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Jelly Gobble io Game",
+    "ar": "Jelly Gobble io Game",
+    "fr": "Jelly Gobble io Game"
+   }
+  },
+  {
+   "slug": "light-heist-laser-lab",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Light Heist: Laser Lab - Sneak Past the Beams in Your Browser",
+    "ar": "Light Heist: Laser Lab: اتسلل بين الأشعة في المتصفح",
+    "fr": "Light Heist: Laser Lab : se glisser entre les faisceaux dans le navigateur"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Light Heist: Laser Lab",
+    "ar": "Light Heist: Laser Lab",
+    "fr": "Light Heist: Laser Lab"
+   }
+  },
+  {
+   "slug": "mad-city-racings-big-city-openworld",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Mad City Racings: open city racing",
+    "ar": "Mad City Racings: سباق مدينة مفتوحة",
+    "fr": "Mad City Racings : course en ville ouverte"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Mad City Racings Big City Openworld",
+    "ar": "Mad City Racings Big City Openworld",
+    "fr": "Mad City Racings Big City Openworld"
+   }
+  },
+  {
+   "slug": "mahjong-lines",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Mahjong Lines: connect matching tiles",
+    "ar": "Mahjong Lines: لغز وصل القطع بخطوط",
+    "fr": "Mahjong Lines : relier les tuiles identiques"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Mahjong Lines: Matching Puzzle Game",
+    "ar": "Mahjong Lines: Matching Puzzle Game",
+    "fr": "Mahjong Lines: Matching Puzzle Game"
+   }
+  },
+  {
+   "slug": "mahjong-puzzle-tile-match",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Mahjong Puzzle: Tile Match: connect the tiles",
+    "ar": "Mahjong Puzzle: Tile Match: لغز وصل القطع المتشابهة",
+    "fr": "Mahjong Puzzle : relier les tuiles"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Mahjong Puzzle: Tile Match",
+    "ar": "Mahjong Puzzle: Tile Match",
+    "fr": "Mahjong Puzzle: Tile Match"
+   }
+  },
+  {
+   "slug": "merge-arsenal-horde-rush",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Merge Arsenal: the spinning arsenal",
+    "ar": "Merge Arsenal: Horde Rush: دمج الأسلحة والبقاء",
+    "fr": "Merge Arsenal : l'arsenal qui tourne"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Merge Arsenal: Horde Rush",
+    "ar": "Merge Arsenal: Horde Rush",
+    "fr": "Merge Arsenal: Horde Rush"
+   }
+  },
+  {
+   "slug": "merge-defense-army-behind-the-wall",
+   "cat": "strategy",
+   "label": null,
+   "title": {
+    "en": "Merge Defense: buy, merge, hold the wall",
+    "ar": "Merge Defense: جيش خلف السور",
+    "fr": "Merge Defense : acheter, fusionner, tenir le mur"
+   },
+   "listed_in": [
+    "strategy"
+   ],
+   "name": {
+    "en": "Merge Defense: Army Behind the Wall",
+    "ar": "Merge Defense: Army Behind the Wall",
+    "fr": "Merge Defense: Army Behind the Wall"
+   }
+  },
+  {
+   "slug": "mine-survival-creative",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Mine - Survival & Creative: build before night",
+    "ar": "Mine - Survival & Creative: بناء وبقاء في المتصفح",
+    "fr": "Mine - Survival & Creative : bâtir avant la nuit"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Mine - Survival & Creative: Sandbox Simulation",
+    "ar": "Mine - Survival & Creative: Sandbox Simulation",
+    "fr": "Mine - Survival & Creative: Sandbox Simulation"
+   }
+  },
+  {
+   "slug": "monster-rush-evolution",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Monster Rush Evolution: eat and grow",
+    "ar": "Monster Rush: Evolution: وحش يتطوّر بالجمع",
+    "fr": "Monster Rush Evolution : manger et grandir"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Monster Rush: Evolution",
+    "ar": "Monster Rush: Evolution",
+    "fr": "Monster Rush: Evolution"
+   }
+  },
+  {
+   "slug": "moose-cafe",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Moose Cafe: a forest cafe that becomes a defence at night",
+    "ar": "Moose Cafe: إدارة مقهى مع دفاع",
+    "fr": "Moose Cafe : un café de forêt qui se défend la nuit"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Moose Cafe: Management and Tower Defense Game",
+    "ar": "Moose Cafe: Management and Tower Defense Game",
+    "fr": "Moose Cafe: Management and Tower Defense Game"
+   }
+  },
+  {
+   "slug": "moto-x3m",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Moto X3M: a bike over rough ground, against the clock",
+    "ar": "Moto X3M: دراجة على مسارات وعرة",
+    "fr": "Moto X3M : une moto sur terrain accidenté, contre le chrono"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Moto X3M Racing Stunt Game",
+    "ar": "Moto X3M Racing Stunt Game",
+    "fr": "Moto X3M Racing Stunt Game"
+   }
+  },
+  {
+   "slug": "my-perfect-farm-idle-tycoon",
+   "cat": "strategy",
+   "label": null,
+   "title": {
+    "en": "My Perfect Farm: a calm farm",
+    "ar": "My Perfect Farm: مزرعة هادئة",
+    "fr": "My Perfect Farm : une ferme paisible"
+   },
+   "listed_in": [
+    "strategy"
+   ],
+   "name": {
+    "en": "My Perfect Farm: Idle Tycoon",
+    "ar": "My Perfect Farm: Idle Tycoon",
+    "fr": "My Perfect Farm: Idle Tycoon"
+   }
+  },
+  {
+   "slug": "nuts-puzzle-sort-by-color",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Nuts Puzzle: sort the colours onto the screws",
+    "ar": "Nuts Puzzle: ترتيب الصواميل",
+    "fr": "Nuts Puzzle : trier les couleurs sur les vis"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Nuts Puzzle: Sort By Color",
+    "ar": "Nuts Puzzle: Sort By Color",
+    "fr": "Nuts Puzzle: Sort By Color"
+   }
+  },
+  {
+   "slug": "obby-defence",
+   "cat": "strategy",
+   "label": null,
+   "title": {
+    "en": "Obby Defence: action tower defence with orbiting swords",
+    "ar": "Obby Defence: دفاع وأكشن بالمكعبات",
+    "fr": "Obby Defence : un tower defense d'action aux épées orbitales"
+   },
+   "listed_in": [
+    "strategy"
+   ],
+   "name": {
+    "en": "Obby Defence! 3D Action Tower Defense Strategy",
+    "ar": "Obby Defence! 3D Action Tower Defense Strategy",
+    "fr": "Obby Defence! 3D Action Tower Defense Strategy"
+   }
+  },
+  {
+   "slug": "paintballzio",
+   "cat": "shooting",
+   "label": null,
+   "title": {
+    "en": "Paintballz.io: one ball and six arenas",
+    "ar": "Paintballz.io: معركة كرات الطلاء الجماعية",
+    "fr": "Paintballz.io : une bille et six arènes"
+   },
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "Paintballz.io First-Person Shooter",
+    "ar": "Paintballz.io First-Person Shooter",
+    "fr": "Paintballz.io First-Person Shooter"
+   }
+  },
+  {
+   "slug": "piece-of-cake-merge--bake",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Piece of Cake: merge and bake",
+    "ar": "Piece of Cake: دمج وطبخ",
+    "fr": "Piece of Cake : fusion et patisserie"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Piece of Cake: Merge & Bake",
+    "ar": "Piece of Cake: Merge & Bake",
+    "fr": "Piece of Cake: Merge & Bake"
+   }
+  },
+  {
+   "slug": "popping-candies",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Popping Candies: limited moves, shifting goals",
+    "ar": "Popping Candies: مطابقة الحلوى",
+    "fr": "Popping Candies : coups limités, objectifs changeants"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Popping Candies Matching Puzzle Game",
+    "ar": "Popping Candies Matching Puzzle Game",
+    "fr": "Popping Candies Matching Puzzle Game"
+   }
+  },
+  {
+   "slug": "rocket-bloom",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Rocket Bloom: hold to rise, release to fall, and catch it again",
+    "ar": "Rocket Bloom: صاروخ إلى الفضاء",
+    "fr": "Rocket Bloom : maintenir pour monter, relâcher pour rattraper"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Rocket Bloom Arcade Game",
+    "ar": "Rocket Bloom Arcade Game",
+    "fr": "Rocket Bloom Arcade Game"
+   }
+  },
+  {
+   "slug": "slap-league",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Slap League: timing in the ring",
+    "ar": "Slap League: صفعات ثلاثية الأبعاد",
+    "fr": "Slap League : le timing sur le ring"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Slap League: 3D Slap-Fighting Action Game",
+    "ar": "Slap League: 3D Slap-Fighting Action Game",
+    "fr": "Slap League: 3D Slap-Fighting Action Game"
+   }
+  },
+  {
+   "slug": "sniper-for-brainrots",
+   "cat": "shooting",
+   "label": null,
+   "title": {
+    "en": "Sniper for Brainrots: scope, collect and outrun the wave",
+    "ar": "Sniper for Brainrots: تصويب وجمع الشخصيات",
+    "fr": "Sniper for Brainrots : viser, collecter et devancer la vague"
+   },
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "Sniper for Brainrots",
+    "ar": "Sniper for Brainrots",
+    "fr": "Sniper for Brainrots"
+   }
+  },
+  {
+   "slug": "soccer-random",
+   "cat": "sports",
+   "label": null,
+   "title": {
+    "en": "Soccer Random: ragdoll football on one key",
+    "ar": "Soccer Random: كرة قدم بالمحاكاة الفيزيائية",
+    "fr": "Soccer Random : un football en ragdoll sur une seule touche"
+   },
+   "listed_in": [
+    "sports"
+   ],
+   "name": {
+    "en": "Soccer Random: Physics-Based Sports Game",
+    "ar": "Soccer Random: Physics-Based Sports Game",
+    "fr": "Soccer Random: Physics-Based Sports Game"
+   }
+  },
+  {
+   "slug": "tap-3d-wood-block-away",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Tap 3D Wood Block Away: hidden wooden cubes",
+    "ar": "Tap 3D Wood Block Away: لغز مكعبات خشبية مخفية",
+    "fr": "Tap 3D Wood Block Away : cubes cachés"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Tap 3D Wood Block Away",
+    "ar": "Tap 3D Wood Block Away",
+    "fr": "Tap 3D Wood Block Away"
+   }
+  },
+  {
+   "slug": "traffic-rush-online",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Traffic Rush Online: lanes and records",
+    "ar": "TRAFFIC Rush Online: قيادة في زحام المدينة",
+    "fr": "Traffic Rush Online : voies et records"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "TRAFFIC Rush Online",
+    "ar": "TRAFFIC Rush Online",
+    "fr": "TRAFFIC Rush Online"
+   }
+  },
+  {
+   "slug": "traffic-tuners",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Traffic Tuners - Build a Car and Dodge Traffic in Your Browser",
+    "ar": "Traffic Tuners: ابنِ عربيتك واعبر الزحام مجانًا في المتصفح",
+    "fr": "Traffic Tuners : construisez votre voiture et évitez le trafic dans le navigateur"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Traffic Tuners",
+    "ar": "Traffic Tuners",
+    "fr": "Traffic Tuners"
+   }
+  },
+  {
+   "slug": "yarn-fever-unravel-puzzle",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Yarn Fever! unravel puzzle: sort the threads",
+    "ar": "Yarn Fever! Unravel Puzzle: فرز الخيوط",
+    "fr": "Yarn Fever! : défaire et trier"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Yarn Fever! Unravel Puzzle",
+    "ar": "Yarn Fever! Unravel Puzzle",
+    "fr": "Yarn Fever! Unravel Puzzle"
+   }
+  },
+  {
+   "slug": "your-billiards-eight-ball",
+   "cat": "sports",
+   "label": null,
+   "title": {
+    "en": "Your Billiards Eight Ball: 8-ball in 3D",
+    "ar": "Your Billiards Eight Ball: بلياردو ثلاثي الأبعاد",
+    "fr": "Your Billiards Eight Ball : huit 3D"
+   },
+   "listed_in": [
+    "sports"
+   ],
+   "name": {
+    "en": "Your Billiards Eight Ball",
+    "ar": "Your Billiards Eight Ball",
+    "fr": "Your Billiards Eight Ball"
+   }
+  },
+  {
+   "slug": "zombie-drop-2",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Zombie Drop 2 - Break the Blocks and Land the Zombie",
+    "ar": "Zombie Drop 2: كسّر البلوكات ونزّل الزومبي",
+    "fr": "Zombie Drop 2 : casse les blocs et fais tomber le zombie"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Zombie Drop 2",
+    "ar": "Zombie Drop 2",
+    "fr": "Zombie Drop 2"
+   }
+  },
+  {
+   "slug": "billiards-on-ice",
+   "cat": "sports",
+   "label": null,
+   "title": {
+    "en": "Billiards on Ice, ten opponents on a rink that keeps changing",
+    "ar": "‎Billiards on Ice: بلياردو على الجليد أمام عشرة خصوم",
+    "fr": "Billiards on Ice, dix adversaires sur une glace qui change"
+   },
+   "listed_in": [
+    "sports"
+   ],
+   "name": {
+    "en": "Billiards on Ice",
+    "ar": "Billiards on Ice",
+    "fr": "Billiards on Ice"
+   }
+  },
+  {
+   "slug": "escapethepolice",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Escape the Police - Dodge the Law on a Three-Lane Road in Your Browser",
+    "ar": "Escape the Police: اهرب من البوليس على طريق بتلات حارات في المتصفح",
+    "fr": "Escape the Police : échapper à la police sur une route à trois voies"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Escape the Police",
+    "ar": "Escape the Police",
+    "fr": "Escape the Police"
+   }
+  },
+  {
+   "slug": "funny-shooter-2",
+   "cat": "shooting",
+   "label": null,
+   "title": {
+    "en": "Funny Shooter 2, hold your ground through waves of cartoon creatures",
+    "ar": "‎Funny Shooter 2: تصويب فكاهي في موجات من الكائنات",
+    "fr": "Funny Shooter 2, tenez bon face aux vagues de créatures cartoon"
+   },
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "Funny Shooter 2",
+    "ar": "Funny Shooter 2",
+    "fr": "Funny Shooter 2"
+   }
+  },
+  {
+   "slug": "jump-rally",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Jump Rally, hold the springs and let go at the right moment",
+    "ar": "‎Jump Rally: عربة زرقاء وفجوات تُقفز بالزنبرك",
+    "fr": "Jump Rally, retenez les ressorts et lâchez au bon moment"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Jump Rally",
+    "ar": "Jump Rally",
+    "fr": "Jump Rally"
+   }
+  },
+  {
+   "slug": "racing-ball-3d",
+   "cat": "two-player",
+   "label": null,
+   "title": {
+    "en": "Racing Ball 3D, roll a ball down a track that keeps changing",
+    "ar": "‎Racing Ball 3D: كرة على مسار يتغير باستمرار",
+    "fr": "Racing Ball 3D, faites rouler une bille sur une piste qui change"
+   },
+   "listed_in": [
+    "two-player"
+   ],
+   "name": {
+    "en": "Racing Ball 3D",
+    "ar": "Racing Ball 3D",
+    "fr": "Racing Ball 3D"
+   }
+  },
+  {
+   "slug": "roadracer2",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Road Racer 2 - Dodge Traffic on an Endless Road in Your Browser",
+    "ar": "Road Racer 2: اعبر الزحام على طريق لا ينتهي في المتصفح",
+    "fr": "Road Racer 2 : éviter le trafic sur une route sans fin, dans le navigateur"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Road Racer 2",
+    "ar": "Road Racer 2",
+    "fr": "Road Racer 2"
+   }
+  },
+  {
+   "slug": "sumo-shove",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Sumo Shove, keep your hippo inside the ring",
+    "ar": "‎Sumo Shove: فرس نهر يدفع الخصوم خارج الحلبة",
+    "fr": "Sumo Shove, gardez votre hippopotame dans le ring"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Sumo Shove",
+    "ar": "Sumo Shove",
+    "fr": "Sumo Shove"
    }
   }
  ]
