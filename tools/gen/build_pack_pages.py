@@ -109,6 +109,12 @@ def build(row, lang):
                 break
     # stage shape and poster
     s = s.replace("stage-land", "stage-land" if w >= h else "stage-port")
+    # the embed frame carries the game's declared size in data-gw/data-gh, and the page's own
+    # script sets --gar from it at runtime: left at the shell's 480x320 it overrode the geometry
+    # written below, so a portrait game still got a landscape stage.
+    s = re.sub(r'data-gw="\d+" data-gh="\d+"', 'data-gw="%d" data-gh="%d"' % (w, h), s)
+    s = re.sub(r'width=&quot;\d+&quot; height=&quot;\d+&quot;',
+               'width=&quot;%d&quot; height=&quot;%d&quot;' % (w, h), s)
     s = re.sub(r'--gar:\d+/\d+;--garr:[\d.]+;--garp:[\d.]+;--gpos:\d+/\d+;--gposr:[\d.]+',
                "--gar:%d/%d;--garr:%.5f;--garp:%.5f;--gpos:%d/%d;--gposr:%.5f"
                % (w, h, w / h, h / w, w, h, w / h), s, count=1)
@@ -125,6 +131,18 @@ def build(row, lang):
     for rowlab in ("Genre", "الفئة", "Catégorie", "Category"):
         s = re.sub(r'(<th scope="row"[^>]*>%s</th><td[^>]*>)(.*?)(</td>)' % re.escape(rowlab),
                    lambda m: m.group(1) + lab_crumb + m.group(3), s, count=1)
+    # the Screen cell was the SHELL's own value, so every page built from it said Landscape
+    # whatever the game does; the game's declared size is the ratio the stage renders at.
+    scr = {"en": ("Landscape", "Portrait"), "ar": ("أفقي", "عمودي"),
+           "fr": ("Paysage", "Portrait")}[lang][0 if w >= h else 1]
+    for rowlab in ("Screen", "الشاشة", "Écran"):
+        s = re.sub(r'(<th scope="row"[^>]*>%s</th><td[^>]*>)(.*?)(</td>)' % re.escape(rowlab),
+                   lambda m: m.group(1) + scr + m.group(3), s, count=1)
+    # and the stage's baked ratio constants stayed at the shell's own 1.50000, so a portrait
+    # game got a landscape frame with the poster cropped inside it
+    ratio = "%.5f" % (w / h)
+    s = re.sub(r'(\* )1\.50000(\)\))', lambda m: m.group(1) + ratio + m.group(2), s)
+    s = re.sub(r'(aspect-ratio:var\(--gar,)1\.50000(\))', lambda m: m.group(1) + ratio + m.group(2), s)
     s = re.sub(r'(More in|المزيد في|Plus de)\s*[A-Za-z\u0600-\u06FF]+',
                lambda m: m.group(1) + " " + lab_crumb, s)
     # the related cards were the SHELL's neighbours: a Racing page listed 8 Shooting games.
@@ -171,7 +189,9 @@ def build(row, lang):
 
     # the share links carry the donor's headline encoded in text=; the new page must not
     from urllib.parse import quote as _q
-    s = re.sub(r'(?<=[?&]text=)[^"&]*(?=["&])', _q(title, safe=""), s)
+    # the share URLs write the parameter as &amp;text=, so a lookbehind on [?&]text= never
+    # matched them and every share still posted the DONOR's title ("1941 Frozen Front online").
+    s = re.sub(r'([?&](?:amp;)?text=)[^"&]*', lambda m: m.group(1) + _q(title, safe=""), s)
     # embed
     embed = row["u"]
     new_src = "../../play-ext/?u=%s&t=%s&w=%d&h=%d&l=%s&nr=1" % (quote(tagged(embed), safe=""), quote(title, safe=""), w, h, lang)

@@ -13,7 +13,7 @@
  "counts": {
   "published": 570,
   "available": 85,
-  "written": 7,
+  "written": 9,
   "rejected": 27,
   "removed": 23,
   "controls-unverified-by-tooling": 2
@@ -10270,19 +10270,18 @@
   },
   {
    "slug": "war-tank-strategy-game",
-   "title": "War Tank Strategy Game",
+   "title": null,
    "category": "strategy",
+   "assigned_at": null,
+   "backfilled": null,
    "status": "published",
    "assigned_to": null,
-   "assigned_at": null,
    "tested_at": "2026-12-15T20:40:00+02:00",
    "tested_by": "boxgames games desk (task agent)",
    "input": null,
    "published_at": "2026-12-15T20:40:00+02:00",
    "reason": null,
    "note": "play record 2026-12-15: publisher embed (html5.gamemonetize.co/pi8d420dgd3gin6po7ftf2a31o08eai3)",
-   "provider_id": "pi8d420dgd3gin6po7ftf2a31o08eai3",
-   "embed": "https://html5.gamemonetize.co/pi8d420dgd3gin6po7ftf2a31o08eai3/",
    "source": "sent by main 14 Dec 2026; embed verified to serve the game"
   },
   {
@@ -11410,9 +11409,41 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "gunshipshootingattackgame3d",
+   "title": null,
+   "category": "shooting",
+   "assigned_at": null,
+   "backfilled": null,
+   "status": "written",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "help-me-brain-tricky-story",
    "title": "Help Me: Brain Tricky Story",
    "category": "puzzle",
+   "assigned_at": null,
+   "backfilled": null,
+   "status": "written",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "huntingfrog",
+   "title": null,
+   "category": "shooting",
    "assigned_at": null,
    "backfilled": null,
    "status": "written",

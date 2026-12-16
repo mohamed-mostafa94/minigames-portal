@@ -34,7 +34,9 @@ def main():
         art = article_block.extract(s)
         if not art:
             sys.exit('%s/%s: no article block' % (slug, lang))
-        parts = re.split(r'(?=<h2>)', art)
+        # the section headings on these pages are <h2 class="sec">, not a bare <h2>, so a
+        # split on '<h2>' found no section at all and every figure was silently skipped.
+        parts = re.split(r'(?=<h2[\s>])', art)
         out = parts[0]
         added = 0
         for i, chunk in enumerate(parts[1:]):

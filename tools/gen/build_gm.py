@@ -41,6 +41,41 @@ def poster_px(slug):
 #   --gar / --garr / --garp  aspect ratio for the frame
 #   --gpos / --gposr         poster crop ratio
 SPECS = {
+    "huntingfrog": dict(
+        title="Hunting Frog",
+        alt="hunting frog",
+        category=("Shooting", "\u062a\u0635\u0648\u064a\u0628", "Tir"),
+        crumb_href="../../category/shooting/",
+        embed="https://html5.gamemonetize.co/o6k4n2c396fmk1i5dkg8mqz7kw8ask0v/",
+        w=533, h=800,
+        poster=(533, 800),
+        fig=("Hunting Frog in the middle of a round: the green frog sits on a large lily pad near the bottom of a turquoise pond, its long pink tongue stretched out in a straight line towards a small red and black ladybird, with a blue fly and a dragonfly over the water and orange flowers on the lily pads, a star counter and a crown counter both at zero plus a round pause button at the top, and a green bar along the bottom edge",
+             "Hunting Frog في وسط جولة: الضفدع الأخضر قاعد على ورقة لوتس كبيرة قريب من تحت في بركة تركوازية، ولسانه الوردي الطويل ممدود في خط مستقيم ناحية دعيبة صغيرة حمرا وسودا، وفوق المية ذبابة زرقا ويعسوب، وزهور برتقالية على أوراق اللوتس، وفوق عدّاد نجوم وعدّاد تيجان الاتنين على صفر وجنبهم زرار إيقاف مؤقت مستدير، وشريط أخضر على طول الحرف اللي تحت",
+             "Hunting Frog au milieu d'une manche : la grenouille verte est posée sur un grand nénuphar vers le bas d'un étang turquoise, sa longue langue rose tendue en ligne droite vers une petite coccinelle rouge et noire, avec une mouche bleue et une libellule au-dessus de l'eau et des fleurs orange sur les nénuphars, un compteur d'étoiles et un compteur de couronnes tous deux à zéro et un bouton de pause rond en haut, et une barre verte le long du bord inférieur"),
+        genre_en="Shooting",
+        players=("1 player", "\u0644\u0627\u0639\u0628 \u0648\u0627\u062d\u062f", "1 joueur"),
+        platform=("Browser \u2013 mobile and desktop", "\u0627\u0644\u0645\u062a\u0635\u0641\u0651\u062d \u2013 \u0647\u0627\u062a\u0641 \u0648\u062d\u0627\u0633\u0628", "Navigateur \u2013 mobile et ordinateur"),
+        price=("Completely free", "\u0645\u062c\u0627\u0646\u064a \u0628\u0627\u0644\u0643\u0627\u0645\u0644", "Enti\u00e8rement gratuit"),
+        control=("Mouse or finger", "\u0641\u0623\u0631\u0629 \u0623\u0648 \u0625\u0635\u0628\u0639", "Souris ou doigt"),
+        control2=("Click or tap where the tongue should land", "\u062f\u0648\u0633 \u0623\u0648 \u0627\u0644\u0645\u0633 \u0627\u0644\u0645\u0643\u0627\u0646 \u0627\u0644\u0644\u064a \u0639\u0627\u064a\u0632 \u0627\u0644\u0644\u0633\u0627\u0646 \u064a\u0637\u0644\u0639 \u0644\u0647", "Cliquez ou touchez l'endroit o\u00f9 la langue doit arriver"),
+    ),
+    "gunshipshootingattackgame3d": dict(
+        title="GunShip Shooting Attack Game 3D",
+        alt="gunship shooting attack game 3d",
+        category=("Shooting", "\u062a\u0635\u0648\u064a\u0628", "Tir"),
+        crumb_href="../../category/shooting/",
+        embed="https://html5.gamemonetize.co/vxpxovxs5r64zrvrrjfz60mgxauv8ou1/",
+        w=1600, h=900,
+        fig=("GunShip Shooting Attack Game 3D opening screen: MISSION 1 in the top left, the D.COPTER RELOADED logo in the top right, a soldier in a cap holding a rifle in front of a blue and orange helicopter, question-mark supply crates and a red gun on a tripod around him, grey city blocks behind, and a red START button at the bottom right",
+             "GunShip Shooting Attack Game 3D شاشة البداية: MISSION 1 في أعلى اليسار، وشعار D.COPTER RELOADED في أعلى اليمين، وعسكري بكاب ماسك بندقية واقف قدام هليكوبتر أزرق وبرتقالي، وحواليه صناديق إمداد بعلامة استفهام ومدفع أحمر على حامل ثلاثي، وفي الخلفية عمارات رمادية، وزرار START أحمر أسفل اليمين",
+             "GunShip Shooting Attack Game 3D, écran d'ouverture : MISSION 1 en haut à gauche, le logo D.COPTER RELOADED en haut à droite, un soldat en casquette tenant un fusil devant un hélicoptère bleu et orange, des caisses de ravitaillement marquées d'un point d'interrogation et une arme rouge sur trépied autour de lui, des immeubles gris derrière, et un bouton START rouge en bas à droite"),
+        genre_en="Shooting",
+        players=("1 player", "\u0644\u0627\u0639\u0628 \u0648\u0627\u062d\u062f", "1 joueur"),
+        platform=("Browser \u2013 desktop", "\u0627\u0644\u0645\u062a\u0635\u0641\u0651\u062d \u2013 \u062d\u0627\u0633\u0628", "Navigateur \u2013 ordinateur"),
+        price=("Completely free", "\u0645\u062c\u0627\u0646\u064a \u0628\u0627\u0644\u0643\u0627\u0645\u0644", "Enti\u00e8rement gratuit"),
+        control=("Mouse", "\u0641\u0623\u0631\u0629", "Souris"),
+        control2=("Mouse aims, left click fires", "\u0627\u0644\u0641\u0623\u0631\u0629 \u062a\u0635\u0648\u0651\u0628 \u0648\u0627\u0644\u0632\u0631 \u0627\u0644\u0634\u0645\u0627\u0644 \u064a\u0637\u0644\u0642", "La souris vise, le clic gauche tire"),
+    ),
     "ramp-racing": dict(
         title="Ramp Racing",
         alt="ramp racing",
@@ -2639,6 +2674,108 @@ def _cat(slug, dest):
     return "arcade"
 
 
+PROSE_FLOOR = 550
+
+
+def _article_words(html):
+    import article_block
+    art = article_block.extract(html)
+    if art is None:
+        return 0
+    ps = re.findall(r"<p[^>]*>(.*?)</p>", art, re.S)
+    return sum(len(re.sub(r"<[^>]+>", " ", x).split()) for x in ps)
+
+
+def _replace_div(html, cls, new_html):
+    """Swap one <div class="cls"> element for new_html, counting nested divs.
+
+    A regex stops at the first inner </div>, which on these pages would cut the controls
+    box in half and leave its second row behind.
+    """
+    m = re.search(r'<div class="%s"[^>]*>' % re.escape(cls), html)
+    if not m:
+        return html
+    depth = 0
+    for d in re.finditer(r"<div\b|</div>", html[m.start():]):
+        depth += -1 if d.group(0) == "</div>" else 1
+        if depth == 0:
+            end = m.start() + d.end()
+            return html[:m.start()] + new_html + html[end:]
+    return html
+
+
+def _land_copy(slug, lang, path):
+    """Land tmpcopy/<slug>/<lang>.txt in the shell the pack builder just wrote.
+
+    build_pack_pages leaves the article and the FAQ out on purpose, because a pack row
+    carries no prose. A page that ships like that is a page with nothing on it, which is
+    worse than a page that is late, so this step is not optional: no copy file means the
+    build stops, and a landed article under PROSE_FLOOR stops it too.
+
+    Main, 16 Dec 2026: "صفحة فاضية تتنشر = عيب أخطر من أي تأخير."
+    """
+    copy = parse_copy(slug, lang)
+    if copy is None:
+        raise SystemExit("REFUSED: %s/%s has no copy file in tmpcopy/ - a page with no prose does not ship" % (slug, lang))
+    p = pathlib.Path(path)
+    s = p.read_text(encoding="utf-8")
+    if '<div class="article">' in s:
+        # a page that already carries prose keeps it; this step only fills an empty shell
+        pass
+    else:
+        block = '<div class="article">%s</div>\n<div class="faq">%s</div>\n' % (copy["ARTICLE"], copy["FAQ"])
+        i = s.find('<div class="faq">')
+        if i < 0:
+            i = s.rfind("</main>")
+        if i < 0:
+            raise SystemExit("REFUSED: %s/%s has no anchor for the article" % (slug, lang))
+        s = s[:i] + block + s[i:]
+        if '<p class="b2-glede">' not in s:
+            m = re.search(r"</h1>", s)
+            if m:
+                s = s[:m.end()] + '<p class="b2-glede">%s</p>' % copy["LEDE"] + s[m.end():]
+    # the info card came from the donor page, so it claimed the donor's platform and the
+    # donor's publisher: "Phone and computer" on a game that needs a mouse, and GamePix on a
+    # GameMonetize embed. Both are facts about THIS game and come from its spec and its URL.
+    idx = {"en": 0, "ar": 1, "fr": 2}[lang]
+    plat = (SPECS[slug].get("platform") or (None, None, None))[idx]
+    if plat:
+        for lab in ("Plays on", "\u064a\u0639\u0645\u0644 \u0639\u0644\u0649", "Fonctionne sur"):
+            s = re.sub(r'(<th scope="row"[^>]*>%s</th><td[^>]*>)(.*?)(</td>)' % re.escape(lab),
+                       lambda m: m.group(1) + plat + m.group(3), s, count=1)
+    spec = SPECS[slug]
+    # the facts grid and the controls box are the donor's too: one said the game runs on
+    # "mobile and desktop" while the card said desktop, and the controls told the reader to
+    # "Pick Campaigns or Pass & Play", which is the donor's title screen, not this game's.
+    fxplat = (spec.get("platform") or (None, None, None))[idx]
+    if fxplat:
+        s = re.sub(r'(<div><b>(?:Platform|Plateforme|\u0627\u0644\u0645\u0646\u0635\u0629)</b><span>)[^<]*(</span></div>)',
+                   lambda m: m.group(1) + fxplat + m.group(2), s, count=1)
+    ctl = (spec.get("control") or (None, None, None))[idx]
+    ctl2 = (spec.get("control2") or (None, None, None))[idx]
+    if ctl and ctl2:
+        head = {"en": "Controls", "ar": "\u0627\u0644\u062a\u062d\u0643\u0651\u0645", "fr": "Commandes"}[lang]
+        box = ('<div class="b2-ctl"><h2>%s</h2>\n      <div class="ctrl"><span>\U0001f5b1\ufe0f</span><span>%s</span></div>\n'
+               '      <div class="ctrl"><span>\U0001f5b1\ufe0f</span><span>%s</span></div></div>\n') % (head, ctl, ctl2)
+        s = _replace_div(s, "b2-ctl", box)
+    host = re.sub(r"^https?://", "", SPECS[slug].get("embed", "")).split("/")[0]
+    pub = {"play.gamepix.com": "GamePix", "html5.gamemonetize.co": "GameMonetize",
+           "html5.gamemonetize.games": "GameMonetize", "boxgames.online": "Box Games"}.get(host)
+    if pub:
+        for lab in ("Publisher", "\u0627\u0644\u0646\u0627\u0634\u0631", "\u00c9diteur"):
+            s = re.sub(r'(<th scope="row"[^>]*>%s</th><td[^>]*>)(.*?)(</td>)' % re.escape(lab),
+                       lambda m: m.group(1) + pub + m.group(3), s, count=1)
+    s = re.sub(r"<title>.*?</title>", lambda m: "<title>%s</title>" % copy["TITLE"].replace("&", "&amp;"), s, count=1, flags=re.S)
+    s = re.sub(r'<meta name="description" content="[^"]*"(?=>)',
+               lambda m: '<meta name="description" content="%s"' % copy["DESC"].replace('"', "&quot;"), s, count=1)
+    p.write_text(s, encoding="utf-8")
+    words = _article_words(s)
+    if words < PROSE_FLOOR:
+        raise SystemExit("REFUSED: %s/%s landed %d article words, the floor is %d" % (slug, lang, words, PROSE_FLOOR))
+    print("    %s words %d" % (lang, words))
+    return path
+
+
 def build(slug, lang, dry=False):
     """Build one page on the new shell.
 
@@ -2666,7 +2803,8 @@ def build(slug, lang, dry=False):
         return out
     import build_pack_pages
     out = build_pack_pages.build(row, lang)
-    print(f"  {lang}: {out} (new shell, no prose)")
+    out = _land_copy(slug, lang, out)
+    print(f"  {lang}: {out} (new shell, prose landed)")
     return out
 
 

@@ -2,14 +2,14 @@
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
   "puzzle": 209,
-  "shooting": 35,
+  "shooting": 36,
   "two-player": 14,
   "arcade": 205,
   "action": 55,
   "sports": 33,
   "racing": 26,
   "strategy": 17,
-  "all": 591
+  "all": 592
  },
  "games": [
   {
@@ -10871,6 +10871,40 @@
     "en": "War Tank Strategy Game - Play Free in Your Browser",
     "ar": "War Tank Strategy Game - العب مجانًا في المتصفح",
     "fr": "War Tank Strategy Game - Jouez gratuitement dans le navigateur"
+   }
+  },
+  {
+   "slug": "gunshipshootingattackgame3d",
+   "cat": "shooting",
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "GunShip Shooting Attack Game 3D",
+    "ar": "GunShip Shooting Attack Game 3D",
+    "fr": "GunShip Shooting Attack Game 3D"
+   },
+   "title": {
+    "en": "GunShip Shooting Attack Game 3D - Helicopter Combat in the Browser",
+    "ar": "GunShip Shooting Attack Game 3D - قتال الهليكوبتر في المتصفّح",
+    "fr": "GunShip Shooting Attack Game 3D - le combat en hélicoptère dans le navigateur"
+   }
+  },
+  {
+   "slug": "huntingfrog",
+   "cat": "shooting",
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "Hunting Frog",
+    "ar": "Hunting Frog",
+    "fr": "Hunting Frog"
+   },
+   "title": {
+    "en": "Hunting Frog - Catch Flies on a Lily Pad in the Browser",
+    "ar": "Hunting Frog - اصطاد الحشرات على ورقة اللوتس في المتصفّح",
+    "fr": "Hunting Frog - attraper des insectes sur un nénuphar dans le navigateur"
    }
   }
  ]

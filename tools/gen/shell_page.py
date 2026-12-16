@@ -66,7 +66,7 @@ def _article_span(source):
 DUPES = []
 
 
-def build(slug, lang, dest_root, row=None, source=None):
+def build(slug, lang, dest_root, row=None, source=None, orient=None):
     src_path = pathlib.Path(source) if source else (ROOT / OUT[lang] / slug / 'index.html')
     old = src_path.read_text(encoding='utf-8') if src_path.exists() else None
     s = SHELL[lang].read_text(encoding='utf-8')
@@ -100,7 +100,16 @@ def build(slug, lang, dest_root, row=None, source=None):
     rows = re.findall(r'<div class="info-row"><b>([^<]*)</b><span>(.*?)</span></div>', old, re.S)
     facts = {k.strip(): re.sub(r'\s+', ' ', v).strip() for k, v in rows}
     ctrls = re.findall(r'<div class="ctrl"><span>([^<]*)</span><span>(.*?)</span></div>', old, re.S)
-    orient = ORIENT[lang][0 if pw >= ph else 1]
+    # The poster is always 1600x1200, so its pixel size says nothing about how the game
+    # actually renders: every page built from it used to come out 'Landscape'. The row
+    # carries the game's own declared size, which is the ratio the frame renders at.
+    if orient not in ('portrait', 'landscape'):
+        rw, rh = (row or {}).get('w'), (row or {}).get('h')
+        if rw and rh:
+            orient = 'portrait' if rw < rh else 'landscape'
+        else:
+            orient = 'portrait' if pw < ph else 'landscape'
+    orient = ORIENT[lang][0 if orient == 'landscape' else 1]
 
     # ---------- poster, logo, embed ----------
     s = s.replace('/assets/posters/1941-frozen-front-l.webp', psrc)
@@ -110,7 +119,7 @@ def build(slug, lang, dest_root, row=None, source=None):
         s = re.sub(r'(class="poster-logo"[^>]*?)src="[^"]*"', lambda m: '%ssrc="%s"' % (m.group(1), lsrc), s)
     else:
         s = re.sub(r'<img[^>]*class="poster-logo"[^>]*>', '', s)
-    s = re.sub(r'data-src="[^"]*play-ext[^"]*"', lambda m: 'data-src="%s"' % embed, s, count=1)
+    s = re.sub(r'data-src="[^"]*play-ext[^"]*"', lambda m: 'data-src="%s"' % embed, s)
     s = re.sub(r'--posr:\d+/\d+', '--posr:%d/%d' % (pw, ph), s, count=1)
 
     # ---------- facts table: labels stay as the shell writes them, values come from the old page ----------
@@ -290,6 +299,19 @@ def build(slug, lang, dest_root, row=None, source=None):
         s = s.replace(_donor, h1.strip())
         s = s.replace(quote(_donor, safe=''), quote(h1.strip(), safe=''))
         s = s.replace(_donor.replace(' ', '+'), h1.strip().replace(' ', '+'))
+    # From the production agent's patch (16 Dec 2026): the share links and the embed box
+    # carry the donor's name in their own encodings, which the plain replaces never reach.
+    # the ar shell carries the donor's own Arabic title inside its fallback FAQ answer
+    s = s.replace('\u0644\u0639\u0628\u0629 \u062d\u0631\u0628 1941 \u2014 \u0627\u0644\u062c\u0628\u0647\u0629 \u0627\u0644\u0645\u062a\u062c\u0645\u062f\u0629', name)
+    # the share links carry the donor's headline in text=, written as &amp;text=, so a
+    # lookbehind on [?&]text= never matched it and every rebuilt page shared '1941 Frozen
+    # Front online'. The same fix build_pack_pages.py already carries.
+    s = re.sub(r'([?&](?:amp;)?text=)[^"&]*', lambda m: m.group(1) + quote(name, safe=''), s)
+    # the "Embed this game" box quotes a whole iframe, escaped with &quot;, and its
+    # title attribute still held the donor's own name in the ar and fr shells, which the
+    # plain donor replaces never touch.
+    s = re.sub(r'(<textarea[^>]*>(?:(?!</textarea>).)*?title=&quot;)[^&]*(&quot;)',
+               lambda m: m.group(1) + name + ' - Box Games' + m.group(2), s, flags=re.S)
 
     s = share_tags(s, f"{OUT[lang]}/{slug}/index.html")
 

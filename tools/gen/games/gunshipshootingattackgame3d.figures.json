@@ -1,0 +1,29 @@
+{
+ "en": {
+  "1": {
+   "tag": "start",
+   "w": 1600,
+   "h": 900,
+   "alt": "The opening screen of GunShip Shooting Attack Game 3D: MISSION 1 in the top left and the D.COPTER RELOADED logo in the top right, a soldier in a cap holding a rifle in front of a blue and orange helicopter, question-mark supply crates and a red gun on a tripod around him, grey city blocks behind, and a red START button at the bottom right",
+   "cap": "The opening screen as it loads: MISSION 1, the helicopter behind the soldier, and the START button that begins the first mission."
+  }
+ },
+ "ar": {
+  "1": {
+   "tag": "start",
+   "w": 1600,
+   "h": 900,
+   "alt": "شاشة البداية في GunShip Shooting Attack Game 3D: MISSION 1 في أعلى اليسار وشعار D.COPTER RELOADED في أعلى اليمين، وعسكري بكاب ماسك بندقية واقف قدام هليكوبتر أزرق وبرتقالي، وحواليه صناديق إمداد بعلامة استفهام ومدفع أحمر على حامل ثلاثي، وفي الخلفية عمارات رمادية، وزرار START أحمر أسفل اليمين",
+   "cap": "شاشة البداية وقت التحميل: MISSION 1، والهليكوبتر ورا العسكري، وزرار START اللي بيبدأ المهمة الأولى."
+  }
+ },
+ "fr": {
+  "1": {
+   "tag": "start",
+   "w": 1600,
+   "h": 900,
+   "alt": "L'écran d'ouverture de GunShip Shooting Attack Game 3D : MISSION 1 en haut à gauche et le logo D.COPTER RELOADED en haut à droite, un soldat en casquette tenant un fusil devant un hélicoptère bleu et orange, des caisses de ravitaillement marquées d'un point d'interrogation et une arme rouge sur trépied autour de lui, des immeubles gris derrière, et un bouton START rouge en bas à droite",
+   "cap": "L'écran d'ouverture au chargement : MISSION 1, l'hélicoptère derrière le soldat et le bouton START qui lance la première mission."
+  }
+ }
+}
