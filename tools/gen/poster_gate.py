@@ -28,6 +28,24 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 THRESHOLD = 5
 LANGS = ("", "ar/", "fr/")
 
+# False positives recorded with their evidence. A slug listed here is still measured and still
+# printed, but it does not block the push: the judgement and the proof are on the line itself
+# (Main, 16 Dec 2026 12:33 - the first two are HUD text inside the game's own screenshot, not titles).
+ALLOW_FILE = ROOT / "tools/gen/poster_gate_allow.txt"
+
+
+def allowed():
+    out = {}
+    if not ALLOW_FILE.exists():
+        return out
+    for line in ALLOW_FILE.read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.lstrip().startswith("#"):
+            continue
+        parts = line.split("\t")
+        if len(parts) >= 2:
+            out[parts[0].strip()] = (parts[1].strip(), parts[2].strip() if len(parts) > 2 else "")
+    return out
+
 
 def changed_slugs():
     import subprocess
@@ -158,6 +176,7 @@ def main():
     if not slugs:
         print("poster-gate: no game page in this push")
         return 0
+    allow = allowed()
     bad = 0
     for slug in slugs:
         p = poster_path(slug)
@@ -172,6 +191,10 @@ def main():
             continue
         print("%s  %-42s top0=%3d clusters=%3d span=%.2f  %s  | %s"
               % (verdict, slug, n, clusters, span, p.relative_to(ROOT), why))
+        if verdict == "FLAG" and slug in allow:
+            date, note = allow[slug]
+            print("ALLOW %-42s recorded %s: %s" % (slug, date, note))
+            continue
         bad += verdict == "FLAG"
     print("poster-gate: %d of %d flagged" % (bad, len(slugs)))
     return 1 if bad else 0
