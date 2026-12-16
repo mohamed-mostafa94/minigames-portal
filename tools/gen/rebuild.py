@@ -168,6 +168,9 @@ STEPS = [
     # fingerprints are stamped.
     # Pages whose source is thinner than the live page are left untouched and named, then the
     # gate below proves nothing thinner is left to publish.
+    # Main, 16 Dec 2026: every game page shows a real screenshot of the game. Two pages went
+    # live without one because add_figures.py never ran for them.
+    "check_game_figures.py",
     "restore_thin_pages.py",
     "check_content_loss.py",
     "version_assets.py",

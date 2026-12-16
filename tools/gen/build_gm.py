@@ -41,6 +41,24 @@ def poster_px(slug):
 #   --gar / --garr / --garp  aspect ratio for the frame
 #   --gpos / --gposr         poster crop ratio
 SPECS = {
+    "the-visitor": dict(
+        title="The Visitor",
+        alt="the visitor",
+        category=("Puzzle & Brain", "\u0623\u0644\u063a\u0627\u0632 \u0648\u0630\u0643\u0627\u0621", "R\u00e9flexion"),
+        crumb_href="../../category/puzzle/",
+        embed="https://play.gamepix.com/the-visitor/embed?sid=99N79",
+        w=550, h=340,
+        poster=(800, 500),
+        fig=("The Visitor's opening scene: a night lake with a full moon low over the water, a big tree leaning out over the bank with its leaves hanging down, a dark house behind it with one square window lit yellow, a worm with a red head standing on the grass, a fishing rod lying in the grass with a blue reel, a line of cattails along the water's edge, and a pale creature resting on a rock in the water on the left",
+             "مشهد البداية في The Visitor: بحيرة بالليل وقمر كامل واطي فوق المية، وشجرة كبيرة مايلة على الشط وورقها متهدّل، ووراها بيت غامق فيه شبّاك مربع واحد مضوّي أصفر، ودودة واقفة على النجيل براس حمرا، وصنارة صيد مرمية على النجيل ببكرة زرقا، وصف بوط على حرف المية، وعلى الشمال كائن باهت قاعد على صخرة في المية",
+             "La scene d'ouverture de The Visitor : un lac de nuit avec une pleine lune basse au-dessus de l'eau, un grand arbre penche sur la rive dont le feuillage retombe, une maison sombre derriere lui avec une seule fenetre carree eclairee en jaune, un ver a tete rouge debout dans l'herbe, une canne a peche couchee dans l'herbe avec un moulinet bleu, une ligne de massettes au bord de l'eau, et une creature pale posee sur un rocher dans l'eau a gauche"),
+        genre_en="Puzzle & Brain",
+        players=("1 player", "\u0644\u0627\u0639\u0628 \u0648\u0627\u062d\u062f", "1 joueur"),
+        platform=("Browser \u2013 desktop", "\u0627\u0644\u0645\u062a\u0635\u0641\u0651\u062d \u2013 \u062d\u0627\u0633\u0628", "Navigateur \u2013 ordinateur"),
+        price=("Completely free", "\u0645\u062c\u0627\u0646\u064a \u0628\u0627\u0644\u0643\u0627\u0645\u0644", "Enti\u00e8rement gratuit"),
+        control=("Mouse", "\u0641\u0623\u0631\u0629", "Souris"),
+        control2=("Click on things in the scene", "\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0623\u0634\u064a\u0627\u0621 \u0641\u064a \u0627\u0644\u0645\u0634\u0647\u062f", "Cliquez sur les objets de la scene"),
+    ),
     "huntingfrog": dict(
         title="Hunting Frog",
         alt="hunting frog",
