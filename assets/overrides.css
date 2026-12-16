@@ -421,14 +421,3 @@ html:has(.poster .play-req) .turn-cue,html.kbpage .stage .turn-cue{display:none!
   .poster{gap:6px!important}
 }
 
-/* 16 Dec 2026 10:42: the frame's control row must sit in the physical TOP-LEFT corner in every
-   language. In RTL the logical properties (inset-inline-start/-end, and the page's own inline
-   .stage-ctl rule) resolve to the right side and beat the plain declaration, so the physical
-   side is pinned here with a specificity above every other .stage-ctl rule. */
-html body .stage-frame>.stage-ctl{
-  /* direction:ltr makes every inset-inline-* inside this row resolve to the physical LEFT, so the
-     control lands top-left in Arabic too, whatever logical rule wins on the page. */
-  direction:ltr!important;
-  left:8px!important;right:auto!important;
-  inset-inline-start:auto!important;inset-inline-end:auto!important;
-  top:8px!important;bottom:auto!important}

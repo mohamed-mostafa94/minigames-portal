@@ -56,6 +56,19 @@
     var g=parseFloat(cs.getPropertyValue('--gposr'))||0;
     if(!g){ g=parseFloat(cs.getPropertyValue('--garr'))||1.3333; } return g>1; }
   var expandBtn=document.getElementById('expandBtn');
+  // 16 Dec 2026 (Main 11:51, from Mohamed): the control row must sit in the physical top-LEFT in
+  // every language. Measured on /ar/game/arrowmiz/: a linked stylesheet rule, an RTL-specific one and
+  // even an inline <style> with !important all leave it at rectLeft 335, while an inline !important
+  // pair on the element moves it to 19. So it is pinned here, once, where the row is wired - not in
+  // a loop and not in a requestAnimationFrame.
+  var ctlRow=expandBtn && expandBtn.closest('.stage-ctl');
+  if(ctlRow){
+    /* PHYSICAL pair only. The logical pair must not be set here: in RTL `inset-inline-end` IS
+       `left`, so declaring it after left:8px overrides it back to auto and the row returns to the
+       right (measured: style attribute held both pairs and the row sat at rectLeft 335). */
+    ctlRow.style.setProperty('left','8px','important');
+    ctlRow.style.setProperty('right','auto','important');
+  }
   // The expanded stage shows a back arrow on the same control that collapses it: same exit, clearer
   // promise. The glyph is injected here so every page gets it from one file, and the label it
   // announces stays the page's own localized Collapse string.
