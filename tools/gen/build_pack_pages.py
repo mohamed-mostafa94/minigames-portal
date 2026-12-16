@@ -97,7 +97,35 @@ def build(row, lang):
     # drop the donor's facts and instructions: we did not check this game's players or controls
     for lab in ("Players", "Controls", "Joueurs", "Commandes", "اللاعبون", "التحكّم", "التحكم"):
         s = re.sub(r'<div><b>%s</b><span>[^<]*</span></div>' % lab, '', s)
-    s = strip(s, r'<div class="b2-ctl">.*?</div>\s*(?=<div class="b2-nxhead")')
+    # the donor's Controls box goes whatever follows it: the old strip only fired when the box sat
+    # directly above b2-nxhead, so on the rest of the shells it stayed and the page carried two
+    # Controls boxes - the donor's claim and the game's own.
+    while True:
+        s, n = drop_block(s, "b2-ctl")
+        if not n:
+            break
+    # Main, 16 Dec 2026: the page must carry its own Controls box and Platform line. They used to
+    # be added by hand on every page because the generator wrote an empty box and no Platform row.
+    # Both come from the row now, and a row without them stops the build instead of shipping a
+    # page whose Controls line is the donor's.
+    controls = row.get("controls")
+    platform = row.get("platform")
+    if not controls or not platform or lang not in controls or lang not in platform:
+        raise SystemExit(
+            "PACK ROW %s has no controls/platform for %s: add row['controls'] and "
+            "row['platform'] (one entry per language) - the page may not ship an empty Controls "
+            "box or a missing Platform line" % (slug, lang))
+    h2 = {"en": "Controls", "ar": "التحكّم", "fr": "Commandes"}[lang]
+    rows = "".join('<div class="ctrl"><span>%s</span><span>%s</span></div>' % (e, t)
+                   for e, t in controls[lang])
+    ctlbox = '<div class="b2-ctl"><h2>%s</h2>%s</div>' % (h2, rows)
+    plat_label = {"en": "Platform", "ar": "الجهاز", "fr": "Plateforme"}[lang]
+    facts = '<div class="b2-facts"><div><b>%s</b><span>%s</span></div></div>' % (
+        plat_label, platform[lang])
+    if '<div class="article"' in s:
+        s = s.replace('<div class="article"', ctlbox + facts + '\n<div class="article"', 1)
+    else:
+        raise SystemExit("PACK ROW %s: no article to hang the Controls box above" % slug)
     s = strip(s, r'<a class="b2-bk"[^>]*>.*?</a>')
     # drop the prose we do not have
     s = strip(s, r'<p class="b2-glede">.*?</p>')
@@ -117,7 +145,7 @@ def build(row, lang):
                'width=&quot;%d&quot; height=&quot;%d&quot;' % (w, h), s)
     s = re.sub(r'--gar:\d+/\d+;--garr:[\d.]+;--garp:[\d.]+;--gpos:\d+/\d+;--gposr:[\d.]+',
                "--gar:%d/%d;--garr:%.5f;--garp:%.5f;--gpos:%d/%d;--gposr:%.5f"
-               % (w, h, w / h, h / w, w, h, w / h), s, count=1)
+               % (w, h, h / w, w / h, w, h, h / w), s, count=1)
     s = s.replace("assets/shots/1941-frozen-front-1-v1.webp", "assets/shots/%s-1-v1.webp" % slug)
     s = re.sub(r'(<img class="poster-bg"[^>]*?)width="\d+" height="\d+"', r'\1width="%d" height="%d"' % (w, h), s, count=1)
     s = s.replace('alt="1941 Frozen Front"', 'alt="%s"' % title)
