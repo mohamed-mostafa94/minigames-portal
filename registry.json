@@ -1550,7 +1550,7 @@
    "input": "mouse|touch",
    "published_at": null,
    "reason": null,
-   "note": "Tester report: playable, Level 1 reached in about 40 s including a ~15 s pre-roll; a drag moved and removed the red horizontal block; one pre-roll ad only; publisher instructions say mouse click or tap. Name on the publisher page is \"ColorBlockJam\", the feed says \"Color Block Jam 3D\" - the page must carry the publisher name. 2026-12-14: our tooling cannot control the game - taps, drags and key presses on a 800x600 frame changed nothing - so control stays unverified by tools. This is not a game defect; an earlier tester session did move and remove a red block. Frames to come from the tester.",
+   "note": "No page generated: en/ar/fr all return 404 on 2026-12-16 while the embed still answers 200. The status line is not a promise of a page; the pages are queued for generation and this row stays controls-unverified only until they exist.",
    "provider_id": "90132",
    "embed": "https://html5.gamemonetize.co/v2e8sff6u1n25egw59s8b2a1ziexd4f4/",
    "source": "gamemonetize"
@@ -1567,7 +1567,7 @@
    "input": null,
    "published_at": null,
    "reason": null,
-   "note": "Tester report: playable, the play area and a death/revive screen came up in about 45 s after one pre-roll ad. The control list is the publisher page's claim (WASD or arrows, click-drag joystick, Q tantrum, E banana, Esc/Space pause, touch drag) and the tester did not exercise it, so it stays unconfirmed here. The game killed the player within 45 s: the page must not call it easy. 2026-12-14 (second session): the tester could not get past the \"Continue unfinished battle\" modal, so our tooling cannot control this Unity canvas either. Control stays unverified by tools; this is not a game defect.",
+   "note": "No page generated: en/ar/fr all return 404 on 2026-12-16 while the embed still answers 200. The status line is not a promise of a page; the pages are queued for generation and this row stays controls-unverified only until they exist.",
    "provider_id": "94390",
    "embed": "https://html5.gamemonetize.co/r2vyepi3hnt86wvs2tj6tclac50r6ieo/",
    "source": "gamemonetize"
