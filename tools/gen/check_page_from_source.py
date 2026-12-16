@@ -82,8 +82,13 @@ def main():
                 nosource.append("%s" % rel)
                 continue
             text = norm(src.read_text(encoding="utf-8"))
+            # "Is <game> free?" is generated from the title, not inherited from another game,
+            # so it is not a finding; everything else must be in the source.
+            boiler = re.compile(r"^(is|هل|est).{0,60}(free|مجان|gratuit)")
             for q in Q.findall(page):
                 qn = norm(q)
+                if qn and boiler.match(qn):
+                    continue
                 if qn and qn not in text:
                     bad.append("%s: FAQ not in the source: %s" % (rel, norm(q)[:90]))
             # the JSON-LD description is generated from the title ("play <name> online for free,
