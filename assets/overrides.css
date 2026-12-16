@@ -231,8 +231,13 @@ body.expanded .stage>.stage-bar{border-top:1px solid var(--line)}
 .stage-frame>.stage-ctl{position:absolute!important;top:8px!important;bottom:auto!important;
   left:8px!important;right:auto!important;inset-inline-start:auto!important;inset-inline-end:auto!important;
   transform:none!important;display:flex!important;gap:8px!important;z-index:5!important}
-.stage-frame>.stage-ctl .bar-btn{position:static!important;background:var(--glass)!important;
-  color:var(--txt)!important;border:1px solid var(--line)!important;opacity:1!important}
+.stage-frame>.stage-ctl .bar-btn{position:static!important;
+  /* 16 Dec 2026 10:47 (Mohamed: "الزرار شبه مش باين"): a dark glass chip on a dark game is
+     invisible. Solid dark fill, a bright ring and a shadow separate it from any game art. */
+  background:rgba(8,12,20,.88)!important;color:#fff!important;
+  border:1.5px solid rgba(255,255,255,.6)!important;
+  box-shadow:0 4px 14px rgba(0,0,0,.6),0 0 0 1px rgba(0,0,0,.35)!important;
+  opacity:1!important}
 /* 16 Dec 2026 10:35 (Mohamed, via Main): the expand button sat under the game and, when it grew the
    frame, ended up off the screen. It is ABOVE the game now - bottom:calc(100% + 8px) puts the row just
    above the frame, still outside the iframe box so it never covers the provider's ad close button. */
@@ -421,6 +426,9 @@ html:has(.poster .play-req) .turn-cue,html.kbpage .stage .turn-cue{display:none!
    .stage-ctl rule) resolve to the right side and beat the plain declaration, so the physical
    side is pinned here with a specificity above every other .stage-ctl rule. */
 html body .stage-frame>.stage-ctl{
+  /* direction:ltr makes every inset-inline-* inside this row resolve to the physical LEFT, so the
+     control lands top-left in Arabic too, whatever logical rule wins on the page. */
+  direction:ltr!important;
   left:8px!important;right:auto!important;
   inset-inline-start:auto!important;inset-inline-end:auto!important;
   top:8px!important;bottom:auto!important}
