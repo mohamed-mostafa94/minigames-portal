@@ -124,13 +124,16 @@
 /ar/game/jumperbot* /ar/game/jumper-bot/ 301
 /fr/game/jumperbot* /fr/game/jumper-bot/ 301
 
-# Internal build and prototype trees are not pages of the site (Main, 16 Dec 2026 01:58): they
+# Internal prototype and test trees are not pages of the site (Main, 16 Dec 2026 01:58): they
 # answer a 301 to the home page instead of a 200 with half-built markup. Explicit rules, because a
 # splat in the middle of a path is not supported here.
+#
+# 16 Dec 2026 10:17: the three /from-box-games/*/build*/ rules that were here are REMOVED. They
+# were the outage Mohamed saw: /game/jawahir/ and /game/owned-sudoku/ frame these trees, so the
+# 301 to the home page loaded the home page inside the game iframe - the game never started, and
+# the failure looked like a broken game rather than a redirect. These are shipped games, not
+# half-built pages, and they must answer 200.
 /proto/* / 301
-/from-box-games/jawahir/build-v1/* / 301
-/from-box-games/owned-sudoku/build-v1/* / 301
-/from-box-games/snake-classic/build/* / 301
 /test/* / 301
 
 # BEGIN GENERATED RETIRED GAME REDIRECTS
