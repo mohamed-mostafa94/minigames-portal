@@ -224,6 +224,12 @@ def build(slug, lang, dest_root, row=None, source=None):
     # ---------- last: donor identity ----------
     s = s.replace('1941-frozen-front', slug).replace('1941 Frozen Front', name)
     s = s.replace('1941%20Frozen%20Front', quote(name, safe=''))
+    # The donor's own art carries its title in other cases: alt="1941 frozen front" and the
+    # poster figure's "1941 FROZEN FRONT" logo caption. Those three forms were not replaced, so
+    # every build that uses this shell stopped at the donor-string guard (arrowmiz, 16 Dec 2026).
+    s = s.replace('1941 FROZEN FRONT', name).replace('1941 frozen front', name)
+    # Share links and the embed URL carry the title form-encoded with plus signs.
+    s = s.replace('1941+Frozen+Front', name.replace(' ', '+'))
 
     s = share_tags(s, f"{OUT[lang]}/{slug}/index.html")
 
