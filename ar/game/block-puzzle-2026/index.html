@@ -619,7 +619,7 @@ var src=ifr.getAttribute('data-src')||ifr.getAttribute('src')||'';
 var gw=parseFloat(ifr.getAttribute('data-gw')||stage.getAttribute('data-gw'))||0;
 var gh=parseFloat(ifr.getAttribute('data-gh')||stage.getAttribute('data-gh'))||0;
 var m=/[?&]w=(\d+)[^&"]*&h=(\d+)/.exec(src);
-var w=gw||(m?+m[1]:0),h=gh||(m?+m[2]:0);
+var w=(m?+m[1]:0)||gw,h=(m?+m[2]:0)||gh;
 if(!(w>0)||!(h>0)){return}
 var r=w/h;
 stage.style.setProperty('--gar',w+'/'+h);

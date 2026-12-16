@@ -377,7 +377,7 @@ html body .stage-ctl #closeBtn::before{font-size:19px!important}
     <p class="up-cue" role="note"><span aria-hidden="true">⇕</span> أدر هاتفك إلى الوضع الرأسي لتلعب هذه اللعبة</p>
     <p class="turn-cue" role="note"><span aria-hidden="true">↻</span> أدر هاتفك إلى الوضع الأفقي لتلعب هذه اللعبة</p>
     <div class="stage-frame">
-      <iframe id="gameFrame" data-src="../../../play-ext/?u=https%3A%2F%2Fboxgames.online%2Ffrom-box-games%2Falnaji%2Fbuild%2Findex.html&t=%D8%AD%D8%B1%D8%A8%20%D8%A7%D9%84%D8%B2%D9%88%D9%85%D8%A8%D9%8A&w=1080&h=1920&l=ar&nr=1" title="حرب الزومبي" allowfullscreen data-gw="1080" data-gh="1920" allow="fullscreen; autoplay; gamepad; clipboard-write"></iframe>
+      <iframe id="gameFrame" data-src="../../../play-ext/?u=https%3A%2F%2Fboxgames.online%2Ffrom-box-games%2Falnaji%2Fbuild%2Findex.html&t=%D8%AD%D8%B1%D8%A8%20%D8%A7%D9%84%D8%B2%D9%88%D9%85%D8%A8%D9%8A&w=1080&h=1920&l=ar&nr=1" title="حرب الزومبي" allowfullscreen allow="fullscreen; autoplay; gamepad; clipboard-write" data-gw="1080" data-gh="1920"></iframe>
       <button class="poster" id="poster" aria-label="حرب الزومبي">
         <img class="poster-bg poster-bg-blur" src="/assets/posters/alnaji-l.webp" width="1600" height="1200" alt="" aria-hidden="true" decoding="async"><img class="poster-bg" src="/assets/posters/alnaji-l.webp" width="1600" height="1200" alt="" fetchpriority="high" decoding="async">
         <span class="poster-veil" aria-hidden="true"></span><img loading="eager" fetchpriority="high" class="poster-logo" src="/assets/icons/alnaji-240.commander-dec15.webp" alt="" width="240" height="240" decoding="async">
@@ -623,7 +623,7 @@ var src=ifr.getAttribute('data-src')||ifr.getAttribute('src')||'';
 var gw=parseFloat(ifr.getAttribute('data-gw')||stage.getAttribute('data-gw'))||0;
 var gh=parseFloat(ifr.getAttribute('data-gh')||stage.getAttribute('data-gh'))||0;
 var m=/[?&]w=(\d+)[^&"]*&h=(\d+)/.exec(src);
-var w=gw||(m?+m[1]:0),h=gh||(m?+m[2]:0);
+var w=(m?+m[1]:0)||gw,h=(m?+m[2]:0)||gh;
 if(!(w>0)||!(h>0)){return}
 var r=w/h;
 stage.style.setProperty('--gar',w+'/'+h);
