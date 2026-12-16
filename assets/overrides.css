@@ -350,6 +350,8 @@ body.expanded #expandBtn{top:10px!important;bottom:auto!important;left:calc(50% 
 @media(min-width:900px){
   body[data-poki] .b2-play{display:flex!important;flex-direction:column!important;align-items:center;gap:16px}
   body[data-poki] .b2-play>.b2-gcard{order:1;width:100%!important;max-width:100%!important}
+  body[data-poki]:has(.b2-gcard) .b2-play>.b2-gcard.b2-gcard-narrow{width:100%!important;max-width:100%!important}
+  body[data-poki]:has(.b2-gcard) .b2-play>.b2-gcard.b2-gcard-cover{width:100%!important;max-width:100%!important}
   body[data-poki] .b2-play>.b2-gcard .stage{width:100%!important;max-width:none!important}
   body[data-poki] .b2-play>.b2-rail{order:2;display:grid!important;grid-template-columns:repeat(8,132px)!important;
     gap:16px!important;justify-content:center!important;width:100%!important;max-height:none!important;overflow:visible!important}
