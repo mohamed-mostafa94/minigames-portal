@@ -157,6 +157,10 @@
    "reason": "play-test record says no-input: the game does not answer the arrow keys, so a visitor lands on a board that never moves. Indexed with a failing play test is worse than no page (Main, 16 Dec 2026).",
    "evidence": "tools/gen/play_tests.json entry for idle-game-dev-simulator records result no-input; noindex_evidence_gate.py flagged it as 'play-test record says no-input but the page is index' on 16 Dec 2026.",
    "recheck": "when a play test reaches a working round, lift this and the page returns to the index and the sitemap"
+  },
+  "trap-the-convoy": {
+   "date": "2026-12-16",
+   "evidence": "Excluded from the GamePix content batch by Main's decision on 16 Dec 2026 (final; not to be counted in any counter). No reason was given with the decision, so none is recorded here. The Arabic copy written for it was removed the same day and no page, catalogue record or sitemap line was ever created."
   }
  },
  "content_holds": {},
