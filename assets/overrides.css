@@ -444,9 +444,16 @@ html:has(.poster .play-req) .turn-cue,html.kbpage .stage .turn-cue{display:none!
 
 /* 16 Dec 2026 (Main): the "press play again" line was clipped by .poster's overflow:hidden - measured
    on /game/sumo-shove/ at 390 the line's bottom was 462 against the poster's 453 (9px cut), at 1280
-   571 against 559 (12px), French 469 against 453 (16px). The poster centres its children in a fixed
-   box, so a line that does not fit is simply cut. Pinning the line to the bottom of the poster keeps
-   it inside the box at every width and in every language, and leaves the play button centred. */
-.poster .play-hint{position:absolute!important;left:0!important;right:0!important;bottom:10px!important;margin:0 auto!important;width:auto!important}
-/* the page template carries its own `.poster .play-hint{position:relative}` later in the head, so
-   an equal-specificity rule here lost the cascade and the line kept being cut. */
+   571 against 559 (12px), French 469 against 453 (16px).
+   The poster is exactly full at 390: logo 118 + play circle 52 + label 18 + sub-line 30 + three 6px
+   gaps = 236px, which is the whole box, so the hint had nowhere to go. Pinning it to the bottom only
+   laid it over the sub-line (measured: hint 212-226, sub 206-236). The room comes from the logo and
+   the gaps instead, which keeps every line in its own place. */
+@media (max-width:820px){
+  .poster{gap:3px!important}
+  .poster .poster-logo{height:84px!important;max-height:84px!important}
+}
+@media (min-width:821px){
+  .poster{gap:6px!important}
+  .poster .poster-logo{height:104px!important;max-height:104px!important}
+}
