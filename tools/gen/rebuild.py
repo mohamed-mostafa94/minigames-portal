@@ -156,6 +156,12 @@ STEPS = [
     # exists, so a page without one is not touched at all. Both are idempotent.
     "fix_title_before_table.py",
     "add_video_slot.py",
+    # Main, 16 Dec 2026: a ?v= that is not the hash of the file it points at serves visitors the
+    # copy the edge cached under that URL. 10,350 of 12,347 refs were stale, which is how a fixed
+    # page kept looking unfixed. The fingerprints are generated here, last, and the gate below
+    # fails the build if any ref still disagrees with its file.
+    "version_assets.py",
+    "check_asset_fingerprints.py",
 ]
 
 
