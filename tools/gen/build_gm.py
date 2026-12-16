@@ -2477,6 +2477,24 @@ SPECS = {
         control=("Mouse, finger or keyboard", "\u0641\u0623\u0631\u0629 \u0623\u0648 \u0625\u0635\u0628\u0639 \u0623\u0648 \u0644\u0648\u062d\u0629 \u0645\u0641\u0627\u062a\u064a\u062d", "Souris, doigt ou clavier"),
         control2=("The publisher lists no control scheme for this game", "\u0627\u0644\u0646\u0627\u0634\u0631 \u0644\u0627 \u064a\u0630\u0643\u0631 \u0642\u0627\u0626\u0645\u0629 \u062a\u062d\u0643\u0645 \u0644\u0647\u0630\u0647 \u0627\u0644\u0644\u0639\u0628\u0629", "L'\u00e9diteur ne liste aucune commande pour ce jeu"),
     ),
+    "light-heist-laser-lab": dict(
+        title="Light Heist: Laser Lab",
+        alt="light heist laser lab",
+        category=("Puzzle", "\u0623\u0644\u063a\u0627\u0632", "Puzzle"),
+        crumb_href="../../category/puzzle/",
+        embed="https://html5.gamemonetize.co/xmsanq03dlcckj3sqa9i6t1a08udrfqk/",
+        w=960, h=600,
+        poster=(960, 600),
+        fig=("Light Heist: Laser Lab in its tutorial level: a grid of dark wall panels edged in cyan light, a golden crystal floating in the middle over a glow, two vertical red laser beams across the room, a small robot guard with a glowing blue eye at the bottom left, a portal with a yellow diamond in the top right, and the screen reading LAB 01 / THE QUIET JOB with WASD / ARROWS MOVE at the top left and RESTART and PAUSE at the top right",
+             "Light Heist: Laser Lab \u0641\u064a \u0645\u0633\u062a\u0648\u0649 \u0627\u0644\u0634\u0631\u062d: \u0634\u0628\u0643\u0629 \u0623\u0644\u0648\u0627\u062d \u062d\u064a\u0637\u0629 \u063a\u0627\u0645\u0642\u0629 \u0645\u062d\u062f\u0651\u062f\u0629 \u0628\u0636\u0648\u0621 \u0633\u0645\u0627\u0648\u064a\u060c \u0648\u0643\u0631\u064a\u0633\u062a\u0627\u0644\u0629 \u0630\u0647\u0628\u064a\u0629 \u0639\u0627\u064a\u0645\u0629 \u0641\u064a \u0627\u0644\u0646\u0635 \u0641\u0648\u0642 \u0648\u0647\u062c\u060c \u0648\u0634\u0639\u0627\u0639\u0627 \u0644\u064a\u0632\u0631 \u0623\u062d\u0645\u0631\u0627\u0646 \u0648\u0627\u0642\u0641\u0627\u0646 \u0641\u064a \u0627\u0644\u0623\u0648\u0636\u0629\u060c \u0648\u0631\u0648\u0628\u0648\u062a \u062d\u0627\u0631\u0633 \u0635\u063a\u064a\u0631 \u0628\u0639\u064a\u0646 \u0632\u0631\u0642\u0627 \u0645\u0636\u0648\u0651\u064a\u0629 \u062a\u062d\u062a \u0639\u0644\u0649 \u0627\u0644\u0634\u0645\u0627\u0644\u060c \u0648\u0628\u0648\u0627\u0628\u0629 \u0641\u064a\u0647\u0627 \u0645\u0639\u064a\u0651\u0646 \u0623\u0635\u0641\u0631 \u0641\u0648\u0642 \u0639\u0644\u0649 \u0627\u0644\u064a\u0645\u064a\u0646\u060c \u0648\u0639\u0644\u0649 \u0627\u0644\u0634\u0627\u0634\u0629 LAB 01 / THE QUIET JOB \u0648WASD / ARROWS MOVE \u0641\u0648\u0642 \u0639\u0644\u0649 \u0627\u0644\u0634\u0645\u0627\u0644 \u0648RESTART \u0648PAUSE \u0641\u0648\u0642 \u0639\u0644\u0649 \u0627\u0644\u064a\u0645\u064a\u0646",
+             "Light Heist: Laser Lab dans son niveau tutoriel : une grille de panneaux muraux sombres cern\u00e9s de lumi\u00e8re cyan, un cristal dor\u00e9 qui flotte au centre au-dessus d'une lueur, deux faisceaux laser rouges verticaux dans la salle, un petit robot garde \u00e0 l'\u0153il bleu lumineux en bas \u00e0 gauche, un portail au losange jaune en haut \u00e0 droite, et l'\u00e9cran indiquant LAB 01 / THE QUIET JOB avec WASD / ARROWS MOVE en haut \u00e0 gauche et RESTART et PAUSE en haut \u00e0 droite"),
+        genre_en="Puzzle",
+        players=("1 player", "\u0644\u0627\u0639\u0628 \u0648\u0627\u062d\u062f", "1 joueur"),
+        platform=("Browser \u2013 desktop with a keyboard", "\u0627\u0644\u0645\u062a\u0635\u0641\u0651\u062d \u2013 \u062d\u0627\u0633\u0648\u0628 \u0628\u0644\u0648\u062d\u0629 \u0645\u0641\u0627\u062a\u064a\u062d", "Navigateur \u2013 ordinateur avec clavier"),
+        price=("Completely free", "\u0645\u062c\u0627\u0646\u064a \u0628\u0627\u0644\u0643\u0627\u0645\u0644", "Enti\u00e8rement gratuit"),
+        control=("Keyboard", "\u0644\u0648\u062d\u0629 \u0645\u0641\u0627\u062a\u064a\u062d", "Clavier"),
+        control2=("WASD or the arrow keys to move, R to restart, Escape to pause", "WASD \u0623\u0648 \u0627\u0644\u0623\u0633\u0647\u0645 \u0644\u0644\u062d\u0631\u0643\u0629\u060c \u0648R \u0644\u0644\u0625\u0639\u0627\u062f\u0629\u060c \u0648Escape \u0644\u0644\u0625\u064a\u0642\u0627\u0641", "WASD ou les fl\u00e8ches pour bouger, R pour recommencer, \u00c9chap pour la pause"),
+    ),
 }
 
 def lang_of(lang):

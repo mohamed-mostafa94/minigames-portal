@@ -1,0 +1,46 @@
+==TITLE
+Light Heist: Laser Lab : se glisser entre les faisceaux dans le navigateur
+
+==DESC
+Un labo néon, un cristal doré, deux faisceaux rouges et un garde. Fais passer le robot à côté de la lumière, prends le cristal et rejoins le portail. Gratuit dans le navigateur.
+
+==LEDE
+Le labo 01 s'appelle le boulot tranquille : passer les faisceaux, prendre le cristal doré, le porter au portail. Le tutoriel affiche la règle dès l'écran de départ.
+
+==ALT
+Light Heist: Laser Lab dans son niveau tutoriel : une grille de panneaux sombres soulignés de cyan, un cristal doré qui flotte au centre avec une lueur dessous, deux faisceaux laser rouges verticaux dans la salle, un petit robot garde à l'œil lumineux en bas à gauche, un portail au losange jaune en haut à droite, et les commandes WASD ou flèches pour bouger, R pour recommencer, Échap pour mettre en pause
+
+==ARTICLE
+<h2 class="sec">Ce qu'est Light Heist: Laser Lab</h2>
+<p>Un jeu d'infiltration vu de dessus, dans un laboratoire néon. Vous êtes un petit robot dans une salle de panneaux sombres, gardée par des faisceaux laser et une machine en faction, avec une porte à atteindre.</p>
+<p>L'éditeur le décrit comme un puzzle de lumière où l'on tourne des miroirs et redirige des faisceaux vers des récepteurs d'énergie. Le niveau que nous avons ouvert ne marchait pas comme ça : c'était une infiltration entre deux faisceaux jusqu'à un cristal et un portail. Les deux descriptions sont là, et la différence vaut la peine d'être connue avant de commencer.</p>
+<h2 class="sec">L'écran de titre</h2>
+<p>Le jeu s'ouvre sur une carte qui nomme le boulot : Lab 01, The Quiet Job, sous le logo Light Heist: Laser Lab et la ligne steal the crystal. En dessous, trois lignes d'instructions : passer les faisceaux, prendre le cristal doré, le porter au portail et disparaître.</p>
+<p>Trois boutons suivent : Play, Level Select et Replay Tutorial. Deux interrupteurs dans les coins indiquent Music: On et SFX: On, et le laboratoire est visible derrière la carte, donc la salle n'est pas une surprise.</p>
+<h2 class="sec">La salle</h2>
+<p>Le niveau tutoriel est une grille de panneaux muraux sombres cernés de lumière cyan, avec un cadre lumineux autour du sol. Le cristal doré flotte au centre au-dessus d'une lueur, et deux faisceaux laser rouges se dressent entre lui et le portail.</p>
+<p>En bas à gauche, un petit robot garde tient sa place avec un œil bleu lumineux et une tourelle à côté. En haut à droite, le portail attend dans un cadre éclairé en vert avec un losange jaune au milieu : c'est ce que la carte appelle la sortie.</p>
+<h2 class="sec">Les commandes affichées</h2>
+<p>Le jeu ne cache pas ses commandes : WASD ou les flèches pour bouger, R pour recommencer, Échap pour la pause, et la même ligne est imprimée en bas de l'écran en rappel. Restart et Pause sont aussi des boutons en haut à droite, et Skip Tutorial se trouve en haut à gauche.</p>
+<h2 class="sec">Ce que le boulot demande</h2>
+<p>Mettez les trois instructions à côté de la salle et la forme d'un niveau apparaît : le cristal d'un côté des faisceaux, le portail de l'autre, le garde entre les deux. Le puzzle est donc un trajet, et les faisceaux sont la règle que ce trajet doit respecter.</p>
+<p>Le garde au milieu rend la ligne droite incertaine, et le vrai travail est de trouver le passage qui évite à la fois les faisceaux et lui, puis d'amener le cristal au portail sans repartir de zéro.</p>
+<p>La carte parle du boulot tranquille, et le ton est juste : ici le danger est un faisceau dans lequel on est entré, pas quelque chose qui vous poursuit.</p>
+<h2 class="sec">Les miroirs, et ce que dit l'éditeur</h2>
+<p>La description de l'éditeur décrit un autre jeu : tourner des miroirs, rediriger la lumière, activer des récepteurs d'énergie, dans des environnements néon faits pour tester la logique. C'est peut-être un laboratoire plus tardif plutôt que celui-ci, puisque le labo 01 est numéroté et que son tutoriel est une salle de déplacement.</p>
+<p>Nous n'allons pas décrire des mécaniques de miroirs que nous n'avons pas vues. Ce que nous pouvons dire, c'est que la carte, le tutoriel et la salle parlent tous de faire passer un robot d'un côté d'un faisceau à l'autre.</p>
+<h2 class="sec">Comment c'est construit</h2>
+<p>Le jeu est un build Unity WebGL, 960 par 600, et il s'est chargé dans le navigateur sans installation. Ce format est un rectangle paysage, ce qui convient à un ordinateur et à un téléphone tenu de côté.</p>
+<h2 class="sec">Téléphone et ordinateur</h2>
+<p>La liste des commandes est un clavier : WASD ou flèches, R et Échap. Aucune commande tactile n'est affichée, donc un téléphone aurait besoin de quelque chose que le jeu ne montre pas. Nous avons joué sur ordinateur.</p>
+<h2 class="sec">Ce que nous avons testé, et ce que nous n'avons pas testé</h2>
+<p>Nous l'avons ouverte, lu la carte de titre, appuyé sur Play, regardé le tutoriel se charger avec le cristal, les deux faisceaux, le garde et le portail à l'écran, et pris l'image ci-dessus dans cette salle.</p>
+<p>Nous n'avons pas déplacé le robot, pas ramassé le cristal, pas atteint le portail, pas ouvert Level Select ni Replay Tutorial, et pas essayé de téléphone. Le puzzle de miroirs de la description de l'éditeur est le sien, pas quelque chose que nous avons vu.</p>
+
+==FAQ
+<details><summary>Light Heist: Laser Lab est-il gratuit ?</summary><p>Oui. Il tourne dans le navigateur en build Unity WebGL, sans installation ni compte.</p></details>
+<details><summary>Comment bouger ?</summary><p>WASD ou les flèches, comme affiché sur l'écran du tutoriel. R recommence et Échap met en pause.</p></details>
+<details><summary>Quel est le but ?</summary><p>La carte le dit : passer les faisceaux, prendre le cristal doré, le porter au portail et disparaître.</p></details>
+<details><summary>Est-ce un puzzle de miroirs ?</summary><p>L'éditeur décrit des miroirs à tourner et de la lumière à rediriger. Le tutoriel que nous avons joué montrait un robot qui se glisse entre deux faisceaux vers un cristal et un portail, donc nous décrivons cela sans revendiquer de miroirs.</p></details>
+<details><summary>Est-ce que ça marche sur téléphone ?</summary><p>Les commandes affichées sont un clavier et aucune commande tactile n'apparaît. Nous avons joué sur ordinateur et pas essayé de téléphone.</p></details>
+<details><summary>À quoi servent les boutons dans les coins ?</summary><p>Restart et Pause en haut à droite, Skip Tutorial en haut à gauche, et les interrupteurs Music et SFX sur la carte de titre.</p></details>

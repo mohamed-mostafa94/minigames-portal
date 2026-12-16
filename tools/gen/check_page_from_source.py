@@ -42,12 +42,27 @@ def norm(s):
 
 
 def changed_pages():
+    """Pages this working tree has touched, including ones git does not track yet.
+
+    A patch lands as new files, so `git diff HEAD` sees nothing and the gate would pass
+    exactly when a brand new page is the thing to check. `git status --porcelain` lists
+    both."""
     try:
-        out = subprocess.run(["git", "diff", "--name-only", "HEAD"],
-                             cwd=ROOT, capture_output=True, text=True).stdout
+        out = subprocess.run(["git", "status", "--porcelain"], cwd=ROOT,
+                             capture_output=True, text=True).stdout
     except Exception:
         return None
-    return {l for l in out.splitlines() if l.endswith("index.html")}
+    pages = set()
+    for line in out.splitlines():
+        path = line[3:].strip().strip('"')
+        if path.endswith("index.html"):
+            pages.add(path)
+        elif path.endswith("/"):
+            # git collapses an untracked directory to one entry, so the pages inside it have to
+            # be expanded by hand
+            for p in (ROOT / path).rglob("index.html"):
+                pages.add(str(p.relative_to(ROOT)))
+    return pages
 
 
 def main():
