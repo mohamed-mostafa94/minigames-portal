@@ -1,16 +1,31 @@
-// 15 Dec 2026: the 19 removed game pages kept being served from the Pages asset layer after a
-// full zone purge, a narrow cache-bypass rule and a fresh deployment. A Function is answered
-// before a static asset, so these exact paths answer 410 Gone here. Literal paths only - no
-// pattern, no wildcard: the 5000 healthy pages must never reach this file's branch.
-const GONE = new Set(["avatar-maker", "boca-moca-freelancer", "burger-restaurant-simulator-3d", "card-pyramid-solitaire-classic", "cartoon-flight", "crime-detective-spot-differencs", "domino-legend", "draw-to-home-draw-the-line", "emoji-solitaire", "four-colors", "fractal-combat-x", "hair-salon-3d", "jigpic-solitaire", "klondike-classic-1-or-3-cards", "laser-survivor", "meow-captcha", "merge-cooking-game", "midnight-house", "princess-rescue-fruit-connect", "princess-vs-shark", "queen-of-the-maze", "rope-chef", "santa-vs-zomby-2", "solitaire-master", "solitaire-the-collection", "spider-solitaire", "spin-unlock", "sunleaf", "teleport-blade-ninja-strike", "timber-guy", "underwater", "valiant-knight-save-the-princess", "veg2f874uzu82mvtikks8arw746amvwa", "xmas-furious"]);
+// 16 Dec 2026: 410 Gone for a game page we retired on purpose.
+//
+// Two defects made this dead since 15 Dec 18:07 (commit fed9113244), and both are fixed here:
+//   1. the set held bare slugs ("solitaire-master") while the code compared the whole pathname
+//      ("/game/solitaire-master/"), so no path ever matched and every retired page fell through
+//      to the Pages asset layer, which still answers 200 for 27 of them;
+//   2. _routes.json routed only 18 of the 34 slugs to this Function, so 16 never got here at all.
+// The slug is now taken out of /game/<slug>/, /ar/game/<slug>/ or /fr/game/<slug>/ (trailing
+// slash optional) and matched against a literal set. Nothing else reaches the branch, and the
+// set plus the routes are generated from removed_slugs.json by tools/gen/gen_gone.py - never
+// hand-edited.
+const GONE = new Set(["avatar-maker", "boca-moca-freelancer", "burger-restaurant-simulator-3d", "card-pyramid-solitaire-classic", "cartoon-flight", "christmas-fishing", "crime-detective-spot-differencs", "domino-legend", "draw-to-home-draw-the-line", "emoji-solitaire", "four-colors", "fractal-combat-x", "hair-salon-3d", "jigpic-solitaire", "klondike-classic-1-or-3-cards", "laser-survivor", "meow-captcha", "merge-cooking-game", "midnight-house", "princess-rescue-fruit-connect", "princess-vs-shark", "queen-of-the-maze", "rope-chef", "santa-run", "santa-vs-zomby-2", "solitaire-master", "solitaire-the-collection", "spider-solitaire", "spin-unlock", "sunleaf", "teleport-blade-ninja-strike", "timber-guy", "underwater", "valiant-knight-save-the-princess", "veg2f874uzu82mvtikks8arw746amvwa", "wizard-santa-jump", "xmas-furious"]);
+
+const GAME_PATH = /^\/(?:(?:ar|fr)\/)?game\/([^/]+)\/?$/;
 
 export async function onRequest(context) {
-  const url = new URL(context.request.url);
-  if (GONE.has(url.pathname)) {
-    return new Response("410 Gone", {
-      status: 410,
-      headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "no-store" },
-    });
+  const { pathname } = new URL(context.request.url);
+  if (pathname.indexOf('/game/') === -1) return context.next();
+  const m = GAME_PATH.exec(pathname);
+  if (m) {
+    let slug = m[1];
+    try { slug = decodeURIComponent(slug); } catch (e) { /* keep the raw segment */ }
+    if (GONE.has(slug)) {
+      return new Response('410 Gone', {
+        status: 410,
+        headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store' },
+      });
+    }
   }
   return context.next();
 }
