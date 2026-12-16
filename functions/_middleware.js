@@ -23,7 +23,8 @@ export async function onRequest(context) {
     if (GONE.has(slug)) {
       return new Response('410 Gone', {
         status: 410,
-        headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store' },
+        // Cached at the edge so a repeat visit to a retired page costs no Workers request.
+        headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'public, s-maxage=86400' },
       });
     }
   }

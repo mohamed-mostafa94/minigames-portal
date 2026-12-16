@@ -18,16 +18,24 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 MW = ROOT / "functions" / "_middleware.js"
 ROUTES = ROOT / "_routes.json"
 SLUGS = ROOT / "tools" / "gen" / "removed_slugs.json"
+# The slugs the Pages asset layer still answered 200 for (measured 16 Dec 2026 07:34 EET). Only
+# these need a Function route: every game page view costs one Workers request against the 100,000
+# a day free plan, and 654 pages x 3 languages of wildcard routing measured 99.79k requests a day.
+LIVE_200 = ROOT / "tools" / "gen" / "gone_live_200.json"
+RULE_CAP = 100
 LINE = re.compile(r'^const GONE = new Set\(\[.*?\]\);$', re.S | re.M)
+
+
+def game_paths(slug):
+    return ["/game/%s/" % slug, "/ar/game/%s/" % slug, "/fr/game/%s/" % slug]
 
 
 def projected(slugs):
     """The two file bodies these slugs imply, keyed by path.
 
-    _routes.json caps out at 100 rules and 37 retired slugs need 111 paths, so the routes are the
-    three game wildcards rather than one entry per retired page: Pages runs the Function for every
-    game page and the middleware answers from its own literal set, which is also what keeps a
-    future retirement from needing a routes change at all.
+    The 410 set is every removed slug. The routes are only the paths that still answer 200 from
+    the asset layer, because a route is a Workers request on every visit and the free plan allows
+    100,000 a day; wildcard routing measured 99.79k requests a day and would have hit the cap.
     """
     src = MW.read_text()
     if not LINE.search(src):
@@ -35,7 +43,12 @@ def projected(slugs):
     new = "const GONE = new Set(%s);" % json.dumps(sorted(slugs), ensure_ascii=False)
     routes = json.loads(ROUTES.read_text())
     keep = [p for p in routes["include"] if not re.match(r'^/(?:ar/|fr/)?game/', p)]
-    routes["include"] = keep + ["/game/*", "/ar/game/*", "/fr/game/*"]
+    live = json.loads(LIVE_200.read_text())
+    wanted = keep + [p for s in sorted(live) for p in game_paths(s)]
+    if len(wanted) > RULE_CAP:
+        raise SystemExit("routes need %d rules, the Pages cap is %d: prune gone_live_200.json "
+                         "of slugs that already answer 404" % (len(wanted), RULE_CAP))
+    routes["include"] = wanted
     return {MW: LINE.sub(lambda m: new, src, count=1),
             ROUTES: json.dumps(routes, indent=0) + "\n"}
 
