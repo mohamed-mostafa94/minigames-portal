@@ -434,8 +434,4 @@ html:has(.poster .play-req) .turn-cue,html.kbpage .stage .turn-cue{display:none!
      the frame's last 2px sat under it (measured frame bottom 347 vs bar top 345) */
   html body .b2-play .b2-gcard.b2-gcard-narrow .stage{
     height:calc(100dvh - 4px)!important;width:100%!important;max-height:calc(100dvh - 4px)!important}
-  /* the caption line sits inside the stage and costs the game 32px of height; in landscape the game
-     gets that space back (measured on /ar/game/8bit-classic-pingpong/: frame 385x178 with it, 38px
-     taller without). Portrait and desktop keep it. */
-  html body .b2-play .b2-gcard.b2-gcard-narrow .stage-cap{display:none!important}
 }
