@@ -343,10 +343,6 @@ body[data-poki] .b2-play{margin-top:0!important;padding-top:0!important}
 body[data-poki] main{padding-top:0!important}
 body[data-poki] .crumbs{margin-bottom:8px!important}
 
-/* The stage shows one picture. The publisher icon was a second image drawn over the poster, in the
-   middle of the play button's column; it belongs in the cards and the breadcrumb, not on the stage. */
-.poster .poster-logo{display:none!important}
-
 /* A keyboard-only page on a phone promised "turn the phone sideways", which hands nobody a keyboard.
    The poster already says the true line in the page's own language, so the false banner goes, and
    four games that do run on a phone sit under the card. Nothing here touches the stage box. */
