@@ -11,6 +11,13 @@
   "unverified_retest_pending": "the cloud browser could not reach or interact with a playable frame; this is a tooling limit, not evidence the game does not play. It does not keep a page out of the index, and it is not a pass: re-test is owed."
  },
  "tests": {
+  "block-blast-2048": {
+    "date": "2026-12-16",
+    "result": "plays",
+    "where": "site player",
+    "preroll": "yes - the provider export page showed a Let's Play button, then a video ad with a Close Ad button, before the game frame appeared",
+    "evidence": "Read in Chromium at 1280x720 on 2026-12-16: after closing the ad the game frame showed the 2048 board (5x5 blocks with 2,4,8,16,32,64) and the hint 'Tap a block to merge it with another block of the same number', score 0, with hammer and shuffle boosters at 3. Four clicks at spread points inside the frame left the title screen and produced 3 distinct frames of the board. Two earlier attempts reached no canvas at all (the ad did not clear), which is why the verdict needed a third attempt."
+  },
   "bolts-and-nuts": {
    "date": "2026-12-15",
    "result": "plays",
