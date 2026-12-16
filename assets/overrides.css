@@ -367,3 +367,4 @@ html:has(.poster .play-req) .turn-cue,html.kbpage .stage .turn-cue{display:none!
 .kbpick span{font-size:11px;line-height:1.25;padding:5px 6px 7px;color:var(--dim);overflow:hidden;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;min-height:3.9em;text-overflow:ellipsis}
 /* 16 Dec 2026: the phone picks block is a phone recommendation; on desktop it stretched a four-column grid across 1280 and left a hole under it. */
 @media(min-width:760px){.kbpicks{display:none!important}}
+@media(min-width:760px){.b2-play > .b2-gcard.b2-gcard-narrow.b2-gcard-cover{height:auto!important;align-self:start!important}}
