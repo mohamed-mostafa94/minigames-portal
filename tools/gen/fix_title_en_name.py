@@ -35,7 +35,10 @@ def short_name(g):
     name = ((g.get("name") or {}).get("en") or "").strip()
     if name:
         return re.sub(r"\s+online$", "", name).strip()
-    name = re.split(r"\s+(?:online\s+)?[–-]\s+", g["title"]["en"])[0].strip()
+    # kh-safe 2026-12-16: a catalogue row without a title falls back to its name or slug
+    # instead of raising KeyError and stopping the whole build.
+    _t = (g.get("title") or {}).get("en") or (g.get("name") or {}).get("en") or g["slug"]
+    name = re.split(r"\s+(?:online\s+)?[–-]\s+", _t)[0].strip()
     return re.sub(r"\s+online$", "", name).strip()
 
 

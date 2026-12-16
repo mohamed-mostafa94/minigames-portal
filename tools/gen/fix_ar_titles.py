@@ -15,7 +15,9 @@ TITLES = json.loads((ROOT / "tools" / "gen" / "ar_titles.json").read_text(encodi
 H1S = json.loads((ROOT / "tools" / "gen" / "ar_h1.json").read_text(encoding="utf-8"))
 CAT = json.loads((ROOT / "tools" / "gen" / "catalogue.json").read_text(encoding="utf-8"))
 ROWS = CAT["games"] if isinstance(CAT, dict) else CAT
-NAME = {r["slug"]: r["name"]["en"] for r in ROWS}
+NAME = {r["slug"]: ((r.get("name") or {}).get("en")
+                        or re.split(r"\s+(?:online\s+)?[–-]\s+", ((r.get("title") or {}).get("en") or r["slug"]))[0].strip())
+        for r in ROWS}
 AR = re.compile(r"[\u0600-\u06FF]")
 # The rest of the Arabic catalogue: same descriptor table as the h1, so the two never disagree.
 for slug, desc in H1S.items():

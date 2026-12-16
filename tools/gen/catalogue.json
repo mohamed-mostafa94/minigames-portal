@@ -13,6 +13,42 @@
  },
  "games": [
   {
+   "slug": "alnaji",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Zombie War 2026, play our zombie survival game in your browser",
+    "ar": "حرب الزومبي، العب لعبة النجاة من الزومبي في متصفحك",
+    "fr": "Guerre des zombies 2026, jouez à notre jeu de survie zombie dans votre navigateur"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Zombie War 2026",
+    "ar": "حرب الزومبي",
+    "fr": "Guerre des zombies 2026"
+   }
+  },
+  {
+   "slug": "arrowmiz",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Arrow Maze 2026 - a browser arrow puzzle",
+    "ar": "أروميز 2026، لغز أسهم في المتصفح",
+    "fr": "Labyrinthe des flèches 2026, un puzzle de flèches dans le navigateur"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Arrow Maze 2026",
+    "ar": "أروميز 2026",
+    "fr": "Labyrinthe des flèches 2026"
+   }
+  },
+  {
    "slug": "100-doors-escape-puzzle",
    "cat": "puzzle",
    "label": null,
@@ -237,24 +273,6 @@
    "pack": "b1b2"
   },
   {
-   "slug": "alnaji",
-   "cat": "action",
-   "label": null,
-   "title": {
-    "en": "Zombie War 2026, play our zombie survival game in your browser",
-    "ar": "حرب الزومبي، العب لعبة النجاة من الزومبي في متصفحك",
-    "fr": "Guerre des zombies 2026, jouez à notre jeu de survie zombie dans votre navigateur"
-   },
-   "listed_in": [
-    "action"
-   ],
-   "name": {
-    "en": "Zombie War 2026",
-    "ar": "حرب الزومبي",
-    "fr": "Guerre des zombies 2026"
-   }
-  },
-  {
    "slug": "andys-factory",
    "cat": "arcade",
    "label": null,
@@ -364,24 +382,6 @@
     "arcade"
    ],
    "pack": "15"
-  },
-  {
-   "slug": "arrowmiz",
-   "cat": "puzzle",
-   "label": null,
-   "title": {
-    "en": "Arrow Maze 2026 - a browser arrow puzzle",
-    "ar": "أروميز 2026، لغز أسهم في المتصفح",
-    "fr": "Labyrinthe des flèches 2026, un puzzle de flèches dans le navigateur"
-   },
-   "listed_in": [
-    "puzzle"
-   ],
-   "name": {
-    "en": "Arrow Maze 2026",
-    "ar": "أروميز 2026",
-    "fr": "Labyrinthe des flèches 2026"
-   }
   },
   {
    "slug": "ball-sort-puzzle-game",
@@ -10861,7 +10861,17 @@
    "cat": "strategy",
    "listed_in": [
     "strategy"
-   ]
+   ],
+   "name": {
+    "en": "War Tank Strategy Game",
+    "ar": "War Tank Strategy Game",
+    "fr": "War Tank Strategy Game"
+   },
+   "title": {
+    "en": "War Tank Strategy Game - Play Free in Your Browser",
+    "ar": "War Tank Strategy Game - العب مجانًا في المتصفح",
+    "fr": "War Tank Strategy Game - Jouez gratuitement dans le navigateur"
+   }
   }
  ]
 }

@@ -213,7 +213,17 @@ def main():
     changed = {}
     # Sequential on purpose: a process pool hung here, and the whole pass takes about two
     # minutes, which is cheap next to a build that cannot finish.
-    manifest = json.loads(MANIFEST.read_text(encoding="utf-8")) if MANIFEST.exists() else {}
+    # kh-manifest-recover 2026-12-16: the manifest is a generated cache, not a source. A corrupt
+    # one (a lost slug key leaves an orphan block, so json refuses the whole file) stopped the
+    # build at this step. Read it when it parses; otherwise start empty and let this pass write
+    # every entry again from the catalogue.
+    try:
+        manifest = json.loads(MANIFEST.read_text(encoding="utf-8")) if MANIFEST.exists() else {}
+        if not isinstance(manifest, dict):
+            raise ValueError("manifest is not a JSON object")
+    except Exception as exc:
+        print("make_tiles: manifest unreadable (%s); rebuilding it from the catalogue" % exc)
+        manifest = {}
     for i, slug in enumerate(slugs):
         if i and i % 10 == 0:      # bank progress: a long pass must survive being cut short
             MANIFEST.write_text(json.dumps(manifest, indent=1, sort_keys=True) + "\n", encoding="utf-8")

@@ -42,6 +42,9 @@ import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 STEPS = [
+    # Main, 16 Dec 2026: a catalogue row missing name or title stopped three repair steps with
+    # KeyError. The gap is data, so it is caught first and named, before anything is written.
+    "check_catalogue_fields.py",
     # The model: one canonical skeleton per language, named-field rows, drawer counts from
     # catalogue.json, and a gate that refuses any page that would lose a word.
     "unify_all.py",
