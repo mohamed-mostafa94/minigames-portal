@@ -68,6 +68,10 @@ def targets():
 CHIP = re.compile(r'(<a class="b2-ch[^"]*" href="(?:/(?:ar|fr))?/(?:games|category/([a-z-]+)|computer-games)/">'
                   r'<span>[^<]*</span><b>)(\d+)(</b></a>)')
 LEAD = re.compile(r'(<div class="b2-lead"><p><b>)(\d+)(</b>)')
+# kh-catprose 2026-12-16 (Main 19:12): the listing's opening sentence carried its own number and
+# nothing rewrote it, so /games/ said «653 games in one list» under a grid of 655 while the chips
+# said 655. Two numbers on one page is the thing Google and the reader both notice.
+CATPROSE = re.compile(r'(<p class="b2-catprose">)(\d+)(\s+(?:games|jeux|لعبة))')
 HREF_GAME = re.compile(r'href="(?:/(?:ar|fr))?/game/([a-z0-9-]+)/"')
 
 
@@ -173,6 +177,12 @@ def sync(check_only=False):
             return m.group(1) + str(want_lead) + m.group(3)
 
         new = LEAD.sub(lead_sub, new)
+        def catprose_sub(m):
+            if int(m.group(2)) != want_lead:
+                changes.append("%s catprose: %s -> %d" % (path.relative_to(ROOT), m.group(2), want_lead))
+            return m.group(1) + str(want_lead) + m.group(3)
+
+        new = CATPROSE.sub(catprose_sub, new)
         if new != html and not check_only:
             path.write_text(new, encoding="utf-8")
     # The counts block in catalogue.json is the tally every other check reads: keep it
