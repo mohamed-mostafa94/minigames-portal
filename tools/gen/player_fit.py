@@ -93,39 +93,11 @@ if(playState()){ bw=Math.min(W,H*r); bh=bw/r;
   ifr.style.setProperty('position','relative','important');
   ifr.style.setProperty('inset','auto','important');
 } else {
-  /* A landscape phone has almost no vertical room, and H-top mixes the page's own scroll position
-     into the game's height, so the same page settled on a different frame on different loads
-     (measured 100x178, 164x292 and 138x245 at 844x390 with identical CSS). There the frame comes
-     from the stage's own height minus the control bar instead. */
-  var avail;
-  if(matchMedia('(min-width:700px) and (max-height:520px)').matches){
-    var barEl=document.querySelector('.stage-bar');
-    var barH=(barEl&&barEl.offsetHeight)||44;
-    avail=(stage.clientHeight||0)-barH;
-    if(!(avail>0)){ avail=H-((stage.getBoundingClientRect().top)||0)-10; }
-  } else {
-    var top=stage.getBoundingClientRect().top||0;
-    avail=H-top-10;
-  }
-  bw=Math.min(stage.clientWidth||W,avail*r); bh=bw/r;
+  var top=stage.getBoundingClientRect().top||0;
+  bw=Math.min(stage.clientWidth||W,(H-top-10)*r); bh=bw/r;
 }
 if(!(bw>0)||!(bh>0))return;
 box(frameEl,bw,bh); box(ifr,bw,bh);
-/* on a landscape phone the card is exactly the frame plus its 12px side padding, so the stage is not
-   a wide empty box with a small game in the corner and no page content sits beside the game */
-var cardEl=stage.closest?stage.closest('.b2-gcard'):null;
-if(cardEl&&matchMedia('(min-width:700px) and (max-height:520px)').matches){
-  cardEl.style.setProperty('width',Math.round(bw+26)+'px','important');
-  /* the page scrolls to the player on load but stops short of the top, which left the bottom of the
-     frame below the fold (measured: stage at y=120 in a 390px viewport, 76px of frame cut off). In
-     landscape the card goes to the top of the screen once, so the whole frame is visible. */
-  if(!window.__khFitScrolled){
-    var cardTop=cardEl.getBoundingClientRect().top+window.pageYOffset;
-    if(Math.abs(window.pageYOffset-cardTop)>4){ window.scrollTo(0,cardTop); window.__khFitScrolled=true; }
-  }
-}else if(cardEl&&cardEl.style.getPropertyValue('width')){
-  cardEl.style.removeProperty('width');
-}
 }
 var tick=0;
 function startFit(){ if(tick) return; tick=setInterval(fit,300); }
