@@ -1,15 +1,15 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "puzzle": 209,
-  "shooting": 36,
-  "two-player": 14,
-  "arcade": 205,
   "action": 55,
+  "puzzle": 207,
+  "shooting": 37,
+  "two-player": 14,
+  "arcade": 199,
   "sports": 33,
   "racing": 26,
   "strategy": 17,
-  "all": 592
+  "all": 585
  },
  "games": [
   {
