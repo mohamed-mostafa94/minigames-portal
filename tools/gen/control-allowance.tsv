@@ -4,97 +4,97 @@
 # platform tokens: mobile, tablet, desktop
 # caption: phone (the stage card says plays right here) or computer (it says so and asks for a keyboard)
 # orientation: landscape (the stage carries the turn-the-phone cue while it plays) or portrait
-jewel-blocks	finger	mobile,tablet	phone	portrait	
-super-candy-jewels	finger,mouse	mobile,tablet,desktop	phone	portrait	
-princess-rescue-fruit-connect	finger	mobile,tablet	phone	portrait	
-underwater	finger	mobile,tablet	phone	landscape	
-ocean-crash	finger	mobile,tablet	phone	portrait	
-tiny-tomb	keyboard,arrows	desktop	computer	portrait	
-spin-unlock	mouse,finger	mobile,desktop	phone	landscape	
-erase-the-extra-part	mouse,finger	mobile,desktop	phone	landscape	
-scampurr	mouse,finger	mobile,desktop	phone	landscape	
-house-design-match-3	mouse,finger	mobile,desktop	phone	landscape	
-arrow-escape-maze-puzzle	mouse,finger	mobile,desktop	phone	landscape	
-war-the-knights	mouse	mobile,tablet,desktop	phone	landscape	
-turbo-dismounting	mouse	mobile,tablet,desktop	phone	landscape	
-1941-frozen-front	mouse,finger	mobile,tablet,desktop	phone	landscape	
-flip-trickster-parkour-simulator	finger	mobile,tablet,desktop	phone	landscape	
-cat-clicker	mouse,finger	mobile,tablet,desktop	phone	landscape	
+jewel-blocks	finger	mobile,tablet	phone	portrait		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+super-candy-jewels	finger,mouse	mobile,tablet,desktop	phone	portrait		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+princess-rescue-fruit-connect	finger	mobile,tablet	phone	portrait		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+underwater	finger	mobile,tablet	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+ocean-crash	finger	mobile,tablet	phone	portrait		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+tiny-tomb	keyboard,arrows	desktop	computer	portrait		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+spin-unlock	mouse,finger	mobile,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+erase-the-extra-part	mouse,finger	mobile,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+scampurr	mouse,finger	mobile,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+house-design-match-3	mouse,finger	mobile,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+arrow-escape-maze-puzzle	mouse,finger	mobile,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+war-the-knights	mouse	mobile,tablet,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+turbo-dismounting	mouse	mobile,tablet,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+1941-frozen-front	mouse,finger	mobile,tablet,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+flip-trickster-parkour-simulator	finger	mobile,tablet,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+cat-clicker	mouse,finger	mobile,tablet,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
 stickman-street-fighting	keyboard,arrows	desktop	computer	landscape	PC controls lit in the game's own panel; the phone icon does nothing at 390 and 844, no on-screen buttons ever appear (writer, 10 Dec)
-worms-zone	mouse,finger	mobile,tablet,desktop	phone	landscape	
-stickman-archero-fight	keyboard	desktop	computer	landscape	
-wild-west-gun-game	mouse,keyboard	desktop	computer	landscape	
-brutal-zombies	mouse,keyboard	desktop	computer	landscape	
-subway-sprint-3d	arrows,finger	mobile,tablet,desktop	phone	portrait	
-mad-racing-hill-climb	finger	mobile,tablet,desktop	phone	landscape	
-boxing-stars	finger,mouse	mobile,tablet,desktop	phone	landscape	
-punch-boxing-for-dummy	finger,mouse	mobile,tablet,desktop	phone	portrait	
-boxing-hero-punch-champions	finger,mouse	mobile,tablet,desktop	phone	portrait	
-combat-landing	arrows,keyboard	desktop	computer	landscape	
-golf-orbit	mouse,finger	mobile,tablet,desktop	phone	landscape	
-yenemy-io	mouse,keyboard,finger	mobile,tablet,desktop	phone	landscape	
-ww2-call-of-sniper	mouse,keyboard	desktop	computer	landscape	
-battle-shot-elite	mouse,keyboard	desktop	computer	landscape	
-frontline-assault	mouse,keyboard	desktop	computer	landscape	
-strykon	mouse,keyboard	desktop	computer	landscape	
-parkourcraft	mouse,keyboard	desktop	computer	landscape	
-bomber-friends	arrows,keyboard	desktop	computer	landscape	
-supercars-zombie-driving	keyboard	desktop	computer	landscape	
-world-of-wartanks	arrows,keyboard	desktop	computer	landscape	
-counter-stickman	finger	mobile,tablet,desktop	phone	landscape	
-fractal-combat-x	arrows,keyboard,mouse	mobile,tablet,desktop	phone	landscape	
-in-space	mouse,keyboard,arrows	mobile,tablet,desktop	phone	landscape	
-run-gun-robots	finger,keyboard	mobile,tablet,desktop	phone	landscape	
-ww1-battle-simulator	mouse	mobile,tablet,desktop	phone	landscape	
-zombie-fortress-defense-empire	mouse	desktop	computer	landscape	
-punch-master	mouse	desktop	computer	landscape	
-defend-the-castle	mouse,finger	mobile,tablet,desktop	phone	portrait	
-toss-ammo	arrows,finger	mobile,tablet,desktop	phone	landscape	
-knockback-knights	keyboard,finger	mobile,tablet,desktop	phone	landscape	
-squad-tower	mouse,finger	mobile,tablet,desktop	phone	landscape	
-drunken-duel	mouse,finger,keyboard	mobile,tablet,desktop	phone	landscape	
-stickman-assault-prison-strike	mouse,keyboard,finger	mobile,tablet,desktop	phone	landscape	
-archer-2023	mouse,finger	mobile,tablet,desktop	phone	portrait	
-green-slaughter	keyboard,mouse	desktop	computer	landscape	
-gelatino	mouse,finger	mobile,tablet,desktop	phone	portrait	
-seat-the-guests	mouse,finger,keyboard	mobile,tablet,desktop	phone	both	
-break-ice	mouse,finger,keyboard	mobile,tablet,desktop	phone	both	
-morphit	finger,mouse	mobile,tablet,desktop	phone	portrait	
-castel-war-3d	mouse,finger	mobile,tablet,desktop	phone	both	
-space-tower-defense	mouse,finger,keyboard	mobile,tablet,desktop	phone	landscape	
-commando-force-2	mouse,keyboard	desktop	computer	landscape	
-fps-sniper-shooting	mouse,keyboard	desktop	computer	landscape	
-tower-crush	finger,mouse	mobile,tablet,desktop	phone	landscape	
-cerkio	finger,mouse	mobile,tablet,desktop	phone	portrait	
-snow-mo-cannon-shooting-game	finger,mouse	mobile,tablet,desktop	phone	portrait	
-bouncing-egg	finger,mouse	mobile,tablet,desktop	phone	portrait	
-protect-my-dog	finger,mouse	mobile,tablet,desktop	phone	landscape	
-big-donuts-mania	finger,mouse	mobile,tablet,desktop	phone	portrait	
-tiny-boxes	finger,mouse	mobile,tablet,desktop	phone	portrait	
-jelly-mash	finger,mouse	mobile,tablet,desktop	phone	portrait	
-fruitmaster	finger,mouse	mobile,tablet,desktop	phone	portrait	
-war-of-tanks-3d	keyboard,mouse	desktop	computer	landscape	
-pull-the-thread-puzzle	finger	mobile,tablet,desktop	phone	portrait	
-mini-springs	keyboard	desktop	computer	landscape	
-stickman-simulator-final-battle	finger,mouse	mobile,tablet,desktop	phone	landscape	
-parmesan-partisan	mouse,finger	mobile,tablet,desktop	phone	landscape	
+worms-zone	mouse,finger	mobile,tablet,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+stickman-archero-fight	keyboard	desktop	computer	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+wild-west-gun-game	mouse,keyboard	desktop	computer	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+brutal-zombies	mouse,keyboard	desktop	computer	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+subway-sprint-3d	arrows,finger	mobile,tablet,desktop	phone	portrait		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+mad-racing-hill-climb	finger	mobile,tablet,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+boxing-stars	finger,mouse	mobile,tablet,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+punch-boxing-for-dummy	finger,mouse	mobile,tablet,desktop	phone	portrait		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+boxing-hero-punch-champions	finger,mouse	mobile,tablet,desktop	phone	portrait		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+combat-landing	arrows,keyboard	desktop	computer	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+golf-orbit	mouse,finger	mobile,tablet,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+yenemy-io	mouse,keyboard,finger	mobile,tablet,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+ww2-call-of-sniper	mouse,keyboard	desktop	computer	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+battle-shot-elite	mouse,keyboard	desktop	computer	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+frontline-assault	mouse,keyboard	desktop	computer	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+strykon	mouse,keyboard	desktop	computer	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+parkourcraft	mouse,keyboard	desktop	computer	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+bomber-friends	arrows,keyboard	desktop	computer	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+supercars-zombie-driving	keyboard	desktop	computer	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+world-of-wartanks	arrows,keyboard	desktop	computer	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+counter-stickman	finger	mobile,tablet,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+fractal-combat-x	arrows,keyboard,mouse	mobile,tablet,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+in-space	mouse,keyboard,arrows	mobile,tablet,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+run-gun-robots	finger,keyboard	mobile,tablet,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+ww1-battle-simulator	mouse	mobile,tablet,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+zombie-fortress-defense-empire	mouse	desktop	computer	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+punch-master	mouse	desktop	computer	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+defend-the-castle	mouse,finger	mobile,tablet,desktop	phone	portrait		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+toss-ammo	arrows,finger	mobile,tablet,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+knockback-knights	keyboard,finger	mobile,tablet,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+squad-tower	mouse,finger	mobile,tablet,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+drunken-duel	mouse,finger,keyboard	mobile,tablet,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+stickman-assault-prison-strike	mouse,keyboard,finger	mobile,tablet,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+archer-2023	mouse,finger	mobile,tablet,desktop	phone	portrait		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+green-slaughter	keyboard,mouse	desktop	computer	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+gelatino	mouse,finger	mobile,tablet,desktop	phone	portrait		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+seat-the-guests	mouse,finger,keyboard	mobile,tablet,desktop	phone	both		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+break-ice	mouse,finger,keyboard	mobile,tablet,desktop	phone	both		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+morphit	finger,mouse	mobile,tablet,desktop	phone	portrait		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+castel-war-3d	mouse,finger	mobile,tablet,desktop	phone	both		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+space-tower-defense	mouse,finger,keyboard	mobile,tablet,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+commando-force-2	mouse,keyboard	desktop	computer	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+fps-sniper-shooting	mouse,keyboard	desktop	computer	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+tower-crush	finger,mouse	mobile,tablet,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+cerkio	finger,mouse	mobile,tablet,desktop	phone	portrait		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+snow-mo-cannon-shooting-game	finger,mouse	mobile,tablet,desktop	phone	portrait		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+bouncing-egg	finger,mouse	mobile,tablet,desktop	phone	portrait		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+protect-my-dog	finger,mouse	mobile,tablet,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+big-donuts-mania	finger,mouse	mobile,tablet,desktop	phone	portrait		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+tiny-boxes	finger,mouse	mobile,tablet,desktop	phone	portrait		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+jelly-mash	finger,mouse	mobile,tablet,desktop	phone	portrait		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+fruitmaster	finger,mouse	mobile,tablet,desktop	phone	portrait		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+war-of-tanks-3d	keyboard,mouse	desktop	computer	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+pull-the-thread-puzzle	finger	mobile,tablet,desktop	phone	portrait		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+mini-springs	keyboard	desktop	computer	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+stickman-simulator-final-battle	finger,mouse	mobile,tablet,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+parmesan-partisan	mouse,finger	mobile,tablet,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
 boost-balloon	keyboard,finger	mobile,tablet,desktop	phone	landscape	a pointer press on the balloon changed its state and the score, one button held; the game's own page says tap and hold on a phone; observed in a desktop-UA browser with a mouse, not on a phone
 strike-galaxy-attack	keyboard	desktop	computer	landscape	publisher's own control list names the keyboard only, W A S D or arrows, and lists no touch control for the browser build; the embed declares its own frame at 1280x720, measured live 10 Dec 2026, so the page paints it landscape
-injection-invasion	finger,mouse	mobile,tablet,desktop	phone	landscape	
+injection-invasion	finger,mouse	mobile,tablet,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
 dodge-the-bull	keyboard,finger	mobile,tablet,desktop	phone	landscape	phone-tap measured 16 Dec 06:20: GamePix embed in an iPhone-UA browser at 390x844 with touch emulation; the game's own title card reads 'Tap any place in the arena and the clown steps toward it' and the play screen draws 'Tap a spot to step that way'; a real touchscreen tap at CSS 90,470 moved the clown from the ring centre to the lower left, toward the tap. The earlier note here (a mouse press in a desktop-UA browser) is superseded; frames /downloads/vis/bull-G.png and bull-H.png
-geom-etrys	finger,mouse	mobile,tablet,desktop	phone	portrait	
-evil-invader	keyboard,mouse	desktop	computer	landscape	
-chasinghunters	mouse,finger	mobile,tablet,desktop	phone	portrait	
-galactic-pixel-storm	mouse,finger	mobile,tablet,desktop	phone	landscape	
-guilty-sniper	mouse,finger	mobile,tablet,desktop	phone	portrait	
-othello-reversi	finger	mobile,tablet,desktop	phone	both	
-dots-and-boxes-deluxe	finger	mobile,tablet,desktop	phone	landscape	
-tennis-1vs1	finger	mobile,tablet,desktop	phone	landscape	
-8bit-classic-pingpong	keyboard	desktop	computer	landscape	
-pong-with-powers	keyboard	desktop	computer	landscape	
-tank-duel	keyboard,finger	mobile,tablet,desktop	phone	landscape	
+geom-etrys	finger,mouse	mobile,tablet,desktop	phone	portrait		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+evil-invader	keyboard,mouse	desktop	computer	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+chasinghunters	mouse,finger	mobile,tablet,desktop	phone	portrait		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+galactic-pixel-storm	mouse,finger	mobile,tablet,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+guilty-sniper	mouse,finger	mobile,tablet,desktop	phone	portrait		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+othello-reversi	finger	mobile,tablet,desktop	phone	both		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+dots-and-boxes-deluxe	finger	mobile,tablet,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+tennis-1vs1	finger	mobile,tablet,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+8bit-classic-pingpong	keyboard	desktop	computer	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+pong-with-powers	keyboard	desktop	computer	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
+tank-duel	keyboard,finger	mobile,tablet,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
 fire-and-water-stickman	keyboard,finger	mobile,tablet,desktop	phone	landscape	a pointer press on the on-screen right arrow moved the character, after the game's own central play button; the canvas draws its own directional arrows, so the game is designed for tapping; observed in a desktop-UA browser with a mouse, not on a phone
-2-player-red-blue-pirates	keyboard,finger	mobile,tablet,desktop	phone	landscape	
+2-player-red-blue-pirates	keyboard,finger	mobile,tablet,desktop	phone	landscape		page only, not played (allowance audit 16 Dec 2026): the controls and platform above are unverified until a run is logged
 sand-truck	finger,mouse	mobile,tablet,desktop	phone	portrait	parent-verified 10 Dec 2026: portrait panel, every move is a click or a tap on a round pin, no keyboard, no drag
 table-tennis-rivals	finger,mouse,keyboard	desktop,mobile,tablet	phone	landscape	played 11 Dec: mouse aims the bat, Space/W serve, P pause; touch drag plus swipe up scored on 390x844
 grim-spell	finger,keyboard	desktop,mobile,tablet	phone	landscape	played 12 Dec: WASD moved the wizard, 1 2 3 choose upgrades, touch drags anywhere per the publisher; spells need no input
