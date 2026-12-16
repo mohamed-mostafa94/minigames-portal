@@ -11,15 +11,25 @@
 // hand-edited.
 const GONE = new Set(["avatar-maker", "boca-moca-freelancer", "burger-restaurant-simulator-3d", "card-pyramid-solitaire-classic", "cartoon-flight", "christmas-fishing", "crime-detective-spot-differencs", "domino-legend", "draw-to-home-draw-the-line", "emoji-solitaire", "four-colors", "fractal-combat-x", "hair-salon-3d", "jigpic-solitaire", "klondike-classic-1-or-3-cards", "laser-survivor", "meow-captcha", "merge-cooking-game", "midnight-house", "princess-rescue-fruit-connect", "princess-vs-shark", "queen-of-the-maze", "rope-chef", "santa-run", "santa-vs-zomby-2", "solitaire-master", "solitaire-the-collection", "spider-solitaire", "spin-unlock", "sunleaf", "teleport-blade-ninja-strike", "timber-guy", "underwater", "valiant-knight-save-the-princess", "veg2f874uzu82mvtikks8arw746amvwa", "wizard-santa-jump", "xmas-furious"]);
 
-const GAME_PATH = /^\/(?:(?:ar|fr)\/)?game\/([^/]+)\/?$/;
+// The two retired games belong to Puzzle in the registry. These exact sources already
+// run through this Function; Cloudflare Pages does not apply _redirects to Function routes.
+const PUZZLE_REDIRECTS = new Set(["merge-cooking-game", "princess-vs-shark"]);
+const GAME_PATH = /^\/(?:(ar|fr)\/)?game\/([^/]+)\/?$/;
 
 export async function onRequest(context) {
   const { pathname } = new URL(context.request.url);
   if (pathname.indexOf('/game/') === -1) return context.next();
   const m = GAME_PATH.exec(pathname);
   if (m) {
-    let slug = m[1];
+    const [, language, rawSlug] = m;
+    let slug = rawSlug;
     try { slug = decodeURIComponent(slug); } catch (e) { /* keep the raw segment */ }
+    if (PUZZLE_REDIRECTS.has(slug)) {
+      return new Response(null, {
+        status: 301,
+        headers: { location: `${language ? `/${language}` : ''}/category/puzzle/` },
+      });
+    }
     if (GONE.has(slug)) {
       return new Response('410 Gone', {
         status: 410,
