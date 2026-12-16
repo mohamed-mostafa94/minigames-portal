@@ -212,7 +212,7 @@
     var src=frame.dataset.src||'';
     /* kh-nogl v1 (Main 16 Dec): ألعاب Godot على /from-box-games/ بتطلع بوكس خطأ أحمر خام لو WebGL2
        مش موجود (أندرويد قديم أو تسريع رسومات مقفول). الزائر لازم يشوف رسالة مفهومة، مش خطأ محرّك. */
-    if(src.indexOf('/from-box-games/')>-1 && !khWebGL2ok()){ khNoGL(); return; }
+    if(src.indexOf('/from-box-games/')>-1 && !khWebGL2ok()){ window.__khNoGL=1; }
     if(document.documentElement.hasAttribute('data-rot') && src.indexOf('/play-ext/')>-1 && src.indexOf('rot=')<0){
       src+=(src.indexOf('?')>-1?'&':'?')+'rot=1'; }
     var cur=frame.getAttribute('src')||'';
@@ -220,7 +220,8 @@
       fLoaded=false; frame.src=src; started=true;
       // a frame that never loads is a stuck player, not a slow game: one retry, then leave it alone
       loadWatch=setTimeout(function(){ loadWatch=0;
-        if(!fLoaded && document.body.classList.contains('playing')){ try{ frame.src=src; }catch(e0){} } }, 4000);
+        if(!fLoaded && document.body.classList.contains('playing')){ try{ frame.src=src; }catch(e0){}
+          setTimeout(function(){ if(!fLoaded && document.body.classList.contains('playing') && window.__khNoGL){ khNoGL(); } },6000); } }, 4000);
     }
     poster.hidden=true;
     showLoad();
@@ -388,7 +389,15 @@
   /* kh-orient v1 (Mohamed 16 Dec): اللعبة البورتريه في وضع لاندسكيب بتطلع عمود رفيع وفراغ فاتح.
      بدل ما نملأ الشاشة، نقول للاعب يرجّع الموبايل - نفس اللي اللعبة نفسها بتقوله. والعكس للاندسكيب. */
   var khOvl=null;
-  function khWebGL2ok(){ try{ var c=document.createElement('canvas'); return !!(c.getContext&&c.getContext('webgl2')); }catch(e){ return false; } }
+  var __khGL2=null;
+  function khWebGL2ok(){ try{
+    if(__khGL2!==null) return __khGL2;
+    var c=document.createElement('canvas'); c.width=64; c.height=64;
+    var g=null; try{ g=c.getContext('webgl2',{failIfMajorPerformanceCaveat:false}); }catch(e1){ g=null; }
+    __khGL2=!!g;
+    if(g){ try{ var x=g.getExtension('WEBGL_lose_context'); if(x) x.loseContext(); }catch(e2){} }
+    return __khGL2;
+  }catch(e){ __khGL2=true; return true; } }
   function khNoGL(){
     var l=(document.documentElement.getAttribute('lang')||'ar').slice(0,2);
     var T={ ar:{m:'اللعبة دي محتاجة متصفح بيشغّل الرسومات. جرّب تحديث المتصفح، أو افتح لعبة تانية.', o:'ألعاب تانية'},
@@ -403,7 +412,7 @@
     }
     d.querySelector('p').textContent=T.m; d.querySelector('a').textContent=T.o;
     /* kh-nogl v2: شيل الـiframe من الـDOM خالص - الرسالة كانت بتترسم فوق بوكس الخطأ وبيبان من وراها */
-    try{ var fr=document.getElementById('gameFrame'); if(fr){ fr.remove(); } }catch(eB){}
+    try{ var fr=document.getElementById('gameFrame'); if(fr){ fr.style.visibility='hidden'; } }catch(eB){}
     try{ var po=document.getElementById('poster'); if(po){ po.hidden=true; } }catch(eP){}
     d.style.display='flex';
   }
@@ -445,7 +454,7 @@
     try{
       var f0=document.getElementById('gameFrame'); if(!f0) return;
       var s0=f0.getAttribute('data-src')||'';
-      if(s0.indexOf('/from-box-games/')>-1 && !khWebGL2ok()){ khNoGL(); }
+      if(s0.indexOf('/from-box-games/')>-1 && !khWebGL2ok()){ window.__khNoGL=1; }
     }catch(e0){}
   }, 60);
   window.addEventListener('resize', function(){ setTimeout(khOrientGuard,60); });

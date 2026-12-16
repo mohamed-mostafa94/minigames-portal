@@ -482,7 +482,7 @@ html body .stage-ctl #closeBtn::before{font-size:19px!important}
   <a href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.6"/><path d="M20 20l-4.4-4.4"/></svg>Search</a>
 </nav>
 </div>
-<script src="../../assets/site.571be61971.js"></script>
+<script src="../../assets/site.6190fa80412b.js"></script>
 <script>(function(){var r=document.querySelectorAll(".b2-chips");function f(){for(var i=0;i<r.length;i++){var e=r[i],m=e.scrollLeft<0?-e.scrollLeft:e.scrollLeft,more=e.scrollWidth-e.clientWidth-m>1;if(more!==(e.getAttribute("data-more")==="1"))e.setAttribute("data-more",more?"1":"0");var w=e.parentNode;if(w&&w.className==="b2-chipwrap")w.setAttribute("data-more",more?"1":"0")}}f();addEventListener("resize",f);addEventListener("load",f);for(var j=0;j<r.length;j++)r[j].addEventListener("scroll",f,{passive:true})})();(function(){var h=0,p=location.pathname;for(var i=0;i<p.length;i++)h=(h*31+p.charCodeAt(i))|0;document.body.className+=" bg"+(((h%4)+4)%4+1)})();addEventListener("error",function(e){var t=e.target;if(t&&t.tagName=="IMG")g(t)},true);function g(i){if(i.getAttribute("data-rt")){i.style.visibility="hidden";return}i.setAttribute("data-rt","1");setTimeout(function(){var s=i.getAttribute("src");if(!s||s.indexOf("data:")==0)return;i.removeAttribute("srcset");i.removeAttribute("sizes");i.removeAttribute("src");i.setAttribute("src",s+(s.indexOf("?")<0?"?r=1":"&r=1"))},900)}function h(){var a=document.querySelectorAll(".b2-art img");for(var k=0;k<a.length;k++){if(a[k].complete&&a[k].naturalWidth===0&&!a[k].getAttribute("data-rt"))g(a[k])}}addEventListener("load",h);setTimeout(h,2500);</script>
 <style data-fx="stageori">/* the frame follows the game, not the flex chain: height comes from the aspect */@media (max-width:820px){html body .b2-gcard .stage-frame,html body .b2-gcard.b2-gcard-cover .stage-frame,html body .b2-gcard.b2-gcard-narrow .stage-frame,html body.playing .b2-gcard .stage-frame{height:auto!important;max-height:none!important;width:100%!important;aspect-ratio:var(--gar,0.69565)!important}}/* kh-playfull: playing mode owns the whole screen */@media (max-width:820px){body.playing .b2-gbar,body.playing .bnav{display:none!important}}</style><script data-fx="prefetch">(function(){if(!document.querySelector(".stage-self"))return;var c=navigator.connection||{};if(c.saveData)return;if(c.effectiveType&&/(^|-)2g$/.test(c.effectiveType))return;var done=false;function warm(){if(done)return;done=true;["/play/index.pck.br","/shared/index.wasm.br"].forEach(function(u){try{fetch(u,{credentials:"same-origin",priority:"low"}).catch(function(){});}catch(e){}});}function arm(){var p=document.getElementById("poster")||document.querySelector(".poster");if(p){p.addEventListener("pointerdown",warm,{once:true});p.addEventListener("touchstart",warm,{once:true,passive:true});}if(window.requestIdleCallback){requestIdleCallback(warm,{timeout:2500});}else{setTimeout(warm,1500);}}if(document.readyState==="complete")arm();else window.addEventListener("load",arm);})();</script>
 <div class="dw-scrim" id="dwScrim" hidden></div><aside class="dw" id="navDrawer" role="dialog" aria-modal="true" aria-label="Categories" hidden><div class="dw-h"><span>Categories</span><button class="dw-x" type="button" aria-label="Close">&times;</button></div><nav class="dw-list"><a href="/category/action/">Action<span>55</span></a><a href="/category/arcade/">Arcade<span>205</span></a><a href="/category/puzzle/">Puzzle<span>209</span></a><a href="/category/sports/">Sports<span>33</span></a><a href="/category/racing/">Racing<span>26</span></a><a href="/category/shooting/">Shooting<span>35</span></a><a href="/category/strategy/">Strategy<span>17</span></a><a href="/category/two-player/">Two player<span>14</span></a><a class="dw-own" href="/from-box-games/">From Box Games</a></nav><div class="dw-lgs"><a class="on" href="/game/2048/" hreflang="en">EN</a><a  href="/ar/game/2048/" hreflang="ar">ع</a><a  href="/fr/game/2048/" hreflang="fr">FR</a></div></aside><script id="dwJs">(function(){
@@ -730,32 +730,67 @@ body.expanded.pf-turn .stage .turn-cue{display:flex!important;position:fixed!imp
   function fitFrame(){
     if(!frame)return;
     var r=parseFloat(getComputedStyle(stage).getPropertyValue("--garr"))||1.3333;
-    var W=window.innerWidth,H=window.innerHeight,bw=Math.min(W,H*r),bh=bw/r;
+    var W=window.innerWidth,H=window.innerHeight;
+    /* the player fills the screen, it is not letterboxed inside it. A landscape game on a
+       portrait phone is rotated a quarter turn so the game gets a landscape viewport of the
+       screen long side; a portrait game on a landscape phone is rotated the same way. */
+    var rot=(r>1&&H>W)||(r<1&&W>H);
+    var bw=rot?H:W,bh=rot?W:H;
     if(!(bw>0)||!(bh>0))return;
-    frame.style.setProperty("position","absolute","important");frame.style.setProperty("inset","0","important");
-    frame.style.setProperty("margin","auto","important");
+    frame.style.setProperty("position","fixed","important");
+    frame.style.setProperty("inset","auto","important");
+    frame.style.setProperty("left","50%","important");frame.style.setProperty("top","50%","important");
+    frame.style.setProperty("right","auto","important");frame.style.setProperty("bottom","auto","important");
+    frame.style.setProperty("margin","0","important");
+    frame.style.setProperty("max-width","none","important");frame.style.setProperty("max-height","none","important");
     frame.style.setProperty("width",Math.round(bw)+"px","important");frame.style.setProperty("height",Math.round(bh)+"px","important");
-    if(ifr){ifr.style.setProperty("width",Math.round(bw)+"px","important");ifr.style.setProperty("height",Math.round(bh)+"px","important");}
+    frame.style.setProperty("transform-origin","50% 50%","important");
+    frame.style.setProperty("transform","translate(-50%,-50%)"+(rot?" rotate(90deg)":""),"important");
+    if(ifr){ifr.style.setProperty("width",Math.round(bw)+"px","important");ifr.style.setProperty("height",Math.round(bh)+"px","important");
+      ifr.style.setProperty("max-width","none","important");ifr.style.setProperty("max-height","none","important");
+      ifr.style.setProperty("border","0","important");ifr.style.setProperty("display","block","important");
+      /* our own builds (same origin) size the canvas from the window: tell them it changed */
+      try{var w=ifr.contentWindow;if(w){w.dispatchEvent(new Event("resize"));}}catch(e){}}
   }
-  function unframe(){if(!frame)return;
-    var k=["position","inset","margin","width","height"];for(var i=0;i<k.length;i++){frame.style.removeProperty(k[i]);}
-    if(ifr){ifr.style.removeProperty("width");ifr.style.removeProperty("height");}}
+  function unframe(){guardStop();if(!frame)return;
+    var k=["position","inset","left","top","right","bottom","margin","width","height","max-width","max-height","transform","transform-origin"];
+    for(var i=0;i<k.length;i++){frame.style.removeProperty(k[i]);}
+    if(ifr){var j=["width","height","max-width","max-height","border","display"];for(var m=0;m<j.length;m++){ifr.style.removeProperty(j[m]);}}}
+  /* the player-fit pass on the page also writes the frame box inline and runs after this
+     block on the same events. Rather than race it, the expanded box is re-asserted for about
+     a second after the screen fills, then left alone. */
+  var settleTimer=null;
+  function settle(){if(settleTimer)clearInterval(settleTimer);var n=0;
+    guardStart();settleTimer=setInterval(function(){n++;fitFrame();if(n>=12){clearInterval(settleTimer);settleTimer=null;}},120);}
+  /* a later pass on the page keeps rewriting the frame box while the screen is full. The box
+     is re-asserted on every write, and the write made here is suppressed so it cannot loop. */
+  var guard=null,busy=false;
+  function guardStart(){if(guard||!frame)return;
+    guard=new MutationObserver(function(){if(busy)return;
+      if(!(fsEl()||document.body.classList.contains("expanded")))return;
+      busy=true;fitFrame();setTimeout(function(){busy=false;},0);});
+    guard.observe(frame,{attributes:true,attributeFilter:["style","class"]});
+    if(ifr)guard.observe(ifr,{attributes:true,attributeFilter:["style","width","height"]});}
+  function guardStop(){if(guard){guard.disconnect();guard=null;}}
   function sync(){
     var on=document.body.classList.contains("expanded"),live=!!fsEl();
     doc.classList.toggle("kh-fs-live",on&&live);
     doc.classList.toggle("kh-fs-fallback",on&&!live);
-    if(on){fill();fitFrame();}else if(stage.style.getPropertyValue("position")==="fixed"){unframe();unfill();}
+    if(on){fill();fitFrame();settle();}else if(stage.style.getPropertyValue("position")==="fixed"){unframe();unfill();}
+    /* the real API path never sets body.expanded: the player is fullscreen because the browser
+       says so, and the frame inside still has to cover the screen instead of letterboxing. */
+    if(live&&!on){fitFrame();settle();}
     if(on&&!live&&!asked){asked=true;ask(stage);}
     if(!on){if(asked){asked=false;leave();}}
   }
-  window.addEventListener("resize",function(){if(document.body.classList.contains("expanded"))fitFrame();});
+  window.addEventListener("resize",function(){if(document.body.classList.contains("expanded")||fsEl())fitFrame();});
   window.addEventListener("orientationchange",function(){setTimeout(function(){if(document.body.classList.contains("expanded"))fitFrame();},120);});
   var wasLive=!!fsEl();
   /* leaving fullscreen with ESC or the system gesture never removed `expanded`, so the page
      stayed fixed, the bottom nav stayed hidden and nothing scrolled. Drop the class on exit and
      the observer above puts the stage and the frame back. */
-  function onFsChange(){var live=!!fsEl();if(live){wasLive=true;return;}
-    if(wasLive&&document.body.classList.contains("expanded")){wasLive=false;document.body.classList.remove("expanded");}}
+  function onFsChange(){var live=!!fsEl();if(live){wasLive=true;fitFrame();settle();return;}
+    if(wasLive){wasLive=false;if(document.body.classList.contains("expanded")){document.body.classList.remove("expanded");}else{unframe();}}}
   document.addEventListener("fullscreenchange",onFsChange);
   document.addEventListener("webkitfullscreenchange",onFsChange);
   new MutationObserver(sync).observe(document.body,{attributes:true,attributeFilter:["class"]});
