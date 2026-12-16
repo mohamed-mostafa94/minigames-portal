@@ -1,0 +1,307 @@
+{
+ "slug": "funny-shooter-2",
+ "name": "Funny Shooter 2",
+ "publisher": "GamePix",
+ "source": "gamepix",
+ "category": "shooting",
+ "platform": "Phone and computer",
+ "player_size": [
+  1280,
+  720
+ ],
+ "embed": "https://play.gamepix.com/funny-shooter-2/embed?sid=99N79",
+ "og_image": "https://boxgames.online/assets/shots/funny-shooter-2-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/funny-shooter-2-240.webp",
+  "120": "/assets/icons/v2/funny-shooter-2-120.webp"
+ },
+ "lede": {
+  "en": "Funny Shooter 2 is a first-person action game built on waves. You clear one group of cartoon creatures, then the next arrives with more of them.",
+  "fr": "Funny Shooter 2 est un jeu d'action à la première personne construit sur des vagues. Vous nettoyez un groupe de créatures cartoon, puis le suivant arrive plus nombreux.",
+  "ar": "‎Funny Shooter 2 لعبة تصويب من منظور الشخص الأول بطابع فكاهي: تواجه موجات من كائنات غريبة في عالم ملوّن، وتكسب من الموجات ما يطوّر عتادك، وتتاجر مع شخصيات داخل اللعبة لتفتح أسلحة ومعدات أفضل."
+ },
+ "controls": {
+  "en": [
+   "WASD moves your character around the battlefield.",
+   "The mouse aims and shoots.",
+   "Beat a wave to earn rewards, then spend them on upgrades for your equipment."
+  ],
+  "fr": [
+   "WASD déplace le personnage sur le champ de bataille.",
+   "La souris sert à viser et à tirer.",
+   "Terminer une vague rapporte des récompenses à dépenser en améliorations."
+  ],
+  "ar": [
+   "على الحاسوب: WASD للحركة في ساحة القتال، والماوس للتصويب والضرب",
+   "موجات الأعداء تُهزم لتكسب مكافآت تُنفق على تطوير العتاد",
+   "التجارة مع الشخصيات داخل اللعبة تفتح معدات أفضل وأسلحة خاصة",
+   "نصيحة الناشر: صوّب على نقاط الضعف لتُسقط الخصم بأقل رصاص"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Funny Shooter 2, hold your ground through waves of cartoon creatures",
+   "description": "Take on waves of odd-looking opponents in Funny Shooter 2, a first-person browser game where better gear and a steadier aim carry you further than speed."
+  },
+  "fr": {
+   "title": "Funny Shooter 2, tenez bon face aux vagues de créatures cartoon",
+   "description": "Affrontez des vagues de créatures cartoon dans Funny Shooter 2, un jeu d'action à la première personne où l'équipement compte plus que la hâte."
+  },
+  "ar": {
+   "title": "‎Funny Shooter 2: تصويب فكاهي في موجات من الكائنات",
+   "description": "تصويب من منظور الشخص الأول بطابع فكاهي: موجات من كائنات غريبة في عالم ملوّن، ومكافآت تطوّر عتادك، وتجارة تفتح أسلحة خاصة."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "Clear a wave, then improve",
+    "p": [
+     "Each wave in Funny Shooter 2 ends when the creatures are dealt with, and the reward gives you something to spend before the next one starts. The loop is therefore two jobs in turn: survive the wave in front of you, then decide what makes the next one easier.",
+     "Spend with the next wave in mind rather than the last one. If a wave ended with you retreating more than you wanted, gear that helps you hold position may be worth more than another small increase. Look at what the shop and the traders offer before you commit, because a purchase you cannot undo shapes the next few waves, and a wave you barely survived is a warning about what is coming rather than a reason to celebrate."
+    ]
+   },
+   {
+    "h2": "Aim for the weak points",
+    "p": [
+     "The publisher's hint is about efficiency: aim at weak points to deal with creatures faster and save ammunition. That matters in a wave game, because running low halfway through a wave leaves you with the slowest possible way to finish it.",
+     "In practice, that means not firing at the first thing that moves. Watch where a creature takes damage best, and wait until it is in a position where you can hit that spot. A single well-placed shot is worth several rushed ones, especially when the wave is crowded and you are backing away. Give yourself the extra half second to line the shot up."
+    ]
+   },
+   {
+    "h2": "Keep moving, keep the view",
+    "p": [
+     "WASD moves you and the mouse controls where you look and where you fire. In a first-person view those two things are separate, so turning to face a threat and moving away from it are done at the same time rather than one after the other. Practise moving sideways while keeping the view on the same creature.",
+     "Backing into a corner is the usual way a wave goes wrong. Before a wave gets busy, note the open space behind you. If you have to retreat, retreat toward room, not toward the nearest wall, and turn to face the creatures again as soon as you have space."
+    ]
+   },
+   {
+    "h2": "Trade for better equipment",
+    "p": [
+     "Trading with the characters in the game is how you unlock better equipment and the special items. That gives you a second way to improve beyond the shop, and it rewards paying attention to what each trader offers rather than spending everything as soon as you can.",
+     "Compare before you trade, and check whether a trader offers something the shop does not. An upgrade that fits the way you already play is worth more than a stronger item you never use well. If a wave keeps ending at the same point, that is the place to look for the gap in your setup."
+    ]
+   },
+   {
+    "h2": "Play it as a browser game",
+    "p": [
+     "Funny Shooter 2 runs in a browser on desktop and mobile, in landscape. The tone is cartoon throughout: the opponents are odd creatures rather than anything realistic, which is what the humour in the game is built on.",
+     "Treat each session as a run of waves rather than a long campaign, and stop at a point where you have something to spend rather than in the middle of a wave. The rewards come at the end of waves, so stopping after a wave leaves you with something to spend next time. On a smaller screen, the first-person view leaves less of the field visible, so keep the character moving rather than standing and turning."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Une vague terminée, une amélioration choisie",
+    "p": [
+     "Chaque vague de Funny Shooter 2 se termine quand les créatures sont écartées, et la récompense vous laisse de quoi investir avant la suivante. La boucle alterne donc deux tâches : survivre à la vague en cours, puis décider de ce qui rendra la prochaine plus facile.",
+     "Dépensez en pensant à la vague suivante plutôt qu'à celle qui vient de finir. Si vous avez reculé plus que voulu, un équipement qui aide à tenir sa position vaut peut-être plus qu'un petit gain supplémentaire. Regardez ce que proposent la boutique et les personnages avant d'acheter, car un achat ne se défait pas et pèse sur les vagues d'après. Une vague à peine survivre annonce la suivante plutôt qu'elle ne la termine."
+    ]
+   },
+   {
+    "h2": "Visez les points faibles",
+    "p": [
+     "L'indice de l'éditeur porte sur l'efficacité : viser les points faibles élimine les créatures plus vite et économise les munitions. Cela compte dans un jeu de vagues, car tomber à court au milieu d'une vague laisse la manière la plus lente de la finir.",
+     "En pratique, cela veut dire ne pas tirer sur la première chose qui bouge. Repérez où une créature encaisse le mieux et attendez qu'elle soit placée pour toucher cet endroit. Un tir bien placé vaut plusieurs tirs précipités, surtout quand la vague est dense et que vous reculez. Accordez-vous la demi-seconde nécessaire pour aligner le tir."
+    ]
+   },
+   {
+    "h2": "Bougez sans perdre la vue",
+    "p": [
+     "WASD déplace le personnage et la souris règle la direction du regard et du tir. À la première personne, les deux gestes sont séparés : on peut donc se tourner vers une menace et s'en écarter en même temps. Entraînez-vous à vous déplacer latéralement en gardant la vue sur la même créature.",
+     "Reculer dans un angle est la façon habituelle de perdre une vague, et c'est aussi ce qui rend les vagues suivantes plus difficiles. Avant que la situation se charge, repérez l'espace libre derrière vous. S'il faut reculer, allez vers la place disponible plutôt que vers le mur le plus proche, puis retournez-vous dès que vous avez de l'espace."
+    ]
+   },
+   {
+    "h2": "Échangez pour mieux vous équiper",
+    "p": [
+     "Échanger avec les personnages du jeu permet de débloquer un meilleur équipement et les objets spéciaux, en plus de ce que vend la boutique. C'est une seconde façon de progresser en plus de la boutique, et elle récompense l'attention portée à ce que propose chaque personnage plutôt que la dépense immédiate.",
+     "Comparez avant d'échanger, et vérifiez si un personnage propose ce que la boutique n'a pas. Une amélioration qui correspond à votre façon de jouer vaut plus qu'un objet plus puissant que vous n'utilisez pas bien. Si une vague s'arrête toujours au même endroit, c'est là qu'il faut chercher la faiblesse de votre équipement."
+    ]
+   },
+   {
+    "h2": "Un jeu de navigateur",
+    "p": [
+     "Funny Shooter 2 se lance dans un navigateur, sur ordinateur et sur mobile, en paysage. Le ton reste cartoon du début à la fin : les adversaires sont des créatures étranges plutôt que des figures réalistes, et c'est là-dessus que repose l'humour du jeu.",
+     "Considérez chaque session comme une série de vagues plutôt que comme une longue campagne, et arrêtez-vous quand vous avez de quoi investir plutôt qu'au milieu d'une vague. Les récompenses arrivent en fin de vague, donc s'arrêter après une vague laisse de quoi investir la fois suivante. Sur un petit écran, la vue à la première personne laisse moins de champ visible : gardez le personnage en mouvement au lieu de rester sur place."
+    ]
+   }
+  ],
+  "ar": [
+   {
+    "h2": "ما هي ‎Funny Shooter 2",
+    "p": [
+     "‎Funny Shooter 2 لعبة تصويب من منظور الشخص الأول من مزوّد GamePix، وتصنيفها في الموقع Shooting، ووسومها عند الناشر Shooter وGun وFirst Person.",
+     "الناشر يقدّمها على أنها مزيج من الفكاهة والحركة: خصوم غريبو الشكل، وعالم ملوّن مليء بالحركة، وقتال يُلعب في المتصفح مباشرة دون تنزيل."
+    ]
+   },
+   {
+    "h2": "موجات لا مراحل بأسماء",
+    "p": [
+     "الوصف يتحدث عن موجات من الكائنات الغريبة التي يجب أن تصدّها، لا عن مراحل مسمّاة أو خرائط منفصلة. كل موجة تأتي بعد التي قبلها، واللاعب يقف في وجهها بسلاحه وعتاده.",
+     "ولا يذكر الناشر عدد الموجات ولا أسماء الكائنات، فلا تجد في هذه الصفحة رقمًا من عندنا. ما فيها هو ما في بياناته."
+    ]
+   },
+   {
+    "h2": "لماذا الفكاهة جزء من التصميم",
+    "p": [
+     "كلمة Funny في العنوان ليست زينة: الناشر يصف الخصوم بأنهم غريبو الشكل، ويصف العالم بأنه ملوّن وفوضوي. أي أن اللعبة تصويب بمنظور جدي في ميكانيكه، وطابع ساخر في شكله.",
+     "ولهذا لا يفترض اللاعب أن ما يراه أمامه خصم واقعي: الأشكال نفسها هي ما يجعل الموجة التالية مختلفة عن السابقة."
+    ]
+   },
+   {
+    "h2": "إيقاع الموجة",
+    "p": [
+     "اللعبة سريعة الإيقاع كما يصفها الناشر، وهذا يغيّر طريقة اللعب بين موجة وأخرى. الوقت الذي تفكر فيه في العتاد هو وقت قصير، والقرار الذي تتخذه في التجارة يظهر أثره في الموجة التي بعدها.",
+     "ولا يذكر الوصف فاصلًا بين الموجات ولا مدة لها، فلا نضع هنا رقمًا. المهم أن التطوير ليس رفاهية: من لا يحسّن عتاده يجد الموجة التالية أطول من طاقته."
+    ]
+   },
+   {
+    "h2": "ما تكسبه من الموجة",
+    "p": [
+     "المكافآت مرتبطة بالقتال نفسه: يقول الناشر إن هزيمة الموجات تمنح مكافآت، وأن هذه المكافآت تُنفق على تطوير العتاد ليصبح أفضل أداءً.",
+     "أي أن اللعبة فيها مسار تقدّم لا يعتمد على الحظ: من ينجو من الموجات يتحسن عتاده، ومن يتحسن عتاده ينجو من موجات أطول."
+    ]
+   },
+   {
+    "h2": "التجارة مع الشخصيات",
+    "p": [
+     "عنصر آخر يذكره الناشر في تعليماته: التجارة مع شخصيات داخل اللعبة لفتح معدات أفضل وأسلحة خاصة.",
+     "وهذا يعني أن السلاح الجيد ليس شيئًا تجده في الأرض، بل شيئًا تشتريه أو تفتحه، وأن الوقت الذي تقضيه بين الموجات جزء من اللعب لا استراحة."
+    ]
+   },
+   {
+    "h2": "العتاد قبل الشكل",
+    "p": [
+     "الوسوم التي يضعها الناشر على اللعبة تقول Shooter وGun وFirst Person، أي أن جوهرها سلاح ومنظور أول، والفكاهة في الشكل لا في القاعدة.",
+     "ولهذا فإن ما يحدد نجاحك ليس ما تراه من أشكال غريبة، بل ما تحمله من سلاح وما طوّرته من عتاد قبل أن تبدأ الموجة."
+    ]
+   },
+   {
+    "h2": "نقاط الضعف والرصاص",
+    "p": [
+     "النصيحة الوحيدة التي يعطيها الناشر في تعليماته هي التصويب على نقاط الضعف. والسبب الذي يذكره عملي: إسقاط الخصم بأقل رصاص في لعبة سريعة الإيقاع.",
+     "فالرصاص مورد محدود في أثناء الموجة، ومن يصرفه في الجسم بدل نقطة الضعف يجد نفسه ينتظر إعادة التلقيم في أسوأ لحظة."
+    ]
+   },
+   {
+    "h2": "المنظور الأول",
+    "p": [
+     "اللعبة من منظور الشخص الأول، أي أن اللاعب يرى ما يراه البطل ولا يرى نفسه. وهذا يغيّر طريقة التعامل مع الموجات: الالتفاف والتراجع قراران يحتاجان نظرًا إلى ما خلفك لا إلى شخصية على الشاشة.",
+     "والناشر يذكر أن الحركة تكون بـWASD والتصويب بالماوس، وهو تحكم الحاسوب المعتاد في هذا النوع."
+    ]
+   },
+   {
+    "h2": "التحكم",
+    "p": [
+     "على الحاسوب: WASD للحركة في ساحة القتال، والماوس للتصويب والضرب. وبين الموجات تُنفق المكافآت على العتاد وتتاجر مع الشخصيات.",
+     "ولا يذكر الناشر تحكمًا باللمس في تعليماته، لكنه يذكر أن اللعبة تعمل على الهاتف. فمن يلعب على الهاتف يعتمد على ما يعرضه له المشغّل من أزرار على الشاشة."
+    ]
+   },
+   {
+    "h2": "بين الموجتين",
+    "p": [
+     "اللعب لا ينتهي عند إسقاط آخر خصم في الموجة: يقول الناشر إن المكافآت تُنفق على تطوير العتاد، وإن التجارة مع الشخصيات تفتح معدات وأسلحة خاصة. أي أن هناك جزءًا هادئًا بين الموجات يحتاج قرارًا.",
+     "والسؤال فيه عملي: سلاح أفضل الآن، أم تطوير يخدم الموجات الطويلة؟ والوصف لا يجيب بدلًا من اللاعب، بل يذكر الخيارين فقط."
+    ]
+   },
+   {
+    "h2": "قبل ما تبدأ",
+    "p": [
+     "اللعبة تُفتح في المتصفح من المشغّل أعلى الصفحة، ولا تحتاج إلى تنزيل. وكل ما ورد هنا من وصف الموجات والعتاد والتجارة والتحكم مأخوذ من بيانات الناشر وتعليماته، ولم نضف إليه ما ليس فيها.",
+     "وأحد أسئلة الناشر على صفحته لا يتحدث عن اللعبة نفسها بل عن قوائم ألعاب أخرى، ولهذا لم ننقله هنا: ما يخص اللعبة هو ما كتبناه."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "What kind of game is Funny Shooter 2?",
+    "A first-person action game where you clear waves of cartoon creatures in a browser."
+   ],
+   [
+    "How do I move and aim?",
+    "Use WASD to move and the mouse to look and shoot."
+   ],
+   [
+    "How do I get better equipment?",
+    "Beat waves to earn rewards, then upgrade your gear and trade with the characters in the game."
+   ],
+   [
+    "Why aim at weak points?",
+    "Hitting weak points deals with creatures faster and saves ammunition."
+   ],
+   [
+    "Does it run on a phone?",
+    "Yes, it plays in a browser on desktop and mobile, in landscape."
+   ],
+   [
+    "What happens between waves?",
+    "You get a chance to spend what you earned before the next wave begins."
+   ]
+  ],
+  "fr": [
+   [
+    "Quel genre de jeu est Funny Shooter 2 ?",
+    "Un jeu d'action à la première personne où l'on repousse des vagues de créatures cartoon dans un navigateur."
+   ],
+   [
+    "Comment se déplace-t-on et comment vise-t-on ?",
+    "WASD déplace le personnage et la souris sert à regarder et à tirer."
+   ],
+   [
+    "Comment obtenir un meilleur équipement ?",
+    "Terminez les vagues pour gagner des récompenses, puis améliorez votre équipement et échangez avec les personnages du jeu."
+   ],
+   [
+    "Pourquoi viser les points faibles ?",
+    "Les tirs sur les points faibles éliminent plus vite et économisent les munitions."
+   ],
+   [
+    "Le jeu fonctionne-t-il sur téléphone ?",
+    "Oui, dans un navigateur sur ordinateur et sur mobile, en paysage."
+   ],
+   [
+    "Que se passe-t-il entre deux vagues ?",
+    "Vous pouvez dépenser ce que vous avez gagné avant le début de la vague suivante."
+   ]
+  ],
+  "ar": [
+   [
+    "ما نوع ‎Funny Shooter 2؟",
+    "لعبة تصويب من منظور الشخص الأول بطابع فكاهي، وتصنيفها في الموقع Shooting."
+   ],
+   [
+    "كيف أتقدم في اللعبة؟",
+    "بهزيمة الموجات لتكسب مكافآت، ثم إنفاقها على تطوير العتاد، بحسب تعليمات الناشر."
+   ],
+   [
+    "كيف أفتح أسلحة خاصة؟",
+    "بالتجارة مع الشخصيات داخل اللعبة، كما يذكر الناشر."
+   ],
+   [
+    "ما أفضل طريقة لإسقاط الخصم؟",
+    "التصويب على نقاط الضعف، وهي نصيحة الناشر نفسها لتوفير الرصاص."
+   ],
+   [
+    "هل تعمل على الهاتف؟",
+    "يقول الناشر إن اللعبة تعمل على الحاسوب والهاتف، وتعليماته المكتوبة للوحة المفاتيح والماوس."
+   ],
+   [
+    "هل فيها مراحل مسمّاة؟",
+    "الوصف يتحدث عن موجات من الكائنات لا عن مراحل بأسماء، ولا يذكر عددها."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ],
+ "figure_caption": {
+  "en": "Funny Shooter 2, a screenshot from our own play session: the first-person view in a field holding the blue skull-pattern rifle, 0 of 10 targets, health bar and 30 rounds in the magazine",
+  "ar": "فَني شوتر 2، لقطة من جلسة لعبنا: منظور الشخص الأول في الحقل والبندقية الزرقاء بنقشة الجمجمة، 0 من 10 أهداف، وشريط الصحة و30 طلقة في المخزن",
+  "fr": "Funny Shooter 2, une capture de notre propre session de jeu : la vue à la première personne dans un champ avec le fusil bleu à motif de crânes, 0 cible sur 10, barre de vie et 30 balles dans le chargeur"
+ }
+}

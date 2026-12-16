@@ -353,6 +353,22 @@ def build(slug, lang, dest_root):
                          lambda m: m.group(1) + _em_head + m.group(2), _em_sec, count=1)
         s = s[:_em] + _em_sec + s[_em_end:]
     s = re.sub(r'<p class="b2-glede">.*?</p>', lambda m: '<p class="b2-glede">%s</p>' % html.escape(b['lede'][lang]), s, count=1, flags=re.S)
+    # The copy-paste code must show the frame the page really plays. The donor shell hard-codes
+    # 480x320, so anyone who pasted our snippet put a 16:9 game into a squashed 3:2 box on their own
+    # site (Main, 16 Dec 2026: "width=480 height=320 on a 16:9 game = a distorted frame on the
+    # copier's site"). Size it from the block and make it responsive at the same ratio.
+    def _snippet(m):
+        t = m.group(2)
+        t = re.sub(r'(width=&quot;)\d+(&quot;)',
+                   lambda x: x.group(1) + str(player_w) + x.group(2), t, count=1)
+        t = re.sub(r'(height=&quot;)\d+(&quot;)',
+                   lambda x: x.group(1) + str(player_h) + x.group(2), t, count=1)
+        t = re.sub(r'(style=&quot;)[^&]*(&quot;)',
+                   lambda x: x.group(1) + ('width:100%%;max-width:%dpx;aspect-ratio:%d/%d;border:0;'
+                                           'border-radius:14px' % (player_w, player_w, player_h))
+                   + x.group(2), t, count=1)
+        return m.group(1) + t + m.group(3)
+    s = re.sub(r'(<textarea[^>]*>)(.*?)(</textarea>)', _snippet, s, flags=re.S)
     # The player comes first and the heading sits under it (Mohamed, 15 Dec 2026: "the content
     # is under the player, not above it"). The opening block that was tried here is gone.
     depth = '../../' if lang == 'en' else '../../../'
@@ -562,6 +578,16 @@ def build(slug, lang, dest_root):
     s = s.replace('1941%20Frozen%20Front', quote(name, safe=''))
     s = s.replace('1941 Frozen Front', name)
     s = s.replace('1941 FROZEN FRONT', name.upper())
+    # The donor also carries a localized display name that its breadcrumb never shows: the Arabic
+    # copy-paste snippet title read "لعبة حرب 1941 — الجبهة المتجمدة - Box Games" while the crumb
+    # said "1941 Frozen Front", so the replacement above missed it and the donor-trace scan refused
+    # every Arabic page built from this shell (found 16 Dec 2026 building the GamePix batch).
+    _sn = re.search(r'title=&quot;(.*?) - Box Games&quot;',
+                    DONOR[lang].read_text(encoding='utf-8'))
+    if _sn:
+        _sname = _sn.group(1).strip()
+        if _sname and _sname != name:
+            s = s.replace(_sname, name)
     # the donor's own name in this language (the Arabic/French share text carries it)
     dm = re.search(r'<span>([^<]*)</span>\s*</nav>', DONOR[lang].read_text(encoding='utf-8'))
     if dm:

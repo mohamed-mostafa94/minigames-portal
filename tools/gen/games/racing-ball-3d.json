@@ -1,0 +1,302 @@
+{
+ "slug": "racing-ball-3d",
+ "name": "Racing Ball 3D",
+ "publisher": "GamePix",
+ "source": "gamepix",
+ "category": "two-player",
+ "platform": "Phone and computer",
+ "player_size": [
+  1280,
+  720
+ ],
+ "embed": "https://play.gamepix.com/racing-ball-3d/embed?sid=99N79",
+ "og_image": "https://boxgames.online/assets/shots/racing-ball-3d-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/racing-ball-3d-240.webp",
+  "120": "/assets/icons/v2/racing-ball-3d-120.webp"
+ },
+ "lede": {
+  "en": "Racing Ball 3D is a rolling-ball game. The track is the puzzle: you steer, the surface changes, and control matters more than speed.",
+  "fr": "Racing Ball 3D est un jeu de bille. La piste est l'énigme : vous dirigez, la surface change, et le contrôle compte plus que la vitesse.",
+  "ar": "‎Racing Ball 3D لعبة سباق كرة ثلاثية الأبعاد: توجّه كرة على مسار يتغير باستمرار، وتتفادى العقبات والمنعطفات الحادة، وكل مستوى يرفع الصعوبة عن الذي قبله، مع طور تنافسي يذكره الناشر."
+ },
+ "controls": {
+  "en": [
+   "Arrow keys steer the ball, and touch controls do the same on a phone or tablet.",
+   "Maneuver around the obstacles to reach the end of a stage.",
+   "Completing stages unlocks more levels."
+  ],
+  "fr": [
+   "Les flèches dirigent la bille, et les commandes tactiles font la même chose sur téléphone ou tablette.",
+   "Contournez les obstacles pour atteindre la fin d'un niveau.",
+   "Terminer les niveaux en débloque d'autres."
+  ],
+  "ar": [
+   "على الحاسوب: أسهم لوحة المفاتيح لتحريك الكرة",
+   "على الهاتف: لمس الشاشة لتحريك الكرة",
+   "الهدف في كل مرحلة الوصول إلى نهايتها لفتح ما بعدها",
+   "نصيحة الناشر: التكرار المنتظم يحسّن التوقيت والدقة"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Racing Ball 3D, roll a ball down a track that keeps changing",
+   "description": "Guide a ball along an evolving 3D track in Racing Ball 3D, dodging obstacles and holding your line through turns that get harder as the levels go on."
+  },
+  "fr": {
+   "title": "Racing Ball 3D, faites rouler une bille sur une piste qui change",
+   "description": "Guidez une bille sur une piste 3D qui évolue dans Racing Ball 3D : évitez les obstacles et tenez votre ligne dans des virages de plus en plus difficiles."
+  },
+  "ar": {
+   "title": "‎Racing Ball 3D: كرة على مسار يتغير باستمرار",
+   "description": "سباق كرة ثلاثي الأبعاد: وجّه الكرة على مسار متغير، وتفادَ العقبات والمنعطفات الحادة، وكل مستوى يرفع الصعوبة، مع طور تنافسي."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "Steer, do not rush",
+    "p": [
+     "The ball in Racing Ball 3D has no brakes worth relying on. Once it is rolling, the useful input is direction, and the useful habit is to look further down the track than the obstacle in front of you. A line that dodges one obstacle and leaves you facing a wall has cost you more than it gained.",
+     "Start each new level slowly enough to see the shape of the route. The description calls the track constantly evolving, which means the layout you learned in one stage is not the layout you get in the next. Read the road first, then decide how much speed you want to carry into it. The first seconds of a stage are the cheapest place to make that judgement, because nothing has built up yet."
+    ]
+   },
+   {
+    "h2": "Take the turns before you reach them",
+    "p": [
+     "Sharp turns are where a rolling ball loses a run. Turning at the last moment asks the ball to change direction while it is already committed, and it will keep drifting wide. Begin the turn earlier than feels necessary, then adjust.",
+     "If you find yourself overshooting the same corner, the fix is usually earlier rather than harder. Press the direction sooner and hold it for longer, instead of tapping it repeatedly as the corner arrives. Watch what the ball does after the turn as well: a clean exit sets up the next straight, while a wide exit puts you beside the next obstacle. On a narrow track there may be no room to recover from the second case."
+    ]
+   },
+   {
+    "h2": "Watch for obstacles, not for speed",
+    "p": [
+     "Obstacles are the other half of the challenge, and they arrive with less warning as the difficulty rises. Keep your eyes on the track ahead and let the ball follow. Reacting to something at the last moment usually means a correction that sends you into the next thing.",
+     "On a track you already know, try a deliberate slower line through the busiest section. Getting through it without a collision is worth more than arriving at the next turn a fraction earlier. Once the line is reliable, add speed rather than changing the route. A slower clean run tells you which parts of the route you can trust, and that is the information a faster attempt cannot give you."
+    ]
+   },
+   {
+    "h2": "Use the levels as practice",
+    "p": [
+     "Each level ramps up the difficulty, and finishing a stage unlocks more. That structure gives you a natural place to practise: a stage you have already completed is a safe place to work on control, because you know what is coming.",
+     "If a stage keeps ending the same way, isolate the part that fails. Practise the approach to that obstacle rather than replaying the whole track at full commitment. The publisher's own hint points the same way: consistent practice improves timing and precision, which is another reason to repeat one section instead of restarting the whole stage each time."
+    ]
+   },
+   {
+    "h2": "Play it with someone or on your own",
+    "p": [
+     "Racing Ball 3D includes a multiplayer mode alongside the level progression, so the same steering applies against another player rather than the clock. In a race against a person, holding a clean line matters more than a single fast section, because a collision costs you the position you were defending.",
+     "The game runs in a browser on desktop and mobile. On a phone the controls are touch, and the smaller view makes looking ahead more important rather than less. Pick one device and stay with it while you learn a stage, so the controls are not another variable."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Dirigez plutôt que d'accélérer",
+    "p": [
+     "La bille de Racing Ball 3D n'a pas de frein sur lequel compter. Une fois lancée, la commande utile est la direction, et la bonne habitude est de regarder plus loin que l'obstacle devant vous. Une trajectoire qui évite un obstacle et vous laisse face à un mur coûte plus qu'elle ne rapporte.",
+     "Commencez chaque niveau assez lentement pour voir la forme du parcours. La description parle d'une piste en évolution constante : la disposition apprise à un niveau n'est pas celle du suivant. Lisez la route d'abord, puis décidez de la vitesse à laquelle vous voulez l'aborder. Les premières secondes d'un niveau sont l'endroit le moins coûteux pour faire ce choix, car rien n'est encore lancé."
+    ]
+   },
+   {
+    "h2": "Anticipez les virages",
+    "p": [
+     "Les virages serrés sont l'endroit où une bille perd une course. Tourner au dernier moment demande à la bille de changer de direction alors qu'elle est déjà engagée, et elle continuera de dériver vers l'extérieur. Commencez le virage plus tôt que nécessaire, puis ajustez.",
+     "Si vous dépassez toujours le même virage, la correction consiste généralement à tourner plus tôt plutôt que plus fort. Appuyez plus tôt et maintenez plus longtemps, au lieu de tapoter à répétition quand le virage arrive. Regardez aussi ce que fait la bille après le virage : une sortie propre prépare la ligne droite suivante, alors qu'une sortie large vous place à côté de l'obstacle suivant. Sur une piste étroite, la place manque pour rattraper ce second cas."
+    ]
+   },
+   {
+    "h2": "Surveillez les obstacles, pas la vitesse",
+    "p": [
+     "Les obstacles forment l'autre moitié du défi, et ils arrivent avec moins de préavis quand la difficulté monte. Gardez les yeux sur la piste et laissez la bille suivre. Réagir au dernier moment entraîne souvent une correction qui vous envoie dans l'obstacle suivant.",
+     "Sur une piste que vous connaissez, essayez une ligne volontairement plus lente dans la partie la plus dense. La traverser sans collision vaut mieux que d'arriver au virage suivant une fraction de seconde plus tôt. Une fois la ligne fiable, ajoutez de la vitesse plutôt que de changer d'itinéraire. Un passage propre et lent indique les portions de la piste auxquelles vous pouvez vous fier, ce qu'un essai rapide ne dit pas."
+    ]
+   },
+   {
+    "h2": "Servez-vous des niveaux comme entraînement",
+    "p": [
+     "Chaque niveau augmente la difficulté et terminer un niveau en débloque d'autres. Cette structure offre un cadre d'entraînement : un niveau déjà terminé est un endroit sûr pour travailler le contrôle, puisque vous savez ce qui arrive.",
+     "Si un niveau se termine toujours de la même façon, isolez la partie qui échoue. Travaillez l'approche de cet obstacle plutôt que de rejouer toute la piste à fond. L'indice de l'éditeur va dans le même sens : une pratique régulière améliore le timing et la précision, ce qui donne une raison de plus de répéter une portion au lieu de relancer tout le niveau."
+    ]
+   },
+   {
+    "h2": "Jouez seul ou à plusieurs",
+    "p": [
+     "Racing Ball 3D propose un mode multijoueur en plus de la progression par niveaux : la même conduite s'applique face à un autre joueur plutôt que face au chrono. En course contre une personne, tenir une ligne propre compte plus qu'un seul passage rapide, car une collision coûte la position que vous défendiez.",
+     "Le jeu se lance dans un navigateur, sur ordinateur et sur mobile. Sur téléphone, les commandes sont tactiles et la vue plus réduite rend l'anticipation encore plus importante. Choisissez un appareil et gardez-le pendant l'apprentissage d'un niveau, pour ne pas ajouter les commandes comme variable."
+    ]
+   }
+  ],
+  "ar": [
+   {
+    "h2": "ما هي ‎Racing Ball 3D",
+    "p": [
+     "‎Racing Ball 3D لعبة سباق من مزوّد GamePix، وتصنيفها في الموقع Two player، ووسومها عند الناشر Two player وBall، أي أن الكرة والتنافس بين لاعبين هما ما تعرّف به اللعبة نفسها.",
+     "الفكرة كما يصفها الناشر أن اللاعب يوجّه كرة عبر مسار يتغير باستمرار، ويتفادى العقبات ويناور في المنعطفات الحادة، ويبقى مسيطرًا على الكرة مع ارتفاع الصعوبة في كل مستوى."
+    ]
+   },
+   {
+    "h2": "المسار المتغير",
+    "p": [
+     "كلمة «متغير» في وصف الناشر ليست تفصيلًا شكليًا: المسار لا يبقى كما هو، ولهذا لا يستطيع اللاعب أن يحفظ حركة واحدة ويعيدها في كل محاولة.",
+     "وهذا هو الفرق بين لعبة كرة عادية ولعبة سباق بالكرة: في الأولى المهارة في التصويب، وفي الثانية المهارة في قراءة ما أمامك قبل أن يصل إليك.",
+     "ولا يذكر الناشر شكل المسار ولا طوله، بل يصفه بأنه يتغير باستمرار، وهذا هو كل ما في بياناته عنه."
+    ]
+   },
+   {
+    "h2": "العقبات والمنعطفات",
+    "p": [
+     "يذكر الناشر نوعين من الصعوبة: عقبات يتفاداها اللاعب، ومنعطفات حادة يحتاج أن يناور فيها. والنوعان يطلبان شيئًا مختلفًا: العقبة قرار في لحظة، والمنعطف تحكم متصل لا ينفع فيه التصحيح المتأخر.",
+     "والنتيجة أن الخطأ في هذه اللعبة يبدأ صغيرًا: انحراف بسيط في مدخل منعطف يصبح خروجًا عن المسار بعد أمتار قليلة."
+    ]
+   },
+   {
+    "h2": "الصعوبة تتصاعد",
+    "p": [
+     "يقول الناشر إن كل مستوى يرفع الصعوبة عن الذي قبله. والارتفاع هنا ليس في سرعة الكرة وحدها، بل في ما يطلبه المسار من اللاعب: عقبات أكثر، ومنعطفات أضيق، ووقت أقل للتصحيح.",
+     "ولهذا فإن المستوى الأول في اللعبة لا يمثل ما سيأتي بعد عشرة مستويات، ومن يحكم على اللعبة من أول دقيقة يحكم على جزء صغير منها."
+    ]
+   },
+   {
+    "h2": "فتح المستويات",
+    "p": [
+     "التقدم في اللعبة مرتبط بإكمال المراحل: يقول الناشر في تعليماته إن المرور من العقبات والوصول إلى نهاية المرحلة يفتح مستويات أخرى.",
+     "أي أن اللعبة لا تمنح كل المسارات من البداية، وأن إكمال المستوى هو المفتاح. وهذا يجعل من يخسر في مستوى معين عالقًا فيه حتى يجتازه، لا قافزًا إلى الذي بعده."
+    ]
+   },
+   {
+    "h2": "الطور التنافسي",
+    "p": [
+     "يذكر الناشر في تعليماته طورًا متعدد اللاعبين، ويصفه بأنه يمنح اللعبة حافة تنافسية. ووسم Two player على اللعبة يتفق مع هذا الوصف.",
+     "ولا يشرح الوصف كيف يُلعب هذا الطور ولا على أي شاشة، فلا نضيف تفاصيل لم يذكرها: ما في الصفحة أن الطور موجود وأن الناشر يذكره."
+    ]
+   },
+   {
+    "h2": "الكرة والتحكم",
+    "p": [
+     "الكرة هي اللاعب في هذه اللعبة: لا شخصية تركض ولا سيارة تنعطف، بل كرة تتدحرج على مسار. وهذا يجعل التحكم بسيطًا في شكله، والأسهم أو اللمس هما الطريقة الوحيدة للتحريك.",
+     "والبساطة هنا ليست سهولة: كرة تتدحرج لا تتوقف عند رفع الإصبع، فما تفعله الآن يظهر أثره بعد لحظة، وهو ما يجعل التوقيت أهم من السرعة."
+    ]
+   },
+   {
+    "h2": "ردود الفعل",
+    "p": [
+     "الوصف يتحدث عن ردود فعل سريعة ومناورات تحتاج مهارة، وهو ما يتفق مع نوع اللعبة: مسار يتغير وعقبات تظهر في وقت قصير.",
+     "ونصيحة الناشر نفسها لا تعد بمهارة سريعة، بل تقول إن التكرار المنتظم يحسّن التوقيت والدقة. أي أن اللعبة تُتعلَّم بالمحاولة لا بالحظ.",
+     "ومن هنا فالمحاولة الثانية عادة أسرع من الأولى، لا لأن اللاعب أسرع، بل لأنه يعرف ما ينتظره في المنعطف."
+    ]
+   },
+   {
+    "h2": "ما لا يقوله الوصف",
+    "p": [
+     "بيانات الناشر لا تذكر عدد المستويات ولا عدد اللاعبين في الطور التنافسي، ولا مدة المرحلة. ولهذا لا تجد في هذه الصفحة أي رقم من هذه الأرقام.",
+     "وما تقوله البيانات واضح: مسار متغير، عقبات ومنعطفات، صعوبة ترتفع، مستويات تُفتح بالإكمال، وطور تنافسي يذكره الناشر."
+    ]
+   },
+   {
+    "h2": "التحكم",
+    "p": [
+     "على الحاسوب: أسهم لوحة المفاتيح لتحريك الكرة. وعلى الهاتف: لمس الشاشة. والهدف في المرحلة الوصول إلى نهايتها لفتح ما بعدها.",
+     "ولا يذكر الناشر أزرارًا أخرى، ولا قفزًا ولا تسريعًا، فلا نضيفها. من يلعب يجد أن ما لديه هو اتجاه واحد يتحكم فيه، والباقي في المسار نفسه."
+    ]
+   },
+   {
+    "h2": "قبل ما تبدأ",
+    "p": [
+     "تُشغَّل اللعبة في المتصفح مباشرة من المشغّل أعلى الصفحة، ويقول الناشر إن الحاسوب والهاتف مدعومان. وكل ما ورد هنا من وصف المسار والعقبات والمستويات والتحكم مأخوذ من بيانات الناشر وتعليماته، ولم نضف إليه ما ليس فيها.",
+     "والطابع العام كما يصفه الناشر أركيد: جولة قصيرة، ومحاولة أخرى بعدها، وتحسّن يظهر مع التكرار لا مع أول محاولة."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How do I control the ball?",
+    "Steer with the arrow keys, or use the touch controls on a phone or tablet."
+   ],
+   [
+    "What is the goal of a level?",
+    "Guide the ball around the obstacles and reach the end of the track."
+   ],
+   [
+    "Does the track stay the same?",
+    "No. The publisher describes a constantly evolving track, so each stage brings a different layout."
+   ],
+   [
+    "How do I unlock more levels?",
+    "Completing stages unlocks further levels."
+   ],
+   [
+    "What is the best way to handle a sharp turn?",
+    "Start turning before the corner arrives, so the ball is already heading the right way when it gets there."
+   ],
+   [
+    "Is there a multiplayer mode?",
+    "Yes, Racing Ball 3D includes a multiplayer mode alongside the single-player levels."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment dirige-t-on la bille ?",
+    "Avec les flèches, ou avec les commandes tactiles sur téléphone et tablette."
+   ],
+   [
+    "Quel est le but d'un niveau ?",
+    "Guider la bille entre les obstacles jusqu'à la fin de la piste."
+   ],
+   [
+    "La piste reste-t-elle identique ?",
+    "Non. L'éditeur décrit une piste en évolution constante, donc chaque niveau propose une disposition différente."
+   ],
+   [
+    "Comment débloquer d'autres niveaux ?",
+    "En terminant les niveaux."
+   ],
+   [
+    "Comment aborder un virage serré ?",
+    "Commencez à tourner avant le virage, pour que la bille soit déjà orientée en y arrivant."
+   ],
+   [
+    "Existe-t-il un mode multijoueur ?",
+    "Oui, Racing Ball 3D propose un mode multijoueur en plus des niveaux solo."
+   ]
+  ],
+  "ar": [
+   [
+    "ما نوع ‎Racing Ball 3D؟",
+    "لعبة سباق كرة ثلاثية الأبعاد على مسار متغير، وتصنيفها في الموقع Two player."
+   ],
+   [
+    "كيف أتحكم في الكرة؟",
+    "بأسهم لوحة المفاتيح على الحاسوب، وبلمس الشاشة على الهاتف."
+   ],
+   [
+    "كيف أفتح مستويات جديدة؟",
+    "بإكمال المرحلة والوصول إلى نهايتها بعد تفادي العقبات، كما يقول الناشر."
+   ],
+   [
+    "هل الصعوبة ثابتة؟",
+    "لا، يقول الناشر إن كل مستوى يرفع الصعوبة عن الذي قبله."
+   ],
+   [
+    "هل فيها لعب مع لاعب آخر؟",
+    "يذكر الناشر طورًا متعدد اللاعبين ويصفه بالتنافسي، ووسم اللعبة Two player."
+   ],
+   [
+    "هل تعمل على الهاتف؟",
+    "نعم، يقول الناشر إنها تعمل على الحاسوب والهاتف، وتعليماته تذكر اللمس على الشاشة."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ],
+ "figure_caption": {
+  "en": "Racing Ball 3D, a screenshot from our own play session: the ball rolling down the green neon track with level 1 ahead, score 100 and two lives left",
+  "ar": "ريسينج بول 3D، لقطة من جلسة لعبنا: الكرة بتجري على المسار الأخضر النيون والمستوى 1 قدامها، النتيجة 100 وفاضل محاولتين",
+  "fr": "Racing Ball 3D, une capture de notre propre session de jeu : la bille qui descend la piste néon verte avec le niveau 1 devant, score 100 et deux vies restantes"
+ }
+}
