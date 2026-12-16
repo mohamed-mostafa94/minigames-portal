@@ -13,11 +13,13 @@ Idempotent.
 import pathlib
 import re
 
-SLUGS = {'2048'}
+SLUGS = set()   # empty on purpose: 16 Dec 2026, Mohamed saw the letterboxed poster on a phone
+                # and it read as a broken background. The poster fills the frame again; add a slug here
+                # only if its art is cut and the owner asks for it whole.
 
 CSS = ('<style data-fx="posterfit">'
  '/* the poster art keeps its own shape, so the game board is never cut on the first screen */'
- '.poster-bg{object-fit:contain!important;object-position:50% 50%!important}'
+ '.poster-bg{object-fit:cover!important;object-position:50% 50%!important}'
  '</style>')
 
 OLD = re.compile(r'<style data-fx="posterfit">.*?</style>', re.S)

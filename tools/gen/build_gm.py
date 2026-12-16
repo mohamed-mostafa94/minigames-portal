@@ -2423,6 +2423,24 @@ SPECS = {
         control=("Keyboard or finger", "\u0644\u0648\u062d\u0629 \u0645\u0641\u0627\u062a\u064a\u062d \u0623\u0648 \u0625\u0635\u0628\u0639", "Clavier ou doigt"),
         control2=("Arrows or WASD to drive and steer, Space to brake", "\u0627\u0644\u0623\u0633\u0647\u0645 \u0623\u0648 WASD \u0644\u0644\u0642\u064a\u0627\u062f\u0629 \u0648\u0627\u0644\u062a\u0648\u062c\u064a\u0647\u060c \u0648\u0627\u0644\u0645\u0633\u0627\u0641\u0629 \u0644\u0644\u0641\u0631\u0645\u0644\u0629", "Fl\u00e8ches ou WASD pour conduire et diriger, Espace pour freiner"),
     ),
+    "roadracer2": dict(
+        title="Road Racer 2",
+        alt="road racer 2",
+        category=("Racing", "\u0633\u0628\u0627\u0642\u0627\u062a", "Course"),
+        crumb_href="../../category/racing/",
+        embed="https://html5.gamemonetize.co/zru2a1xcmbfoa11pq8nqlce2dzfes58a/",
+        w=800, h=600,
+        poster=(1600, 1200),
+        fig=("Road Racer 2 in play: a blue car near the bottom of a two-lane road seen from above, two red traffic cars ahead of it, a dashed white centre line, red and white kerb stripes along both edges, a faint dot grid on the dark ground either side, and the display reading SCORE: 202 top left and HIGH SCORE: 0 top right",
+             "Road Racer 2 في اللعب: عربية زرقا قريب من تحت طريق بحارتين منظور من فوق، وقدامها عربيتان حمراوان وسط الزحام، وخط أبيض متقطّع في النص، وشرايط حمرا وبيضا على جنبي الطريق، وشبكة نقط باهتة على الأرض الغامقة على الجناب، وعلى الشاشة SCORE: 202 فوق على الشمال وHIGH SCORE: 0 فوق على اليمين",
+             "Road Racer 2 en jeu : une voiture bleue près du bas d'une route à deux voies vue de dessus, deux voitures rouges devant elle dans le trafic, une ligne blanche discontinue au centre, des bandes rouges et blanches le long des deux bords, un fin quadrillage de points sur le sol sombre alentour, et l'affichage SCORE: 202 en haut à gauche et HIGH SCORE: 0 en haut à droite"),
+        genre_en="Racing",
+        players=("1 player", "\u0644\u0627\u0639\u0628 \u0648\u0627\u062d\u062f", "1 joueur"),
+        platform=("Browser \u2013 mobile and desktop", "\u0627\u0644\u0645\u062a\u0635\u0641\u0651\u062d \u2013 \u0647\u0627\u062a\u0641 \u0648\u062d\u0627\u0633\u0628", "Navigateur \u2013 mobile et ordinateur"),
+        price=("Completely free", "\u0645\u062c\u0627\u0646\u064a \u0628\u0627\u0644\u0643\u0627\u0645\u0644", "Enti\u00e8rement gratuit"),
+        control=("Keyboard or finger", "\u0644\u0648\u062d\u0629 \u0645\u0641\u0627\u062a\u064a\u062d \u0623\u0648 \u0625\u0635\u0628\u0639", "Clavier ou doigt"),
+        control2=("Left and right arrows to steer, or a tap on either side of the screen", "\u0627\u0644\u0633\u0647\u0645 \u0627\u0644\u064a\u0645\u064a\u0646 \u0648\u0627\u0644\u0634\u0645\u0627\u0644 \u0644\u0644\u062a\u0648\u062c\u064a\u0647\u060c \u0623\u0648 \u0644\u0645\u0633\u0629 \u0639\u0644\u0649 \u0623\u064a \u062c\u0646\u0628 \u0645\u0646 \u0627\u0644\u0634\u0627\u0634\u0629", "Fl\u00e8ches gauche et droite pour diriger, ou une touche sur l'un des c\u00f4t\u00e9s de l'\u00e9cran"),
+    ),
 }
 
 def lang_of(lang):

@@ -1,0 +1,46 @@
+==TITLE
+Road Racer 2 - Dodge Traffic on an Endless Road in Your Browser
+
+==DESC
+Steer a car up a two-lane road, dodge the traffic and keep the score climbing. Endless, free in the browser, no install, arrow keys or a tap on either side.
+
+==LEDE
+One road, two lanes, and traffic coming down at you. The only control is left and right, and the only question the game asks is how long you can keep the score moving.
+
+==ALT
+Road Racer 2 in play: a blue car near the bottom of a two-lane road seen from above, two red traffic cars ahead of it, a dashed white centre line, red and white kerb stripes along both edges, and the display reading SCORE: 202 top left and HIGH SCORE: 0 top right
+
+==ARTICLE
+<h2 class="sec">What Road Racer 2 is</h2>
+<p>An endless driving game seen from directly above. Your car sits near the bottom of the screen and the road runs away from you, and the traffic comes down it. You do not accelerate and you do not brake: the road moves, and the only thing you decide is which lane to be in.</p>
+<p>The store lists it as Road Racer 2, and its own title panel simply says Road Racer, with a blue car in the middle and three buttons: Start Game, Options, Help.</p>
+<h2 class="sec">The start screen</h2>
+<p>Behind that panel is a dark field of cartoon cars, stars and planets, drawn flat and scattered across the screen, with the panel a cyan-outlined card in the middle. It is a title screen with nothing to read and nothing to configure before you play.</p>
+<h2 class="sec">The road in the frame</h2>
+<p>Once it starts, the screen is a road: two lanes of dark tarmac with a dashed white line down the middle, a striped red and white kerb on each edge, and a faint grid of dots on the dark ground either side. A grey streetlight seen from above stands off the left edge of the road.</p>
+<h2 class="sec">Why two lanes</h2>
+<p>Two lanes and a line down the middle reduce everything to a binary choice: left or right. The traffic arrives in both, so the decision is never to find a free space but to pick the one that will still be free when you get there.</p>
+<h2 class="sec">Steering</h2>
+<p>The publisher's control list is two lines long: on a desktop the left and right arrow keys steer, and on a phone you tap the left or right side of the screen. We played with the arrows and the car moved between the lanes and stayed there when the key was released, so the steering is a nudge and not a hold.</p>
+<h2 class="sec">The score, and staying alive</h2>
+<p>Two numbers sit in the corners: Score on the left and High Score on the right. In our run the score climbed from 94 to 202 while the car stayed on the road and the traffic passed, which makes distance the thing being counted, not a lap or a level.</p>
+<p>That is the whole reward loop. There is no finish line to reach, so the score is the only measure of a run, and it stops when the car does.</p>
+<h2 class="sec">The rhythm of a run</h2>
+<p>There is nothing to collect and nothing to unlock on the road: the counter rises on its own while you hold on, and each successful move is invisible except in the number. The pressure comes from the traffic that keeps arriving, never from a clock.</p>
+<h2 class="sec">How a run ends</h2>
+<p>The publisher's own line is the question the game is built on: how far can you go without crashing? A crash against the traffic ends the attempt, and the high score is there to tell you whether the next one was better than the last.</p>
+<h2 class="sec">Day and night</h2>
+<p>The publisher describes a day and night cycle with street lighting that changes as you drive, along with the smooth steering and the visual effects. In the frames we captured the road was night-dark with the streetlights on, and we did not drive long enough to watch the light change.</p>
+<h2 class="sec">Phone and computer</h2>
+<p>The publisher ships it for both, arrows on a desktop and a tap on either half of the screen on a phone, and the game is built at 800 by 600, a landscape shape that fills a phone held sideways.</p>
+<h2 class="sec">What we tested and what we did not</h2>
+<p>We opened it, pressed Start Game and drove with the arrow keys: the car changed lanes, the traffic came down the road, and the score rose from 94 to 202 before we stopped. We did not crash into a car on purpose, did not reach a high score that outlived the run, and did not try the phone build.</p>
+<p>So the steering, the two-lane road, the traffic, the counters and the climb of the score are what the game showed us. The day and night cycle, the lighting and the tap controls are the publisher's description.</p>
+
+==FAQ
+<details><summary>Is Road Racer 2 free?</summary><p>Yes. It runs in the browser with no install and no account.</p></details>
+<details><summary>How do I steer?</summary><p>With the left and right arrow keys on a desktop, or by tapping the left or right side of the screen on a phone, as the publisher lists it.</p></details>
+<details><summary>Do I control the speed?</summary><p>No. The road moves and the car holds its place; the only input is left and right.</p></details>
+<details><summary>What does the score count?</summary><p>The score climbs while the car stays on the road and the traffic passes, so it measures how far you have gone, and it stops when you crash.</p></details>
+<details><summary>Is there an end to the road?</summary><p>No. The publisher calls it endless, and the run ends when the car hits traffic, not at a finish line.</p></details>
+<details><summary>Why does the title say Road Racer?</summary><p>The store lists the game as Road Racer 2, and its own title panel reads Road Racer. We describe the panel as it appears.</p></details>

@@ -10,8 +10,8 @@ Protect My Dog. Names come from the catalogue so the casing is the publisher's /
 cannot drift from the page the card opens.
 """
 import json
-import pathlib
 import re
+import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 PAGES = {"en": "index.html", "ar": "ar/index.html", "fr": "fr/index.html"}
@@ -35,11 +35,57 @@ def _tiles():
     return json.loads((ROOT / "tools" / "gen" / "tiles.json").read_text(encoding="utf-8"))
 
 
+def page_icon(slug):
+    """The icon the game's own page shows, so the row can never carry an older logo.
+
+    Main, 16 Dec 2026: the row read a frozen map and kept serving alnaji-480.v3 while the page
+    itself had moved to alnaji-240.commander-dec15, so Mohamed saw the old logo back on the
+    home page. The page is the source of truth for a game's own art."""
+    for base in ("game", "ar/game", "fr/game"):
+        p = ROOT / base / slug / "index.html"
+        if not p.exists():
+            continue
+        s = p.read_text(encoding="utf-8")
+        m = re.search(r'src="(/assets/icons/(?:v2/)?%s-[^"]+)"' % re.escape(slug), s)
+        if m:
+            return m.group(1)
+    return None
+
+
+def icon_for(slug):
+    """An icon path that exists on disk.
+
+    Main, 16 Dec 2026: the row asked every game for /assets/icons/<slug>-480.v2.webp and only
+    two slugs ever had a 480 export, so eight of the eighteen tiles on the three home pages
+    were 404s. The 480 files are an extra size, not the only art, so this takes the largest
+    export the game actually has."""
+    ic = ROOT / "assets" / "icons"
+    best = None
+    for f in ic.glob("%s-480.v*.*" % slug):
+        m = re.search(r"\.v(\d+)\.(?:png|webp)$", f.name)
+        if m and (best is None or int(m.group(1)) > best[0]):
+            best = (int(m.group(1)), "/assets/icons/" + f.name)
+    if best:
+        return best[1]
+    v2 = ic / "v2" / ("%s-240.webp" % slug)
+    if v2.exists():
+        return "/assets/icons/v2/%s-240.webp" % slug
+    for pat, tpl in (("%s-240.v*.webp", "/assets/icons/%s"), ("%s-240.v*.png", "/assets/icons/%s")):
+        best = None
+        for f in ic.glob(pat % slug):
+            m = re.search(r"\.v(\d+)\.(?:png|webp)$", f.name)
+            if m and (best is None or int(m.group(1)) > best[0]):
+                best = (int(m.group(1)), "/assets/icons/" + f.name)
+        if best:
+            return best[1]
+    return "/assets/icons/v2/%s-240.webp" % slug
+
+
 def plan():
     """(slug, href, icon) for the row: our own two, then the newest catalogue games."""
     rows = _catalogue()
     tiles = _tiles()
-    out = [(s, HREF[s], ICON[s]) for s in OWN]
+    out = [(s, HREF[s], page_icon(s) or ICON[s]) for s in OWN]
     for r in reversed(rows):
         if len(out) >= ROW:
             break
@@ -49,7 +95,7 @@ def plan():
         t = tiles.get(s) or {}
         if not t.get("240"):
             continue          # no art of its own: a card here would be a placeholder
-        out.append((s, "/game/%s/" % s, "/assets/icons/%s-480.v2.webp" % s))
+        out.append((s, "/game/%s/" % s, page_icon(s) or icon_for(s)))
     return out[:ROW]
 
 
