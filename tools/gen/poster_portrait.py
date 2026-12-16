@@ -22,7 +22,11 @@ def gar_of(html):
 
 def source(slug):
     tiles = sorted(SHOTS.glob("%s-1-v*.webp" % slug)) or sorted(SHOTS.glob("%s*.webp" % slug))
-    return tiles[-1] if tiles else None
+    if tiles:
+        return tiles[-1]
+    # ثلاثة ألعاب مالهاش سكرين شوت في assets/shots؛ البوستر -l نفسه هو الأرت، فنبني منه.
+    lp = POSTERS / ("%s-l.webp" % slug)
+    return lp if lp.exists() else None
 
 
 def build(slug, gar):
@@ -55,7 +59,7 @@ def patch_page(slug, dims):
         tag = re.sub(r'width="\d+"', 'width="%d"' % dims[0], tag, count=1)
         tag = re.sub(r'height="\d+"', 'height="%d"' % dims[1], tag, count=1)
         return tag
-    h2, n = re.subn(r'<img class="poster-bg(?: poster-bg-blur)?"[^>]*>', rep, h)
+    h2, n = re.subn(r'<img\b(?=[^>]*\bclass="[^"]*\bposter-bg\b)[^>]*>', rep, h)
     if n == 0:
         return "no poster-bg tag"
     f.write_text(h2, encoding="utf-8")
