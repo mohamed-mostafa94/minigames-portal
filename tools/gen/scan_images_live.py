@@ -50,6 +50,9 @@ def sitemap_urls():
     return uniq
 
 
+SKIP_EXT = (".woff2", ".woff", ".ttf", ".otf", ".css", ".js")
+
+
 def images_on(page_html):
     found = []
     for tag in IMG.findall(page_html):
@@ -62,6 +65,7 @@ def images_on(page_html):
             elif val.startswith("/assets/") or val.startswith("http"):
                 found.append(val)
     found += CSSURL.findall(page_html)
+    found = [f for f in found if not f.lower().split("?")[0].endswith(SKIP_EXT)]
     return found
 
 
@@ -114,10 +118,21 @@ def main():
         pages_f.write_text(json.dumps(pages))
         print("pages read: %d (cached total %d of %d)" % (len(todo), len(pages), len(sitemap_urls())))
 
-    pairs = []
+    # one request per image, not per page: the same rail icon appears on hundreds of pages and
+    # asking for it hundreds of times is what would flood the host.
+    # resolve every reference against the page that carries it: "../../../assets/x" is correct
+    # from /ar/game/<slug>/ and a 404 from /game/<slug>/, so the raw string proves nothing.
+    from urllib.parse import urljoin
+    first_page = {}
     for page, imgs in pages.items():
-        for img in set(imgs or []):
-            pairs.append((page, img))
+        for img in (imgs or []):
+            first_page.setdefault(img, page)
+    pairs = []
+    for img, page in sorted(first_page.items()):
+        if img.lower().split("?")[0].endswith(SKIP_EXT):
+            continue
+        base = page if page.endswith("/") else page + "/"
+        pairs.append((page.replace(HOST, ""), urljoin(base, img)))
     if a.limit:
         pairs = pairs[:a.limit]
     print("image references: %d" % len(pairs))
