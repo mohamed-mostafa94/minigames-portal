@@ -383,11 +383,6 @@
  "coin-merge-machine": {
   "src": "7648375cb5bad524f078b511329a6b5eea1255dc"
  },
- "cold-iron-last-extraction": {
-  "120": 1,
-  "240": 1,
-  "src": "c4d1420a69ddae5f757a8a94819ee72b74933824"
- },
  "colony-flow": {
   "120": 12,
   "240": 1,
