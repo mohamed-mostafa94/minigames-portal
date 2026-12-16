@@ -51,4 +51,42 @@
     var n = 0;
     var t = setInterval(function () { n++; if (boot() || n > 75) clearInterval(t); }, 200);
   }
+
+  /* v1.4 (Main, 16 Dec 2026 02:39): an empty slot is a white band between the header and the
+     content - measured on /game/fragen/ at 1280 as 90px of reserved box plus its margins, with
+     an iframe that never got a creative. Three seconds after load, a box with no ad collapses
+     for the rest of the session and never reopens, so a late creative cannot jump the page.
+     A box counts as empty when it holds no iframe, or an iframe with no src and an empty body,
+     or an iframe with no src whose body is only whitespace. A cross-origin frame we cannot read
+     is treated as filled - we never hide something we could not inspect. */
+  function khAdEmpty(box) {
+    var f = box.querySelector('iframe');
+    if (!f) {
+      var holder = box.querySelector('div[id]');
+      if (!holder) return true;
+      return holder.childElementCount === 0 && !String(holder.textContent || '').trim();
+    }
+    var src = f.getAttribute('src');
+    if (src) return false;
+    try {
+      var d = f.contentDocument;
+      if (!d || !d.body) return true;
+      return !String(d.body.innerHTML || '').replace(/\s+/g, '');
+    } catch (e) { return false; }
+  }
+  function khAdSweep() {
+    var all = document.querySelectorAll('.pg-ad[data-ad]');
+    for (var i = 0; i < all.length; i++) {
+      var box = all[i];
+      if (box.getAttribute('data-collapsed') === '1') continue;
+      if (khAdEmpty(box)) {
+        box.style.display = 'none';
+        box.setAttribute('data-collapsed', '1');
+      }
+    }
+  }
+  function khAdArm() { setTimeout(khAdSweep, 3000); }
+  if (document.readyState === 'complete') khAdArm();
+  else window.addEventListener('load', khAdArm);
+
 })();
