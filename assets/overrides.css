@@ -447,4 +447,6 @@ html:has(.poster .play-req) .turn-cue,html.kbpage .stage .turn-cue{display:none!
    571 against 559 (12px), French 469 against 453 (16px). The poster centres its children in a fixed
    box, so a line that does not fit is simply cut. Pinning the line to the bottom of the poster keeps
    it inside the box at every width and in every language, and leaves the play button centred. */
-.poster .play-hint{position:absolute;left:0;right:0;bottom:10px;margin:0 auto;width:auto}
+.poster .play-hint{position:absolute!important;left:0!important;right:0!important;bottom:10px!important;margin:0 auto!important;width:auto!important}
+/* the page template carries its own `.poster .play-hint{position:relative}` later in the head, so
+   an equal-specificity rule here lost the cascade and the line kept being cut. */
