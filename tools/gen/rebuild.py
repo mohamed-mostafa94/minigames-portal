@@ -178,6 +178,8 @@ STEPS = [
     # tree does not have fails here; whether the live host serves it is scan_images_live.py.
     # Main, 16 Dec 2026: a page may only say what its own source file says. A new game shipped
     # with the donor shell's FAQ and JSON-LD; this refuses it, for the pages this build touched.
+    # Main, 16 Dec 2026: the stage orientation and the poster var come from the game, not the shell.
+    "fix_stage_orientation.py",
     "check_page_facts.py --changed",
     "check_page_from_source.py --changed",
     "check_asset_refs.py",
