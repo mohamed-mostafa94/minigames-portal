@@ -170,6 +170,9 @@ STEPS = [
     # gate below proves nothing thinner is left to publish.
     # Main, 16 Dec 2026: every game page shows a real screenshot of the game. Two pages went
     # live without one because add_figures.py never ran for them.
+    # Main, 16 Dec 2026: the exclusion lists must hold for the whole tree, not only for the
+    # pages the build happens to touch. A held or excluded slug that is indexable fails here.
+    "check_exclusions_indexable.py",
     "check_game_figures.py",
     "restore_thin_pages.py",
     "check_content_loss.py",

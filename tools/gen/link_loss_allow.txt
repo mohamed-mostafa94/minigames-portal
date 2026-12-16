@@ -15,3 +15,28 @@ fr/game/huntingfrog/index.html | rails rebuilt from the game's own shelf
 game/gunshipshootingattackgame3d/index.html | rails rebuilt from the game's own shelf
 ar/game/gunshipshootingattackgame3d/index.html | rails rebuilt from the game's own shelf
 fr/game/gunshipshootingattackgame3d/index.html | rails rebuilt from the game's own shelf
+
+# 16 Dec 2026: 15 held or excluded slugs (Christmas/Santa, held by name, and the renamed
+# grass-cutting-puzzle) came off the listing grids. Each page below loses exactly the cards
+# for those games - a deliberate removal, not a build fault.
+ar/games/index.html | cards for held games removed
+fr/games/index.html | cards for held games removed
+games/index.html | cards for held games removed
+ar/tag/runners-and-jumpers/index.html | cards for held games removed
+ar/tag/stack-and-drop/index.html | cards for held games removed
+fr/tag/runners-and-jumpers/index.html | cards for held games removed
+fr/tag/stack-and-drop/index.html | cards for held games removed
+tag/runners-and-jumpers/index.html | cards for held games removed
+tag/stack-and-drop/index.html | cards for held games removed
+ar/category/action/index.html | cards for held games removed
+ar/category/arcade/index.html | cards for held games removed
+ar/category/puzzle/index.html | cards for held games removed
+ar/category/shooting/index.html | cards for held games removed
+category/action/index.html | cards for held games removed
+category/arcade/index.html | cards for held games removed
+category/puzzle/index.html | cards for held games removed
+category/shooting/index.html | cards for held games removed
+fr/category/action/index.html | cards for held games removed
+fr/category/arcade/index.html | cards for held games removed
+fr/category/puzzle/index.html | cards for held games removed
+fr/category/shooting/index.html | cards for held games removed
