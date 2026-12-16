@@ -390,3 +390,12 @@ html:has(.poster .play-req) .turn-cue,html.kbpage .stage .turn-cue{display:none!
 @media (max-width:820px){
   .stage-frame:has(> .poster:not([hidden])) > .poster{padding-top:10px!important;padding-bottom:10px!important}
 }
+
+/* Fullscreen button was outside the stage box on phones (desk measurement, 16 Dec 2026):
+   .stage and .b2-gcard clip with overflow:hidden, and at 390 the stage ran 86->419 while the
+   button box sat 427->471 - outside the clip, so it never painted and the tap went to the
+   parent. At 1280 it overhangs by only 8px, so its centre is inside and it worked. 56px of
+   bottom padding on phones puts the button box inside the stage. */
+@media (max-width:820px){
+  html body .stage{padding-bottom:56px!important}
+}
