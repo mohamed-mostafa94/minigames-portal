@@ -21,7 +21,7 @@ CSS = (
     + "@media (min-width:821px){"
     + ".b2-gcard.b2-gcard-narrow{width:fit-content;max-width:calc(100% - 48px);margin-inline:auto}"
     + ".b2-gcard.b2-gcard-narrow .stage{"
-    + "width:calc((100dvh - 150px) * var(--garp, var(--gcardr,1)) + 2px);"
+    + "width:100%;"
     + "max-width:calc(100vw - 48px);margin-inline:auto}"
     + ".b2-gcard.b2-gcard-narrow .stage-frame{max-width:none;margin-inline:auto}"
     + "}"

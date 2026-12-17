@@ -26,7 +26,7 @@ STYLE_OWNDESK = (
     'body:has(.side) .wrap{display:block!important}'
     'body:has(.side) .layout{display:block!important}'
     'body:has(.side) .layout .stage{'
-    'width:min(calc(100% - 48px),calc(min(80vh,880px) * var(--gar,4/3) + 2px))!important;'
+    'width:100%!important;'
     'max-width:100%!important;margin:16px auto 0!important;position:relative!important;'
     'top:0!important;justify-self:auto!important}'
     'body:has(.side) .stage-frame{height:auto!important;width:100%!important;'

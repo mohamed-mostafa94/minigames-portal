@@ -521,16 +521,25 @@ body.playing #expandBtn{z-index:96 !important}
    The left rail is hidden here and will be dropped from the markup by tools/gen/play_rails.py;
    hiding it first means the grid never has a third column to place. */
 @media (min-width:1100px){
-  .b2-play[data-por]{grid-template-columns:minmax(0,1fr) 320px;gap:18px}
+  .b2-play[data-por]{grid-template-columns:minmax(0,1fr) 300px;gap:18px}
   .b2-play.b2-play .b2-rail-l{display:none!important}
   /* .b2-play.b2-play: the portrait rules at line 81 set width:calc(88vh * --pr)!important on the
      same element, and one class fewer lost to them - measured at 1280 the frame stayed 318px wide
      with 630px of empty page beside it. Same specificity as those rules, later in the file, wins. */
   .b2-play.b2-play .b2-gcard{width:100%!important;max-width:none!important;height:auto!important;
     min-height:0!important;margin:0!important}
-  .b2-play.b2-play .b2-gcard .stage{width:100%!important;max-height:calc(100dvh - 150px)!important}
+  /* 17 Dec 2026 (Main, measured on Playgama): their frame is 972x844 on a 1280 screen for a
+     PORTRAIT game - ratio 1.15, which is not the game's ratio. They do not compute the frame
+     from the game at all: the game gets a big fixed box and draws itself inside it, centred.
+     We did the opposite (width = height x the game's ratio), which is what made a portrait game
+     318px wide. The box is the box; --gar is only for the poster's object-fit now. */
+  .b2-play.b2-play .b2-gcard .stage{width:100%!important;max-width:100%!important;
+    height:calc(100dvh - 160px)!important;max-height:calc(100dvh - 160px)!important}
   .b2-play.b2-play .b2-gcard .stage-frame{width:100%!important;height:100%!important;
-    max-height:calc(100dvh - 150px)!important}
+    max-height:none!important;aspect-ratio:auto!important;margin:0!important}
+  .b2-play.b2-play .b2-gcard .stage-frame iframe,
+  .b2-play.b2-play .b2-gcard .stage-frame canvas{width:100%!important;height:100%!important;
+    max-width:100%!important;max-height:100%!important;margin:0!important}
   .b2-play.b2-play .b2-gcard .poster,
   .b2-play.b2-play .b2-gcard .poster img{width:100%!important;height:100%!important;object-fit:cover!important}
   .b2-play.b2-play .b2-rail-r{max-height:var(--stage-h,min(calc(100dvh - 150px),800px));overflow-y:auto}
