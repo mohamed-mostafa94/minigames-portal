@@ -554,4 +554,9 @@ body.playing #expandBtn{z-index:96 !important}
      left rail hidden above that leaves a 280px hole on its left. One line, same media query. */
   .b2-play:not([data-por]){grid-template-columns:minmax(0,1fr) 320px;gap:18px;
     justify-content:stretch!important;justify-items:stretch!important}
+  /* 17 Dec 2026 (Main, read off the served sheet): this is the rule that made the frame 297px -
+     body:has(.b2-gcard) .b2-gcard.b2-gcard-narrow{width:fit-content!important} is (0,4,1)
+     with !important. Same shape, one class higher, wins. */
+  body:has(.b2-gcard) .b2-play .b2-gcard.b2-gcard-narrow{width:100%!important;
+    max-width:none!important;margin-inline:0!important;float:none!important}
 }
