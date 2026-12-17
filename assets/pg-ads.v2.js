@@ -18,6 +18,7 @@
       var el = box.firstElementChild;
       if (!el || !el.id || box.getAttribute('data-done') === '1') continue;
       box.setAttribute('data-done', '1');
+      box.__pgAskedAt = Date.now();
       /* the slot is display:none until it holds an ad (.pg-ad:has(>div:empty)), and an ad cannot be
          painted into a box that is not laid out - reveal it for the request, and the 3s sweep puts
          it back to none if no creative arrives. */
@@ -120,20 +121,43 @@
       return !String(d.body.innerHTML || '').replace(/\s+/g, '');
     } catch (e) { return false; }
   }
-  function khAdSweep() {
+  /* v2.1 (Main, 17 Dec 2026 13:05): one sweep 3s after arming was measured missing both slots on a
+     cold load - the SDK booted at 5.2s, so at 3s no box had data-done yet, the sweep skipped them
+     and never ran again, leaving 50px + 250px of empty reserved space at the top of the page. The
+     sweep now repeats every second, and each box keeps its own 3s grace after its own request so a
+     creative that lands late in the auction is not thrown away.
+     v2.2 (Main, 17 Dec 2026 13:08): the common case is the one that has to be fixed, not the rare
+     one. Ten seconds after the first attempt, an empty slot collapses whether or not the SDK ever
+     asked for it - an SDK that never loads must not leave 300px of white at the top of the page.
+     A box holding an iframe or real content is filled and is never collapsed, at any point. */
+  var SWEEP_EVERY = 1000, SWEEP_MAX = 10000, SWEEP_GRACE = 3000;
+  function khAdSweep(expired) {
     var all = document.querySelectorAll('.pg-ad[data-ad]');
+    var pending = 0, now = Date.now();
     for (var i = 0; i < all.length; i++) {
       var box = all[i];
       if (box.getAttribute('data-collapsed') === '1') continue;
-      /* v2: a box we have not asked for yet is empty by definition - collapsing it here would hide
-         the slot before the deferred SDK ever gets its chance to fill it. */
-      if (box.getAttribute('data-done') !== '1') continue;
+      if (!expired) {
+        /* a box we have not asked for yet is empty by definition - collapsing it here would hide the
+           slot before the deferred SDK ever gets its chance to fill it. */
+        if (box.getAttribute('data-done') !== '1') { pending++; continue; }
+        var asked = box.__pgAskedAt || 0;
+        if (!asked) { box.__pgAskedAt = now; asked = now; }
+        if (now - asked < SWEEP_GRACE) { pending++; continue; }
+      }
       if (khAdEmpty(box)) {
         box.style.display = 'none';
         box.setAttribute('data-collapsed', '1');
       }
     }
+    return pending;
   }
-  function khAdArm() { setTimeout(khAdSweep, 3000); }
+  function khAdArm() {
+    var started = Date.now();
+    var timer = setInterval(function () {
+      if (Date.now() - started > SWEEP_MAX) { clearInterval(timer); khAdSweep(true); return; }
+      if (!khAdSweep(false)) clearInterval(timer);
+    }, SWEEP_EVERY);
+  }
 
 })();
