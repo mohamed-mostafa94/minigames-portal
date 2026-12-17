@@ -106,14 +106,8 @@ body.expanded .stage-frame .stage-ctl{
    never fills leaves a 250px hole between the stage and the listing on every game page. An
    empty slot takes no space; the moment the ad code puts anything inside, it comes back at
    its reserved size. */
-/* 17 Dec 2026 (Main, option b): the header slot keeps its reserved space from the first paint; the
-   other slots still hide until they hold an ad. Measured on /game/fragen/ at 390: CLS was
-   0.78-1.55 when an ad arrived into a display:none box and 0.077 with no ads at all, so the jump -
-   not the SDK - was the cost. The header is the slot above the game, the one the reader sees
-   first; reserving every slot would put a band on three places instead of one when nothing fills.
-   The sweep still collapses the header if the first auction comes back empty. */
-.pg-ad:not(.pg-ad-hd):has(>div:empty){display:none!important}
-.pg-ad[data-collapsed="1"]{display:none!important}
+.pg-ad:has(>div:empty){display:none!important}
+.pg-ad-hd:has(>div:empty){display:none!important}
 /* 16 Dec 2026: .b2-facts was written by the new shell with no styling anywhere, so 18 pages
    printed "PlatformBrowser - computer, drag with the mouse" as one run-together line. */
 .b2-facts{margin:14px 0 0;font-size:13px;line-height:1.45;color:var(--dim)}
