@@ -641,6 +641,15 @@ body.expanded .stage-frame,body.playing .stage-frame,.stage:fullscreen .stage-fr
    depend on that timing: the iframe takes the full height of the frame and derives its width. */
 body.expanded .stage-frame,body.playing .stage-frame,.stage:fullscreen .stage-frame{display:flex!important;align-items:center!important;justify-content:center!important;overflow:hidden!important}
 body.expanded .stage-frame>iframe,body.playing .stage-frame>iframe,.stage:fullscreen .stage-frame>iframe{position:relative!important;inset:auto!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;transform:none!important;width:min(100%,calc(100dvh * var(--garr,1.3333)))!important;height:auto!important;aspect-ratio:var(--gar,16/9)!important;max-width:100%!important;max-height:100%!important;margin:auto!important;flex:0 0 auto!important}
+/* Anything that is not the game must be an overlay, never a flex item. `.stage-frame` becomes a
+   centred flex row while playing, so a static child of any width moves the iframe by half that
+   width and the frame clips the overflow. Measured 16 Dec 2026 on a 390x844 phone: a 284px
+   `.bg-load` backdrop put the iframe at x=+142 with its right 142px cut off, and a 284px load cue
+   did the same. Both are pinned to the frame's box instead of the row. */
+body.playing .stage-frame>.bg-load,body.expanded .stage-frame>.bg-load,.stage:fullscreen .stage-frame>.bg-load{position:absolute!important;inset:0!important;width:100%!important;max-width:100%!important;height:100%!important;margin:0!important;flex:0 0 auto!important;z-index:0!important;pointer-events:none!important}
+body.playing .stage-frame>div[id$="-status"],body.expanded .stage-frame>div[id$="-status"],.stage:fullscreen .stage-frame>div[id$="-status"]{position:absolute!important;left:0!important;right:0!important;top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;width:auto!important;max-width:100%!important;margin:0!important;flex:0 0 auto!important;z-index:4!important;pointer-events:none!important}
+body.playing .stage-frame>div[id$="-status"]>*,body.expanded .stage-frame>div[id$="-status"]>*,.stage:fullscreen .stage-frame>div[id$="-status"]>*{pointer-events:auto!important}
+body.playing .stage-frame>iframe,body.expanded .stage-frame>iframe,.stage:fullscreen .stage-frame>iframe{position:relative!important;z-index:1!important}
 body.pf-up .stage .up-cue{display:flex!important}
 </style>
 <script data-fx="playerfit">
@@ -655,7 +664,7 @@ var src=ifr.getAttribute('data-src')||ifr.getAttribute('src')||'';
 var gw=parseFloat(ifr.getAttribute('data-gw')||stage.getAttribute('data-gw'))||0;
 var gh=parseFloat(ifr.getAttribute('data-gh')||stage.getAttribute('data-gh'))||0;
 var m=/[?&]w=(\d+)[^&"]*&h=(\d+)/.exec(src);
-var w=gw||(m?+m[1]:0),h=gh||(m?+m[2]:0);
+var w=(m?+m[1]:0)||gw,h=(m?+m[2]:0)||gh;
 if(!(w>0)||!(h>0)){return}
 var r=w/h;
 stage.style.setProperty('--gar',w+'/'+h);
@@ -674,10 +683,13 @@ window.addEventListener('resize',orient);
 window.addEventListener('orientationchange',orient);
 function playState(){var c=document.body.classList;return c.contains('expanded')||c.contains('playing')}
 function box(el,bw,bh){
-el.style.setProperty('width',Math.round(bw)+'px','important');
-el.style.setProperty('height',Math.round(bh)+'px','important');
-el.style.setProperty('flex','0 0 auto','important');
-el.style.setProperty('margin','auto','important');
+/* 17 Dec 2026 (Main: "player_fit.py ميحطّش style.width ولا style.height على الفريم خالص"): no geometry
+   is written from here at all. Inline width/height with !important outrank every stylesheet rule, which
+   is how a portrait game stayed 404px wide inside a 903px column. The frame's shape now comes from
+   assets/overrides.css (one frame per orientation) and the game letterboxes itself inside it. */
+[el].forEach(function(e){if(!e)return;
+e.style.removeProperty('width');e.style.removeProperty('height');
+e.style.removeProperty('flex');e.style.removeProperty('margin');});
 }
 /* The player box is written by more than one script, and the inline !important they write beats any
    stylesheet rule. So the same box is written here, for the card frame and for the player frame the
@@ -688,11 +700,50 @@ if(playState()){ bw=Math.min(W,H*r); bh=bw/r;
   ifr.style.setProperty('position','relative','important');
   ifr.style.setProperty('inset','auto','important');
 } else {
-  var top=stage.getBoundingClientRect().top||0;
-  bw=Math.min(stage.clientWidth||W,(H-top-10)*r); bh=bw/r;
+  /* A landscape phone has almost no vertical room, and H-top mixes the page's own scroll position
+     into the game's height, so the same page settled on a different frame on different loads
+     (measured 100x178, 164x292 and 138x245 at 844x390 with identical CSS). There the frame comes
+     from the stage's own height minus the control bar instead. */
+  var avail;
+  if(matchMedia('(min-width:700px) and (max-height:520px)').matches){
+    var barEl=document.querySelector('.stage-bar');
+    var barH=(barEl&&barEl.offsetHeight)||44;
+    avail=(stage.clientHeight||0)-barH;
+    if(!(avail>0)){ avail=H-((stage.getBoundingClientRect().top)||0)-10; }
+  } else {
+    var top=stage.getBoundingClientRect().top||0;
+    avail=H-top-10;
+  }
+  /* 17 Dec 2026 (Main): in the normal state the box is the COLUMN, not the game's ratio. The
+   frame takes the stage's own width and the height the stylesheet gives it (calc(100dvh - 160px)),
+   and the game letterboxes inside - which is what Playgama does (their frame is 972x844 on a 1280
+   screen for a PORTRAIT game, ratio 1.15, nothing like the game's own shape). Writing avail*r here
+   is what kept a portrait game 403px wide inside a 903px column. */
+bw=(stage.clientWidth||W); bh=(H-160);
 }
 if(!(bw>0)||!(bh>0))return;
+/* 17 Dec 2026 (Main): a phone gets its geometry from the stylesheet, never from here. Written
+   inline on 390 the frame took stage.clientWidth, and the card is fit-content there - so the
+   card shrank to the frame, the frame shrank to the card, and the page ended up with a 125px
+   strip. Clearing the inline values is what lets width:100% do its job. */
+if(window.innerWidth<=820){[frameEl,ifr].forEach(function(el){if(!el)return;el.style.removeProperty('width');el.style.removeProperty('height');el.style.removeProperty('flex');el.style.removeProperty('margin');});return;}
 box(frameEl,bw,bh); box(ifr,bw,bh);
+/* on a landscape phone the card is exactly the frame plus its 12px side padding, so the stage is not
+   a wide empty box with a small game in the corner and no page content sits beside the game */
+var cardEl=stage.closest?stage.closest('.b2-gcard'):null;
+if(cardEl&&matchMedia('(min-width:700px) and (max-height:520px)').matches){
+  /* the card width is the stylesheet's job now (17 Dec 2026): a card pinned to the game's own
+     ratio is what made two games of the same orientation measure differently. */
+  /* the page scrolls to the player on load but stops short of the top, which left the bottom of the
+     frame below the fold (measured: stage at y=120 in a 390px viewport, 76px of frame cut off). In
+     landscape the card goes to the top of the screen once, so the whole frame is visible. */
+  if(!window.__khFitScrolled){
+    var cardTop=cardEl.getBoundingClientRect().top+window.pageYOffset;
+    if(Math.abs(window.pageYOffset-cardTop)>4){ window.scrollTo(0,cardTop); window.__khFitScrolled=true; }
+  }
+}else if(cardEl&&cardEl.style.getPropertyValue('width')){
+  cardEl.style.removeProperty('width');
+}
 }
 var tick=0;
 function startFit(){ if(tick) return; tick=setInterval(fit,300); }
