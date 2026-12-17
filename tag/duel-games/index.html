@@ -217,11 +217,11 @@ a{color:inherit;text-decoration:none}
 [dir=rtl] .bnav a{letter-spacing:0;font-size:11px}
 .bnav a.on{color:var(--acc)}
 .bnav a.on svg{stroke-width:2.5}
-# A short landscape window used to swap the game for a compact cover that hid .stage-frame with
-# display:none!important and offered nothing to press. That fired on every landscape phone and left
-# no way to start the game, so the treatment is gone rather than scoped: the frame shrinks and the
-# page scrolls. Measured 10 Dec 2026, /game/blocks/ at 844x390 with a coarse pointer: stage 169x0,
-# frame 0x0, no play control in the accessibility tree.
+/* A short landscape window used to swap the game for a compact cover that hid .stage-frame with
+   display:none!important and offered nothing to press. That fired on every landscape phone and left
+   no way to start the game, so the treatment is gone rather than scoped: the frame shrinks and the
+   page scrolls. Measured 10 Dec 2026, /game/blocks/ at 844x390 with a coarse pointer: stage 169x0,
+   frame 0x0, no play control in the accessibility tree. */
 @media(min-width:760px){
  .b2-hd{height:56px;padding:0 24px}.b2-bm{font-size:15px}
  .b2-chips{top:56px;padding:10px 24px}
