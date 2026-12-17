@@ -641,6 +641,7 @@ html body .b2-gcard.b2-gcard-narrow .stage-frame{aspect-ratio:auto!important;wid
   body:has(.b2-gcard) .b2-play.b2-play .b2-gcard .stage-frame>iframe{width:100%!important;height:100%!important;
     max-width:100%!important;max-height:100%!important;object-fit:contain!important;margin:0!important;border:0}
   body:has(.b2-gcard) .b2-play.b2-play .b2-gcard{height:auto!important}
+}
 
 @media (max-width:1099px){
   body:has(.b2-gcard) .b2-play .b2-gcard{width:100%!important;max-width:100%!important;
@@ -651,7 +652,7 @@ html body .b2-gcard.b2-gcard-narrow .stage-frame{aspect-ratio:auto!important;wid
   body:has(.b2-gcard) .b2-play.b2-play .b2-gcard .stage-frame>iframe{width:100%!important;height:100%!important;
     max-width:100%!important;max-height:100%!important;object-fit:contain!important;margin:0!important;border:0}
   body:has(.b2-gcard) .b2-play.b2-play .b2-gcard{height:auto!important}
-
+}
 
 /* 17 Dec 2026 (Main, from Mohamed's Playgama video): inside the real fullscreen the game takes the
    whole screen - no header, no rail, no cards, no band at the bottom. Measured on a 390x844 phone
