@@ -13,6 +13,7 @@ writes both from the single source of truth, and --check fails a build where eit
     python3 tools/gen/gen_gone.py [--check]
 """
 import json, pathlib, re, sys
+from datetime import date, timedelta
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 MW = ROOT / "functions" / "_middleware.js"
@@ -30,6 +31,34 @@ def game_paths(slug):
     return ["/game/%s/" % slug, "/ar/game/%s/" % slug, "/fr/game/%s/" % slug]
 
 
+# A 410 route is a Workers request on every visit and the plan allows 100 rules, so the list cannot
+# grow forever. Main, 17 Dec 2026: a retired URL keeps its route for 7 days after retirement and
+# then drops out, because the stale asset copy expires over the same period and the build no longer
+# carries the page. A small pinned list holds the slugs that must keep answering 410 regardless.
+AGE_DAYS = 7
+PINNED = ROOT / "tools/gen/routes_pinned.json"
+
+
+def age_filtered(live):
+    """The live-200 slugs whose retirement is recent enough to still need a route, plus pinned."""
+    records = json.loads((ROOT / "tools" / "gen" / "retired_games.json").read_text())
+    pinned = set(json.loads(PINNED.read_text())) if PINNED.exists() else set()
+    dated = {}
+    for s in live:
+        v = records.get(s) or {}
+        d = (v.get("date") or v.get("recorded") or "")
+        dated[s] = d[:10]
+    newest = max([d for d in dated.values() if d], default="")
+    if not newest:
+        return list(live)
+    cut = (date.fromisoformat(newest) - timedelta(days=AGE_DAYS)).isoformat()
+    out = [s for s in live if s in pinned or dated[s] >= cut]
+    dropped = [s for s in live if s not in out]
+    if dropped:
+        print("route age filter: dropped %d (retired before %s): %s" % (len(dropped), cut, ", ".join(sorted(dropped))))
+    return out
+
+
 def projected(slugs):
     """The two file bodies these slugs imply, keyed by path.
 
@@ -43,7 +72,7 @@ def projected(slugs):
     new = "const GONE = new Set(%s);" % json.dumps(sorted(slugs), ensure_ascii=False)
     routes = json.loads(ROUTES.read_text())
     keep = [p for p in routes["include"] if not re.match(r'^/(?:ar/|fr/)?game/', p)]
-    live = json.loads(LIVE_200.read_text())
+    live = age_filtered(json.loads(LIVE_200.read_text()))
     wanted = keep + [p for s in sorted(live) for p in game_paths(s)]
     if len(wanted) > RULE_CAP:
         raise SystemExit("routes need %d rules, the Pages cap is %d: prune gone_live_200.json "
