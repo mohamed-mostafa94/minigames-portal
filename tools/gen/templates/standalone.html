@@ -143,7 +143,7 @@ body.stage-full .wrap{max-width:none;padding:0 12px}
 
 <div class="wrap">
   <div class="crumbs" id="crumbs"></div>
-  <div class="ad h mob-top" id="adTop">Advertisement</div>
+  <div class="ad h mob-top" id="adTop"><span class="adlbl">Advertisement</span></div>
   <div class="layout">
     <div>
       <div class="player-card">
@@ -163,7 +163,7 @@ body.stage-full .wrap{max-width:none;padding:0 12px}
         <button type="button" class="sb" id="sbShare" aria-label="Share"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16a3 3 0 0 0-2.3 1.1l-6.4-3.4a3.1 3.1 0 0 0 0-1.4l6.4-3.4A3 3 0 1 0 15 7c0 .2 0 .4.1.6L8.7 11a3 3 0 1 0 0 2l6.4 3.4c0 .2-.1.4-.1.6a3 3 0 1 0 3-3z"/></svg><span class="lbl">Share</span></button>
         <button type="button" class="sb" id="sbBack" aria-label="Back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 5.3 8 12l6.7 6.7 1.4-1.4L10.8 12l5.3-5.3-1.4-1.4z"/></svg><span class="lbl">Back</span></button>
       </div>
-      <div class="ad h" id="ad1">Advertisement</div>
+      <div class="ad h" id="ad1"><span class="adlbl">Advertisement</span></div>
       <section class="rowg rowg-desktop" aria-labelledby="rg2title">
         <h2 id="rg2title"></h2>
         <div class="gscroll" id="gscroll2"></div>
@@ -173,19 +173,19 @@ body.stage-full .wrap{max-width:none;padding:0 12px}
         <div class="gscroll" id="gscroll"></div>
       </section>
       <article id="art"></article>
-      <div class="ad" id="ad2">Advertisement</div>
+      <div class="ad" id="ad2"><span class="adlbl">Advertisement</span></div>
       <div id="art2"></div>
-      <div class="ad h" id="ad3">Advertisement</div>
+      <div class="ad h" id="ad3"><span class="adlbl">Advertisement</span></div>
     </div>
     <aside class="side">
       <div class="glist" id="glist"></div>
     </aside>
     <aside class="ads-col">
-      <div class="ad tall2">Advertisement</div>
-      <div class="ad tall">Advertisement</div>
+      <div class="ad tall2"><span class="adlbl">Advertisement</span></div>
+      <div class="ad tall"><span class="adlbl">Advertisement</span></div>
     </aside>
   </div>
-  <div class="ad h banner">Advertisement</div>
+  <div class="ad h banner"><span class="adlbl">Advertisement</span></div>
   <footer class="bot" id="foot"></footer>
 </div>
 
@@ -206,11 +206,11 @@ var GAMES = [
 ];
 var T = {
   en:{all:"All games",games:"More puzzle games",notice:"This game plays with a mouse or touch. Tap Play to start.",foot:"Box Games - free browser games, no download.",
-      consent:"We use analytics and a game ad network. Choose what may load.",ok:"Accept all",mn:"Analytics only",no:"Reject",crumb:"Box Games / Puzzle / Ball Sort Puzzle"},
+      consent:"We use analytics and a game ad network. Choose what may load.",ok:"Accept all",mn:"Analytics only",no:"Reject",crumb:"Home / Puzzle / Ball Sort Puzzle",cat:"Puzzle",play:"Play",light:"Light",dark:"Dark",ad:"Advertisement"},
   ar:{all:"كل الألعاب",games:"ألعاب ألغاز أخرى",notice:"اللعبة بالفأرة أو اللمس. اضغط العب للبدء.",foot:"بوكس جيمز - ألعاب مجانية في المتصفح بلا تحميل.",
-      consent:"نستخدم أدوات تحليل وشبكة إعلانات. اختر ما يُحمَّل.",ok:"قبول الكل",mn:"تحليلات فقط",no:"رفض",crumb:"بوكس جيمز / ألغاز / رتّب الكرات"},
+      consent:"نستخدم أدوات تحليل وشبكة إعلانات. اختر ما يُحمَّل.",ok:"قبول الكل",mn:"تحليلات فقط",no:"رفض",crumb:"الرئيسية / ألعاب ذكاء / Ball Sort Puzzle",cat:"ألغاز",play:"العب",light:"فاتح",dark:"غامق",ad:"إعلان"},
   fr:{all:"Tous les jeux",games:"Autres jeux de puzzle",notice:"Ce jeu se joue à la souris ou au toucher. Touchez le bouton de lecture pour commencer.",foot:"Box Games - jeux gratuits dans le navigateur, sans téléchargement.",
-      consent:"Nous utilisons des outils de mesure et un réseau d'annonces. Choisissez ce qui peut se charger.",ok:"Tout accepter",mn:"Mesure seule",no:"Refuser",crumb:"Box Games / Puzzle / Ball Sort Puzzle"}
+      consent:"Nous utilisons des outils de mesure et un réseau d'annonces. Choisissez ce qui peut se charger.",ok:"Tout accepter",mn:"Mesure seule",no:"Refuser",crumb:"Accueil / Puzzle / Ball Sort Puzzle",cat:"Puzzle",play:"Jouer",light:"Clair",dark:"Sombre",ad:"Publicité"}
 };
 function cards(lang){
   var t=T[lang];
@@ -238,8 +238,15 @@ function render(lang){
   document.getElementById('cOk').textContent=t.ok;
   document.getElementById('cMin').textContent=t.mn;
   document.getElementById('cNo').textContent=t.no;
+  var stp=document.getElementById('sbType'); if(stp) stp.textContent=t.cat;
+  Array.prototype.forEach.call(document.querySelectorAll('.adlbl'),function(e){ e.textContent=t.ad; });
+  if(window.__paintTheme) window.__paintTheme();
+  var pb=document.querySelector('.player .play'); if(pb) pb.setAttribute('aria-label',t.play);
+  var fb=document.getElementById('sbFull'); if(fb) fb.setAttribute('aria-label',t.fs);
+  var shb=document.getElementById('sbShare'); if(shb) shb.setAttribute('aria-label',t.share);
+  var bkb=document.getElementById('sbBack'); if(bkb) bkb.setAttribute('aria-label',t.back);
   sbText(lang);
-  var out=['<h1>'+esc(d.h1)+'</h1>','<div class="pill">'+esc(lang==='ar'?'ألغاز':'Puzzle')+'</div>'];
+  var out=['<h1>'+esc(d.h1)+'</h1>','<div class="pill">'+esc(t.cat)+'</div>'];
   var blocks=d.sections.filter(function(b){return b.kind==='table'||(b.p&&b.p.length)});
   var half=Math.max(1,Math.ceil(blocks.length/2));
   var part1=blocks.slice(0,half), part2=blocks.slice(half);
@@ -317,9 +324,12 @@ document.getElementById('cNo').addEventListener('click',function(){document.getE
   function eff(){ return d.dataset.theme || (window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'); }
   function paint(){ var b=document.getElementById('themeBtn'); if(!b) return; var light=eff()==='light';
     b.setAttribute('aria-pressed', light?'true':'false');
-    b.title = light ? 'Dark' : 'Light';
+    var t=T[document.documentElement.lang]||T.en;
+    b.title = light ? t.dark : t.light;
+    b.setAttribute('aria-label', light ? t.dark : t.light);
     b.querySelector('svg').style.transform = light ? 'rotate(180deg)' : 'none';
   }
+  window.__paintTheme=paint;
   document.getElementById('themeBtn').addEventListener('click',function(){
     d.dataset.theme = (eff()==='light'?'dark':'light');
     try{ localStorage.setItem(K,d.dataset.theme); }catch(e){}
