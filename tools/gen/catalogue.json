@@ -8,8 +8,8 @@
   "two-player": 15,
   "arcade": 206,
   "sports": 38,
-  "racing": 41,
-  "all": 663
+  "racing": 43,
+  "all": 665
  },
  "games": [
   {
@@ -12157,6 +12157,42 @@
     "en": "Deadly Descent Driving Simulator",
     "ar": "Deadly Descent Driving Simulator",
     "fr": "Deadly Descent Driving Simulator"
+   }
+  },
+  {
+   "slug": "motorcycle-racer-road-mayhem",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Motorcycle Racer: Road Mayhem, a bike racer through city traffic",
+    "ar": "‎Motorcycle Racer: Road Mayhem — سباق دراجات بين زحمة المدينة",
+    "fr": "Motorcycle Racer: Road Mayhem, une course de motos dans le trafic"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Motorcycle Racer: Road Mayhem",
+    "ar": "Motorcycle Racer: Road Mayhem",
+    "fr": "Motorcycle Racer: Road Mayhem"
+   }
+  },
+  {
+   "slug": "never-leave-the-road",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Never Leave the Road: drive away from the thing in the trees",
+    "ar": "‎Never Leave the Road: اسوق بعيد عن اللي في الشجر",
+    "fr": "Never Leave the Road : fuir ce qui attend dans les arbres"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Never Leave the Road",
+    "ar": "Never Leave the Road",
+    "fr": "Never Leave the Road"
    }
   }
  ]
