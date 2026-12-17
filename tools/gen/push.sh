@@ -202,6 +202,19 @@ if [ "$rc" -ne 0 ]; then
 fi
 echo "PUSHED $(git rev-parse --short HEAD)"
 
+# Main, 17 Dec 2026: a push is confirmed by the remote HEAD, never by the message the push
+# printed. The same day `git diff --quiet` came back empty because every change was staged, so
+# this script printed "Everything up-to-date" and pushed the old HEAD while 666 modified pages
+# sat in the index. A silent push and a finished one look identical from here; only the remote
+# can tell them apart.
+LOCAL_HEAD=$(git rev-parse HEAD)
+REMOTE_HEAD=$(git ls-remote "https://${U}:${P}@github.com/mohamed-mostafa94/minigames-portal.git" refs/heads/main | cut -f1)
+if [ "$LOCAL_HEAD" != "$REMOTE_HEAD" ]; then
+  echo "PUSH NOT CONFIRMED: local HEAD $LOCAL_HEAD, remote main ${REMOTE_HEAD:-<none>} - the push did not land."
+  exit 1
+fi
+echo "PUSH CONFIRMED: remote main == HEAD ($(git rev-parse --short HEAD))"
+
 # 16 Dec 2026 (Main): fifteen pages went live in one day and the registry recorded none of them,
 # so every audit that reads it was reading a book that stopped at the last manual edit. This runs
 # only after a successful push - a failed push exits above - and takes published_at from the commit
