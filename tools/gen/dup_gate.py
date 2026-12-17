@@ -48,7 +48,8 @@ STRUCT = re.compile(
     # and repeating it says nothing about the page. The source-disclosure line is exempt too.
     r"|listed for|annoncé pour|متاحة على|phone or computer|téléphone ou ordinateur|موبايل ولا كمبيوتر"
     r"|le clavier laisse|الكيبورد بيسيب|comes from the publisher|vient de l'éditeur|جاي من وصف الناشر)", re.I)
-PARA = re.compile(r"(?is)<(p|li)\b[^>]*>(.*?)</\1>")
+PARA = re.compile(r"(?is)<(p|li|h[1-6])\b[^>]*>(.*?)</\1>")  # 17 Dec 2026: headings too - the
+# platform question lives in an <h2>, and the parser joined it to the answer that follows it.
 
 
 def _drop_struct(m):
