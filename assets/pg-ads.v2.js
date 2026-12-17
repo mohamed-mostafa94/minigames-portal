@@ -18,6 +18,7 @@
       var el = box.firstElementChild;
       if (!el || !el.id || box.getAttribute('data-done') === '1') continue;
       box.setAttribute('data-done', '1');
+      (function (b) { setTimeout(function () { foldEmpty(b); }, 5000); })(box);
       box.__pgAskedAt = Date.now();
       /* the slot is display:none until it holds an ad (.pg-ad:has(>div:empty)), and an ad cannot be
          painted into a box that is not laid out - reveal it for the request, and the 3s sweep puts
