@@ -73,9 +73,11 @@ STYLE_DESK = (
     # simply wraps it: the frame matches the game, with no letterbox to fill in
     # the frame takes the shape of what is in it: the poster before play, the game while
     # playing. A fixed game ratio letterboxed the 4:3 poster art into a portrait frame.
+    # 17 Dec 2026 (Main): the stage fills its column now. A fixed width here
+    # (min(80vh,880px) * --gar) is what kept the frame 318px wide inside a 900px column,
+    # and body:has() carries one element of specificity, so overrides.css could not beat it.
     'body:has(.b2-gcard) .b2-gcard.b2-gcard-narrow .stage{'
-    'width:calc(min(80vh,880px) * var(--gar,4/3) + 2px)!important;'
-    'max-width:100%!important;margin-inline:auto!important}'
+    'width:100%!important;max-width:100%!important;margin-inline:auto!important}'
     '.poster-bg:not(.poster-bg-blur){object-fit:cover!important;object-position:center!important;'
     'filter:none!important;-webkit-filter:none!important;transform:none!important}'
     '.poster-bg-blur{object-fit:cover!important;'

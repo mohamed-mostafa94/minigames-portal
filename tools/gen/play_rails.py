@@ -72,7 +72,9 @@ FIT_JS = ("<script>(function(){function fit(){var f=document.querySelector('.b2-
           "s=document.querySelector('.b2-strip');if(!f||!s)return;"
           "var w=Math.round(f.getBoundingClientRect().width),"
           "cap=document.documentElement.clientWidth-20;if(w<=0)return;if(w>cap)w=cap;"
-          "if(Math.abs(s.getBoundingClientRect().width-w)>1){s.style.width=w+'px';}}"
+          "var p=f.closest('.b2-play'),h=Math.round(f.getBoundingClientRect().height);"
+"if(p&&h>0)p.style.setProperty('--stage-h',h+'px');"
+"if(Math.abs(s.getBoundingClientRect().width-w)>1){s.style.width=w+'px';}}"
           "fit();window.addEventListener('resize',fit);window.addEventListener('load',fit);})();</script>")
 
 
