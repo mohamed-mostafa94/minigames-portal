@@ -74,19 +74,24 @@
     if (event && event.detail && event.detail.ads === true) { loadSdk(); poll(); }
   }
   /* v2.2 (Main, 17 Dec 2026): a watchdog, so a fault in OUR consent script cannot stop ads for
-     the whole world. Eight seconds after this file runs: if nobody has said anything and no gate
-     is on the page, the visitor was never asked - that is today's behaviour (the SDK loads as it
-     always did), not a new penalty we invented. A gate that IS on the page means the visitor was
-     asked and has not answered yet: that still never grants. Absence of a question is not
-     consent; absence of a question because our code fell over is not a reason to punish every
-     reader. */
-  setTimeout(function () {
-    if (consentState() !== 'pending') return;
-    try { if (document.querySelector('.bg-privacy-gate')) return; } catch (e) { return; }
-    window.bgAdsConsent = 'granted';
-    try { console.warn('privacy-script-missing'); } catch (e1) {}
-    onDecision({ detail: { ads: true } });
-  }, 8000);
+     the whole world. Eight seconds after LOAD: if nobody has said anything and no gate is on the
+     page, the visitor was never asked - that is today's behaviour (the SDK loads as it always
+     did), not a new penalty we invented. A gate that IS on the page means the visitor was asked
+     and has not answered yet: that still never grants. Absence of a question is not consent;
+     absence of a question because our code fell over is not a reason to punish every reader.
+     v2.8 (Main, 17 Dec 2026 15:41, Mohamed verbatim: the ad is the last thing to load, once the
+     page has finished loading): the timer used to start when this FILE executed, so on a page
+     slower than 8s it asked for the SDK before the load event. It is a function now, go() is the
+     only caller, and go() only runs on load. No timer in this file runs before load. */
+  function startWatchdog() {
+    setTimeout(function () {
+      if (consentState() !== 'pending') return;
+      try { if (document.querySelector('.bg-privacy-gate')) return; } catch (e) { return; }
+      window.bgAdsConsent = 'granted';
+      try { console.warn('privacy-script-missing'); } catch (e1) {}
+      onDecision({ detail: { ads: true } });
+    }, 8000);
+  }
   function loadSdk() {
     if (sdkAsked) return;
     sdkAsked = true;
@@ -114,10 +119,13 @@
       if (state === 'denied') { fired = true; return; }
       if (waiting) return;
       waiting = true;
+      startWatchdog();
       window.addEventListener('bg-ads-decision', onDecision);
     }
     /* Main, 17 Dec 2026 (Mohamed, verbatim): "شيل منو الليزي لود". The observer and the scroll
-       trigger are gone; the request starts on window load, the last thing to load, and no earlier. */
+       trigger are gone; the request starts on window load, the last thing to load, and no earlier.
+       v2.8: go() is the ONLY caller of startWatchdog(), so the consent watchdog cannot ask for the
+       SDK before load either - the two lines above are the only way into this file's network code. */
     if (document.readyState === 'complete') go();
     else window.addEventListener('load', go);
   }
