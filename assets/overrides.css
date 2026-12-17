@@ -106,8 +106,9 @@ body.expanded .stage-frame .stage-ctl{
    never fills leaves a 250px hole between the stage and the listing on every game page. An
    empty slot takes no space; the moment the ad code puts anything inside, it comes back at
    its reserved size. */
-.pg-ad:has(>div:empty){display:none!important}
-.pg-ad-hd:has(>div:empty){display:none!important}
+/* 17 Dec 2026: the two rules that hid an empty slot are gone. Hiding it and revealing it when the
+   ad is requested is what moved the page: measured on the branch preview, one shift of 0.4081 at
+   1.58s, the same value the live page shows at 4.3s. The slot keeps its height from first paint. */
 /* 16 Dec 2026: .b2-facts was written by the new shell with no styling anywhere, so 18 pages
    printed "PlatformBrowser - computer, drag with the mouse" as one run-together line. */
 .b2-facts{margin:14px 0 0;font-size:13px;line-height:1.45;color:var(--dim)}
