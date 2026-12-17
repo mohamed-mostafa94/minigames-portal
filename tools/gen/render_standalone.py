@@ -15,8 +15,9 @@ def build(rec):
     return {
         '{{DATA_JSON}}': json.dumps(data, ensure_ascii=False),
         '{{COVER}}': rec['cover']['src'],
-        '{{EMBED}}': rec['embed'].get('standalone_embed') or (
-            '/play-ext/?u=%s&t=%s&w=960&h=540&nr=1' % (rec['embed']['game_url'].replace('&', '%26').replace('?', '%3F').replace(':', '%3A').replace('/', '%2F'), rec['name']['en'].replace(' ', '+'))),
+        # Standalone preview frame goes straight to the provider: the local /play-ext proxy is a
+        # static-host fallback trap, and this page exists to be played, not proxied.
+        '{{EMBED}}': rec['embed']['game_url'],
         '{{SLUG}}': rec['slug'],
     }
 
