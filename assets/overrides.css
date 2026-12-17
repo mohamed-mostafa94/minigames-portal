@@ -657,3 +657,19 @@ html body .b2-gcard.b2-gcard-narrow .stage-frame{aspect-ratio:auto!important;wid
     max-width:100%!important;max-height:100%!important;margin:0!important;border:0}
   body:has(.b2-gcard) .b2-play.b2-play .b2-gcard{height:auto!important}
 }
+
+/* 17 Dec 2026 (Main, from Mohamed's Playgama video): inside the real fullscreen the game takes the
+   whole screen - no header, no rail, no cards, no band at the bottom. Measured on a 390x844 phone
+   against the previous build: the frame stayed 390x693 at y=94 with 57px of black under it, because
+   the card geometry was still driving the frame. #stage:fullscreen is (1,1,0) and this block is last
+   in the file, so nothing above outranks it. */
+#stage:fullscreen{display:block!important;background:#000!important;padding:0!important;margin:0!important}
+#stage:fullscreen .stage-frame{position:absolute!important;inset:0!important;width:100%!important;
+  height:100%!important;aspect-ratio:auto!important;max-width:none!important;max-height:none!important;
+  margin:0!important;border-radius:0!important;transform:none!important}
+#stage:fullscreen .stage-frame>iframe,
+#stage:fullscreen .stage-frame>canvas{position:absolute!important;inset:0!important;width:100%!important;
+  height:100%!important;max-width:none!important;max-height:none!important;margin:0!important;border:0!important}
+#stage:fullscreen .stage-frame>.poster{width:100%!important;height:100%!important}
+#stage:fullscreen .stage-frame>.poster>img.poster-bg{width:100%!important;height:100%!important;
+  object-fit:cover!important}
