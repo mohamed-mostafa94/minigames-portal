@@ -88,59 +88,11 @@
          on every page anyway, so the branch described a gate that does not exist. The cookie bar is
          untouched and still governs analytics. */
       loadSdk(); poll();
-      setTimeout(khAdFold, 0);
     }
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go);
     else go();
   }
 
-  /* 17 Dec 2026 (Main, after the reserved-space preview): a slot that is still empty 5s after it was
-     asked for folds away smoothly instead of standing there as a hole. The space is still reserved
-     from first paint - that is what removed the load-time jump - and the fold is a height
-     transition, measured before anything ships. A box holding an iframe or real content is never
-     folded. */
-  function adSlotEmpty(box) {
-    var f = box.querySelector('iframe');
-    if (!f) {
-      var holder = box.querySelector('div[id]');
-      if (!holder) return true;
-      return holder.childElementCount === 0 && !String(holder.textContent || '').trim();
-    }
-    if (f.getAttribute('src')) return false;
-    try {
-      var d = f.contentDocument;
-      if (!d || !d.body) return true;
-      return !String(d.body.innerHTML || '').replace(/\s+/g, '');
-    } catch (e) { return false; }
-  }
-  var FOLD_AFTER = 5000, FOLD_MS = 250;
-  function foldEmpty(box) {
-    if (box.getAttribute('data-collapsed') === '1' || !adSlotEmpty(box)) return;
-    var h = box.getBoundingClientRect().height;
-    if (!h) return;
-    box.style.overflow = 'hidden';
-    box.style.height = h + 'px';
-    box.style.transition = 'height ' + FOLD_MS + 'ms ease, margin ' + FOLD_MS + 'ms ease, opacity ' + FOLD_MS + 'ms ease';
-    requestAnimationFrame(function () {
-      box.style.height = '0px';
-      box.style.marginTop = '0px';
-      box.style.marginBottom = '0px';
-      box.style.opacity = '0';
-    });
-    setTimeout(function () {
-      box.style.display = 'none';
-      box.setAttribute('data-collapsed', '1');
-    }, FOLD_MS + 60);
-  }
-  function khAdFold() {
-    var all = document.querySelectorAll('.pg-ad[data-ad]');
-    for (var i = 0; i < all.length; i++) {
-      (function (box) {
-        if (box.getAttribute('data-done') !== '1') return;
-        setTimeout(function () { foldEmpty(box); }, FOLD_AFTER);
-      })(all[i]);
-    }
-  }
 
   arm();
 
