@@ -1,5 +1,5 @@
 # boxgames.online live game slugs
-# generated from sitemap-games.xml | 631 games | page URL: https://boxgames.online/game/<slug>/
+# generated from sitemap-games.xml | 651 games | page URL: https://boxgames.online/game/<slug>/
 # one slug per line; anything here already has a page, do not pack it again
 1-zombie-survival
 100-doors-escape-puzzle
@@ -31,6 +31,7 @@ arrow-jam-3d
 arrow-legacy
 arrowmiz
 arrows-out
+avocado-yard-ragdoll-sandbox
 babel-lab
 ball-eating-simulator
 ball-sort-puzzle
@@ -49,8 +50,10 @@ battlecross
 beach-bowling-3d
 beam-drive-car-crash-test-simulator
 big-donuts-mania
+billiards-on-ice
 blobzio
 block-battle--noob-vs-pro
+block-blast-2048
 block-breaker
 block-puzzle-2026
 block-shooter-shoot-the-blocks
@@ -98,6 +101,7 @@ candy-buff
 candy-mahjong-3d
 cannon-basket
 captain-space
+car-parking-parkverse
 car-racing-pro
 car-ramp-3d
 car-smash-simulator-crash--tune
@@ -111,6 +115,7 @@ cerkio
 chasinghunters
 checkers-legend
 chess-online-multiplayer
+chicago-mayhem
 chick-escape
 chief-joust
 choosethecolor
@@ -132,6 +137,7 @@ color-tower
 colored-water-and-pin
 colors-maze
 combat-landing
+commando-force-2
 connect-3
 construction-simulator
 cooking-shawarma-idle-game
@@ -190,12 +196,14 @@ erase-the-extra-part
 escape-school-duel
 escape-the-temple
 escape-tunnle-room
+escapethepolice
 everything-forge
 evil-invader
 evolution-survival
 exit-puzzle
 expandio
 explainable-minesweeper
+extreme-car-driving-simulator
 extreme-motorcycle-simulator
 faily-skater
 fall-pumpkin
@@ -237,6 +245,7 @@ fruit-merge-playgama
 fruit-merge-pro
 fruit-merge-reloaded
 fruitmaster
+funny-shooter-2
 galactic-pixel-storm
 galaxy-bricks-breaker
 galaxy-bricks-neon-brick-breaker
@@ -284,6 +293,7 @@ hexa-stack-sort
 highway-rush-overtake-racing
 hills-of-steel
 hoop-sort-fever
+hoop-world
 hop-ball
 house-design-match-3
 hungry-sheep
@@ -301,6 +311,7 @@ injection-invasion
 invaders-destruction
 island-expander
 janggi-9-dan-korean-chess
+jelly-gobble
 jelly-mash
 jelly-mix-up
 jewel-aquarium
@@ -308,6 +319,7 @@ jewel-blocks
 jewel-legend
 jump-drop-shell
 jump-jump-arcade
+jump-rally
 jump-the-block
 jump-up-arcade
 jumper-bot
@@ -331,8 +343,10 @@ lasers-and-slimes
 lasso-ranch
 lawn-mower-puzzle
 lifecode
+light-heist-laser-lab
 line-creator-match-3-puzzle
 lipuzz-water-sort-puzzle
+liquid-sort-loop-puzzle
 lollipop-match
 lunar-scrub
 lunar-sweepers-moon-dust-simulator
@@ -349,7 +363,6 @@ mannequin-head-jumping-challenge
 match-4
 match-clear
 math-meteors
-medieval-pong
 merge-3d-match-3-balloons
 merge-ant-insect-fusion
 merge-arsenal-horde-rush
@@ -440,6 +453,7 @@ puzzle-drive
 puzzlebot
 puzzles-fantastic-creatures
 queens
+racing-ball-3d
 ragdoll-fighter
 rainbow-mower
 ramp-racing
@@ -451,11 +465,11 @@ retakesio
 rigth-time
 rings-rotate
 rivals-fps-online-shooter
+roadracer2
 robot-sumo
 rocket-balance
 rocket-bloom
 rogue-survivors
-roll-rush-ice-cream-tycoon
 roll-this-ball
 rolling-ball-runner
 rolling-donut
@@ -472,6 +486,7 @@ safety-sheriff-labrador
 saguaro
 sand-truck
 sands-of-anubis
+save-the-earth-with-slaps
 save-the-galaxy-online-game
 save-the-planet
 scampurr
@@ -537,6 +552,7 @@ subway-sprint-3d
 sudoku
 sudoku-online
 summer-rider-3d
+sumo-shove
 super-bike-racing
 super-candy-jewels
 super-chains
@@ -560,6 +576,8 @@ tetrablocks-puzzle
 the-lost-city-puzzle-match-3
 the-squared
 the-tall-man
+the-tribal-warrior-of-fortune
+the-visitor
 the-world-of-bob
 thief-puzzle
 throw-fast
@@ -580,6 +598,7 @@ toss-ammo
 tower-crush
 tower-mania
 traffic-rush-online
+traffic-tuners
 train-drift
 trap-castle
 triangle-trip-flappybird
@@ -598,6 +617,7 @@ valiant-knight
 vegan-quest
 vik-the-climber
 vinyl-sort
+viper-olith
 void-shroud
 volleylat-3d-volleyball-online
 voxel-master
@@ -629,5 +649,6 @@ yarn-untangled
 yenemy-io
 your-billiards-eight-ball
 zigzag-car
+zombie-drop-2
 zombie-fortress-defense-empire
 zombie-raid

@@ -199,7 +199,9 @@ def main():
     # catalogue lists it (measured 15 Dec 2026: 179 indexable pages were live and missing).
     # moto-x3m is left out on purpose: its URL is 301 on Cloudflare today (R14), so listing it
     # would point a search engine at a redirect. Take it off this list when the rule is gone.
-    SKIP = {"moto-x3m"}
+    # moto-x3m left this set on 17 Dec 2026: measured 200 with no redirect on all three
+    # languages (/game/, /ar/game/, /fr/game/), so the R14 301 that justified the skip is gone.
+    SKIP = set()
     slugs = set(catalogue())
     slugs |= {p.parent.name for p in (ROOT / "game").glob("*/index.html")}
     for slug in sorted(slugs - SKIP):
