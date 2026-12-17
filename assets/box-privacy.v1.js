@@ -1,6 +1,4 @@
-/* Box Games first-party consent v1.1. Analytics only: this bar controls Google Analytics and nothing else.
-   It does NOT cover advertising. Page ads come from Playgama (assets/pg-ads.v2.js), which
-   loads on its own, before any choice here, and is not gated by this bar.
+/* Box Games first-party consent v1.1. Analytics only. No advertising SDK, no IAB API.
    v1.1 (Main, 15 Dec 2026 22:54, from Mohamed): the consent was a centred modal that took the
    middle of the screen and, when it opened or closed, moved the page. It is a small bar at the
    bottom now: one line, two small buttons, under 60px on a phone, and choosing never scrolls or
@@ -9,29 +7,16 @@
   const key='bg_privacy_v1', measurement='G-VQQ0YD6HRC', disable='ga-disable-'+measurement, lifetime=180*24*60*60*1000;
   const locale=(document.documentElement.lang||'en').split('-')[0];
   const messages={
-    en:['Privacy settings','Analytics cookies only. Covers analytics only, not the Playgama game ads this site also loads.','Allow','Reject','Withdraw','Cookie policy','Your choice was saved.','Your browser sent a privacy opt-out signal. Optional tracking stays off.','Analytics is off.','Analytics is allowed on this browser.','This browser is not saving your choice.'],
-    ar:['إعدادات الخصوصية','كوكيز التحليلات بس. الاختيار ده مش بيغطي إعلانات Playgama اللي الموقع بيحمّلها.','سماح','رفض','سحب الموافقة','سياسة الكوكيز','تم حفظ اختيارك.','المتصفح أرسل إشارة لرفض مشاركة البيانات. القياس الاختياري هيفضل مقفول.','قياس الزيارات مقفول.','قياس الزيارات مسموح على المتصفح ده.','المتصفح ده مش بيحفظ اختيارك.'],
-    fr:['Paramètres de confidentialité','Cookies de mesure uniquement. Publicités Playgama non couvertes.','Autoriser','Refuser','Retirer','Politique de cookies','Votre choix a été enregistré.','Votre navigateur a envoyé un signal de refus. Le suivi facultatif reste désactivé.','La mesure d’audience est désactivée.','La mesure d’audience est autorisée dans ce navigateur.','Ce navigateur n’enregistre pas votre choix.']
+    en:['Privacy settings','Analytics cookies only.','Allow','Reject','Withdraw','Cookie policy','Your choice was saved.','Your browser sent a privacy opt-out signal. Optional tracking stays off.','Analytics is off.','Analytics is allowed on this browser.','This browser is not saving your choice.'],
+    ar:['إعدادات الخصوصية','كوكيز القياس بس.','سماح','رفض','سحب الموافقة','سياسة الكوكيز','تم حفظ اختيارك.','المتصفح أرسل إشارة لرفض مشاركة البيانات. القياس الاختياري هيفضل مقفول.','قياس الزيارات مقفول.','قياس الزيارات مسموح على المتصفح ده.','المتصفح ده مش بيحفظ اختيارك.'],
+    fr:['Paramètres de confidentialité','Cookies de mesure uniquement.','Autoriser','Refuser','Retirer','Politique de cookies','Votre choix a été enregistré.','Votre navigateur a envoyé un signal de refus. Le suivi facultatif reste désactivé.','La mesure d’audience est désactivée.','La mesure d’audience est autorisée dans ce navigateur.','Ce navigateur n’enregistre pas votre choix.']
   };
   const words=messages[locale]||messages.en, prefix=locale==='ar'||locale==='fr'?'/'+locale:'';
-  /* v2 (Main, 17 Dec 2026): ads need their own consent, and only where the law asks for it.
-     /api/geo answers "is this visitor in the EU/EEA/UK" - the browser cannot read CF-IPCountry,
-     so the Function does. Gated visitors get a three-choice bar before the Playgama SDK may
-     load; everyone else is granted at once and never sees it. A failed geo call counts as
-     gated: one extra tap beats writing identifiers without consent. */
-  const adsKey='bg_ads_v1';
-  const gate={
-    en:['Accept all','Analytics only','Reject','We use analytics and a game ad network (Playgama). Choose what may load.'],
-    ar:['قبول الكل','تحليلات فقط','رفض','بنستخدم تحليلات وشبكة إعلانات ألعاب (Playgama). اختار إيه اللي يتحمّل.'],
-    fr:['Tout accepter','Mesure uniquement','Refuser','Nous utilisons la mesure d’audience et une régie publicitaire de jeux (Playgama). Choisissez ce qui peut se charger.']
-  };
-  const gateWords=gate[locale]||gate.en;
   const isFrame=window.top!==window, hasGPC=()=>navigator.globalPrivacyControl===true;
   let didLoad=false, bar, stateLabel, allowButton, withdrawButton, tag, unsaved=false;
-  let gated=true, adsChosen=false, gateMode=false, lineEl, actionsEl, gateActions;
   window[disable]=true;
   function valid(v){const age=Date.now()-v?.at;return (v?.version===1&&Number.isSafeInteger(v.at)&&age>=0&&age<lifetime&&typeof v.analytics==='boolean')?v:null;}
-  function cookieRaw(key){try{const m=document.cookie.match(new RegExp('(?:^|;\\s*)'+(key||'bg_privacy_v1')+'=([^;]*)'));return m?m[1]:null;}catch(_){return null;}}
+  function cookieRaw(){try{const m=document.cookie.match(/(?:^|;\s*)bg_privacy_v1=([^;]*)/);return m?m[1]:null;}catch(_){return null;}}
   function read(){
     let raw=null;
     try{raw=localStorage.getItem(key);}catch(_){raw=null;}
@@ -44,44 +29,11 @@
      cookies") throws on setItem. Until v1.2 that path hid the bar and saved nothing, so the bar
      came back on every page. Now the choice goes to a first-party cookie as well, and if that is
      refused too the bar stays and says so instead of disappearing. */
-  function writeCookie(payload,key){
+  function writeCookie(payload){
     try{
-      document.cookie=(key||'bg_privacy_v1')+'='+encodeURIComponent(payload)+'; Max-Age='+Math.floor(lifetime/1000)+'; Path=/; SameSite=Lax'+(location.protocol==='https:'?'; Secure':'');
+      document.cookie='bg_privacy_v1='+encodeURIComponent(payload)+'; Max-Age='+Math.floor(lifetime/1000)+'; Path=/; SameSite=Lax'+(location.protocol==='https:'?'; Secure':'');
       return cookieRaw()!==null;
     }catch(_){return false;}
-  }
-  function readAds(){
-    const parse=v=>{try{const o=JSON.parse(v);return (o&&o.version===1&&Number.isSafeInteger(o.at)&&typeof o.ads==='boolean')?o:null;}catch(_){return null;}};
-    let raw=null;
-    try{raw=localStorage.getItem(adsKey);}catch(_){raw=null;}
-    if(raw){const v=parse(raw);if(v)return v;}
-    const c=cookieRaw(adsKey);
-    return c?parse(decodeURIComponent(c)):null;
-  }
-  function writeAds(allow){
-    const payload=JSON.stringify({version:1,at:Date.now(),ads:allow});
-    let stored=false;
-    try{localStorage.setItem(adsKey,payload);stored=true;}catch(_){stored=false;}
-    if(!stored)stored=writeCookie(payload,adsKey);
-    return stored;
-  }
-  /* A reject has to undo what an earlier visit already wrote: the SDK sets these before any ad
-     arrives (measured 17 Dec on a clean profile), and leaving them behind would keep the
-     identifier we were told not to use. */
-  function purgeAds(){
-    const host=location.hostname;
-    const domains=['']; if(host==='boxgames.online'||host.endsWith('.boxgames.online'))domains.push('; Domain=boxgames.online');
-    for(const name of ['pg_ppid','pg_sdk_uac'])for(const domain of domains){
-      try{document.cookie=name+'=; Max-Age=0; Path=/; SameSite=Lax'+domain;}catch(_){}
-    }
-    for(const name of ['_pubcid','_pubcid_cst','_pubcid_exp']){try{localStorage.removeItem(name);}catch(_){}}
-  }
-  function setAds(allow){
-    adsChosen=true;
-    writeAds(allow);
-    window.bgAdsConsent=allow?'granted':'denied';
-    if(!allow)purgeAds();
-    try{window.dispatchEvent(new CustomEvent('bg-ads-decision',{detail:{ads:allow}}));}catch(_){}
   }
   function purge(){
     const cookies=['_ga','_ga_'+measurement.split('-')[1]];
@@ -125,33 +77,6 @@
     if(bar)bar.classList.toggle('bg-privacy-unsaved',unsaved);
     if(stored)hide(); else {if(bar)bar.hidden=false;paint();}
   }
-  function paintGate(){
-    if(!bar)return;
-    bar.classList.add('bg-privacy-gate');
-    if(lineEl){lineEl.textContent=gateWords[3]+' ';const link=node('a',words[5]);link.href=prefix+'/cookie-policy/';lineEl.append(link);}
-    if(actionsEl)actionsEl.hidden=true;
-    if(gateActions)gateActions.hidden=false;
-  }
-  function applyGate(){
-    const stored=readAds();
-    if(stored){adsChosen=true;setAds(stored.ads);if(!read()&&!hasGPC())show();return;}
-    if(!gated){setAds(true);if(!read()&&!hasGPC())show();return;}
-    gateMode=true;
-    if(bar){bar.hidden=false;paintGate();}
-  }
-  /* The visitor's country decides whether the gate exists at all. No answer, a slow answer and a
-     broken answer all mean gated: one tap too many is cheaper than an identifier we were not
-     allowed to write. */
-  function fetchGeo(){
-    if(typeof fetch!=='function'){gated=true;applyGate();return;}
-    let ctl=null, timer=0;
-    try{ctl=typeof AbortController==='function'?new AbortController():null;}catch(_){ctl=null;}
-    if(ctl)timer=setTimeout(()=>{try{ctl.abort();}catch(_){}},1500);
-    fetch('/api/geo',{cache:'no-store',credentials:'same-origin',signal:ctl?ctl.signal:undefined})
-      .then(r=>r.ok?r.json():null)
-      .then(j=>{clearTimeout(timer);gated=!(j&&j.gated===false);applyGate();})
-      .catch(()=>{clearTimeout(timer);gated=true;applyGate();});
-  }
   if(isFrame)return;
   function mount(){
     const placement=document.querySelector('[data-bg-privacy-mount]')||document.querySelector('footer')||document.body;
@@ -162,7 +87,7 @@
 
     bar=node('div',null,'bg-privacy-bar');bar.id='bg-privacy-choice';bar.hidden=true;
     bar.setAttribute('role','region');bar.setAttribute('aria-label',words[0]);
-    const line=node('p',null,'bg-privacy-line');lineEl=line;
+    const line=node('p',null,'bg-privacy-line');
     const link=node('a',words[5]);link.href=prefix+'/cookie-policy/';
     stateLabel=node('span',null,'bg-privacy-state');stateLabel.setAttribute('role','status');
     line.append(document.createTextNode(words[1]+' '),link,document.createTextNode(' '),stateLabel);
@@ -173,24 +98,11 @@
     deny.addEventListener('click',()=>save(false));
     const withdraw=node('button',words[4],'bg-privacy-option');withdraw.dataset.choice='withdraw';withdraw.type='button';
     withdraw.addEventListener('click',()=>save(false));withdrawButton=withdraw;
-    actions.append(allow,deny,withdraw);actionsEl=actions;
-    /* The gate has three answers and only exists where /api/geo says consent is required. It sits
-       on its own row under the text: measured at 390 on 17 Dec 2026, three buttons beside the text
-       squeeze it to 92px wide (bar 146px); under it the bar is 77px, which Main approved. */
-    gateActions=node('div',null,'bg-privacy-actions bg-privacy-gate-actions');
-    gateActions.hidden=true;
-    const all=node('button',gateWords[0],'bg-privacy-option');all.dataset.choice='all';all.type='button';
-    all.addEventListener('click',()=>{save(true);setAds(true);});
-    const ana=node('button',gateWords[1],'bg-privacy-option');ana.dataset.choice='analytics';ana.type='button';
-    ana.addEventListener('click',()=>{save(true);setAds(false);});
-    const no=node('button',gateWords[2],'bg-privacy-option');no.dataset.choice='reject';no.type='button';
-    no.addEventListener('click',()=>{save(false);setAds(false);});
-    gateActions.append(all,ana,no);
-    bar.append(line,actions,gateActions);document.body.append(bar);
+    actions.append(allow,deny,withdraw);
+    bar.append(line,actions);document.body.append(bar);
     document.addEventListener('click',event=>{const source=event.target?.closest?.('[data-bg-privacy-open]');if(source){event.preventDefault();show();}});
     apply();
-    /* which bar shows depends on the country, so nothing shows until /api/geo answers */
-    fetchGeo();
+    if(!read()&&!hasGPC())show();
   }
   window.addEventListener('storage',e=>{if(e.key===key||e.key===null)apply();});
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount,{once:true});else mount();
