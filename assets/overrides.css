@@ -695,7 +695,10 @@ body:not(.playing):not(.expanded) .b2-play.b2-play.b2-play .b2-gcard #stage:not(
    whole session and never moves. An empty slot is drawn as a reserved ad box - a very light panel
    with a hairline border - so the space reads as deliberate instead of as a hole in the page.
    Nothing here changes size; only how the empty box looks. */
-.pg-ad[data-ad]{background:#12161C;border:1px solid #1E242E;border-radius:10px}
+/* 18 Dec 2026 (Main, from the English 768 screenshot): an empty slot painted a near-black
+   rectangle on the light theme, which is worse than no ad at all. The slot keeps its height so
+   nothing moves, and draws nothing: no fill, no border. An ad paints inside it when it arrives. */
+.pg-ad[data-ad]{background:transparent!important;border:0!important;border-radius:0}
 .pg-ad[data-ad][data-collapsed="1"]{display:none}
 
 /* 18 Dec 2026 (Main, after the 768 screenshot): below ~1100 the side column is gone completely.
