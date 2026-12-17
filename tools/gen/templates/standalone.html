@@ -20,7 +20,7 @@ header.top{position:sticky;top:0;z-index:30;background:rgba(11,14,18,.94);border
 .langswitch button{background:#161B22;color:var(--dim);border:1px solid var(--line);border-radius:9px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer}
 .langswitch button[aria-pressed="true"]{background:var(--ok);color:#06120A;border-color:transparent;font-weight:700}
 .crumbs{font-size:13px;color:var(--dim);padding:12px 0 6px}
-.layout{display:grid;grid-template-columns:minmax(0,1fr) 104px 300px;gap:16px;align-items:start}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 152px 300px;gap:14px;align-items:start}
 .player-card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
 .player{position:relative;aspect-ratio:16/9;background:#05070A}
 .player img.cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
@@ -38,12 +38,14 @@ header.top{position:sticky;top:0;z-index:30;background:rgba(11,14,18,.94);border
 .ad{margin:14px 0;min-height:250px;border:1px dashed #242B36;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#4A5563;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase}
 .ad.h{min-height:90px}
 .ad.tall{min-height:600px;margin:0}
-.side{display:grid;gap:16px;align-content:start}
+.ad.tall2{min-height:250px;margin:0}
+.side{display:grid;gap:14px;align-content:start}
+.ads-col{display:grid;gap:14px;align-content:start}
 .side h2{display:none}
 .side h2,.rowg h2{font-size:13px;font-weight:600;color:var(--dim);margin:0 0 8px;letter-spacing:.03em}
-.glist{display:grid;gap:10px}
+.glist{display:grid;gap:10px;max-height:540px;overflow:hidden}
 .glist a{display:block;border:0;padding:0;line-height:0}
-.glist img{width:100%;aspect-ratio:1/1;border-radius:14px;object-fit:cover;display:block;border:1px solid var(--line)}
+.glist img{width:100%;aspect-ratio:150/85;border-radius:12px;object-fit:cover;display:block;border:1px solid var(--line)}
 .rowg{display:none;margin:12px 0}
 .rowg .gscroll{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px}
 .rowg .gscroll a{flex:0 0 96px;border-radius:14px;overflow:hidden;line-height:0}
@@ -63,12 +65,13 @@ footer.bot{border-top:1px solid var(--line);margin-top:26px;padding:20px 0;color
 .consent button{background:#1A212B;color:var(--ink);border:1px solid var(--line);border-radius:9px;padding:6px 11px;font:inherit;cursor:pointer}
 .consent button.p{background:var(--ok);color:#06120A;border-color:transparent;font-weight:700}
 @media (max-width:1100px){
- .layout{grid-template-columns:minmax(0,1fr) 96px}
- .side .ad.tall{display:none}
+ .layout{grid-template-columns:minmax(0,1fr) 130px}
+ .ads-col{display:none}
 }
 @media (max-width:900px){
  .layout{grid-template-columns:minmax(0,1fr)}
  .side{display:none}
+ .ads-col{display:none}
  .rowg{display:block}
  .wrap{padding:0 12px}
  .ad{min-height:100px}
@@ -109,10 +112,10 @@ footer.bot{border-top:1px solid var(--line);margin-top:26px;padding:20px 0;color
       <div class="ad h" id="ad3">Advertisement</div>
     </div>
     <aside class="side">
-      <div>
-        <h2 id="sidetitle"></h2>
-        <div class="glist" id="glist"></div>
-      </div>
+      <div class="glist" id="glist"></div>
+    </aside>
+    <aside class="ads-col">
+      <div class="ad tall2">Advertisement</div>
       <div class="ad tall">Advertisement</div>
     </aside>
   </div>
