@@ -177,6 +177,26 @@
    "date": "2026-12-17",
    "reason": "music game (Sprunki/Incredibox: drag sounds into a mix). Music is off Mohamed's sites. Page copy and description both name it a music mixing game.",
    "evidence": "Read https://boxgames.online/game/sprunki-2c27-1/ on 17 Dec 2026 09:57 EET: page title 'Sprunki Incredibox Original: drag, stack, listen', H1 'Sprunki Music Creation Game', meta description 'Music mix with characters: drag sounds layer over layer and make your own rhythm...'. The page's own words name it a music mixing game."
+  },
+  "deadly-descent": {
+   "date": "2026-12-17",
+   "reason": "بلا دليل لعب — في انتظار اختبار المتصفح. The page was written from the publisher's record and the key art; nobody has opened it and pressed Play, so it stays out of the index until a screenshot plus a clean console shows the game loading inside the frame (Main, 17 Dec 2026).",
+   "evidence": "read 17 Dec 2026: the page's own <meta name=robots> and the desk's play_tests.json entry for this slug, which says 'not played'"
+  },
+  "motorcycle-racer-road-mayhem": {
+   "date": "2026-12-17",
+   "reason": "بلا دليل لعب — في انتظار اختبار المتصفح. The page was written from the publisher's record and the key art; nobody has opened it and pressed Play, so it stays out of the index until a screenshot plus a clean console shows the game loading inside the frame (Main, 17 Dec 2026).",
+   "evidence": "read 17 Dec 2026: the page's own <meta name=robots> and the desk's play_tests.json entry for this slug, which says 'not played'"
+  },
+  "never-leave-the-road": {
+   "date": "2026-12-17",
+   "reason": "بلا دليل لعب — في انتظار اختبار المتصفح. The page was written from the publisher's record and the key art; nobody has opened it and pressed Play, so it stays out of the index until a screenshot plus a clean console shows the game loading inside the frame (Main, 17 Dec 2026).",
+   "evidence": "read 17 Dec 2026: the page's own <meta name=robots> and the desk's play_tests.json entry for this slug, which says 'not played'"
+  },
+  "car-destruction-king": {
+   "date": "2026-12-17",
+   "reason": "بلا دليل لعب — في انتظار اختبار المتصفح. The page was written from the publisher's record and the key art; nobody has opened it and pressed Play, so it stays out of the index until a screenshot plus a clean console shows the game loading inside the frame (Main, 17 Dec 2026).",
+   "evidence": "read 17 Dec 2026: the page's own <meta name=robots> and the desk's play_tests.json entry for this slug, which says 'not played'"
   }
  },
  "content_holds": {},

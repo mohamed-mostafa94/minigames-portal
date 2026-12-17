@@ -14,7 +14,7 @@
   "available": 10,
   "controls-unverified-by-tooling": 2,
   "published": 659,
-  "rejected": 31,
+  "rejected": 35,
   "removed": 24
  },
  "games": [
@@ -14194,14 +14194,14 @@
    "category": "racing",
    "assigned_at": null,
    "backfilled": null,
-   "status": "published",
+   "status": "rejected",
    "assigned_to": null,
    "tested_at": "2026-12-17T15:45:00+02:00",
    "tested_by": "boxgames games desk",
    "input": null,
    "published_at": "2026-12-17T15:45:00+02:00",
    "reason": null,
-   "note": "Evidence: the publisher record on playgama.com/game/deadly-descent (one-sentence description, genre tags, availableOnDevice Desktop/Mobile/Tablet) plus the game key art. The page states plainly where the publisher says nothing. Not played in the browser: the cloud browser session dropped before the game page rendered (17 Dec 2026).",
+   "note": "Held 17 Dec 2026: the page is noindex and there is no play-test record that says it plays. The registry follows the page (Main: the page is what ships). Comes back to published when a screenshot plus a clean console shows the game loading in the frame.",
    "source": "playgama"
   },
   {
@@ -14210,14 +14210,14 @@
    "category": "racing",
    "assigned_at": null,
    "backfilled": null,
-   "status": "published",
+   "status": "rejected",
    "assigned_to": null,
    "tested_at": "2026-12-17T16:14:00+02:00",
    "tested_by": "boxgames games desk",
    "input": null,
    "published_at": "2026-12-17T16:14:00+02:00",
    "reason": null,
-   "note": "Evidence: the publisher record on playgama.com/game/motorcycle-racer-road-mayhem (description, genre tags, availableOnDevice Desktop/Mobile/Tablet) plus the game key art. Page states where the publisher says nothing. Not played in the browser (cloud browser daemon timed out on three leases, 17 Dec). gar_source: default.",
+   "note": "Held 17 Dec 2026: the page is noindex and there is no play-test record that says it plays. The registry follows the page (Main: the page is what ships). Comes back to published when a screenshot plus a clean console shows the game loading in the frame.",
    "source": "playgama"
   },
   {
@@ -14226,14 +14226,14 @@
    "category": "racing",
    "assigned_at": null,
    "backfilled": null,
-   "status": "published",
+   "status": "rejected",
    "assigned_to": null,
    "tested_at": "2026-12-17T16:14:00+02:00",
    "tested_by": "boxgames games desk",
    "input": null,
    "published_at": "2026-12-17T16:14:00+02:00",
    "reason": null,
-   "note": "Evidence: the publisher record on playgama.com/game/never-leave-the-road (description, genre tags, availableOnDevice Desktop/Mobile/Tablet) plus the game key art. Page states where the publisher says nothing. Not played in the browser (cloud browser daemon timed out on three leases, 17 Dec). gar_source: default.",
+   "note": "Held 17 Dec 2026: the page is noindex and there is no play-test record that says it plays. The registry follows the page (Main: the page is what ships). Comes back to published when a screenshot plus a clean console shows the game loading in the frame.",
    "source": "playgama"
   },
   {
@@ -14242,14 +14242,14 @@
    "category": "racing",
    "assigned_at": null,
    "backfilled": null,
-   "status": "published",
+   "status": "rejected",
    "assigned_to": null,
    "tested_at": "2026-12-17T16:15:00+02:00",
    "tested_by": "boxgames games desk",
    "input": null,
    "published_at": "2026-12-17T16:15:00+02:00",
    "reason": null,
-   "note": "Evidence: the publisher record on playgama.com/game/car-destruction-king (description, genre tags, availableOnDevice Desktop/Mobile/Tablet) plus the game key art. Page states where the publisher says nothing. Not played in the browser (cloud browser daemon timed out on three leases, 17 Dec). gar_source: default.",
+   "note": "Held 17 Dec 2026: the page is noindex and there is no play-test record that says it plays. The registry follows the page (Main: the page is what ships). Comes back to published when a screenshot plus a clean console shows the game loading in the frame.",
    "source": "playgama"
   }
  ]
