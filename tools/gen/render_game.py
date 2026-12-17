@@ -65,6 +65,12 @@ def related(rec, catalogue, n=4):
             break
     return out
 
+def embed_src(rec, lang):
+    from urllib.parse import quote
+    e = rec['embed']
+    return '/play-ext/?u=%s&t=%s&w=%s&h=%s&l=%s&nr=1' % (
+        quote(e['game_url'], safe=''), quote(rec['name'][lang], safe=''), e['w'], e['h'], lang)
+
 def render(rec, lang, catalogue):
     ui = UI[lang]
     if lang not in rec['title'] or lang not in rec['description'] or lang not in rec.get('sections', {}):
@@ -101,6 +107,7 @@ def render(rec, lang, catalogue):
         '{{HREFLANG}}': alts, '{{COVER}}': rec['cover']['src'], '{{COVER_W}}': str(rec['cover']['w']),
         '{{COVER_H}}': str(rec['cover']['h']), '{{COVER_ALT}}': html.escape(rec['name'][lang] + ' cover'),
         '{{PLAY_LABEL}}': ui['play'], '{{NOTICE}}': notice, '{{CONTENT}}': content,
+        '{{EMBED_SRC}}': html.escape(embed_src(rec, lang)),
         '{{NAV_ALL}}': ui['all'], '{{NAV_OURS}}': ui['ours'], '{{NAV_SEARCH}}': ui['search'],
         '{{CRUMBS}}': crumbs, '{{RELATED_TITLE}}': ui['related'], '{{CARDS}}': cards,
         '{{FOOTER_TEXT}}': ui['footer'], '{{CONSENT_TEXT}}': ui['consent'],
