@@ -23,7 +23,11 @@ def order():
     src = {r['slug']: r.get('source') for r in reg['games']}
     cat = [g['slug'] for g in json.load(open(os.path.join(ROOT, 'tools/gen/playgama_catalogue.json')))]
     rank = {s: i for i, s in enumerate(cat)}
-    home = set(m.group(2) for m in CARD.finditer(open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()))
+    home_list = []
+    for m in CARD.finditer(open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()):
+        if m.group(2) not in home_list:
+            home_list.append(m.group(2))
+    home = set(home_list)
     def group(slug):
         p = src.get(slug)
         if slug in PINNED:
@@ -31,14 +35,17 @@ def order():
         if p in GROUPS:
             return 1 + GROUPS.index(p)
         return 9
-    def key(slug):
-        g = group(slug)
-        if slug in PINNED:
-            return (0, PINNED.index(slug), 0)
-        if g == 1:
-            return (1, rank.get(slug, 10 ** 6), slug)
-        return (g, 0, slug)
-    return sorted(home, key=key), src, rank
+    # Main, 17 Dec 2026: the newest games lead. The four Mohamed named stay pinned at the front
+    # (his 15 Dec decision), and everything after them is ordered by the date registry.json records
+    # for the page, newest first, whatever provider it comes from. Before this the provider
+    # grouping put the 18 games published on 16-17 Dec at positions 150-620 of 621, which is the
+    # opposite of what he asked for on 15 Dec, and the three languages each held a different order
+    # because this script was never wired into rebuild.py.
+    date = {r['slug']: str(r.get('published_at') or '') for r in reg['games']}
+    pinned = [s for s in PINNED if s in home]
+    rest = [s for s in home if s not in PINNED]
+    rest.sort(key=lambda s: (date.get(s, ''), -home_list.index(s)), reverse=True)
+    return pinned + rest, src, rank
 
 
 def rewrite(path, seq):

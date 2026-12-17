@@ -115,6 +115,10 @@ STEPS = [
     # add_games.py is retired: it looked for the old icard markup and crashed on every run.
     "new_game_tiles.py",
     "add_listing_cards.py",
+    # Main, 17 Dec 2026: the home grid order lived in a script that ran once, by hand, on the
+    # English page only, so the three languages held three different orders. Wired here, and
+    # push.sh refuses a tree whose home order disagrees with reorder_home.py.
+    "reorder_home.py",
     # A card is a claim that a game is live: this takes the card off any row the registry does
     # not call published (rejected, removed, held). Non-fatal on purpose - Main, 17 Dec 2026:
     # a generator must never block a push.
