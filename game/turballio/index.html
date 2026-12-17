@@ -687,7 +687,12 @@ if(playState()){ bw=Math.min(W,H*r); bh=bw/r;
     var top=stage.getBoundingClientRect().top||0;
     avail=H-top-10;
   }
-  bw=Math.min(stage.clientWidth||W,avail*r); bh=bw/r;
+  /* 17 Dec 2026 (Main): in the normal state the box is the COLUMN, not the game's ratio. The
+   frame takes the stage's own width and the height the stylesheet gives it (calc(100dvh - 160px)),
+   and the game letterboxes inside - which is what Playgama does (their frame is 972x844 on a 1280
+   screen for a PORTRAIT game, ratio 1.15, nothing like the game's own shape). Writing avail*r here
+   is what kept a portrait game 403px wide inside a 903px column. */
+bw=(stage.clientWidth||W); bh=(H-160);
 }
 if(!(bw>0)||!(bh>0))return;
 box(frameEl,bw,bh); box(ifr,bw,bh);
