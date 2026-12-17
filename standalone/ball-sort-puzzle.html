@@ -45,7 +45,7 @@ header.top{position:sticky;top:0;z-index:30;background:rgba(11,14,18,.94);border
 .ads-col{display:grid;gap:14px;align-content:start}
 .side h2{display:none}
 .side h2,.rowg h2{font-size:13px;font-weight:600;color:var(--dim);margin:0 0 8px;letter-spacing:.03em}
-.glist{display:grid;gap:10px;max-height:540px;overflow:hidden}
+.glist{display:grid;gap:10px;overflow:hidden}
 .glist a{display:block;border:0;padding:0;line-height:0}
 .glist a span{display:none}
 .glist img{width:100%;aspect-ratio:150/85;border-radius:12px;object-fit:cover;display:block;border:0}
@@ -244,6 +244,15 @@ document.getElementById('cOk').addEventListener('click',function(){document.getE
 document.getElementById('cMin').addEventListener('click',function(){document.getElementById('consent').style.display='none'});
 document.getElementById('cNo').addEventListener('click',function(){document.getElementById('consent').style.display='none'});
 render('en');
+// the icon column runs exactly as tall as the game box, never past it
+function fitIcons(){
+  var side=document.querySelector('.side'), card=document.querySelector('.player-card');
+  if(side&&card&&window.matchMedia('(min-width:1101px)').matches){ side.style.maxHeight=Math.round(card.getBoundingClientRect().height)+'px'; }
+  else if(side){ side.style.maxHeight=''; }
+}
+window.addEventListener('load',fitIcons);
+window.addEventListener('resize',fitIcons);
+setTimeout(fitIcons,300);
 </script>
 </body>
 </html>
