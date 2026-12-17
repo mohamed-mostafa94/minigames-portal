@@ -75,8 +75,24 @@ def projected(slugs):
     live = age_filtered(json.loads(LIVE_200.read_text()))
     wanted = keep + [p for s in sorted(live) for p in game_paths(s)]
     if len(wanted) > RULE_CAP:
-        raise SystemExit("routes need %d rules, the Pages cap is %d: prune gone_live_200.json "
-                         "of slugs that already answer 404" % (len(wanted), RULE_CAP))
+        # Main, 17 Dec 2026: when a new retirement pushes the list past the cap, evict the OLDEST
+        # retirement instead of refusing the push - the oldest is the one closest to its natural
+        # exit, and the Pages cap is not negotiable. The pinned list is never evicted.
+        room = RULE_CAP - len(keep)
+        pinned = set(json.loads(PINNED.read_text())) if PINNED.exists() else set()
+        records = json.loads((ROOT / "tools" / "gen" / "retired_games.json").read_text())
+        def when(sl):
+            v = records.get(sl) or {}
+            return (v.get("date") or v.get("recorded") or "")[:10]
+        order = sorted(live, key=lambda sl: (sl in pinned, when(sl)), reverse=True)
+        kept = order[:max(0, room // 3)]
+        evicted = [sl for sl in live if sl not in kept]
+        if evicted:
+            print("route cap eviction: dropped %d oldest retirement(s): %s"
+                  % (len(evicted), ", ".join(sorted(evicted))))
+        wanted = keep + [p for sl in sorted(kept) for p in game_paths(sl)]
+    if len(wanted) > RULE_CAP:
+        raise SystemExit("routes need %d rules, the Pages cap is %d" % (len(wanted), RULE_CAP))
     routes["include"] = wanted
     return {MW: LINE.sub(lambda m: new, src, count=1),
             ROUTES: json.dumps(routes, indent=0) + "\n"}
