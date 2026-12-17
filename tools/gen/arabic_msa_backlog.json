@@ -1,42 +1,13 @@
 {
   "ar/game/1-speed-click/index.html": {
-    "hard": {
-      "إزاي": 1,
-      "إيه": 4,
-      "اللي": 19,
-      "بتدوس": 3,
-      "بتشتغل": 3,
-      "بقت": 1,
-      "بيبقى": 3,
-      "بيخلي": 2,
-      "ده": 3,
-      "عشان": 1,
-      "مش": 19,
-      "مفيش": 1
-    },
+    "hard": {},
     "warn": {
-      "حاجة": 2,
-      "فيه": 3,
-      "كمان": 1
+      "فيه": 3
     }
   },
   "ar/game/bimka-the-master-of-destruction/index.html": {
-    "hard": {
-      "إزاي": 3,
-      "إيه": 5,
-      "اللي": 20,
-      "بتبدأ": 1,
-      "بتشتغل": 3,
-      "بيخلي": 3,
-      "ده": 2,
-      "كده": 1,
-      "ليه": 1,
-      "مش": 20,
-      "مفيش": 1
-    },
+    "hard": {},
     "warn": {
-      "حاجة": 6,
-      "زي": 4,
       "فيه": 3
     }
   },
@@ -44,6 +15,12 @@
     "hard": {},
     "warn": {
       "فيه": 3
+    }
+  },
+  "ar/game/car-crush-realistic-destruction/index.html": {
+    "hard": {},
+    "warn": {
+      "فيه": 2
     }
   },
   "ar/game/car-destruction-king/index.html": {
@@ -71,30 +48,98 @@
     }
   },
   "ar/game/draw-crash-race/index.html": {
+    "hard": {},
+    "warn": {
+      "فيه": 1
+    }
+  },
+  "ar/game/escapethepolice/index.html": {
     "hard": {
-      "إيه": 5,
-      "اللي": 21,
-      "بتشتغل": 3,
-      "بقت": 1,
-      "بيبقى": 2,
-      "بيخلي": 2,
-      "ده": 3,
-      "عشان": 1,
-      "لسه": 1,
-      "مش": 20,
+      "إيه": 1,
+      "اللي": 19,
+      "بتشتغل": 1,
+      "ده": 2,
+      "عايز": 2,
+      "عشان": 2,
+      "كده": 1,
+      "ليه": 1,
+      "مش": 7,
       "مفيش": 2,
-      "يعني": 1
+      "يعني": 5
     },
     "warn": {
-      "حاجة": 7,
-      "زي": 1,
-      "فيه": 1
+      "حاجة": 1,
+      "فيه": 2
+    }
+  },
+  "ar/game/extreme-car-driving-simulator-classic/index.html": {
+    "hard": {},
+    "warn": {
+      "فيه": 3
     }
   },
   "ar/game/formula-car-circuit-racing/index.html": {
     "hard": {},
     "warn": {
       "فيه": 6
+    }
+  },
+  "ar/game/hoop-world/index.html": {
+    "hard": {
+      "إيه": 5,
+      "اللي": 17,
+      "بتدوس": 2,
+      "بيخلي": 1,
+      "ده": 1,
+      "عايز": 1,
+      "عشان": 3,
+      "كده": 3,
+      "لسه": 1,
+      "مش": 5,
+      "مفيش": 7,
+      "يعني": 1
+    },
+    "warn": {
+      "حاجة": 8,
+      "زي": 2,
+      "فيه": 8,
+      "كمان": 1
+    }
+  },
+  "ar/game/hustle--drift-in-zil/index.html": {
+    "hard": {},
+    "warn": {
+      "فيه": 3
+    }
+  },
+  "ar/game/jungle-run/index.html": {
+    "hard": {},
+    "warn": {
+      "فيه": 2
+    }
+  },
+  "ar/game/liquid-sort-loop-puzzle/index.html": {
+    "hard": {
+      "إيه": 3,
+      "اللي": 15,
+      "بتدوس": 2,
+      "بيخلي": 1,
+      "عايز": 1,
+      "عشان": 3,
+      "مش": 10,
+      "مفيش": 1,
+      "يعني": 2
+    },
+    "warn": {
+      "حاجة": 2,
+      "فيه": 5,
+      "كمان": 1
+    }
+  },
+  "ar/game/moto-escape-keyboard-1-speed/index.html": {
+    "hard": {},
+    "warn": {
+      "فيه": 5
     }
   },
   "ar/game/motorcycle-racer-road-mayhem/index.html": {
@@ -113,6 +158,65 @@
     "hard": {},
     "warn": {
       "فيه": 2
+    }
+  },
+  "ar/game/pastel-swipe-trails/index.html": {
+    "hard": {},
+    "warn": {
+      "حاجة": 1,
+      "فيه": 1
+    }
+  },
+  "ar/game/pitbike-obby/index.html": {
+    "hard": {},
+    "warn": {
+      "فيه": 2
+    }
+  },
+  "ar/game/the-visitor/index.html": {
+    "hard": {
+      "إزاي": 1,
+      "إيه": 2,
+      "اللي": 15,
+      "بتبدأ": 4,
+      "بتشتغل": 2,
+      "بيخلي": 1,
+      "ده": 1,
+      "عايز": 1,
+      "كده": 5,
+      "لسه": 1,
+      "مش": 6,
+      "مفيش": 6
+    },
+    "warn": {
+      "حاجة": 8,
+      "زي": 1,
+      "فيه": 4
+    }
+  },
+  "ar/game/viper-olith/index.html": {
+    "hard": {
+      "إيه": 3,
+      "اللي": 16,
+      "بيخلي": 1,
+      "ده": 4,
+      "عايز": 2,
+      "عشان": 3,
+      "مش": 5,
+      "مفيش": 4,
+      "يعني": 4
+    },
+    "warn": {
+      "حاجة": 6,
+      "زي": 1,
+      "فيه": 4,
+      "كمان": 1
+    }
+  },
+  "ar/game/wrong-lane-on-the-edge/index.html": {
+    "hard": {},
+    "warn": {
+      "فيه": 4
     }
   }
 }
