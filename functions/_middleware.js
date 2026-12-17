@@ -53,6 +53,9 @@ export async function onRequest(context) {
   const before = await previewPage(context);
   const next = new Response(before.body,{status:before.status,statusText:before.statusText,headers:before.headers});
   for (const [k,v] of Object.entries(ROBOTS)) next.headers.set(k,v);
+  // The play frame is embedded by our own game page, so it cannot carry frame-ancestors 'none':
+  // that header is what stopped the game from opening inside the page. Same-origin only.
+  if (u.pathname.startsWith('/play-ext')) next.headers.set('Content-Security-Policy', REVIEW_CSP.replace("frame-ancestors 'none'", "frame-ancestors 'self'"));
   next.headers.set('X-Boxgames-Review','layout-review-1217');
   return next;
 }
