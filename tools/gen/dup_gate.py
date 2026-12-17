@@ -42,7 +42,12 @@ STRUCT = re.compile(
     r"|in the frame at the top|الإطار أعلى الصفحة|dans le cadre en haut"
     r"|turn your phone|أدر هاتفك|tournez votre téléphone"
     r"|tested in a desktop browser|اتفحصت في متصفح|testé dans un navigateur"
-    r"|free, light and fast|مجانية وخفيفة)", re.I)
+    r"|free, light and fast|مجانية وخفيفة"
+    # 17 Dec 2026 (Main): platform and input-device statements are a data field, not prose. All 18
+    # games in this batch carry platform "Phone and computer", so the sentence holds no information
+    # and repeating it says nothing about the page. The source-disclosure line is exempt too.
+    r"|listed for|annoncé pour|متاحة على|phone or computer|téléphone ou ordinateur|موبايل ولا كمبيوتر"
+    r"|le clavier laisse|الكيبورد بيسيب|comes from the publisher|vient de l'éditeur|جاي من وصف الناشر)", re.I)
 PARA = re.compile(r"(?is)<(p|li)\b[^>]*>(.*?)</\1>")
 
 
