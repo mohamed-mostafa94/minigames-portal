@@ -690,3 +690,20 @@ body:has(.b2-gcard) .b2-play.b2-play .b2-gcard{height:auto!important;align-self:
 body:not(.playing):not(.expanded) .b2-play.b2-play.b2-play .b2-gcard #stage:not(:fullscreen){
   height:auto!important;max-height:none!important;min-height:0!important
 }
+
+/* 17 Dec 2026 (Mohamed, from his phone screenshot of /game/ww2-call-of-sniper/): four lines of text
+   were printed on top of each other inside the player card, the play button sat right on the words,
+   and the poster art's own big lettering showed through them. The poster stacked four messages
+   ("Needs a keyboard", "Play now", "Free. No download...", "Press Play again...") inside a 236px
+   box: 260px of content, so the last line fell outside the card. One message per poster now, on
+   every game page at every width, and the veil is dark enough that no poster art reads as text. */
+.poster > :not(.poster-bg):not(.poster-veil){flex:0 0 auto!important;min-height:0!important}
+.poster:has(.play-hint) .play-sub{display:none!important}
+.poster .play-req{max-width:min(100%,30ch)!important;text-align:center!important;margin-top:0!important}
+.poster-veil{background:linear-gradient(rgba(8,6,20,.66),rgba(8,6,20,.88))!important}
+@media(max-width:759px){
+  .poster{gap:8px!important;padding:10px 8px!important}
+  .poster .poster-logo{width:clamp(72px,24%,104px)!important}
+  .poster .play-circle{width:46px!important;height:46px!important}
+  .poster .play-label{font-size:13px!important}
+}
