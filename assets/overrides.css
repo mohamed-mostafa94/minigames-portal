@@ -689,3 +689,17 @@ body:has(.b2-gcard) .b2-play.b2-play .b2-gcard{height:auto!important;align-self:
 body:not(.playing):not(.expanded) .b2-play.b2-play.b2-play .b2-gcard #stage:not(:fullscreen){
   height:auto!important;max-height:none!important;min-height:0!important
 }
+/* Keep the title and help below the card, not below the taller right rail. */
+.b2-play.b2-play.b2-play:has(>.b2-summary){row-gap:0!important;grid-template-rows:max-content auto;}
+.b2-play.b2-play.b2-play>.b2-summary{grid-column:1;grid-row:2;min-width:0;width:100%;text-align:start;}
+@media (min-width:1100px){
+  .b2-play.b2-play.b2-play:has(>.b2-summary)>.b2-rail-r{grid-column:2!important;grid-row:1/span 2!important;}
+}
+/* The one-pixel inset matches the game frame inside its card border. */
+.b2-play.b2-play.b2-play>.b2-summary{width:calc(100% - 2px);margin-inline:1px;}
+body .b2-play .b2-summary>:is(.b2-gh,.b2-glede,.article,.b2-ctl,.faq){box-sizing:border-box;width:100%!important;
+  max-width:none!important;margin-inline:0!important;padding-inline:0!important}
+.b2-summary>.article p{max-width:none!important}
+@media (max-width:699px){
+  #poster>.poster-veil{background:#101424!important;opacity:1!important}
+}
