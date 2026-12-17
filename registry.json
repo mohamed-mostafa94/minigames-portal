@@ -13,9 +13,10 @@
  "counts": {
   "available": 10,
   "controls-unverified-by-tooling": 2,
-  "published": 658,
+  "published": 659,
   "rejected": 31,
-  "removed": 24
+  "removed": 24,
+  "written": 0
  },
  "games": [
   {
@@ -14170,6 +14171,23 @@
    "reason": null,
    "note": null,
    "source": "playgama"
+  },
+  {
+   "title": "Don&#x27;t Wake Grandpa",
+   "embed": "https://playgama.com/export/game/dont-wake-grandpa?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+   "source": "playgama",
+   "category": "action",
+   "slug": "dont-wake-grandpa",
+   "status": "published",
+   "assigned_to": null,
+   "assigned_at": 1797494199,
+   "tested_at": "2026-12-17T09:56:39+02:00",
+   "tested_by": "boxgames games desk",
+   "input": null,
+   "published_at": "2026-12-17T09:56:39+02:00",
+   "reason": null,
+   "note": "play record 2026-12-17: provider embed (playgama.com/export/game/dont-wake-grandpa with the partner clid), desktop 1600x813, config-a. Our own p",
+   "provider_id": null
   }
  ]
 }

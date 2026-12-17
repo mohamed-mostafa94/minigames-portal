@@ -720,6 +720,13 @@
    "where": "provider embed (html5.gamemonetize.co/if5dw5z859phnw4kpqws4jr9t8wrnauu/), mobile viewport 390x844, hasTouch",
    "preroll": "yes - an ad frame ran before the game; the harness waits ~38 s and taps Skip Ad, then measures",
    "evidence": "Touch session 2026-12-16, mobile viewport with hasTouch: the game opened as a voxel Explorer world with the mission panel 'Current mission: Break a tree trunk', 0/3 counter, touch buttons Place / Jump / Break and a joystick. Touch drags moved the player and the world changed between the before and the after screenshot (the tree was broken, the player moved), 3 distinct frames after the touch sequence. Mouse-only testing would have missed this: the game ignores mouse input."
+  },
+  "dont-wake-grandpa": {
+   "date": "2026-12-17",
+   "result": "plays",
+   "where": "provider embed (playgama.com/export/game/dont-wake-grandpa with the partner clid), desktop 1600x813, config-a. Our own page was built after this test and has not been re-tested at /game/dont-wake-grandpa/ yet.",
+   "preroll": "yes - a Playgama interstitial (Harbor Merge) ran before the game with its own 'Close ad' button; one click closed it and the game then loaded",
+   "evidence": "Counters installed inside the game's own frame, then real input: 4 pointerdown, 4 pointerup, 5 keydown (ArrowRight, ArrowUp, Space, e, q), 13 pointermove from a real drag. The game's own title screen (Play / Credits) started a scripted intro - a rainy road, one narrated line, a photograph of six robed figures - which three Skip clicks cleared into first-person gameplay in a bedroom (green bed, framed portrait of an old man, doorway with a lamp, chained double door). Five ArrowUp presses moved the player forward: the two screenshots show the same room from a nearer position, and a drag turned the view. Not seen: the wardrobe hide, the puzzles, the attic, the barn, the bus, the checkpoint restart."
   }
  },
  "batch_notes": [
