@@ -15,7 +15,7 @@ a{color:var(--acc);text-decoration:none}
 header.top{position:sticky;top:0;z-index:30;background:rgba(11,14,18,.94);border-bottom:1px solid var(--line)}
 .top .row{display:flex;align-items:center;gap:12px;height:54px}
 .brand{display:flex;align-items:center;gap:9px;font-weight:800;font-size:14px;letter-spacing:.04em;white-space:nowrap}
-.brand i{width:22px;height:22px;border-radius:6px;background:linear-gradient(135deg,#8A5CF6,#3DDC97);display:block}
+.brand img{width:28px;height:28px;display:block}
 .langswitch{margin-inline-start:auto;display:flex;gap:6px}
 .langswitch button{background:#161B22;color:var(--dim);border:1px solid var(--line);border-radius:9px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer}
 .langswitch button[aria-pressed="true"]{background:var(--ok);color:#06120A;border-color:transparent;font-weight:700}
@@ -29,7 +29,7 @@ header.top{position:sticky;top:0;z-index:30;background:rgba(11,14,18,.94);border
 .player .play span{width:clamp(56px,8vw,80px);height:clamp(56px,8vw,80px);border-radius:50%;background:var(--ok);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.45)}
 .player .play svg{width:36%;fill:#06120A;margin-inline-start:4px}
 .mark{position:absolute;inset-inline-end:12px;bottom:10px;display:flex;align-items:center;gap:7px;padding:5px 9px;border-radius:9px;background:rgba(6,8,12,.55)}
-.mark i{width:16px;height:16px;border-radius:4px;background:linear-gradient(135deg,#8A5CF6,#3DDC97);display:block}
+.mark img{width:16px;height:16px;display:block}
 .mark b{font-size:12px;letter-spacing:.1em;font-weight:800;color:#fff}
 .player.playing img.cover,.player.playing .scrim,.player.playing .mark,.player-card:has(.player.playing) .notice{display:none}
 .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
@@ -111,7 +111,7 @@ body.stage-full .wrap{max-width:none;padding:0 12px}
 </head>
 <body>
 <header class="top"><div class="wrap row">
-  <a class="brand" href="/"><i></i>BOX GAMES</a>
+  <a class="brand" href="/"><img src="/assets/mark.svg" alt="" width="24" height="24" decoding="async">BOX GAMES</a>
   <div class="langswitch">
     <button type="button" data-lang="en" aria-pressed="true">English</button>
     <button type="button" data-lang="ar" aria-pressed="false">العربية</button>
@@ -128,7 +128,7 @@ body.stage-full .wrap{max-width:none;padding:0 12px}
           <img class="cover" src="{{COVER}}" alt="cover">
           <div class="scrim"></div>
           <button class="play" type="button" data-embed="{{EMBED}}" aria-label="Play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
-          <div class="mark"><i></i><b>BOX GAMES</b></div>
+          <div class="mark"><img src="/assets/mark.svg" alt="" width="16" height="16"><b>BOX GAMES</b></div>
         </div>
         <div class="notice"><em></em><span id="notice"></span></div>
       </div>
