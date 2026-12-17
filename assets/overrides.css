@@ -697,3 +697,37 @@ body:not(.playing):not(.expanded) .b2-play.b2-play.b2-play .b2-gcard #stage:not(
    Nothing here changes size; only how the empty box looks. */
 .pg-ad[data-ad]{background:#12161C;border:1px solid #1E242E;border-radius:10px}
 .pg-ad[data-ad][data-collapsed="1"]{display:none}
+
+/* 18 Dec 2026 (Main, after the 768 screenshot): below ~1100 the side column is gone completely.
+   The game card takes the full width, and the icons become one horizontal strip underneath it:
+   one row, touch-scrollable, snapped so a card never stops half-cut in the middle of the strip,
+   no fade and no clipped caption. 1280 keeps its column, capped to the card's height. */
+@media (max-width:1100px){
+  .b2-play.b2-play{display:flex!important;flex-direction:column;gap:10px}
+  .b2-play>.b2-gcard{order:1;width:100%!important;max-width:none!important}
+  .b2-play>.pg-ad{order:3}
+  .b2-play>.b2-rail-l,.b2-play .b2-rail.b2-rail-l{display:none!important}
+  .b2-play>.b2-rail-r,.b2-play .b2-rail.b2-rail-r{order:2;display:flex!important;flex-direction:row;
+    align-items:center;gap:10px;width:100%!important;max-width:none!important;height:auto!important;
+    min-height:0!important;max-height:none!important;overflow-x:auto;overflow-y:hidden;
+    scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:4px 2px 10px;scrollbar-width:thin}
+  .b2-play .b2-rail-r::-webkit-scrollbar{height:6px}
+  .b2-play .b2-rail-r::-webkit-scrollbar-thumb{background:rgba(148,163,184,.55);border-radius:99px}
+  .b2-play .b2-rail-r .b2-ic,.b2-play .b2-rail-r>.b2-ic{flex:0 0 auto;scroll-snap-align:start;
+    width:124px;height:124px;margin:0}
+  .b2-play .b2-rail-r .b2-ic img,.b2-play .b2-rail-r>.b2-ic img{width:122px;height:122px;
+    border-radius:12px;object-fit:cover}
+  .b2-play .b2-rail-r::after{content:none!important}
+}
+
+/* The rail stops at the card's height and scrolls inside itself, with a fade on its bottom edge so
+   the cut reads as "more below", not as the end of the list. height:0 + min-height:100% is what
+   lets the card set the row height; max-height:100% does not, measured. */
+@media (min-width:1101px){
+  .b2-play .b2-rail{height:0;min-height:100%;overflow-y:auto;position:relative;
+    scrollbar-width:thin;scrollbar-color:rgba(148,163,184,.55) transparent}
+  .b2-play .b2-rail::-webkit-scrollbar{width:6px}
+  .b2-play .b2-rail::-webkit-scrollbar-thumb{background:rgba(148,163,184,.55);border-radius:99px}
+  .b2-play .b2-rail::after{content:"";position:sticky;bottom:0;display:block;height:44px;margin-top:-44px;
+    background:linear-gradient(to top,var(--bg,#0B061E) 20%,transparent);pointer-events:none}
+}
