@@ -306,8 +306,9 @@
     },
     "wild-horse-simulator-racing-games": {
       "date": "2026-12-17",
-      "reason": "New racing page, held from search pending checked play evidence.",
-      "evidence": "New page at game/wild-horse-simulator-racing-games/index.html and language copies; no screenshot-backed play result was supplied to this publishing step."
+      "reason": "Blocked from listings and held noindex under the site rule against games with a luck-wheel spin mechanic.",
+      "evidence": "New page at game/wild-horse-simulator-racing-games/index.html and language copies; no screenshot-backed play result was supplied to this publishing step. Main relayed the content check confirming a spin wheel on 2026-12-17.",
+      "recheck": "Do not lift on a successful play test; this is a content-rule hold."
     },
     "obby-drive-your-car-as-far-as-possible": {
       "date": "2026-12-17",
