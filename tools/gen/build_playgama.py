@@ -78,6 +78,13 @@ def main():
     slug = sys.argv[1]
     check_only = "--check" in sys.argv
     block, problems = prepare(slug)
+    if not problems:
+        import arabic_msa_gate
+        bad = arabic_msa_gate.block_problems(block)
+        if bad:
+            print("%s: REFUSED - Egyptian colloquial Arabic in the ar title/description: %s" % (slug, ", ".join(bad)))
+            print("  Rewrite the Arabic in Modern Standard Arabic; the list is in tools/gen/arabic_msa_gate.py.")
+            return 1
     if problems:
         print("%s: not buildable yet" % slug)
         for x in problems:
