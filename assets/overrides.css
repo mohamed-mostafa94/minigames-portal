@@ -531,7 +531,8 @@ body.playing #expandBtn{z-index:96 !important}
   .b2-play.b2-play .b2-gcard .stage{width:100%!important;max-height:calc(100dvh - 150px)!important}
   .b2-play.b2-play .b2-gcard .stage-frame{width:100%!important;height:100%!important;
     max-height:calc(100dvh - 150px)!important}
-  .b2-play.b2-play .b2-gcard .poster,.b2-play.b2-play .b2-gcard .poster img,width:100%!important;height:100%!important;object-fit:cover!important}
+  .b2-play.b2-play .b2-gcard .poster,
+  .b2-play.b2-play .b2-gcard .poster img{width:100%!important;height:100%!important;object-fit:cover!important}
   .b2-play.b2-play .b2-rail-r{max-height:var(--stage-h,min(calc(100dvh - 150px),800px));overflow-y:auto}
   /* 17 Dec 2026 (Main's own words in this block: "كل الألعاب تاخد الشكل دا"): the two columns are not
      a portrait shape. A landscape page keeps the 280px 1fr 280px grid from line 201, and with the
