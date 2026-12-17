@@ -18,8 +18,10 @@ import pathlib, sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 CLID = 'p_0c7475ba-8686-4b0c-b124-759cb9eedd57'
-SDK = ('<script src="https://playgama.com/ads/v0.3.js?clid=%s" async></script>' % CLID)
-LOCAL = '<script src="/assets/pg-ads.v1.js" defer></script>'
+# 16 Dec 2026: the SDK is no longer written into the HTML - pg-ads.v2.js injects it when a slot
+# approaches the viewport (it was 609 kB raw on every page, ad or no ad).
+SDK = ''
+LOCAL = '<script src="/assets/pg-ads.v2.js" defer></script>'
 HEAD_ANCHOR = '<link rel="stylesheet" href="/assets/overrides.css">'
 
 AD1 = ('<div class="pg-ad pg-ad-1" data-ad="banner_1" aria-hidden="true">'

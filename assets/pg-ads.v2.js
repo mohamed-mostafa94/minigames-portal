@@ -1,0 +1,139 @@
+/* Playgama page ads - two banners, space reserved in CSS before the ad arrives.
+   Main, 15 Dec 2026: no refresh from our side (Playgama runs its own 45s cycle),
+   nothing covers content, and a missing ad leaves the reserved box in place.
+
+   v1.3: a square in-article unit (banner_3) shares this file; size comes from the box class.
+
+   v1.1: the SDK is loaded async and it RESETS window.pgAdsCallbacks when it boots, so a push
+   made before it loads is thrown away (measured: callbacks length 0, no ad requested). We poll
+   for window.pgAds and call init() ourselves instead of relying on the array. */
+(function () {
+  var boxes = document.querySelectorAll('.pg-ad[data-ad]');
+  if (!boxes.length) return;
+  var started = false;
+  function requestAll() {
+    if (!window.pgAds || typeof window.pgAds.requestPageAd !== 'function') return;
+    for (var i = 0; i < boxes.length; i++) {
+      var box = boxes[i];
+      var el = box.firstElementChild;
+      if (!el || !el.id || box.getAttribute('data-done') === '1') continue;
+      box.setAttribute('data-done', '1');
+      /* the slot is display:none until it holds an ad (.pg-ad:has(>div:empty)), and an ad cannot be
+         painted into a box that is not laid out - reveal it for the request, and the 3s sweep puts
+         it back to none if no creative arrives. */
+      try { box.style.setProperty('display', 'block', 'important'); } catch (e0) {}
+      try {
+        // v1.2: the size has to match the box, or the SDK serves a 728x90 creative into a 390px
+        // container and the ad is cropped (measured on 390: iframe 728x90 inside a 390 box).
+        // v1.3 (Main, 15 Dec 2026 22:09): a square unit inside the article body. Same box, a
+        // different shape, so the size is chosen from the box rather than from the width alone.
+        // v1.3 (Main, 15 Dec 2026): three placements share this file and each asks for its own
+        // shape - header 728x90 / 320x50, in-article square 336x280 / 300x250, rail banner
+        // 728x90 / 300x250 - chosen from the box's class, not from the width alone.
+        var mobile = window.innerWidth < 760;
+        var cn = box.className;
+        var sizes;
+        if (cn.indexOf('pg-ad-hd') > -1) sizes = mobile ? [[320, 50]] : [[728, 90]];
+        else if (cn.indexOf('pg-ad-sq') > -1) sizes = [[300, 250]];
+        else if (cn.indexOf('pg-ad-tall') > -1) sizes = [[300, 600]];
+        else if (cn.indexOf('pg-ad-1') > -1) sizes = [[300, 250]];
+        else sizes = mobile ? [[300, 250]] : [[728, 90]];
+        window.pgAds.requestPageAd({ el: el.id, type: box.getAttribute('data-ad'), sizes: sizes });
+      } catch (e) { box.setAttribute('data-failed', '1'); }
+    }
+  }
+  function boot() {
+    if (started || !window.pgAds || typeof window.pgAds.init !== 'function') return false;
+    started = true;
+    try {
+      var r = window.pgAds.init();
+      if (r && typeof r.then === 'function') { r.then(requestAll, requestAll); } else { requestAll(); }
+    } catch (e) { requestAll(); }
+    return true;
+  }
+  /* v2 (Main, 16 Dec 2026 22:03): the SDK is 609 kB raw / 162 kB gzip - three times all of our own
+     assets together - and it used to load on every page whether or not an ad was ever near the
+     screen. It is injected now on the first moment a slot approaches the viewport, and never
+     before: no boxes means the early return above already skipped the whole file. */
+  var SDK = 'https://playgama.com/ads/v0.3.js?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57';
+  var sdkAsked = false, polling = false;
+  function loadSdk() {
+    if (sdkAsked) return;
+    sdkAsked = true;
+    var sc = document.createElement('script');
+    sc.async = true; sc.src = SDK;
+    sc.setAttribute('data-fx', 'pg-ads-sdk');
+    document.head.appendChild(sc);
+  }
+  function poll() {
+    if (polling) return;
+    polling = true;
+    /* the sweep only makes sense once an ad has actually been requested */
+    khAdArm();
+    if (!boot()) {
+      var n = 0;
+      var t = setInterval(function () { n++; if (boot() || n > 75) clearInterval(t); }, 200);
+    }
+  }
+  function arm() {
+    var fired = false;
+    function go() { if (fired) return; fired = true; loadSdk(); poll(); }
+    /* A slot that has no ad in it yet is display:none by CSS (.pg-ad:has(>div:empty)), so it has
+       no box to intersect and an IntersectionObserver on it would never fire. Two triggers: the
+       observer for slots that are actually laid out, and a scroll trigger for the hidden ones -
+       the SDK loads once the reader is about a screen and a bit into the page, which is the first
+       moment an ad could matter. */
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        for (var i = 0; i < entries.length; i++) if (entries[i].isIntersecting) { io.disconnect(); go(); return; }
+      }, { rootMargin: '300px' });
+      for (var i = 0; i < boxes.length; i++) if (boxes[i].offsetParent !== null) io.observe(boxes[i]);
+    }
+    function onScroll() {
+      var y = window.pageYOffset || document.documentElement.scrollTop || 0;
+      if (y > window.innerHeight * 1.2) { window.removeEventListener('scroll', onScroll); window.removeEventListener('resize', onScroll); go(); }
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+  }
+  arm();
+
+  /* v1.4 (Main, 16 Dec 2026 02:39): an empty slot is a white band between the header and the
+     content - measured on /game/fragen/ at 1280 as 90px of reserved box plus its margins, with
+     an iframe that never got a creative. Three seconds after load, a box with no ad collapses
+     for the rest of the session and never reopens, so a late creative cannot jump the page.
+     A box counts as empty when it holds no iframe, or an iframe with no src and an empty body,
+     or an iframe with no src whose body is only whitespace. A cross-origin frame we cannot read
+     is treated as filled - we never hide something we could not inspect. */
+  function khAdEmpty(box) {
+    var f = box.querySelector('iframe');
+    if (!f) {
+      var holder = box.querySelector('div[id]');
+      if (!holder) return true;
+      return holder.childElementCount === 0 && !String(holder.textContent || '').trim();
+    }
+    var src = f.getAttribute('src');
+    if (src) return false;
+    try {
+      var d = f.contentDocument;
+      if (!d || !d.body) return true;
+      return !String(d.body.innerHTML || '').replace(/\s+/g, '');
+    } catch (e) { return false; }
+  }
+  function khAdSweep() {
+    var all = document.querySelectorAll('.pg-ad[data-ad]');
+    for (var i = 0; i < all.length; i++) {
+      var box = all[i];
+      if (box.getAttribute('data-collapsed') === '1') continue;
+      /* v2: a box we have not asked for yet is empty by definition - collapsing it here would hide
+         the slot before the deferred SDK ever gets its chance to fill it. */
+      if (box.getAttribute('data-done') !== '1') continue;
+      if (khAdEmpty(box)) {
+        box.style.display = 'none';
+        box.setAttribute('data-collapsed', '1');
+      }
+    }
+  }
+  function khAdArm() { setTimeout(khAdSweep, 3000); }
+
+})();
