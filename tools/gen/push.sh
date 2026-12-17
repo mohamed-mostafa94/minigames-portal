@@ -166,6 +166,12 @@ fi
 # the template's poster preload into pages whose poster has another name (16 Dec 2026: 255 pages).
 python3 tools/gen/drop_missing_preload.py >/dev/null || true
 
+# Main, 17 Dec 2026: catalogue.json holds rows for games the site has decided not to show (four
+# rejected or removed). The listing filters them, so nothing is broken, but a catalogue count that
+# disagrees with the pages is how a stale number gets believed. Print the rows; never rewrite the
+# catalogue and never block a push on it.
+python3 tools/gen/catalogue_status_gate.py || true
+
 if ! python3 tools/gen/body_attr_gate.py; then
   echo "PUSH BLOCKED: a <body> attribute the stylesheet keys on matches no page (dead layout)."
   exit 1
