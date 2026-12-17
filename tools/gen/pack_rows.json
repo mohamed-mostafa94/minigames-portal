@@ -609,32 +609,6 @@
   "verdict": "PASS",
   "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded"
  },
- "santa-gift-breaker": {
-  "slug": "santa-gift-breaker",
-  "cat": "puzzle",
-  "host": "play.gamepix.com",
-  "u": "https://play.gamepix.com/santa-gift-breaker/embed?sid=99N79",
-  "title": "Santa Gift Breaker",
-  "w": 800,
-  "h": 600,
-  "provider_url_checked": "https://play.gamepix.com/santa-gift-breaker/embed?sid=99N79",
-  "checked_at": "2026-12-09T22:03:25.098Z",
-  "verdict": "PASS",
-  "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded"
- },
- "christmas-candy-cane": {
-  "slug": "christmas-candy-cane",
-  "cat": "arcade",
-  "host": "play.gamepix.com",
-  "u": "https://play.gamepix.com/christmas-candy-cane/embed?sid=99N79",
-  "title": "Christmas Candy Cane",
-  "w": 800,
-  "h": 600,
-  "provider_url_checked": "https://play.gamepix.com/christmas-candy-cane/embed?sid=99N79",
-  "checked_at": "2026-12-09T22:03:25.099Z",
-  "verdict": "PASS",
-  "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded"
- },
  "candy-buff": {
   "slug": "candy-buff",
   "cat": "arcade",
@@ -1406,20 +1380,6 @@
   "h": 800,
   "provider_url_checked": "https://play.gamepix.com/desert-block-puzzle/embed?sid=99N79",
   "checked_at": "2026-12-09T22:03:19.429Z",
-  "verdict": "PASS",
-  "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded",
-  "multiplayer": false
- },
- "santas-secret-gift": {
-  "slug": "santas-secret-gift",
-  "cat": "arcade",
-  "host": "play.gamepix.com",
-  "u": "https://play.gamepix.com/santas-secret-gift/embed?sid=99N79",
-  "title": "Santas Secret Gift",
-  "w": 800,
-  "h": 600,
-  "provider_url_checked": "https://play.gamepix.com/santas-secret-gift/embed?sid=99N79",
-  "checked_at": "2026-12-09T22:03:19.435Z",
   "verdict": "PASS",
   "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded",
   "multiplayer": false
@@ -2309,19 +2269,6 @@
   "w": 800,
   "h": 600,
   "provider_url_checked": "https://play.gamepix.com/hexa-stack-sort/embed?sid=99N79",
-  "checked_at": "2026-12-09T22:03:28.905Z",
-  "verdict": "PASS",
-  "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded"
- },
- "santa-gravity": {
-  "slug": "santa-gravity",
-  "cat": "arcade",
-  "host": "play.gamepix.com",
-  "u": "https://play.gamepix.com/santa-gravity/embed?sid=99N79",
-  "title": "Santa Gravity",
-  "w": 600,
-  "h": 800,
-  "provider_url_checked": "https://play.gamepix.com/santa-gravity/embed?sid=99N79",
   "checked_at": "2026-12-09T22:03:28.905Z",
   "verdict": "PASS",
   "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded"
