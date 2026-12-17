@@ -17,7 +17,7 @@
  },
  "lede": {
   "en": "Don't Wake Grandpa is a first-person horror escape: you wake up locked inside your grandfather's house, and the only way out is to move quietly past a man who is a very light sleeper.",
-  "ar": "‎Don't Wake Grandpa لعبة هروب رعب من منظور الشخص الأول: تصحى مقفول عليك في بيت جدك، ومفيش طريق للخروج غير إنك تتحرك بهدوء قدام راجل نومه خفيف جداً.",
+  "ar": "‎Don't Wake Grandpa لعبة هروب ورعب بمنظور الشخص الأول: تستيقظ محتجزًا داخل منزل جدّك، ولا طريق للخروج إلا أن تتحرك بهدوء أمام رجل نومه خفيف جدًا.",
   "fr": "Don't Wake Grandpa est un jeu d'évasion horrifique à la première personne : vous vous réveillez enfermé dans la maison de votre grand-père, et la seule sortie passe à côté d'un homme au sommeil très léger."
  },
  "controls": {
@@ -26,8 +26,8 @@
    "Phone: a joystick on the left to walk, drag on the right side to look, a jump button, and a tap on the white hand to use things."
   ],
   "ar": [
-   "على الحاسوب: WASD للمشي، والماوس للنظر، وSpace للقفز، وE أو كليك لاستخدام أي حاجة بيشاور عليها الإيد البيضا، وQ للفانوس، وG لرمي حاجة، وM للملاحظات، وH للتلميح، وP للإيقاف المؤقت.",
-   "على الموبايل: عصا على الشمال للمشي، وسحب على الناحية اليمين للنظر، وزرار للقفز، ولمسة على الإيد البيضا لاستخدام الحاجات."
+   "على الحاسوب: WASD للسير، والماوس للنظر، وSpace للقفز، وE أو نقرة لاستخدام ما يشير إليه الخط الأبيض، وQ للفانوس، وG لإسقاط غرض، وM للملاحظات، وH للتلميح، وP للإيقاف المؤقت.",
+   "وعلى الهاتف: عصا تحكم في الجهة اليسرى للسير، وسحب في الجهة اليمنى للنظر، وزر للقفز، ونقرة على الخط الأبيض لاستخدام الأدوات."
   ],
   "fr": [
    "Sur ordinateur : WASD pour marcher, la souris pour regarder, Espace pour sauter, E ou un clic pour utiliser ce que montre la main blanche, Q pour la lanterne, G pour lâcher un objet, M pour les notes, H pour un indice, P pour mettre en pause.",
@@ -209,20 +209,20 @@
   ],
   "ar": [
    [
-    "ينفع أقاتل جدك؟",
-    "لأ. المزوّد بيوصف التسلل والاستخباء وحل الألغاز، لا قتال. طريق الخروج هو الأتوبيس."
+    "هل يمكنني قتال جدّي؟",
+    "لا. يصف المزوّد التسلل والاستخفاء وحل الألغاز، ولا يذكر قتالًا. وطريق الخروج هو الحافلة."
    ],
    [
-    "لو قبض عليّ إيه  يحصل؟",
+    "ماذا يحدث إذا أمسك بي؟",
     "تعود اللعبة بك إلى آخر نقطة حفظ، لا إلى بداية اللعبة."
    ],
    [
-    "بتشتغل على الموبايل؟",
-    "المزوّد بيذكر تحكم للموبايل: عصا، وسحب على اليمين للنظر، وزرار قفز، ولمسة على الإيد البيضا. أنا جربت على الحاسوب بس."
+    "هل تعمل على الهاتف؟",
+    "يذكر المزوّد تحكمًا للهاتف: عصا، وسحب على اليمين للنظر، وزر قفز، ولمسة على اليد البيضاء. وقد جرّبت على الحاسوب فقط."
    ],
    [
-    "المقدمة طويلة قد إيه؟",
-    "حوالي خمسة عشر لـعشرين ثانية مشهد متكتوب، وينفع تتخطاها."
+    "كم تبلغ مدة المقدمة؟",
+    "نحو خمس عشرة إلى عشرين ثانية من مشهد مكتوب، ويمكن تجاوزه."
    ]
   ],
   "fr": [
