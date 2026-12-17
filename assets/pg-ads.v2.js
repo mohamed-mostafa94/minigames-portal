@@ -18,6 +18,7 @@
       var el = box.firstElementChild;
       if (!el || !el.id || box.getAttribute('data-done') === '1') continue;
       box.setAttribute('data-done', '1');
+      box.setAttribute('data-requested', '1');
       box.__pgAskedAt = Date.now();
       /* the slot is display:none until it holds an ad (.pg-ad:has(>div:empty)), and an ad cannot be
          painted into a box that is not laid out - reveal it for the request, and the 3s sweep puts
@@ -107,6 +108,10 @@
   }
   function arm() {
     var fired = false;
+    /* the sweep runs from page load now, not from the first request: the slots may be reserved
+       before anything asks for them, and a box that is never requested must still be given the
+       ten-second cap. The data-requested rule below keeps that from touching a waiting box. */
+    khAdArm();
     function go() {
       if (fired) return;
       var state = consentState();
@@ -126,6 +131,22 @@
         for (var i = 0; i < entries.length; i++) if (entries[i].isIntersecting) { io.disconnect(); go(); return; }
       }, { rootMargin: '300px' });
       for (var i = 0; i < boxes.length; i++) if (boxes[i].offsetParent !== null) io.observe(boxes[i]);
+    }
+    /* v2.3 (Main, 17 Dec 2026 14:40): the game frame starts loading -> ask for the ad then.
+       Measured on /game/fragen/ at 390: without a scroll the SDK never loaded at all (window.pgAds
+       undefined 12s after load, every slot display:none, zero auctions), and the game iframe's own
+       load fired at 13.8s with the page's load at 17.6s - a reader who leaves after 8s saw no ad.
+       The src attribute is assigned around DOMContentLoaded (4.7s), so hooking it puts the first
+       ad at about 7-8s instead of 17s. Consent is unchanged: go() still refuses on denied and
+       waits on pending. */
+    var frame = document.getElementById('gameFrame');
+    if (frame) {
+      var onFrame = function () { if (frame.getAttribute('src')) go(); };
+      try {
+        if (window.MutationObserver) new MutationObserver(onFrame).observe(frame, { attributes: true, attributeFilter: ['src'] });
+      } catch (e0) {}
+      frame.addEventListener('load', onFrame);
+      onFrame();
     }
     function onScroll() {
       var y = window.pageYOffset || document.documentElement.scrollTop || 0;
@@ -181,6 +202,14 @@
         var asked = box.__pgAskedAt || 0;
         if (!asked) { box.__pgAskedAt = now; asked = now; }
         if (now - asked < SWEEP_GRACE) { pending++; continue; }
+      } else if (box.getAttribute('data-requested') !== '1') {
+        /* v2.5 (Main, 17 Dec 2026 15:02): the final pass used to collapse a box still waiting for
+           the SDK. Measured on the canary: at 10s it hid pg-ad-1 and pg-ad-sq, at 11s the SDK
+           booted and requestAll set display:block again - two shifts of 0.162 each, CLS 0.394
+           against a 0.077 baseline. Only a box we actually asked for can be collapsed now; one
+           still waiting keeps its space. A gap is better than a jump. */
+        pending++;
+        continue;
       }
       if (khAdEmpty(box)) {
         box.style.display = 'none';
