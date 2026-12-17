@@ -1,33 +1,108 @@
-"""One desktop density for every grid on the site.
+"""One desktop density for every grid on the site - and a check that the density that wins is the
+one this file asks for.
 
 The card ladder in b2.py stops at three across, and the ten-across rule that was written for
 desktop never reached the browser: the style element it sits in drops it, so a 1440 window drew
 three 465px cards. This pass writes the density as its own style block at the end of the page,
 where nothing can shadow it, and every grid picks it up.
 
-Cards stay around 115px wide from 760 up, which is the density the owner asked for: ten across
-at 1280 and wider. Idempotent.
+18 Dec 2026 (Main): the first version of this pass was a check that did not check. It looked for
+its own marker, found it, and printed "0 added, 0 replaced" while the rule that was actually
+winning drew ten 114px cards at 1280 - the ladder it wrote had been superseded by a later
+`repeat(10)` on the page. A pass that asks "is my rule present" answers a question nobody asked.
+This version reads every `.b2-g` grid-template-columns rule in the page in document order, takes
+the one that wins at each breakpoint, and compares the column count to the target; --check fails
+when any breakpoint disagrees, and the rewrite puts the target back.
+
+Target (Main, 18 Dec 2026): six across from 1280 up, so a 1280 window draws a 197px card and a
+1440 window ~223. The old 1024 rule of eight across stays.
 """
 import pathlib
+import re
+import sys
 
-CSS = ('<style data-fx="density">'
-       '@media(min-width:760px){.b2-g{grid-template-columns:repeat(6,minmax(0,1fr));gap:12px 10px;padding:0 12px 16px}'
-       '.b2-g .b2-c .b2-nm{font-size:11.5px}}'
-       '@media(min-width:1024px){.b2-g{grid-template-columns:repeat(8,minmax(0,1fr))}}'
-       '@media(min-width:1280px){.b2-g{grid-template-columns:repeat(10,minmax(0,1fr));gap:14px 10px;padding:0 24px 24px}}'
-       '</style>')
+# The ladder. Every breakpoint states its own padding and gap so the expected card width can be
+# worked out here instead of being guessed in a browser.
+LADDER = [
+    # (min-width, columns, horizontal padding, column gap)
+    (760, 6, 12, 10),
+    (1024, 8, 12, 10),
+    (1280, 6, 24, 10),
+]
 MARK = '<style data-fx="density">'
 
 
+def block():
+    parts = []
+    for i, (minw, cols, pad, gap) in enumerate(LADDER):
+        rules = ('.b2-g{grid-template-columns:repeat(%d,minmax(0,1fr));gap:%dpx %dpx;padding:0 %dpx 16px}'
+                 % (cols, gap + 2, gap, pad))
+        if i == 0:
+            rules += '.b2-g .b2-c .b2-nm{font-size:11.5px}'
+        parts.append('@media(min-width:%dpx){%s}' % (minw, rules))
+    return MARK + ''.join(parts) + '</style>'
+
+
+CSS = block()
+
+# A page-level rule that sets the columns of .b2-g: the pass has to know about every one of them,
+# because the last one in document order is the one the browser uses.
+GRID_RULE = re.compile(r'\.b2-g\b[^{}]*\{[^{}]*grid-template-columns\s*:\s*([^;}]+)')
+COLS = re.compile(r'repeat\(\s*(\d+)\s*,')
+
+
+def expected_card(minw, cols, pad, gap, viewport=None):
+    """Card width at a viewport, from the numbers this file writes."""
+    vw = viewport if viewport is not None else minw
+    return (vw - 2 * pad - (cols - 1) * gap) / cols
+
+
+def winning_columns(html, breakpoint):
+    """The column count a browser would use at this breakpoint, from the page's own CSS."""
+    count = None
+    for m in re.finditer(r'<style[^>]*>(.*?)</style>', html, re.S):
+        css = m.group(1)
+        # Rules in a media query apply only when the query matches this breakpoint.
+        for media, body in re.findall(r'@media([^{]*)\{((?:[^{}]|\{[^{}]*\})*)\}', css):
+            mins = [int(x) for x in re.findall(r'min-width:\s*(\d+)px', media)]
+            maxs = [int(x) for x in re.findall(r'max-width:\s*(\d+)px', media)]
+            if mins and breakpoint < max(mins):
+                continue
+            if maxs and breakpoint > min(maxs):
+                continue
+            g = GRID_RULE.search(body)
+            if g:
+                c = COLS.search(g.group(1))
+                if c:
+                    count = int(c.group(1))
+        # An unconditional rule applies at every breakpoint.
+        plain = re.sub(r'@media[^{]*\{((?:[^{}]|\{[^{}]*\})*)\}', '', css)
+        g = GRID_RULE.search(plain)
+        if g:
+            c = COLS.search(g.group(1))
+            if c:
+                count = int(c.group(1))
+    return count
+
+
 def main():
-    added = replaced = 0
+    check = '--check' in sys.argv
+    added = replaced = bad = 0
+    failures = []
     for p in sorted(pathlib.Path('.').rglob('index.html')):
-        if p.parts[0] in ('dist', 'proto'):
+        if p.parts[0] in ('dist', 'proto', 'tools', 'node_modules'):
             continue
         s = p.read_text(encoding='utf-8')
         if 'b2-g' not in s:
             continue
         i = s.find(MARK)
+        if check:
+            for minw, cols, pad, gap in LADDER:
+                got = winning_columns(s, minw)
+                if got != cols:
+                    bad += 1
+                    failures.append('%s @%d: %s columns, wanted %d' % (p, minw, got, cols))
+            continue
         if i >= 0:
             j = s.find('</style>', i) + len('</style>')
             new = s[:i] + CSS + s[j:]
@@ -37,8 +112,21 @@ def main():
         else:
             p.write_text(s.replace('</body>', CSS + '</body>', 1), encoding='utf-8')
             added += 1
+    if check:
+        for f in failures[:20]:
+            print('DENSITY MISMATCH: ' + f)
+        if bad:
+            print('density check: %d breakpoint mismatch(es)' % bad)
+            return 1
+        print('density check: every grid draws the target column count at every breakpoint')
+        return 0
     print('density rule added: %d replaced: %d' % (added, replaced))
+    print('target: ' + ', '.join('>=%dpx: %d across (card %.0fpx at %d, %.0fpx at 1440)'
+                                 % (m, c, expected_card(m, c, pad, gap, m), m,
+                                    expected_card(m, c, pad, gap, 1440))
+                                 for m, c, pad, gap in LADDER))
+    return 0
 
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())
