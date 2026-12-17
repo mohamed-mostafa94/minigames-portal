@@ -107,6 +107,9 @@
   }
   function arm() {
     var fired = false;
+    /* the sweep has to run even if nothing is ever requested: the header slot is reserved from the
+       first paint, so an SDK that never loads would otherwise leave the band on screen for good. */
+    khAdArm();
     function go() {
       if (fired) return;
       var state = consentState();
@@ -126,6 +129,23 @@
         for (var i = 0; i < entries.length; i++) if (entries[i].isIntersecting) { io.disconnect(); go(); return; }
       }, { rootMargin: '300px' });
       for (var i = 0; i < boxes.length; i++) if (boxes[i].offsetParent !== null) io.observe(boxes[i]);
+    }
+    /* v2.3 (Main, 17 Dec 2026 14:40): the game frame starts loading -> ask for the ad then.
+       Measured on /game/fragen/ at 390 with the SDK deferred to the scroll trigger: without a
+       scroll the SDK never loaded at all (window.pgAds undefined 12s after load, every slot
+       display:none, zero auctions), and the game iframe's own load fired at 13.8s with the page's
+       load at 17.6s - a reader who leaves after 8s saw no ad. The src attribute is assigned around
+       DOMContentLoaded (4.7s), so hooking it puts the first ad at about 7-8s instead of 17s. The
+       slot sits above the game, not inside it, so it may start while the game loads. Consent is
+       unchanged: go() still refuses on denied and waits on pending. */
+    var frame = document.getElementById('gameFrame');
+    if (frame) {
+      var onFrame = function () { if (frame.getAttribute('src')) go(); };
+      try {
+        if (window.MutationObserver) new MutationObserver(onFrame).observe(frame, { attributes: true, attributeFilter: ['src'] });
+      } catch (e0) {}
+      frame.addEventListener('load', onFrame);
+      onFrame();
     }
     function onScroll() {
       var y = window.pageYOffset || document.documentElement.scrollTop || 0;
@@ -167,7 +187,10 @@
      one. Ten seconds after the first attempt, an empty slot collapses whether or not the SDK ever
      asked for it - an SDK that never loads must not leave 300px of white at the top of the page.
      A box holding an iframe or real content is filled and is never collapsed, at any point. */
-  var SWEEP_EVERY = 1000, SWEEP_MAX = 10000, SWEEP_GRACE = 3000;
+  /* v2.3 (Main, 17 Dec 2026 14:40): an asked-for slot holds its space for five seconds rather than
+     three, so a slow auction is not thrown away. The ten-second cap still applies to a box nothing
+     ever asked for - a dead SDK must not leave the reserved band on screen. */
+  var SWEEP_EVERY = 1000, SWEEP_MAX = 10000, SWEEP_GRACE = 5000;
   function khAdSweep(expired) {
     var all = document.querySelectorAll('.pg-ad[data-ad]');
     var pending = 0, now = Date.now();
