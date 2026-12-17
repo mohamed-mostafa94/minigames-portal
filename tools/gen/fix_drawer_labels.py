@@ -24,6 +24,8 @@ SHORT = {
            "racing": "Course", "shooting": "Tir", "strategy": "Stratégie", "two-player": "Deux joueurs"},
 }
 CATS = ("action", "arcade", "puzzle", "sports", "racing", "shooting", "strategy", "two-player")
+CARD = re.compile(r'<a\b[^>]*class="[^"]*\bb2-c\b[^"]*"[^>]*href="[^"]*/game/([a-z0-9-]+)/"'
+                  r'|<a\b[^>]*href="[^"]*/game/([a-z0-9-]+)/"[^>]*class="[^"]*\bb2-c\b[^"]*"')
 SPAN_CSS_OLD = ('.dw-list a span{margin-inline-start:auto;font-weight:700;font-size:12.5px;'
                 'color:var(--dim);background:rgba(127,127,127,.14);border-radius:999px;padding:2px 9px}')
 SPAN_CSS_NEW = ('.dw-list a span{margin-inline-start:auto;font-weight:600;font-size:12.5px;'
@@ -39,7 +41,11 @@ def counts(lang):
         if not p.exists():
             continue
         h = p.read_text(encoding="utf-8", errors="ignore")
-        n = len({m for m in re.findall(r'href="[^"]*/game/([a-z0-9-]+)/"', h)})
+        # Cards only. Counting every /game/ link on the page counted the "More in" rail and the
+        # prose links too, so the drawer said Arcade 205 against the 202 cards the page renders,
+        # and Puzzle 227 against 225 (Main, 17 Dec 2026: two numbers for one thing on one page).
+        # Same rule as category_counts.py: the grid is the count.
+        n = len({(m.group(1) or m.group(2)) for m in CARD.finditer(h)})
         out.append((c, SHORT[lang][c], n))
     return out
 
