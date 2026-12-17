@@ -57,7 +57,22 @@
      screen. It is injected now on the first moment a slot approaches the viewport, and never
      before: no boxes means the early return above already skipped the whole file. */
   var SDK = 'https://playgama.com/ads/v0.3.js?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57';
-  var sdkAsked = false, polling = false;
+  var sdkAsked = false, polling = false, waiting = false, decisionHandled = false;
+  /* v2.1 (Main, 17 Dec 2026): consent before the SDK. In an EU/EEA/UK visitor's browser the
+     consent script sets window.bgAdsConsent - 'granted', 'denied' or nothing yet. Nothing here
+     may load the SDK on 'denied', and 'pending' waits for the bg-ads-decision event: an unknown
+     answer is never treated as a yes, because the SDK writes pg_ppid, pg_sdk_uac and _pubcid
+     before any ad arrives (measured 17 Dec on a clean profile with no consent). */
+  function consentState() {
+    var s = window.bgAdsConsent;
+    return (s === 'granted' || s === 'denied') ? s : 'pending';
+  }
+  function onDecision(event) {
+    if (decisionHandled) return;
+    decisionHandled = true;
+    if (consentState() === 'denied') return;
+    if (event && event.detail && event.detail.ads === true) { loadSdk(); poll(); }
+  }
   function loadSdk() {
     if (sdkAsked) return;
     sdkAsked = true;
@@ -78,7 +93,15 @@
   }
   function arm() {
     var fired = false;
-    function go() { if (fired) return; fired = true; loadSdk(); poll(); }
+    function go() {
+      if (fired) return;
+      var state = consentState();
+      if (state === 'granted') { fired = true; loadSdk(); poll(); return; }
+      if (state === 'denied') { fired = true; return; }
+      if (waiting) return;
+      waiting = true;
+      window.addEventListener('bg-ads-decision', onDecision);
+    }
     /* A slot that has no ad in it yet is display:none by CSS (.pg-ad:has(>div:empty)), so it has
        no box to intersect and an IntersectionObserver on it would never fire. Two triggers: the
        observer for slots that are actually laid out, and a scroll trigger for the hidden ones -
