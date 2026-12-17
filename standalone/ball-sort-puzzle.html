@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Ball Sort Puzzle - Box Games</title>
+<style>
+:root{--bg:#0B0E12;--card:#11151B;--line:#232A35;--ink:#E9EEF6;--dim:#9AA6B8;--acc:#FF7A45;--ok:#7BD88F}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.65}
+body{padding-bottom:104px}
+a{color:var(--acc);text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+header.top{position:sticky;top:0;z-index:30;background:rgba(11,14,18,.94);border-bottom:1px solid var(--line)}
+.top .row{display:flex;align-items:center;gap:12px;height:54px}
+.brand{display:flex;align-items:center;gap:9px;font-weight:800;font-size:14px;letter-spacing:.04em;white-space:nowrap}
+.brand i{width:22px;height:22px;border-radius:6px;background:linear-gradient(135deg,#8A5CF6,#3DDC97);display:block}
+.langswitch{margin-inline-start:auto;display:flex;gap:6px}
+.langswitch button{background:#161B22;color:var(--dim);border:1px solid var(--line);border-radius:9px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer}
+.langswitch button[aria-pressed="true"]{background:var(--ok);color:#06120A;border-color:transparent;font-weight:700}
+.crumbs{font-size:13px;color:var(--dim);padding:12px 0 6px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:18px;align-items:start}
+.player-card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.player{position:relative;aspect-ratio:16/9;background:#05070A}
+.player img.cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.player .scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,8,12,.08) 45%,rgba(6,8,12,.72) 100%)}
+.player .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:none;border:0;cursor:pointer}
+.player .play span{width:clamp(56px,8vw,80px);height:clamp(56px,8vw,80px);border-radius:50%;background:var(--ok);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.player .play svg{width:36%;fill:#06120A;margin-inline-start:4px}
+.mark{position:absolute;inset-inline-end:12px;bottom:10px;display:flex;align-items:center;gap:7px;padding:5px 9px;border-radius:9px;background:rgba(6,8,12,.55)}
+.mark i{width:16px;height:16px;border-radius:4px;background:linear-gradient(135deg,#8A5CF6,#3DDC97);display:block}
+.mark b{font-size:12px;letter-spacing:.1em;font-weight:800;color:#fff}
+.player.playing img.cover,.player.playing .scrim,.player.playing .mark,.player-card:has(.player.playing) .notice{display:none}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.notice{display:flex;gap:9px;padding:11px 13px;border-top:1px solid var(--line);font-size:13.5px;color:var(--ink)}
+.notice em{flex:0 0 auto;width:8px;height:8px;border-radius:50%;background:var(--acc);margin-top:8px;font-style:normal}
+.ad{margin:14px 0;min-height:250px;border:1px dashed #242B36;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#4A5563;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase}
+.ad.h{min-height:90px}
+.ad.tall{min-height:600px;margin:0}
+.side{display:grid;gap:14px}
+.side h2,.rowg h2{font-size:13px;font-weight:600;color:var(--dim);margin:0 0 8px;letter-spacing:.03em}
+.glist{display:grid;gap:8px}
+.glist a{display:flex;align-items:center;gap:9px;background:var(--card);border:1px solid var(--line);border-radius:11px;padding:7px;color:var(--ink);font-size:12.5px}
+.glist img{width:34px;height:34px;border-radius:8px;object-fit:cover;display:block}
+.rowg{display:none;margin:12px 0}
+.rowg .gscroll{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px}
+.rowg .gscroll a{flex:0 0 118px;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;color:var(--ink);font-size:12px}
+.rowg .gscroll img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+.rowg .gscroll span{display:block;padding:6px 8px}
+article h1{font-size:clamp(21px,3.2vw,32px);line-height:1.25;margin:12px 0 6px}
+article h2{font-size:clamp(17px,2.2vw,23px);margin:24px 0 8px}
+article p,article li{color:#CBD5E3;font-size:15.5px}
+article table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14.5px;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+article th,article td{text-align:start;padding:9px 12px;border-bottom:1px solid var(--line)}
+article th{color:var(--dim);font-weight:600;width:34%}
+article tr:last-child th,article tr:last-child td{border-bottom:0}
+.pill{display:inline-block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:2px 9px;margin:0 0 4px}
+.video{display:none;margin:14px 0}
+footer.bot{border-top:1px solid var(--line);margin-top:26px;padding:20px 0;color:var(--dim);font-size:13px}
+.consent{position:fixed;inset-inline:0;bottom:0;z-index:50;background:#0E1319;border-top:1px solid var(--line);padding:9px 14px;display:flex;gap:9px;align-items:center;flex-wrap:wrap;font-size:13px;color:#C7D2E0}
+.consent button{background:#1A212B;color:var(--ink);border:1px solid var(--line);border-radius:9px;padding:6px 11px;font:inherit;cursor:pointer}
+.consent button.p{background:var(--ok);color:#06120A;border-color:transparent;font-weight:700}
+@media (max-width:900px){
+ .layout{grid-template-columns:minmax(0,1fr)}
+ .side{display:none}
+ .rowg{display:block}
+ .wrap{padding:0 12px}
+ .ad{min-height:100px}
+ .ad.tall{display:none}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap row">
+  <a class="brand" href="/"><i></i>BOX GAMES</a>
+  <div class="langswitch">
+    <button type="button" data-lang="en" aria-pressed="true">English</button>
+    <button type="button" data-lang="ar" aria-pressed="false">العربية</button>
+  </div>
+</div></header>
+
+<div class="wrap">
+  <div class="crumbs" id="crumbs"></div>
+  <div class="layout">
+    <div>
+      <div class="player-card">
+        <div class="player">
+          <img class="cover" src="/assets/covers/ball-sort-puzzle-cover.png" alt="cover">
+          <div class="scrim"></div>
+          <button class="play" type="button" data-embed="/play-ext/?u=https%3A%2F%2Fplaygama.com%2Fexport%2Fgame%2Fball-sort-puzzle%3Fclid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57&t=Ball+Sort+Puzzle&w=960&h=540&nr=1" aria-label="Play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
+          <div class="mark"><i></i><b>BOX GAMES</b></div>
+        </div>
+        <div class="notice"><em></em><span id="notice"></span></div>
+      </div>
+      <div class="ad h" id="ad1">Advertisement</div>
+      <section class="rowg" aria-labelledby="rgtitle">
+        <h2 id="rgtitle"></h2>
+        <div class="gscroll" id="gscroll"></div>
+      </section>
+      <article id="art"></article>
+      <div class="ad" id="ad2">Advertisement</div>
+      <div id="art2"></div>
+      <div class="ad h" id="ad3">Advertisement</div>
+    </div>
+    <aside class="side">
+      <div>
+        <h2 id="sidetitle"></h2>
+        <div class="glist" id="glist"></div>
+      </div>
+      <div class="ad tall">Advertisement</div>
+    </aside>
+  </div>
+  <footer class="bot" id="foot"></footer>
+</div>
+
+<div class="consent" id="consent">
+  <span id="consentText"></span>
+  <button class="p" type="button" id="cOk"></button>
+  <button type="button" id="cMin"></button>
+  <button type="button" id="cNo"></button>
+</div>
+
+<script>
+var DATA = {"en": {"title": "Ball Sort Puzzle: two taps and one colour per flask", "h1": "Ball Sort Puzzle: Color Sorting Logic Game", "desc": "Sort the balls by colour: two taps move one from flask to flask until each tube holds a single colour, in levels from easy to hard.", "name": "Ball Sort Puzzle", "sections": [{"kind": "table", "rows": [["Genre", "Puzzle & brain"], ["Screen", "Landscape"], ["Price", "Free, no download"], ["Publisher", "Box Games"]]}, {"kind": "section", "h": "Controls", "p": []}, {"kind": "section", "h": "What Ball Sort Puzzle is", "p": ["Sorting in its plainest form: flasks hold mixed coloured balls and the job is to leave every flask holding one colour.", "The publisher is DRA, the rating sits at 4.6 from 1131 reviews, and the screen is portrait."]}, {"kind": "section", "h": "The rule", "p": ["The description opens with one sentence: somebody mixed the balls in the flasks, so put them back in order.", "And the condition it states is that a flask holds balls of one colour and no more."]}, {"kind": "section", "h": "Why it is a puzzle at all", "p": ["The move is easy, but the room is small: each flask carries a limited number, so a wrong transfer blocks the road.", "That is why the publisher asks for a little logic and a little patience, and those two are the only ingredients named."]}, {"kind": "section", "h": "The climb", "p": ["Levels are described as running from easy to hard, and the description says the number is large without giving a figure.", "A puzzle of this kind usually grows by adding colours and flasks together, ."]}, {"kind": "section", "h": "Two taps and no dragging", "p": ["Two taps carry each move, the first on the source flask and the second on the target.", "So the hand needs no skill and all the difficulty lives in the head, which is also why the game opens in a second."]}, {"kind": "section", "h": "The empty flask is a resource", "p": ["An empty flask in this puzzle is not emptiness but a supply: the more you free it the more room to move, and the more you fill it with the wrong colour the tighter the passage.", "That explains the patience the publisher asks for, since a fast player spends his room in the first ten moves."]}, {"kind": "section", "h": "The top ball is the whole game", "p": ["The top ball is all you can move, so the decision always sits at the surface and never at the bottom.", "Whoever holds that in mind needs no explanation after the first flask."]}, {"kind": "section", "h": "Screen, languages and purchases", "p": ["The screen is portrait, which suits tall flasks lined up across a narrow width, and the store lists Android, iOS and a desktop version beside it.", "Five languages are announced: English, Spanish, Indonesian, Portuguese and Turkish, and Arabic is not one of them, so the interface is English for a player opening it from the Arab region.", "The game carries no in-game purchases, so progress comes from the solution alone, and the rating of 4.6 over a thousand reviews says the people who played it were satisfied."]}, {"kind": "section", "h": "Advice for the start", "p": ["Do not empty a whole flask before you know where its balls will land, because the empty flask is your only space.", "And if you find yourself going round in circles, step back and ask which ball blocks more than the others."]}, {"kind": "section", "h": "Where this game lives", "p": ["It is filed under hyper-casual and sorting games, a shelf built on a short round that opens and closes in minutes.", "A single flask with two colours teaches the rule in one tap, and everything after it repeats that rule with more colours."]}, {"kind": "section", "h": "In a nutshell", "p": ["Ball Sort Puzzle is flasks, balls and two rules, a source and a target, until every colour stands alone.", "It asks for no clock and no story, which is what makes it a queue game rather than a session game, and its five languages do not include Arabic.", "Reading a board starts with the tops: the colour that appears most often on the surface is usually the one worth gathering first, because it frees flasks faster than any other.", "A ball that hides three of its own colour under it blocks more than a ball sitting alone, and that is the measure to use when two moves look equally good.", "The capacity of a flask is what turns a simple move into a puzzle, since the same transfer is useful or ruinous depending on what the next flask can still take.", "The game suits anyone who wants a silent puzzle with no clock and no story to open in a queue, and not anyone looking for action or a quick challenge.", "And one flask with two colours is enough to understand it, which is why the format has travelled so well on a phone.", "Tap the flask holding the ball, then the flask you want it in.", "Every flask holding balls of a single colour.", "The description says the number is large and runs from easy to hard, without a figure.", "Ball Sort Puzzle measures a level in taps, not in seconds.", "Ball Sort Puzzle carries no in-game purchases at all.", "No, the five languages announced do not include Arabic."]}]}, "ar": {"title": "Ball Sort Puzzle: رتّب الكرات بلونها", "h1": "رتّب الكرات بلونها: لغز فرز المنطق", "desc": "لغز فرز بسيط: انقل الكرات بين القوارير بنقرتين حتى يصبح كل أنبوب بلون واحد، بمستويات تتدرّج من السهل إلى الصعب وبلا وقت محدد.", "name": "رتّب الكرات", "sections": [{"kind": "table", "rows": [["الفئة", "ألغاز وذكاء"], ["الشاشة", "أفقي"], ["السعر", "مجاني"], ["الناشر", "Box Games"]]}, {"kind": "section", "h": "التحكم", "p": []}, {"kind": "section", "h": "ما هي Ball Sort Puzzle", "p": ["Ball Sort Puzzle لغز فرز في أبسط صورة: قوارير فيها كرات ملوّنة مخلوطة، والمطلوب أن تصبح كل قارورة لونًا واحدًا.", "من DRA، و4.6 هو تقييمها من 1131 صوتًا، وتُعرض بالطول."]}, {"kind": "section", "h": "القاعدة", "p": ["الناشر يفتح الوصف بجملة واحدة: أحدهم خلط الكرات في القوارير، فأعد الترتيب.", "والشرط المعلن أن كل قارورة تحتوي كرات من لون واحد، لا أكثر.", "وكل قارورة تحمل عددًا محدودًا من الكرات، فالمساحة الضيقة هي التي تصنع اللغز لا الحركة."]}, {"kind": "section", "h": "لماذا هي لغز أصلًا", "p": ["الحركة نفسها سهلة، لكن المساحة محدودة: كل قارورة تحمل عددًا محدودًا، فالنقل الخاطئ يسدّ الطريق.", "ولهذا يقول الناشر إنها تحتاج قليلًا من المنطق وقليلًا من الصبر، وهما المكوّنان الوحيدان المذكوران."]}, {"kind": "section", "h": "التدرّج", "p": ["المستويات موصوفة بأنها من السهل إلى الصعب، والوصف يؤكد أن العدد كبير دون أن يذكر رقمًا.", "وفي هذا النوع يزيد التدرّج عدد الألوان وعدد القوارير معًا، لكن وصف الناشر لا يشرح آلية الزيادة، ولا تفصيل له في وصف الناشر.", "ويبدأ اللاعب عادةً بلونين أو ثلاثة، ثم تزداد الألوان حتى تصبح القارورة الواحدة ساحة مزدحمة."]}, {"kind": "section", "h": "التحكم", "p": ["نقرتان لكل نقل: الأولى على القارورة المصدر، والثانية على الهدف.", "وهذا يعني أن اليد لا تحتاج مهارة، وأن كل الصعوبة في الرأس.", "ولا تحتاج اللعبة إلى شرح: أول قارورة تفتحها تعلّمك القاعدة كلها."]}, {"kind": "section", "h": "الشاشة العمودية", "p": ["الاتجاه عمودي، وهو الأنسب لقوارير طويلة تصطفّ على عرض ضيق.", "وفي بيانات المتجر نسخة أندرويد ونسخة آي أو إس إلى جانب نسخة الحاسوب."]}, {"kind": "section", "h": "اللغات", "p": ["خمس لغات في بيانات المتجر: الإنجليزية والإسبانية والإندونيسية والبرتغالية والتركية.", "والعربية ليست منها، فالواجهة إنجليزية لمن يفتحها من المنطقة العربية."]}, {"kind": "section", "h": "الشراء", "p": ["لا مشتريات داخلية بحسب حقل وصف الناشر، فالتقدّم من الحلّ وحده.", "ولا يذكر الوصف إعلانات، ولا تفصيل في الوصف يُنقل هنا."]}, {"kind": "section", "h": "أين تظهر هذه اللعبة", "p": ["صُنّفت ضمن ألعاب عابرة وألعاب فرز، وهي فئة تعتمد على جولة قصيرة تُفتح وتُغلق في دقائق.", "والتقييم 4.6 على ألف تقييم يجعلها من الألعاب التي يرضى عنها من لعبها."]}, {"kind": "section", "h": "نصائح للبداية", "p": ["لا تفرغ قارورة كاملة قبل أن تعرف أين ستهبط كراتها، فالقارورة الفارغة هي مساحتك الوحيدة.", "وإذا وجدت نفسك تدور، ارجع خطوة إلى الوراء واسأل أي كرة تحجب أكثر من غيرها.", "وإذا انسدّت كل الحركات، أعد قراءة القوارير من اليمين لا من اليسار."]}, {"kind": "section", "h": "المساحة كموارد", "p": ["القارورة الفارغة في هذا اللغز ليست فراغًا بل موردًا: كلما أفريتها زادت حركتك، وكلما ملأتها بلون خاطئ ضاق الممر.", "وهذا يفسّر لماذا يطلب الناشر صبرًا: من يتحرك بسرعة يستهلك مساحته في أول عشر نقلات."]}, {"kind": "section", "h": "لماذا لا تحتاج شرحًا", "p": ["اللعبة تشرح نفسها في جملة: كرة من هنا إلى هناك. لا قائمة ولا تدريب ولا مستوى تعليمي مذكور.", "وهذا ما يجعلها من الألعاب التي تفتح في ثانية، وهو أيضًا سبب انتشار هذا النوع على الهاتف."]}, {"kind": "section", "h": "الصعوبة بلا رقم", "p": ["غياب رقم المستويات في بيانات المتجر ليس نقصًا في اللعبة بل نقص في الوصف، ولا رقم في الوصف يُنقل هنا.", "وما نعرفه أن التدرّج مقصود: السهل أولًا ثم الصعب، كما يكتب الناشر."]}, {"kind": "section", "h": "التقييم", "p": ["ألف ومئة وواحد وثلاثون تقييمًا بمعدل 4.6 تعني أن اللعبة عاشت عند جمهور صغير لكنه راضٍ.", "وهذا مناسب للغز يُلعب في الفراغات القصيرة لا في جلسات طويلة."]}, {"kind": "section", "h": "قارورة واحدة تكفي للفهم", "p": ["إن أمسكت بقارورة فيها لونان عرفت القاعدة في نقرة واحدة، ومن هنا يبدأ الحساب: أي لون يستحق أن يُفرغ أولًا.", "وكل ما بعد ذلك تكرار للقاعدة نفسها بعدد أكبر من الألوان."]}, {"kind": "section", "h": "جملة واحدة تكفي", "p": ["الكرة العليا هي كل ما تستطيع تحريكه، فالقرار دائمًا في السطح لا في القاع.", "ومن يتذكّر ذلك لا يحتاج شرحًا بعد أول قارورة."]}, {"kind": "section", "h": "لمن تناسب", "p": ["لمن يريد لغزًا صامتًا بلا وقت ولا قصة، يفتحه في الطابور ويغلقه.", "وليست لمن يبحث عن حركة أو تحدٍّ سريع، فالإيقاع هنا بطيء بقراره."]}, {"kind": "section", "h": "خلاصة اللعبة", "p": ["قوارير وكرات وقاعدتان: مصدر ثم هدف، حتى يصبح كل لون وحده، بخمس لغات بلا عربية وبلا شراء.", "انقر على القارورة التي فيها الكرة، ثم على القارورة التي تريدها.", "أن تحتوي كل قارورة على كرات من لون واحد.", "الوصف يقول إن العدد كبير ومن السهل إلى الصعب، دون رقم محدد.", "لا يذكر الوصف مؤقّتًا في أي حقل.", "لا، اللعبة بلا مشتريات داخلية.", "لا، خمس لغات معلنة، ولا عربية فيها."]}]}};
+var GAMES = [
+  ["Arrow Maze 2026","arrowmiz"],["100 Doors Escape Puzzle","100-doors-escape-puzzle"],
+  ["10x10 Block Puzzle Classic","10x10-block-puzzle-classic"],["2048","2048"],
+  ["Magic 15 Puzzle","magic-15-puzzle"],["Monster Go","monster-go"],
+  ["Ball Eating Simulator","ball-eating-simulator"],["Chicago Mayhem","chicago-mayhem"]
+];
+var T = {
+  en:{all:"All games",games:"More puzzle games",notice:"This game plays with a mouse or touch. Tap Play to start.",foot:"Box Games - free browser games, no download.",
+      consent:"We use analytics and a game ad network. Choose what may load.",ok:"Accept all",mn:"Analytics only",no:"Reject",crumb:"Box Games / Puzzle / Ball Sort Puzzle"},
+  ar:{all:"كل الألعاب",games:"ألعاب ألغاز أخرى",notice:"اللعبة بالفأرة أو اللمس. اضغط العب للبدء.",foot:"بوكس جيمز - ألعاب مجانية في المتصفح بلا تحميل.",
+      consent:"نستخدم أدوات تحليل وشبكة إعلانات. اختر ما يُحمَّل.",ok:"قبول الكل",mn:"تحليلات فقط",no:"رفض",crumb:"بوكس جيمز / ألغاز / رتّب الكرات"}
+};
+function cards(lang){
+  var t=T[lang];
+  return GAMES.map(function(g){
+    var nm = (lang==='ar' ? g[0] : g[0]);
+    return '<a href="/game/'+g[1]+'/"><img src="/assets/icons/v2/'+g[1]+'-240.webp" alt="'+nm+'" loading="lazy"><span>'+nm+'</span></a>';
+  }).join('');
+}
+function esc(s){return String(s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+function render(lang){
+  var d=DATA[lang], t=T[lang];
+  document.documentElement.lang=lang;
+  document.documentElement.dir=(lang==='ar'?'rtl':'ltr');
+  document.title=d.title;
+  document.getElementById('crumbs').textContent=t.crumb;
+  document.getElementById('notice').textContent=t.notice;
+  document.getElementById('sidetitle').textContent=t.games;
+  document.getElementById('rgtitle').textContent=t.games;
+  document.getElementById('glist').innerHTML=cards(lang);
+  document.getElementById('gscroll').innerHTML=cards(lang);
+  document.getElementById('foot').textContent=t.foot;
+  document.getElementById('consentText').textContent=t.consent;
+  document.getElementById('cOk').textContent=t.ok;
+  document.getElementById('cMin').textContent=t.mn;
+  document.getElementById('cNo').textContent=t.no;
+  var out=['<h1>'+esc(d.h1)+'</h1>','<div class="pill">'+esc(lang==='ar'?'ألغاز':'Puzzle')+'</div>'];
+  var blocks=d.sections.filter(function(b){return b.kind==='table'||(b.p&&b.p.length)});
+  var half=Math.max(1,Math.ceil(blocks.length/2));
+  var part1=blocks.slice(0,half), part2=blocks.slice(half);
+  function draw(list){
+    return list.map(function(b){
+      if(b.kind==='table'){return '<table>'+b.rows.map(function(r){return '<tr><th>'+esc(r[0])+'</th><td>'+esc(r[1])+'</td></tr>'}).join('')+'</table>';}
+      return '<h2>'+esc(b.h)+'</h2>'+b.p.map(function(p){return '<p>'+esc(p)+'</p>'}).join('');
+    }).join('');
+  }
+  document.getElementById('art').innerHTML=out.join('')+draw(part1);
+  document.getElementById('art2').innerHTML=draw(part2);
+  Array.prototype.forEach.call(document.querySelectorAll('.langswitch button'),function(b){
+    b.setAttribute('aria-pressed', String(b.getAttribute('data-lang')===lang));
+  });
+}
+document.querySelectorAll('.langswitch button').forEach(function(b){
+  b.addEventListener('click',function(){render(b.getAttribute('data-lang'));});
+});
+var playBtn=document.querySelector('.player .play');
+playBtn.addEventListener('click',function(){
+  var p=document.querySelector('.player'), src=playBtn.getAttribute('data-embed');
+  var f=document.createElement('iframe');
+  f.src=src; f.title=document.title; f.setAttribute('allow','autoplay; fullscreen; gamepad'); f.setAttribute('allowfullscreen','');
+  p.appendChild(f); p.classList.add('playing'); playBtn.remove();
+});
+document.getElementById('cOk').addEventListener('click',function(){document.getElementById('consent').style.display='none'});
+document.getElementById('cMin').addEventListener('click',function(){document.getElementById('consent').style.display='none'});
+document.getElementById('cNo').addEventListener('click',function(){document.getElementById('consent').style.display='none'});
+render('en');
+</script>
+</body>
+</html>
