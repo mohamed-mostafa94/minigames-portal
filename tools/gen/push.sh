@@ -48,6 +48,12 @@ if ! python3 tools/gen/arabic_msa_gate.py --changed; then
   echo "PUSH BLOCKED: Arabic title or description needs review."
   exit 1
 fi
+msa_checked_base=$(git rev-parse origin/main)
+msa_checked_head=$(git rev-parse HEAD)
+msa_checked_tree=dirty
+if [ -z "$(git status --porcelain -- ar/game tools/gen/arabic_msa_backlog.json tools/gen/arabic_msa_gate.py)" ]; then
+  msa_checked_tree=clean
+fi
 
 # The counters on every page come from the pages' own grids, and more than one desk writes at the
 # same time: a number fixed by hand goes stale on the next push. Run it here, on the tree being
@@ -211,9 +217,17 @@ if ! git merge-base --is-ancestor origin/main HEAD; then
   fi
 fi
 
-if ! python3 tools/gen/arabic_msa_gate.py --changed --check; then
-  echo "PUSH BLOCKED: Arabic copy or its report changed during the gates."
-  exit 1
+# Reuse the initial check only if the remote base, release commit, and checked files
+# are identical. A generator or remote catch-up that changes them requires a new check.
+if [ "$msa_checked_tree" != clean ] || [ "$(git rev-parse origin/main)" != "$msa_checked_base" ] ||
+   [ "$(git rev-parse HEAD)" != "$msa_checked_head" ] ||
+   [ -n "$(git status --porcelain -- ar/game tools/gen/arabic_msa_backlog.json tools/gen/arabic_msa_gate.py)" ]; then
+  if ! python3 tools/gen/arabic_msa_gate.py --changed --check; then
+    echo "PUSH BLOCKED: Arabic copy or its report changed during the gates."
+    exit 1
+  fi
+else
+  echo "Arabic gate: identical checked inputs at push; reusing the result."
 fi
 
 git push "https://${U}:${P}@github.com/mohamed-mostafa94/minigames-portal.git" HEAD:main 2>&1 | tail -5
