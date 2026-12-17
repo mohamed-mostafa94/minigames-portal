@@ -1,0 +1,55 @@
+{
+ "slug": "ball-sort-puzzle",
+ "category": "puzzle",
+ "listed_in": [
+  "puzzle"
+ ],
+ "name": {
+  "en": "Ball Sort Puzzle",
+  "ar": "رتّب الكرات",
+  "fr": "Ball Sort Puzzle"
+ },
+ "title": {
+  "en": "Ball Sort Puzzle: two taps and one colour per flask",
+  "ar": "Ball Sort Puzzle: رتّب الكرات بلونها",
+  "fr": "Ball Sort Puzzle : deux touchers, une couleur par fiole"
+ },
+ "h1": {
+  "en": "Ball Sort Puzzle: Color Sorting Logic Game",
+  "ar": "رتّب الكرات بلونها: لغز فرز المنطق",
+  "fr": "Ball Sort Puzzle : jeu de tri par couleur"
+ },
+ "description": {
+  "en": "Sort the balls by colour: two taps move one from flask to flask until each tube holds a single colour, in levels from easy to hard.",
+  "ar": "لغز فرز بسيط: انقل الكرات بين القوارير بنقرتين حتى يصبح كل أنبوب بلون واحد، بمستويات تتدرّج من السهل إلى الصعب وبلا وقت محدد.",
+  "fr": "Triez les billes par couleur : deux touchers les font passer d'une fiole à l'autre jusqu'à une seule couleur par tube, du facile au difficile."
+ },
+ "logo": {
+  "en": "/assets/icons/v2/ball-sort-puzzle-game-240.webp"
+ },
+ "icon_120": "/assets/icons/v2/ball-sort-puzzle-game-120.webp",
+ "cover": {
+  "src": "/assets/covers/ball-sort-puzzle-cover.png",
+  "w": 1280,
+  "h": 720,
+  "credit": "captured in-game by Box Games",
+  "mark": "overlay"
+ },
+ "embed": {
+  "frame": "../../play-ext/",
+  "game_url": "https://playgama.com/export/game/ball-sort-puzzle?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "w": 960,
+  "h": 540,
+  "orientation": "landscape"
+ },
+ "needs_keyboard": false,
+ "size": {
+  "aspect": "16/9"
+ },
+ "i18n_paths": {
+  "en": "/game/ball-sort-puzzle/",
+  "ar": "/ar/game/ball-sort-puzzle/",
+  "fr": "/fr/game/ball-sort-puzzle/"
+ },
+ "notes": "first record of the record-driven template. h1 was identical in all three languages on the old pages; ar/fr h1 added here and needs Mohamed's approval before any live render."
+}
