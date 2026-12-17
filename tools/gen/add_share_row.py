@@ -33,7 +33,7 @@ COPY = {
     'ar': {'dir': 'rtl', 'embed': 'ضمّن اللعبة', 'copy': 'انسخ اللينك', 'copied': 'اتنسخ',
            'wa': 'واتساب', 'x': 'إكس', 'fb': 'فيسبوك', 'tg': 'تيليجرام', 'qr': 'QR',
            'qr_hint': 'افتحها على موبايلك',
-           'hint': 'الصق الكود في المكان اللي عايز اللعبة تظهر فيه. اللعبة بتشتغل من بوكس جيمز.'},
+           'hint': 'الصق الكود في المكان الذي تريد أن تظهر فيه اللعبة. اللعبة تعمل من بوكس جيمز.'},
     'fr': {'dir': 'ltr', 'embed': 'Intégrer ce jeu', 'copy': 'Copier le lien', 'copied': 'Copié',
            'wa': 'WhatsApp', 'x': 'X', 'fb': 'Facebook', 'tg': 'Telegram', 'qr': 'QR',
            'qr_hint': 'Ouvrez-le sur votre téléphone',
