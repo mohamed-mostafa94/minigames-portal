@@ -42,7 +42,7 @@ async function previewPage(context) {
 }
 
 // Review deployment only. Never serve this branch on a production alias.
-const REVIEW_CSP = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; media-src 'self' data: blob:; frame-src 'none'; frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'none'";
+const REVIEW_CSP = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://playgama.com https://*.playgama.com https://*.gamepix.com https://*.gamemonetize.com; frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'none'";
 const ROBOTS = {"X-Robots-Tag":"noindex, nofollow", "Referrer-Policy":"no-referrer", "Content-Security-Policy":REVIEW_CSP};
 export async function onRequest(context) {
   const u = new URL(context.request.url);
