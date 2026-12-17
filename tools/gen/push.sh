@@ -70,9 +70,29 @@ if ! python3 tools/gen/sync_registry_counts.py >/dev/null; then
   echo "PUSH BLOCKED: registry counts could not be derived from the games list."
   exit 1
 fi
+
+# Main, 17 Dec 2026: a generator that writes files nobody commits is a generator that ships
+# nothing. The counters were rewritten here on disk and the script pushed HEAD, so the push went
+# out with 656 games against a grid holding 658 - the same defect as the missing listing cards.
+# Order is now: generators run, what they wrote is committed, then the push, then the checks run
+# against the tree that is actually pushed.
+if ! git diff --quiet; then
+  echo "GENERATED FILES COMMITTED BEFORE PUSH:"
+  git diff --name-only | sed 's/^/  /'
+  git add -A
+  git -c user.name="push.sh" -c user.email="desk@boxgames.online" \
+      commit -q -m "counts: regenerate counters/registry on the tree being pushed (push.sh)"
+fi
 if ! git diff --quiet -- registry.json; then
-  echo "PUSH BLOCKED: registry.json counts were stale; they have just been rewritten from the games list."
-  echo "  Commit registry.json and push again."
+  echo "PUSH BLOCKED: registry.json still differs after the generator commit."
+  exit 1
+fi
+if ! python3 tools/gen/category_counts.py --check >/dev/null; then
+  echo "PUSH BLOCKED: a category heading still disagrees with its own grid on the committed tree."
+  exit 1
+fi
+if ! python3 tools/gen/sync_counts.py --check >/dev/null; then
+  echo "PUSH BLOCKED: a game counter still disagrees with its own page on the committed tree."
   exit 1
 fi
 
