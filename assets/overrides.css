@@ -514,3 +514,100 @@ body.playing #expandBtn{z-index:96 !important}
 @media (max-width:820px){
   html body .stage:not(:has(> .stage-bar .bar-btn)):not(:has(> .stage-bar .mute-btn)):not(:has(> .stage-bar .expand-btn)){padding-bottom:0!important}
 }
+
+/* Player layout, 17 Dec 2026 (Mohamed: "كل الألعاب تاخد الشكل دا", the Playgama shape): one rail
+   on the right at 320px, the game takes the rest, and the frame fills its column with the height
+   coming from the game's own ratio, capped so the header and the game stay on screen together.
+   The left rail is hidden here and will be dropped from the markup by tools/gen/play_rails.py;
+   hiding it first means the grid never has a third column to place. */
+@media (min-width:1100px){
+  /* 17 Dec 2026 (Main): justify-content:center on .b2-play (b2.py's base rule) centres the tracks
+     instead of letting 1fr take the free space, so the column never grew. Stretch both axes. */
+  .b2-play[data-por]{grid-template-columns:minmax(0,1fr) 300px!important;gap:18px;
+    justify-content:stretch!important;justify-items:stretch!important}
+  .b2-play.b2-play.b2-play .b2-gcard.b2-gcard-narrow{width:100%!important;max-width:none!important;
+    margin-inline:0!important}
+  .b2-play.b2-play.b2-play .b2-gcard.b2-gcard-narrow .stage{width:100%!important;max-width:100%!important}
+  .b2-play.b2-play.b2-play .b2-rail-l{display:none!important}
+  /* .b2-play.b2-play: the portrait rules at line 81 set width:calc(88vh * --pr)!important on the
+     same element, and one class fewer lost to them - measured at 1280 the frame stayed 318px wide
+     with 630px of empty page beside it. Same specificity as those rules, later in the file, wins. */
+  .b2-play.b2-play.b2-play .b2-gcard{width:100%!important;max-width:none!important;height:auto!important;
+    min-height:0!important;margin:0!important}
+  /* 17 Dec 2026 (Main, measured on Playgama): their frame is 972x844 on a 1280 screen for a
+     PORTRAIT game - ratio 1.15, which is not the game's ratio. They do not compute the frame
+     from the game at all: the game gets a big fixed box and draws itself inside it, centred.
+     We did the opposite (width = height x the game's ratio), which is what made a portrait game
+     318px wide. The box is the box; --gar is only for the poster's object-fit now. */
+  .b2-play.b2-play.b2-play .b2-gcard .stage{width:100%!important;max-width:100%!important;
+    height:calc(100dvh - 160px)!important;max-height:calc(100dvh - 160px)!important}
+  .b2-play.b2-play.b2-play .b2-gcard .stage-frame{width:100%!important;height:100%!important;
+    max-height:none!important;aspect-ratio:auto!important;margin:0!important}
+  .b2-play.b2-play.b2-play .b2-gcard .stage-frame iframe,
+  .b2-play.b2-play.b2-play .b2-gcard .stage-frame canvas{width:100%!important;height:100%!important;
+    max-width:100%!important;max-height:100%!important;margin:0!important}
+  .b2-play.b2-play.b2-play.b2-play .b2-gcard .poster,
+  .b2-play.b2-play.b2-play.b2-play .b2-gcard .poster img{width:100%!important;height:100%!important;object-fit:cover!important}
+  .b2-play.b2-play.b2-play .b2-rail-r{max-height:var(--stage-h,min(calc(100dvh - 150px),800px));overflow-y:auto}
+  /* 17 Dec 2026 (Main's own words in this block: "كل الألعاب تاخد الشكل دا"): the two columns are not
+     a portrait shape. A landscape page keeps the 280px 1fr 280px grid from line 201, and with the
+     left rail hidden above that leaves a 280px hole on its left. One line, same media query. */
+  .b2-play:not([data-por]){grid-template-columns:minmax(0,1fr) 320px!important;gap:18px;
+    justify-content:stretch!important;justify-items:stretch!important}
+  /* 17 Dec 2026 (Main, read off the served sheet): this is the rule that made the frame 297px -
+     body:has(.b2-gcard) .b2-gcard.b2-gcard-narrow{width:fit-content!important} is (0,4,1)
+     with !important. Same shape, one class higher, wins. */
+  body:has(.b2-gcard) .b2-play .b2-gcard.b2-gcard-narrow{width:100%!important;
+    max-width:none!important;margin-inline:0!important;float:none!important}
+}
+
+/* 17 Dec 2026 (Main): outside every @media, and [data-por] doubled to (0,3,0) so it beats the
+   four-track portrait rule at line 175. Measured before this: cols 607px 300px 0px 280px. */
+.b2-play[data-por][data-por]{grid-template-columns:minmax(0,1fr) 320px!important;gap:18px!important;
+  max-width:1600px!important;justify-content:stretch!important}
+/* 17 Dec 2026: the children still carried grid-column:1..4 from the four-track portrait rules,
+   so the card sat in column 2 and the rail in column 4 and the grid grew implicit tracks.
+   Measured before this: cols 587px 320px 0px 280px, .b2-gcard 320px. */
+.b2-play.b2-play.b2-play>.b2-gcard{grid-column:1!important;grid-row:1!important}
+.b2-play.b2-play.b2-play>.b2-rail-r{grid-column:2!important;grid-row:1!important}
+/* 17 Dec 2026 (Main): the frame's width was still coming from height x --gar (717 x 0.5625 =
+   403). aspect-ratio is what locked it; cancelling it on desktop is the whole fix. The box takes
+   the column and the game draws itself inside, letterboxed - which is what Playgama does. */
+html body .b2-gcard.b2-gcard-narrow .stage-frame{aspect-ratio:auto!important;width:100%!important;
+  height:calc(100dvh - 160px)!important;max-height:none!important;margin-inline:0!important}
+
+/* 17 Dec 2026 (Main): the phone's box comes from here, not from player_fit. The card is the
+   column (fit-content collapsed it to a 125px strip when the frame inside had an inline width),
+   and the frame fills the card with the game's own shape. */
+@media (max-width:1099px){
+  /* b2.py's base .b2-play carries justify-content:center, and with one minmax(0,1fr) track that
+     sizes the column to its content and centres it - measured on 390 the card collapsed to 127px
+     inside a 485px page. Stretch is what lets the track take the width. */
+  .b2-play.b2-play{justify-content:stretch!important;justify-items:stretch!important;
+    grid-template-columns:minmax(0,1fr)!important}
+  /* body:has(.b2-gcard) is (0,3,1) and its width:fit-content!important beat a plain .b2-play rule -
+     the card stayed 127px on 390. This one is (0,4,1). */
+  body:has(.b2-gcard) .b2-play .b2-gcard,
+  body:has(.b2-gcard) .b2-play .b2-gcard.b2-gcard-narrow{width:100%!important;max-width:100%!important;
+    margin-inline:0!important;float:none!important}
+  .b2-play .b2-gcard .stage{width:100%!important;max-width:100%!important}
+  .b2-play .b2-gcard .stage-frame{width:100%!important;height:auto!important;
+    aspect-ratio:var(--gar,16/9)!important;max-height:none!important;margin:0!important}
+}
+
+/* 17 Dec 2026: Main's belt rule below is unconditional and [data-por][data-por] is (0,3,0), so it
+   also applied on a phone - measured on 390 the grid was '127px 320px' and the game was a strip.
+   This is (0,4,0), last in the file, and it only speaks below 1100. */
+@media (max-width:1099px){
+  .b2-play.b2-play[data-por][data-por]{grid-template-columns:minmax(0,1fr)!important;
+    justify-content:stretch!important}
+}
+
+/* 17 Dec 2026 (Main): the poster fills the box. .poster-bg is a 1200x2133 portrait image and the
+   box is now 901x653, so it was painting as a horizontal strip across the middle. cover is what
+   makes it a cover; the blurred copy behind it keeps its blur. */
+.stage-frame>.poster>img.poster-bg{width:100%!important;height:100%!important;object-fit:cover!important;
+  object-position:center!important;position:absolute!important;inset:0!important;max-width:none!important;
+  max-height:none!important;margin:0!important}
+.stage-frame>.poster>img.poster-bg.poster-bg-blur{filter:blur(24px) saturate(1.15) brightness(.55)!important;
+  transform:scale(1.2)!important}

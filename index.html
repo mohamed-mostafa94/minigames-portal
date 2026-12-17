@@ -333,7 +333,7 @@ body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * v
 .foot-theme button+button{border-inline-start:1px solid var(--line)}
 .foot-theme button[aria-pressed="true"]{background:var(--acc);color:var(--onacc,#0A0A0B);font-weight:700}
 .foot-theme button:hover:not([aria-pressed="true"]){color:var(--acc)}
-</style><link rel="preload" as="font" type="font/woff2" href="/assets/fonts/cairo-arabic.woff2" crossorigin><style data-fx="headwt"></style><style data-fx="bnav-clean">.bnav{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--card);border-top:1px solid var(--line);backdrop-filter:blur(10px);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}.bnav a,.bnav button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:0;min-height:48px;padding:4px 0;font-size:10.5px;line-height:1.15;color:var(--dim);background:none;border:0;font-family:inherit;text-decoration:none;text-align:center}.bnav a svg,.bnav .ic svg{width:20px;height:20px;flex:0 0 20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.bnav .on{color:var(--acc)}@media (min-width:700px){.bnav{display:none}}body.playing .bnav{display:none}/* the bar is 61px at 390 and 67px where the longest label wraps; 84px leaves at least 17px of clear page under it at every width */body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}@media (min-width:700px){body{padding-bottom:0}}</style><style data-fx="unifyA">header.b2-hd{height:50px}.foot-cols{grid-template-columns:1fr}</style><link rel="stylesheet" href="/assets/overrides.css?v=0adf79c1cf"><script src="/assets/pg-ads.v2.js?v=f7ae51c182" defer></script>
+</style><link rel="preload" as="font" type="font/woff2" href="/assets/fonts/cairo-arabic.woff2" crossorigin><style data-fx="headwt"></style><style data-fx="bnav-clean">.bnav{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--card);border-top:1px solid var(--line);backdrop-filter:blur(10px);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}.bnav a,.bnav button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:0;min-height:48px;padding:4px 0;font-size:10.5px;line-height:1.15;color:var(--dim);background:none;border:0;font-family:inherit;text-decoration:none;text-align:center}.bnav a svg,.bnav .ic svg{width:20px;height:20px;flex:0 0 20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.bnav .on{color:var(--acc)}@media (min-width:700px){.bnav{display:none}}body.playing .bnav{display:none}/* the bar is 61px at 390 and 67px where the longest label wraps; 84px leaves at least 17px of clear page under it at every width */body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}@media (min-width:700px){body{padding-bottom:0}}</style><style data-fx="unifyA">header.b2-hd{height:50px}.foot-cols{grid-template-columns:1fr}</style><link rel="stylesheet" href="/assets/overrides.css?v=d7cc4fe3c1"><script src="/assets/pg-ads.v2.js?v=f7ae51c182" defer></script>
 <link rel="stylesheet" href="/assets/box-privacy.v1.css?v=51d08d0f50">
 <script src="/assets/box-privacy.v1.js?v=7ba3f6db4a" defer></script>
 <style data-fx="dayframe">/* day theme: the page is a tinted off-white so a white card reads as a card, and every tile and   stage carries a line heavy enough to survive a phone screen at arm's length */html[data-theme="light"]{--bg:#E6E9EF}[data-theme="light"] .stage{background:#fff;border-color:#AEB7C6;box-shadow:0 10px 28px rgba(16,24,40,.12)}[data-theme="light"] .stage-frame{background:#fff}[data-theme="light"] .b2-c .b2-art{background:#fff;border:2px solid #AEB7C6}/* text that was hardcoded for a dark card and went invisible on a white one: measured at a   contrast ratio of 1.59 on a game page and 1.69 on the active category chip */[data-theme="light"] .b2-ctl .ctrl{color:#2A2F3A}[data-theme="light"] .b2-ch.on b{color:inherit}/* the stage bar sits on a dark gradient in both themes, so its text is light in both */.stage-bar .stage-title,.stage-bar .chip{color:#F2EFFA}</style></head>
@@ -457,20 +457,6 @@ if(mq.addEventListener)mq.addEventListener('change',on);else if(mq.addListener)m
 
 
 
-<style data-fx="readmore">
-/* Main, 14 Dec 2026: two lines on screen, the whole paragraph still in the HTML */
-.b2-catprose,.b2-more{display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;overflow:hidden!important}
-.b2-catprose.rm-open,.b2-more.rm-open{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important}
-/* 14 Dec 2026: the clamp was meant for the page's intro, the paragraph that pushed the cards
-   down. It also caught every paragraph of the written body, and the one control sits above the
-   grid, so a reader down at the article saw six two-line stubs with nothing to open them.
-   Measured on tag/box-games at 390 and at 1280: 7 paragraphs clipped, 1 button. The body is
-   read whole; only the intro is clamped. */
-.b2-body .b2-catprose{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important}
-.rm-btn{display:inline-block;margin:2px 12px 12px;padding:0;background:none;border:0;cursor:pointer;font:600 13px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--acc,#ff7a45)}
-.rm-btn[hidden]{display:none}
-</style>
-<script data-fx="readmore">(function(){var MORE="Read more",LESS="Read less";var b=document.querySelector(".rm-btn");if(!b)return;var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;b.hidden=false;b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});})();</script>
 <style data-fx="home-prose">
 /* the intro prose lives inside .ends (a flex row built for the pill line), so every h2 and p
    shrank to its content and the headings drifted to the edge. One element per row again. */
@@ -499,6 +485,20 @@ if(mq.addEventListener)mq.addEventListener('change',on);else if(mq.addListener)m
   });
 })();
 </script>
+<style data-fx="readmore">
+/* Main, 14 Dec 2026: two lines on screen, the whole paragraph still in the HTML */
+.b2-catprose,.b2-more{display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;overflow:hidden!important}
+.b2-catprose.rm-open,.b2-more.rm-open{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important}
+/* 14 Dec 2026: the clamp was meant for the page's intro, the paragraph that pushed the cards
+   down. It also caught every paragraph of the written body, and the one control sits above the
+   grid, so a reader down at the article saw six two-line stubs with nothing to open them.
+   Measured on tag/box-games at 390 and at 1280: 7 paragraphs clipped, 1 button. The body is
+   read whole; only the intro is clamped. */
+.b2-body .b2-catprose{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important}
+.rm-btn{display:inline-block;margin:2px 12px 12px;padding:0;background:none;border:0;cursor:pointer;font:600 13px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--acc,#ff7a45)}
+.rm-btn[hidden]{display:none}
+</style>
+<script data-fx="readmore">(function(){var MORE="Read more",LESS="Read less";if(window.__khReadmore)return;window.__khReadmore=1;var bs=[].slice.call(document.querySelectorAll(".rm-btn"));if(!bs.length)return;var hasHome=!!document.querySelector('script[data-fx="home-prose"]');function cut(p){var cs=getComputedStyle(p);var lh=parseFloat(cs.lineHeight);if(!lh||isNaN(lh)){lh=(parseFloat(cs.fontSize)||16)*1.65;}return p.scrollHeight-Math.round(lh*2)>5;}bs.forEach(function(b){var p=b.previousElementSibling;if(!p||!p.classList.contains("b2-more"))return;if(!cut(p))return;b.hidden=false;b.textContent=MORE;b.setAttribute("aria-expanded","false");if(hasHome)return;b.addEventListener("click",function(){var open=!p.classList.contains("rm-open");p.classList.toggle("rm-open",open);b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});});})();</script>
 </body>
 </html>
 </div>

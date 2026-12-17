@@ -107,9 +107,19 @@ if(playState()){ bw=Math.min(W,H*r); bh=bw/r;
     var top=stage.getBoundingClientRect().top||0;
     avail=H-top-10;
   }
-  bw=Math.min(stage.clientWidth||W,avail*r); bh=bw/r;
+  /* 17 Dec 2026 (Main): in the normal state the box is the COLUMN, not the game's ratio. The
+   frame takes the stage's own width and the height the stylesheet gives it (calc(100dvh - 160px)),
+   and the game letterboxes inside - which is what Playgama does (their frame is 972x844 on a 1280
+   screen for a PORTRAIT game, ratio 1.15, nothing like the game's own shape). Writing avail*r here
+   is what kept a portrait game 403px wide inside a 903px column. */
+bw=(stage.clientWidth||W); bh=(H-160);
 }
 if(!(bw>0)||!(bh>0))return;
+/* 17 Dec 2026 (Main): a phone gets its geometry from the stylesheet, never from here. Written
+   inline on 390 the frame took stage.clientWidth, and the card is fit-content there - so the
+   card shrank to the frame, the frame shrank to the card, and the page ended up with a 125px
+   strip. Clearing the inline values is what lets width:100% do its job. */
+if(window.innerWidth<=820){[frameEl,ifr].forEach(function(el){if(!el)return;el.style.removeProperty('width');el.style.removeProperty('height');el.style.removeProperty('flex');el.style.removeProperty('margin');});return;}
 box(frameEl,bw,bh); box(ifr,bw,bh);
 /* on a landscape phone the card is exactly the frame plus its 12px side padding, so the stage is not
    a wide empty box with a small game in the corner and no page content sits beside the game */

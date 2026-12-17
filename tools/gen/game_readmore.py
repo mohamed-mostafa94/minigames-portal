@@ -29,10 +29,18 @@ CSS = """<style %s>
 
 JS = """<script %s>
 (function(){
+  if(window.__khReadmoreArticle)return;window.__khReadmoreArticle=1;
   var ps=document.querySelectorAll('.article .kh-desc'),b=document.querySelector('.kh-more');
   if(!ps.length||!b)return;
+  function twoLines(p){
+    var cs=getComputedStyle(p),lh=parseFloat(cs.lineHeight);
+    if(!lh||isNaN(lh)){lh=(parseFloat(cs.fontSize)||16)*1.65}
+    return Math.round(lh*2);
+  }
+  /* 17 Dec 2026: measured against two lines of the paragraph's own line-height rather than
+     scrollHeight against clientHeight, which a line-clamp can leave equal. */
   function anyClamped(){
-    for(var i=0;i<ps.length;i++){if(ps[i].scrollHeight-ps[i].clientHeight>8)return true}
+    for(var i=0;i<ps.length;i++){if(ps[i].scrollHeight-twoLines(ps[i])>8)return true}
     return false;
   }
   function sync(){
