@@ -560,3 +560,13 @@ body.playing #expandBtn{z-index:96 !important}
   body:has(.b2-gcard) .b2-play .b2-gcard.b2-gcard-narrow{width:100%!important;
     max-width:none!important;margin-inline:0!important;float:none!important}
 }
+
+/* 17 Dec 2026 (Main): outside every @media, and [data-por] doubled to (0,3,0) so it beats the
+   four-track portrait rule at line 175. Measured before this: cols 607px 300px 0px 280px. */
+.b2-play[data-por][data-por]{grid-template-columns:minmax(0,1fr) 320px!important;gap:18px!important;
+  max-width:1600px!important;justify-content:stretch!important}
+/* 17 Dec 2026: the children still carried grid-column:1..4 from the four-track portrait rules,
+   so the card sat in column 2 and the rail in column 4 and the grid grew implicit tracks.
+   Measured before this: cols 587px 320px 0px 280px, .b2-gcard 320px. */
+.b2-play.b2-play.b2-play>.b2-gcard{grid-column:1!important;grid-row:1!important}
+.b2-play.b2-play.b2-play>.b2-rail-r{grid-column:2!important;grid-row:1!important}
