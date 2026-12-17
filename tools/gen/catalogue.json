@@ -8,8 +8,8 @@
   "two-player": 15,
   "arcade": 206,
   "sports": 38,
-  "racing": 40,
-  "all": 662
+  "racing": 41,
+  "all": 663
  },
  "games": [
   {
@@ -12139,6 +12139,24 @@
     "en": "Don't Wake Grandpa",
     "ar": "Don't Wake Grandpa",
     "fr": "Don't Wake Grandpa"
+   }
+  },
+  {
+   "slug": "deadly-descent",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Deadly Descent: drive a car down a mountain track",
+    "ar": "‎Deadly Descent: انزل بالعربية من طريق جبلي مليان عقبات",
+    "fr": "Deadly Descent : descendre une piste de montagne en voiture"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Deadly Descent Driving Simulator",
+    "ar": "Deadly Descent Driving Simulator",
+    "fr": "Deadly Descent Driving Simulator"
    }
   }
  ]
