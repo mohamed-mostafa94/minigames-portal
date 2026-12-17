@@ -575,3 +575,30 @@ body.playing #expandBtn{z-index:96 !important}
    the column and the game draws itself inside, letterboxed - which is what Playgama does. */
 html body .b2-gcard.b2-gcard-narrow .stage-frame{aspect-ratio:auto!important;width:100%!important;
   height:calc(100dvh - 160px)!important;max-height:none!important;margin-inline:0!important}
+
+/* 17 Dec 2026 (Main): the phone's box comes from here, not from player_fit. The card is the
+   column (fit-content collapsed it to a 125px strip when the frame inside had an inline width),
+   and the frame fills the card with the game's own shape. */
+@media (max-width:1099px){
+  /* b2.py's base .b2-play carries justify-content:center, and with one minmax(0,1fr) track that
+     sizes the column to its content and centres it - measured on 390 the card collapsed to 127px
+     inside a 485px page. Stretch is what lets the track take the width. */
+  .b2-play.b2-play{justify-content:stretch!important;justify-items:stretch!important;
+    grid-template-columns:minmax(0,1fr)!important}
+  /* body:has(.b2-gcard) is (0,3,1) and its width:fit-content!important beat a plain .b2-play rule -
+     the card stayed 127px on 390. This one is (0,4,1). */
+  body:has(.b2-gcard) .b2-play .b2-gcard,
+  body:has(.b2-gcard) .b2-play .b2-gcard.b2-gcard-narrow{width:100%!important;max-width:100%!important;
+    margin-inline:0!important;float:none!important}
+  .b2-play .b2-gcard .stage{width:100%!important;max-width:100%!important}
+  .b2-play .b2-gcard .stage-frame{width:100%!important;height:auto!important;
+    aspect-ratio:var(--gar,16/9)!important;max-height:none!important;margin:0!important}
+}
+
+/* 17 Dec 2026: Main's belt rule below is unconditional and [data-por][data-por] is (0,3,0), so it
+   also applied on a phone - measured on 390 the grid was '127px 320px' and the game was a strip.
+   This is (0,4,0), last in the file, and it only speaks below 1100. */
+@media (max-width:1099px){
+  .b2-play.b2-play[data-por][data-por]{grid-template-columns:minmax(0,1fr)!important;
+    justify-content:stretch!important}
+}

@@ -115,6 +115,11 @@ if(playState()){ bw=Math.min(W,H*r); bh=bw/r;
 bw=(stage.clientWidth||W); bh=(H-160);
 }
 if(!(bw>0)||!(bh>0))return;
+/* 17 Dec 2026 (Main): a phone gets its geometry from the stylesheet, never from here. Written
+   inline on 390 the frame took stage.clientWidth, and the card is fit-content there - so the
+   card shrank to the frame, the frame shrank to the card, and the page ended up with a 125px
+   strip. Clearing the inline values is what lets width:100% do its job. */
+if(window.innerWidth<=820){[frameEl,ifr].forEach(function(el){if(!el)return;el.style.removeProperty('width');el.style.removeProperty('height');el.style.removeProperty('flex');el.style.removeProperty('margin');});return;}
 box(frameEl,bw,bh); box(ifr,bw,bh);
 /* on a landscape phone the card is exactly the frame plus its 12px side padding, so the stage is not
    a wide empty box with a small game in the corner and no page content sits beside the game */

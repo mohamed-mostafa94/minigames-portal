@@ -67,8 +67,11 @@ STYLE_DESK = (
     # every other block sits underneath it, never beside it. Floating the card and
     # flowing the rest around it pushed the whole page to one edge and left the other
     # half empty, and its flow-root overrides broke the related-games grid.
+    # 17 Dec 2026 (Main): fit-content collapsed the card to 127px on 390 once the frame inside had
+    # no inline width - the card sized itself to the frame, the frame to the card. The card is the
+    # column now, and the frame fills it.
     'body:has(.b2-gcard) .b2-gcard.b2-gcard-narrow{float:none!important;'
-    'width:fit-content!important;max-width:calc(100% - 48px)!important;margin:16px auto 0!important}'
+    'width:100%!important;max-width:100%!important;margin:0!important}'
     # --gar is declared on the stage itself, so the width is worked out there and the card
     # simply wraps it: the frame matches the game, with no letterbox to fill in
     # the frame takes the shape of what is in it: the poster before play, the game while
