@@ -261,6 +261,26 @@ if [ "$LOCAL_HEAD" != "$REMOTE_HEAD" ]; then
 fi
 echo "PUSH CONFIRMED: remote main == HEAD ($(git rev-parse --short HEAD))"
 
+# Main, 18 Dec 2026: every gate above reads the tree, and none of them looked at what the browser
+# lays out. A density change that drew two 623px cards across a 1280 window passed all of them and
+# stayed live until it was measured by hand. This one measures the live site after the deploy - the
+# home page, a category and a tag at 1280, 768 and 390 - and a push whose grid is not the design
+# goes back out as a revert instead of staying up until someone notices.
+if command -v node >/dev/null 2>&1; then
+  if ! node tools/gen/deploy_gate.js; then
+    echo "DEPLOY GATE FAILED: the live layout is not the design - reverting $(git rev-parse --short HEAD)"
+    if git revert --no-edit HEAD; then
+      git push "https://${U}:${P}@github.com/mohamed-mostafa94/minigames-portal.git" HEAD:main 2>&1 | tail -3
+      echo "REVERTED: $(git rev-parse --short HEAD) - the broken commit is out of main"
+    else
+      echo "REVERT FAILED: revert by hand, the broken commit is still on main"
+    fi
+    exit 1
+  fi
+else
+  echo "DEPLOY GATE SKIPPED: node is not on this machine, so the live layout was not checked."
+fi
+
 # 16 Dec 2026 (Main): fifteen pages went live in one day and the registry recorded none of them,
 # so every audit that reads it was reading a book that stopped at the last manual edit. This runs
 # only after a successful push - a failed push exits above - and takes published_at from the commit
