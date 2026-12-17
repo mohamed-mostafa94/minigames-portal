@@ -82,7 +82,7 @@ BLOCK = (
     '    doc.classList.toggle("kh-fs-live",on&&live);\n'
     '    doc.classList.toggle("kh-fs-fallback",on&&!live);\n'
     '    if(on){fill();fitFrame();}else if(stage.style.getPropertyValue("position")==="fixed"){unframe();unfill();}\n'
-    '    if(on&&!live&&!asked){asked=true;ask(stage);}\n'
+    '    /* fullscreen is requested by site.js inside the Play tap itself - one request, one place */\n'
     '    if(!on){if(asked){asked=false;leave();}}\n'
     '  }\n'
     '  window.addEventListener("resize",function(){if(document.body.classList.contains("expanded"))fitFrame();});\n'

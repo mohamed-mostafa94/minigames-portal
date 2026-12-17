@@ -238,6 +238,43 @@
       if(!(history.state&&history.state.bgPlayer)){ try{ history.pushState({bgPlayer:1},'',location.href); }catch(e){} }
       if(landscapeGame()){ goLandscape(__fsP); } }
     else { closeBtn.hidden=false; try{ document.documentElement.style.overflowAnchor='none'; }catch(err0){}
+      /* kh-fs v3 (Main 16 Dec): on a desktop there is no `pointer: coarse`, so the touch branch above
+         never ran and Play never asked for fullscreen at all - measured on the live site: zero
+         requestFullscreen calls at 1440x900 and 1920x1080, the player stayed in the card. Ask here
+         too, inside the same click. requestFS already swallows a rejection, so a browser that
+         refuses (or has no API) leaves the game in the card exactly as it was. */
+      var __fsP=requestFS(stage);
+      /* kh-fs v3b: inside fullscreen the player box is the biggest box of the game's own ratio, centred -
+         the same geometry the expand control already produces (measured 1440x810 centred at 1440x900).
+         Without it the frame kept its card geometry: 501x890 off-centre on a portrait game, 1440x810
+         sitting 23px from the top instead of 45. */
+      var __fr=stage.querySelector('.stage-frame');
+      var __fitFS=function(){
+        if(!__fr||document.fullscreenElement!==stage) return;
+        var cs2=getComputedStyle(stage), gr=(cs2.getPropertyValue('--gar')||'').trim().split('/');
+        var gw=parseFloat(gr[0])||0, gh=parseFloat(gr[1])||0;
+        var rr=(gw>0&&gh>0)?(gw/gh):(parseFloat(cs2.getPropertyValue('--garr'))||1.3333);
+        var W2=window.innerWidth, H2=window.innerHeight, bw=Math.min(W2,H2*rr), bh=bw/rr;
+        if(!(bw>0)||!(bh>0)) return;
+        __fr.style.setProperty('position','absolute','important'); __fr.style.setProperty('inset','0','important');
+        __fr.style.setProperty('margin','auto','important');
+        __fr.style.setProperty('width',Math.round(bw)+'px','important'); __fr.style.setProperty('height',Math.round(bh)+'px','important');
+        var if2=__fr.querySelector('iframe');
+        if(if2){ if2.style.setProperty('width',Math.round(bw)+'px','important'); if2.style.setProperty('height',Math.round(bh)+'px','important'); }
+      };
+      var __unfitFS=function(){
+        if(document.fullscreenElement===stage||!__fr) return;
+        ['position','inset','margin','width','height'].forEach(function(k){ __fr.style.removeProperty(k); });
+        var if3=__fr.querySelector('iframe');
+        if(if3){ ['width','height'].forEach(function(k){ if3.style.removeProperty(k); }); }
+        document.removeEventListener('fullscreenchange',__fsChange);
+        document.removeEventListener('webkitfullscreenchange',__fsChange);
+      };
+      var __fsChange=function(){ if(document.fullscreenElement===stage){ [0,120,400].forEach(function(t){ setTimeout(__fitFS,t); }); }
+        else { [0,120].forEach(function(t){ setTimeout(__unfitFS,t); }); } };
+      document.addEventListener('fullscreenchange',__fsChange);
+      document.addEventListener('webkitfullscreenchange',__fsChange);
+      if(__fsP&&__fsP.then){ __fsP.then(function(){ __fsChange(); }, function(){}); }
       [0,60,200,420].forEach(function(t){ setTimeout(deskAlign, t); }); }
     // the Close button is visible now, so measure the bar again
     fitBar(); [0,120,500].forEach(function(t){ setTimeout(fitBar,t); });
