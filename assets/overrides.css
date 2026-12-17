@@ -521,7 +521,13 @@ body.playing #expandBtn{z-index:96 !important}
    The left rail is hidden here and will be dropped from the markup by tools/gen/play_rails.py;
    hiding it first means the grid never has a third column to place. */
 @media (min-width:1100px){
-  .b2-play[data-por]{grid-template-columns:minmax(0,1fr) 300px;gap:18px}
+  /* 17 Dec 2026 (Main): justify-content:center on .b2-play (b2.py's base rule) centres the tracks
+     instead of letting 1fr take the free space, so the column never grew. Stretch both axes. */
+  .b2-play[data-por]{grid-template-columns:minmax(0,1fr) 300px;gap:18px;
+    justify-content:stretch!important;justify-items:stretch!important}
+  .b2-play.b2-play.b2-play .b2-gcard.b2-gcard-narrow{width:100%!important;max-width:none!important;
+    margin-inline:0!important}
+  .b2-play.b2-play.b2-play .b2-gcard.b2-gcard-narrow .stage{width:100%!important;max-width:100%!important}
   .b2-play.b2-play.b2-play .b2-rail-l{display:none!important}
   /* .b2-play.b2-play: the portrait rules at line 81 set width:calc(88vh * --pr)!important on the
      same element, and one class fewer lost to them - measured at 1280 the frame stayed 318px wide
@@ -546,5 +552,6 @@ body.playing #expandBtn{z-index:96 !important}
   /* 17 Dec 2026 (Main's own words in this block: "كل الألعاب تاخد الشكل دا"): the two columns are not
      a portrait shape. A landscape page keeps the 280px 1fr 280px grid from line 201, and with the
      left rail hidden above that leaves a 280px hole on its left. One line, same media query. */
-  .b2-play:not([data-por]){grid-template-columns:minmax(0,1fr) 320px;gap:18px}
+  .b2-play:not([data-por]){grid-template-columns:minmax(0,1fr) 320px;gap:18px;
+    justify-content:stretch!important;justify-items:stretch!important}
 }
