@@ -148,6 +148,30 @@ def check(root=ROOT):
             errors.append("%s: play-test record says %r but the page is index"
                           % (slug, rec.get("result")))
 
+    # 5. Every noindex game page carries a reason a person can read: a held record, a content
+    # hold, or a 301 in _redirects (Main, 17 Dec 2026: grass-cutting-puzzle is retired by a
+    # redirect to lawn-mower-puzzle, so its noindex is right and its reason lives in _redirects).
+    try:
+        import sys as _sys
+        _sys.path.insert(0, str(HERE))
+        import exclusions as _ex
+    except Exception:
+        _ex = None
+    for lang in LANGS:
+        for page in sorted((root / lang).glob("*/index.html")):
+            m = ROBOTS.search(page.read_text(encoding="utf-8", errors="ignore"))
+            if not (m and "noindex" in m.group(1)):
+                continue
+            slug = page.parent.name
+            if slug in held or slug in content:
+                continue
+            if _ex is not None and _ex.retired_by_redirect(slug):
+                continue
+            msg = ("%s: noindex with no recorded reason (no held record, no content hold, "
+                   "no 301 in _redirects)" % slug)
+            if msg not in errors:
+                errors.append(msg)
+
     # 4. A held page nobody has tested lately: report it, it stays hidden.
     for slug in sorted(held):
         rec, when = newest_test(tests, slug)

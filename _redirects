@@ -108,7 +108,6 @@
 /game/level-eaten* /category/puzzle/ 301
 /ar/game/level-eaten* /ar/category/puzzle/ 301
 /fr/game/level-eaten* /fr/category/puzzle/ 301
-/tools/* /404.html 404
 
 # slug rename 2026-12-13: URL must name the game it shows
 /game/crazy-chicken-jump* /game/grass-cutting-puzzle/ 301

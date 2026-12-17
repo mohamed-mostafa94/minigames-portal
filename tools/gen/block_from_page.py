@@ -127,6 +127,21 @@ def _earned_index(slug):
             ok, errs, _facts = preflight.check_lang(lang, slug)
             if not ok:
                 return False
+        # Main, 17 Dec 2026: a game that failed its cold load twice in a row publishes noindex
+        # until someone retests it. The result lives in the REGISTRY, not in the page block: a
+        # flag in the block freezes the page forever (the loop this file's comment describes).
+        # A row with no cold_load is not judged - the rows written before this rule stay as they
+        # are. This read must never raise: the except above turns a raise into noindex.
+        try:
+            import json as _json, pathlib as _pl
+            reg = _json.loads((_pl.Path(__file__).resolve().parents[2] / "registry.json").read_text(encoding="utf-8"))
+            for row in reg.get("games", []):
+                if row.get("slug") == slug:
+                    if (row.get("cold_load") or {}).get("result") == "fail":
+                        return False
+                    break
+        except Exception:
+            pass
         return True
     except Exception:
         # A gate we cannot run must not silently grant index.

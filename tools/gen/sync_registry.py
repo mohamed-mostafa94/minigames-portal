@@ -193,7 +193,7 @@ def main():
                 m = page_meta(s)
                 m.update({'slug': s, 'status': 'available', 'assigned_to': None,
                           'assigned_at': now_epoch(),
-                          'tested_at': None, 'tested_by': None, 'input': None, 'published_at': None,
+                          'tested_at': None, 'tested_by': None, 'input': None, 'published_at': None, 'cold_load': None,
                           'reason': 'page exists with no registry row (added by sync_registry)',
                           'note': None, 'provider_id': None})
                 reg['games'].append(m)
