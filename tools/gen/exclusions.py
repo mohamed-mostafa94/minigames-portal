@@ -1,3 +1,4 @@
+import re
 #!/usr/bin/env python3
 """The one list a page may not be published past.
 
@@ -26,7 +27,10 @@ THEMES = ("christmas", "santa", "easter", "halloween", "diwali", "hanukkah",
           "ديوالي", "حانوكا", "رمضان", "العيد",
           # Main, 17 Dec 2026: music is off Mohamed's sites. The matched word is what gets written
           # into the record, so a false catch shows up in the report instead of disappearing.
-          "music", "dance", "song", "rhythm", "melody", "incredibox", "sprunki")
+          "music", "dance", "song", "rhythm", "melody", "incredibox")
+# "sprunki" is not a theme: 17 Dec 2026 the word caught sprunki-collect-all-characters, a 2D
+# platformer that only uses Sprunki characters, and its own description says so. The music game
+# sprunki-2c27-1 is held by its own record, and its title carries "Incredibox" which still matches.
 
 
 def _data():
@@ -56,3 +60,17 @@ def blocked(slug):
     if t:
         return True, "excluded theme: matched %r in the slug - the owner excludes these" % t
     return False, ""
+
+def retired_by_redirect(slug):
+    """True when _redirects sends this game's URL somewhere else with a 301.
+
+    Main, 17 Dec 2026: grass-cutting-puzzle answers 301 to lawn-mower-puzzle (which is live and
+    indexed), so its noindex block is correct and its reason lives in _redirects, not in
+    noindex_hold.json. A retired URL is a reason, so a checker needs no held entry for it.
+    """
+    try:
+        text = (pathlib.Path(__file__).resolve().parents[2] / "_redirects").read_text(encoding="utf-8")
+    except OSError:
+        return False
+    pat = re.compile(r"^/(?:ar/|fr/)?game/%s\*?\s+\S+\s+301\s*$" % re.escape(slug), re.M)
+    return bool(pat.search(text))
