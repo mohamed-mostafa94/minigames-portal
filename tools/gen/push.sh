@@ -204,6 +204,16 @@ fi
 # carried all 33 held games, and a registry rebuilt from the tree alone marked every one of them
 # published in one push - the next build would have indexed them. This refuses a tree where the
 # decision, the registry, the pages and the sitemap disagree.
+# Main, 18 Dec 2026: a pass that edits CSS must keep each rule inside its @media wrapper. A pilot
+# pass moved rules out of their wrappers on 14 Dec and ar/index.html drew ten columns at every width
+# above 760 for three weeks while the file looked correct. This reads the cascade the way a browser
+# does, in document order with a stack of open media queries, and refuses a tree whose grid does not
+# draw 2 / 4 / 6 at 390 / 768 / 1280.
+if ! python3 tools/gen/density_ladder.py --check; then
+  echo "PUSH BLOCKED: a page's grid does not draw the design's 2 / 4 / 6 columns."
+  exit 1
+fi
+
 if ! python3 tools/gen/holds_respected.py; then
   echo "PUSH BLOCKED: a held game is published, indexable, or in a sitemap (see HOLD VIOLATION)."
   exit 1

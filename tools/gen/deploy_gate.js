@@ -15,6 +15,7 @@ const { spawn } = require('child_process');
 
 const PAGES = [
   ['/', 'الرئيسية'],
+  ['/ar/', 'الرئيسية عربي'],
   ['/ar/category/puzzle/', 'قسم'],
   ['/ar/tag/ball-physics/', 'تصنيف'],
 ];
