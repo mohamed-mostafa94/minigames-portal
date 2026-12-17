@@ -106,8 +106,11 @@ body.expanded .stage-frame .stage-ctl{
    never fills leaves a 250px hole between the stage and the listing on every game page. An
    empty slot takes no space; the moment the ad code puts anything inside, it comes back at
    its reserved size. */
-.pg-ad:has(>div:empty){display:none!important}
-.pg-ad-hd:has(>div:empty){display:none!important}
+/* 17 Dec 2026 (Main): the slots keep their reserved space from the first paint and never collapse.
+   Measured with 500ms sampling on the preview: the reveal when the SDK boots moved MAIN by 583px
+   and the collapse 3s later moved it back, CLS 0.893. A fixed gap cannot move anything, so the
+   rules that hid an empty slot are gone. The trade is a visible 50px/250px band when nothing
+   fills; Main is judging that from screenshots before anything reaches the live site. */
 /* 16 Dec 2026: .b2-facts was written by the new shell with no styling anywhere, so 18 pages
    printed "PlatformBrowser - computer, drag with the mouse" as one run-together line. */
 .b2-facts{margin:14px 0 0;font-size:13px;line-height:1.45;color:var(--dim)}

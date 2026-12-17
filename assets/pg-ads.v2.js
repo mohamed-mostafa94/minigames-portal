@@ -98,8 +98,10 @@
   function poll() {
     if (polling) return;
     polling = true;
-    /* the sweep only makes sense once an ad has actually been requested */
-    khAdArm();
+    /* v2.6 (Main, 17 Dec 2026 15:06): nothing sweeps any more. Measured with 500ms sampling: the
+       reveal requestAll makes when the SDK boots moved MAIN by 583px and the 3s collapse moved it
+       back - two shifts of 0.408 each, CLS 0.893. The slots now keep their reserved space for the
+       whole session, so nothing moves: no reveal, no collapse, no band that comes and goes. */
     if (!boot()) {
       var n = 0;
       var t = setInterval(function () { n++; if (boot() || n > 75) clearInterval(t); }, 200);
@@ -126,6 +128,22 @@
         for (var i = 0; i < entries.length; i++) if (entries[i].isIntersecting) { io.disconnect(); go(); return; }
       }, { rootMargin: '300px' });
       for (var i = 0; i < boxes.length; i++) if (boxes[i].offsetParent !== null) io.observe(boxes[i]);
+    }
+    /* v2.3 (Main, 17 Dec 2026 14:40): the game frame starts loading -> ask for the ad then.
+       Measured on /game/fragen/ at 390: without a scroll the SDK never loaded at all (window.pgAds
+       undefined 12s after load, every slot display:none, zero auctions, and a 500ms sample showed
+       not one change on any slot). The game iframe's own load fired at 13.8s with the page's load
+       at 17.6s, so hooking load would put the first ad at ~17s. The src attribute is assigned
+       around DOMContentLoaded (4.7s). Consent is unchanged: go() refuses on denied, waits on
+       pending. */
+    var frame = document.getElementById('gameFrame');
+    if (frame) {
+      var onFrame = function () { if (frame.getAttribute('src')) go(); };
+      try {
+        if (window.MutationObserver) new MutationObserver(onFrame).observe(frame, { attributes: true, attributeFilter: ['src'] });
+      } catch (e0) {}
+      frame.addEventListener('load', onFrame);
+      onFrame();
     }
     function onScroll() {
       var y = window.pageYOffset || document.documentElement.scrollTop || 0;
@@ -182,7 +200,9 @@
         if (!asked) { box.__pgAskedAt = now; asked = now; }
         if (now - asked < SWEEP_GRACE) { pending++; continue; }
       }
-      if (khAdEmpty(box)) {
+      /* v2.6: the sweep no longer hides anything - see the note in poll(). Kept as a read-only
+         pass so the rest of the file still runs unchanged. */
+      if (false && khAdEmpty(box)) {
         box.style.display = 'none';
         box.setAttribute('data-collapsed', '1');
       }
