@@ -21,10 +21,10 @@ header.top{position:sticky;top:0;z-index:30;background:var(--hdr);border-bottom:
 .brand{display:flex;align-items:center;gap:9px;font-weight:800;font-size:14px;letter-spacing:.04em;white-space:nowrap}
 .brand img{width:28px;height:28px;display:block}
 .langswitch{margin-inline-start:auto;display:flex;gap:6px}
-.langswitch button{background:var(--chip2);color:var(--dim);border:1px solid var(--line);border-radius:9px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer}
+.langswitch button{width:36px;height:36px;padding:0;display:inline-flex;align-items:center;justify-content:center;background:var(--chip2);color:var(--dim);border:1px solid var(--line);border-radius:50%;font:inherit;font-size:12.5px;line-height:1;cursor:pointer}
 .langswitch button[aria-pressed="true"]{background:var(--ok);color:#06120A;border-color:transparent;font-weight:700}
-.langswitch .sh{display:none}
-@media (max-width:560px){.langswitch{gap:4px}.langswitch .lg{display:none}.langswitch .sh{display:inline}.langswitch button{padding:6px 9px;font-size:12.5px}.brand{font-size:13px;gap:7px}.brand img{width:24px;height:24px}.themebtn{width:32px}}
+.langswitch .lg{display:none}.langswitch .sh{display:inline}
+@media (max-width:560px){.langswitch{gap:5px}.langswitch button{width:32px;height:32px;font-size:12px}.brand{font-size:13px;gap:7px}.brand img{width:24px;height:24px}.themebtn{width:32px;height:32px}}
 .themebtn{margin-inline-start:6px;display:inline-flex;align-items:center;justify-content:center;width:36px;height:34px;background:var(--chip2);color:var(--dim);border:1px solid var(--line);border-radius:9px;cursor:pointer}
 .themebtn svg{width:16px;height:16px;fill:currentColor}
 .themebtn[aria-pressed="true"]{color:var(--ink)}
