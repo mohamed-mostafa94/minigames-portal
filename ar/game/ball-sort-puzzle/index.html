@@ -62,7 +62,12 @@ article th{color:var(--dim);font-weight:600;width:34%}
 article tr:last-child th,article tr:last-child td{border-bottom:0}
 article img{max-width:100%;height:auto;border-radius:12px}
 .b2-k{display:inline-block;font-size:11.5px;letter-spacing:.10em;text-transform:uppercase;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:2px 9px;margin:0 0 4px}
-.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:22px 0}
+.row-games{margin:18px 0 4px;border-top:1px solid var(--line);padding-top:14px}
+.row-games-h{font-size:14px;font-weight:600;color:var(--dim);margin:0 0 10px;letter-spacing:.02em}
+.cards{display:flex;gap:12px;overflow-x:auto;padding:0 0 8px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.cards::-webkit-scrollbar{height:6px}
+.cards::-webkit-scrollbar-thumb{background:#232A35;border-radius:3px}
+.cards .card{flex:0 0 168px;scroll-snap-align:start}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
 .card img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}
 .card span{display:block;padding:8px 10px;font-size:13px;color:var(--ink)}
@@ -77,7 +82,7 @@ footer.bg-foot{border-top:1px solid var(--line);margin-top:30px;padding:22px 0;c
  .brand .mark{width:22px;height:22px}
  nav.main{gap:2px;flex-wrap:nowrap;overflow-x:auto}
  nav.main a{font-size:12.5px;padding:6px 7px;white-space:nowrap}
- .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .cards .card{flex:0 0 132px}
  .ad-slot{min-height:250px}
  .mark-layer{inset-inline-end:10px;bottom:8px;padding:5px 8px}
 }
@@ -99,6 +104,17 @@ footer.bg-foot{border-top:1px solid var(--line);margin-top:30px;padding:22px 0;c
     </div>
     <div class="notice"><span class="dot"></span><div>اللعبة بالفأرة أو اللمس. اضغط العب للبدء.</div></div>
   </div>
+  <section class="row-games" aria-label="ألعاب ألغاز أخرى">
+    <h2 class="row-games-h">ألعاب ألغاز أخرى</h2>
+    <div class="cards"><a class="card" href="/ar/game/arrowmiz/"><img src="/assets/icons/v2/arrowmiz-240.webp" alt="أروميز 2026" loading="lazy"><span>أروميز 2026</span></a>
+<a class="card" href="/ar/game/100-doors-escape-puzzle/"><img src="/assets/icons/v2/100-doors-escape-puzzle-240.webp" alt="100 Doors Escape Puzzle" loading="lazy"><span>100 Doors Escape Puzzle</span></a>
+<a class="card" href="/ar/game/10x10-block-puzzle-classic/"><img src="/assets/icons/v2/10x10-block-puzzle-classic-240.webp" alt="10x10! Block Puzzle Classic" loading="lazy"><span>10x10! Block Puzzle Classic</span></a>
+<a class="card" href="/ar/game/2048/"><img src="/assets/icons/v2/2048-240.webp" alt="2048" loading="lazy"><span>2048</span></a>
+<a class="card" href="/ar/game/2048-cube/"><img src="/assets/icons/v2/2048-cube-240.webp" alt="2048 Cube Merge Block" loading="lazy"><span>2048 Cube Merge Block</span></a>
+<a class="card" href="/ar/game/2048-x2-merge-blocks/"><img src="/assets/icons/v2/2048-x2-merge-blocks-240.webp" alt="2048 X2 Merge Blocks" loading="lazy"><span>2048 X2 Merge Blocks</span></a>
+<a class="card" href="/ar/game/alex-meets-ally-autumn/"><img src="/assets/icons/v2/alex-meets-ally-autumn-240.webp" alt="Alex Meets Ally Autumn" loading="lazy"><span>Alex Meets Ally Autumn</span></a>
+<a class="card" href="/ar/game/arrow-escape-maze-puzzle/"><img src="/assets/icons/v2/arrow-escape-maze-puzzle-240.webp" alt="Arrow Escape - Maze Puzzle" loading="lazy"><span>Arrow Escape - Maze Puzzle</span></a></div>
+  </section>
   <div class="ad-slot" data-ad="in-article">Advertisement</div>
   <main><article>
 <h1>رتّب الكرات بلونها: لغز فرز المنطق</h1>
@@ -168,11 +184,6 @@ footer.bg-foot{border-top:1px solid var(--line);margin-top:30px;padding:22px 0;c
 <p>لا، اللعبة بلا مشتريات داخلية.</p>
 <p>لا، خمس لغات معلنة، ولا عربية فيها.</p>
   </article>
-  <h2>ألعاب ألغاز أخرى</h2>
-  <div class="cards"><a class="card" href="/ar/game/arrowmiz/"><img src="/assets/icons/v2/arrowmiz-240.webp" alt="أروميز 2026" loading="lazy"><span>أروميز 2026</span></a>
-<a class="card" href="/ar/game/100-doors-escape-puzzle/"><img src="/assets/icons/v2/100-doors-escape-puzzle-240.webp" alt="100 Doors Escape Puzzle" loading="lazy"><span>100 Doors Escape Puzzle</span></a>
-<a class="card" href="/ar/game/10x10-block-puzzle-classic/"><img src="/assets/icons/v2/10x10-block-puzzle-classic-240.webp" alt="10x10! Block Puzzle Classic" loading="lazy"><span>10x10! Block Puzzle Classic</span></a>
-<a class="card" href="/ar/game/2048/"><img src="/assets/icons/v2/2048-240.webp" alt="2048" loading="lazy"><span>2048</span></a></div>
   </main>
   <footer class="bg-foot">بوكس جيمز - ألعاب مجانية في المتصفح بلا تحميل.</footer>
 </div>

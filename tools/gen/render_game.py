@@ -54,7 +54,7 @@ def icon_for(slug, root='.'):
             return '/' + rel.lstrip('./')
     return None
 
-def related(rec, catalogue, n=4):
+def related(rec, catalogue, n=8):
     out = []
     for g in catalogue.get('games', []):
         if g['slug'] == rec['slug'] or g['cat'] != rec['category']:
