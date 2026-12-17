@@ -570,3 +570,8 @@ body.playing #expandBtn{z-index:96 !important}
    Measured before this: cols 587px 320px 0px 280px, .b2-gcard 320px. */
 .b2-play.b2-play.b2-play>.b2-gcard{grid-column:1!important;grid-row:1!important}
 .b2-play.b2-play.b2-play>.b2-rail-r{grid-column:2!important;grid-row:1!important}
+/* 17 Dec 2026 (Main): the frame's width was still coming from height x --gar (717 x 0.5625 =
+   403). aspect-ratio is what locked it; cancelling it on desktop is the whole fix. The box takes
+   the column and the game draws itself inside, letterboxed - which is what Playgama does. */
+html body .b2-gcard.b2-gcard-narrow .stage-frame{aspect-ratio:auto!important;width:100%!important;
+  height:calc(100dvh - 160px)!important;max-height:none!important;margin-inline:0!important}
