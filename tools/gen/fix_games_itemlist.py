@@ -13,6 +13,7 @@ import json
 import pathlib
 import re
 import sys
+from urllib.parse import urlsplit
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 PAGES = ("games/index.html", "ar/games/index.html", "fr/games/index.html")
@@ -20,10 +21,13 @@ RX = re.compile(r'(<script type="application/ld\+json">)(\{"@context":"https://s
 
 
 def has_page(url: str) -> bool:
-    m = re.search(r"/game/([^/]+)/?$", url)
+    u = urlsplit(url)
+    if u.hostname not in (None, "boxgames.online"):
+        return True
+    m = re.fullmatch(r"/(?:(ar|fr)/)?game/([a-z0-9-]+)/?", u.path)
     if not m:
         return True
-    return (ROOT / "game" / m.group(1) / "index.html").exists()
+    return (ROOT / (m[1] or "") / "game" / m[2] / "index.html").is_file()
 
 
 def fix(path):

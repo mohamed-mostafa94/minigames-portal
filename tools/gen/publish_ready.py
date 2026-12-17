@@ -149,8 +149,9 @@ def main():
             built_now.append(slug)
     if built_now and not dry:
         for cmd in (["python3", "tools/gen/noindex_gate.py", "--fix"],
-                    ["python3", "tools/gen/add_new_games.py"] + built_now,
+                    ["python3", "tools/gen/add_new_games.py", "--records-only"] + built_now,
                     ["python3", "tools/gen/games_registry.py"],
+                    ["python3", "tools/gen/add_new_games.py"] + built_now,
                     ["python3", "tools/gen/sync_counts.py"]):
             rc, tail = run(cmd)
             print("%-46s rc=%d %s" % (" ".join(cmd[1:3]), rc, tail[-1] if tail else ""))

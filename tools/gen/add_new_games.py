@@ -20,6 +20,8 @@ import pathlib
 import re
 import sys
 
+from fix_unpublished_cards import eligible
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 BASE = "https://boxgames.online"
 LANGS = ("", "ar", "fr")
@@ -83,6 +85,8 @@ def insert_cards(slugs, data):
     added = 0
     for slug in slugs:
         for lang in LANGS:
+            if not eligible(slug, lang):
+                continue
             pre = (lang + "/") if lang else ""
             href_prefix = "/" + pre if pre else "/"
             nm = names[slug].get(lang) or names[slug].get("en") or slug
@@ -120,7 +124,9 @@ def sitemap(slugs):
         alts += '<xhtml:link rel="alternate" hreflang="x-default" href="%s"/>' % urls["en"]
         image = ('<image:image><image:loc>%s/assets/shots/%s-1-v1.webp</image:loc></image:image>'
                  % (BASE, slug))
-        for url in urls.values():
+        for lang, url in urls.items():
+            if not eligible(slug, "" if lang == "en" else lang):
+                continue
             if "<loc>%s</loc>" % url in xml:
                 continue
             xml = xml.replace("</urlset>",
@@ -131,8 +137,13 @@ def sitemap(slugs):
 
 
 def main(argv):
-    slugs = BATCH if (not argv or argv == ["--all-batch"]) else argv
+    records_only = "--records-only" in argv
+    args = [a for a in argv if a != "--records-only"]
+    slugs = BATCH if (not args or args == ["--all-batch"]) else args
     data = fix_records(slugs)
+    if records_only:
+        print("records fixed: %d (listing unchanged)" % len(slugs))
+        return
     cards = insert_cards(slugs, data)
     sm = sitemap(slugs)
     print("records fixed: %d | cards added: %d | sitemap urls added: %d" % (len(slugs), cards, sm))

@@ -52,6 +52,11 @@ fi
 # The counters on every page come from the pages' own grids, and more than one desk writes at the
 # same time: a number fixed by hand goes stale on the next push. Run it here, on the tree being
 # pushed, and refuse to push a tree whose counters still disagree (Main, 16 Dec 2026).
+if ! python3 tools/gen/fix_unpublished_cards.py || ! python3 tools/gen/fix_games_itemlist.py; then
+  echo "PUSH BLOCKED: could not clean game listings."
+  exit 1
+fi
+
 if ! python3 tools/gen/category_counts.py >/dev/null; then
   echo "PUSH BLOCKED: category_counts could not rewrite the category headings."
   exit 1

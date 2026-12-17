@@ -18,6 +18,7 @@ import json, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools" / "gen"))
 from build_gm import SPECS  # noqa: E402
+from fix_unpublished_cards import clean_listings, eligible, published_slugs  # noqa: E402
 
 LANGS = {"": "en", "ar": "ar", "fr": "fr"}
 CATS = {"Action": "action", "Sports": "sports", "Puzzle": "puzzle", "Arcade": "arcade",
@@ -141,18 +142,6 @@ def targets(slug):
     return out
 
 
-def published_slugs():
-    """Slugs the registry calls published. A card is a claim that a game is live, so a row that
-    is rejected, removed or held must not carry one. Main, 17 Dec 2026: the filter belongs in
-    the generator, not the catalogue - the catalogue describes what exists, the generator
-    decides what is shown."""
-    reg = json.loads((ROOT / "registry.json").read_text(encoding="utf-8"))
-    rows = reg.get("games", reg) if isinstance(reg, dict) else reg
-    if isinstance(rows, dict):
-        rows = list(rows.values())
-    return {r["slug"] for r in rows if isinstance(r, dict) and r.get("status") == "published"}
-
-
 def grid_slugs():
     # Main, 16 Dec 2026: the list came from /games/index.html alone, so a game the catalogue
     # holds but that page has not linked yet (a brand-new one) was never given a card anywhere
@@ -160,22 +149,25 @@ def grid_slugs():
     live = published_slugs()
     out = [g["slug"] for g in CAT.values() if g.get("listed_in") and g["slug"] in live]
     page = (ROOT / "games/index.html").read_text(encoding="utf-8")
-    out += re.findall(r'href="/game/([a-z0-9-]+)/"', page)
+    out += [slug for slug in re.findall(r'href="/game/([a-z0-9-]+)/"', page) if slug in live]
     return list(dict.fromkeys(out))
 
 
 def main(argv):
-    want = argv or [s for s in grid_slugs()
-                    if '/game/%s/"' % s not in (ROOT / "index.html").read_text(encoding="utf-8")
-                    or any(True for _ in [0])]
-    if not argv:
-        want = grid_slugs()
+    cards, links, removed = clean_listings()
+    print(f"unpublished removed: {cards} cards, {links} text links, {len(removed)} slugs")
+    want = argv or grid_slugs()
     added = 0
     for slug in want:
+        if not any(eligible(slug, pre) for pre in LANGS):
+            print(f"{slug}: not published/indexable; no cards added")
+            continue
         # a slug whose art is only in assets/icons/v2/ needs no old-layout version
         ver = "v2" if v2_icon(slug, "en") else icon_ver(slug)
         touched = []
         for path, lang, prefix, anchor in targets(slug):
+            if not eligible(slug, "" if lang == "en" else lang):
+                continue
             p = ROOT / path
             if not p.exists():
                 print("   %-34s MISSING PAGE" % path)
@@ -189,6 +181,8 @@ def main(argv):
             p.write_text(s[:b] + card(slug, lang, prefix, ver) + s[b:], encoding="utf-8")
             touched.append(path)
         for lang in ("en", "ar", "fr"):
+            if not eligible(slug, "" if lang == "en" else lang):
+                continue
             jp = ROOT / "assets" / "data" / ("search-%s.json" % lang)
             data = json.loads(jp.read_text(encoding="utf-8"))
             if any(row[0] == slug for row in data):
