@@ -21,11 +21,16 @@ import subprocess
 import sys
 import urllib.request
 
-HARD = ["مش", "اللي", "يعني", "بقى", "لسه", "كده", "بقت", "إيه", "هيبقى", "مينفعش",
+HARD = ["مش", "اللي", "بقى", "لسه", "كده", "بقت", "إيه", "هيبقى", "مينفعش",
         "دلوقتي", "عشان", "إزاي", "ليه", "مفيش", "ده", "عايز", "بتدوس", "بيبقى",
         "بتشتغل", "بيخلي", "بتتعامل", "بتبدأ"]
-WARN = ["فيه", "زي", "كمان", "خلي", "شوف", "حاجة"]
-AR = "\u0621-\u064A"
+WARN = ["فيه", "زي", "كمان", "خلي", "شوف", "حاجة", "يعني"]
+# "يعني" moved to WARN on 17 Dec: "وهذا يعني أن" is the MSA verb, and no regex separates it
+# from the colloquial filler. Same reasoning as فيه and زي (Main, 17 Dec 18:30).
+# Arabic letters plus the diacritics that sit inside a word: a shadda or a tanween between
+# the letters would otherwise break the boundary test and match "ده" inside "تحدّده", or
+# "مش" inside "مشّى" - both correct MSA, both wrongly flagged before 17 Dec.
+AR = "\u0621-\u064A\u064B-\u0652\u0670\u06D6-\u06ED\u0640"
 
 
 def _rx(terms):

@@ -53,6 +53,12 @@
       "فيه": 3
     }
   },
+  "ar/game/dodge-the-bull/index.html": {
+    "hard": {},
+    "warn": {
+      "فيه": 1
+    }
+  },
   "ar/game/draw-crash-race/index.html": {
     "hard": {},
     "warn": {
@@ -90,6 +96,12 @@
       "فيه": 5
     }
   },
+  "ar/game/flying-robot-transform-car-games/index.html": {
+    "hard": {},
+    "warn": {
+      "فيه": 2
+    }
+  },
   "ar/game/formula-car-circuit-racing/index.html": {
     "hard": {},
     "warn": {
@@ -124,6 +136,13 @@
       "فيه": 3
     }
   },
+  "ar/game/jump-rally/index.html": {
+    "hard": {},
+    "warn": {
+      "فيه": 2,
+      "يعني": 2
+    }
+  },
   "ar/game/jungle-run/index.html": {
     "hard": {},
     "warn": {
@@ -148,6 +167,12 @@
       "كمان": 1
     }
   },
+  "ar/game/m5-cs-winter-drift/index.html": {
+    "hard": {},
+    "warn": {
+      "فيه": 1
+    }
+  },
   "ar/game/moto-escape-keyboard-1-speed/index.html": {
     "hard": {},
     "warn": {
@@ -164,6 +189,18 @@
     "hard": {},
     "warn": {
       "فيه": 1
+    }
+  },
+  "ar/game/obby-drive-your-car-as-far-as-possible/index.html": {
+    "hard": {},
+    "warn": {
+      "فيه": 5
+    }
+  },
+  "ar/game/obby-supercar-race-on-keyboard/index.html": {
+    "hard": {},
+    "warn": {
+      "فيه": 5
     }
   },
   "ar/game/one-more-descent/index.html": {
@@ -189,6 +226,27 @@
     "hard": {},
     "warn": {
       "فيه": 5
+    }
+  },
+  "ar/game/robot-sumo/index.html": {
+    "hard": {},
+    "warn": {
+      "فيه": 1,
+      "يعني": 1
+    }
+  },
+  "ar/game/save-the-earth-with-slaps/index.html": {
+    "hard": {},
+    "warn": {
+      "حاجة": 1,
+      "فيه": 1
+    }
+  },
+  "ar/game/slope-goal-3d/index.html": {
+    "hard": {},
+    "warn": {
+      "فيه": 3,
+      "يعني": 2
     }
   },
   "ar/game/the-visitor/index.html": {
@@ -229,6 +287,12 @@
       "زي": 1,
       "فيه": 4,
       "كمان": 1
+    }
+  },
+  "ar/game/wild-horse-simulator-racing-games/index.html": {
+    "hard": {},
+    "warn": {
+      "فيه": 3
     }
   },
   "ar/game/wrong-lane-on-the-edge/index.html": {
