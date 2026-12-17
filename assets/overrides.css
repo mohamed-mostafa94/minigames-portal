@@ -702,8 +702,10 @@ body:not(.playing):not(.expanded) .b2-play.b2-play.b2-play .b2-gcard #stage:not(
 .poster .play-req{max-width:min(100%,30ch)!important;text-align:center!important;margin-top:0!important}
 .poster-veil{background:linear-gradient(rgba(8,6,20,.66),rgba(8,6,20,.88))!important}
 @media(max-width:759px){
-  .poster{gap:8px!important;padding:10px 8px!important}
-  .poster .poster-logo{width:clamp(72px,24%,104px)!important}
-  .poster .play-circle{width:46px!important;height:46px!important}
+  .poster{gap:6px!important;padding:8px 8px!important}
+  .poster .poster-logo{width:clamp(56px,18%,80px)!important}
+  .poster .play-circle{width:40px!important;height:40px!important}
   .poster .play-label{font-size:13px!important}
+  .poster .play-hint{font-size:9.5px!important;line-height:1.2!important}
+  .poster .play-req{font-size:11.5px!important;line-height:1.25!important}
 }
