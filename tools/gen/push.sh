@@ -42,6 +42,13 @@ chmod +x "$ASKPASS"
 export BOXGAMES_USER="$U" BOXGAMES_PASS="$P" GIT_ASKPASS="$ASKPASS" GIT_TERMINAL_PROMPT=0
 trap 'rm -f "$ASKPASS"' EXIT
 
+# Check proposed Arabic copy against the current remote before any generator writes.
+git fetch -q origin main || { echo "PUSH BLOCKED: could not read origin/main"; exit 1; }
+if ! python3 tools/gen/arabic_msa_gate.py --changed; then
+  echo "PUSH BLOCKED: Arabic title or description needs review."
+  exit 1
+fi
+
 # The counters on every page come from the pages' own grids, and more than one desk writes at the
 # same time: a number fixed by hand goes stale on the next push. Run it here, on the tree being
 # pushed, and refuse to push a tree whose counters still disagree (Main, 16 Dec 2026).
@@ -197,6 +204,11 @@ if ! git merge-base --is-ancestor origin/main HEAD; then
     echo "PUSH BLOCKED: this branch is not a descendant of origin/main - run git pull (no --rebase), never --force."
     exit 1
   fi
+fi
+
+if ! python3 tools/gen/arabic_msa_gate.py --changed --check; then
+  echo "PUSH BLOCKED: Arabic copy or its report changed during the gates."
+  exit 1
 fi
 
 git push "https://${U}:${P}@github.com/mohamed-mostafa94/minigames-portal.git" HEAD:main 2>&1 | tail -5

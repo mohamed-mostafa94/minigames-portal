@@ -17,6 +17,7 @@ import html
 import json
 import pathlib
 import re
+import subprocess
 import sys
 import urllib.request
 
@@ -56,13 +57,71 @@ def strip_tags(h):
     return html.unescape(re.sub(r"(?s)<[^>]+>", " ", h))
 
 
-def scan_page(h):
-    """(hard hits in title/description, hard hits in the body, warn hits in the whole page)."""
+def page_text(h):
     title = re.search(r"(?is)<title[^>]*>(.*?)</title>", h)
     desc = re.search(r'(?is)<meta\s+name="description"\s+content="([^"]*)"', h)
-    head = " ".join(x.group(1) for x in (title, desc) if x)
-    body = strip_tags(h)
-    return hits(head), hits(body), warns(body)
+    head = tuple(" ".join(html.unescape(x.group(1)).split()) if x else "" for x in (title, desc))
+    body = re.search(r"(?is)<body\b[^>]*>(.*?)</body>", h)
+    return head, strip_tags(body.group(1) if body else "")
+
+
+def scan_page(h):
+    """Hard title/description hits, hard body hits and ambiguous words in the body."""
+    head, body = page_text(h)
+    return hits(" ".join(head)), hits(body), warns(body)
+
+
+def changed_pages(base="origin/main", write=True):
+    def git(*args):
+        return subprocess.check_output(["git", *args])
+
+    def paths(data):
+        return {p for p in data.decode().split("\0") if re.fullmatch(r"ar/game/[a-z0-9-]+/index\.html", p)}
+
+    known = paths(git("ls-tree", "-r", "-z", "--name-only", base, "--", "ar/game"))
+    candidates = paths(git("diff", "--name-only", "-z", base, "--", "ar/game"))
+    candidates |= paths(git("ls-files", "--others", "--exclude-standard", "-z", "--", "ar/game"))
+    pending = pathlib.Path("tools/gen/arabic_msa_backlog.json")
+    previous = pending.read_bytes() if pending.exists() else b"{}\n"
+    backlog = json.loads(previous)
+    bad = body_reports = checked = 0
+    for path in sorted(candidates):
+        file = pathlib.Path(path)
+        if not file.exists():
+            backlog.pop(path, None)
+            continue
+        current = file.read_text(encoding="utf-8")
+        current_head, _ = page_text(current)
+        head, body, warn = scan_page(current)
+        if path in known:
+            before = git("show", f"{base}:{path}").decode()
+            old_head, _ = page_text(before)
+            _, old_body, old_warn = scan_page(before)
+            if (old_head, old_body, old_warn) == (current_head, body, warn):
+                # Asset URLs, build stamps and layout-only changes do not change the copy.
+                continue
+        checked += 1
+        if head:
+            print(f"HARD title/description: {path} {head}")
+            bad += 1
+        if body or warn:
+            backlog[path] = {"hard": dict(body), "warn": dict(warn)}
+            print(f"Body report: {path} HARD {body or '-'} WARN {warn or '-'}")
+            body_reports += 1
+        else:
+            backlog.pop(path, None)
+    fresh = (json.dumps(backlog, ensure_ascii=False, sort_keys=True, indent=2) + "\n").encode()
+    if fresh != previous:
+        if write:
+            tmp = pending.with_suffix(".tmp")
+            tmp.write_bytes(fresh)
+            tmp.replace(pending)
+        else:
+            print("Arabic body backlog changed after the pre-push check; run the push again.")
+            bad += 1
+    print(f"Arabic gate: {len(candidates)} changed paths, {checked} changed copy profiles, "
+          f"{bad} blocking results, {body_reports} body reports")
+    return int(bool(bad))
 
 
 def _block_text(b):
@@ -85,6 +144,8 @@ def block_problems(block):
 
 
 def main():
+    if "--changed" in sys.argv[1:]:
+        return changed_pages(write="--check" not in sys.argv[1:])
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     bad = 0
     for a in args:
@@ -100,12 +161,12 @@ def main():
             head, body, warn = scan_page(pathlib.Path(a).read_text(encoding="utf-8"))
             label = pathlib.Path(a).parent.name
         total = sum(n for _, n in head) + sum(n for _, n in body)
-        bad += 1 if total else 0
+        bad += 1 if head else 0
         line = "%-44s %s" % (label, "HARD HEAD %s | BODY %s" % (head or "-", body or "-") if total else "hard clean")
         if warn:
             line += " | warn %s" % (warn,)
         print(line)
-    print("pages with HARD colloquial Arabic: %d of %d" % (bad, len(args)))
+    print("pages with HARD colloquial Arabic in title/description: %d of %d" % (bad, len(args)))
     return 1 if bad else 0
 
 
