@@ -1,0 +1,262 @@
+{
+ "slug": "extreme-car-driving-stunts",
+ "name": "Extreme Car Driving Stunts",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "racing",
+ "platform": "Phone and computer",
+ "player_size": [
+  1280,
+  720
+ ],
+ "gar_source": "default",
+ "embed": "https://playgama.com/export/game/extreme-car-driving-stunts",
+ "og_image": "https://boxgames.online/assets/shots/extreme-car-driving-stunts-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/extreme-car-driving-stunts-240.webp",
+  "120": "/assets/icons/v2/extreme-car-driving-stunts-120.webp"
+ },
+ "lede": {
+  "en": "Extreme Car Driving Stunts is a driving simulator from Playgama about mega ramps and sky tracks: a tuned supercar, a jump that is decided before take-off, and a landing that decides everything else.",
+  "ar": "Extreme Car Driving Stunts محاكي سواقة من Playgama عن المطبات العملاقة ومسارات في السما: سوبركار مظبوطة، ونطة بتتقرر قبل الطلوع، ونزلة بتقرر الباقي.",
+  "fr": "Extreme Car Driving Stunts est un simulateur de conduite de Playgama autour des méga rampes et des pistes célestes : une supercar réglée, un saut décidé avant le décollage, et un atterrissage qui décide du reste."
+ },
+ "controls": {
+  "en": [
+   "The publisher's page for this game states no control scheme, so this page does not invent one. The game is listed for desktop and mobile. A stunt driving game of this shape normally uses the keyboard on a computer and on-screen steering and pedals on a phone, and the exact inputs appear on the first screen of the game itself."
+  ],
+  "ar": [
+   "صفحة الناشر للعبة دي مش ذاكرة أي طريقة تحكم، والصفحة دي مش هتخترع واحدة. اللعبة متسجلة للكمبيوتر والموبايل. لعبة حركات سواقة بالشكل ده عادة بتستخدم الكيبورد على الكمبيوتر ودركسيون ودواسات على الشاشة على الموبايل، والمدخلات بالظبط بتظهر على أول شاشة جوه اللعبة."
+  ],
+  "fr": [
+   "La page de l'éditeur n'indique aucune commande pour ce jeu, et cette page n'en invente pas. Le jeu est annoncé pour ordinateur et mobile. Un jeu de figures automobiles de cette forme utilise normalement le clavier sur ordinateur et une direction avec des pédales à l'écran sur téléphone, et les entrées exactes s'affichent sur le premier écran du jeu."
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Extreme Car Driving Stunts, mega ramps on sky tracks",
+   "description": "A stunt driving simulator: mega ramps, sky tracks and a tuned supercar whose jump is decided before it leaves the ground. Free in the browser."
+  },
+  "ar": {
+   "title": "Extreme Car Driving Stunts، مطبات عملاقة على مسارات في السما",
+   "description": "محاكي حركات سواقة: مطبات عملاقة، ومسارات في السما، وسوبركار مظبوطة النطة بتتقرر قبل ما تسيب الأرض. مجانًا في المتصفح."
+  },
+  "fr": {
+   "title": "Extreme Car Driving Stunts, méga rampes sur pistes célestes",
+   "description": "Un simulateur de figures automobiles : méga rampes, pistes dans le ciel et une supercar dont le saut se décide avant de quitter le sol."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What the picture says it is",
+    "p": [
+     "The key art is a dark supercar with red stripes, sitting low on a clean surface, shot from the front quarter so the whole shape is visible. There is no ramp in the frame and no sky track either, which is honest: the car is the constant, and the ramps are what you go looking for.",
+     "The front-quarter shot is not a photography choice: that angle shows the car's width and length, and those are the numbers every jump in the game is calculated on."
+    ]
+   },
+   {
+    "h2": "A ramp is arithmetic, not courage",
+    "p": [
+     "The publisher describes mega ramps and sky tracks, and the thing about a ramp is that everything it asks is decided before the wheels leave it. Speed at the lip, angle of the car, which way the nose is pointing: get one of those wrong and no amount of steering in the air will fix it. What looks like bravery on screen is a calculation made a second earlier."
+    ]
+   },
+   {
+    "h2": "Sky tracks remove the safety net",
+    "p": [
+     "A track in the sky has no verge, no wall and no run-off. The edge of the track is the end of the attempt, which changes what a mistake costs: on a normal road a bad landing is a slow corner, and up here it is the whole run. That is why the game is about the approach rather than the flight."
+    ]
+   },
+   {
+    "h2": "The supercar is the instrument",
+    "p": [
+     "The publisher mentions a supercar and customising it, and in a stunt game the car is the instrument rather than the subject. Weight distribution decides how it rotates in the air, the suspension decides what the landing does to the body, and the setup that makes a jump easy makes the landing hard. Tuning is how you choose which half of the stunt you want to be good at."
+    ]
+   },
+   {
+    "h2": "Landing is the only score",
+    "p": [
+     "In a stunt game the flight is the part everyone watches and the landing is the part that counts. A car that lands on its wheels keeps the run; a car that lands on its roof ends it, and the distance covered in the air stops mattering. That asymmetry is the whole tension: the further you jump, the more the landing has to be right."
+    ]
+   },
+   {
+    "h2": "How a session feels",
+    "p": [
+     "A session starts with a car that is too fast for the first ramp and ends with a car that is exactly fast enough, and nothing about the car has changed. The difference is a number the player is now carrying in their head: the speed at which this ramp, with this car, lands on four wheels.",
+     "And the run gets faster without the ramp changing, because the number in your head has become more accurate, which is real progress even when the screen looks the same."
+    ]
+   },
+   {
+    "h2": "Phone or computer",
+    "p": [
+     "The publisher lists the game for desktop and mobile. A stunt needs a precise approach speed, and on a phone the pedals cover part of the screen where the ramp is. On a computer the keyboard gives firmer inputs and the whole approach stays visible. Neither version changes the jump, they change how precisely you can set the speed before it."
+    ]
+   },
+   {
+    "h2": "What this page does not claim",
+    "p": [
+     "This page has not taken a jump. It works from the publisher's own description, the tags on the game's page and the key art, and it stays inside them. It does not invent a number of ramps, a car list or a scoring rule, because the publisher's page does not state them, and an invented number would be worse than a missing one."
+    ]
+   }
+  ],
+  "ar": [
+   {
+    "h2": "الصورة بتقول إيه",
+    "p": [
+     "صورة اللعبة سوبركار غامقة بخطوط حمرا، قاعدة واطية على سطح نضيف، مصورة من قدام-جنب عشان الشكل كله يبان. مفيش في الإطار مطب ولا مسار في السما، وده صادق: العربية هي الثابت، والمطبات هي اللي إنت بتروح تدور عليها.",
+     "واللقطة من قدام-جنب مش تفصيلة تصوير: الزاوية دي هي اللي بتبين عرض العربية وطولها، وهما الرقمين اللي بيتحسب عليهم أي نطة في اللعبة."
+    ]
+   },
+   {
+    "h2": "المطب حساب مش شجاعة",
+    "p": [
+     "الناشر بيوصف مطبات عملاقة ومسارات في السما، والحكاية في المطب إن كل حاجة بيسألها بتتقرر قبل ما العجل يسيبها. السرعة عند الحرف، وزاوية العربية، والمقدمة بتشاور على فين: لو واحدة منهم غلط، مفيش أي دركسيون في الهوا هيصلحها. اللي شكله شجاعة على الشاشة هو حساب اتعمل قبلها بثانية.",
+     "واللي بيفرق إن المطب بيسأل سؤال واحد بس: إنت داخل بسرعة قد إيه. الباقي كله نتيجة، واللي بيتعلم بيسأل السؤال ده قبل ما يشوف المطب مش وهو فوقه."
+    ]
+   },
+   {
+    "h2": "مسارات السما بتشيل شبكة الأمان",
+    "p": [
+     "المسار في السما مفيهوش رصيف ولا حيطة ولا مساحة تخرج فيها. حرف المسار هو نهاية المحاولة، وده بيغيّر تكلفة الغلطة: على طريق عادي النزلة الوحشة منحنى بطيء، وهنا هي المشوار كله. عشان كده اللعبة عن الاقتراب مش عن الطيران.",
+     "واللي بيخلي المسارات دي صعبة إن الغلطة فيها بتبان فورًا ومفيش فرصة تصحح في الهوا: العربية بتمشي في خط بترمي بيه نفسها، واللي بيتحكم فيه هو اللي عمله قبل الطلوع.",
+     "ولو نزلت على حرف المسار، مفيش حاجة تلمك، والفرق بين المسار ده وأي مسار تاني إن الغلطة مش بتتصحح في المشوار نفسه."
+    ]
+   },
+   {
+    "h2": "السوبركار هي الأداة",
+    "p": [
+     "الناشر بيذكر سوبركار وتخصيصها، وفي لعبة حركات العربية أداة مش موضوع. توزيع الوزن بيحدد إزاي بتلف في الهوا، والتعليق بيحدد النزلة بتعمل إيه في البودي، والضبط اللي بيخلي النطة سهلة بيخلي النزلة صعبة. التظبيط هو إزاي بتختار أنهي نص من الحركة عايز تبقى شاطر فيه.",
+     "والعربية نفسها بتتحسب في الهوا: الوزن اللي ورا بيخلي المقدمة ترفع، والوزن اللي قدام بيخلي النزلة أنضف، ومفيش ضبط واحد بيخدم كل المطبات."
+    ]
+   },
+   {
+    "h2": "النزلة هي النتيجة الوحيدة",
+    "p": [
+     "في لعبة حركات الطيران هو الجزء اللي الكل بيتفرج عليه، والنزلة هي اللي بتتحسب. عربية بتنزل على عجلها بتكمل، وعربية بتنزل على سقفها بتنهي المشوار، والمسافة اللي قطعتها في الهوا بتبطّل تفرق. عدم التوازن ده هو كل التوتر: كل ما تنط أبعد، كل ما النزلة لازم تبقى مظبوطة أكتر.",
+     "واللي بيميز لاعب شاطر إنه عارف السرعة اللي بينزل بيها على عجل، ومش بيحاول يجيب أطول نطة، هو بيجيب النطة اللي يعرف ينزلها."
+    ]
+   },
+   {
+    "h2": "الجلسة حاسس بإيه",
+    "p": [
+     "الجلسة بتبدأ بعربية سريعة زيادة على أول مطب، وتخلص بعربية سرعتها مظبوط بالظبط، ومفيش حاجة في العربية اتغيرت. الفرق رقم اللاعب بقى شايله في دماغه: السرعة اللي المطب ده، بالعربية دي، بينزل بيها على أربع عجل.",
+     "والمشوار بيسرع من غير ما المطب يتغير، لأن الرقم اللي في دماغك بقى أدق، وده تقدم حقيقي حتى لو الشاشة زي ما هي."
+    ]
+   },
+   {
+    "h2": "موبايل ولا كمبيوتر",
+    "p": [
+     "الناشر بيذكر اللعبة للكمبيوتر والموبايل. الحركة محتاجة سرعة اقتراب مظبوطة، وعلى الموبايل الدواسات بتغطي جزء من الشاشة اللي فيه المطب. وعلى الكمبيوتر الكيبورد بيدي مدخلات أثبت والاقتراب كله بيفضل باين. ولا نسخة بتغير النطة، بس بيغيّروا دقة ضبط السرعة قبلها.",
+     "وعلى الموبايل الدواسات بتشيل جزء من الشاشة، وده في لعبة زي دي بيفرق أكتر من أي حاجة تانية، لأن الجزء اللي مش باين هو نفس الجزء اللي فيه المطب."
+    ]
+   },
+   {
+    "h2": "الصفحة دي مش بتدّعي إيه",
+    "p": [
+     "الصفحة دي مانطتش. بتشتغل من وصف الناشر نفسه، ومن الوسوم اللي على صفحة اللعبة، ومن صورة اللعبة، وبتلتزم بيهم. مش بتخترع عدد مطبات ولا قائمة عربيات ولا قاعدة نقاط، لأن صفحة الناشر مش ذاكرة حاجة منهم، والرقم المخترع أسوأ من الرقم الناقص."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce que l'image annonce",
+    "p": [
+     "L'image principale montre une supercar sombre à bandes rouges, basse sur une surface nette, photographiée de trois quarts avant pour que toute la forme soit visible. Il n'y a ni rampe ni piste céleste dans le cadre, et c'est honnête : la voiture est la constante, les rampes sont ce que l'on va chercher.",
+     "La vue de trois quarts avant n'est pas un choix photographique : cet angle montre la largeur et la longueur de la voiture, les nombres sur lesquels chaque saut se calcule."
+    ]
+   },
+   {
+    "h2": "Une rampe est un calcul",
+    "p": [
+     "L'éditeur décrit des méga rampes et des pistes célestes, et le propre d'une rampe est que tout ce qu'elle demande se décide avant que les roues la quittent. Vitesse au bord, angle de la voiture, direction du nez : si un seul est faux, aucun coup de volant en l'air ne le corrigera. Ce qui ressemble à du courage est un calcul fait une seconde plus tôt."
+    ]
+   },
+   {
+    "h2": "Les pistes célestes ôtent le filet",
+    "p": [
+     "Une piste dans le ciel n'a ni bas-côté, ni mur, ni dégagement. Le bord de la piste est la fin de la tentative, ce qui change le coût d'une erreur : sur une route normale un mauvais atterrissage est un virage lent, ici c'est toute la course. C'est pourquoi le jeu porte sur l'approche et non sur le vol."
+    ]
+   },
+   {
+    "h2": "La supercar est l'instrument",
+    "p": [
+     "L'éditeur cite une supercar et sa personnalisation, et dans un jeu de figures la voiture est l'instrument plutôt que le sujet. La répartition du poids décide de sa rotation en l'air, la suspension décide de ce que l'atterrissage fait à la caisse, et le réglage qui rend le saut facile rend l'atterrissage difficile. Régler, c'est choisir la moitié de la figure où l'on veut être bon."
+    ]
+   },
+   {
+    "h2": "L'atterrissage est le seul score",
+    "p": [
+     "Dans un jeu de figures, le vol est ce que tout le monde regarde et l'atterrissage ce qui compte. Une voiture qui retombe sur ses roues continue ; une voiture qui retombe sur le toit termine la course, et la distance parcourue en l'air cesse de compter. Cette asymétrie est toute la tension : plus on saute loin, plus l'atterrissage doit être juste."
+    ]
+   },
+   {
+    "h2": "Ce que donne une session",
+    "p": [
+     "Une session commence avec une voiture trop rapide pour la première rampe et finit avec une voiture exactement assez rapide, sans que rien n'ait changé dans la voiture. La différence est un nombre que le joueur porte maintenant dans sa tête : la vitesse à laquelle cette rampe, avec cette voiture, retombe sur quatre roues.",
+     "Et la course s'accélère sans que la rampe change, parce que le nombre dans la tête est devenu plus juste."
+    ]
+   },
+   {
+    "h2": "Téléphone ou ordinateur",
+    "p": [
+     "L'éditeur annonce le jeu pour ordinateur et mobile. Une figure demande une vitesse d'approche précise, et sur téléphone les pédales couvrent une partie de l'écran où se trouve la rampe. Sur ordinateur, le clavier donne des entrées plus fermes et l'approche reste visible. Aucune version ne change le saut : elles changent la précision avec laquelle vous réglez la vitesse avant."
+    ]
+   },
+   {
+    "h2": "Ce que cette page n'affirme pas",
+    "p": [
+     "Cette page n'a sauté aucune rampe. Elle travaille à partir de la description de l'éditeur, des étiquettes de la page du jeu et de l'image principale, et elle s'y tient. Elle n'invente ni nombre de rampes, ni liste de voitures, ni règle de score, parce que la page de l'éditeur ne les indique pas, et un chiffre inventé serait pire qu'un chiffre manquant."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "Do I need to download anything?",
+    "No. The game runs in the browser on Playgama's player, on a computer or a phone."
+   ],
+   [
+    "Does it work on a phone?",
+    "The publisher lists it for desktop and mobile, so yes."
+   ],
+   [
+    "Is it a race?",
+    "The publisher describes stunts on mega ramps and sky tracks, not a race against other drivers."
+   ]
+  ],
+  "ar": [
+   [
+    "محتاج أحمّل حاجة؟",
+    "لأ. اللعبة بتشتغل في المتصفح على مشغّل Playgama، على الكمبيوتر أو الموبايل."
+   ],
+   [
+    "بتشتغل على الموبايل؟",
+    "الناشر مسجلها للكمبيوتر والموبايل، فأيوه."
+   ],
+   [
+    "دي سباق؟",
+    "الناشر بيوصف حركات على مطبات عملاقة ومسارات في السما، مش سباق ضد سواقين تانيين."
+   ]
+  ],
+  "fr": [
+   [
+    "Faut-il télécharger quelque chose ?",
+    "Non. Le jeu tourne dans le navigateur sur le lecteur de Playgama, sur ordinateur ou sur téléphone."
+   ],
+   [
+    "Est-ce que ça marche sur téléphone ?",
+    "L'éditeur l'annonce pour ordinateur et mobile, donc oui."
+   ],
+   [
+    "Est-ce une course ?",
+    "L'éditeur décrit des figures sur des méga rampes et des pistes célestes, pas une course contre d'autres pilotes."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

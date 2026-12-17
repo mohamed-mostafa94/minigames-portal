@@ -277,6 +277,46 @@
       "date": "2026-12-17",
       "reason": "New page from the 17 Dec racing batch. Held noindex until a play test shows the game rendering in the frame; there is no play evidence for it yet.",
       "evidence": "Batch added 2026-12-17 through batch-A/batch-B; no play-test row with a screenshot exists for this slug in tools/gen/play_tests.json."
+    },
+    "m5-cs-winter-drift": {
+      "date": "2026-12-17",
+      "reason": "New racing page, held from search pending checked play evidence.",
+      "evidence": "New page at game/m5-cs-winter-drift/index.html and language copies; no screenshot-backed play result was supplied to this publishing step."
+    },
+    "cars-vs-keyboard": {
+      "date": "2026-12-17",
+      "reason": "New racing page, held from search pending checked play evidence.",
+      "evidence": "New page at game/cars-vs-keyboard/index.html and language copies; no screenshot-backed play result was supplied to this publishing step."
+    },
+    "extreme-car-driving-stunts": {
+      "date": "2026-12-17",
+      "reason": "New racing page, held from search pending checked play evidence.",
+      "evidence": "New page at game/extreme-car-driving-stunts/index.html and language copies; no screenshot-backed play result was supplied to this publishing step."
+    },
+    "flying-robot-transform-car-games": {
+      "date": "2026-12-17",
+      "reason": "New racing page, held from search pending checked play evidence.",
+      "evidence": "New page at game/flying-robot-transform-car-games/index.html and language copies; no screenshot-backed play result was supplied to this publishing step."
+    },
+    "obby-supercar-race-on-keyboard": {
+      "date": "2026-12-17",
+      "reason": "New racing page, held from search pending checked play evidence.",
+      "evidence": "New page at game/obby-supercar-race-on-keyboard/index.html and language copies; no screenshot-backed play result was supplied to this publishing step."
+    },
+    "wild-horse-simulator-racing-games": {
+      "date": "2026-12-17",
+      "reason": "New racing page, held from search pending checked play evidence.",
+      "evidence": "New page at game/wild-horse-simulator-racing-games/index.html and language copies; no screenshot-backed play result was supplied to this publishing step."
+    },
+    "obby-drive-your-car-as-far-as-possible": {
+      "date": "2026-12-17",
+      "reason": "New racing page, held from search pending checked play evidence.",
+      "evidence": "New page at game/obby-drive-your-car-as-far-as-possible/index.html and language copies; no screenshot-backed play result was supplied to this publishing step."
+    },
+    "road-chase-zombie-shooter": {
+      "date": "2026-12-17",
+      "reason": "New racing page, held from search pending checked play evidence.",
+      "evidence": "New page at game/road-chase-zombie-shooter/index.html and language copies; no screenshot-backed play result was supplied to this publishing step."
     }
   },
   "content_holds": {},

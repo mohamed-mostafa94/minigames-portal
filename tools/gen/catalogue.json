@@ -8,8 +8,8 @@
   "two-player": 15,
   "arcade": 206,
   "sports": 38,
-  "racing": 58,
-  "all": 680
+  "racing": 66,
+  "all": 688
  },
  "games": [
   {
@@ -12463,6 +12463,150 @@
     "en": "Pitbike Obby",
     "ar": "Pitbike Obby",
     "fr": "Pitbike Obby"
+   }
+  },
+  {
+   "slug": "m5-cs-winter-drift",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "M5 CS Winter Drift, a rear-drive saloon on snow",
+    "ar": "M5 CS Winter Drift، سيدان دفع خلفي على التلج",
+    "fr": "M5 CS Winter Drift, une propulsion sur la neige"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "M5 CS Winter Drift",
+    "ar": "M5 CS Winter Drift",
+    "fr": "M5 CS Winter Drift"
+   }
+  },
+  {
+   "slug": "cars-vs-keyboard",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Cars VS Keyboard, a course made of keys",
+    "ar": "Cars VS Keyboard، مسار معمول من أزرار",
+    "fr": "Cars VS Keyboard, un parcours fait de touches"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Cars VS Keyboard",
+    "ar": "Cars VS Keyboard",
+    "fr": "Cars VS Keyboard"
+   }
+  },
+  {
+   "slug": "extreme-car-driving-stunts",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Extreme Car Driving Stunts, mega ramps on sky tracks",
+    "ar": "Extreme Car Driving Stunts، مطبات عملاقة على مسارات في السما",
+    "fr": "Extreme Car Driving Stunts, méga rampes sur pistes célestes"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Extreme Car Driving Stunts",
+    "ar": "Extreme Car Driving Stunts",
+    "fr": "Extreme Car Driving Stunts"
+   }
+  },
+  {
+   "slug": "flying-robot-transform-car-games",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Flying Robot Transform Car Games, drive and fly",
+    "ar": "Flying Robot Transform Car Games، سوق وطير",
+    "fr": "Flying Robot Transform Car Games, rouler et voler"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Flying Robot Transform Car Games",
+    "ar": "Flying Robot Transform Car Games",
+    "fr": "Flying Robot Transform Car Games"
+   }
+  },
+  {
+   "slug": "obby-supercar-race-on-keyboard",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Obby: Supercar Race on Keyboard, collect cars, gain speed",
+    "ar": "Obby: Supercar Race on Keyboard، اجمع عربيات وزوّد سرعتك",
+    "fr": "Obby: Supercar Race on Keyboard, collecter et accélérer"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Obby: Supercar Race on Keyboard",
+    "ar": "Obby: Supercar Race on Keyboard",
+    "fr": "Obby: Supercar Race on Keyboard"
+   }
+  },
+  {
+   "slug": "wild-horse-simulator-racing-games",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Wild Horse Simulator Racing Games, a farm and a race",
+    "ar": "Wild Horse Simulator Racing Games، مزرعة وسباق",
+    "fr": "Wild Horse Simulator Racing Games, une ferme et une course"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Wild Horse Simulator Racing Games",
+    "ar": "Wild Horse Simulator Racing Games",
+    "fr": "Wild Horse Simulator Racing Games"
+   }
+  },
+  {
+   "slug": "obby-drive-your-car-as-far-as-possible",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Obby: Drive Your Car as Far as Possible, a distance run",
+    "ar": "Obby: Drive Your Car as Far as Possible، مشوار مسافة",
+    "fr": "Obby: Drive Your Car as Far as Possible, une course de distance"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Obby: Drive Your Car as Far as Possible",
+    "ar": "Obby: Drive Your Car as Far as Possible",
+    "fr": "Obby: Drive Your Car as Far as Possible"
+   }
+  },
+  {
+   "slug": "road-chase-zombie-shooter",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Road Chase: Zombie Shooter, driving and shootouts",
+    "ar": "Road Chase: Zombie Shooter، سواقة ومعارك نار",
+    "fr": "Road Chase: Zombie Shooter, conduite et fusillades"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Road Chase: Zombie Shooter",
+    "ar": "Road Chase: Zombie Shooter",
+    "fr": "Road Chase: Zombie Shooter"
    }
   }
  ]

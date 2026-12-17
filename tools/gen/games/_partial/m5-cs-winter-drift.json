@@ -1,0 +1,261 @@
+{
+ "slug": "m5-cs-winter-drift",
+ "name": "M5 CS Winter Drift",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "racing",
+ "platform": "Phone and computer",
+ "player_size": [
+  1280,
+  720
+ ],
+ "gar_source": "default",
+ "embed": "https://playgama.com/export/game/m5-cs-winter-drift",
+ "og_image": "https://boxgames.online/assets/shots/m5-cs-winter-drift-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/m5-cs-winter-drift-240.webp",
+  "120": "/assets/icons/v2/m5-cs-winter-drift-120.webp"
+ },
+ "lede": {
+  "en": "M5 CS Winter Drift is a driving game from Playgama about the one surface that makes a fast car honest: snow, a rear-wheel-drive saloon, and physics that stop being polite.",
+  "ar": "M5 CS Winter Drift لعبة سواقة من Playgama عن السطح الوحيد اللي بيخلي العربية السريعة صادقة: تلج، وسيدان بدفع خلفي، وفيزيا بتبطّل تجاملة.",
+  "fr": "M5 CS Winter Drift est un jeu de conduite de Playgama sur la seule surface qui rend une voiture rapide honnête : la neige, une berline à propulsion, et une physique qui cesse d'être polie."
+ },
+ "controls": {
+  "en": [
+   "The publisher's page for this game states no control scheme, so this page does not invent one. The game is listed for desktop, iOS and Android. A drifting game of this shape normally uses the keyboard on a computer and on-screen steering and pedals on a phone, and the exact inputs appear on the first screen of the game itself."
+  ],
+  "ar": [
+   "صفحة الناشر للعبة دي مش ذاكرة أي طريقة تحكم، والصفحة دي مش هتخترع واحدة. اللعبة متسجلة للكمبيوتر والآيفون والأندرويد. لعبة دريفت بالشكل ده عادة بتستخدم الكيبورد على الكمبيوتر ودركسيون ودواسات على الشاشة على الموبايل، والمدخلات بالظبط بتظهر على أول شاشة جوه اللعبة."
+  ],
+  "fr": [
+   "La page de l'éditeur n'indique aucune commande pour ce jeu, et cette page n'en invente pas. Le jeu est annoncé pour ordinateur, iOS et Android. Un jeu de drift de cette forme utilise normalement le clavier sur ordinateur et une direction avec des pédales à l'écran sur téléphone, et les entrées exactes s'affichent sur le premier écran du jeu."
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "M5 CS Winter Drift, a rear-drive saloon on snow",
+   "description": "A drifting game on snow: a rear-wheel-drive saloon, realistic physics and a car you can tune. Free in the browser on phone or computer."
+  },
+  "ar": {
+   "title": "M5 CS Winter Drift، سيدان دفع خلفي على التلج",
+   "description": "لعبة دريفت على التلج: سيدان بدفع خلفي، وفيزيا واقعية، وعربية تقدر تظبطها. مجانًا في المتصفح على الموبايل أو الكمبيوتر."
+  },
+  "fr": {
+   "title": "M5 CS Winter Drift, une propulsion sur la neige",
+   "description": "Un jeu de drift sur neige : une berline à propulsion, une physique réaliste et une voiture à régler. Gratuit dans le navigateur, sur téléphone ou ordinateur."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What the picture says it is",
+    "p": [
+     "The key art is a dark saloon on a snow-covered road, side-on, with the wheels turned into a slide and snow coming off the rear tyres. Behind it there is a treeline and nothing else. No rival, no crowd, no finish line. The picture is a car being asked to do something the surface does not want it to do."
+    ]
+   },
+   {
+    "h2": "Snow is the whole point",
+    "p": [
+     "The publisher puts winter and drift in the name and then says the game is built on realistic driving physics. Those two things belong together: on dry tarmac a powerful car hides its weight behind grip, and on snow the weight is all you can feel. A surface with less grip does not make the game easier, it makes every input visible."
+    ]
+   },
+   {
+    "h2": "Rear-wheel drive is a different lesson",
+    "p": [
+     "A rear-driven car turns because the back steps out, and that is exactly what snow makes easy and dangerous at the same time. Too much throttle and the car spins; too little and it understeers into the snowbank. The window between those two is where the game is played, and it moves with speed, steering angle and what the tyres did a second ago.",
+     "The order matters as much as the amount: when the slide starts, when you let it run and when you take it back is the whole technique, and the throttle alone never covers it."
+    ]
+   },
+   {
+    "h2": "Tuning before the slide",
+    "p": [
+     "The publisher lists car tuning as part of the game, and in a drift game the tuning is the strategy: a car set up to rotate easily is a car that is hard to catch, and a car set up to grip is one that will not slide at all. Neither is wrong. The setup is how you choose which mistake you are willing to make."
+    ]
+   },
+   {
+    "h2": "One player, no clock to blame",
+    "p": [
+     "The publisher tags the game one player, and that removes the two things that usually explain a bad run: traffic and rivals. What is left is the surface and the car, and both behave the same way every time. That is a good thing in a physics game, because it means a mistake is repeatable, and a repeatable mistake can be fixed."
+    ]
+   },
+   {
+    "h2": "How a session feels",
+    "p": [
+     "A session starts with a car that will not turn and ends with a car that turns too much, and the interesting part is in between. The first slides are accidents; the ones after that are decisions. Nothing about the car changes between them except your right foot, which is the point of a drift game.",
+     "What makes a session enjoyable is that nothing is outside your hands: no other car pushing you, no clock running out, just you, the surface and a car asking the same question."
+    ]
+   },
+   {
+    "h2": "Phone or computer",
+    "p": [
+     "The publisher lists the game for desktop, iOS and Android. A drift needs small, early corrections, and on a phone the steering sits under a thumb that is also covering part of the road. On a computer the keyboard gives firmer, more repeatable inputs. Neither version puts more grip on the snow, they change how precisely you can ask for the slide."
+    ]
+   },
+   {
+    "h2": "What this page does not claim",
+    "p": [
+     "This page has not driven on this snow. It works from the publisher's own description, the tags on the game's page and the key art, and it stays inside them. It does not invent a car list, a track count or a scoring rule, because the publisher's page does not state them, and an invented number would be worse than a missing one."
+    ]
+   }
+  ],
+  "ar": [
+   {
+    "h2": "الصورة بتقول إيه",
+    "p": [
+     "صورة اللعبة سيدان غامق على طريق مغطي بالتلج، من الجنب، والعجل ملفوف في زحلقة والتلج طاير من العجل الخلفي. وراها صف شجر ومفيش حاجة تانية. مفيش منافس ولا جمهور ولا خط نهاية. الصورة عربية بيتطلب منها تعمل حاجة السطح مش عايزها.",
+     "والشكل الجانبي للعربية مش اختيار فني: الجنب هو اللي بيوريك الزاوية اللي العربية شايلة بيها، وهي الزاوية اللي كل اللعبة بتتحكم فيها."
+    ]
+   },
+   {
+    "h2": "التلج هو الموضوع كله",
+    "p": [
+     "الناشر بيحط الشتا والدريفت في الاسم وبعدين بيقول إن اللعبة مبنية على فيزيا سواقة واقعية. الحاجتين مربوطين: على أسفلت ناشف العربية القوية بتخبي وزنها ورا التماسك، وعلى التلج الوزن هو كل اللي بتحسه. السطح اللي تماسكه أقل مش بيخلي اللعبة أسهل، هو بيخلي كل لمسة باينة.",
+     "والفرق بين التلج والأسفلت مش إن التلج صعب، هو إن التلج بيوريك اللي الأسفلت كان مخبيه: وزن العربية وهو بيلف، والعجل اللي مش لاحق، والمسافة اللي بتاخدها عشان تقف."
+    ]
+   },
+   {
+    "h2": "الدفع الخلفي درس مختلف",
+    "p": [
+     "العربية بدفع خلفي بتلف لأن الضهر بيسيب، وده بالظبط اللي التلج بيخليه سهل وخطير في نفس الوقت. بنزين زيادة والعربية بتلف حول نفسها؛ وبنزين قليل والعربية بتزحلق على قدام لحد الرصيف. الشباك اللي بين الاتنين هو مكان اللعب، وهو بيتحرك مع السرعة وزاوية الدركسيون واللي الكاوتش عمله قبلها بثانية.",
+     "واللي بيتعلم بسرعة بيلاقي إن الدركسيون لوحده مش كفاية، والبنزين لوحده مش كفاية، واللي بيفرق هو الترتيب: إنت بتبدأ الزحلقة إمتى، وبتسيبها إمتى، وامتى ترجع تعدّل."
+    ]
+   },
+   {
+    "h2": "التظبيط قبل الزحلقة",
+    "p": [
+     "الناشر بيذكر تظبيط العربية كجزء من اللعبة، وفي لعبة دريفت التظبيط هو الاستراتيجية: عربية مظبوطة إنها تلف بسهولة هي عربية صعب تلحقها، وعربية مظبوطة إنها تمسك هي عربية مش هتزحلق خالص. ولا واحد منهم غلط. الضبط هو إزاي بتختار أنهي غلطة إنت مستعد تعملها.",
+     "والضبط بيتاخد في الجراج، ومش بتقدر تغيّره وأنت في نص الزحلقة، فالقرار بيبقى قبل ما تدوس، واللي بيتعلم بيسأل نفسه بعد كل مشوار: الغلطة كانت في السواقة ولا في الضبط؟"
+    ]
+   },
+   {
+    "h2": "لاعب واحد ومفيش ساعة تلومها",
+    "p": [
+     "الناشر موسوم اللعبة لاعب واحد، وده بيشيل الحاجتين اللي عادة بيشرحوا المشوار الوحش: الزحمة والمنافسين. اللي بيفضل هو السطح والعربية، والاتنين بيتصرفوا بنفس الطريقة كل مرة. وده كويس في لعبة فيزيا، لأن معناه إن الغلطة بتتكرر، والغلطة اللي بتتكرر بتتصحح.",
+     "والسطح الثابت بيدي حاجة مهمة: نفس المنحنى بنفس السرعة بيعمل نفس الحاجة كل مرة، فالتحسن بيبان في الأرقام مش في الإحساس، وده اللي بيخليك تعرف إنك فعلا بتتحسن."
+    ]
+   },
+   {
+    "h2": "الجلسة حاسس بإيه",
+    "p": [
+     "الجلسة بتبدأ بعربية مش عايزة تلف، وتخلص بعربية بتلف أكتر من اللازم، والممتع في النص. أول زحلقتين حوادث؛ واللي بعدهم قرارات. مفيش حاجة في العربية بتتغير بينهم غير رجلك اليمين، وده المقصد من لعبة دريفت.",
+     "واللي بيخلي الجلسة ممتعة إن مفيش حاجة بره إيدك: مفيش عربية تانية تزقك، ومفيش وقت يخلص، فيه إنت والسطح وعربية بتسألك نفس السؤال كل مرة."
+    ]
+   },
+   {
+    "h2": "موبايل ولا كمبيوتر",
+    "p": [
+     "الناشر بيذكر اللعبة للكمبيوتر والآيفون والأندرويد. الدريفت محتاج تصحيحات صغيرة وبدري، وعلى الموبايل الدركسيون تحت إبهامك وهو نفسه بيغطي جزء من الطريق. وعلى الكمبيوتر الكيبورد بيدي مدخلات أثبت وأسهل في التكرار. ولا نسخة بتحط تماسك أكتر على التلج، بس بيغيّروا دقة طلبك للزحلقة.",
+     "والفرق على الموبايل مش في صعوبة اللعبة، هو في دقة الطلب: التصحيح الصغير اللي بيعمل الفرق على الكمبيوتر صعب إنك تعمله بإبهامك بنفس النعومة."
+    ]
+   },
+   {
+    "h2": "الصفحة دي مش بتدّعي إيه",
+    "p": [
+     "الصفحة دي مسوقتش على التلج ده. بتشتغل من وصف الناشر نفسه، ومن الوسوم اللي على صفحة اللعبة، ومن صورة اللعبة، وبتلتزم بيهم. مش بتخترع قائمة عربيات ولا عدد مسارات ولا قاعدة نقاط، لأن صفحة الناشر مش ذاكرة حاجة منهم، والرقم المخترع أسوأ من الرقم الناقص."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce que l'image annonce",
+    "p": [
+     "L'image principale montre une berline sombre sur une route enneigée, vue de côté, les roues engagées dans un dérapage et la neige qui part des pneus arrière. Derrière, une ligne d'arbres et rien d'autre. Ni rivale, ni foule, ni ligne d'arrivée. L'image est une voiture à qui l'on demande ce que la surface ne veut pas accorder."
+    ]
+   },
+   {
+    "h2": "La neige est tout le sujet",
+    "p": [
+     "L'éditeur met l'hiver et le drift dans le nom, puis annonce une physique de conduite réaliste. Les deux vont ensemble : sur l'asphalte sec, une voiture puissante cache son poids derrière l'adhérence ; sur la neige, le poids est tout ce que l'on sent. Une surface moins adhérente ne rend pas le jeu plus facile, elle rend chaque entrée visible."
+    ]
+   },
+   {
+    "h2": "La propulsion est une autre leçon",
+    "p": [
+     "Une propulsion tourne parce que l'arrière décroche, et c'est exactement ce que la neige rend facile et dangereux à la fois. Trop de gaz et la voiture part en tête-à-queue ; pas assez et elle glisse tout droit vers le talus. La fenêtre entre les deux est le terrain de jeu, et elle se déplace avec la vitesse, l'angle de volant et ce que les pneus faisaient une seconde plus tôt.",
+     "L'ordre compte autant que la quantité : quand le dérapage commence, quand on le laisse vivre et quand on le reprend, c'est toute la technique."
+    ]
+   },
+   {
+    "h2": "Régler avant de glisser",
+    "p": [
+     "L'éditeur cite le réglage de la voiture, et dans un jeu de drift le réglage est la stratégie : une voiture réglée pour tourner facilement est difficile à rattraper, une voiture réglée pour adhérer ne glissera pas du tout. Aucun des deux n'est faux. Le réglage est la façon de choisir l'erreur que l'on accepte de faire."
+    ]
+   },
+   {
+    "h2": "Un joueur, pas d'horloge à blâmer",
+    "p": [
+     "L'éditeur étiquette le jeu un joueur, ce qui retire les deux choses qui expliquent d'habitude une mauvaise course : le trafic et les rivaux. Il reste la surface et la voiture, et les deux se comportent de la même façon à chaque fois. C'est une bonne chose dans un jeu de physique, car une erreur reproductible peut être corrigée."
+    ]
+   },
+   {
+    "h2": "Ce que donne une session",
+    "p": [
+     "Une session commence avec une voiture qui ne veut pas tourner et finit avec une voiture qui tourne trop, et l'intérêt est entre les deux. Les premiers dérapages sont des accidents ; les suivants sont des décisions. Rien ne change dans la voiture entre les deux, sauf votre pied droit, et c'est tout le principe.",
+     "Ce qui rend une session agréable, c'est que rien n'échappe à vos mains : aucune autre voiture ne vous pousse, aucun chrono ne s'épuise."
+    ]
+   },
+   {
+    "h2": "Téléphone ou ordinateur",
+    "p": [
+     "L'éditeur annonce le jeu pour ordinateur, iOS et Android. Un drift demande des corrections petites et précoces, et sur téléphone la direction est sous un pouce qui couvre aussi une partie de la route. Sur ordinateur, le clavier donne des entrées plus fermes et plus répétables. Aucune version n'ajoute d'adhérence : elles changent la précision avec laquelle vous demandez le dérapage."
+    ]
+   },
+   {
+    "h2": "Ce que cette page n'affirme pas",
+    "p": [
+     "Cette page n'a pas roulé sur cette neige. Elle travaille à partir de la description de l'éditeur, des étiquettes de la page du jeu et de l'image principale, et elle s'y tient. Elle n'invente ni liste de voitures, ni nombre de circuits, ni règle de score, parce que la page de l'éditeur ne les indique pas, et un chiffre inventé serait pire qu'un chiffre manquant."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "Do I need to download anything?",
+    "No. The game runs in the browser on Playgama's player, on a computer or a phone."
+   ],
+   [
+    "Does it work on a phone?",
+    "The publisher lists it for desktop, iOS and Android, so yes."
+   ],
+   [
+    "Is it a race?",
+    "The publisher describes a drifting game built on driving physics, tagged one player, not a race against other drivers."
+   ]
+  ],
+  "ar": [
+   [
+    "محتاج أحمّل حاجة؟",
+    "لأ. اللعبة بتشتغل في المتصفح على مشغّل Playgama، على الكمبيوتر أو الموبايل."
+   ],
+   [
+    "بتشتغل على الموبايل؟",
+    "الناشر مسجلها للكمبيوتر والآيفون والأندرويد، فأيوه."
+   ],
+   [
+    "دي سباق؟",
+    "الناشر بيوصف لعبة دريفت مبنية على فيزيا سواقة، موسومة لاعب واحد، مش سباق ضد سواقين تانيين."
+   ]
+  ],
+  "fr": [
+   [
+    "Faut-il télécharger quelque chose ?",
+    "Non. Le jeu tourne dans le navigateur sur le lecteur de Playgama, sur ordinateur ou sur téléphone."
+   ],
+   [
+    "Est-ce que ça marche sur téléphone ?",
+    "L'éditeur l'annonce pour ordinateur, iOS et Android, donc oui."
+   ],
+   [
+    "Est-ce une course ?",
+    "L'éditeur décrit un jeu de drift bâti sur la physique, étiqueté un joueur, pas une course contre d'autres pilotes."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

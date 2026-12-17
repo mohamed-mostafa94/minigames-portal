@@ -1,0 +1,267 @@
+{
+ "slug": "obby-drive-your-car-as-far-as-possible",
+ "name": "Obby: Drive Your Car as Far as Possible",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "racing",
+ "platform": "Phone and computer",
+ "player_size": [
+  1280,
+  720
+ ],
+ "gar_source": "default",
+ "embed": "https://playgama.com/export/game/obby-drive-your-car-as-far-as-possible?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/obby-drive-your-car-as-far-as-possible-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/obby-drive-your-car-as-far-as-possible-240.webp",
+  "120": "/assets/icons/v2/obby-drive-your-car-as-far-as-possible-120.webp"
+ },
+ "lede": {
+  "en": "Obby: Drive Your Car as Far as Possible is an arcade driving game from Playgama with a title that is also the rules: there is no finish line, only a distance, and the run ends when the car does.",
+  "ar": "Obby: Drive Your Car as Far as Possible لعبة سواقة أركيد من Playgama والاسم فيه القواعد: مفيش خط نهاية، فيه مسافة، والمشوار بيخلص لما العربية تخلص.",
+  "fr": "Obby: Drive Your Car as Far as Possible est un jeu de conduite arcade de Playgama dont le titre est aussi la règle : pas de ligne d'arrivée, seulement une distance, et la course s'arrête quand la voiture s'arrête."
+ },
+ "controls": {
+  "en": [
+   "The publisher's page for this game states no control scheme, so this page does not invent one. The game is listed for desktop, Android and iOS. A driving game of this shape normally uses the keyboard on a computer and on-screen steering and pedals on a phone, and the exact inputs appear on the first screen of the game itself."
+  ],
+  "ar": [
+   "صفحة الناشر للعبة دي مش ذاكرة أي طريقة تحكم، والصفحة دي مش هتخترع واحدة. اللعبة متسجلة للكمبيوتر والأندرويد والآيفون. لعبة سواقة بالشكل ده عادة بتستخدم الكيبورد على الكمبيوتر ودركسيون ودواسات على الشاشة على الموبايل، والمدخلات بالظبط بتظهر على أول شاشة جوه اللعبة."
+  ],
+  "fr": [
+   "La page de l'éditeur n'indique aucune commande pour ce jeu, et cette page n'en invente pas. Le jeu est annoncé pour ordinateur, Android et iOS. Un jeu de conduite de cette forme utilise normalement le clavier sur ordinateur et une direction avec des pédales à l'écran sur téléphone, et les entrées exactes s'affichent sur le premier écran du jeu."
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Obby: Drive Your Car as Far as Possible, a distance run",
+   "description": "An arcade driving game with no finish line: drive as far as you can, collect energy, unlock new cars and trails, and keep the run alive. Free in the browser."
+  },
+  "ar": {
+   "title": "Obby: Drive Your Car as Far as Possible، مشوار مسافة",
+   "description": "لعبة سواقة أركيد مفيهاش خط نهاية: سوق لأبعد مسافة، واجمع طاقة، وافتح عربيات ومسارات جديدة، وخلّي المشوار عايش. مجانًا في المتصفح."
+  },
+  "fr": {
+   "title": "Obby: Drive Your Car as Far as Possible, une course de distance",
+   "description": "Un jeu de conduite arcade sans ligne d'arrivée : aller le plus loin possible, ramasser de l'énergie, débloquer voitures et pistes, et tenir la course."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What the picture says it is",
+    "p": [
+     "The key art splits into two halves: an orange car on a track with a small counter in one corner, and the same car folded into a wall of stone with a much bigger counter in the other. The picture is before and after, and the number on the right is the distance you got before the second one happened.",
+     "The small counter in the corner is what gives the picture its meaning: the game is a number that moves, and the picture catches the moment it stopped."
+    ]
+   },
+   {
+    "h2": "The title is the whole design",
+    "p": [
+     "Drive your car as far as possible is not a slogan, it is the rule set: there is no lap, no rival and no finish, so the only thing the game measures is distance. That removes the two things that normally end a driving game, which are the end of the track and the end of the race, and replaces them with the car's own limits."
+    ]
+   },
+   {
+    "h2": "Energy is the only way forward",
+    "p": [
+     "The publisher says collect energy, and in a game with no finish line that is the whole economy. Energy is what keeps the run alive and what opens the next thing, so the player is always choosing between the safe line and the line with the pickups on it. That choice, repeated, is the game.",
+     "Without the pickups placed off the straight line, the run would be one long straight line."
+    ]
+   },
+   {
+    "h2": "Unlocking changes the question",
+    "p": [
+     "The publisher mentions unlocking new cars and trails, and that is what keeps a distance game from becoming one number. A new car changes how the same track feels, and a new trail asks the old skills in a different order. The progression is not a bigger number for its own sake, it is a harder question asked with the same controls."
+    ]
+   },
+   {
+    "h2": "Distance games are honest",
+    "p": [
+     "A distance game cannot be finished, so it never has to pretend. What it does instead is put a number on your best attempt and leave it there, which is a different kind of pressure: you are not racing anyone, you are trying to beat a version of yourself that is only a few metres ahead.",
+     "And the number in front of you is not a rival, it is a reminder that your best attempt was close and how many metres separate you from it."
+    ]
+   },
+   {
+    "h2": "How a session feels",
+    "p": [
+     "A session is a series of runs that get shorter as they get better, because the further you go the more expensive a mistake is. The first run of a session is usually the longest and the worst, and the last is the shortest and the best, which is a strange and satisfying shape."
+    ]
+   },
+   {
+    "h2": "Phone or computer",
+    "p": [
+     "The publisher lists the game for desktop, Android and iOS. A distance run needs a long stretch of concentration, and on a phone the controls sit over the part of the track where the next obstacle appears. On a computer the keyboard leaves the whole track visible. Neither version makes the car tougher, they change how much of the road you can see while it counts."
+    ]
+   },
+   {
+    "h2": "What this page does not claim",
+    "p": [
+     "This page has not driven a run. It works from the publisher's own description, the tags on the game's page and the key art, and it stays inside them. It does not invent a car list, a trail count or a distance record, because the publisher's page does not state them, and an invented number would be worse than a missing one."
+    ]
+   }
+  ],
+  "ar": [
+   {
+    "h2": "الصورة بتقول إيه",
+    "p": [
+     "صورة اللعبة مقسومة نصين: عربية برتقالي على مسار وعدّاد صغير في ركن، ونفس العربية مطبقة في حيطة حجر وعدّاد أكبر بكتير في الركن التاني. الصورة قبل وبعد، والرقم اللي على اليمين هو المسافة اللي وصلتها قبل ما التاني يحصل.",
+     "والعدّاد الصغير في الركن هو اللي بيدي الصورة معناها: اللعبة كلها رقم بيتحرك، والصورة بتصور اللحظة اللي الرقم وقف فيها."
+    ]
+   },
+   {
+    "h2": "الاسم هو التصميم كله",
+    "p": [
+     "سوق عربيتك لأبعد مسافة مش شعار، هي القواعد: مفيش لفة، ومفيش منافس، ومفيش نهاية، فالحاجة الوحيدة اللي اللعبة بتقيسها هي المسافة. ده بيشيل الحاجتين اللي عادة بينهوا لعبة سواقة، وهما آخر الطريق وآخر السباق، وبيحط مكانهم حدود العربية نفسها.",
+     "واللي بيخلي الشكل ده ممتع إن مفيش حد بيقولك خلصت، فإنت اللي بتقرر امتى تسيب، واللي بيسيب بدري بيلاقي رقمه قدامه في المحاولة الجاية.",
+     "واللي بيميز النوع ده إن كل محاولة بتعلمك حاجة عن العربية نفسها: فين بتفقد السيطرة، وفين بتستحمل، وفين بتبدأ تخسر مسافة من غير ما تحس."
+    ]
+   },
+   {
+    "h2": "الطاقة هي الطريق الوحيد لقدام",
+    "p": [
+     "الناشر بيقول اجمع طاقة، وفي لعبة مفيهاش خط نهاية ده هو الاقتصاد كله. الطاقة هي اللي بتخلي المشوار عايش وهي اللي بتفتح اللي بعده، فاللاعب دايمًا بيختار بين الخط الآمن والخط اللي فيه الطاقة. الاختيار ده، لما يتكرر، هو اللعبة.",
+     "والطاقة اللي على خط خطر بتبقى القرار المتكرر: تاخدها وتكسب مسافة، ولا تسيبها وتكسب أمان، ومفيش إجابة واحدة صح طول الوقت.",
+     "والطاقة اللي بتبعد عن الخط المستقيم هي اللي بتخلي المشوار فيه قرار، ولولاها كان المشوار خط واحد طويل."
+    ]
+   },
+   {
+    "h2": "الفتح بيغيّر السؤال",
+    "p": [
+     "الناشر بيذكر فتح عربيات ومسارات جديدة، وده اللي بيمنع لعبة المسافة إنها تبقى رقم واحد. العربية الجديدة بتغيّر إحساس نفس المسار، والمسار الجديد بيطلب المهارات القديمة بترتيب مختلف. التقدم مش رقم أكبر لذاته، هو سؤال أصعب بنفس المدخلات.",
+     "والعربية الجديدة مش بتخلي المسار أسهل، هي بتخليك تسوقه بطريقة تانية، واللي بيتعلم بيلاقي إن اللي اتعلمه في عربية بينفعه في التانية بشكل جزئي.",
+     "والعربية اللي بتفتحها بعد كده بتخلي المسار نفسه تحدي جديد، لأن كل عربية ليها وزن ورد فعل مختلف."
+    ]
+   },
+   {
+    "h2": "ألعاب المسافة صادقة",
+    "p": [
+     "لعبة المسافة مبتخلصش، فمش محتاجة تدّعي. اللي بتعمله إنها بتحط رقم لأحسن محاولة عندك وتسيبها هناك، وده نوع ضغط مختلف: إنت مش بتسابق حد، إنت بتحاول تكسب نسخة منك هي قدامك بكام متر بس.",
+     "والرقم اللي قدامك مش منافس، هو تذكير إن أحسن محاولة كانت قريبة، وإن الفرق بينك وبينها هو كام متر."
+    ]
+   },
+   {
+    "h2": "الجلسة حاسس بإيه",
+    "p": [
+     "الجلسة سلسلة مشاوير بتقصر كل ما بتبقى أحسن، لأن كل ما توصل أبعد كل ما الغلطة تبقى أغلى. أول مشوار في الجلسة عادة أطولهم وأوحشهم، وآخرهم أقصرهم وأحسنهم، وده شكل غريب وممتع.",
+     "والمشاوير القصيرة بتبان أسهل، بس هي اللي فيها أعلى مسافة، لأن الغلطة فيها بتحصل بعد ما تكون وصلت بعيد.",
+     "واللي بيخلي الجلسة ممتعة إن كل مشوار بيبدأ من الأول، فمفيش تراكم أخطاء، واللي فشل بيقدر يبدأ نضيف."
+    ]
+   },
+   {
+    "h2": "موبايل ولا كمبيوتر",
+    "p": [
+     "الناشر بيذكر اللعبة للكمبيوتر والأندرويد والآيفون. مشوار المسافة محتاج تركيز طويل، وعلى الموبايل الأزرار قاعدة على الجزء اللي بيظهر فيه العقبة الجاية. وعلى الكمبيوتر الكيبورد بيسيب المسار كله باين. ولا نسخة بتخلي العربية أقوى، بس بيغيّروا قد إيه من الطريق بتشوفه وهو بيتحسب.",
+     "واللي بيفرق على الموبايل إن التركيز بيتقطع أكتر، والمشوار الطويل محتاج تركيز مش بيتقطع، فالنسخة الكبيرة أنسب للنوع ده."
+    ]
+   },
+   {
+    "h2": "الصفحة دي مش بتدّعي إيه",
+    "p": [
+     "الصفحة دي مسوقتش مشوار. بتشتغل من وصف الناشر نفسه، ومن الوسوم اللي على صفحة اللعبة، ومن صورة اللعبة، وبتلتزم بيهم. مش بتخترع قائمة عربيات ولا عدد مسارات ولا رقم قياسي، لأن صفحة الناشر مش ذاكرة حاجة منهم، والرقم المخترع أسوأ من الرقم الناقص."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce que l'image annonce",
+    "p": [
+     "L'image principale se coupe en deux : une voiture orange sur une piste avec un petit compteur dans un coin, et la même voiture pliée dans un mur de pierre avec un compteur bien plus grand dans l'autre. L'image est un avant et un après, et le nombre de droite est la distance atteinte avant que le second n'arrive.",
+     "Le petit compteur dans le coin donne son sens à l'image : le jeu est un nombre qui bouge, et l'image saisit l'instant où il s'est arrêté."
+    ]
+   },
+   {
+    "h2": "Le titre est tout le design",
+    "p": [
+     "Conduire sa voiture le plus loin possible n'est pas un slogan, c'est l'ensemble des règles : pas de tour, pas de rival, pas d'arrivée, donc la seule chose mesurée est la distance. Cela retire les deux choses qui terminent d'habitude un jeu de conduite, la fin de la piste et la fin de la course, et met à la place les limites de la voiture."
+    ]
+   },
+   {
+    "h2": "L'énergie est le seul chemin",
+    "p": [
+     "L'éditeur indique de ramasser de l'énergie, et dans un jeu sans ligne d'arrivée c'est toute l'économie. L'énergie maintient la course en vie et ouvre la suite, donc le joueur choisit sans cesse entre la trajectoire sûre et celle qui porte les objets. Ce choix, répété, est le jeu.",
+     "Sans ces objets placés à l'écart, la course ne serait qu'une longue ligne droite."
+    ]
+   },
+   {
+    "h2": "Débloquer change la question",
+    "p": [
+     "L'éditeur mentionne le déblocage de nouvelles voitures et de nouvelles pistes, ce qui empêche un jeu de distance de n'être qu'un nombre. Une nouvelle voiture change la sensation de la même piste, et une nouvelle piste demande les anciennes compétences dans un autre ordre. Le progrès n'est pas un plus grand nombre, c'est une question plus dure posée avec les mêmes commandes."
+    ]
+   },
+   {
+    "h2": "Les jeux de distance sont honnêtes",
+    "p": [
+     "Un jeu de distance ne se termine pas, donc il n'a jamais besoin de faire semblant. Il pose un nombre sur votre meilleure tentative et le laisse là, ce qui est une autre pression : vous ne courez contre personne, vous essayez de battre une version de vous-même qui n'est qu'à quelques mètres.",
+     "Et le nombre devant vous n'est pas un rival : il rappelle que votre meilleure tentative était proche et de combien de mètres."
+    ]
+   },
+   {
+    "h2": "Ce que donne une session",
+    "p": [
+     "Une session est une suite de courses qui raccourcissent à mesure qu'elles s'améliorent, car plus on va loin, plus une erreur coûte cher. La première course d'une session est souvent la plus longue et la moins bonne, la dernière la plus courte et la meilleure : une forme étrange et satisfaisante."
+    ]
+   },
+   {
+    "h2": "Téléphone ou ordinateur",
+    "p": [
+     "L'éditeur annonce le jeu pour ordinateur, Android et iOS. Une course de distance demande une longue concentration, et sur téléphone les commandes se posent sur la partie de la piste où apparaît l'obstacle suivant. Sur ordinateur, le clavier laisse toute la piste visible. Aucune version ne rend la voiture plus solide : elles changent la part de route que vous voyez."
+    ]
+   },
+   {
+    "h2": "Ce que cette page n'affirme pas",
+    "p": [
+     "Cette page n'a joué aucune course. Elle travaille à partir de la description de l'éditeur, des étiquettes de la page du jeu et de l'image principale, et elle s'y tient. Elle n'invente ni liste de voitures, ni nombre de pistes, ni record de distance, parce que la page de l'éditeur ne les indique pas, et un chiffre inventé serait pire qu'un chiffre manquant."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "Do I need to download anything?",
+    "No. The game runs in the browser on Playgama's player, on a computer or a phone."
+   ],
+   [
+    "Does it work on a phone?",
+    "The publisher lists it for desktop, Android and iOS, so yes."
+   ],
+   [
+    "Is there a finish line?",
+    "No. The publisher's own title is the rule: the run ends when the car can go no further, and the score is the distance."
+   ]
+  ],
+  "ar": [
+   [
+    "محتاج أحمّل حاجة؟",
+    "لأ. اللعبة بتشتغل في المتصفح على مشغّل Playgama، على الكمبيوتر أو الموبايل."
+   ],
+   [
+    "بتشتغل على الموبايل؟",
+    "الناشر مسجلها للكمبيوتر والأندرويد والآيفون، فأيوه."
+   ],
+   [
+    "فيها خط نهاية؟",
+    "لأ. اسم اللعبة نفسه هو القاعدة: المشوار بيخلص لما العربية متقدرش تكمل، والنتيجة هي المسافة."
+   ]
+  ],
+  "fr": [
+   [
+    "Faut-il télécharger quelque chose ?",
+    "Non. Le jeu tourne dans le navigateur sur le lecteur de Playgama, sur ordinateur ou sur téléphone."
+   ],
+   [
+    "Est-ce que ça marche sur téléphone ?",
+    "L'éditeur l'annonce pour ordinateur, Android et iOS, donc oui."
+   ],
+   [
+    "Y a-t-il une ligne d'arrivée ?",
+    "Non. Le titre de l'éditeur est la règle : la course s'arrête quand la voiture ne peut plus avancer, et le score est la distance."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}
