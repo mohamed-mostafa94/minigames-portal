@@ -116,23 +116,10 @@
       waiting = true;
       window.addEventListener('bg-ads-decision', onDecision);
     }
-    /* A slot that has no ad in it yet is display:none by CSS (.pg-ad:has(>div:empty)), so it has
-       no box to intersect and an IntersectionObserver on it would never fire. Two triggers: the
-       observer for slots that are actually laid out, and a scroll trigger for the hidden ones -
-       the SDK loads once the reader is about a screen and a bit into the page, which is the first
-       moment an ad could matter. */
-    if ('IntersectionObserver' in window) {
-      var io = new IntersectionObserver(function (entries) {
-        for (var i = 0; i < entries.length; i++) if (entries[i].isIntersecting) { io.disconnect(); go(); return; }
-      }, { rootMargin: '300px' });
-      for (var i = 0; i < boxes.length; i++) if (boxes[i].offsetParent !== null) io.observe(boxes[i]);
-    }
-    function onScroll() {
-      var y = window.pageYOffset || document.documentElement.scrollTop || 0;
-      if (y > window.innerHeight * 1.2) { window.removeEventListener('scroll', onScroll); window.removeEventListener('resize', onScroll); go(); }
-    }
-    window.addEventListener('scroll', onScroll, { passive: true });
-    window.addEventListener('resize', onScroll);
+    /* Main, 17 Dec 2026 (Mohamed, verbatim): "شيل منو الليزي لود". The observer and the scroll
+       trigger are gone; the request starts on window load, the last thing to load, and no earlier. */
+    if (document.readyState === 'complete') go();
+    else window.addEventListener('load', go);
   }
   arm();
 
