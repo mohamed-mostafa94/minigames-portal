@@ -727,6 +727,20 @@
    "where": "provider embed (playgama.com/export/game/dont-wake-grandpa with the partner clid), desktop 1600x813, config-a. Our own page was built after this test and has not been re-tested at /game/dont-wake-grandpa/ yet.",
    "preroll": "yes - a Playgama interstitial (Harbor Merge) ran before the game with its own 'Close ad' button; one click closed it and the game then loaded",
    "evidence": "Counters installed inside the game's own frame, then real input: 4 pointerdown, 4 pointerup, 5 keydown (ArrowRight, ArrowUp, Space, e, q), 13 pointermove from a real drag. The game's own title screen (Play / Credits) started a scripted intro - a rainy road, one narrated line, a photograph of six robed figures - which three Skip clicks cleared into first-person gameplay in a bedroom (green bed, framed portrait of an old man, doorway with a lamp, chained double door). Five ArrowUp presses moved the player forward: the two screenshots show the same room from a nearer position, and a drag turned the view. Not seen: the wardrobe hide, the puzzles, the attic, the barn, the bus, the checkpoint restart."
+  },
+  "lasso-ranch": {
+   "date": "2026-12-17",
+   "result": "plays",
+   "where": "site player",
+   "preroll": "no - the Playgama overlay showed the game's own cover and a Let's Play button, then the game's field loaded directly",
+   "evidence": "Read in Chromium at 1280x720 on 2026-12-17 (screenshot cloud-browser-20261217-104156.png): after Let's Play the field rendered with a pen, sheep, a 60-second timer at 0/3 pens and the hint 'Draw a loop around it! Hold the mouse button and circle it'. A real CDP drag from (590,300) to (700,350) drew a rope arc on the field and the timer ran 60 -> 56, so mouse input reaches the game and it reacts."
+  },
+  "balls-collect-bounce-and-build": {
+   "date": "2026-12-17",
+   "result": "plays",
+   "where": "site player",
+   "preroll": "yes - GamePix's loader showed a spinner and 'Checking data ..', then an 'OK, PLAY NOW!' button, then the game frame",
+   "evidence": "Read in Chromium at 1280x720 on 2026-12-17 (screenshots cloud-browser-20261217-104318.png and -104452.png): the frame first showed a 'Tap to Play' screen with the ball, pins and x2 gates, then after a real CDP press at (640,505) the prompt was gone and the frame showed 'Level 1' with the ball at the top of the track. The first press attempt timed out while the tab was busy loading; the second one landed."
   }
  },
  "batch_notes": [
