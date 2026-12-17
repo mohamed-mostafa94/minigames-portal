@@ -242,7 +242,7 @@ a{color:inherit;text-decoration:none}
 .b2-lead p b{color:var(--txt);font-variant-numeric:tabular-nums;font-weight:750}
 .b2-lead a{font-size:11.5px;font-weight:700;color:var(--acc);white-space:nowrap}
 .b2-sub{margin:0;padding:0 12px 10px;font-size:12.5px;line-height:1.5;color:var(--mut)}
-.b2-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:0 12px 14px}
+.b2-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:0 12px 14px}
 .b2-c{min-width:0;display:block;position:relative}
 .b2-c .b2-art{position:relative;display:block;aspect-ratio:1;border-radius:12px;overflow:hidden;background:var(--card);
  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240'%3E%3Cg transform='translate(65 65) scale(4.5833)'%3E%3Cpath d='M12 1.5 22 6.8v10.4L12 22.5 2 17.2V6.8z' fill='%237A4FE0'/%3E%3Cpath d='M12 1.5 22 6.8 12 12.2 2 6.8z' fill='%231ED3C0'/%3E%3Cpath d='M12 12.2 22 6.8v10.4L12 22.5z' fill='%235B35B8'/%3E%3C/g%3E%3C/svg%3E");background-repeat:no-repeat;background-position:center;background-size:60% auto;
@@ -341,7 +341,8 @@ a{color:inherit;text-decoration:none}
  .b2-chips{top:56px;padding:10px 24px}
  .b2-chips[data-more="1"]{mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 48px),rgba(0,0,0,0) 100%)}
  [dir=rtl] .b2-chips[data-more="1"]{mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 48px),rgba(0,0,0,0) 100%)}
- .b2-g{grid-template-columns:repeat(10,minmax(0,1fr));gap:14px 12px;padding:0 24px 24px}
+ .b2-g{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 12px;padding:0 24px 24px}
+ @media(min-width:1280px){.b2-g{grid-template-columns:repeat(6,minmax(0,1fr))}}
  .b2-c .b2-nm{font-size:12.5px;margin-top:7px}
  .b2-lead{padding:14px 24px 9px}
  .b2-lead p{font-size:13.5px}
@@ -352,7 +353,6 @@ a{color:inherit;text-decoration:none}
  .b2-gcard.b2-gcard-narrow .stage{width:100%;max-width:calc(100vw - 48px);margin-inline:auto}
  body:has(>.homefoot){display:flex;flex-direction:column;min-height:100dvh}
  body:has(>.homefoot)>.homefoot{margin-top:auto}
- @media(min-width:760px) and (max-width:960px){.b2-g{grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}}
  .b2-gh{padding:14px 24px 0;max-width:70ch;margin:0 auto}
  .b2-glede{padding:8px 24px 0;margin:0 auto}
  .b2-fx{grid-template-columns:repeat(5,minmax(0,1fr));margin:12px auto 0;max-width:70ch}
@@ -415,7 +415,7 @@ EXTRA_CSS += ("body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100
 EXTRA_CSS += ".b2-g .b2-br{display:none}"
 EXTRA_CSS += ("@media (max-width:759px){.b2-g{display:flex;flex-wrap:wrap;gap:8px}"
               ".b2-g>.b2-br{display:block;flex:1 1 100%;height:0;margin:0;padding:0}"
-              ".b2-g>.b2-c{flex:1 1 calc(33.333% - 6px);max-width:calc(50% - 4px);min-width:0}"
+              ".b2-g>.b2-c{flex:1 1 calc(50% - 4px);max-width:calc(50% - 4px);min-width:0}"
               ".b2-g>.b2-grph,.b2-g>.b2-intro,.b2-g>.b2-sub{flex:1 1 100%;max-width:none}}")
 EXTRA_CSS += (".b2-g .b2-grph{grid-column:1/-1;margin:14px 0 0;font-size:15px;font-weight:700;letter-spacing:.01em;color:var(--txt)}.b2-g .b2-grph a{color:inherit;text-decoration:none}.b2-g .b2-catstart{grid-column-start:1}")
 # The chip row scrolls sideways on a phone too, and without a fade the last chip just looks cut.
