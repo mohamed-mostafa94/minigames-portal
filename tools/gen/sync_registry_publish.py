@@ -34,6 +34,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 REG = ROOT / "registry.json"
 LANGS = ("", "ar/", "fr/")
 NEVER_PROMOTE = {"rejected", "removed"}
+HOLD_FILE = ROOT / "tools" / "gen" / "noindex_hold.json"
 
 
 def load(path, default):
@@ -122,14 +123,33 @@ def describe(slug):
     return slug.replace("-", " ").title(), None, None
 
 
+def held_slugs():
+    """The slugs a written decision keeps out of the index.
+
+    Main, 18 Dec 2026: this script used to read the tree and nothing else, so "the page exists"
+    became "the game is published". On the first push after 33 games were held (noindex_hold.json
+    carried the decision for every one of them), the registry marked all 33 published, and the
+    next build would have taken them out of noindex. A hold is a decision, not an inference: it
+    lives in noindex_hold.json and this script has to read it before it writes anything.
+    """
+    doc = load(HOLD_FILE, {})
+    out = set(doc.get("held") or {})
+    out |= set(doc.get("content_holds") or {})
+    return out
+
+
 def sync(dry=False):
     data = load(REG, {"games": []})
     games = data.get("games") or []
     by_slug = {g["slug"]: g for g in games}
     on_disk = pages()
     dates = add_dates()
-    created, dated, unknown = [], [], []
+    created, dated, unknown, held = [], [], [], []
+    held_set = held_slugs()
     for slug in sorted(on_disk):
+        if slug in held_set:
+            held.append(slug)
+            continue
         date = added_at(on_disk[slug], dates)
         row = by_slug.get(slug)
         if row is None:
@@ -162,15 +182,16 @@ def sync(dry=False):
     data["games"] = games
     if not dry:
         REG.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    return created, dated, unknown, len(games)
+    return created, dated, unknown, len(games), held
 
 
 def main(argv):
     dry = "--dry" in argv
-    created, dated, unknown, total = sync(dry)
+    created, dated, unknown, total, held = sync(dry)
     print("rows created: %d %s" % (len(created), created[:10]))
     print("published_at filled from the add-commit: %d" % len(dated))
     print("still unknown (no add-commit in history): %d %s" % (len(unknown), unknown[:10]))
+    print("held by decision, left alone: %d" % len(held))
     print("registry rows: %d" % total)
     if dry:
         print("dry run: registry.json not written")

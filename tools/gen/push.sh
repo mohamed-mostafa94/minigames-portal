@@ -200,6 +200,15 @@ if ! python3 tools/gen/noindex_evidence_gate.py; then
   exit 1
 fi
 
+# Main, 18 Dec 2026: a hold is a decision and it has to survive the generators. noindex_hold.json
+# carried all 33 held games, and a registry rebuilt from the tree alone marked every one of them
+# published in one push - the next build would have indexed them. This refuses a tree where the
+# decision, the registry, the pages and the sitemap disagree.
+if ! python3 tools/gen/holds_respected.py; then
+  echo "PUSH BLOCKED: a held game is published, indexable, or in a sitemap (see HOLD VIOLATION)."
+  exit 1
+fi
+
 # A push that is not a fast-forward is a rewrite of history someone else may be standing on.
 # This refuses it here, so no script and no habit can force-update main.
 git fetch -q origin main || { echo "PUSH BLOCKED: could not read origin/main"; exit 1; }
