@@ -17,6 +17,7 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from preflight import ArticleParser  # noqa: E402
+from git_blobs import read_text  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 LANGS = ("game", "ar/game", "fr/game")
@@ -117,16 +118,14 @@ def changed_slugs():
 
 def _article_text(path, rev):
     """The page's div.article text at a git revision, or None when it cannot be read."""
-    import subprocess
-    out = subprocess.run(["git", "show", "%s:%s" % (rev, path)], cwd=str(ROOT),
-                         capture_output=True, text=True)
-    if out.returncode != 0:
+    source = read_text(ROOT, rev, path)
+    if source is None:
         return None
     # Read it the same way the gate reads the current page, so the two sides are comparable.
     # (The old regex matched a short fragment on one revision and the whole page on another,
     # which made every page look rewritten - measured 15 Dec 2026.)
     a = ArticleParser()
-    a.feed(out.stdout)
+    a.feed(source)
     a.close()
     return " ".join(a.words)
 

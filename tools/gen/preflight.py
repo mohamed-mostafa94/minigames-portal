@@ -26,6 +26,7 @@ import pathlib
 import re
 import subprocess
 import sys
+from git_blobs import read_text
 from metadata_only import proof as metadata_proof
 from category_display import category_label
 from retire_games import check as check_retired, records as retirement_records, unlink_game
@@ -267,10 +268,8 @@ def markup_only(base, head, files):
     A file that did not exist at the base revision is a new page, and a new page is content.
     """
     for rel in files:
-        try:
-            old = subprocess.run(["git", "-C", str(ROOT), "show", "%s:%s" % (base, rel)],
-                                 capture_output=True, text=True, check=True).stdout
-        except subprocess.CalledProcessError:
+        old = read_text(ROOT, base, rel)
+        if old is None:
             return False
         new = (ROOT / rel).read_text(encoding="utf-8")
         if prose_of(old) != prose_of(new):
@@ -397,11 +396,10 @@ def retired_links_change(slug, base, head, removed):
         rel = page_path(lang, slug).relative_to(ROOT).as_posix()
         sides = []
         for revision in (base, head):
-            p = subprocess.run(["git", "show", f"{revision}:{rel}"], cwd=ROOT,
-                               capture_output=True)
-            if p.returncode:
+            value = read_text(ROOT, revision, rel)
+            if value is None:
                 return None
-            sides.append(p.stdout.decode('utf-8'))
+            sides.append(value)
         before, after = sides
         if before == after:
             continue
@@ -422,11 +420,10 @@ def metadata_change(slug, base, head, category):
         rel = page_path(lang, slug).relative_to(ROOT).as_posix()
         sides = []
         for revision in (base, head):
-            result = subprocess.run(["git", "-C", str(ROOT), "show", f"{revision}:{rel}"],
-                                    capture_output=True, text=True)
-            if result.returncode:
+            value = read_text(ROOT, revision, rel)
+            if value is None:
                 return None
-            sides.append(result.stdout)
+            sides.append(value)
         if sides[0] == sides[1]:
             continue
         outcome = metadata_proof(*sides, slug=slug, category=category_label(lang, category))
@@ -470,11 +467,10 @@ def template_change(slug, base, head):
         rel = page_path(lang, slug).relative_to(ROOT).as_posix()
         sides = []
         for revision in (base, head):
-            result = subprocess.run(["git", "-C", str(ROOT), "show", f"{revision}:{rel}"],
-                                    capture_output=True, text=True)
-            if result.returncode:
+            value = read_text(ROOT, revision, rel)
+            if value is None:
                 return None
-            sides.append(result.stdout)
+            sides.append(value)
         if sides[0] == sides[1]:
             continue
         # No precondition on what the page contains: if the two revisions are byte-identical

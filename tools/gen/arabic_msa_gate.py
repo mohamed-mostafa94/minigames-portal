@@ -20,6 +20,7 @@ import re
 import subprocess
 import sys
 import urllib.request
+from git_blobs import read_text
 
 HARD = ["مش", "اللي", "بقى", "لسه", "كده", "بقت", "إيه", "هيبقى", "مينفعش",
         "دلوقتي", "عشان", "إزاي", "ليه", "مفيش", "ده", "عايز", "بتدوس", "بيبقى",
@@ -99,7 +100,9 @@ def changed_pages(base="origin/main", write=True):
         current_head, _ = page_text(current)
         head, body, warn = scan_page(current)
         if path in known:
-            before = git("show", f"{base}:{path}").decode()
+            before = read_text(pathlib.Path.cwd(), base, path)
+            if before is None:
+                raise RuntimeError(f"could not read baseline {path}")
             old_head, _ = page_text(before)
             _, old_body, old_warn = scan_page(before)
             if (old_head, old_body, old_warn) == (current_head, body, warn):
