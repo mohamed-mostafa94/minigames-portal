@@ -748,6 +748,20 @@
    "where": "no browser run (cloud browser session dropped before the page rendered)",
    "preroll": "unknown: not observed",
    "evidence": "Source read from https://playgama.com/game/deadly-descent at 15:44 EET: description \"Navigate your car down a mountain track filled with obstacles in this driving simulator.\", genres Racing/Offroad/Obstacles/Speed/Car Crash, availableOnDevice Desktop/Mobile/Tablet, Unity build. One key art image (red sedan on a mountain hairpin). The page claims nothing beyond this."
+  },
+  "motorcycle-racer-road-mayhem": {
+   "date": "2026-12-17",
+   "result": "publisher record + key art; not played",
+   "where": "no browser run - the cloud browser daemon timed out on three leases",
+   "preroll": "unknown: not observed",
+   "evidence": "Source read from https://playgama.com/game/motorcycle-racer-road-mayhem at 16:13 EET: publisher description, genre tags, availableOnDevice Desktop/Mobile/Tablet, and the key art. The page claims nothing beyond the record."
+  },
+  "never-leave-the-road": {
+   "date": "2026-12-17",
+   "result": "publisher record + key art; not played",
+   "where": "no browser run - the cloud browser daemon timed out on three leases",
+   "preroll": "unknown: not observed",
+   "evidence": "Source read from https://playgama.com/game/never-leave-the-road at 16:13 EET: publisher description, genre tags, availableOnDevice Desktop/Mobile/Tablet, and the key art. The page claims nothing beyond the record."
   }
  },
  "batch_notes": [
