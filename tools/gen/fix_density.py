@@ -24,9 +24,9 @@ import sys
 # The ladder. Every breakpoint states its own padding and gap so the expected card width can be
 # worked out here instead of being guessed in a browser.
 LADDER = [
-    # (min-width, columns, horizontal padding, column gap)
-    (760, 6, 12, 10),
-    (1024, 8, 12, 10),
+    # (min-width, columns, horizontal padding, column gap). min-width 0 is the base rule.
+    (0, 2, 12, 10),
+    (760, 4, 12, 10),
     (1280, 6, 24, 10),
 ]
 MARK = '<style data-fx="density">'
@@ -34,12 +34,15 @@ MARK = '<style data-fx="density">'
 
 def block():
     parts = []
-    for i, (minw, cols, pad, gap) in enumerate(LADDER):
+    for minw, cols, pad, gap in LADDER:
         rules = ('.b2-g{grid-template-columns:repeat(%d,minmax(0,1fr));gap:%dpx %dpx;padding:0 %dpx 16px}'
                  % (cols, gap + 2, gap, pad))
-        if i == 0:
-            rules += '.b2-g .b2-c .b2-nm{font-size:11.5px}'
-        parts.append('@media(min-width:%dpx){%s}' % (minw, rules))
+        if minw == 0:
+            # The base rule, outside any media query: the phone layout is the default, not an
+            # afterthought bolted onto a desktop grid.
+            parts.append(rules + '.b2-g .b2-c .b2-nm{font-size:11.5px}')
+        else:
+            parts.append('@media(min-width:%dpx){%s}' % (minw, rules))
     return MARK + ''.join(parts) + '</style>'
 
 
@@ -47,7 +50,10 @@ CSS = block()
 
 # A page-level rule that sets the columns of .b2-g: the pass has to know about every one of them,
 # because the last one in document order is the one the browser uses.
-GRID_RULE = re.compile(r'\.b2-g\b[^{}]*\{[^{}]*grid-template-columns\s*:\s*([^;}]+)')
+# The selector has to BE .b2-g (or .b2-g.something), not a longer selector list that happens to
+# mention it: `[^{}]*` used to run across `,.feat-row` and read the feature row's ten columns as
+# the grid's (three homepages reported 10 columns at every breakpoint after the rewrite).
+GRID_RULE = re.compile(r'\.b2-g(?:\.[a-zA-Z0-9_-]+)?\s*\{[^{}]*grid-template-columns\s*:\s*([^;}]+)')
 COLS = re.compile(r'repeat\(\s*(\d+)\s*,')
 
 
@@ -57,31 +63,37 @@ def expected_card(minw, cols, pad, gap, viewport=None):
     return (vw - 2 * pad - (cols - 1) * gap) / cols
 
 
+MEDIA_OR_RULE = re.compile(r'@media([^{]*)\{((?:[^{}]|\{[^{}]*\})*)\}|\.b2-g\b[^{}]*\{[^{}]*\}')
+
+
 def winning_columns(html, breakpoint):
-    """The column count a browser would use at this breakpoint, from the page's own CSS."""
+    """The column count a browser would use at this breakpoint, from the page's own CSS.
+
+    Document order matters and so does the cascade: a plain rule and a media rule both set the
+    same property, and the later one wins. Walking the CSS in source order is the only way to
+    read the value the browser ends up with - reading "the media rules" and then "the plain
+    rules" gives the base rule the last word at every width, which is what a first draft of this
+    function did (it reported 2 columns at 1280 on pages that draw 6)."""
     count = None
-    for m in re.finditer(r'<style[^>]*>(.*?)</style>', html, re.S):
-        css = m.group(1)
-        # Rules in a media query apply only when the query matches this breakpoint.
-        for media, body in re.findall(r'@media([^{]*)\{((?:[^{}]|\{[^{}]*\})*)\}', css):
-            mins = [int(x) for x in re.findall(r'min-width:\s*(\d+)px', media)]
-            maxs = [int(x) for x in re.findall(r'max-width:\s*(\d+)px', media)]
-            if mins and breakpoint < max(mins):
-                continue
-            if maxs and breakpoint > min(maxs):
-                continue
-            g = GRID_RULE.search(body)
+    for style in re.finditer(r'<style[^>]*>(.*?)</style>', html, re.S):
+        css = style.group(1)
+        for m in MEDIA_OR_RULE.finditer(css):
+            if m.group(1) is not None:
+                media, body = m.group(1), m.group(2)
+                mins = [int(x) for x in re.findall(r'min-width:\s*(\d+)px', media)]
+                maxs = [int(x) for x in re.findall(r'max-width:\s*(\d+)px', media)]
+                if mins and breakpoint < max(mins):
+                    continue
+                if maxs and breakpoint > min(maxs):
+                    continue
+                text = body
+            else:
+                text = m.group(0)
+            g = GRID_RULE.search(text)
             if g:
                 c = COLS.search(g.group(1))
                 if c:
                     count = int(c.group(1))
-        # An unconditional rule applies at every breakpoint.
-        plain = re.sub(r'@media[^{]*\{((?:[^{}]|\{[^{}]*\})*)\}', '', css)
-        g = GRID_RULE.search(plain)
-        if g:
-            c = COLS.search(g.group(1))
-            if c:
-                count = int(c.group(1))
     return count
 
 
@@ -104,8 +116,11 @@ def main():
                     failures.append('%s @%d: %s columns, wanted %d' % (p, minw, got, cols))
             continue
         if i >= 0:
+            # Move it, do not just rewrite it in place: on the three homepages the block sat
+            # before a page rule that also set the columns, so rewriting in place left the last
+            # word with the rule it was written to beat. Last in the document wins.
             j = s.find('</style>', i) + len('</style>')
-            new = s[:i] + CSS + s[j:]
+            new = (s[:i] + s[j:]).replace('</body>', CSS + '</body>', 1)
             if new != s:
                 p.write_text(new, encoding='utf-8')
                 replaced += 1
@@ -121,9 +136,9 @@ def main():
         print('density check: every grid draws the target column count at every breakpoint')
         return 0
     print('density rule added: %d replaced: %d' % (added, replaced))
-    print('target: ' + ', '.join('>=%dpx: %d across (card %.0fpx at %d, %.0fpx at 1440)'
-                                 % (m, c, expected_card(m, c, pad, gap, m), m,
-                                    expected_card(m, c, pad, gap, 1440))
+    print('target: ' + ', '.join('%s: %d across, card %.0fpx'
+                                 % ('base' if m == 0 else '>=%dpx' % m, c,
+                                    expected_card(m, c, pad, gap, 390 if m == 0 else m))
                                  for m, c, pad, gap in LADDER))
     return 0
 
