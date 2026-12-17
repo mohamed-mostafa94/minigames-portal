@@ -602,3 +602,12 @@ html body .b2-gcard.b2-gcard-narrow .stage-frame{aspect-ratio:auto!important;wid
   .b2-play.b2-play[data-por][data-por]{grid-template-columns:minmax(0,1fr)!important;
     justify-content:stretch!important}
 }
+
+/* 17 Dec 2026 (Main): the poster fills the box. .poster-bg is a 1200x2133 portrait image and the
+   box is now 901x653, so it was painting as a horizontal strip across the middle. cover is what
+   makes it a cover; the blurred copy behind it keeps its blur. */
+.stage-frame>.poster>img.poster-bg{width:100%!important;height:100%!important;object-fit:cover!important;
+  object-position:center!important;position:absolute!important;inset:0!important;max-width:none!important;
+  max-height:none!important;margin:0!important}
+.stage-frame>.poster>img.poster-bg.poster-bg-blur{filter:blur(24px) saturate(1.15) brightness(.55)!important;
+  transform:scale(1.2)!important}
