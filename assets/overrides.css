@@ -106,8 +106,13 @@ body.expanded .stage-frame .stage-ctl{
    never fills leaves a 250px hole between the stage and the listing on every game page. An
    empty slot takes no space; the moment the ad code puts anything inside, it comes back at
    its reserved size. */
-.pg-ad:has(>div:empty){display:none!important}
-.pg-ad-hd:has(>div:empty){display:none!important}
+/* 17 Dec 2026 (Main, option 3): a slot keeps its reserved space from the first paint instead of
+   hiding until it holds an ad. Measured on /game/fragen/ at 390: CLS was 0.78-1.55 with ads
+   arriving into a display:none box and 0.077 without ads - the jump, not the SDK, was the cost.
+   The box is now collapsed by the sweep after the first auction resolves (5s grace, 10s cap),
+   so a no-fill leaves a band for a few seconds instead of a jump for every filled ad.
+   Limit agreed with Main: if the band shows in more than 1 load out of 10, this reverts. */
+.pg-ad[data-collapsed="1"]{display:none!important}
 /* 16 Dec 2026: .b2-facts was written by the new shell with no styling anywhere, so 18 pages
    printed "PlatformBrowser - computer, drag with the mouse" as one run-together line. */
 .b2-facts{margin:14px 0 0;font-size:13px;line-height:1.45;color:var(--dim)}
