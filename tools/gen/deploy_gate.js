@@ -21,6 +21,11 @@ const PAGES = [
 const WIDTHS = [[1280, 6], [768, 4], [390, 2]];
 const WAIT_LIMIT_MS = 6 * 60 * 1000;
 const quick = process.argv.includes('--quick');
+// The fingerprint of the page as it was served BEFORE this push. The gate waits for it to change
+// before it measures: a push is live two to four minutes after it lands, and a gate that measures
+// the previous deploy reports the previous deploy's layout as this push's result.
+const sinceIdx = process.argv.indexOf('--since');
+const since = sinceIdx > -1 ? process.argv[sinceIdx + 1] : null;
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -78,6 +83,28 @@ async function main() {
   await send('Runtime.enable');
   await send('Network.enable');
   await send('Network.setCacheDisabled', { cacheDisabled: true });
+
+  const fingerprint = async () => {
+    const r = await fetch('https://boxgames.online/ar/category/puzzle/?fp=' + Date.now(), { cache: 'no-store' });
+    const t = await r.text();
+    let h = 0;
+    for (let i = 0; i < t.length; i++) { h = (h * 31 + t.charCodeAt(i)) | 0; }
+    return String(h);
+  };
+
+  if (since && !quick) {
+    const until = Date.now() + WAIT_LIMIT_MS;
+    let now = await fingerprint();
+    while (now === since && Date.now() < until) {
+      await sleep(20000);
+      now = await fingerprint();
+    }
+    if (now === since) {
+      console.log('DEPLOY GATE: the deploy never landed - the page still serves the pre-push content.');
+      ws.close(); chrome.kill();
+      return 1;
+    }
+  }
 
   const check = async () => {
     const bad = [];

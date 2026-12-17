@@ -239,6 +239,10 @@ else
   echo "Arabic gate: identical checked inputs at push; reusing the result."
 fi
 
+# The layout gate below has to know what the live page looked like before this push, or it will
+# measure the previous deploy and call it a pass.
+DEPLOY_FP_BEFORE=$(curl -s --max-time 20 "https://boxgames.online/ar/category/puzzle/?fp=$(date +%s)" | md5sum | cut -d' ' -f1)
+
 git push "https://${U}:${P}@github.com/mohamed-mostafa94/minigames-portal.git" HEAD:main 2>&1 | tail -5
 rc=${PIPESTATUS[0]}
 
@@ -267,7 +271,7 @@ echo "PUSH CONFIRMED: remote main == HEAD ($(git rev-parse --short HEAD))"
 # home page, a category and a tag at 1280, 768 and 390 - and a push whose grid is not the design
 # goes back out as a revert instead of staying up until someone notices.
 if command -v node >/dev/null 2>&1; then
-  if ! node tools/gen/deploy_gate.js; then
+  if ! node tools/gen/deploy_gate.js --since "$DEPLOY_FP_BEFORE"; then
     echo "DEPLOY GATE FAILED: the live layout is not the design - reverting $(git rev-parse --short HEAD)"
     if git revert --no-edit HEAD; then
       git push "https://${U}:${P}@github.com/mohamed-mostafa94/minigames-portal.git" HEAD:main 2>&1 | tail -3
