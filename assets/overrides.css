@@ -635,7 +635,7 @@ html body .b2-gcard.b2-gcard-narrow .stage-frame{aspect-ratio:auto!important;wid
      inside it, and a portrait game letterboxes itself inside the frame - the card never changes size.
      (0,6,1) so it outranks .b2-play.b2-play.b2-play .b2-gcard .stage-frame (0,5,0). */
   body:has(.b2-gcard) .b2-play.b2-play .b2-gcard .stage-frame{
-    width:100%!important;height:auto!important;aspect-ratio:16/9!important;
+    width:100%!important;height:auto!important;aspect-ratio:772/364!important;
     max-width:100%!important;max-height:calc(100dvh - 170px)!important;
     margin:0 auto!important;border-radius:14px;overflow:hidden}
   body:has(.b2-gcard) .b2-play.b2-play .b2-gcard .stage-frame>iframe{width:100%!important;height:100%!important;
@@ -646,7 +646,7 @@ html body .b2-gcard.b2-gcard-narrow .stage-frame{aspect-ratio:auto!important;wid
   body:has(.b2-gcard) .b2-play .b2-gcard{width:100%!important;max-width:100%!important;
     margin-inline:0!important;float:none!important;background:transparent!important}
   body:has(.b2-gcard) .b2-play.b2-play .b2-gcard .stage-frame{
-    width:100%!important;height:auto!important;aspect-ratio:16/9!important;max-width:100%!important;
+    width:100%!important;height:auto!important;aspect-ratio:772/364!important;max-width:100%!important;
     margin:0 auto!important;border-radius:12px;overflow:hidden}
   body:has(.b2-gcard) .b2-play.b2-play .b2-gcard .stage-frame>iframe{width:100%!important;height:100%!important;
     max-width:100%!important;max-height:100%!important;object-fit:contain!important;margin:0!important;border:0}
