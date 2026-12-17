@@ -47,7 +47,9 @@ STRUCT = re.compile(
     # games in this batch carry platform "Phone and computer", so the sentence holds no information
     # and repeating it says nothing about the page. The source-disclosure line is exempt too.
     r"|listed for|annoncé pour|متاحة على|phone or computer|téléphone ou ordinateur|موبايل ولا كمبيوتر"
-    r"|le clavier laisse|الكيبورد بيسيب|comes from the publisher|vient de l'éditeur|جاي من وصف الناشر)", re.I)
+    r"|le clavier laisse|الكيبورد بيسيب|comes from the publisher|works from the publisher"
+    r"|vient de l'éditeur|جاي من وصف الناشر|does not start on the first tap|ne démarre pas au premier appui"
+    r"|بتشغّل إعلان|diffuse une courte publicité|plays a short ad)", re.I)
 PARA = re.compile(r"(?is)<(p|li|h[1-6])\b[^>]*>(.*?)</\1>")  # 17 Dec 2026: headings too - the
 # platform question lives in an <h2>, and the parser joined it to the answer that follows it.
 
