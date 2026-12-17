@@ -76,6 +76,13 @@ FIT_JS = ("<script>(function(){function fit(){var f=document.querySelector('.b2-
           "fit();window.addEventListener('resize',fit);window.addEventListener('load',fit);})();</script>")
 
 
+# The block this pass wrote before 17 Dec 2026, recognisable by its three-column grid. A page that
+# carries it would keep the old shape forever: the pass only injected CSS when the page had none.
+STALE_CSS = re.compile(
+    r'<style>(?:(?!</style>).)*?grid-template-columns:80px auto 80px(?:(?!</style>).)*?</style>',
+    re.S)
+
+
 def _cat():
     p = ROOT / "tools" / "gen" / "catalogue.json"
     d = json.loads(p.read_text(encoding="utf-8"))
@@ -182,6 +189,11 @@ def _icon(lang, slug, name, i, eager=True):
 
 
 def wrap(s, lang, slug, games):
+    if STALE_CSS.search(s):
+        # the stale block goes and the current CSS takes its place in the same pass
+        s = STALE_CSS.sub("", s, count=1)
+        if "</head>" in s:
+            s = s.replace("</head>", "<style>%s</style></head>" % CSS, 1)
     if 'class="b2-play"' in s:
         # Main, 16 Dec 2026: a page built on the shell already carries the donor's rails, so the
         # step reported "already" and the pool was never rebuilt - a shooting game showed puzzle
@@ -285,7 +297,8 @@ def main():
         s = path.read_text(encoding="utf-8")
         out, why = wrap(s, lang, slug, games)
         counts[why] = counts.get(why, 0) + 1
-        if why in ("wrapped", "rails rebuilt") and not dry:
+        # a page whose stale <style> was replaced is a change even when the rails were already right
+        if (why in ("wrapped", "rails rebuilt") or out != s) and not dry:
             path.write_text(out, encoding="utf-8")
         if why not in ("wrapped", "already"):
             print("%s %s: %s" % (lang, slug, why))
