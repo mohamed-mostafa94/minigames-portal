@@ -8,8 +8,8 @@
   "two-player": 15,
   "arcade": 206,
   "sports": 38,
-  "racing": 39,
-  "all": 661
+  "racing": 40,
+  "all": 662
  },
  "games": [
   {
@@ -12122,6 +12122,24 @@
     "en": "Sumo Shove",
     "ar": "Sumo Shove",
     "fr": "Sumo Shove"
+   }
+  },
+  {
+   "slug": "extreme-car-driving-simulator",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Extreme Car Driving Simulator: open world city driving in the browser",
+    "ar": "‎Extreme Car Driving Simulator: قيادة في عالم مفتوح داخل المتصفح",
+    "fr": "Extreme Car Driving Simulator : la conduite en monde ouvert dans le navigateur"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Extreme Car Driving Simulator",
+    "ar": "Extreme Car Driving Simulator",
+    "fr": "Extreme Car Driving Simulator"
    }
   }
  ]
