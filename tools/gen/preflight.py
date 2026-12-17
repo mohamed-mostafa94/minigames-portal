@@ -606,6 +606,21 @@ def dup_check(slug, base_rev=None):
     return "PASS", lines
 
 
+def social_meta_problems():
+    """Site-wide social-meta gate: no page may carry another game's og copy, and no two pages
+    may share an og:description. Owner's rule, 17 Dec: this is the first thing Google and
+    Facebook show about a page, so a borrowed line is a defect. Returns a list of problems."""
+    import subprocess
+    gate = ROOT / "tools" / "gen" / "check_social_meta.py"
+    if not gate.is_file():
+        return ["Social-meta gate is missing: %s" % gate]
+    run = subprocess.run([sys.executable, str(gate)], capture_output=True, text=True)
+    if run.returncode == 0:
+        return []
+    detail = (run.stdout + "\n" + run.stderr).strip().splitlines()
+    return detail or ["Social-meta gate failed with exit %s" % run.returncode]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("slugs", nargs="*")
@@ -617,7 +632,20 @@ def main():
                     help="treat the named slugs as new intake: compare duplicates against origin/main")
     ap.add_argument("--dups-only", action="store_true",
                     help="only run the duplicate check (intake pre-check)")
+    ap.add_argument("--social-meta", action="store_true",
+                    help="run the site-wide social-meta gate (now on by default)")
+    ap.add_argument("--no-social-meta", action="store_true",
+                    help="skip the site-wide social-meta gate for this run")
     args = ap.parse_args()
+    # The social-meta gate is site-wide by nature (a duplicate is only visible across pages) and
+    # cheap enough to run on every push, so it runs unless it is explicitly skipped. push.sh
+    # calls `preflight.py --changed`, which is the path that must catch a borrowed og line.
+    if not args.no_social_meta:
+        social = social_meta_problems()
+        if social:
+            print("\n".join(social))
+            print("FAIL: social meta (borrowed or duplicated og copy)")
+            return 1
     # Exit codes: 0 = passed, 1 = rejected (a real defect), 2 = UNVERIFIED (the base could not
     # be made current, so nothing is judged). Callers must not treat 2 as a rejection.
     # The base revision must be current before anything is judged against it. A failed fetch

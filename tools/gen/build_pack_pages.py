@@ -32,6 +32,12 @@ CAT_LABEL_FR = {"action": "Action", "arcade": "Arcade", "puzzle": "Puzzle", "spo
                 "two-player": "Deux joueurs"}
 
 
+# Per-language description built from this page's own title when the row carries no prose.
+SOCIAL_DESC = {"en": "Play %s online for free, no download.",
+               "ar": "العب %s أونلاين مجانًا وبدون تحميل.",
+               "fr": "Jouez à %s en ligne gratuitement, sans téléchargement."}
+
+
 def rows():
     """Every pack row we hold, keyed by slug, from tools/gen/pack_rows.json.
 
@@ -239,14 +245,28 @@ def build(row, lang):
     # body, which renders as a stray ">" glyph at the top of the page.
     s = re.sub(r'<meta name="description" content="[^"]*"(?=>)',
                '<meta name="description" content="%s"' % title.replace('"', "&quot;"), s, count=1)
-    # the donor's social copy survives the title swap: og:description, twitter:description and
-    # both image alts describe the DONOR's game (its screens, its tank). They must name this one.
-    for prop in ("og:description", "twitter:description", "og:image:alt", "twitter:image:alt"):
+    # Social copy is never inherited from the shell. Until 17 Dec this block rewrote only some
+    # fields and left og:title as "1941 Frozen Front: a snowy hex battlefield and a Tiger tank"
+    # on eight GameMonetize pages, and the shell's own og:description on fourteen more: the
+    # first thing Google and Facebook showed about each page named another game. Every social
+    # field is now written from this row's own title, and the build refuses when there is no
+    # title to write. Owner's rule (17 Dec): take the og from the page, never a default.
+    title = (title or "").strip()
+    if not title:
+        raise SystemExit("PACK ROW %s [%s]: no title, refusing to inherit the shell's social copy" % (slug, lang))
+    social_desc = (row.get("desc_i18n") or {}).get(lang) or row.get("desc") or SOCIAL_DESC[lang] % title
+    for prop, value in (("og:title", title), ("twitter:title", title),
+                        ("og:description", social_desc), ("twitter:description", social_desc),
+                        ("og:image:alt", title), ("twitter:image:alt", title)):
         s = re.sub(r'(<meta (?:property|name)="%s" content=")[^"]*(")' % re.escape(prop),
-                   lambda m: m.group(1) + title.replace('"', "&quot;") + m.group(2), s)
-    # any social meta still naming the donor becomes the provider's title
-    s = re.sub(r'(<meta (?:property|name)="(?:og|twitter):[a-z:]+" content=")[^"]*(1941|Frozen Front|المتجمدة)[^"]*(")',
-               lambda m: m.group(1) + title + m.group(3), s)
+                   lambda m, v=value: m.group(1) + v.replace('"', "&quot;") + m.group(2), s)
+    # a donor sentence that survives any of the rewrites above is a build failure, not a warning
+    DONOR_MARKERS = ("1941", "Frozen Front", "المتجمدة", "snowy hex", "Tiger tank", "hex battlefield")
+    for prop in ("og:title", "og:description", "twitter:title", "twitter:description"):
+        found = re.search(r'<meta (?:property|name)="%s" content="([^"]*)"' % re.escape(prop), s)
+        if found and any(marker in found.group(1) for marker in DONOR_MARKERS):
+            raise SystemExit("PACK ROW %s [%s]: %s still carries the donor: %r"
+                             % (slug, lang, prop, found.group(1)[:80]))
     s = re.sub(r'<h1[^>]*>.*?</h1>', '<h1>%s</h1>' % title, s, count=1, flags=re.S)
     s = re.sub(r'<div class="b2-k">.*?</div>', '<div class="b2-k">%s</div>' % label, s, count=1, flags=re.S)
     s = re.sub(r'<span class="chip">.*?</span>', '<span class="chip">%s</span>' % label, s, count=1, flags=re.S)
