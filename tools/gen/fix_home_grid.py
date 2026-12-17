@@ -9,6 +9,7 @@ missing tiles to the end of the home grid and changes nothing else. Idempotent.
 
     python3 tools/gen/fix_home_grid.py [--check]
 """
+import json
 import pathlib
 import re
 import sys
@@ -18,6 +19,17 @@ sys.path.insert(0, str(HERE))
 import b2
 
 HREF = re.compile(r'href="(?:/(?:ar|fr))?/game/([a-z0-9-]+)/"')
+
+
+def published():
+    """Only a published game belongs on the front page.
+
+    Main, 17 Dec 2026: run against the catalogue alone this script put four games back on the
+    home grid that the listing had already dropped - three rejected and one removed - because a
+    catalogue row is not a claim that the game is live. The registry's status is.
+    """
+    reg = json.loads((b2.ROOT / "registry.json").read_text(encoding="utf-8"))
+    return {r["slug"] for r in reg["games"] if r.get("status") == "published"}
 PAGES = (("", "en"), ("ar/", "ar"), ("fr/", "fr"))
 
 
@@ -46,7 +58,8 @@ def main(argv):
         page = b2.ROOT / pre / "index.html"
         s = page.read_text(encoding="utf-8")
         have = set(HREF.findall(s))
-        missing = [g["slug"] for g in b2.ORDER if g["slug"] not in have]
+        live = published()
+        missing = [g["slug"] for g in b2.ORDER if g["slug"] not in have and g["slug"] in live]
         if not missing:
             print("%s: complete (%d games)" % (pre or "en", len(have)))
             continue
