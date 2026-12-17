@@ -13,8 +13,8 @@
  "embed": "https://playgama.com/export/game/one-more-descent",
  "og_image": "https://boxgames.online/assets/shots/one-more-descent-1-v1.webp",
  "icon": {
-  "240": "/assets/icons/v2/one-more-descent-240.webp",
-  "120": "/assets/icons/v2/one-more-descent-120.webp"
+  "240": "/assets/icons/v2/one-more-descent-240.c83c3b05.webp",
+  "120": "/assets/icons/v2/one-more-descent-120.31dd372f.webp"
  },
  "lede": {
   "en": "One More Descent is a first-person mountain bike game from Playgama: you ride a trail down a mountain, keep the bike under you, and the run ends where you stop being able to do that.",
