@@ -17,12 +17,11 @@
       var box = boxes[i];
       var el = box.firstElementChild;
       if (!el || !el.id || box.getAttribute('data-done') === '1') continue;
+      // Respect responsive CSS, including the inactive copy of an alternate slot.
+      // In-flow placements already have their final dimensions from the stylesheet.
+      if (!box.getClientRects().length || !el.clientWidth || !el.clientHeight) continue;
       box.setAttribute('data-done', '1');
       box.__pgAskedAt = Date.now();
-      /* the slot is display:none until it holds an ad (.pg-ad:has(>div:empty)), and an ad cannot be
-         painted into a box that is not laid out - reveal it for the request, and the 3s sweep puts
-         it back to none if no creative arrives. */
-      try { box.style.setProperty('display', 'block', 'important'); } catch (e0) {}
       try {
         // v1.2: the size has to match the box, or the SDK serves a 728x90 creative into a 390px
         // container and the ad is cropped (measured on 390: iframe 728x90 inside a 390 box).
@@ -131,13 +130,8 @@
   }
   arm();
 
-  /* v1.4 (Main, 16 Dec 2026 02:39): an empty slot is a white band between the header and the
-     content - measured on /game/fragen/ at 1280 as 90px of reserved box plus its margins, with
-     an iframe that never got a creative. Three seconds after load, a box with no ad collapses
-     for the rest of the session and never reopens, so a late creative cannot jump the page.
-     A box counts as empty when it holds no iframe, or an iframe with no src and an empty body,
-     or an iframe with no src whose body is only whitespace. A cross-origin frame we cannot read
-     is treated as filled - we never hide something we could not inspect. */
+  /* Only remove an empty layer that is already outside the layout flow. In-flow
+     slots keep their size even on no-fill, so content never jumps around the ad. */
   function khAdEmpty(box) {
     var f = box.querySelector('iframe');
     if (!f) {
@@ -153,15 +147,6 @@
       return !String(d.body.innerHTML || '').replace(/\s+/g, '');
     } catch (e) { return false; }
   }
-  /* v2.1 (Main, 17 Dec 2026 13:05): one sweep 3s after arming was measured missing both slots on a
-     cold load - the SDK booted at 5.2s, so at 3s no box had data-done yet, the sweep skipped them
-     and never ran again, leaving 50px + 250px of empty reserved space at the top of the page. The
-     sweep now repeats every second, and each box keeps its own 3s grace after its own request so a
-     creative that lands late in the auction is not thrown away.
-     v2.2 (Main, 17 Dec 2026 13:08): the common case is the one that has to be fixed, not the rare
-     one. Ten seconds after the first attempt, an empty slot collapses whether or not the SDK ever
-     asked for it - an SDK that never loads must not leave 300px of white at the top of the page.
-     A box holding an iframe or real content is filled and is never collapsed, at any point. */
   var SWEEP_EVERY = 1000, SWEEP_MAX = 10000, SWEEP_GRACE = 3000;
   function khAdSweep(expired) {
     var all = document.querySelectorAll('.pg-ad[data-ad]');
@@ -169,6 +154,8 @@
     for (var i = 0; i < all.length; i++) {
       var box = all[i];
       if (box.getAttribute('data-collapsed') === '1') continue;
+      var position = window.getComputedStyle(box).position;
+      if (position !== 'fixed' && position !== 'absolute') continue;
       if (!expired) {
         /* a box we have not asked for yet is empty by definition - collapsing it here would hide the
            slot before the deferred SDK ever gets its chance to fill it. */

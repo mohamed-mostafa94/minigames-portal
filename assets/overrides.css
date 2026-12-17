@@ -102,12 +102,13 @@ body.expanded .stage-frame .stage-ctl{
    728x90 on a desktop. banner_2 at the end of the lists keeps its shape. */
 .pg-ad-1{max-width:300px;min-height:250px}
 .pg-ad-1>div{min-height:250px}
-/* 16 Dec 2026: the reserved box is right for a slot that fills, but on a phone a slot that
-   never fills leaves a 250px hole between the stage and the listing on every game page. An
-   empty slot takes no space; the moment the ad code puts anything inside, it comes back at
-   its reserved size. */
-.pg-ad:has(>div:empty){display:none!important}
-.pg-ad-hd:has(>div:empty){display:none!important}
+/* Give in-flow ad placements the same box before request, with an ad, and on no-fill.
+   Do not hide an empty holder: it would move the game and article when the SDK fills it. */
+.pg-ad{--pg-slot-h:90px;box-sizing:border-box;height:var(--pg-slot-h);min-height:var(--pg-slot-h);max-height:var(--pg-slot-h)}
+.pg-ad>div{box-sizing:border-box;height:var(--pg-slot-h);min-height:var(--pg-slot-h)}
+@media(max-width:759px){.pg-ad{--pg-slot-h:250px}.pg-ad-hd{--pg-slot-h:50px}}
+.pg-ad.pg-ad-1,.pg-ad.pg-ad-sq{--pg-slot-h:250px}
+.pg-ad.pg-ad-tall{--pg-slot-h:600px}
 /* 16 Dec 2026: .b2-facts was written by the new shell with no styling anywhere, so 18 pages
    printed "PlatformBrowser - computer, drag with the mouse" as one run-together line. */
 .b2-facts{margin:14px 0 0;font-size:13px;line-height:1.45;color:var(--dim)}
