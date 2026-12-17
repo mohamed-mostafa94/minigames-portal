@@ -8,8 +8,8 @@
   "two-player": 15,
   "arcade": 206,
   "sports": 38,
-  "racing": 40,
-  "all": 662
+  "racing": 58,
+  "all": 680
  },
  "games": [
   {
@@ -12139,6 +12139,330 @@
     "en": "Don't Wake Grandpa",
     "ar": "Don't Wake Grandpa",
     "fr": "Don't Wake Grandpa"
+   }
+  },
+  {
+   "slug": "deadly-descent",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Deadly Descent: drive a car down a mountain track",
+    "ar": "‎Deadly Descent: انزل بالعربية من طريق جبلي مليان عقبات",
+    "fr": "Deadly Descent : descendre une piste de montagne en voiture"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Deadly Descent Driving Simulator",
+    "ar": "Deadly Descent Driving Simulator",
+    "fr": "Deadly Descent Driving Simulator"
+   }
+  },
+  {
+   "slug": "motorcycle-racer-road-mayhem",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Motorcycle Racer: Road Mayhem, a bike racer through city traffic",
+    "ar": "‎Motorcycle Racer: Road Mayhem — سباق دراجات بين زحمة المدينة",
+    "fr": "Motorcycle Racer: Road Mayhem, une course de motos dans le trafic"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Motorcycle Racer: Road Mayhem",
+    "ar": "Motorcycle Racer: Road Mayhem",
+    "fr": "Motorcycle Racer: Road Mayhem"
+   }
+  },
+  {
+   "slug": "never-leave-the-road",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Never Leave the Road: drive away from the thing in the trees",
+    "ar": "‎Never Leave the Road: اسوق بعيد عن اللي في الشجر",
+    "fr": "Never Leave the Road : fuir ce qui attend dans les arbres"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Never Leave the Road",
+    "ar": "Never Leave the Road",
+    "fr": "Never Leave the Road"
+   }
+  },
+  {
+   "slug": "car-destruction-king",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Car Destruction King: crash a car, slow it down, chase records",
+    "ar": "‎Car Destruction King: اصدِم العربية وبطّئ اللحظة واطارد رقم قياسي",
+    "fr": "Car Destruction King : crasher, ralentir, battre des records"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Car Destruction King",
+    "ar": "Car Destruction King",
+    "fr": "Car Destruction King"
+   }
+  },
+  {
+   "slug": "car-crash-test-king",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Car Crash Test King: soft-body damage and a car to destroy",
+    "ar": "‎Car Crash Test King: خسارة ناعمة في جسم العربية وتدمير كامل",
+    "fr": "Car Crash Test King : déformation soft-body et voiture à détruire"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Car Crash Test King",
+    "ar": "Car Crash Test King",
+    "fr": "Car Crash Test King"
+   }
+  },
+  {
+   "slug": "chase-road",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Chase Road: a police chase that never leaves the road",
+    "ar": "‎Chase Road: مطاردة بوليس ملهاش طريق غير الطريق",
+    "fr": "Chase Road : une poursuite policière qui ne quitte pas la route"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Chase Road",
+    "ar": "Chase Road",
+    "fr": "Chase Road"
+   }
+  },
+  {
+   "slug": "crazy-road-mountain-pass",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Crazy Road: Mountain Pass, a snowy pass driving simulator",
+    "ar": "Crazy Road: Mountain Pass، محاكي سواقة على ممر متلج",
+    "fr": "Crazy Road: Mountain Pass, un simulateur de col enneigé"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Crazy Road: Mountain Pass",
+    "ar": "Crazy Road: Mountain Pass",
+    "fr": "Crazy Road: Mountain Pass"
+   }
+  },
+  {
+   "slug": "one-more-descent",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "One More Descent, a first-person mountain bike run",
+    "ar": "One More Descent، نزلة دراجة جبلية بمنظور الشخص الأول",
+    "fr": "One More Descent, une descente de VTT à la première personne"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "One More Descent",
+    "ar": "One More Descent",
+    "fr": "One More Descent"
+   }
+  },
+  {
+   "slug": "formula-car-circuit-racing",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Formula Car Circuit Racing, open-wheel laps in the browser",
+    "ar": "Formula Car Circuit Racing، لفات بعجلات مكشوفة في المتصفح",
+    "fr": "Formula Car Circuit Racing, des tours en monoplace dans le navigateur"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Formula Car Circuit Racing",
+    "ar": "Formula Car Circuit Racing",
+    "fr": "Formula Car Circuit Racing"
+   }
+  },
+  {
+   "slug": "car-crush-realistic-destruction",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Car Crush: Realistic Destruction, an open-world crash simulator",
+    "ar": "Car Crush: Realistic Destruction، محاكي تصادم في عالم مفتوح",
+    "fr": "Car Crush: Realistic Destruction, un monde ouvert à casser"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Car Crush: Realistic Destruction",
+    "ar": "Car Crush: Realistic Destruction",
+    "fr": "Car Crush: Realistic Destruction"
+   }
+  },
+  {
+   "slug": "wrong-lane-on-the-edge",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Wrong Lane: On the Edge, narrow routes and oncoming traffic",
+    "ar": "Wrong Lane: On the Edge، طرق ضيقة وعربيات جاية في وشك",
+    "fr": "Wrong Lane: On the Edge, routes étroites et trafic en face"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Wrong Lane: On the Edge",
+    "ar": "Wrong Lane: On the Edge",
+    "fr": "Wrong Lane: On the Edge"
+   }
+  },
+  {
+   "slug": "bimka-the-master-of-destruction",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Bimka: The Master of Destruction, car physics and body damage",
+    "ar": "Bimka: The Master of Destruction، فيزيا عربيات وتلف بودي",
+    "fr": "Bimka: The Master of Destruction, physique et déformation"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Bimka: The Master of Destruction",
+    "ar": "Bimka: The Master of Destruction",
+    "fr": "Bimka: The Master of Destruction"
+   }
+  },
+  {
+   "slug": "extreme-car-driving-simulator-classic",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Extreme Car Driving Simulator: Classic, an open-world drive",
+    "ar": "Extreme Car Driving Simulator: Classic، سواقة في عالم مفتوح",
+    "fr": "Extreme Car Driving Simulator: Classic, une ville à conduire"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Extreme Car Driving Simulator: Classic",
+    "ar": "Extreme Car Driving Simulator: Classic",
+    "fr": "Extreme Car Driving Simulator: Classic"
+   }
+  },
+  {
+   "slug": "draw-crash-race",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Draw Crash Race, draw the car and then race it",
+    "ar": "Draw Crash Race، ارسم العربية وبعدين سابق بيها",
+    "fr": "Draw Crash Race, dessinez la voiture puis courez avec"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Draw Crash Race",
+    "ar": "Draw Crash Race",
+    "fr": "Draw Crash Race"
+   }
+  },
+  {
+   "slug": "1-speed-click",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "+1 Speed Click, a clicker where the speed is the score",
+    "ar": "+1 Speed Click، كليكر السرعة فيه هي النتيجة",
+    "fr": "+1 Speed Click, un clicker où la vitesse fait le score"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "+1 Speed Click",
+    "ar": "+1 Speed Click",
+    "fr": "+1 Speed Click"
+   }
+  },
+  {
+   "slug": "hustle--drift-in-zil",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Hustle & Drift in ZIL, deliver cargo in an open world",
+    "ar": "Hustle & Drift in ZIL، وصّل حمولة في عالم مفتوح",
+    "fr": "Hustle & Drift in ZIL, livrer en monde ouvert"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Hustle & Drift in ZIL",
+    "ar": "Hustle & Drift in ZIL",
+    "fr": "Hustle & Drift in ZIL"
+   }
+  },
+  {
+   "slug": "moto-escape-keyboard-1-speed",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Moto Escape: Keyboard +1 Speed, a race across the keys",
+    "ar": "Moto Escape: Keyboard +1 Speed، سباق على أزرار الكيبورد",
+    "fr": "Moto Escape: Keyboard +1 Speed, une course sur les touches"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Moto Escape: Keyboard +1 Speed",
+    "ar": "Moto Escape: Keyboard +1 Speed",
+    "fr": "Moto Escape: Keyboard +1 Speed"
+   }
+  },
+  {
+   "slug": "pitbike-obby",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Pitbike Obby, 101 obstacle courses on a dirt bike",
+    "ar": "Pitbike Obby، 101 مسار عقبات على دراجة",
+    "fr": "Pitbike Obby, 101 parcours d'obstacles à moto"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Pitbike Obby",
+    "ar": "Pitbike Obby",
+    "fr": "Pitbike Obby"
    }
   }
  ]

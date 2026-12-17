@@ -1,0 +1,260 @@
+{
+ "slug": "1-speed-click",
+ "name": "+1 Speed Click",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "racing",
+ "platform": "Phone and computer",
+ "player_size": [
+  1280,
+  720
+ ],
+ "gar_source": "default",
+ "embed": "https://playgama.com/export/game/1-speed-click",
+ "og_image": "https://boxgames.online/assets/shots/1-speed-click-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/1-speed-click-240.webp",
+  "120": "/assets/icons/v2/1-speed-click-120.webp"
+ },
+ "lede": {
+  "en": "+1 Speed Click is a clicker game from Playgama where the speed is the score: you tap to push a runner faster, and the obstacle course ahead is what decides whether that was a good idea.",
+  "ar": "+1 Speed Click لعبة كليكر من Playgama والسرعة فيها هي النتيجة: بتدوس عشان تزق الجري أسرع، والمسار اللي قدامك هو اللي بيقرر إذا كان ده كان قرار كويس ولا لأ.",
+  "fr": "+1 Speed Click est un jeu de type clicker de Playgama où la vitesse fait le score : vous tapez pour pousser un coureur plus vite, et le parcours d'obstacles devant décide si c'était une bonne idée."
+ },
+ "controls": {
+  "en": [
+   "The publisher's page for this game states no control scheme, so this page does not invent one. The game is listed for desktop and mobile. A clicker of this shape normally means a mouse click on a computer and a tap on a phone, and the exact inputs appear on the first screen of the game itself."
+  ],
+  "ar": [
+   "صفحة الناشر للعبة دي مش ذاكرة أي طريقة تحكم، والصفحة دي مش هتخترع واحدة. اللعبة متسجلة للكمبيوتر والموبايل. كليكر بالشكل ده عادة معناه كليك بالماوس على الكمبيوتر ولمسة على الموبايل، والمدخلات بالظبط بتظهر على أول شاشة جوه اللعبة."
+  ],
+  "fr": [
+   "La page de l'éditeur n'indique aucune commande pour ce jeu, et cette page n'en invente pas. Le jeu est annoncé pour ordinateur et mobile. Un clicker de cette forme signifie normalement un clic de souris sur ordinateur et une tape sur téléphone, et les entrées exactes s'affichent sur le premier écran du jeu."
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "+1 Speed Click, a clicker where the speed is the score",
+   "description": "A clicker built on one button: tap to push a runner faster, then deal with the obstacle course that speed buys you. Free in the browser on phone or computer."
+  },
+  "ar": {
+   "title": "+1 Speed Click، كليكر السرعة فيه هي النتيجة",
+   "description": "كليكر مبني على زرار واحد: دوس تزق الجري أسرع، وبعدها اتعامل مع المسار اللي السرعة دي جابتها لك. مجانًا في المتصفح على الموبايل أو الكمبيوتر."
+  },
+  "fr": {
+   "title": "+1 Speed Click, un clicker où la vitesse fait le score",
+   "description": "Un clicker à un seul bouton : tapez pour pousser un coureur plus vite, puis gérez le parcours que cette vitesse vous rapporte. Gratuit dans le navigateur."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What the picture says it is",
+    "p": [
+     "The key art is a blocky yellow character next to a very large cursor, with numbers flying off it: +1, +7, +39. Behind them there is a rainbow and a strip of ground, and the numbers are bigger than the character. The picture is telling you what the game counts, and what it counts is taps."
+    ]
+   },
+   {
+    "h2": "A clicker in the racing section",
+    "p": [
+     "The game sits in the racing category, but the thing you control is not a car and the thing you press is not a pedal. It is a clicker: one input, repeated, and each repeat makes the number go up. The publisher describes mastering speed-based obstacle courses by tapping to boost, and that is the whole interface."
+    ]
+   },
+   {
+    "h2": "Speed is the resource and the risk",
+    "p": [
+     "In most racing games speed is the reward. Here speed is a currency you spend: every tap buys you distance and costs you reaction time, because the faster the runner moves the less time there is between seeing an obstacle and being at it. The game is not about going fast, it is about how much fast you can carry without losing the ability to answer.",
+     "The numbers in the art are the idea in one frame: every tap has a value, the value grows as you go, and the screen is what holds you to it."
+    ]
+   },
+   {
+    "h2": "Obstacles are the other half of the button",
+    "p": [
+     "A clicker with no obstacle would be a number going up until you got bored. The obstacles are what turn the tapping into a decision: hold back and the course is easy but slow, push and the course becomes a series of small emergencies. The publisher tags the game with obstacles, parkour and jumping, so the run is a sequence of things to clear rather than a straight line."
+    ]
+   },
+   {
+    "h2": "Worlds are the progression",
+    "p": [
+     "The publisher mentions unlocking new worlds, and that is how a game with one button keeps a shape. A new world is a new set of obstacles and a new speed to survive, so the progression is not a bigger number for its own sake, it is a harder question asked with the same single input."
+    ]
+   },
+   {
+    "h2": "Reaction, not rhythm",
+    "p": [
+     "A clicker can turn into a rhythm game if the taps become regular, and this one is tagged as reaction rather than rhythm. That difference matters: a rhythm game rewards you for repeating a pattern, and a reaction game rewards you for breaking one when the screen changes. Here the correct answer is to stop tapping as often as it is to tap."
+    ]
+   },
+   {
+    "h2": "Phone or computer",
+    "p": [
+     "The publisher lists the game for desktop and mobile. A tap on a phone is the most direct version of this input, because the finger is already on the screen where the obstacle appears. A mouse click on a computer is faster to repeat but further from the action. Neither version makes the course easier, they change how quickly your hand can answer what you see."
+    ]
+   },
+   {
+    "h2": "What this page does not claim",
+    "p": [
+     "This page has not played a run. It works from the publisher's own description, the tags on the game's page and the key art, and it stays inside them. It does not invent a number of worlds, a top speed or a scoring rule, because the publisher's page does not state them, and an invented number would be worse than a missing one."
+    ]
+   }
+  ],
+  "ar": [
+   {
+    "h2": "الصورة بتقول إيه",
+    "p": [
+     "صورة اللعبة شخصية صفرا مكوّنة من مكعبات جنب مؤشر ماوس كبير جدًا، وأرقام طايرة منها: +1 و+7 و+39. ورايهم قوس قزح وشريط أرض، والأرقام أكبر من الشخصية نفسها. الصورة بتقولك اللعبة بتعد إيه، واللي بتعده هو الدوسات.",
+     "والأرقام اللي طايرة في الصورة هي الفكرة كلها: اللعبة بتوريك إن كل دوسة ليها قيمة، وإن القيمة دي بتزيد كل ما تتقدم، وإن الشاشة نفسها هي اللي بتحاسبك عليها."
+    ]
+   },
+   {
+    "h2": "كليكر في قسم السباقات",
+    "p": [
+     "اللعبة قاعدة في قسم السباقات، بس الحاجة اللي بتتحكم فيها مش عربية والحاجة اللي بتدوس عليها مش دواسة. هي كليكر: مدخل واحد، متكرر، وكل تكرار بيطلّع الرقم فوق. الناشر بيوصف إنك تتعلم مسارات فيها عقبات معتمدة على السرعة عن طريق الدوس للزيادة، وده هو الواجهة كلها.",
+     "والفرق إن المدخل واحد، لكن القرارات كتير: تدوس ولا تستنى، وتدوس كام مرة قبل العقبة الجاية، وامتى تبطّل. اللعبة بسيطة في الشكل وصعبة في التوقيت."
+    ]
+   },
+   {
+    "h2": "السرعة هي المورد والخطر",
+    "p": [
+     "في معظم ألعاب السباق السرعة هي المكافأة. هنا السرعة عملة بتصرفها: كل دوسة بتشتري لك مسافة وبتكلفك وقت رد فعل، لأن الجري كل ما يسرع كل ما الوقت بين إنك تشوف العقبة وإنك تبقى فيها بيقل. اللعبة مش عن إنك تبقى سريع، هي عن قد إيه سرعة تقدر تشيلها من غير ما تخسر القدرة إنك ترد.",
+     "واللي بيخلي السرعة مخيفة إنها مش بتزيد بالتدريج اللي تتوقعه: كل دوسة بتزود، وكل زيادة بتقصّر الوقت اللي عندك، فالمنحنى بيبقى حاد أكتر من إحساسك بيه."
+    ]
+   },
+   {
+    "h2": "العقبات هي النص التاني من الزرار",
+    "p": [
+     "كليكر من غير عقبات بيبقى رقم بيزيد لحد ما تزهق. العقبات هي اللي بتحول الدوس لقرار: تهدي والمسار يبقى سهل بس بطيء، أو تزق والمسار يبقى سلسلة مشاكل صغيرة. الناشر موسوم اللعبة obstacles و parkour و jumping، فالمشوار سلسلة حاجات بتعديها مش خط مستقيم.",
+     "والعقبات بتختلف في نوعها: فيه اللي بيتخطى بالسرعة، وفيه اللي لازم تهدي عنده، واللي بيفرق إنك تعرف النوع قبل ما توصل له مش وأنت فوقه."
+    ]
+   },
+   {
+    "h2": "العوالم هي التقدم",
+    "p": [
+     "الناشر بيذكر فتح عوالم جديدة، وده إزاي لعبة بزرار واحد بتحافظ على شكل. العالم الجديد مجموعة عقبات جديدة وسرعة جديدة لازم تعيشها، فالتقدم مش رقم أكبر لذاته، هو سؤال أصعب بيتسأل بنفس المدخل الواحد.",
+     "وكل عالم بيحط نفس السؤال بمقاس أكبر، واللي بيتغير مش الزرار، هو المسافة اللي بين العقبات والسرعة اللي بتحملها بينهم."
+    ]
+   },
+   {
+    "h2": "رد فعل مش إيقاع",
+    "p": [
+     "الكليكر ممكن يتحول للعبة إيقاع لو الدوسات بقت منتظمة، واللعبة دي موسومة reaction مش rhythm. الفرق مهم: لعبة الإيقاع بتكافئك إنك تكرر نمط، ولعبة رد الفعل بتكافئك إنك تكسره لما الشاشة تتغير. هنا الإجابة الصح إنك تبطل تدوس بنفس قدر ما هي إنك تدوس.",
+     "واللي بيخلي اللعبة دي مش إيقاع إن مفيش نمط ثابت تكرره: العقبة بتيجي في وقت مش متوقع، واللي بيدوس على نمط بيتخبط."
+    ]
+   },
+   {
+    "h2": "موبايل ولا كمبيوتر",
+    "p": [
+     "الناشر بيذكر اللعبة للكمبيوتر والموبايل. اللمسة على الموبايل أضمن نسخة من المدخل ده، لأن الصباع أصلًا على الشاشة اللي بتظهر فيها العقبة. والكليك بالماوس على الكمبيوتر أسرع في التكرار بس أبعد عن الحدث. ولا نسخة بتخلي المسار أسهل، بس بيغيّروا سرعة إيدك في الرد على اللي بتشوفه.",
+     "واللي بيفرق كمان إن الشاشة على الموبايل قريبة من صباعك، فالرد بيبقى أسرع، بس الجزء اللي بيغطيه صباعك هو نفس الجزء اللي بيظهر فيه الخطر."
+    ]
+   },
+   {
+    "h2": "الصفحة دي مش بتدّعي إيه",
+    "p": [
+     "الصفحة دي لعبتش مشوار. بتشتغل من وصف الناشر نفسه، ومن الوسوم اللي على صفحة اللعبة، ومن صورة اللعبة، وبتلتزم بيهم. مش بتخترع عدد عوالم ولا سرعة قصوى ولا قاعدة نقاط، لأن صفحة الناشر مش ذاكرة حاجة منهم، والرقم المخترع أسوأ من الرقم الناقص."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce que l'image annonce",
+    "p": [
+     "L'image principale montre un personnage jaune en blocs à côté d'un très grand curseur, avec des nombres qui s'en échappent : +1, +7, +39. Derrière eux, un arc-en-ciel et une bande de sol, et les nombres sont plus grands que le personnage. L'image dit ce que le jeu compte, et ce qu'il compte, ce sont les tapes."
+    ]
+   },
+   {
+    "h2": "Un clicker dans la catégorie course",
+    "p": [
+     "Le jeu se trouve dans la catégorie course, mais ce que vous contrôlez n'est pas une voiture et ce que vous pressez n'est pas une pédale. C'est un clicker : une seule entrée, répétée, et chaque répétition fait monter le nombre. L'éditeur décrit des parcours d'obstacles liés à la vitesse que l'on maîtrise en tapant pour accélérer, et c'est toute l'interface."
+    ]
+   },
+   {
+    "h2": "La vitesse est la ressource et le risque",
+    "p": [
+     "Dans la plupart des jeux de course, la vitesse est la récompense. Ici, la vitesse est une monnaie que l'on dépense : chaque tape achète de la distance et coûte du temps de réaction, car plus le coureur avance vite, moins il y a de temps entre voir un obstacle et y être. Le jeu ne parle pas d'aller vite, mais de la quantité de vite que l'on peut porter sans perdre la capacité de répondre.",
+     "Les nombres de l'image résument l'idée : chaque tape a une valeur, elle grandit avec la distance, et l'écran vous la fait payer."
+    ]
+   },
+   {
+    "h2": "Les obstacles sont l'autre moitié du bouton",
+    "p": [
+     "Un clicker sans obstacle ne serait qu'un nombre qui monte jusqu'à l'ennui. Les obstacles transforment la tape en décision : ralentir rend le parcours facile mais lent, pousser le transforme en série de petites urgences. L'éditeur étiquette le jeu obstacles, parkour et jumping : la course est donc une suite de choses à franchir, pas une ligne droite."
+    ]
+   },
+   {
+    "h2": "Les mondes font la progression",
+    "p": [
+     "L'éditeur mentionne le déblocage de nouveaux mondes, et c'est ainsi qu'un jeu à un seul bouton garde une forme. Un nouveau monde est un nouvel ensemble d'obstacles et une nouvelle vitesse à survivre : la progression n'est pas un plus grand nombre pour lui-même, c'est une question plus dure posée avec la même entrée."
+    ]
+   },
+   {
+    "h2": "Réaction, pas rythme",
+    "p": [
+     "Un clicker peut devenir un jeu de rythme si les tapes deviennent régulières, et celui-ci est étiqueté reaction plutôt que rhythm. La différence compte : un jeu de rythme récompense la répétition d'un motif, un jeu de réaction récompense sa rupture quand l'écran change. Ici, la bonne réponse est souvent d'arrêter de taper autant que de taper.",
+     "Et rien n'est régulier ici : l'obstacle arrive à un moment que l'on n'attend pas, et qui tape en cadence se fait prendre."
+    ]
+   },
+   {
+    "h2": "Téléphone ou ordinateur",
+    "p": [
+     "L'éditeur annonce le jeu pour ordinateur et mobile. Une tape sur téléphone est la version la plus directe de cette entrée, car le doigt est déjà sur l'écran où l'obstacle apparaît. Un clic de souris est plus rapide à répéter mais plus loin de l'action. Aucune version ne rend le parcours plus facile : elles changent la vitesse à laquelle votre main répond à ce que vous voyez."
+    ]
+   },
+   {
+    "h2": "Ce que cette page n'affirme pas",
+    "p": [
+     "Cette page n'a joué aucune course. Elle travaille à partir de la description de l'éditeur, des étiquettes de la page du jeu et de l'image principale, et elle s'y tient. Elle n'invente ni nombre de mondes, ni vitesse maximale, ni règle de score, parce que la page de l'éditeur ne les indique pas, et un chiffre inventé serait pire qu'un chiffre manquant."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "Do I need to download anything?",
+    "No. The game runs in the browser on Playgama's player, on a computer or a phone."
+   ],
+   [
+    "Does it work on a phone?",
+    "The publisher lists it for desktop and mobile, so yes."
+   ],
+   [
+    "Is it a racing game?",
+    "The site files it under racing, but you do not steer a car: you tap to push a runner's speed and clear the obstacles that speed brings."
+   ]
+  ],
+  "ar": [
+   [
+    "محتاج أحمّل حاجة؟",
+    "لأ. اللعبة بتشتغل في المتصفح على مشغّل Playgama، على الكمبيوتر أو الموبايل."
+   ],
+   [
+    "بتشتغل على الموبايل؟",
+    "الناشر مسجلها للكمبيوتر والموبايل، فأيوه."
+   ],
+   [
+    "دي لعبة سباق؟",
+    "الموقع حاططها في السباقات، بس إنت مش بتسوق عربية: بتدوس تزق سرعة الجري وتعدي العقبات اللي السرعة دي بتجيبها."
+   ]
+  ],
+  "fr": [
+   [
+    "Faut-il télécharger quelque chose ?",
+    "Non. Le jeu tourne dans le navigateur sur le lecteur de Playgama, sur ordinateur ou sur téléphone."
+   ],
+   [
+    "Est-ce que ça marche sur téléphone ?",
+    "L'éditeur l'annonce pour ordinateur et mobile, donc oui."
+   ],
+   [
+    "Est-ce un jeu de course ?",
+    "Le site le classe en course, mais vous ne pilotez pas une voiture : vous tapez pour pousser la vitesse d'un coureur et franchir les obstacles qu'elle apporte."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "slug": "crazy-road-mountain-pass",
+ "name": "Crazy Road: Mountain Pass",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "racing",
+ "platform": "Phone and computer",
+ "player_size": [
+  1280,
+  720
+ ],
+ "gar_source": "default",
+ "embed": "https://playgama.com/export/game/crazy-road-mountain-pass",
+ "og_image": "https://boxgames.online/assets/shots/crazy-road-mountain-pass-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/crazy-road-mountain-pass-240.webp",
+  "120": "/assets/icons/v2/crazy-road-mountain-pass-120.webp"
+ },
+ "lede": {
+  "en": "Crazy Road: Mountain Pass is a driving simulator from Playgama in which you take cars, buses and trucks over snowy mountain passes with a cargo that has to arrive in one piece.",
+  "ar": "Crazy Road: Mountain Pass محاكي سواقة من Playgama، بتاخد فيه عربيات وأتوبيسات وشاحنات فوق ممرات جبلية متلجة، وحمولة لازم توصل سليمة.",
+  "fr": "Crazy Road: Mountain Pass est un simulateur de conduite de Playgama : vous emmenez voitures, bus et camions sur des cols de montagne enneigés avec une cargaison qui doit arriver intacte."
+ },
+ "controls": {
+  "en": [
+   "The publisher's page for this game states no control scheme, so this page does not invent one. The game is listed for desktop and mobile, and a driving simulator of this shape normally uses on-screen steering and pedals on a phone and the keyboard on a computer. The exact keys are on the first screen of the game itself."
+  ],
+  "ar": [
+   "صفحة الناشر للعبة دي مش ذاكرة أي طريقة تحكم، والصفحة دي مش هتخترع واحدة. اللعبة متسجلة للكمبيوتر والموبايل، ومحاكي سواقة بالشكل ده عادة بيستخدم دركسيون ودواسات على الشاشة على الموبايل والكيبورد على الكمبيوتر. المفاتيح بالظبط موجودة على أول شاشة جوه اللعبة."
+  ],
+  "fr": [
+   "La page de l'éditeur n'indique aucune commande pour ce jeu, et cette page n'en invente pas. Le jeu est annoncé pour ordinateur et mobile, et un simulateur de conduite de cette forme utilise normalement une direction et des pédales à l'écran sur téléphone et le clavier sur ordinateur. Les touches exactes sont sur le premier écran du jeu."
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Crazy Road: Mountain Pass, a snowy pass driving simulator",
+   "description": "A driving simulator on snowy mountain passes: take cars, buses and trucks over the pass and deliver the cargo in one piece, in the browser on phone or computer."
+  },
+  "ar": {
+   "title": "Crazy Road: Mountain Pass، محاكي سواقة على ممر متلج",
+   "description": "محاكي سواقة على ممرات جبلية متلجة: خد عربيات وأتوبيسات وشاحنات فوق الممر وسلّم الحمولة سليمة، في المتصفح على الموبايل أو الكمبيوتر."
+  },
+  "fr": {
+   "title": "Crazy Road: Mountain Pass, un simulateur de col enneigé",
+   "description": "Un simulateur de conduite sur des cols enneigés : menez voitures, bus et camions par-dessus le col et livrez la cargaison intacte, dans le navigateur."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What the picture says it is",
+    "p": [
+     "The key art is one frame of a mountain in winter: a road cut into a slope that is white all the way up, a truck on the road, rock on one side and open air on the other. That frame is the whole game. A vehicle, a narrow strip of tarmac, and weather that takes away the grip you were counting on before you set off."
+    ]
+   },
+   {
+    "h2": "The job is the cargo, not the clock",
+    "p": [
+     "The publisher describes this as a driving simulator in which you deliver cargo across snowy mountain passes using cars, buses or trucks. A delivery is finished when the cargo arrives, not when the vehicle is fastest, so a slow line that keeps the truck on the road is worth more than a quick one that puts it into the rock. That single sentence changes how every corner should be read."
+    ]
+   },
+   {
+    "h2": "Snow changes every input",
+    "p": [
+     "On dry tarmac a steering input has one result and you can plan around it. On packed snow the same input can hold, slide or do almost nothing, and which one happens depends on speed, on the angle of the wheels and on what the tyres were doing a moment earlier. The pass is difficult because it punishes the ordinary habit of steering and braking at the same time."
+    ]
+   },
+   {
+    "h2": "Three vehicles, three weights",
+    "p": [
+     "The publisher names cars, buses and trucks, and they do not drive alike. A bus is long and leans into a bend, a truck is heavy and needs distance to stop, and a car is the lightest of the three. A route learned in a car is a different job in a bus, because the space the vehicle needs is not the space you remember."
+    ]
+   },
+   {
+    "h2": "The drop is the real opponent",
+    "p": [
+     "A mountain pass has rock on one side and air on the other, and the air is what ends a run. The habit that keeps you alive is moving the wheels away from the edge before the corner starts rather than during it, because a correction made on snow arrives at the front wheels later than the hands that made it expect."
+    ]
+   },
+   {
+    "h2": "How a run feels",
+    "p": [
+     "A pass opens slowly. You learn where the surface changes, where the road narrows, where a bend hides the next one behind the rock. Then the same road gets quicker without changing at all, because the map in your head has caught up with the map on the screen, and the corrections that used to be late are made early."
+    ]
+   },
+   {
+    "h2": "Phone or computer",
+    "p": [
+     "The publisher lists the game for desktop and mobile. On a phone a driving simulator leans on on-screen steering and pedals, which leaves less room around a correction, and the screen is where the road is. On a computer the keyboard gives the same inputs with more space around them. Neither version makes the pass easier; they change how much room your hands have."
+    ]
+   },
+   {
+    "h2": "What this page does not claim",
+    "p": [
+     "This page has not driven the pass. It works from the publisher's own description, the tags on the game's page and the key art, and it stays inside them. It does not invent a control scheme, a number of levels or a scoring system, because the publisher's page does not state any of those, and a made-up detail would be worse than a missing one."
+    ]
+   }
+  ],
+  "ar": [
+   {
+    "h2": "الصورة بتقول إيه",
+    "p": [
+     "صورة اللعبة إطار واحد لجبل في الشتا: طريق محفور في سفح أبيض لآخره، عربية نقل عليه، صخر على جنب وهوا مفتوح على الجنب التاني. الإطار ده هو اللعبة كلها: عربية، وشريط أسفلت ضيق، وجو بياخد منك التماسك اللي كنت بتحسب عليه قبل ما تتحرك."
+    ]
+   },
+   {
+    "h2": "الشغلانة هي الحمولة مش الساعة",
+    "p": [
+     "الناشر بيوصفها كمحاكي سواقة بتوصّل فيه حمولة عبر ممرات جبلية متلجة بعربيات أو أتوبيسات أو شاحنات. التسليمة بتخلص لما الحمولة توصل، مش لما العربية تبقى أسرع، فالخط البطيء اللي يخلي الشاحنة على الطريق يسوى أكتر من خط سريع يحطها في الصخر. الجملة دي لوحدها بتغيّر طريقة قراءة كل منحنى.",
+     "وفي فرق بين إنك توصل بسرعة وإنك توصل بالحمولة سليمة: الحمولة اللي بتتبوّظ في الطريق مش بتتحسب تسليمة، والمشوار اللي خد وقت أطول بيبقى هو المشوار اللي خلص."
+    ]
+   },
+   {
+    "h2": "التلج بيغيّر كل لمسة",
+    "p": [
+     "على أسفلت ناشف لمسة الدركسيون ليها نتيجة واحدة وتقدر تحسبها. على تلج مدكوك نفس اللمسة ممكن تتمسك أو تزحلق أو متعملش حاجة خالص، واللي يحصل بيعتمد على السرعة وزاوية العجل واللي الكاوتش كان بيعمله قبلها بلحظة. الممر صعب لأنه بيعاقب العادة العادية إنك تلف وتفرمل في نفس الوقت.",
+     "ولو الطريق ناشف في جزء ومتلج في جزء تاني، فالسواقة بتتغير في نص الطريق مش في أوله: العربية اللي كانت متمسكة على الأسفلت بتفضل ماشية بسرعة التلج، وده أشهر سبب إن حد يخرج من الطريق في مكان كان شايفه آمن من شوية."
+    ]
+   },
+   {
+    "h2": "تلات عربيات وتلات أوزان",
+    "p": [
+     "الناشر بيذكر عربيات وأتوبيسات وشاحنات، ودول مش بيسوقوا بنفس الطريقة. الأتوبيس طويل وبيميل جوه المنحنى، والشاحنة تقيلة وبتاخد مسافة لحد ما تقف، والعربية أخف التلاتة. الطريق اللي اتعلمته بعربية بيبقى شغلانة تانية في أتوبيس، لأن المساحة اللي العربية محتاجاها مش المساحة اللي فاكرها.",
+     "وفي حاجة الأتوبيس بيعملها مش باينة: العجل الخلفي بيقص من جوه المنحنى، فالمساحة اللي عدّت بيها المقدمة مش هي نفس المساحة اللي هتعدي بيها الخلفية، والفرق ده على تلج بيبقى الفرق بين حرف الطريق والهوا."
+    ]
+   },
+   {
+    "h2": "الهوا هو الخصم الحقيقي",
+    "p": [
+     "الممر الجبلي فيه صخر على جنب وهوا على الجنب التاني، والهوا هو اللي بينهي المشوار. العادة اللي بتخليك عايش إنك تبعد العجل عن الحرف قبل ما المنحنى يبدأ مش وهو داخل، لأن التصحيح اللي بتعمله على التلج بيوصل للعجل الأمامي متأخر عن إيدك اللي عملته."
+    ]
+   },
+   {
+    "h2": "المشوار حاسس بإيه",
+    "p": [
+     "الممر بيفتح بطيء. بتعرف فين السطح بيتغير، وفين الطريق بيضيق، وفين المنحنى بيخبي اللي بعده ورا الصخر. بعد كده نفس الطريق بيسرع من غير ما يتغير، لأن الخريطة اللي في دماغك لحقت الخريطة اللي على الشاشة، والتصحيحات اللي كانت بتوصل متأخر بقت بتتعمل بدري.",
+     "والتكرار هو اللي بيعمل الفرق: نفس الممر بيتعلم من جديد مع كل عربية، لأن اللي حفظته بعربية خفيفة مش هو اللي محتاجه شاحنة تقيلة، والمرة اللي بتوصل فيها بتختلف عن اللي قبلها بالمسافة اللي سبتها لنفسك."
+    ]
+   },
+   {
+    "h2": "موبايل ولا كمبيوتر",
+    "p": [
+     "الناشر بيذكر اللعبة للكمبيوتر والموبايل. على الموبايل محاكي السواقة بيعتمد على دركسيون ودواسات على الشاشة، وده بيسيب مساحة أقل حوالين أي تصحيح، والشاشة هي نفسها مكان الطريق. على الكمبيوتر الكيبورد بيديك نفس المدخلات بمساحة أكبر حواليها. ولا نسخة بتخلي الممر أسهل، بس بيغيّروا المساحة اللي إيديك فيها.",
+     "وعلى الموبايل الدركسيون على الشاشة بيغطي جزء من الطريق، فالمنحنى اللي بتشوفه متأخر بيبقى أقرب مما تتوقع، وده في حد ذاته سبب كافي إنك تهدي قبل ما تدخل."
+    ]
+   },
+   {
+    "h2": "الصفحة دي مش بتدّعي إيه",
+    "p": [
+     "الصفحة دي مسوقتش الممر. بتشتغل من وصف الناشر نفسه، ومن الوسوم اللي على صفحة اللعبة، ومن صورة اللعبة، وبتلتزم بيهم. مش بتخترع طريقة تحكم ولا عدد مستويات ولا نظام نقاط، لأن صفحة الناشر مش ذاكرة حاجة منهم، والتفصيلة المخترعة أسوأ من التفصيلة الناقصة.",
+     "وأول ما حد يسوق الممر فعلًا، الصفحة دي هتتضاف فيها طريقة التحكم وعدد المشاوير، لأنها ساعتها هتبقى حاجة اتشافات مش حاجة متوقعة."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce que l'image annonce",
+    "p": [
+     "L'image principale est une seule vue de montagne en hiver : une route taillée dans une pente blanche jusqu'en haut, un camion dessus, la roche d'un côté et le vide de l'autre. Cette image, c'est tout le jeu. Un véhicule, une bande d'asphalte étroite, et un temps qui retire l'adhérence sur laquelle vous comptiez avant de partir."
+    ]
+   },
+   {
+    "h2": "Le travail, c'est la cargaison",
+    "p": [
+     "L'éditeur présente un simulateur de conduite où l'on livre une cargaison par des cols enneigés, en voiture, en bus ou en camion. Une livraison est finie quand la cargaison arrive, pas quand le véhicule est le plus rapide : une trajectoire lente qui garde le camion sur la route vaut mieux qu'une trajectoire rapide qui l'envoie dans la roche. Cette phrase change la lecture de chaque virage.",
+     "Arriver vite et arriver avec la cargaison intacte ne sont pas la même chose : une cargaison détruite en route ne compte pas comme une livraison, et le trajet le plus long est celui qui aboutit."
+    ]
+   },
+   {
+    "h2": "La neige change chaque geste",
+    "p": [
+     "Sur l'asphalte sec, un coup de volant a un seul résultat et vous pouvez le prévoir. Sur la neige tassée, le même geste tient, glisse ou ne fait presque rien, et ce qui arrive dépend de la vitesse, de l'angle des roues et de ce que les pneus faisaient juste avant. Le col est difficile parce qu'il punit l'habitude de tourner et de freiner en même temps."
+    ]
+   },
+   {
+    "h2": "Trois véhicules, trois poids",
+    "p": [
+     "L'éditeur cite les voitures, les bus et les camions, et ils ne se conduisent pas pareil. Un bus est long et penche dans la courbe, un camion est lourd et demande de la distance pour s'arrêter, une voiture est le plus léger des trois. Un itinéraire appris en voiture devient un autre travail en bus, car l'espace dont le véhicule a besoin n'est pas celui dont vous vous souvenez."
+    ]
+   },
+   {
+    "h2": "Le vide est le vrai adversaire",
+    "p": [
+     "Un col a la roche d'un côté et le vide de l'autre, et c'est le vide qui termine une course. L'habitude qui vous garde en vie est d'éloigner les roues du bord avant que le virage commence, pas pendant : une correction faite sur la neige arrive aux roues avant plus tard que les mains qui l'ont faite ne l'attendent.",
+     "Le poids se sent aussi au freinage : un camion demande une distance que la route ne donne pas toujours, et sur la neige cette distance s'allonge encore."
+    ]
+   },
+   {
+    "h2": "Ce que donne une descente",
+    "p": [
+     "Un col s'ouvre lentement. Vous apprenez où la surface change, où la route se rétrécit, où un virage en cache un autre derrière la roche. Ensuite la même route devient plus rapide sans changer du tout, parce que la carte dans votre tête a rattrapé celle de l'écran, et les corrections qui arrivaient trop tard se font maintenant à l'avance."
+    ]
+   },
+   {
+    "h2": "Téléphone ou ordinateur",
+    "p": [
+     "L'éditeur annonce le jeu pour ordinateur et mobile. Sur téléphone, un simulateur de conduite s'appuie sur une direction et des pédales à l'écran, ce qui laisse moins de place autour d'une correction, et l'écran est là où se trouve la route. Sur ordinateur, le clavier donne les mêmes entrées avec plus d'espace autour. Aucune version ne rend le col plus facile : elles changent la place de vos mains."
+    ]
+   },
+   {
+    "h2": "Ce que cette page n'affirme pas",
+    "p": [
+     "Cette page n'a pas conduit le col. Elle travaille à partir de la description de l'éditeur, des étiquettes de la page du jeu et de l'image principale, et elle s'y tient. Elle n'invente ni commandes, ni nombre de niveaux, ni système de score, parce que la page de l'éditeur n'en indique aucun, et un détail inventé serait pire qu'un détail manquant."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "Do I need to download anything?",
+    "No. The game runs in the browser on Playgama's player, on a computer or a phone."
+   ],
+   [
+    "Does it work on a phone?",
+    "The publisher lists it for desktop and mobile, so yes."
+   ],
+   [
+    "Is there a score or a timer?",
+    "The publisher's page does not state one. What it states is the job: deliver the cargo over the pass without wrecking it."
+   ]
+  ],
+  "ar": [
+   [
+    "محتاج أحمّل حاجة؟",
+    "لأ. اللعبة بتشتغل في المتصفح على مشغّل Playgama، على الكمبيوتر أو الموبايل."
+   ],
+   [
+    "بتشتغل على الموبايل؟",
+    "الناشر مسجلها للكمبيوتر والموبايل، فأيوه."
+   ],
+   [
+    "فيها نقاط أو وقت؟",
+    "صفحة الناشر مش ذاكرة حاجة منهم. اللي بتذكره هو الشغلانة: توصّل الحمولة فوق الممر من غير ما تبوّظها."
+   ]
+  ],
+  "fr": [
+   [
+    "Faut-il télécharger quelque chose ?",
+    "Non. Le jeu tourne dans le navigateur sur le lecteur de Playgama, sur ordinateur ou sur téléphone."
+   ],
+   [
+    "Est-ce que ça marche sur téléphone ?",
+    "L'éditeur l'annonce pour ordinateur et mobile, donc oui."
+   ],
+   [
+    "Y a-t-il un score ou un chrono ?",
+    "La page de l'éditeur n'en indique aucun. Ce qu'elle indique, c'est le travail : livrer la cargaison par le col sans la détruire."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

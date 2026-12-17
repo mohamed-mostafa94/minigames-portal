@@ -1,0 +1,261 @@
+{
+ "slug": "formula-car-circuit-racing",
+ "name": "Formula Car Circuit Racing",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "racing",
+ "platform": "Phone and computer",
+ "player_size": [
+  1280,
+  720
+ ],
+ "gar_source": "default",
+ "embed": "https://playgama.com/export/game/formula-car-circuit-racing",
+ "og_image": "https://boxgames.online/assets/shots/formula-car-circuit-racing-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/formula-car-circuit-racing-240.webp",
+  "120": "/assets/icons/v2/formula-car-circuit-racing-120.webp"
+ },
+ "lede": {
+  "en": "Formula Car Circuit Racing is a single-player motorsport game from Playgama: an open-wheel car, a closed circuit, and a lap that only gets quicker when the braking points stop being guesses.",
+  "ar": "Formula Car Circuit Racing لعبة موتورسبورت للاعب واحد من Playgama: عربية عجلات مكشوفة، وحلبة مقفولة، ولفة مبتسرعش غير لما نقط الفرملة تبقى مش تخمين.",
+  "fr": "Formula Car Circuit Racing est un jeu de sport automobile solo de Playgama : une monoplace, un circuit fermé, et un tour qui ne s'accélère que lorsque les points de freinage cessent d'être des suppositions."
+ },
+ "controls": {
+  "en": [
+   "The publisher's page for this game states no control scheme, so this page does not invent one. The game is listed for desktop, iOS and Android. A circuit racing game of this shape normally uses the keyboard on a computer and on-screen steering and pedals on a phone, and the exact keys appear on the first screen of the game itself."
+  ],
+  "ar": [
+   "صفحة الناشر للعبة دي مش ذاكرة أي طريقة تحكم، والصفحة دي مش هتخترع واحدة. اللعبة متسجلة للكمبيوتر والآيفون والأندرويد. لعبة سباق على حلبة بالشكل ده عادة بتستخدم الكيبورد على الكمبيوتر ودركسيون ودواسات على الشاشة على الموبايل، والمفاتيح بالظبط بتظهر على أول شاشة جوه اللعبة."
+  ],
+  "fr": [
+   "La page de l'éditeur n'indique aucune commande pour ce jeu, et cette page n'en invente pas. Le jeu est annoncé pour ordinateur, iOS et Android. Un jeu de course sur circuit de cette forme utilise normalement le clavier sur ordinateur et une direction avec des pédales à l'écran sur téléphone, et les touches exactes s'affichent sur le premier écran du jeu."
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Formula Car Circuit Racing, open-wheel laps in the browser",
+   "description": "A single-player motorsport game: an open-wheel car on a closed circuit, lap after lap, until the braking points stop being guesses. Free in the browser."
+  },
+  "ar": {
+   "title": "Formula Car Circuit Racing، لفات بعجلات مكشوفة في المتصفح",
+   "description": "لعبة موتورسبورت للاعب واحد: عربية عجلات مكشوفة على حلبة مقفولة، لفة ورا لفة، لحد ما نقط الفرملة تبقى مش تخمين. مجانًا في المتصفح."
+  },
+  "fr": {
+   "title": "Formula Car Circuit Racing, des tours en monoplace dans le navigateur",
+   "description": "Un jeu de sport automobile solo : une monoplace sur un circuit fermé, tour après tour, jusqu'à ce que les points de freinage cessent d'être des suppositions."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What the picture says it is",
+    "p": [
+     "The key art is an open-wheel car on a circuit: wheels outside the body, a low nose, a grandstand or a barrier behind it, and tarmac that keeps going past the edge of the frame. There is no traffic and no shortcut in the picture. It is one car, one closed loop, and the same corners coming round again.",
+     "There is no other car in the frame: the game is not about traffic or overtaking, it is about one line you hold alone and can take again every lap."
+    ]
+   },
+   {
+    "h2": "An open-wheel car is not a road car",
+    "p": [
+     "The publisher tags this game as formula and realistic car, and the shape matters. An open-wheel car sits low, turns because the wings push it into the road, and has very little to absorb a mistake. A road car forgives a late brake with body roll and a warning; this one mostly tells you afterwards, when the corner is already behind you and the barrier is not."
+    ]
+   },
+   {
+    "h2": "A circuit is a loop, not a road",
+    "p": [
+     "The publisher describes high-speed motorsport on challenging tracks. A track that comes back to where it started changes the job: every corner you get wrong returns on the next lap, so a lap is not a run you finish but a repetition you improve. The tenth lap of a circuit is a different experience from the first, and the difference is entirely in your head."
+    ]
+   },
+   {
+    "h2": "Braking points are the whole game",
+    "p": [
+     "In a car like this the straight is the easy part. What decides a lap is where you stop being fast: a braking point chosen too late costs the corner, and one chosen too early costs the straight after it. Learning a circuit is mostly the work of moving that point forward a few metres at a time until it stops working, then leaving it where it was.",
+     "The reference has to stay fixed too: change everything each lap and you cannot tell which change worked."
+    ]
+   },
+   {
+    "h2": "Precision before speed",
+    "p": [
+     "The game's own tags put precision and challenge ahead of raw speed, and that matches the shape of a formula car. A lap that feels slow is often the quicker one, because it carries speed out of the corner instead of scrubbing it off at the entry. The fastest-looking lap and the fastest lap are rarely the same lap."
+    ]
+   },
+   {
+    "h2": "How a session feels",
+    "p": [
+     "A session starts with the circuit looking like a lot of corners. Then it separates into three or four that matter and a set that are simply a line to hold. That separation is the progress: not a quicker lap time at first, but a shorter list of things you still have to think about while the car is moving."
+    ]
+   },
+   {
+    "h2": "Phone or computer",
+    "p": [
+     "The publisher lists the game for desktop, iOS and Android. On a phone the pedals and the wheel share the screen with the circuit, so the part of the road you can see is smaller and the inputs are shorter. On a computer the keyboard gives firmer, longer inputs. Neither makes the circuit easier, they change how much of the corner you can see before you commit to it."
+    ]
+   },
+   {
+    "h2": "What this page does not claim",
+    "p": [
+     "This page has not driven a lap. It works from the publisher's own description, the tags on the game's page and the key art, and it stays inside them. It does not invent a control scheme, a number of circuits or a lap count, because the publisher's page does not state any of those, and a made-up number would be worse than a missing one."
+    ]
+   }
+  ],
+  "ar": [
+   {
+    "h2": "الصورة بتقول إيه",
+    "p": [
+     "صورة اللعبة عربية عجلات مكشوفة على حلبة: العجل بره البودي، ومقدمة واطية، ومدرج أو حاجز وراها، وأسفلت بيكمل لآخر الإطار. مفيش في الصورة زحمة ولا طريق مختصر. عربية واحدة، وحلقة مقفولة، ونفس المنحنيات بترجع تاني.",
+     "والإطار بيقول حاجة كمان: مفيش عربية تانية في الصورة، واللعبة مش عن الازدحام ولا عن التجاوز، هي عن الخط اللي بتمشي عليه لوحدك وتقدر تعيده كل لفة."
+    ]
+   },
+   {
+    "h2": "عربية العجلات المكشوفة مش عربية طريق",
+    "p": [
+     "الناشر موسوم اللعبة formula و realistic car، والشكل بيفرق. عربية العجلات المكشوفة قاعدة واطية، وبتلف لأن الأجنحة بتزقها في الأرض، ومفيش فيها حاجة كتير تمتص الغلطة. عربية الطريق بتسامح الفرملة المتأخرة بميل في البودي وتحذير، ودي غالبًا بتقولك بعد ما المنحنى يبقى وراك والحاجز قدامك.",
+     "والفرق بيبان أكتر في الحاجات الصغيرة: مسافة الفرملة، والزاوية اللي بتدخل بيها، واللحظة اللي بترجع فيها للبنزين. كل واحدة منهم لوحدها مش بتفرق كتير، ومجموعهم هو اللفة كلها."
+    ]
+   },
+   {
+    "h2": "الحلبة حلقة مش طريق",
+    "p": [
+     "الناشر بيوصف موتورسبورت عالي السرعة على حلقات صعبة. الحلبة اللي بترجع لنفس النقطة بتغيّر الشغلانة: كل منحنى بتغلط فيه بيرجع في اللفة اللي بعدها، فاللفة مش مشوار بتخلصه لكن تكرار بتحسنه. اللفة العاشرة في حلبة تجربة مختلفة عن الأولى، والفرق كله في دماغك.",
+     "وعشان الحلبة بترجع لنفس المكان، الغلطة مش بتضيع في الطريق: بتستناك في اللفة اللي بعدها، وده اللي بيخلي التعلم أسرع في الحلبة منه في طريق مفتوح."
+    ]
+   },
+   {
+    "h2": "نقط الفرملة هي اللعبة كلها",
+    "p": [
+     "في عربية بالشكل ده المستقيم هو الجزء السهل. اللي بيحدد اللفة هو إنت بتبطل تكون سريع فين: نقطة فرملة متأخرة بتكلفك المنحنى، ومتقدمة بتكلفك المستقيم اللي بعده. تعلم الحلبة أغلبه شغل إنك تحرّك النقطة دي لقدام كام متر في كل مرة لحد ما تبطّل تنفع، وبعدها تسيبها مكانها.",
+     "والنقطة الثابتة هي اللي بتخليك تتقدم: لو كل لفة بتحاول فيها حاجة جديدة، مش هتعرف إيه اللي نجح. اللي بيفرق إنك تغيّر حاجة واحدة وتسيب الباقي زي ما هو، وتقارن."
+    ]
+   },
+   {
+    "h2": "الدقة قبل السرعة",
+    "p": [
+     "وسوم اللعبة نفسها بتحط الدقة والتحدي قبل السرعة الخام، وده مطابق لشكل عربية فورمولا. اللفة اللي حاسس إنها بطيئة كتير بتطلع هي الأسرع، لأنها بتاخد السرعة من المنحنى بدل ما تمسحها عند الدخول. اللفة اللي شكلها أسرع واللفة الأسرع مش نفس اللفة إلا نادرًا.",
+     "واللي بيحصل في العادة إن السواق بيكسب ثانية في المنحنى ويخسر اتنين في المستقيم اللي بعده، وده اللي بيخلي اللفة البطيئة في الإحساس أسرع في الوقت."
+    ]
+   },
+   {
+    "h2": "الجلسة حاسس بإيه",
+    "p": [
+     "الجلسة بتبدأ والحلبة باينة كإنها منحنيات كتير. بعد شوية بتتقسم لتلاتة أو أربعة منحنيات مهمة ومجموعة تانية مجرد خط بتمشي عليه. التقسيم ده هو التقدم: مش لفة أسرع من أول مرة، لكن قائمة أقصر بالحاجات اللي لسه لازم تفكر فيها والعربية بتتحرك.",
+     "والقائمة بتقصر مع الوقت: أول ما تبدأ كل منحنى بياخد تفكير، وبعد شوية بيفضل منهم اتنين أو تلاتة، والباقي بيمشي لوحده من غير ما تفكر فيه."
+    ]
+   },
+   {
+    "h2": "موبايل ولا كمبيوتر",
+    "p": [
+     "الناشر بيذكر اللعبة للكمبيوتر والآيفون والأندرويد. على الموبايل الدواسات والدركسيون بيتشاركوا الشاشة مع الحلبة، فالجزء اللي بتشوفه من الطريق بيبقى أصغر والمدخلات أقصر. وعلى الكمبيوتر الكيبورد بيدي مدخلات أثبت وأطول. ولا نسخة بتخلي الحلبة أسهل، بس بيغيّروا قد إيه من المنحنى بتشوفه قبل ما تلتزم بيه.",
+     "والفرق بيبان في المنحنى الطويل أكتر من القصير، لأن فيه وقت أطول تكون شايف فيه الخط وفيه وقت أطول تصلح فيه الغلطة، وعلى الموبايل الوقت ده بيبقى أقصر."
+    ]
+   },
+   {
+    "h2": "الصفحة دي مش بتدّعي إيه",
+    "p": [
+     "الصفحة دي مسوقتش لفة. بتشتغل من وصف الناشر نفسه، ومن الوسوم اللي على صفحة اللعبة، ومن صورة اللعبة، وبتلتزم بيهم. مش بتخترع طريقة تحكم ولا عدد حلقات ولا عدد لفات، لأن صفحة الناشر مش ذاكرة حاجة منهم، والرقم المخترع أسوأ من الرقم الناقص."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce que l'image annonce",
+    "p": [
+     "L'image principale est une monoplace sur un circuit : roues hors de la carrosserie, nez bas, une tribune ou un mur derrière, et un asphalte qui continue au-delà du cadre. Il n'y a ni trafic ni raccourci dans cette image. Une voiture, une boucle fermée, et les mêmes virages qui reviennent.",
+     "Il n'y a pas d'autre voiture dans l'image : le jeu ne parle pas de trafic ni de dépassement, mais d'une trajectoire que vous seul tenez et que vous pouvez reprendre à chaque tour."
+    ]
+   },
+   {
+    "h2": "Une monoplace n'est pas une voiture de route",
+    "p": [
+     "L'éditeur étiquette le jeu formula et realistic car, et la forme compte. Une monoplace est basse, tourne parce que les ailerons la poussent dans la route, et n'a presque rien pour absorber une erreur. Une voiture de route pardonne un freinage tardif avec du roulis et un avertissement ; celle-ci vous le dit surtout après, quand le virage est derrière vous et le mur devant."
+    ]
+   },
+   {
+    "h2": "Un circuit est une boucle, pas une route",
+    "p": [
+     "L'éditeur parle de sport automobile rapide sur des circuits difficiles. Un tracé qui revient à son point de départ change le travail : chaque virage raté revient au tour suivant, donc un tour n'est pas une course que l'on termine mais une répétition que l'on améliore. Le dixième tour d'un circuit n'est pas la même expérience que le premier, et la différence est entièrement dans la tête."
+    ]
+   },
+   {
+    "h2": "Les points de freinage sont tout le jeu",
+    "p": [
+     "Dans une voiture comme celle-ci, la ligne droite est la partie facile. Ce qui décide d'un tour, c'est l'endroit où vous cessez d'être rapide : un point de freinage trop tard coûte le virage, un point trop tôt coûte la ligne droite qui suit. Apprendre un circuit, c'est surtout avancer ce point de quelques mètres jusqu'à ce qu'il cesse de fonctionner, puis le laisser où il était.",
+     "Et le repère doit rester fixe : si vous changez tout à chaque tour, vous ne saurez pas ce qui a marché."
+    ]
+   },
+   {
+    "h2": "La précision avant la vitesse",
+    "p": [
+     "Les étiquettes du jeu placent la précision et le défi devant la vitesse brute, et cela correspond à la forme d'une monoplace. Un tour qui semble lent est souvent le plus rapide, parce qu'il emporte de la vitesse en sortie de virage au lieu de l'effacer à l'entrée. Le tour qui a l'air le plus rapide et le tour le plus rapide sont rarement le même."
+    ]
+   },
+   {
+    "h2": "Ce que donne une session",
+    "p": [
+     "Une session commence avec un circuit qui ressemble à beaucoup de virages. Puis il se sépare en trois ou quatre qui comptent et un ensemble qui n'est qu'une ligne à tenir. Cette séparation est le progrès : pas un temps plus rapide tout de suite, mais une liste plus courte de choses auxquelles penser pendant que la voiture roule."
+    ]
+   },
+   {
+    "h2": "Téléphone ou ordinateur",
+    "p": [
+     "L'éditeur annonce le jeu pour ordinateur, iOS et Android. Sur téléphone, les pédales et le volant partagent l'écran avec le circuit : la part de route visible est plus petite et les entrées plus courtes. Sur ordinateur, le clavier donne des entrées plus fermes et plus longues. Aucune version ne rend le circuit plus facile : elles changent la part du virage que vous voyez avant de vous engager."
+    ]
+   },
+   {
+    "h2": "Ce que cette page n'affirme pas",
+    "p": [
+     "Cette page n'a pas bouclé un tour. Elle travaille à partir de la description de l'éditeur, des étiquettes de la page du jeu et de l'image principale, et elle s'y tient. Elle n'invente ni commandes, ni nombre de circuits, ni nombre de tours, parce que la page de l'éditeur n'en indique aucun, et un chiffre inventé serait pire qu'un chiffre manquant."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "Do I need to download anything?",
+    "No. The game runs in the browser on Playgama's player, on a computer or a phone."
+   ],
+   [
+    "Does it work on a phone?",
+    "The publisher lists it for desktop, iOS and Android, so yes."
+   ],
+   [
+    "Can I race other players?",
+    "The publisher does not list multiplayer for this game, so this page treats it as a single-player circuit game."
+   ]
+  ],
+  "ar": [
+   [
+    "محتاج أحمّل حاجة؟",
+    "لأ. اللعبة بتشتغل في المتصفح على مشغّل Playgama، على الكمبيوتر أو الموبايل."
+   ],
+   [
+    "بتشتغل على الموبايل؟",
+    "الناشر مسجلها للكمبيوتر والآيفون والأندرويد، فأيوه."
+   ],
+   [
+    "أقدر أسابق لاعبين تانيين؟",
+    "الناشر مش ذاكر ملتي بلير للعبة دي، فالصفحة دي بتتعامل معاها كلعبة حلبة للاعب واحد."
+   ]
+  ],
+  "fr": [
+   [
+    "Faut-il télécharger quelque chose ?",
+    "Non. Le jeu tourne dans le navigateur sur le lecteur de Playgama, sur ordinateur ou sur téléphone."
+   ],
+   [
+    "Est-ce que ça marche sur téléphone ?",
+    "L'éditeur l'annonce pour ordinateur, iOS et Android, donc oui."
+   ],
+   [
+    "Puis-je courir contre d'autres joueurs ?",
+    "L'éditeur n'annonce pas de multijoueur pour ce jeu : cette page le traite comme un circuit solo."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

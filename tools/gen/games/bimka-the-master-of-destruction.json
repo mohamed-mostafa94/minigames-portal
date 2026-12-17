@@ -1,0 +1,257 @@
+{
+ "slug": "bimka-the-master-of-destruction",
+ "name": "Bimka: The Master of Destruction",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "racing",
+ "platform": "Phone and computer",
+ "player_size": [
+  1280,
+  720
+ ],
+ "gar_source": "default",
+ "embed": "https://playgama.com/export/game/bimka-the-master-of-destruction?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/bimka-the-master-of-destruction-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/bimka-the-master-of-destruction-240.webp",
+  "120": "/assets/icons/v2/bimka-the-master-of-destruction-120.webp"
+ },
+ "lede": {
+  "en": "Bimka: The Master of Destruction is a crash simulation from Playgama about car physics and body deformation: what a car does to itself and to what it hits, rather than how fast it can go.",
+  "ar": "Bimka: The Master of Destruction محاكي تصادم من Playgama عن فيزيا العربيات وتشكّل البودي: العربية بتعمل إيه في نفسها وفي اللي بتخبطه، مش إزاي تسرع.",
+  "fr": "Bimka: The Master of Destruction est une simulation de choc de Playgama autour de la physique automobile et de la déformation de la caisse : ce qu'une voiture se fait et fait à ce qu'elle heurte, plutôt que sa vitesse."
+ },
+ "controls": {
+  "en": [
+   "The publisher's page for this game states no control scheme, so this page does not invent one. The game is listed for desktop, Android and iOS. A driving simulation of this shape normally uses the keyboard on a computer and on-screen controls on a phone, and the exact inputs appear on the first screen of the game itself."
+  ],
+  "ar": [
+   "صفحة الناشر للعبة دي مش ذاكرة أي طريقة تحكم، والصفحة دي مش هتخترع واحدة. اللعبة متسجلة للكمبيوتر والأندرويد والآيفون. محاكي سواقة بالشكل ده عادة بيستخدم الكيبورد على الكمبيوتر وأزرار على الشاشة على الموبايل، والمدخلات بالظبط بتظهر على أول شاشة جوه اللعبة."
+  ],
+  "fr": [
+   "La page de l'éditeur n'indique aucune commande pour ce jeu, et cette page n'en invente pas. Le jeu est annoncé pour ordinateur, Android et iOS. Une simulation de conduite de cette forme utilise normalement le clavier sur ordinateur et des commandes à l'écran sur téléphone, et les entrées exactes s'affichent sur le premier écran du jeu."
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Bimka: The Master of Destruction, car physics and body damage",
+   "description": "A crash simulation about car physics and body deformation: what a car does to itself and to what it hits. Free in the browser on phone or computer."
+  },
+  "ar": {
+   "title": "Bimka: The Master of Destruction، فيزيا عربيات وتلف بودي",
+   "description": "محاكي تصادم عن فيزيا العربيات وتشكّل البودي: العربية بتعمل إيه في نفسها وفي اللي بتخبطه. مجانًا في المتصفح على الموبايل أو الكمبيوتر."
+  },
+  "fr": {
+   "title": "Bimka: The Master of Destruction, physique et déformation",
+   "description": "Une simulation de choc autour de la physique automobile et de la déformation : ce qu'une voiture se fait et fait à ce qu'elle heurte, dans le navigateur."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What the picture says it is",
+    "p": [
+     "The key art is two cars on a mountain road, both of them moving fast enough that the picture has to hold them still: a green one over the crown of the road and a red one coming up behind it, with a cliff wall on one side. Nothing in the frame is about a lap. The subject is the metal and what happens to it next."
+    ]
+   },
+   {
+    "h2": "The subject is deformation",
+    "p": [
+     "The publisher names car physics and body deformation as the two things this game is made of, and those are different promises from a racing game. A racing game asks you to keep the car's shape; this one is interested in losing it, panel by panel, in an order you can watch. The crash is not a fail state here, it is the thing you came to see."
+    ]
+   },
+   {
+    "h2": "Why deformation is hard to fake",
+    "p": [
+     "A crash looks wrong when the car stops being a solid object at the moment of impact: the body freezes, the panels vanish, and the weight disappears. Getting it right means the car keeps its mass while it folds, the parts that bend are the parts that would bend, and the whole thing comes to rest because the energy went somewhere rather than because the animation ended."
+    ]
+   },
+   {
+    "h2": "Speed is a measurement, not a goal",
+    "p": [
+     "In a game built on damage, speed is how you choose the size of the hit. The same wall is a scrape at one speed and the end of the car at another, and the interesting part is the range in between where a car survives but stops being the car it was. That range is the game's real content."
+    ]
+   },
+   {
+    "h2": "Tuning is part of the physics",
+    "p": [
+     "The publisher tags the game with car tuning as well as destruction, and the two belong together. A suspension setting decides whether a hit goes into the wheel or into the floor, and a body that is stiff in one place folds in another. Tuning is how you choose which parts of the car you are willing to lose."
+    ]
+   },
+   {
+    "h2": "How a session feels",
+    "p": [
+     "A session starts with a whole car and a road, and ends with an inventory of what is left. The middle is a series of decisions about which hit to take: a car that is already bent does not drive like the one you started with, so every crash you survive makes the next one harder to line up, and that is the game's quiet pressure."
+    ]
+   },
+   {
+    "h2": "Phone or computer",
+    "p": [
+     "The publisher lists the game for desktop, Android and iOS. On a phone the controls sit over the part of the screen where the impact happens, which is the one place you do not want covered. On a computer the keyboard keeps the whole frame clear. Neither version makes the car stronger, they change how much of the crash you can see while it happens."
+    ]
+   },
+   {
+    "h2": "What this page does not claim",
+    "p": [
+     "This page has not crashed a car here. It works from the publisher's own description, the tags on the game's page and the key art, and it stays inside them. It does not invent a car list, a damage meter or a set of maps, because the publisher's page does not state them, and an invented detail would be worse than a missing one."
+    ]
+   }
+  ],
+  "ar": [
+   {
+    "h2": "الصورة بتقول إيه",
+    "p": [
+     "صورة اللعبة عربيتين على طريق جبلي، والاتنين ماشيين بسرعة كفاية إن الصورة لازم تمسكهم واقفين: واحدة خضرا فوق قمة الطريق وواحدة حمرا طالعة وراها، وحيطة صخر على جنب. مفيش في الإطار حاجة عن لفة. الموضوع هو المعدن واللي بيحصل له بعد كده.",
+     "والطريق نفسه في الصورة ضيق وملفوف، وده مش صدفة: العربية اللي بتاخد خبطة على طريق مفتوح بتاخدها بزاوية واحدة، واللي بتاخدها على طريق ملفوف بتاخدها بزاوية ومعاها ميل، والنتيجة شكلها مختلف تمامًا."
+    ]
+   },
+   {
+    "h2": "الموضوع هو التشفّر",
+    "p": [
+     "الناشر بيسمي فيزيا العربيات وتشكّل البودي كالحاجتين اللي اللعبة معمولة منهم، وده وعد مختلف عن لعبة سباق. لعبة السباق بتطلب منك تحافظ على شكل العربية؛ واللعبة دي مهتمة إنها تخسره، صفيحة صفيحة، بترتيب تقدر تشوفه. الخبطة هنا مش حالة فشل، هي الحاجة اللي إنت جاي تشوفها.",
+     "والفرق العملي إنك مش بتسابق حاجة، إنت بتجرب: بتدخل بالسرعة دي على الحيطة وتشوف العربية بتعمل إيه، وبعدين تزود شوية وتشوف الفرق. التجربة نفسها هي اللي بتخلي اللعبة تتلعب أكتر من مرة."
+    ]
+   },
+   {
+    "h2": "ليه التشفّر صعب يتقلد",
+    "p": [
+     "الخبطة بتبان غلط لما العربية تبطّل تبقى جسم صلب في لحظة الاصطدام: البودي بيتجمد، والصفايح بتختفي، والوزن بيروح. إنك تعملها صح معناه إن العربية تحافظ على كتلتها وهي بتتطبق، والأجزاء اللي بتلتوي هي الأجزاء اللي كانت هتلتوي فعلًا، والحكاية كلها بتقف لأن الطاقة راحت في مكان، مش لأن الأنيميشن خلص.",
+     "ولو العربية بتبان خفيفة أو الصفايح بتختفي بدل ما تتطبق، الإحساس كله بيروح، لأن اللي بيخلي الخبطة مقنعة هو إنك تشوف الوزن بيكمل حركة بعد ما العجل يقف، وإن المعدن بيتني مش بيتشال من الشاشة."
+    ]
+   },
+   {
+    "h2": "السرعة مقياس مش هدف",
+    "p": [
+     "في لعبة مبنية على التلف، السرعة هي إزاي بتختار حجم الخبطة. نفس الحيطة بتبقى خربشة على سرعة، وبتقى نهاية العربية على سرعة تانية، والجزء الممتع هو المدى اللي بينهم، اللي فيه العربية بتعيش بس بتبطّل تبقى نفس العربية. المدى ده هو المحتوى الحقيقي للعبة.",
+     "واللي بيخلي السرعة مثيرة للاهتمام إنها بتغيّر نوع الخبطة مش حجمها بس: خبطة بطيئة بتطبق الصفيحة، وسريعة بتكسرها، والفرق بينهم بيبان في صوت المعدن وفي طريقة ما بترتد بعده."
+    ]
+   },
+   {
+    "h2": "التظبيط جزء من الفيزيا",
+    "p": [
+     "الناشر موسوم اللعبة بتظبيط العربيات زي التكسير، والاتنين بيكملوا بعض. ضبط نظام التعليق بيحدد إذا كانت الخبطة هتروح في العجل ولا في أرضية العربية، والبودي اللي ناشف في حتة بيتطبق في حتة تانية. التظبيط هو إزاي بتختار أنهي أجزاء من العربية مستعد تخسرها.",
+     "والعربية بعد التظبيط مش نفس العربية قبلها حتى لو الشكل زي ما هو: التعليق الأطرى بيمتص جزء من القوة وبيوصل الجزء التاني للبودي، والناشف بيوصل كل حاجة للبودي على طول، وده اللي بيخلي كل عربية تتلف بشكل مختلف."
+    ]
+   },
+   {
+    "h2": "الجلسة حاسس بإيه",
+    "p": [
+     "الجلسة بتبدأ بعربية كاملة وطريق، وتخلص بجرد باللي فاضل. اللي في النص سلسلة قرارات عن أنهي خبطة تاخدها: العربية اللي اتطبق فيها صفيحة مش بتسوق زي اللي بدأت بيها، فكل خبطة بتعدي منها بتخلي اللي بعدها أصعب في الترتيب، وده الضغط الهادي في اللعبة.",
+     "والجرد في آخر الجلسة هو اللي بيحكي المشوار: عجل مايل، وباب مش قافل، ومقدمة مش زي التانية، وكل حاجة منهم كانت قرار في لحظة معينة."
+    ]
+   },
+   {
+    "h2": "موبايل ولا كمبيوتر",
+    "p": [
+     "الناشر بيذكر اللعبة للكمبيوتر والأندرويد والآيفون. على الموبايل الأزرار قاعدة على الجزء اللي بيحصل فيه الاصطدام، وهو المكان الوحيد اللي مش عايزه متغطي. وعلى الكمبيوتر الكيبورد بيسيب الإطار كله مفتوح. ولا نسخة بتخلي العربية أقوى، بس بيغيّروا قد إيه من الخبطة بتشوفه وهي بتحصل."
+    ]
+   },
+   {
+    "h2": "الصفحة دي مش بتدّعي إيه",
+    "p": [
+     "الصفحة دي مخبطتش عربية هنا. بتشتغل من وصف الناشر نفسه، ومن الوسوم اللي على صفحة اللعبة، ومن صورة اللعبة، وبتلتزم بيهم. مش بتخترع قائمة عربيات ولا مؤشر تلف ولا مجموعة خرائط، لأن صفحة الناشر مش ذاكرة حاجة منهم، والتفصيلة المخترعة أسوأ من الناقصة."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce que l'image annonce",
+    "p": [
+     "L'image principale montre deux voitures sur une route de montagne, assez rapides pour que l'image doive les figer : une verte au sommet de la route et une rouge qui monte derrière, avec une paroi rocheuse sur le côté. Rien dans ce cadre ne parle d'un tour. Le sujet est le métal et ce qui lui arrive ensuite."
+    ]
+   },
+   {
+    "h2": "Le sujet est la déformation",
+    "p": [
+     "L'éditeur nomme la physique automobile et la déformation de la caisse comme les deux matières du jeu, et ce sont d'autres promesses qu'un jeu de course. Un jeu de course demande de garder la forme de la voiture ; celui-ci s'intéresse à sa perte, tôle après tôle, dans un ordre que l'on peut regarder. Le choc n'est pas un échec ici, c'est ce qu'on vient voir."
+    ]
+   },
+   {
+    "h2": "Pourquoi la déformation est dure à imiter",
+    "p": [
+     "Un choc paraît faux quand la voiture cesse d'être un objet solide au moment de l'impact : la caisse se fige, les tôles disparaissent et le poids s'évanouit. Bien le faire signifie que la voiture garde sa masse pendant qu'elle se plie, que les parties qui plient sont celles qui plieraient vraiment, et que l'ensemble s'arrête parce que l'énergie est allée quelque part, pas parce que l'animation est terminée.",
+     "Un détail compte autant que le reste : une voiture qui se plie doit encore rouler après, sinon la déformation n'est qu'une image."
+    ]
+   },
+   {
+    "h2": "La vitesse est une mesure, pas un but",
+    "p": [
+     "Dans un jeu bâti sur les dégâts, la vitesse sert à choisir la taille du choc. Le même mur est une rayure à une vitesse et la fin de la voiture à une autre, et la partie intéressante est l'intervalle entre les deux, où la voiture survit mais cesse d'être celle qu'elle était. Cet intervalle est le vrai contenu du jeu."
+    ]
+   },
+   {
+    "h2": "Le réglage fait partie de la physique",
+    "p": [
+     "L'éditeur étiquette le jeu avec le réglage des voitures autant qu'avec la destruction, et les deux vont ensemble. Un réglage de suspension décide si un choc part dans la roue ou dans le plancher, et une caisse rigide à un endroit plie à un autre. Régler, c'est choisir quelles parties de la voiture on accepte de perdre."
+    ]
+   },
+   {
+    "h2": "Ce que donne une session",
+    "p": [
+     "Une session commence avec une voiture entière et une route, et se termine par un inventaire de ce qui reste. Le milieu est une suite de décisions sur le choc à prendre : une voiture déjà pliée ne se conduit pas comme celle du départ, donc chaque choc survécu rend le suivant plus difficile à placer, et c'est la pression silencieuse du jeu."
+    ]
+   },
+   {
+    "h2": "Téléphone ou ordinateur",
+    "p": [
+     "L'éditeur annonce le jeu pour ordinateur, Android et iOS. Sur téléphone, les commandes se posent sur la partie de l'écran où l'impact a lieu, le seul endroit qu'on ne veut pas couvrir. Sur ordinateur, le clavier laisse tout le cadre dégagé. Aucune version ne rend la voiture plus solide : elles changent la part du choc que vous voyez pendant qu'il arrive."
+    ]
+   },
+   {
+    "h2": "Ce que cette page n'affirme pas",
+    "p": [
+     "Cette page n'a écrasé aucune voiture ici. Elle travaille à partir de la description de l'éditeur, des étiquettes de la page du jeu et de l'image principale, et elle s'y tient. Elle n'invente ni liste de voitures, ni jauge de dégâts, ni ensemble de cartes, parce que la page de l'éditeur ne les indique pas, et un détail inventé serait pire qu'un détail manquant."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "Do I need to download anything?",
+    "No. The game runs in the browser on Playgama's player, on a computer or a phone."
+   ],
+   [
+    "Does it work on a phone?",
+    "The publisher lists it for desktop, Android and iOS, so yes."
+   ],
+   [
+    "Is it a race?",
+    "The publisher describes a destruction simulation built on car physics, not a race against a clock or other drivers."
+   ]
+  ],
+  "ar": [
+   [
+    "محتاج أحمّل حاجة؟",
+    "لأ. اللعبة بتشتغل في المتصفح على مشغّل Playgama، على الكمبيوتر أو الموبايل."
+   ],
+   [
+    "بتشتغل على الموبايل؟",
+    "الناشر مسجلها للكمبيوتر والأندرويد والآيفون، فأيوه."
+   ],
+   [
+    "دي سباق؟",
+    "الناشر بيوصف محاكي تكسير مبني على فيزيا العربيات، مش سباق ضد ساعة ولا ضد سواقين تانيين."
+   ]
+  ],
+  "fr": [
+   [
+    "Faut-il télécharger quelque chose ?",
+    "Non. Le jeu tourne dans le navigateur sur le lecteur de Playgama, sur ordinateur ou sur téléphone."
+   ],
+   [
+    "Est-ce que ça marche sur téléphone ?",
+    "L'éditeur l'annonce pour ordinateur, Android et iOS, donc oui."
+   ],
+   [
+    "Est-ce une course ?",
+    "L'éditeur décrit une simulation de destruction bâtie sur la physique automobile, pas une course contre un chrono ou d'autres pilotes."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

@@ -1,0 +1,259 @@
+{
+ "slug": "one-more-descent",
+ "name": "One More Descent",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "racing",
+ "platform": "Phone and computer",
+ "player_size": [
+  1280,
+  720
+ ],
+ "gar_source": "default",
+ "embed": "https://playgama.com/export/game/one-more-descent",
+ "og_image": "https://boxgames.online/assets/shots/one-more-descent-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/one-more-descent-240.webp",
+  "120": "/assets/icons/v2/one-more-descent-120.webp"
+ },
+ "lede": {
+  "en": "One More Descent is a first-person mountain bike game from Playgama: you ride a trail down a mountain, keep the bike under you, and the run ends where you stop being able to do that.",
+  "ar": "One More Descent لعبة دراجة جبلية بمنظور الشخص الأول من Playgama: بتنزل طريق جبلي، وبتحافظ على العجلة تحتك، والمشوار بيخلص في اللحظة اللي مبقتش قادر تعمل ده فيها.",
+  "fr": "One More Descent est un jeu de VTT à la première personne de Playgama : vous descendez un sentier de montagne, vous gardez le vélo sous vous, et la descente s'arrête là où vous n'y arrivez plus."
+ },
+ "controls": {
+  "en": [
+   "The publisher's page for this game states no control scheme, so this page does not invent one. The game is listed for desktop, Android and iOS. A first-person bike game of this shape normally uses the keyboard on a computer and on-screen buttons on a phone, and the exact inputs are shown on the first screen of the game itself."
+  ],
+  "ar": [
+   "صفحة الناشر للعبة دي مش ذاكرة أي طريقة تحكم، والصفحة دي مش هتخترع واحدة. اللعبة متسجلة للكمبيوتر والأندرويد والآيفون. لعبة دراجة بمنظور الشخص الأول بالشكل ده عادة بتستخدم الكيبورد على الكمبيوتر وأزرار على الشاشة على الموبايل، والمدخلات بالظبط بتظهر على أول شاشة جوه اللعبة."
+  ],
+  "fr": [
+   "La page de l'éditeur n'indique aucune commande pour ce jeu, et cette page n'en invente pas. Le jeu est annoncé pour ordinateur, Android et iOS. Un jeu de VTT à la première personne de cette forme utilise normalement le clavier sur ordinateur et des boutons à l'écran sur téléphone, et les entrées exactes s'affichent sur le premier écran du jeu."
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "One More Descent, a first-person mountain bike run",
+   "description": "A first-person mountain bike game: ride a trail down the mountain, keep the bike under you and beat your own record, in the browser on phone or computer."
+  },
+  "ar": {
+   "title": "One More Descent، نزلة دراجة جبلية بمنظور الشخص الأول",
+   "description": "لعبة دراجة جبلية بمنظور الشخص الأول: انزل الطريق الجبلي، حافط على العجلة تحتك، واكسر رقمك، في المتصفح على الموبايل أو الكمبيوتر."
+  },
+  "fr": {
+   "title": "One More Descent, une descente de VTT à la première personne",
+   "description": "Un jeu de VTT à la première personne : descendez le sentier, gardez le vélo sous vous et battez votre record, dans le navigateur sur téléphone ou ordinateur."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What the picture says it is",
+    "p": [
+     "The key art is a view from the handlebars: a bike frame below, a trail running downhill through rock and grass, and a valley opening up ahead. Nothing in the frame is about a finish line. It is about the next ten metres of ground and whether the bike will still be upright when you reach them."
+    ]
+   },
+   {
+    "h2": "First person changes the job",
+    "p": [
+     "A chase camera shows you the whole bike and the corner at the same time. A first-person camera takes that away: you see the front wheel, the line you picked and the drop beyond it, and the bike behind you is something you have to feel rather than watch. That is why a first-person descent is a different skill from the same trail seen from behind.",
+     "The feeling changes too: behind the bike you watch yourself from outside, and on the bars you are inside the run, where a crash is felt in your hands rather than seen on a screen."
+    ]
+   },
+   {
+    "h2": "The trail is the only track",
+    "p": [
+     "The publisher describes the game as riding trails, customising your gear and beating your records. There is no stadium and no lap. The mountain is the course, the surface changes under you as you go down it, and the only thing that stays the same between two runs is the shape of the ground you are trying to read."
+    ]
+   },
+   {
+    "h2": "Gear and customisation",
+    "p": [
+     "The publisher lists character customisation and bike gear as part of the game. What that means in practice is a decision before a run rather than during it: what you take down the mountain changes how the bike answers the ground, and a setup that felt right on one trail is not automatically right on the next one."
+    ]
+   },
+   {
+    "h2": "An endless descent, not a race",
+    "p": [
+     "The game's own tags include endless, and that shapes how a run ends. There is no finish flag to reach, so the run finishes when the bike stops being rideable. A good descent is therefore not the fastest one, it is the one that keeps going: every corner you survive buys the next corner, and the score is how far that chain reaches."
+    ]
+   },
+   {
+    "h2": "Speed is a bet on the ground",
+    "p": [
+     "On a mountain bike the brake is not a slow-down button, it is a bet that the ground under the wheels will take it. Roots, loose rock and wet grass each answer differently, and the same speed that is safe on one is a crash on the next. The habit that keeps a descent alive is braking before the feature, not on it."
+    ]
+   },
+   {
+    "h2": "Phone or computer",
+    "p": [
+     "The publisher lists the game for desktop, Android and iOS. A first-person view on a phone fills the screen, which is good for reading the trail and bad for anything else you might want to see. On a computer the view is wider and the keyboard gives firmer inputs. Neither version makes the mountain easier, they change how much of the trail you can see before you commit to it."
+    ]
+   },
+   {
+    "h2": "What this page does not claim",
+    "p": [
+     "This page has not ridden the trail. It works from the publisher's description, the tags on the game's page and the key art, and it stays inside them. It does not invent a control scheme, a number of trails or a scoring rule, because the publisher's page does not state them, and a made-up number would be worse than no number."
+    ]
+   }
+  ],
+  "ar": [
+   {
+    "h2": "الصورة بتقول إيه",
+    "p": [
+     "صورة اللعبة منظر من على المقود: هيكل الدراجة تحت، وطريق بينزل بين الصخر والعشب، ووادي بيفتح قدامك. مفيش في الإطار حاجة عن خط نهاية. اللي في الإطار هو العشرة متر الجايين من الأرض، وهل الدراجة هتفضل واقفة لما توصلهم.",
+     "والمنظر ده بيلخص حاجة تانية: مفيش في الإطار عربية ولا خصم ولا جمهور، فيه أرض ودراجة وعينين. اللعبة بتحطك في المكان اللي بيبان فيه كل قرار لوحده، ومفيش حاجة تانية تلفت النظر عن الطريق."
+    ]
+   },
+   {
+    "h2": "منظور الشخص الأول بيغيّر الشغلانة",
+    "p": [
+     "كاميرا المطاردة بتوريك الدراجة كلها والمنحنى في نفس الوقت. كاميرا الشخص الأول بتشيل ده منك: بتشوف العجلة الأمامية والخط اللي اخترته والهوا اللي بعده، والدراجة اللي وراك بتبقى حاجة بتحسها مش حاجة بتبصلها. عشان كده النزلة بمنظور الشخص الأول مهارة مختلفة عن نفس الطريق من ورا.",
+     "وفي فرق في الإحساس كمان: لما الكاميرا تبقى ورا الدراجة بتبقى شايف نفسك من بره، ولما تبقى على المقود بتبقى جوه الحكاية، والوقعة بتحس بيها في إيديك مش على الشاشة."
+    ]
+   },
+   {
+    "h2": "الطريق هو المضمار الوحيد",
+    "p": [
+     "الناشر بيوصف اللعبة كإنك بتنزل طرق جبلية، وتظبط عتادك، وتكسر أرقامك. مفيش ستاد ومفيش لفة. الجبل هو المضمار، والسطح بيتغير تحتك وأنت نازل، والحاجة الوحيدة اللي بتفضل زي ما هي بين مشوارين هي شكل الأرض اللي بتحاول تقراها.",
+     "والطريق مش طريق واحد بترجعه: كل مرة بتنزل فيها بتلاقي نفسك بتقرا نفس الحجر بشكل مختلف، لأن سرعتك بقت أعلى من المرة اللي فاتت، والحاجة اللي كانت علامة بقت حاجة لازم تتخطاها."
+    ]
+   },
+   {
+    "h2": "العتاد والتظبيط",
+    "p": [
+     "الناشر بيذكر تخصيص الشخصية وعدة الدراجة كجزء من اللعبة. اللي بيعنيه ده عمليًا قرار قبل المشوار مش وهو داخل: اللي بتنزله الجبل بيه بيغيّر رد الدراجة على الأرض، والضبط اللي طلع مظبوط على طريق مش لازم يطلع مظبوط على اللي بعده.",
+     "والعتاد بيفرق في التفاصيل اللي مش بتبان في لقطة واحدة: فرامل بتستجيب أسرع، أو إطار بيمسك أكتر على الحجر، أو وزن أخف بيسهل رفعه فوق عقبة. الفرق بيظهر بعد شوية نزول مش في أول عشر متر."
+    ]
+   },
+   {
+    "h2": "نزلة مفتوحة مش سباق",
+    "p": [
+     "وسوم اللعبة نفسها فيها endless، وده اللي بيحدد المشوار بيخلص إمتى. مفيش علم نهاية توصل له، فالمشوار بيخلص لما الدراجة تبقى مش قابلة للسواقة. فالنزلة الكويسة مش أسرع نزلة، هي اللي بتكمل: كل منحنى بتعديه بيشتري اللي بعده، والنتيجة هي المسافة اللي السلسلة دي وصلتها.",
+     "وعشان مفيش خط نهاية، الغلطة الواحدة بتبقى هي النهاية، واللي بيخلي المشوار يطول هو إنك تعرف امتى تهدي: النزلة اللي بتحاول تكسب فيها كل منحنى بسرعة هي نفسها اللي بتروح فيها أسرع."
+    ]
+   },
+   {
+    "h2": "السرعة رهان على الأرض",
+    "p": [
+     "على دراجة جبلية الفرامل مش زرار تهدئة، هي رهان إن الأرض اللي تحت العجل هتستحملها. الجذور والحجر السايب والعشب المبلول كل واحد بيرد بشكل مختلف، ونفس السرعة اللي آمنة على واحد بتبقى وقعة على اللي بعده. العادة اللي بتخلي النزلة عايشة إنك تفرمل قبل العقبة مش عليها."
+    ]
+   },
+   {
+    "h2": "موبايل ولا كمبيوتر",
+    "p": [
+     "الناشر بيذكر اللعبة للكمبيوتر والأندرويد والآيفون. منظور الشخص الأول على الموبايل بيملا الشاشة، وده كويس لقراية الطريق ووحش لأي حاجة تانية عايز تشوفها. وعلى الكمبيوتر المنظر أوسع والكيبورد بيدي مدخلات أثبت. ولا نسخة بتخلي الجبل أسهل، بس بيغيّروا قد إيه من الطريق بتشوفه قبل ما تلتزم بيه.",
+     "وعلى الموبايل إيدك بتغطي جزء من الشاشة وهي بتدوس، فالجزء اللي بتشوفه بيبقى أقل من اللي على الكمبيوتر، وده بيفرق أكتر في لعبة بتحتاج تقرا الأرض قبل ما توصلها بثانية."
+    ]
+   },
+   {
+    "h2": "الصفحة دي مش بتدّعي إيه",
+    "p": [
+     "الصفحة دي مركبتش الطريق. بتشتغل من وصف الناشر، ومن الوسوم اللي على صفحة اللعبة، ومن صورة اللعبة، وبتلتزم بيهم. مش بتخترع طريقة تحكم ولا عدد طرق ولا قاعدة نقاط، لأن صفحة الناشر مش ذاكرة حاجة منهم، والرقم المخترع أسوأ من إن مفيش رقم."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce que l'image annonce",
+    "p": [
+     "L'image principale est une vue depuis le guidon : un cadre en dessous, un sentier qui descend entre la roche et l'herbe, et une vallée qui s'ouvre devant. Rien dans ce cadre ne parle d'une ligne d'arrivée. Il parle des dix prochains mètres de terrain et de savoir si le vélo sera encore debout en y arrivant."
+    ]
+   },
+   {
+    "h2": "La première personne change le travail",
+    "p": [
+     "Une caméra de poursuite montre tout le vélo et le virage en même temps. La première personne retire cela : vous voyez la roue avant, la trajectoire choisie et le vide derrière elle, et le vélo derrière vous devient une chose à sentir plutôt qu'à regarder. C'est pourquoi une descente à la première personne est une autre compétence que le même sentier vu de derrière.",
+     "La sensation change aussi : derrière le vélo, vous vous voyez de l'extérieur ; sur le guidon, vous êtes dans l'histoire, et la chute se sent dans les mains plutôt qu'à l'écran."
+    ]
+   },
+   {
+    "h2": "Le sentier est le seul circuit",
+    "p": [
+     "L'éditeur décrit le jeu comme des descentes de sentiers, du matériel à personnaliser et des records à battre. Il n'y a ni stade ni tour. La montagne est le circuit, la surface change sous vous à mesure que vous descendez, et la seule chose qui reste identique entre deux descentes est la forme du terrain que vous essayez de lire."
+    ]
+   },
+   {
+    "h2": "Matériel et personnalisation",
+    "p": [
+     "L'éditeur cite la personnalisation du personnage et du matériel comme faisant partie du jeu. Concrètement, c'est une décision avant la descente et non pendant : ce avec quoi vous descendez change la réponse du vélo au terrain, et un réglage qui semblait juste sur un sentier ne l'est pas forcément sur le suivant."
+    ]
+   },
+   {
+    "h2": "Une descente sans fin, pas une course",
+    "p": [
+     "Les étiquettes du jeu incluent le mode sans fin, et cela décide de la fin d'une descente. Il n'y a pas de drapeau à atteindre : la descente se termine quand le vélo n'est plus roulable. Une bonne descente n'est donc pas la plus rapide, c'est celle qui continue : chaque virage survécu paie le suivant, et le score est la longueur de cette chaîne."
+    ]
+   },
+   {
+    "h2": "La vitesse est un pari sur le sol",
+    "p": [
+     "Sur un VTT, le frein n'est pas un bouton pour ralentir, c'est un pari que le sol sous les roues va l'accepter. Racines, cailloux libres et herbe mouillée répondent chacun différemment, et la vitesse sûre sur l'un est une chute sur l'autre. L'habitude qui garde une descente en vie est de freiner avant l'obstacle, pas dessus.",
+     "La bonne vitesse n'est donc pas une valeur fixe : elle change avec chaque mètre de terrain, et c'est cette lecture continue qui fait la différence entre une descente longue et une chute rapide."
+    ]
+   },
+   {
+    "h2": "Téléphone ou ordinateur",
+    "p": [
+     "L'éditeur annonce le jeu pour ordinateur, Android et iOS. Une vue à la première personne sur téléphone remplit l'écran, ce qui aide à lire le sentier et gêne tout le reste. Sur ordinateur la vue est plus large et le clavier donne des entrées plus fermes. Aucune version ne rend la montagne plus facile : elles changent la part du sentier que vous voyez avant de vous engager."
+    ]
+   },
+   {
+    "h2": "Ce que cette page n'affirme pas",
+    "p": [
+     "Cette page n'a pas roulé le sentier. Elle travaille à partir de la description de l'éditeur, des étiquettes de la page du jeu et de l'image principale, et elle s'y tient. Elle n'invente ni commandes, ni nombre de sentiers, ni règle de score, parce que la page de l'éditeur ne les indique pas, et un chiffre inventé serait pire que pas de chiffre du tout."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "Do I need to download anything?",
+    "No. The game runs in the browser on Playgama's player, on a computer or a phone."
+   ],
+   [
+    "Does it work on a phone?",
+    "The publisher lists it for desktop, Android and iOS, so yes."
+   ],
+   [
+    "Is there a finish line?",
+    "The publisher tags the game as endless, so a descent ends when the bike can no longer be ridden rather than at a flag."
+   ]
+  ],
+  "ar": [
+   [
+    "محتاج أحمّل حاجة؟",
+    "لأ. اللعبة بتشتغل في المتصفح على مشغّل Playgama، على الكمبيوتر أو الموبايل."
+   ],
+   [
+    "بتشتغل على الموبايل؟",
+    "الناشر مسجلها للكمبيوتر والأندرويد والآيفون، فأيوه."
+   ],
+   [
+    "فيها خط نهاية؟",
+    "الناشر موسومها endless، فالنزلة بتخلص لما الدراجة تبقى مش قابلة للسواقة، مش عند علم."
+   ]
+  ],
+  "fr": [
+   [
+    "Faut-il télécharger quelque chose ?",
+    "Non. Le jeu tourne dans le navigateur sur le lecteur de Playgama, sur ordinateur ou sur téléphone."
+   ],
+   [
+    "Est-ce que ça marche sur téléphone ?",
+    "L'éditeur l'annonce pour ordinateur, Android et iOS, donc oui."
+   ],
+   [
+    "Y a-t-il une ligne d'arrivée ?",
+    "L'éditeur étiquette le jeu comme sans fin : une descente se termine quand le vélo n'est plus roulable, pas à un drapeau."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

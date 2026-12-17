@@ -1,0 +1,263 @@
+{
+ "slug": "pitbike-obby",
+ "name": "Pitbike Obby",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "racing",
+ "platform": "Phone and computer",
+ "player_size": [
+  1280,
+  720
+ ],
+ "gar_source": "default",
+ "embed": "https://playgama.com/export/game/pitbike-obby",
+ "og_image": "https://boxgames.online/assets/shots/pitbike-obby-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/pitbike-obby-240.webp",
+  "120": "/assets/icons/v2/pitbike-obby-120.webp"
+ },
+ "lede": {
+  "en": "Pitbike Obby is an arcade bike game from Playgama with 101 obstacle courses: balance, jump, flip, and try not to land on your head.",
+  "ar": "Pitbike Obby لعبة دراجات أركيد من Playgama فيها 101 مسار عقبات: توازن، ونطة، وقلبة في الهوا، وحاول متقعش على دماغك.",
+  "fr": "Pitbike Obby est un jeu de moto arcade de Playgama avec 101 parcours d'obstacles : équilibre, sauts, figures, et éviter d'atterrir sur la tête."
+ },
+ "controls": {
+  "en": [
+   "The publisher's page for this game states no control scheme, so this page does not invent one. The game is listed for desktop, Android and iOS. A bike game of this shape normally uses the keyboard on a computer and on-screen controls on a phone, and the exact inputs appear on the first screen of the game itself."
+  ],
+  "ar": [
+   "صفحة الناشر للعبة دي مش ذاكرة أي طريقة تحكم، والصفحة دي مش هتخترع واحدة. اللعبة متسجلة للكمبيوتر والأندرويد والآيفون. لعبة دراجة بالشكل ده عادة بتستخدم الكيبورد على الكمبيوتر وأزرار على الشاشة على الموبايل، والمدخلات بالظبط بتظهر على أول شاشة جوه اللعبة."
+  ],
+  "fr": [
+   "La page de l'éditeur n'indique aucune commande pour ce jeu, et cette page n'en invente pas. Le jeu est annoncé pour ordinateur, Android et iOS. Un jeu de moto de cette forme utilise normalement le clavier sur ordinateur et des commandes à l'écran sur téléphone, et les entrées exactes s'affichent sur le premier écran du jeu."
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Pitbike Obby, 101 obstacle courses on a dirt bike",
+   "description": "An arcade bike game with 101 obstacle courses: balance over narrow beams, jump the gaps, flip in the air and land on two wheels. Free in the browser."
+  },
+  "ar": {
+   "title": "Pitbike Obby، 101 مسار عقبات على دراجة",
+   "description": "لعبة دراجات أركيد فيها 101 مسار عقبات: توازن على عوارض ضيقة، ونط الحفر، وقلبة في الهوا، ونزول على عجلتين. مجانًا في المتصفح."
+  },
+  "fr": {
+   "title": "Pitbike Obby, 101 parcours d'obstacles à moto",
+   "description": "Un jeu de moto arcade avec 101 parcours d'obstacles : tenir sur des poutres étroites, sauter les écarts, tourner en l'air et atterrir sur deux roues."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What the picture says it is",
+    "p": [
+     "The key art is a red dirt bike with a rider in an orange helmet, mid-air over a course of orange blocks and a ring, on a blue sky background. There is no road and no rival. The picture is a bike that has just left the ground and a course that continues in the air."
+    ]
+   },
+   {
+    "h2": "101 courses is a shape, not a number",
+    "p": [
+     "The publisher says 101 obstacle courses, and that number does something to a game: it says the courses are short. A hundred courses is only possible if each one is a puzzle of a few obstacles rather than a long track, which means the game is played in small attempts, each one decided by two or three moves."
+    ]
+   },
+   {
+    "h2": "Balance is the first skill",
+    "p": [
+     "The publisher lists balance before jumping, and that order is correct. On a bike at low speed the difficulty is not going fast, it is staying upright on something narrow: a beam, a ledge, a platform the width of the tyres. Balance is the skill that the rest of the game is built on, because a jump you cannot land is a jump you should not have taken.",
+     "Narrow beams teach something no speed game teaches: brake more than you want to, because a correction on a beam costs more than a correction on a wide road, and speed does not make up the difference."
+    ]
+   },
+   {
+    "h2": "Flips are a calculation about landing",
+    "p": [
+     "A flip looks like showing off and is really a question about the landing: how much rotation is left when the wheels come down, and whether the bike will be pointing the right way when they do. The publisher names flips as part of the game, and the interesting part is that a flip is decided at take-off, not in the air."
+    ]
+   },
+   {
+    "h2": "Obby is a genre with its own rules",
+    "p": [
+     "An obby is a course of separate obstacles with a restart after each failure, and the genre has its own grammar: short sections, a visible next step, and a fall that costs seconds rather than the whole run. That grammar is why an obby can have a hundred courses and still be played in one sitting.",
+     "Failing in an obby is cheap on purpose: a fall costs seconds, so the game lets you try the same obstacle twenty times without feeling late."
+    ]
+   },
+   {
+    "h2": "Customising the rider",
+    "p": [
+     "The publisher mentions customising the rider. In a game where the bike is mostly out of sight under you, the rider is what you actually look at, so customising them is the game's way of letting a player have a signature without changing the physics. It is cosmetic, and it is honest about being cosmetic."
+    ]
+   },
+   {
+    "h2": "Phone or computer",
+    "p": [
+     "The publisher lists the game for desktop, Android and iOS. Precision on a bike needs small inputs, and a phone gives small inputs with a thumb over the part of the screen where the next obstacle is. On a computer the keyboard gives firmer presses and a clear view. Neither version makes the beams wider, they change how fine your corrections can be."
+    ]
+   },
+   {
+    "h2": "What this page does not claim",
+    "p": [
+     "This page has not ridden a course. It works from the publisher's own description, the tags on the game's page and the key art, and it stays inside them. It does not invent a control scheme, a difficulty curve or a timer, because the publisher's page does not state them, and an invented detail would be worse than a missing one."
+    ]
+   }
+  ],
+  "ar": [
+   {
+    "h2": "الصورة بتقول إيه",
+    "p": [
+     "صورة اللعبة دراجة تراب أحمر وسواق بخوذة برتقالي، في الهوا فوق مسار من مكعبات برتقالي وحلقة، على خلفية سما زرقا. مفيش طريق ومفيش منافس. الصورة دراجة لسه سايبة الأرض ومسار بيكمل في الهوا.",
+     "والحلقة اللي في الصورة هي الهدف اللي بتعديه في الهوا، واللي بيفرق إنها مش على الأرض، فهي بتخليك تختار بين إنك تنط صح وإنك تنط بسرعة."
+    ]
+   },
+   {
+    "h2": "101 مسار شكل مش رقم",
+    "p": [
+     "الناشر بيقول 101 مسار عقبات، والرقم ده بيعمل حاجة في اللعبة: بيقول إن المسارات قصيرة. مية مسار ممكنين بس لو كل واحد منهم لغز من كام عقبة مش مضمار طويل، وده معناه إن اللعبة بتتلعب في محاولات صغيرة، كل واحدة بتتقرر في حركتين تلاتة.",
+     "والرقم الكبير مش إنجاز في حد ذاته، هو وعد إن كل مسار صغير كفاية إنك تجربه تاني من غير ما تحس إنك ضيعت وقت، وده اللي بيخلي اللعبة تتلعب كتير من غير ما تبقى طويلة."
+    ]
+   },
+   {
+    "h2": "التوازن أول مهارة",
+    "p": [
+     "الناشر بيذكر التوازن قبل النط، والترتيب ده صح. على دراجة بسرعة قليلة الصعوبة مش إنك تجري، هي إنك تفضل واقف على حاجة ضيقة: عارضة، أو حرف، أو منصة بعرض الكاوتش. التوازن هو المهارة اللي اللعبة كلها مبنية عليها، لأن النطة اللي مش هتعرف تنزلها هي نطة مكانش لازم تاخدها.",
+     "والعوارض الضيقة بتعلمك حاجة مش في أي لعبة سرعة: إنك تهدي أكتر مما تحب، لأن التصحيح على عارضة ضيقة بيكلفك أكتر من التصحيح على طريق واسع، والسرعة مش بتعوض الفرق ده."
+    ]
+   },
+   {
+    "h2": "القلبة حساب عن النزول",
+    "p": [
+     "القلبة شكلها استعراض، وهي في الحقيقة سؤال عن النزول: قد إيه لف فاضل لما العجل ينزل، وهل الدراجة هتبقى في الاتجاه الصح ساعتها. الناشر بيسمي القلبات كجزء من اللعبة، والممتع إن القلبة بتتقرر عند الطلوع مش في الهوا.",
+     "والقلبة اللي بتخلص في نص اللفة بتبان زي قلبة كاملة لحد اللحظة اللي العجل ينزل فيها، وساعتها بس بتعرف إن الحساب كان غلط.",
+     "والحساب بسيط: كل ما اللفة تخلص بدري، كل ما النزول يبقى أنضف، واللي بيلف كتير بيلاقي نفسه بينزل والدراجة مايلة ناحية غلط."
+    ]
+   },
+   {
+    "h2": "الأوبي نوع بقواعده",
+    "p": [
+     "الأوبي مسار عقبات منفصلة وفيه إعادة بعد كل فشل، والنوع ده ليه قواعده: أجزاء قصيرة، وخطوة جاية باينة، ووقعة بتكلفك ثواني مش المشوار كله. القواعد دي هي اللي بتخلي الأوبي يقدر يشيل مية مسار ويتلعب في جلسة واحدة.",
+     "والفشل في الأوبي رخيص، وده مقصود: الوقعة بتكلفك ثواني، فاللعبة بتسمح لك تحاول عشرين مرة على نفس العقبة من غير ما تحس إنك اتأخرت."
+    ]
+   },
+   {
+    "h2": "تخصيص السواق",
+    "p": [
+     "الناشر بيذكر تخصيص السواق. في لعبة الدراجة فيها تحتك ومش باينة، السواق هو اللي بتبص له فعلًا، فتخصيصه هو طريقة اللعبة إن اللاعب يبقى له شكل من غير ما الفيزيا تتغير. هو شكلي، وصادق إنه شكلي.",
+     "وتخصيص السواق بيدي إحساس إن فيه حاجة ليك في اللعبة، وده مهم في لعبة الدراجة فيها تحتك ومش باينة طول الوقت.",
+     "والشكل اللي بتختاره مش بيغيّر حاجة في الفيزيا، وده مكتوب صريح، عشان محدش يفتكر إن فيه عربية أقوى أو دراجة أسرع بيشتريها."
+    ]
+   },
+   {
+    "h2": "موبايل ولا كمبيوتر",
+    "p": [
+     "الناشر بيذكر اللعبة للكمبيوتر والأندرويد والآيفون. الدقة على دراجة محتاجة مدخلات صغيرة، والموبايل بيدي مدخلات صغيرة وإبهامك على الجزء اللي فيه العقبة الجاية. وعلى الكمبيوتر الكيبورد بيدي دوسات أثبت ومنظر واضح. ولا نسخة بتوسّع العوارض، بس بيغيّروا دقة التصحيح اللي تقدر تعمله.",
+     "وعلى الموبايل الدقة أقل، والتصحيح الأصغر هو اللي بيفرق، فالمسارات اللي محتاجة توازن طويل بتبقى أصعب بكتير من اللي محتاجة نطة واحدة."
+    ]
+   },
+   {
+    "h2": "الصفحة دي مش بتدّعي إيه",
+    "p": [
+     "الصفحة دي مركبتش مسار. بتشتغل من وصف الناشر نفسه، ومن الوسوم اللي على صفحة اللعبة، ومن صورة اللعبة، وبتلتزم بيهم. مش بتخترع طريقة تحكم ولا منحنى صعوبة ولا مؤقت، لأن صفحة الناشر مش ذاكرة حاجة منهم، والتفصيلة المخترعة أسوأ من الناقصة."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce que l'image annonce",
+    "p": [
+     "L'image principale montre une moto cross rouge avec un pilote au casque orange, en l'air au-dessus d'un parcours de blocs orange et d'un anneau, sur fond de ciel bleu. Il n'y a ni route ni rival. L'image est une moto qui vient de quitter le sol et un parcours qui continue dans les airs."
+    ]
+   },
+   {
+    "h2": "101 parcours, c'est une forme",
+    "p": [
+     "L'éditeur annonce 101 parcours d'obstacles, et ce nombre fait quelque chose au jeu : il dit que les parcours sont courts. Cent parcours ne sont possibles que si chacun est une énigme de quelques obstacles plutôt qu'une longue piste, ce qui signifie que le jeu se joue par petites tentatives, chacune décidée en deux ou trois gestes."
+    ]
+   },
+   {
+    "h2": "L'équilibre est la première compétence",
+    "p": [
+     "L'éditeur cite l'équilibre avant le saut, et cet ordre est juste. À moto et à faible vitesse, la difficulté n'est pas d'aller vite mais de rester debout sur quelque chose d'étroit : une poutre, un rebord, une plateforme de la largeur des pneus. L'équilibre est la compétence sur laquelle repose le reste, car un saut que l'on ne peut pas poser est un saut qu'il ne fallait pas tenter.",
+     "Les poutres étroites enseignent ce qu'aucun jeu de vitesse n'enseigne : freiner plus que voulu, car une correction sur une poutre coûte plus cher que sur une route large."
+    ]
+   },
+   {
+    "h2": "Une figure est un calcul d'atterrissage",
+    "p": [
+     "Une figure ressemble à une démonstration et c'est en réalité une question sur l'atterrissage : combien de rotation il reste quand les roues descendent, et si la moto sera dans le bon sens à ce moment-là. L'éditeur cite les figures comme partie du jeu, et le plus intéressant est qu'une figure se décide au décollage, pas en l'air."
+    ]
+   },
+   {
+    "h2": "L'obby est un genre avec ses règles",
+    "p": [
+     "Un obby est un parcours d'obstacles séparés avec un redémarrage après chaque échec, et le genre a sa grammaire : des sections courtes, une étape suivante visible, et une chute qui coûte des secondes plutôt que toute la course. C'est cette grammaire qui permet à un obby d'avoir cent parcours et de se jouer en une seule séance.",
+     "Échouer dans un obby coûte peu, et c'est voulu : une chute coûte des secondes, donc on peut retenter vingt fois sans se sentir en retard."
+    ]
+   },
+   {
+    "h2": "Personnaliser le pilote",
+    "p": [
+     "L'éditeur mentionne la personnalisation du pilote. Dans un jeu où la moto est surtout sous vous et hors de vue, le pilote est ce que l'on regarde vraiment : le personnaliser est donc la façon qu'a le jeu de donner une signature au joueur sans toucher à la physique. C'est esthétique, et c'est honnête sur le fait de l'être."
+    ]
+   },
+   {
+    "h2": "Téléphone ou ordinateur",
+    "p": [
+     "L'éditeur annonce le jeu pour ordinateur, Android et iOS. La précision à moto demande de petites entrées, et un téléphone donne de petites entrées avec un pouce posé sur la partie de l'écran où se trouve l'obstacle suivant. Sur ordinateur, le clavier donne des appuis plus fermes et une vue dégagée. Aucune version n'élargit les poutres : elles changent la finesse de vos corrections."
+    ]
+   },
+   {
+    "h2": "Ce que cette page n'affirme pas",
+    "p": [
+     "Cette page n'a roulé aucun parcours. Elle travaille à partir de la description de l'éditeur, des étiquettes de la page du jeu et de l'image principale, et elle s'y tient. Elle n'invente ni commandes, ni courbe de difficulté, ni chronomètre, parce que la page de l'éditeur ne les indique pas, et un détail inventé serait pire qu'un détail manquant."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "Do I need to download anything?",
+    "No. The game runs in the browser on Playgama's player, on a computer or a phone."
+   ],
+   [
+    "Does it work on a phone?",
+    "The publisher lists it for desktop, Android and iOS, so yes."
+   ],
+   [
+    "How many courses are there?",
+    "The publisher states 101 obstacle courses."
+   ]
+  ],
+  "ar": [
+   [
+    "محتاج أحمّل حاجة؟",
+    "لأ. اللعبة بتشتغل في المتصفح على مشغّل Playgama، على الكمبيوتر أو الموبايل."
+   ],
+   [
+    "بتشتغل على الموبايل؟",
+    "الناشر مسجلها للكمبيوتر والأندرويد والآيفون، فأيوه."
+   ],
+   [
+    "فيها كام مسار؟",
+    "الناشر بيقول 101 مسار عقبات."
+   ]
+  ],
+  "fr": [
+   [
+    "Faut-il télécharger quelque chose ?",
+    "Non. Le jeu tourne dans le navigateur sur le lecteur de Playgama, sur ordinateur ou sur téléphone."
+   ],
+   [
+    "Est-ce que ça marche sur téléphone ?",
+    "L'éditeur l'annonce pour ordinateur, Android et iOS, donc oui."
+   ],
+   [
+    "Combien y a-t-il de parcours ?",
+    "L'éditeur annonce 101 parcours d'obstacles."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

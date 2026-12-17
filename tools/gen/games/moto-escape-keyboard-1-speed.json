@@ -1,0 +1,263 @@
+{
+ "slug": "moto-escape-keyboard-1-speed",
+ "name": "Moto Escape: Keyboard +1 Speed",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "racing",
+ "platform": "Phone and computer",
+ "player_size": [
+  1280,
+  720
+ ],
+ "gar_source": "default",
+ "embed": "https://playgama.com/export/game/moto-escape-keyboard-1-speed?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/moto-escape-keyboard-1-speed-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/moto-escape-keyboard-1-speed-240.webp",
+  "120": "/assets/icons/v2/moto-escape-keyboard-1-speed-120.webp"
+ },
+ "lede": {
+  "en": "Moto Escape: Keyboard +1 Speed is a racing game from Playgama built on a strange course: a giant keyboard, a motorbike, and ramps and traps laid across the keys.",
+  "ar": "Moto Escape: Keyboard +1 Speed لعبة سباق من Playgama على مسار غريب: كيبورد عملاق، وموتوسيكل، ومطبات وفخاخ متفرقة على الأزرار.",
+  "fr": "Moto Escape: Keyboard +1 Speed est un jeu de course de Playgama construit sur un parcours étrange : un clavier géant, une moto, et des rampes et des pièges posés sur les touches."
+ },
+ "controls": {
+  "en": [
+   "The publisher's page for this game states no control scheme, so this page does not invent one. The game is listed for desktop, iOS and Android. A motorbike game of this shape normally uses the keyboard on a computer and on-screen controls on a phone, and the exact inputs appear on the first screen of the game itself."
+  ],
+  "ar": [
+   "صفحة الناشر للعبة دي مش ذاكرة أي طريقة تحكم، والصفحة دي مش هتخترع واحدة. اللعبة متسجلة للكمبيوتر والآيفون والأندرويد. لعبة موتوسيكل بالشكل ده عادة بتستخدم الكيبورد على الكمبيوتر وأزرار على الشاشة على الموبايل، والمدخلات بالظبط بتظهر على أول شاشة جوه اللعبة."
+  ],
+  "fr": [
+   "La page de l'éditeur n'indique aucune commande pour ce jeu, et cette page n'en invente pas. Le jeu est annoncé pour ordinateur, iOS et Android. Un jeu de moto de cette forme utilise normalement le clavier sur ordinateur et des commandes à l'écran sur téléphone, et les entrées exactes s'affichent sur le premier écran du jeu."
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Moto Escape: Keyboard +1 Speed, a race across the keys",
+   "description": "A motorbike race across a giant keyboard: ramps, traps and keys under the wheels. Fast-paced obstacle racing in the browser, free on phone or computer."
+  },
+  "ar": {
+   "title": "Moto Escape: Keyboard +1 Speed، سباق على أزرار الكيبورد",
+   "description": "سباق موتوسيكل على كيبورد عملاق: مطبات وفخاخ وأزرار تحت العجل. سباق عقبات سريع في المتصفح، مجانًا على الموبايل أو الكمبيوتر."
+  },
+  "fr": {
+   "title": "Moto Escape: Keyboard +1 Speed, une course sur les touches",
+   "description": "Une course de moto sur un clavier géant : rampes, pièges et touches sous les roues. Course d'obstacles rapide dans le navigateur, gratuite."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What the picture says it is",
+    "p": [
+     "The key art is a red motorbike on a pink surface made of keys, with +1 counters floating around it and a rider in a yellow helmet. The course is the keyboard. Nothing in the frame is a road: the ground is letters, and the obstacles are the things built on top of them.",
+     "The +1 counters floating around the bike are the speed score: they turn the course from something to survive into something to measure yourself against."
+    ]
+   },
+   {
+    "h2": "The course is the joke and the game",
+    "p": [
+     "The publisher describes racing across a giant keyboard on a motorcycle, navigating traps and ramps. That is not decoration: a keyboard gives the course a grid, with regular gaps, raised edges and a surface that changes from key to key. A course with a grid is a course you can learn, and a course you can learn is one you can get faster at."
+    ]
+   },
+   {
+    "h2": "A motorbike changes what a jump is",
+    "p": [
+     "On a bike, a ramp is a commitment made with two wheels that do not land at the same time. A car lands flat and recovers; a bike lands front wheel first, or back wheel first, and the difference decides whether the run continues. The publisher names ramps as part of the course, so the airtime is the part of the game that has to be read in advance.",
+     "The wheel that lands first takes the hit, so a bike that comes down on the front bounces and one that comes down on the back loses steering for a moment, and a moment is enough on a narrow course."
+    ]
+   },
+   {
+    "h2": "Traps are a rhythm problem",
+    "p": [
+     "Traps on a keyboard course come in a pattern, because the course is a grid. That makes them learnable: the first time a trap costs a run, and the fifth time it costs a small correction. The publisher tags the game as avoid and obstacle, and both words point at the same thing, which is knowing what is coming before the wheels get there."
+    ]
+   },
+   {
+    "h2": "Fast-paced means short runs",
+    "p": [
+     "The publisher tags the game fast-paced, and that shapes how it should be played. A fast game is one where a run is short enough to repeat without frustration, and where the cost of a mistake is a restart rather than a repair. That is why this kind of game rewards a small amount of patience over a long time rather than one long careful attempt."
+    ]
+   },
+   {
+    "h2": "How a session feels",
+    "p": [
+     "A session starts with the keyboard looking like a place you cannot ride on, and ends with it looking like a track with a line through it. In between there is a period where every ramp is a surprise, and that period is the game's real difficulty. It ends, which is the point."
+    ]
+   },
+   {
+    "h2": "Phone or computer",
+    "p": [
+     "The publisher lists the game for desktop, iOS and Android. A course made of keys is funny on a computer and slightly awkward on a phone, because the keyboard on screen and the keyboard in the game compete for the same thumbs. On a computer the whole course is visible above your hands. Neither version changes the traps, they change how much of the grid you can see."
+    ]
+   },
+   {
+    "h2": "What this page does not claim",
+    "p": [
+     "This page has not ridden the keyboard. It works from the publisher's own description, the tags on the game's page and the key art, and it stays inside them. It does not invent a control scheme, a number of courses or a scoring rule, because the publisher's page does not state them, and an invented detail would be worse than a missing one."
+    ]
+   }
+  ],
+  "ar": [
+   {
+    "h2": "الصورة بتقول إيه",
+    "p": [
+     "صورة اللعبة موتوسيكل أحمر على سطح بمبي معمول من أزرار، وحواليه أرقام +1 طايرة، وسواق بخوذة صفرا. المسار هو الكيبورد. مفيش في الإطار طريق: الأرض حروف، والعقبات هي الحاجات اللي مبنية فوقهم.",
+     "والأرقام اللي حوالين الموتوسيكل هي عدّاد السرعة اللي بتجمعه، وهي اللي بتحوّل السباق من مسار تتخطاه لحاجة تقدر تقيس نفسك عليها."
+    ]
+   },
+   {
+    "h2": "المسار هو النكتة واللعبة",
+    "p": [
+     "الناشر بيوصف سباق على كيبورد عملاق بالموتوسيكل، مع تجنب فخاخ ومطبات. ده مش ديكور: الكيبورد بيدي المسار شبكة، بفواصل منتظمة وحواف عالية وسطح بيتغير من زرار لزرار. المسار اللي فيه شبكة مسار تقدر تتعلمه، والمسار اللي تتعلمه هو اللي تقدر تسرع فيه.",
+     "والكيبورد بيدي المسار معنى تاني: كل زرار مساحة، وكل مسافة بين زرار وزرار حفرة صغيرة، والموتوسيكل بيمشي على السطح ده زي ما بيمشي على طريق مش مستوي."
+    ]
+   },
+   {
+    "h2": "الموتوسيكل بيغيّر معنى المطب",
+    "p": [
+     "على موتوسيكل، المطب التزام بعجلتين مش بينزلوا في نفس الوقت. العربية بتنزل مستوية وبترجع؛ والموتوسيكل بينزل قدام أو ورا، والفرق هو اللي بيقرر إذا كان المشوار هيكمل. الناشر بيسمي المطبات كجزء من المسار، فالوقت في الهوا هو الجزء اللي لازم يتقرا بدري.",
+     "واللي بيفرق في المطبات إن العجلة اللي بتنزل الأول هي اللي بتاخد الصدمة، فلو نزلت على مقدمة عالية بترتد، ولو نزلت على ورا بتفقد التوجيه لحظة، واللحظة دي على مسار ضيق بتكفي."
+    ]
+   },
+   {
+    "h2": "الفخاخ مسألة إيقاع",
+    "p": [
+     "الفخاخ على مسار كيبورد بتيجي بنمط، لأن المسار شبكة. ده بيخليها قابلة للتعلم: أول مرة الفخ بيكلفك مشوار، وخامس مرة بيكلفك تصحيح صغير. الناشر موسوم اللعبة avoid و obstacle، والكلمتين بيشاوروا على نفس الحاجة: إنك تعرف اللي جاي قبل ما العجل يوصل.",
+     "والفخ اللي بتتعلمه بيفضل في دماغك، والمرة الجاية بتعديه من غير ما تفكر فيه، وده اللي بيخلي المشوار بيسرع من غير ما المسار يتغير.",
+     "والفخاخ على الشبكة بتيجي في نفس المكان كل مرة، واللي بيتغير هو سرعتك لما توصلها، فاللي كان مستحيل على سرعة بيبقى عادي على سرعة أقل، والعكس."
+    ]
+   },
+   {
+    "h2": "سريع معناها مشاوير قصيرة",
+    "p": [
+     "الناشر موسوم اللعبة fast-paced، وده بيحدد إزاي تتلعب. اللعبة السريعة هي اللي المشوار فيها قصير كفاية إنك تعيده من غير ما تزهق، وتكلفة الغلطة فيها إعادة مش تصليح. عشان كده النوع ده بيكافئ صبر قليل على مدى طويل، مش محاولة واحدة طويلة وحذرة.",
+     "والمشوار القصير بيدي فرصة إنك تجرب تاني بسرعة، واللي بيفرق بين لاعب ولاعب مش عدد المحاولات، هو إنه ياخد معلومة من كل محاولة بدل ما يعيدها زي ما هي."
+    ]
+   },
+   {
+    "h2": "الجلسة حاسس بإيه",
+    "p": [
+     "الجلسة بتبدأ والكيبورد باين مكان مش ممكن تتساق عليه، وتخلص وهو باين مضمار فيه خط بتمشي عليه. وفي النص فترة كل مطب فيها مفاجأة، والفترة دي هي الصعوبة الحقيقية. وهي بتخلص، وده المقصد.",
+     "واللحظة اللي المسار فيها بيبقى مفهوم هي اللي بعدها اللعبة بتفتح: بتبدأ تعدي الأزرار بسرعة أكتر، واللي كان مخيف بقى علامة بتمر عليها.",
+     "واللي بيخلي المشوار يبقى أسهل مش إن المسار بقى أسهل، هو إن عدد الحاجات اللي بتاخد بالك منها قل، لأن الباقي بقى بيتعمل لوحده."
+    ]
+   },
+   {
+    "h2": "موبايل ولا كمبيوتر",
+    "p": [
+     "الناشر بيذكر اللعبة للكمبيوتر والآيفون والأندرويد. مسار معمول من أزرار مضحك على الكمبيوتر ومرهق شوية على الموبايل، لأن الكيبورد اللي على الشاشة والكيبورد اللي في اللعبة بيتنافسوا على نفس الصوابع. وعلى الكمبيوتر المسار كله باين فوق إيديك. ولا نسخة بتغير الفخاخ، بس بيغيّروا قد إيه من الشبكة بتشوفه.",
+     "وعلى الموبايل إيدك على الشاشة بتشيل جزء من الشبكة، واللي مش شايفه مش هتعرف تعده، فالسواقة بتحتاج حفظ أكتر من ملاحظة."
+    ]
+   },
+   {
+    "h2": "الصفحة دي مش بتدّعي إيه",
+    "p": [
+     "الصفحة دي مركبتش الكيبورد. بتشتغل من وصف الناشر نفسه، ومن الوسوم اللي على صفحة اللعبة، ومن صورة اللعبة، وبتلتزم بيهم. مش بتخترع طريقة تحكم ولا عدد مسارات ولا قاعدة نقاط، لأن صفحة الناشر مش ذاكرة حاجة منهم، والتفصيلة المخترعة أسوأ من الناقصة."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce que l'image annonce",
+    "p": [
+     "L'image principale montre une moto rouge sur une surface rose faite de touches, avec des compteurs +1 qui flottent autour et un pilote au casque jaune. Le parcours est le clavier. Rien dans ce cadre n'est une route : le sol est fait de lettres, et les obstacles sont ce qui est construit dessus.",
+     "Les compteurs +1 autour de la moto sont le score de vitesse : ils transforment le parcours en quelque chose à mesurer."
+    ]
+   },
+   {
+    "h2": "Le parcours est la blague et le jeu",
+    "p": [
+     "L'éditeur décrit une course sur un clavier géant à moto, avec des pièges et des rampes à franchir. Ce n'est pas décoratif : un clavier donne au parcours une grille, avec des écarts réguliers, des bords surélevés et une surface qui change de touche en touche. Un parcours en grille s'apprend, et un parcours qui s'apprend est un parcours où l'on peut devenir plus rapide."
+    ]
+   },
+   {
+    "h2": "Une moto change ce qu'est un saut",
+    "p": [
+     "Sur une moto, une rampe est un engagement pris avec deux roues qui ne se posent pas en même temps. Une voiture atterrit à plat et se rétablit ; une moto atterrit roue avant ou roue arrière, et cette différence décide si la course continue. L'éditeur cite les rampes comme partie du parcours : le temps passé en l'air est donc la partie du jeu à lire à l'avance."
+    ]
+   },
+   {
+    "h2": "Les pièges sont une question de rythme",
+    "p": [
+     "Sur un parcours en clavier, les pièges arrivent selon un motif, parce que le parcours est une grille. Ils deviennent donc apprenables : la première fois un piège coûte une course, la cinquième fois il coûte une petite correction. L'éditeur étiquette le jeu avoid et obstacle, et les deux mots désignent la même chose : savoir ce qui arrive avant que les roues y soient."
+    ]
+   },
+   {
+    "h2": "Rapide veut dire courses courtes",
+    "p": [
+     "L'éditeur étiquette le jeu fast-paced, et cela définit la façon d'y jouer. Un jeu rapide est un jeu où une course est assez courte pour être répétée sans frustration, et où le coût d'une erreur est un redémarrage plutôt qu'une réparation. C'est pourquoi ce genre récompense un peu de patience sur la durée plutôt qu'une seule tentative longue et prudente.",
+     "Et une course courte permet de réessayer vite : ce qui distingue deux joueurs n'est pas le nombre d'essais, mais ce qu'ils en tirent."
+    ]
+   },
+   {
+    "h2": "Ce que donne une session",
+    "p": [
+     "Une session commence avec un clavier qui semble impraticable et se termine avec un clavier qui ressemble à une piste traversée par une ligne. Entre les deux, il y a une période où chaque rampe est une surprise, et cette période est la vraie difficulté du jeu. Elle se termine, et c'est tout l'intérêt."
+    ]
+   },
+   {
+    "h2": "Téléphone ou ordinateur",
+    "p": [
+     "L'éditeur annonce le jeu pour ordinateur, iOS et Android. Un parcours fait de touches est amusant sur ordinateur et un peu gênant sur téléphone, car le clavier à l'écran et celui du jeu se disputent les mêmes pouces. Sur ordinateur, tout le parcours est visible au-dessus des mains. Aucune version ne change les pièges : elles changent la part de la grille que vous voyez."
+    ]
+   },
+   {
+    "h2": "Ce que cette page n'affirme pas",
+    "p": [
+     "Cette page n'a pas roulé sur le clavier. Elle travaille à partir de la description de l'éditeur, des étiquettes de la page du jeu et de l'image principale, et elle s'y tient. Elle n'invente ni commandes, ni nombre de parcours, ni règle de score, parce que la page de l'éditeur ne les indique pas, et un détail inventé serait pire qu'un détail manquant."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "Do I need to download anything?",
+    "No. The game runs in the browser on Playgama's player, on a computer or a phone."
+   ],
+   [
+    "Does it work on a phone?",
+    "The publisher lists it for desktop, iOS and Android, so yes."
+   ],
+   [
+    "Can I race other players?",
+    "The publisher does not list multiplayer for this game, so this page treats it as a single-player course."
+   ]
+  ],
+  "ar": [
+   [
+    "محتاج أحمّل حاجة؟",
+    "لأ. اللعبة بتشتغل في المتصفح على مشغّل Playgama، على الكمبيوتر أو الموبايل."
+   ],
+   [
+    "بتشتغل على الموبايل؟",
+    "الناشر مسجلها للكمبيوتر والآيفون والأندرويد، فأيوه."
+   ],
+   [
+    "أقدر أسابق لاعبين تانيين؟",
+    "الناشر مش ذاكر ملتي بلير للعبة دي، فالصفحة دي بتتعامل معاها كمسار للاعب واحد."
+   ]
+  ],
+  "fr": [
+   [
+    "Faut-il télécharger quelque chose ?",
+    "Non. Le jeu tourne dans le navigateur sur le lecteur de Playgama, sur ordinateur ou sur téléphone."
+   ],
+   [
+    "Est-ce que ça marche sur téléphone ?",
+    "L'éditeur l'annonce pour ordinateur, iOS et Android, donc oui."
+   ],
+   [
+    "Puis-je courir contre d'autres joueurs ?",
+    "L'éditeur n'annonce pas de multijoueur pour ce jeu : cette page le traite comme un parcours solo."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

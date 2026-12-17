@@ -1,0 +1,263 @@
+{
+ "slug": "draw-crash-race",
+ "name": "Draw Crash Race",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "racing",
+ "platform": "Phone and computer",
+ "player_size": [
+  1280,
+  720
+ ],
+ "gar_source": "default",
+ "embed": "https://playgama.com/export/game/draw-crash-race",
+ "og_image": "https://boxgames.online/assets/shots/draw-crash-race-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/draw-crash-race-240.webp",
+  "120": "/assets/icons/v2/draw-crash-race-120.webp"
+ },
+ "lede": {
+  "en": "Draw Crash Race is a racing game from Playgama with an unusual first step: you draw the car yourself, then find out on a sky track whether the shape you drew is a car or a problem.",
+  "ar": "Draw Crash Race لعبة سباق من Playgama بخطوة أولى مختلفة: إنت اللي بترسم العربية بنفسك، وبعدين تعرف على مسار في السما إذا كان اللي رسمته عربية ولا مشكلة.",
+  "fr": "Draw Crash Race est un jeu de course de Playgama avec une première étape inhabituelle : vous dessinez la voiture vous-même, puis vous découvrez sur une piste dans le ciel si la forme dessinée est une voiture ou un problème."
+ },
+ "controls": {
+  "en": [
+   "The publisher's page for this game states no control scheme, so this page does not invent one. The game is listed for desktop, Android and iOS. A drawing step plus a driving step normally means a finger or a mouse for the drawing and the keyboard or on-screen controls for the racing, and the exact inputs appear on the first screen of the game itself."
+  ],
+  "ar": [
+   "صفحة الناشر للعبة دي مش ذاكرة أي طريقة تحكم، والصفحة دي مش هتخترع واحدة. اللعبة متسجلة للكمبيوتر والأندرويد والآيفون. خطوة الرسم وخطوة السواقة عادة معناهم صباع أو ماوس للرسم، وكيبورد أو أزرار على الشاشة للسواقة، والمدخلات بالظبط بتظهر على أول شاشة جوه اللعبة."
+  ],
+  "fr": [
+   "La page de l'éditeur n'indique aucune commande pour ce jeu, et cette page n'en invente pas. Le jeu est annoncé pour ordinateur, Android et iOS. Une étape de dessin suivie d'une étape de conduite suppose normalement un doigt ou une souris pour dessiner, et le clavier ou des commandes à l'écran pour rouler, et les entrées exactes s'affichent sur le premier écran du jeu."
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Draw Crash Race, draw the car and then race it",
+   "description": "A racing game where you draw the car yourself and then find out on a sky track whether that shape works. Race against bots in the browser, free."
+  },
+  "ar": {
+   "title": "Draw Crash Race، ارسم العربية وبعدين سابق بيها",
+   "description": "لعبة سباق بترسم فيها العربية بنفسك وبعدين تعرف على مسار في السما إذا كان الشكل ده بيمشي ولا لأ. سابق البوتات في المتصفح مجانًا."
+  },
+  "fr": {
+   "title": "Draw Crash Race, dessinez la voiture puis courez avec",
+   "description": "Un jeu de course où vous dessinez la voiture vous-même avant de voir sur une piste céleste si cette forme tient la route. Contre des bots, gratuit."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What the picture says it is",
+    "p": [
+     "The key art is a drawing of a car rather than a car: orange lines, visible wheels, the shape still looking like something made by hand, on a plain blue background with the game's name in the corner. Nothing in the frame is photoreal. The picture is honest about the first thing you do, which is make the car.",
+     "The wheels in the drawing are already part of the joke: a car drawn with three of them is a car that will behave like a car drawn with three of them."
+    ]
+   },
+   {
+    "h2": "You build the thing you race",
+    "p": [
+     "Most racing games hand you a car and ask you to drive it well. This one asks you to decide what a car is first. The publisher describes drawing your own car and racing it against bots, so the first decision in a run is a design decision, and the game is a test of whether that decision survives contact with a track."
+    ]
+   },
+   {
+    "h2": "A shape is a physics problem",
+    "p": [
+     "Once a drawing becomes a vehicle, every part of the drawing becomes a decision: where the weight sits, where the wheels are, how long the body is. A shape that looks good on the page can be a shape that flips at the first bump. The interesting moment in this game is not the drawing, it is the second when the drawing turns out to have consequences."
+    ]
+   },
+   {
+    "h2": "Sky tracks have no scenery to hide behind",
+    "p": [
+     "The publisher puts the racing on sky tracks, and that changes what a mistake costs. There is no verge to run wide onto and no wall to scrape along; the edge of the track is the end of the track. That makes the drawing matter twice, because a car built for looks is a car with nothing to catch it."
+    ]
+   },
+   {
+    "h2": "Bots are a yardstick, not an opponent",
+    "p": [
+     "Racing against bots means the competition is fixed and the variable is you. A bot does the same thing every time, so losing to it is information rather than luck: the same corner that beat you will beat you again until the car or the line changes. That is a cleaner way to learn a track than racing a person.",
+     "And a bot never gets tired, so the only thing that changes between two attempts is what you brought to the second one."
+    ]
+   },
+   {
+    "h2": "How a session feels",
+    "p": [
+     "A session has two halves that feel nothing alike. The first is quiet: you draw, you look at what you drew, you decide it is fine. The second is loud: the same drawing is now moving, and the parts you did not think about are the parts that decide the race."
+    ]
+   },
+   {
+    "h2": "Phone or computer",
+    "p": [
+     "The publisher lists the game for desktop, Android and iOS. Drawing with a finger on a phone is more direct than drawing with a mouse, which is one place where the phone version may feel better. Driving on a phone means the controls sit over the track. Neither version changes the physics, they change which half of the game suits your hands."
+    ]
+   },
+   {
+    "h2": "What this page does not claim",
+    "p": [
+     "This page has not drawn a car here. It works from the publisher's own description, the tags on the game's page and the key art, and it stays inside them. It does not invent a number of tracks, a car limit or a scoring rule, because the publisher's page does not state them, and an invented number would be worse than a missing one."
+    ]
+   }
+  ],
+  "ar": [
+   {
+    "h2": "الصورة بتقول إيه",
+    "p": [
+     "صورة اللعبة رسمة لعربية مش عربية: خطوط برتقالي، وعجل باين، والشكل لسه باين إنه معمول بإيد، على خلفية زرقا سادة واسم اللعبة في الركن. مفيش في الإطار حاجة واقعية. الصورة صادقة عن أول حاجة بتعملها، وهي إنك تعمل العربية.",
+     "والعجل في الرسمة جزء من الحكاية من الأول: عربية مرسومة بتلات عجل هي عربية هتتصرف زي عربية مرسومة بتلات عجل، واللعبة مش هتصلح اللي إنت رسمته."
+    ]
+   },
+   {
+    "h2": "إنت بتبني الحاجة اللي بتسابق بيها",
+    "p": [
+     "معظم ألعاب السباق بتديك عربية وتطلب منك تسوقها كويس. اللعبة دي بتطلب منك تقرر يعني إيه عربية الأول. الناشر بيوصف إنك ترسم عربيتك وتسابق بيها ضد بوتات، فأول قرار في المشوار قرار تصميم، واللعبة اختبار إذا كان القرار ده بيستحمل التلامس مع المسار.",
+     "والفرق بين اللعبة دي وأي لعبة سباق تانية إن مرحلة التصميم مش اختيار شكل بس: هي اللي بتحدد إيه اللي هيقدر يمشي على المسار أصلًا، واللي مش هيقدر بيبان في أول منحنى."
+    ]
+   },
+   {
+    "h2": "الشكل مسألة فيزيا",
+    "p": [
+     "لما الرسمة تبقى عربية، كل جزء فيها بيبقى قرار: الوزن قاعد فين، والعجل فين، والبودي طوله قد إيه. الشكل اللي بيبان حلو على الورق ممكن يبقى شكل بيتقلب عند أول مطب. اللحظة الممتعة في اللعبة مش الرسم، هي الثانية اللي بتبيّن إن للرسمة تبعات.",
+     "والوزن هو أهم حاجة في الرسمة: لو الوزن قاعد ورا، العربية بترفع المقدمة وبتفقد التوجيه، ولو قاعد قدام زيادة، الضهر بيلف عند أول فرملة، ومفيش شكل بيصلح الاتنين في نفس الوقت."
+    ]
+   },
+   {
+    "h2": "مسارات السما مفيهاش حاجة تتخبى وراها",
+    "p": [
+     "الناشر بيحط السباق على مسارات في السما، وده بيغيّر تكلفة الغلطة. مفيش رصيف تخرج عليه ولا حيطة تتخبط فيها؛ حرف المسار هو نهاية المسار. ده بيخلي الرسمة تفرق مرتين، لأن عربية معمولة عشان الشكل هي عربية مفيهاش حاجة تمسكها.",
+     "والمسار اللي في السما مش بيسامح تصحيح متأخر: لما الحرف يبقى نهاية المسار، فالغلطة مش بتكلفك سرعة، بتكلفك المشوار كله، وده اللي بيخلي الرسمة الحلوة مش كفاية.",
+     "والفرق بين مسار في الأرض ومسار في السما إن الأرض بتديك فرصة تتعلم من الغلطة، والسما بتديك فرصة واحدة، فالتعلم بيبقى في الرسمة اللي بعدها مش في نفس المحاولة."
+    ]
+   },
+   {
+    "h2": "البوتات مقياس مش خصم",
+    "p": [
+     "السباق ضد بوتات معناه إن المنافسة ثابتة والمتغير هو إنت. البوت بيعمل نفس الحاجة كل مرة، فالخسارة منه معلومة مش حظ: نفس المنحنى اللي كسبك هيكسبك تاني لحد ما العربية أو الخط يتغيروا. ده طريق أنضف لتعلم مسار من إنك تسابق حد.",
+     "والبوت مش بيتعب، فالحاجة الوحيدة اللي بتتغير بين محاولة ومحاولة هي اللي إنت جبته معاك في التانية."
+    ]
+   },
+   {
+    "h2": "الجلسة حاسس بإيه",
+    "p": [
+     "الجلسة نصين مش شبه بعض. الأول هادي: بترسم، وتبصل اللي رسمته، وتقرر إنه تمام. والتاني عالي: نفس الرسمة بقت بتتحرك، والأجزاء اللي مكتبتش فيها هي اللي بتقرر السباق.",
+     "والنص الهادي من الجلسة هو اللي بيحدد النص العالي، لأن الرسمة اللي بتبان عادية على الورق هي اللي بتعمل مشاكل في الهوا.",
+     "والجلسة الواحدة بتخلص لما تقرر إن الرسمة محتاجة تعديل، وساعتها بترجع للورقة تاني، وده اللوب الحقيقي في اللعبة."
+    ]
+   },
+   {
+    "h2": "موبايل ولا كمبيوتر",
+    "p": [
+     "الناشر بيذكر اللعبة للكمبيوتر والأندرويد والآيفون. الرسم بالصباع على الموبايل أضمن من الرسم بالماوس، ودي حتة ممكن نسخة الموبايل تبقى أحسن فيها. والسواقة على الموبايل معناها إن الأزرار قاعدة على المسار. ولا نسخة بتغير الفيزيا، بس بيغيّروا أنهي نص من اللعبة يناسب إيديك.",
+     "والرسم على الموبايل أقرب لإيدك، والسواقة عليه أصعب، فالنسختين مش واحدة أحسن من التانية، كل واحدة أنسب لنص اللعبة."
+    ]
+   },
+   {
+    "h2": "الصفحة دي مش بتدّعي إيه",
+    "p": [
+     "الصفحة دي مرسمتش عربية هنا. بتشتغل من وصف الناشر نفسه، ومن الوسوم اللي على صفحة اللعبة، ومن صورة اللعبة، وبتلتزم بيهم. مش بتخترع عدد مسارات ولا حد للعربيات ولا قاعدة نقاط، لأن صفحة الناشر مش ذاكرة حاجة منهم، والرقم المخترع أسوأ من الرقم الناقص."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce que l'image annonce",
+    "p": [
+     "L'image principale est un dessin de voiture plutôt qu'une voiture : des traits orange, des roues visibles, une forme qui a encore l'air faite à la main, sur un fond bleu uni avec le nom du jeu dans un coin. Rien dans ce cadre n'est photoréaliste. L'image est honnête sur la première chose que l'on fait : fabriquer la voiture."
+    ]
+   },
+   {
+    "h2": "Vous construisez ce que vous pilotez",
+    "p": [
+     "La plupart des jeux de course vous donnent une voiture et vous demandent de bien la conduire. Celui-ci vous demande d'abord de décider ce qu'est une voiture. L'éditeur décrit le fait de dessiner sa propre voiture et de courir avec contre des bots : la première décision d'une course est donc une décision de dessin, et le jeu teste si cette décision survit au contact de la piste.",
+     "L'étape du dessin n'est pas un choix d'apparence : elle décide de ce qui peut rouler sur la piste, et ce qui ne le peut pas se voit au premier virage."
+    ]
+   },
+   {
+    "h2": "Une forme est un problème de physique",
+    "p": [
+     "Dès qu'un dessin devient un véhicule, chaque partie du dessin devient une décision : où se trouve le poids, où sont les roues, quelle longueur fait la caisse. Une forme qui plaît sur la page peut être une forme qui se retourne au premier rebond. Le moment intéressant n'est pas le dessin, c'est la seconde où le dessin se révèle avoir des conséquences.",
+     "Le poids est le point le plus important du dessin : trop en arrière et l'avant se lève, trop en avant et l'arrière part au premier freinage."
+    ]
+   },
+   {
+    "h2": "Les pistes célestes ne cachent rien",
+    "p": [
+     "L'éditeur place la course sur des pistes dans le ciel, et cela change le coût d'une erreur. Il n'y a ni bas-côté où déborder ni mur à racler : le bord de la piste est la fin de la piste. Le dessin compte donc deux fois, car une voiture faite pour l'allure est une voiture que rien ne rattrape."
+    ]
+   },
+   {
+    "h2": "Les bots sont un repère, pas un adversaire",
+    "p": [
+     "Courir contre des bots signifie que la concurrence est fixe et que la variable, c'est vous. Un bot fait la même chose à chaque fois, donc perdre contre lui est une information plutôt qu'une malchance : le virage qui vous a battu vous battra encore jusqu'à ce que la voiture ou la trajectoire change. C'est une façon plus nette d'apprendre une piste que d'affronter une personne."
+    ]
+   },
+   {
+    "h2": "Ce que donne une session",
+    "p": [
+     "Une session a deux moitiés qui ne se ressemblent pas. La première est calme : vous dessinez, vous regardez ce que vous avez dessiné, vous décidez que c'est bien. La seconde est bruyante : le même dessin roule maintenant, et les parties auxquelles vous n'avez pas pensé sont celles qui décident de la course."
+    ]
+   },
+   {
+    "h2": "Téléphone ou ordinateur",
+    "p": [
+     "L'éditeur annonce le jeu pour ordinateur, Android et iOS. Dessiner au doigt sur téléphone est plus direct qu'à la souris, et c'est un point où la version mobile peut être meilleure. Conduire sur téléphone signifie que les commandes se posent sur la piste. Aucune version ne change la physique : elles changent la moitié du jeu qui convient à vos mains."
+    ]
+   },
+   {
+    "h2": "Ce que cette page n'affirme pas",
+    "p": [
+     "Cette page n'a dessiné aucune voiture ici. Elle travaille à partir de la description de l'éditeur, des étiquettes de la page du jeu et de l'image principale, et elle s'y tient. Elle n'invente ni nombre de pistes, ni limite de voitures, ni règle de score, parce que la page de l'éditeur ne les indique pas, et un chiffre inventé serait pire qu'un chiffre manquant."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "Do I need to download anything?",
+    "No. The game runs in the browser on Playgama's player, on a computer or a phone."
+   ],
+   [
+    "Does it work on a phone?",
+    "The publisher lists it for desktop, Android and iOS, so yes."
+   ],
+   [
+    "Can I race other people?",
+    "The publisher describes racing against bots, so the competition is computer-controlled."
+   ]
+  ],
+  "ar": [
+   [
+    "محتاج أحمّل حاجة؟",
+    "لأ. اللعبة بتشتغل في المتصفح على مشغّل Playgama، على الكمبيوتر أو الموبايل."
+   ],
+   [
+    "بتشتغل على الموبايل؟",
+    "الناشر مسجلها للكمبيوتر والأندرويد والآيفون، فأيوه."
+   ],
+   [
+    "أقدر أسابق ناس تانيين؟",
+    "الناشر بيوصف سباق ضد بوتات، فالمنافسة بتحكم الكمبيوتر."
+   ]
+  ],
+  "fr": [
+   [
+    "Faut-il télécharger quelque chose ?",
+    "Non. Le jeu tourne dans le navigateur sur le lecteur de Playgama, sur ordinateur ou sur téléphone."
+   ],
+   [
+    "Est-ce que ça marche sur téléphone ?",
+    "L'éditeur l'annonce pour ordinateur, Android et iOS, donc oui."
+   ],
+   [
+    "Puis-je courir contre d'autres joueurs ?",
+    "L'éditeur décrit une course contre des bots : la concurrence est contrôlée par l'ordinateur."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}
