@@ -41,11 +41,13 @@ ICON_V2 = {"curve-free-kick", "neo-traffic-rider-championship", "stronghold-sala
            "roll-rush-ice-cream-tycoon"}
 
 CSS = (
-    ".b2-play{display:grid;grid-template-columns:80px auto 80px;gap:14px;justify-content:center;"
-    "align-items:start;max-width:1360px;margin:10px auto 0;padding:0 12px}"
-    ".b2-play .b2-gcard{margin:0;width:min(100%,calc((100dvh - 190px) * var(--gcardr,1.4)));"
-    "margin-inline:auto}"
-    ".b2-rail{display:flex;flex-direction:column;gap:8px;max-height:min(calc(100dvh - 130px),800px);"
+    # 17 Dec 2026 (Main, from Mohamed): Playgama's shape - the game takes the whole left column and
+    # there is one rail on the right, 320px, holding the ad under the cards and scrolling inside
+    # itself. The left rail is no longer built, so there is no third column to reserve.
+    ".b2-play{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:14px;"
+    "align-items:start;max-width:1600px;margin:10px auto 0;padding:0 12px}"
+    ".b2-play .b2-gcard{margin:0;width:100%}"
+    ".b2-rail{display:flex;flex-direction:column;gap:8px;max-height:calc(100dvh - 150px);"
     "overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;-ms-overflow-style:none;padding:0}"
     ".b2-rail::-webkit-scrollbar{display:none}"
     ".b2-ic{display:block;width:80px;height:80px;flex:0 0 auto;border-radius:15px;overflow:hidden;"
@@ -60,6 +62,7 @@ CSS = (
     ".b2-strip .b2-ic{flex:0 0 auto;scroll-snap-align:start}"
     "@media (max-width:1099px){.b2-play{grid-template-columns:minmax(0,1fr);padding:0 10px}"
     ".b2-rail{display:none}.b2-play .b2-gcard{width:100%}"
+    ".b2-play>.b2-rail-r{display:contents}.b2-play>.b2-rail-r .b2-ic{display:none}"
     ".b2-strip{gap:9px}.b2-strip .b2-ic{width:84px;height:84px}}"
 )
 
@@ -187,15 +190,24 @@ def wrap(s, lang, slug, games):
         if len(pool) < LEFT_N + RIGHT_N + STRIP_N:
             return s, "pool %d too small" % len(pool)
         label = RAIL_LABEL[lang]
-        left = "".join(_icon(lang, sl, _name(lang, sl, games), i) for i, sl in enumerate(pool[:LEFT_N]))
         right = "".join(_icon(lang, sl, _name(lang, sl, games), i)
-                        for i, sl in enumerate(pool[LEFT_N:LEFT_N + RIGHT_N]))
+                        for i, sl in enumerate(pool[:RIGHT_N]))
         strip = "".join(_icon(lang, sl, _name(lang, sl, games), i, eager=False)
-                        for i, sl in enumerate(pool[LEFT_N + RIGHT_N:LEFT_N + RIGHT_N + STRIP_N]))
-        s2 = re.sub(r'(<aside class="b2-rail b2-rail-l"[^>]*>)(.*?)(</aside>)',
-                    lambda m: m.group(1) + left + m.group(3), s, count=1, flags=re.S)
+                        for i, sl in enumerate(pool[RIGHT_N:RIGHT_N + STRIP_N]))
+        # 17 Dec 2026 (Main, from Mohamed): the left rail is removed from the markup, not emptied - an
+        # empty 320px column is a hole in the middle of the page. The ad column was a fourth grid
+        # child; it moves to the bottom of the right rail, under the cards, so the rail is the ad
+        # column and nothing sits between the game and the next game.
+        s2 = re.sub(r'<aside class="b2-rail b2-rail-l"[^>]*>.*?</aside>', "", s, count=1, flags=re.S)
+        adcol = ""
+        m = re.search(r'<div class="pg-adcol"[^>]*>', s2)
+        if m:
+            e = _end_of_div(s2, m.start())
+            if e > 0:
+                adcol = s2[m.start():e]
+                s2 = s2[:m.start()] + s2[e:]
         s2 = re.sub(r'(<aside class="b2-rail b2-rail-r"[^>]*>)(.*?)(</aside>)',
-                    lambda m: m.group(1) + right + m.group(3), s2, count=1, flags=re.S)
+                    lambda m: m.group(1) + right + adcol + m.group(3), s2, count=1, flags=re.S)
         s2 = re.sub(r'(<div class="b2-strip"[^>]*>)(.*?)(</div>)',
                     lambda m: m.group(1) + strip + m.group(3), s2, count=1, flags=re.S)
         return s2, "rails rebuilt" if s2 != s else "already"
@@ -211,17 +223,23 @@ def wrap(s, lang, slug, games):
     if len(pool) < LEFT_N + RIGHT_N + STRIP_N:
         return s, "pool %d too small" % len(pool)
     label = RAIL_LABEL[lang]
-    left = "".join(_icon(lang, sl, _name(lang, sl, games), i) for i, sl in enumerate(pool[:LEFT_N]))
     right = "".join(_icon(lang, sl, _name(lang, sl, games), i)
-                    for i, sl in enumerate(pool[LEFT_N:LEFT_N + RIGHT_N]))
+                    for i, sl in enumerate(pool[:RIGHT_N]))
     strip = "".join(_icon(lang, sl, _name(lang, sl, games), i, eager=False)
-                    for i, sl in enumerate(pool[LEFT_N + RIGHT_N:LEFT_N + RIGHT_N + STRIP_N]))
+                    for i, sl in enumerate(pool[RIGHT_N:RIGHT_N + STRIP_N]))
+    # the ad column, when the page already carries one, ends up under the cards inside the rail
+    adcol = ""
+    m = re.search(r'<div class="pg-adcol"[^>]*>', card)
+    if m:
+        e = _end_of_div(card, m.start())
+        if e > 0:
+            adcol = card[m.start():e]
+            card = card[:m.start()] + card[e:]
     play = ('<div class="b2-play">'
-            '<aside class="b2-rail b2-rail-l" aria-label="%s">%s</aside>'
             '%s'
-            '<aside class="b2-rail b2-rail-r" aria-label="%s">%s</aside>'
+            '<aside class="b2-rail b2-rail-r" aria-label="%s">%s%s</aside>'
             '</div><div class="b2-strip" aria-label="%s">%s</div>'
-            % (label, left, card, label, right, label, strip))
+            % (card, label, right, adcol, label, strip))
     out = s[:start] + play + s[end:]
     if "<style>" in out and "b2-play{" not in out:
         out = out.replace("</head>", "<style>%s</style></head>" % CSS, 1)

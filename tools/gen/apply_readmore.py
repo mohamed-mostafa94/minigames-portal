@@ -40,13 +40,21 @@ STYLE = (
 
 SCRIPT = (
     '<script data-fx="readmore">(function(){var MORE="__MORE__",LESS="__LESS__";'
-    'var b=document.querySelector(".rm-btn");if(!b)return;'
-    'var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){'
-    'return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;'
+    'if(window.__khReadmore)return;window.__khReadmore=1;'
+    'var bs=[].slice.call(document.querySelectorAll(".rm-btn"));if(!bs.length)return;'
+    'var hasHome=!!document.querySelector(\'script[data-fx="home-prose"]\');'
+    'function cut(p){var cs=getComputedStyle(p);var lh=parseFloat(cs.lineHeight);'
+    'if(!lh||isNaN(lh)){lh=(parseFloat(cs.fontSize)||16)*1.65;}'
+    'return p.scrollHeight-Math.round(lh*2)>5;}'
+    'bs.forEach(function(b){'
+    'var p=b.previousElementSibling;if(!p||!p.classList.contains("b2-more"))return;'
+    'if(!cut(p))return;'
     'b.hidden=false;b.textContent=MORE;b.setAttribute("aria-expanded","false");'
-    'b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");'
-    'ps.forEach(function(p){p.classList.toggle("rm-open",open);});'
-    'b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});})();</script>\n'
+    'if(hasHome)return;'
+    'b.addEventListener("click",function(){var open=!p.classList.contains("rm-open");'
+    'p.classList.toggle("rm-open",open);'
+    'b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});'
+    '});})();</script>\n'
 )
 
 PATS = ("category/*/index.html", "tag/*/index.html", "games/index.html", "computer-games/index.html",

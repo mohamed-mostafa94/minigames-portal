@@ -514,3 +514,22 @@ body.playing #expandBtn{z-index:96 !important}
 @media (max-width:820px){
   html body .stage:not(:has(> .stage-bar .bar-btn)):not(:has(> .stage-bar .mute-btn)):not(:has(> .stage-bar .expand-btn)){padding-bottom:0!important}
 }
+
+/* Player layout, 17 Dec 2026 (Mohamed: "كل الألعاب تاخد الشكل دا", the Playgama shape): one rail
+   on the right at 320px, the game takes the rest, and the frame fills its column with the height
+   coming from the game's own ratio, capped so the header and the game stay on screen together.
+   The left rail is hidden here and will be dropped from the markup by tools/gen/play_rails.py;
+   hiding it first means the grid never has a third column to place. */
+@media (min-width:1100px){
+  .b2-play[data-por]{grid-template-columns:minmax(0,1fr) 320px;gap:18px}
+  .b2-play .b2-rail-l{display:none!important}
+  .b2-play .b2-gcard{width:100%!important;max-width:none!important}
+  .b2-play .b2-gcard .stage{width:100%!important;max-height:calc(100dvh - 150px)}
+  .b2-play .b2-gcard .stage-frame{width:100%!important;height:100%!important}
+  .b2-play .b2-gcard .poster,.b2-play .b2-gcard .poster img{width:100%!important;height:100%!important;object-fit:cover!important}
+  .b2-play .b2-rail-r{max-height:var(--stage-h,min(calc(100dvh - 150px),800px));overflow-y:auto}
+  /* 17 Dec 2026 (Main's own words in this block: "كل الألعاب تاخد الشكل دا"): the two columns are not
+     a portrait shape. A landscape page keeps the 280px 1fr 280px grid from line 201, and with the
+     left rail hidden above that leaves a 280px hole on its left. One line, same media query. */
+  .b2-play:not([data-por]){grid-template-columns:minmax(0,1fr) 320px;gap:18px}
+}
