@@ -180,11 +180,13 @@
     },
     "save-the-earth-with-slaps": {
       "date": "2026-12-17",
-      "reason": "The page carries no written article in any language (0 words of body in en, ar, fr); it was serving index,follow and sitting in sitemap-games.xml as an empty page. Held until the three articles are written (Main, 17 Dec 2026)."
+      "reason": "The page carries no written article in any language (0 words of body in en, ar, fr); it was serving index,follow and sitting in sitemap-games.xml as an empty page. Held until the three articles are written (Main, 17 Dec 2026).",
+      "evidence": "Measured 2026-12-17 in this tree: div.article word count en=156, ar=37, fr=155 (game/save-the-earth-with-slaps/index.html, ar/game/save-the-earth-with-slaps/index.html, fr/game/save-the-earth-with-slaps/index.html)."
     },
     "the-tribal-warrior-of-fortune": {
       "date": "2026-12-17",
-      "reason": "The page carries no written article in any language (0 words of body in en, ar, fr) yet was serving index,follow and sitting in sitemap-games.xml as an empty page. Held until the three articles are written (Main, 17 Dec 2026). The possible gambling flag is closed: the publisher's own description says it is a pixel-art game where you tap or click to steer a warrior past enemies and collect coins, not a slot machine."
+      "reason": "The page carries no written article in any language (0 words of body in en, ar, fr) yet was serving index,follow and sitting in sitemap-games.xml as an empty page. Held until the three articles are written (Main, 17 Dec 2026). The possible gambling flag is closed: the publisher's own description says it is a pixel-art game where you tap or click to steer a warrior past enemies and collect coins, not a slot machine.",
+      "evidence": "Measured 2026-12-17 in this tree: div.article word count en=118, ar=90, fr=148 (game/the-tribal-warrior-of-fortune/index.html, ar/game/the-tribal-warrior-of-fortune/index.html, fr/game/the-tribal-warrior-of-fortune/index.html)."
     },
     "deadly-descent": {
       "date": "2026-12-17",
