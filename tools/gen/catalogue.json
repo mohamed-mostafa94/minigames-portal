@@ -8,8 +8,8 @@
   "two-player": 15,
   "arcade": 206,
   "sports": 38,
-  "racing": 43,
-  "all": 665
+  "racing": 44,
+  "all": 666
  },
  "games": [
   {
@@ -12193,6 +12193,24 @@
     "en": "Never Leave the Road",
     "ar": "Never Leave the Road",
     "fr": "Never Leave the Road"
+   }
+  },
+  {
+   "slug": "car-destruction-king",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Car Destruction King: crash a car, slow it down, chase records",
+    "ar": "‎Car Destruction King: اصدِم العربية وبطّئ اللحظة واطارد رقم قياسي",
+    "fr": "Car Destruction King : crasher, ralentir, battre des records"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Car Destruction King",
+    "ar": "Car Destruction King",
+    "fr": "Car Destruction King"
    }
   }
  ]

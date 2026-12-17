@@ -762,6 +762,13 @@
    "where": "no browser run - the cloud browser daemon timed out on three leases",
    "preroll": "unknown: not observed",
    "evidence": "Source read from https://playgama.com/game/never-leave-the-road at 16:13 EET: publisher description, genre tags, availableOnDevice Desktop/Mobile/Tablet, and the key art. The page claims nothing beyond the record."
+  },
+  "car-destruction-king": {
+   "date": "2026-12-17",
+   "result": "publisher record + key art; not played",
+   "where": "no browser run - the cloud browser daemon timed out on three leases",
+   "preroll": "unknown: not observed",
+   "evidence": "Source read from https://playgama.com/game/car-destruction-king at 16:14 EET: description (obstacles, slow motion, records), tags Racing/Action/Physics/Crash/Unity, availableOnDevice Desktop/Mobile/Tablet, and the key art. The page claims nothing beyond the record."
   }
  },
  "batch_notes": [
