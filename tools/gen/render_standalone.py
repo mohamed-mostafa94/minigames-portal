@@ -7,7 +7,7 @@ TPL = os.path.join(HERE, 'templates', 'standalone.html')
 
 def build(rec):
     data = {}
-    for lang in ('en', 'ar'):
+    for lang in ('en', 'ar', 'fr'):
         data[lang] = {
             'title': rec['title'][lang], 'h1': rec['h1'][lang], 'desc': rec['description'][lang],
             'name': rec['name'][lang], 'sections': rec['sections'][lang],

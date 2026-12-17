@@ -368,15 +368,15 @@
     "rows": [
      [
       "Genre",
-      "Réflexion"
+      "Puzzle et réflexion"
      ],
      [
       "Écran",
-      "Paysage"
+      "Portrait"
      ],
      [
       "Prix",
-      "Gratuit"
+      "Gratuit, sans téléchargement"
      ],
      [
       "Éditeur",
@@ -393,99 +393,99 @@
     "kind": "section",
     "h": "Ce qu'est Ball Sort Puzzle",
     "p": [
-     "Du tri à l'état pur : des fioles contiennent des billes de couleurs mêlées et le travail est de laisser chaque fiole d'une seule couleur.",
-     "L'éditeur est DRA, la note est de 4.6 sur 1131 avis, et l'écran est en portrait."
+     "Le tri dans sa forme la plus simple : des fioles de billes mélangées, et il faut laisser chaque fiole à une seule couleur.",
+     "L'éditeur est DRA, la note atteint 4,6 sur 1 131 avis, et l'écran est en portrait."
     ]
    },
    {
     "kind": "section",
     "h": "La règle",
     "p": [
-     "La description s'ouvre sur une phrase : quelqu'un a mélangé les billes dans les fioles, donc remettez de l'ordre.",
-     "Et la condition annoncée est qu'une fiole contienne des billes d'une seule couleur et pas plus."
+     "La description commence par une phrase : quelqu'un a mélangé les billes dans les fioles, il faut les remettre dans l'ordre.",
+     "Et la condition qu'elle pose : une fiole ne contient que des billes d'une seule couleur."
     ]
    },
    {
     "kind": "section",
-    "h": "Pourquoi c'est un puzzle",
+    "h": "Pourquoi c'est un vrai casse-tête",
     "p": [
-     "Le geste est facile, mais la place est petite : chaque fiole porte un nombre limité, donc un transfert raté bouche la route.",
-     "C'est pourquoi l'éditeur demande un peu de logique et un peu de patience, et ce sont les deux seuls ingrédients nommés."
+     "Le geste est facile, mais la place est étroite : chaque fiole porte un nombre limité de billes, donc un transfert mal placé bloque la route.",
+     "C'est pourquoi l'éditeur demande un peu de logique et un peu de patience, et ce sont les deux seuls ingrédients qu'il nomme."
     ]
    },
    {
     "kind": "section",
-    "h": "La montée",
+    "h": "La montée en difficulté",
     "p": [
-     "Les niveaux sont décrits comme allant du facile au difficile, et la description dit le nombre grand sans donner de chiffre.",
-     "Un puzzle de ce genre grandit d'ordinaire en ajoutant des couleurs et des fioles ensemble, ."
+     "Les niveaux vont du facile au difficile, et la description dit que leur nombre est grand sans donner de chiffre.",
+     "Un puzzle de ce genre grandit en ajoutant des couleurs et des fioles à la fois."
     ]
    },
    {
     "kind": "section",
-    "h": "Deux touchers, sans glisser",
+    "h": "Deux touchers, aucun glissement",
     "p": [
-     "Deux touchers portent chaque geste, le premier sur la fiole source et le second sur la cible.",
-     "La main ne demande donc aucune adresse et toute la difficulté vit dans la tête, ce qui explique aussi que le jeu s'ouvre en une seconde."
+     "Chaque coup se fait en deux touchers : le premier sur la fiole de départ, le second sur la fiole d'arrivée.",
+     "La main n'a donc aucune habileté à montrer et toute la difficulté reste dans la tête ; le jeu s'ouvre en une seconde."
     ]
    },
    {
     "kind": "section",
     "h": "La fiole vide est une ressource",
     "p": [
-     "Une fiole vide dans ce puzzle n'est pas du vide mais une réserve : plus vous la libérez plus vous avez de place, et plus vous la remplissez de la mauvaise couleur plus le passage se serre.",
-     "Cela explique la patience demandée par l'éditeur, car un joueur pressé dépense sa place dans les dix premiers gestes."
+     "Une fiole vide n'est pas du vide mais une réserve : plus vous en libérez, plus vous avez de place, et plus vous la remplissez de la mauvaise couleur, plus le passage se resserre.",
+     "C'est là qu'apparaît la patience demandée par l'éditeur : un joueur pressé dépense sa réserve en dix coups."
     ]
    },
    {
     "kind": "section",
-    "h": "La bille du dessus fait tout le jeu",
+    "h": "La bille du dessus, c'est tout le jeu",
     "p": [
-     "La bille du dessus est la seule que vous pouvez déplacer, donc la décision se tient toujours à la surface et jamais au fond.",
-     "Qui garde cela en tête n'a besoin d'aucune explication après la première fiole."
+     "La bille du dessus est la seule que vous pouvez déplacer, donc la décision se prend toujours en surface et jamais au fond.",
+     "Qui retient cela n'a plus besoin d'explication après la première fiole."
     ]
    },
    {
     "kind": "section",
     "h": "Écran, langues et achats",
     "p": [
-     "L'écran est en portrait, ce qui convient à des fioles hautes alignées sur une largeur étroite, et le magasin annonce Android, iOS et une version pour ordinateur à côté.",
-     "Cinq langues sont annoncés : anglais, espagnol, indonésien, portugais et turc, et l'arabe n'en fait pas partie, donc l'interface est en anglais pour un joueur de la région arabe.",
-     "Le jeu ne comporte aucun achat intégré, donc la progression vient de la solution seule, et la note de 4.6 sur un millier d'avis dit que ceux qui y ont joué en étaient satisfaits."
+     "L'écran est en portrait, ce qui convient à des fioles hautes sur une largeur étroite, et la boutique liste Android, iOS et une version bureau.",
+     "Cinq langues sont annoncées : anglais, espagnol, indonésien, portugais et turc ; l'arabe n'en fait pas partie, donc l'interface reste en anglais depuis la région arabe.",
+     "Le jeu ne contient aucun achat intégré, la progression ne vient donc que de la solution, et la note de 4,6 sur plus de mille avis dit que les joueurs en sont sortis satisfaits."
     ]
    },
    {
     "kind": "section",
-    "h": "Conseils pour le départ",
+    "h": "Conseils pour le début",
     "p": [
-     "Ne videz pas une fiole entière avant de savoir où ses billes vont atterrir, car la fiole vide est votre seule place.",
-     "Et si vous tournez en rond, reculez d'un pas et demandez quelle bille bloque plus que les autres."
+     "Ne videz pas une fiole entière avant de savoir où ses billes vont atterrir : la fiole vide est votre seule marge.",
+     "Et si vous tournez en rond, reculez d'un pas et demandez-vous quelle bille bloque le plus."
     ]
    },
    {
     "kind": "section",
     "h": "Où vit ce jeu",
     "p": [
-     "Il est classé en jeux hyper-casual et jeux de tri, une étagère bâtie sur une manche courte qui s'ouvre et se ferme en quelques minutes.",
-     "Une seule fiole à deux couleurs apprend la règle en un toucher, et tout ce qui suit répète cette règle avec plus de couleurs."
+     "Il est classé parmi les jeux hyper-casual et les jeux de tri, un rayon bâti sur une manche qui s'ouvre et se ferme en quelques minutes.",
+     "Une fiole à deux couleurs apprend la règle en un toucher, et tout ce qui suit la répète avec plus de couleurs."
     ]
    },
    {
     "kind": "section",
-    "h": "En bref",
+    "h": "En résumé",
     "p": [
-     "Ball Sort Puzzle, ce sont des fioles, des billes et deux règles, une source et une cible, jusqu'à ce que chaque couleur soit seule.",
-     "Il ne demande ni horloge ni histoire, ce qui en fait un jeu de file d'attente plutôt que de séance, et ses cinq langues n'incluent pas l'arabe.",
-     "Lire un plateau commence par les sommets : la couleur qui apparaît le plus souvent à la surface est d'ordinaire celle qu'il vaut mieux rassembler d'abord, car elle libère des fioles plus vite que les autres.",
-     "Une bille qui cache trois des siennes bloque plus qu'une bille isolée, et c'est la mesure à employer quand deux gestes paraissent aussi bons.",
-     "La capacité d'une fiole est ce qui transforme un geste simple en puzzle, car le même transfert est utile ou fatal selon ce que la fiole suivante peut encore prendre.",
-     "Le jeu convient à qui veut un puzzle silencieux sans horloge ni histoire à ouvrir dans une file, et non à qui cherche de l'action ou un défi rapide.",
-     "Et une fiole à deux couleurs suffit à le comprendre, ce qui explique pourquoi le format a si bien voyagé sur téléphone.",
-     "Touchez la fiole qui la contient, puis celle où vous la voulez.",
-     "Que chaque fiole contienne des billes d'une seule couleur.",
-     "La description dit le nombre grand et va du facile au difficile, sans chiffre.",
-     "Ball Sort Puzzle mesure un niveau en touchers, non en secondes.",
-     "Aucun achat intégré dans Ball Sort Puzzle.",
+     "Ball Sort Puzzle, ce sont des fioles, des billes et deux règles, une source et une destination, jusqu'à ce que chaque couleur se tienne seule.",
+     "Il ne demande ni chronomètre ni histoire : un jeu de file d'attente plutôt qu'un jeu de session, et ses cinq langues n'incluent pas l'arabe.",
+     "Lire un plateau commence par les sommets : la couleur la plus présente en surface est d'habitude celle à rassembler d'abord, parce qu'elle libère des fioles plus vite.",
+     "Une bille qui cache trois des siennes sous elle bloque plus qu'une bille posée seule, et c'est la mesure à utiliser quand deux coups semblent également bons.",
+     "La capacité d'une fiole transforme un geste simple en puzzle : le même transfert est utile ou fatal selon ce que la fiole suivante peut recevoir.",
+     "Le jeu convient à qui veut un casse-tête silencieux, sans chrono ni histoire, à ouvrir dans une file d'attente, pas à qui cherche de l'action.",
+     "Et une fiole à deux couleurs suffit à le comprendre, c'est pourquoi ce format a si bien voyagé sur un téléphone.",
+     "Touchez la fiole qui porte la bille, puis la fiole où vous la voulez.",
+     "Chaque fiole ne contient que des billes d'une seule couleur.",
+     "La description dit que leur nombre est grand et va du facile au difficile, sans donner de chiffre.",
+     "Ball Sort Puzzle mesure un niveau en touchers, pas en secondes.",
+     "Ball Sort Puzzle ne contient aucun achat intégré.",
      "Non, les cinq langues annoncées n'incluent pas l'arabe."
     ]
    }
