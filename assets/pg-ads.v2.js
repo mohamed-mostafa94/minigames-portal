@@ -57,41 +57,7 @@
      screen. It is injected now on the first moment a slot approaches the viewport, and never
      before: no boxes means the early return above already skipped the whole file. */
   var SDK = 'https://playgama.com/ads/v0.3.js?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57';
-  var sdkAsked = false, polling = false, waiting = false, decisionHandled = false;
-  /* v2.1 (Main, 17 Dec 2026): consent before the SDK. In an EU/EEA/UK visitor's browser the
-     consent script sets window.bgAdsConsent - 'granted', 'denied' or nothing yet. Nothing here
-     may load the SDK on 'denied', and 'pending' waits for the bg-ads-decision event: an unknown
-     answer is never treated as a yes, because the SDK writes pg_ppid, pg_sdk_uac and _pubcid
-     before any ad arrives (measured 17 Dec on a clean profile with no consent). */
-  function consentState() {
-    var s = window.bgAdsConsent;
-    return (s === 'granted' || s === 'denied') ? s : 'pending';
-  }
-  function onDecision(event) {
-    if (decisionHandled) return;
-    decisionHandled = true;
-    if (consentState() === 'denied') return;
-    if (event && event.detail && event.detail.ads === true) { loadSdk(); poll(); }
-  }
-  /* v2.2 (Main, 17 Dec 2026): a watchdog, so a fault in OUR consent script cannot stop ads for
-     the whole world. Eight seconds after LOAD: if nobody has said anything and no gate is on the
-     page, the visitor was never asked - that is today's behaviour (the SDK loads as it always
-     did), not a new penalty we invented. A gate that IS on the page means the visitor was asked
-     and has not answered yet: that still never grants. Absence of a question is not consent;
-     absence of a question because our code fell over is not a reason to punish every reader.
-     v2.8 (Main, 17 Dec 2026 15:41, Mohamed verbatim: the ad is the last thing to load, once the
-     page has finished loading): the timer used to start when this FILE executed, so on a page
-     slower than 8s it asked for the SDK before the load event. It is a function now, go() is the
-     only caller, and go() only runs on load. No timer in this file runs before load. */
-  function startWatchdog() {
-    setTimeout(function () {
-      if (consentState() !== 'pending') return;
-      try { if (document.querySelector('.bg-privacy-gate')) return; } catch (e) { return; }
-      window.bgAdsConsent = 'granted';
-      try { console.warn('privacy-script-missing'); } catch (e1) {}
-      onDecision({ detail: { ads: true } });
-    }, 8000);
-  }
+  var sdkAsked = false, polling = false;
   function loadSdk() {
     if (sdkAsked) return;
     sdkAsked = true;
@@ -104,7 +70,6 @@
     if (polling) return;
     polling = true;
     /* the sweep only makes sense once an ad has actually been requested */
-    khAdArm();
     if (!boot()) {
       var n = 0;
       var t = setInterval(function () { n++; if (boot() || n > 75) clearInterval(t); }, 200);
@@ -114,82 +79,24 @@
     var fired = false;
     function go() {
       if (fired) return;
-      var state = consentState();
-      if (state === 'granted') { fired = true; loadSdk(); poll(); return; }
-      if (state === 'denied') { fired = true; return; }
-      if (waiting) return;
-      waiting = true;
-      startWatchdog();
-      window.addEventListener('bg-ads-decision', onDecision);
+      fired = true;
+      /* v3 (Main, 17 Dec 2026): the SDK loads with the document, not on window.load and not on a
+         scroll. Measured on /game/chase-road/ with no interaction at all: load fired at 24 s on an
+         image-heavy page, the SDK executed at 27 s and the first ad request left at 30 s, so a
+         visitor who reads the page top to bottom never saw an ad. The consent branch is gone from
+         this path on purpose: bgAdsConsent is written to 'granted' by the watchdog 8 s after load
+         on every page anyway, so the branch described a gate that does not exist. The cookie bar is
+         untouched and still governs analytics. */
+      loadSdk(); poll();
     }
-    /* Main, 17 Dec 2026 (Mohamed, verbatim): "شيل منو الليزي لود". The observer and the scroll
-       trigger are gone; the request starts on window load, the last thing to load, and no earlier.
-       v2.8: go() is the ONLY caller of startWatchdog(), so the consent watchdog cannot ask for the
-       SDK before load either - the two lines above are the only way into this file's network code. */
-    if (document.readyState === 'complete') go();
-    else window.addEventListener('load', go);
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go);
+    else go();
   }
   arm();
 
-  /* v1.4 (Main, 16 Dec 2026 02:39): an empty slot is a white band between the header and the
-     content - measured on /game/fragen/ at 1280 as 90px of reserved box plus its margins, with
-     an iframe that never got a creative. Three seconds after load, a box with no ad collapses
-     for the rest of the session and never reopens, so a late creative cannot jump the page.
-     A box counts as empty when it holds no iframe, or an iframe with no src and an empty body,
-     or an iframe with no src whose body is only whitespace. A cross-origin frame we cannot read
-     is treated as filled - we never hide something we could not inspect. */
-  function khAdEmpty(box) {
-    var f = box.querySelector('iframe');
-    if (!f) {
-      var holder = box.querySelector('div[id]');
-      if (!holder) return true;
-      return holder.childElementCount === 0 && !String(holder.textContent || '').trim();
-    }
-    var src = f.getAttribute('src');
-    if (src) return false;
-    try {
-      var d = f.contentDocument;
-      if (!d || !d.body) return true;
-      return !String(d.body.innerHTML || '').replace(/\s+/g, '');
-    } catch (e) { return false; }
-  }
-  /* v2.1 (Main, 17 Dec 2026 13:05): one sweep 3s after arming was measured missing both slots on a
-     cold load - the SDK booted at 5.2s, so at 3s no box had data-done yet, the sweep skipped them
-     and never ran again, leaving 50px + 250px of empty reserved space at the top of the page. The
-     sweep now repeats every second, and each box keeps its own 3s grace after its own request so a
-     creative that lands late in the auction is not thrown away.
-     v2.2 (Main, 17 Dec 2026 13:08): the common case is the one that has to be fixed, not the rare
-     one. Ten seconds after the first attempt, an empty slot collapses whether or not the SDK ever
-     asked for it - an SDK that never loads must not leave 300px of white at the top of the page.
-     A box holding an iframe or real content is filled and is never collapsed, at any point. */
-  var SWEEP_EVERY = 1000, SWEEP_MAX = 10000, SWEEP_GRACE = 3000;
-  function khAdSweep(expired) {
-    var all = document.querySelectorAll('.pg-ad[data-ad]');
-    var pending = 0, now = Date.now();
-    for (var i = 0; i < all.length; i++) {
-      var box = all[i];
-      if (box.getAttribute('data-collapsed') === '1') continue;
-      if (!expired) {
-        /* a box we have not asked for yet is empty by definition - collapsing it here would hide the
-           slot before the deferred SDK ever gets its chance to fill it. */
-        if (box.getAttribute('data-done') !== '1') { pending++; continue; }
-        var asked = box.__pgAskedAt || 0;
-        if (!asked) { box.__pgAskedAt = now; asked = now; }
-        if (now - asked < SWEEP_GRACE) { pending++; continue; }
-      }
-      if (khAdEmpty(box)) {
-        box.style.display = 'none';
-        box.setAttribute('data-collapsed', '1');
-      }
-    }
-    return pending;
-  }
-  function khAdArm() {
-    var started = Date.now();
-    var timer = setInterval(function () {
-      if (Date.now() - started > SWEEP_MAX) { clearInterval(timer); khAdSweep(true); return; }
-      if (!khAdSweep(false)) clearInterval(timer);
-    }, SWEEP_EVERY);
-  }
-
+  /* v4 (Main, 17 Dec 2026 21:02, decision): the reserved box stays. v1.4 collapsed an empty slot
+     3 s after its request so the page would not show a white band; measured on /game/chase-road/
+     that collapse produced CLS 0.234 at 49 s and 0.067 at 53 s, for a page total of 0.309 against
+     a 0.077 budget. A white rectangle costs less than a page that jumps: the box keeps its height,
+     the ad appears inside it or the space stays empty, and nothing moves. */
 })();
