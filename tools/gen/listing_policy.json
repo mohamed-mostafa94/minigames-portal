@@ -1,0 +1,41 @@
+{
+  "_note": "Listing visibility is separate from search indexing. These released games can be shown while they await verified play; these blocked games must stay off listings.",
+  "released_pending_play": [
+    "1-speed-click",
+    "bimka-the-master-of-destruction",
+    "car-crash-test-king",
+    "car-crush-realistic-destruction",
+    "car-destruction-king",
+    "cars-vs-keyboard",
+    "crazy-road-mountain-pass",
+    "deadly-descent",
+    "draw-crash-race",
+    "extreme-car-driving-simulator-classic",
+    "extreme-car-driving-stunts",
+    "flying-robot-transform-car-games",
+    "formula-car-circuit-racing",
+    "hustle--drift-in-zil",
+    "m5-cs-winter-drift",
+    "moto-escape-keyboard-1-speed",
+    "motorcycle-racer-road-mayhem",
+    "never-leave-the-road",
+    "obby-drive-your-car-as-far-as-possible",
+    "obby-supercar-race-on-keyboard",
+    "one-more-descent",
+    "pitbike-obby",
+    "road-chase-zombie-shooter",
+    "wild-horse-simulator-racing-games",
+    "wrong-lane-on-the-edge"
+  ],
+  "blocked": [
+    "chase-road",
+    "fail-run-online",
+    "hatch-or-steal-online",
+    "medieval-pong",
+    "nuts-and-bolts-screw-puzzle",
+    "save-the-earth-with-slaps",
+    "sky-color-online-game",
+    "steal-a-bird",
+    "the-tribal-warrior-of-fortune"
+  ]
+}

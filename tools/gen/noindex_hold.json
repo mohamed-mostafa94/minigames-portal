@@ -215,8 +215,9 @@
     },
     "chase-road": {
       "date": "2026-12-17",
-      "reason": "New page from the 17 Dec racing batch. Held noindex until a play test shows the game rendering in the frame; there is no play evidence for it yet.",
-      "evidence": "Batch added 2026-12-17 through batch-A/batch-B; no play-test row with a screenshot exists for this slug in tools/gen/play_tests.json."
+      "reason": "Blocked from listings and held noindex under the site rule against games premised on theft and evading police.",
+      "evidence": "Batch added 2026-12-17 through batch-A/batch-B; no play-test row with a screenshot exists for this slug in tools/gen/play_tests.json. Main relayed the gameplay check and confirmed the exclusion on 2026-12-17.",
+      "recheck": "Do not lift on a successful play test; this is a content-rule hold."
     },
     "crazy-road-mountain-pass": {
       "date": "2026-12-17",

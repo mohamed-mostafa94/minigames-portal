@@ -29,6 +29,12 @@
       "فيه": 1
     }
   },
+  "ar/game/cars-vs-keyboard/index.html": {
+    "hard": {},
+    "warn": {
+      "فيه": 5
+    }
+  },
   "ar/game/chase-road/index.html": {
     "hard": {},
     "warn": {
@@ -76,6 +82,12 @@
     "hard": {},
     "warn": {
       "فيه": 3
+    }
+  },
+  "ar/game/extreme-car-driving-stunts/index.html": {
+    "hard": {},
+    "warn": {
+      "فيه": 5
     }
   },
   "ar/game/formula-car-circuit-racing/index.html": {
@@ -171,6 +183,12 @@
     "hard": {},
     "warn": {
       "فيه": 2
+    }
+  },
+  "ar/game/road-chase-zombie-shooter/index.html": {
+    "hard": {},
+    "warn": {
+      "فيه": 5
     }
   },
   "ar/game/the-visitor/index.html": {

@@ -20,7 +20,7 @@ import pathlib
 import re
 import sys
 
-from fix_unpublished_cards import eligible
+from fix_unpublished_cards import eligible, indexable
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 BASE = "https://boxgames.online"
@@ -125,7 +125,7 @@ def sitemap(slugs):
         image = ('<image:image><image:loc>%s/assets/shots/%s-1-v1.webp</image:loc></image:image>'
                  % (BASE, slug))
         for lang, url in urls.items():
-            if not eligible(slug, "" if lang == "en" else lang):
+            if not indexable(slug, "" if lang == "en" else lang):
                 continue
             if "<loc>%s</loc>" % url in xml:
                 continue

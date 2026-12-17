@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exclude unlisted or noindex game pages from home, All Games and category cards."""
+"""Apply play/access rules to home, All Games and category cards, independent of robots."""
 from functools import lru_cache
 import json
 from pathlib import Path
@@ -26,12 +26,26 @@ def published_slugs():
     return {r['slug'] for r in rows if isinstance(r, dict) and r.get('status') == 'published'}
 
 
+@lru_cache(maxsize=1)
+def policy():
+    return json.loads((ROOT / 'tools/gen/listing_policy.json').read_text(encoding='utf-8'))
+
+
 @lru_cache(maxsize=None)
 def eligible(slug, lang=''):
-    if slug not in published_slugs():
+    """A game can be listed while it is held out of search indexing."""
+    p = policy()
+    if slug in p['blocked']:
         return False
+    if slug not in p['released_pending_play'] and slug not in published_slugs():
+        return False
+    return (ROOT / lang / 'game' / slug / 'index.html').is_file()
+
+
+@lru_cache(maxsize=None)
+def indexable(slug, lang=''):
     page = ROOT / lang / 'game' / slug / 'index.html'
-    return page.is_file() and not ROBOTS.search(page.read_text(encoding='utf-8').split('</head>', 1)[0])
+    return eligible(slug, lang) and not ROBOTS.search(page.read_text(encoding='utf-8').split('</head>', 1)[0])
 
 
 def target(url, page_url):

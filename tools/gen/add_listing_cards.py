@@ -18,7 +18,7 @@ import json, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools" / "gen"))
 from build_gm import SPECS  # noqa: E402
-from fix_unpublished_cards import clean_listings, eligible, published_slugs  # noqa: E402
+from fix_unpublished_cards import clean_listings, eligible  # noqa: E402
 
 LANGS = {"": "en", "ar": "ar", "fr": "fr"}
 CATS = {"Action": "action", "Sports": "sports", "Puzzle": "puzzle", "Arcade": "arcade",
@@ -146,10 +146,9 @@ def grid_slugs():
     # Main, 16 Dec 2026: the list came from /games/index.html alone, so a game the catalogue
     # holds but that page has not linked yet (a brand-new one) was never given a card anywhere
     # and the section count stayed behind. The catalogue is the source; the page is a projection.
-    live = published_slugs()
-    out = [g["slug"] for g in CAT.values() if g.get("listed_in") and g["slug"] in live]
+    out = [g["slug"] for g in CAT.values() if g.get("listed_in") and eligible(g["slug"])]
     page = (ROOT / "games/index.html").read_text(encoding="utf-8")
-    out += [slug for slug in re.findall(r'href="/game/([a-z0-9-]+)/"', page) if slug in live]
+    out += [slug for slug in re.findall(r'href="/game/([a-z0-9-]+)/"', page) if eligible(slug)]
     return list(dict.fromkeys(out))
 
 
@@ -160,7 +159,7 @@ def main(argv):
     added = 0
     for slug in want:
         if not any(eligible(slug, pre) for pre in LANGS):
-            print(f"{slug}: not published/indexable; no cards added")
+            print(f"{slug}: not eligible for listing; no cards added")
             continue
         # a slug whose art is only in assets/icons/v2/ needs no old-layout version
         ver = "v2" if v2_icon(slug, "en") else icon_ver(slug)
