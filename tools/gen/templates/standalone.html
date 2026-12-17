@@ -47,6 +47,7 @@ header.top{position:sticky;top:0;z-index:30;background:rgba(11,14,18,.94);border
 .side h2,.rowg h2{font-size:13px;font-weight:600;color:var(--dim);margin:0 0 8px;letter-spacing:.03em}
 .glist{display:grid;gap:10px;max-height:540px;overflow:hidden}
 .glist a{display:block;border:0;padding:0;line-height:0}
+.glist a span{display:none}
 .glist img{width:100%;aspect-ratio:150/85;border-radius:12px;object-fit:cover;display:block;border:0}
 .rowg{display:none;margin:20px 0 24px}
 .rowg-desktop{display:none}
@@ -88,6 +89,8 @@ body.stage-full .wrap{max-width:none;padding:0 12px}
 .consent button{background:#1A212B;color:var(--ink);border:1px solid var(--line);border-radius:9px;padding:6px 11px;font:inherit;cursor:pointer}
 .consent button.p{background:var(--ok);color:#06120A;border-color:transparent;font-weight:700}
 .rowg-desktop{display:block}
+.rowg-desktop .gscroll span{display:none}
+.rowg-desktop .gscroll a{line-height:0}
 @media (min-width:901px){ .rowg-desktop .gscroll{grid-template-columns:repeat(4,1fr)} }
 @media (max-width:1100px){
  .layout{grid-template-columns:minmax(0,1fr) 130px}
