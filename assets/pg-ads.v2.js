@@ -98,8 +98,10 @@
   function poll() {
     if (polling) return;
     polling = true;
-    /* the sweep only makes sense once an ad has actually been requested */
-    khAdArm();
+    /* v2.6 (Main, 17 Dec 2026 15:06): nothing sweeps any more. Measured with 500ms sampling: the
+       reveal requestAll makes when the SDK boots moved MAIN by 583px and the 3s collapse moved it
+       back - two shifts of 0.408 each, CLS 0.893. The slots now keep their reserved space for the
+       whole session, so nothing moves: no reveal, no collapse, no band that comes and goes. */
     if (!boot()) {
       var n = 0;
       var t = setInterval(function () { n++; if (boot() || n > 75) clearInterval(t); }, 200);
@@ -116,23 +118,14 @@
       waiting = true;
       window.addEventListener('bg-ads-decision', onDecision);
     }
-    /* A slot that has no ad in it yet is display:none by CSS (.pg-ad:has(>div:empty)), so it has
-       no box to intersect and an IntersectionObserver on it would never fire. Two triggers: the
-       observer for slots that are actually laid out, and a scroll trigger for the hidden ones -
-       the SDK loads once the reader is about a screen and a bit into the page, which is the first
-       moment an ad could matter. */
-    if ('IntersectionObserver' in window) {
-      var io = new IntersectionObserver(function (entries) {
-        for (var i = 0; i < entries.length; i++) if (entries[i].isIntersecting) { io.disconnect(); go(); return; }
-      }, { rootMargin: '300px' });
-      for (var i = 0; i < boxes.length; i++) if (boxes[i].offsetParent !== null) io.observe(boxes[i]);
-    }
-    function onScroll() {
-      var y = window.pageYOffset || document.documentElement.scrollTop || 0;
-      if (y > window.innerHeight * 1.2) { window.removeEventListener('scroll', onScroll); window.removeEventListener('resize', onScroll); go(); }
-    }
-    window.addEventListener('scroll', onScroll, { passive: true });
-    window.addEventListener('resize', onScroll);
+    /* v2.7 (Main, 17 Dec 2026 15:19, quoting Mohamed): "first the page loads - the ad is the last
+       thing to load". Nothing may fetch the SDK or an ad before the page's own load event. The
+       slots and their light shape are already on screen from the first paint, so an ad arriving
+       after load cannot move anything - that reservation is what makes this safe. This replaces
+       the src/scroll/IntersectionObserver triggers: they were answering a different question
+       (how soon can an ad appear) when the ask was (how little can an ad cost the page). */
+    if (document.readyState === 'complete') { go(); }
+    else window.addEventListener('load', function () { go(); }, { once: true });
   }
   arm();
 
@@ -182,7 +175,9 @@
         if (!asked) { box.__pgAskedAt = now; asked = now; }
         if (now - asked < SWEEP_GRACE) { pending++; continue; }
       }
-      if (khAdEmpty(box)) {
+      /* v2.6: the sweep no longer hides anything - see the note in poll(). Kept as a read-only
+         pass so the rest of the file still runs unchanged. */
+      if (false && khAdEmpty(box)) {
         box.style.display = 'none';
         box.setAttribute('data-collapsed', '1');
       }
