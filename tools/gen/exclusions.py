@@ -23,7 +23,10 @@ import pathlib
 HOLD = pathlib.Path(__file__).with_name("noindex_hold.json")
 THEMES = ("christmas", "santa", "easter", "halloween", "diwali", "hanukkah",
           "ramadan", "eid", "كريسماس", "سانتا", "عيد الميلاد", "الهالوين", "هالوين",
-          "ديوالي", "حانوكا", "رمضان", "العيد")
+          "ديوالي", "حانوكا", "رمضان", "العيد",
+          # Main, 17 Dec 2026: music is off Mohamed's sites. The matched word is what gets written
+          # into the record, so a false catch shows up in the report instead of disappearing.
+          "music", "dance", "song", "rhythm", "melody", "incredibox", "sprunki")
 
 
 def _data():
@@ -51,5 +54,5 @@ def blocked(slug):
         return True, (_data().get("held") or {}).get(slug) or "held"
     t = theme(slug)
     if t:
-        return True, "religious-occasion game (%s) - the owner excludes these" % t
+        return True, "excluded theme: matched %r in the slug - the owner excludes these" % t
     return False, ""

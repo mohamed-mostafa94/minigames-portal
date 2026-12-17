@@ -172,6 +172,11 @@
    "reason": "Image rule: the cover carried a statue of a woman and the page was live with index,follow. Indexing closed on 16 Dec 2026 as a preventive step while the reviewer decides whether the same figure appears inside the gameplay. The clean cover is already built and uploaded; the indexing decision waits for that verdict.",
    "evidence": "Live read 2026-12-16 without a cache-buster: en/ar/fr all served index,follow and sitemap-games.xml carried 3 medieval-pong lines. Main, 16 Dec 2026: close the index now, do not wait.",
    "recheck": "only after the reviewer says whether the figure appears in the gameplay; if it does not, restore index,follow with the new cover and a play_tests record"
+  },
+  "sprunki-2c27-1": {
+   "date": "2026-12-17",
+   "reason": "music game (Sprunki/Incredibox: drag sounds into a mix). Music is off Mohamed's sites. Page copy and description both name it a music mixing game.",
+   "evidence": "Read https://boxgames.online/game/sprunki-2c27-1/ on 17 Dec 2026 09:57 EET: page title 'Sprunki Incredibox Original: drag, stack, listen', H1 'Sprunki Music Creation Game', meta description 'Music mix with characters: drag sounds layer over layer and make your own rhythm...'. The page's own words name it a music mixing game."
   }
  },
  "content_holds": {},
