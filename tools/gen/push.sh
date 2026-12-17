@@ -76,9 +76,12 @@ fi
 # out with 656 games against a grid holding 658 - the same defect as the missing listing cards.
 # Order is now: generators run, what they wrote is committed, then the push, then the checks run
 # against the tree that is actually pushed.
-if ! git diff --quiet; then
+# A staged-but-uncommitted change is the same defect from the other side: `git diff` is
+# empty when everything is staged, so this branch was skipped and the push reported
+# "Everything up-to-date" while 666 modified pages sat in the index (17 Dec 2026).
+if ! git diff --quiet || ! git diff --cached --quiet; then
   echo "GENERATED FILES COMMITTED BEFORE PUSH:"
-  git diff --name-only | sed 's/^/  /'
+  { git diff --name-only; git diff --cached --name-only; } | sort -u | sed 's/^/  /'
   git add -A
   git -c user.name="push.sh" -c user.email="desk@boxgames.online" \
       commit -q -m "counts: regenerate counters/registry on the tree being pushed (push.sh)"

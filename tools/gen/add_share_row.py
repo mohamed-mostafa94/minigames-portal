@@ -30,7 +30,7 @@ COPY = {
            'wa': 'WhatsApp', 'x': 'X', 'fb': 'Facebook', 'tg': 'Telegram', 'qr': 'QR',
            'qr_hint': 'Open it on your phone',
            'hint': 'Paste this where you want the game to appear. The game keeps running from Box Games.'},
-    'ar': {'dir': 'rtl', 'embed': 'ضمّن اللعبة', 'copy': 'انسخ اللينك', 'copied': 'اتنسخ',
+    'ar': {'dir': 'rtl', 'embed': 'ضمّن اللعبة', 'copy': 'انسخ الرابط', 'copied': 'تم النسخ',
            'wa': 'واتساب', 'x': 'إكس', 'fb': 'فيسبوك', 'tg': 'تيليجرام', 'qr': 'QR',
            'qr_hint': 'افتحها على موبايلك',
            'hint': 'الصق الكود في المكان الذي تريد أن تظهر فيه اللعبة. اللعبة تعمل من بوكس جيمز.'},
