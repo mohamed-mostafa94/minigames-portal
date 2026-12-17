@@ -47,8 +47,9 @@ header.top{position:sticky;top:0;z-index:30;background:rgba(11,14,18,.94);border
 .side h2,.rowg h2{font-size:13px;font-weight:600;color:var(--dim);margin:0 0 8px;letter-spacing:.03em}
 .glist{display:grid;gap:10px;max-height:540px;overflow:hidden}
 .glist a{display:block;border:0;padding:0;line-height:0}
-.glist img{width:100%;aspect-ratio:150/85;border-radius:12px;object-fit:cover;display:block;border:1px solid var(--line)}
+.glist img{width:100%;aspect-ratio:150/85;border-radius:12px;object-fit:cover;display:block;border:0}
 .rowg{display:none;margin:20px 0 24px}
+.rowg-desktop{display:none}
 .rowg .gscroll{display:grid;grid-template-columns:1fr 1fr;column-gap:16px;row-gap:24px;align-items:start}
 .rowg .gscroll a{display:block;background:none;border:0;box-shadow:none;border-radius:0;color:var(--ink);font-size:13px}
 .rowg .gscroll img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border:0;border-radius:12px}
@@ -77,6 +78,8 @@ body.stage-full .layout{grid-template-columns:minmax(0,1fr) 0 300px}
 body.stage-full .side{display:none}
 body.stage-full .wrap{max-width:none;padding:0 12px}
 @media (max-width:900px){
+ body.stage-full .stagebar{position:fixed;top:0;left:0;right:0;z-index:60;margin:0;border-radius:0;background:#0E1319}
+ body.stage-full .player{height:calc(100dvh - 64px);margin-top:56px}
  body.stage-full .layout{grid-template-columns:minmax(0,1fr)}
  body.stage-full .ads-col{display:none}
  body.stage-full .player{height:calc(100dvh - 120px)}
@@ -84,6 +87,8 @@ body.stage-full .wrap{max-width:none;padding:0 12px}
 .consent{position:fixed;inset-inline:0;bottom:0;z-index:50;background:#0E1319;border-top:1px solid var(--line);padding:9px 14px;display:flex;gap:9px;align-items:center;flex-wrap:wrap;font-size:13px;color:#C7D2E0}
 .consent button{background:#1A212B;color:var(--ink);border:1px solid var(--line);border-radius:9px;padding:6px 11px;font:inherit;cursor:pointer}
 .consent button.p{background:var(--ok);color:#06120A;border-color:transparent;font-weight:700}
+.rowg-desktop{display:block}
+@media (min-width:901px){ .rowg-desktop .gscroll{grid-template-columns:repeat(4,1fr)} }
 @media (max-width:1100px){
  .layout{grid-template-columns:minmax(0,1fr) 130px}
  .ads-col{display:none}
@@ -130,6 +135,10 @@ body.stage-full .wrap{max-width:none;padding:0 12px}
         <button type="button" id="sbExit">Exit fullscreen</button>
       </div>
       <div class="ad h" id="ad1">Advertisement</div>
+      <section class="rowg rowg-desktop" aria-labelledby="rg2title">
+        <h2 id="rg2title"></h2>
+        <div class="gscroll" id="gscroll2"></div>
+      </section>
       <section class="rowg" aria-labelledby="rgtitle">
         <h2 id="rgtitle"></h2>
         <div class="gscroll" id="gscroll"></div>
@@ -189,6 +198,8 @@ function render(lang){
   document.getElementById('notice').textContent=t.notice;
   var st=document.getElementById('sidetitle'); if(st) st.textContent=t.games;
   document.getElementById('rgtitle').textContent=t.games;
+  var rg2=document.getElementById('rg2title'); if(rg2) rg2.textContent=t.games;
+  var gs2=document.getElementById('gscroll2'); if(gs2) gs2.innerHTML=cards(lang);
   document.getElementById('glist').innerHTML=cards(lang);
   document.getElementById('gscroll').innerHTML=cards(lang);
   document.getElementById('foot').textContent=t.foot;
