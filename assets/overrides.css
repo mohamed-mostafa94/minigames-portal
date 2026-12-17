@@ -695,5 +695,5 @@ body:not(.playing):not(.expanded) .b2-play.b2-play.b2-play .b2-gcard #stage:not(
    whole session and never moves. An empty slot is drawn as a reserved ad box - a very light panel
    with a hairline border - so the space reads as deliberate instead of as a hole in the page.
    Nothing here changes size; only how the empty box looks. */
-.pg-ad[data-ad]{background:#F3F4F6;border:1px solid #E2E5EA;border-radius:10px}
+.pg-ad[data-ad]{background:#12161C;border:1px solid #1E242E;border-radius:10px}
 .pg-ad[data-ad][data-collapsed="1"]{display:none}
