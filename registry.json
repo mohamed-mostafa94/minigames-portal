@@ -14154,6 +14154,22 @@
    "reason": null,
    "note": "Built and measured 16 Dec; awaiting deploy.",
    "source": "gamepix"
+  },
+  {
+   "slug": "extreme-car-driving-simulator",
+   "title": "Extreme Car Driving Simulator",
+   "category": "racing",
+   "assigned_at": null,
+   "backfilled": null,
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": "2026-12-17T09:40:07+02:00",
+   "reason": null,
+   "note": null,
+   "source": "playgama"
   }
  ]
 }
