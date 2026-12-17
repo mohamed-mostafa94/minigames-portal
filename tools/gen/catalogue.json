@@ -3,13 +3,13 @@
  "counts": {
   "strategy": 27,
   "action": 73,
-  "puzzle": 227,
+  "puzzle": 226,
   "shooting": 40,
   "two-player": 15,
   "arcade": 206,
   "sports": 38,
   "racing": 40,
-  "all": 663
+  "all": 662
  },
  "games": [
   {
@@ -3504,25 +3504,6 @@
     "puzzle"
    ],
    "pack": "16"
-  },
-  {
-   "slug": "grass-cutting-puzzle",
-   "cat": "puzzle",
-   "label": null,
-   "name": {
-    "en": "Grass Cutting Puzzle",
-    "ar": "Grass Cutting Puzzle",
-    "fr": "Grass Cutting Puzzle"
-   },
-   "title": {
-    "en": "Grass Cutting Puzzle",
-    "ar": "Grass Cutting Puzzle",
-    "fr": "Grass Cutting Puzzle"
-   },
-   "listed_in": [
-    "puzzle"
-   ],
-   "pack": "14"
   },
   {
    "slug": "gravity-merge",
