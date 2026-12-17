@@ -16,7 +16,7 @@ const GONE = new Set(["avatar-maker", "boca-moca-freelancer", "burger-restaurant
 const PUZZLE_REDIRECTS = new Set(["merge-cooking-game", "princess-vs-shark"]);
 const GAME_PATH = /^\/(?:(ar|fr)\/)?game\/([^/]+)\/?$/;
 
-export async function onRequest(context) {
+async function previewPage(context) {
   const { pathname } = new URL(context.request.url);
   if (pathname.indexOf('/game/') === -1) return context.next();
   const m = GAME_PATH.exec(pathname);
@@ -39,4 +39,20 @@ export async function onRequest(context) {
     }
   }
   return context.next();
+}
+
+// Review deployment only. Never serve this branch on a production alias.
+const REVIEW_CSP = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; media-src 'self' data: blob:; frame-src 'none'; frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'none'";
+const ROBOTS = {"X-Robots-Tag":"noindex, nofollow", "Referrer-Policy":"no-referrer", "Content-Security-Policy":REVIEW_CSP};
+export async function onRequest(context) {
+  const u = new URL(context.request.url);
+  if (u.hostname === 'boxgames.online' || u.hostname === 'boxgames-f0s.pages.dev') return new Response(null, {status:404, headers:ROBOTS});
+  if (!['GET','HEAD'].includes(context.request.method) || u.pathname.startsWith('/api/') || /^\/sitemap(?:-[^/]*)?\.xml$/.test(u.pathname)) {
+    return new Response(null,{status:404,headers:ROBOTS});
+  }
+  const before = await previewPage(context);
+  const next = new Response(before.body,{status:before.status,statusText:before.statusText,headers:before.headers});
+  for (const [k,v] of Object.entries(ROBOTS)) next.headers.set(k,v);
+  next.headers.set('X-Boxgames-Review','layout-review-1217');
+  return next;
 }

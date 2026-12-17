@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-Disallow: /proto/
-Sitemap: https://boxgames.online/sitemap.xml

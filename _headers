@@ -69,3 +69,7 @@
 # Consent UI may change independently of static game assets, so revalidate it on navigation.
 /assets/box-privacy.v1.js
   Cache-Control: public, max-age=0, must-revalidate
+
+/*
+  X-Robots-Tag: noindex, nofollow
+  Referrer-Policy: no-referrer

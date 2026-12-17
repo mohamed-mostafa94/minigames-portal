@@ -8,6 +8,7 @@
    made before it loads is thrown away (measured: callbacks length 0, no ad requested). We poll
    for window.pgAds and call init() ourselves instead of relying on the array. */
 (function () {
+  window.bgAdsConsent = 'granted';
   var boxes = document.querySelectorAll('.pg-ad[data-ad]');
   if (!boxes.length) return;
   var started = false;
@@ -55,7 +56,7 @@
      assets together - and it used to load on every page whether or not an ad was ever near the
      screen. It is injected now on the first moment a slot approaches the viewport, and never
      before: no boxes means the early return above already skipped the whole file. */
-  var SDK = 'https://playgama.com/ads/v0.3.js?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57';
+  var SDK = '/assets/review-ad-mock.js';
   var sdkAsked = false, polling = false, waiting = false, decisionHandled = false;
   /* v2.1 (Main, 17 Dec 2026): consent before the SDK. In an EU/EEA/UK visitor's browser the
      consent script sets window.bgAdsConsent - 'granted', 'denied' or nothing yet. Nothing here
