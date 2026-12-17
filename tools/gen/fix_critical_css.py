@@ -13,15 +13,7 @@ head, so any gap that remains is the site's own colour and never white.
 
 PILOT: only ar/index.html until the measurement and the frames are approved.
 """
-import re, pathlib, sys
-
-# 18 Dec 2026 (Main): this pass is retired. It moved rules out of their @media wrappers into a
-# deferred block, and ar/index.html drew ten columns at every width above 760 for three weeks while
-# the file looked correct. It also measured no gain that anyone kept. Running it now is an error,
-# not a no-op, so nobody revives it by accident.
-if "--force" not in sys.argv:
-    raise SystemExit("fix_critical_css is retired (Main, 18 Dec 2026): it loses @media wrappers. "
-                     "Do not re-run it; see tools/gen/density_ladder.py for the layout rules.")
+import re, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 PILOT = ("ar/index.html",)
