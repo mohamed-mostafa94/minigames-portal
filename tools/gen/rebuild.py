@@ -115,6 +115,10 @@ STEPS = [
     # add_games.py is retired: it looked for the old icard markup and crashed on every run.
     "new_game_tiles.py",
     "add_listing_cards.py",
+    # A card is a claim that a game is live: this takes the card off any row the registry does
+    # not call published (rejected, removed, held). Non-fatal on purpose - Main, 17 Dec 2026:
+    # a generator must never block a push.
+    "fix_unpublished_cards.py",
     "fix_game_counts.py",
     # The number in a category heading is counted from that page's own grid, in words, three
     # languages. It went stale on five of six categories by 16 Dec 2026 because it was typed by
@@ -200,6 +204,9 @@ STEPS = [
 ]
 
 
+NON_FATAL = {"fix_unpublished_cards.py"}
+
+
 def main():
     if "--list" in sys.argv:
         print("\n".join(STEPS))
@@ -212,6 +219,9 @@ def main():
         tail = [l for l in (r.stdout or "").strip().splitlines() if l.strip()]
         last = tail[-1] if tail else ""
         if r.returncode != 0:
+            if name in NON_FATAL:
+                print("%-26s WARN rc=%d (does not block the push)" % (name, r.returncode))
+                continue
             print("%-26s FAILED rc=%d" % (name, r.returncode))
             print((r.stderr or r.stdout)[-1200:])
             raise SystemExit(1)

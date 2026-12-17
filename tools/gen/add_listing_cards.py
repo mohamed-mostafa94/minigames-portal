@@ -141,11 +141,24 @@ def targets(slug):
     return out
 
 
+def published_slugs():
+    """Slugs the registry calls published. A card is a claim that a game is live, so a row that
+    is rejected, removed or held must not carry one. Main, 17 Dec 2026: the filter belongs in
+    the generator, not the catalogue - the catalogue describes what exists, the generator
+    decides what is shown."""
+    reg = json.loads((ROOT / "registry.json").read_text(encoding="utf-8"))
+    rows = reg.get("games", reg) if isinstance(reg, dict) else reg
+    if isinstance(rows, dict):
+        rows = list(rows.values())
+    return {r["slug"] for r in rows if isinstance(r, dict) and r.get("status") == "published"}
+
+
 def grid_slugs():
     # Main, 16 Dec 2026: the list came from /games/index.html alone, so a game the catalogue
     # holds but that page has not linked yet (a brand-new one) was never given a card anywhere
     # and the section count stayed behind. The catalogue is the source; the page is a projection.
-    out = [g["slug"] for g in CAT.values() if g.get("listed_in")]
+    live = published_slugs()
+    out = [g["slug"] for g in CAT.values() if g.get("listed_in") and g["slug"] in live]
     page = (ROOT / "games/index.html").read_text(encoding="utf-8")
     out += re.findall(r'href="/game/([a-z0-9-]+)/"', page)
     return list(dict.fromkeys(out))
