@@ -34,3 +34,17 @@
    then may the bar grow past one line. */
 .bg-privacy-bar.bg-privacy-unsaved .bg-privacy-line{white-space:normal;overflow:visible;text-overflow:clip}
 .bg-privacy-bar.bg-privacy-unsaved .bg-privacy-state{display:inline;white-space:normal;color:#8a2f16}
+
+/* v2 (Main, 17 Dec 2026): the ad-consent gate, shown only where /api/geo says consent is required.
+   Measured at 390: the text on its own row and three choices under it is 77px; three buttons
+   beside the text squeezes the line to 92px wide and the bar to 146px. Main approved 77px for
+   this bar - the 60px rule stays for the analytics bar, which stays on screen. */
+.bg-privacy-bar.bg-privacy-gate{flex-direction:column;align-items:stretch}
+.bg-privacy-bar.bg-privacy-gate .bg-privacy-line{white-space:normal;overflow:visible;text-overflow:clip}
+.bg-privacy-bar.bg-privacy-gate .bg-privacy-actions{align-self:stretch;justify-content:flex-end;margin-top:6px;flex-wrap:wrap}
+.bg-privacy-bar .bg-privacy-actions[hidden]{display:none}
+
+/* 17 Dec 2026, measured live after the first push: the gate's action row was hidden with the
+   hidden attribute, but `display:flex` on .bg-privacy-actions wins over it, so six buttons sat in
+   one row on EVERY page and squeezed the line to 60px wide - the bar measured 266px at 390
+   instead of 56. The rule above is deliberately not scoped to the gate. */
