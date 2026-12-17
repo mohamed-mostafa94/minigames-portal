@@ -190,6 +190,13 @@ STEPS = [
     "check_content_loss.py",
     "version_assets.py",
     "check_asset_fingerprints.py",
+    # Main, 17 Dec 2026: the sitemap is a generated fact like the counts and the fingerprints, not
+    # a hand step. It stayed a hand step, which is how moto-x3m fell out of it and the SKIP that
+    # justified the omission outlived its own measurement. Last, because it reads every page's own
+    # robots meta and has to see the final pages. prune_sitemap refuses a sitemap that advertises
+    # a noindex page, so a content mistake stops the build here instead of shipping.
+    "make_sitemaps.py",
+    "prune_sitemap.py",
 ]
 
 
