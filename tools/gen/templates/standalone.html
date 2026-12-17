@@ -84,6 +84,15 @@ footer.bot{border-top:1px solid var(--line);margin-top:26px;padding:20px 0;color
 .stagebar .sb:focus-visible{outline:2px solid var(--ok);outline-offset:2px}
 .stagebar .sb svg{width:15px;height:15px;fill:currentColor;flex:none}
 [dir="rtl"] #sbBack svg{transform:scaleX(-1)}
+.loader{position:absolute;inset:0;z-index:5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:color-mix(in srgb, var(--bg) 90%, transparent);opacity:0;transition:opacity .25s ease}
+.loader[hidden]{display:none}
+.loader .lm{width:44px;height:44px;display:block;animation:ldp 1.6s ease-in-out infinite}
+.loader .lb{font-weight:800;letter-spacing:.18em;font-size:12px;color:var(--ink)}
+.loader .lbar{width:132px;height:3px;border-radius:99px;background:var(--line);overflow:hidden}
+.loader .lbar i{display:block;height:100%;width:38%;border-radius:99px;background:var(--ok);animation:ldb 1.1s ease-in-out infinite}
+@keyframes ldp{0%,100%{transform:translateY(0);opacity:.85}50%{transform:translateY(-4px);opacity:1}}
+@keyframes ldb{0%{transform:translateX(-110%)}100%{transform:translateX(290%)}}
+@media (prefers-reduced-motion:reduce){.loader .lm,.loader .lbar i{animation:none}}
 .player-card:fullscreen{border-radius:0;border:0;background:var(--stage);display:flex;flex-direction:column;padding:0}
 .player-card:fullscreen .player{aspect-ratio:auto;height:auto;flex:1;min-height:0;border-radius:0}
 .player-card:fullscreen .notice{display:none}
@@ -129,6 +138,8 @@ body.stage-full .wrap{max-width:none;padding:0 12px}
  .ad.tall{display:none}
 }
 </style>
+<link rel="preload" href="/assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/cairo-latin.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body>
 <header class="top"><div class="wrap row">
@@ -148,15 +159,20 @@ body.stage-full .wrap{max-width:none;padding:0 12px}
     <div>
       <div class="player-card">
         <div class="player">
-          <img class="cover" src="{{COVER}}" alt="cover">
+          <img class="cover" src="{{COVER}}" alt="cover" width="640" height="360">
           <div class="scrim"></div>
           <button class="play" type="button" data-embed="{{EMBED}}" aria-label="Play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
           <div class="mark"><img src="/assets/mark.svg" alt="" width="16" height="16"><b>BOX GAMES</b></div>
+          <div class="loader" id="loader" hidden aria-hidden="true">
+            <img class="lm" src="/assets/mark.svg" alt="" width="44" height="44">
+            <div class="lb">BOX GAMES</div>
+            <div class="lbar"><i></i></div>
+          </div>
         </div>
         <div class="notice"><em></em><span id="notice"></span></div>
       </div>
       <div class="stagebar" id="stagebar">
-        <img class="sbimg" src="/assets/icons/v2/ball-sort-puzzle-game-240.webp" alt="">
+        <img class="sbimg" src="/assets/icons/v2/ball-sort-puzzle-game-240.webp" alt="" width="34" height="34">
         <div class="meta"><div class="nm" id="sbName">Ball Sort Puzzle</div><div class="tp" id="sbType">Puzzle</div></div>
         <div class="grow"></div>
         <button type="button" class="sb" id="sbFull" aria-label="Fullscreen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5v2H6v3H4zm11-5h5v5h-2V6h-3V4zM4 15h2v3h3v2H4v-5zm14 3v-3h2v5h-5v-2h3z"/></svg><span class="lbl">Fullscreen</span></button>
@@ -216,7 +232,7 @@ function cards(lang){
   var t=T[lang];
   return GAMES.map(function(g){
     var nm = (lang==='ar' ? g[0] : g[0]);
-    return '<a href="/game/'+g[1]+'/" title="'+nm+'"><img src="/assets/icons/v2/'+g[1]+'-240.webp" alt="'+nm+'" loading="lazy"><span>'+nm+'</span></a>';
+    return '<a href="/game/'+g[1]+'/" title="'+nm+'"><img src="/assets/icons/v2/'+g[1]+'-240.webp" alt="'+nm+'" width="240" height="240" loading="lazy"><span>'+nm+'</span></a>';
   }).join('');
 }
 function esc(s){return String(s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
@@ -265,12 +281,33 @@ function render(lang){
 document.querySelectorAll('.langswitch button').forEach(function(b){
   b.addEventListener('click',function(){render(b.getAttribute('data-lang'));});
 });
+var ld=document.getElementById('loader'), ldTimer=null;
+function showLoader(){
+  if(!ld) return; clearTimeout(ldTimer); ld.hidden=false;
+  requestAnimationFrame(function(){ ld.style.opacity='1'; });
+  ldTimer=setTimeout(hideLoader,8000);
+}
+function hideLoader(){
+  if(!ld||ld.hidden) return; clearTimeout(ldTimer);
+  ld.style.opacity='0';
+  setTimeout(function(){ ld.hidden=true; },260);
+}
+// the box is covered while the cover loads, and again while the game boots
+showLoader();
+(function(){ var cov=document.querySelector('.player .cover');
+  if(!cov) return hideLoader();
+  if(cov.complete&&cov.naturalWidth) return hideLoader();
+  cov.addEventListener('load',hideLoader); cov.addEventListener('error',hideLoader);
+})();
 var playBtn=document.querySelector('.player .play');
 playBtn.addEventListener('click',function(){
   var p=document.querySelector('.player'), src=playBtn.getAttribute('data-embed');
   var f=document.createElement('iframe');
   f.src=src; f.title=document.title; f.setAttribute('allow','autoplay; fullscreen; gamepad'); f.setAttribute('allowfullscreen','');
   p.appendChild(f); p.classList.add('playing'); playBtn.remove();
+  showLoader();
+  f.addEventListener('load',hideLoader);
+  f.addEventListener('error',hideLoader);
 });
 function sbText(lang){
   var L={en:{fs:'Fullscreen',ex:'Exit fullscreen',share:'Share',back:'Back',copied:'Copied'},
