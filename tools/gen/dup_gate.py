@@ -62,7 +62,10 @@ def page_html(path):
     # handful of pairs to 72 over the ceiling, because those sentences are a large share of every
     # page and removing them made the pages look alike. Only the FAQ question is exempt; the rest of
     # the body is compared as written.
-    return SUMMARY.sub(" ", path.read_text(encoding="utf-8", errors="ignore"))
+    html = SUMMARY.sub(" ", path.read_text(encoding="utf-8", errors="ignore"))
+    # Main, 17 Dec 2026: apply the structural filter this file always intended - "no download", "reload
+    # the page", the provider's preroll ad are functional text, not the game's prose.
+    return PARA.sub(_drop_struct, html)
 
 
 def shingles(words):
