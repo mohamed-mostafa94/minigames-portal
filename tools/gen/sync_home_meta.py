@@ -22,9 +22,14 @@ PAGE = ROOT / "ar" / "index.html"
 
 
 def game_count():
-    data = json.load(open(ROOT / "tools/gen/catalogue.json", encoding="utf-8"))
-    recs = data if isinstance(data, list) else data["games"]
-    return len(recs)
+    """The same number the listing and the hero show: the cards on games/index.html.
+
+    Main, 17 Dec 2026: this read catalogue.json (663 rows, four of them with no live card)
+    while the site showed 658, so the Arabic title promised a number the visitor could not
+    reach. fix_game_counts.site_total() already defines the site total as the listing's own
+    cards; the title reads the same source now."""
+    html = (ROOT / "games" / "index.html").read_text(encoding="utf-8")
+    return len(set(re.findall(r'href="(?:/(?:ar|fr))?/game/([a-z0-9-]+)/"', html)))
 
 
 def copy_for(n):
