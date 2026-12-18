@@ -33,7 +33,10 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 REG = ROOT / "registry.json"
 LANGS = ("", "ar/", "fr/")
-NEVER_PROMOTE = {"rejected", "removed"}
+# "redirect" is a decision like a hold: the page exists only as a 301 to another game, and this
+# script only ever promotes, so without it here a push turned grass-cutting-puzzle back into
+# "published" straight after the 18 Dec fix (published 651 -> 652 against a 1953-url sitemap).
+NEVER_PROMOTE = {"rejected", "removed", "redirect"}
 HOLD_FILE = ROOT / "tools" / "gen" / "noindex_hold.json"
 
 
