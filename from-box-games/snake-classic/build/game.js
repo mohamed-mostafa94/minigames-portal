@@ -195,7 +195,7 @@
 
   /* ----------------------------------------------------------------- draw */
   function rr(x, y, w, h, r) {
-    r = Math.min(r, w / 2, h / 2);
+    r = Math.max(0, Math.min(r, w / 2, h / 2)); // a negative w/h gave arcTo a negative radius and threw mid-draw
     ctx.beginPath();
     ctx.moveTo(x + r, y);
     ctx.arcTo(x + w, y, x + w, y + h, r);
