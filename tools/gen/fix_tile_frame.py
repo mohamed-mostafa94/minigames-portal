@@ -1,36 +1,43 @@
-"""The tile frame is drawn by CSS, so a frameless cover still sits in a frame.
+"""The tile frame is gone from the CSS as well as from the images.
 
-Every published cover has the cream frame baked into the image: about rgb(250,244,225),
-roughly 5% of the tile wide, with a rounded outer corner. New covers are art to the edge, so
-the moment one of them lands the tile loses its frame. This draws the same frame in CSS for
-every card the site builds - grid, rails and the featured row are all .b2-c .b2-art - so the
-frame no longer depends on what the artist exported.
-
-The band is a percentage of the tile's own width (container units), so a 120 tile and a 480
-tile look the same. Idempotent.
+It used to be drawn twice: once baked into every tile by make_tiles.framed(), and once here as an
+inset box-shadow on .b2-art, with a 1.1 scale on the image to hide a publisher's own edge. The two
+never lined up - 4.5% of the file against 4.6% of the card, on top of the scale - so some tiles read
+as framed, some as full-bleed, and some showed a frame inside a frame. make_tiles.framed() now writes
+the art to the edge, and this block only clips the tile to the card radius. Idempotent.
 """
+import os
 import pathlib
 import re
 
 CSS = ('<style data-fx="tileframe">'
- '/* the frame belongs to the card, not to the artwork */'
- '.b2-c .b2-art{position:relative;container-type:inline-size}'
- '.b2-c .b2-art::after{content:"";position:absolute;inset:0;border-radius:inherit;'
- 'box-shadow:inset 0 0 0 calc(4.6cqw) #FAF4E1;pointer-events:none;z-index:3}'
- '/* the art is cropped inside the card so a border a publisher painted into the image falls'
- '   outside the visible box: without this a GamePix cover shows its own white edge plus the'
- '   cream band and reads twice as thick as our full-bleed art */'
- '.b2-c .b2-art img{transform:scale(1.1);transform-origin:center}'
+ '/* the card edge is the site\'s. No frame is painted on the artwork: the tile is clipped'
+ '   to the card radius and nothing else. A cream band here sat on top of the same band'
+ '   baked into the image, and the two never lined up, so some tiles read as framed and'
+ '   some as full-bleed. */'
+ '.b2-c .b2-art{position:relative;overflow:hidden}'
  '</style>')
 
+ROOT = pathlib.Path(__file__).resolve().parents[2]
 OLD = re.compile(r'<style data-fx="tileframe">.*?</style>', re.S)
+
+
+def pages():
+    """every tracked index.html, from the index - walking the tree on this repo takes minutes"""
+    import subprocess
+    out = subprocess.run(["git", "ls-files", "*.html"], cwd=ROOT, capture_output=True, text=True, check=True)
+    for line in out.stdout.splitlines():
+        if line.startswith(("dist/", "proto/", "tools/")):
+            continue
+        path = ROOT / line
+        if path.is_file():          # a tracked page can be deleted in a desk's working tree
+            yield path
+
 
 
 def main():
     added = replaced = 0
-    for p in sorted(pathlib.Path('.').rglob('index.html')):
-        if p.parts[0] in ('dist', 'proto'):
-            continue
+    for p in sorted(pages()):
         s = p.read_text(encoding='utf-8')
         if 'b2-art' not in s:
             continue

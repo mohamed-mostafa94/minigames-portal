@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""The house frame on every game tile, from the publisher's own icon.
+"""The game tile: the publisher's own icon, full-bleed, at the card size.
 
 The grid showed the publishers' raw artwork, each in its own palette and shape, which reads as a
-directory of other people's pictures rather than as one site. This puts one frame around all of
-them: a cream band, a rounded outer mask, and a hairline on the band's inner edge. The game's own
-image sits inside untouched and at full size, because the icon is the publisher's and a player who
-clicks an invented picture gets something else.
+directory of other people's pictures rather than as one site. The frame that used to unify them is
+gone: it was drawn here in the file and again in CSS, and the two never lined up, so some tiles
+looked framed and some did not. The card's edge is the site's job; this writes the art alone, to
+the edge, square, on the plate colour.
 
 Never upscaled: the raw icon is fetched at its own size, and a 240 tile is only written when the
 source has 240 pixels or more. A source with fewer is written at its own size, so a soft tile is
@@ -30,6 +30,8 @@ from concurrent.futures import ThreadPoolExecutor
 
 from PIL import Image, ImageDraw
 
+from tile_gate import border_fraction
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 ICONS = ROOT / "assets" / "icons"
 CACHE = ROOT / ".cache" / "icons"
@@ -38,6 +40,12 @@ MANIFEST = ROOT / "tools" / "gen" / "tiles.json"
 PLACEHOLDERS = {"duckling-rush-io", "erase-the-extra-part", "sands-of-anubis"}
 ICON_URL = "https://img.gamepix.com/games/{s}/icon/{s}.png"
 CREAM, HAIR = (250, 243, 225), (120, 105, 80)
+# The publisher's CDN answers with this image for a game it does not host, and our own-art chain
+# ended up writing it too (43 files in assets/icons, 18 Dec 2026). A tile built from it is a card
+# with a grey picture icon on it, so the fetch counts as a failure and nothing is written.
+PLACEHOLDER_SHA1 = "c4d1420a69ddae5f757a8a94819ee72b74933824"
+PLACEHOLDER_MD5 = "284714fd67e21a24f6124c17eec91090"
+PLATE = (230, 233, 239)   # the card plate, #E6E9EF
 BAND, RADIUS, SS = 0.045, 0.20, 4
 SIZES = (120, 240)
 
@@ -86,24 +94,34 @@ def _safe_raw(slug):
 
 
 def framed(img, n):
+    """Full-bleed tile: the artwork reaches all four edges, square, with no frame and no
+    rounded corner.
+
+    The card's edge belongs to the site (the tile is clipped to the card radius in CSS),
+    so a tile that paints its own cream band and its own rounding shows a second edge on
+    top of the site's, and the two never line up: that is what read as some tiles framed
+    and some not. Nothing is drawn here except the art.
+
+    Transparency is flattened onto the card plate colour rather than left transparent or
+    filled white, so a publisher's transparent margin reads as the plate it sits on and
+    never as a white or see-through edge.
+    """
     M = n * SS
-    bw = int(M * BAND)
-    R = int(M * RADIUS)
-    s = M - 2 * bw
-    ri = max(R - bw, 8)
-    out = Image.new("RGBA", (M, M), (0, 0, 0, 0))
-    ImageDraw.Draw(out).rounded_rectangle((0, 0, M - 1, M - 1), R, fill=CREAM + (255,))
-    art = img.convert("RGBA").resize((s, s), Image.LANCZOS)
-    inner = Image.new("RGBA", (s, s), CREAM + (255,))
-    inner.alpha_composite(art)
-    mask = Image.new("L", (s, s), 0)
-    ImageDraw.Draw(mask).rounded_rectangle((0, 0, s - 1, s - 1), ri, fill=255)
-    out.paste(inner, (bw, bw), mask)
-    ov = Image.new("RGBA", (M, M), (0, 0, 0, 0))
-    h = SS // 2
-    ImageDraw.Draw(ov).rounded_rectangle((bw - h, bw - h, M - bw + h - 1, M - bw + h - 1),
-                                         ri + h, outline=HAIR + (70,), width=SS)
-    out.alpha_composite(ov)
+    art = img.convert("RGBA")
+    w, h = art.size
+    side = min(w, h)
+    art = art.crop(((w - side) // 2, (h - side) // 2,
+                    (w + side) // 2, (h + side) // 2)).resize((M, M), Image.LANCZOS)
+    out = Image.new("RGBA", (M, M), PLATE + (255,))
+    out.alpha_composite(art)
+    # A publisher's icon can carry a cream border of its own. Trim inward until the tile passes the
+    # gate (tools/gen/tile_gate.py): 3% of the short side per pass, at most eight passes, so a tile
+    # that keeps failing is still written but tile_gate.py rejects it and it does not go out.
+    for _ in range(8):
+        if border_fraction(out) <= 0.006:
+            break
+        d = max(2, int(round(min(out.size) * 0.03)))
+        out = out.crop((d, d, out.size[0] - d, out.size[1] - d))
     return out.resize((n, n), Image.LANCZOS)
 
 
@@ -136,6 +154,8 @@ def one(slug, rec=None, changed=None):
     except Exception:
         return 0, 0, 0, 1
     src = hashlib.sha1(data).hexdigest()
+    if src == PLACEHOLDER_SHA1 or hashlib.md5(data).hexdigest() == PLACEHOLDER_MD5:
+        return 0, 0, 0, 1          # the publisher's placeholder, not an icon
     if rec and rec.get("src") == src and all((ICONS / ("%s-%d.v%s.webp" % (slug, n, rec[str(n)]))).exists()
                                              for n in SIZES if str(n) in rec):
         return 0, 0, len(SIZES), 0          # source unchanged and its tiles are on disk

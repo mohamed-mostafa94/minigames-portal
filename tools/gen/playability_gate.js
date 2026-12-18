@@ -38,7 +38,7 @@ async function main() {
   }
   const port = 9600 + Math.floor(Math.random() * 200);
   const chrome = spawn('google-chrome',
-    ['--headless=new', '--disable-gpu', '--no-sandbox', '--hide-scrollbars', '--mute-audio',
+    ['--headless=new', '--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader', '--no-sandbox', '--hide-scrollbars', '--mute-audio',
      '--remote-debugging-port=' + port, '--window-size=1280,900', 'about:blank'],
     { stdio: 'ignore' });
 
@@ -143,26 +143,47 @@ async function main() {
       // What separates the two is the picture: a splash is a near-uniform or still frame, a running
       // game is a heavy, moving one. So sample the slot, and only call it a game when the frame is
       // big AND it changed since the previous sample.
+      // The ad creative that plays before the game has its own Close pill INSIDE the creative,
+      // which is cross-origin: no DOM click can reach it (measured 18 Dec - the frame sat on an
+      // "HEXA ALCHEMY / PLAY NOW" ad for 40 s untouched). So click that pill by position.
+      if ((Date.now() - t0) < 24000) {
+        try {
+          const r0 = await evaluate(`(function(){var e=document.querySelector('#gameFrame');var r=e?e.getBoundingClientRect():{x:0,y:0,width:innerWidth,height:innerHeight};return JSON.stringify({x:Math.round(r.x),y:Math.round(r.y),w:Math.round(r.width),h:Math.round(r.height)})})()`);
+          if (r0 && r0 !== 'none') {
+            const q = JSON.parse(r0);
+            const px = q.x + q.w - 46, py = q.y + 30;
+            for (const type of ['mousePressed', 'mouseReleased']) {
+              await send('Input.dispatchMouseEvent', { type, x: px, y: py, button: 'left', clickCount: 1 });
+            }
+          }
+        } catch (e) {}
+      }
+
       let frame = 'none';
       try {
-        const rect = await evaluate(`(function(){
-          var best=null;
-          [].slice.call(document.querySelectorAll('iframe')).forEach(function(i){
-            var r=i.getBoundingClientRect();
-            if(r.width>300&&r.height>200){ if(!best||r.width*r.height>best.w*best.h) best={x:Math.round(r.x),y:Math.round(r.y),w:Math.round(r.width),h:Math.round(r.height)};}
-          });
-          if(!best){var c=document.querySelector('canvas'); if(c){var r=c.getBoundingClientRect(); if(r.width>200&&r.height>120) best={x:Math.round(r.x),y:Math.round(r.y),w:Math.round(r.width),h:Math.round(r.height)};}}
-          return best?JSON.stringify(best):'none';})()`, sid);
-        if (rect && rect !== 'none') {
+        // Three states, measured on car-destruction-king (18 Dec): the ad creative (huge, ~1 MB,
+        // closed by clicking its pill), then the Playgama loader (a small dark frame, ~18 KB, still
+        // there at 35 s), then the game itself. The loader and the game look the same to a size
+        // test, so the game is identified by its own target - <slug>.games.playgama.net - and the
+        // frame only counts once it is heavy and still changing, which the loader is not.
+        const tg = await send('Target.getTargets');
+        const gameTarget = (tg.result.targetInfos || []).some(
+          (t) => /\.games\.playgama\.net\//.test(t.url || ''));
+        if (process.env.PG_DEBUG) console.log('  t=' + ((Date.now() - t0) / 1000).toFixed(0) + 's target=' + gameTarget);
+        if (gameTarget) {
+          const rect = await evaluate(`(function(){
+            var e=document.querySelector('#gameFrame');
+            var r=e?e.getBoundingClientRect():{x:0,y:0,width:innerWidth,height:innerHeight};
+            return JSON.stringify({x:Math.round(r.x+window.scrollX),y:Math.round(r.y+window.scrollY),w:Math.round(r.width),h:Math.round(r.height)});})()`);
           const b = JSON.parse(rect);
           const clip = { x: b.x, y: b.y, width: b.w, height: b.h, scale: 1 };
-          const s1 = await send('Page.captureScreenshot', { format: 'png', clip }, sid);
+          const s1 = await send('Page.captureScreenshot', { format: 'png', clip });
           const d1 = (s1.result && s1.result.data) || '';
           await sleep(2000);
-          const s2 = await send('Page.captureScreenshot', { format: 'png', clip }, sid);
+          const s2 = await send('Page.captureScreenshot', { format: 'png', clip });
           const d2 = (s2.result && s2.result.data) || '';
-          // a blank or near-uniform frame compresses to a few KB; a game scene does not
-          if (d1.length > 26000 && d2.length > 26000 && d1 !== d2) frame = 'game';
+          if (process.env.PG_DEBUG) console.log('  t=' + ((Date.now() - t0) / 1000).toFixed(0) + 's target=' + gameTarget + ' d1=' + d1.length + ' d2=' + d2.length);
+          if (d1.length > 60000 && d2.length > 60000 && d1 !== d2) frame = 'game';
         }
       } catch (e) {}
 

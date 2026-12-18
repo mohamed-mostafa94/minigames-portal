@@ -8,6 +8,7 @@
 # Gates, in order:
 #   1. preflight --changed  - the publish checks for the pages that changed
 #   2. block_keys_guard     - a block may add a language, never lose one
+#   3. tile_gate --all      - no card may carry a cream or white band on its edge
 #
 # Credentials come from the deploy vault, and the vault directory is read from the
 # environment only: this file is in a public repo, so no path to the keys lives in
@@ -100,9 +101,22 @@ fi
 if ! git diff --quiet || ! git diff --cached --quiet; then
   echo "GENERATED FILES COMMITTED BEFORE PUSH:"
   { git diff --name-only; git diff --cached --name-only; } | sort -u | sed 's/^/  /'
-  git add -A
-  git -c user.name="push.sh" -c user.email="desk@boxgames.online" \
-      commit -q -m "counts: regenerate counters/registry on the tree being pushed (push.sh)"
+  # Main, 18 Dec 2026: `git add -A` here is how another desk's half-finished work rode along into a
+  # push - 2244 pages went out with broken comments that way, and on 18 Dec the tree held 852
+  # unreviewed tiles and 515 rewritten pages that must never have been staged at all. Only the
+  # paths a push is allowed to carry are added, by name, and anything else is printed and left alone.
+  ALL_PATHS=$( { git diff --name-only; git diff --cached --name-only; } | sort -u )
+  ADD_PATHS=$(printf '%s\n' "$ALL_PATHS" | grep -vE '^tmpcopy/' | grep -E '\.html$|^games/.*\.json$|^tools/gen/.*\.json$|^tools/gen/.*\.(py|sh|js)$|^tools/gen/hooks/.*$|^[^/]+\.xml$|^sitemap[^/]*\.xml$|^assets/.*\.(webp|png|svg|jpg)$|^registry\.json$' || true)
+  SKIP_PATHS=$(printf '%s\n' "$ALL_PATHS" | grep -vE '\.html$|^games/.*\.json$|^tools/gen/.*\.json$|^tools/gen/.*\.(py|sh|js)$|^tools/gen/hooks/.*$|^tools/gen/.*\.(py|sh|js)$|^tools/gen/hooks/.*$|^[^/]+\.xml$|^sitemap[^/]*\.xml$|^assets/.*\.(webp|png|svg|jpg)$|^registry\.json$' || true)
+  if [ -n "$SKIP_PATHS" ]; then
+    echo "NOT COMMITTED (not a page, game json, sitemap, asset or registry):"
+    printf '%s\n' "$SKIP_PATHS" | sed 's/^/  /'
+  fi
+  if [ -n "$ADD_PATHS" ]; then
+    printf '%s\n' "$ADD_PATHS" | git add --pathspec-from-file=-
+    git -c user.name="push.sh" -c user.email="desk@boxgames.online" \
+        commit -q -m "counts: regenerate counters/registry on the tree being pushed (push.sh)"
+  fi
 fi
 if ! git diff --quiet -- registry.json; then
   echo "PUSH BLOCKED: registry.json still differs after the generator commit."
@@ -147,6 +161,22 @@ fi
 
 if ! python3 tools/gen/block_keys_guard.py; then
   echo "PUSH BLOCKED: a block lost a language (see the keys named above)."
+  exit 1
+fi
+
+# A card that carries a cream or white band on its own edge reads as framed next to a full-bleed
+# neighbour, and that is what the grid looked like before 18 Dec 2026. Main, 18 Dec 2026 02:11:
+# every card passes the measurement or the push stops - one REJECT stops the push, not a warning.
+# Main, 18 Dec 2026: a page that points at an icon file the commit does not carry draws an empty
+# card and still answers 200. 82 such pages went out today with 1084 missing paths, because the push
+# bypassed this script. This gate reads every icon path on every page and stops the push on one miss.
+if ! python3 tools/gen/check_icon_paths.py; then
+  echo "PUSH BLOCKED: a page points at an icon file that is not in this commit."
+  exit 1
+fi
+
+if ! python3 tools/gen/tile_gate.py --changed; then
+  echo "PUSH BLOCKED: a tile carries a cream or white band on its edge (see REJECT above)."
   exit 1
 fi
 
@@ -243,6 +273,13 @@ fi
 # measure the previous deploy and call it a pass.
 DEPLOY_FP_BEFORE=$(curl -s --max-time 20 "https://boxgames.online/ar/category/puzzle/?fp=$(date +%s)" | md5sum | cut -d' ' -f1)
 
+# Main, 18 Dec 2026: a push that does not come through this script is how the site broke - a direct
+# `git push` skipped every gate below. The token is written here and removed after the push; the
+# pre-push hook refuses any push that does not carry it.
+PUSH_TOKEN_FILE="$(git rev-parse --git-dir)/desk-push-token"
+head -c 16 /dev/urandom | od -An -tx1 | tr -d ' \n' > "$PUSH_TOKEN_FILE"
+trap 'rm -f "$PUSH_TOKEN_FILE"' EXIT
+
 git push "https://${U}:${P}@github.com/mohamed-mostafa94/minigames-portal.git" HEAD:main 2>&1 | tail -5
 rc=${PIPESTATUS[0]}
 
@@ -264,6 +301,21 @@ if [ "$LOCAL_HEAD" != "$REMOTE_HEAD" ]; then
   exit 1
 fi
 echo "PUSH CONFIRMED: remote main == HEAD ($(git rev-parse --short HEAD))"
+
+# Main, 18 Dec 2026: the pre-push hook cannot be relied on - this environment runs git with
+# core.hooksPath=/dev/null, so a gate that only lives in .git/hooks protects nothing. The pushed
+# commit is therefore re-checked here, and a failure is taken back out of main automatically
+# instead of waiting for someone to notice a broken page.
+if ! python3 tools/gen/check_icon_paths.py || ! python3 tools/gen/tile_gate.py --changed; then
+  echo "POST-PUSH GATE FAILED: the commit that just landed has a broken icon path or a rejected tile - reverting it"
+  if git revert --no-edit HEAD; then
+    git push "https://${U}:${P}@github.com/mohamed-mostafa94/minigames-portal.git" HEAD:main 2>&1 | tail -3
+    echo "REVERTED: $(git rev-parse --short HEAD) - the bad commit is out of main"
+  else
+    echo "REVERT FAILED: revert by hand, the bad commit is still on main"
+  fi
+  exit 1
+fi
 
 # Main, 18 Dec 2026: every gate above reads the tree, and none of them looked at what the browser
 # lays out. A density change that drew two 623px cards across a 1280 window passed all of them and

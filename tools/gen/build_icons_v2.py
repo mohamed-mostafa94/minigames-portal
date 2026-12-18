@@ -1,4 +1,4 @@
-import json, re, io, sys, urllib.request, urllib.parse, pathlib
+import json, re, io, sys, urllib.request, urllib.parse, pathlib, hashlib
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image
 sys.path.insert(0,'tools/gen')
@@ -17,10 +17,17 @@ def source(slug):
     m=re.search(r'gamemonetize\.(?:co|games)/([a-z0-9]+)/',e)
     if m: return ('gm','https://img.gamemonetize.com/%s/512x512.jpg'%m.group(1))
     return ('gp','https://img.gamepix.com/games/%s/icon/%s.png'%(slug,slug))
+PLACEHOLDER_MD5 = '284714fd67e21a24f6124c17eec91090'
+
+
 def own_art(slug):
+    # A newest version file can still be the publisher's placeholder: 43 files in assets/icons were
+    # exactly that on 18 Dec 2026, so the newest is only taken when it is not the placeholder.
     for pat in ('%s-480.v*.webp','%s-240.v*.webp','%s-240.v*.png','%s-120.v*.webp'):
-        c=sorted(pathlib.Path('assets/icons').glob(pat%slug))
-        if c: return Image.open(c[-1])
+        for p in sorted(pathlib.Path('assets/icons').glob(pat%slug), reverse=True):
+            if hashlib.md5(p.read_bytes()).hexdigest() == PLACEHOLDER_MD5:
+                continue
+            return Image.open(p)
     return None
 
 def square_fit(im):
@@ -65,7 +72,7 @@ def write_icon(im, path, n):
 
 
 def one(slug):
-    missing = [n for n in (240, 120) if not valid_icon(OUT/('%s-%d.webp'%(slug,n)), n)]
+    missing = [n for n in (512, 240, 120) if not valid_icon(OUT/('%s-%d.webp'%(slug,n)), n)]
     if not missing:
         return (slug,None)
     kind,url=source(slug)
