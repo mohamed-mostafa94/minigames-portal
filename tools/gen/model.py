@@ -28,6 +28,11 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 # (name, regex). Order matters only in that a field is cut out before anything inside it.
 SLOTS = [
+    # The breadcrumb's last crumb and the stage's poster are the page's own game, and both sat
+    # in markup the content gate calls chrome, so a rebuilt page could carry 2048's crumb and
+    # 2048's poster and still pass every check (19 Dec 2026, found by eye on the preview).
+    ("CRUMB", r'<span>[^<]*</span></nav>'),
+    ("STAGE_POSTER", r";?--pb:url\('[^']*'\)"),
     ("BUILD", r'<meta name="build" content="[^"]*">'),
     ("DEPLOY", r'<meta name="deploy-commit" content="[^"]*">'),
     ("PRELOAD_IMAGE", r'<link rel="preload" as="image" href="[^"]*"[^>]*>'),
@@ -115,7 +120,7 @@ def split(page):
     return tpl, row
 
 
-OPTIONAL = ("PRELOAD_IMAGE",)
+OPTIONAL = ("PRELOAD_IMAGE", "STAGE_POSTER")
 
 
 def render(tpl, row):
@@ -129,17 +134,22 @@ def render(tpl, row):
             out = out.replace("@@%s@@" % k, v)
         if out == before:
             break
-    for k in OPTIONAL:
-        if not row.get(k):
-            # The slot is its own line, so a page that carries no preload keeps having none
-            # instead of inheriting the canonical page's poster (18 pages on 19 Dec).
-            out = re.sub(r"[ \t]*@@%s@@[ \t]*\n" % k, "", out)
+    if not row.get("PRELOAD_IMAGE"):
+        # The slot is its own line, so a page that carries no preload keeps having none
+        # instead of inheriting the canonical page's poster (18 pages on 19 Dec).
+        out = re.sub(r"[ \t]*@@PRELOAD_IMAGE@@[ \t]*\n", "", out)
+    if not row.get("STAGE_POSTER"):
+        # This one sits inline in the play block's style attribute, so the attribute goes
+        # rather than a whole line: a page with no stage poster keeps having none.
+        out = re.sub(r";?@@STAGE_POSTER@@", "", out)
     return out
 
 
 # Fields that describe the page's own content, which must survive any unification byte for
 # byte. Everything not listed here is shell and may be taken from the canonical template.
 CONTENT = (
+    "CRUMB",
+    "STAGE_POSTER",
     # The image preload is the game's own poster, so it is content and not shell: taking it
     # from the canonical page made every page preload 2048's poster (19 Dec, caught by
     # comparing the rebuilt pages with the ones they replaced).
