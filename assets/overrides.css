@@ -756,3 +756,11 @@ body:not(.playing):not(.expanded) .b2-play.b2-play.b2-play .b2-gcard #stage:not(
    was transparent, so the white page showed through and the row read as broken. Arabic and
    French pages load eagerly, and this makes the three languages look the same either way. */
 img[data-src]{background:linear-gradient(135deg,#242a33 0%,#1b2027 100%);box-shadow:inset 0 0 0 1px #2f3742;border-radius:12px}
+
+/* An ad slot with no ad in it must not reserve height (Main, 19 Dec 2026). The 17 Dec change
+   removed the :has(>div:empty) rules, and with them went the collapse, so every page opened with
+   90px of blank between the header and the content (measured: .pg-ad.pg-ad-hd at top 60 height
+   90, main at 168). The slot collapses until an ad actually fills it and then takes its space
+   back: :has(iframe) is the filled state, so nothing has to guess and no class has to be set. */
+.pg-ad:not(:has(iframe)){min-height:0!important;margin:0 auto!important;padding:0!important;overflow:hidden}
+.pg-ad:not(:has(iframe))>div{min-height:0!important}
