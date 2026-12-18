@@ -137,13 +137,34 @@ async function main() {
         if(b){b.click();return 'closed'}return 'none'})()`, sid);
       if (closed === 'closed') closeClicks++;
 
-      // is a game frame on screen? a canvas, or a nested game iframe with real size
-      const frame = await evaluate(`(function(){
-        var c=document.querySelector('canvas');
-        if(c){var r=c.getBoundingClientRect(); if(r.width>200&&r.height>120) return 'canvas';}
-        var f=[].slice.call(document.querySelectorAll('iframe')).filter(function(i){
-          var r=i.getBoundingClientRect(); return r.width>300&&r.height>200 && !/playgama\\.com/.test(i.src)});
-        return f.length ? 'iframe' : 'none';})()`, sid);
+      // Is the game actually on screen? Measured on 18 Dec inside the Playgama player: the game
+      // slot is an iframe with an EMPTY src (916x515, filled by script), so a src test can never
+      // find it and a size test finds it while it is still a splash - that gave a PASS at 2.3 s.
+      // What separates the two is the picture: a splash is a near-uniform or still frame, a running
+      // game is a heavy, moving one. So sample the slot, and only call it a game when the frame is
+      // big AND it changed since the previous sample.
+      let frame = 'none';
+      try {
+        const rect = await evaluate(`(function(){
+          var best=null;
+          [].slice.call(document.querySelectorAll('iframe')).forEach(function(i){
+            var r=i.getBoundingClientRect();
+            if(r.width>300&&r.height>200){ if(!best||r.width*r.height>best.w*best.h) best={x:Math.round(r.x),y:Math.round(r.y),w:Math.round(r.width),h:Math.round(r.height)};}
+          });
+          if(!best){var c=document.querySelector('canvas'); if(c){var r=c.getBoundingClientRect(); if(r.width>200&&r.height>120) best={x:Math.round(r.x),y:Math.round(r.y),w:Math.round(r.width),h:Math.round(r.height)};}}
+          return best?JSON.stringify(best):'none';})()`, sid);
+        if (rect && rect !== 'none') {
+          const b = JSON.parse(rect);
+          const clip = { x: b.x, y: b.y, width: b.w, height: b.h, scale: 1 };
+          const s1 = await send('Page.captureScreenshot', { format: 'png', clip }, sid);
+          const d1 = (s1.result && s1.result.data) || '';
+          await sleep(2000);
+          const s2 = await send('Page.captureScreenshot', { format: 'png', clip }, sid);
+          const d2 = (s2.result && s2.result.data) || '';
+          // a blank or near-uniform frame compresses to a few KB; a game scene does not
+          if (d1.length > 26000 && d2.length > 26000 && d1 !== d2) frame = 'game';
+        }
+      } catch (e) {}
 
       if (frame !== 'none' && !firstFrameAt) {
         firstFrameAt = (Date.now() - t0) / 1000;
