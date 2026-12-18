@@ -9,12 +9,15 @@ is written by hand, and a field the row does not carry is left empty rather than
 The rail and the grid are bounded on purpose: a page that ships the whole catalogue to show 36
 cards is heavy on the phone he tests on. Rail = 12 same-category games, grid = 24 more.
 """
-import json, pathlib, re, sys, html
+import json, pathlib, re, sys, html, subprocess
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 GEN = ROOT / "tools" / "gen"
 TPL = GEN / "templates" / "game-v3.html"
 RAIL_N, GRID_N = 12, 24
+# until the replacement art lands, a card whose icon carries a third-party character is left out
+# of the rail and the grid rather than shown (Mohamed flagged it twice).
+HOLD = {"arrowmiz"}
 SITE = {"en": "Box Games", "ar": "بوكس جيمز", "fr": "Box Games"}
 PATHS = {"en": "game/%s/index.html", "ar": "ar/game/%s/index.html", "fr": "fr/game/%s/index.html"}
 TAG = re.compile(r"<[^>]+>")
@@ -27,6 +30,14 @@ def strip(s):
 def attr(field, name):
     m = re.search(r'%s="([^"]*)"' % name, field or "")
     return html.unescape(m.group(1)) if m else ""
+
+
+def shipped_assets():
+    """Only the icons that are committed: an untracked file is not on the site yet, and a card
+    that points at it would be a broken image."""
+    out = subprocess.run(["git", "ls-files", "assets/icons"], cwd=str(ROOT),
+                         capture_output=True, text=True).stdout
+    return {"/" + p for p in out.split()}
 
 
 def load_rows():
@@ -55,17 +66,22 @@ def sections_from(prose, h1):
 
 def build(slug, out_dir):
     rows = load_rows()
+    SHIPPED = shipped_assets()
+    ICONS = json.loads(pathlib.Path("/tmp/iconmap.json").read_text()) if pathlib.Path("/tmp/iconmap.json").exists() else {}
     cat = {g["slug"]: g for g in json.loads((GEN / "catalogue.json").read_text(encoding="utf-8"))["games"]}
     me = cat.get(slug, {})
-    same = [g for g in cat.values() if g.get("cat") == me.get("cat") and g["slug"] != slug]
-    other = [g for g in cat.values() if g.get("cat") != me.get("cat")]
+    same = [g for g in cat.values() if g.get("cat") == me.get("cat") and g["slug"] != slug and g["slug"] not in HOLD]
+    other = [g for g in cat.values() if g.get("cat") != me.get("cat") and g["slug"] not in HOLD]
     rail = same[:RAIL_N]
     grid = (same[RAIL_N:] + other)[:GRID_N]
 
     def cards(items):
-        # the card shows the game's own name in the language of the page, never its slug
+        # the card shows the game's own name in the language of the page, never its slug, and its
+        # icon comes from the icon set - the same field a new batch fills - not from a path pattern
         out = []
         for g in items:
+            if g["slug"] in HOLD:
+                continue
             nm = g.get("name") or {}
             if not isinstance(nm, dict):
                 nm = {}
@@ -73,7 +89,12 @@ def build(slug, out_dir):
             if not isinstance(title, dict):
                 title = {}
             label = {l: (nm.get(l) or title.get(l) or g["slug"]) for l in ("en", "ar", "fr")}
-            out.append([label, g["slug"]])
+            # the icon field: the house-style 240 when that file is actually in the tree, the
+            # current path otherwise, so a card never points at an asset that has not shipped
+            icon = (ICONS.get(g["slug"]) or ["", ""])[0]
+            if not icon or icon not in SHIPPED:
+                icon = "/assets/icons/v2/%s-240.webp" % g["slug"]
+            out.append([label, g["slug"], icon])
         return json.dumps(out, ensure_ascii=False)
 
     data = {}

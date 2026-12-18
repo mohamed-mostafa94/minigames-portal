@@ -51,11 +51,11 @@ header.top{position:sticky;top:0;z-index:30;background:var(--hdr);border-bottom:
 .ad.tall2{min-height:250px;margin:0}
 .mob-top{display:none}
 .banner{min-height:110px}
-.side{display:grid;gap:14px;align-content:start;height:100%}
+.side{display:grid;gap:14px;align-content:start;height:auto}
 .ads-col{display:grid;gap:14px;align-content:start}
 .side h2{display:none}
 .side h2,.rowg h2{font-size:13px;font-weight:600;color:var(--dim);margin:0 0 8px;letter-spacing:.03em}
-.glist{display:grid;gap:10px;overflow-y:auto;max-height:100%}
+.glist{display:grid;gap:10px;overflow:visible}
 .glist a{display:block;border:0;padding:0;line-height:0}
 .glist a span{display:none}
 .glist img{width:100%;aspect-ratio:150/85;border-radius:12px;object-fit:cover;display:block;border:0}
@@ -246,7 +246,7 @@ function cards(lang, list){
   var t=T[lang];
   return list.map(function(g){
     var nm = (g[0] && g[0][lang]) || (g[0] && g[0].en) || g[1];
-    return '<a href="/game/'+g[1]+'/" title="'+nm+'"><img src="/assets/icons/v2/'+g[1]+'-240.webp" alt="'+nm+'" width="240" height="240" loading="lazy"><span>'+nm+'</span></a>';
+    return '<a href="/game/'+g[1]+'/" title="'+nm+'"><img src="'+(g[2]||'')+'" alt="'+nm+'" width="240" height="240" loading="lazy"><span>'+nm+'</span></a>';
   }).join('');
 }
 function esc(s){return String(s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
