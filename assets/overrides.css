@@ -648,7 +648,7 @@ html body .b2-gcard.b2-gcard-narrow .stage-frame{aspect-ratio:auto!important;wid
   body:has(.b2-gcard) .b2-play .b2-gcard{width:100%!important;max-width:100%!important;
     margin-inline:0!important;float:none!important;background:transparent!important}
   body:has(.b2-gcard) .b2-play.b2-play .b2-gcard .stage-frame{
-    width:100%!important;height:auto!important;aspect-ratio:772/364!important;max-width:100%!important;
+    width:100%!important;height:auto!important;aspect-ratio:var(--gar,772/364)!important;max-width:100%!important;
     margin:0 auto!important;border-radius:12px;overflow:hidden}
   body:has(.b2-gcard) .b2-play.b2-play .b2-gcard .stage-frame>iframe{width:100%!important;height:100%!important;
     max-width:100%!important;max-height:100%!important;object-fit:contain!important;margin:0!important;border:0}
@@ -744,3 +744,9 @@ body:not(.playing):not(.expanded) .b2-play.b2-play.b2-play .b2-gcard #stage:not(
   .b2-play .b2-rail::after{content:"";position:sticky;bottom:0;display:block;height:44px;margin-top:-44px;
     background:linear-gradient(to top,var(--bg,#0B061E) 20%,transparent);pointer-events:none}
 }
+
+/* 18 Dec 2026 (Main): an ad column with no ad in it took half the screen on a phone.
+   The column collapses only while it is empty; the moment the ad script puts an
+   iframe, an ins or an image inside it, the column takes its space back. */
+.pg-ad:not(:has(iframe, ins, img)),
+.pg-adcol:not(:has(iframe, ins, img)) { display: none !important }
