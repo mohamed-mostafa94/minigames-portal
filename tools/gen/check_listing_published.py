@@ -42,6 +42,16 @@ def surfaces():
 
 
 def main(argv):
+    # Main, 18 Dec 2026 21:33: a guard that can block every deploy is a risk of its own. This is the
+    # one way through, and it cannot be silent: it needs a reason, it prints what it bypassed, and it
+    # appends a line to the bypass log. Not a --force, and never the default.
+    bypass_reason = ""
+    if "--allow-unpublished-links" in argv:
+        i = argv.index("--allow-unpublished-links")
+        if i + 1 >= len(argv) or not argv[i + 1].strip():
+            print("REFUSED: --allow-unpublished-links needs a reason, not a bare flag")
+            return 2
+        bypass_reason = argv[i + 1].strip()
     pub = published()
     bad, checked = [], 0
     for name, path in surfaces():
@@ -59,6 +69,21 @@ def main(argv):
             print("  UNPUBLISHED  %-34s links %s" % (s, g))
         if len(bad) > 60:
             print("  ... and %d more" % (len(bad) - 60))
+    if bad and bypass_reason:
+        import datetime
+        stamp = datetime.datetime.now().strftime("%Y-%m-%dT%H:%M:%S")
+        line = ("%s BYPASS listing gate | %d violation(s) allowed through | reason: %s | first: %s\n"
+                % (stamp, len(bad), bypass_reason,
+                   ", ".join("%s@%s" % (g, s_) for s_, g in bad[:5])))
+        print("BYPASS: " + line.strip())
+        try:
+            with open(ROOT / "tools" / "gen" / "listing_bypass.log", "a", encoding="utf-8") as fh:
+                fh.write(line)
+        except OSError as e:
+            print("REFUSED: could not write the bypass log (%s) - a bypass that leaves no trace is "
+                  "not allowed" % e)
+            return 2
+        return 0
     return 1 if bad else 0
 
 

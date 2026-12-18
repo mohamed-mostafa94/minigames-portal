@@ -188,7 +188,9 @@ fi
 
 # Main, 18 Dec 2026 21:20: no listing surface may link a game that is not published. /games/ was
 # sending visitors and crawlers into 24 noindex pages, and the related-games blocks did it 858 times.
-if ! python3 tools/gen/check_listing_published.py; then
+# The only way past the listing gate: KH_ALLOW_UNPUBLISHED_LINKS holds a reason, the gate prints what
+# it bypassed and appends a line to tools/gen/listing_bypass.log. Empty by default.
+if ! python3 tools/gen/check_listing_published.py ${KH_ALLOW_UNPUBLISHED_LINKS:+--allow-unpublished-links "$KH_ALLOW_UNPUBLISHED_LINKS"}; then
   echo "PUSH BLOCKED: a listing links a game that is not published (see UNPUBLISHED above)."
   exit 1
 fi
