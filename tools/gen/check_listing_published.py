@@ -14,7 +14,7 @@ uses. Exit 1 names the slug and the surface; a listing that links an unpublished
 """
 import json, pathlib, re, sys
 
-VERSION = "v1.0-2026-12-18"
+VERSION = "v1.1-2026-12-18"
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 LINK = re.compile(r'href="(?:https://boxgames\.online)?/(?:ar/|fr/)?game/([a-z0-9-]+)/"')
 SURFACES = [("games", ROOT / "games" / "index.html"),
@@ -64,6 +64,56 @@ def surfaces():
         yield "related:%s" % p.parent.name, p
 
 
+def self_link(surface, slug, path):
+    """A page linking to itself is navigation, not a listing: the language switcher (EN/ع/FR) and the
+    footer both point at the page they sit on. Main, 18 Dec 2026 22:17: exclude exactly that, and
+    nothing else - the condition is this one line so it cannot quietly grow into "ignore links I do
+    not like"."""
+    return surface.startswith("related:") and slug == path.parent.name
+
+
+def unpublished_page_violations(pub):
+    """Main, 18 Dec 2026 22:17: a game page that exists but is not published must be noindex and must
+    not be in the sitemap. If it is indexable or listed, that is a violation in its own right."""
+    out = []
+    for lang in ("", "ar/", "fr/"):
+        for p in sorted((ROOT / lang / "game").glob("*/index.html")):
+            slug = p.parent.name
+            if slug in pub:
+                continue
+            head = p.read_text(encoding="utf-8", errors="replace").split("</head>", 1)[0]
+            if not re.search(r'<meta\b[^>]*\bname\s*=\s*["\']robots["\'][^>]*\bnoindex\b', head, re.I):
+                out.append(("unpublished:%s%s" % (lang, slug), "indexable - no noindex in <head>"))
+    locs = []
+    for sm in [ROOT / "sitemap-games.xml"] + sorted(ROOT.glob("dist/sitemap-games.xml")):
+        if not sm.is_file():
+            continue
+        # Only a sitemap that git tracks is one we deploy. dist/ holds untracked build leftovers, and a
+        # stale copy there is a local mess, not a live listing - it is reported, never silently ignored.
+        if sm.relative_to(ROOT).as_posix() != "sitemap-games.xml":
+            try:
+                import subprocess
+                subprocess.run(["git", "-C", str(ROOT), "ls-files", "--error-unmatch",
+                                sm.relative_to(ROOT).as_posix()], capture_output=True, check=True)
+            except Exception:
+                stale = sorted({m.group(1) for m in
+                                (re.search(r"/(?:ar/|fr/)?game/([a-z0-9-]+)/?$", loc)
+                                 for loc in re.findall(r"<loc>([^<]+)</loc>",
+                                                       sm.read_text(encoding="utf-8", errors="replace")))
+                                if m and m.group(1) not in pub})
+                print("note: %s is untracked, so it is not a deployed sitemap - not counted. It is stale "
+                      "and still lists %d unpublished game(s): %s"
+                      % (sm.relative_to(ROOT), len(stale), ", ".join(stale)))
+                continue
+        for loc in re.findall(r"<loc>([^<]+)</loc>", sm.read_text(encoding="utf-8", errors="replace")):
+            m = re.search(r"/(?:ar/|fr/)?game/([a-z0-9-]+)/?$", loc)
+            if m and m.group(1) not in pub:
+                locs.append((sm.relative_to(ROOT).as_posix(), m.group(1)))
+    for where, slug in sorted(set(locs)):
+        out.append(("sitemap:" + where, slug))
+    return out
+
+
 def main(argv):
     # Main, 18 Dec 2026 21:33: a guard that can block every deploy is a risk of its own. This is the
     # one way through, and it cannot be silent: it needs a reason, it prints what it bypassed, and it
@@ -81,9 +131,11 @@ def main(argv):
         text = path.read_text(encoding="utf-8", errors="replace")
         checked += 1
         for slug in sorted(set(LINK.findall(text))):
-            if slug not in pub:
+            if slug not in pub and not self_link(name, slug, path):
                 bad.append((name, slug))
     for surface, slug in search_index_violations(pub):
+        bad.append((surface, slug))
+    for surface, slug in unpublished_page_violations(pub):
         bad.append((surface, slug))
     if "--json" in argv:
         print(json.dumps({"version": VERSION, "surfaces": checked, "violations":
