@@ -5093,13 +5093,17 @@
    "category": "puzzle",
    "assigned_at": null,
    "backfilled": null,
-   "status": "published",
+   "status": "redirect",
    "assigned_to": null,
    "tested_at": null,
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-13T08:09:58+02:00",
-   "reason": null,
+   "reason": {
+    "date": "2026-12-18",
+    "reason": "Page kept only to 301 to lawn-mower-puzzle and marked noindex, so it must never be in a sitemap. It was still status=published, which is what made the published set 652 against 651 sitemap games (Main, 18 Dec 2026 21:17).",
+    "evidence": "push.sh carries it as DELIBERATE /game/grass-cutting-puzzle*: page stays, moved to lawn-mower-puzzle, kept and noindex."
+   },
    "note": null,
    "source": "gamepix",
    "source_evidence": {
@@ -5108,7 +5112,9 @@
     "previous_source": "gamemonetize",
     "checked_at": "2026-12-16"
    },
-   "orphan": true
+   "orphan": true,
+   "status_before_redirect_fix": "published",
+   "redirect_to": "lawn-mower-puzzle"
   },
   {
    "slug": "gravity-merge",

@@ -32,6 +32,10 @@ import pathlib
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 BASE = "https://boxgames.online"
 LANGS = ("en", "ar", "fr")
+# pages kept only to redirect to their replacement; they must never be in a sitemap
+DELIBERATE_REDIRECTS = {"grass-cutting-puzzle"}
+GAME_LOC = __import__("re").compile(r"/game/([a-z0-9-]+)/?$")
+
 SITEMAPS = ("sitemap-games.xml", "sitemap-categories.xml", "sitemap-pages.xml")
 
 # The site's own sections, one directory each, in every language. A new section is added here
@@ -108,6 +112,37 @@ def previous_lastmods():
             if loc and lastmod and re.fullmatch(r"\d{4}-\d{2}-\d{2}", lastmod.group(1)):
                 out[loc.group(1)] = lastmod.group(1)
     return out
+
+
+
+def sitemap_registry_drift(emitted):
+    """Named differences between the published games and the URLs just written, both directions.
+
+    Published = registry.json status 'published'. A deliberate redirect (a page kept only to 301 to
+    its replacement) is not published content even when the registry still says so; it is listed in
+    DELIBERATE_REDIRECTS and named in the output rather than skipped in silence.
+    """
+    import json as _json
+    reg = ROOT / "registry.json"
+    if not reg.exists():
+        return ["registry.json is missing, so the published set cannot be checked"]
+    games = _json.loads(reg.read_text(encoding="utf-8")).get("games", [])
+    published = {g["slug"] for g in games if g.get("status") == "published"}
+    out = set()
+    for loc, _prev, _alts, _img in emitted:
+        m = GAME_LOC.search(loc)
+        if m:
+            out.add(m.group(1))
+    drift = []
+    for slug in sorted(published - out):
+        if slug in DELIBERATE_REDIRECTS:
+            drift.append("%s: published in the registry but kept only as a redirect - the registry "
+                         "status is wrong, not the sitemap" % slug)
+        else:
+            drift.append("%s: published and indexable but NOT in the sitemap" % slug)
+    for slug in sorted(out - published):
+        drift.append("%s: in the sitemap but not published in the registry" % slug)
+    return drift
 
 
 def catalogue():
@@ -273,6 +308,17 @@ def main():
     (ROOT / "sitemap.xml").write_text("".join(index), encoding="utf-8")
 
     write_excluded_report(noindex_skipped, absent_games)
+
+    # Main, 18 Dec 2026 21:17: a page that is indexable but missing from the sitemap is invisible to
+    # the one mechanism that tells search engines it exists, and traffic numbers would never show it
+    # - it just looks like a page nobody searches for. Both directions are checked and named, no
+    # silent skip: a published game that is not emitted, and an emitted URL that is not published.
+    drift = sitemap_registry_drift(buckets["games"])
+    if drift:
+        print("SITEMAP REFUSED: the sitemap and the published set disagree")
+        for line in drift:
+            print("  " + line)
+        return 1
 
     games = len(buckets["games"])
     print("catalogue: %d games listed on /games/" % len(catalogue()))
