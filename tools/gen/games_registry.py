@@ -72,7 +72,10 @@ def _prior():
         slug = g.get("slug")
         if not slug:
             continue
-        keep = g.get("status") in ("rejected", "removed", "suspended") or g.get("manual")
+        # "redirect" belongs here: a page kept only as a 301 to another game is a decision, and a
+        # rebuild from the tree alone turned grass-cutting-puzzle back into "published" right after
+        # the 18 Dec push, which put it back in the published set the sitemap is measured against.
+        keep = g.get("status") in ("rejected", "removed", "suspended", "redirect") or g.get("manual")
         if keep and (slug not in prior or not (prior[slug].get("manual"))):
             merged = dict(prior.get(slug) or {})
             merged.update({k: v for k, v in g.items() if v not in (None, "")})
