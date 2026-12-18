@@ -77,7 +77,7 @@ def build(slug, out_dir):
         return json.dumps(out, ensure_ascii=False)
 
     data = {}
-    cover = embed = canonical = hreflang = ""
+    cover = embed = canonical = hreflang = icon240 = ""
     for lang, pat in PATHS.items():
         row = rows[lang].get(pat % slug)
         if not row:
@@ -101,6 +101,12 @@ def build(slug, out_dir):
             cover = m.group(1) if m else ""
             f = re.search(r"<iframe[^>]*>", row.get("STAGE") or "")
             embed = f.group(0) if f else ""
+            # the player bar's icon: the house-style 240 if the icon set has one, else the page's own
+            icon_map = json.loads(pathlib.Path("/tmp/iconmap.json").read_text()) if pathlib.Path("/tmp/iconmap.json").exists() else {}
+            icon240 = (icon_map.get(slug) or ["", ""])[0]
+            if not icon240:
+                lg = re.search(r'class="poster-logo" src="([^"]+)"', row.get("STAGE") or "")
+                icon240 = lg.group(1) if lg else ""
     if not data:
         raise SystemExit("no rows for %s" % slug)
 
@@ -115,7 +121,7 @@ def build(slug, out_dir):
                    .replace("{{CANONICAL}}", canonical).replace("{{HREFLANG}}", hreflang)
                    .replace("{{DATA_JSON}}", json.dumps(data, ensure_ascii=False))
                    .replace("{{GAMES}}", cards(rail)).replace("{{GRID}}", cards(grid))
-                   .replace("{{COVER}}", cover).replace("{{EMBED}}", embed))
+                   .replace("{{COVER}}", cover).replace("{{EMBED}}", embed).replace("{{ICON240}}", icon240))
         left = set(re.findall(r"\{\{[A-Z_]+\}\}", page))
         if left:
             raise SystemExit("unfilled: %s" % left)
