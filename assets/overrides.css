@@ -200,7 +200,7 @@ body.expanded .stage-frame{margin:auto!important;max-height:calc(100dvh - 44px)!
   .b2-play:not([data-por])>.b2-rail{grid-template-columns:repeat(2,132px);gap:16px}
   .b2-play:not([data-por])>.b2-rail .b2-ic{width:132px!important;height:132px!important}
   .b2-play:not([data-por])>.b2-gcard{grid-column:2;grid-row:1}
-  .b2-play:not([data-por])>.pg-ad-1{grid-column:2;grid-row:2;justify-self:center;align-self:start;margin:16px auto 0;display:block}
+  .b2-play:not([data-por])>.pg-ad-1{grid-column:1/-1;grid-row:2;justify-self:center;align-self:start;margin:16px auto 0;display:block}
 }
 
 /* Main, 15 Dec 2026 23:51 (from Mohamed): our expand button sat fixed in the top-right corner, on top
