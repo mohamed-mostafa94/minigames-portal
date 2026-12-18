@@ -294,6 +294,7 @@
  },
  "fluffy-rush": {
   "date": "2026-12-19",
-  "reason": "Christmas/Santa game. The site carries no Christmas or Santa games (Mohamed, 19 Dec 2026 00:43: «شيلها»). Removed in full: pages, registry row, sitemap entries, every listing and related link; the URLs answer 410."
+  "reason": "Christmas/Santa game. The site carries no Christmas or Santa games (Mohamed, 19 Dec 2026 00:43: «شيلها»). Removed in full: pages, registry row, sitemap entries, every listing and related link; the URLs answer 410.",
+  "evidence": "Pages deleted from the tree in all three languages (game/, ar/game/, fr/game/) and the three embed pages; sitemap-games.xml no longer lists it (1953 -> 1950 urls, 0 matches); the slug is in the middleware GONE set and carries 3 rules in _routes.json, so the old URLs answer 410 once this is deployed. Pre-deploy live state, measured 2026-12-19 00:44: /game/fluffy-rush/ = 200, /ar/game/fluffy-rush/ = 200, /fr/game/fluffy-rush/ = 200 - that is the page this record removes. Post-deploy check is owed and will be reported. Backup: /workspace/state/backups/fluffy-rush-20261219/ + Drive 1m-oPsZMy1ITACyZ8vL-J7ew26JbCAgWK."
  }
 }
