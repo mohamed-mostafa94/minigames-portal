@@ -115,6 +115,9 @@ def split(page):
     return tpl, row
 
 
+OPTIONAL = ("PRELOAD_IMAGE",)
+
+
 def render(tpl, row):
     """Fill the template. Runs more than once because a field's text can itself hold a
     placeholder captured earlier (the stage contains the cue), so one pass can leave a
@@ -126,12 +129,21 @@ def render(tpl, row):
             out = out.replace("@@%s@@" % k, v)
         if out == before:
             break
+    for k in OPTIONAL:
+        if not row.get(k):
+            # The slot is its own line, so a page that carries no preload keeps having none
+            # instead of inheriting the canonical page's poster (18 pages on 19 Dec).
+            out = re.sub(r"[ \t]*@@%s@@[ \t]*\n" % k, "", out)
     return out
 
 
 # Fields that describe the page's own content, which must survive any unification byte for
 # byte. Everything not listed here is shell and may be taken from the canonical template.
 CONTENT = (
+    # The image preload is the game's own poster, so it is content and not shell: taking it
+    # from the canonical page made every page preload 2048's poster (19 Dec, caught by
+    # comparing the rebuilt pages with the ones they replaced).
+    "PRELOAD_IMAGE",
     "TITLE", "DESC", "CANONICAL", "HREFLANG", "OG_TITLE", "OG_DESC", "OG_URL", "OG_IMAGE",
     "OG_IMAGE_ALT", "TW_TITLE", "TW_DESC", "TW_IMAGE", "TW_IMAGE_ALT", "CHIP", "STAGE_TITLE",
     "FRAME", "POSTER", "CUE", "CTRL", "H1", "LEDE", "JSONLD", "PROSE", "STAGE",
@@ -202,6 +214,9 @@ def unify(canonical_tpl, canonical_row, page):
     _tpl, row = split(fix_drawer(page))
     keep = dict(canonical_row)
     keep.update({k: v for k, v in row.items() if k in CONTENT})
+    for k in OPTIONAL:
+        if not row.get(k):
+            keep.pop(k, None)
     out = render(canonical_tpl, keep)
     before = content_words(fix_drawer(page)).split()
     after = set(content_words(out).split())
