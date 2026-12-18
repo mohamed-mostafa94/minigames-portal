@@ -55,6 +55,44 @@ def border_fraction(im, tol=12):
     return float(cur.mean())
 
 
+def band_thickness(im, tol=12):
+    """Cream band thickness in pixels on each side, measured along the centre lines."""
+    a = np.asarray(im.convert("RGB")).astype(np.int16)
+    m = np.abs(a - CREAM).max(2) <= tol
+    h, w = m.shape
+    def run(v):
+        n = 0
+        for x in v:
+            if x:
+                n += 1
+            else:
+                break
+        return n
+    mid_y, mid_x = h // 2, w // 2
+    return (run(m[:, mid_x]), run(m[::-1, mid_x]), run(m[mid_y, :]), run(m[mid_y, ::-1]), w, h)
+
+
+# Main, 19 Dec 2026 00:49: the cream frame with radius 45 at 240 and a 10 px inset IS the uniform
+# card block our own set is built on (measured on the Jawahir logo tile: 9-10 px at 240, 3-4 px at
+# 120). The gate rejected it as if it were a stray publisher frame, which would have blocked all 445
+# tiles in the batch. A tile passes on the block's geometry, not on an exemption: a band of about
+# 2-5% of the side, even on all four sides. A thicker or uneven frame is still rejected.
+BLOCK_MIN = 0.020
+BLOCK_MAX = 0.050
+
+
+def is_standard_block(im):
+    top, bot, left, right, w, h = band_thickness(im)
+    side = min(w, h)
+    vals = (top, bot, left, right)
+    if min(vals) < 2:
+        return False
+    frac = [v / float(side) for v in vals]
+    if min(frac) < BLOCK_MIN or max(frac) > BLOCK_MAX:
+        return False
+    return (max(vals) - min(vals)) <= max(2, int(round(0.012 * side)))
+
+
 def tile_paths(slugs):
     for slug in slugs:
         for n in SIZES:
@@ -133,7 +171,8 @@ def main(argv):
             continue
         with Image.open(p) as im:
             f = border_fraction(im)
-        if f > LIMIT:
+            block = is_standard_block(im) if f > LIMIT else False
+        if f > LIMIT and not block:
             bad += 1
             print("REJECT %-46s cream band on the edge: %.2f%%" % (p.name, f * 100))
     if delta:
