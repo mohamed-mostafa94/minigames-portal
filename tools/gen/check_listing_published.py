@@ -30,6 +30,29 @@ def published():
     return {g["slug"] for g in games if g.get("status") == "published"}
 
 
+def search_index_violations(pub):
+    """The search index is built from a different source than the listings, so it is checked too,
+    both directions: an entry for a game that is not published, and a published game with no entry.
+    Main, 18 Dec 2026 21:43."""
+    out = []
+    for lang in ("en", "ar", "fr"):
+        p = ROOT / "assets" / "data" / ("search-%s.json" % lang)
+        if not p.is_file():
+            out.append(("search-%s" % lang, "index file missing"))
+            continue
+        try:
+            rows = json.loads(p.read_text(encoding="utf-8"))
+        except ValueError as e:
+            out.append(("search-%s" % lang, "unreadable: %s" % e))
+            continue
+        slugs = {r[0] for r in rows if isinstance(r, list) and r}
+        for slug in sorted(slugs - pub):
+            out.append(("search-%s" % lang, slug))
+        for slug in sorted(pub - slugs):
+            out.append(("search-%s" % lang, "MISSING " + slug))
+    return out
+
+
 def surfaces():
     for name, path in SURFACES:
         if path.is_file():
@@ -60,6 +83,8 @@ def main(argv):
         for slug in sorted(set(LINK.findall(text))):
             if slug not in pub:
                 bad.append((name, slug))
+    for surface, slug in search_index_violations(pub):
+        bad.append((surface, slug))
     if "--json" in argv:
         print(json.dumps({"version": VERSION, "surfaces": checked, "violations":
                           [{"surface": s, "slug": g} for s, g in bad]}, ensure_ascii=False))
