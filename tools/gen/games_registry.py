@@ -173,7 +173,7 @@ def main():
         old = prior.get(slug, {})
         status = ("available" if _blocked(slug)[0] and old.get("status") not in ("held", "rejected", "removed", "suspended")
                   else old.get("status") if _blocked(slug)[0]
-                  else old.get("status") if old.get("status") in ("rejected", "removed")
+                  else old.get("status") if old.get("status") in ("rejected", "removed", "redirect")
                   or (old.get("manual") and old.get("status")) else "published")
         status = _publish_gate(slug, old, status, plays)
         # A hold outranks any status a rebuild derives from a page file (Main, 15 Dec 2026 23:00):
