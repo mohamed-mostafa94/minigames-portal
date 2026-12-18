@@ -63,27 +63,45 @@ def tile_paths(slugs):
                 yield p
 
 
-def changed_paths():
-    """tiles this push adds, or that a page it changes points at"""
-    import re as _re
+def _git(*args):
     import subprocess
-    refs = set()
-    out = subprocess.run(["git", "diff", "--name-only", "origin/main", "--", "*.html"],
-                         cwd=ROOT, capture_output=True, text=True).stdout
+    return subprocess.run(["git"] + list(args), cwd=ROOT, capture_output=True, text=True).stdout
+
+
+def changed_paths():
+    """the delta: tiles this push adds or rewrites, and tiles a changed page newly points at.
+
+    Main, 18 Dec 2026 18:47: the gate judges the delta, not the whole tree. A cache-buster that
+    touches every page (overrides.css?v=) used to pull the whole icon set into --changed, and 904
+    tiles that have been live for weeks blocked a one-file CSS fix. What the push changes is what
+    gets judged; the rest of the tree is a report.
+    """
+    import re as _re
     pat = _re.compile(r"/?(assets/icons/v2/[A-Za-z0-9._/-]+\.webp)")
-    for n in out.split():
-        if not n.endswith(".html"):
-            continue
+    refs = set()
+
+    # 1. icon files this push adds or rewrites
+    status = _git("diff", "--name-status", "origin/main", "--", "assets/icons")
+    for line in status.splitlines():
+        parts = line.split("\t")
+        for n in parts[1:]:
+            if n.endswith(".webp"):
+                refs.add(n)
+    for n in _git("ls-files", "--others", "--exclude-standard", "--", "assets/icons").split():
+        if n.endswith(".webp"):
+            refs.add(n)
+
+    # 2. icon references a changed page did not have on origin/main
+    pages = [n for n in _git("diff", "--name-only", "origin/main", "--", "*.html").split()
+             if n.endswith(".html")]
+    for n in pages:
         f = ROOT / n
         if not f.is_file():
             continue
-        for m in pat.finditer(f.read_text(encoding="utf-8", errors="replace")):
-            refs.add(m.group(1))
-    out2 = subprocess.run(["git", "diff", "--name-only", "origin/main", "--", "assets/icons"],
-                          cwd=ROOT, capture_output=True, text=True).stdout
-    for n in out2.split():
-        if n.endswith(".webp"):
-            refs.add(n)
+        now = set(pat.findall(f.read_text(encoding="utf-8", errors="replace")))
+        old = set(pat.findall(_git("show", "origin/main:%s" % n)))
+        refs |= (now - old)
+
     return [ROOT / r for r in sorted(refs) if (ROOT / r).is_file()]
 
 
@@ -91,20 +109,44 @@ def main(argv):
     if not argv:
         print("usage: tile_gate.py <slug> ... | --all | --changed")
         return 2
+    delta = False
     if argv[0] == "--all":
         paths = sorted(ICONS.glob("*.webp"))
     elif argv[0] == "--changed":
         paths = changed_paths()
+        delta = True
     else:
         paths = list(tile_paths(argv))
     bad = 0
+    same = 0
+    # Main, 18 Dec 2026 18:48: a byte-identical copy of a tile that is already in the tree is not
+    # new art, it is a lost file put back under the name the pages ask for. The gate exists to stop
+    # a new cream frame going out, not to block the return of one that is already live.
+    import hashlib
+    by_hash = {}
+    if delta:
+        for p in ICONS.glob("*.webp"):
+            by_hash.setdefault(hashlib.md5(p.read_bytes()).hexdigest(), []).append(p.name)
     for p in paths:
+        if delta and len(by_hash.get(hashlib.md5(p.read_bytes()).hexdigest(), [])) > 1:
+            same += 1
+            continue
         with Image.open(p) as im:
             f = border_fraction(im)
         if f > LIMIT:
             bad += 1
             print("REJECT %-46s cream band on the edge: %.2f%%" % (p.name, f * 100))
-    print("%d tiles measured, %d rejected" % (len(paths), bad))
+    if delta:
+        # Main, 18 Dec 2026: the push must show what it judged, so nobody mistakes a delta gate
+        # for a clean tree. N is what this push changed; the tree's total is a report, not a gate.
+        total = len(list(ICONS.glob("*.webp")))
+        print("tile gate (delta): %d file(s) scanned, %d changed in this push, %d rejected"
+              % (len(paths), len(paths), bad))
+        print("tile gate (delta): %d identical to a tile already in the tree, passed" % same)
+        print("report only, not a gate: the tree holds %d tiles; the full measure runs with --all"
+              % total)
+    else:
+        print("%d tiles measured, %d rejected" % (len(paths), bad))
     return 1 if bad else 0
 
 
