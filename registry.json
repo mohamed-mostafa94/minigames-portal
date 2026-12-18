@@ -4390,13 +4390,18 @@
    "category": "puzzle",
    "assigned_at": null,
    "backfilled": null,
-   "status": "published",
+   "status": "rejected",
    "assigned_to": null,
    "tested_at": null,
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
-   "reason": null,
+   "reason": {
+    "date": "2026-12-19",
+    "reason": "Christmas/Santa game: the site carries no Christmas or Santa games (Mohamed, 19 Dec 2026 00:43). Pages deleted, out of the sitemap, 410 at the old URLs.",
+    "evidence": "Live title: 'Fluffy Rush: stack the gifts to the right height for Santa'. Main relayed Mohamed's decision at 00:43. Backup: /workspace/state/backups/fluffy-rush-20261219/ + Drive file 1m-oPsZMy1ITACyZ8vL-J7ew26JbCAgWK.",
+    "recheck": "never: content-rule removal, do not reinstate."
+   },
    "note": null,
    "source": "gamepix"
   },

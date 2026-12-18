@@ -32,6 +32,9 @@
 "/game/emoji-solitaire/",
 "/ar/game/emoji-solitaire/",
 "/fr/game/emoji-solitaire/",
+"/game/fluffy-rush/",
+"/ar/game/fluffy-rush/",
+"/fr/game/fluffy-rush/",
 "/game/fractal-combat-x/",
 "/ar/game/fractal-combat-x/",
 "/fr/game/fractal-combat-x/",
@@ -97,10 +100,7 @@
 "/fr/game/valiant-knight-save-the-princess/",
 "/game/wizard-santa-jump/",
 "/ar/game/wizard-santa-jump/",
-"/fr/game/wizard-santa-jump/",
-"/game/xmas-furious/",
-"/ar/game/xmas-furious/",
-"/fr/game/xmas-furious/"
+"/fr/game/wizard-santa-jump/"
 ],
 "exclude": []
 }

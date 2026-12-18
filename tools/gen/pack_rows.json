@@ -1025,19 +1025,6 @@
   "verdict": "PASS",
   "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded"
  },
- "fluffy-rush": {
-  "slug": "fluffy-rush",
-  "cat": "puzzle",
-  "host": "play.gamepix.com",
-  "u": "https://play.gamepix.com/fluffy-rush/embed?sid=99N79",
-  "title": "Fluffy Rush",
-  "w": 600,
-  "h": 800,
-  "provider_url_checked": "https://play.gamepix.com/fluffy-rush/embed?sid=99N79",
-  "checked_at": "2026-12-09T22:03:25.277Z",
-  "verdict": "PASS",
-  "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded"
- },
  "galaxy-challenge": {
   "slug": "galaxy-challenge",
   "cat": "arcade",

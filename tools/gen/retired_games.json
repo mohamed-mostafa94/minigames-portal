@@ -291,5 +291,9 @@
   "recorded": "2026-12-17",
   "reason": "اللعبة مش في الكاتالوج ولا في البناء — الرابط بيتقاعد ويرجّع 410",
   "evidence": "17 Dec 2026 09:46 EET, fresh GET: /game/christmas-block-collapse/ = 404, /ar/ and /fr/ = 404; not in sitemap-games.xml (1,953 locs)."
+ },
+ "fluffy-rush": {
+  "date": "2026-12-19",
+  "reason": "Christmas/Santa game. The site carries no Christmas or Santa games (Mohamed, 19 Dec 2026 00:43: «شيلها»). Removed in full: pages, registry row, sitemap entries, every listing and related link; the URLs answer 410."
  }
 }

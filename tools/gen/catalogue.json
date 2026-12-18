@@ -3,13 +3,13 @@
  "counts": {
   "strategy": 27,
   "action": 73,
-  "puzzle": 226,
+  "puzzle": 225,
   "shooting": 40,
   "two-player": 15,
   "arcade": 206,
   "sports": 38,
   "racing": 66,
-  "all": 688
+  "all": 687
  },
  "games": [
   {
@@ -2913,25 +2913,6 @@
     "arcade"
    ],
    "pack": "b1b2"
-  },
-  {
-   "slug": "fluffy-rush",
-   "cat": "puzzle",
-   "label": null,
-   "name": {
-    "en": "Fluffy Rush",
-    "ar": "Fluffy Rush",
-    "fr": "Fluffy Rush"
-   },
-   "title": {
-    "en": "Fluffy Rush",
-    "ar": "Fluffy Rush",
-    "fr": "Fluffy Rush"
-   },
-   "listed_in": [
-    "puzzle"
-   ],
-   "pack": "14"
   },
   {
    "slug": "fly-arcade",
