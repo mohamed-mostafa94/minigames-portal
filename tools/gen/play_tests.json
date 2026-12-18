@@ -603,13 +603,12 @@
    "evidence": "Two loads. First: the game's own NUTS AND BOLTS SCREW PUZZLE loader counted 1% then 2% over about 3.5 minutes and never advanced; clicking the frame changed nothing. Reloaded: after about 60 seconds its own title screen appeared with a Play now button and the puzzle board behind it; pressing Play restarted the same loader at 1% and it stayed at 1% for more than four minutes with a second click. The puzzle itself never started, so no visitor can reach play."
   },
   "rocket-balance": {
-   "date": "2026-12-15",
-   "result": "unverified_retest_pending",
-   "where": "site player and publisher embed",
-   "preroll": "unknown",
-   "evidence": "no playable frame reached in the cloud browser session",
-   "reason": "the cloud browser could not interact with the game canvas; a re-test is required (Main, 15 Dec 2026 14:07 — Mohamed: try again later). Not evidence the game does not play.",
-   "released": "index on 2026-12-15 by Mohamed's rule: no hold without evidence that the visitor cannot play"
+   "date": "2026-12-18",
+   "result": "plays",
+   "where": "publisher embed (play.gamepix.com)",
+   "preroll": "not recorded in this test",
+   "evidence": "both gates clicked, reached its own menu (START GAME / HOW TO PLAY / CREDITS) in about 60 seconds, play.gamepix.com embed",
+   "previous": "2026-12-15 unverified_retest_pending: no playable frame reached in the cloud browser session; Main 15 Dec 2026 14:07 (Mohamed: try again later) asked for a re-test, not evidence the game does not play. This entry is that re-test."
   },
   "the-visitor": {
    "date": "2026-12-15",

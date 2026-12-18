@@ -13,7 +13,8 @@
  "counts": {
   "available": 35,
   "controls-unverified-by-tooling": 2,
-  "published": 652,
+  "published": 651,
+  "redirect": 1,
   "rejected": 39,
   "removed": 24
  },
