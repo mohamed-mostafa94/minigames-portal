@@ -386,7 +386,11 @@ if(mq.addEventListener)mq.addEventListener('change',on);else if(mq.addListener)m
  function isPortrait(){var w=topWin();return w.innerHeight>w.innerWidth;}
  function show(on){ if(on){el.classList.add('on');el.setAttribute('aria-hidden','false');} else {el.classList.remove('on');el.setAttribute('aria-hidden','true');} }
  function decide(){ show(!!orient && orient==='landscape' && isPortrait() && !dismissed); }
- function load(){ if(!slug) return; fetch('/assets/data/orientation.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(j){data=j&&j.games||{};orient=data[slug]||null;decide();}).catch(function(){}); }
+ // 19 Dec 2026 (Main): the page already knows this game's shape - it passes data-gw and data-gh
+ // through as w and h - so the wrapper reads it from there first and the two can never disagree.
+ // The orientation file is only the fallback for a link that carries no size.
+ function orientFromSize(){ var w=parseInt(q.get('w')||'0',10), h=parseInt(q.get('h')||'0',10); if(!(w>0)||!(h>0)) return null; return w>h?'landscape':'portrait'; }
+ function load(){ var own=orientFromSize(); if(own){ orient=own; decide(); return; } if(!slug) return; fetch('/assets/data/orientation.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(j){data=j&&j.games||{};orient=data[slug]||null;decide();}).catch(function(){}); }
  el.querySelector('[data-t=no]').addEventListener('click',function(e){e.preventDefault();dismissed=true;show(false);});
  el.querySelector('[data-t=fs]').addEventListener('click',function(e){e.preventDefault();
   var t=null; try{t=parent.document.getElementById('gameFrame')||parent.document.getElementById('stage')}catch(e){}
