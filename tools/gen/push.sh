@@ -43,6 +43,17 @@ chmod +x "$ASKPASS"
 export BOXGAMES_USER="$U" BOXGAMES_PASS="$P" GIT_ASKPASS="$ASKPASS" GIT_TERMINAL_PROMPT=0
 trap 'rm -f "$ASKPASS"' EXIT
 
+# Main, 18 Dec 2026: an untracked file under assets/ is not in the add-list further down, so a push
+# can carry the pages that point at it while leaving the file behind - the deploy succeeds, the site
+# 404s, and nothing says so. Two pushes landed that way at 18:56 and 18:58. A new asset has to be
+# staged before the push may carry it.
+UNTRACKED_ASSETS=$(git ls-files --others --exclude-standard -- assets | head -20)
+if [ -n "$UNTRACKED_ASSETS" ]; then
+  echo "PUSH BLOCKED: untracked file(s) under assets/ - stage them (git add <path>) or remove them:"
+  printf '%s\n' "$UNTRACKED_ASSETS"
+  exit 1
+fi
+
 # Check proposed Arabic copy against the current remote before any generator writes.
 git fetch -q origin main || { echo "PUSH BLOCKED: could not read origin/main"; exit 1; }
 if ! python3 tools/gen/arabic_msa_gate.py --changed; then
