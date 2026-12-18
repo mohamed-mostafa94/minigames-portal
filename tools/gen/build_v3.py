@@ -90,7 +90,7 @@ def build(slug, out_dir):
             "name": strip(row.get("CRUMB")),
             "crumb": strip(row.get("CRUMB")),
             "crumb_site": SITE[lang],
-            "crumb_cat": (me.get("label") or me.get("cat") or ""),
+            "crumb_cat": strip(row.get("CHIP")) or (me.get("cat") or ""),
             "crumb_cat_slug": (me.get("cat") or ""),
             "sections": sections_from(row.get("PROSE"), h1),
         }
