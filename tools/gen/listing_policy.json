@@ -1,41 +1,16 @@
 {
-  "_note": "Listing visibility is separate from search indexing. These released games can be shown while they await verified play; these blocked games must stay off listings.",
-  "released_pending_play": [
-    "1-speed-click",
-    "bimka-the-master-of-destruction",
-    "car-crash-test-king",
-    "car-crush-realistic-destruction",
-    "car-destruction-king",
-    "cars-vs-keyboard",
-    "crazy-road-mountain-pass",
-    "deadly-descent",
-    "draw-crash-race",
-    "extreme-car-driving-simulator-classic",
-    "extreme-car-driving-stunts",
-    "flying-robot-transform-car-games",
-    "formula-car-circuit-racing",
-    "hustle--drift-in-zil",
-    "m5-cs-winter-drift",
-    "moto-escape-keyboard-1-speed",
-    "motorcycle-racer-road-mayhem",
-    "never-leave-the-road",
-    "obby-drive-your-car-as-far-as-possible",
-    "obby-supercar-race-on-keyboard",
-    "one-more-descent",
-    "pitbike-obby",
-    "road-chase-zombie-shooter",
-    "wrong-lane-on-the-edge"
-  ],
-  "blocked": [
-    "chase-road",
-    "fail-run-online",
-    "hatch-or-steal-online",
-    "medieval-pong",
-    "nuts-and-bolts-screw-puzzle",
-    "save-the-earth-with-slaps",
-    "sky-color-online-game",
-    "steal-a-bird",
-    "the-tribal-warrior-of-fortune",
-    "wild-horse-simulator-racing-games"
-  ]
+ "_note": "Listing visibility is separate from search indexing. Main, 18 Dec 2026 22:16: the 24 games that were in released_pending_play are removed from every listing and are NOT published (no game goes up without full content). Before this change, released_pending_play held those 24 slugs and fix_unpublished_cards.py therefore treated them as listable; rollback = restore the file from /tmp/listing_policy.before-20261218.json or git show HEAD:tools/gen/listing_policy.json. These blocked games must stay off listings.",
+ "released_pending_play": [],
+ "blocked": [
+  "chase-road",
+  "fail-run-online",
+  "hatch-or-steal-online",
+  "medieval-pong",
+  "nuts-and-bolts-screw-puzzle",
+  "save-the-earth-with-slaps",
+  "sky-color-online-game",
+  "steal-a-bird",
+  "the-tribal-warrior-of-fortune",
+  "wild-horse-simulator-racing-games"
+ ]
 }
