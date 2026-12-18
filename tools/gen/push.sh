@@ -186,6 +186,12 @@ if ! python3 tools/gen/check_icon_paths.py; then
   exit 1
 fi
 
+# Main, 18 Dec 2026 21:20: no listing surface may link a game that is not published. /games/ was
+# sending visitors and crawlers into 24 noindex pages, and the related-games blocks did it 858 times.
+if ! python3 tools/gen/check_listing_published.py; then
+  echo "PUSH BLOCKED: a listing links a game that is not published (see UNPUBLISHED above)."
+  exit 1
+fi
 if ! python3 tools/gen/tile_gate.py --changed; then
   echo "PUSH BLOCKED: a tile carries a cream or white band on its edge (see REJECT above)."
   exit 1
