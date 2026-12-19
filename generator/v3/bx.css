@@ -279,3 +279,10 @@ html[dir=rtl] .stage[data-portrait="1"] .st-frame iframe{transform:translateX(-5
 .ow-head img{width:80px;height:80px;border-radius:20px}
 .ow-shots{display:flex;gap:12px;overflow-x:auto;padding-bottom:8px}
 .ow-shots img{height:420px;max-height:60vh;width:auto;border-radius:16px;border:1px solid var(--line)}
+
+/* like / dislike under the game, as on Playgama */
+.rt{display:flex;gap:6px}
+.rt-b{padding:9px 12px}
+.rt-b svg{fill:none}
+.rt-b.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.rt-n:empty{display:none}

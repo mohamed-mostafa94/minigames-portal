@@ -458,7 +458,10 @@ def page_game(l, g, by_cat, games):
              f'<button class="st-x" id="fsx" type="button" aria-label="{esc(t(l, "exit_full"))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg><b>Box Games</b></button></div>'
              f'<div class="st-bar"><div class="st-name"><img src="{A(logo(g))}" alt="" width="40" height="40"><div><p class="st-title">{esc(name)}</p>'
              f'<a class="chip" href="{href(l, f"category/{c}/")}">{esc(CATDATA[c][l]["name"])}</a></div></div>'
-             f'<div class="st-act"><button class="abtn" id="shr" type="button"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>{esc(t(l, "share"))}</span></button>'
+             f'<div class="st-act"><span class="rt" id="rt" data-g="{g["slug"]}">'
+             f'<button class="abtn rt-b" data-v="1" type="button" aria-label="{esc(t(l, "like"))}"><svg viewBox="0 0 24 24"><path d="M7 10v10H4V10zm3 10h7.2a2 2 0 0 0 2-1.6l1.2-6A2 2 0 0 0 18.4 10H14l.8-4a1.8 1.8 0 0 0-3.3-1.3L10 9z"/></svg><b class="rt-n"></b></button>'
+             f'<button class="abtn rt-b" data-v="-1" type="button" aria-label="{esc(t(l, "dislike"))}"><svg viewBox="0 0 24 24" style="transform:rotate(180deg)"><path d="M7 10v10H4V10zm3 10h7.2a2 2 0 0 0 2-1.6l1.2-6A2 2 0 0 0 18.4 10H14l.8-4a1.8 1.8 0 0 0-3.3-1.3L10 9z"/></svg></button></span>'
+             f'<button class="abtn" id="shr" type="button"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>{esc(t(l, "share"))}</span></button>'
              f'<button class="abtn abtn-p" id="fs" type="button" data-on="{esc(t(l, "fullscreen"))}" data-off="{esc(t(l, "exit_full"))}"><svg class="fs-in" viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg><svg class="fs-out" viewBox="0 0 24 24"><path d="M4 9h5V4M20 9h-5V4M4 15h5v5M20 15h-5v5"/></svg><span>{esc(t(l, "fullscreen"))}</span></button></div></div></div>')
     side = ''.join(card(l, x) for x in rel[:12])
     under = ''.join(card(l, x) for x in rel[12:24])
@@ -721,14 +724,22 @@ def main():
     shutil.copy(HERE / 'pg-ads.v3.js', OUT / 'assets' / 'pg-ads.v3.js')
     shutil.copy(HERE / 'mark.v3.svg', OUT / 'assets' / 'mark.v3.svg')
     order = sorted(games.values(), key=lambda g: untag(g['lang']['en']['H1']).lower())
+    # popularity on the sites the games come from (popularity.json: rank on GameMonetize most-played,
+    # Playgama trending, GamePix quality); a game with no data sits after the ranked ones
+    popf = HERE / 'popularity.json'
+    pop = json.load(open(popf)) if popf.exists() else {}
+    size = {'gm': 2500, 'pg': 541, 'gp': 7680}
+    def score(g):
+        v = [pop[k][g['slug']] / size[k] for k in size if g['slug'] in pop.get(k, {})]
+        return min(v) if v else 2
+    order = sorted(order, key=lambda g: (score(g), untag(g['lang']['en']['H1']).lower()))
     listed = [g for g in order if g['slug'] not in NOINDEX]
     by_cat = {c: [g for g in listed if c in g.get('cats', [g['cat']])] for c in CATS}
     curated = json.load(open(HERE / 'featured.json'))['slugs'] if (HERE / 'featured.json').exists() else []
     # top picks: the site's own games first, then a steady mix from every category
-    own = [g for g in listed if g['slug'].startswith('box-games-') or 'saladin' in g['slug']]
-    mix = sorted(listed, key=lambda g: hashlib.md5(('pick' + g['slug']).encode()).hexdigest())
-    rr = [[g for g in mix if g['cat'] == c] for c in CATS]
-    spread = [x for grp in zip(*[r + [None] * 30 for r in rr]) for x in grp if x]
+    OWN = ['stronghold-saladin-online', 'arrowmiz', 'alnaji', 'box-games-jawahir', 'box-games-sudoku', 'snake-2026']
+    own = [games[x] for x in OWN if x in games and x not in NOINDEX]
+    spread = listed   # then the most played games, best first
     featured = [games[s] for s in curated if s in games] or list({g['slug']: g for g in own + spread}.values())[:18]
     n = 0
     urls = {l: [] for l in LANGS}

@@ -181,6 +181,28 @@
   ['fullscreenchange', 'webkitfullscreenchange'].forEach(function (ev) {
     doc.addEventListener(ev, function () { if (!(doc.fullscreenElement || doc.webkitFullscreenElement)) { stage.classList.remove('full'); root.classList.remove('lock'); } label(); });
   });
+  // ---- like / dislike: stored by /api/sig (one vote per visitor per game); the visitor's own pick shows at once
+  var rt = $('rt');
+  if (rt) {
+    var gs = rt.dataset.g, key = 'bg_rt_' + gs, mine = 0, likes = null;
+    try { mine = +localStorage.getItem(key) || 0; } catch (e) {}
+    var paint = function () {
+      rt.querySelectorAll('.rt-b').forEach(function (b) { b.classList.toggle('on', +b.dataset.v === mine); });
+      var n = rt.querySelector('.rt-n'); n.textContent = likes === null ? '' : String(likes);
+    };
+    fetch('/api/sig?g=' + encodeURIComponent(gs), { credentials: 'same-origin' }).then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (j) { if (j && j.react) { likes = j.react.like; paint(); } }).catch(function () {});
+    rt.addEventListener('click', function (e) {
+      var b = e.target.closest('.rt-b'); if (!b) return;
+      var v = +b.dataset.v, nv = mine === v ? 0 : v;
+      if (likes !== null) likes += (nv === 1 ? 1 : 0) - (mine === 1 ? 1 : 0);
+      mine = nv; try { localStorage.setItem(key, String(mine)); } catch (e2) {}
+      paint();
+      fetch('/api/sig', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ g: gs, kind: 'react', value: mine }) }).catch(function () {});
+    });
+    paint();
+  }
+
   $('shr').addEventListener('click', function () {
     var u = location.href.split('#')[0], t = doc.title;
     if (navigator.share) navigator.share({ title: t, url: u }).catch(function () {});

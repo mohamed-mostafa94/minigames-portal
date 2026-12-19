@@ -1,33 +1,159 @@
 {
-  "lang_short": {"en": "EN", "ar": "ع", "fr": "FR"},
-  "search": {"en": "Search games", "ar": "ابحث عن لعبة", "fr": "Rechercher un jeu"},
-  "random": {"en": "Random game", "ar": "لعبة عشوائية", "fr": "Jeu au hasard"},
-  "theme": {"en": "Day / night", "ar": "نهار / ليل", "fr": "Jour / nuit"},
-  "categories": {"en": "Categories", "ar": "الأقسام", "fr": "Catégories"},
-  "home": {"en": "Home", "ar": "الرئيسية", "fr": "Accueil"},
-  "site": {"en": "Box Games", "ar": "بوكس جيمز", "fr": "Box Games"},
-  "featured": {"en": "Top picks", "ar": "مختارات بوكس جيمز", "fr": "Nos coups de cœur"},
-  "all_games": {"en": "All games", "ar": "كل الألعاب", "fr": "Tous les jeux"},
-  "show_all": {"en": "Show all", "ar": "عرض الكل", "fr": "Tout voir"},
-  "n_games": {"en": "{0} games", "ar": "{0} لعبة", "fr": "{0} jeux"},
-  "read_more": {"en": "Read more", "ar": "اقرأ المزيد", "fr": "Lire la suite"},
-  "read_less": {"en": "Show less", "ar": "عرض أقل", "fr": "Réduire"},
-  "play": {"en": "Play", "ar": "العب الآن", "fr": "Jouer"},
-  "play_sub": {"en": "Free · No download · In your browser", "ar": "مجانًا · بدون تحميل · في المتصفح", "fr": "Gratuit · Sans téléchargement · Dans le navigateur"},
-  "fullscreen": {"en": "Full screen", "ar": "ملء الشاشة", "fr": "Plein écran"},
-  "exit_full": {"en": "Exit full screen", "ar": "الخروج من ملء الشاشة", "fr": "Quitter le plein écran"},
-  "share": {"en": "Share", "ar": "مشاركة", "fr": "Partager"},
-  "copied": {"en": "Link copied", "ar": "تم نسخ الرابط", "fr": "Lien copié"},
-  "more_like": {"en": "More games like this", "ar": "ألعاب مشابهة", "fr": "Jeux similaires"},
-  "about_game": {"en": "About {0}", "ar": "عن لعبة {0}", "fr": "À propos de {0}"},
-  "no_results": {"en": "No game found", "ar": "لا توجد لعبة بهذا الاسم", "fr": "Aucun jeu trouvé"},
-  "foot_about": {"en": "Free browser games in English, Arabic and French. No download, no sign-up: pick a game and play.", "ar": "ألعاب متصفح مجانية بالعربية والإنجليزية والفرنسية، بلا تحميل ولا تسجيل: اختر لعبة وابدأ اللعب.", "fr": "Des jeux gratuits dans le navigateur, en français, anglais et arabe. Sans téléchargement ni inscription : choisissez un jeu et jouez."},
-  "static": {
-    "about": {"en": "About us", "ar": "من نحن", "fr": "À propos"},
-    "faq": {"en": "FAQ", "ar": "الأسئلة الشائعة", "fr": "FAQ"},
-    "privacy": {"en": "Privacy policy", "ar": "سياسة الخصوصية", "fr": "Confidentialité"},
-    "terms": {"en": "Terms of use", "ar": "شروط الاستخدام", "fr": "Conditions d'utilisation"},
-    "cookie-policy": {"en": "Cookie policy", "ar": "سياسة ملفات الارتباط", "fr": "Politique des cookies"},
-    "contact": {"en": "Contact", "ar": "اتصل بنا", "fr": "Contact"}
+ "lang_short": {
+  "en": "EN",
+  "ar": "ع",
+  "fr": "FR"
+ },
+ "search": {
+  "en": "Search games",
+  "ar": "ابحث عن لعبة",
+  "fr": "Rechercher un jeu"
+ },
+ "random": {
+  "en": "Random game",
+  "ar": "لعبة عشوائية",
+  "fr": "Jeu au hasard"
+ },
+ "theme": {
+  "en": "Day / night",
+  "ar": "نهار / ليل",
+  "fr": "Jour / nuit"
+ },
+ "categories": {
+  "en": "Categories",
+  "ar": "الأقسام",
+  "fr": "Catégories"
+ },
+ "home": {
+  "en": "Home",
+  "ar": "الرئيسية",
+  "fr": "Accueil"
+ },
+ "site": {
+  "en": "Box Games",
+  "ar": "بوكس جيمز",
+  "fr": "Box Games"
+ },
+ "featured": {
+  "en": "Top picks",
+  "ar": "مختارات بوكس جيمز",
+  "fr": "Nos coups de cœur"
+ },
+ "all_games": {
+  "en": "All games",
+  "ar": "كل الألعاب",
+  "fr": "Tous les jeux"
+ },
+ "show_all": {
+  "en": "Show all",
+  "ar": "عرض الكل",
+  "fr": "Tout voir"
+ },
+ "n_games": {
+  "en": "{0} games",
+  "ar": "{0} لعبة",
+  "fr": "{0} jeux"
+ },
+ "read_more": {
+  "en": "Read more",
+  "ar": "اقرأ المزيد",
+  "fr": "Lire la suite"
+ },
+ "read_less": {
+  "en": "Show less",
+  "ar": "عرض أقل",
+  "fr": "Réduire"
+ },
+ "play": {
+  "en": "Play",
+  "ar": "العب الآن",
+  "fr": "Jouer"
+ },
+ "play_sub": {
+  "en": "Free · No download · In your browser",
+  "ar": "مجانًا · بدون تحميل · في المتصفح",
+  "fr": "Gratuit · Sans téléchargement · Dans le navigateur"
+ },
+ "fullscreen": {
+  "en": "Full screen",
+  "ar": "ملء الشاشة",
+  "fr": "Plein écran"
+ },
+ "exit_full": {
+  "en": "Exit full screen",
+  "ar": "الخروج من ملء الشاشة",
+  "fr": "Quitter le plein écran"
+ },
+ "share": {
+  "en": "Share",
+  "ar": "مشاركة",
+  "fr": "Partager"
+ },
+ "copied": {
+  "en": "Link copied",
+  "ar": "تم نسخ الرابط",
+  "fr": "Lien copié"
+ },
+ "more_like": {
+  "en": "More games like this",
+  "ar": "ألعاب مشابهة",
+  "fr": "Jeux similaires"
+ },
+ "about_game": {
+  "en": "About {0}",
+  "ar": "عن لعبة {0}",
+  "fr": "À propos de {0}"
+ },
+ "no_results": {
+  "en": "No game found",
+  "ar": "لا توجد لعبة بهذا الاسم",
+  "fr": "Aucun jeu trouvé"
+ },
+ "foot_about": {
+  "en": "Free browser games in English, Arabic and French. No download, no sign-up: pick a game and play.",
+  "ar": "ألعاب متصفح مجانية بالعربية والإنجليزية والفرنسية، بلا تحميل ولا تسجيل: اختر لعبة وابدأ اللعب.",
+  "fr": "Des jeux gratuits dans le navigateur, en français, anglais et arabe. Sans téléchargement ni inscription : choisissez un jeu et jouez."
+ },
+ "static": {
+  "about": {
+   "en": "About us",
+   "ar": "من نحن",
+   "fr": "À propos"
+  },
+  "faq": {
+   "en": "FAQ",
+   "ar": "الأسئلة الشائعة",
+   "fr": "FAQ"
+  },
+  "privacy": {
+   "en": "Privacy policy",
+   "ar": "سياسة الخصوصية",
+   "fr": "Confidentialité"
+  },
+  "terms": {
+   "en": "Terms of use",
+   "ar": "شروط الاستخدام",
+   "fr": "Conditions d'utilisation"
+  },
+  "cookie-policy": {
+   "en": "Cookie policy",
+   "ar": "سياسة ملفات الارتباط",
+   "fr": "Politique des cookies"
+  },
+  "contact": {
+   "en": "Contact",
+   "ar": "اتصل بنا",
+   "fr": "Contact"
   }
+ },
+ "like": {
+  "en": "Like",
+  "ar": "أعجبني",
+  "fr": "J'aime"
+ },
+ "dislike": {
+  "en": "Dislike",
+  "ar": "لم يعجبني",
+  "fr": "Je n'aime pas"
+ }
 }
