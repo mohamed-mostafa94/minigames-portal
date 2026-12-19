@@ -157,6 +157,17 @@ body.stage-full .wrap{max-width:none;padding:0 12px}
 </style>
 <link rel="preload" href="/assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/cairo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style data-fx="card43">
+/* Main, 19 Dec 2026: the 4:3 card, behind a flag so the square card stays the default until he
+   answers. data-cardshape="43" on <html> is the whole switch. The image is the square icon
+   extended left and right by its own edge column (tools/gen/make_43_icons.py) - no new icon run.
+   An icon whose edge cannot be repeated gets its own blurred, darkened copy behind it and the
+   square icon centred on top, so nothing is distorted and no seam is drawn. */
+html[data-cardshape="43"] .c43 img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:12px;background:#12161C}
+html[data-cardshape="43"] .c43.bl{position:relative}
+html[data-cardshape="43"] .c43.bl img{width:62%;margin:0 auto;aspect-ratio:1;object-fit:contain;position:relative;z-index:1;border-radius:10px;background:transparent}
+html[data-cardshape="43"] .c43.bl::before{content:"";position:absolute;inset:0;border-radius:12px;background-image:var(--i);background-size:cover;background-position:center;filter:blur(16px) brightness(.5) saturate(1.1);transform:scale(1.06);z-index:0}
+</style>
 </head>
 <body>
 <header class="top"><div class="wrap row">
@@ -244,9 +255,13 @@ var T = {
 function cards(lang, list){
   list = list || GAMES;
   var t=T[lang];
+  var wide = document.documentElement.getAttribute('data-cardshape')==='43';
   return list.map(function(g){
     var nm = (g[0] && g[0][lang]) || (g[0] && g[0].en) || g[1];
-    return '<a href="/game/'+g[1]+'/" title="'+nm+'"><img src="'+(g[2]||'')+'" alt="'+nm+'" width="240" height="240" loading="lazy"><span>'+nm+'</span></a>';
+    var sq = g[2]||'', f43 = g[3]||'', edge = g[4];
+    var src = (wide && f43) ? f43 : sq;
+    var cls = wide ? (' c43' + ((!f43 && edge) ? ' bl' : '')) : '';
+    return '<a class="'+cls.trim()+'" href="/game/'+g[1]+'/" title="'+nm+'"'+(wide?' style="--i:url('+sq+')"':'')+'><img src="'+src+'" alt="'+nm+'" width="'+(wide&&f43?320:240)+'" height="240" loading="lazy"><span>'+nm+'</span></a>';
   }).join('');
 }
 function esc(s){return String(s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}

@@ -68,6 +68,9 @@ def build(slug, out_dir):
     rows = load_rows()
     SHIPPED = shipped_assets()
     ICONS = json.loads(pathlib.Path("/tmp/iconmap.json").read_text()) if pathlib.Path("/tmp/iconmap.json").exists() else {}
+    # the 4:3 card image and which icons cannot be extended that way (tools/gen/make_43_icons.py).
+    # Absent file = every card falls back to the square icon, so the page is never wrong, only square.
+    I43 = json.loads((GEN / "icon43.json").read_text()) if (GEN / "icon43.json").exists() else {}
     cat = {g["slug"]: g for g in json.loads((GEN / "catalogue.json").read_text(encoding="utf-8"))["games"]}
     me = cat.get(slug, {})
     same = [g for g in cat.values() if g.get("cat") == me.get("cat") and g["slug"] != slug and g["slug"] not in HOLD]
@@ -94,7 +97,11 @@ def build(slug, out_dir):
             icon = (ICONS.get(g["slug"]) or ["", ""])[0]
             if not icon or icon not in SHIPPED:
                 icon = "/assets/icons/v2/%s-240.webp" % g["slug"]
-            out.append([label, g["slug"], icon])
+            e43 = I43.get(g["slug"]) or {}
+            f43 = e43.get("file") or ""
+            if f43 and f43 not in SHIPPED:
+                f43 = ""
+            out.append([label, g["slug"], icon, f43, 1 if e43.get("edge") else 0])
         return json.dumps(out, ensure_ascii=False)
 
     data = {}

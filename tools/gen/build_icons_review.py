@@ -7,7 +7,7 @@ page states how many it holds.
 
     python3 tools/gen/build_icons_review.py [--out DIR]
 """
-import json, pathlib, re, subprocess, html
+import json, os, pathlib, re, subprocess, html
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 GEN = ROOT / "tools" / "gen"
@@ -25,11 +25,21 @@ def shipped():
 
 
 def main():
+    # The list of games that carry OUR icon. Never a filename pattern: every publisher icon on the
+    # site is a versioned file too, which is how a v15 filter once counted 391 publisher icons as
+    # house icons. Main's ledger is the only source, and it grows, so it is read every run.
+    ledger = pathlib.Path(os.environ.get("KEPT_SLUGS", "/downloads/kept-slugs.txt"))
+    kept = [l.strip() for l in ledger.read_text(encoding="utf-8").splitlines()
+            if l.strip() and not l.startswith("#")]
     icons = json.loads(pathlib.Path("/tmp/iconmap.json").read_text())
     cat = {g["slug"]: g for g in json.loads((GEN / "catalogue.json").read_text(encoding="utf-8"))["games"]}
     have = shipped()
     rows = []
-    for slug, (i240, i120) in icons.items():
+    for slug in kept:
+        pair = icons.get(slug)
+        if not pair:
+            continue
+        i240, i120 = pair
         if i240 in have and i120 in have and slug in cat:
             rows.append((slug, cat[slug], i240, i120))
     rows.sort(key=lambda r: r[1].get("cat") or "")
@@ -71,7 +81,7 @@ def main():
         p = out_dir / sub / "index.html"
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(page, encoding="utf-8")
-        print("wrote", p, len(page), "bytes |", len(rows), "cards")
+        print("wrote", p, len(page), "bytes |", len(rows), "cards | ledger", len(kept))
 
 
 if __name__ == "__main__":
