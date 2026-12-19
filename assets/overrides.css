@@ -906,3 +906,7 @@ body.kh-fs .stage,body.kh-fs .stage-frame{background:#1D1C26!important}
 /* The page's own rule for the slot outranks .pg-ad-1.kh-ad-empty (measured: display stayed block and
    the empty box kept its 250px). Raised specificity, same intent. */
 :root[data-theme] body .pg-ad-1.kh-ad-empty{display:none!important}
+/* The slot's display is written inline with !important by the page's own ad script, and no stylesheet
+   can beat that. Its height is not written inline, so the empty box is collapsed by height instead -
+   the column loses the space either way. */
+:root[data-theme] body .pg-ad-1.kh-ad-empty{height:0!important;min-height:0!important;max-height:0!important;padding:0!important;margin:0!important;overflow:hidden!important;border:0!important}
