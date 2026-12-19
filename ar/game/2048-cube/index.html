@@ -346,7 +346,7 @@ playBtn.addEventListener('click',function(){
 });
 function sbText(lang){
   var L={en:{fs:'Fullscreen',ex:'Exit fullscreen',share:'Share',back:'Back',copied:'Copied'},
-         ar:{fs:'ملء الشاشة',ex:'خروج من ملء الشاشة',share:'مشاركة',back:'رجوع',copied:'اتنسخ'},
+         ar:{fs:'ملء الشاشة',ex:'خروج من ملء الشاشة',share:'مشاركة',back:'رجوع',copied:'تم النسخ'},
          fr:{fs:'Plein écran',ex:'Quitter le plein écran',share:'Partager',back:'Retour',copied:'Copié'}};
   var t=L[lang]||L.en;
   var full=!!document.fullscreenElement;
@@ -369,7 +369,7 @@ document.getElementById('sbShare').addEventListener('click',function(){
   var u=location.href, t=document.title, btn=document.getElementById('sbShare'), l=btn.querySelector('.lbl');
   if(navigator.share){ navigator.share({title:t,url:u}).catch(function(){}); return; }
   if(navigator.clipboard&&l){ navigator.clipboard.writeText(u).then(function(){
-    l.textContent=(document.documentElement.lang==='ar'?'اتنسخ':(document.documentElement.lang==='fr'?'Copié':'Copied'));
+    l.textContent=(document.documentElement.lang==='ar'?'تم النسخ':(document.documentElement.lang==='fr'?'Copié':'Copied'));
     setTimeout(function(){ sbText(document.documentElement.lang); },1400);
   }).catch(function(){}); }
 });

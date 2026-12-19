@@ -801,3 +801,13 @@ html body .stage .poster .poster-logo{
   html body .stage .poster .play-circle{width:44px!important;height:44px!important}
   html body .stage .poster .play-sub{display:none!important}
 }
+
+/* 19 Dec 2026: every page gets one of four colour washes picked from a hash of its path
+   (body.bg1-4, generated in tools/gen/b2.py). Over the near-black dark background that reads as a
+   faint glow. Over the light --bg #F4F5F7 the orange wash read as a cream page beside an
+   indigo-white one, and the same template looked like two different sites. The wash now lives in
+   dark mode only: light mode is one flat #F4F5F7 on every page, whatever wash the path earned. */
+html[data-theme="light"] body.bg1,
+html[data-theme="light"] body.bg2,
+html[data-theme="light"] body.bg3,
+html[data-theme="light"] body.bg4{background:var(--bg,#F4F5F7)!important}
