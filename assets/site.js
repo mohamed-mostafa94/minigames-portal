@@ -617,9 +617,15 @@
       }
       if(H===null||S<0.08){ H=232; S=0.14; }
       S=Math.min(0.55,Math.max(0.32,S));
-      stage.style.setProperty('--pc1',hsl2hex(H-8,S,0.34));
-      stage.style.setProperty('--pc2',hsl2hex(H,S,0.20));
-      stage.style.setProperty('--pc3',hsl2hex(H+6,S,0.11));
+      var c1=hsl2hex(H-8,S,0.34), c2=hsl2hex(H,S,0.20), c3=hsl2hex(H+6,S,0.11);
+      stage.style.setProperty('--pc1',c1);
+      stage.style.setProperty('--pc2',c2);
+      stage.style.setProperty('--pc3',c3);
+      /* the gradient goes inline on the poster itself: a var() inside a stylesheet gradient is
+         dropped as invalid at computed-value time when the variable is not set yet, and that left
+         the poster transparent over the game while it loaded. */
+      var posterEl=document.getElementById('poster');
+      if(posterEl) posterEl.style.backgroundImage='linear-gradient(158deg,'+c1+' 0%,'+c2+' 58%,'+c3+' 100%)';
     }catch(e){}
   }
   if(logo.complete&&logo.naturalWidth) run();

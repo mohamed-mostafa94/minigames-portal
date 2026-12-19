@@ -772,14 +772,17 @@ img[data-src]{background:linear-gradient(135deg,#242a33 0%,#1b2027 100%);box-sha
    that failed to load, so the poster now carries no photograph at all: its background is one of
    the game's own colours as a gradient, taken from the game's 240px icon by assets/site.js, and
    the icon itself is the subject, framed like the site's own cards (cream ring, rounded corner).
-   Without the script the two defaults below still give a dark violet panel, so the poster never
-   waits on JS to look finished. */
+   The stylesheet owns only the flat colour: a var() inside the gradient was dropped as invalid at
+   computed-value time and left the poster see-through over the loading game, so the gradient is
+   written inline by site.js where nothing can out-rank it, and the flat #241540 panel holds the
+   poster opaque from the first paint. */
 html body .stage .poster{
-  background:linear-gradient(158deg,var(--pc1,#3b2560) 0%,var(--pc2,#251540) 58%,var(--pc3,#120a1e) 100%)!important}
+  background-color:#241540!important;background-image:none!important}
 html body .stage .poster .poster-bg{display:none!important}
 html body .stage .poster .poster-veil{background:none!important}
 html body .stage .poster .poster-logo{
-  width:200px!important;height:200px!important;border:4px solid #FAF4E1!important;
+  width:200px!important;height:200px!important;max-width:200px!important;max-height:200px!important;
+  border:4px solid #FAF4E1!important;
   border-radius:20px!important;object-fit:contain!important;background:#0B1220!important;
   box-shadow:0 18px 44px rgba(0,0,0,.55)!important}
 /* On a 236px phone frame a 140px icon plus the play button and two lines do not fit at the old
@@ -787,7 +790,7 @@ html body .stage .poster .poster-logo{
    measures 140+6+44+6+18+6+14 = 234 and still leaves the whole poster as the tap target. */
 @media (max-width:759px){
   html body .stage .poster{gap:6px!important}
-  html body .stage .poster .poster-logo{width:140px!important;height:140px!important;border-width:3px!important;border-radius:16px!important}
+  html body .stage .poster .poster-logo{width:140px!important;height:140px!important;max-width:140px!important;max-height:140px!important;border-width:3px!important;border-radius:16px!important}
   html body .stage .poster .play-circle{width:44px!important;height:44px!important}
   html body .stage .poster .play-sub{display:none!important}
 }
