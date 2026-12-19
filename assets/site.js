@@ -625,7 +625,7 @@
          dropped as invalid at computed-value time when the variable is not set yet, and that left
          the poster transparent over the game while it loaded. */
       var posterEl=document.getElementById('poster');
-      if(posterEl) posterEl.style.backgroundImage='linear-gradient(158deg,'+c1+' 0%,'+c2+' 58%,'+c3+' 100%)';
+      if(posterEl) posterEl.style.setProperty('background-image','linear-gradient(158deg,'+c1+' 0%,'+c2+' 58%,'+c3+' 100%)','important');
     }catch(e){}
   }
   if(logo.complete&&logo.naturalWidth) run();

@@ -777,7 +777,7 @@ img[data-src]{background:linear-gradient(135deg,#242a33 0%,#1b2027 100%);box-sha
    written inline by site.js where nothing can out-rank it, and the flat #241540 panel holds the
    poster opaque from the first paint. */
 html body .stage .poster{
-  background-color:#241540!important;background-image:none!important}
+  background-color:#241540!important}
 html body .stage .poster .poster-bg{display:none!important}
 html body .stage .poster .poster-veil{background:none!important}
 html body .stage .poster .poster-logo{
