@@ -524,7 +524,7 @@ def page_game(l, g, by_cat, games):
     shot = A(thumb(g))   # small (about 10 KB) and blurred behind the logo anyway
     stage = (f'<div class="qr" id="qr" hidden><div class="qr-in"><b>{esc(t(l, "on_phone"))}</b><div id="qrc"></div><p>{esc(t(l, "qr_note"))}</p><button type="button" class="abtn" id="qrx">✕</button></div></div>'
              f'<div class="stage" id="stage" style="--ar:{aspect}" data-portrait="{1 if g["portrait"] else 0}">'
-             f'<div class="st-frame" style="--bg:url({shot})"><iframe id="gf" title="{esc(name)}" data-src="{esc(src)}" allow="fullscreen; autoplay; gamepad; clipboard-write" allowfullscreen></iframe>'
+             f'<div class="st-frame" style="--bg:url({shot})"><iframe id="gf" title="{esc(name)}" data-src="{esc(src)}" allow="fullscreen; autoplay; gamepad; clipboard-write" allowfullscreen></iframe><i class="st-grip" aria-hidden="true"></i>'
              f'<button class="st-poster" id="play" type="button" aria-label="{esc(t(l, "play"))} {esc(name)}">'
              f'<img class="st-bg" src="{shot}" alt="" aria-hidden="true" decoding="async">'
              f'<img class="st-ic" src="{A(logo(g))}" alt="{esc(name)}" width="240" height="240" decoding="async" fetchpriority="high">'

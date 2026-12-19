@@ -353,5 +353,15 @@ html[dir=rtl] .stage[data-portrait="1"] .st-frame iframe{transform:translateX(-5
 }
 /* a tall game on a phone held upright, out of full screen: it takes the screen's height so all of it can be played */
 @media (max-width:720px) and (orientation:portrait){
-  .stage.on[data-portrait="1"]:not(.full):not(:fullscreen) .st-frame{height:calc(100vh - 24px);height:calc(100dvh - 24px);max-height:none!important}
+  .stage.on[data-portrait="1"]:not(.full):not(:fullscreen) .st-frame{height:calc(100vh - 60px);height:calc(100dvh - 60px);max-height:none!important}
 }
+/* when a game has grown to the phone's screen, a strip at the edge stays for scrolling the page (the game itself keeps every touch) */
+.st-grip{display:none}
+@media (max-width:720px) and (orientation:portrait){
+  .stage.on[data-portrait="1"]:not(.full):not(:fullscreen) .st-grip{display:block}
+}
+@media (pointer:coarse) and (max-height:520px) and (orientation:landscape){
+  .stage.on:not(.full):not(:fullscreen) .st-grip{display:block}
+}
+.st-grip{position:absolute;z-index:3;top:0;bottom:0;right:0;width:22px;touch-action:pan-y;background:linear-gradient(90deg,transparent,rgba(0,0,0,.28))}
+.st-grip::after{content:"";position:absolute;top:50%;left:50%;width:5px;height:56px;margin:-28px 0 0 -2.5px;border-radius:3px;background:rgba(255,255,255,.75);box-shadow:0 0 0 1px rgba(0,0,0,.25)}
