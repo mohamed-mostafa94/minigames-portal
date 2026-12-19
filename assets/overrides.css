@@ -937,3 +937,11 @@ body.kh-fs .stage,body.kh-fs .stage-frame{background:#1D1C26!important}
   .b2-play.b2-play.b2-play.b2-play>.b2-rail-r .b2-ic{width:300px!important;height:169px!important;border-radius:14px!important}
   .b2-play.b2-play.b2-play.b2-play>.b2-rail-r .b2-ic:nth-child(n+4){display:none!important}
 }
+
+/* 2026-12-19: the right column's tiles are absolutely placed inside the rail, so the rail itself
+   measured 4px tall and its three tiles spilled downward past the column. Give the rail real rows. */
+@media (min-width:1000px){
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-r{grid-auto-rows:169px!important;height:auto!important;align-content:start!important}
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-r>.b2-ic{position:relative!important;top:auto!important;left:auto!important;
+    right:auto!important;bottom:auto!important;display:flex!important}
+}
