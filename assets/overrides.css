@@ -1064,3 +1064,12 @@ body.kh-fs .stage,body.kh-fs .stage-frame{background:#1D1C26!important}
   .poster .poster-brand,.poster .poster-name{display:inline-block!important;white-space:nowrap!important;
     max-width:46%!important;overflow:hidden!important;text-overflow:ellipsis!important}
 }
+
+/* 2026-12-19, reverted within the same run: making the poster a block to line the lockup up broke
+   the flex centring that holds the picture and the play control - measured, the art jumped to the
+   top-right and the name landed on the button. A line above the picture needs its own markup, not
+   a display change on the button. Until that is built, the phone keeps the clean picture. */
+@media (max-width:820px){
+  .poster{display:flex!important;padding-top:0!important;overflow:hidden!important}
+  .poster .poster-brand,.poster .poster-name{display:none!important}
+}
