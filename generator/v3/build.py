@@ -59,6 +59,33 @@ def A(path):
 # ------------------------------------------------------------------ games
 SKIPPED = []
 CATALOGUE = {}
+
+
+def handmade_row(l, slug):
+    """a game page written by hand (no data row): its head, title, player and text, read from the page itself"""
+    f = SRC / PRE[l] / 'game' / slug / 'index.html'
+    if not f.exists():
+        return None
+    src = f.read_text(encoding='utf-8')
+    hd = src.split('</head>')[0]
+    keep = ''.join(re.findall(r'<title>.*?</title>|<meta name="description"[^>]*>|<link rel="(?:canonical|alternate)"[^>]*>'
+                              r'|<meta property="og:(?!type|site_name)[^"]*"[^>]*>|<meta name="twitter:[^"]*"[^>]*>'
+                              r'|<script type="application/ld\+json">.*?</script>', hd, re.S))
+    h1 = re.search(r'<h1[^>]*>.*?</h1>', src, re.S)
+    fr = re.search(r'<iframe[^>]*id="gameFrame"[^>]*>', src)
+    if not (h1 and fr):
+        return None
+    icon = re.search(r'/assets/icons/v2/' + re.escape(slug) + r'-240[^"?]*', src)
+    poster = f'<img class="poster-logo" src="{icon.group(0)}">' if icon else ''
+    i = src.find('<div class="article">')
+    art = ''
+    if i >= 0:
+        depth, j = 0, i
+        for x in re.finditer(r'<(/?)div\b[^>]*>', src[i:]):
+            depth += -1 if x.group(1) else 1
+            if depth == 0:
+                art = src[i:i + x.end()]; break
+    return {'TITLE': keep, 'H1': h1.group(0), 'FRAME': fr.group(0), 'POSTER': poster, 'PROSE': art, 'CTRL': '', 'CHIP': ''}
 # the image files that really exist (git ls-tree -r --name-only HEAD assets > assets-list.txt);
 # a page never points at a picture that is not there
 _AL = HERE / 'assets-list.txt'
@@ -132,8 +159,13 @@ def load_games():
         if slug in HELD:
             NOINDEX.add(slug)
         if 'esc(' in r.get('H1', '') or not (r.get('FRAME') or r.get('STAGE')):
-            SKIPPED.append(slug)  # a hand-made page in the repo, left as it is
-            continue
+            made = {x: handmade_row(x, slug) for x in LANGS}
+            if not all(made.values()):
+                SKIPPED.append(slug)  # a hand-made page we cannot read: left as it is
+                continue
+            for x in LANGS:
+                rows[x][PRE[x] + key] = made[x]
+            r = made['en']
         g = {'slug': slug, 'lang': {}}
         frame_html = r.get('FRAME') or r.get('STAGE', '')
         poster_html = r.get('POSTER') or r.get('STAGE_POSTER', '') + r.get('STAGE', '')
@@ -454,6 +486,27 @@ def page_game(l, g, by_cat, games):
     return h + '<body class="pg-game">' + body + footer(l)
 
 
+def listing_paths(l):
+    base = SRC / PRE[l]
+    out = []
+    for top in ('games', 'games-without-download', 'computer-games', 'games-like', 'tag'):
+        d = base / top
+        if (d / 'index.html').exists():
+            out.append(top)
+        if d.is_dir():
+            out += [f'{top}/{x.name}' for x in sorted(d.iterdir()) if (x / 'index.html').exists()]
+    return out
+
+
+def own_paths(l):
+    base = SRC / PRE[l] / 'from-box-games'
+    out = ['from-box-games'] if (base / 'index.html').exists() else []
+    if base.is_dir():   # only the pages about an app or a game; the game builds themselves stay as they are
+        out += [f'from-box-games/{x.name}' for x in sorted(base.iterdir())
+                if (x / 'index.html').exists() and 'ow-head' in (x / 'index.html').read_text(encoding='utf-8', errors='ignore')]
+    return out
+
+
 def page_static(l, name):
     """about, faq, privacy, terms, cookie-policy, contact: their own head and text, kept word for word,
     inside the new header and footer."""
@@ -473,6 +526,113 @@ def page_static(l, name):
     title = untag(re.search(r'<h1[^>]*>(.*?)</h1>', inner, re.S).group(1)) if '<h1' in inner else name
     crumbs = f'<nav class="crumbs" aria-label="breadcrumb"><a href="{href(l)}">{esc(t(l, "home"))}</a><span>›</span><span>{esc(title)}</span></nav>'
     return h + '<body class="pg-static">' + header(l, name + '/') + f'<main class="mn mn-s">{crumbs}<article class="txt page-txt">{inner}</article></main>' + footer(l)
+
+
+def old_page(l, rel):
+    """read a page of the current site: (its head, kept word for word; its <main>), or None"""
+    f = SRC / PRE[l] / rel / 'index.html' if not rel.endswith('.html') else SRC / PRE[l] / rel
+    if not f.exists():
+        return None
+    src = f.read_text(encoding='utf-8')
+    hd = src.split('</head>')[0]
+    keep = ''.join(re.findall(r'<title>.*?</title>|<meta name="description"[^>]*>|<meta name="robots"[^>]*>|<link rel="(?:canonical|alternate)"[^>]*>'
+                              r'|<meta property="og:(?!type|site_name)[^"]*"[^>]*>|<meta name="twitter:[^"]*"[^>]*>'
+                              r'|<script type="application/ld\+json">.*?</script>', hd, re.S))
+    main = re.search(r'<main[^>]*>(.*?)</main>', src, re.S)
+    return keep, (main.group(1) if main else '')
+
+
+def block(htm, cls):
+    """the inner HTML of the first <div|section class="cls ..."> with its own closing tag"""
+    m = re.search(r'<(div|section)\b[^>]*class="' + re.escape(cls) + r'(?:\s[^"]*)?"[^>]*>', htm)
+    if not m:
+        return ''
+    tag, depth, i = m.group(1), 1, m.end()
+    for x in re.finditer(r'<(/?)' + tag + r'\b[^>]*>', htm[i:]):
+        depth += -1 if x.group(1) else 1
+        if depth == 0:
+            return htm[i:i + x.start()]
+    return htm[i:]
+
+
+def keep_head(l, keep, robots_from_page=True):
+    own = re.search(r'<meta name="robots" content="([^"]*)"[^>]*>', keep)
+    keep = re.sub(r'<meta name="robots"[^>]*>', '', keep)
+    h = head(l, title='', desc='', canonical_path='', alt_paths='', raw={'TITLE': keep})
+    if own and 'noindex' in own.group(1) and not PREVIEW:   # the page's own decision: a noindex page stays noindex
+        h = h.replace('content="index,follow,max-image-preview:large"', 'content="noindex,follow"', 1)
+    return h
+
+
+def crumbs_for(l, title):
+    return f'<nav class="crumbs" aria-label="breadcrumb"><a href="{href(l)}">{esc(t(l, "home"))}</a><span>›</span><span>{esc(title)}</span></nav>'
+
+
+def page_listing(l, rel, games):
+    """the lists of the current site (all games, tags, games without download, ...): their own words,
+    the games as the new cards"""
+    got = old_page(l, rel)
+    if not got:
+        return None
+    keep, main = got
+    h1 = re.search(r'<h1[^>]*>(.*?)</h1>', main, re.S)
+    title = untag(h1.group(1)) if h1 else rel
+    if 'class="b2-g"' not in main:    # an article page: kept as it is, in the new frame
+        inner = re.sub(r'<style[^>]*>.*?</style>', '', fix_html(main), flags=re.S)
+        return keep_head(l, keep) + '<body class="pg-static">' + header(l, rel + '/') + \
+            f'<main class="mn mn-s">{crumbs_for(l, title)}<article class="txt page-txt">{inner}</article></main>' + footer(l)
+    lead = block(main, 'b2-lead')
+    grid = block(main, 'b2-g')
+    seen, cards = set(), []
+    for slug in re.findall(r'/game/([a-z0-9-]+)/', grid):
+        if slug in games and slug not in seen and slug not in NOINDEX:
+            seen.add(slug); cards.append(card(l, games[slug], len(cards) > 11))
+    body_txt = fix_html(block(main, 'b2-body'))
+    body_txt = re.sub(r'<style[^>]*>.*?</style>', '', body_txt, flags=re.S)
+    out = (f'<main class="mn">{crumbs_for(l, title)}<section class="hero"><h1>{esc(title)}</h1>'
+           f'<div class="lead">{fix_html(lead)}</div><small>{esc(t(l, "n_games", len(cards)))}</small></section>'
+           f'<div class="grid">{"".join(cards)}</div>{ad("list", "ad-2")}')
+    if untag(body_txt):
+        out += (f'<section class="txt bx-fold">{body_txt}<button type="button" class="bx-more" data-more="{esc(t(l, "read_more"))}" '
+                f'data-less="{esc(t(l, "read_less"))}">{esc(t(l, "read_more"))}</button></section>')
+    return keep_head(l, keep) + '<body class="pg-list">' + header(l, rel + '/') + out + '</main>' + footer(l)
+
+
+def page_own(l, rel):
+    """From Box Games (our own games and apps): its own words and pictures, in the new frame"""
+    got = old_page(l, rel)
+    if not got:
+        return None
+    keep, main = got
+    inner = re.sub(r'<style[^>]*>.*?</style>', '', fix_html(main), flags=re.S)
+    h1 = re.search(r'<h1[^>]*>(.*?)</h1>', inner, re.S)
+    title = untag(h1.group(1)) if h1 else 'Box Games'
+    return keep_head(l, keep) + '<body class="pg-own">' + header(l, rel + '/') + \
+        f'<main class="mn">{crumbs_for(l, title)}<div class="own">{inner}</div></main>' + footer(l)
+
+
+def page_search(l, rel, featured):
+    got = old_page(l, rel)
+    keep = got[0] if got else f'<title>{esc(t(l, "search"))} | Box Games</title>'
+    return keep_head(l, keep) + '<body class="pg-search">' + header(l, rel + '/') + \
+        (f'<main class="mn">{crumbs_for(l, t(l, "search"))}<section class="hero"><h1>{esc(t(l, "search"))}</h1>'
+         f'<input type="search" id="q2" class="q2" placeholder="{esc(t(l, "search"))}" aria-label="{esc(t(l, "search"))}" autocomplete="off" autofocus></section>'
+         f'<div class="grid" id="q2res" data-none="{esc(t(l, "no_results"))}"></div>'
+         f'<div id="q2pop">{row(l, t(l, "featured"), featured[:18], None, "star")}</div></main>') + footer(l)
+
+
+def page_404(l, featured):
+    got = old_page(l, '404.html')
+    keep = got[0] if got else '<title>404 | Box Games</title>'
+    keep = re.sub(r'<link rel="(?:canonical|alternate)"[^>]*>', '', keep)
+    keep += '<meta name="robots" content="noindex">'
+    msg = {'en': ('Page not found', 'That address does not exist on Box Games. Every game is one tap away.'),
+           'ar': ('الصفحة غير موجودة', 'هذا العنوان غير موجود على بوكس جيمز، وكل الألعاب على بعد ضغطة واحدة.'),
+           'fr': ('Page introuvable', "Cette adresse n'existe pas sur Box Games. Tous les jeux sont à un clic.")}[l]
+    return keep_head(l, keep, False) + '<body class="pg-404">' + header(l, '') + \
+        (f'<main class="mn"><section class="hero"><h1>{esc(msg[0])}</h1><p>{esc(msg[1])}</p></section>'
+         f'{row(l, t(l, "featured"), featured[:18], None, "star")}</main>') + footer(l)
+
 
 
 # ------------------------------------------------------------------ build
@@ -587,12 +747,22 @@ def main():
             pg = page_static(l, name)
             if pg:
                 put(f'{name}/', pg)
+        for rel in listing_paths(l):
+            pg = page_listing(l, rel, games)
+            if pg:
+                put(f'{rel}/', pg)
+        for rel in own_paths(l):
+            pg = page_own(l, rel)
+            if pg:
+                put(f'{rel}/', pg)
+        put('search/', page_search(l, 'search', featured))
+        (OUT / PRE[l] / '404.html').write_text(page_404(l, featured), encoding='utf-8')
         for g in order:
             put(f'game/{g["slug"]}/', page_game(l, g, by_cat, games))
             if g['slug'] in NOINDEX:
                 urls[l].pop()
         # the search list: small, loaded on first use
-        idx = [[g['slug'], gname(l, g), A(logo(g)), g['cat'], untag(g['lang']['en']['H1'])] for g in listed]
+        idx = [[g['slug'], gname(l, g), A(logo(g)), g['cat'], untag(g['lang']['en']['H1']), A(thumb(g))] for g in listed]
         (OUT / 'assets' / f'bx-index-{l}.json').write_text(json.dumps(idx, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     # sitemaps: one per language plus the index; the static pages are listed too (they live in the repo)
     for l in LANGS:

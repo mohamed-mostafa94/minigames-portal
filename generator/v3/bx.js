@@ -83,6 +83,27 @@
     } else lazy.forEach(put);
   }
 
+  // ---- the search page: results as cards, as you type
+  var q2 = $('q2');
+  if (q2) {
+    var box = $('q2res'), pop = $('q2pop');
+    var esc = function (x) { return String(x).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+    var run = function () {
+      var v = q2.value.trim();
+      if (!v) { box.innerHTML = ''; pop.hidden = false; return; }
+      games(function (g) {
+        var n = norm(v), hits = g.filter(function (x) { return norm(x[1] + ' ' + (x[4] || '')).indexOf(n) >= 0; }).slice(0, 60);
+        pop.hidden = true;
+        box.innerHTML = hits.length ? hits.map(function (x) {
+          return '<a class="cd" href="' + PRE + 'game/' + x[0] + '/"><span class="cd-im"><img src="' + esc(x[5] || x[2]) + '" alt="" width="480" height="360" loading="lazy"></span><span class="cd-t">' + esc(x[1]) + '</span></a>';
+        }).join('') : '<p class="none">' + esc(box.dataset.none) + '</p>';
+      });
+    };
+    q2.addEventListener('input', run);
+    var qs = new URLSearchParams(location.search).get('q');
+    if (qs) { q2.value = qs; run(); }
+  }
+
   // ---- rows: arrows on a computer
   doc.querySelectorAll('.rw').forEach(function (r) {
     var s = r.querySelector('.rw-s'), rtl = root.dir === 'rtl';
