@@ -39,7 +39,7 @@ SKIP_PREFIXES = ("tools/", "tmpcopy/", "node_modules/")
 
 # Every local script and stylesheet reference on a page: relative, root-relative, with or
 # without a query. Group 1 is the part before the name, 2 the name, 3 any query.
-ASSET_REF = re.compile(r'(\b(?:src|href)=")([^":]+?\.(?:js|css))(?:\?[^"]*)?(")')
+ASSET_REF = re.compile(r'(\b(?:src|href)=")([^":]+?\.(?:js|css|webp|png|jpg|jpeg|svg))(?:\?[^"]*)?(")')
 SKIP_DIRS = ("dist/", "tools/", "node_modules/", "tmpcopy/")
 
 
