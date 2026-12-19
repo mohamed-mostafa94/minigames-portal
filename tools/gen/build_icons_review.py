@@ -41,6 +41,16 @@ def shipped():
     return tracked
 
 
+_VER = {}
+def ver(path):
+    """Immutable assets are cached for a year by URL, so the URL has to carry the content.
+    Returns ?v=<8 hex of the file's md5>; the card image changes whenever the file changes."""
+    if path not in _VER:
+        import hashlib
+        f = ROOT / path.lstrip("/")
+        _VER[path] = "?v=" + hashlib.md5(f.read_bytes()).hexdigest()[:8] if f.exists() else ""
+    return _VER[path]
+
 def read_manifest():
     p = ROOT / "house-icons" / "manifest.txt"
     out = {}
@@ -103,7 +113,7 @@ def main():
             nm = (g.get("name") or {}).get(lang) or (g.get("title") or {}).get(lang) or slug
             cards.append('<a class="ic" href="/game/%s/" title="%s"><img src="%s" alt="%s" '
                          'width="240" height="240" loading="lazy"><span>%s</span></a>'
-                         % (slug, html.escape(nm), path, html.escape(nm), html.escape(nm)))
+                         % (slug, html.escape(nm), path + ver(path), html.escape(nm), html.escape(nm)))
         for slug in unmatched:
             nm = ((cat.get(slug, {}).get("name") or {}).get(lang)) or slug
             cards.append('<span class="ic empty"><b>%s</b><i>%s</i></span>'
@@ -119,7 +129,7 @@ def main():
                 '<figure><img src="%s" width="120" height="120" alt="">'
                 '<figcaption>120</figcaption></figure>'
                 '<figcaption style="font-size:12px;color:#9AA6B8">%s</figcaption></div>'
-                % (demo[2], demo[3], html.escape(nm0)))
+                % (demo[2] + ver(demo[2]), demo[3] + ver(demo[3]), html.escape(nm0)))
 
         orphans_html = ""
         if orphans:
