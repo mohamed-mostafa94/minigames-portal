@@ -1,0 +1,179 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>كارتنا، وكارت بلايجاما، على نفس الست ألعاب</title><style>
+:root{--bg:#0B0E12;--card:#11151B;--line:#232A35;--ink:#E9EEF6;--dim:#9AA6B8;--acc:#FF7A45;--ok:#7BD88F;--chip:#1A212B;--chip2:#161B22;--hdr:rgba(11,14,18,.94);--stage:#0E1319;--adline:#242B36;--adtxt:#4A5563;--adbg:transparent;--body:#CBD5E3}
+:root[data-theme="light"]{--bg:#F4F6FA;--card:#FFFFFF;--line:#DCE2EC;--ink:#0F1724;--dim:#586474;--acc:#E85D2A;--ok:#0E9F5B;--chip:#EEF2F8;--chip2:#EEF2F8;--hdr:rgba(244,246,250,.94);--stage:#FFFFFF;--adline:#C9D2DF;--adtxt:#7A8698;--adbg:#FBFCFE;--body:#33404F}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]):not([data-theme="light"]){--bg:#F4F6FA;--card:#FFFFFF;--line:#DCE2EC;--ink:#0F1724;--dim:#586474;--acc:#E85D2A;--ok:#0E9F5B;--chip:#EEF2F8;--chip2:#EEF2F8;--hdr:rgba(244,246,250,.94);--stage:#FFFFFF;--adline:#C9D2DF;--adtxt:#7A8698;--adbg:#FBFCFE;--body:#33404F}}
+*{box-sizing:border-box}
+@font-face{font-family:'Cairo';font-style:normal;font-weight:400 700;font-display:swap;src:url('/assets/fonts/cairo-arabic.woff2') format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:'Cairo';font-style:normal;font-weight:400 700;font-display:swap;src:url('/assets/fonts/cairo-latin.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:'Cairo','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif;line-height:1.65}
+body{padding-bottom:104px;background:var(--bg);color:var(--ink)}
+a{color:var(--acc);text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+header.top{position:sticky;top:0;z-index:30;background:var(--hdr);border-bottom:1px solid var(--line)}
+.top .row{display:flex;align-items:center;gap:12px;height:54px}
+.brand{display:flex;align-items:center;gap:9px;font-weight:800;font-size:14px;letter-spacing:.04em;white-space:nowrap}
+.brand img{width:28px;height:28px;display:block}
+.langswitch{margin-inline-start:auto;display:flex;gap:6px}
+.langswitch button{width:36px;height:36px;padding:0;display:inline-flex;align-items:center;justify-content:center;background:var(--chip2);color:var(--dim);border:1px solid var(--line);border-radius:50%;font:inherit;font-size:12.5px;line-height:1;cursor:pointer}
+.langswitch button[aria-pressed="true"]{background:var(--ok);color:#06120A;border-color:transparent;font-weight:700}
+.langswitch .lg{display:none}.langswitch .sh{display:inline}
+@media (max-width:560px){.langswitch{gap:5px}.langswitch button{width:32px;height:32px;font-size:12px}.brand{font-size:13px;gap:7px}.brand img{width:24px;height:24px}.themebtn{width:32px;height:32px}}
+.themebtn{margin-inline-start:6px;display:inline-flex;align-items:center;justify-content:center;width:36px;height:34px;background:var(--chip2);color:var(--dim);border:1px solid var(--line);border-radius:9px;cursor:pointer}
+.themebtn svg{width:16px;height:16px;fill:currentColor}
+.themebtn[aria-pressed="true"]{color:var(--ink)}
+.crumbs{font-size:13px;color:var(--dim);padding:12px 0 6px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 152px 300px;gap:14px;align-items:start}
+.player-card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.player{position:relative;aspect-ratio:16/9;background:#05070A}
+.player img.cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.player .scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,8,12,.08) 45%,rgba(6,8,12,.72) 100%)}
+.player .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:none;border:0;cursor:pointer}
+.player .play span{width:clamp(56px,8vw,80px);height:clamp(56px,8vw,80px);border-radius:50%;background:var(--ok);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.player .play svg{width:36%;fill:#06120A;margin-inline-start:4px}
+.mark{position:absolute;inset-inline-end:12px;bottom:10px;display:flex;align-items:center;gap:7px;padding:5px 9px;border-radius:9px;background:rgba(6,8,12,.55)}
+.mark img{width:16px;height:16px;display:block}
+.mark b{font-size:12px;letter-spacing:.1em;font-weight:800;color:#fff}
+.player.playing img.cover,.player.playing .scrim,.player.playing .mark,.player-card:has(.player.playing) .notice{display:none}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.notice{display:flex;gap:9px;padding:11px 13px;border-top:1px solid var(--line);font-size:13.5px;color:var(--ink)}
+.notice em{flex:0 0 auto;width:8px;height:8px;border-radius:50%;background:var(--acc);margin-top:8px;font-style:normal}
+.ad{margin:14px 0;min-height:250px;border:1px dashed var(--adline);background:var(--adbg);border-radius:12px;display:flex;align-items:center;justify-content:center;color:var(--adtxt);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase}
+.ad.h{min-height:90px}
+.ad.tall{min-height:600px;margin:0}
+.ad.tall2{min-height:250px;margin:0}
+.mob-top{display:none}
+.banner{min-height:110px}
+.side{display:grid;gap:14px;align-content:start;height:auto}
+.ads-col{display:grid;gap:14px;align-content:start}
+.side h2{display:none}
+.side h2,.rowg h2{font-size:13px;font-weight:600;color:var(--dim);margin:0 0 8px;letter-spacing:.03em}
+.glist{display:grid;gap:10px;overflow:visible}
+.glist a{display:block;border:0;padding:0;line-height:0}
+.glist a span{display:none}
+.glist img{width:100%;aspect-ratio:150/85;border-radius:12px;object-fit:cover;display:block;border:0}
+.rowg{display:none;margin:20px 0 24px}
+.rowg-desktop{display:none}
+.rowg .gscroll{display:grid;grid-template-columns:1fr 1fr;column-gap:16px;row-gap:24px;align-items:start}
+.rowg .gscroll a{display:block;background:none;border:0;box-shadow:none;border-radius:0;color:var(--ink);font-size:13px}
+.rowg .gscroll img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border:0;border-radius:12px}
+.rowg .gscroll span{display:block;padding:8px 0 0;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:start}
+article h1{font-size:clamp(21px,3.2vw,32px);line-height:1.25;margin:12px 0 6px}
+article h2{font-size:clamp(17px,2.2vw,23px);margin:24px 0 8px}
+article p,article li{color:var(--body);font-size:15.5px}
+article table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14.5px;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+article th,article td{text-align:start;padding:9px 12px;border-bottom:1px solid var(--line)}
+article th{color:var(--dim);font-weight:600;width:34%}
+article tr:last-child th,article tr:last-child td{border-bottom:0}
+.pill{display:inline-block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:2px 9px;margin:0 0 4px}
+.video{display:none;margin:14px 0}
+footer.bot{border-top:1px solid var(--line);margin-top:26px;padding:20px 0;color:var(--dim);font-size:13px}
+.player-card{display:flex;flex-direction:column}
+.stagebar{order:1;display:flex;align-items:center;gap:10px;padding:8px 10px;margin:10px 0 0;background:var(--card);border:1px solid var(--line);border-radius:12px}
+.stagebar .sbimg{width:34px;height:34px;border-radius:8px;object-fit:cover;flex:none}
+.stagebar .nm{font-size:13.5px;font-weight:600;line-height:1.2}
+.stagebar .tp{font-size:11.5px;color:var(--dim)}
+.stagebar .grow{flex:1}
+.stagebar .sb{display:inline-flex;align-items:center;gap:7px;background:var(--chip);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px 13px;font:inherit;font-size:12.5px;font-weight:600;line-height:1;cursor:pointer;transition:background .15s,border-color .15s}
+.stagebar .sb:hover{border-color:var(--dim)}
+.stagebar .sb:focus-visible{outline:2px solid var(--ok);outline-offset:2px}
+.stagebar .sb svg{width:15px;height:15px;fill:currentColor;flex:none}
+[dir="rtl"] #sbBack svg{transform:scaleX(-1)}
+.loader{position:absolute;inset:0;z-index:5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:color-mix(in srgb, var(--bg) 90%, transparent);opacity:0;transition:opacity .25s ease}
+.loader[hidden]{display:none}
+.player.is-loading .mark{display:none}
+.loader .lm{width:44px;height:44px;display:block;animation:ldp 1.6s ease-in-out infinite}
+.loader .lb{font-weight:800;letter-spacing:.18em;font-size:12px;color:var(--ink)}
+.loader .lbar{width:132px;height:3px;border-radius:99px;background:var(--line);overflow:hidden}
+.loader .lbar i{display:block;height:100%;width:38%;border-radius:99px;background:var(--ok);animation:ldb 1.1s ease-in-out infinite}
+@keyframes ldp{0%,100%{transform:translateY(0);opacity:.85}50%{transform:translateY(-4px);opacity:1}}
+@keyframes ldb{0%{transform:translateX(-110%)}100%{transform:translateX(290%)}}
+@media (prefers-reduced-motion:reduce){.loader .lm,.loader .lbar i{animation:none}}
+.player-card:fullscreen{position:fixed;inset:0;width:100vw;height:100vh;border-radius:0;border:0;background:var(--stage);display:flex;flex-direction:column;padding:0;z-index:70;overflow:hidden}
+.player-card:fullscreen .player{aspect-ratio:auto;height:auto;flex:1 1 0;min-height:0;border-radius:0;background:var(--stage)}
+.player-card:fullscreen .player iframe{width:100%;height:100%;border:0;display:block}
+.player-card:fullscreen .notice{display:none}
+.player-card:fullscreen .stagebar{margin:0;flex:0 0 auto;border-radius:0;border:0;border-top:1px solid var(--line);background:var(--card);color:var(--ink)}
+.player-card:fullscreen .stagebar .nm{color:var(--ink)}
+.player-card:fullscreen .stagebar .tp{color:var(--dim)}
+body.stage-full .stagebar{display:flex}
+body.stage-full .player-card{border-radius:0;border:0}
+body.stage-full .player{aspect-ratio:auto;height:calc(100vh - 132px);height:calc(100dvh - 132px)}
+body.stage-full .ad,body.stage-full .rowg,body.stage-full article,body.stage-full .banner,body.stage-full .crumbs{display:none!important}
+body.stage-full .layout{grid-template-columns:minmax(0,1fr) 0 300px}
+body.stage-full .side{display:none}
+body.stage-full .wrap{max-width:none;padding:0 12px}
+@media (max-width:900px){
+ .stagebar{order:-1;margin:0 0 10px;gap:8px}
+ .stagebar .meta{display:flex!important;gap:6px;align-items:baseline}
+ .stagebar .lbl{display:none}
+ .stagebar .sb{padding:10px 12px}
+ body.stage-full .stagebar{position:fixed;top:0;left:0;right:0;z-index:60;margin:0;border-radius:0;background:var(--stage)}
+ body.stage-full .player{height:calc(100dvh - 64px);margin-top:56px}
+ body.stage-full .layout{grid-template-columns:minmax(0,1fr)}
+ body.stage-full .ads-col{display:none}
+ body.stage-full .player{height:calc(100dvh - 120px)}
+}
+.consent{position:fixed;inset-inline:0;bottom:0;z-index:50;background:var(--stage);border-top:1px solid var(--line);padding:9px 14px;display:flex;gap:9px;align-items:center;flex-wrap:wrap;font-size:13px;color:var(--body)}
+.consent button{background:var(--chip);color:var(--ink);border:1px solid var(--line);border-radius:9px;padding:6px 11px;font:inherit;cursor:pointer}
+.consent button.p{background:var(--ok);color:#06120A;border-color:transparent;font-weight:700}
+.rowg-desktop{display:block}
+.rowg-desktop .gscroll span{display:none}
+.rowg-desktop .gscroll a{line-height:0}
+@media (min-width:901px){ .rowg-desktop .gscroll{grid-template-columns:repeat(4,1fr)} }
+@media (max-width:1100px){
+ .layout{grid-template-columns:minmax(0,1fr) 130px}
+ .ads-col{display:none}
+}
+@media (max-width:900px){
+ .mob-top{display:flex}
+ .rowg-desktop{display:none!important}
+ .layout{grid-template-columns:minmax(0,1fr)}
+ .side{display:none}
+ .ads-col{display:none}
+ .rowg{display:block}
+ .wrap{padding:0 12px}
+ .ad{min-height:100px}
+ .ad.tall{display:none}
+}
+.ad:not(:has(iframe)){min-height:0!important;height:0!important;margin:0!important;padding:0!important;border:0!important;overflow:hidden}
+.ad:not(:has(iframe)) .adlbl{display:none!important}
+
+/* 19 Dec 2026: at phone width the three-column layout (player + rail + ads) does not fit, and in
+   RTL the overflow put the whole page off-screen to the right. One column, rail folded away
+   (the grid below already lists games), ads column gone, and no sideways scroll. */
+@media (max-width:759px){
+ .layout{grid-template-columns:minmax(0,1fr)!important;gap:10px}
+ .layout>.side,.layout>aside.ads-col{display:none!important}
+ html,body{overflow-x:hidden!important;max-width:100%}
+}
+
+.g3{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px;padding:14px 0 24px}
+.b2-c .b2-art{position:relative;display:block;aspect-ratio:1;border-radius:12px;overflow:hidden;background:#26304D;container-type:inline-size}
+.b2-c .b2-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.1);transform-origin:center}
+.b2-c .b2-art::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 calc(4.6cqw) #FAF4E1;pointer-events:none;z-index:3}
+.b2-c .b2-nm{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin:7px 2px 0;font-size:12.5px;font-weight:600;color:#9AA6B8;line-height:normal}
+.pg{display:block;text-decoration:none;min-width:0}
+.pgc-art{position:relative;border-radius:12px;overflow:hidden;background:#0f1319;display:block}
+.r169 .pgc-art{aspect-ratio:16/9}
+.r43 .pgc-art{aspect-ratio:4/3}
+.pgc-art img{display:block;width:100%;height:100%;object-fit:cover;position:static}
+.pgc-nm{display:block;margin-top:6px;font-size:12px;font-weight:500;color:#5A6473;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pg:hover .pgc-nm{color:#7B4FD0}
+[data-theme="dark"] .pgc-nm{color:rgba(255,255,255,.56)}
+[data-theme="dark"] .pg:hover .pgc-nm{color:rgb(215,184,255)}
+.rowh{font-size:15px;margin:24px 0 0;line-height:1.5}
+.rowh b{color:#E8543F}
+h1{font-size:22px;margin:18px 0 4px}
+.note{color:#9AA6B8;font-size:13px;margin:0}
+.facts{color:#9AA6B8;font-size:12px;line-height:1.6;margin:26px 0 40px;border-top:1px solid #2a3038;padding-top:12px}
+@media(max-width:520px){.g3{grid-template-columns:repeat(2,1fr);gap:12px}}
+</style></head><body>
+<header class="top"><div class="wrap row"><a class="brand" href="/">BOX GAMES</a>
+<div class="langswitch"><a href="/preview/cardshape/">EN</a><a href="/preview/cardshape/ar/" class="on">ع</a></div></div></header>
+<div class="wrap"><h1>كارتنا، وكارت بلايجاما، على نفس الست ألعاب</h1><p class="note">نفس الست ألعاب في التلات صفوف.</p>
+<p class="rowh"><b>١ · كارتنا دلوقتي — مربع ١:١، إطار كريمي، والاسم تحته</b></p><div class="g3"><a class="b2-c" href="/game/bandana-blitz/"><span class="b2-art"><img src="/assets/icons/bandana-blitz-240.v15.webp" alt="Bandana Blitz" width="240" height="240"></span><span class="b2-nm">Bandana Blitz</span></a><a class="b2-c" href="/game/crown-guard/"><span class="b2-art"><img src="/assets/icons/crown-guard-240.v15.webp" alt="Crown Guard" width="240" height="240"></span><span class="b2-nm">Crown Guard</span></a><a class="b2-c" href="/game/arm-yourself/"><span class="b2-art"><img src="/assets/icons/arm-yourself-240.v15.webp" alt="Arm Yourself" width="240" height="240"></span><span class="b2-nm">Arm Yourself</span></a><a class="b2-c" href="/game/1-zombie-survival/"><span class="b2-art"><img src="/assets/icons/1-zombie-survival-240.v15.webp" alt="+1 Zombie Survival" width="240" height="240"></span><span class="b2-nm">+1 Zombie Survival</span></a><a class="b2-c" href="/game/grim-spell/"><span class="b2-art"><img src="/assets/icons/grim-spell-240.v15.webp" alt="Grim Spell" width="240" height="240"></span><span class="b2-nm">Grim Spell</span></a><a class="b2-c" href="/game/2048-cube/"><span class="b2-art"><img src="/assets/icons/2048-cube-240.v15.webp" alt="2048 Cube Merge Block" width="240" height="240"></span><span class="b2-nm">2048 Cube Merge Block</span></a></div>
+<p class="rowh"><b>٢ · شكل بلايجاما — الفن مالي إطار ١٦:٩، كورنر ١٢px، والاسم ١٢px تحته. البوستر بتاعنا ٤:٣ فالشكل ده بيقص ٢٥% من فوق وتحت</b></p><div class="g3"><a class="pg r169" href="/game/bandana-blitz/"><span class="pgc-art"><img src="/assets/posters/bandana-blitz-l.webp" alt="Bandana Blitz"></span><span class="pgc-nm">Bandana Blitz</span></a><a class="pg r169" href="/game/crown-guard/"><span class="pgc-art"><img src="/assets/posters/crown-guard-l.webp" alt="Crown Guard"></span><span class="pgc-nm">Crown Guard</span></a><a class="pg r169" href="/game/arm-yourself/"><span class="pgc-art"><img src="/assets/posters/arm-yourself-l.webp" alt="Arm Yourself"></span><span class="pgc-nm">Arm Yourself</span></a><a class="pg r169" href="/game/1-zombie-survival/"><span class="pgc-art"><img src="/assets/posters/1-zombie-survival-l.webp" alt="+1 Zombie Survival"></span><span class="pgc-nm">+1 Zombie Survival</span></a><a class="pg r169" href="/game/grim-spell/"><span class="pgc-art"><img src="/assets/posters/grim-spell-l.webp" alt="Grim Spell"></span><span class="pgc-nm">Grim Spell</span></a><a class="pg r169" href="/game/2048-cube/"><span class="pgc-art"><img src="/assets/posters/2048-cube-l.webp" alt="2048 Cube Merge Block"></span><span class="pgc-nm">2048 Cube Merge Block</span></a></div>
+<p class="rowh"><b>٣ · نفس الشكل بـ٤:٣ — مقاس البوستر بتاعنا بالظبط، مفيش قص</b></p><div class="g3"><a class="pg r43" href="/game/bandana-blitz/"><span class="pgc-art"><img src="/assets/posters/bandana-blitz-l.webp" alt="Bandana Blitz"></span><span class="pgc-nm">Bandana Blitz</span></a><a class="pg r43" href="/game/crown-guard/"><span class="pgc-art"><img src="/assets/posters/crown-guard-l.webp" alt="Crown Guard"></span><span class="pgc-nm">Crown Guard</span></a><a class="pg r43" href="/game/arm-yourself/"><span class="pgc-art"><img src="/assets/posters/arm-yourself-l.webp" alt="Arm Yourself"></span><span class="pgc-nm">Arm Yourself</span></a><a class="pg r43" href="/game/1-zombie-survival/"><span class="pgc-art"><img src="/assets/posters/1-zombie-survival-l.webp" alt="+1 Zombie Survival"></span><span class="pgc-nm">+1 Zombie Survival</span></a><a class="pg r43" href="/game/grim-spell/"><span class="pgc-art"><img src="/assets/posters/grim-spell-l.webp" alt="Grim Spell"></span><span class="pgc-nm">Grim Spell</span></a><a class="pg r43" href="/game/2048-cube/"><span class="pgc-art"><img src="/assets/posters/2048-cube-l.webp" alt="2048 Cube Merge Block"></span><span class="pgc-nm">2048 Cube Merge Block</span></a></div>
+<p class="facts">مقيس على playgama.com بعرض ١٦٠٠: الكارت ٣٧٢×٢٢٩، الصورة ٣٧٢×٢٠٩ (١٦:٩)، الكورنر ١٢px، الصورة مالية الإطار بـobject-fit cover، والاسم ١٢px وزن ٥٠٠ بلون أبيض ٥٦%، على بعد ٦px تحت الصورة، سطر واحد. مفيش خلفية كارت ولا برواز ولا ظل. الهوفر بيحوّل لون الاسم لبنفسجي فاتح. صورتهم ٤٤٨×٢٥٢، برضه ١٦:٩.</p></div></body></html>
