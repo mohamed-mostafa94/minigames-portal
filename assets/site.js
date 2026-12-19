@@ -615,9 +615,14 @@
           H*=60; if(H<0) H+=360; S=dd/m2;
         }
       }
-      if(H===null||S<0.08){ H=232; S=0.14; }
-      S=Math.min(0.55,Math.max(0.32,S));
-      var c1=hsl2hex(H-8,S,0.34), c2=hsl2hex(H,S,0.20), c3=hsl2hex(H+6,S,0.11);
+      if(H===null||S<0.08){ H=232; S=0.10; }
+      /* 2026-12-19 (Main): the stage is a backdrop for the game, not part of it. A free hue at 34%
+         saturation turned an icon of yellow and green into olive mud. The colour is now a hint on a
+         dark neutral: saturation at most 25%, lightness at most 20%, and a hue that lands in the
+         yellow-green band (40-80) is pushed to the nearer edge of it and desaturated further. */
+      if(H>=40&&H<=80){ H=(H-40)<(80-H)?36:84; S=S*0.7; }
+      S=Math.min(0.25,Math.max(0.10,S*0.75));
+      var c1=hsl2hex(H-6,S,0.18), c2=hsl2hex(H,S,0.14), c3=hsl2hex(H+4,S,0.09);
       stage.style.setProperty('--pc1',c1);
       stage.style.setProperty('--pc2',c2);
       stage.style.setProperty('--pc3',c3);
