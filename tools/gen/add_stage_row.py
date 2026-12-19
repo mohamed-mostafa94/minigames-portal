@@ -29,6 +29,23 @@ ROW = ('<div class="stage-row"><span class="stage-row-name">%s</span>'
        '<button class="srow-star" type="button" data-rate="5" aria-label="5 stars">&#9733;</button>'
        '</span></span></div>')
 
+def card_end(html, start):
+    """Index of the </div> that closes the div opened at `start`."""
+    depth = 0
+    j = start
+    rx = re.compile(r'<div\b|</div>')
+    while True:
+        m = rx.search(html, j)
+        if not m:
+            return None
+        if m.group(0) == '<div':
+            depth += 1
+        else:
+            depth -= 1
+            if depth == 0:
+                return m.start()
+        j = m.end()
+
 def name_of(html):
     m = re.search(r'<h1[^>]*>(.*?)</h1>', html, re.S) or re.search(r'<h2 class="stage-title"[^>]*>(.*?)</h2>', html, re.S)
     if not m:
@@ -46,11 +63,15 @@ def main():
         if not name:
             continue
         row = ROW % htmllib.escape(name, quote=False)
-        # the card's frame closes before the card's own closing div; put the row at the end of the card
-        m = re.search(r'(<div class="b2-gcard[^"]*"[^>]*>)([\s\S]*?)(\n?\s*</div>)', html)
+        # the row belongs at the END of the card, not inside the first child that closes:
+        # a non-greedy match put it inside the stage's own controls, where it measured 0x0.
+        m = re.search(r'<div class="b2-gcard[^"]*"', html)
         if not m:
             continue
-        new = html[:m.end(2)] + row + html[m.end(2):]
+        end = card_end(html, m.start())
+        if end is None:
+            continue
+        new = html[:end] + row + html[end:]
         if new == html:
             continue
         p.write_text(new, encoding="utf-8")
