@@ -86,7 +86,10 @@ def main():
             broken.append(slug)  # the manifest names a file the tree does not have
             unmatched.append(slug)
             continue
-        rows.append((slug, cat.get(slug, {}), m["240"], m["120"] or m["240"]))
+        # the rectangular card is on: use the 4:3 file when the manifest has one, else the square
+        card = m["43-240"] if m["43-240"] and m["43-240"] in have else m["240"]
+        small = m["43-120"] if m["43-120"] and m["43-120"] in have else (m["120"] or m["240"])
+        rows.append((slug, cat.get(slug, {}), card, small))
     orphans = sorted(s for s in man if s not in set(games))
 
     tpl = (GEN / "templates" / "game-v3.html").read_text(encoding="utf-8")
@@ -124,11 +127,11 @@ def main():
                             % (html.escape(o_lbl), len(orphans),
                                html.escape(", ".join(orphans[:40]))))
 
-        page = """<!doctype html><html lang="%s" dir="%s"><head><meta charset="utf-8">
+        page = """<!doctype html><html data-cardshape="43" lang="%s" dir="%s"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>%s</title><style>%s
 .ic{display:block;text-decoration:none;color:inherit}
-.ic img{width:100%%;height:auto;border-radius:16px;background:#12161C}
+.ic img{width:100%%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:16px;background:#12161C}
 .ic span{display:block;font-size:12px;margin-top:6px;line-height:1.3}
 .ic.empty{border:1px dashed #C9CFD8;border-radius:16px;min-height:120px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:8px;text-align:center}
 .ic.empty b{font-size:11px;font-weight:600;color:#5A6473;line-height:1.25}
