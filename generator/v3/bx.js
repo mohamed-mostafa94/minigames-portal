@@ -11,7 +11,7 @@
   var $ = function (id) { return doc.getElementById(id); };
   function toast(s) {
     var t = doc.createElement('div'); t.className = 'toast'; t.textContent = s; doc.body.appendChild(t);
-    setTimeout(function () { t.remove(); }, 1800);
+    setTimeout(function () { t.remove(); }, 1800 + Math.min(4000, s.length * 40));
   }
 
   // ---- install: the site (or, on a game page, that game) as an app, with its own icon
@@ -20,6 +20,7 @@
   var standalone = matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches || navigator.standalone;
   if ('serviceWorker' in navigator) window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
   window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); deferred = e; offer(); });
+  window.addEventListener('appinstalled', function () { try { localStorage.setItem('bg_inst_' + location.pathname, '1'); localStorage.setItem('bg_ins', '1'); } catch (e) {} });
   function seen() { try { return +localStorage.getItem('bg_ins') || 0; } catch (e) { return 0; } }
   function offer() {
     // once, on the first visit, a few seconds in; never again after "later" or after installing
@@ -234,7 +235,14 @@
     if (standalone) dl.hidden = true;
     dl.addEventListener('click', function () {
       if (ask()) return;
-      toast(isIOS ? ($('ins') ? $('ins').querySelector('p').dataset.ios : '') : (doc.documentElement.lang === 'ar' ? 'افتح قائمة المتصفح واختر «تثبيت التطبيق»' : doc.documentElement.lang === 'fr' ? "Ouvrez le menu du navigateur puis « Installer l'application »" : 'Open the browser menu and choose “Install app”'));
+      var L = doc.documentElement.lang;
+      // no install prompt: either it is installed already (Chrome then shows "Open in app" in the address bar) or the browser has none
+      var done = false; try { done = !!localStorage.getItem('bg_inst_' + location.pathname); } catch (e) {}
+      var msg = isIOS ? ($('ins') ? $('ins').querySelector('p').dataset.ios : '') :
+        (L === 'ar' ? (done ? 'اللعبة مثبتة بالفعل: افتحها من زر «فتح في التطبيق» في شريط العنوان أو من تطبيقاتك.' : 'لو اللعبة مثبتة بالفعل هتلاقي زر «فتح في التطبيق» في شريط العنوان. لو مش مثبتة: قائمة المتصفح ← «تثبيت».')
+         : L === 'fr' ? (done ? "Le jeu est déjà installé : ouvrez-le avec « Ouvrir dans l'application » dans la barre d'adresse." : "Déjà installé ? Utilisez « Ouvrir dans l'application » dans la barre d'adresse. Sinon : menu du navigateur → Installer.")
+         : (done ? 'Already installed: open it from “Open in app” in the address bar or from your apps.' : 'Already installed? Use “Open in app” in the address bar. If not: browser menu → Install.'));
+      toast(msg);
     });
   }
   var hb = $('hb'), sb = $('sb');

@@ -184,7 +184,7 @@ img.broken{visibility:hidden}
 .stage:fullscreen .fs-out,.stage.full .fs-out{display:inline}
 .stage.full{position:fixed;inset:0;z-index:1000;border-radius:0;border:0;background:#000;height:100dvh;padding-bottom:env(safe-area-inset-bottom)}
 html.lock,html.lock body{overflow:hidden}
-.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);padding:10px 18px;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:700;z-index:2000}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);max-width:min(560px,92vw);text-align:center;padding:10px 18px;border-radius:18px;background:var(--ink);color:var(--bg);font-weight:700;z-index:2000}
 
 /* footer */
 .ft{margin-top:40px;border-top:1px solid var(--line);background:var(--bg2)}
@@ -250,9 +250,7 @@ html[dir=rtl] .stage[data-portrait="1"] .st-frame iframe{transform:translateX(-5
 }
 
 /* games right under the player, so the space beside the side column is never empty */
-.under-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:14px}
-@media (max-width:1099px){.under-g{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (max-width:520px){.under-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.under-g{margin-top:18px}
 
 /* lists, search, From Box Games */
 .hero .lead p{margin:.2em 0;color:var(--dim)}
@@ -312,3 +310,15 @@ html[dir=rtl] .stage[data-portrait="1"] .st-frame iframe{transform:translateX(-5
 .txt img{display:block;max-width:100%;height:auto}
 .txt figure{text-align:center}
 .txt iframe{display:block;margin:12px auto;max-width:100%}
+
+/* fixed columns (6 / 4 / 3 / 2) so 12, 24 and 36 games always fill whole rows */
+.grid,.rel-g{grid-template-columns:repeat(6,minmax(0,1fr))}
+@media (max-width:1199px){.grid,.rel-g{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:759px){.grid,.rel-g{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:520px){.grid,.rel-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* the ad column is as tall as the game, never taller: the tall ad shows only on high screens */
+@media (min-width:1440px){.gl-ad{max-height:calc(100vh - 150px);overflow:hidden}}
+@media (max-height:900px){.ad-sky{display:none}}
+
+.pill-x{background:color-mix(in srgb,var(--acc) 10%,var(--card))}

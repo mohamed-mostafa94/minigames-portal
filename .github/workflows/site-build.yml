@@ -1,0 +1,42 @@
+# Builds the site with the new template (generator/v3) whenever its data or code changes,
+# for example when a game is added from the admin page, and commits the pages. Cloudflare Pages then publishes them.
+# On any branch other than main the build is a preview build: noindex everywhere.
+name: site-build
+on:
+  push:
+    branches: [main, preview-template-v3]
+    paths: ['data/v3/**', 'generator/v3/**', 'assets/icons/added/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: site-build-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install pillow
+      - name: Card pictures for new games
+        run: python3 generator/v3/thumbs_added.py
+      - name: Build
+        run: |
+          FLAG=""; [ "${GITHUB_REF_NAME}" != "main" ] && FLAG="--preview"
+          python3 generator/v3/build.py --src . --out /tmp/site $FLAG
+          rm -f assets/bx.*.css assets/bx.*.js
+          cp -r /tmp/site/. .
+          if [ -n "$FLAG" ] && ! head -3 _headers | grep -q "X-Robots-Tag: noindex"; then
+            printf '/*\n  X-Robots-Tag: noindex, nofollow\n\n' | cat - _headers > /tmp/h && mv /tmp/h _headers
+          fi
+      - name: Commit
+        run: |
+          git config user.name "site-build"
+          git config user.email "site-build@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && { echo "nothing changed"; exit 0; }
+          git commit -m "site-build: pages from ${GITHUB_SHA::7}"
+          git push

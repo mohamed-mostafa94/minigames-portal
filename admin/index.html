@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>لوحة بوكس جيمز</title>
+<link rel="icon" href="/assets/mark.v3.svg" type="image/svg+xml">
+<style>
+:root{--bg:#0B0E12;--card:#151A21;--card2:#1B212A;--line:#232A35;--ink:#E9EEF6;--dim:#9AA6B8;--acc:#FF7A45;--ok:#22C55E;--bad:#f87171}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+.wrap{max-width:920px;margin:auto;padding:18px}
+h1{font-size:22px;margin:0 0 4px;display:flex;align-items:center;gap:10px}h1 img{width:32px}
+.dim{color:var(--dim);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:14px 0}
+.card h2{font-size:17px;margin:0 0 10px}
+label{display:block;font-weight:700;font-size:13px;margin:10px 0 4px}
+input,select,textarea{width:100%;font:inherit;color:var(--ink);background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:9px 11px}
+textarea{min-height:90px;resize:vertical}textarea.big{min-height:200px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--acc);border-color:transparent}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:640px){.row{grid-template-columns:1fr}}
+.tabs{display:flex;gap:6px;margin:6px 0 0}.tabs button{flex:1}
+button{font:inherit;font-weight:700;border:0;border-radius:10px;padding:10px 16px;cursor:pointer;background:var(--card2);color:var(--ink);border:1px solid var(--line)}
+button.p{background:var(--acc);border-color:var(--acc);color:#fff}button.g{background:var(--ok);border-color:var(--ok);color:#fff}
+button.on{outline:2px solid var(--acc)}button:disabled{opacity:.5;cursor:wait}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.msg{padding:10px 12px;border-radius:10px;margin-top:10px;font-size:14px}.msg.ok{background:#14532d}.msg.err{background:#7f1d1d}.msg.info{background:#1e3a5f}
+.logo{display:flex;gap:12px;align-items:center}.logo img{width:96px;height:96px;border-radius:20px;object-fit:cover;background:var(--card2)}
+.lang[hidden]{display:none}
+.steps{margin:0;padding-inline-start:18px;color:var(--dim);font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1><img src="/assets/mark.v3.svg" alt="">لوحة بوكس جيمز</h1>
+  <p class="dim">إضافة لعبة جديدة للموقع بالتلت لغات. بعد الحفظ، الموقع بيتبني لوحده ويتنشر خلال دقايق.</p>
+
+  <div class="card" id="login">
+    <h2>الدخول</h2>
+    <label for="key">كلمة سر اللوحة</label>
+    <input id="key" type="password" autocomplete="current-password">
+    <div class="bar"><button class="p" id="go">دخول</button><span class="dim" id="who"></span></div>
+    <div id="lmsg"></div>
+  </div>
+
+  <div id="app" hidden>
+    <div class="card">
+      <h2>١. بيانات اللعبة</h2>
+      <div class="row">
+        <div><label for="embed">لينك اللعبة (من Playgama أو GameMonetize أو GamePix)</label><input id="embed" placeholder="https://..."></div>
+        <div><label for="slug">عنوان الصفحة (إنجليزي صغير وشرطات)</label><input id="slug" placeholder="my-new-game"></div>
+      </div>
+      <div class="row">
+        <div><label for="cat">القسم</label>
+          <select id="cat"><option value="action">أكشن</option><option value="arcade">أركيد</option><option value="puzzle">ألغاز</option><option value="racing">سباقات</option>
+          <option value="shooting">تصويب</option><option value="sports">رياضة</option><option value="strategy">استراتيجية</option><option value="two-player">لاعبين اثنين</option></select></div>
+        <div class="row"><div><label for="w">عرض اللعبة</label><input id="w" type="number" value="800"></div><div><label for="h">ارتفاعها</label><input id="h" type="number" value="600"></div></div>
+      </div>
+      <label>لوجو اللعبة (مربع، PNG أو WebP)</label>
+      <div class="logo"><img id="lp" alt=""><input id="logo" type="file" accept="image/png,image/webp,image/jpeg"></div>
+    </div>
+
+    <div class="card">
+      <h2>٢. الوصف</h2>
+      <label for="about">وصف الناشر (انسخه من صفحة اللعبة عندهم)</label><textarea id="about"></textarea>
+      <label for="notes">تجربتك انت (اللي شفته لما لعبت: ده اللي بيخلي المحتوى حصري)</label><textarea id="notes"></textarea>
+      <div class="bar"><button class="g" id="ai">✨ اكتب الوصف تلقائي</button><span class="dim">بيكتب مسودة بالتلت لغات، راجعها وعدّل قبل الحفظ</span></div>
+      <div id="aimsg"></div>
+      <div class="tabs"><button data-l="ar" class="on">العربي</button><button data-l="en">English</button><button data-l="fr">Français</button></div>
+      <div class="lang" data-l="ar">
+        <label>اسم اللعبة</label><input data-f="name">
+        <label>عنوان الصفحة لجوجل</label><input data-f="title">
+        <label>الوصف القصير لجوجل (140-160 حرف)</label><textarea data-f="desc"></textarea>
+        <label>التحكم</label><input data-f="controls">
+        <label>المقال (فقرات، سطر فاضي بين كل فقرة)</label><textarea class="big" data-f="body"></textarea>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>٣. الحفظ والنشر</h2>
+      <ol class="steps"><li>«حفظ ونشر» بيحفظ اللعبة في GitHub.</li><li>GitHub بيبني صفحاتها بالتلت لغات وصورتها.</li><li>Cloudflare بينشرها. كل ده بياخد حوالي ٣ لـ ٥ دقايق.</li></ol>
+      <div class="bar"><button class="p" id="save">حفظ ونشر</button><span class="dim" id="branch"></span></div>
+      <div id="smsg"></div>
+    </div>
+  </div>
+</div>
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var LANGS = ['ar', 'en', 'fr'], data = { ar: {}, en: {}, fr: {} }, cur = 'ar', key = '', icon = null;
+  // one set of fields; switching the tab saves what is typed and shows the other language
+  var box = document.querySelector('.lang');
+  function grab() { box.querySelectorAll('[data-f]').forEach(function (x) { data[cur][x.dataset.f] = x.value; }); }
+  function show() { box.querySelectorAll('[data-f]').forEach(function (x) { x.value = data[cur][x.dataset.f] || ''; x.dir = cur === 'ar' ? 'rtl' : 'ltr'; }); }
+  document.querySelectorAll('.tabs button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      grab(); cur = b.dataset.l; show();
+      document.querySelectorAll('.tabs button').forEach(function (x) { x.classList.toggle('on', x === b); });
+    });
+  });
+  function say(el, text, kind) { el.innerHTML = ''; if (!text) return; var d = document.createElement('div'); d.className = 'msg ' + (kind || 'info'); d.textContent = text; el.appendChild(d); }
+  function api(path, body) {
+    return fetch('/api/admin/' + path, { method: body ? 'POST' : 'GET', headers: { 'x-admin-key': key, 'content-type': 'application/json' }, body: body ? JSON.stringify(body) : undefined })
+      .then(function (r) { return r.json().then(function (j) { if (!r.ok) throw new Error(j.error || r.status); return j; }); });
+  }
+  try { key = sessionStorage.getItem('bg_admin') || ''; } catch (e) {}
+  function login() {
+    api('check').then(function (j) {
+      try { sessionStorage.setItem('bg_admin', key); } catch (e) {}
+      $('login').hidden = true; $('app').hidden = false;
+      $('branch').textContent = 'هيتحفظ على فرع: ' + j.branch;
+      if (!j.ai) say($('aimsg'), 'زرار الوصف التلقائي محتاج مفتاح GEMINI_API_KEY أو ANTHROPIC_API_KEY في إعدادات Cloudflare.', 'err');
+      if (!j.github) say($('smsg'), 'الحفظ محتاج GITHUB_TOKEN و GITHUB_REPO في إعدادات Cloudflare.', 'err');
+    }).catch(function (e) { say($('lmsg'), e.message === 'wrong key' ? 'كلمة السر غلط.' : 'مش قادر أوصل للوحة: ' + e.message, 'err'); });
+  }
+  $('go').addEventListener('click', function () { key = $('key').value.trim(); login(); });
+  $('key').addEventListener('keydown', function (e) { if (e.key === 'Enter') { key = $('key').value.trim(); login(); } });
+  if (key) login();
+
+  // the page address from the game link or the English name
+  function slugify(s) { return (s || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 70); }
+  $('embed').addEventListener('change', function () {
+    var u = this.value, m = u.match(/playgama\.com\/export\/game\/([^/?]+)/) || u.match(/gamepix\.com\/([^/]+)\/embed/);
+    if (m && !$('slug').value) $('slug').value = slugify(m[1]);
+  });
+  $('logo').addEventListener('change', function () {
+    var f = this.files[0]; if (!f) return;
+    if (f.size > 1.5e6) { alert('اللوجو أكبر من 1.5 ميجا'); this.value = ''; return; }
+    var rd = new FileReader();
+    rd.onload = function () { $('lp').src = rd.result; icon = { data: String(rd.result).split(',')[1], ext: (f.type.split('/')[1] || 'png').replace('jpeg', 'jpg') }; };
+    rd.readAsDataURL(f);
+  });
+
+  $('ai').addEventListener('click', function () {
+    grab();
+    var name = data.en.name || data.ar.name || data.fr.name || $('slug').value.replace(/-/g, ' ');
+    if (!name) { say($('aimsg'), 'اكتب اسم اللعبة الأول.', 'err'); return; }
+    var b = this; b.disabled = true; say($('aimsg'), 'بيكتب... (حوالي ٢٠ ثانية)');
+    api('describe', { name: name, cat: $('cat').value, about: $('about').value, notes: $('notes').value, controls: data.en.controls || data.ar.controls || '' })
+      .then(function (j) {
+        LANGS.forEach(function (l) {
+          ['title', 'desc', 'body', 'controls'].forEach(function (f) { if (j[f] && j[f][l]) data[l][f] = j[f][l]; });
+          if (!data[l].name) data[l].name = name;
+        });
+        show(); say($('aimsg'), 'المسودة جاهزة. راجع التلت لغات وعدّل اللي محتاج.', 'ok');
+      }).catch(function (e) { say($('aimsg'), 'حصلت مشكلة: ' + e.message, 'err'); })
+      .then(function () { b.disabled = false; });
+  });
+
+  $('save').addEventListener('click', function () {
+    grab();
+    var slug = slugify($('slug').value);
+    if (!slug) return say($('smsg'), 'اكتب عنوان الصفحة.', 'err');
+    if (!/^https:\/\//.test($('embed').value)) return say($('smsg'), 'لينك اللعبة لازم يبدأ بـ https://', 'err');
+    if (!data.en.name) return say($('smsg'), 'الاسم بالإنجليزي مطلوب (تبويب English).', 'err');
+    if (!icon) return say($('smsg'), 'اختار لوجو للعبة.', 'err');
+    var pick = function (f) { var o = {}; LANGS.forEach(function (l) { o[l] = data[l][f] || ''; }); return o; };
+    var game = { slug: slug, cat: $('cat').value, embed: $('embed').value.trim(), w: +$('w').value || 800, h: +$('h').value || 600,
+      name: pick('name'), title: pick('title'), desc: pick('desc'), body: pick('body'), controls: pick('controls') };
+    var b = this; b.disabled = true; say($('smsg'), 'بيحفظ...');
+    api('save', { game: game, icon: icon }).then(function (j) {
+      say($('smsg'), 'اتحفظت ✓ الصفحة هتظهر خلال دقايق على /game/' + j.slug + '/', 'ok');
+    }).catch(function (e) { say($('smsg'), 'ماتحفظتش: ' + e.message, 'err'); }).then(function () { b.disabled = false; });
+  });
+})();
+</script>
+</body>
+</html>
