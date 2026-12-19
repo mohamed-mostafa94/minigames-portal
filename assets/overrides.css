@@ -1049,3 +1049,10 @@ body.kh-fs .stage,body.kh-fs .stage-frame{background:#1D1C26!important}
   .poster .poster-brand img{width:20px!important;height:20px!important;border-radius:5px!important}
   .poster .poster-name{margin-inline-start:8px!important;font-weight:800!important}
 }
+
+/* 2026-12-19: the lockup line sat in the poster's first 10px and the stage's rounded corner cut it.
+   Give it room of its own and keep it clear of the picture below. */
+@media (max-width:820px){
+  .poster{padding-top:22px!important;overflow:visible!important}
+  .poster .poster-brand,.poster .poster-name{position:relative!important;z-index:4!important}
+}
