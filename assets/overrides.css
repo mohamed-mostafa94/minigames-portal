@@ -1103,3 +1103,13 @@ body.kh-fs .stage,body.kh-fs .stage-frame{background:#1D1C26!important}
 @media (max-width:820px){
   .stage-brand-line{position:relative!important;z-index:5!important;pointer-events:none!important}
 }
+
+/* 2026-12-19 (Main, from Mohamed): the lockup belongs ABOVE the picture, not on it. It was inserted
+   inside the frame, so it landed on the art; it now sits in the card as the row before the frame,
+   on the card's own light surface, which is why it is the text colour again and not white. */
+@media (max-width:820px){
+  .stage-brand-line{position:static!important;z-index:auto!important;pointer-events:auto!important;
+    margin:0!important;padding:8px 12px 6px!important;justify-content:flex-start!important;
+    color:var(--txt)!important;text-shadow:none!important;font-size:13.5px!important}
+  .stage-brand-line b{color:var(--txt)!important}
+}
