@@ -570,3 +570,238 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();
+
+/* 19 Dec 2026 (Main): the poster background is one of the game's own colours, read from the
+   240px icon that the poster already shows, so this costs no request and works on every page
+   including the client-rendered ones. Pixels are weighted by saturation squared, so a mostly
+   white icon still yields the colour of its subject instead of grey. The three stops are that
+   hue at 34%, 20% and 11% lightness, which keeps the white play label legible over any icon.
+   A grey or white icon with no colour at all falls back to a neutral slate rather than inventing
+   a hue; the stylesheet's own defaults cover the moment before this runs. */
+(function(){
+  var stage=document.getElementById('stage'), logo=document.querySelector('.poster .poster-logo');
+  if(!stage||!logo) return;
+  function hsl2hex(h,s,l){
+    h=(((h%360)+360)%360)/360;
+    var q=l<0.5?l*(1+s):l+s-l*s, p=2*l-q;
+    function f(t){ if(t<0)t+=1; if(t>1)t-=1;
+      if(t<1/6) return p+(q-p)*6*t;
+      if(t<1/2) return q;
+      if(t<2/3) return p+(q-p)*(2/3-t)*6;
+      return p; }
+    function hx(v){ v=Math.round(v*255).toString(16); return v.length<2?'0'+v:v; }
+    return '#'+hx(f(h+1/3))+hx(f(h))+hx(f(h-1/3));
+  }
+  function run(){
+    try{
+      var n=32, c=document.createElement('canvas'); c.width=n; c.height=n;
+      var x=c.getContext('2d'); x.drawImage(logo,0,0,n,n);
+      var d=x.getImageData(0,0,n,n).data, r=0,g=0,b=0,w=0, i,pr,pg,pb,mx,mn,sa,ww;
+      for(i=0;i<d.length;i+=4){
+        if(d[i+3]<128) continue;
+        pr=d[i]/255; pg=d[i+1]/255; pb=d[i+2]/255;
+        mx=Math.max(pr,pg,pb); mn=Math.min(pr,pg,pb);
+        if(mx<=0) continue;
+        sa=(mx-mn)/mx;
+        ww=sa*sa*(0.25+mx);
+        r+=pr*ww; g+=pg*ww; b+=pb*ww; w+=ww;
+      }
+      var H=null,S=0;
+      if(w>0.002){
+        r/=w; g/=w; b/=w;
+        var m2=Math.max(r,g,b), n2=Math.min(r,g,b), dd=m2-n2;
+        if(dd>0.01){
+          if(m2===r) H=((g-b)/dd)%6; else if(m2===g) H=(b-r)/dd+2; else H=(r-g)/dd+4;
+          H*=60; if(H<0) H+=360; S=dd/m2;
+        }
+      }
+      if(H===null||S<0.08){ H=232; S=0.10; }
+      /* 2026-12-19 (Main): the stage is a backdrop for the game, not part of it. A free hue at 34%
+         saturation turned an icon of yellow and green into olive mud. The colour is now a hint on a
+         dark neutral: saturation at most 25%, lightness at most 20%, and a hue that lands in the
+         yellow-green band (40-80) is pushed to the nearer edge of it and desaturated further. */
+      if(H>=40&&H<=80){ H=(H-40)<(80-H)?36:84; S=S*0.7; }
+      S=Math.min(0.25,Math.max(0.10,S*0.75));
+      var c1=hsl2hex(H-6,S,0.18), c2=hsl2hex(H,S,0.14), c3=hsl2hex(H+4,S,0.09);
+      stage.style.setProperty('--pc1',c1);
+      stage.style.setProperty('--pc2',c2);
+      stage.style.setProperty('--pc3',c3);
+      /* the gradient goes inline on the poster itself: a var() inside a stylesheet gradient is
+         dropped as invalid at computed-value time when the variable is not set yet, and that left
+         the poster transparent over the game while it loaded. */
+      var posterEl=document.getElementById('poster');
+      if(posterEl) posterEl.style.setProperty('background-image','linear-gradient(158deg,'+c1+' 0%,'+c2+' 58%,'+c3+' 100%)','important');
+    }catch(e){}
+  }
+  if(logo.complete&&logo.naturalWidth) run();
+  else logo.addEventListener('load',run,{once:true});
+})();
+
+/* 19 Dec 2026 (Main): the play control is a bar the width of the stage now, and it carries the game's
+   name beside "Play now". The name comes from the poster's own aria-label, so nothing in the page
+   markup changes, and a page with no name simply shows "Play now". */
+(function () {
+  function run() {
+  var poster = document.getElementById('poster');
+  if (!poster) return;
+  var label = poster.querySelector('.play-label');
+  if (!label) return;
+  var name = (poster.getAttribute('aria-label') || '').trim();
+  var lang = (document.documentElement.lang || 'en').slice(0, 2);
+  var word = lang === 'ar' ? 'العب الآن' : (lang === 'fr' ? 'Jouer' : 'Play now');
+  label.textContent = word;
+  if (name) {
+    var sp = document.createElement('span');
+    sp.className = 'play-name';
+    sp.textContent = '· ' + name;
+    label.appendChild(sp);
+  }
+  }
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', run); } else { run(); }
+})();
+
+/* 19 Dec 2026 (Main, from Mohamed): fullscreen that stays inside the page.
+   The stage is pinned over the viewport, the page stops scrolling, and a 56px bar sits at the bottom
+   with the game's name, its category, Share and the exit control - the same bar measured on
+   playgama.com. The iframe is never moved or rebuilt, so the running game keeps its state; the scroll
+   position is recorded before entering and restored after leaving, so the page does not jump. */
+(function () {
+  function ready() {
+    var stage = document.getElementById('stage');
+    var btn = document.getElementById('expandBtn');
+    if (!stage || !btn) return;
+    var poster = document.getElementById('poster');
+    var name = (poster && poster.getAttribute('aria-label') || document.title || '').trim();
+    var crumb = document.querySelector('.b2-crumb, .crumbs, nav[aria-label]');
+    var cat = '';
+    if (crumb) {
+      var parts = (crumb.innerText || '').split(/[›>»]/).map(function (s) { return s.trim(); }).filter(Boolean);
+      if (parts.length > 1) cat = parts[parts.length - 2];
+    }
+    var lang = (document.documentElement.lang || 'en').slice(0, 2);
+    var T = lang === 'ar' ? { share: 'مشاركة', exit: 'إنهاء ملء الشاشة', cat: 'التصنيف' }
+          : lang === 'fr' ? { share: 'Partager', exit: 'Quitter le plein écran', cat: 'Catégorie' }
+          : { share: 'Share', exit: 'Exit fullscreen', cat: 'Category' };
+
+    var bar = document.createElement('div');
+    bar.className = 'kh-fsbar';
+    var nm = document.createElement('span'); nm.className = 'kh-fsname'; nm.textContent = name;
+    bar.appendChild(nm);
+    if (cat) { var ct = document.createElement('span'); ct.className = 'kh-fscat'; ct.textContent = '· ' + cat; bar.appendChild(ct); }
+    var sp = document.createElement('span'); sp.className = 'kh-fsspacer'; bar.appendChild(sp);
+    var share = document.createElement('button'); share.type = 'button'; share.textContent = T.share;
+    share.addEventListener('click', function () {
+      var url = location.href, title = name;
+      if (navigator.share) { navigator.share({ title: title, url: url }).catch(function () {}); return; }
+      if (navigator.clipboard) { navigator.clipboard.writeText(url); share.textContent = T.share + ' ✓'; setTimeout(function () { share.textContent = T.share; }, 1500); }
+    });
+    bar.appendChild(share);
+    var exit = document.createElement('button'); exit.type = 'button'; exit.textContent = T.exit;
+    bar.appendChild(exit);
+    document.body.appendChild(bar);
+
+    var savedY = 0;
+    function enter() {
+      savedY = window.scrollY || 0;
+      document.body.classList.add('kh-fs');
+      btn.setAttribute('aria-pressed', 'true');
+    }
+    function leave() {
+      document.body.classList.remove('kh-fs');
+      btn.setAttribute('aria-pressed', 'false');
+      window.scrollTo(0, savedY);
+    }
+    btn.addEventListener('click', function (e) {
+      e.preventDefault(); e.stopPropagation();
+      if (document.body.classList.contains('kh-fs')) { leave(); } else { enter(); }
+    }, true);
+    exit.addEventListener('click', leave);
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && document.body.classList.contains('kh-fs')) leave();
+    });
+  }
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', ready); } else { ready(); }
+})();
+
+/* The ad box collapses when nothing fills it. :has(:empty) covers the common case; this covers a
+   container that has whitespace or a placeholder node inside it. */
+(function () {
+  function run() {
+    var slots = document.querySelectorAll('.pg-ad-1, [data-ad]');
+    for (var i = 0; i < slots.length; i++) {
+      var box = slots[i];
+      var inner = box.querySelector('#pgad1') || box.firstElementChild || box;
+      var filled = inner && (inner.children.length > 0 || (inner.textContent || '').trim().length > 0);
+      if (!filled) {
+        box.classList.add('kh-ad-empty');
+        // The page's own script writes display:block !important inline, and an inline !important beats
+        // every stylesheet rule - measured: the box kept its 250px whatever the CSS said. Writing the
+        // same declaration inline, later, is the only thing that wins.
+        box.style.setProperty('display', 'none', 'important');
+      }
+    }
+  }
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', run); } else { run(); }
+})();
+
+/* 2026-12-19: the row under the stage. Mohamed asked for the name and four controls where the
+   game sits, so the page reads as a game you are about to watch rather than one big picture.
+   Every control does something real: save keeps the slug in this browser, share uses the system
+   sheet and falls back to the clipboard, fullscreen presses the page's own expand button, and
+   rate stores the stars in this browser. Nothing is sent anywhere. */
+(function () {
+  var KEY_SAVED = 'bg-saved-v1', KEY_RATE = 'bg-rate-v1';
+  function read(key, fb) { try { var v = localStorage.getItem(key); return v ? JSON.parse(v) : fb; } catch (e) { return fb; } }
+  function write(key, val) { try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {} }
+  function toast(msg) {
+    var t = document.querySelector('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg; t.classList.add('on');
+    setTimeout(function () { t.classList.remove('on'); }, 1800);
+  }
+  function slug() { var m = location.pathname.match(/\/game\/([^/]+)\//); return m ? m[1] : location.pathname; }
+  function paint(btn, on, labelOn, labelOff) {
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    btn.classList.toggle('on', on);
+    var l = btn.querySelector('.srow-label'); if (l) l.textContent = on ? labelOn : labelOff;
+  }
+  function run() {
+    var row = document.querySelector('.stage-row'); if (!row) return;
+    var saved = read(KEY_SAVED, []), rate = read(KEY_RATE, {})[slug()] || 0;
+    var bSave = row.querySelector('[data-act="save"]');
+    if (bSave) {
+      paint(bSave, saved.indexOf(slug()) >= 0, 'Saved', 'Save');
+      bSave.addEventListener('click', function () {
+        var i = saved.indexOf(slug());
+        if (i >= 0) { saved.splice(i, 1); paint(bSave, false, 'Saved', 'Save'); toast('Removed from your saved games'); }
+        else { saved.push(slug()); paint(bSave, true, 'Saved', 'Save'); toast('Saved in this browser'); }
+        write(KEY_SAVED, saved);
+      });
+    }
+    var bShare = row.querySelector('[data-act="share"]');
+    if (bShare) bShare.addEventListener('click', function () {
+      var url = location.href, title = document.title;
+      if (navigator.share) { navigator.share({ title: title, url: url }).catch(function () {}); return; }
+      if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { toast('Link copied'); }, function () { toast(url); });
+      else toast(url);
+    });
+    var bFull = row.querySelector('[data-act="fullscreen"]');
+    if (bFull) bFull.addEventListener('click', function () {
+      var ex = document.getElementById('expandBtn');
+      if (ex) { ex.click(); return; }
+      var st = document.querySelector('.stage');
+      if (st && st.requestFullscreen) st.requestFullscreen();
+    });
+    var stars = row.querySelectorAll('[data-rate]');
+    function paintStars(n) { for (var i = 0; i < stars.length; i++) stars[i].classList.toggle('on', i < n); }
+    paintStars(rate);
+    for (var i = 0; i < stars.length; i++) {
+      stars[i].addEventListener('click', function (e) {
+        var n = parseInt(e.currentTarget.getAttribute('data-rate'), 10);
+        var all = read(KEY_RATE, {}); all[slug()] = n; write(KEY_RATE, all);
+        paintStars(n); toast('Rated ' + n + ' of 5 in this browser');
+      });
+    }
+  }
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', run); } else { run(); }
+})();

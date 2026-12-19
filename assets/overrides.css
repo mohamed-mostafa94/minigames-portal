@@ -751,20 +751,365 @@ body:not(.playing):not(.expanded) .b2-play.b2-play.b2-play .b2-gcard #stage:not(
 .pg-ad:not(:has(iframe, ins, img)),
 .pg-adcol:not(:has(iframe, ins, img)) { display: none !important }
 
-/* 19 Dec 2026 (Mohamed via Main): the stage poster shows our own cover - icon, site name, game name -
-   and never the publisher artwork, which can carry another company mark. Measured on preview at 390 and 1440. */
-html body .stage .poster .poster-bg{display:none!important}
+/* A card whose picture has not loaded yet shows a neutral tile, not a hole in the page
+   (Main, 19 Dec 2026). English pages lazy-load 165 card images; before this, an unloaded card
+   was transparent, so the white page showed through and the row read as broken. Arabic and
+   French pages load eagerly, and this makes the three languages look the same either way. */
+img[data-src]{background:linear-gradient(135deg,#242a33 0%,#1b2027 100%);box-shadow:inset 0 0 0 1px #2f3742;border-radius:12px}
 
-/* 19 Dec 2026 (Mohamed via Main): the cover names the site and the game, so the stage reads as ours
-   even where the poster artwork is hidden. Rules as first written in 01ad17f06e. */
+/* An ad slot with no ad in it must not reserve height (Main, 19 Dec 2026). The 17 Dec change
+   removed the :has(>div:empty) rules, and with them went the collapse, so every page opened with
+   90px of blank between the header and the content (measured: .pg-ad.pg-ad-hd at top 60 height
+   90, main at 168). The slot collapses until an ad actually fills it and then takes its space
+   back: :has(iframe) is the filled state, so nothing has to guess and no class has to be set. */
+.pg-ad:not(:has(iframe)){min-height:0!important;margin:0 auto!important;padding:0!important;overflow:hidden}
+.pg-ad:not(:has(iframe))>div{min-height:0!important}
+
+/* 19 Dec 2026 (Main): the stage poster is the publisher's own promo banner, 1280x672 (1.905:1),
+   and the stage is never that shape - measured 368x236 on a 390 phone (1.56) and 758x357 on a
+   1440 desktop (2.12) - so object-fit:cover cut the art and the "playgama play free now" lockup
+   was sliced mid-word at the frame edge. Blurring the art out fixed the cut but read as a picture
+   that failed to load, so the poster now carries no photograph at all: its background is one of
+   the game's own colours as a gradient, taken from the game's 240px icon by assets/site.js, and
+   the icon itself is the subject, framed like the site's own cards (cream ring, rounded corner).
+   The stylesheet owns only the flat colour: a var() inside the gradient was dropped as invalid at
+   computed-value time and left the poster see-through over the loading game, so the gradient is
+   written inline by site.js where nothing can out-rank it, and the flat #241540 panel holds the
+   poster opaque from the first paint. */
+html body .stage .poster{
+  background-color:#241540!important}
+html body .stage .poster .poster-bg{display:none!important}
+html body .stage .poster .poster-veil{background:none!important}
+/* The stack has to fit the shortest frame we serve: 743x350 on a 1440 window. With the 200px icon
+   the old 14px gap and the "free - no download" line measured 379 in a 350 frame, and the hint was
+   clipped by the panel's bottom edge. Gap 8px, play disc 56px and the sub line gone everywhere
+   (the Game information table already says free, no download): 200+24+56+22+15 = 317. */
+html body .stage .poster{gap:8px!important}
+html body .stage .poster .play-sub{display:none!important}
+html body .stage .poster .play-circle{width:56px!important;height:56px!important}
+html body .stage .poster .poster-logo{
+  width:200px!important;height:200px!important;max-width:200px!important;max-height:200px!important;
+  border:4px solid #FAF4E1!important;
+  border-radius:20px!important;object-fit:contain!important;background:#0B1220!important;
+  box-shadow:0 18px 44px rgba(0,0,0,.55)!important}
+/* On a 236px phone frame a 140px icon plus the play button and two lines do not fit at the old
+   14px gap: 140+14+52+14+18+14+14 = 266. The gap drops to 6px and the play disc to 44px, which
+   measures 140+6+44+6+18+6+14 = 234 and still leaves the whole poster as the tap target. */
+@media (max-width:759px){
+  html body .stage .poster{gap:6px!important}
+  html body .stage .poster .poster-logo{width:140px!important;height:140px!important;max-width:140px!important;max-height:140px!important;border-width:3px!important;border-radius:16px!important}
+  html body .stage .poster .play-circle{width:44px!important;height:44px!important}
+  html body .stage .poster .play-sub{display:none!important}
+}
+
+/* 19 Dec 2026: every page gets one of four colour washes picked from a hash of its path
+   (body.bg1-4, generated in tools/gen/b2.py). Over the near-black dark background that reads as a
+   faint glow. Over the light --bg #F4F5F7 the orange wash read as a cream page beside an
+   indigo-white one, and the same template looked like two different sites. The wash now lives in
+   dark mode only: light mode is one flat #F4F5F7 on every page, whatever wash the path earned. */
+html[data-theme="light"] body.bg1,
+html[data-theme="light"] body.bg2,
+html[data-theme="light"] body.bg3,
+html[data-theme="light"] body.bg4{background:var(--bg,#F4F5F7)!important}
+
+/* 19 Dec 2026 (Main, after comparing with Playgama): the play control was a small circle on the
+   artwork. A visitor arrives to play, so the control becomes a bar the width of the stage with the
+   game's name beside it - the same idea as their bar. The circle's triangle is dropped (the bar
+   carries the words), and the name is filled in by site.js from the poster's aria-label, so no page
+   markup has to change. */
+html body .stage .poster .play-circle{display:none!important}
+html body .stage .poster .play-label{
+  display:flex!important;align-items:center;justify-content:center;gap:8px;
+  width:100%!important;min-height:56px!important;margin:0!important;
+  border-radius:12px!important;
+  background:linear-gradient(180deg,#C6F94D,#9FE02F)!important;
+  color:#0B1220!important;font-weight:800!important;font-size:16px!important;
+  letter-spacing:.01em;text-align:center;padding:0 14px!important;
+  box-shadow:0 10px 26px rgba(0,0,0,.35)!important}
+html body .stage .poster .play-label .play-name{opacity:.72;font-weight:700}
+@media (max-width:759px){
+  html body .stage .poster .play-label{min-height:48px!important;font-size:15px!important;border-radius:10px!important}
+}
+
+/* 19 Dec 2026 (Main, from Mohamed): the game gets a fullscreen that stays inside the page - the
+   game fills the viewport, the page stops scrolling, and leaving it puts everything back without a
+   jump or a reload. The iframe is never moved and never re-created: the stage is pinned with
+   position:fixed over the page, so the running game keeps its state.
+   The bottom bar is the one measured on playgama.com @1440: 56px tall, full width, the game's name
+   and category on the left, the tools on the right. Only what they show is here: name, category,
+   Share, Fullscreen (exit). */
+body.kh-fs{overflow:hidden!important}
+body.kh-fs .stage{
+  position:fixed!important;inset:0!important;z-index:9998!important;
+  width:100vw!important;height:100vh!important;max-width:none!important;max-height:none!important;
+  border-radius:0!important;background:#1D1C26!important;display:block!important}
+body.kh-fs .stage .stage-frame{width:100%!important;height:calc(100vh - 56px)!important;max-width:none!important;max-height:none!important}
+body.kh-fs .stage .stage-frame iframe{width:100%!important;height:100%!important}
+.kh-fsbar{display:none}
+body.kh-fs .kh-fsbar{
+  display:flex;align-items:center;gap:10px;
+  position:fixed;left:0;right:0;bottom:0;height:56px;z-index:9999;
+  padding:0 10px;background:rgba(20,19,26,.92);color:#EDEFF4;
+  font:600 14px/1 system-ui,-apple-system,"Segoe UI",sans-serif}
+.kh-fsbar .kh-fsname{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:45vw}
+.kh-fsbar .kh-fscat{opacity:.65;font-weight:600}
+.kh-fsbar .kh-fsspacer{flex:1}
+.kh-fsbar button{
+  height:40px;padding:0 14px;border-radius:8px;border:1px solid rgba(255,255,255,.18);
+  background:rgba(255,255,255,.06);color:#EDEFF4;font:inherit;font-weight:700;cursor:pointer}
+.kh-fsbar button:hover{background:rgba(255,255,255,.14)}
+@media (max-width:759px){ .kh-fsbar .kh-fscat{display:none} body.kh-fs .stage .stage-frame{height:calc(100vh - 52px)!important} body.kh-fs .kh-fsbar{height:52px} }
+/* The cookie notice sat above the fullscreen bar and its text ran through it (measured: the bar's
+   text and the notice's text on the same line at 1585 wide). The bar now sits above everything, and
+   the notice is hidden while the game is fullscreen - it is not a control the player needs there. */
+body.kh-fs .kh-fsbar{z-index:2147483000!important}
+body.kh-fs #cookiebar,body.kh-fs .cookiebar,body.kh-fs .b2-cookie,body.kh-fs [id*="cookie"],body.kh-fs [class*="cookie"]{display:none!important}
+/* The notice is #bg-privacy-choice / .bg-privacy-bar (fixed, z-index 120, 45px tall at the bottom) -
+   it was the element printing through the fullscreen bar. Hidden while the game is fullscreen. */
+body.kh-fs #bg-privacy-choice,body.kh-fs .bg-privacy-bar{display:none!important}
+/* The stage's own background was losing to a later rule, so the page showed through under the game
+   (measured: brown to y=597, white page below, in an 813-tall viewport). Painting the body as well
+   means nothing behind the game can show. */
+body.kh-fs{background:#1D1C26!important}
+body.kh-fs .stage,body.kh-fs .stage-frame{background:#1D1C26!important}
+/* The light-mode wash rule above (html[data-theme="light"] body.bgN) outranks a plain body.kh-fs, so
+   the fullscreen background kept losing to it and the page showed through. :root[data-theme] gives
+   the fullscreen rules enough specificity to win wherever they sit in the file. */
+:root[data-theme] body.kh-fs{background:#1D1C26!important}
+:root[data-theme] body.kh-fs .stage,
+:root[data-theme] body.kh-fs .stage-frame{background:#1D1C26!important}
+/* Measured in fullscreen: the related-games rail (aside.b2-rail.b2-rail-l) and the top bar were still
+   painted over the pinned stage, so four game cards sat in the corner of the fullscreen game. Nothing
+   but the game and its own bar belongs there. */
+:root[data-theme] body.kh-fs .b2-rail,
+:root[data-theme] body.kh-fs .b2-gbar,
+:root[data-theme] body.kh-fs header,
+:root[data-theme] body.kh-fs aside,
+:root[data-theme] body.kh-fs .stage-ctl,
+:root[data-theme] body.kh-fs .b2-bnav{display:none!important}
+/* In fullscreen the artwork block kept its page height (the brown ended at y=597 in an 813 viewport,
+   leaving a dark band under it). The poster fills the stage while the game is fullscreen. */
+:root[data-theme] body.kh-fs .stage .poster{height:100%!important;max-height:none!important;border-radius:0!important}
+:root[data-theme] body.kh-fs .stage .poster .poster-bg{height:100%!important;object-fit:cover!important}
+/* Measured: in fullscreen the stage was 813 but .stage-frame stayed at 643 (its own aspect rule won),
+   so the artwork and the game area stopped short and a dark band showed under them. */
+:root[data-theme] body.kh-fs .stage .stage-frame{height:calc(100vh - 56px)!important;aspect-ratio:auto!important;max-height:none!important}
+:root[data-theme] body.kh-fs .stage .stage-frame iframe{height:100%!important}
+
+/* 19 Dec 2026 (Main, from Mohamed): the ad column. Playgama's slot measures 300x300 at the top of the
+   right column; ours was 300x250 and, with no network behind it, it held 250px of empty space on
+   every game page. The box keeps the measured size for the day a network fills it, and collapses to
+   nothing while it is empty - so the column does not show a hole. */
+.pg-ad-1{width:300px!important;min-height:300px!important}
+.pg-ad-1:has(> #pgad1:empty){display:none!important}
+.pg-ad-1.kh-ad-empty{display:none!important}
+/* The page's own rule for the slot outranks .pg-ad-1.kh-ad-empty (measured: display stayed block and
+   the empty box kept its 250px). Raised specificity, same intent. */
+:root[data-theme] body .pg-ad-1.kh-ad-empty{display:none!important}
+/* The slot's display is written inline with !important by the page's own ad script, and no stylesheet
+   can beat that. Its height is not written inline, so the empty box is collapsed by height instead -
+   the column loses the space either way. */
+:root[data-theme] body .pg-ad-1.kh-ad-empty{height:0!important;min-height:0!important;max-height:0!important;padding:0!important;margin:0!important;overflow:hidden!important;border:0!important}
+
+/* ---------------------------------------------------------------------------
+   2026-12-19 (Main from Mohamed): the desktop page takes playgama's shape, measured at 1440:
+   a thin rail on the left (56), the stage in the middle, and a 300 column on the right whose
+   first block is the 300x300 ad and whose games sit under it. Before this the rails were
+   132/160 tiles on both sides and the ad sat below the whole grid, so the stage was the only
+   wide thing on the page.
+   Only the shape is copied. Nothing new is drawn: the tiles are the ones the page already
+   carries, the ad is the slot the page already has, and an empty slot still collapses.
+--------------------------------------------------------------------------- */
+@media (min-width:1000px){
+  .b2-play.b2-play.b2-play.b2-play{display:grid!important;grid-template-columns:56px minmax(0,1fr) 300px!important;
+    gap:14px!important;align-items:start!important;margin-top:16px!important}
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-l{grid-column:1!important;grid-row:1/span 2!important;display:grid!important;
+    grid-template-columns:56px!important;gap:8px!important;width:56px!important;max-height:none!important;
+    overflow:visible!important;justify-self:start!important}
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-l .b2-ic{width:56px!important;height:56px!important;border-radius:12px!important}
+  .b2-play.b2-play.b2-play.b2-play>.b2-gcard{grid-column:2!important;grid-row:1!important;max-width:100%!important;min-width:0!important}
+  .b2-play.b2-play.b2-play.b2-play>.pg-ad-1{grid-column:3!important;grid-row:1!important;margin:0!important;width:300px!important;
+    justify-self:start!important;align-self:start!important}
+  .b2-play.b2-play.b2-play.b2-play>.pg-ad-1:not(.kh-ad-empty){height:300px!important;min-height:300px!important;max-height:300px!important}
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-r{grid-column:3!important;grid-row:2!important;display:grid!important;
+    grid-template-columns:300px!important;gap:10px!important;width:300px!important;max-height:none!important;
+    overflow:visible!important;justify-self:start!important}
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-r .b2-ic{width:300px!important;height:169px!important;border-radius:14px!important}
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-r .b2-ic:nth-child(n+4){display:none!important}
+}
+
+/* 2026-12-19: the right column's tiles are absolutely placed inside the rail, so the rail itself
+   measured 4px tall and its three tiles spilled downward past the column. Give the rail real rows. */
+@media (min-width:1000px){
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-r{grid-auto-rows:169px!important;height:auto!important;align-content:start!important}
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-r>.b2-ic{position:relative!important;top:auto!important;left:auto!important;
+    right:auto!important;bottom:auto!important;display:flex!important}
+}
+
+/* 2026-12-19: the stage was in the same row as the ad, so that row grew to the stage's height and
+   the right column's games started under the stage instead of beside it. The stage spans both rows
+   now, the ad owns row one, the games own row two. The left rail gets fixed rows for the same
+   absolute-placement reason as the right column. */
+@media (min-width:1000px){
+  .b2-play.b2-play.b2-play.b2-play>.b2-gcard{grid-row:1/span 2!important}
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-l{grid-auto-rows:56px!important;height:auto!important;align-content:start!important}
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-l>.b2-ic{position:relative!important;top:auto!important;left:auto!important;right:auto!important;bottom:auto!important}
+}
+
+/* 2026-12-19 (Main, from the first screenshot): five fixes the eye found.
+   1 the right column's cards were stretched to ~290 with the picture stretched inside and the
+     third one cut by the fold - a fixed 130 card with the picture cropped, not stretched;
+   2 the column started 13px below the stage because the empty ad's row gap still applied;
+   3 the stage is 899 wide at 1440 on playgama, so the middle column gets a cap instead of 1fr;
+   4 the crumbs ran across the whole page, over the rail's column - they start after it now;
+   5 the rail's names ran to three lines and were cut - one line, ellipsis. */
+@media (min-width:1000px){
+  .b2-play.b2-play.b2-play.b2-play{grid-template-columns:56px minmax(0,899px) 300px!important;row-gap:0!important}
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-r{grid-auto-rows:130px!important}
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-r>.b2-ic{height:130px!important;width:300px!important}
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-r>.b2-ic img{width:100%!important;height:100%!important;
+    object-fit:cover!important;object-position:center!important;border-radius:14px!important}
+  .b2-play.b2-play.b2-play.b2-play>.pg-ad-1:not(.kh-ad-empty){margin-bottom:14px!important}
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-l .b2-ic{overflow:hidden!important}
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-l .b2-ic span,
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-l .b2-ic small{display:none!important}
+  nav.crumbs{margin-left:68px!important}
+}
+
+/* 2026-12-19 (Main, second screenshot): the third card carried a caption under its picture, so it
+   stood taller than the other two; and the crumbs are centred, so a margin-left did nothing - they
+   need to start at the rail's edge. */
+@media (min-width:1000px){
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-r>.b2-ic span,
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-r>.b2-ic small{display:none!important}
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-r>.b2-ic{overflow:hidden!important}
+  nav.crumbs{margin-left:0!important;padding-left:68px!important;justify-content:flex-start!important;text-align:left!important}
+}
+
+/* 2026-12-19 (Mohamed, via Main): the play control was a bar as wide as the stage - it is an
+   element inside the picture, not a band across it. And the poster now carries the site's name
+   with its mark, and the game's name, because that is what the picture has to say. */
 .poster .poster-brand{position:absolute;top:14px;inset-inline-start:16px;z-index:3;display:inline-flex;
   align-items:center;gap:8px;font-weight:800;font-size:15px;line-height:1;color:#fff;
   text-shadow:0 2px 8px rgba(0,0,0,.75)}
 .poster .poster-brand img{display:block;border-radius:8px}
 .poster .poster-name{position:absolute;top:50px;inset-inline-start:16px;z-index:3;max-width:62%;
   font-weight:800;font-size:20px;line-height:1.2;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.8)}
-/* Phone: the stage is small and the fullscreen control already sits where the lockup would go, so the
-   lockup is desktop-only. Measured 390 at 19 Dec: the name ran into the icon and the mark into the control. */
-@media (max-width:820px){.poster .poster-brand,.poster .poster-name{display:none!important}}
-/* Desktop: the fullscreen control owns the top-left corner, so the lockup starts below it. Measured 1440. */
-@media (min-width:821px){.poster .poster-brand{top:56px}.poster .poster-name{top:94px}}
+.poster .play-label{width:auto!important;max-width:min(320px,78%)!important;margin-inline:auto!important;
+  padding:14px 30px!important;border-radius:999px!important;font-size:16px!important;display:inline-flex!important;
+  align-items:center!important;justify-content:center!important}
+
+/* 2026-12-19: the row under the stage - the game's name on the left, save / share / fullscreen /
+   rate on the right, on the card's own surface so it reads as part of the player. */
+.stage-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:space-between;
+  padding:10px 12px 2px}
+.stage-row-name{font-weight:800;font-size:15px;color:var(--txt);min-width:0;overflow:hidden;
+  text-overflow:ellipsis;white-space:nowrap}
+.stage-row-acts{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.srow-btn{display:inline-flex;align-items:center;gap:6px;background:var(--glass);border:1px solid var(--line);
+  color:var(--txt);font:700 12.5px/1 inherit;padding:8px 12px;border-radius:999px;cursor:pointer}
+.srow-btn svg{width:15px;height:15px;flex:none}
+.srow-btn:hover{border-color:var(--acc)}
+.srow-btn.on{border-color:var(--acc);color:var(--acc)}
+.srow-rate{display:inline-flex;align-items:center;gap:2px;padding:0 4px}
+.srow-star{background:none;border:0;padding:0 1px;cursor:pointer;font-size:17px;line-height:1;
+  color:var(--line);font-family:inherit}
+.srow-star.on{color:#FFCA28}
+@media (max-width:560px){.stage-row-name{font-size:14px}.srow-btn{padding:7px 10px;font-size:12px}}
+
+/* 2026-12-19 (Main, from the 390 screenshot): on a phone the poster's own text sat on top of the
+   game art, and the stars fell onto a grey line of their own under the buttons. The name is
+   already in the row below, so the poster drops its text; the row keeps the name and the stars on
+   one line with the buttons beneath, and the play control shrinks. */
+@media (max-width:820px){
+  .poster .poster-brand,.poster .poster-name{display:none!important}
+  .stage-row{flex-wrap:wrap!important;align-items:center!important;gap:8px 10px!important}
+  .stage-row-name{order:1;flex:1 1 auto}
+  .srow-rate{order:2}
+  .stage-row-acts{order:3;flex:1 1 100%;justify-content:flex-start;flex-wrap:nowrap}
+  .poster .play-label{max-width:68%!important;padding:12px 20px!important;font-size:15px!important}
+  .turn-cue{font-size:12.5px!important;padding:6px 10px!important;line-height:1.2!important}
+}
+
+/* 2026-12-19 (Main): the stars read as a grey gap on a phone - they are a control, so they carry
+   the text colour until they are earned. */
+.srow-star{color:var(--dim)!important;opacity:.55}
+.srow-star.on{color:#FFCA28!important;opacity:1}
+@media (max-width:820px){.srow-star{font-size:19px!important;opacity:.7}}
+
+/* 2026-12-19 (Main, from Mohamed): the site's mark beside its name is his standing rule everywhere,
+   so on a phone the lockup comes back - but as one line ABOVE the game picture, not on it and not
+   beside it. The line sits in the button's own flow; the picture and the play control are placed
+   absolutely, so the line lands at the top without touching either. */
+@media (max-width:820px){
+  .poster{text-align:center!important;padding-top:10px!important}
+  .poster .poster-brand,.poster .poster-name{display:inline-flex!important;position:static!important;
+    max-width:none!important;font-size:13px!important;line-height:1.2!important;vertical-align:middle!important;
+    text-shadow:0 1px 4px rgba(0,0,0,.6)!important}
+  .poster .poster-brand img{width:20px!important;height:20px!important;border-radius:5px!important}
+  .poster .poster-name{margin-inline-start:8px!important;font-weight:800!important}
+}
+
+/* 2026-12-19: the lockup line sat in the poster's first 10px and the stage's rounded corner cut it.
+   Give it room of its own and keep it clear of the picture below. */
+@media (max-width:820px){
+  .poster{padding-top:22px!important;overflow:visible!important}
+  .poster .poster-brand,.poster .poster-name{position:relative!important;z-index:4!important}
+}
+
+/* 2026-12-19: the poster is a flex column, so the two halves of the lockup became two rows and the
+   game's name landed on the picture. As a block the spans share one line at the top. */
+@media (max-width:820px){
+  .poster{display:block!important}
+  .poster .poster-brand,.poster .poster-name{display:inline-block!important;white-space:nowrap!important;
+    max-width:46%!important;overflow:hidden!important;text-overflow:ellipsis!important}
+}
+
+/* 2026-12-19, reverted within the same run: making the poster a block to line the lockup up broke
+   the flex centring that holds the picture and the play control - measured, the art jumped to the
+   top-right and the name landed on the button. A line above the picture needs its own markup, not
+   a display change on the button. Until that is built, the phone keeps the clean picture. */
+@media (max-width:820px){
+  .poster{display:flex!important;padding-top:0!important;overflow:hidden!important}
+  .poster .poster-brand,.poster .poster-name{display:none!important}
+}
+
+/* 2026-12-19 (Main, from Mohamed): the site's mark beside its name has to be visible on the phone.
+   The poster is a flex column, so the two halves cannot share a line inside it, and making the
+   button a block moved the art. The lockup gets its own line in the card, above the picture, and
+   only a phone shows it - the desktop already carries it on the poster itself. */
+.stage-brand-line{display:none}
+@media (max-width:820px){
+  .stage-brand-line{display:flex!important;align-items:center;justify-content:center;gap:7px;
+    padding:8px 10px 6px;font-size:13px;font-weight:800;color:var(--txt);white-space:nowrap;overflow:hidden}
+  .stage-brand-line img{width:20px;height:20px;border-radius:5px;flex:none}
+  .stage-brand-line b{font-weight:800;overflow:hidden;text-overflow:ellipsis;max-width:52%}
+}
+
+/* 2026-12-19: the lockup line rendered but was invisible - var(--txt) is near-black and the line sits
+   on the dark stage. Measured in the DOM at 368x34 with display:flex and nothing to see. */
+@media (max-width:820px){
+  .stage-brand-line{color:#fff!important;text-shadow:0 1px 4px rgba(0,0,0,.65)!important}
+}
+
+/* 2026-12-19: the lockup line measured 368x34 at y=114 and could not be seen - the yellow "turn your
+   phone sideways" cue sits on top of that same 30px. The line moves below the cue. */
+@media (max-width:820px){
+  .stage-brand-line{margin-top:28px!important}
+}
+
+/* 2026-12-19: the line rendered but the poster button paints over it - the poster comes after it in
+   the DOM and covers the whole frame. Give the line its own layer above the picture. */
+@media (max-width:820px){
+  .stage-brand-line{position:relative!important;z-index:5!important;pointer-events:none!important}
+}
+
+/* 2026-12-19 (Main, from Mohamed): the lockup belongs ABOVE the picture, not on it. It was inserted
+   inside the frame, so it landed on the art; it now sits in the card as the row before the frame,
+   on the card's own light surface, which is why it is the text colour again and not white. */
+@media (max-width:820px){
+  .stage-brand-line{position:static!important;z-index:auto!important;pointer-events:auto!important;
+    margin:0!important;padding:8px 12px 6px!important;justify-content:flex-start!important;
+    color:var(--txt)!important;text-shadow:none!important;font-size:13.5px!important}
+  .stage-brand-line b{color:var(--txt)!important}
+}

@@ -28,6 +28,17 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 # (name, regex). Order matters only in that a field is cut out before anything inside it.
 SLOTS = [
+    # The breadcrumb's last crumb and the stage's poster are the page's own game, and both sat
+    # in markup the content gate calls chrome, so a rebuilt page could carry 2048's crumb and
+    # 2048's poster and still pass every check (19 Dec 2026, found by eye on the preview).
+    # The related-games rails: the two aside blocks beside the player. They are the page's own
+    # list (27 anchors on a game page), and while they sat in the skeleton the template could
+    # only ever render the canonical page - every other page differed at ~byte 80,000, which is
+    # exactly where the left rail starts. Main, 19 Dec 2026 08:44: the rail is a field.
+    ("RAIL_L", r'<aside class="b2-rail b2-rail-l"[^>]*>.*?</aside>'),
+    ("RAIL_R", r'<aside class="b2-rail b2-rail-r"[^>]*>.*?</aside>'),
+    ("CRUMB", r'<span>[^<]*</span></nav>'),
+    ("STAGE_POSTER", r";?--pb:url\('[^']*'\)"),
     ("BUILD", r'<meta name="build" content="[^"]*">'),
     ("DEPLOY", r'<meta name="deploy-commit" content="[^"]*">'),
     ("PRELOAD_IMAGE", r'<link rel="preload" as="image" href="[^"]*"[^>]*>'),
@@ -115,6 +126,9 @@ def split(page):
     return tpl, row
 
 
+OPTIONAL = ("PRELOAD_IMAGE", "STAGE_POSTER")
+
+
 def render(tpl, row):
     """Fill the template. Runs more than once because a field's text can itself hold a
     placeholder captured earlier (the stage contains the cue), so one pass can leave a
@@ -126,12 +140,26 @@ def render(tpl, row):
             out = out.replace("@@%s@@" % k, v)
         if out == before:
             break
+    if not row.get("PRELOAD_IMAGE"):
+        # The slot is its own line, so a page that carries no preload keeps having none
+        # instead of inheriting the canonical page's poster (18 pages on 19 Dec).
+        out = re.sub(r"[ \t]*@@PRELOAD_IMAGE@@[ \t]*\n", "", out)
+    if not row.get("STAGE_POSTER"):
+        # This one sits inline in the play block's style attribute, so the attribute goes
+        # rather than a whole line: a page with no stage poster keeps having none.
+        out = re.sub(r";?@@STAGE_POSTER@@", "", out)
     return out
 
 
 # Fields that describe the page's own content, which must survive any unification byte for
 # byte. Everything not listed here is shell and may be taken from the canonical template.
 CONTENT = (
+    "CRUMB",
+    "STAGE_POSTER",
+    # The image preload is the game's own poster, so it is content and not shell: taking it
+    # from the canonical page made every page preload 2048's poster (19 Dec, caught by
+    # comparing the rebuilt pages with the ones they replaced).
+    "PRELOAD_IMAGE",
     "TITLE", "DESC", "CANONICAL", "HREFLANG", "OG_TITLE", "OG_DESC", "OG_URL", "OG_IMAGE",
     "OG_IMAGE_ALT", "TW_TITLE", "TW_DESC", "TW_IMAGE", "TW_IMAGE_ALT", "CHIP", "STAGE_TITLE",
     "FRAME", "POSTER", "CUE", "CTRL", "H1", "LEDE", "JSONLD", "PROSE", "STAGE",
@@ -202,6 +230,9 @@ def unify(canonical_tpl, canonical_row, page):
     _tpl, row = split(fix_drawer(page))
     keep = dict(canonical_row)
     keep.update({k: v for k, v in row.items() if k in CONTENT})
+    for k in OPTIONAL:
+        if not row.get(k):
+            keep.pop(k, None)
     out = render(canonical_tpl, keep)
     before = content_words(fix_drawer(page)).split()
     after = set(content_words(out).split())

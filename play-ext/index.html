@@ -92,8 +92,13 @@ body.nr #fsbar { display:none !important; }
 .thm[data-open="1"] .thm-b[data-t="light"]{top:calc(100% + 48px)}
 .thm[data-open="1"] .thm-b[data-t="dark"]{top:calc(100% + 94px)}
 .thm[data-open="1"] .thm-b + .thm-b{box-shadow:0 -1px 0 var(--line,#DDE1E8)}
+<<<<<<< HEAD
 @media(max-width:759px){.thm{min-width:44px;min-height:44px}.thm .thm-b[aria-pressed="true"]{width:44px;height:44px}.thm .thm-b[aria-pressed="true"] svg{width:20px;height:20px}}</style><style data-fx="cardframe">.b2-c .b2-art{border:0!important}.b2-c .b2-art::after{box-shadow:none!important}.b2-c .b2-art img{transform:none!important}</style><link rel="stylesheet" href="/assets/box-privacy.v1.css?v=9ac7420bf1">
 <script src="/assets/box-privacy.v1.js?v=533fd81d04" defer></script>
+=======
+@media(max-width:759px){.thm{min-width:44px;min-height:44px}.thm .thm-b[aria-pressed="true"]{width:44px;height:44px}.thm .thm-b[aria-pressed="true"] svg{width:20px;height:20px}}</style><style data-fx="cardframe">.b2-c .b2-art{border:0!important}.b2-c .b2-art::after{box-shadow:none!important}.b2-c .b2-art img{transform:none!important}</style><link rel="stylesheet" href="/assets/box-privacy.v1.css?v=9ac7420bf1">
+<script src="/assets/box-privacy.v1.js?v=533fd81d04" defer></script>
+>>>>>>> origin/preview/template-20261219
 <style data-fx="dayframe">/* day theme: the page is a tinted off-white so a white card reads as a card, and every tile and   stage carries a line heavy enough to survive a phone screen at arm's length */html[data-theme="light"]{--bg:#E6E9EF}[data-theme="light"] .stage{background:#fff;border-color:#AEB7C6;box-shadow:0 10px 28px rgba(16,24,40,.12)}[data-theme="light"] .stage-frame{background:#fff}[data-theme="light"] .b2-c .b2-art{background:#fff;border:2px solid #AEB7C6}/* text that was hardcoded for a dark card and went invisible on a white one: measured at a   contrast ratio of 1.59 on a game page and 1.69 on the active category chip */[data-theme="light"] .b2-ctl .ctrl{color:#2A2F3A}[data-theme="light"] .b2-ch.on b{color:inherit}/* the stage bar sits on a dark gradient in both themes, so its text is light in both */.stage-bar .stage-title,.stage-bar .chip{color:#F2EFFA}</style></head>
 <body>
 <script>
@@ -386,7 +391,11 @@ if(mq.addEventListener)mq.addEventListener('change',on);else if(mq.addListener)m
  function isPortrait(){var w=topWin();return w.innerHeight>w.innerWidth;}
  function show(on){ if(on){el.classList.add('on');el.setAttribute('aria-hidden','false');} else {el.classList.remove('on');el.setAttribute('aria-hidden','true');} }
  function decide(){ show(!!orient && orient==='landscape' && isPortrait() && !dismissed); }
- function load(){ if(!slug) return; fetch('/assets/data/orientation.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(j){data=j&&j.games||{};orient=data[slug]||null;decide();}).catch(function(){}); }
+ // 19 Dec 2026 (Main): the page already knows this game's shape - it passes data-gw and data-gh
+ // through as w and h - so the wrapper reads it from there first and the two can never disagree.
+ // The orientation file is only the fallback for a link that carries no size.
+ function orientFromSize(){ var w=parseInt(q.get('w')||'0',10), h=parseInt(q.get('h')||'0',10); if(!(w>0)||!(h>0)) return null; return w>h?'landscape':'portrait'; }
+ function load(){ var own=orientFromSize(); if(own){ orient=own; decide(); return; } if(!slug) return; fetch('/assets/data/orientation.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(j){data=j&&j.games||{};orient=data[slug]||null;decide();}).catch(function(){}); }
  el.querySelector('[data-t=no]').addEventListener('click',function(e){e.preventDefault();dismissed=true;show(false);});
  el.querySelector('[data-t=fs]').addEventListener('click',function(e){e.preventDefault();
   var t=null; try{t=parent.document.getElementById('gameFrame')||parent.document.getElementById('stage')}catch(e){}

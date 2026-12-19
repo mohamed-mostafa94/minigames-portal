@@ -48,6 +48,17 @@ run "frame guard" python3 tools/gen/frame_guard.py
 # capture and fails when there is no capture to build from, so a game cannot publish
 # with a blank square in the lists.
 run "game icons"  python3 tools/gen/make_game_icons.py --check
+# 19 Dec 2026: assets/site.js was edited for two days and no page loaded the edit - the bundle
+# was deployed as site.c22f0cbcc425.js (twelve hex) while the versioner only rewrote ten, so every
+# page kept the older URL. A stale URL is invisible: the page looks right and runs old code. Any
+# local .js/.css URL that does not carry the hash of the file on disk is now a rejection.
+run "asset hashes" python3 tools/gen/check_asset_hashes.py
+# 19 Dec 2026: 619 of 2067 game pages open with no sentence that says what the game is. The gate is
+# written and runs here, but it is REPORT ONLY until the last page has its intro - enforcing it today
+# would stop the site from building at all. Flip this call to --enforce when the count reaches zero.
+run "intro" python3 tools/gen/check_intro.py
+
+
 # 14 Dec 2026: a debt entry is written once and then read as if it were still true.
 # 44 of 116 entries described pages that had long since earned the gate. This measures
 # every entry and removes the ones that are no longer true, and says so in the log.
