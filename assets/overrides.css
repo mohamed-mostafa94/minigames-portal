@@ -1113,3 +1113,17 @@ body.kh-fs .stage,body.kh-fs .stage-frame{background:#1D1C26!important}
     color:var(--txt)!important;text-shadow:none!important;font-size:13.5px!important}
   .stage-brand-line b{color:var(--txt)!important}
 }
+
+/* 19 Dec 2026 (Main, from Mohamed): the supplied wordmark replaces the cube + text lockup in the
+   header. The letters in the file are #171428, which is invisible on the dark header, so the same
+   lockup ships twice: as supplied for the light theme, and with the letters at the theme ink for
+   the dark one. 28px on a computer, 24px on a phone, per the 18 Dec comparison sheet. */
+.b2-mk .b2-bmk{width:auto!important;height:28px!important;flex:0 0 auto!important}
+@media(max-width:759px){.b2-mk .b2-bmk{height:24px!important}}
+.b2-mk .b2-wm-dark{display:none}
+:root[data-theme="dark"] .b2-mk .b2-wm-light{display:none}
+:root[data-theme="dark"] .b2-mk .b2-wm-dark{display:block}
+@media(prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) .b2-mk .b2-wm-light{display:none}
+  :root:not([data-theme="light"]) .b2-mk .b2-wm-dark{display:block}
+}
