@@ -945,3 +945,13 @@ body.kh-fs .stage,body.kh-fs .stage-frame{background:#1D1C26!important}
   .b2-play.b2-play.b2-play.b2-play>.b2-rail-r>.b2-ic{position:relative!important;top:auto!important;left:auto!important;
     right:auto!important;bottom:auto!important;display:flex!important}
 }
+
+/* 2026-12-19: the stage was in the same row as the ad, so that row grew to the stage's height and
+   the right column's games started under the stage instead of beside it. The stage spans both rows
+   now, the ad owns row one, the games own row two. The left rail gets fixed rows for the same
+   absolute-placement reason as the right column. */
+@media (min-width:1000px){
+  .b2-play.b2-play.b2-play.b2-play>.b2-gcard{grid-row:1/span 2!important}
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-l{grid-auto-rows:56px!important;height:auto!important;align-content:start!important}
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-l>.b2-ic{position:relative!important;top:auto!important;left:auto!important;right:auto!important;bottom:auto!important}
+}
