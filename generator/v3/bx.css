@@ -18,7 +18,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 .hd-in{max-width:1600px;margin:auto;display:flex;align-items:center;gap:12px;padding:10px 16px}
 .brand{display:flex;align-items:center;gap:8px;flex:0 0 auto}
 .brand b{font-weight:800;font-size:19px;letter-spacing:-.02em;white-space:nowrap}
-.brand b span{color:var(--acc);margin-inline-start:2px}
+.brand b span{color:var(--acc)}
+.brand img{flex:0 0 auto;display:block;filter:drop-shadow(0 2px 4px rgba(0,0,0,.25))}
 [dir=rtl] .brand b{direction:ltr}
 .srch{position:relative;flex:1 1 auto;max-width:520px;margin-inline-start:auto}
 .srch svg{position:absolute;inset-inline-start:12px;top:50%;width:18px;height:18px;transform:translateY(-50%);fill:none;stroke:var(--dim);stroke-width:2;stroke-linecap:round}
@@ -134,7 +135,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .ld-bar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--acc),var(--acc2));transition:width .3s linear}
 .ld-name{font-size:14px;color:#c9d1dc;max-width:80%;text-align:center}
 /* a picture that does not load leaves the site's mark, never a broken image */
-.cd-im,.st-name img,.srch-res img,.st-ic{background:var(--card2) url(/assets/mark.svg) center/38% no-repeat}
+.cd-im,.st-name img,.srch-res img,.st-ic{background:var(--card2) url(/assets/mark.v3.svg) center/38% no-repeat}
 img.broken{visibility:hidden}
 .st-bg.broken{display:none}
 .st-ic.broken{visibility:visible;color:transparent}

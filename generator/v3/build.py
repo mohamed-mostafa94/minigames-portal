@@ -217,12 +217,12 @@ def head(l, *, title, desc, canonical_path, alt_paths, extra_head='', og_image=N
     boot = ("<script>(function(){try{var t=localStorage.getItem('bg_theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch(e){}})();</script>")
     common = (f'<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">{robots}'
               f'<meta name="color-scheme" content="dark light"><meta name="theme-color" content="#0B0E12">'
-              f'<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="icon" href="/assets/favicon-48.png" sizes="48x48">'
+              f'<link rel="icon" href="/assets/mark.v3.svg" type="image/svg+xml"><link rel="icon" href="/assets/favicon-48.png" sizes="48x48">'
               f'<link rel="apple-touch-icon" href="/assets/favicon-192.png">'
               f'<link rel="preload" href="/assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>' if l == 'ar' else
               f'<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">{robots}'
               f'<meta name="color-scheme" content="dark light"><meta name="theme-color" content="#0B0E12">'
-              f'<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="icon" href="/assets/favicon-48.png" sizes="48x48">'
+              f'<link rel="icon" href="/assets/mark.v3.svg" type="image/svg+xml"><link rel="icon" href="/assets/favicon-48.png" sizes="48x48">'
               f'<link rel="apple-touch-icon" href="/assets/favicon-192.png">')
     if raw:
         keep = ''.join(raw.get(k, '') for k in ('TITLE', 'DESC', 'CANONICAL', 'HREFLANG', 'OG_TITLE', 'OG_DESC', 'OG_URL', 'OG_IMAGE', 'OG_IMAGE_ALT',
@@ -244,7 +244,7 @@ def header(l, alt_path, active=''):
     langs = ''.join(f'<a href="/{PRE[x]}{alt_path}" hreflang="{x}" lang="{x}"{" aria-current=\"true\"" if x == l else ""}>{T["lang_short"][x]}</a>' for x in LANGS)
     pills = ''.join(f'<a class="pill{" on" if active == c else ""}" href="{href(l, f"category/{c}/")}">{ico(c)}<span>{esc(CATDATA[c][l]["name"])}</span></a>' for c in CATS)
     return (f'<header class="hd"><div class="hd-in">'
-            f'<a class="brand" href="{href(l)}" aria-label="Box Games"><img src="/assets/mark.svg" width="30" height="30" alt=""><b>Box<span>Games</span></b></a>'
+            f'<a class="brand" href="{href(l)}" aria-label="Box Games"><img src="/assets/mark.v3.svg" width="32" height="32" alt=""><b>Box <span>Games</span></b></a>'
             f'<form class="srch" role="search" action="{href(l)}" onsubmit="return false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>'
             f'<input type="search" id="q" placeholder="{esc(t(l, "search"))}" aria-label="{esc(t(l, "search"))}" autocomplete="off"><div class="srch-res" id="qres" hidden></div></form>'
             f'<div class="hd-act"><button class="ibtn" id="rnd" type="button" title="{esc(t(l, "random"))}" aria-label="{esc(t(l, "random"))}">{ico("dice")}</button>'
@@ -256,7 +256,7 @@ def header(l, alt_path, active=''):
 def footer(l):
     links = ''.join(f'<a href="{href(l, p + "/")}">{esc(T["static"][p][l])}</a>' for p in STATIC)
     cats = ''.join(f'<a href="{href(l, f"category/{c}/")}">{esc(CATDATA[c][l]["name"])}</a>' for c in CATS)
-    return (f'<footer class="ft"><div class="ft-in"><div class="ft-b"><a class="brand" href="{href(l)}"><img src="/assets/mark.svg" width="26" height="26" alt=""><b>Box<span>Games</span></b></a>'
+    return (f'<footer class="ft"><div class="ft-in"><div class="ft-b"><a class="brand" href="{href(l)}"><img src="/assets/mark.v3.svg" width="28" height="28" alt=""><b>Box <span>Games</span></b></a>'
             f'<p>{esc(t(l, "foot_about"))}</p></div><nav><h4>{esc(t(l, "categories"))}</h4>{cats}</nav><nav><h4>{esc(t(l, "site"))}</h4>{links}</nav></div>'
             f'<p class="copy">© 2026 Box Games · boxgames.online</p></footer>'
             f'<script src="/assets/bx.{ASSET_HASH["js"]}.js" defer></script><script src="/assets/pg-ads.v3.js" defer></script><script src="/assets/box-privacy.v1.js" defer></script></body></html>')
@@ -408,7 +408,7 @@ def page_game(l, g, by_cat, games):
              f'<img class="st-ic" src="{A(g["icon"])}" alt="{esc(name)}" width="240" height="240" decoding="async">'
              f'<span class="st-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>{esc(t(l, "play"))}</span>'
              f'<span class="st-sub">{esc(t(l, "play_sub"))}</span></button>'
-             f'<div class="st-load" id="ld" hidden><span class="ld-brand"><img src="/assets/mark.svg" alt="" width="44" height="44"><b>Box<span>Games</span></b></span>'
+             f'<div class="st-load" id="ld" hidden><span class="ld-brand"><img src="/assets/mark.v3.svg" alt="" width="52" height="52"><b>Box <span>Games</span></b></span>'
              f'<span class="ld-bar"><i id="ldb"></i></span><span class="ld-name">{esc(name)}</span></div>'
              f'<div class="st-side st-side-l">{"".join(card(l, x) for x in rel[:8])}</div>'
              f'<div class="st-side st-side-r">{"".join(card(l, x) for x in rel[8:16])}</div>'
@@ -547,6 +547,7 @@ def main():
         ASSET_HASH[k] = hashlib.sha1(b).hexdigest()[:8]
         (OUT / 'assets' / f'bx.{ASSET_HASH[k]}.{k}').write_bytes(b)
     shutil.copy(HERE / 'pg-ads.v3.js', OUT / 'assets' / 'pg-ads.v3.js')
+    shutil.copy(HERE / 'mark.v3.svg', OUT / 'assets' / 'mark.v3.svg')
     order = sorted(games.values(), key=lambda g: untag(g['lang']['en']['H1']).lower())
     listed = [g for g in order if g['slug'] not in NOINDEX]
     by_cat = {c: [g for g in listed if c in g.get('cats', [g['cat']])] for c in CATS}
