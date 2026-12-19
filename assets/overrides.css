@@ -1193,3 +1193,17 @@ body.expanded .b2-rail,
    The last card now fills the row instead of leaving a hole, on every grid that uses .b2-g - the
    home page and the category listings alike - and no card is hidden to make the count even. */
 .b2-g>.b2-c:last-child:nth-child(odd){grid-column:1/-1}
+
+/* 19 Dec 2026 (Main, item 7): the empty-slot collapse at line 912 was hiding the reserved frame
+   entirely (measured: height 0, min-height 0 on an empty slot), so the space the banner will take
+   did not exist until Playgama answered - exactly the jump the reservation is meant to prevent.
+   On the game page's banner the frame now keeps the banner's own size whether or not an ad arrives.
+   Scoped to .b2-play>.pg-ad-1 so no other slot changes. */
+:root[data-theme] body .b2-play>.pg-ad-1.kh-ad-empty{
+  display:block!important;grid-column:1/-1!important;grid-row:auto!important;
+  width:100%!important;max-width:728px!important;height:90px!important;min-height:90px!important;
+  max-height:none!important;margin:16px auto 0!important;padding:0!important;overflow:hidden!important}
+@media(max-width:759px){
+  :root[data-theme] body .b2-play>.pg-ad-1.kh-ad-empty{
+    max-width:320px!important;height:100px!important;min-height:100px!important;margin:14px auto 0!important}
+}
