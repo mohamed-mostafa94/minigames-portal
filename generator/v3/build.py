@@ -284,7 +284,7 @@ def gname(l, g):
 
 
 def thumb(g):
-    t = f'/assets/thumbs/{g["slug"]}.webp'
+    t = f'/assets/thumbs/v2/{g["slug"]}.webp'   # versioned folder: a changed picture gets a new address, never a stale cache
     return t if t in ASSETS else g['icon']
 
 
@@ -296,7 +296,7 @@ def card(l, g, lazy=True):
 
 
 def row(l, title, gs, more=None, icon=None, lazy=True):
-    cards = ''.join(card(l, g, lazy) for g in gs)
+    cards = ''.join(card(l, g, lazy or i >= 6) for i, g in enumerate(gs))   # only what the first screen shows loads at once
     if more:
         cards += f'<a class="cd cd-all" href="{more}"><span class="cd-im">{ico(icon or "star")}<b>{esc(t(l, "all_games"))}</b></span><span class="cd-t">&nbsp;</span></a>'
     mlink = f'<a class="rw-more" href="{more}">{esc(t(l, "show_all"))}</a>' if more else ''
@@ -405,12 +405,12 @@ def page_game(l, g, by_cat, games):
     body = header(l, path, c)
     crumbs = (f'<nav class="crumbs" aria-label="breadcrumb"><a href="{href(l)}">{esc(t(l, "home"))}</a><span>›</span>'
               f'<a href="{href(l, f"category/{c}/")}">{esc(CATDATA[c][l]["name"])}</a><span>›</span><span>{esc(name)}</span></nav>')
-    shot = A(g['shot']) if g['shot'] else A(g['icon'])
+    shot = A(thumb(g))   # small (about 10 KB) and blurred behind the logo anyway
     stage = (f'<div class="stage" id="stage" style="--ar:{aspect}" data-portrait="{1 if g["portrait"] else 0}">'
              f'<div class="st-frame" style="--bg:url({shot})"><iframe id="gf" title="{esc(name)}" data-src="{esc(src)}" allow="fullscreen; autoplay; gamepad; clipboard-write" allowfullscreen></iframe>'
              f'<button class="st-poster" id="play" type="button" aria-label="{esc(t(l, "play"))} {esc(name)}">'
              f'<img class="st-bg" src="{shot}" alt="" aria-hidden="true" decoding="async">'
-             f'<img class="st-ic" src="{A(g["icon"])}" alt="{esc(name)}" width="240" height="240" decoding="async">'
+             f'<img class="st-ic" src="{A(g["icon"])}" alt="{esc(name)}" width="240" height="240" decoding="async" fetchpriority="high">'
              f'<span class="st-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>{esc(t(l, "play"))}</span>'
              f'<span class="st-sub">{esc(t(l, "play_sub"))}</span></button>'
              f'<div class="st-load" id="ld" hidden><span class="ld-brand"><img src="/assets/mark.v3.svg" alt="" width="52" height="52"><b>Box <span>Games</span></b></span>'

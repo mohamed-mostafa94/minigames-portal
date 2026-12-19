@@ -46,4 +46,4 @@ for slug, name, icon, cat, *_ in idx:
     bg.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10)), ((W - S) // 2 - 20, (H - S) // 2 - 20))
     fg = art.resize((S, S), Image.LANCZOS)
     bg.paste(fg, ((W - S) // 2, (H - S) // 2), rounded((S, S), 44))
-    bg.convert('RGB').save(f'{repo}/assets/thumbs/{slug}.webp', 'WEBP', quality=72, method=5)
+    bg.convert('RGB').save(f'{repo}/assets/thumbs/v2/{slug}.webp', 'WEBP', quality=72, method=5)
