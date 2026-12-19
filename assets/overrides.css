@@ -887,3 +887,7 @@ body.kh-fs .stage,body.kh-fs .stage-frame{background:#1D1C26!important}
 :root[data-theme] body.kh-fs aside,
 :root[data-theme] body.kh-fs .stage-ctl,
 :root[data-theme] body.kh-fs .b2-bnav{display:none!important}
+/* In fullscreen the artwork block kept its page height (the brown ended at y=597 in an 813 viewport,
+   leaving a dark band under it). The poster fills the stage while the game is fullscreen. */
+:root[data-theme] body.kh-fs .stage .poster{height:100%!important;max-height:none!important;border-radius:0!important}
+:root[data-theme] body.kh-fs .stage .poster .poster-bg{height:100%!important;object-fit:cover!important}
