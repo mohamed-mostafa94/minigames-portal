@@ -654,3 +654,66 @@
   }
   if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', run); } else { run(); }
 })();
+
+/* 19 Dec 2026 (Main, from Mohamed): fullscreen that stays inside the page.
+   The stage is pinned over the viewport, the page stops scrolling, and a 56px bar sits at the bottom
+   with the game's name, its category, Share and the exit control - the same bar measured on
+   playgama.com. The iframe is never moved or rebuilt, so the running game keeps its state; the scroll
+   position is recorded before entering and restored after leaving, so the page does not jump. */
+(function () {
+  function ready() {
+    var stage = document.getElementById('stage');
+    var btn = document.getElementById('expandBtn');
+    if (!stage || !btn) return;
+    var poster = document.getElementById('poster');
+    var name = (poster && poster.getAttribute('aria-label') || document.title || '').trim();
+    var crumb = document.querySelector('.b2-crumb, .crumbs, nav[aria-label]');
+    var cat = '';
+    if (crumb) {
+      var parts = (crumb.innerText || '').split(/[›>»]/).map(function (s) { return s.trim(); }).filter(Boolean);
+      if (parts.length > 1) cat = parts[parts.length - 2];
+    }
+    var lang = (document.documentElement.lang || 'en').slice(0, 2);
+    var T = lang === 'ar' ? { share: 'مشاركة', exit: 'إنهاء ملء الشاشة', cat: 'التصنيف' }
+          : lang === 'fr' ? { share: 'Partager', exit: 'Quitter le plein écran', cat: 'Catégorie' }
+          : { share: 'Share', exit: 'Exit fullscreen', cat: 'Category' };
+
+    var bar = document.createElement('div');
+    bar.className = 'kh-fsbar';
+    var nm = document.createElement('span'); nm.className = 'kh-fsname'; nm.textContent = name;
+    bar.appendChild(nm);
+    if (cat) { var ct = document.createElement('span'); ct.className = 'kh-fscat'; ct.textContent = '· ' + cat; bar.appendChild(ct); }
+    var sp = document.createElement('span'); sp.className = 'kh-fsspacer'; bar.appendChild(sp);
+    var share = document.createElement('button'); share.type = 'button'; share.textContent = T.share;
+    share.addEventListener('click', function () {
+      var url = location.href, title = name;
+      if (navigator.share) { navigator.share({ title: title, url: url }).catch(function () {}); return; }
+      if (navigator.clipboard) { navigator.clipboard.writeText(url); share.textContent = T.share + ' ✓'; setTimeout(function () { share.textContent = T.share; }, 1500); }
+    });
+    bar.appendChild(share);
+    var exit = document.createElement('button'); exit.type = 'button'; exit.textContent = T.exit;
+    bar.appendChild(exit);
+    document.body.appendChild(bar);
+
+    var savedY = 0;
+    function enter() {
+      savedY = window.scrollY || 0;
+      document.body.classList.add('kh-fs');
+      btn.setAttribute('aria-pressed', 'true');
+    }
+    function leave() {
+      document.body.classList.remove('kh-fs');
+      btn.setAttribute('aria-pressed', 'false');
+      window.scrollTo(0, savedY);
+    }
+    btn.addEventListener('click', function (e) {
+      e.preventDefault(); e.stopPropagation();
+      if (document.body.classList.contains('kh-fs')) { leave(); } else { enter(); }
+    }, true);
+    exit.addEventListener('click', leave);
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && document.body.classList.contains('kh-fs')) leave();
+    });
+  }
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', ready); } else { ready(); }
+})();

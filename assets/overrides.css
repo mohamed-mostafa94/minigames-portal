@@ -830,3 +830,32 @@ html body .stage .poster .play-label .play-name{opacity:.72;font-weight:700}
 @media (max-width:759px){
   html body .stage .poster .play-label{min-height:48px!important;font-size:15px!important;border-radius:10px!important}
 }
+
+/* 19 Dec 2026 (Main, from Mohamed): the game gets a fullscreen that stays inside the page - the
+   game fills the viewport, the page stops scrolling, and leaving it puts everything back without a
+   jump or a reload. The iframe is never moved and never re-created: the stage is pinned with
+   position:fixed over the page, so the running game keeps its state.
+   The bottom bar is the one measured on playgama.com @1440: 56px tall, full width, the game's name
+   and category on the left, the tools on the right. Only what they show is here: name, category,
+   Share, Fullscreen (exit). */
+body.kh-fs{overflow:hidden!important}
+body.kh-fs .stage{
+  position:fixed!important;inset:0!important;z-index:9998!important;
+  width:100vw!important;height:100vh!important;max-width:none!important;max-height:none!important;
+  border-radius:0!important;background:#1D1C26!important;display:block!important}
+body.kh-fs .stage .stage-frame{width:100%!important;height:calc(100vh - 56px)!important;max-width:none!important;max-height:none!important}
+body.kh-fs .stage .stage-frame iframe{width:100%!important;height:100%!important}
+.kh-fsbar{display:none}
+body.kh-fs .kh-fsbar{
+  display:flex;align-items:center;gap:10px;
+  position:fixed;left:0;right:0;bottom:0;height:56px;z-index:9999;
+  padding:0 10px;background:rgba(20,19,26,.92);color:#EDEFF4;
+  font:600 14px/1 system-ui,-apple-system,"Segoe UI",sans-serif}
+.kh-fsbar .kh-fsname{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:45vw}
+.kh-fsbar .kh-fscat{opacity:.65;font-weight:600}
+.kh-fsbar .kh-fsspacer{flex:1}
+.kh-fsbar button{
+  height:40px;padding:0 14px;border-radius:8px;border:1px solid rgba(255,255,255,.18);
+  background:rgba(255,255,255,.06);color:#EDEFF4;font:inherit;font-weight:700;cursor:pointer}
+.kh-fsbar button:hover{background:rgba(255,255,255,.14)}
+@media (max-width:759px){ .kh-fsbar .kh-fscat{display:none} body.kh-fs .stage .stage-frame{height:calc(100vh - 52px)!important} body.kh-fs .kh-fsbar{height:52px} }
