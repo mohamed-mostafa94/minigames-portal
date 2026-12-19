@@ -891,3 +891,7 @@ body.kh-fs .stage,body.kh-fs .stage-frame{background:#1D1C26!important}
    leaving a dark band under it). The poster fills the stage while the game is fullscreen. */
 :root[data-theme] body.kh-fs .stage .poster{height:100%!important;max-height:none!important;border-radius:0!important}
 :root[data-theme] body.kh-fs .stage .poster .poster-bg{height:100%!important;object-fit:cover!important}
+/* Measured: in fullscreen the stage was 813 but .stage-frame stayed at 643 (its own aspect rule won),
+   so the artwork and the game area stopped short and a dark band showed under them. */
+:root[data-theme] body.kh-fs .stage .stage-frame{height:calc(100vh - 56px)!important;aspect-ratio:auto!important;max-height:none!important}
+:root[data-theme] body.kh-fs .stage .stage-frame iframe{height:100%!important}
