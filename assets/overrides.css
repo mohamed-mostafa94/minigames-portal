@@ -811,3 +811,22 @@ html[data-theme="light"] body.bg1,
 html[data-theme="light"] body.bg2,
 html[data-theme="light"] body.bg3,
 html[data-theme="light"] body.bg4{background:var(--bg,#F4F5F7)!important}
+
+/* 19 Dec 2026 (Main, after comparing with Playgama): the play control was a small circle on the
+   artwork. A visitor arrives to play, so the control becomes a bar the width of the stage with the
+   game's name beside it - the same idea as their bar. The circle's triangle is dropped (the bar
+   carries the words), and the name is filled in by site.js from the poster's aria-label, so no page
+   markup has to change. */
+html body .stage .poster .play-circle{display:none!important}
+html body .stage .poster .play-label{
+  display:flex!important;align-items:center;justify-content:center;gap:8px;
+  width:100%!important;min-height:56px!important;margin:0!important;
+  border-radius:12px!important;
+  background:linear-gradient(180deg,#C6F94D,#9FE02F)!important;
+  color:#0B1220!important;font-weight:800!important;font-size:16px!important;
+  letter-spacing:.01em;text-align:center;padding:0 14px!important;
+  box-shadow:0 10px 26px rgba(0,0,0,.35)!important}
+html body .stage .poster .play-label .play-name{opacity:.72;font-weight:700}
+@media (max-width:759px){
+  html body .stage .poster .play-label{min-height:48px!important;font-size:15px!important;border-radius:10px!important}
+}

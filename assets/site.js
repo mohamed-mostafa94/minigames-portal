@@ -631,3 +631,23 @@
   if(logo.complete&&logo.naturalWidth) run();
   else logo.addEventListener('load',run,{once:true});
 })();
+
+/* 19 Dec 2026 (Main): the play control is a bar the width of the stage now, and it carries the game's
+   name beside "Play now". The name comes from the poster's own aria-label, so nothing in the page
+   markup changes, and a page with no name simply shows "Play now". */
+(function () {
+  var poster = document.getElementById('poster');
+  if (!poster) return;
+  var label = poster.querySelector('.play-label');
+  if (!label) return;
+  var name = (poster.getAttribute('aria-label') || '').trim();
+  var lang = (document.documentElement.lang || 'en').slice(0, 2);
+  var word = lang === 'ar' ? 'العب الآن' : (lang === 'fr' ? 'Jouer' : 'Play now');
+  label.textContent = word;
+  if (name) {
+    var sp = document.createElement('span');
+    sp.className = 'play-name';
+    sp.textContent = '· ' + name;
+    label.appendChild(sp);
+  }
+})();

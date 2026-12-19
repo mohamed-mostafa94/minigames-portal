@@ -20,6 +20,7 @@ Usage:
   python3 tools/gen/extract_page_data.py --langs en,ar,fr --per-lang 7 --out /tmp/sample.json
 """
 import argparse
+import hashlib
 import json
 import pathlib
 import re
@@ -144,7 +145,11 @@ def rank_related(slugs, cat, reg):
         tested = 0 if g.get("tested_at") else 1
         pa = g.get("published_at")
         when = -int(pa) if isinstance(pa, (int, float)) else 0
-        return (same, pub, tested, when, sl)
+        # Main 19/12: an alphabetical tiebreak inside a category is order by accident. A fixed hash
+        # of the slug is still stable between builds, but it is a deliberate shuffle, not the
+        # alphabet showing through.
+        tie = hashlib.sha1(sl.encode("utf-8")).hexdigest()[:8]
+        return (same, pub, tested, when, tie)
     return sorted(dict.fromkeys(slugs), key=key)
 
 
