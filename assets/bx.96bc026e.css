@@ -240,3 +240,8 @@ html[dir=rtl] .stage[data-portrait="1"] .st-frame iframe{transform:translateX(-5
   .st-side-l{left:0}.st-side-r{right:0}
   .st-side .cd-t{color:#e9eef6;font-size:12px}
 }
+
+/* games right under the player, so the space beside the side column is never empty */
+.under-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:14px}
+@media (max-width:1099px){.under-g{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:520px){.under-g{grid-template-columns:repeat(2,minmax(0,1fr))}}

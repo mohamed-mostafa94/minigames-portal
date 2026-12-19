@@ -418,9 +418,10 @@ def page_game(l, g, by_cat, games):
              f'<div class="st-act"><button class="abtn" id="shr" type="button"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>{esc(t(l, "share"))}</span></button>'
              f'<button class="abtn abtn-p" id="fs" type="button" data-on="{esc(t(l, "fullscreen"))}" data-off="{esc(t(l, "exit_full"))}"><svg class="fs-in" viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg><svg class="fs-out" viewBox="0 0 24 24"><path d="M4 9h5V4M20 9h-5V4M4 15h5v5M20 15h-5v5"/></svg><span>{esc(t(l, "fullscreen"))}</span></button></div></div></div>')
     side = ''.join(card(l, x) for x in rel[:12])
-    more = ''.join(card(l, x) for x in rel[12:48])
+    under = ''.join(card(l, x) for x in rel[12:24])
+    more = ''.join(card(l, x) for x in rel[24:60])
     body += (f'<main class="mn mn-g">{crumbs}<div class="gl">'
-             f'<div class="gl-c">{stage}{ad("game", "ad-1")}</div>'
+             f'<div class="gl-c">{stage}{ad("game", "ad-1")}<div class="under-g">{under}</div></div>'
              f'<aside class="gl-side" aria-label="{esc(t(l, "more_like"))}"><div class="side-g">{side}</div></aside>'
              f'<aside class="gl-ad">{ad("side_r", "ad-r")}{ad("side_l", "ad-sky")}</aside></div>'
              f'<section class="rw rel"><div class="rw-h"><h2>{ico(c)}{esc(t(l, "more_like"))}</h2>'
