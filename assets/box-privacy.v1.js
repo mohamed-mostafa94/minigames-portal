@@ -138,7 +138,11 @@
   function applyGate(){
     const stored=readAds();
     if(stored){adsChosen=true;setAds(stored.ads);if(!read()&&!hasGPC())show();return;}
-    if(!gated){setAds(true);if(!read()&&!hasGPC())show();return;}
+    /* 2026-12-19 (Main): a visitor who was never asked must not carry a stored "yes". This used to
+       call setAds(true), which wrote bg_ads_v1 {ads:true} into their browser and set bgAdsConsent
+       to granted - a consent nobody gave. The ad code does not read either value, so the ads run
+       exactly as before; what changes is the record: nothing is written until the visitor clicks. */
+    if(!gated){adsChosen=false;window.bgAdsConsent='unknown';if(!read()&&!hasGPC())show();return;}
     gateMode=true;
     if(bar){bar.hidden=false;paintGate();}
   }

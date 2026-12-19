@@ -1091,3 +1091,9 @@ body.kh-fs .stage,body.kh-fs .stage-frame{background:#1D1C26!important}
 @media (max-width:820px){
   .stage-brand-line{color:#fff!important;text-shadow:0 1px 4px rgba(0,0,0,.65)!important}
 }
+
+/* 2026-12-19: the lockup line measured 368x34 at y=114 and could not be seen - the yellow "turn your
+   phone sideways" cue sits on top of that same 30px. The line moves below the cue. */
+@media (max-width:820px){
+  .stage-brand-line{margin-top:28px!important}
+}
