@@ -1213,3 +1213,11 @@ body.expanded .b2-rail,
    outranks it - measured on the preview: the choice was saved to localStorage and the bar stayed at
    top 734, height 110, display block. Same rule production got in d70c3f9b20f. */
 .bg-privacy-bar[hidden]{display:none!important}
+
+/* 19 Dec 2026 (Main): on a phone the icon rail sat between the box and the banner, so the reserved
+   frame landed after a row of icons instead of directly under the box. Measured at 375: card ends
+   506, rail 524-672, ad 704-804. The banner is now ordered before the rails on a phone only. */
+@media(max-width:759px){
+  .b2-play>.pg-ad-1{order:1}
+  .b2-play>.b2-rail{order:2}
+}
