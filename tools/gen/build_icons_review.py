@@ -1,26 +1,18 @@
 #!/usr/bin/env python3
-"""A review page that lists only the games whose icon we made ourselves.
+"""A review page that shows how many of the site's games have a house icon of our own.
 
-Two inputs, both external and both read on every run:
+The rows are the site itself: every game that exists as game/<slug>/index.html. The desk's manifest
+(house-icons/manifest.txt, tab separated: slug, 240, 120, 43-240, 43-120, correlation|unmeasured)
+decides one thing only - does this slug have a house icon, and at which path. Every image comes from
+that path exactly as written: no slug guessing, no name matching, no fallback.
 
-  house-icons/manifest.txt   committed by the desk, tab separated, one line per slug:
-                             slug, 240 path, 120 path, 43-240 path, 43-120 path, correlation|unmeasured
-  KEPT_SLUGS      the desk's list of slugs that keep a house icon (default /downloads/kept-slugs.txt)
+  * a game with no manifest line keeps an empty slot, so the page always shows the real proportion
+  * a manifest line for a slug that is not on the site is a defect: listed separately, never rendered
 
-Every image is resolved from the manifest exactly as written: no slug guessing, no name matching,
-no fallback. A slug absent from the manifest keeps its empty slot.
-
-A slug is rendered only when the desk names the file. A file that happens to exist under the slug is
-not evidence that we made it - publisher art sits under the same slug - and filling an unmatched
-slot with whatever is there is the one lie that would hurt him most. Unmatched slugs are drawn as
-empty slots, and the page states both counts.
-
-    KEPT_SLUGS=/downloads/kept-slugs.txt PRODUCED_FILES=/downloads/desk-files.txt \
-        python3 tools/gen/build_icons_review.py
+    python3 tools/gen/build_icons_review.py
 """
 import html
 import json
-import os
 import pathlib
 import re
 import subprocess
@@ -29,14 +21,13 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 GEN = ROOT / "tools" / "gen"
 TITLES = {
-    "en": ("House-style icons", "games with the house-style icon, at 240 and 120"),
-    "ar": ("أيقونات البيت", "لعبة بأيقونة البيت، بمقاس ٢٤٠ و١٢٠"),
-    "fr": ("Icônes maison", "jeux avec l'icône maison, en 240 et 120"),
+    "en": ("House-style icons", "games on the site", "with a house icon", "still waiting",
+           "manifest lines for games that are not on the site", "no house icon yet"),
+    "ar": ("أيقونات البيت", "لعبة على الموقع", "بأيقونة البيت", "لسه مستنية",
+           "سطور في المانيفست لألعاب مش موجودة على الموقع", "مفيش أيقونة لسه"),
+    "fr": ("Icônes maison", "jeux sur le site", "avec l'icône maison", "en attente",
+           "lignes du manifeste pour des jeux absents du site", "pas encore d'icône"),
 }
-WAITING = {"en": "no house icon yet", "ar": "مفيش أيقونة لسه", "fr": "pas encore d'icône"}
-SLOTS = {"en": "slots waiting for the desk's file list",
-         "ar": "خانة مستنية ليستة ملفات الديسك",
-         "fr": "emplacements en attente de la liste du desk"}
 
 
 def shipped():
@@ -46,7 +37,6 @@ def shipped():
 
 
 def read_manifest():
-    """slug -> (240, 120, 43-240, 43-120, correlation), tab separated, as the desk commits it."""
     p = ROOT / "house-icons" / "manifest.txt"
     out = {}
     if not p.exists():
@@ -57,39 +47,49 @@ def read_manifest():
         f = [c.strip() for c in line.split("\t")]
         if len(f) < 3 or not f[0]:
             continue
-        f += [""] * (5 - len(f))
-        out[f[0]] = tuple("/" + x.lstrip("/") if x and not x.startswith("/") else x for x in f[1:5]) + (f[5] if len(f) > 5 else "",)
+        f += [""] * (6 - len(f))
+        paths = ["/" + x.lstrip("/") if x and not x.startswith("/") else x for x in f[1:5]]
+        out[f[0]] = {"240": paths[0], "120": paths[1], "43-240": paths[2],
+                     "43-120": paths[3], "corr": f[5]}
     return out
 
 
-def main():
-    files = read_manifest()
-    if not files:
-        print("house-icons/manifest.txt absent: nothing can be rendered yet", file=sys.stderr)
-    ledger = pathlib.Path(os.environ.get("KEPT_SLUGS", "/downloads/kept-slugs.txt"))
-    kept = [l.strip() for l in ledger.read_text(encoding="utf-8").splitlines()
-            if l.strip() and not l.startswith("#")]
-    cat = {g["slug"]: g for g in json.loads(
-        (GEN / "catalogue.json").read_text(encoding="utf-8"))["games"]}
-    have = shipped()
+def site_games():
+    """Every game that exists on the site: a directory under game/ with an index.html."""
+    return sorted(p.parent.name for p in (ROOT / "game").glob("*/index.html"))
 
-    # a slug the manifest names always gets a slot, even if the kept list is behind it
-    order = kept + [s for s in files if s not in kept]
-    rows, unmatched = [], []
-    for slug in order:
-        m = files.get(slug)
-        if not m or not m[0] or m[0] not in have or slug not in cat:
+
+def main():
+    man = read_manifest()
+    if not man:
+        print("house-icons/manifest.txt absent: nothing can be rendered yet", file=sys.stderr)
+    games = site_games()
+    have = shipped()
+    try:
+        cat = {g["slug"]: g for g in json.loads(
+            (GEN / "catalogue.json").read_text(encoding="utf-8"))["games"]}
+    except (OSError, ValueError):
+        cat = {}
+
+    rows, unmatched, broken = [], [], []
+    for slug in games:
+        m = man.get(slug)
+        if not m:
             unmatched.append(slug)
             continue
-        rows.append((slug, cat[slug], m[0], m[1] or m[0]))
-    rows.sort(key=lambda r: r[1].get("cat") or "")
+        if not m["240"] or m["240"] not in have:
+            broken.append(slug)  # the manifest names a file the tree does not have
+            unmatched.append(slug)
+            continue
+        rows.append((slug, cat.get(slug, {}), m["240"], m["120"] or m["240"]))
+    orphans = sorted(s for s in man if s not in set(games))
 
     tpl = (GEN / "templates" / "game-v3.html").read_text(encoding="utf-8")
     css = "\n".join(re.findall(r"<style[^>]*>(.*?)</style>", tpl, re.S))
     out_dir = ROOT / "preview" / "icons"
 
     for lang, sub in (("en", ""), ("ar", "ar/"), ("fr", "fr/")):
-        title, sub_title = TITLES[lang]
+        title, g_lbl, h_lbl, w_lbl, o_lbl, wait = TITLES[lang]
         cards = []
         for slug, g, path, small in rows:
             nm = (g.get("name") or {}).get(lang) or (g.get("title") or {}).get(lang) or slug
@@ -99,7 +99,7 @@ def main():
         for slug in unmatched:
             nm = ((cat.get(slug, {}).get("name") or {}).get(lang)) or slug
             cards.append('<span class="ic empty"><b>%s</b><i>%s</i></span>'
-                         % (html.escape(nm), html.escape(WAITING[lang])))
+                         % (html.escape(nm), html.escape(wait)))
 
         sizes_html = ""
         if rows:
@@ -112,6 +112,12 @@ def main():
                 '<figcaption>120</figcaption></figure>'
                 '<figcaption style="font-size:12px;color:#9AA6B8">%s</figcaption></div>'
                 % (demo[2], demo[3], html.escape(nm0)))
+
+        orphans_html = ""
+        if orphans:
+            orphans_html = ('<p class="orph"><b>%s (%d):</b> %s</p>'
+                            % (html.escape(o_lbl), len(orphans),
+                               html.escape(", ".join(orphans[:40]))))
 
         page = """<!doctype html><html lang="%s" dir="%s"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -126,24 +132,25 @@ def main():
 .sizes{display:flex;align-items:flex-end;gap:24px;padding:18px 0;border-bottom:1px solid #2a3038;margin-bottom:8px}
 .sizes figure{margin:0;text-align:center;font-size:12px}
 .sizes img{display:block;border-radius:12px;background:#12161C}
+.orph{margin:18px 0 0;font-size:12px;color:#B4232A}
 </style></head><body>
 <header class="top"><div class="wrap row"><a class="brand" href="/">BOX GAMES</a>
 <div class="langswitch"><a href="/preview/icons/"%s>EN</a><a href="/preview/icons/ar/"%s>ع</a><a href="/preview/icons/fr/"%s>FR</a></div></div></header>
 <div class="wrap"><h1 style="font-size:22px;margin:18px 0 4px">%s</h1>
-<p style="margin:0;color:#9AA6B8">%d %s</p>
+<p style="margin:0;color:#9AA6B8">%d %s · <b>%d</b> %s · %d %s</p>
 %s
-<div class="icg">%s</div></div></body></html>""" % (
+<div class="icg">%s</div>%s</div></body></html>""" % (
             lang, "rtl" if lang == "ar" else "ltr", html.escape(title), css,
             ' class="on"' if lang == "en" else "", ' class="on"' if lang == "ar" else "",
             ' class="on"' if lang == "fr" else "",
-            html.escape(title), len(rows),
-            html.escape(sub_title) + " · " + str(len(unmatched)) + " " + SLOTS[lang],
-            sizes_html, "".join(cards))
+            html.escape(title), len(games), g_lbl, len(rows), h_lbl, len(unmatched), w_lbl,
+            sizes_html, "".join(cards), orphans_html)
         p = out_dir / sub / "index.html"
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(page, encoding="utf-8")
-        print("wrote %s (%d bytes) | rendered %d | unmatched %d | slots %d"
-              % (p, len(page), len(rows), len(unmatched), len(order)))
+        print("wrote %s (%d bytes) | games %d | rendered %d | waiting %d | orphans %d%s"
+              % (p, len(page), len(games), len(rows), len(unmatched), len(orphans),
+                 (" | manifest-file-missing %d" % len(broken)) if broken else ""))
 
 
 if __name__ == "__main__":
