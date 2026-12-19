@@ -878,3 +878,12 @@ body.kh-fs .stage,body.kh-fs .stage-frame{background:#1D1C26!important}
 :root[data-theme] body.kh-fs{background:#1D1C26!important}
 :root[data-theme] body.kh-fs .stage,
 :root[data-theme] body.kh-fs .stage-frame{background:#1D1C26!important}
+/* Measured in fullscreen: the related-games rail (aside.b2-rail.b2-rail-l) and the top bar were still
+   painted over the pinned stage, so four game cards sat in the corner of the fullscreen game. Nothing
+   but the game and its own bar belongs there. */
+:root[data-theme] body.kh-fs .b2-rail,
+:root[data-theme] body.kh-fs .b2-gbar,
+:root[data-theme] body.kh-fs header,
+:root[data-theme] body.kh-fs aside,
+:root[data-theme] body.kh-fs .stage-ctl,
+:root[data-theme] body.kh-fs .b2-bnav{display:none!important}
