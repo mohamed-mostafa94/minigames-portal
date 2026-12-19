@@ -516,6 +516,7 @@ def page_game(l, g, by_cat, games):
         src = unquote(u.group(1)) if u else g['embed']
     else:
         src = g.get('ext_l', {}).get(l) or g['ext']
+    g.setdefault('_src', {})[l] = src   # kept for the installed app's own small page
     aspect = f'{g["w"]}/{g["h"]}'
     body = header(l, path, c)
     crumbs = (f'<nav class="crumbs" aria-label="breadcrumb"><a href="{href(l)}">{esc(t(l, "home"))}</a><span>›</span>'
@@ -881,9 +882,20 @@ def main():
                 icons.append({"src": big, "sizes": "512x512", "type": "image/webp"})
             icons += [{"src": "/assets/favicon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/assets/favicon-512.png", "sizes": "512x512", "type": "image/png"}] if big not in ASSETS else []
             man = {"name": gname(l, g), "short_name": gname(l, g)[:24], "id": f"/{PRE[l]}game/{g['slug']}/",
-                   "start_url": f"/{PRE[l]}game/{g['slug']}/?app=1", "scope": f"/{PRE[l]}game/{g['slug']}/", "display": "fullscreen",
+                   "start_url": f"/{PRE[l]}game/{g['slug']}/app/", "scope": f"/{PRE[l]}game/{g['slug']}/app/", "display": "fullscreen",
                    "background_color": "#0B0E12", "theme_color": "#0B0E12", "lang": l, "dir": "rtl" if l == "ar" else "ltr", "icons": icons}
             (OUT / PRE[l] / 'game' / g['slug'] / 'app.webmanifest').write_text(json.dumps(man, ensure_ascii=False), encoding='utf-8')
+            # the installed app opens its own page, so links to the game page keep opening the page in the browser
+            from urllib.parse import urljoin
+            asrc = urljoin(f'https://x/{PRE[l]}game/{g["slug"]}/', g['_src'][l]).replace('https://x', '') if not g['_src'][l].startswith('http') else g['_src'][l]
+            (OUT / PRE[l] / 'game' / g['slug'] / 'app').mkdir(parents=True, exist_ok=True)
+            (OUT / PRE[l] / 'game' / g['slug'] / 'app' / 'index.html').write_text(
+                f'<!doctype html><html lang="{l}"{" dir=" + chr(34) + "rtl" + chr(34) if l == "ar" else ""}><head><meta charset="utf-8">'
+                f'<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex">'
+                f'<title>{esc(gname(l, g))}</title><link rel="manifest" href="../app.webmanifest"><meta name="theme-color" content="#0B0E12">'
+                f'<style>html,body{{margin:0;height:100%;background:#0B0E12;overflow:hidden}}iframe{{position:fixed;inset:0;width:100%;height:100%;border:0}}</style></head>'
+                f'<body><iframe src="{esc(asrc)}" allow="fullscreen; autoplay; gamepad; clipboard-write" allowfullscreen title="{esc(gname(l, g))}"></iframe>'
+                f'<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js").catch(function(){{}})</script></body></html>', encoding='utf-8')
             if g['slug'] in NOINDEX:
                 urls[l].pop()
         # the search list: small, loaded on first use
