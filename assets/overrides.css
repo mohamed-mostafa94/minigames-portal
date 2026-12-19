@@ -764,3 +764,30 @@ img[data-src]{background:linear-gradient(135deg,#242a33 0%,#1b2027 100%);box-sha
    back: :has(iframe) is the filled state, so nothing has to guess and no class has to be set. */
 .pg-ad:not(:has(iframe)){min-height:0!important;margin:0 auto!important;padding:0!important;overflow:hidden}
 .pg-ad:not(:has(iframe))>div{min-height:0!important}
+
+/* 19 Dec 2026 (Main): the stage poster is the publisher's own promo banner, 1280x672 (1.905:1),
+   and the stage is never that shape - measured 368x236 on a 390 phone (1.56) and 903x426 on a
+   1600 desktop (2.12). object-fit:cover therefore cut the art, and the "playgama play free now"
+   lockup printed along its right edge was sliced mid-word at the frame edge (Main, 19 Dec 2026,
+   on both the 390 phone shot and the Arabic one). Contain instead would show the whole ad and
+   make the publisher's call to action the first thing a visitor reads, which is the thing
+   Mohamed objected to in the icons. So the art stays as the poster's colour, blurred past
+   legibility, and the game's own icon and our play button carry the poster at every width.
+   The phone also lost a text layer: "Free - No download - Plays right here in your browser"
+   wrapped to two lines in a 236px frame and sat 3px above the hint, so the two read as one
+   collided block (measured: play-sub 320-350, play-hint 353-367). The same facts are in the
+   Game information table, so the phone keeps "Play now" and the hint and drops the sub. */
+html body .stage .poster .poster-bg:not(.poster-bg-blur){
+  filter:blur(28px) saturate(1.25) brightness(.85)!important;
+  -webkit-filter:blur(28px) saturate(1.25) brightness(.85)!important;
+  transform:scale(1.2)!important;object-fit:cover!important;object-position:50% 50%!important}
+html body .stage .poster .poster-veil{
+  background:radial-gradient(56% 56% at 50% 44%,rgba(11,6,30,.40) 0%,rgba(11,6,30,.16) 66%,rgba(11,6,30,.34) 100%),
+             linear-gradient(rgba(13,7,36,.10),rgba(13,7,36,.44))!important}
+html body .stage .poster .poster-logo{
+  width:clamp(150px,26%,240px)!important;border-radius:22px!important;
+  box-shadow:0 16px 44px rgba(0,0,0,.6)!important}
+@media (max-width:759px){
+  html body .stage .poster .play-sub{display:none!important}
+  html body .stage .poster .poster-logo{width:clamp(88px,26%,120px)!important;border-radius:16px!important}
+}
