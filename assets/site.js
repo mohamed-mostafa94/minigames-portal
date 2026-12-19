@@ -570,3 +570,58 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();
+
+/* 19 Dec 2026 (Main): the poster background is one of the game's own colours, read from the
+   240px icon that the poster already shows, so this costs no request and works on every page
+   including the client-rendered ones. Pixels are weighted by saturation squared, so a mostly
+   white icon still yields the colour of its subject instead of grey. The three stops are that
+   hue at 34%, 20% and 11% lightness, which keeps the white play label legible over any icon.
+   A grey or white icon with no colour at all falls back to a neutral slate rather than inventing
+   a hue; the stylesheet's own defaults cover the moment before this runs. */
+(function(){
+  var stage=document.getElementById('stage'), logo=document.querySelector('.poster .poster-logo');
+  if(!stage||!logo) return;
+  function hsl2hex(h,s,l){
+    h=(((h%360)+360)%360)/360;
+    var q=l<0.5?l*(1+s):l+s-l*s, p=2*l-q;
+    function f(t){ if(t<0)t+=1; if(t>1)t-=1;
+      if(t<1/6) return p+(q-p)*6*t;
+      if(t<1/2) return q;
+      if(t<2/3) return p+(q-p)*(2/3-t)*6;
+      return p; }
+    function hx(v){ v=Math.round(v*255).toString(16); return v.length<2?'0'+v:v; }
+    return '#'+hx(f(h+1/3))+hx(f(h))+hx(f(h-1/3));
+  }
+  function run(){
+    try{
+      var n=32, c=document.createElement('canvas'); c.width=n; c.height=n;
+      var x=c.getContext('2d'); x.drawImage(logo,0,0,n,n);
+      var d=x.getImageData(0,0,n,n).data, r=0,g=0,b=0,w=0, i,pr,pg,pb,mx,mn,sa,ww;
+      for(i=0;i<d.length;i+=4){
+        if(d[i+3]<128) continue;
+        pr=d[i]/255; pg=d[i+1]/255; pb=d[i+2]/255;
+        mx=Math.max(pr,pg,pb); mn=Math.min(pr,pg,pb);
+        if(mx<=0) continue;
+        sa=(mx-mn)/mx;
+        ww=sa*sa*(0.25+mx);
+        r+=pr*ww; g+=pg*ww; b+=pb*ww; w+=ww;
+      }
+      var H=null,S=0;
+      if(w>0.002){
+        r/=w; g/=w; b/=w;
+        var m2=Math.max(r,g,b), n2=Math.min(r,g,b), dd=m2-n2;
+        if(dd>0.01){
+          if(m2===r) H=((g-b)/dd)%6; else if(m2===g) H=(b-r)/dd+2; else H=(r-g)/dd+4;
+          H*=60; if(H<0) H+=360; S=dd/m2;
+        }
+      }
+      if(H===null||S<0.08){ H=232; S=0.14; }
+      S=Math.min(0.55,Math.max(0.32,S));
+      stage.style.setProperty('--pc1',hsl2hex(H-8,S,0.34));
+      stage.style.setProperty('--pc2',hsl2hex(H,S,0.20));
+      stage.style.setProperty('--pc3',hsl2hex(H+6,S,0.11));
+    }catch(e){}
+  }
+  if(logo.complete&&logo.naturalWidth) run();
+  else logo.addEventListener('load',run,{once:true});
+})();
