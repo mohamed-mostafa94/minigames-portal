@@ -207,8 +207,12 @@ html.lock,html.lock body{overflow:hidden}
   .hero-c{gap:12px}.hero-ic{width:46px;height:46px;padding:10px}
   .st-name .st-title{font-size:16px}
   .st-frame{width:100%;aspect-ratio:auto!important;height:max(300px,56vw);max-height:none!important}
-  .st-bar{flex-wrap:nowrap}
-  .st-name{min-width:0}
+  .st-bar{flex-wrap:wrap;gap:10px;padding:10px}
+  .st-name{min-width:0;flex:1 1 100%}
+  .st-act{flex:1 1 100%;gap:6px}
+  .st-act>.abtn,.st-act .rt-b{flex:1 1 0;justify-content:center;padding:9px 0;min-width:0}
+  .st-act .rt{display:flex;gap:6px;flex:2 1 0}
+  .st-act .fs-only,.st-act .qr-b{display:none}
   .st-name .st-title{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .st-ic{width:min(40%,150px)}
   .st-play{padding:11px 28px;font-size:17px}
