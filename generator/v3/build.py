@@ -423,7 +423,7 @@ def page_game(l, g, by_cat, games):
              f'<span class="ld-bar"><i id="ldb"></i></span><span class="ld-name">{esc(name)}</span></div>'
              f'<div class="st-side st-side-l">{"".join(card(l, x) for x in rel[:8])}</div>'
              f'<div class="st-side st-side-r">{"".join(card(l, x) for x in rel[8:16])}</div>'
-             f'<button class="st-x" id="fsx" type="button" aria-label="{esc(t(l, "exit_full"))}">✕</button></div>'
+             f'<button class="st-x" id="fsx" type="button" aria-label="{esc(t(l, "exit_full"))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg><b>Box Games</b></button></div>'
              f'<div class="st-bar"><div class="st-name"><img src="{A(logo(g))}" alt="" width="40" height="40"><div><p class="st-title">{esc(name)}</p>'
              f'<a class="chip" href="{href(l, f"category/{c}/")}">{esc(CATDATA[c][l]["name"])}</a></div></div>'
              f'<div class="st-act"><button class="abtn" id="shr" type="button"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>{esc(t(l, "share"))}</span></button>'
