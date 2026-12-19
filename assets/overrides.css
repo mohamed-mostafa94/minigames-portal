@@ -1140,3 +1140,18 @@ body.kh-fs .stage,body.kh-fs .stage-frame{background:#1D1C26!important}
 body.playing .b2-rail,
 body.expanded .b2-rail,
 .stage:fullscreen .b2-rail{display:none!important}
+
+/* 19 Dec 2026 (Main, from Mohamed): the strip under the stage is part of the box, and it reads the
+   same on a phone as on a computer. The earlier phone rules stacked the buttons on a row of their
+   own and the strip kept its own light background, which is what made it look like a separate
+   block under a dark stage. The computer is the reference: same text, same size, same truncation,
+   same order. Only the width differs, so the buttons may wrap inside the same strip. */
+.b2-gcard .stage-row{background:transparent!important;border:0!important;color:#EAF0F7!important;
+  flex-wrap:nowrap!important;align-items:center!important;gap:8px 10px!important}
+.b2-gcard .stage-row-name{order:1;flex:1 1 auto;min-width:0;font-size:14px!important;font-weight:700;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:inherit!important}
+.b2-gcard .stage-row-acts{order:2;flex:0 0 auto;justify-content:flex-end;flex-wrap:nowrap}
+@media(max-width:759px){
+  .b2-gcard .stage-row{flex-wrap:wrap!important}
+  .b2-gcard .stage-row-acts{order:3;flex:1 1 100%;justify-content:flex-start}
+}
