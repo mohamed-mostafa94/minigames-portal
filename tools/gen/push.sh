@@ -18,7 +18,7 @@ set -uo pipefail
 
 cd "$(dirname "$0")/../.." || { echo "PUSH BLOCKED: cannot find the repo root"; exit 1; }
 
-# The gates below ask origin/main what changed since it, so the remote has to answer first.
+# The gates below ask origin/$BRANCH what changed since it, so the remote has to answer first.
 # Credentials are read from the same vault the push uses and handed to git through GIT_ASKPASS,
 # so a desk running this script needs nothing exported but BOXGAMES_VAULT.
 VAULT="${BOXGAMES_VAULT:-}"
@@ -30,6 +30,11 @@ if [ ! -r "$VAULT/username" ] || [ ! -r "$VAULT/password" ]; then
   echo "PUSH BLOCKED: no readable username/password under BOXGAMES_VAULT."
   exit 1
 fi
+# The production branch. This was main until the 20 Dec 2026 move, which put production on
+# live-v3; a script that still pushes main would deploy to a branch nobody serves. The default
+# is the branch Cloudflare Pages actually builds boxgames.online from.
+BRANCH="${BOXGAMES_BRANCH:-live-v3}"
+
 U=$(cat "$VAULT/username")
 P=$(cat "$VAULT/password")
 ASKPASS=$(mktemp)
@@ -56,12 +61,12 @@ if [ -n "$UNTRACKED_ASSETS" ]; then
 fi
 
 # Check proposed Arabic copy against the current remote before any generator writes.
-git fetch -q origin main || { echo "PUSH BLOCKED: could not read origin/main"; exit 1; }
+git fetch -q origin "$BRANCH" || { echo "PUSH BLOCKED: could not read origin/$BRANCH"; exit 1; }
 if ! python3 tools/gen/arabic_msa_gate.py --changed; then
   echo "PUSH BLOCKED: Arabic title or description needs review."
   exit 1
 fi
-msa_checked_base=$(git rev-parse origin/main)
+msa_checked_base=$(git rev-parse origin/$BRANCH)
 msa_checked_head=$(git rev-parse HEAD)
 msa_checked_tree=dirty
 if [ -z "$(git status --porcelain -- ar/game tools/gen/arabic_msa_backlog.json tools/gen/arabic_msa_gate.py)" ]; then
@@ -214,7 +219,7 @@ if ! python3 tools/gen/enfr_gate.py --changed; then
   exit 1
 fi
 
-# A file that already exists on origin/main belongs to the desk that wrote it.
+# A file that already exists on origin/$BRANCH belongs to the desk that wrote it.
 if ! python3 tools/gen/desk_collision_guard.py; then
   echo "PUSH BLOCKED: this push overwrites another desk's file (see DESK-COLLISION above)."
   exit 1
@@ -269,24 +274,24 @@ fi
 
 # A push that is not a fast-forward is a rewrite of history someone else may be standing on.
 # This refuses it here, so no script and no habit can force-update main.
-git fetch -q origin main || { echo "PUSH BLOCKED: could not read origin/main"; exit 1; }
-if ! git merge-base --is-ancestor origin/main HEAD; then
-  # The desks push to the same main every few seconds, so origin/main can move while these gates
+git fetch -q origin "$BRANCH" || { echo "PUSH BLOCKED: could not read origin/$BRANCH"; exit 1; }
+if ! git merge-base --is-ancestor origin/$BRANCH HEAD; then
+  # The desks push to the same main every few seconds, so origin/$BRANCH can move while these gates
   # run and leave this branch one commit behind. Catch up with a plain merge (never --rebase, never
   # --force) and check again; if it is still not a fast-forward, someone rewrote history and the
   # push stops.
-  echo "CATCHING UP: origin/main moved during the gates - git pull (no --rebase)"
-  git pull --no-rebase --no-edit -q origin main || { echo "PUSH BLOCKED: git pull failed"; exit 1; }
-  git fetch -q origin main
-  if ! git merge-base --is-ancestor origin/main HEAD; then
-    echo "PUSH BLOCKED: this branch is not a descendant of origin/main - run git pull (no --rebase), never --force."
+  echo "CATCHING UP: origin/$BRANCH moved during the gates - git pull (no --rebase)"
+  git pull --no-rebase --no-edit -q origin "$BRANCH" || { echo "PUSH BLOCKED: git pull failed"; exit 1; }
+  git fetch -q origin "$BRANCH"
+  if ! git merge-base --is-ancestor origin/$BRANCH HEAD; then
+    echo "PUSH BLOCKED: this branch is not a descendant of origin/$BRANCH - run git pull (no --rebase), never --force."
     exit 1
   fi
 fi
 
 # Reuse the initial check only if the remote base, release commit, and checked files
 # are identical. A generator or remote catch-up that changes them requires a new check.
-if [ "$msa_checked_tree" != clean ] || [ "$(git rev-parse origin/main)" != "$msa_checked_base" ] ||
+if [ "$msa_checked_tree" != clean ] || [ "$(git rev-parse origin/$BRANCH)" != "$msa_checked_base" ] ||
    [ "$(git rev-parse HEAD)" != "$msa_checked_head" ] ||
    [ -n "$(git status --porcelain -- ar/game tools/gen/arabic_msa_backlog.json tools/gen/arabic_msa_gate.py)" ]; then
   if ! python3 tools/gen/arabic_msa_gate.py --changed --check; then
@@ -308,7 +313,7 @@ PUSH_TOKEN_FILE="$(git rev-parse --git-dir)/desk-push-token"
 head -c 16 /dev/urandom | od -An -tx1 | tr -d ' \n' > "$PUSH_TOKEN_FILE"
 trap 'rm -f "$PUSH_TOKEN_FILE"' EXIT
 
-git push "https://${U}:${P}@github.com/mohamed-mostafa94/minigames-portal.git" HEAD:main 2>&1 | tail -5
+git push "https://${U}:${P}@github.com/mohamed-mostafa94/minigames-portal.git" HEAD:${BRANCH} 2>&1 | tail -5
 rc=${PIPESTATUS[0]}
 
 if [ "$rc" -ne 0 ]; then
@@ -325,7 +330,7 @@ echo "PUSHED $(git rev-parse --short HEAD)"
 LOCAL_HEAD=$(git rev-parse HEAD)
 REMOTE_HEAD=$(git ls-remote "https://${U}:${P}@github.com/mohamed-mostafa94/minigames-portal.git" refs/heads/main | cut -f1)
 if [ "$LOCAL_HEAD" != "$REMOTE_HEAD" ]; then
-  echo "PUSH NOT CONFIRMED: local HEAD $LOCAL_HEAD, remote main ${REMOTE_HEAD:-<none>} - the push did not land."
+  echo "PUSH NOT CONFIRMED: local HEAD $LOCAL_HEAD, remote $BRANCH ${REMOTE_HEAD:-<none>} - the push did not land."
   exit 1
 fi
 echo "PUSH CONFIRMED: remote main == HEAD ($(git rev-parse --short HEAD))"
@@ -337,7 +342,7 @@ echo "PUSH CONFIRMED: remote main == HEAD ($(git rev-parse --short HEAD))"
 if ! python3 tools/gen/check_icon_paths.py || ! python3 tools/gen/tile_gate.py --changed; then
   echo "POST-PUSH GATE FAILED: the commit that just landed has a broken icon path or a rejected tile - reverting it"
   if git revert --no-edit HEAD; then
-    git push "https://${U}:${P}@github.com/mohamed-mostafa94/minigames-portal.git" HEAD:main 2>&1 | tail -3
+    git push "https://${U}:${P}@github.com/mohamed-mostafa94/minigames-portal.git" HEAD:${BRANCH} 2>&1 | tail -3
     echo "REVERTED: $(git rev-parse --short HEAD) - the bad commit is out of main"
   else
     echo "REVERT FAILED: revert by hand, the bad commit is still on main"
@@ -354,7 +359,7 @@ if command -v node >/dev/null 2>&1; then
   if ! node tools/gen/deploy_gate.js --since "$DEPLOY_FP_BEFORE"; then
     echo "DEPLOY GATE FAILED: the live layout is not the design - reverting $(git rev-parse --short HEAD)"
     if git revert --no-edit HEAD; then
-      git push "https://${U}:${P}@github.com/mohamed-mostafa94/minigames-portal.git" HEAD:main 2>&1 | tail -3
+      git push "https://${U}:${P}@github.com/mohamed-mostafa94/minigames-portal.git" HEAD:${BRANCH} 2>&1 | tail -3
       echo "REVERTED: $(git rev-parse --short HEAD) - the broken commit is out of main"
     else
       echo "REVERT FAILED: revert by hand, the broken commit is still on main"
