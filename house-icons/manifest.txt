@@ -1,59 +1,142 @@
+100-doors-escape-puzzle	assets/icons/100-doors-escape-puzzle-240.v1.webp				installed
 10x10-block-puzzle-classic	house-icons/10x10-block-puzzle-classic-240.webp	house-icons/10x10-block-puzzle-classic-120.webp	house-icons/10x10-block-puzzle-classic-43-240.webp	house-icons/10x10-block-puzzle-classic-43-120.webp	0.117
+1941-frozen-front	assets/icons/1941-frozen-front-240.v1.webp				installed
+2-player-red-blue-pirates	assets/icons/2-player-red-blue-pirates-240.v1.webp				installed
+2048-x2-merge-blocks	assets/icons/2048-x2-merge-blocks-240.v1.webp				installed
 4-games-for-2-player	house-icons/4-games-for-2-player-240.webp	house-icons/4-games-for-2-player-120.webp	house-icons/4-games-for-2-player-43-240.webp	house-icons/4-games-for-2-player-43-120.webp	0.156
+8bit-classic-pingpong	assets/icons/8bit-classic-pingpong-240.v1.webp				installed
 age-of-tanks-warriors-td-war	house-icons/age-of-tanks-warriors-td-war-240.webp	house-icons/age-of-tanks-warriors-td-war-120.webp	house-icons/age-of-tanks-warriors-td-war-43-240.webp	house-icons/age-of-tanks-warriors-td-war-43-120.webp	0.088
 alex-meets-ally-autumn	house-icons/alex-meets-ally-autumn-240.webp	house-icons/alex-meets-ally-autumn-120.webp	house-icons/alex-meets-ally-autumn-43-240.webp	house-icons/alex-meets-ally-autumn-43-120.webp	0.063
+alien-bouncing	assets/icons/alien-bouncing-240.v1.webp				installed
+andys-factory	assets/icons/andys-factory-240.v1.webp				installed
+animals-party-ball-2-player	assets/icons/animals-party-ball-2-player-240.v1.webp				installed
+archer-2023	assets/icons/archer-2023-240.v1.webp				installed
+arrow-escape-maze-puzzle	assets/icons/arrow-escape-maze-puzzle-240.v1.webp				installed
 arrow-exit-puzzle	house-icons/arrow-exit-puzzle-240.webp	house-icons/arrow-exit-puzzle-120.webp	house-icons/arrow-exit-puzzle-43-240.webp	house-icons/arrow-exit-puzzle-43-120.webp	0.445
+arrow-jam-3d	assets/icons/arrow-jam-3d-240.v1.webp				installed
+arrow-legacy	assets/icons/arrow-legacy-240.v1.webp				installed
 arrows-out	house-icons/arrows-out-240.webp	house-icons/arrows-out-120.webp	house-icons/arrows-out-43-240.webp	house-icons/arrows-out-43-120.webp	-0.043
 ball-sort-puzzle	house-icons/ball-sort-puzzle-240.webp	house-icons/ball-sort-puzzle-120.webp	house-icons/ball-sort-puzzle-43-240.webp	house-icons/ball-sort-puzzle-43-120.webp	0.473
+ball-sort-puzzle-game	assets/icons/ball-sort-puzzle-game-240.v1.webp				installed
+balloon-slicer	assets/icons/balloon-slicer-240.v1.webp				installed
+basket-champs	assets/icons/basket-champs-240.v1.webp				installed
 basket-random	house-icons/basket-random-240.webp	house-icons/basket-random-120.webp	house-icons/basket-random-43-240.webp	house-icons/basket-random-43-120.webp	0.325
+basketball-stars	assets/icons/basketball-stars-240.v1.webp				installed
 battle-space-legacy	house-icons/battle-space-legacy-240.webp	house-icons/battle-space-legacy-120.webp	house-icons/battle-space-legacy-43-240.webp	house-icons/battle-space-legacy-43-120.webp	-0.148
 battlecross	house-icons/battlecross-240.webp	house-icons/battlecross-120.webp	house-icons/battlecross-43-240.webp	house-icons/battlecross-43-120.webp	0.066
+beach-bowling-3d	assets/icons/beach-bowling-3d-240.v1.webp				installed
+big-donuts-mania	assets/icons/big-donuts-mania-240.v1.webp				installed
+block-breaker	assets/icons/block-breaker-240.v1.webp				installed
 block-puzzle-2026	house-icons/block-puzzle-2026-240.webp	house-icons/block-puzzle-2026-120.webp	house-icons/block-puzzle-2026-43-240.webp	house-icons/block-puzzle-2026-43-120.webp	0.032
+blockminer-run	assets/icons/blockminer-run-240.v1.webp				installed
 blocks-arcade	house-icons/blocks-arcade-240.webp	house-icons/blocks-arcade-120.webp	house-icons/blocks-arcade-43-240.webp	house-icons/blocks-arcade-43-120.webp	0.487
+bolts-and-nuts	assets/icons/bolts-and-nuts-240.v1.webp				installed
+bomber-friends	assets/icons/bomber-friends-240.v1.webp				installed
+boost-balloon	assets/icons/boost-balloon-240.v1.webp				installed
+bouncing-blob	assets/icons/bouncing-blob-240.v1.webp				installed
+bouncing-egg	assets/icons/bouncing-egg-240.v1.webp				installed
+bouncy-dunk	assets/icons/bouncy-dunk-240.v1.webp				installed
+boxing-hero-punch-champions	assets/icons/boxing-hero-punch-champions-240.v1.webp				installed
+boxing-stars	assets/icons/boxing-stars-240.v1.webp				installed
+brainrot-baseball-home-run-flight	assets/icons/brainrot-baseball-home-run-flight-240.v3.webp				installed
+break-ice	assets/icons/break-ice-240.v1.webp				installed
+break-the-candy	assets/icons/break-the-candy-240.v1.webp				installed
 breakit	house-icons/breakit-240.webp	house-icons/breakit-120.webp	house-icons/breakit-43-240.webp	house-icons/breakit-43-120.webp	0.314
-brick-breack-2025	house-icons/brick-breack-2025-240.webp	house-icons/brick-breack-2025-120.webp	house-icons/brick-breack-2025-43-240.webp	house-icons/brick-breack-2025-43-120.webp	0.200
+brick-breack-2025	house-icons/brick-breack-2025-240.webp	house-icons/brick-breack-2025-120.webp	house-icons/brick-breack-2025-43-240.webp	house-icons/brick-breack-2025-43-120.webp	0.2
+brick-breaker-classic-arcade-fun	assets/icons/brick-breaker-classic-arcade-fun-240.v1.webp				installed
 brick-frenzy	house-icons/brick-frenzy-240.webp	house-icons/brick-frenzy-120.webp	house-icons/brick-frenzy-43-240.webp	house-icons/brick-frenzy-43-120.webp	0.299
 brick-out-candy-online	house-icons/brick-out-candy-online-240.webp	house-icons/brick-out-candy-online-120.webp	house-icons/brick-out-candy-online-43-240.webp	house-icons/brick-out-candy-online-43-120.webp	0.087
 bricks-breaker-deluxe	house-icons/bricks-breaker-deluxe-240.webp	house-icons/bricks-breaker-deluxe-120.webp	house-icons/bricks-breaker-deluxe-43-240.webp	house-icons/bricks-breaker-deluxe-43-120.webp	0.294
+brutal-zombies	assets/icons/brutal-zombies-240.v1.webp				installed
+buba-jumpe	assets/icons/buba-jumpe-240.v1.webp				installed
+bubble-runner	assets/icons/bubble-runner-240.v1.webp				installed
+bubble-shooter-pop	assets/icons/bubble-shooter-pop-240.v1.webp				installed
+bullet-toon	assets/icons/bullet-toon-240.v2.webp				installed
+bus-parking-out	assets/icons/bus-parking-out-240.v1.webp				installed
+bushman-bamboo	assets/icons/bushman-bamboo-240.v1.webp				installed
+candy-blocks-game	assets/icons/candy-blocks-game-240.v1.webp				installed
+candy-bounce	assets/icons/candy-bounce-240.v2.webp				installed
+candy-buff	assets/icons/candy-buff-240.v1.webp				installed
+captain-space	assets/icons/captain-space-240.v1.webp				installed
+car-ramp-3d	assets/icons/car-ramp-3d-240.v3.webp				installed
+castel-war-3d	assets/icons/castel-war-3d-240.v1.webp				installed
+cat-clicker	assets/icons/cat-clicker-240.v1.webp				installed
 cat-drop	house-icons/cat-drop-240.webp	house-icons/cat-drop-120.webp	house-icons/cat-drop-43-240.webp	house-icons/cat-drop-43-120.webp	0.454
 cerkio	house-icons/cerkio-240.webp	house-icons/cerkio-120.webp	house-icons/cerkio-43-240.webp	house-icons/cerkio-43-120.webp	-0.015
-chasinghunters	house-icons/chasinghunters-240.webp	house-icons/chasinghunters-120.webp	house-icons/chasinghunters-43-240.webp	house-icons/chasinghunters-43-120.webp	0.321
+checkers-legend	assets/icons/checkers-legend-240.v1.webp				installed
+chicago-mayhem	assets/icons/chicago-mayhem-240.v2.webp				installed
+chick-escape	assets/icons/chick-escape-240.v3.webp				installed
 choosethecolor	house-icons/choosethecolor-240.webp	house-icons/choosethecolor-120.webp	house-icons/choosethecolor-43-240.webp	house-icons/choosethecolor-43-120.webp	0.423
 circle-fish	house-icons/circle-fish-240.webp	house-icons/circle-fish-120.webp	house-icons/circle-fish-43-240.webp	house-icons/circle-fish-43-120.webp	-0.007
+coin-merge-machine	assets/icons/coin-merge-machine-240.v1.webp				installed
+cold-iron-last-extraction	assets/icons/cold-iron-last-extraction-240.v2.webp				installed
+colony-flow	assets/icons/colony-flow-240.v1.webp				installed
+color-blast	assets/icons/color-blast-240.v1.webp				installed
+color-bouncer-puzzle	assets/icons/color-bouncer-puzzle-240.v1.webp				installed
 color-pumpkin-match	house-icons/color-pumpkin-match-240.webp	house-icons/color-pumpkin-match-120.webp	house-icons/color-pumpkin-match-43-240.webp	house-icons/color-pumpkin-match-43-120.webp	0.108
 color-tower	house-icons/color-tower-240.webp	house-icons/color-tower-120.webp	house-icons/color-tower-43-240.webp	house-icons/color-tower-43-120.webp	0.432
 colored-water-and-pin	house-icons/colored-water-and-pin-240.webp	house-icons/colored-water-and-pin-120.webp	house-icons/colored-water-and-pin-43-240.webp	house-icons/colored-water-and-pin-43-120.webp	0.368
 colors-maze	house-icons/colors-maze-240.webp	house-icons/colors-maze-120.webp	house-icons/colors-maze-43-240.webp	house-icons/colors-maze-43-120.webp	0.035
+combat-landing	assets/icons/combat-landing-240.v1.webp				installed
+connect-3	assets/icons/connect-3-240.v1.webp				installed
 construction-simulator	house-icons/construction-simulator-240.webp	house-icons/construction-simulator-120.webp	house-icons/construction-simulator-43-240.webp	house-icons/construction-simulator-43-120.webp	0.336
+corsa-park	assets/icons/corsa-park-240.v2.webp				installed
 crazy-gravity	house-icons/crazy-gravity-240.webp	house-icons/crazy-gravity-120.webp	house-icons/crazy-gravity-43-240.webp	house-icons/crazy-gravity-43-120.webp	0.199
+crazy-knife	assets/icons/crazy-knife-240.v1.webp				installed
+crazy-office-fight-punch-the-boss	assets/icons/crazy-office-fight-punch-the-boss-240.v1.webp				installed
 crowd-enhance	house-icons/crowd-enhance-240.webp	house-icons/crowd-enhance-120.webp	house-icons/crowd-enhance-43-240.webp	house-icons/crowd-enhance-43-120.webp	0.026
-curve-free-kick	house-icons/curve-free-kick-240.webp	house-icons/curve-free-kick-120.webp	house-icons/curve-free-kick-43-240.webp	house-icons/curve-free-kick-43-120.webp	-0.010
+cubica	assets/icons/cubica-240.v1.webp				installed
+curve-free-kick	house-icons/curve-free-kick-240.webp	house-icons/curve-free-kick-120.webp	house-icons/curve-free-kick-43-240.webp	house-icons/curve-free-kick-43-120.webp	-0.01
+cut-the-rope	assets/icons/cut-the-rope-240.v1.webp				installed
 cut-the-rope-experiments	house-icons/cut-the-rope-experiments-240.webp	house-icons/cut-the-rope-experiments-120.webp	house-icons/cut-the-rope-experiments-43-240.webp	house-icons/cut-the-rope-experiments-43-120.webp	0.211
 cut-the-rope-magic	house-icons/cut-the-rope-magic-240.webp	house-icons/cut-the-rope-magic-120.webp	house-icons/cut-the-rope-magic-43-240.webp	house-icons/cut-the-rope-magic-43-120.webp	0.554
+cycle-extreme	assets/icons/cycle-extreme-240.v1.webp				installed
 daruma-matching	house-icons/daruma-matching-240.webp	house-icons/daruma-matching-120.webp	house-icons/daruma-matching-43-240.webp	house-icons/daruma-matching-43-120.webp	-0.012
+defend-the-castle	assets/icons/defend-the-castle-240.v1.webp				installed
+desert-block-puzzle	assets/icons/desert-block-puzzle-240.v1.webp				installed
 dinosaurs-vs-asteroids	house-icons/dinosaurs-vs-asteroids-240.webp	house-icons/dinosaurs-vs-asteroids-120.webp	house-icons/dinosaurs-vs-asteroids-43-240.webp	house-icons/dinosaurs-vs-asteroids-43-120.webp	0.015
 dispatch-panic	house-icons/dispatch-panic-240.webp	house-icons/dispatch-panic-120.webp	house-icons/dispatch-panic-43-240.webp	house-icons/dispatch-panic-43-120.webp	0.167
 dodge-the-bull	house-icons/dodge-the-bull-240.webp	house-icons/dodge-the-bull-120.webp	house-icons/dodge-the-bull-43-240.webp	house-icons/dodge-the-bull-43-120.webp	0.139
 don-t-drop-the-cup	house-icons/don-t-drop-the-cup-240.webp	house-icons/don-t-drop-the-cup-120.webp	house-icons/don-t-drop-the-cup-43-240.webp	house-icons/don-t-drop-the-cup-43-120.webp	0.419
+don-t-press-it	assets/icons/don-t-press-it-240.v1.webp				installed
 don-t-spill-the-water	house-icons/don-t-spill-the-water-240.webp	house-icons/don-t-spill-the-water-120.webp	house-icons/don-t-spill-the-water-43-240.webp	house-icons/don-t-spill-the-water-43-120.webp	0.307
-dot-link-puzzle-game-connect-the-dots	house-icons/dot-link-puzzle-game-connect-the-dots-240.webp	house-icons/dot-link-puzzle-game-connect-the-dots-120.webp	house-icons/dot-link-puzzle-game-connect-the-dots-43-240.webp	house-icons/dot-link-puzzle-game-connect-the-dots-43-120.webp	0.460
+dot-link-puzzle-game-connect-the-dots	house-icons/dot-link-puzzle-game-connect-the-dots-240.webp	house-icons/dot-link-puzzle-game-connect-the-dots-120.webp	house-icons/dot-link-puzzle-game-connect-the-dots-43-240.webp	house-icons/dot-link-puzzle-game-connect-the-dots-43-120.webp	0.46
+dots-and-boxes-deluxe	assets/icons/dots-and-boxes-deluxe-240.v1.webp				installed
+drag-racing-club	assets/icons/drag-racing-club-240.v1.webp				installed
 draw-save-puzzle	house-icons/draw-save-puzzle-240.webp	house-icons/draw-save-puzzle-120.webp	house-icons/draw-save-puzzle-43-240.webp	house-icons/draw-save-puzzle-43-120.webp	-0.049
 draw-the-bridge	house-icons/draw-the-bridge-240.webp	house-icons/draw-the-bridge-120.webp	house-icons/draw-the-bridge-43-240.webp	house-icons/draw-the-bridge-43-120.webp	0.038
+draw-the-bridge-2	assets/icons/draw-the-bridge-2-240.v2.webp				installed
 draw-the-path-puzzle	house-icons/draw-the-path-puzzle-240.webp	house-icons/draw-the-path-puzzle-120.webp	house-icons/draw-the-path-puzzle-43-240.webp	house-icons/draw-the-path-puzzle-43-120.webp	0.499
+drift-avenue	assets/icons/drift-avenue-240.v1.webp				installed
 drop-planets	house-icons/drop-planets-240.webp	house-icons/drop-planets-120.webp	house-icons/drop-planets-43-240.webp	house-icons/drop-planets-43-120.webp	0.386
+drop-the-number-merge-game	assets/icons/drop-the-number-merge-game-240.v1.webp				installed
 droppy-world	house-icons/droppy-world-240.webp	house-icons/droppy-world-120.webp	house-icons/droppy-world-43-240.webp	house-icons/droppy-world-43-120.webp	-0.066
+drunken-duel	assets/icons/drunken-duel-240.v1.webp				installed
+duck-escape	assets/icons/duck-escape-240.v1.webp				installed
 eatable-fishes	house-icons/eatable-fishes-240.webp	house-icons/eatable-fishes-120.webp	house-icons/eatable-fishes-43-240.webp	house-icons/eatable-fishes-43-120.webp	-0.042
-erase-the-extra-part	house-icons/erase-the-extra-part-240.webp	house-icons/erase-the-extra-part-120.webp	house-icons/erase-the-extra-part-43-240.webp	house-icons/erase-the-extra-part-43-120.webp	0.050
+erase-the-extra-part	house-icons/erase-the-extra-part-240.webp	house-icons/erase-the-extra-part-120.webp	house-icons/erase-the-extra-part-43-240.webp	house-icons/erase-the-extra-part-43-120.webp	0.05
+everything-forge	assets/icons/everything-forge-240.v1.webp				installed
 exit-puzzle	house-icons/exit-puzzle-240.webp	house-icons/exit-puzzle-120.webp	house-icons/exit-puzzle-43-240.webp	house-icons/exit-puzzle-43-120.webp	0.125
+faily-skater	assets/icons/faily-skater-240.v1.webp				installed
+falling-fruits	assets/icons/falling-fruits-240.v1.webp				installed
 fidget-spinner-mania	house-icons/fidget-spinner-mania-240.webp	house-icons/fidget-spinner-mania-120.webp	house-icons/fidget-spinner-mania-43-240.webp	house-icons/fidget-spinner-mania-43-120.webp	0.536
-fireball-vs-ice-cream	house-icons/fireball-vs-ice-cream-240.webp	house-icons/fireball-vs-ice-cream-120.webp	house-icons/fireball-vs-ice-cream-43-240.webp	house-icons/fireball-vs-ice-cream-43-120.webp	-0.080
+fire-and-water-stickman	assets/icons/fire-and-water-stickman-240.v1.webp				installed
+fireball-vs-ice-cream	house-icons/fireball-vs-ice-cream-240.webp	house-icons/fireball-vs-ice-cream-120.webp	house-icons/fireball-vs-ice-cream-43-240.webp	house-icons/fireball-vs-ice-cream-43-120.webp	-0.08
 fish-evolution1	house-icons/fish-evolution1-240.webp	house-icons/fish-evolution1-120.webp	house-icons/fish-evolution1-43-240.webp	house-icons/fish-evolution1-43-120.webp	0.332
-flight-in-rain	house-icons/flight-in-rain-240.webp	house-icons/flight-in-rain-120.webp	house-icons/flight-in-rain-43-240.webp	house-icons/flight-in-rain-43-120.webp	0.300
+fish-rain	assets/icons/fish-rain-240.v1.webp				installed
+flight-in-rain	house-icons/flight-in-rain-240.webp	house-icons/flight-in-rain-120.webp	house-icons/flight-in-rain-43-240.webp	house-icons/flight-in-rain-43-120.webp	0.3
 flip-bird-online-game	house-icons/flip-bird-online-game-240.webp	house-icons/flip-bird-online-game-120.webp	house-icons/flip-bird-online-game-43-240.webp	house-icons/flip-bird-online-game-43-120.webp	0.328
+flip-match	assets/icons/flip-match-240.v1.webp				installed
+flip-trickster-parkour-simulator	assets/icons/flip-trickster-parkour-simulator-240.v1.webp				installed
 floppy-paper	house-icons/floppy-paper-240.webp	house-icons/floppy-paper-120.webp	house-icons/floppy-paper-43-240.webp	house-icons/floppy-paper-43-120.webp	0.439
 fly-arcade	house-icons/fly-arcade-240.webp	house-icons/fly-arcade-120.webp	house-icons/fly-arcade-43-240.webp	house-icons/fly-arcade-43-120.webp	0.321
 flying-bat	house-icons/flying-bat-240.webp	house-icons/flying-bat-120.webp	house-icons/flying-bat-43-240.webp	house-icons/flying-bat-43-120.webp	0.209
 flying-triangle	house-icons/flying-triangle-240.webp	house-icons/flying-triangle-120.webp	house-icons/flying-triangle-43-240.webp	house-icons/flying-triangle-43-120.webp	0.243
+foot-chinko	assets/icons/foot-chinko-240.v1.webp				installed
+football-heads	assets/icons/football-heads-240.v2.webp				installed
+football-masters	assets/icons/football-masters-240.v1.webp				installed
+football-panda	assets/icons/football-panda-240.v1.webp				installed
+fps-sniper-shooting	assets/icons/fps-sniper-shooting-240.v1.webp				installed
 fruit-merge-pro	house-icons/fruit-merge-pro-240.webp	house-icons/fruit-merge-pro-120.webp	house-icons/fruit-merge-pro-43-240.webp	house-icons/fruit-merge-pro-43-120.webp	0.304
 fruit-merge-reloaded	house-icons/fruit-merge-reloaded-240.webp	house-icons/fruit-merge-reloaded-120.webp	house-icons/fruit-merge-reloaded-43-240.webp	house-icons/fruit-merge-reloaded-43-120.webp	0.481
 galactic-pixel-storm	house-icons/galactic-pixel-storm-240.webp	house-icons/galactic-pixel-storm-120.webp	house-icons/galactic-pixel-storm-43-240.webp	house-icons/galactic-pixel-storm-43-120.webp	0.066
@@ -64,14 +147,83 @@ galaxy-wars	house-icons/galaxy-wars-240.webp	house-icons/galaxy-wars-120.webp	ho
 gelatino	house-icons/gelatino-240.webp	house-icons/gelatino-120.webp	house-icons/gelatino-43-240.webp	house-icons/gelatino-43-120.webp	0.434
 gemcrafter	house-icons/gemcrafter-240.webp	house-icons/gemcrafter-120.webp	house-icons/gemcrafter-43-240.webp	house-icons/gemcrafter-43-120.webp	-0.227
 geom-etrys	house-icons/geom-etrys-240.webp	house-icons/geom-etrys-120.webp	house-icons/geom-etrys-43-240.webp	house-icons/geom-etrys-43-120.webp	-0.129
-geometry-maze-maps	house-icons/geometry-maze-maps-240.webp	house-icons/geometry-maze-maps-120.webp	house-icons/geometry-maze-maps-43-240.webp	house-icons/geometry-maze-maps-43-120.webp	0.060
+geometry-maze-maps	house-icons/geometry-maze-maps-240.webp	house-icons/geometry-maze-maps-120.webp	house-icons/geometry-maze-maps-43-240.webp	house-icons/geometry-maze-maps-43-120.webp	0.06
 gerrymandering-master	house-icons/gerrymandering-master-240.webp	house-icons/gerrymandering-master-120.webp	house-icons/gerrymandering-master-43-240.webp	house-icons/gerrymandering-master-43-120.webp	-0.143
 ghost-float	house-icons/ghost-float-240.webp	house-icons/ghost-float-120.webp	house-icons/ghost-float-43-240.webp	house-icons/ghost-float-43-120.webp	0.397
 glass-quest	house-icons/glass-quest-240.webp	house-icons/glass-quest-120.webp	house-icons/glass-quest-43-240.webp	house-icons/glass-quest-43-120.webp	0.177
+golf-orbit	assets/icons/golf-orbit-240.v1.webp				installed
 good-flower-master	house-icons/good-flower-master-240.webp	house-icons/good-flower-master-120.webp	house-icons/good-flower-master-43-240.webp	house-icons/good-flower-master-43-120.webp	0.134
 goods-sort-puzzle	house-icons/goods-sort-puzzle-240.webp	house-icons/goods-sort-puzzle-120.webp	house-icons/goods-sort-puzzle-43-240.webp	house-icons/goods-sort-puzzle-43-120.webp	-0.062
-gravity-merge	house-icons/gravity-merge-240.webp	house-icons/gravity-merge-120.webp	house-icons/gravity-merge-43-240.webp	house-icons/gravity-merge-43-120.webp	0.550
+gravity-merge	house-icons/gravity-merge-240.webp	house-icons/gravity-merge-120.webp	house-icons/gravity-merge-43-240.webp	house-icons/gravity-merge-43-120.webp	0.55
+grim-spell	assets/icons/grim-spell-240.v1.webp				installed
 grow-a-garden-obby	house-icons/grow-a-garden-obby-240.webp	house-icons/grow-a-garden-obby-120.webp	house-icons/grow-a-garden-obby-43-240.webp	house-icons/grow-a-garden-obby-43-120.webp	0.021
+gunshipshootingattackgame3d	assets/icons/gunshipshootingattackgame3d-240.v2.webp				installed
 happy-color-sort-puzzle	house-icons/happy-color-sort-puzzle-240.webp	house-icons/happy-color-sort-puzzle-120.webp	house-icons/happy-color-sort-puzzle-43-240.webp	house-icons/happy-color-sort-puzzle-43-120.webp	0.453
 head-ball-hyper-casual-game	house-icons/head-ball-hyper-casual-game-240.webp	house-icons/head-ball-hyper-casual-game-120.webp	house-icons/head-ball-hyper-casual-game-43-240.webp	house-icons/head-ball-hyper-casual-game-43-120.webp	-0.129
+head-the-ball	assets/icons/head-the-ball-240.v1.webp				installed
 helix-blitz	house-icons/helix-blitz-240.webp	house-icons/helix-blitz-120.webp	house-icons/helix-blitz-43-240.webp	house-icons/helix-blitz-43-120.webp	0.388
+highway-rush-overtake-racing	assets/icons/highway-rush-overtake-racing-240.v1.webp				installed
+huntingfrog	assets/icons/huntingfrog-240.v2.webp				installed
+ice-ball-run	assets/icons/ice-ball-run-240.v1.webp				installed
+icy-purple-head	assets/icons/icy-purple-head-240.v1.webp				installed
+in-space	assets/icons/in-space-240.v1.webp				installed
+just-golf	assets/icons/just-golf-240.v1.webp				installed
+knockback-knights	assets/icons/knockback-knights-240.v1.webp				installed
+mad-racing-hill-climb	assets/icons/mad-racing-hill-climb-240.v1.webp				installed
+mini-huggy-2-player	assets/icons/mini-huggy-2-player-240.v1.webp				installed
+minigolf-master	assets/icons/minigolf-master-240.v1.webp				installed
+mirage-stop	assets/icons/mirage-stop-240.v2.webp				installed
+monster-go	assets/icons/monster-go-240.v1.webp				installed
+moto-maniac-2	assets/icons/moto-maniac-2-240.v1.webp				installed
+moto-x3m-spooky-land	assets/icons/moto-x3m-spooky-land-240.v1.webp				installed
+mudslide-mayhem	assets/icons/mudslide-mayhem-240.v2.webp				installed
+my-parking-lot	assets/icons/my-parking-lot-240.v1.webp				installed
+nest-quest	assets/icons/nest-quest-240.v1.webp				installed
+nitrovenant-2	assets/icons/nitrovenant-2-240.v6.webp				installed
+othello-reversi	assets/icons/othello-reversi-240.v1.webp				installed
+paddel-masterclass	assets/icons/paddel-masterclass-240.v3.webp				installed
+penalty-shooters	assets/icons/penalty-shooters-240.v1.webp				installed
+penguin-splash	assets/icons/penguin-splash-240.v1.webp				installed
+planet-escape	assets/icons/planet-escape-240.v1.webp				installed
+pong-with-powers	assets/icons/pong-with-powers-240.v1.webp				installed
+portal	assets/icons/portal-240.v1.webp				installed
+punch-master	assets/icons/punch-master-240.v1.webp				installed
+puzzlebot	assets/icons/puzzlebot-240.v1.webp				installed
+ramp-racing	assets/icons/ramp-racing-240.v1.webp				installed
+robot-sumo	assets/icons/robot-sumo-240.v1.webp				installed
+roll-this-ball	assets/icons/roll-this-ball-240.v1.webp				installed
+run-gun-robots	assets/icons/run-gun-robots-240.v1.webp				installed
+russian-car-drift-3d	assets/icons/russian-car-drift-3d-240.v1.webp				installed
+saguaro	assets/icons/saguaro-240.v1.webp				installed
+slope-racing-3d	assets/icons/slope-racing-3d-240.v1.webp				installed
+snow-mo-cannon-shooting-game	assets/icons/snow-mo-cannon-shooting-game-240.v1.webp				installed
+space-tower-defense	assets/icons/space-tower-defense-240.v1.webp				installed
+speed-pool-king	assets/icons/speed-pool-king-240.v1.webp				installed
+stickman-simulator-final-battle	assets/icons/stickman-simulator-final-battle-240.v1.webp				installed
+street-ball-jam	assets/icons/street-ball-jam-240.v1.webp				installed
+subway-sprint-3d	assets/icons/subway-sprint-3d-240.v1.webp				installed
+super-bike-racing	assets/icons/super-bike-racing-240.v1.webp				installed
+supercars-zombie-driving	assets/icons/supercars-zombie-driving-240.v1.webp				installed
+table-tennis-rivals	assets/icons/table-tennis-rivals-240.v1.webp				installed
+tank-duel	assets/icons/tank-duel-240.v1.webp				installed
+tennis-1vs1	assets/icons/tennis-1vs1-240.v1.webp				installed
+tennis-open-2020	assets/icons/tennis-open-2020-240.v1.webp				installed
+toss-ammo	assets/icons/toss-ammo-240.v1.webp				installed
+tower-crush	assets/icons/tower-crush-240.v1.webp				installed
+train-drift	assets/icons/train-drift-240.v1.webp				installed
+turbo-dismounting	assets/icons/turbo-dismounting-240.v1.webp				installed
+void-shroud	assets/icons/void-shroud-240.v2.webp				installed
+war-of-tanks-3d	assets/icons/war-of-tanks-3d-240.v1.webp				installed
+war-tank-strategy-game	assets/icons/war-tank-strategy-game-240.v3.webp				installed
+war-the-knights	assets/icons/war-the-knights-240.v1.webp				installed
+warriors-vs-evil-spirits	assets/icons/warriors-vs-evil-spirits-240.v1.webp				installed
+water-sort-puzzle	assets/icons/water-sort-puzzle-240.v1.webp				installed
+watermelon-merge-saga	assets/icons/watermelon-merge-saga-240.v1.webp				installed
+wild-west-gun-game	assets/icons/wild-west-gun-game-240.v1.webp				installed
+world-of-wartanks	assets/icons/world-of-wartanks-240.v1.webp				installed
+world-war-2-strategy-games	assets/icons/world-war-2-strategy-games-240.v2.webp				installed
+ww1-battle-simulator	assets/icons/ww1-battle-simulator-240.v1.webp				installed
+yarn-untangled	assets/icons/yarn-untangled-240.v1.webp				installed
+yenemy-io	assets/icons/yenemy-io-240.v1.webp				installed
+zigzag-car	assets/icons/zigzag-car-240.v1.webp				installed
+zombie-fortress-defense-empire	assets/icons/zombie-fortress-defense-empire-240.v1.webp				installed
