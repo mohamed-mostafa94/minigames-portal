@@ -3,6 +3,24 @@
 # immutable rules below (that is what happened to index.wasm.br). Pages already serves HTML with
 # max-age=0, must-revalidate by default, so the catch-all is not needed.
 
+# 19 Dec 2026 17:22: crawler-facing config must never sit in the edge cache. robots.txt and the
+# sitemaps were served with max-age=14400, so when the merge shipped a preview robots.txt with
+# Disallow: / Google kept reading the blocked copy for hours after the fix was live.
+/robots.txt
+  Cache-Control: public, max-age=0, must-revalidate
+
+/sitemap.xml
+  Cache-Control: public, max-age=0, must-revalidate
+
+/sitemap-games.xml
+  Cache-Control: public, max-age=0, must-revalidate
+
+/sitemap-categories.xml
+  Cache-Control: public, max-age=0, must-revalidate
+
+/sitemap-pages.xml
+  Cache-Control: public, max-age=0, must-revalidate
+
 /assets/site.*.js
   Cache-Control: public, max-age=31536000, immutable
 
