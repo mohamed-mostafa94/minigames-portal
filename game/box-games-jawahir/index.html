@@ -9,6 +9,7 @@
 <link rel="alternate" hreflang="fr" href="https://boxgames.online/fr/game/box-games-jawahir/">
 <link rel="alternate" hreflang="x-default" href="https://boxgames.online/game/box-games-jawahir/">
 <title>Jawahir 2026: play this match-3 gem game online in the browser, no</title>
+<meta name="description" content="Jawahir 2026 is an endless match-3 gem game you play in the browser: swap neighbouring gems, chain the cascades, beat your best score. Free, no download.">
 <style>
 :root{--bg:#0B0E12;--card:#11151B;--line:#232A35;--ink:#E9EEF6;--dim:#9AA6B8;--acc:#FF7A45;--ok:#7BD88F;--chip:#1A212B;--chip2:#161B22;--hdr:rgba(11,14,18,.94);--stage:#0E1319;--adline:#242B36;--adtxt:#4A5563;--adbg:transparent;--body:#CBD5E3}
 :root[data-theme="light"]{--bg:#F4F6FA;--card:#FFFFFF;--line:#DCE2EC;--ink:#0F1724;--dim:#586474;--acc:#E85D2A;--ok:#0E9F5B;--chip:#EEF2F8;--chip2:#EEF2F8;--hdr:rgba(244,246,250,.94);--stage:#FFFFFF;--adline:#C9D2DF;--adtxt:#7A8698;--adbg:#FBFCFE;--body:#33404F}
@@ -291,9 +292,9 @@ function render(lang){
   Array.prototype.forEach.call(document.querySelectorAll('.adlbl'),function(e){ e.textContent=t.ad; });
   if(window.__paintTheme) window.__paintTheme();
   var pb=document.querySelector('.player .play'); if(pb) pb.setAttribute('aria-label',t.play);
-  var fb=document.getElementById('sbFull'); if(fb) fb.setAttribute('aria-label',t.fs);
-  var shb=document.getElementById('sbShare'); if(shb) shb.setAttribute('aria-label',t.share);
-  var bkb=document.getElementById('sbBack'); if(bkb) bkb.setAttribute('aria-label',t.back);
+  var fb=document.getElementById('sbFull'); if(fb) fb.setAttribute('aria-label',t.fs||({en:'Fullscreen',ar:'ملء الشاشة',fr:'Plein écran'}[lang]||'Fullscreen'));
+  var shb=document.getElementById('sbShare'); if(shb) shb.setAttribute('aria-label',t.share||({en:'Share',ar:'مشاركة',fr:'Partager'}[lang]||'Share'));
+  var bkb=document.getElementById('sbBack'); if(bkb) bkb.setAttribute('aria-label',t.back||({en:'Back',ar:'رجوع',fr:'Retour'}[lang]||'Back'));
   sbText(lang);
   var out=['<h1>'+esc(d.h1)+'</h1>','<div class="pill">'+esc(t.cat)+'</div>'];
   var blocks=d.sections.filter(function(b){return b.kind==='table'||(b.p&&b.p.length)});
