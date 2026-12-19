@@ -63,3 +63,16 @@
   .bg-privacy-line2{margin-top:0}
   .bg-privacy-actions{margin-top:0}
 }
+
+/* 19 Dec 2026 (Main, from Mohamed): the fallback state - a browser that refuses to save the
+   choice - measured 143px tall on a 375px phone against a 60px rule, because the message wrapped
+   to three lines and the state sentence took a fourth. The bar is one line and two buttons on a
+   phone in every state: the message truncates, the state sentence is not shown, the full text is
+   one tap away on the Cookie policy page. Desktop keeps its 52px bar. */
+@media(max-width:520px){
+  .bg-privacy-bar{flex-wrap:nowrap;align-items:center}
+  .bg-privacy-bar .bg-privacy-line{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.2}
+  .bg-privacy-bar .bg-privacy-state{display:none}
+  .bg-privacy-bar .bg-privacy-actions{flex:0 0 auto;margin-top:0}
+  .bg-privacy-bar.bg-privacy-gate{flex-direction:column}
+}
