@@ -636,6 +636,7 @@
    name beside "Play now". The name comes from the poster's own aria-label, so nothing in the page
    markup changes, and a page with no name simply shows "Play now". */
 (function () {
+  function run() {
   var poster = document.getElementById('poster');
   if (!poster) return;
   var label = poster.querySelector('.play-label');
@@ -650,4 +651,6 @@
     sp.textContent = '· ' + name;
     label.appendChild(sp);
   }
+  }
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', run); } else { run(); }
 })();
