@@ -59,6 +59,25 @@ def A(path):
 # ------------------------------------------------------------------ games
 SKIPPED = []
 CATALOGUE = {}
+# the image files that really exist (git ls-tree -r --name-only HEAD assets > assets-list.txt);
+# a page never points at a picture that is not there
+_AL = HERE / 'assets-list.txt'
+ASSETS = set('/' + x.strip() for x in open(_AL, encoding='utf-8')) if _AL.exists() else set()
+
+
+def real_img(path, slug, kind):
+    if not ASSETS or path in ASSETS:
+        return path
+    def ver(x):
+        m = re.search(r'\.v(\d+)\.', x)
+        return int(m.group(1)) if m else 0
+    pool = [x for x in ASSETS if x.startswith(f'/assets/{kind}/') and x.endswith('.webp')]
+    for pat in (rf'/{re.escape(slug)}-240(\.|-)', rf'/{re.escape(slug)}-[a-z0-9-]*240', rf'/{re.escape(slug)}[a-z0-9-]*-240', rf'/{re.escape(slug)}-120', rf'/{re.escape(slug)}[a-z0-9-]*-120',
+                rf'/{re.escape(slug)}-1-', rf'/{re.escape(slug)}[a-z0-9-]*-1-', rf'/{re.escape(slug)}'):
+        hits = [x for x in pool if re.search(pat, x)]
+        if hits:
+            return sorted(hits, key=lambda x: ('/v2/' in x, ver(x)))[-1]
+    return path
 NOINDEX = set()   # held games: page built, marked noindex, left out of lists and sitemaps
 
 
@@ -128,9 +147,11 @@ def load_games():
         icon = ('/' + re.sub(r'^(\.\./)+', '', icon.group(1))) if icon else None
         if isinstance(ex.get('icon'), dict):
             icon = ex['icon'].get('240') or icon
-        g['icon'] = icon or rail_icon.get(slug) or f'/assets/icons/{slug}-120.v15.webp'
+        g['icon'] = real_img(icon or rail_icon.get(slug) or f'/assets/icons/{slug}-120.v15.webp', slug, 'icons')
         shot = re.search(r'class="poster-bg"[^>]*? src="([^"]+)"', poster_html) or re.search(r'class="poster-bg" src="([^"]+)"', poster_html)
         g['shot'] = ('/' + re.sub(r'^(\.\./)+', '', shot.group(1))) if shot else ''
+        if g['shot'] and ASSETS and g['shot'] not in ASSETS:
+            g['shot'] = real_img(g['shot'], slug, 'shots') if real_img(g['shot'], slug, 'shots') in ASSETS else ''
         fr = re.search(r'data-src="([^"]+)"', frame_html)
         src = html.unescape(fr.group(1)) if fr else ''
         u = re.search(r'[?&]u=([^&]+)', src)
@@ -391,6 +412,11 @@ def page_game(l, g, by_cat, games):
              f'<aside class="gl-ad gl-ad-r">{ad("side_r", "ad-r")}<div class="gl-more"><h3>{esc(t(l, "more_like"))}</h3><div class="mini">{side}</div></div></aside></div>')
     body += row(l, t(l, 'more_like'), rel[6:24] or rel, href(l, f'category/{c}/'), c)
     prose = fix_html(r.get('PROSE', ''))
+    def _fix_img(m):
+        u = m.group(2)
+        mm = re.match(r'/assets/(icons|shots|posters)/(?:v2/)?([a-z0-9-]+?)-(?:\d+)', u)
+        return m.group(1) + (real_img(u, mm.group(2), mm.group(1)) if mm else u) + '"'
+    prose = re.sub(r'((?:data-)?src=")(/assets/[^"]+)"', _fix_img, prose)
     prose = re.sub(r'src="(\.\./)+assets/', lambda m: f'src="{A("/assets/")}', prose)
     ctrl = fix_html(r.get('CTRL', ''))
     body += (f'<article class="txt bx-fold game-txt"><h2>{esc(t(l, "about_game", name))}</h2>{ctrl}{prose}'

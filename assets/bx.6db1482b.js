@@ -68,6 +68,16 @@
     doc.addEventListener('click', function (e) { if (!e.target.closest('.srch')) res.hidden = true; });
   }
 
+  // ---- pictures inside the game texts load when they come near the screen
+  var lazy = doc.querySelectorAll('img[data-src]');
+  if (lazy.length) {
+    var put = function (i) { i.src = i.getAttribute('data-src'); i.removeAttribute('data-src'); };
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { put(e.target); io.unobserve(e.target); } }); }, { rootMargin: '300px 0px' });
+      lazy.forEach(function (i) { io.observe(i); });
+    } else lazy.forEach(put);
+  }
+
   // ---- rows: arrows on a computer
   doc.querySelectorAll('.rw').forEach(function (r) {
     var s = r.querySelector('.rw-s'), rtl = root.dir === 'rtl';
