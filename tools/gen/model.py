@@ -31,6 +31,12 @@ SLOTS = [
     # The breadcrumb's last crumb and the stage's poster are the page's own game, and both sat
     # in markup the content gate calls chrome, so a rebuilt page could carry 2048's crumb and
     # 2048's poster and still pass every check (19 Dec 2026, found by eye on the preview).
+    # The related-games rails: the two aside blocks beside the player. They are the page's own
+    # list (27 anchors on a game page), and while they sat in the skeleton the template could
+    # only ever render the canonical page - every other page differed at ~byte 80,000, which is
+    # exactly where the left rail starts. Main, 19 Dec 2026 08:44: the rail is a field.
+    ("RAIL_L", r'<aside class="b2-rail b2-rail-l"[^>]*>.*?</aside>'),
+    ("RAIL_R", r'<aside class="b2-rail b2-rail-r"[^>]*>.*?</aside>'),
     ("CRUMB", r'<span>[^<]*</span></nav>'),
     ("STAGE_POSTER", r";?--pb:url\('[^']*'\)"),
     ("BUILD", r'<meta name="build" content="[^"]*">'),
