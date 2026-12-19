@@ -31,9 +31,14 @@ TITLES = {
 
 
 def shipped():
-    out = subprocess.run(["git", "ls-files", "assets/icons"], cwd=str(ROOT),
+    """Paths that exist in the tree. The manifest names them; a name is not enough on its own, the
+    file has to be there - and the tree is what Cloudflare serves."""
+    out = subprocess.run(["git", "ls-files"], cwd=str(ROOT),
                          capture_output=True, text=True).stdout
-    return {"/" + p for p in out.split()}
+    tracked = {"/" + p for p in out.split()}
+    for p in ROOT.glob("house-icons/*"):
+        tracked.add("/" + str(p.relative_to(ROOT)))
+    return tracked
 
 
 def read_manifest():
