@@ -3,8 +3,12 @@
 
 Two inputs, both external and both read on every run:
 
+  house-icons/manifest.txt   committed by the desk, tab separated, one line per slug:
+                             slug, 240 path, 120 path, 43-240 path, 43-120 path, correlation|unmeasured
   KEPT_SLUGS      the desk's list of slugs that keep a house icon (default /downloads/kept-slugs.txt)
-  PRODUCED_FILES  the desk's list of files it actually produced, one line per slug: "<slug> <path>"
+
+Every image is resolved from the manifest exactly as written: no slug guessing, no name matching,
+no fallback. A slug absent from the manifest keeps its empty slot.
 
 A slug is rendered only when the desk names the file. A file that happens to exist under the slug is
 not evidence that we made it - publisher art sits under the same slug - and filling an unmatched
@@ -20,6 +24,7 @@ import os
 import pathlib
 import re
 import subprocess
+import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 GEN = ROOT / "tools" / "gen"
@@ -40,14 +45,27 @@ def shipped():
     return {"/" + p for p in out.split()}
 
 
+def read_manifest():
+    """slug -> (240, 120, 43-240, 43-120, correlation), tab separated, as the desk commits it."""
+    p = ROOT / "house-icons" / "manifest.txt"
+    out = {}
+    if not p.exists():
+        return out
+    for line in p.read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.lstrip().startswith("#"):
+            continue
+        f = [c.strip() for c in line.split("\t")]
+        if len(f) < 3 or not f[0]:
+            continue
+        f += [""] * (5 - len(f))
+        out[f[0]] = tuple("/" + x.lstrip("/") if x and not x.startswith("/") else x for x in f[1:5]) + (f[5] if len(f) > 5 else "",)
+    return out
+
+
 def main():
-    files = {}
-    fl = os.environ.get("PRODUCED_FILES", "")
-    if fl and pathlib.Path(fl).exists():
-        for line in pathlib.Path(fl).read_text(encoding="utf-8").splitlines():
-            parts = line.split(None, 1)
-            if len(parts) == 2:
-                files[parts[0].strip()] = parts[1].strip()
+    files = read_manifest()
+    if not files:
+        print("house-icons/manifest.txt absent: nothing can be rendered yet", file=sys.stderr)
     ledger = pathlib.Path(os.environ.get("KEPT_SLUGS", "/downloads/kept-slugs.txt"))
     kept = [l.strip() for l in ledger.read_text(encoding="utf-8").splitlines()
             if l.strip() and not l.startswith("#")]
@@ -55,13 +73,15 @@ def main():
         (GEN / "catalogue.json").read_text(encoding="utf-8"))["games"]}
     have = shipped()
 
+    # a slug the manifest names always gets a slot, even if the kept list is behind it
+    order = kept + [s for s in files if s not in kept]
     rows, unmatched = [], []
-    for slug in kept:
-        path = files.get(slug)
-        if not path or path not in have or slug not in cat:
+    for slug in order:
+        m = files.get(slug)
+        if not m or not m[0] or m[0] not in have or slug not in cat:
             unmatched.append(slug)
             continue
-        rows.append((slug, cat[slug], path))
+        rows.append((slug, cat[slug], m[0], m[1] or m[0]))
     rows.sort(key=lambda r: r[1].get("cat") or "")
 
     tpl = (GEN / "templates" / "game-v3.html").read_text(encoding="utf-8")
@@ -71,7 +91,7 @@ def main():
     for lang, sub in (("en", ""), ("ar", "ar/"), ("fr", "fr/")):
         title, sub_title = TITLES[lang]
         cards = []
-        for slug, g, path in rows:
+        for slug, g, path, small in rows:
             nm = (g.get("name") or {}).get(lang) or (g.get("title") or {}).get(lang) or slug
             cards.append('<a class="ic" href="/game/%s/" title="%s"><img src="%s" alt="%s" '
                          'width="240" height="240" loading="lazy"><span>%s</span></a>'
@@ -91,7 +111,7 @@ def main():
                 '<figure><img src="%s" width="120" height="120" alt="">'
                 '<figcaption>120</figcaption></figure>'
                 '<figcaption style="font-size:12px;color:#9AA6B8">%s</figcaption></div>'
-                % (demo[2], demo[2], html.escape(nm0)))
+                % (demo[2], demo[3], html.escape(nm0)))
 
         page = """<!doctype html><html lang="%s" dir="%s"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -122,8 +142,8 @@ def main():
         p = out_dir / sub / "index.html"
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(page, encoding="utf-8")
-        print("wrote %s (%d bytes) | rendered %d | unmatched %d | ledger %d"
-              % (p, len(page), len(rows), len(unmatched), len(kept)))
+        print("wrote %s (%d bytes) | rendered %d | unmatched %d | slots %d"
+              % (p, len(page), len(rows), len(unmatched), len(order)))
 
 
 if __name__ == "__main__":
