@@ -1133,3 +1133,10 @@ body.kh-fs .stage,body.kh-fs .stage-frame{background:#1D1C26!important}
    tree and for search - but it is not drawn a second time above the stage. */
 .b2-gh h1{position:absolute!important;width:1px!important;height:1px!important;margin:-1px!important;
   padding:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important}
+
+/* 19 Dec 2026 (Main, from Mohamed): in fullscreen the page is the game. The two side rails are
+   part of the page around it, and a click meant for the game landed on them, so they are not drawn
+   while the stage is expanded or playing fullscreen. */
+body.playing .b2-rail,
+body.expanded .b2-rail,
+.stage:fullscreen .b2-rail{display:none!important}
