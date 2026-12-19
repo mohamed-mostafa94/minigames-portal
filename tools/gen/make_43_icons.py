@@ -34,8 +34,8 @@ def edge_verdict(slug, verdicts):
     icons bad. So this function reads the desk's edgecheck verdict and never invents one: a slug
     with no verdict is reported as unknown and skipped rather than guessed at.
     """
-    v = (verdicts.get(slug) or {}).get("edge")
-    return v if v in ("none", "minor", "subject") else "unknown"
+    v = verdicts.get(slug)
+    return v if v in ("none", "minor", "subject-at-edge") else "unknown"
 
 
 def extend(im, out_h):
@@ -59,9 +59,16 @@ def main():
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--dry", action="store_true")
     ap.add_argument("--json", action="store_true", help="write tools/gen/icon43.json")
-    ap.add_argument("--verdicts", default="", help="the desk's edgecheck output (json: slug -> {edge})")
+    ap.add_argument("--verdicts", default="",
+                    help="edgecheck verdicts, one line per slug: '<slug> <none|minor|subject-at-edge>'")
     a = ap.parse_args()
-    verdicts = json.loads(pathlib.Path(a.verdicts).read_text()) if a.verdicts else {}
+    # the desk's format, not ours: one line per slug, slug then the verdict word, nothing else
+    verdicts = {}
+    if a.verdicts:
+        for line in pathlib.Path(a.verdicts).read_text(encoding="utf-8").splitlines():
+            parts = line.split()
+            if len(parts) == 2 and parts[1] in ("none", "minor", "subject-at-edge"):
+                verdicts[parts[0]] = parts[1]
     sources = sorted(p for p in ICONS.glob("*-240.v15.webp"))
     if not sources:
         print("no *-240.v15.webp sources", file=sys.stderr)
