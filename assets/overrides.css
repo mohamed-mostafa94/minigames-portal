@@ -1097,3 +1097,9 @@ body.kh-fs .stage,body.kh-fs .stage-frame{background:#1D1C26!important}
 @media (max-width:820px){
   .stage-brand-line{margin-top:28px!important}
 }
+
+/* 2026-12-19: the line rendered but the poster button paints over it - the poster comes after it in
+   the DOM and covers the whole frame. Give the line its own layer above the picture. */
+@media (max-width:820px){
+  .stage-brand-line{position:relative!important;z-index:5!important;pointer-events:none!important}
+}
