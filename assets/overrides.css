@@ -859,3 +859,8 @@ body.kh-fs .kh-fsbar{
   background:rgba(255,255,255,.06);color:#EDEFF4;font:inherit;font-weight:700;cursor:pointer}
 .kh-fsbar button:hover{background:rgba(255,255,255,.14)}
 @media (max-width:759px){ .kh-fsbar .kh-fscat{display:none} body.kh-fs .stage .stage-frame{height:calc(100vh - 52px)!important} body.kh-fs .kh-fsbar{height:52px} }
+/* The cookie notice sat above the fullscreen bar and its text ran through it (measured: the bar's
+   text and the notice's text on the same line at 1585 wide). The bar now sits above everything, and
+   the notice is hidden while the game is fullscreen - it is not a control the player needs there. */
+body.kh-fs .kh-fsbar{z-index:2147483000!important}
+body.kh-fs #cookiebar,body.kh-fs .cookiebar,body.kh-fs .b2-cookie,body.kh-fs [id*="cookie"],body.kh-fs [class*="cookie"]{display:none!important}
