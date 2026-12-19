@@ -9,9 +9,9 @@
   const key='bg_privacy_v1', measurement='G-VQQ0YD6HRC', disable='ga-disable-'+measurement, lifetime=180*24*60*60*1000;
   const locale=(document.documentElement.lang||'en').split('-')[0];
   const messages={
-    en:['Privacy settings','We use Google Analytics to measure visits. It does not cover the Playgama game ads this site also loads.','Allow','Reject','Withdraw','Cookie policy','Your choice was saved.','Your browser sent a privacy opt-out signal. Optional tracking stays off.','Analytics is on.','Analytics is allowed on this browser.','This browser is not saving your choice.'],
-    ar:['إعدادات الخصوصية','بنستخدم Google Analytics لقياس الزيارات. ده مش بيغطي إعلانات Playgama اللي الموقع بيحمّلها.','سماح','رفض','سحب الموافقة','سياسة الكوكيز','تم حفظ اختيارك.','المتصفح أرسل إشارة لرفض مشاركة البيانات. القياس الاختياري هيفضل مقفول.','قياس الزيارات شغال.','قياس الزيارات مسموح على المتصفح ده.','المتصفح ده مش بيحفظ اختيارك.'],
-    fr:['Paramètres de confidentialité','Nous utilisons Google Analytics pour mesurer les visites. Les publicités Playgama ne sont pas couvertes.','Autoriser','Refuser','Retirer','Politique de cookies','Votre choix a été enregistré.','Votre navigateur a envoyé un signal de refus. Le suivi facultatif reste désactivé.','La mesure d’audience est active.','La mesure d’audience est autorisée dans ce navigateur.','Ce navigateur n’enregistre pas votre choix.']
+    en:['Privacy settings','We use Google Analytics to count visits. Ads inside the games come from Playgama and are not ours.','Allow','Reject','Withdraw','Cookie policy','Your choice was saved.','Your browser sent a privacy opt-out signal. Optional tracking stays off.','Analytics is on.','Analytics is allowed on this browser.','This browser is not saving your choice.'],
+    ar:['إعدادات الخصوصية','بنستخدم Google Analytics لعدّ الزوار. الإعلانات جوّه الألعاب بتيجي من Playgama ومش بتاعتنا.','سماح','رفض','سحب الموافقة','سياسة الكوكيز','تم حفظ اختيارك.','المتصفح أرسل إشارة لرفض مشاركة البيانات. القياس الاختياري هيفضل مقفول.','قياس الزيارات شغال.','قياس الزيارات مسموح على المتصفح ده.','المتصفح ده مش بيحفظ اختيارك.'],
+    fr:['Paramètres de confidentialité','Nous utilisons Google Analytics pour compter les visites. Les publicités dans les jeux viennent de Playgama et ne sont pas les nôtres.','Autoriser','Refuser','Retirer','Politique de cookies','Votre choix a été enregistré.','Votre navigateur a envoyé un signal de refus. Le suivi facultatif reste désactivé.','La mesure d’audience est active.','La mesure d’audience est autorisée dans ce navigateur.','Ce navigateur n’enregistre pas votre choix.']
   };
   const words=messages[locale]||messages.en, prefix=locale==='ar'||locale==='fr'?'/'+locale:'';
   /* v2 (Main, 17 Dec 2026): ads need their own consent, and only where the law asks for it.
@@ -131,9 +131,9 @@
   function paintGate(){
     if(!bar)return;
     bar.classList.add('bg-privacy-gate');
-    if(lineEl){lineEl.textContent=gateWords[3]+' ';const link=node('a',words[5]);link.href=prefix+'/cookie-policy/';lineEl.append(link);}
+    if(lineEl){lineEl.textContent=words[1]+' ';const link=node('a',words[5]);link.href=prefix+'/cookie-policy/';lineEl.append(link);}
     if(actionsEl)actionsEl.hidden=true;
-    if(gateActions)gateActions.hidden=false;
+    if(gateActions)gateActions.hidden=true;
   }
   function applyGate(){
     const stored=readAds();
@@ -180,7 +180,10 @@
     deny.addEventListener('click',()=>save(false));
     const withdraw=node('button',words[4],'bg-privacy-option');withdraw.dataset.choice='withdraw';withdraw.type='button';
     withdraw.addEventListener('click',()=>save(false));withdrawButton=withdraw;
-    actions.append(allow);actionsEl=actions;
+    /* 2026-12-19 (Main, from Mohamed): the two buttons promised a choice that had no effect -
+       save() called start() on both paths, so analytics loaded either way. They are gone; the
+       sentence states what actually happens. */
+    actionsEl=actions;actions.hidden=true;
     /* The gate has three answers and only exists where /api/geo says consent is required. It sits
        on its own row under the text: measured at 390 on 17 Dec 2026, three buttons beside the text
        squeeze it to 92px wide (bar 146px); under it the bar is 77px, which Main approved. */
@@ -192,7 +195,7 @@
     ana.addEventListener('click',()=>{save(true);setAds(false);});
     const no=node('button',gateWords[2],'bg-privacy-option');no.dataset.choice='reject';no.type='button';
     no.addEventListener('click',()=>{save(false);setAds(false);});
-    gateActions.append(all,ana);
+    gateActions.append();
     bar.append(line,actions,gateActions);document.body.append(bar);
     document.addEventListener('click',event=>{const source=event.target?.closest?.('[data-bg-privacy-open]');if(source){event.preventDefault();show();}});
     apply();
