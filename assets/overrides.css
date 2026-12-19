@@ -1171,3 +1171,25 @@ body.expanded .b2-rail,
     color:#14181F!important}
   .b2-gcard .stage-row .srow-star{color:#C7CEDA!important;opacity:1!important}
 }
+
+/* 19 Dec 2026 (Main, item 7 from Mohamed's list): the banner belongs under the game box, not beside
+   it. At 1280+ the portrait page put the 300x250 square in column 3 next to the frame; it now takes
+   a full-width row under the play band on every width, and the reserved height is the banner's own
+   size (728x90 desktop, 320x100 phone) so a late or missing ad never moves the page. The frame keeps
+   its height when the ad does not arrive - that is deliberate, it is what stops the jump. */
+@media(min-width:760px){
+  .b2-play[data-por]>.pg-ad-1{grid-column:1/-1;grid-row:auto;justify-self:center;align-self:start;
+    margin:16px auto 0;display:block;width:100%;max-width:728px;height:90px;min-height:90px}
+  .b2-play[data-por]>.pg-ad-1>div{min-height:90px;width:100%}
+  .b2-play>.pg-ad-1{width:100%;max-width:728px;height:90px;min-height:90px}
+}
+@media(max-width:759px){
+  .b2-play>.pg-ad-1{grid-column:1/-1;width:100%;max-width:320px;height:100px;min-height:100px;
+    margin:14px auto 0;justify-self:center}
+  .b2-play>.pg-ad-1>div{min-height:100px;width:100%}
+}
+
+/* 19 Dec 2026 (Main, item 8): an odd number of cards left one orphan on a row of its own on a phone.
+   The last card now fills the row instead of leaving a hole, on every grid that uses .b2-g - the
+   home page and the category listings alike - and no card is hidden to make the count even. */
+.b2-g>.b2-c:last-child:nth-child(odd){grid-column:1/-1}
