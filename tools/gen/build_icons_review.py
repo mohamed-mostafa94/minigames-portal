@@ -96,9 +96,10 @@ def main():
             broken.append(slug)  # the manifest names a file the tree does not have
             unmatched.append(slug)
             continue
-        # the rectangular card is on: use the 4:3 file when the manifest has one, else the square
-        card = m["43-240"] if m["43-240"] and m["43-240"] in have else m["240"]
-        small = m["43-120"] if m["43-120"] and m["43-120"] in have else (m["120"] or m["240"])
+        # Main, 19 Dec 2026, Mohamed's words: "سيب الأيقونة مربعة تاني ما تغيرهاش" - the card is
+        # the square icon itself. The 4:3 files stay in the tree unused until he asks for them.
+        card = m["240"]
+        small = m["120"] or m["240"]
         rows.append((slug, cat.get(slug, {}), card, small))
     orphans = sorted(s for s in man if s not in set(games))
 
@@ -112,7 +113,7 @@ def main():
         for slug, g, path, small in rows:
             nm = (g.get("name") or {}).get(lang) or (g.get("title") or {}).get(lang) or slug
             cards.append('<a class="ic" href="/game/%s/" title="%s"><img src="%s" alt="%s" '
-                         'width="240" height="180" loading="lazy"><span>%s</span></a>'
+                         'width="240" height="240" loading="lazy"><span>%s</span></a>'
                          % (slug, html.escape(nm), path + ver(path), html.escape(nm), html.escape(nm)))
         for slug in unmatched:
             nm = ((cat.get(slug, {}).get("name") or {}).get(lang)) or slug
@@ -124,9 +125,9 @@ def main():
             demo = rows[0]
             nm0 = (demo[1].get("name") or {}).get(lang) or demo[0]
             sizes_html = (
-                '<div class="sizes"><figure><img src="%s" width="240" height="180" alt="">'
+                '<div class="sizes"><figure><img src="%s" width="240" height="240" alt="">'
                 '<figcaption>240</figcaption></figure>'
-                '<figure><img src="%s" width="120" height="90" alt="">'
+                '<figure><img src="%s" width="120" height="120" alt="">'
                 '<figcaption>120</figcaption></figure>'
                 '<figcaption style="font-size:12px;color:#9AA6B8">%s</figcaption></div>'
                 % (demo[2] + ver(demo[2]), demo[3] + ver(demo[3]), html.escape(nm0)))
@@ -137,11 +138,11 @@ def main():
                             % (html.escape(o_lbl), len(orphans),
                                html.escape(", ".join(orphans[:40]))))
 
-        page = """<!doctype html><html data-cardshape="43" lang="%s" dir="%s"><head><meta charset="utf-8">
+        page = """<!doctype html><html lang="%s" dir="%s"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>%s</title><style>%s
 .ic{display:block;text-decoration:none;color:inherit}
-.ic img{width:100%%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:16px;background:#12161C}
+.ic img{width:100%%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:16px;background:#12161C}
 .ic span{display:block;font-size:12px;margin-top:6px;line-height:1.3}
 .ic.empty{border:1px dashed #C9CFD8;border-radius:16px;min-height:120px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:8px;text-align:center}
 .ic.empty b{font-size:11px;font-weight:600;color:#5A6473;line-height:1.25}
