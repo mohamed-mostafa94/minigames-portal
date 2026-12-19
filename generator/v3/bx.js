@@ -68,6 +68,11 @@
     doc.addEventListener('click', function (e) { if (!e.target.closest('.srch')) res.hidden = true; });
   }
 
+  // ---- a picture that fails leaves the site's mark behind it
+  function broke(i) { if (i.tagName === 'IMG' && !i.hasAttribute('data-src')) i.classList.add('broken'); }
+  doc.addEventListener('error', function (e) { broke(e.target); }, true);
+  doc.querySelectorAll('img').forEach(function (i) { if (i.complete && i.getAttribute('src') && !i.naturalWidth) broke(i); });
+
   // ---- pictures inside the game texts load when they come near the screen
   var lazy = doc.querySelectorAll('img[data-src]');
   if (lazy.length) {
@@ -106,8 +111,23 @@
   if (!stage) return;
   var frame = $('gf'), play = $('play');
   var small = matchMedia('(max-width: 820px), (pointer: coarse)').matches;
+  var ld = $('ld'), ldb = $('ldb'), tick = null;
   function load() {
-    if (!frame.src) frame.src = frame.dataset.src;
+    if (!frame.src) {
+      // the loading screen: the site's name and a bar that fills while the game loads
+      var p = 0, t0 = Date.now(), loaded = false;
+      ld.hidden = false;
+      tick = setInterval(function () { p += (92 - p) * 0.06; ldb.style.width = p.toFixed(1) + '%'; }, 120);
+      frame.addEventListener('load', function () {
+        if (loaded) return; loaded = true;
+        var wait = Math.max(0, 900 - (Date.now() - t0));   // never a flash: the screen shows for a moment at least
+        setTimeout(function () {
+          clearInterval(tick); ldb.style.width = '100%';
+          setTimeout(function () { ld.classList.add('done'); setTimeout(function () { ld.hidden = true; }, 400); }, 250);
+        }, wait);
+      });
+      frame.src = frame.dataset.src;
+    }
     stage.classList.add('on');
   }
   function full(on) {
@@ -129,13 +149,16 @@
   }
   play.addEventListener('click', function () {
     load();
-    if (small) full(true);   // on a phone the game opens over the whole screen
+    full(true);   // every game opens over the whole screen; the visitor can come back to the page
+    setTimeout(label, 150);
   });
-  $('fs').addEventListener('click', function () { load(); full(true); });
+  function isFull() { return !!(doc.fullscreenElement || doc.webkitFullscreenElement) || stage.classList.contains('full'); }
+  function label() { var b = $('fs'); b.querySelector('span').textContent = isFull() ? b.dataset.off : b.dataset.on; }
+  $('fs').addEventListener('click', function () { if (isFull()) full(false); else { load(); full(true); } setTimeout(label, 120); });
   $('fsx').addEventListener('click', function () { full(false); });
   doc.addEventListener('keydown', function (e) { if (e.key === 'Escape' && stage.classList.contains('full')) full(false); });
   ['fullscreenchange', 'webkitfullscreenchange'].forEach(function (ev) {
-    doc.addEventListener(ev, function () { if (!(doc.fullscreenElement || doc.webkitFullscreenElement)) { stage.classList.remove('full'); root.classList.remove('lock'); } });
+    doc.addEventListener(ev, function () { if (!(doc.fullscreenElement || doc.webkitFullscreenElement)) { stage.classList.remove('full'); root.classList.remove('lock'); } label(); });
   });
   $('shr').addEventListener('click', function () {
     var u = location.href.split('#')[0], t = doc.title;

@@ -278,10 +278,15 @@ def gname(l, g):
     return (g.get('name') or {}).get(l) or short_name(untag(g['lang'][l]['H1']))
 
 
+def thumb(g):
+    t = f'/assets/thumbs/{g["slug"]}.webp'
+    return t if t in ASSETS else g['icon']
+
+
 def card(l, g, lazy=True):
     name = gname(l, g)
     return (f'<a class="cd" href="{href(l, "game/" + g["slug"] + "/")}" title="{esc(name)}">'
-            f'<span class="cd-im"><img src="{A(g["icon"])}" alt="{esc(name)}" width="240" height="240"{" loading=\"lazy\"" if lazy else ""} decoding="async"></span>'
+            f'<span class="cd-im"><img src="{A(thumb(g))}" alt="{esc(name)}" width="480" height="360"{" loading=\"lazy\"" if lazy else ""} decoding="async"></span>'
             f'<span class="cd-t">{esc(name)}</span></a>')
 
 
@@ -297,7 +302,7 @@ def row(l, title, gs, more=None, icon=None, lazy=True):
 
 # where: (Playgama ad type, element id, size class read by pg-ads.v3.js)
 ADS = {'game': ('banner_1', 'pgad1', ''), 'list': ('banner_2', 'pgad2', ''),
-       'side_l': ('banner_2', 'pgad-l', 'pg-ad-sky'), 'side_r': ('banner_3', 'pgad-r', 'pg-ad-sq')}
+       'side_l': ('banner_2', 'pgad-l', 'pg-ad-tall'), 'side_r': ('banner_3', 'pgad-r', 'pg-ad-sq')}
 
 
 def ad(where, cls):
@@ -374,14 +379,17 @@ def page_cat(l, c, gs):
 
 def page_game(l, g, by_cat, games):
     r = g['lang'][l]
-    name = untag(r['H1'])
+    title = untag(r['H1'])          # the long title Google reads: kept, at the top of the text
+    name = gname(l, g)              # the game's own name: on the player and in the path
     path = f'game/{g["slug"]}/'
     c = g['cat']
-    same = [x for x in by_cat[c] if x['slug'] != g['slug']]
-    # a steady pick of related games: the same ones on every build, different on every page
+    # related games: the same category first, then the rest of the site; a steady pick per page
     seed = int(hashlib.md5(g['slug'].encode()).hexdigest()[:8], 16)
-    rel = [same[(seed + i * 7) % len(same)] for i in range(min(24, len(same)))] if same else []
-    rel = list({x['slug']: x for x in rel}.values())
+    def spin(lst):
+        return sorted(lst, key=lambda x: hashlib.md5((g['slug'] + x['slug']).encode()).hexdigest())
+    same = spin([x for x in by_cat[c] if x['slug'] != g['slug']])
+    others = spin([x for cc in CATS if cc != c for x in by_cat[cc] if x['slug'] != g['slug']])
+    rel = list({x['slug']: x for x in same + others}.values())[:60]
     if PLAYER == 'direct' or not g['ext']:
         u = re.search(r'[?&]u=([^&]+)', g.get('ext_l', {}).get(l, ''))
         from urllib.parse import unquote
@@ -394,23 +402,29 @@ def page_game(l, g, by_cat, games):
               f'<a href="{href(l, f"category/{c}/")}">{esc(CATDATA[c][l]["name"])}</a><span>›</span><span>{esc(name)}</span></nav>')
     shot = A(g['shot']) if g['shot'] else A(g['icon'])
     stage = (f'<div class="stage" id="stage" style="--ar:{aspect}" data-portrait="{1 if g["portrait"] else 0}">'
-             f'<div class="st-frame"><iframe id="gf" title="{esc(name)}" data-src="{esc(src)}" allow="fullscreen; autoplay; gamepad; clipboard-write" allowfullscreen></iframe>'
+             f'<div class="st-frame" style="--bg:url({shot})"><iframe id="gf" title="{esc(name)}" data-src="{esc(src)}" allow="fullscreen; autoplay; gamepad; clipboard-write" allowfullscreen></iframe>'
              f'<button class="st-poster" id="play" type="button" aria-label="{esc(t(l, "play"))} {esc(name)}">'
              f'<img class="st-bg" src="{shot}" alt="" aria-hidden="true" decoding="async">'
              f'<img class="st-ic" src="{A(g["icon"])}" alt="{esc(name)}" width="240" height="240" decoding="async">'
              f'<span class="st-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>{esc(t(l, "play"))}</span>'
              f'<span class="st-sub">{esc(t(l, "play_sub"))}</span></button>'
+             f'<div class="st-load" id="ld" hidden><span class="ld-brand"><img src="/assets/mark.svg" alt="" width="44" height="44"><b>Box<span>Games</span></b></span>'
+             f'<span class="ld-bar"><i id="ldb"></i></span><span class="ld-name">{esc(name)}</span></div>'
+             f'<div class="st-side st-side-l">{"".join(card(l, x) for x in rel[:8])}</div>'
+             f'<div class="st-side st-side-r">{"".join(card(l, x) for x in rel[8:16])}</div>'
              f'<button class="st-x" id="fsx" type="button" aria-label="{esc(t(l, "exit_full"))}">✕</button></div>'
-             f'<div class="st-bar"><div class="st-name"><img src="{A(g["icon"])}" alt="" width="40" height="40"><div><h1>{esc(name)}</h1>'
+             f'<div class="st-bar"><div class="st-name"><img src="{A(g["icon"])}" alt="" width="40" height="40"><div><p class="st-title">{esc(name)}</p>'
              f'<a class="chip" href="{href(l, f"category/{c}/")}">{esc(CATDATA[c][l]["name"])}</a></div></div>'
              f'<div class="st-act"><button class="abtn" id="shr" type="button"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>{esc(t(l, "share"))}</span></button>'
-             f'<button class="abtn abtn-p" id="fs" type="button"><svg viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg><span>{esc(t(l, "fullscreen"))}</span></button></div></div></div>')
-    side = ''.join(card(l, x) for x in rel[:6])
+             f'<button class="abtn abtn-p" id="fs" type="button" data-on="{esc(t(l, "fullscreen"))}" data-off="{esc(t(l, "exit_full"))}"><svg class="fs-in" viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg><svg class="fs-out" viewBox="0 0 24 24"><path d="M4 9h5V4M20 9h-5V4M4 15h5v5M20 15h-5v5"/></svg><span>{esc(t(l, "fullscreen"))}</span></button></div></div></div>')
+    side = ''.join(card(l, x) for x in rel[:12])
+    more = ''.join(card(l, x) for x in rel[12:48])
     body += (f'<main class="mn mn-g">{crumbs}<div class="gl">'
-             f'<aside class="gl-ad gl-ad-l">{ad("side_l", "ad-l")}</aside>'
              f'<div class="gl-c">{stage}{ad("game", "ad-1")}</div>'
-             f'<aside class="gl-ad gl-ad-r">{ad("side_r", "ad-r")}<div class="gl-more"><h3>{esc(t(l, "more_like"))}</h3><div class="mini">{side}</div></div></aside></div>')
-    body += row(l, t(l, 'more_like'), rel[6:24] or rel, href(l, f'category/{c}/'), c)
+             f'<aside class="gl-side" aria-label="{esc(t(l, "more_like"))}"><div class="side-g">{side}</div></aside>'
+             f'<aside class="gl-ad">{ad("side_r", "ad-r")}{ad("side_l", "ad-sky")}</aside></div>'
+             f'<section class="rw rel"><div class="rw-h"><h2>{ico(c)}{esc(t(l, "more_like"))}</h2>'
+             f'<a class="rw-more" href="{href(l, f"category/{c}/")}">{esc(t(l, "show_all"))}</a></div><div class="grid rel-g">{more}</div></section>')
     prose = fix_html(r.get('PROSE', ''))
     def _fix_img(m):
         u = m.group(2)
@@ -419,7 +433,7 @@ def page_game(l, g, by_cat, games):
     prose = re.sub(r'((?:data-)?src=")(/assets/[^"]+)"', _fix_img, prose)
     prose = re.sub(r'src="(\.\./)+assets/', lambda m: f'src="{A("/assets/")}', prose)
     ctrl = fix_html(r.get('CTRL', ''))
-    body += (f'<article class="txt bx-fold game-txt"><h2>{esc(t(l, "about_game", name))}</h2>{ctrl}{prose}'
+    body += (f'<article class="txt bx-fold game-txt"><h1>{esc(title)}</h1>{ctrl}{prose}'
              f'<button type="button" class="bx-more" data-more="{esc(t(l, "read_more"))}" data-less="{esc(t(l, "read_less"))}">{esc(t(l, "read_more"))}</button></article></main>')
     h = head(l, title='', desc='', canonical_path='', alt_paths='', raw=r,
              extra_head=f'<link rel="preload" as="image" href="{A(g["icon"])}">')
