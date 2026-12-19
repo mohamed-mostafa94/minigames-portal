@@ -148,6 +148,11 @@ def load_games():
         if isinstance(ex.get('icon'), dict):
             icon = ex['icon'].get('240') or icon
         g['icon'] = real_img(icon or rail_icon.get(slug) or f'/assets/icons/{slug}-120.v15.webp', slug, 'icons')
+        mv = re.match(r'(/assets/icons/v2/.+-240)(?:-v\d+)?\.webp$', g['icon'])
+        if mv:  # a newer drawing of the same logo, when there is one (-240-v3 beats -240-v2 beats -240)
+            vs = sorted((int(m.group(1)), x) for x in ASSETS for m in [re.fullmatch(re.escape(mv.group(1)) + r'-v(\d+)\.webp', x)] if m)
+            if vs:
+                g['icon'] = vs[-1][1]
         shot = re.search(r'class="poster-bg"[^>]*? src="([^"]+)"', poster_html) or re.search(r'class="poster-bg" src="([^"]+)"', poster_html)
         g['shot'] = ('/' + re.sub(r'^(\.\./)+', '', shot.group(1))) if shot else ''
         if g['shot'] and ASSETS and g['shot'] not in ASSETS:
