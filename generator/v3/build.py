@@ -38,6 +38,7 @@ PREVIEW = '--preview' in ARGS
 ASSET_BASE = arg('--assets-base', '')          # '' = the site's own /assets
 PLAYER = arg('--player', 'ext')                # ext: the site's /play-ext/ wrapper; direct: the publisher's frame
 SITE = 'https://boxgames.online'
+ADMIN_PATH = 'almostafa'   # the admin page's address (not in robots.txt, so the address is not advertised)
 LANGS = ['en', 'ar', 'fr']
 PRE = {'en': '', 'ar': 'ar/', 'fr': 'fr/'}
 CATS = ['action', 'arcade', 'puzzle', 'racing', 'shooting', 'sports', 'strategy', 'two-player']
@@ -824,8 +825,8 @@ def main():
     shutil.copy(HERE / 'pg-ads.v3.js', OUT / 'assets' / 'pg-ads.v3.js')
     shutil.copy(HERE / 'mark.v3.svg', OUT / 'assets' / 'mark.v3.svg')
     shutil.copy(HERE / 'sw.js', OUT / 'sw.js')
-    (OUT / 'admin').mkdir(exist_ok=True)
-    shutil.copy(HERE / 'admin.html', OUT / 'admin' / 'index.html')   # the admin page: noindex, kept out of robots and sitemaps
+    (OUT / ADMIN_PATH).mkdir(exist_ok=True)
+    shutil.copy(HERE / 'admin.html', OUT / ADMIN_PATH / 'index.html')   # the admin page: noindex, never listed anywhere
     order = sorted(games.values(), key=lambda g: untag(g['lang']['en']['H1']).lower())
     # popularity on the sites the games come from (popularity.json: rank on GameMonetize most-played,
     # Playgama trending, GamePix quality); a game with no data sits after the ranked ones
@@ -895,7 +896,7 @@ def main():
         (OUT / f'sitemap-{l}.xml').write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{locs}</urlset>', encoding='utf-8')
     (OUT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
                                      + ''.join(f'<sitemap><loc>{SITE}/sitemap-{l}.xml</loc></sitemap>' for l in LANGS) + '</sitemapindex>', encoding='utf-8')
-    (OUT / 'robots.txt').write_text('User-agent: *\nDisallow: /\n' if PREVIEW else f'User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /api/\n\nSitemap: {SITE}/sitemap.xml\n', encoding='utf-8')
+    (OUT / 'robots.txt').write_text('User-agent: *\nDisallow: /\n' if PREVIEW else f'User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: {SITE}/sitemap.xml\n', encoding='utf-8')
     if SKIPPED:
         print('kept as they are in the repo (hand-made pages):', ', '.join(sorted(set(SKIPPED))))
     print(f'built {n} pages ({len(games)} games x {len(LANGS)} languages, {len(CATS)} categories){" [PREVIEW: noindex]" if PREVIEW else ""}')
