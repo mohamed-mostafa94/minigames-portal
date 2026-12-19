@@ -1,6 +1,7 @@
-# boxgames.online live game slugs
-# generated from sitemap-games.xml | 651 games | page URL: https://boxgames.online/game/<slug>/
-# one slug per line; anything here already has a page, do not pack it again
+# boxgames.online game slugs - corrected 2026-12-19 from the page tree at 57dcbcc9
+# 689 distinct slugs, each with exactly two language pages
+# generated from the repo tree, not from the sitemap; the old file said 650 and missed 39
+1-speed-click
 1-zombie-survival
 100-doors-escape-puzzle
 10x10-block-puzzle-classic
@@ -51,6 +52,7 @@ beach-bowling-3d
 beam-drive-car-crash-test-simulator
 big-donuts-mania
 billiards-on-ice
+bimka-the-master-of-destruction
 blobzio
 block-battle--noob-vs-pro
 block-blast-2048
@@ -101,17 +103,22 @@ candy-buff
 candy-mahjong-3d
 cannon-basket
 captain-space
+car-crash-test-king
+car-crush-realistic-destruction
+car-destruction-king
 car-parking-parkverse
 car-racing-pro
 car-ramp-3d
 car-smash-simulator-crash--tune
 car-stunt-races-mega-ramps
 car-stunt-racing-game-3d--car-games
+cars-vs-keyboard
 cartoon-pimple-pop
 castel-war-3d
 cat-clicker
 cat-drop
 cerkio
+chase-road
 chasinghunters
 checkers-legend
 chess-online-multiplayer
@@ -148,6 +155,7 @@ crash-test-simulator-3d
 crazy-gravity
 crazy-knife
 crazy-office-fight-punch-the-boss
+crazy-road-mountain-pass
 crowd-enhance
 crown-guard
 cubica
@@ -159,6 +167,7 @@ cycle-extreme
 daruma-matching
 dash-heroes-labyrinth
 dd-blocky
+deadly-descent
 defend-the-castle
 desert-block-puzzle
 dig-to-the-core
@@ -168,9 +177,11 @@ dodge-the-bull
 don-t-drop-the-cup
 don-t-press-it
 don-t-spill-the-water
+dont-wake-grandpa
 dot-link-puzzle-game-connect-the-dots
 dots-and-boxes-deluxe
 drag-racing-club
+draw-crash-race
 draw-save-puzzle
 draw-the-bridge
 draw-the-bridge-2
@@ -204,7 +215,10 @@ exit-puzzle
 expandio
 explainable-minesweeper
 extreme-car-driving-simulator
+extreme-car-driving-simulator-classic
+extreme-car-driving-stunts
 extreme-motorcycle-simulator
+fail-run-online
 faily-skater
 fall-pumpkin
 falling-blocks-2048
@@ -229,12 +243,14 @@ flip-trickster-parkour-simulator
 floppy-paper
 fly-arcade
 flying-bat
+flying-robot-transform-car-games
 flying-triangle
 foot-chinko
 football-free-kick
 football-heads
 football-masters
 football-panda
+formula-car-circuit-racing
 fps-sniper-shooting
 fragen
 frontline-assault
@@ -270,6 +286,7 @@ gold-miner
 golf-orbit
 good-flower-master
 goods-sort-puzzle
+grass-cutting-puzzle
 gravity-merge
 green-slaughter
 grim-spell
@@ -279,6 +296,7 @@ gunshipshootingattackgame3d
 gym-simulator-online-escape
 happy-color-sort-puzzle
 happy-fruit-game
+hatch-or-steal-online
 hazmob-fps-online-shooter
 head-ball-hyper-casual-game
 head-the-ball
@@ -297,11 +315,13 @@ hop-ball
 house-design-match-3
 hungry-sheep
 huntingfrog
+hustle--drift-in-zil
 ice-ball-run
 ice-cream-truck
 iceberg
 icy-purple-head
 idle-cookie-tycoon
+idle-game-dev-simulator
 idle-gold-miner
 idle-train-empire
 im-a-monkey
@@ -349,6 +369,7 @@ liquid-sort-loop-puzzle
 lollipop-match
 lunar-scrub
 lunar-sweepers-moon-dust-simulator
+m5-cs-winter-drift
 mad-city-racings-big-city-openworld
 mad-racing-hill-climb
 madness-online
@@ -362,6 +383,7 @@ mannequin-head-jumping-challenge
 match-4
 match-clear
 math-meteors
+medieval-pong
 merge-3d-match-3-balloons
 merge-ant-insect-fusion
 merge-arsenal-horde-rush
@@ -385,8 +407,11 @@ monster-go
 monster-rush-evolution
 moose-cafe
 morphit
+moto-escape-keyboard-1-speed
 moto-maniac-2
+moto-x3m
 moto-x3m-spooky-land
+motorcycle-racer-road-mayhem
 mr-racer-car-racing
 mudslide-mayhem
 mummy-land
@@ -396,6 +421,7 @@ neo-traffic-rider-championship
 neon-blitz
 nest-quest
 network-puzzle
+never-leave-the-road
 ninja-vs-pirate
 nitrovenant-2
 noob-baby-vs-pro-baby
@@ -403,11 +429,15 @@ noob-vs-bacon-jumping
 number-shooter-ball-blast
 number-sum
 nut-sort-color-puzzle-game
+nuts-and-bolts-screw-puzzle
 nuts-bolts-wood-screw-puzzle
 nuts-puzzle-sort-by-color
 obby-defence
+obby-drive-your-car-as-far-as-possible
+obby-supercar-race-on-keyboard
 ocean-crash
 off-the-track
+one-more-descent
 one-odd-out
 only-fun-match-3-puzzle-games
 oops-milo
@@ -416,6 +446,7 @@ othello-reversi
 pack-the-van
 paco-paco
 paddel-masterclass
+paintball-squad
 paintballzio
 parking-solution
 parkourcraft
@@ -427,6 +458,7 @@ petdoku
 physical-balls-2048
 piece-of-cake-merge--bake
 pigeons-pigeons
+pitbike-obby
 planet-escape
 pocket-shot-masters
 poly-art
@@ -464,11 +496,13 @@ retakesio
 rigth-time
 rings-rotate
 rivals-fps-online-shooter
+road-chase-zombie-shooter
 roadracer2
 robot-sumo
 rocket-balance
 rocket-bloom
 rogue-survivors
+roll-rush-ice-cream-tycoon
 roll-this-ball
 rolling-ball-runner
 rolling-donut
@@ -500,6 +534,7 @@ sheep-vs-wolf
 shoot-the-bubble
 size-up
 skeleton-knight-game
+sky-color-online-game
 slap-league
 slime-color
 slope-goal-3d
@@ -528,9 +563,11 @@ spin-rush
 spin-the-rings
 spinrush
 spooky-merge
+sprunki-2c27-1
 sprunki-collect-all-characters
 squad-tower
 squishy-resale
+steal-a-bird
 stick-man-hook
 sticker-art-book-puzzle
 stickman-archero-fight
@@ -632,6 +669,7 @@ water-sort-puzzle
 watermelon-merge-saga
 watermelon-merging
 wiggly-whirl
+wild-horse-simulator-racing-games
 wild-west-gun-game
 within-the-borders
 wood-blocks-jam
@@ -641,6 +679,7 @@ world-war-2-strategy-games
 worldguessr
 worms-zone
 would-you-like-to-see-my-ants
+wrong-lane-on-the-edge
 ww1-battle-simulator
 ww2-call-of-sniper
 yarn-fever-unravel-puzzle
