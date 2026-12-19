@@ -1030,3 +1030,9 @@ body.kh-fs .stage,body.kh-fs .stage-frame{background:#1D1C26!important}
   .poster .play-label{max-width:68%!important;padding:12px 20px!important;font-size:15px!important}
   .turn-cue{font-size:12.5px!important;padding:6px 10px!important;line-height:1.2!important}
 }
+
+/* 2026-12-19 (Main): the stars read as a grey gap on a phone - they are a control, so they carry
+   the text colour until they are earned. */
+.srow-star{color:var(--dim)!important;opacity:.55}
+.srow-star.on{color:#FFCA28!important;opacity:1}
+@media (max-width:820px){.srow-star{font-size:19px!important;opacity:.7}}
