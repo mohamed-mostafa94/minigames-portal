@@ -998,3 +998,21 @@ body.kh-fs .stage,body.kh-fs .stage-frame{background:#1D1C26!important}
 .poster .play-label{width:auto!important;max-width:min(320px,78%)!important;margin-inline:auto!important;
   padding:14px 30px!important;border-radius:999px!important;font-size:16px!important;display:inline-flex!important;
   align-items:center!important;justify-content:center!important}
+
+/* 2026-12-19: the row under the stage - the game's name on the left, save / share / fullscreen /
+   rate on the right, on the card's own surface so it reads as part of the player. */
+.stage-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:space-between;
+  padding:10px 12px 2px}
+.stage-row-name{font-weight:800;font-size:15px;color:var(--txt);min-width:0;overflow:hidden;
+  text-overflow:ellipsis;white-space:nowrap}
+.stage-row-acts{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.srow-btn{display:inline-flex;align-items:center;gap:6px;background:var(--glass);border:1px solid var(--line);
+  color:var(--txt);font:700 12.5px/1 inherit;padding:8px 12px;border-radius:999px;cursor:pointer}
+.srow-btn svg{width:15px;height:15px;flex:none}
+.srow-btn:hover{border-color:var(--acc)}
+.srow-btn.on{border-color:var(--acc);color:var(--acc)}
+.srow-rate{display:inline-flex;align-items:center;gap:2px;padding:0 4px}
+.srow-star{background:none;border:0;padding:0 1px;cursor:pointer;font-size:17px;line-height:1;
+  color:var(--line);font-family:inherit}
+.srow-star.on{color:#FFCA28}
+@media (max-width:560px){.stage-row-name{font-size:14px}.srow-btn{padding:7px 10px;font-size:12px}}

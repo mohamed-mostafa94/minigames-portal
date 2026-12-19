@@ -738,3 +738,65 @@
   }
   if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', run); } else { run(); }
 })();
+
+/* 2026-12-19: the row under the stage. Mohamed asked for the name and four controls where the
+   game sits, so the page reads as a game you are about to watch rather than one big picture.
+   Every control does something real: save keeps the slug in this browser, share uses the system
+   sheet and falls back to the clipboard, fullscreen presses the page's own expand button, and
+   rate stores the stars in this browser. Nothing is sent anywhere. */
+(function () {
+  var KEY_SAVED = 'bg-saved-v1', KEY_RATE = 'bg-rate-v1';
+  function read(key, fb) { try { var v = localStorage.getItem(key); return v ? JSON.parse(v) : fb; } catch (e) { return fb; } }
+  function write(key, val) { try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {} }
+  function toast(msg) {
+    var t = document.querySelector('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg; t.classList.add('on');
+    setTimeout(function () { t.classList.remove('on'); }, 1800);
+  }
+  function slug() { var m = location.pathname.match(/\/game\/([^/]+)\//); return m ? m[1] : location.pathname; }
+  function paint(btn, on, labelOn, labelOff) {
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    btn.classList.toggle('on', on);
+    var l = btn.querySelector('.srow-label'); if (l) l.textContent = on ? labelOn : labelOff;
+  }
+  function run() {
+    var row = document.querySelector('.stage-row'); if (!row) return;
+    var saved = read(KEY_SAVED, []), rate = read(KEY_RATE, {})[slug()] || 0;
+    var bSave = row.querySelector('[data-act="save"]');
+    if (bSave) {
+      paint(bSave, saved.indexOf(slug()) >= 0, 'Saved', 'Save');
+      bSave.addEventListener('click', function () {
+        var i = saved.indexOf(slug());
+        if (i >= 0) { saved.splice(i, 1); paint(bSave, false, 'Saved', 'Save'); toast('Removed from your saved games'); }
+        else { saved.push(slug()); paint(bSave, true, 'Saved', 'Save'); toast('Saved in this browser'); }
+        write(KEY_SAVED, saved);
+      });
+    }
+    var bShare = row.querySelector('[data-act="share"]');
+    if (bShare) bShare.addEventListener('click', function () {
+      var url = location.href, title = document.title;
+      if (navigator.share) { navigator.share({ title: title, url: url }).catch(function () {}); return; }
+      if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { toast('Link copied'); }, function () { toast(url); });
+      else toast(url);
+    });
+    var bFull = row.querySelector('[data-act="fullscreen"]');
+    if (bFull) bFull.addEventListener('click', function () {
+      var ex = document.getElementById('expandBtn');
+      if (ex) { ex.click(); return; }
+      var st = document.querySelector('.stage');
+      if (st && st.requestFullscreen) st.requestFullscreen();
+    });
+    var stars = row.querySelectorAll('[data-rate]');
+    function paintStars(n) { for (var i = 0; i < stars.length; i++) stars[i].classList.toggle('on', i < n); }
+    paintStars(rate);
+    for (var i = 0; i < stars.length; i++) {
+      stars[i].addEventListener('click', function (e) {
+        var n = parseInt(e.currentTarget.getAttribute('data-rate'), 10);
+        var all = read(KEY_RATE, {}); all[slug()] = n; write(KEY_RATE, all);
+        paintStars(n); toast('Rated ' + n + ' of 5 in this browser');
+      });
+    }
+  }
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', run); } else { run(); }
+})();
