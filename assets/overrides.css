@@ -921,19 +921,19 @@ body.kh-fs .stage,body.kh-fs .stage-frame{background:#1D1C26!important}
    carries, the ad is the slot the page already has, and an empty slot still collapses.
 --------------------------------------------------------------------------- */
 @media (min-width:1000px){
-  .b2-play.b2-play{display:grid!important;grid-template-columns:56px minmax(0,1fr) 300px!important;
+  .b2-play.b2-play.b2-play.b2-play{display:grid!important;grid-template-columns:56px minmax(0,1fr) 300px!important;
     gap:14px!important;align-items:start!important;margin-top:16px!important}
-  .b2-play.b2-play>.b2-rail-l{grid-column:1!important;grid-row:1/span 2!important;display:grid!important;
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-l{grid-column:1!important;grid-row:1/span 2!important;display:grid!important;
     grid-template-columns:56px!important;gap:8px!important;width:56px!important;max-height:none!important;
     overflow:visible!important;justify-self:start!important}
-  .b2-play.b2-play>.b2-rail-l .b2-ic{width:56px!important;height:56px!important;border-radius:12px!important}
-  .b2-play.b2-play>.b2-gcard{grid-column:2!important;grid-row:1!important;max-width:100%!important;min-width:0!important}
-  .b2-play.b2-play>.pg-ad-1{grid-column:3!important;grid-row:1!important;margin:0!important;width:300px!important;
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-l .b2-ic{width:56px!important;height:56px!important;border-radius:12px!important}
+  .b2-play.b2-play.b2-play.b2-play>.b2-gcard{grid-column:2!important;grid-row:1!important;max-width:100%!important;min-width:0!important}
+  .b2-play.b2-play.b2-play.b2-play>.pg-ad-1{grid-column:3!important;grid-row:1!important;margin:0!important;width:300px!important;
     justify-self:start!important;align-self:start!important}
-  .b2-play.b2-play>.pg-ad-1:not(.kh-ad-empty){height:300px!important;min-height:300px!important;max-height:300px!important}
-  .b2-play.b2-play>.b2-rail-r{grid-column:3!important;grid-row:2!important;display:grid!important;
+  .b2-play.b2-play.b2-play.b2-play>.pg-ad-1:not(.kh-ad-empty){height:300px!important;min-height:300px!important;max-height:300px!important}
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-r{grid-column:3!important;grid-row:2!important;display:grid!important;
     grid-template-columns:300px!important;gap:10px!important;width:300px!important;max-height:none!important;
     overflow:visible!important;justify-self:start!important}
-  .b2-play.b2-play>.b2-rail-r .b2-ic{width:300px!important;height:169px!important;border-radius:14px!important}
-  .b2-play.b2-play>.b2-rail-r .b2-ic:nth-child(n+4){display:none!important}
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-r .b2-ic{width:300px!important;height:169px!important;border-radius:14px!important}
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-r .b2-ic:nth-child(n+4){display:none!important}
 }
