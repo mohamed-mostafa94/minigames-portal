@@ -1163,8 +1163,11 @@ body.expanded .b2-rail,
   .b2-gcard .stage-row{background:#1D1C26!important;border-radius:0 0 14px 14px!important;
     padding-bottom:12px!important}
   .b2-gcard .stage-frame{border-bottom-left-radius:0!important;border-bottom-right-radius:0!important}
-  /* the buttons carried the light theme's ink and glass, which is dark-on-dark once the strip
-     itself is dark: give them the strip's own light ink instead */
-  .b2-gcard .stage-row .srow-btn{background:rgba(255,255,255,.10)!important;
-    border-color:rgba(255,255,255,.26)!important;color:#EAF0F7!important}
+  /* Main, 19 Dec: take the computer's button style down to the phone as it is - a light pill with
+     dark ink - instead of inventing a colour for the dark strip. A light pill reads on any strip,
+     and it keeps the two sizes looking the same. The stars were --dim at .55 opacity, which is a
+     grey ghost on a dark strip; they get a clear light grey that is still visibly "not earned". */
+  .b2-gcard .stage-row .srow-btn{background:#F2F4F8!important;border-color:rgba(255,255,255,.30)!important;
+    color:#14181F!important}
+  .b2-gcard .stage-row .srow-star{color:#C7CEDA!important;opacity:1!important}
 }
