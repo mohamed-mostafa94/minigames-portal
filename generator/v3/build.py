@@ -1,0 +1,561 @@
+#!/usr/bin/env python3
+"""Box Games: one template for the whole site, in three languages.
+
+Every page (home, the eight categories, all game pages) is built here from the data, by the same
+small set of templates, in English, Arabic and French. No pass edits a built page afterwards:
+change the data or a template and build again.
+
+  python3 build.py                      # production build into ./dist
+  python3 build.py --preview            # preview build: noindex everywhere, robots Disallow
+  python3 build.py --out DIR --src DIR  # other folders
+  python3 build.py --assets-base URL    # take images from another host (a local preview)
+  python3 build.py --with-repo          # a whole site: the repo's files (assets, play-ext, static pages,
+                                        # _headers, hand-made pages) copied in first, then the new pages
+
+In the repo this folder sits at generator/v3/, and Cloudflare Pages builds with
+  python3 generator/v3/build.py --with-repo --out dist          (output folder: dist)
+and a preview branch with --preview added.
+
+Inputs (read only):
+  <src>/data/template-v2/pages-{en,ar,fr}.json   every game page's own head and content, kept as is
+  <src>/data/games/<slug>.json                   extra data for some games (icon, category, embed)
+  ./categories.json                              the category pages' titles, intros and long texts
+Outputs: index pages, category pages, game pages, sitemaps, robots.txt, /assets/bx.*.
+"""
+import html, json, pathlib, re, shutil, sys, hashlib
+
+HERE = pathlib.Path(__file__).resolve().parent
+ARGS = sys.argv[1:]
+def arg(name, default):
+    return ARGS[ARGS.index(name) + 1] if name in ARGS else default
+_repo = HERE.parent.parent if (HERE.parent.parent / 'data/template-v2').exists() else HERE.parent / 'boxgames-source-20261219'
+SRC = pathlib.Path(arg('--src', _repo))
+WITH_REPO = '--with-repo' in ARGS
+OUT = pathlib.Path(arg('--out', HERE / 'dist'))
+PREVIEW = '--preview' in ARGS
+ASSET_BASE = arg('--assets-base', '')          # '' = the site's own /assets
+PLAYER = arg('--player', 'ext')                # ext: the site's /play-ext/ wrapper; direct: the publisher's frame
+SITE = 'https://boxgames.online'
+LANGS = ['en', 'ar', 'fr']
+PRE = {'en': '', 'ar': 'ar/', 'fr': 'fr/'}
+CATS = ['action', 'arcade', 'puzzle', 'racing', 'shooting', 'sports', 'strategy', 'two-player']
+CHIP2CAT = {'action': 'action', 'action & arcade': 'action', 'arcade': 'arcade', 'fun': 'arcade', '': 'arcade',
+            'puzzle': 'puzzle', 'puzzle & brain': 'puzzle', 'racing': 'racing', 'shooting': 'shooting',
+            'sports': 'sports', 'strategy': 'strategy', 'two player': 'two-player'}
+STATIC = ['about', 'faq', 'privacy', 'terms', 'cookie-policy', 'contact']
+
+T = json.load(open(HERE / 'strings.json', encoding='utf-8'))
+CATDATA = json.load(open(HERE / 'categories.json', encoding='utf-8'))
+esc = lambda s: html.escape(str(s), quote=True)
+untag = lambda s: html.unescape(re.sub(r'<[^>]+>', '', s or '')).strip()
+
+
+def A(path):
+    """An asset URL: the site's own, or from ASSET_BASE in a preview."""
+    path = '/' + path.lstrip('/')
+    return (ASSET_BASE.rstrip('/') + path) if ASSET_BASE and not path.startswith('/assets/bx') else path
+
+
+# ------------------------------------------------------------------ games
+SKIPPED = []
+CATALOGUE = {}
+NOINDEX = set()   # held games: page built, marked noindex, left out of lists and sitemaps
+
+
+def repo_rules():
+    """The repo's own decisions: registry.json (removed, rejected, suspended, redirect) and
+    noindex_hold.json (held by name), plus the refused themes from exclusions.py."""
+    drop, held = set(), set()
+    for f in (SRC / 'registry.json', SRC / 'tools/gen/registry.json'):
+        if f.exists():
+            for g in json.load(open(f, encoding='utf-8')).get('games', []):
+                if g.get('status') in ('rejected', 'removed', 'suspended', 'redirect'):
+                    drop.add(g.get('slug'))
+    for f in (SRC / 'tools/gen/noindex_hold.json', SRC / 'generator/tools-gen/noindex_hold.json', SRC / 'noindex_hold.json'):
+        if f.exists():
+            held |= set((json.load(open(f, encoding='utf-8')).get('held') or {}).keys())
+    cat = {}
+    f = SRC / 'tools/gen/catalogue.json'
+    if f.exists():
+        cat = {g['slug']: g for g in json.load(open(f, encoding='utf-8')).get('games', [])}
+    global CATALOGUE
+    CATALOGUE = cat
+    themes = ('christmas', 'santa', 'easter', 'halloween', 'diwali', 'hanukkah', 'ramadan', 'eid',
+              'music', 'dance', 'song', 'rhythm', 'melody', 'incredibox')
+    return drop, held, themes
+
+
+def load_games():
+    global DROP, HELD, THEMES
+    DROP, HELD, THEMES = repo_rules()
+    rows = {l: json.load(open(SRC / f'data/template-v2/pages-{l}.json', encoding='utf-8'))['rows'] for l in LANGS}
+    extra = {}
+    for f in (SRC / 'data/games').glob('*.json'):
+        if f.name.count('.') > 1:
+            continue
+        try:
+            g = json.load(open(f, encoding='utf-8'))
+            extra[g.get('slug', f.stem)] = g
+        except Exception:
+            pass
+    games = {}
+    rail_icon = {}
+    for key, r in rows['en'].items():
+        for a, b in re.findall(r'href="/game/([^/]+)/"[^>]*><img src="(/assets/icons/[^"]+)"', r.get('RAIL_L', '') + r.get('RAIL_R', '') + r.get('STAGE', '')):
+            rail_icon.setdefault(a, b)
+    for key, r in rows['en'].items():
+        m = re.match(r'game/([^/]+)/index\.html$', key)
+        if not m:
+            continue
+        slug = m.group(1)
+        if slug in DROP or any(w in slug for w in THEMES) or (CATALOGUE and slug not in CATALOGUE):
+            continue
+        if slug in HELD:
+            NOINDEX.add(slug)
+        if 'esc(' in r.get('H1', '') or not (r.get('FRAME') or r.get('STAGE')):
+            SKIPPED.append(slug)  # a hand-made page in the repo, left as it is
+            continue
+        g = {'slug': slug, 'lang': {}}
+        frame_html = r.get('FRAME') or r.get('STAGE', '')
+        poster_html = r.get('POSTER') or r.get('STAGE_POSTER', '') + r.get('STAGE', '')
+        chip = untag(r.get('CHIP', '')).lower()
+        ex = extra.get(slug, {})
+        cg = CATALOGUE.get(slug) or {}
+        g['cat'] = cg.get('cat') if cg.get('cat') in CATS else ex.get('category') if ex.get('category') in CATS else CHIP2CAT.get(chip, 'arcade')
+        g['cats'] = [c for c in (cg.get('listed_in') or [g['cat']]) if c in CATS] or [g['cat']]
+        g['name'] = cg.get('name') or {}
+        icon = re.search(r'class="poster-logo"[^>]*? src="([^"]+)"', poster_html)
+        icon = ('/' + re.sub(r'^(\.\./)+', '', icon.group(1))) if icon else None
+        if isinstance(ex.get('icon'), dict):
+            icon = ex['icon'].get('240') or icon
+        g['icon'] = icon or rail_icon.get(slug) or f'/assets/icons/{slug}-120.v15.webp'
+        shot = re.search(r'class="poster-bg"[^>]*? src="([^"]+)"', poster_html) or re.search(r'class="poster-bg" src="([^"]+)"', poster_html)
+        g['shot'] = ('/' + re.sub(r'^(\.\./)+', '', shot.group(1))) if shot else ''
+        fr = re.search(r'data-src="([^"]+)"', frame_html)
+        src = html.unescape(fr.group(1)) if fr else ''
+        u = re.search(r'[?&]u=([^&]+)', src)
+        from urllib.parse import unquote
+        g['embed'] = unquote(u.group(1)) if u else ex.get('embed', '')
+        g['ext'] = '/' + re.sub(r'^(\.\./)+', '', src) if src else ''
+        wh = re.search(r'data-gw="(\d+)" data-gh="(\d+)"', frame_html)
+        g['w'], g['h'] = (int(wh.group(1)), int(wh.group(2))) if wh else (16, 9)
+        g['portrait'] = g['h'] > g['w']
+        for l in LANGS:
+            rk = PRE[l] + key
+            rr = rows[l].get(rk)
+            if not rr:
+                continue
+            g['lang'][l] = rr
+            fl = re.search(r'data-src="([^"]+)"', rr.get('FRAME') or rr.get('STAGE', ''))
+            g.setdefault('ext_l', {})[l] = '/' + re.sub(r'^(\.\./)+', '', html.unescape(fl.group(1))) if fl else g['ext']
+        if len(g['lang']) == 3:
+            games[slug] = g
+    return games
+
+
+# ------------------------------------------------------------------ shared parts
+def t(l, k, *a):
+    s = T[k][l]
+    for i, v in enumerate(a):
+        s = s.replace('{%d}' % i, str(v))
+    return s
+
+
+ICONS = {  # category marks, drawn here (stroke icons, one style)
+    'action': '<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
+    'arcade': '<rect x="3" y="7" width="18" height="11" rx="5"/><path d="M8 11v3M6.5 12.5h3"/><circle cx="15.5" cy="11.5" r="1"/><circle cx="17.5" cy="13.5" r="1"/>',
+    'puzzle': '<path d="M10 3h4v3a2 2 0 1 0 4 0V3h3v7h-3a2 2 0 1 0 0 4h3v7h-7v-3a2 2 0 1 0-4 0v3H3v-7h3a2 2 0 1 0 0-4H3V3z"/>',
+    'racing': '<path d="M4 15l2-6h12l2 6v3H4z"/><circle cx="7.5" cy="18" r="1.6"/><circle cx="16.5" cy="18" r="1.6"/><path d="M7 9l1.5-3h7L17 9"/>',
+    'shooting': '<circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.5"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/>',
+    'sports': '<circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18M5.6 5.6c3.5 3.5 3.5 9.3 0 12.8M18.4 5.6c-3.5 3.5-3.5 9.3 0 12.8"/>',
+    'strategy': '<path d="M6 21h12M8 21v-3h8v3M9 18l-1-7h8l-1 7M7 11V5l2 1.5L12 4l3 2.5L17 5v6"/>',
+    'two-player': '<circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2.5 20a5.5 5.5 0 0 1 11 0M10.5 20a5.5 5.5 0 0 1 11 0"/>',
+    'home': '<path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/>',
+    'star': '<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>',
+    'dice': '<rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1.2"/><circle cx="15" cy="15" r="1.2"/><circle cx="15" cy="9" r="1.2"/><circle cx="9" cy="15" r="1.2"/>',
+}
+def ico(k, cls='ic'):
+    return f'<svg class="{cls}" viewBox="0 0 24 24" aria-hidden="true">{ICONS[k]}</svg>'
+
+
+def href(l, path=''):
+    return '/' + PRE[l] + path
+
+
+def head(l, *, title, desc, canonical_path, alt_paths, extra_head='', og_image=None, raw=None):
+    """raw: a game page's own head strings, kept word for word."""
+    robots = '<meta name="robots" content="noindex,nofollow">' if PREVIEW else '<meta name="robots" content="index,follow,max-image-preview:large">'
+    css = f'<link rel="stylesheet" href="/assets/bx.{ASSET_HASH["css"]}.css">'
+    keep_site = ('<link rel="stylesheet" href="/assets/box-privacy.v1.css">'
+                 '<link rel="manifest" href="/site.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon-180.png">'
+                 "<script>(function(){try{document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a)return;"
+                 "var h=a.getAttribute('href')||'';var m=h.match(/^\\/(ar|fr)(\\/|$)/);if(m)localStorage.setItem('bg_lang',m[1]);"
+                 "else if(h.charAt(0)==='/')localStorage.setItem('bg_lang','en');},true);if(localStorage.getItem('bg_lang'))return;"
+                 "if((navigator.language||'').slice(0,2).toLowerCase()!=='ar')return;var p=location.pathname;if(p.indexOf('/ar/')===0||p==='/ar')return;"
+                 "location.replace('/ar'+p+location.search);}catch(e){}})();</script>")
+    boot = ("<script>(function(){try{var t=localStorage.getItem('bg_theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch(e){}})();</script>")
+    common = (f'<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">{robots}'
+              f'<meta name="color-scheme" content="dark light"><meta name="theme-color" content="#0B0E12">'
+              f'<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="icon" href="/assets/favicon-48.png" sizes="48x48">'
+              f'<link rel="apple-touch-icon" href="/assets/favicon-192.png">'
+              f'<link rel="preload" href="/assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>' if l == 'ar' else
+              f'<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">{robots}'
+              f'<meta name="color-scheme" content="dark light"><meta name="theme-color" content="#0B0E12">'
+              f'<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="icon" href="/assets/favicon-48.png" sizes="48x48">'
+              f'<link rel="apple-touch-icon" href="/assets/favicon-192.png">')
+    if raw:
+        keep = ''.join(raw.get(k, '') for k in ('TITLE', 'DESC', 'CANONICAL', 'HREFLANG', 'OG_TITLE', 'OG_DESC', 'OG_URL', 'OG_IMAGE', 'OG_IMAGE_ALT',
+                                                'TW_TITLE', 'TW_DESC', 'TW_IMAGE', 'TW_IMAGE_ALT', 'JSONLD', 'BUILD'))
+        keep = keep.replace('<meta property="og:title"', '<meta property="og:type" content="website"><meta property="og:site_name" content="Box Games"><meta property="og:title"', 1)
+        return f'<!doctype html><html lang="{l}" dir="{"rtl" if l == "ar" else "ltr"}"><head>{common}{keep}<meta name="twitter:card" content="summary_large_image">{css}{keep_site}{boot}{extra_head}</head>'
+    alts = ''.join(f'<link rel="alternate" hreflang="{x}" href="{SITE}/{PRE[x]}{alt_paths}">' for x in LANGS) + \
+           f'<link rel="alternate" hreflang="x-default" href="{SITE}/{alt_paths}">'
+    og = og_image or f'{SITE}/assets/og-home.jpg'
+    return (f'<!doctype html><html lang="{l}" dir="{"rtl" if l == "ar" else "ltr"}"><head>{common}'
+            f'<title>{esc(title)}</title><meta name="description" content="{esc(desc)}">'
+            f'<link rel="canonical" href="{SITE}/{canonical_path}">{alts}'
+            f'<meta property="og:type" content="website"><meta property="og:site_name" content="Box Games"><meta property="og:title" content="{esc(title)}">'
+            f'<meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{SITE}/{canonical_path}"><meta property="og:image" content="{og}">'
+            f'<meta name="twitter:card" content="summary_large_image">{css}{keep_site}{boot}{extra_head}</head>')
+
+
+def header(l, alt_path, active=''):
+    langs = ''.join(f'<a href="/{PRE[x]}{alt_path}" hreflang="{x}" lang="{x}"{" aria-current=\"true\"" if x == l else ""}>{T["lang_short"][x]}</a>' for x in LANGS)
+    pills = ''.join(f'<a class="pill{" on" if active == c else ""}" href="{href(l, f"category/{c}/")}">{ico(c)}<span>{esc(CATDATA[c][l]["name"])}</span></a>' for c in CATS)
+    return (f'<header class="hd"><div class="hd-in">'
+            f'<a class="brand" href="{href(l)}" aria-label="Box Games"><img src="/assets/mark.svg" width="30" height="30" alt=""><b>Box<span>Games</span></b></a>'
+            f'<form class="srch" role="search" action="{href(l)}" onsubmit="return false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>'
+            f'<input type="search" id="q" placeholder="{esc(t(l, "search"))}" aria-label="{esc(t(l, "search"))}" autocomplete="off"><div class="srch-res" id="qres" hidden></div></form>'
+            f'<div class="hd-act"><button class="ibtn" id="rnd" type="button" title="{esc(t(l, "random"))}" aria-label="{esc(t(l, "random"))}">{ico("dice")}</button>'
+            f'<button class="ibtn" id="thm" type="button" title="{esc(t(l, "theme"))}" aria-label="{esc(t(l, "theme"))}"><svg class="ic sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="ic moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></button>'
+            f'<nav class="lng" aria-label="Language">{langs}</nav></div></div>'
+            f'<nav class="pills" aria-label="{esc(t(l, "categories"))}"><a class="pill{" on" if active == "home" else ""}" href="{href(l)}">{ico("home")}<span>{esc(t(l, "home"))}</span></a>{pills}</nav></header>')
+
+
+def footer(l):
+    links = ''.join(f'<a href="{href(l, p + "/")}">{esc(T["static"][p][l])}</a>' for p in STATIC)
+    cats = ''.join(f'<a href="{href(l, f"category/{c}/")}">{esc(CATDATA[c][l]["name"])}</a>' for c in CATS)
+    return (f'<footer class="ft"><div class="ft-in"><div class="ft-b"><a class="brand" href="{href(l)}"><img src="/assets/mark.svg" width="26" height="26" alt=""><b>Box<span>Games</span></b></a>'
+            f'<p>{esc(t(l, "foot_about"))}</p></div><nav><h4>{esc(t(l, "categories"))}</h4>{cats}</nav><nav><h4>{esc(t(l, "site"))}</h4>{links}</nav></div>'
+            f'<p class="copy">© 2026 Box Games · boxgames.online</p></footer>'
+            f'<script src="/assets/bx.{ASSET_HASH["js"]}.js" defer></script><script src="/assets/pg-ads.v3.js" defer></script><script src="/assets/box-privacy.v1.js" defer></script></body></html>')
+
+
+def short_name(n):
+    """The name on a card: the page title without its long tail
+    ("Basket Champs online – play free, no download" -> "Basket Champs")."""
+    n = re.split(r'\s[–-]\s', n)[0]
+    n = re.split(r'\s—\s', n)[0] if re.match(r'[\u0600-\u06FF]', n) else n
+    n = re.sub(r'\s+(online|en ligne|عبر الإنترنت|أونلاين)$', '', n.strip())
+    m = re.match(r'(.{3,}?):\s+(.+)$', n)
+    if m and (m.group(2)[:1].islower() or len(m.group(2)) > 32):
+        n = m.group(1)
+    return n.strip()
+
+
+def gname(l, g):
+    return (g.get('name') or {}).get(l) or short_name(untag(g['lang'][l]['H1']))
+
+
+def card(l, g, lazy=True):
+    name = gname(l, g)
+    return (f'<a class="cd" href="{href(l, "game/" + g["slug"] + "/")}" title="{esc(name)}">'
+            f'<span class="cd-im"><img src="{A(g["icon"])}" alt="{esc(name)}" width="240" height="240"{" loading=\"lazy\"" if lazy else ""} decoding="async"></span>'
+            f'<span class="cd-t">{esc(name)}</span></a>')
+
+
+def row(l, title, gs, more=None, icon=None, lazy=True):
+    cards = ''.join(card(l, g, lazy) for g in gs)
+    if more:
+        cards += f'<a class="cd cd-all" href="{more}"><span class="cd-im">{ico(icon or "star")}<b>{esc(t(l, "all_games"))}</b></span><span class="cd-t">&nbsp;</span></a>'
+    mlink = f'<a class="rw-more" href="{more}">{esc(t(l, "show_all"))}</a>' if more else ''
+    return (f'<section class="rw"><div class="rw-h"><h2>{ico(icon) if icon else ""}{esc(title)}</h2>{mlink}'
+            f'<span class="rw-nav"><button type="button" class="ibtn rw-l" aria-label="‹">‹</button><button type="button" class="ibtn rw-r" aria-label="›">›</button></span></div>'
+            f'<div class="rw-s">{cards}</div></section>')
+
+
+# where: (Playgama ad type, element id, size class read by pg-ads.v3.js)
+ADS = {'game': ('banner_1', 'pgad1', ''), 'list': ('banner_2', 'pgad2', ''),
+       'side_l': ('banner_2', 'pgad-l', 'pg-ad-sky'), 'side_r': ('banner_3', 'pgad-r', 'pg-ad-sq')}
+
+
+def ad(where, cls):
+    typ, el, size = ADS[where]
+    return f'<div class="ad pg-ad {size} {cls}" data-ad="{typ}"><div id="{el}"></div></div>'
+
+
+def fix_html(h):
+    """Drops closing tags that close nothing (some texts end with a stray </main>), so the page layout stays whole.
+    The words are not touched."""
+    out, stack = [], []
+    for m in re.finditer(r'<(/?)([a-zA-Z][a-zA-Z0-9]*)\b[^>]*?(/?)>|[^<]+|<', h):
+        tok = m.group(0)
+        if m.group(2):
+            tag = m.group(2).lower()
+            if tag in ('br', 'img', 'hr', 'input', 'meta', 'link', 'source', 'wbr') or m.group(3):
+                out.append(tok); continue
+            if m.group(1):
+                if tag in stack:
+                    while stack and stack[-1] != tag:
+                        out.append(f'</{stack.pop()}>')
+                    stack.pop(); out.append(tok)
+                continue  # a closing tag with nothing to close
+            stack.append(tag)
+        out.append(tok)
+    out += [f'</{t}>' for t in reversed(stack)]
+    return ''.join(out)
+
+
+# ------------------------------------------------------------------ pages
+def page_home(l, games, by_cat, featured):
+    data = CATDATA['_home'][l]
+    body = header(l, '', 'home')
+    body += (f'<main class="mn"><section class="hero"><h1>{esc(data["h1"])}</h1><p>{esc(data["intro"])}</p></section>')
+    body += row(l, t(l, 'featured'), featured[:18], None, 'star', lazy=False)
+    for c in CATS:
+        gs = by_cat[c]
+        body += row(l, CATDATA[c][l]['name'], gs[:16], href(l, f'category/{c}/'), c)
+    body += ad('list', 'ad-2')
+    body += (f'<section class="cats"><h2>{esc(t(l, "categories"))}</h2><div class="cats-g">'
+             + ''.join(f'<a href="{href(l, f"category/{c}/")}">{ico(c)}<b>{esc(CATDATA[c][l]["name"])}</b><small>{esc(t(l, "n_games", len(by_cat[c])))}</small></a>' for c in CATS)
+             + '</div></section>')
+    body += f'<section class="txt bx-fold">{data["body"]}<button type="button" class="bx-more" data-more="{esc(t(l, "read_more"))}" data-less="{esc(t(l, "read_less"))}">{esc(t(l, "read_more"))}</button></section></main>'
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "WebSite", "name": "Box Games", "url": f"{SITE}/{PRE[l]}", "inLanguage": l},
+        {"@type": "Organization", "name": "Box Games", "url": SITE, "logo": f"{SITE}/assets/mark.svg"}]}
+    h = head(l, title=data['title'], desc=data['desc'], canonical_path=PRE[l], alt_paths='',
+             extra_head=f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>')
+    return h + f'<body class="pg-home">' + body + footer(l)
+
+
+def page_cat(l, c, gs):
+    d = CATDATA[c][l]
+    path = f'category/{c}/'
+    body = header(l, path, c)
+    crumbs = f'<nav class="crumbs" aria-label="breadcrumb"><a href="{href(l)}">{esc(t(l, "home"))}</a><span>›</span><span>{esc(d["name"])}</span></nav>'
+    body += (f'<main class="mn">{crumbs}<section class="hero hero-c">{ico(c, "ic hero-ic")}<div><h1>{esc(d["h1"])}</h1><p>{esc(d["intro"])}</p>'
+             f'<small>{esc(t(l, "n_games", len(gs)))}</small></div></section>')
+    body += '<div class="grid">' + ''.join(card(l, g, i > 11) for i, g in enumerate(gs)) + '</div>'
+    body += ad('list', 'ad-2')
+    body += f'<section class="txt bx-fold">{d["body"]}<button type="button" class="bx-more" data-more="{esc(t(l, "read_more"))}" data-less="{esc(t(l, "read_less"))}">{esc(t(l, "read_more"))}</button></section></main>'
+    items = [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/{PRE[l]}game/{g['slug']}/", "name": untag(g['lang'][l]['H1'])} for i, g in enumerate(gs[:60])]
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "CollectionPage", "name": d['title'], "url": f"{SITE}/{PRE[l]}{path}", "inLanguage": l, "description": d['desc']},
+        {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": t(l, 'home'), "item": f"{SITE}/{PRE[l]}"},
+                                                       {"@type": "ListItem", "position": 2, "name": d['name'], "item": f"{SITE}/{PRE[l]}{path}"}]},
+        {"@type": "ItemList", "itemListElement": items}]}
+    if d.get('faq'):
+        ld["@graph"].append({"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in d['faq']]})
+    h = head(l, title=d['title'], desc=d['desc'], canonical_path=PRE[l] + path, alt_paths=path,
+             extra_head=f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>')
+    return h + f'<body class="pg-cat">' + body + footer(l)
+
+
+def page_game(l, g, by_cat, games):
+    r = g['lang'][l]
+    name = untag(r['H1'])
+    path = f'game/{g["slug"]}/'
+    c = g['cat']
+    same = [x for x in by_cat[c] if x['slug'] != g['slug']]
+    # a steady pick of related games: the same ones on every build, different on every page
+    seed = int(hashlib.md5(g['slug'].encode()).hexdigest()[:8], 16)
+    rel = [same[(seed + i * 7) % len(same)] for i in range(min(24, len(same)))] if same else []
+    rel = list({x['slug']: x for x in rel}.values())
+    if PLAYER == 'direct' or not g['ext']:
+        u = re.search(r'[?&]u=([^&]+)', g.get('ext_l', {}).get(l, ''))
+        from urllib.parse import unquote
+        src = unquote(u.group(1)) if u else g['embed']
+    else:
+        src = g.get('ext_l', {}).get(l) or g['ext']
+    aspect = f'{g["w"]}/{g["h"]}'
+    body = header(l, path, c)
+    crumbs = (f'<nav class="crumbs" aria-label="breadcrumb"><a href="{href(l)}">{esc(t(l, "home"))}</a><span>›</span>'
+              f'<a href="{href(l, f"category/{c}/")}">{esc(CATDATA[c][l]["name"])}</a><span>›</span><span>{esc(name)}</span></nav>')
+    shot = A(g['shot']) if g['shot'] else A(g['icon'])
+    stage = (f'<div class="stage" id="stage" style="--ar:{aspect}" data-portrait="{1 if g["portrait"] else 0}">'
+             f'<div class="st-frame"><iframe id="gf" title="{esc(name)}" data-src="{esc(src)}" allow="fullscreen; autoplay; gamepad; clipboard-write" allowfullscreen></iframe>'
+             f'<button class="st-poster" id="play" type="button" aria-label="{esc(t(l, "play"))} {esc(name)}">'
+             f'<img class="st-bg" src="{shot}" alt="" aria-hidden="true" decoding="async">'
+             f'<img class="st-ic" src="{A(g["icon"])}" alt="{esc(name)}" width="240" height="240" decoding="async">'
+             f'<span class="st-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>{esc(t(l, "play"))}</span>'
+             f'<span class="st-sub">{esc(t(l, "play_sub"))}</span></button>'
+             f'<button class="st-x" id="fsx" type="button" aria-label="{esc(t(l, "exit_full"))}">✕</button></div>'
+             f'<div class="st-bar"><div class="st-name"><img src="{A(g["icon"])}" alt="" width="40" height="40"><div><h1>{esc(name)}</h1>'
+             f'<a class="chip" href="{href(l, f"category/{c}/")}">{esc(CATDATA[c][l]["name"])}</a></div></div>'
+             f'<div class="st-act"><button class="abtn" id="shr" type="button"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>{esc(t(l, "share"))}</span></button>'
+             f'<button class="abtn abtn-p" id="fs" type="button"><svg viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg><span>{esc(t(l, "fullscreen"))}</span></button></div></div></div>')
+    side = ''.join(card(l, x) for x in rel[:6])
+    body += (f'<main class="mn mn-g">{crumbs}<div class="gl">'
+             f'<aside class="gl-ad gl-ad-l">{ad("side_l", "ad-l")}</aside>'
+             f'<div class="gl-c">{stage}{ad("game", "ad-1")}</div>'
+             f'<aside class="gl-ad gl-ad-r">{ad("side_r", "ad-r")}<div class="gl-more"><h3>{esc(t(l, "more_like"))}</h3><div class="mini">{side}</div></div></aside></div>')
+    body += row(l, t(l, 'more_like'), rel[6:24] or rel, href(l, f'category/{c}/'), c)
+    prose = fix_html(r.get('PROSE', ''))
+    prose = re.sub(r'src="(\.\./)+assets/', lambda m: f'src="{A("/assets/")}', prose)
+    ctrl = fix_html(r.get('CTRL', ''))
+    body += (f'<article class="txt bx-fold game-txt"><h2>{esc(t(l, "about_game", name))}</h2>{ctrl}{prose}'
+             f'<button type="button" class="bx-more" data-more="{esc(t(l, "read_more"))}" data-less="{esc(t(l, "read_less"))}">{esc(t(l, "read_more"))}</button></article></main>')
+    h = head(l, title='', desc='', canonical_path='', alt_paths='', raw=r,
+             extra_head=f'<link rel="preload" as="image" href="{A(g["icon"])}">')
+    if g['slug'] in NOINDEX:
+        h = h.replace('content="index,follow,max-image-preview:large"', 'content="noindex,follow"')
+    return h + '<body class="pg-game">' + body + footer(l)
+
+
+def page_static(l, name):
+    """about, faq, privacy, terms, cookie-policy, contact: their own head and text, kept word for word,
+    inside the new header and footer."""
+    f = SRC / PRE[l] / name / 'index.html'
+    if not f.exists():
+        return None
+    src = f.read_text(encoding='utf-8')
+    hd = src.split('</head>')[0]
+    keep = ''.join(re.findall(r'<title>.*?</title>|<meta name="description"[^>]*>|<link rel="(?:canonical|alternate)"[^>]*>'
+                              r'|<meta property="og:(?!type|site_name)[^"]*"[^>]*>|<meta name="twitter:[^"]*"[^>]*>'
+                              r'|<script type="application/ld\+json">.*?</script>', hd, re.S))
+    main = re.search(r'<main[^>]*>(.*?)</main>', src, re.S)
+    if not main:
+        return None
+    inner = fix_html(main.group(1))
+    h = head(l, title='', desc='', canonical_path='', alt_paths='', raw={'TITLE': keep})
+    title = untag(re.search(r'<h1[^>]*>(.*?)</h1>', inner, re.S).group(1)) if '<h1' in inner else name
+    crumbs = f'<nav class="crumbs" aria-label="breadcrumb"><a href="{href(l)}">{esc(t(l, "home"))}</a><span>›</span><span>{esc(title)}</span></nav>'
+    return h + '<body class="pg-static">' + header(l, name + '/') + f'<main class="mn mn-s">{crumbs}<article class="txt page-txt">{inner}</article></main>' + footer(l)
+
+
+# ------------------------------------------------------------------ build
+ASSET_HASH = {}
+
+
+GENERATED_TOP = {'index.html', 'category', 'game', 'sitemap.xml', 'robots.txt'}
+NEVER_COPY = {'.git', '.github', 'generator', 'data', 'node_modules', 'dist', '.wrangler', 'tools', 'docs', 'state', 'test', 'tmpcopy', 'proto', 'functions', 'registry.json', 'build_and_check.sh'}
+
+
+def copy_repo():
+    """Everything the new pages do not replace comes from the repo as it is."""
+    def ignore(d, names):
+        rel = pathlib.Path(d).resolve().relative_to(SRC.resolve())
+        top = rel.parts[0] if rel.parts else ''
+        drop = set()
+        for n in names:
+            if not rel.parts and n in NEVER_COPY | GENERATED_TOP | {f'sitemap-{l}.xml' for l in LANGS}:
+                drop.add(n)
+            if not rel.parts and n.endswith(('.md', '.zip', '.py', '.sh')):
+                drop.add(n)
+            if len(rel.parts) == 1 and top in LANGS and n in GENERATED_TOP:
+                drop.add(n)
+        return drop
+    shutil.copytree(SRC, OUT, ignore=ignore, symlinks=False)
+    for l in LANGS:  # the hand-made game pages stay
+        for slug in sorted(set(SKIPPED)):
+            a = SRC / PRE[l] / 'game' / slug
+            if a.is_dir():
+                shutil.copytree(a, OUT / PRE[l] / 'game' / slug, dirs_exist_ok=True)
+    if PREVIEW:
+        for f in OUT.rglob('*.html'):
+            x = f.read_text(encoding='utf-8', errors='ignore')
+            y = re.sub(r'<meta name="robots" content="[^"]*">', '<meta name="robots" content="noindex,nofollow">', x)
+            if y == x and '<head>' in x:
+                y = x.replace('<head>', '<head><meta name="robots" content="noindex,nofollow">', 1)
+            if y != x:
+                f.write_text(y, encoding='utf-8')
+    h = OUT / '_headers'
+    txt = h.read_text(encoding='utf-8') if h.exists() else ''
+    # a site-wide noindex rule copied from a preview branch must never reach production
+    txt = re.sub(r'(?m)^/\*\s*\n\s+X-Robots-Tag:[^\n]*noindex[^\n]*\n?', '', txt)
+    txt += ('\n# new template (generator/v3)\n/assets/bx.*\n  Cache-Control: public, max-age=31536000, immutable\n'
+            + ''.join(f'\n/sitemap-{l}.xml\n  Cache-Control: public, max-age=0, must-revalidate\n' for l in LANGS))
+    if PREVIEW:  # the fourth surface of the preview gate: a noindex header on every response
+        txt = '/*\n  X-Robots-Tag: noindex, nofollow\n\n' + txt
+    h.write_text(txt, encoding='utf-8')
+
+
+def gate():
+    """The four surfaces Google reads, checked on the finished site: meta robots, X-Robots-Tag, robots.txt, sitemaps."""
+    bad = []
+    pages = list(OUT.rglob('index.html'))
+    noidx = [p for p in pages if 'name="robots" content="noindex' in p.read_text(encoding='utf-8', errors='ignore')[:4000]]
+    hdr = (OUT / '_headers').read_text(encoding='utf-8') if (OUT / '_headers').exists() else ''
+    hdr_noidx = bool(re.search(r'(?m)^/\*\s*\n\s+X-Robots-Tag:[^\n]*noindex', hdr))
+    rob = (OUT / 'robots.txt').read_text(encoding='utf-8')
+    maps = sum((OUT / f'sitemap-{l}.xml').read_text(encoding='utf-8').count('<loc>') for l in LANGS)
+    if PREVIEW:
+        if len(noidx) < len(pages) * 0.99: bad.append(f'meta noindex on {len(noidx)}/{len(pages)} pages only')
+        if WITH_REPO and not hdr_noidx: bad.append('_headers has no site-wide noindex')
+        if 'Disallow: /' not in rob: bad.append('robots.txt does not block')
+    else:
+        if noidx: bad.append(f'{len(noidx)} pages carry noindex, e.g. {noidx[0].relative_to(OUT)}')
+        if hdr_noidx: bad.append('_headers carries a site-wide noindex')
+        if re.search(r'(?m)^Disallow:\s*/\s*$', rob): bad.append('robots.txt blocks the whole site')
+        if maps < 1000: bad.append(f'sitemaps list only {maps} pages')
+    print(('GATE ' + ('preview' if PREVIEW else 'production') + ': ') + ('OK' if not bad else 'FAILED: ' + '; '.join(bad)) + f'  ({maps} URLs in sitemaps)')
+    if bad:
+        sys.exit(1)
+
+
+def main():
+    if OUT.resolve() in (SRC.resolve(), *SRC.resolve().parents):
+        sys.exit('--out must be a folder of its own, not the repo')
+    if OUT.exists():
+        shutil.rmtree(OUT)
+    games = load_games()
+    if WITH_REPO:
+        copy_repo()
+    (OUT / 'assets').mkdir(parents=True, exist_ok=True)
+    for k, f in (('css', 'bx.css'), ('js', 'bx.js')):
+        b = (HERE / f).read_bytes()
+        ASSET_HASH[k] = hashlib.sha1(b).hexdigest()[:8]
+        (OUT / 'assets' / f'bx.{ASSET_HASH[k]}.{k}').write_bytes(b)
+    shutil.copy(HERE / 'pg-ads.v3.js', OUT / 'assets' / 'pg-ads.v3.js')
+    order = sorted(games.values(), key=lambda g: untag(g['lang']['en']['H1']).lower())
+    listed = [g for g in order if g['slug'] not in NOINDEX]
+    by_cat = {c: [g for g in listed if c in g.get('cats', [g['cat']])] for c in CATS}
+    curated = json.load(open(HERE / 'featured.json'))['slugs'] if (HERE / 'featured.json').exists() else []
+    # top picks: the site's own games first, then a steady mix from every category
+    own = [g for g in listed if g['slug'].startswith('box-games-') or 'saladin' in g['slug']]
+    mix = sorted(listed, key=lambda g: hashlib.md5(('pick' + g['slug']).encode()).hexdigest())
+    rr = [[g for g in mix if g['cat'] == c] for c in CATS]
+    spread = [x for grp in zip(*[r + [None] * 30 for r in rr]) for x in grp if x]
+    featured = [games[s] for s in curated if s in games] or list({g['slug']: g for g in own + spread}.values())[:18]
+    n = 0
+    urls = {l: [] for l in LANGS}
+    for l in LANGS:
+        def put(path, text):
+            nonlocal n
+            p = OUT / PRE[l] / path / 'index.html' if path else OUT / PRE[l] / 'index.html'
+            p.parent.mkdir(parents=True, exist_ok=True)
+            p.write_text(text, encoding='utf-8')
+            urls[l].append(f'{SITE}/{PRE[l]}{path}')
+            n += 1
+        put('', page_home(l, games, by_cat, featured))
+        for c in CATS:
+            put(f'category/{c}/', page_cat(l, c, by_cat[c]))
+        for name in STATIC:
+            pg = page_static(l, name)
+            if pg:
+                put(f'{name}/', pg)
+        for g in order:
+            put(f'game/{g["slug"]}/', page_game(l, g, by_cat, games))
+            if g['slug'] in NOINDEX:
+                urls[l].pop()
+        # the search list: small, loaded on first use
+        idx = [[g['slug'], gname(l, g), A(g['icon']), g['cat'], untag(g['lang']['en']['H1'])] for g in listed]
+        (OUT / 'assets' / f'bx-index-{l}.json').write_text(json.dumps(idx, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    # sitemaps: one per language plus the index; the static pages are listed too (they live in the repo)
+    for l in LANGS:
+        extra = [f'{SITE}/{PRE[l]}{p}/' for p in STATIC if f'{SITE}/{PRE[l]}{p}/' not in urls[l]] + [f'{SITE}/{PRE[l]}game/{x}/' for x in sorted(set(SKIPPED))]
+        locs = ''.join(f'<url><loc>{u}</loc></url>' for u in urls[l] + extra)
+        (OUT / f'sitemap-{l}.xml').write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{locs}</urlset>', encoding='utf-8')
+    (OUT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+                                     + ''.join(f'<sitemap><loc>{SITE}/sitemap-{l}.xml</loc></sitemap>' for l in LANGS) + '</sitemapindex>', encoding='utf-8')
+    (OUT / 'robots.txt').write_text('User-agent: *\nDisallow: /\n' if PREVIEW else f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n', encoding='utf-8')
+    if SKIPPED:
+        print('kept as they are in the repo (hand-made pages):', ', '.join(sorted(set(SKIPPED))))
+    print(f'built {n} pages ({len(games)} games x {len(LANGS)} languages, {len(CATS)} categories){" [PREVIEW: noindex]" if PREVIEW else ""}')
+    for c in CATS:
+        print(f'  {c:11s} {len(by_cat[c])}')
+    gate()
+
+
+if __name__ == '__main__':
+    main()

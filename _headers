@@ -1,3 +1,7 @@
+# PREVIEW ONLY (template v3). Never merge this file to main as is.
+/*
+  X-Robots-Tag: noindex, nofollow
+
 # No catch-all Cache-Control: Cloudflare concatenates the values of every matching rule and the
 # browser obeys the first one, so a /* max-age=0 here would put max-age=0 in front of the
 # immutable rules below (that is what happened to index.wasm.br). Pages already serves HTML with
@@ -69,3 +73,7 @@
 # Consent UI may change independently of static game assets, so revalidate it on navigation.
 /assets/box-privacy.v1.js
   Cache-Control: public, max-age=0, must-revalidate
+
+# new template (generator/v3)
+/assets/bx.*
+  Cache-Control: public, max-age=31536000, immutable
