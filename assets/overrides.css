@@ -1026,7 +1026,7 @@ body.kh-fs .stage,body.kh-fs .stage-frame{background:#1D1C26!important}
   .stage-row{flex-wrap:wrap!important;align-items:center!important;gap:8px 10px!important}
   .stage-row-name{order:1;flex:1 1 auto}
   .srow-rate{order:2}
-  .stage-row-acts{order:3;flex:1 1 100%;justify-content:flex-start;flex-wrap:nowrap}
+  .stage-row-acts{order:3;flex:1 1 100%;justify-content:flex-start;flex-wrap:wrap;min-width:0}
   .poster .play-label{max-width:68%!important;padding:12px 20px!important;font-size:15px!important}
   .turn-cue{font-size:12.5px!important;padding:6px 10px!important;line-height:1.2!important}
 }
@@ -1152,4 +1152,4 @@ body.expanded .b2-rail,
    a computer; the stars and buttons sit under it, still inside the strip */
 .b2-gcard .stage-row-name{order:1;flex:1 1 100%!important;min-width:0;font-size:14px!important;
   font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:inherit!important}
-.b2-gcard .stage-row-acts{order:2;flex:1 1 100%!important;justify-content:flex-start;flex-wrap:nowrap}
+.b2-gcard .stage-row-acts{order:2;flex:1 1 100%!important;justify-content:flex-start;flex-wrap:wrap!important;min-width:0}
