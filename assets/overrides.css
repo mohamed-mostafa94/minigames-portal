@@ -1147,11 +1147,9 @@ body.expanded .b2-rail,
    block under a dark stage. The computer is the reference: same text, same size, same truncation,
    same order. Only the width differs, so the buttons may wrap inside the same strip. */
 .b2-gcard .stage-row{background:transparent!important;border:0!important;color:#EAF0F7!important;
-  flex-wrap:nowrap!important;align-items:center!important;gap:8px 10px!important}
-.b2-gcard .stage-row-name{order:1;flex:1 1 auto;min-width:0;font-size:14px!important;font-weight:700;
-  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:inherit!important}
-.b2-gcard .stage-row-acts{order:2;flex:0 0 auto;justify-content:flex-end;flex-wrap:nowrap}
-@media(max-width:759px){
-  .b2-gcard .stage-row{flex-wrap:wrap!important}
-  .b2-gcard .stage-row-acts{order:3;flex:1 1 100%;justify-content:flex-start}
-}
+  flex-wrap:wrap!important;align-items:center!important;gap:8px 10px!important}
+/* the name takes the full width of the strip on every screen, so it reads the same on a phone as on
+   a computer; the stars and buttons sit under it, still inside the strip */
+.b2-gcard .stage-row-name{order:1;flex:1 1 100%!important;min-width:0;font-size:14px!important;
+  font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:inherit!important}
+.b2-gcard .stage-row-acts{order:2;flex:1 1 100%!important;justify-content:flex-start;flex-wrap:nowrap}
