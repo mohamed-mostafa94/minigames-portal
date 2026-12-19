@@ -867,3 +867,8 @@ body.kh-fs #cookiebar,body.kh-fs .cookiebar,body.kh-fs .b2-cookie,body.kh-fs [id
 /* The notice is #bg-privacy-choice / .bg-privacy-bar (fixed, z-index 120, 45px tall at the bottom) -
    it was the element printing through the fullscreen bar. Hidden while the game is fullscreen. */
 body.kh-fs #bg-privacy-choice,body.kh-fs .bg-privacy-bar{display:none!important}
+/* The stage's own background was losing to a later rule, so the page showed through under the game
+   (measured: brown to y=597, white page below, in an 813-tall viewport). Painting the body as well
+   means nothing behind the game can show. */
+body.kh-fs{background:#1D1C26!important}
+body.kh-fs .stage,body.kh-fs .stage-frame{background:#1D1C26!important}
