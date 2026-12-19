@@ -872,3 +872,9 @@ body.kh-fs #bg-privacy-choice,body.kh-fs .bg-privacy-bar{display:none!important}
    means nothing behind the game can show. */
 body.kh-fs{background:#1D1C26!important}
 body.kh-fs .stage,body.kh-fs .stage-frame{background:#1D1C26!important}
+/* The light-mode wash rule above (html[data-theme="light"] body.bgN) outranks a plain body.kh-fs, so
+   the fullscreen background kept losing to it and the page showed through. :root[data-theme] gives
+   the fullscreen rules enough specificity to win wherever they sit in the file. */
+:root[data-theme] body.kh-fs{background:#1D1C26!important}
+:root[data-theme] body.kh-fs .stage,
+:root[data-theme] body.kh-fs .stage-frame{background:#1D1C26!important}
