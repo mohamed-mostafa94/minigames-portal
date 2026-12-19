@@ -79,6 +79,16 @@ def main():
             if not path.is_file():
                 bad.append((page, ref, "no such file on disk"))
                 continue
+            # 19 Dec 2026: version_assets.py writes a NEW bundle file (site.<sha1>.js) and every page
+            # points at it, but 'git add -u' does not stage a new file - so two deploys shipped pages
+            # that referenced a bundle the repo never had, and the edge answered those URLs with the
+            # 404 page. The site then ran with no script at all. A referenced file that is not tracked
+            # is a broken deploy waiting to happen.
+            tracked = subprocess.run(["git", "ls-files", "--error-unmatch", str(path)],
+                                     capture_output=True, text=True)
+            if tracked.returncode != 0:
+                bad.append((page, ref, "not committed: the deploy will answer 404 for it"))
+                continue
             m = BUNDLE.match(str(path))
             if m and pathlib.Path(str(path).replace(".%s." % m.group("hash"), ".")).is_file():
                 base = pathlib.Path(str(path).replace(".%s." % m.group("hash"), "."))
