@@ -754,3 +754,17 @@ body:not(.playing):not(.expanded) .b2-play.b2-play.b2-play .b2-gcard #stage:not(
 /* 19 Dec 2026 (Mohamed via Main): the stage poster shows our own cover - icon, site name, game name -
    and never the publisher artwork, which can carry another company mark. Measured on preview at 390 and 1440. */
 html body .stage .poster .poster-bg{display:none!important}
+
+/* 19 Dec 2026 (Mohamed via Main): the cover names the site and the game, so the stage reads as ours
+   even where the poster artwork is hidden. Rules as first written in 01ad17f06e. */
+.poster .poster-brand{position:absolute;top:14px;inset-inline-start:16px;z-index:3;display:inline-flex;
+  align-items:center;gap:8px;font-weight:800;font-size:15px;line-height:1;color:#fff;
+  text-shadow:0 2px 8px rgba(0,0,0,.75)}
+.poster .poster-brand img{display:block;border-radius:8px}
+.poster .poster-name{position:absolute;top:50px;inset-inline-start:16px;z-index:3;max-width:62%;
+  font-weight:800;font-size:20px;line-height:1.2;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.8)}
+/* Phone: the stage is small and the fullscreen control already sits where the lockup would go, so the
+   lockup is desktop-only. Measured 390 at 19 Dec: the name ran into the icon and the mark into the control. */
+@media (max-width:820px){.poster .poster-brand,.poster .poster-name{display:none!important}}
+/* Desktop: the fullscreen control owns the top-left corner, so the lockup starts below it. Measured 1440. */
+@media (min-width:821px){.poster .poster-brand{top:56px}.poster .poster-name{top:94px}}
