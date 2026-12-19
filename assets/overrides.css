@@ -1073,3 +1073,15 @@ body.kh-fs .stage,body.kh-fs .stage-frame{background:#1D1C26!important}
   .poster{display:flex!important;padding-top:0!important;overflow:hidden!important}
   .poster .poster-brand,.poster .poster-name{display:none!important}
 }
+
+/* 2026-12-19 (Main, from Mohamed): the site's mark beside its name has to be visible on the phone.
+   The poster is a flex column, so the two halves cannot share a line inside it, and making the
+   button a block moved the art. The lockup gets its own line in the card, above the picture, and
+   only a phone shows it - the desktop already carries it on the poster itself. */
+.stage-brand-line{display:none}
+@media (max-width:820px){
+  .stage-brand-line{display:flex!important;align-items:center;justify-content:center;gap:7px;
+    padding:8px 10px 6px;font-size:13px;font-weight:800;color:var(--txt);white-space:nowrap;overflow:hidden}
+  .stage-brand-line img{width:20px;height:20px;border-radius:5px;flex:none}
+  .stage-brand-line b{font-weight:800;overflow:hidden;text-overflow:ellipsis;max-width:52%}
+}
