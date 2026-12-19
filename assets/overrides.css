@@ -864,3 +864,6 @@ body.kh-fs .kh-fsbar{
    the notice is hidden while the game is fullscreen - it is not a control the player needs there. */
 body.kh-fs .kh-fsbar{z-index:2147483000!important}
 body.kh-fs #cookiebar,body.kh-fs .cookiebar,body.kh-fs .b2-cookie,body.kh-fs [id*="cookie"],body.kh-fs [class*="cookie"]{display:none!important}
+/* The notice is #bg-privacy-choice / .bg-privacy-bar (fixed, z-index 120, 45px tall at the bottom) -
+   it was the element printing through the fullscreen bar. Hidden while the game is fullscreen. */
+body.kh-fs #bg-privacy-choice,body.kh-fs .bg-privacy-bar{display:none!important}
