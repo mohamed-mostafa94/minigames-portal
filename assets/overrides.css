@@ -1127,3 +1127,9 @@ body.kh-fs .stage,body.kh-fs .stage-frame{background:#1D1C26!important}
   :root:not([data-theme="light"]) .b2-mk .b2-wm-light{display:none}
   :root:not([data-theme="light"]) .b2-mk .b2-wm-dark{display:block}
 }
+
+/* 19 Dec 2026 (Main, from Mohamed): the game name shows once, in the strip under the stage. The
+   page keeps exactly one <h1> - it is the article's own heading and it stays in the accessibility
+   tree and for search - but it is not drawn a second time above the stage. */
+.b2-gh h1{position:absolute!important;width:1px!important;height:1px!important;margin:-1px!important;
+  padding:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important}
