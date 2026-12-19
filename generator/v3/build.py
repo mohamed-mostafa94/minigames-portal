@@ -537,7 +537,7 @@ def page_game(l, g, by_cat, games):
              f'<div class="fs-ad">{ad("fs", "ad-fsc")}</div><button class="sb-show" id="sb" type="button" aria-label="{esc(t(l, "hide_bar"))}">▲</button>'
              f'<div class="st-side st-side-l">{"".join(card(l, x) for x in rel[:8])}</div>'
              f'<div class="st-side st-side-r">{"".join(card(l, x) for x in rel[8:16])}</div>'
-             f'<button class="st-x" id="fsx" type="button" aria-label="{esc(t(l, "exit_full"))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg><b>Box Games</b></button></div>'
+             f'<i class="st-edge" id="sedge" aria-hidden="true"></i><button class="st-x" id="fsx" type="button" aria-label="{esc(t(l, "exit_full"))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg><b>Box Games</b></button></div>'
              f'<div class="st-bar"><div class="st-name"><img src="{A(logo(g))}" alt="" width="40" height="40"><div><p class="st-title">{esc(name)}</p>'
              f'<a class="chip" href="{href(l, f"category/{c}/")}">{esc(CATDATA[c][l]["name"])}</a></div></div>'
              f'<div class="st-act"><span class="rt" id="rt" data-g="{g["slug"]}">'

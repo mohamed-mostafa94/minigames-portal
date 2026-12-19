@@ -204,6 +204,13 @@
   function label() { var b = $('fs'); b.querySelector('span').textContent = isFull() ? b.dataset.off : b.dataset.on; }
   $('fs').addEventListener('click', function () { if (isFull()) full(false); else { load(); full(true); } setTimeout(label, 120); });
   $('fsx').addEventListener('click', function () { full(false); });
+  // the back tab on a phone: shown when the game opens, slides away after 3 s, comes back when the edge is touched
+  var tab = $('fsx'), tabT;
+  function peek() { tab.classList.remove('away'); clearTimeout(tabT); tabT = setTimeout(function () { tab.classList.add('away'); }, 3000); }
+  $('sedge').addEventListener('touchstart', peek, { passive: true });
+  $('sedge').addEventListener('mousedown', peek);
+  play.addEventListener('click', peek);
+  $('fs').addEventListener('click', peek);
   doc.addEventListener('keydown', function (e) { if (e.key === 'Escape' && stage.classList.contains('full')) full(false); });
   ['fullscreenchange', 'webkitfullscreenchange'].forEach(function (ev) {
     doc.addEventListener(ev, function () { if (!(doc.fullscreenElement || doc.webkitFullscreenElement)) { stage.classList.remove('full'); root.classList.remove('lock'); } label(); });
