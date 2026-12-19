@@ -955,3 +955,23 @@ body.kh-fs .stage,body.kh-fs .stage-frame{background:#1D1C26!important}
   .b2-play.b2-play.b2-play.b2-play>.b2-rail-l{grid-auto-rows:56px!important;height:auto!important;align-content:start!important}
   .b2-play.b2-play.b2-play.b2-play>.b2-rail-l>.b2-ic{position:relative!important;top:auto!important;left:auto!important;right:auto!important;bottom:auto!important}
 }
+
+/* 2026-12-19 (Main, from the first screenshot): five fixes the eye found.
+   1 the right column's cards were stretched to ~290 with the picture stretched inside and the
+     third one cut by the fold - a fixed 130 card with the picture cropped, not stretched;
+   2 the column started 13px below the stage because the empty ad's row gap still applied;
+   3 the stage is 899 wide at 1440 on playgama, so the middle column gets a cap instead of 1fr;
+   4 the crumbs ran across the whole page, over the rail's column - they start after it now;
+   5 the rail's names ran to three lines and were cut - one line, ellipsis. */
+@media (min-width:1000px){
+  .b2-play.b2-play.b2-play.b2-play{grid-template-columns:56px minmax(0,899px) 300px!important;row-gap:0!important}
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-r{grid-auto-rows:130px!important}
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-r>.b2-ic{height:130px!important;width:300px!important}
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-r>.b2-ic img{width:100%!important;height:100%!important;
+    object-fit:cover!important;object-position:center!important;border-radius:14px!important}
+  .b2-play.b2-play.b2-play.b2-play>.pg-ad-1:not(.kh-ad-empty){margin-bottom:14px!important}
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-l .b2-ic{overflow:hidden!important}
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-l .b2-ic span,
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-l .b2-ic small{display:none!important}
+  nav.crumbs{margin-left:68px!important}
+}
