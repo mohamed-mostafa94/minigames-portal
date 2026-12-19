@@ -27,7 +27,7 @@ MINLEN = 90
 # A paragraph about the artwork or about what the page has not done yet is not an introduction.
 NOT_INTRO = ("the key art", "the picture", "this page has not played", "the screenshot",
              "nothing here is a review", "we have not played", "our check", "pre-roll",
-             "studio splash")
+             "studio splash", "the publisher's own", "the publisher describes", "the publisher's description")
 # Words that appear in half the titles on the site. A paragraph that shares only one of these with the
 # title is not naming the game - that is how "The room is the puzzle" became an introduction to a
 # game called 100 Doors Escape Puzzle.
@@ -35,6 +35,11 @@ GENERIC = {"game", "games", "player", "players", "puzzle", "online", "free", "pl
            "block", "blocks", "ball", "balls", "escape", "run", "world", "3d", "2026", "2025",
            "adventure", "arcade", "battle", "space", "super", "mega", "ultimate", "simulator"}
 ARTIFACT = re.compile(r"\+esc\(|\$\{|undefined|\bnull\b")
+# Main 19/12: a first sentence that is a spec card ("published on GamePix, rated 6.4 from 67 votes,
+# built in Unity, portrait in shape, no install") is true and says nothing about what the game is.
+# The opening line is the most important line on the page, so a spec card is skipped, not shipped.
+SPEC = ("published on", "rated ", "built in", "released on", "tags:", "portrait in shape",
+        "landscape in shape", "no install", "no account", "delivered as", "listed for")
 
 
 def sentences(t):
@@ -80,19 +85,45 @@ def compose(title, sections):
             low = p.lower()
             if ARTIFACT.search(p):
                 continue
-            if any(x in low for x in NOT_INTRO):
+            # only the opening sentence decides: "Bubble Runner is a 3D runner about a being of
+            # bubbles" is a fine intro even when the next sentence mentions the publisher.
+            # normalise the curly apostrophe: "publisher’s" never matched "publisher's"
+            first = sentences(p)[0].lower().replace("\u2019", "'")
+            if "publisher" in first or any(x in first for x in NOT_INTRO):
                 continue
             out = ""
-            for s in sentences(p):
+            sents = sentences(p)
+            # A sentence that opens with the game's name and then turns into a spec card keeps its
+            # name and loses the card: "Balls is an arcade game published on GamePix, rated 6.4..."
+            # becomes "Balls is an arcade game."
+            if sents and sents[0].lower().startswith(head):
+                low = sents[0].lower()
+                cuts = [low.find(k) for k in SPEC if k in low]
+                if cuts and min(cuts) > 12:
+                    trimmed = sents[0][:min(cuts)].rstrip(" ,;:-")
+                    trimmed = re.sub(r"\s+(and|or|but|with|for|to)$", "", trimmed)
+                    if not trimmed.endswith((".", "!", "?")):
+                        trimmed += "."
+                    sents[0] = trimmed
+            while sents and not sents[0].lower().startswith(head) and any(k in sents[0].lower() for k in SPEC):
+                sents = sents[1:]
+            if not sents:
+                continue
+            for s in sents:
                 if not out:
                     out = s
+                elif any(k in s.lower() for k in SPEC):
+                    continue   # a spec sentence is never the second sentence either
                 elif len(out) + 1 + len(s) <= MAXLEN:
                     out = out + " " + s
                 else:
                     break
                 if len(out) >= MINLEN:
                     break
-            if len(out) >= MINLEN:
+            # "Balls: Collect, Bounce and Build is an arcade game." is 48 characters and says more than
+            # any 90-character spec card. A short sentence that opens with the game's name is accepted;
+            # the length floor only guards against fragments.
+            if len(out) >= MINLEN or (out.lower().startswith(head) and len(out) >= 40):
                 return out, p, why
     return "", "", "no paragraph long enough to introduce the game"
 
