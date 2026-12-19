@@ -55,7 +55,10 @@ def name_of(html):
 
 def main():
     changed = 0
-    for p in sorted(ROOT.glob("game/*/index.html")) + sorted(ROOT.glob("ar/game/*/index.html")):
+    # 19 Dec 2026: French was missing from this loop, so 689 fr pages shipped without the row
+    # under the stage - the only language without Save / Share / Fullscreen / rating.
+    for p in (sorted(ROOT.glob("game/*/index.html")) + sorted(ROOT.glob("ar/game/*/index.html"))
+              + sorted(ROOT.glob("fr/game/*/index.html"))):
         html = p.read_text(encoding="utf-8")
         if 'class="stage-row"' in html or 'class="b2-gcard' not in html:
             continue
