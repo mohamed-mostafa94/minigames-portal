@@ -903,3 +903,6 @@ body.kh-fs .stage,body.kh-fs .stage-frame{background:#1D1C26!important}
 .pg-ad-1{width:300px!important;min-height:300px!important}
 .pg-ad-1:has(> #pgad1:empty){display:none!important}
 .pg-ad-1.kh-ad-empty{display:none!important}
+/* The page's own rule for the slot outranks .pg-ad-1.kh-ad-empty (measured: display stayed block and
+   the empty box kept its 250px). Raised specificity, same intent. */
+:root[data-theme] body .pg-ad-1.kh-ad-empty{display:none!important}
