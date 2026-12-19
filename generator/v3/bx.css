@@ -349,9 +349,9 @@ html[dir=rtl] .stage[data-portrait="1"] .st-frame iframe{transform:translateX(-5
 .qr-in .abtn{position:absolute;top:8px;inset-inline-end:8px;padding:4px 10px}
 /* a phone held sideways, out of full screen: the game fills the screen's height, so it can be played without going full screen */
 @media (pointer:coarse) and (max-height:520px) and (orientation:landscape){
-  .stage:not(.full):not(:fullscreen) .st-frame,.stage[data-portrait="1"]:not(.full):not(:fullscreen) .st-frame{width:100%;aspect-ratio:auto!important;height:calc(100vh - 16px);height:calc(100dvh - 16px);max-height:none!important}
+  .stage.on:not(.full):not(:fullscreen) .st-frame,.stage.on[data-portrait="1"]:not(.full):not(:fullscreen) .st-frame{width:100%;aspect-ratio:auto!important;height:calc(100vh - 16px);height:calc(100dvh - 16px);max-height:none!important}
 }
 /* a tall game on a phone held upright, out of full screen: it takes the screen's height so all of it can be played */
 @media (max-width:720px) and (orientation:portrait){
-  .stage[data-portrait="1"]:not(.full):not(:fullscreen) .st-frame{height:calc(100vh - 24px);height:calc(100dvh - 24px);max-height:none!important}
+  .stage.on[data-portrait="1"]:not(.full):not(:fullscreen) .st-frame{height:calc(100vh - 24px);height:calc(100dvh - 24px);max-height:none!important}
 }
