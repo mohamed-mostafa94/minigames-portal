@@ -650,12 +650,9 @@
   var lang = (document.documentElement.lang || 'en').slice(0, 2);
   var word = lang === 'ar' ? 'العب الآن' : (lang === 'fr' ? 'Jouer' : 'Play now');
   label.textContent = word;
-  if (name) {
-    var sp = document.createElement('span');
-    sp.className = 'play-name';
-    sp.textContent = '· ' + name;
-    label.appendChild(sp);
-  }
+  /* 19 Dec 2026 (Main, from Mohamed): the button says the action, not the game. The name is in the
+     strip under the stage, once. A name beside the verb on a button is the same name twice. */
+  if (name) { label.setAttribute('aria-label', word + ' — ' + name); }
   }
   if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', run); } else { run(); }
 })();
