@@ -1036,3 +1036,16 @@ body.kh-fs .stage,body.kh-fs .stage-frame{background:#1D1C26!important}
 .srow-star{color:var(--dim)!important;opacity:.55}
 .srow-star.on{color:#FFCA28!important;opacity:1}
 @media (max-width:820px){.srow-star{font-size:19px!important;opacity:.7}}
+
+/* 2026-12-19 (Main, from Mohamed): the site's mark beside its name is his standing rule everywhere,
+   so on a phone the lockup comes back - but as one line ABOVE the game picture, not on it and not
+   beside it. The line sits in the button's own flow; the picture and the play control are placed
+   absolutely, so the line lands at the top without touching either. */
+@media (max-width:820px){
+  .poster{text-align:center!important;padding-top:10px!important}
+  .poster .poster-brand,.poster .poster-name{display:inline-flex!important;position:static!important;
+    max-width:none!important;font-size:13px!important;line-height:1.2!important;vertical-align:middle!important;
+    text-shadow:0 1px 4px rgba(0,0,0,.6)!important}
+  .poster .poster-brand img{width:20px!important;height:20px!important;border-radius:5px!important}
+  .poster .poster-name{margin-inline-start:8px!important;font-weight:800!important}
+}
