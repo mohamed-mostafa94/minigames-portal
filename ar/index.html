@@ -525,6 +525,6 @@ body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * v
 .rm-btn[hidden]{display:none}
 </style>
 <script data-fx="readmore">(function(){var MORE="اقرأ المزيد",LESS="اقرأ أقل";if(window.__khReadmore)return;window.__khReadmore=1;var bs=[].slice.call(document.querySelectorAll(".rm-btn"));if(!bs.length)return;var hasHome=!!document.querySelector('script[data-fx="home-prose"]');function cut(p){var cs=getComputedStyle(p);var lh=parseFloat(cs.lineHeight);if(!lh||isNaN(lh)){lh=(parseFloat(cs.fontSize)||16)*1.65;}return p.scrollHeight-Math.round(lh*2)>5;}bs.forEach(function(b){var p=b.previousElementSibling;if(!p||!p.classList.contains("b2-more"))return;if(!cut(p))return;b.hidden=false;b.textContent=MORE;b.setAttribute("aria-expanded","false");if(hasHome)return;b.addEventListener("click",function(){var open=!p.classList.contains("rm-open");p.classList.toggle("rm-open",open);b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});});})();</script>
-<script src="/assets/gridfill.js?v=aeb7635f92" defer></script></body>
+<script src="/assets/gridfill.js?v=352f977e3a" defer></script></body>
 </html>
 </div>
