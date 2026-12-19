@@ -64,6 +64,74 @@ def sections_from(prose, h1):
     return out
 
 
+
+# The grey tile the site shows when a game has no picture is itself a file, and two of our own games
+# pointed their cards at it: the card was not broken, it was correctly showing a placeholder. The
+# placeholder is byte-identical wherever it sits, so its hash is the test.
+PLACEHOLDER_MD5 = "ccf08f359b101fbbac90382d658341e6"
+
+
+def resolve_icon(slug, shipped, icons):
+    """The icon a card shows: the icon set's file if it shipped, else the newest real file.
+
+    A filename is not evidence of ownership (that is how a v15 filter once counted publisher art as
+    house icons), but it is evidence of which file holds this game's art - and the alternative here
+    is a grey placeholder. Files identical to the placeholder are skipped, then the newest version
+    wins. Returns "" when there is nothing real, so the card can be left out instead of drawn blank.
+    """
+    ic = (icons.get(slug) or [""])[0]
+    if ic and ic in shipped:
+        try:
+            if not _is_placeholder(ROOT / ic.lstrip("/")):
+                return ic
+        except OSError:
+            pass
+    cands = []
+    for d in ("assets/icons", "assets/icons/v2"):
+        for f in (ROOT / d).glob("%s-240*" % slug):
+            if f.suffix.lower() not in (".webp", ".png", ".jpg"):
+                continue
+            rel = "/" + str(f.relative_to(ROOT))
+            if rel not in shipped:
+                continue
+            if _is_placeholder(f):
+                continue
+            m = re.search(r"\.v(\d+)", f.name) or re.search(r"-(\d+)\.", f.name)
+            cands.append((int(m.group(1)) if m else 0, f.stat().st_mtime, rel))
+    if not cands:
+        return ""
+    return sorted(cands)[-1][2]
+
+
+def _md5(p):
+    import hashlib
+    return hashlib.md5(pathlib.Path(p).read_bytes()).hexdigest()
+
+
+_PH_REF = ROOT / "assets/icons/v2/box-games-jawahir-240.webp"
+
+
+def _is_placeholder(path):
+    """True when a file is the grey "no picture" tile, however it was re-encoded.
+
+    The tile exists in several versions that are not byte-identical - a hash test missed two of
+    them and a card stayed blank - so the test is the picture: a 16x16 thumbnail within a few
+    levels of the reference tile.
+    """
+    try:
+        from PIL import Image
+    except ImportError:
+        return _md5(path) == PLACEHOLDER_MD5
+    try:
+        a = Image.open(path).convert("RGB").resize((16, 16))
+        b = Image.open(_PH_REF).convert("RGB").resize((16, 16))
+    except Exception:
+        return False
+    pa, pb = list(a.getdata()), list(b.getdata())
+    diff = sum(abs(x[0] - y[0]) + abs(x[1] - y[1]) + abs(x[2] - y[2]) for x, y in zip(pa, pb)) / (16 * 16 * 3)
+    return diff < 6
+
+
 def build(slug, out_dir):
     rows = load_rows()
     SHIPPED = shipped_assets()
@@ -94,9 +162,9 @@ def build(slug, out_dir):
             label = {l: (nm.get(l) or title.get(l) or g["slug"]) for l in ("en", "ar", "fr")}
             # the icon field: the house-style 240 when that file is actually in the tree, the
             # current path otherwise, so a card never points at an asset that has not shipped
-            icon = (ICONS.get(g["slug"]) or ["", ""])[0]
-            if not icon or icon not in SHIPPED:
-                icon = "/assets/icons/v2/%s-240.webp" % g["slug"]
+            icon = resolve_icon(g["slug"], SHIPPED, ICONS)
+            if not icon:
+                continue  # a card with no picture is worse than one fewer card
             e43 = I43.get(g["slug"]) or {}
             f43 = e43.get("file") or ""
             if f43 and f43 not in SHIPPED:
