@@ -192,6 +192,7 @@
       } else go();
     } else {
       if (doc.fullscreenElement || doc.webkitFullscreenElement) (doc.exitFullscreen || doc.webkitExitFullscreen).call(doc);
+      try { if (screen.orientation && screen.orientation.unlock) screen.orientation.unlock(); } catch (e) {}
       stage.classList.remove('full'); root.classList.remove('lock');
     }
   }
@@ -213,7 +214,7 @@
   $('fs').addEventListener('click', peek);
   doc.addEventListener('keydown', function (e) { if (e.key === 'Escape' && stage.classList.contains('full')) full(false); });
   ['fullscreenchange', 'webkitfullscreenchange'].forEach(function (ev) {
-    doc.addEventListener(ev, function () { if (!(doc.fullscreenElement || doc.webkitFullscreenElement)) { stage.classList.remove('full'); root.classList.remove('lock'); } label(); });
+    doc.addEventListener(ev, function () { if (!(doc.fullscreenElement || doc.webkitFullscreenElement)) { stage.classList.remove('full'); root.classList.remove('lock'); try { screen.orientation.unlock(); } catch (e) {} } label(); });
   });
   // ---- like / dislike: stored by /api/sig (one vote per visitor per game); the visitor's own pick shows at once
   var rt = $('rt');

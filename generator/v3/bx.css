@@ -347,3 +347,7 @@ html[dir=rtl] .stage[data-portrait="1"] .st-frame iframe{transform:translateX(-5
 .qr-in #qrc svg{width:100%;height:100%}
 .qr-in p{margin:0;color:var(--dim);font-size:13px}
 .qr-in .abtn{position:absolute;top:8px;inset-inline-end:8px;padding:4px 10px}
+/* a phone held sideways, out of full screen: the game fills the screen's height, so it can be played without going full screen */
+@media (pointer:coarse) and (max-height:520px) and (orientation:landscape){
+  .stage:not(.full):not(:fullscreen) .st-frame,.stage[data-portrait="1"]:not(.full):not(:fullscreen) .st-frame{width:100%;aspect-ratio:auto!important;height:calc(100vh - 16px);height:calc(100dvh - 16px);max-height:none!important}
+}
