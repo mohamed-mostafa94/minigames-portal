@@ -61,6 +61,7 @@ def A(path):
 
 # ------------------------------------------------------------------ games
 SKIPPED = []
+PC = set()      # games that need a keyboard or a mouse
 CATALOGUE = {}
 EXTRA = {}
 
@@ -399,7 +400,7 @@ def logo(g):
 def card(l, g, lazy=True):
     name = gname(l, g)
     return (f'<a class="cd" href="{href(l, "game/" + g["slug"] + "/")}" title="{esc(name)}">'
-            f'<span class="cd-im"><img src="{A(thumb(g))}" alt="{esc(name)}" width="480" height="360"{" loading=\"lazy\"" if lazy else ""} decoding="async"></span>'
+            f'<span class="cd-im">{"<i class=" + chr(34) + "kb" + chr(34) + " title=" + chr(34) + esc(t(l, "pc_only")) + chr(34) + ">⌨</i>" if g["slug"] in PC else ""}<img src="{A(thumb(g))}" alt="{esc(name)}" width="480" height="360"{" loading=\"lazy\"" if lazy else ""} decoding="async"></span>'
             f'<span class="cd-t">{esc(name)}</span></a>')
 
 
@@ -519,14 +520,18 @@ def page_game(l, g, by_cat, games):
     crumbs = (f'<nav class="crumbs" aria-label="breadcrumb"><a href="{href(l)}">{esc(t(l, "home"))}</a><span>›</span>'
               f'<a href="{href(l, f"category/{c}/")}">{esc(CATDATA[c][l]["name"])}</a><span>›</span><span>{esc(name)}</span></nav>')
     shot = A(thumb(g))   # small (about 10 KB) and blurred behind the logo anyway
-    stage = (f'<div class="stage" id="stage" style="--ar:{aspect}" data-portrait="{1 if g["portrait"] else 0}">'
+    stage = (f'<div class="qr" id="qr" hidden><div class="qr-in"><b>{esc(t(l, "on_phone"))}</b><div id="qrc"></div><p>{esc(t(l, "qr_note"))}</p><button type="button" class="abtn" id="qrx">✕</button></div></div>'
+             f'<div class="stage" id="stage" style="--ar:{aspect}" data-portrait="{1 if g["portrait"] else 0}">'
              f'<div class="st-frame" style="--bg:url({shot})"><iframe id="gf" title="{esc(name)}" data-src="{esc(src)}" allow="fullscreen; autoplay; gamepad; clipboard-write" allowfullscreen></iframe>'
              f'<button class="st-poster" id="play" type="button" aria-label="{esc(t(l, "play"))} {esc(name)}">'
              f'<img class="st-bg" src="{shot}" alt="" aria-hidden="true" decoding="async">'
              f'<img class="st-ic" src="{A(logo(g))}" alt="{esc(name)}" width="240" height="240" decoding="async" fetchpriority="high">'
              f'<span class="st-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>{esc(t(l, "play"))}</span>'
              f'<span class="st-sub">{esc(t(l, "play_sub"))}</span></button>'
-             f'<div class="st-load" id="ld" hidden><span class="ld-brand"><img src="/assets/mark.v3.svg" alt="" width="52" height="52"><b>Box <span>Games</span></b></span>'
+             + (f'<div class="st-pc" id="pcn" hidden><b>⌨ {esc(t(l, "pc_only"))}</b><p>{esc(t(l, "pc_note"))}</p>'
+                f'<span class="st-pc-b"><button type="button" class="abtn abtn-p" id="pcs">{esc(t(l, "send_pc"))}</button>'
+                f'<button type="button" class="abtn" id="pcp">{esc(t(l, "play_anyway"))}</button></span></div>' if g['slug'] in PC else '')
+             + f'<div class="st-load" id="ld" hidden><span class="ld-brand"><img src="/assets/mark.v3.svg" alt="" width="52" height="52"><b>Box <span>Games</span></b></span>'
              f'<span class="ld-bar"><i id="ldb"></i></span><span class="ld-name">{esc(name)}</span></div>'
              f'<div class="fs-ad">{ad("fs", "ad-fsc")}</div><button class="sb-show" id="sb" type="button" aria-label="{esc(t(l, "hide_bar"))}">▲</button>'
              f'<div class="st-side st-side-l">{"".join(card(l, x) for x in rel[:8])}</div>'
@@ -539,6 +544,7 @@ def page_game(l, g, by_cat, games):
              f'<button class="abtn rt-b" data-v="-1" type="button" aria-label="{esc(t(l, "dislike"))}"><svg viewBox="0 0 24 24" style="transform:rotate(180deg)"><path d="M7 10v10H4V10zm3 10h7.2a2 2 0 0 0 2-1.6l1.2-6A2 2 0 0 0 18.4 10H14l.8-4a1.8 1.8 0 0 0-3.3-1.3L10 9z"/></svg></button></span>'
              f'<button class="abtn abtn-dl" id="dl" type="button" title="{esc(t(l, "install"))}"><svg viewBox="0 0 24 24"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg><span>{esc(t(l, "install"))}</span></button>'
              f'<button class="abtn fs-only" id="hb" type="button" title="{esc(t(l, "hide_bar"))}"><svg viewBox="0 0 24 24"><path d="M3 3l18 18M10.6 6.1A9.8 9.8 0 0 1 12 6c5 0 9 6 9 6a17 17 0 0 1-3 3.6M6.6 6.6C4.2 8.2 3 12 3 12s4 6 9 6a8.6 8.6 0 0 0 4.4-1.2"/></svg><span>{esc(t(l, "hide_bar"))}</span></button>'
+             f'<button class="abtn qr-b" id="qrb" type="button" title="{esc(t(l, "on_phone"))}"><svg viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 18h2v2h-2zM14 18h2M18 14h2"/></svg><span>{esc(t(l, "on_phone"))}</span></button>'
              f'<button class="abtn" id="shr" type="button"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>{esc(t(l, "share"))}</span></button>'
              f'<button class="abtn abtn-p" id="fs" type="button" data-on="{esc(t(l, "fullscreen"))}" data-off="{esc(t(l, "exit_full"))}"><svg class="fs-in" viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg><svg class="fs-out" viewBox="0 0 24 24"><path d="M4 9h5V4M20 9h-5V4M4 15h5v5M20 15h-5v5"/></svg><span>{esc(t(l, "fullscreen"))}</span></button></div></div></div>')
     side = ''.join(card(l, x) for x in rel[:8])
@@ -589,6 +595,13 @@ def own_paths(l):
         out += [f'from-box-games/{x.name}' for x in sorted(base.iterdir())
                 if (x / 'index.html').exists() and 'ow-head' in (x / 'index.html').read_text(encoding='utf-8', errors='ignore')]
     return out
+
+
+def pc_games():
+    got = old_page('en', 'computer-games')
+    if not got:
+        return set()
+    return set(re.findall(r'/game/([a-z0-9-]+)/', block(got[1], 'b2-g')))
 
 
 def page_static(l, name):
@@ -823,6 +836,7 @@ def main():
         v = [pop[k][g['slug']] / size[k] for k in size if g['slug'] in pop.get(k, {})]
         return min(v) if v else 2
     order = sorted(order, key=lambda g: (score(g), untag(g['lang']['en']['H1']).lower()))
+    PC.update(pc_games())
     listed = [g for g in order if g['slug'] not in NOINDEX]
     by_cat = {c: [g for g in listed if c in g.get('cats', [g['cat']])] for c in CATS}
     curated = json.load(open(HERE / 'featured.json'))['slugs'] if (HERE / 'featured.json').exists() else []

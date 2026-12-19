@@ -185,5 +185,35 @@
   "en": "Later",
   "ar": "لاحقًا",
   "fr": "Plus tard"
+ },
+ "pc_only": {
+  "en": "Needs a keyboard",
+  "ar": "تحتاج لوحة مفاتيح",
+  "fr": "Clavier nécessaire"
+ },
+ "pc_note": {
+  "en": "This game is played with a keyboard and a mouse. Send it to your computer and play it there.",
+  "ar": "هذه اللعبة تُلعب بلوحة المفاتيح والفأرة. أرسلها إلى الكمبيوتر والعبها هناك.",
+  "fr": "Ce jeu se joue au clavier et à la souris. Envoyez-le sur votre ordinateur pour y jouer."
+ },
+ "send_pc": {
+  "en": "Send to my computer",
+  "ar": "أرسلها إلى الكمبيوتر",
+  "fr": "Envoyer sur mon ordinateur"
+ },
+ "play_anyway": {
+  "en": "Play anyway",
+  "ar": "العب على أي حال",
+  "fr": "Jouer quand même"
+ },
+ "on_phone": {
+  "en": "Play on phone",
+  "ar": "العب على الموبايل",
+  "fr": "Jouer sur mobile"
+ },
+ "qr_note": {
+  "en": "Scan with your phone camera to open this game on it.",
+  "ar": "امسح الكود بكاميرا الموبايل لتفتح اللعبة عليه.",
+  "fr": "Scannez avec l'appareil photo de votre téléphone pour ouvrir ce jeu."
  }
 }

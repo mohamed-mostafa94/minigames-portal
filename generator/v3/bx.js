@@ -251,6 +251,39 @@
   // opened as an installed game: start it at once
   if (/[?&]app=1/.test(location.search) || standalone) { load(); stage.classList.add('full'); root.classList.add('lock'); setTimeout(label, 100); }
 
+  // ---- a keyboard game on a phone: say so, offer to send it to the computer
+  var touch = matchMedia('(pointer: coarse)').matches && !matchMedia('(any-pointer: fine)').matches;
+  var pcn = $('pcn');
+  if (pcn && touch) {
+    pcn.hidden = false;
+    $('pcp').addEventListener('click', function () { pcn.hidden = true; });
+    $('pcs').addEventListener('click', function () {
+      var u = location.href.split('#')[0].split('?')[0];
+      if (navigator.share) navigator.share({ title: doc.title, url: u }).catch(function () {});
+      else if (navigator.clipboard) navigator.clipboard.writeText(u).then(function () { toast(TXT.copied); });
+    });
+  }
+  // ---- a QR code to open the game on a phone (computer only); the small QR library loads on the first click
+  var qrb = $('qrb'), qr = $('qr');
+  if (qrb) {
+    if (touch) qrb.hidden = true;
+    var drawn = false;
+    var draw = function () {
+      var q = window.qrcode(0, 'M'); q.addData(location.href.split('#')[0].split('?')[0]); q.make();
+      $('qrc').innerHTML = q.createSvgTag({ cellSize: 6, margin: 2, scalable: true }); drawn = true;
+    };
+    qrb.addEventListener('click', function () {
+      qr.hidden = false;
+      if (drawn) return;
+      if (window.qrcode) return draw();
+      var sc = doc.createElement('script');
+      sc.src = 'https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js';
+      sc.onload = draw; doc.head.appendChild(sc);
+    });
+    $('qrx').addEventListener('click', function () { qr.hidden = true; });
+    qr.addEventListener('click', function (e) { if (e.target === qr) qr.hidden = true; });
+  }
+
   $('shr').addEventListener('click', function () {
     var u = location.href.split('#')[0], t = doc.title;
     if (navigator.share) navigator.share({ title: t, url: u }).catch(function () {});
