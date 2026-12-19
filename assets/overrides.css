@@ -975,3 +975,13 @@ body.kh-fs .stage,body.kh-fs .stage-frame{background:#1D1C26!important}
   .b2-play.b2-play.b2-play.b2-play>.b2-rail-l .b2-ic small{display:none!important}
   nav.crumbs{margin-left:68px!important}
 }
+
+/* 2026-12-19 (Main, second screenshot): the third card carried a caption under its picture, so it
+   stood taller than the other two; and the crumbs are centred, so a margin-left did nothing - they
+   need to start at the rail's edge. */
+@media (min-width:1000px){
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-r>.b2-ic span,
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-r>.b2-ic small{display:none!important}
+  .b2-play.b2-play.b2-play.b2-play>.b2-rail-r>.b2-ic{overflow:hidden!important}
+  nav.crumbs{margin-left:0!important;padding-left:68px!important;justify-content:flex-start!important;text-align:left!important}
+}
