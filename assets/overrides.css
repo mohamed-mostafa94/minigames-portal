@@ -780,6 +780,13 @@ html body .stage .poster{
   background-color:#241540!important}
 html body .stage .poster .poster-bg{display:none!important}
 html body .stage .poster .poster-veil{background:none!important}
+/* The stack has to fit the shortest frame we serve: 743x350 on a 1440 window. With the 200px icon
+   the old 14px gap and the "free - no download" line measured 379 in a 350 frame, and the hint was
+   clipped by the panel's bottom edge. Gap 8px, play disc 56px and the sub line gone everywhere
+   (the Game information table already says free, no download): 200+24+56+22+15 = 317. */
+html body .stage .poster{gap:8px!important}
+html body .stage .poster .play-sub{display:none!important}
+html body .stage .poster .play-circle{width:56px!important;height:56px!important}
 html body .stage .poster .poster-logo{
   width:200px!important;height:200px!important;max-width:200px!important;max-height:200px!important;
   border:4px solid #FAF4E1!important;
