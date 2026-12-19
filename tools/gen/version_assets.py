@@ -40,6 +40,11 @@ SKIP_PREFIXES = ("tools/", "tmpcopy/", "node_modules/")
 # Every local script and stylesheet reference on a page: relative, root-relative, with or
 # without a query. Group 1 is the part before the name, 2 the name, 3 any query.
 ASSET_REF = re.compile(r'(\b(?:src|href)=")([^":]+?\.(?:js|css|webp|png|jpg|jpeg|svg))(?:\?[^"]*)?(")')
+# A responsive image names its candidates in srcset, as "URL descriptor, URL descriptor".
+# ASSET_REF only sees a src= or href= attribute, so before 19 Dec 2026 every srcset
+# candidate kept a bare URL: 631 of them on the home page alone, and a changed candidate
+# stayed at the edge under its old URL. Same rule, applied to each candidate.
+SRCSET_ATTR = re.compile(r'(srcset=")([^"]*)(")')
 SKIP_DIRS = ("dist/", "tools/", "node_modules/", "tmpcopy/")
 
 
@@ -113,10 +118,33 @@ def main():
                 return "%s%s%s" % (m.group(1), ref, m.group(3))
             return "%s%s?v=%s%s" % (m.group(1), ref, h, m.group(3))
 
+        def sub_set(m):
+            out = []
+            for cand in m.group(2).split(","):
+                parts = cand.strip().split(None, 1)
+                if not parts:
+                    continue
+                url, desc = parts[0], (" " + parts[1]) if len(parts) > 1 else ""
+                if url.startswith(("http://", "https://", "//", "data:", "mailto:")):
+                    out.append(url + desc)
+                    continue
+                disk = resolve(f, url.split("?")[0])
+                h = asset_hash(disk) if disk else None
+                if h is None or re.search(r"(^|/)site\.[0-9a-f]{10}\.js$", disk):
+                    out.append(url.split("?")[0] + desc)
+                    continue
+                refs[disk] = h
+                out.append("%s?v=%s%s" % (url.split("?")[0], h, desc))
+            return m.group(1) + ", ".join(out) + m.group(3)
+
         new = ASSET_REF.sub(sub, s)
-        if new != s:
-            p.write_text(new, encoding="utf-8")
-            counts["query"] = counts.get("query", 0) + 1
+        withsets = SRCSET_ATTR.sub(sub_set, new)
+        if withsets != s:
+            p.write_text(withsets, encoding="utf-8")
+            if withsets != new:
+                counts["srcset"] = counts.get("srcset", 0) + 1
+            if new != s:
+                counts["query"] = counts.get("query", 0) + 1
     print("fingerprints: %d files, %d html rewritten, %d unresolved refs%s"
           % (len(refs), len(html_files()), len(missed),
              (": " + ", ".join(sorted(missed)[:5])) if missed else ""))
