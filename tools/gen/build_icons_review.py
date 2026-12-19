@@ -96,6 +96,12 @@ def main():
             broken.append(slug)  # the manifest names a file the tree does not have
             unmatched.append(slug)
             continue
+        # Main, 19 Dec 2026: only a file under /house-icons/ is an icon we made. A manifest row that
+        # points at /assets/icons/ is the publisher's art, and it must never appear on this page -
+        # that slug gets an empty slot like every other game still waiting.
+        if not m["240"].startswith("/house-icons/"):
+            unmatched.append(slug)
+            continue
         # Main, 19 Dec 2026, Mohamed's words: "سيب الأيقونة مربعة تاني ما تغيرهاش" - the card is
         # the square icon itself. The 4:3 files stay in the tree unused until he asks for them.
         card = m["240"]
