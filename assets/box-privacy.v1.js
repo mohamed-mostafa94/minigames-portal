@@ -213,3 +213,5 @@
   window.addEventListener('storage',e=>{if(e.key===key||e.key===null)apply();});
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount,{once:true});else mount();
 })();
+/* v1.1.1 (19 Dec 2026, Main): the file bytes are the cache key, so this comment is what gives the
+   corrected wording a URL the edge has never served. Nothing else in this file changed. */
