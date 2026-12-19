@@ -25,31 +25,17 @@ OUT_JSON = ROOT / "tools" / "gen" / "icon43.json"
 TARGET = 4 / 3
 
 
-def edge_touch(im):
-    """True when the icon's edge is not a flat colour, so the strip would smear something.
+def edge_verdict(slug, verdicts):
+    """The edge decision belongs to the desk, not to this file.
 
-    The house frame wraps the art, so on a card icon the outermost column is one flat cream (or the
-    icon's own background) all the way down and repeating it outward is invisible. Two cases break
-    that: an edge that changes colour row to row (a subject running off the frame), and a
-    transparent edge (no frame at all). Both are reported so the template can draw the blurred
-    background instead of guessing.
+    Main, 19 Dec 2026: my test asked "is the edge column a constant colour" and the desk's asks
+    "does the outer band match the band inside it". The second is the one that matters, because a
+    smooth gradient edge is not constant and still stretches perfectly - my test called three good
+    icons bad. So this function reads the desk's edgecheck verdict and never invents one: a slug
+    with no verdict is reported as unknown and skipped rather than guessed at.
     """
-    im = im.convert("RGBA")
-    w, h = im.size
-    worst = 0.0
-    for x in (0, w - 1):
-        col = [im.getpixel((x, y)) for y in range(h)]
-        alpha = sum(c[3] for c in col) / h
-        if alpha < 40:
-            return True
-        d = 0
-        for i in range(1, h):
-            a, b = col[i - 1], col[i]
-            if a[3] < 40 or b[3] < 40:
-                continue
-            d += abs(a[0] - b[0]) + abs(a[1] - b[1]) + abs(a[2] - b[2])
-        worst = max(worst, d / 3 / max(1, h - 1))
-    return worst > 6.0
+    v = (verdicts.get(slug) or {}).get("edge")
+    return v if v in ("none", "minor", "subject") else "unknown"
 
 
 def extend(im, out_h):
@@ -73,7 +59,9 @@ def main():
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--dry", action="store_true")
     ap.add_argument("--json", action="store_true", help="write tools/gen/icon43.json")
+    ap.add_argument("--verdicts", default="", help="the desk's edgecheck output (json: slug -> {edge})")
     a = ap.parse_args()
+    verdicts = json.loads(pathlib.Path(a.verdicts).read_text()) if a.verdicts else {}
     sources = sorted(p for p in ICONS.glob("*-240.v15.webp"))
     if not sources:
         print("no *-240.v15.webp sources", file=sys.stderr)
@@ -85,10 +73,10 @@ def main():
         slug = src.name[: -len("-240.v15.webp")]
         dst = ICONS / ("%s-43.png" % slug)
         im = Image.open(src)
-        touch = edge_touch(im)
-        rows[slug] = {"file": "/assets/icons/%s-43.png" % slug, "edge": touch}
-        if touch:
-            touched.append(slug)
+        verdict = edge_verdict(slug, verdicts)
+        rows[slug] = {"file": "/assets/icons/%s-43.png" % slug, "edge": verdict != "none"}
+        if verdict != "none":
+            touched.append((slug, verdict))
             continue
         if a.dry:
             made += 1
@@ -98,7 +86,7 @@ def main():
     if a.json:
         OUT_JSON.write_text(json.dumps(rows, indent=0, sort_keys=True), encoding="utf-8")
         print("wrote", OUT_JSON, len(rows), "slugs")
-    print("sources %d | made %d | edge-touch %d %s" % (
+    print("sources %d | made %d | not made %d %s" % (
         len(sources), made, len(touched), touched[:6]))
     return 0
 
