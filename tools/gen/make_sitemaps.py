@@ -146,18 +146,18 @@ def sitemap_registry_drift(emitted):
 
 
 def catalogue():
-    """The games the site lists, read from the built /games/ page.
+    """The games the site serves, read from the game page tree.
 
-    The listing is the catalogue's own output, so this cannot drift from what the site shows.
+    The listing is not the source. Main, 19 Dec 2026: the sitemap held 650 games while the site
+    served 688 game pages - thirty-eight pages were live and returning 200 and were in no sitemap,
+    because /games/ only links the games the registry still calls published. The pages are the
+    site: a game is in the catalogue when its page exists on disk. The listing follows this, not
+    the other way round, and live-slugs.txt reads the sitemaps so it inherits the fix.
     """
-    listing = ROOT / "games" / "index.html"
-    if not listing.exists():
-        raise SystemExit("REFUSED: games/index.html is missing, so the catalogue cannot be read")
-    seen, slugs = set(), []
-    for slug in GAME_HREF.findall(listing.read_text(encoding="utf-8")):
-        if slug not in seen:
-            seen.add(slug)
-            slugs.append(slug)
+    games = sorted(p.parent.name for p in (ROOT / "game").glob("*/index.html"))
+    slugs = [g for g in games if g not in DELIBERATE_REDIRECTS]
+    if not slugs:
+        raise SystemExit("REFUSED: no game pages on disk, so the catalogue cannot be read")
     return slugs
 
 
