@@ -717,3 +717,18 @@
   }
   if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', ready); } else { ready(); }
 })();
+
+/* The ad box collapses when nothing fills it. :has(:empty) covers the common case; this covers a
+   container that has whitespace or a placeholder node inside it. */
+(function () {
+  function run() {
+    var slots = document.querySelectorAll('.pg-ad-1, [data-ad]');
+    for (var i = 0; i < slots.length; i++) {
+      var box = slots[i];
+      var inner = box.querySelector('#pgad1') || box.firstElementChild || box;
+      var filled = inner && (inner.children.length > 0 || (inner.textContent || '').trim().length > 0);
+      if (!filled) box.classList.add('kh-ad-empty');
+    }
+  }
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', run); } else { run(); }
+})();

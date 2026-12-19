@@ -895,3 +895,11 @@ body.kh-fs .stage,body.kh-fs .stage-frame{background:#1D1C26!important}
    so the artwork and the game area stopped short and a dark band showed under them. */
 :root[data-theme] body.kh-fs .stage .stage-frame{height:calc(100vh - 56px)!important;aspect-ratio:auto!important;max-height:none!important}
 :root[data-theme] body.kh-fs .stage .stage-frame iframe{height:100%!important}
+
+/* 19 Dec 2026 (Main, from Mohamed): the ad column. Playgama's slot measures 300x300 at the top of the
+   right column; ours was 300x250 and, with no network behind it, it held 250px of empty space on
+   every game page. The box keeps the measured size for the day a network fills it, and collapses to
+   nothing while it is empty - so the column does not show a hole. */
+.pg-ad-1{width:300px!important;min-height:300px!important}
+.pg-ad-1:has(> #pgad1:empty){display:none!important}
+.pg-ad-1.kh-ad-empty{display:none!important}
