@@ -727,7 +727,13 @@
       var box = slots[i];
       var inner = box.querySelector('#pgad1') || box.firstElementChild || box;
       var filled = inner && (inner.children.length > 0 || (inner.textContent || '').trim().length > 0);
-      if (!filled) box.classList.add('kh-ad-empty');
+      if (!filled) {
+        box.classList.add('kh-ad-empty');
+        // The page's own script writes display:block !important inline, and an inline !important beats
+        // every stylesheet rule - measured: the box kept its 250px whatever the CSS said. Writing the
+        // same declaration inline, later, is the only thing that wins.
+        box.style.setProperty('display', 'none', 'important');
+      }
     }
   }
   if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', run); } else { run(); }
