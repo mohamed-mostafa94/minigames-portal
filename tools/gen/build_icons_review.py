@@ -112,7 +112,7 @@ def main():
         for slug, g, path, small in rows:
             nm = (g.get("name") or {}).get(lang) or (g.get("title") or {}).get(lang) or slug
             cards.append('<a class="ic" href="/game/%s/" title="%s"><img src="%s" alt="%s" '
-                         'width="240" height="240" loading="lazy"><span>%s</span></a>'
+                         'width="240" height="180" loading="lazy"><span>%s</span></a>'
                          % (slug, html.escape(nm), path + ver(path), html.escape(nm), html.escape(nm)))
         for slug in unmatched:
             nm = ((cat.get(slug, {}).get("name") or {}).get(lang)) or slug
@@ -124,9 +124,9 @@ def main():
             demo = rows[0]
             nm0 = (demo[1].get("name") or {}).get(lang) or demo[0]
             sizes_html = (
-                '<div class="sizes"><figure><img src="%s" width="240" height="240" alt="">'
+                '<div class="sizes"><figure><img src="%s" width="240" height="180" alt="">'
                 '<figcaption>240</figcaption></figure>'
-                '<figure><img src="%s" width="120" height="120" alt="">'
+                '<figure><img src="%s" width="120" height="90" alt="">'
                 '<figcaption>120</figcaption></figure>'
                 '<figcaption style="font-size:12px;color:#9AA6B8">%s</figcaption></div>'
                 % (demo[2] + ver(demo[2]), demo[3] + ver(demo[3]), html.escape(nm0)))
