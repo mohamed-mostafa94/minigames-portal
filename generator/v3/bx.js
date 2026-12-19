@@ -14,6 +14,32 @@
     setTimeout(function () { t.remove(); }, 1800);
   }
 
+  // ---- install: the site (or, on a game page, that game) as an app, with its own icon
+  var deferred = null, ins = $('ins');
+  var isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) && !window.MSStream;
+  var standalone = matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches || navigator.standalone;
+  if ('serviceWorker' in navigator) window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
+  window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); deferred = e; offer(); });
+  function seen() { try { return +localStorage.getItem('bg_ins') || 0; } catch (e) { return 0; } }
+  function offer() {
+    // once, on the first visit, a few seconds in; never again after "later" or after installing
+    if (!ins || standalone || seen()) return;
+    if (!deferred && !isIOS) return;
+    setTimeout(function () {
+      if (isIOS && !deferred) { var p = ins.querySelector('p'); p.textContent = p.dataset.ios; $('insy').hidden = true; }
+      ins.hidden = false;
+    }, 6000);
+  }
+  function ask() {
+    if (deferred) { deferred.prompt(); deferred.userChoice.finally(function () { deferred = null; }); return true; }
+    return false;
+  }
+  if (ins) {
+    $('insy').addEventListener('click', function () { ask(); ins.hidden = true; try { localStorage.setItem('bg_ins', '1'); } catch (e) {} });
+    $('insn').addEventListener('click', function () { ins.hidden = true; try { localStorage.setItem('bg_ins', '1'); } catch (e) {} });
+    if (isIOS) offer();
+  }
+
   // ---- day / night: the visitor's choice wins, otherwise the device's
   var thm = $('thm');
   if (thm) thm.addEventListener('click', function () {
@@ -202,6 +228,20 @@
     });
     paint();
   }
+
+  var dl = $('dl');
+  if (dl) {
+    if (standalone) dl.hidden = true;
+    dl.addEventListener('click', function () {
+      if (ask()) return;
+      toast(isIOS ? ($('ins') ? $('ins').querySelector('p').dataset.ios : '') : (doc.documentElement.lang === 'ar' ? 'افتح قائمة المتصفح واختر «تثبيت التطبيق»' : doc.documentElement.lang === 'fr' ? "Ouvrez le menu du navigateur puis « Installer l'application »" : 'Open the browser menu and choose “Install app”'));
+    });
+  }
+  var hb = $('hb'), sb = $('sb');
+  if (hb) hb.addEventListener('click', function () { stage.classList.add('nobar'); });
+  if (sb) sb.addEventListener('click', function () { stage.classList.remove('nobar'); });
+  // opened as an installed game: start it at once
+  if (/[?&]app=1/.test(location.search) || standalone) { load(); stage.classList.add('full'); root.classList.add('lock'); setTimeout(label, 100); }
 
   $('shr').addEventListener('click', function () {
     var u = location.href.split('#')[0], t = doc.title;

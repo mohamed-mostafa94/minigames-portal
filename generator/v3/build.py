@@ -46,6 +46,7 @@ STATIC = ['about', 'faq', 'privacy', 'terms', 'cookie-policy', 'contact']
 
 T = json.load(open(HERE / 'strings.json', encoding='utf-8'))
 CATDATA = json.load(open(HERE / 'categories.json', encoding='utf-8'))
+SUBTAGS = json.load(open(HERE / 'subtags.json', encoding='utf-8')).get('cats', {}) if (HERE / 'subtags.json').exists() else {}
 esc = lambda s: html.escape(str(s), quote=True)
 untag = lambda s: html.unescape(re.sub(r'<[^>]+>', '', s or '')).strip()
 
@@ -292,10 +293,13 @@ def header(l, alt_path, active=''):
 
 def footer(l):
     links = ''.join(f'<a href="{href(l, p + "/")}">{esc(T["static"][p][l])}</a>' for p in STATIC)
-    cats = ''.join(f'<a href="{href(l, f"category/{c}/")}">{esc(CATDATA[c][l]["name"])}</a>' for c in CATS)
+    cats = ''.join(f'<a href="{href(l, f"category/{c}/")}">{esc(CATDATA[c][l]["name"])}</a>' for c in CATS) + \
+        f'<a href="{href(l, "computer-games/")}">{esc(t(l, "pc_games"))}</a><a href="{href(l, "games/")}">{esc(t(l, "all_games"))}</a>'
     return (f'<footer class="ft"><div class="ft-in"><div class="ft-b"><a class="brand" href="{href(l)}"><img src="/assets/mark.v3.svg" width="28" height="28" alt=""><b>Box <span>Games</span></b></a>'
             f'<p>{esc(t(l, "foot_about"))}</p></div><nav><h4>{esc(t(l, "categories"))}</h4>{cats}</nav><nav><h4>{esc(t(l, "site"))}</h4>{links}</nav></div>'
             f'<p class="copy">© 2026 Box Games · boxgames.online</p></footer>'
+            f'<div class="ins" id="ins" hidden><img src="/assets/mark.v3.svg" alt="" width="36" height="36"><p data-ios="{esc(t(l, "install_ios"))}">{esc(t(l, "install_site"))}</p>'
+            f'<button type="button" class="abtn abtn-p" id="insy">{esc(t(l, "install"))}</button><button type="button" class="abtn" id="insn">{esc(t(l, "later"))}</button></div>'
             f'<script src="/assets/bx.{ASSET_HASH["js"]}.js" defer></script><script src="/assets/pg-ads.v3.js" defer></script><script src="/assets/box-privacy.v1.js" defer></script></body></html>')
 
 
@@ -345,7 +349,8 @@ def row(l, title, gs, more=None, icon=None, lazy=True):
 
 # where: (Playgama ad type, element id, size class read by pg-ads.v3.js)
 ADS = {'game': ('banner_1', 'pgad1', ''), 'list': ('banner_2', 'pgad2', ''),
-       'side_l': ('banner_2', 'pgad-l', 'pg-ad-tall'), 'side_r': ('banner_3', 'pgad-r', 'pg-ad-sq')}
+       'side_l': ('banner_2', 'pgad-l', 'pg-ad-tall'), 'side_r': ('banner_3', 'pgad-r', 'pg-ad-sq'),
+       'fs': ('banner_3', 'pgad-fs', 'pg-ad-sq')}
 
 
 def ad(where, cls):
@@ -404,6 +409,10 @@ def page_cat(l, c, gs):
     crumbs = f'<nav class="crumbs" aria-label="breadcrumb"><a href="{href(l)}">{esc(t(l, "home"))}</a><span>›</span><span>{esc(d["name"])}</span></nav>'
     body += (f'<main class="mn">{crumbs}<section class="hero hero-c">{ico(c, "ic hero-ic")}<div><h1>{esc(d["h1"])}</h1><p>{esc(d["intro"])}</p>'
              f'<small>{esc(t(l, "n_games", len(gs)))}</small></div></section>')
+    subs = SUBTAGS.get(c, {}).get('tags', [])
+    if subs:
+        body += '<nav class="subs" aria-label="sub">' + ''.join(
+            f'<a class="pill" href="{href(l, "tag/" + x["slug"] + "/")}">{esc(x["label"].get(l) or x["label"]["en"])}</a>' for x in subs) + '</nav>'
     body += '<div class="grid">' + ''.join(card(l, g, i > 11) for i, g in enumerate(gs)) + '</div>'
     body += ad('list', 'ad-2')
     body += f'<section class="txt bx-fold">{d["body"]}<button type="button" class="bx-more" data-more="{esc(t(l, "read_more"))}" data-less="{esc(t(l, "read_less"))}">{esc(t(l, "read_more"))}</button></section></main>'
@@ -453,6 +462,7 @@ def page_game(l, g, by_cat, games):
              f'<span class="st-sub">{esc(t(l, "play_sub"))}</span></button>'
              f'<div class="st-load" id="ld" hidden><span class="ld-brand"><img src="/assets/mark.v3.svg" alt="" width="52" height="52"><b>Box <span>Games</span></b></span>'
              f'<span class="ld-bar"><i id="ldb"></i></span><span class="ld-name">{esc(name)}</span></div>'
+             f'<div class="fs-ad">{ad("fs", "ad-fsc")}</div><button class="sb-show" id="sb" type="button" aria-label="{esc(t(l, "hide_bar"))}">▲</button>'
              f'<div class="st-side st-side-l">{"".join(card(l, x) for x in rel[:8])}</div>'
              f'<div class="st-side st-side-r">{"".join(card(l, x) for x in rel[8:16])}</div>'
              f'<button class="st-x" id="fsx" type="button" aria-label="{esc(t(l, "exit_full"))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg><b>Box Games</b></button></div>'
@@ -461,6 +471,8 @@ def page_game(l, g, by_cat, games):
              f'<div class="st-act"><span class="rt" id="rt" data-g="{g["slug"]}">'
              f'<button class="abtn rt-b" data-v="1" type="button" aria-label="{esc(t(l, "like"))}"><svg viewBox="0 0 24 24"><path d="M7 10v10H4V10zm3 10h7.2a2 2 0 0 0 2-1.6l1.2-6A2 2 0 0 0 18.4 10H14l.8-4a1.8 1.8 0 0 0-3.3-1.3L10 9z"/></svg><b class="rt-n"></b></button>'
              f'<button class="abtn rt-b" data-v="-1" type="button" aria-label="{esc(t(l, "dislike"))}"><svg viewBox="0 0 24 24" style="transform:rotate(180deg)"><path d="M7 10v10H4V10zm3 10h7.2a2 2 0 0 0 2-1.6l1.2-6A2 2 0 0 0 18.4 10H14l.8-4a1.8 1.8 0 0 0-3.3-1.3L10 9z"/></svg></button></span>'
+             f'<button class="abtn abtn-dl" id="dl" type="button" title="{esc(t(l, "install"))}"><svg viewBox="0 0 24 24"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg><span>{esc(t(l, "install"))}</span></button>'
+             f'<button class="abtn fs-only" id="hb" type="button" title="{esc(t(l, "hide_bar"))}"><svg viewBox="0 0 24 24"><path d="M3 3l18 18M10.6 6.1A9.8 9.8 0 0 1 12 6c5 0 9 6 9 6a17 17 0 0 1-3 3.6M6.6 6.6C4.2 8.2 3 12 3 12s4 6 9 6a8.6 8.6 0 0 0 4.4-1.2"/></svg><span>{esc(t(l, "hide_bar"))}</span></button>'
              f'<button class="abtn" id="shr" type="button"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>{esc(t(l, "share"))}</span></button>'
              f'<button class="abtn abtn-p" id="fs" type="button" data-on="{esc(t(l, "fullscreen"))}" data-off="{esc(t(l, "exit_full"))}"><svg class="fs-in" viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg><svg class="fs-out" viewBox="0 0 24 24"><path d="M4 9h5V4M20 9h-5V4M4 15h5v5M20 15h-5v5"/></svg><span>{esc(t(l, "fullscreen"))}</span></button></div></div></div>')
     side = ''.join(card(l, x) for x in rel[:12])
@@ -484,6 +496,8 @@ def page_game(l, g, by_cat, games):
              f'<button type="button" class="bx-more" data-more="{esc(t(l, "read_more"))}" data-less="{esc(t(l, "read_less"))}">{esc(t(l, "read_more"))}</button></article></main>')
     h = head(l, title='', desc='', canonical_path='', alt_paths='', raw=r,
              extra_head=f'<link rel="preload" as="image" href="{A(logo(g))}" fetchpriority="high">')
+    h = h.replace('<link rel="manifest" href="/site.webmanifest">', f'<link rel="manifest" href="/{PRE[l]}game/{g["slug"]}/app.webmanifest">')
+    h = h.replace('<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon-180.png">', f'<link rel="apple-touch-icon" href="{A(logo(g))}">')
     if g['slug'] in NOINDEX:
         h = h.replace('content="index,follow,max-image-preview:large"', 'content="noindex,follow"')
     return h + '<body class="pg-game">' + body + footer(l)
@@ -723,6 +737,7 @@ def main():
         (OUT / 'assets' / f'bx.{ASSET_HASH[k]}.{k}').write_bytes(b)
     shutil.copy(HERE / 'pg-ads.v3.js', OUT / 'assets' / 'pg-ads.v3.js')
     shutil.copy(HERE / 'mark.v3.svg', OUT / 'assets' / 'mark.v3.svg')
+    shutil.copy(HERE / 'sw.js', OUT / 'sw.js')
     order = sorted(games.values(), key=lambda g: untag(g['lang']['en']['H1']).lower())
     # popularity on the sites the games come from (popularity.json: rank on GameMonetize most-played,
     # Playgama trending, GamePix quality); a game with no data sits after the ranked ones
@@ -770,6 +785,15 @@ def main():
         (OUT / PRE[l] / '404.html').write_text(page_404(l, featured), encoding='utf-8')
         for g in order:
             put(f'game/{g["slug"]}/', page_game(l, g, by_cat, games))
+            big = f'/assets/thumbs/v3/{g["slug"]}-512.webp'
+            icons = [{"src": logo(g), "sizes": "256x256", "type": "image/webp"}]
+            if big in ASSETS:
+                icons.append({"src": big, "sizes": "512x512", "type": "image/webp"})
+            icons += [{"src": "/assets/favicon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/assets/favicon-512.png", "sizes": "512x512", "type": "image/png"}] if big not in ASSETS else []
+            man = {"name": gname(l, g), "short_name": gname(l, g)[:24], "id": f"/{PRE[l]}game/{g['slug']}/",
+                   "start_url": f"/{PRE[l]}game/{g['slug']}/?app=1", "scope": f"/{PRE[l]}game/{g['slug']}/", "display": "fullscreen",
+                   "background_color": "#0B0E12", "theme_color": "#0B0E12", "lang": l, "dir": "rtl" if l == "ar" else "ltr", "icons": icons}
+            (OUT / PRE[l] / 'game' / g['slug'] / 'app.webmanifest').write_text(json.dumps(man, ensure_ascii=False), encoding='utf-8')
             if g['slug'] in NOINDEX:
                 urls[l].pop()
         # the search list: small, loaded on first use

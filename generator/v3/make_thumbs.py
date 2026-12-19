@@ -52,3 +52,6 @@ for slug, name, icon, cat, *_ in idx:
     # the logo alone, frame removed, square: for the player and the small places
     ic = art.resize((256, 256), Image.LANCZOS).convert('RGBA'); ic.putalpha(rounded((256, 256), 46))
     ic.save(f'{repo}/assets/thumbs/v3/{slug}-i.webp', 'WEBP', quality=80, method=5)
+    # 512 for the installed app's icon
+    big = art.resize((512, 512), Image.LANCZOS).convert('RGBA'); big.putalpha(rounded((512, 512), 92))
+    big.save(f'{repo}/assets/thumbs/v3/{slug}-512.webp', 'WEBP', quality=72, method=5)

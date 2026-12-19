@@ -155,5 +155,35 @@
   "en": "Dislike",
   "ar": "لم يعجبني",
   "fr": "Je n'aime pas"
+ },
+ "install": {
+  "en": "Install",
+  "ar": "تثبيت",
+  "fr": "Installer"
+ },
+ "hide_bar": {
+  "en": "Hide bar",
+  "ar": "إخفاء الشريط",
+  "fr": "Masquer la barre"
+ },
+ "pc_games": {
+  "en": "Computer games",
+  "ar": "ألعاب الكمبيوتر",
+  "fr": "Jeux PC"
+ },
+ "install_site": {
+  "en": "Install Box Games: your games one tap away, even full screen.",
+  "ar": "ثبّت بوكس جيمز: ألعابك على بعد ضغطة، وبملء الشاشة.",
+  "fr": "Installez Box Games : vos jeux à portée d'un toucher, en plein écran."
+ },
+ "install_ios": {
+  "en": "On iPhone: tap Share, then “Add to Home Screen”.",
+  "ar": "على الآيفون: اضغط «مشاركة» ثم «إضافة إلى الشاشة الرئيسية».",
+  "fr": "Sur iPhone : touchez Partager, puis « Sur l’écran d’accueil »."
+ },
+ "later": {
+  "en": "Later",
+  "ar": "لاحقًا",
+  "fr": "Plus tard"
  }
 }
