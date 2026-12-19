@@ -70,6 +70,17 @@ def sections_from(prose, h1):
 # placeholder is byte-identical wherever it sits, so its hash is the test.
 PLACEHOLDER_MD5 = "ccf08f359b101fbbac90382d658341e6"
 
+# Which file is a game's icon is a judgement about the picture, not about the version number.
+# Main, 19 Dec 2026: a wordmark is a logo, not an icon - it reads as a text tile in a row of
+# pictures and breaks the grid. So the rule is "the file that shows the object the game is played
+# with", and newest only breaks the tie between two that both do. Our own two games are the cases
+# where newest is wrong: jawahir's newest file is the Jawahir wordmark, and the game is played with
+# gems; sudoku's is a 3D grid. Pinned here so the next person does not re-derive it the hard way.
+ICON_PICK = {
+    "box-games-jawahir": "/assets/icons/box-games-jawahir-240.v2.webp",
+    "box-games-sudoku": "/assets/icons/box-games-sudoku-240.v2.webp",
+}
+
 
 def resolve_icon(slug, shipped, icons):
     """The icon a card shows: the icon set's file if it shipped, else the newest real file.
@@ -79,6 +90,9 @@ def resolve_icon(slug, shipped, icons):
     is a grey placeholder. Files identical to the placeholder are skipped, then the newest version
     wins. Returns "" when there is nothing real, so the card can be left out instead of drawn blank.
     """
+    pinned = ICON_PICK.get(slug)
+    if pinned and pinned in shipped:
+        return pinned
     ic = (icons.get(slug) or [""])[0]
     if ic and ic in shipped:
         try:
