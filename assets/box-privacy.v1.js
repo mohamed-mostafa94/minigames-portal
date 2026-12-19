@@ -188,9 +188,9 @@
        writes a record and neither touches the ads or the analytics. */
     const line2=node('p',null,'bg-privacy-line2');line2.textContent=words[4];
     const cont=node('button',words[2],'bg-privacy-option');cont.type='button';
-    cont.addEventListener('click',()=>{hide();});
+    cont.addEventListener('click',()=>{save(true);});
     const back=node('button',words[3],'bg-privacy-option');back.type='button';
-    back.addEventListener('click',()=>{if(history.length>1)history.back();else location.href='/';});
+    back.addEventListener('click',()=>{save(false);if(history.length>1)history.back();else location.href='/';});
     actions.append(cont,back);actionsEl=actions;
     /* The gate has three answers and only exists where /api/geo says consent is required. It sits
        on its own row under the text: measured at 390 on 17 Dec 2026, three buttons beside the text
