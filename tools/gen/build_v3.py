@@ -65,6 +65,37 @@ def sections_from(prose, h1):
 
 
 
+def _esc(s):
+    return html.escape(str(s if s is not None else ""), quote=False)
+
+
+def article_html(sections, cat, head, part):
+    """The same markup the page's own script builds, rendered here instead.
+
+    19 Dec 2026: the page shipped the article only inside a JS DATA blob, so the HTML a crawler
+    (or a reader with scripts off) received had an empty <article> and 29 words. Content that
+    exists only after a script runs is not content. part=1 fills #art, part=2 fills #art2.
+    """
+    blocks = [x for x in sections if x.get("kind") == "table" or x.get("p")]
+    half = max(1, (len(blocks) + 1) // 2)
+    chunk = blocks[:half] if part == 1 else blocks[half:]
+    out = []
+    if part == 1:
+        out.append("<h1>%s</h1>" % _esc(head))
+        out.append('<div class="pill">%s</div>' % _esc(cat))
+    for x in chunk:
+        if x.get("kind") == "table":
+            rows = "".join("<tr><th>%s</th><td>%s</td></tr>" % (_esc(r[0]), _esc(r[1]))
+                           for r in x.get("rows") or [])
+            out.append("<table>%s</table>" % rows)
+        else:
+            if x.get("h"):
+                out.append("<h2>%s</h2>" % _esc(x["h"]))
+            for p in x.get("p") or []:
+                out.append("<p>%s</p>" % _esc(p))
+    return "".join(out)
+
+
 # The grey tile the site shows when a game has no picture is itself a file, and two of our own games
 # pointed their cards at it: the card was not broken, it was correctly showing a placeholder. The
 # placeholder is byte-identical wherever it sits, so its hash is the test.
@@ -213,6 +244,8 @@ def build(slug, out_dir):
             embed = f.group(0) if f else ""
             # the player bar's icon: the house-style 240 if the icon set has one, else the page's own
             icon_map = json.loads(pathlib.Path("/tmp/iconmap.json").read_text()) if pathlib.Path("/tmp/iconmap.json").exists() else {}
+            if isinstance(icon_map, list):   # a slug-keyed dump of the icon set, not the older map
+                icon_map = {r["slug"]: ["/" + r["icon"].lstrip("/")] for r in icon_map if r.get("slug") and r.get("icon")}
             icon240 = (icon_map.get(slug) or ["", ""])[0]
             if not icon240:
                 lg = re.search(r'class="poster-logo" src="([^"]+)"', row.get("STAGE") or "")
@@ -225,16 +258,29 @@ def build(slug, out_dir):
     for lang, sub in (("en", ""), ("ar", "ar/"), ("fr", "fr/")):
         if lang not in data:
             continue
+        d = data[lang]
+        # A page with no article is a build failure, not a 200. 19 Dec 2026: two games shipped a
+        # template shell with an empty <article> and the reviewer measured 29 words where the page
+        # used to carry 2,387. Nothing downstream noticed, because the page still returned 200.
+        prose = [p for x in d["sections"] for p in (x.get("p") or [])]
+        if not d["h1"].strip():
+            raise SystemExit("%s [%s]: row has no H1 - refusing to build" % (slug, lang))
+        if not prose:
+            raise SystemExit("%s [%s]: row has no article prose - refusing to build" % (slug, lang))
         page = (tpl.replace("{{LANG}}", lang).replace("{{DIR}}", "rtl" if lang == "ar" else "ltr")
                    .replace("{{INIT_LANG}}", lang)
                    .replace("{{TITLE}}", data[lang]["title"])
                    .replace("{{CANONICAL}}", canonical).replace("{{HREFLANG}}", hreflang)
                    .replace("{{DATA_JSON}}", json.dumps(data, ensure_ascii=False))
                    .replace("{{GAMES}}", cards(rail)).replace("{{GRID}}", cards(grid))
-                   .replace("{{COVER}}", cover).replace("{{EMBED}}", embed).replace("{{ICON240}}", icon240))
+                   .replace("{{COVER}}", cover).replace("{{EMBED}}", embed).replace("{{ICON240}}", icon240)
+                   .replace("{{ARTICLE}}", article_html(d["sections"], d["crumb_cat"], d["h1"], 1))
+                   .replace("{{ARTICLE2}}", article_html(d["sections"], d["crumb_cat"], d["h1"], 2)))
         left = set(re.findall(r"\{\{[A-Z_]+\}\}", page))
         if left:
             raise SystemExit("unfilled: %s" % left)
+        if 'class="article"' not in page:
+            raise SystemExit("%s [%s]: built page carries no article block - refusing to write" % (slug, lang))
         out = pathlib.Path(out_dir) / sub / "game" / slug / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(page, encoding="utf-8")
