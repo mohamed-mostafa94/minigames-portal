@@ -33,7 +33,9 @@ def trim(im):
 def rounded(size, r):
     m = Image.new('L', size, 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, size[0] - 1, size[1] - 1], r, fill=255); return m
 
-W, H, S = 480, 360, 250
+W, H, S = 480, 360, 312
+import os
+os.makedirs(f'{repo}/assets/thumbs/v3', exist_ok=True)
 for slug, name, icon, cat, *_ in idx:
     try:
         art = trim(Image.open(f'{repo}/{icon.lstrip("/")}'))
@@ -42,8 +44,11 @@ for slug, name, icon, cat, *_ in idx:
     bg = art.resize((W, W)).crop((0, (W - H) // 2, W, (W - H) // 2 + H)).filter(ImageFilter.GaussianBlur(28))
     bg = ImageEnhance.Brightness(bg).enhance(0.55).convert('RGBA')
     sh = Image.new('RGBA', (S + 40, S + 40), (0, 0, 0, 0))
-    ImageDraw.Draw(sh).rounded_rectangle([20, 26, S + 20, S + 26], 44, fill=(0, 0, 0, 140))
+    ImageDraw.Draw(sh).rounded_rectangle([20, 26, S + 20, S + 26], 54, fill=(0, 0, 0, 140))
     bg.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10)), ((W - S) // 2 - 20, (H - S) // 2 - 20))
     fg = art.resize((S, S), Image.LANCZOS)
-    bg.paste(fg, ((W - S) // 2, (H - S) // 2), rounded((S, S), 44))
-    bg.convert('RGB').save(f'{repo}/assets/thumbs/v2/{slug}.webp', 'WEBP', quality=72, method=5)
+    bg.paste(fg, ((W - S) // 2, (H - S) // 2), rounded((S, S), 54))
+    bg.convert('RGB').save(f'{repo}/assets/thumbs/v3/{slug}.webp', 'WEBP', quality=72, method=5)
+    # the logo alone, frame removed, square: for the player and the small places
+    ic = art.resize((256, 256), Image.LANCZOS).convert('RGBA'); ic.putalpha(rounded((256, 256), 46))
+    ic.save(f'{repo}/assets/thumbs/v3/{slug}-i.webp', 'WEBP', quality=80, method=5)

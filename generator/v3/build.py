@@ -284,7 +284,13 @@ def gname(l, g):
 
 
 def thumb(g):
-    t = f'/assets/thumbs/v2/{g["slug"]}.webp'   # versioned folder: a changed picture gets a new address, never a stale cache
+    t = f'/assets/thumbs/v3/{g["slug"]}.webp'   # versioned folder: a changed picture gets a new address, never a stale cache
+    return t if t in ASSETS else g['icon']
+
+
+def logo(g):
+    """the game's logo alone: square, frame removed (made by make_thumbs.py)"""
+    t = f'/assets/thumbs/v3/{g["slug"]}-i.webp'
     return t if t in ASSETS else g['icon']
 
 
@@ -410,7 +416,7 @@ def page_game(l, g, by_cat, games):
              f'<div class="st-frame" style="--bg:url({shot})"><iframe id="gf" title="{esc(name)}" data-src="{esc(src)}" allow="fullscreen; autoplay; gamepad; clipboard-write" allowfullscreen></iframe>'
              f'<button class="st-poster" id="play" type="button" aria-label="{esc(t(l, "play"))} {esc(name)}">'
              f'<img class="st-bg" src="{shot}" alt="" aria-hidden="true" decoding="async">'
-             f'<img class="st-ic" src="{A(g["icon"])}" alt="{esc(name)}" width="240" height="240" decoding="async" fetchpriority="high">'
+             f'<img class="st-ic" src="{A(logo(g))}" alt="{esc(name)}" width="240" height="240" decoding="async" fetchpriority="high">'
              f'<span class="st-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>{esc(t(l, "play"))}</span>'
              f'<span class="st-sub">{esc(t(l, "play_sub"))}</span></button>'
              f'<div class="st-load" id="ld" hidden><span class="ld-brand"><img src="/assets/mark.v3.svg" alt="" width="52" height="52"><b>Box <span>Games</span></b></span>'
@@ -418,7 +424,7 @@ def page_game(l, g, by_cat, games):
              f'<div class="st-side st-side-l">{"".join(card(l, x) for x in rel[:8])}</div>'
              f'<div class="st-side st-side-r">{"".join(card(l, x) for x in rel[8:16])}</div>'
              f'<button class="st-x" id="fsx" type="button" aria-label="{esc(t(l, "exit_full"))}">✕</button></div>'
-             f'<div class="st-bar"><div class="st-name"><img src="{A(g["icon"])}" alt="" width="40" height="40"><div><p class="st-title">{esc(name)}</p>'
+             f'<div class="st-bar"><div class="st-name"><img src="{A(logo(g))}" alt="" width="40" height="40"><div><p class="st-title">{esc(name)}</p>'
              f'<a class="chip" href="{href(l, f"category/{c}/")}">{esc(CATDATA[c][l]["name"])}</a></div></div>'
              f'<div class="st-act"><button class="abtn" id="shr" type="button"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>{esc(t(l, "share"))}</span></button>'
              f'<button class="abtn abtn-p" id="fs" type="button" data-on="{esc(t(l, "fullscreen"))}" data-off="{esc(t(l, "exit_full"))}"><svg class="fs-in" viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg><svg class="fs-out" viewBox="0 0 24 24"><path d="M4 9h5V4M20 9h-5V4M4 15h5v5M20 15h-5v5"/></svg><span>{esc(t(l, "fullscreen"))}</span></button></div></div></div>')
@@ -442,7 +448,7 @@ def page_game(l, g, by_cat, games):
     body += (f'<article class="txt bx-fold game-txt"><h1>{esc(title)}</h1>{ctrl}{prose}'
              f'<button type="button" class="bx-more" data-more="{esc(t(l, "read_more"))}" data-less="{esc(t(l, "read_less"))}">{esc(t(l, "read_more"))}</button></article></main>')
     h = head(l, title='', desc='', canonical_path='', alt_paths='', raw=r,
-             extra_head=f'<link rel="preload" as="image" href="{A(g["icon"])}">')
+             extra_head=f'<link rel="preload" as="image" href="{A(logo(g))}" fetchpriority="high">')
     if g['slug'] in NOINDEX:
         h = h.replace('content="index,follow,max-image-preview:large"', 'content="noindex,follow"')
     return h + '<body class="pg-game">' + body + footer(l)
@@ -586,7 +592,7 @@ def main():
             if g['slug'] in NOINDEX:
                 urls[l].pop()
         # the search list: small, loaded on first use
-        idx = [[g['slug'], gname(l, g), A(g['icon']), g['cat'], untag(g['lang']['en']['H1'])] for g in listed]
+        idx = [[g['slug'], gname(l, g), A(logo(g)), g['cat'], untag(g['lang']['en']['H1'])] for g in listed]
         (OUT / 'assets' / f'bx-index-{l}.json').write_text(json.dumps(idx, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     # sitemaps: one per language plus the index; the static pages are listed too (they live in the repo)
     for l in LANGS:
