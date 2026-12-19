@@ -1207,3 +1207,9 @@ body.expanded .b2-rail,
   :root[data-theme] body .b2-play>.pg-ad-1.kh-ad-empty{
     max-width:320px!important;height:100px!important;min-height:100px!important;margin:14px auto 0!important}
 }
+
+/* 19 Dec 2026 (Main): the consent bar sets its own `hidden` attribute, but box-privacy.v1.css only
+   says `.bg-privacy-bar[hidden]{display:none}` without !important, and the bar's own display rule
+   outranks it - measured on the preview: the choice was saved to localStorage and the bar stayed at
+   top 734, height 110, display block. Same rule production got in d70c3f9b20f. */
+.bg-privacy-bar[hidden]{display:none!important}
