@@ -37,6 +37,16 @@ silently.
    theme is out even when the gameplay is ordinary. Ordinary horror is not a
    holiday theme: `the-tall-man` stays, and a plain zombie survival game stays.
 
+8. **No frightening imagery, no blood, no weapon pointed at a person.** This
+   covers every image on the site, not only the game: icon, cover/poster,
+   screenshots and the og image. A close-up horror face, gore, or a gun aimed at
+   a human being is out even when the game itself stays. Reason: his call, given
+   directly on 2026-12-19 after a horror face reached the homepage
+   (`dont-wake-grandpa`), and it applies to a new game's whole image set before
+   anything is published, not to its icon alone. Replacing the art with a neutral
+   card is a stopgap, not a pass: the game's own art still has to meet this rule
+   before it is promoted anywhere.
+
 ## Cards and board games
 Card games are allowed: the line is gambling and dice, not cards (he confirmed
 Four Colors stays). Chess, checkers, connect-style and solitaire games pass.
