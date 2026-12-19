@@ -63,3 +63,9 @@
   .bg-privacy-line2{margin-top:0}
   .bg-privacy-actions{margin-top:0}
 }
+
+/* 19 Dec 2026: hidden was set and the bar stayed on screen. The two-line rule above sets
+   display:block!important, which outranks the browser's own [hidden] rule, so the element kept its
+   box: measured on production at 375, hidden with display:block and 109.6px tall. Hiding has to be
+   the stronger rule, not a state attribute nobody can see. */
+.bg-privacy-bar[hidden]{display:none!important}
