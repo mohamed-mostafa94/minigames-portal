@@ -9,6 +9,7 @@
 #   1. preflight --changed  - the publish checks for the pages that changed
 #   2. block_keys_guard     - a block may add a language, never lose one
 #   3. tile_gate --all      - no card may carry a cream or white band on its edge
+#   4. title_gate --changed - a title may not be a cut-down copy of the page's own og:title
 #
 # Credentials come from the deploy vault, and the vault directory is read from the
 # environment only: this file is in a public repo, so no path to the keys lives in
@@ -196,6 +197,14 @@ if ! python3 tools/gen/check_listing_published.py ${KH_ALLOW_UNPUBLISHED_LINKS:+
 fi
 if ! python3 tools/gen/tile_gate.py --changed; then
   echo "PUSH BLOCKED: a tile carries a cream or white band on its edge (see REJECT above)."
+  exit 1
+fi
+
+# 19 Dec 2026 (Main): a title cut at 70 characters shipped on five pages - the sentence stopped
+# mid-phrase while og:title held the rest. A title that is a strict prefix of the page's own
+# og:title, or that ends on a dangling connector, is a cut title and blocks the push.
+if ! python3 tools/gen/title_gate.py --changed; then
+  echo "PUSH BLOCKED: a page title is cut mid-sentence (see TITLE lines above)."
   exit 1
 fi
 
