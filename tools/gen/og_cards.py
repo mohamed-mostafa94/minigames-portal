@@ -30,7 +30,7 @@ GAME = re.compile(r"^(?:ar/|fr/)?game/([a-z0-9-]+)/index\.html$")
 
 
 # Versioned share images keep changed artwork separate from cached older cards.
-SHARE_CARD_OVERRIDES = {"alnaji": "assets/og/alnaji-commander-share-04da53df5ca1.jpg", "arrowmiz": "assets/og/arrowmiz-open-path-share-799c6333710c.jpg"}
+SHARE_CARD_OVERRIDES = {"alnaji": "assets/og/alnaji-commander-share-04da53df5ca1.jpg", "arrowmiz": "assets/og/arrowmiz-open-path-share-799c6333710c.jpg", "cars-vs-keyboard": "assets/og/cars-vs-keyboard-share-924b8106ea.jpg", "chicago-mayhem": "assets/og/chicago-mayhem-share-a396437c98.jpg", "cold-iron-last-extraction": "assets/og/cold-iron-last-extraction-share-4aa4f04207.jpg", "help-me-brain-tricky-story": "assets/og/help-me-brain-tricky-story-share-b8a50de9a6.jpg", "moto-escape-keyboard-1-speed": "assets/og/moto-escape-keyboard-1-speed-share-21fabee9b3.jpg"}
 
 
 def card_for(path):
