@@ -345,7 +345,10 @@ def head(l, *, title, desc, canonical_path, alt_paths, extra_head='', og_image=N
 
 
 def header(l, alt_path, active=''):
-    langs = ''.join(f'<a href="/{PRE[x]}{alt_path}" hreflang="{x}" lang="{x}"{" aria-current=\"true\"" if x == l else ""}>{T["lang_short"][x]}</a>' for x in LANGS)
+    # python3.10 on this box cannot parse a backslash inside an f-string expression (3.12 can),
+    # so this line is written with %-formatting instead. Same output, buildable here.
+    langs = ''.join('<a href="/%s%s" hreflang="%s" lang="%s"%s>%s</a>'
+                    % (PRE[x], alt_path, x, x, ' aria-current="true"' if x == l else '', T['lang_short'][x]) for x in LANGS)
     pills = ''.join(f'<a class="pill{" on" if active == c else ""}" href="{href(l, f"category/{c}/")}">{ico(c)}<span>{esc(CATDATA[c][l]["name"])}</span></a>' for c in CATS)
     return (f'<header class="hd"><div class="hd-in">'
             f'<a class="brand" href="{href(l)}" aria-label="Box Games"><img src="/assets/mark.v3.svg" width="32" height="32" alt=""><b>Box <span>Games</span></b></a>'
@@ -400,8 +403,9 @@ def logo(g):
 
 def card(l, g, lazy=True):
     name = gname(l, g)
+    lazy_attr = ' loading="lazy"' if lazy else ''   # python3.10 cannot hold a backslash inside an f-string expression
     return (f'<a class="cd" href="{href(l, "game/" + g["slug"] + "/")}" title="{esc(name)}">'
-            f'<span class="cd-im">{"<i class=" + chr(34) + "kb" + chr(34) + " title=" + chr(34) + esc(t(l, "pc_only")) + chr(34) + ">⌨</i>" if g["slug"] in PC else ""}<img src="{A(thumb(g))}" alt="{esc(name)}" width="480" height="360"{" loading=\"lazy\"" if lazy else ""} decoding="async"></span>'
+            f'<span class="cd-im">{"<i class=" + chr(34) + "kb" + chr(34) + " title=" + chr(34) + esc(t(l, "pc_only")) + chr(34) + ">⌨</i>" if g["slug"] in PC else ""}<img src="{A(thumb(g))}" alt="{esc(name)}" width="480" height="360"{lazy_attr} decoding="async"></span>'
             f'<span class="cd-t">{esc(name)}</span></a>')
 
 
