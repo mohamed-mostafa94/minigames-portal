@@ -2,9 +2,9 @@
 // a worker), posed every frame from the same walk and work angles the crowd figures use. Further off
 // the light crowd figures take over. The models ship in the APK; if they are not there the game just
 // keeps the crowd figures.
-import * as THREE from '../three.module.js?v=b11dec-a';
-import { GLTFLoader } from '../lib/GLTFLoader.js';
-import { clone as skClone } from '../lib/SkeletonUtils.js';
+import * as THREE from '../three.module.js?v=b140-box-recovery3';
+import { GLTFLoader } from '../lib/GLTFLoader.js?v=b140-box-recovery3';
+import { clone as skClone } from '../lib/SkeletonUtils.js?v=b140-box-recovery3';
 
 const FILES = { ay: '../models/ayyubid-review.glb', cr: '../models/crusader-review.glb', wk: '../models/worker-crowd-lod.glb' };
 const WORKERS = new Set(['peasant', 'woodcutter', 'digger', 'farmer', 'hunter', 'fisher', 'craftsman', 'baker']);
@@ -21,7 +21,15 @@ function modelFor(name) {
 // a hand-held weapon or tool, made once per kind of thing
 const steel = new THREE.MeshStandardMaterial({ color: '#b8bcc0', metalness: 0.7, roughness: 0.35 });
 const wood = new THREE.MeshStandardMaterial({ color: '#6a4a2c', roughness: 0.9 });
+// a hand-held thing is built once per kind and then copied (the copies share its shapes): building it anew
+// at every change of hands left thousands of shapes behind in a long battle, and the memory only grew
+const heldProto = new Map();
 function held(name) {
+    let pr = heldProto.get(name);
+    if (pr === undefined) { pr = heldMake(name); heldProto.set(name, pr); }
+    return pr ? pr.clone() : null;
+}
+function heldMake(name) {
     const g = new THREE.Group();
     const stick = (len, r = 0.022) => { const m = new THREE.Mesh(new THREE.CylinderGeometry(r, r, len, 6), wood); m.position.y = len / 2 - 0.25; g.add(m); return m; };
     if (/spear/.test(name)) { stick(2.3); const t = new THREE.Mesh(new THREE.ConeGeometry(0.04, 0.22, 6), steel); t.position.y = 2.15; g.add(t); }
@@ -40,10 +48,11 @@ export function createHeroes(scene, opts = {}) {
     let ready = false, enabled = true;
     const loader = new GLTFLoader();
     const qA = new THREE.Quaternion(), qB = new THREE.Quaternion(), qC = new THREE.Quaternion(), e = new THREE.Euler();
-    Promise.all(Object.entries(FILES).map(([k, url]) => new Promise((res) => {
-        fetch(new URL(url, import.meta.url).href, { method: 'HEAD' }).then(r => {
+    Promise.all(Object.entries(FILES).map(([k, file]) => new Promise((res) => {
+        const url = new URL(file, import.meta.url).href;
+        fetch(url, { method: 'HEAD' }).then(r => {
             if (!r.ok) return res();
-            loader.load(new URL(url, import.meta.url).href, g => { src[k] = g.scene; res(); }, undefined, () => res());
+            loader.load(url, g => { src[k] = g.scene; res(); }, undefined, () => res());
         }).catch(() => res());
     }))).then(() => {
         for (const k of Object.keys(src)) {

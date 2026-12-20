@@ -1,15 +1,18 @@
 // The light online: the player's castle is kept on the game's server; others attack it against the computer,
 // and wins move trophies. Server: a Cloudflare Worker (see /online in the source). Nothing here is live play.
+const routeParams=new URLSearchParams(location.search);
+const ISOLATED_LARGE=routeParams.has('large-battle')||routeParams.has('recovery-draft');
 export const API = 'https://saladin-online.mmaa20020000.workers.dev';
 // the Web OAuth client ID from Google Cloud (APIs & Services → Credentials); the server must list it in GOOGLE_CLIENT_IDS
 export const DELETION_PAGE = API + '/account-deletion';
 export const GOOGLE_WEB_CLIENT_ID = '';
 const KEY = 'saladin-online-1';
 
-export function profile() { try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { return null; } }
+export function profile() { if(routeParams.has('large-battle'))return null;try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { return null; } }
 function keep(p) { try { localStorage.setItem(KEY, JSON.stringify(p)); } catch (e) { /* storage off */ } }
 
 async function call(path, body) {
+    if(ISOLATED_LARGE)throw new Error('Offline battle');
     const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 12000);
     try {
         const r = await fetch(API + path, body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body), signal: ctl.signal } : { signal: ctl.signal });
@@ -34,11 +37,33 @@ export function powerOf(save) {
     for (const p of save.people || []) if (p[0] === 0 && p[1] === 'soldier') n += 5;
     return n;
 }
+// Guard indices refer to the corresponding snapshot's people array, never to a runtime model ID.
+export function castleGuardRows(save,troops,cap){
+    const people=save?.people,idx=save?.civilGuards,out=new Set();
+    if(!Array.isArray(people)||!Array.isArray(idx))return out;
+    for(let n=0;n<idx.length&&n<people.length*2&&out.size<cap;n++){
+        const i=idx[n],r=Number.isInteger(i)&&i>=0?people[i]:null,t=r&&Object.hasOwn(troops,r[2])?troops[r[2]]:null;
+        if(r?.[0]===0&&r[1]==='soldier'&&t&&!t.siege&&!t.mounted)out.add(i);
+    }
+    return out;
+}
+export function raidArmy(save,guards,troops){
+    return Array.isArray(save?.people)?save.people.flatMap((p,i)=>p?.[0]===0&&p[1]==='soldier'&&Object.hasOwn(troops,p[2])&&!guards.has(i)?[p[2]]:[]):[];
+}
+export function castleSnapshot(save){
+    const rows=[],guards=[],idx=new Set(Array.isArray(save.civilGuards)?save.civilGuards:[]);
+    for(const [i,q] of (save.people||[]).entries())if(q?.[0]===0&&q[1]!=='peasant'){
+        if(q[1]==='soldier'&&idx.has(i)&&guards.length<110)guards.push(rows.length);
+        rows.push(q);
+    }
+    return {v:save.v,n:save.n,map:save.map,lv:save.lv,side:save.sides?.[0],
+        buildings:(save.buildings||[]).filter(b=>b?.[0]===0),people:rows,felled:save.felled||[],
+        ...(guards.length?{civilGuards:guards}:{})};
+}
 export async function upload(save, leader, style) {
     const p = profile(); if (!p) throw new Error('no profile');
     // only his own side goes up: the computer's castle in his save is not his
-    const mine = { v: save.v, n: save.n, map: save.map, lv: save.lv, side: save.sides && save.sides[0],
-        buildings: (save.buildings || []).filter(b => b[0] === 0), people: (save.people || []).filter(q => q[0] === 0 && q[1] !== 'peasant'), felled: save.felled || [] };
+    const mine=castleSnapshot(save);
     return call('/castle', { id: p.id, secret: p.secret, name: p.name, leader, style, map: save.map || 'green', power: powerOf(save), data: JSON.stringify(mine) });
 }
 export const opponents = () => { const p = profile(); return call('/opponents?n=6&id=' + encodeURIComponent(p ? p.id : '')); };

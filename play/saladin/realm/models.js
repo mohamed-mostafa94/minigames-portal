@@ -2,7 +2,7 @@
 // and mud brick, flat roofs behind a parapet, a dome over the bread oven, pointed arches. The
 // Crusaders build in pale limestone with timber and red tile, square towers and pitched roofs.
 // Every building is a handful of meshes on shared, textured materials.
-import * as THREE from '../three.module.js?v=b11dec-a';
+import * as THREE from '../three.module.js?v=b140-box-recovery3';
 
 // ---------------------------------------------------------------- textures
 function tex(w, h, draw, rep = 1) {
@@ -748,11 +748,19 @@ B.ballista = (s) => {
 // a timber bridge section: a plank deck on two beams, carried by posts driven into the bed, with a low rail
 B.bridge = (s) => {
     const M = mats(), g = new THREE.Group();
-    const deck = block(2.05, 0.14, 2.05, M.wood, 0, 0.32, 0); deck.receiveShadow = true; g.add(deck);
-    for (let i = 0; i < 5; i++) g.add(block(0.04, 0.02, 2.05, M.dark, -0.82 + i * 0.41, 0.46, 0));
-    for (const x of [-0.75, 0.75]) g.add(block(0.18, 0.16, 2.05, M.dark, x, 0.18, 0));
-    for (const [x, z] of [[-0.85, -0.85], [0.85, -0.85], [-0.85, 0.85], [0.85, 0.85]]) { g.add(block(0.16, 2.4, 0.16, M.dark, x, -2.0, z)); g.add(block(0.1, 0.55, 0.1, M.wood, x, 0.46, z)); }
-    for (const x of [-0.95, 0.95]) g.add(block(0.08, 0.08, 2.05, M.wood, x, 0.95, 0));
+    const deck = block(2.76, 0.20, 2.05, M.wood, 0, 0.32, 0); deck.receiveShadow = true; g.add(deck);
+    for (let i = 0; i < 5; i++) g.add(block(2.74, 0.024, 0.035, M.dark, 0, 0.43, -0.82 + i * 0.41));
+    for (const x of [-1.02, 1.02]) {
+        g.add(block(0.24, 0.25, 2.05, M.dark, x, 0.14, 0));
+        g.add(block(0.22, 2.55, 0.35, M.dark, x, -1.17, 0));
+        g.add(block(0.14, 0.21, 2.05, M.wood, x*1.25, 0.92, 0));
+        for (const z of [-0.8, 0.8]) g.add(block(0.14, 0.7, 0.16, M.dark, x*1.25, 0.65, z));
+    }
+    for (const sign of [-1,1]) {
+        const ramp = block(2.62, 0.16, 0.96, M.wood, 0, 0.23, sign*1.38);
+        ramp.rotation.x = sign*.22; ramp.name = sign < 0 ? 'bridge-ramp-in' : 'bridge-ramp-out';
+        ramp.visible = false; g.add(ramp);
+    }
     return g;
 };
 B.moat = (s) => {
@@ -987,5 +995,16 @@ export function makeBuilding(kind, style) {
     const g = (B[kind] || B.house)(style);
     g.traverse(o => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } });
     return g;
+}
+export function releaseBuildingAssets(root) {
+    // The model kit shares textures, palettes and stock geometry between buildings. Never release these.
+    const shared = new Set([...Object.values(MAT || {}), ...Object.values(SM || {}), ...Object.values(SG)]);
+    const own = new Set();
+    root.traverse(o => {
+        if (!o.isMesh) return;
+        if (o.geometry && !shared.has(o.geometry)) own.add(o.geometry);
+        for (const mat of (Array.isArray(o.material) ? o.material : [o.material])) if (mat && !shared.has(mat)) own.add(mat);
+    });
+    for (const resource of own) resource.dispose();
 }
 export function materials() { return mats(); }

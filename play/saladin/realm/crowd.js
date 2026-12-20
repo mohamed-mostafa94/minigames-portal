@@ -2,8 +2,8 @@
 // renderer. A figure is six parts (body, two legs, two arms, and what he carries), and each part
 // of each kind of figure is one instanced mesh, so a hundred and fifty men cost a few dozen draw
 // calls instead of thousands. The legs and arms swing on their own joints every frame.
-import * as THREE from '../three.module.js?v=b11dec-a';
-import { mergeGeos } from './world.js?v=b90';
+import * as THREE from '../three.module.js?v=b140-box-recovery3';
+import { mergeGeos } from './world.js?v=b140-box-recovery3';
 
 // ---------------------------------------------------------------- geometry kit
 function colored(geo, hex) {
@@ -247,9 +247,26 @@ const LOADS = {
 
 const HIP_Y = 0.92, HIP_X = 0.1, SHO_Y = 1.42, SHO_X = 0.235;
 const PARTS = ['body', 'head', 'legL', 'legR', 'shinL', 'shinR', 'armL', 'armR', 'foreL', 'foreR'];
+// A rigid distant silhouette keeps coat/helmet/weapon and horse colors. Only the scene's
+// far camera uses it; near joint animation, shadows, portraits and gameplay stay unchanged.
+function farSoldier(o) {
+    const y = o.horse ? RIDE_Y - 0.10 : 0, c = o.surcoat || o.coat, leg = o.hose || o.skirt || c;
+    const g = [box(.39,.53,.25,0,1.27+y,0,c), box(.26,.30,.24,0,1.67+y,0,o.wrap || (o.helm ? MAIL : '#af8261')),
+        box(.12,.67,.13,-.10,.55+y,.04,leg,-.10), box(.12,.67,.13,.10,.55+y,-.04,leg,.10),
+        box(.11,.47,.14,-.25,1.23+y,.03,o.sleeve || c,-.3), box(.11,.47,.14,.25,1.23+y,.08,o.sleeve || c,-.55)];
+    if (o.left?.startsWith('shield')) g.push(box(.27,.38,.05,-.26,1.14+y,.16,o.shield || BROWN));
+    if (o.right === 'spear' || o.right === 'lance') g.push(box(.035,1.88,.04,.25,1.16+y,.13,BROWN,-.12),box(.055,.18,.055,.25,2.18+y,.02,MAIL));
+    else if (o.right === 'bow') g.push(box(.035,.66,.11,.25,1.2+y,.13,BROWN,-.32));
+    else if (/saif|sword|dagger/.test(o.right || '')) g.push(box(.045,.60,.04,.25,1.27+y,.12,MAIL,-.55));
+    if (o.horse) {
+        g.push(box(.51,.62,1.32,0,1.0,0,o.horse),box(.32,.56,.28,0,1.44,.55,o.horse,-.24),box(.29,.27,.47,0,1.65,.71,o.horse));
+        for (const x of [-.18,.18]) for (const z of [-.47,.46]) g.push(box(.12,.76,.13,x,.49,z,o.horse));
+    }
+    const geo = mergeGeos(g); for (const part of g) part.dispose(); return geo;
+}
 const HPARTS = ['horse', 'hl0', 'hl1', 'hl2', 'hl3'];
 
-export function createCrowd(scene) {
+export function createCrowd(scene, onBuffer = null) {
     const mat = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.82, metalness: 0.0 });
     const metalMat = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.55, metalness: 0.25 });
     const kinds = {};
@@ -269,7 +286,8 @@ export function createCrowd(scene) {
             armL: mk(upperArm(o)), armR: mk(upperArm(o)), foreL: mk(arm(o, false)), foreR: mk(arm(o, true)) };
         k.parts = PARTS.slice();
         if (o.horse) { const hm = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.75 }); const mh = geo => { const im = mk(geo); im.material = hm; return im; }; k.horse = mh(horseBody(o)); const lg = horseLeg(o); for (let i = 0; i < 4; i++) k['hl' + i] = mh(lg); k.parts.push(...HPARTS); k.mounted = true; }
-        kinds[name] = k;
+        k.farEligible = /^(ay|cr)-/.test(name) && !name.includes('lord') || name === 'assassin';
+        k.arch = o; kinds[name] = k;
         return k;
     }
     const loads = {};
@@ -294,12 +312,31 @@ export function createCrowd(scene) {
     scene.add(blobs);
 
     const figures = new Set();
+    // Typed GPU buffers cannot be extended in-place. Recreate only this archetype's meshes on overflow,
+    // keeping the geometry, animation slots, vertex colors and the existing detail path intact.
+    function ensureDetailCapacity(k, needed) {
+        const current = k.body.instanceMatrix.count;
+        if (needed <= current) return;
+        const size = Math.max(needed, Math.ceil(current * 1.5));
+        if (onBuffer) onBuffer('GROW', [Object.keys(ARCH).indexOf(k.name),current,size,k.parts.length,needed]);
+        for (const part of k.parts) {
+            const old = k[part], next = new THREE.InstancedMesh(old.geometry, old.material, size);
+            next.instanceMatrix.array.set(old.instanceMatrix.array);
+            const color = new Float32Array(size * 3).fill(1);
+            color.set(old.instanceColor.array);
+            next.instanceColor = new THREE.InstancedBufferAttribute(color, 3);
+            next.count = old.count; next.castShadow = old.castShadow; next.receiveShadow = old.receiveShadow;
+            next.frustumCulled = old.frustumCulled; next.renderOrder = old.renderOrder;
+            scene.remove(old); old.dispose(); k[part] = next; scene.add(next);
+        }
+    }
     function add(name, x, y, z) {
         const k = kind(name);
         const f = { k, slot: -1, x, y, z, rot: 0, phase: Math.random() * 6, walk: 0, work: 0, workT: 0, carry: null,
             armL: 0, armR: 0, legs: 0, scale: 1, fallen: 0, visible: true, pose: 'stand', name,
             size: 0.93 + Math.random() * 0.13, tint: 0.84 + Math.random() * 0.24, warm: (Math.random() - 0.5) * 0.08, idle: Math.random() * 6, lean: 0 };
         f.slot = k.free.length ? k.free.pop() : k.used++;
+        ensureDetailCapacity(k, f.slot + 1);
         paintTint(f);
         figures.add(f);
         return f;
@@ -325,6 +362,7 @@ export function createCrowd(scene) {
         figures.delete(f); f.k.free.push(f.slot); hide(f);
         const k = kind(name);
         f.k = k; f.name = name; f.slot = k.free.length ? k.free.pop() : k.used++;
+        ensureDetailCapacity(k, f.slot + 1);
         figures.add(f);
         paintTint(f);
     }
@@ -343,14 +381,31 @@ export function createCrowd(scene) {
     }
     let clockT = 0, lastT = performance.now();
     const frus = new THREE.Frustum(), pv = new THREE.Matrix4(), sph = new THREE.Sphere(new THREE.Vector3(), 2.6);
-    function update(cam) {
+    function farRig(k) {
+        if (k.far && k.far.instanceMatrix.count >= k.used) return k.far;
+        const oldSize = k.far?.instanceMatrix.count || 0;
+        const geo = k.far ? k.far.geometry : farSoldier(k.arch);
+        if (k.far) { scene.remove(k.far); k.far.dispose(); }
+        const capacity = Math.max(CAP, k.used * 2);
+        if (onBuffer) onBuffer('FARBUF', [Object.keys(ARCH).indexOf(k.name),oldSize,capacity,k.used]);
+        const mesh = new THREE.InstancedMesh(geo, mat, capacity);
+        mesh.count = 0; mesh.frustumCulled = false; mesh.name = 'army-far-' + k.name;
+        k.far = mesh; scene.add(mesh); return mesh;
+    }
+    let wasFar = false;
+    function update(cam, farView = false) {
+        if (wasFar && !farView) for (const f of figures) if (f.k.farEligible) f.culled = false;
+        wasFar = farView;
         // men out of the picture are not posed at all this frame (a big army off screen cost the most here)
         let cull = false;
         if (cam && cam.projectionMatrix) { cam.updateMatrixWorld(); pv.multiplyMatrices(cam.projectionMatrix, cam.matrixWorldInverse); frus.setFromProjectionMatrix(pv); cull = true; }
         const now = performance.now(); clockT += Math.min(0.1, (now - lastT) / 1000); lastT = now;
         const shadowOn = !(PHONE && figures.size > 140);
         for (const k of Object.values(kinds)) {
-            for (const p of k.parts) { k[p].count = k.used; k[p].castShadow = shadowOn; }
+            const simple = farView && k.farEligible && k.used > 0;
+            if (simple) farRig(k).castShadow = shadowOn;
+            if (k.far) k.far.count = 0;
+            for (const p of k.parts) { k[p].count = simple ? 0 : k.used; k[p].castShadow = shadowOn; }
         }
         for (const im of Object.values(loads)) im.count = 0;
         let nb = 0;
@@ -358,6 +413,18 @@ export function createCrowd(scene) {
         for (const f of figures) {
             if (f.swingT !== undefined) f.swingT += dtC;
             if (f.hitT > 0) f.hitT -= dtC;
+            if (farView && f.k.farEligible && f.k.far) {
+                f.culled = false;
+                if (!f.visible || f.lod) continue;
+                if (cull) { sph.center.set(f.x, f.y + 1, f.z); if (!frus.intersectsSphere(sph)) { f.culled = true; continue; } }
+                const rig = f.k.far, bob = f.walk ? Math.sin(f.phase * 2) * .055 * f.walk : 0;
+                e.set(f.fallen ? -Math.PI / 2 * Math.min(1,f.fallen) : .04 * f.walk, f.rot, f.walk ? Math.sin(f.phase) * .07 * f.walk : 0, 'YXZ');
+                q.setFromEuler(e); base.compose(v.set(f.x, f.y + bob, f.z), q, s.setScalar(f.scale * f.size));
+                rig.setColorAt(rig.count, tc.setRGB(f.tint + f.warm, f.tint, f.tint - f.warm));
+                rig.setMatrixAt(rig.count++, base);
+                if (nb < 1200) { part.makeTranslation(f.x, f.y + .03, f.z); blobs.setMatrixAt(nb++,part); }
+                continue;
+            }
             if (!f.visible) { hide(f); f.culled = false; continue; }
             if (cull) { sph.center.set(f.x, f.y + 1, f.z); if (!frus.intersectsSphere(sph)) { if (!f.culled) { hide(f); f.culled = true; } continue; } f.culled = false; }
             // a fallen man lies on his side
@@ -462,7 +529,10 @@ export function createCrowd(scene) {
         hideLod();
         blobs.count = nb;
         blobs.instanceMatrix.needsUpdate = true;
-        for (const k of Object.values(kinds)) for (const p of k.parts) k[p].instanceMatrix.needsUpdate = true;
+        for (const k of Object.values(kinds)) {
+            if (k.far?.count) { k.far.instanceMatrix.needsUpdate = true; k.far.instanceColor.needsUpdate = true; }
+            if (!farView || !k.farEligible) for (const p of k.parts) k[p].instanceMatrix.needsUpdate = true;
+        }
         for (const im of Object.values(loads)) im.instanceMatrix.needsUpdate = true;
     }
     // men drawn as full models near the camera are left out of the crowd
