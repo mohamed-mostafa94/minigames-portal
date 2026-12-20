@@ -367,3 +367,11 @@ html[dir=rtl] .stage[data-portrait="1"] .st-frame iframe{transform:translateX(-5
 .st-grip::after{content:"";position:absolute;top:50%;left:50%;width:5px;height:56px;margin:-28px 0 0 -2.5px;border-radius:3px;background:rgba(255,255,255,.75);box-shadow:0 0 0 1px rgba(0,0,0,.25)}
 
 .pg-ad-hd{max-width:728px;min-height:90px;margin:16px auto 18px}.pg-ad-hd>div{min-height:90px;width:100%}@media(max-width:759px){.pg-ad-hd{max-width:320px;min-height:50px;margin:16px auto}.pg-ad-hd>div{min-height:50px}}
+/* 20 Dec 2026, from the 390-wide home screenshot:
+   1. An ad slot that got no creative showed as a dashed 250px box. Main's rule (15 Dec) is that the
+      space stays reserved, so the box keeps its height and loses the dashed border and fill until a
+      creative lands. Nothing moves when the ad arrives.
+   2. The Read more button sat on top of the last two lines of the folded text. The fold now reserves
+      the button's height inside its own max-height, so no line can end up behind the button. */
+.pg-ad:not(:has(iframe)){border:0;background:transparent}
+.bx-fold{padding-bottom:64px;box-sizing:border-box}

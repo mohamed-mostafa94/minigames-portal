@@ -335,7 +335,7 @@ def head(l, *, title, desc, canonical_path, alt_paths, extra_head='', og_image=N
         return f'<!doctype html><html lang="{l}" dir="{"rtl" if l == "ar" else "ltr"}"><head>{common}{keep}<meta name="twitter:card" content="summary_large_image">{css}{keep_site}{boot}{extra_head}</head>'
     alts = ''.join(f'<link rel="alternate" hreflang="{x}" href="{SITE}/{PRE[x]}{alt_paths}">' for x in LANGS) + \
            f'<link rel="alternate" hreflang="x-default" href="{SITE}/{alt_paths}">'
-    og = og_image or f'{SITE}/assets/og-home.jpg'
+    og = og_image or f'{SITE}/assets/og/home.jpg'
     return (f'<!doctype html><html lang="{l}" dir="{"rtl" if l == "ar" else "ltr"}"><head>{common}'
             f'<title>{esc(title)}</title><meta name="description" content="{esc(desc)}">'
             f'<link rel="canonical" href="{SITE}/{canonical_path}">{alts}'
