@@ -1,8 +1,8 @@
 // The life of the land that is not people: fish in the river and the lakes, flocks of sheep and
 // goats, camels in the dry country, fishing boats, clouds overhead and the winter rain.
 // Everything here is instanced or a single mesh, so it costs a few draw calls.
-import * as THREE from '../three.module.js?v=b11dec-a';
-import { mergeGeos } from './world.js?v=b90';
+import * as THREE from '../three.module.js?v=b140-box-recovery3';
+import { mergeGeos } from './world.js?v=b140-box-recovery3';
 
 function colored(geo, hex) {
     const g = geo.index ? geo.toNonIndexed() : geo;

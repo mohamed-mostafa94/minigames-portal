@@ -1,7 +1,7 @@
 // The land the two castles are built on: hills, a river with two fords, two ponds, forests,
 // clay banks and an iron hill for each side. Everything that decides where a building may stand
 // and how a man walks lives here: the height of the ground, the grid and the path finder.
-import * as THREE from '../three.module.js?v=b11dec-a';
+import * as THREE from '../three.module.js?v=b140-box-recovery3';
 
 export const HALF = 208;             // the map runs from -208 to 208 on both axes (metres)
 export const CELL = 2;               // one grid cell is 2 x 2 m
@@ -781,13 +781,18 @@ export function buildForest(list) {
             // only the matrices change; the bounds stay as they were (a hidden tree is still inside them)
             if (changed) for (const k of chunks) if (k && k.dirty) { k.dirty = false; for (const m of k.all) m.instanceMatrix.needsUpdate = true; }
         },
-        fell(t) { t.fallT = 0; t.grow = undefined; touched.add(t); },
+        fell(t) { growing.delete(t); t.fallT = 0; t.grow = undefined; touched.add(t); },
         // a felled tree comes back: a sapling that grows to full size over some minutes
-        clear(t) { t.alive = false; t.fallT = 99; t.grow = undefined; place(t); flush(); },
+        clear(t) { this.cancelGrowth(t); },
+        cancelGrowth(t, defer = false) {
+            growing.delete(t); touched.delete(t); t.alive = false; t.fallT = 99; t.grow = undefined; t.downT = 0;
+            place(t); if (!defer) flush();
+        },
         regrow(t) { t.fallT = -1; t.grow = 0.04; growing.add(t); },
         growing,
         foliage,
-        tick(dt) {
+        tick(dt, mayGrow, stopped) {
+            let cancelled = false;
             for (const t of touched) {
                 t.fallT += dt;
                 place(t);
@@ -799,11 +804,13 @@ export function buildForest(list) {
                 }
             }
             for (const t of growing) {
+                if (mayGrow && !mayGrow(t)) { this.cancelGrowth(t, true); stopped?.(t); cancelled = true; continue; }
                 t.grow = Math.min(1, t.grow + dt / 300);
                 place(t);
-                if (t.grow >= 1) { growing.delete(t); t.grow = undefined; }
+                // Leave the final growth sample to the eligibility/maturity check.
+                if (t.grow >= 1 && t.alive) { growing.delete(t); t.grow = undefined; cancelled = true; }
             }
-            if (touched.size || growing.size) flush();
+            if (cancelled || touched.size || growing.size) flush();
         }
     };
     return group;
@@ -814,7 +821,8 @@ export function buildScatter() {
     const group = new THREE.Group();
     const rockG = new THREE.DodecahedronGeometry(0.6, 0); jitter(rockG, 0.25);
     const rockM = new THREE.MeshStandardMaterial({ color: '#8a8274', roughness: 1, flatShading: true });
-    const rocks = new THREE.InstancedMesh(rockG, rockM, 260);
+    // Allocate the exact upper bound: one entry per attempted placement. Never draw past the instance buffer.
+    const rocks = new THREE.InstancedMesh(rockG, rockM, IRON_HILLS.length * 70 + 120);
     const m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), e = new THREE.Euler(), s = new THREE.Vector3(), p = new THREE.Vector3();
     let n = 0;
     seed = 999;
@@ -873,3 +881,56 @@ export function buildScatter() {
 
 await paintGround();
 await loadStep(0.72);
+
+// ---------------------------------------------------------------- one road map for a whole army
+// The cost of reaching the goal from every cell around it (a Dijkstra search out from the goal), so a whole
+// army sent to one place gets every man's road from a single search instead of one search per man.
+// passable(k) is the cost of stepping onto cell k (-1: never). Searched out to maxNodes cells.
+export function distField(tx, tz, passable, maxNodes = 30000) {
+    const NN = N * N;
+    const D = new Float32Array(NN).fill(Infinity);
+    const [ti, tj] = cellOf(tx, tz), goal = idx(ti, tj);
+    const hp = [], hk = [];
+    const hpush = (k, d) => { hp.push(d); hk.push(k); let i = hp.length - 1; while (i > 0) { const pa = (i - 1) >> 1; if (hp[pa] <= hp[i]) break; [hp[pa], hp[i]] = [hp[i], hp[pa]]; [hk[pa], hk[i]] = [hk[i], hk[pa]]; i = pa; } };
+    const hpop = () => { const k = hk[0], d = hp[0], ld = hp.pop(), lk = hk.pop(); if (hp.length) { hp[0] = ld; hk[0] = lk; let i = 0; for (;;) { const l = 2 * i + 1, r = l + 1; let m = i; if (l < hp.length && hp[l] < hp[m]) m = l; if (r < hp.length && hp[r] < hp[m]) m = r; if (m === i) break; [hp[m], hp[i]] = [hp[i], hp[m]]; [hk[m], hk[i]] = [hk[i], hk[m]]; i = m; } } return [k, d]; };
+    D[goal] = 0; hpush(goal, 0);
+    let seen = 0;
+    while (hp.length && seen < maxNodes) {
+        const [k, d] = hpop();
+        if (d > D[k]) continue;
+        seen++;
+        const i = k % N, j = (k / N) | 0;
+        // moving from the neighbour n onto k costs the step plus k's own cost (k is where he steps)
+        const enter = k === goal ? 0 : passable(k);
+        if (enter < 0) continue;
+        for (let a = -1; a <= 1; a++) for (let b = -1; b <= 1; b++) {
+            if (!a && !b) continue;
+            const ni = i + a, nj = j + b; if (!inGrid(ni, nj)) continue;
+            const nk = idx(ni, nj);
+            if (a && b) { const p1 = passable(idx(i, nj)), p2 = passable(idx(ni, j)); if (p1 < 0 || p2 < 0 || p1 >= 10 || p2 >= 10) continue; }
+            const nd = d + (a && b ? 1.414 : 1) + enter;
+            if (nd < D[nk]) { D[nk] = nd; hpush(nk, nd); }
+        }
+    }
+    return { D, goal };
+}
+// a man's road down the field from where he stands to the goal: cell centres, and the cells
+export function fieldRoad(F, sx, sz, passable) {
+    const [si, sj] = cellOf(sx, sz); let k = idx(si, sj);
+    if (!inGrid(si, sj) || !isFinite(F.D[k])) return null;
+    const cells = [], pts = [];
+    for (let n = 0; n < 2000 && k !== F.goal; n++) {
+        const i = k % N, j = (k / N) | 0; let bk = -1, bd = F.D[k];
+        for (let a = -1; a <= 1; a++) for (let b = -1; b <= 1; b++) {
+            if (!a && !b) continue; const ni = i + a, nj = j + b; if (!inGrid(ni, nj)) continue;
+            const nk = idx(ni, nj); if (F.D[nk] >= bd) continue;
+            if (nk !== F.goal && passable(nk) < 0) continue;
+            if (a && b) { const p1 = passable(idx(i, nj)), p2 = passable(idx(ni, j)); if (p1 < 0 || p2 < 0 || p1 >= 10 || p2 >= 10) continue; }
+            bd = F.D[nk]; bk = nk;
+        }
+        if (bk < 0) break;
+        k = bk; cells.push(k); pts.push(cellCenter(k % N, (k / N) | 0));
+    }
+    return { pts, cells, reached: k === F.goal };
+}
+

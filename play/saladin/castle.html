@@ -1,7 +1,15 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
+<script>if(new URLSearchParams(location.search).has('large-battle')){const m=document.createElement('meta');m.httpEquiv='Content-Security-Policy';m.content="connect-src 'self' blob: data:; object-src 'none'; form-action 'none'";document.head.append(m);}</script>
 <script>try{var bgT=localStorage.getItem('bg_theme');if(bgT!=='light'&&bgT!=='dark'){bgT=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',bgT);}catch(e){}</script>
+<script>
+if (new URLSearchParams(location.search).get('mode') === 'reserves') {
+  const m = document.createElement('meta'); m.httpEquiv = 'Content-Security-Policy';
+  m.content = "connect-src 'self' blob: data:; object-src 'none'; form-action 'none'";
+  document.head.appendChild(m);
+}
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>صلاح الدين: ابنِ قلعتك</title>
@@ -61,7 +69,9 @@
   #place { position: fixed; right: 8px; top: calc(max(8px, env(safe-area-inset-top)) + 52px); z-index: 6; display: none; width: min(270px, 40vw);
     padding: 8px 10px; border-radius: 12px; background: var(--panel); border: 1px solid var(--line); text-align: center; }
   #place.on { display: block; }
-  #place h4 { margin: 0; font-size: 15px; } #place p { margin: 2px 0; font-size: 12px; opacity: .85; } #place #place-why { color: #ffb39c; min-height: 14px; }
+  #place { max-height: calc(100dvh - max(8px, env(safe-area-inset-top)) - 116px); overflow-y: auto; overscroll-behavior: contain; }
+  body.compact #place { max-height: calc(100dvh - max(6px, env(safe-area-inset-top)) - 104px); }
+  #place h4 { margin: 0; font-size: 15px; } #place p { margin: 2px 0; font-size: 12px; opacity: .85; } #place #place-why { color: #ffb39c; min-height: 14px; } #place #place-why.bridge-valid { color: #a9efb1; }
   #place .row { display: flex; gap: 8px; justify-content: center; margin-top: 6px; }
   #place .row button { min-height: 40px; padding: 0 18px; border-radius: 10px; border: 1px solid var(--line); background: #4a3a24; }
   #place .row button.ok { background: var(--gold); color: var(--ink); font-weight: 700; } #place .row button:disabled { opacity: .45; }
@@ -175,6 +185,9 @@
   [dir=ltr] body { font-family: "Noto Sans", "Segoe UI", "Noto Sans SC", "Noto Sans JP", system-ui, sans-serif; }
   .go.cont { margin-bottom: 8px; background: #8fc06a; border-color: #c4e6a6; display: flex; flex-direction: column; align-items: center; justify-content: center; }
   .go.cont small { font-size: 11.5px; font-weight: 400; opacity: .8; }
+  #render-recovery:not([hidden]) { position: fixed; inset: 0; display: grid; place-items: center; z-index: 2000; background: #1a120b; color: var(--gold); }
+  #render-recovery .recovery-card { max-width: min(420px, 90vw); max-height: 90vh; overflow: auto; padding: 22px; border: 1px solid var(--gold); border-radius: 14px; text-align: center; background: #2e2416; }
+  #render-recovery button { min-height: 44px; margin: 6px auto; }
   #pause { position: fixed; inset: 0; z-index: 25; display: none; place-items: center; background: rgba(18,13,6,.62); }
   #pause.on { display: grid; }
   #pause .card { width: min(420px, 92vw); padding: 18px; border-radius: 16px; background: #2e2416; border: 1px solid var(--gold); text-align: center; }
@@ -205,6 +218,15 @@
   #bigfloat.on { display: block; animation: big 1.8s ease forwards; } @keyframes big { 0% { opacity: 0; transform: translateX(-50%) scale(.5); } 15% { opacity: 1; transform: translateX(-50%) scale(1.15); } 30% { transform: translateX(-50%) scale(1); } 100% { opacity: 0; transform: translateX(-50%) translateY(-30px); } }
 
   /* settings */
+  #civil-guard { box-sizing:border-box; width:min(410px,calc(100vw - 32px)); max-height:calc(100dvh - 24px); margin:auto; padding:16px; overflow:auto; background:#302515; color:var(--paper); border:1px solid #8c6b3d; border-radius:17px; text-align:start; }
+  #civil-guard::backdrop { background:rgba(18,13,6,.6); }
+  #civil-guard h2 { margin:0 0 9px; font-size:20px; color:var(--gold); }
+  #civil-guard p { margin:8px 0; font-size:13px; line-height:1.48; }
+  #guard-roster { padding:8px 10px; border-radius:8px; background:#463820; }
+  #civil-guard .row { display:flex; gap:6px; flex-wrap:wrap; margin-top:12px; }
+  #civil-guard button { min-height:38px; padding:4px 10px; border:1px solid #8c6b3d; border-radius:8px; color:var(--paper); background:#47341f; }
+  #civil-guard button#guard-assign { color:#271a0d; background:var(--gold); font-weight:700; }
+  #civil-guard button:disabled { opacity:.48; }
   #settings { position: fixed; inset: 0; z-index: 35; display: none; place-items: center; background: rgba(18,13,6,.6); }
   #settings.on { display: grid; } #settings .card { max-height: 94vh; overflow: auto; } #settings h2 { margin: 0 0 6px; color: var(--gold); font-size: 20px; } #settings h4 { margin: 10px 0 6px; font-size: 13px; opacity: .8; }
   .card { position: relative; } .gear { position: absolute; top: 8px; inset-inline-end: 8px; width: 38px; height: 38px; border-radius: 19px; border: 1px solid var(--line); background: #3a2e1d; font-size: 18px; }
@@ -288,6 +310,11 @@
   body.intro #dock, body.intro #bar, body.intro #tools, body.intro #lcol, body.intro #camctl, body.intro #toast { display: none !important; }
   #selbar { position: fixed; left: 8px; right: 8px; bottom: calc(max(8px, env(safe-area-inset-bottom)) + 140px); z-index: 6; display: none; gap: 5px; flex-wrap: wrap; justify-content: center; align-items: center; pointer-events: none; }
   #selbar.on { display: flex; } #selbar button { pointer-events: auto; border-radius: 16px; border: 1px solid var(--line); background: rgba(38,30,19,.88); color: var(--paper); padding: 4px 10px; font-size: 12.5px; }
+  #selbar .sel-waiting { display: block; font-size: 9px; white-space: nowrap; opacity: .85; margin-top: 2px; }
+  #selbar .sel-waiting[hidden] { display: none; }
+  #selbar b.sel-recruited { color: #bfffac; text-shadow: 0 0 5px #336428; }
+  #selbar button.on b.sel-recruited { color: #10451b; text-shadow: 0 0 4px #e0ffb4; }
+  #labels .army-waiting-battle { color: #fff1bc; background: #382d18; border-color: #bc9d59; }
   #selbar button.on { background: #7dbf6a; color: #14210e; border-color: #c4e6a6; } #selbar button b { margin-inline-start: 3px; } #selbar button.x { background: #6a2a1e; }
   #selbar small { flex-basis: 100%; text-align: center; color: #f3e7cc; font-size: 11px; text-shadow: 0 1px 3px #000; }
   body.compact #selbar { bottom: calc(max(4px, env(safe-area-inset-bottom)) + 96px); } body.compact #selbar button { padding: 2px 7px; font-size: 11px; }
@@ -316,7 +343,7 @@
   .qbrow { display: flex; align-items: center; gap: 8px; padding: 4px 0; border-bottom: 1px solid rgba(141,118,80,.35); } .qbrow span { flex: 1; text-align: start; } .qbrow small { opacity: .7; }
   .qbrow button { width: 38px; height: 34px; border-radius: 9px; border: 1px solid var(--line); background: #4a3a24; font-size: 18px; } .qbrow b { min-width: 26px; }
   #qbhud { display: none; position: fixed; top: 8px; left: 50%; transform: translateX(-50%); z-index: 30; gap: 10px; background: rgba(30,24,16,.82); color: #f3e7cc; padding: 6px 12px; border-radius: 12px; font: 700 14px system-ui; white-space: nowrap; }
-  #qbhud.on { display: flex; } #qbhud .sup { color: #ffd27a; } #qbhud .me { color: #9be38f; } #qbhud .foe { color: #ff9a8a; }
+  #qbhud.on { display: flex; } #qbhud:has(.reserve-side) { left:auto; right:8px; transform:none; max-width:calc(100vw - 270px); pointer-events:none; width:max-content; flex-wrap:wrap; justify-content:center; box-sizing:border-box; gap:4px 10px; white-space:normal; font-size:12px; } @media(max-width:640px) { #qbhud:has(.reserve-side) { top:49px; max-width:calc(100vw - 16px); } } .reserve-notice { flex-basis:100%; text-align:center; color:#ffd27a; } .reserve-side { border-inline-start:3px solid; padding-inline-start:5px; white-space:nowrap; } body.reserve-only #policy-link, body.reserve-only #p-trnew, body.reserve-only #p-save { display:none!important; } #qbhud .sup { color: #ffd27a; } #qbhud .me { color: #9be38f; } #qbhud .foe { color: #ff9a8a; }
   body.compact #qbhud { font-size: 12px; padding: 4px 8px; }
   body.qbmode #alert, body.qbmode #goal, body.qbmode #tabs button:not([data-c=army]):not([data-c=siege]):not(.fold), body.qbmode #gift, body.qbmode #bar { display: none; }
   #stock-list .wide { grid-column: 1 / -1; margin: 0 0 6px; font-size: 12px; line-height: 1.6; color: #f3e2b4; }
@@ -327,12 +354,19 @@
   .note.warn { color: #ffcf8a; } .dfh { margin: 6px 0 2px; color: #e8d4a8; font-size: 13px; }
   .diffrow button[data-diff=easy].on { background: #8fc06a; color: #1d2a12; } .diffrow button[data-diff=hard].on { background: #c9604a; color: #fff; }
   #menu .msep { flex: 0 0 2px; align-self: stretch; margin: 4px 2px; background: rgba(141,118,80,.6); border-radius: 1px; }
+  #menu .item small.army-owned {color:#175547;opacity:1;font-weight:750;font-variant-numeric:tabular-nums;white-space:nowrap}
   #menu .item small.miss { color: #a5361f; font-weight: 700; opacity: 1; } #menu .item small.okn { color: #3e7a2a; font-weight: 700; opacity: 1; }
   #menu { scroll-padding-inline: 8px; } #start .gear { display: none; }
   body.compact .mm { padding: 6px 10px; } body.compact .mm b { font-size: 14px; } body.compact .mm i { font-size: 20px; } body.compact .mmrow button { min-height: 30px; font-size: 11px; }
   .go.alt { margin-top: 8px; background: #4a3a24; color: var(--paper); border-color: var(--line); }
   #bar { align-items: center; } #bar span { display: inline-flex; flex-direction: column; align-items: center; line-height: 1.05; min-width: 30px; }
   #bar span i { font-style: normal; font-size: 13px; } #bar span small { font-size: 9px; opacity: .75; white-space: nowrap; }
+  #bar [data-r="army"] b { font-variant-numeric: tabular-nums; }
+  #bar .army-training { margin-top: 2px; padding: 1px 4px; border: 1px solid #d3a04b; border-radius: 5px; background: #462d12; color: #fff1c3; font-size: clamp(9px, 1.35vw, 11px); line-height: 1.12; font-style: normal; white-space: nowrap; }
+  #bar .army-training[hidden] { display: none; }
+  #bar [data-r="army"].up i { color: #aafa98; font-size: inherit; font-weight: 800; direction: ltr; unicode-bidi: isolate; }
+  #labels .army-arrived { color: #c7ffd0; background: #12281e; border: 1px solid #6c9a79; padding: 3px 7px; border-radius: 999px; }
+  #labels .enemy-arrived { color: #ffe2dc; background: #3e2023; border-color: #b77873; }
   #bar span.up b { color: #9dff8a !important; } #bar span.low b { color: #ff9a80; }
   body.compact #bar span i { font-size: 11px; } body.compact #bar span small { font-size: 8px; } body.compact #bar span b { font-size: 11px; }
   #camctl { position: fixed; z-index: 5; right: 8px; bottom: calc(max(8px, env(safe-area-inset-bottom)) + 140px); display: flex; flex-direction: column; gap: 5px; direction: ltr; }
@@ -353,28 +387,101 @@
   body.compact #menu .item.up { width: 96px; min-height: 0; }
   body.compact #menu[data-tab=army] .item, body.compact #menu[data-tab=siege] .item { height: 40px; width: 92px; padding: 1px 3px; }
   body.compact #menu .item img.pt { width: 32px; height: 32px; }
-  /* the troop-type picker: a slim column on the left edge (picture and count; the name is on long-press / hover) instead of big chips over the middle */
-  #selbar { left: max(6px, env(safe-area-inset-left)); right: auto; top: calc(env(safe-area-inset-top) + 64px); bottom: auto; max-height: calc(100vh - 64px - 150px); flex-direction: column; flex-wrap: wrap; align-content: flex-start; justify-content: flex-start; align-items: stretch; gap: 3px; }
-  #selbar button { display: flex; align-items: center; justify-content: space-between; gap: 3px; padding: 2px 6px; font-size: 11px; min-height: 28px; border-radius: 10px; }
-  #selbar button .nm { display: none; } #selbar button img.pt { width: 22px; height: 22px; margin: -2px 0; } #selbar small { display: none; }
+  /* A single narrow troop-picker column. The list scrolls, while All, Formation and Close stay in place. */
+  #selbar {
+    left: max(6px, env(safe-area-inset-left)); right: auto;
+    top: calc(env(safe-area-inset-top) + 64px); bottom: auto;
+    flex-flow: column nowrap; align-items: stretch; justify-content: flex-start; gap: 3px;
+    width: clamp(88px, 12vw, 114px); max-height: calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 187px);
+    pointer-events: none;
+  }
+  #selbar button {
+    width: 100%; flex: 0 0 auto; box-sizing: border-box; min-height: 27px;
+    display: grid; grid-template-columns: 24px minmax(0, 1fr); align-items: center; gap: 0 3px;
+    padding: 2px 4px; font-size: 11px; border-radius: 9px; line-height: 1.2; text-align: center;
+  }
+  #selbar button b { margin: 0; font-variant-numeric: tabular-nums; }
+  #selbar button img.pt { width: 22px; height: 22px; margin: 0; object-fit: contain; }
+  #selbar .sel-all, #selbar .form, #selbar .x { display: block; }
+  #selbar .sel-all { padding-block: 4px; }
+  #selbar .sel-all > span { display: block; overflow-wrap: anywhere; }
+  #selbar .sel-all > span[hidden] { display: none; }
+  #selbar .sel-reserve-foot, #selbar .sel-reserve-machines { font-size: 8px; line-height: 1.3; margin-top: 1px; }
+  #selbar .sel-types {
+    min-height: 0; display: flex; flex: 0 1 auto; flex-direction: column; gap: 3px;
+    pointer-events: auto; overflow: hidden auto; overscroll-behavior-y: contain;
+    scrollbar-width: thin; scrollbar-color: #8d7650 transparent; touch-action: pan-y;
+  }
+  #selbar .sel-types button:disabled { opacity: .78; cursor: default; }
+  #selbar .sel-split {
+    grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-evenly; column-gap: 2px;
+    font-size: 8px; line-height: 1.25; opacity: .87;
+  }
+  #selbar .sel-split > span { white-space: nowrap; }
   body.selon #mapwrap, body.selon #coach, body.selon #goal { visibility: hidden; }
   body.compact #menu .item em { top: -4px; left: -3px; font-size: 8.5px; padding: 0 3px; z-index: 1; } body.compact #menu .item { position: relative; overflow: visible; } body.compact #menu { padding-top: 5px; }
-  body.compact #selbar { top: calc(env(safe-area-inset-top) + 52px); max-height: calc(100vh - 52px - 104px); } body.compact #selbar button { min-height: 24px; padding: 1px 5px; font-size: 10px; }
-  @media (min-height: 560px) { body:not(.compact) #selbar button .nm { display: inline; } }
-  /* b77: orders are small square buttons (icon + one short word); the troops keep their portraits, narrower */
-  #menu[data-tab=army] .item.cmd, #menu[data-tab=siege] .item.cmd { width: 62px !important; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 2px 3px; gap: 1px; }
-  #menu[data-tab=army] .item.cmd i, #menu[data-tab=siege] .item.cmd i { font-size: 20px; grid-row: auto; }
-  #menu[data-tab=army] .item.cmd span, #menu[data-tab=siege] .item.cmd span { font-size: 9.5px; -webkit-line-clamp: 2; text-align: center; }
+  body.compact #selbar { top: calc(env(safe-area-inset-top) + 52px); bottom: auto; max-height: calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 155px); }
+  body.compact #selbar button { min-height: 26px; padding: 2px 4px; font-size: 10px; }
+  body.compact #selbar .sel-all { padding-block: 4px; }
+  @media (max-width: 560px) {
+    body.compact:has(#alert.on) #selbar { top: calc(env(safe-area-inset-top) + 83px); max-height: calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 185px); }
+  }
+  /* Orders use their own layout: the translated label may wrap without being cut by the troop-card height. */
+  #menu[data-tab=army] .item.cmd, #menu[data-tab=siege] .item.cmd {
+    width: 68px !important; height: max-content; min-height: 54px; box-sizing: border-box;
+    display: grid; grid-template-columns: minmax(0,1fr); grid-template-rows: auto auto; justify-items: center; align-content: center;
+    text-align: center; padding: 4px 4px; gap: 2px; align-self: center;
+  }
+  #menu[data-tab=army] .item.cmd i, #menu[data-tab=siege] .item.cmd i {
+    font-size: 20px; line-height: 1; grid-column: 1; grid-row: 1;
+  }
+  #menu[data-tab=army] .item.cmd span, #menu[data-tab=siege] .item.cmd span {
+    display: block; -webkit-line-clamp: unset; overflow: visible; white-space: normal;
+    overflow-wrap: anywhere; grid-row: 2; grid-column: 1; width: 100%;
+    font-size: 10.5px; line-height: 1.34; text-align: center;
+  }
   #menu[data-tab=army] .item.cmd small, #menu[data-tab=siege] .item.cmd small { display: none; }
-  body.compact #menu[data-tab=army] .item.cmd, body.compact #menu[data-tab=siege] .item.cmd { width: 50px !important; }
-  body.compact #menu[data-tab=army] .item.cmd i { font-size: 16px; } body.compact #menu[data-tab=army] .item.cmd span { font-size: 8px; }
+  body.compact #menu[data-tab=army] .item.cmd, body.compact #menu[data-tab=siege] .item.cmd {
+    width: 58px !important; min-height: 52px; padding: 4px 3px;
+  }
+  body.compact #menu[data-tab=army] .item.cmd[data-cmd="pin"], body.compact #menu[data-tab=siege] .item.cmd[data-cmd="pin"] { width: 72px !important; }
+  html:not([lang=ar]) body.compact #menu[data-tab=army] .item.cmd, html:not([lang=ar]) body.compact #menu[data-tab=siege] .item.cmd { min-height: 61px; }
+  body.compact #menu[data-tab=army] .item.cmd i, body.compact #menu[data-tab=siege] .item.cmd i { font-size: 16px; }
+  body.compact #menu[data-tab=army] .item.cmd span, body.compact #menu[data-tab=siege] .item.cmd span { font-size: 9.5px; }
   #menu[data-tab=army] .item:not(.cmd), #menu[data-tab=siege] .item:not(.cmd) { width: 104px; } body.compact #menu[data-tab=army] .item:not(.cmd), body.compact #menu[data-tab=siege] .item:not(.cmd) { width: 80px; }
-  #selbar button.form { margin-top: 4px; }
+
+  #selbar button.form .formation-label { font-weight: 700; white-space: nowrap; }
   #on-ready { display: block; width: 100%; margin: 8px 0 2px; padding: 10px 18px; border-radius: 12px; border: 1px solid #c9674f; background: #8a3220; color: #fff3dc; font-size: 16px; font-weight: 700; }
   #on-ready.war { background: #3e5a2a; border-color: #7fb06a; }
   #on-ready-why { margin: 2px 0 10px; color: #e8d6b0; }
   #wallpad { display: flex; flex-wrap: wrap; gap: 4px; justify-content: center; margin: 4px 0; } #wallpad button { min-width: 38px; height: 34px; font-size: 17px; border-radius: 9px; background: #4a3a24; border: 1px solid var(--line); color: #f3e6c8; }
   body.compact #wallpad button { min-width: 32px; height: 28px; font-size: 14px; }
+  #wall-chain-open, #wall-chain button { min-height: 44px; padding: 5px 8px; border: 1px solid var(--line); border-radius: 9px; color: #fff1d4; background: #594126; }
+  #wall-chain-open:not([hidden]) { display: block; width: 100%; margin: 4px 0; }
+  #wall-chain:not([hidden]) { display: grid; gap: 4px; margin: 4px 0; }
+  #wall-chain .chain-row { display: flex; gap: 4px; justify-content: center; }
+  #wall-chain .chain-row > button { flex: 1; }
+  #wall-chain .chain-directions { direction: ltr; }
+  #wall-chain button[aria-pressed=true] { color: #24180f; background: #e6c378; border-color: #e6c378; }
+  #wall-chain button:disabled { opacity: .52; }
+  #defense-spot:not([hidden]) { padding: 4px 9px; min-height: 30px; margin: 3px 0; border: 1px solid var(--gold); border-radius: 8px; color: var(--gold); background: #382b1d; }
+  #place.defense-coach:not(.wall-chain-mode) #wallpad { display: flex; gap: 3px; flex-wrap: nowrap; }
+  #place.defense-coach #wallpad button { flex: 1; min-width: 0; padding: 0 3px; }
+  #place.defense-coach #wall-advice-actions { display: flex; gap: 5px; justify-content: center; }
+  #place.defense-coach #wall-advice-actions > button:not([hidden]) { flex: 1; width: auto; min-height: 31px; padding: 3px 5px; margin: 4px 0 0; font-size: 12.5px; white-space:nowrap; }
+  #place.defense-coach #wallpad [data-wn] { font-size: 0; }
+  #place.defense-coach #wallpad [data-wn]::after { font-size: 14px; }
+  #place.defense-coach #wallpad [data-wn="left"]::after { content:"←"; }
+  #place.defense-coach #wallpad [data-wn="up"]::after { content:"↑"; }
+  #place.defense-coach #wallpad [data-wn="down"]::after { content:"↓"; }
+  #place.defense-coach #wallpad [data-wn="right"]::after { content:"→"; }
+  #place.defense-coach #wallpad [data-wn="shorter"]::after { content:"−"; }
+  #place.defense-coach #wallpad [data-wn="longer"]::after { content:"+"; }
+  #place.defense-coach #wallpad [data-wn="turn"]::after { content:"↻"; }
+  #place.wall-chain-mode #place-info { display:none; }
+  #place.wall-chain-mode #wall-chain button { min-height:40px; white-space:nowrap; font-size:13px; }
+  body.compact #place.wall-chain-mode #wall-chain button { min-height:37px; padding:3px 4px; font-size:11px; }
+  #wall-chain-count { align-self: center; min-width: 26px; text-align: center; font-weight: 700; }
   /* b79: the camera buttons sit high on the side, clear of the bottom menu on every screen */
   #camctl, body.compact #camctl, body.portrait #camctl { top: calc(env(safe-area-inset-top) + 62px); bottom: auto; transform: none; }
   body.compact #camctl button { width: 34px; height: 34px; font-size: 15px; }
@@ -383,9 +490,73 @@
   body.compact #menu[data-tab=army] .item:not(.cmd), body.compact #menu[data-tab=siege] .item:not(.cmd) { width: 112px; }
   #menu[data-tab=army] .item:not(.cmd) span, #menu[data-tab=siege] .item:not(.cmd) span { font-size: 11.5px; -webkit-line-clamp: 2; white-space: normal; }
   body.compact #menu[data-tab=army] .item:not(.cmd) span, body.compact #menu[data-tab=siege] .item:not(.cmd) span { font-size: 10px; }
+  /* Mobile recruitment cards: put the complete, wrapped name beside the portrait and costs on their own row. */
+  body.compact #menu[data-tab=army] .item.tr:not(.cmd), body.compact #menu[data-tab=siege] .item.tr:not(.cmd) {
+    width: 93px; height: max-content; min-height: 47px; box-sizing: border-box; align-self: center;
+    grid-template-columns: 27px minmax(0, 1fr); grid-auto-rows: auto; column-gap: 3px; row-gap: 2px;
+    padding: 3px 4px; align-content: center; align-items: center;
+  }
+  body.compact #menu[data-tab=army] .item.tr:not(.cmd) :is(i,img.pt), body.compact #menu[data-tab=siege] .item.tr:not(.cmd) :is(i,img.pt) {
+    grid-column: 1; grid-row: 1; width: 27px; height: 27px; margin: 0; text-align: center; align-self: center;
+  }
+  body.compact #menu[data-tab=army] .item.tr:not(.cmd) > span, body.compact #menu[data-tab=siege] .item.tr:not(.cmd) > span {
+    grid-row: 1; grid-column: 2; font-size: 9.7px; line-height: 1.32; overflow-wrap: anywhere;
+  }
+  body.compact #menu[data-tab=army] .item.tr:not(.cmd) > small, body.compact #menu[data-tab=siege] .item.tr:not(.cmd) > small {
+    grid-column: 1 / -1; justify-self: stretch; text-align: center; white-space: normal; font-size: 8.2px; line-height: 1.15;
+  }
+  /* Long French compound names also get two readable lines. */
+  html[lang=fr] body.compact #menu[data-tab=army] .item.tr:not(.cmd), html[lang=fr] body.compact #menu[data-tab=siege] .item.tr:not(.cmd) { width: 112px; }
   #treebtn.off { opacity: .45; text-decoration: line-through; }
   #info .chop { margin-top: 6px; display: flex; gap: 5px; flex-wrap: wrap; } #info .chop button { flex: 1; padding: 6px; border-radius: 9px; background: #5a3d1f; color: #f3e6c8; border: 1px solid var(--line); }
-  .studio-retry { position: absolute; bottom: 3vh; color: #f8e8cd; background: #2d251b; padding: 8px 12px; border: 1px solid #b47e50; border-radius: 6px; }
+/* Private device review. The previous app stays unchanged outside .device-review. */
+.device-review [hidden]{display:none!important}
+#review-tools,#review-settings,#review-lab,#review-tip,#review-shortcuts,#review-charge{display:none}
+.device-review #review-tools:not([hidden]){position:fixed;top:62px;right:8px;display:flex;z-index:15;gap:5px;max-width:calc(100% - 16px);direction:rtl;}
+.device-review .rv-button{min-height:36px;padding:6px 9px;border-radius:8px;border:1px solid #b98c47;background:#2f2418;color:#fff0ce;font:700 12px system-ui;cursor:pointer;line-height:1.2}
+.device-review .rv-button:focus-visible{outline:2px solid #ffdf8c;outline-offset:2px}
+.device-review .rv-button[aria-pressed=true]{background:#e3bd77;color:#25190c}
+.device-review #review-settings:not([hidden]),.device-review #review-lab:not([hidden]){display:grid;position:fixed;z-index:66;inset:auto 14px 14px auto;width:min(470px,calc(100% - 28px));box-sizing:border-box;max-height:calc(100dvh - 28px);overflow:auto;padding:18px;gap:9px;border-radius:15px;border:1px solid #b98c47;background:#292016;color:#f6e5c4;box-shadow:0 12px 48px #18130cb0;text-align:start}
+.device-review #review-settings h2,.device-review #review-lab h2{color:#efcc88;font:800 clamp(17px,3.5vw,26px) system-ui;margin:0}
+.device-review #review-settings p,.device-review #review-lab p{margin:0;font:14px/1.5 system-ui}
+.device-review .rv-line{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.device-review .rv-label{font:700 13px system-ui;color:#e7bc74}
+.device-review #review-lab:not([hidden]){inset:50% auto auto 50%;transform:translate(-50%,-50%)}
+.device-review #review-tip:not([hidden]){display:block;position:fixed;z-index:80;max-width:calc(100% - 26px);left:50%;bottom:20px;transform:translateX(-50%);padding:8px 11px;border-radius:9px;background:#2f2418;color:#fff0ce;text-align:center}
+.review-pc #dock{left:auto;right:8px;bottom:12px;width:270px;max-width:34vw;gap:7px;max-height:66vh;}
+.review-pc #tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;background:#251b12d9;padding:6px;border-radius:9px;overflow:visible}
+.review-pc #tabs button{min-height:32px;padding:4px;}
+.review-pc #tabs button.fold{display:none}
+.review-pc #menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:5px;background:#241c12e8;width:100%;box-sizing:border-box;max-height:clamp(102px,37vh,420px);overflow:auto;align-items:start}
+.review-pc #menu .item{width:100%;min-width:0;height:78px;min-height:75px;line-height:1.15;overflow:hidden;overflow-wrap:anywhere;padding:4px}
+.review-pc.review-fold #dock{display:none}
+.review-pc #camctl{right:288px;bottom:12px;gap:3px}
+.review-pc #camctl button{height:32px;width:33px;font-size:15px}
+.review-pc{--rv-map:clamp(115px,min(18vw,35vh),240px)}
+body.device-review.review-pc #mini{width:var(--rv-map);height:auto;aspect-ratio:1/1}
+.review-pc.selon #mapwrap{visibility:visible}
+body.device-review.review-pc.selon #selbar{top:calc(max(8px,env(safe-area-inset-top)) + 108px + var(--rv-map));width:132px;max-height:calc(100dvh - 128px - var(--rv-map));overflow:auto}
+.review-pc #toast{left:14px;max-width:min(260px,34vw);transform:none;bottom:14px;}
+.review-pc #place{right:8px;top:110px;max-height:calc(100dvh - 122px);z-index:20;}
+.review-pc:has(#place.on) #dock{visibility:hidden}
+.review-pc #info{right:8px;top:110px;z-index:20;}
+.review-pc #review-shortcuts:not([hidden]){display:block;white-space:normal;font:12px/1.5 system-ui;color:#f9e8cc}
+.review-touch #review-tools:not([hidden]){position:fixed;inset:auto 6px max(5px,env(safe-area-inset-bottom));display:flex;flex-wrap:nowrap;justify-content:center;z-index:18;max-width:none;direction:rtl}
+.review-touch #review-tools .rv-button{min-height:43px;flex:1;max-width:112px;padding:4px 3px}
+.review-touch #review-fold,.review-touch #review-full,.review-touch #review-army-map{display:none}
+.review-pc #review-move,.review-pc #review-attack,.review-pc #review-defend,.review-pc #review-build{display:none}
+body.device-review.review-touch #dock{bottom:calc(max(5px,env(safe-area-inset-bottom)) + 48px);}
+.review-touch:not(.review-panel-open) #dock{display:none}
+.review-touch #place{max-height:calc(100dvh - 102px);z-index:19;}
+.review-touch #review-settings:not([hidden]){bottom:54px;max-height:calc(100dvh - 72px);}
+.device-review:has(#start.on) #review-tools,.device-review:has(#loading[style*="display: none"]):has(#review-lab:not([hidden])) #review-tools{display:none!important}
+.device-review:has(#start.on) #review-settings{bottom:12px;padding:13px;z-index:66}
+.device-review #start .card{max-height:calc(100dvh - 18px);overflow:auto}
+.device-review #review-charge:not([hidden]){display:block;position:fixed;z-index:25;left:50%;transform:translateX(-50%);bottom:75px;color:#54280e;background:#f0c163;font-size:16px}
+.review-large #qbhud{top:101px;max-width:calc(100% - 24px);white-space:normal;text-align:center;justify-content:center;}
+.review-large #review-defend,.review-large #review-build,.review-large #menu [data-cmd=many],.review-large #menu [data-cmd=hold],.review-large #menu [data-cmd=reinf],.review-large #menu [data-raise]{display:none!important}
+@media(max-height:490px){.device-review #review-settings:not([hidden]){max-height:calc(100dvh - 20px);width:min(310px,44vw);padding:9px}.device-review #review-settings p,.device-review #review-lab p{font-size:12px}.device-review #review-settings h2{font-size:17px}.review-pc #menu{max-height:30vh}.review-touch #review-settings:not([hidden]){width:min(300px,calc(100% - 25px));max-height:calc(100dvh - 60px)}}
+@media(max-width:500px){.review-pc #dock{max-width:46vw}.review-pc #camctl{right:48vw}.review-pc{--rv-map:115px}.device-review #review-settings:not([hidden]){padding:11px}.review-touch #review-tools .rv-button{font-size:11px}.review-large #qbhud{top:90px}}
 </style>
 <style data-fx="themevars">:root{--bg1:#F4F5F7;--bg2:#FFFFFF;--bg:#F4F5F7;--card:#FFFFFF;--sf:#FFFFFF;--line:#DDE1E8;
  --txt:#15181D;--dim:#5A6270;--mut:#5A6270;--acc:#4C7A00;--onacc:#FFFFFF;--teal:#0F766E;
@@ -400,7 +571,18 @@
  --glass:var(--glass);color-scheme:dark}
 :root[data-theme="light"]{--bg1:#F4F5F7;--bg2:#FFFFFF;--bg:#F4F5F7;--card:#FFFFFF;--sf:#FFFFFF;
  --line:#DDE1E8;--txt:#15181D;--dim:#5A6270;--mut:#5A6270;--acc:#4C7A00;--onacc:#FFFFFF;--teal:#0F766E;color-scheme:light}</style>
-<style data-fx="dayframe">/* day theme: the page is a tinted off-white so a white card reads as a card, and every tile and   stage carries a line heavy enough to survive a phone screen at arm's length */html[data-theme="light"]{--bg:#E6E9EF}[data-theme="light"] .stage{background:#fff;border-color:#AEB7C6;box-shadow:0 10px 28px rgba(16,24,40,.12)}[data-theme="light"] .stage-frame{background:#fff}[data-theme="light"] .b2-c .b2-art{background:#fff;border:2px solid #AEB7C6}/* text that was hardcoded for a dark card and went invisible on a white one: measured at a   contrast ratio of 1.59 on a game page and 1.69 on the active category chip */[data-theme="light"] .b2-ctl .ctrl{color:#2A2F3A}[data-theme="light"] .b2-ch.on b{color:inherit}/* the stage bar sits on a dark gradient in both themes, so its text is light in both */.stage-bar .stage-title,.stage-bar .chip{color:#F2EFFA}</style></head>
+<style data-fx="dayframe">/* day theme: the page is a tinted off-white so a white card reads as a card, and every tile and   stage carries a line heavy enough to survive a phone screen at arm's length */html[data-theme="light"]{--bg:#E6E9EF}[data-theme="light"] .stage{background:#fff;border-color:#AEB7C6;box-shadow:0 10px 28px rgba(16,24,40,.12)}[data-theme="light"] .stage-frame{background:#fff}[data-theme="light"] .b2-c .b2-art{background:#fff;border:2px solid #AEB7C6}/* text that was hardcoded for a dark card and went invisible on a white one: measured at a   contrast ratio of 1.59 on a game page and 1.69 on the active category chip */[data-theme="light"] .b2-ctl .ctrl{color:#2A2F3A}[data-theme="light"] .b2-ch.on b{color:inherit}/* the stage bar sits on a dark gradient in both themes, so its text is light in both */.stage-bar .stage-title,.stage-bar .chip{color:#F2EFFA}</style>
+<style>
+#castle-recovery{padding:.7rem;margin:.45rem 0 .65rem;border:1px solid #aa8c58;border-radius:.55rem;background:#312819;text-align:start}
+#castle-recovery h3,#castle-recovery p{margin:.3rem 0 .55rem}
+.castle-recovery-actions{display:flex;gap:.45rem;flex-wrap:wrap}
+.castle-recovery-actions button{min-height:40px;padding:.4rem .6rem;border:1px solid #937044;border-radius:.35rem;background:#41321e;color:#fff5df;cursor:pointer;text-align:start}
+.castle-recovery-actions button:hover{background:#564126}
+.castle-recovery-actions button:focus-visible{outline:2px solid #f5d58d;outline-offset:2px}
+.castle-recovery-actions #recovery-continue-online{background:#d5b36a;color:#25190d;border-color:#e4c37a;font-weight:700}
+.castle-recovery-actions button:disabled{opacity:.6;cursor:wait}
+</style>
+</head>
 <body>
 <div id="jserr"></div>
 <script>
@@ -432,66 +614,42 @@
 (() => {
   const splash = document.getElementById('studio-splash');
   const params = new URLSearchParams(location.search);
-  if (params.has('mode') || location.hash === '#battle') return;
+  if (params.has('large-battle') || params.has('mode') || location.hash === '#battle') return;
   try {
     if (sessionStorage.getItem('boxgames-splash-v1') || sessionStorage.getItem('introSeen') || sessionStorage.getItem('resume')) return;
+    sessionStorage.setItem('boxgames-splash-v1', '1');
   } catch (_) { return; }
   window.__boxgamesSplash = 'pending';
   splash.hidden = false;
   // the bar fills over three seconds; the brand leaves once those have passed and the game has loaded
   // the bar runs the whole width, from start to end: it waits short of the end until the game has loaded,
   // then fills to 100% and holds a moment before the opening film
-  const bar = splash.querySelector('.studio-load i'), pct = splash.querySelector('.studio-pct');
-  const t0 = performance.now();
-  let shown = 0, completing = false;
-  const paintProgress = (n) => {
-    if (bar) bar.style.width = n + '%';
-    if (pct) pct.textContent = n + '%';
-  };
-  const done = () => {
-    splash.remove();
-    window.__boxgamesSplash = 'done';
-    try { sessionStorage.setItem('boxgames-splash-v1', '1'); } catch (_) {}
-  };
-  const finish = () => {
-    if (completing || !window.__gameReady) return;
-    completing = true;
-    clearTimeout(retryAt);
-    const retry = splash.querySelector('.studio-retry');
-    if (retry) retry.remove();
-    setTimeout(() => {
-      paintProgress(100);
-      setTimeout(() => {
-        window.__boxgamesSplash = 'starting';
-        document.dispatchEvent(new Event('boxgames-splash-done'));
-        const t1 = performance.now();
-        const leave = () => {
-          if (!window.__introDrawn && performance.now() - t1 < 3000) { requestAnimationFrame(leave); return; }
-          if (matchMedia('(prefers-reduced-motion: reduce)').matches) { done(); return; }
-          splash.classList.add('leaving');
-          setTimeout(done, 260);
-        };
-        requestAnimationFrame(leave);
-      }, 300);
-    }, Math.max(0, 3000 - (performance.now() - t0)));
-  };
-  const retryAt = setTimeout(() => {
-    if (window.__gameReady) { finish(); return; }
-    const button = document.createElement('button');
-    const ar = (params.get('lang') || document.documentElement.lang) === 'ar';
-    button.className = 'studio-retry';
-    button.textContent = ar ? 'التحميل طول. حاول تاني' : 'Loading is taking too long. Retry';
-    button.onclick = () => location.reload();
-    splash.append(button);
-  }, 45000);
-  document.addEventListener('saladin-game-ready', finish, { once: true });
+  const bar = splash.querySelector('.studio-load i'), pct = splash.querySelector('.studio-pct'), t0 = performance.now();
+  let shown = 0, fullAt = 0;
   const step = () => {
-    if (window.__gameReady) { finish(); return; }
-    const t = (performance.now() - t0) / 3000;
-    const real = Math.min(0.97, Math.max(window.__loadP || 0, Math.min(0.6, t * 0.45)));
+    const now = performance.now(), t = (now - t0) / 3000, ready = !!window.__gameReady || t >= 6;
+    // it counts from the first frame: never ahead of the real loading, never faster than 0→100 in about
+    // three seconds, and while the last slice of loading runs it creeps on instead of standing still
+    const real = ready ? 1 : Math.min(0.97, Math.max(window.__loadP || 0, Math.min(0.6, t * 0.45)));
     const goal = Math.min(real, Math.max(t, 0.01));
-    shown = Math.min(0.99, Math.max(shown + 0.002, shown + (goal - shown) * 0.25));
-    paintProgress(Math.max(1, Math.round(shown * 100)));
+    shown = Math.min(1, Math.max(shown + 0.002, shown + (goal - shown) * 0.25));
+    if (!ready) shown = Math.min(shown, 0.99);
+    if (bar) bar.style.width = (shown * 100).toFixed(1) + '%';
+    if (pct) pct.textContent = Math.max(1, Math.round(shown * 100)) + '%';
+    if (shown >= 1 && !fullAt) fullAt = now;
+    if (fullAt && now - fullAt > 300 && t >= 1) {
+      // the film starts UNDER the brand, and the brand leaves only once the film's first frames are drawn,
+      // so no bare screen (the game's buttons over an empty land) shows between the two
+      window.__boxgamesSplash = 'done'; document.dispatchEvent(new Event('boxgames-splash-done'));
+      const t1 = performance.now();
+      const leave = () => {
+        if (!window.__introDrawn && performance.now() - t1 < 3000) { requestAnimationFrame(leave); return; }
+        if (matchMedia('(prefers-reduced-motion: reduce)').matches) { splash.remove(); return; }
+        splash.classList.add('leaving'); setTimeout(() => splash.remove(), 300);
+      };
+      requestAnimationFrame(leave);
+      return;
+    }
     requestAnimationFrame(step);
   };
   requestAnimationFrame(step);
@@ -501,9 +659,20 @@
 <script>try { var lg = (new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang') || (navigator.language || 'ar').slice(0, 2)); if (lg !== 'ar') document.querySelectorAll('#loading .ld-bg, #loading .ld-art').forEach(function (e) { e.style.backgroundImage = 'url(img/logo-en.jpg)'; }); } catch (_) {}</script>
 <div id="bar"></div>
 <div id="tools"><button id="mute">🔊</button><button id="speed">×1</button><button id="help">?</button><button id="setbtn">⚙</button><button id="medalbtn">🏅</button><button id="pausebtn">⏸</button><button id="gift">🎁</button><button id="cinebtn" style="display:none">🎥</button></div>
-<div id="pause"><div class="card"><h2 data-i18n="paused">اللعبة واقفة</h2><button class="go" id="p-resume" data-i18n="resume">كمّل</button><div class="prow"><button id="p-move" class="trainonly" data-i18n="trMove">🏰 انقل القلعة للعبة</button><button id="p-moveon" class="trainonly" data-i18n="trMoveOn">🌍 انقل للأونلاين</button><button id="p-trnew" class="trainonly" data-i18n="trNew">ابدأ تدريب جديد</button><button id="p-save" data-i18n="saveGame">احفظ اللعبة</button><button id="p-help" data-i18n="help">إزاي ألعب؟</button><button id="p-exit" data-i18n="mainMenu">🏠 القايمة الرئيسية</button></div><p class="note" data-i18n="autoSave"></p></div></div>
-<div id="place"><h4 id="place-name"></h4><p id="place-info"></p><p id="place-cost"></p><p id="place-hint"></p><p id="place-why"></p>
+<div id="render-recovery" hidden><div class="recovery-card"><p id="render-recovery-status" role="status"></p><button class="go" id="render-recovery-resume" data-i18n="resume" hidden>كمّل</button><button class="go" id="render-recovery-menu" data-i18n="mainMenu">القايمة الرئيسية</button></div></div>
+<div id="pause"><div class="card"><h2 data-i18n="paused">اللعبة واقفة</h2><button class="go" id="p-resume" data-i18n="resume">كمّل</button><div class="prow"><button id="p-move" class="trainonly" data-i18n="trMove">🏰 انقل القلعة للعبة</button><button id="p-trnew" class="trainonly" data-i18n="trNew">ابدأ تدريب جديد</button><button id="p-save" data-i18n="saveGame">احفظ اللعبة</button><button id="p-help" data-i18n="help">إزاي ألعب؟</button><button id="p-exit" data-i18n="mainMenu">🏠 القايمة الرئيسية</button></div><p class="note" data-i18n="autoSave"></p><p class="note trainonly" data-i18n="trOnlineSeparate"></p></div></div>
+<dialog id="civil-guard" aria-labelledby="guard-title" aria-describedby="guard-hint">
+  <h2 id="guard-title" data-i18n="civilGuard">حماية الأهالي</h2><p id="guard-roster"></p><p id="guard-hint"></p>
+  <div class="row"><button id="guard-assign"></button><button id="guard-release" hidden></button><button id="guard-close" data-i18n="civilGuardClose">إغلاق</button></div>
+</dialog>
+<div id="place"><h4 id="place-name"></h4><p id="place-info"></p><p id="place-cost"></p><p id="place-hint"></p><p id="place-why"></p><p class="note" id="place-legend"><span style="color:#8ef2a5">■</span> <span data-i18n="pLandOk">ينفع هنا</span> <span style="color:#ff9385">■</span> <span data-i18n="pLandNo">ماينفعش هنا</span></p><p class="note" id="place-local-empty" data-i18n="pLocalEmpty" hidden>مفيش مكان صالح في الجزء الظاهر. حرّك الكاميرا أو اختار منطقة تانية.</p>
   <div id="wallpad"><button data-wn="left">⬅️</button><button data-wn="up">⬆️</button><button data-wn="down">⬇️</button><button data-wn="right">➡️</button><button data-wn="shorter">➖</button><button data-wn="longer">➕</button><button data-wn="turn">↪️</button></div>
+  <div id="wall-advice-actions"><button id="defense-spot" type="button" data-i18n="cDefenseSpot" hidden>مكان مقترح</button>
+  <button id="wall-chain-open" type="button" data-i18n="pChainOpen" hidden>كمّل السور</button></div>
+  <div id="wall-chain" hidden>
+    <div class="chain-row chain-directions"><button data-chain="left" type="button" data-i18n="pChainLeft">شمال</button><button data-chain="straight" type="button" data-i18n="pChainStraight">مستقيم</button><button data-chain="right" type="button" data-i18n="pChainRight">يمين</button></div>
+    <div class="chain-row"><button data-chain="gate" type="button" data-i18n="pChainGate">بوابة</button><button data-chain="less" type="button" data-i18n="pChainLess">− قطعة</button><output id="wall-chain-count" aria-live="polite">1</output><button data-chain="more" type="button" data-i18n="pChainMore">+ قطعة</button></div>
+  </div>
   <div class="row"><button class="ok" id="place-ok" data-i18n="buildHere">ابني هنا</button><button id="place-no" data-i18n="cancel">إلغاء</button></div></div>
 <div id="info"></div>
 <div id="lcol"><div id="goal"></div><div id="coach"><p id="coach-why"></p><div class="crow"><button id="coach-show" class="go2"></button><button id="coach-skip"></button></div></div><div id="mapwrap"><canvas id="mini"></canvas><div class="row"><button id="see-home" data-i18n="viewHome">قلعتي</button><button id="see-foe" class="foe" data-i18n="viewEnemy">العدو</button></div></div></div>
@@ -511,9 +680,9 @@
 <div id="cinebar"><b data-i18n="bView">طور المعركة</b> <span id="cine-n"></span><button id="cine-x" data-i18n="cineX">✕ إلغاء</button></div>
 <div id="result"><div class="card" id="res-card"><div id="res-ic"></div><h2 id="res-h"></h2><p id="res-p"></p><ul id="res-lines"></ul><p id="res-taunt"></p><div id="res-ads"></div><button class="go" id="res-go" data-i18n="bGo">كمّل</button></div></div>
 <div id="adfake"><b></b></div>
-<div id="settings"><div class="card"><h2 data-i18n="settings">الإعدادات</h2><h4 data-i18n="language">اللغة</h4><div class="langs" id="langs"></div><h4 data-i18n="sound">الصوت</h4><div class="langs" id="set-sound"></div><h4 data-i18n="quality">جودة الرسوم</h4><div class="langs" id="set-q"></div><h4 data-i18n="uiSize">حجم الأزرار</h4><div class="langs" id="set-ui"></div><h4 data-i18n="orient">وضع الشاشة</h4><div class="langs" id="set-orient"></div><h4 data-i18n="smooth">السلاسة والبطارية</h4><div class="langs" id="set-fps"></div><div class="langs"><button type="button" id="policy-link"></button></div><button class="go" id="set-close" data-i18n="close">قفل</button></div></div>
+<div id="settings"><div class="card"><h2 data-i18n="settings">الإعدادات</h2><p class="note" id="set-difficulty" hidden></p><h4 data-i18n="language">اللغة</h4><div class="langs" id="langs"></div><h4 data-i18n="sound">الصوت</h4><div class="langs" id="set-sound"></div><h4 data-i18n="quality">جودة الرسوم</h4><div class="langs" id="set-q"></div><h4 data-i18n="uiSize">حجم الأزرار</h4><div class="langs" id="set-ui"></div><h4 data-i18n="orient">وضع الشاشة</h4><div class="langs" id="set-orient"></div><h4 data-i18n="smooth">السلاسة والبطارية</h4><div class="langs" id="set-fps"></div><section id="story-settings" hidden><h4 data-i18n="storySetting">تذكير القصة يوميًا</h4><div class="langs"><button type="button" id="story-toggle"></button><button type="button" id="story-test" data-i18n="storyTest">جرّب إشعار</button><button type="button" id="story-permission" data-i18n="storyAndroid" hidden>إعدادات إشعارات أندرويد</button></div><p class="note" id="story-status" role="status"></p><p class="note" id="story-test-status" role="status" hidden></p></section><div class="langs"><button type="button" id="policy-link"></button></div><button class="go" id="set-close" data-i18n="close">قفل</button></div></div>
 <div id="intro"><div class="lb top"></div><div class="lb bot"></div>
-<div id="intro-tap"><img class="logo-img" id="intro-logo" src="img/logo-ar.jpg?v=6c93770397" alt="صلاح الدين"><span data-i18n="tapStart">اضغط للبدء</span></div>
+<div id="intro-tap"><img class="logo-img" id="intro-logo" src="img/logo-ar.jpg" alt="صلاح الدين"><span data-i18n="tapStart">اضغط للبدء</span></div>
 <p id="intro-line"></p>
 <div id="intro-title"><h1 data-i18n="title">صلاح الدين</h1><p data-i18n="inSub">ابنِ قلعتك · جهّز جيشك · احمِ أرضك</p></div>
 <button id="intro-skip" data-i18n="skip">تخطي ⏭</button></div>
@@ -521,25 +690,53 @@
 <div id="selbar"></div><div id="selbox"></div>
 <div id="medals"><div class="card"><h2 data-i18n="mdTitle">المهام والنياشين</h2><h4 data-i18n="mdDaily">مهام النهارده</h4><div id="md-daily"></div><h4 data-i18n="mdMedals">النياشين</h4><div id="md-medals"></div><button class="go" id="md-close" data-i18n="close">قفل</button></div></div>
 <div id="online"><div class="card"><h2 data-i18n="mmOnline">أونلاين</h2><div id="on-body"></div><button class="go alt" id="on-back" data-i18n="back">↩ رجوع</button></div></div>
-<div id="qb"><div class="card"><h2 data-i18n="qbArmy">كوّن جيشك</h2><p id="qb-left"></p><div id="qb-list"></div><button class="go" id="qb-go" data-i18n="qbBegin">ابدأ المعركة</button><button class="go alt" id="qb-back" data-i18n="back">↩ رجوع</button></div></div>
+<div id="qb"><div class="card"><h2 id="reserve-heading" data-i18n="qbArmy">كوّن جيشك</h2><p id="qb-left"></p><div id="qb-list"></div><button class="go" id="qb-go" data-i18n="qbBegin">ابدأ المعركة</button><button class="go alt" id="qb-back" data-i18n="back">↩ رجوع</button></div></div>
 <div id="qbend"><div class="card"><h2 id="qbend-h"></h2><p id="qbend-p"></p><div class="prow"><button id="qbend-again" data-i18n="qbAgain">معركة تانية</button><button id="qbend-menu" data-i18n="qbMenu">القايمة</button></div></div></div>
 <div id="camctl"><button data-cam="in">＋</button><button data-cam="out">－</button><button data-cam="left">⟲</button><button data-cam="right">⟳</button><button data-cam="reset">🎯</button><button id="treebtn" title="">🌲</button></div>
 <div id="banner"><b></b><span></span></div>
 <div id="bigfloat"></div>
 <div id="tut"><div class="card"><div id="tut-ic"></div><h3 id="tut-h"></h3><p id="tut-p"></p><div id="tut-dots"></div><div class="row"><button id="tut-skip"></button><button id="tut-next" class="go2"></button></div></div></div>
+<div id="review-tools" hidden>
+  <button class="rv-button" id="review-full" data-i18n="rvFull">ملء الشاشة</button>
+  <button class="rv-button" id="review-fold" aria-expanded="true" data-i18n="rvFold">لوحة الأوامر</button>
+  <button class="rv-button" id="review-army-map" data-i18n="rvGoArmy">مكان الجيش</button>
+  <button class="rv-button" id="review-move" data-i18n="rvMove">تحرّك</button>
+  <button class="rv-button" id="review-attack" data-i18n="rvAttack">هجوم</button>
+  <button class="rv-button" id="review-defend" data-i18n="rvDefend">دفاع</button>
+  <button class="rv-button" id="review-build" data-i18n="rvBuild">بناء</button>
+  <button class="rv-button" id="review-guide" data-i18n="rvDevice">الشكل والتحكم</button>
+</div>
+<div id="review-settings" hidden>
+  <h2 data-i18n="rvTitle">صلاح الدين: نسخة التجربة</h2>
+  <p data-i18n="rvPrivate">اختبار خاص أوفلاين. حفظ اللعبة الأصلية والأونلاين مش هيتغيروا.</p>
+  <div class="rv-line"><span class="rv-label" data-i18n="rvDevice">الشكل والتحكم</span><button class="rv-button" data-rv-mode="auto" data-i18n="rvAuto">تلقائي</button><button class="rv-button" data-rv-mode="pc" data-i18n="rvPc">كمبيوتر</button><button class="rv-button" data-rv-mode="touch" data-i18n="rvTouch">لمس</button></div>
+  <div class="rv-line"><span class="rv-label" data-i18n="rvGraphics">الجرافيك</span><button class="rv-button" data-rv-picture="balanced" data-i18n="rvBalanced">متوازن</button><button class="rv-button" data-rv-picture="quality" data-i18n="rvHigh">تفاصيل أعلى</button></div>
+  <div id="review-shortcuts" data-i18n="rvShortcuts">WASD / الأسهم للتحريك · Q/E للدوران · البكرة للتقريب · اسحب بالماوس للتحديد، Shift للإضافة · Ctrl+1–9 للحفظ، 1–9 للاستدعاء.</div>
+  <button id="review-settings-close" class="rv-button" data-i18n="close">قفل</button>
+</div>
+<div id="review-lab" hidden>
+  <h2 data-i18n="rvLab">المعركة الكبرى</h2>
+  <p data-i18n="rvLabHint">اختبار معركة أوفلاين. اختار عدد الوحدات الفعلية لكل طرف. الأكبر مجرد اختبار، ولو الحركة تقيلة جرّب عدد أقل أو جرافيك متوازن. المعركة دي مابتكتبش في الحفظ.</p>
+  <div class="rv-line" dir="ltr"><button class="rv-button" data-rv-size="160">160 × 2</button><button class="rv-button" data-rv-size="320">320 × 2</button><button class="rv-button" data-rv-size="480">480 × 2</button><button class="rv-button" data-rv-size="640">640 × 2</button></div>
+  <button class="rv-button" id="review-lab-back" data-i18n="back">رجوع</button>
+</div>
+<div id="review-tip" role="status" hidden></div>
+<button id="review-charge" class="rv-button" hidden data-i18n="rvCharge">ابدأ الاشتباك</button>
+
 <div id="stock"><div id="stock-list"></div></div>
 <div id="toast"></div><div id="trainbadge" data-i18n="trBadge">🎓 تدريب: مفيش أعداء بيهجموا</div>
 <div id="labels"></div>
 <div id="dock"><div id="tabs"></div><div id="menu"></div></div>
 <div id="start"><div class="card"><button class="gear" id="start-set">⚙</button><button class="gear medalg" id="start-medals">🏅</button>
-  <img class="logo-img menu-logo" id="menu-logo" src="img/logo-ar.jpg?v=6c93770397" alt="صلاح الدين">
+  <img class="logo-img menu-logo" id="menu-logo" src="img/logo-ar.jpg" alt="صلاح الدين">
   <div id="mm">
     <button class="go cont" id="cont" style="display:none"><span data-i18n="continueGame">كمّل اللعبة المحفوظة</span><small id="cont-sub"></small></button>
     <button class="mm" id="mm-new"><i>🏰</i><b data-i18n="mmNew">لعبة قلعة جديدة</b><small data-i18n="mmNewSub">ابني قلعتك واقتصادك ودافع عن أرضك</small></button>
+    <button class="mm" id="mm-large" hidden><i>⚔</i><b data-i18n="rvLab">المعركة الكبرى</b><small data-i18n="rvLabSub">اختبر الحجم اللي الكمبيوتر يستحمله</small></button>
     <button class="mm" id="mm-online"><i>🌍</i><b data-i18n="mmOnline">أونلاين</b><small data-i18n="mmOnlineSub">قلعتك في العالم، الناس تهجم عليك وانت تهجم عليهم</small></button>
     <button class="mm" id="mm-train"><i>🎓</i><b data-i18n="mmTrain">وضع التدريب</b><small id="mm-train-sub" data-i18n="mmTrainSub">اتعلم اللعبة خطوة بخطوة من غير أعداء، واحفظ قلعتك وانقلها</small></button>
     <button class="mm" id="mm-qb"><i>⚔️</i><b data-i18n="modeBattle">معركة سريعة</b><small data-i18n="mmQbSub">اختار القادة وأرض المعركة والتحالفات</small></button>
-    <div class="mmrow"><button id="mm-medals">🏅 <span data-i18n="mmMedals">المهام</span></button><button id="mm-set">⚙ <span data-i18n="settings">الإعدادات</span></button><button id="mm-intro">🎬 <span data-i18n="mmIntro">الدخلة</span></button></div>
+    <div class="mmrow"><button id="mm-reserves">⚔ <span data-i18n="mmReserves">معركة الاحتياطي</span></button><button id="mm-medals">🏅 <span data-i18n="mmMedals">المهام</span></button><button id="mm-set">⚙ <span data-i18n="settings">الإعدادات</span></button><button id="review-start-settings" hidden class="rv-button" data-i18n="rvDevice">الشكل والتحكم</button><button id="mm-intro">🎬 <span data-i18n="mmIntro">الدخلة</span></button></div>
   </div>
   <div id="newgame" style="display:none">
   <p data-i18n="intro">ابنِ قلعتك، وأطعم شعبك، واصنع سلاحك، ودافع عن أرضك قدام جيش الناحية التانية من النهر.</p>
@@ -560,7 +757,15 @@ try { var lg = new URLSearchParams(location.search).get('lang') || localStorage.
 addEventListener('error', function (e) { var l = document.querySelector('#loading .ld-txt'); if (l) l.textContent = '⚠ ' + e.message; });
 </script>
 <dialog id="delete-account" dir="auto" style="max-width:min(28rem,85vw);max-height:85vh;overflow:auto;background:#251c12;color:#f6e5ca;padding:1rem;border:1px solid #b48d5c;border-radius:.8rem"><h2></h2><p class="delete-description"></p><div class="langs"><button type="button" class="delete-yes"></button><button type="button" class="delete-web"></button><button type="button" class="delete-recovery"></button><button type="button" class="delete-cancel"></button></div><p class="delete-output" role="status"></p><input class="delete-code" aria-label="One-time deletion code" readonly hidden style="width:95%"><button type="button" class="delete-page" style="background:#3b2a18;color:#f6e5ca;border:1px solid #b48d5c;border-radius:.6rem;padding:.45rem .65rem" hidden></button></dialog>
-<script type="module" src="./realm/game.js?v=84b2f75ff6"></script>
+<script type="module">
+const route=new URL(location.href), q=route.searchParams;
+const draft=q.get('recovery-draft');
+if(q.has('recovery-draft')&&(!q.has('oncastle')||!['device','published'].includes(draft)||q.getAll('recovery-draft').length!==1||[...q.keys()].some(k=>!['oncastle','recovery-draft','map','lang'].includes(k))||route.hash)){
+  try{sessionStorage.setItem('castle-guard-notice','recovery-invalid-route');sessionStorage.setItem('openOnline','1');sessionStorage.setItem('introSeen','1');}catch{}
+  const lang=q.get('lang');route.search='';route.hash='';if(['ar','en','fr','zh','ja','id'].includes(lang))route.searchParams.set('lang',lang);
+  location.replace(route.href);
+}else import('./realm/game.js?v=b140-box-recovery3');
+</script>
 <script>(function(){var b=document.getElementById('themeBtn');if(!b)return;var L=['system','light','dark'],N={system:'System',light:'Light',dark:'Dark'};function cur(){try{return localStorage.getItem('bg_theme')||'system'}catch(e){return 'system'}}function paint(){b.textContent='Theme: '+N[cur()]}b.addEventListener('click',function(){var c=cur(),n=L[(L.indexOf(c)+1)%3];try{if(n==='system')localStorage.removeItem('bg_theme');else localStorage.setItem('bg_theme',n)}catch(e){}if(n==='system')document.documentElement.removeAttribute('data-theme');else document.documentElement.setAttribute('data-theme',n);paint();});paint();})();</script>
 </body>
 </html>

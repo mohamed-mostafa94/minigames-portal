@@ -17456,6 +17456,7 @@ function WebGLGeometries( gl, attributes, info, bindingStates ) {
 		geometries[ geometry.id ] = true;
 
 		info.memory.geometries ++;
+		info.registrations.geometries ++;
 
 		return geometry;
 
@@ -17585,6 +17586,7 @@ function WebGLGeometries( gl, attributes, info, bindingStates ) {
 	return {
 
 		get: get,
+		known: geometry => geometries[ geometry.id ] === true,
 		update: update,
 
 		getWireframeAttribute: getWireframeAttribute
@@ -17753,6 +17755,7 @@ function WebGLInfo( gl ) {
 
 	return {
 		memory: memory,
+		registrations: { geometries: 0, textures: 0 },
 		render: render,
 		programs: null,
 		autoReset: true,
@@ -18138,6 +18141,7 @@ function WebGLObjects( gl, geometries, attributes, info ) {
 
 	return {
 
+		known: geometries.known,
 		update: update,
 		dispose: dispose
 
@@ -22586,7 +22590,7 @@ function WebGLShadowMap( _renderer, _objects, _capabilities ) {
 
 		if ( visible && ( object.isMesh || object.isLine || object.isPoints ) ) {
 
-			if ( ( object.castShadow || ( object.receiveShadow && type === VSMShadowMap ) ) && ( ! object.frustumCulled || _frustum.intersectsObject( object ) ) ) {
+			if ( ( object.castShadow || ( object.receiveShadow && type === VSMShadowMap ) ) && ( ! object.frustumCulled || _frustum.intersectsObject( object ) ) && _renderer.admitSceneGeometry( object, true ) ) {
 
 				object.modelViewMatrix.multiplyMatrices( shadowCamera.matrixWorldInverse, object.matrixWorld );
 
@@ -24667,6 +24671,7 @@ function WebGLTextures( _gl, extensions, state, properties, capabilities, utils,
 				};
 
 				info.memory.textures ++;
+				info.registrations.textures ++;
 
 				// when a new instance of WebGLTexture was created, a texture upload is required
 				// even if the image contents are identical
@@ -25625,6 +25630,7 @@ function WebGLTextures( _gl, extensions, state, properties, capabilities, utils,
 
 			textureProperties.__version = texture.version;
 			info.memory.textures ++;
+			info.registrations.textures ++;
 
 		}
 
@@ -25691,6 +25697,7 @@ function WebGLTextures( _gl, extensions, state, properties, capabilities, utils,
 							attachmentProperties.__webglTexture = _gl.createTexture();
 
 							info.memory.textures ++;
+							info.registrations.textures ++;
 
 						}
 
@@ -29525,6 +29532,15 @@ class WebGLRenderer {
 		xr.addEventListener( 'sessionstart', onXRSessionStart );
 		xr.addEventListener( 'sessionend', onXRSessionEnd );
 
+		// Saladin's optional cold-geometry admission, scoped by the caller to a game-scene draw.
+		this.admitSceneGeometry = function ( object, shadow ) {
+			const limit = _this.coldSceneGeometryLimit;
+			if ( limit == null || objects.known( object.geometry ) ) return true;
+			if ( limit.remaining > 0 ) { limit.remaining --; return true; }
+			if ( ! shadow ) limit.viewDeferred = true;
+			return false;
+		};
+
 		// Rendering
 
 		this.render = function ( scene, camera ) {
@@ -29704,7 +29720,7 @@ class WebGLRenderer {
 
 				} else if ( object.isSprite ) {
 
-					if ( ! object.frustumCulled || _frustum.intersectsSprite( object ) ) {
+					if ( ( ! object.frustumCulled || _frustum.intersectsSprite( object ) ) && _this.admitSceneGeometry( object, false ) ) {
 
 						if ( sortObjects ) {
 
@@ -29726,7 +29742,7 @@ class WebGLRenderer {
 
 				} else if ( object.isMesh || object.isLine || object.isPoints ) {
 
-					if ( ! object.frustumCulled || _frustum.intersectsObject( object ) ) {
+					if ( ( ! object.frustumCulled || _frustum.intersectsObject( object ) ) && _this.admitSceneGeometry( object, false ) ) {
 
 						const geometry = objects.update( object );
 						const material = object.material;

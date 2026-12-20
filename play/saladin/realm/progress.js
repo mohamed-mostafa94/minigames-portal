@@ -1,6 +1,7 @@
 // Daily missions and medals. Kept on the phone, apart from any one game: three missions a day that
 // pay glory into a bank the castle game draws on, and medals that stay for good.
 const KEY = 'saladin-progress-1';
+const draftOnly = typeof location!=='undefined' && new URLSearchParams(location.search).has('recovery-draft');
 const DAILY_POOL = [
     { id: 'qbWin', goal: 1 }, { id: 'raised', goal: 40 }, { id: 'burnt', goal: 3 }, { id: 'built', goal: 8 },
     { id: 'castleWin', goal: 1 }, { id: 'ability', goal: 3 }, { id: 'qbWinMulti', goal: 1 }, { id: 'raised', goal: 80 },
@@ -22,7 +23,7 @@ export const MEDALS = [
 ];
 function load() {
     let d = null;
-    try { d = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { /* storage off */ }
+    try { if(!draftOnly)d = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { /* storage off */ }
     d = d || {};
     d.stats = Object.assign({ qbWin: 0, qbWin3: 0, qbWinMulti: 0, raised: 0, burnt: 0, built: 0, castleWin: 0, ability: 0, maps: {} }, d.stats || {});
     d.medals = d.medals || {};
@@ -30,7 +31,7 @@ function load() {
     return d;
 }
 let P = load();
-function save() { try { localStorage.setItem(KEY, JSON.stringify(P)); } catch (e) { /* storage off */ } }
+function save() { if(draftOnly)return; try { localStorage.setItem(KEY, JSON.stringify(P)); } catch (e) { /* storage off */ } }
 function today() { const t = new Date(); return t.getFullYear() * 10000 + (t.getMonth() + 1) * 100 + t.getDate(); }
 // the same three missions all day, new ones tomorrow
 export function daily() {
@@ -66,6 +67,7 @@ export function ready() { return daily().some(m => !m.claimed && m.have >= m.goa
 // the daily check-in: a streak of days in a row, the gift grows to the seventh day, then starts again
 const STREAK = [1, 2, 3, 4, 5, 6, 10];
 export function checkIn() {
+    if(draftOnly)return null;
     const d = today();
     if (P.lastIn === d) return null;
     const y = new Date(); y.setDate(y.getDate() - 1);

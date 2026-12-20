@@ -1,35 +1,58 @@
+import { campaignWaveDue, campaignWaveSize } from './wave-balance.js?v=b140-box-recovery3';
+import { makeReserve, enlist, deployNext, elimination } from './reserve.js?v=b140-box-recovery3';
 // صلاح الدين: ابنِ قلعتك. The castle game: a keep, peasants round the fire, workshops whose men
 // walk every load from the work to the store, walls of fired brick, and a computer lord across
 // the river who builds the same way and comes for you.
-import * as THREE from '../three.module.js?v=b11dec-a';
-import { mergeGeometries } from '../lib/BufferGeometryUtils.js';
-import * as W from './world.js?v=b90';
-import { createCrowd, createHerds } from './crowd.js?v=b90';
-import { makeBuilding, materials, setStock } from './models.js?v=b90';
+import * as THREE from '../three.module.js?v=b140-box-recovery3';
+import { mergeGeometries } from '../lib/BufferGeometryUtils.js?v=b140-box-recovery3';
+import * as W from './world.js?v=b140-box-recovery3';
+import { createCrowd, createHerds } from './crowd.js?v=b140-box-recovery3';
+import { makeBuilding, materials, setStock, releaseBuildingAssets } from './models.js?v=b140-box-recovery3';
 const SIEGE = ['mangonel', 'springald', 'ballista'];
 const BREACH = ['ram', 'ladder', 'siegetower'];
 const NEWT = ['cav', 'slinger', 'naft', 'assassin'];
-import { DEF, RES, FOODS, WEAPONS, STORE_OF, CATS, TROOPS, SIDES, TAX } from './defs.js?v=b90';
-import * as SND from './sound.js?v=b36';
-import { createHeroes } from './hero.js?v=b90web1';
-import * as PR from './progress.js?v=b68';
-import * as ON from './online.js?v=b72';
-import { createFish, createFlocks, graze, boatModel, shipModel, createWeather, cityModel, createDust, createBeasts } from './life.js?v=b90';
-import { L, LANG, LANGS, setLang, paint, dir as textDir } from './i18n.js?v=b90';
+import { DEF, RES, FOODS, WEAPONS, STORE_OF, CATS, TROOPS, SIDES, TAX } from './defs.js?v=b140-box-recovery3';
+import * as SND from './sound.js?v=b140-box-recovery3';
+import { createHeroes } from './hero.js?v=b140-box-recovery3';
+import * as PR from './progress.js?v=b140-box-recovery3';
+import * as ON from './online.js?v=b140-box-recovery3';
+import { guard as makeCastleGuard } from './castle-guard.js?v=b140-box-recovery3';
+import { draftKey, fromPublished, recoveryMap, isDraft } from './castle-recovery.js?v=b140-box-recovery3';
+import { createFish, createFlocks, graze, boatModel, shipModel, createWeather, cityModel, createDust, createBeasts } from './life.js?v=b140-box-recovery3';
+import { L, LANG, LANGS, setLang, paint, dir as textDir } from './i18n.js?v=b140-box-recovery3';
+
 function sideName(sd) { return sd && sd.leader ? L('ld_' + sd.leader) : L('l_' + (sd ? sd.style : 'cr')); }
 const bn = k => k === 'worship' ? L(S.sides[0] && S.sides[0].style === 'cr' ? 'b_church' : 'b_mosque') : L('b_' + k), rn = r => L('r_' + r), tn = t => L(SIEGE.includes(t) ? 'tr_' + t : 'tr_' + t), lordOf = st => L('l_' + st);
 const infoOf = k => { const v = L('i_' + k); return v === 'i_' + k ? '' : v; };
 
-const BUILD = 'b12';
+const BUILD = 'b140-box-recovery3';
 window.__BUILD = BUILD;
 const $ = (id) => document.getElementById(id);
 const q = new URLSearchParams(location.search);
+const ISOLATED_LARGE = q.has('large-battle');
+const RECOVERY_VIEW = !ISOLATED_LARGE && q.has('oncastle') && q.has('recovery-draft');
+const RESERVE_ONLY = !ISOLATED_LARGE && q.get('mode') === 'reserves';
+const DEVICE_REVIEW = !RESERVE_ONLY && (ISOLATED_LARGE || q.get('mode') !== 'raid');
+if (RESERVE_ONLY) document.body.classList.add('reserve-only');
+const reserveText = (ar, en) => LANG === 'ar' ? ar : en;
 // every figure on the field stands for a company of men: the counts the player reads are men
-const MEN = 50;
-const menN = n => (Math.max(0, Math.round(n)) * MEN).toLocaleString('en-US');
+const MEN = RESERVE_ONLY ? 1 : 50;
+const menN = n => (Math.max(0, Math.round(n)) * (DEVICE_REVIEW && S.qb?.large ? 1 : MEN)).toLocaleString('en-US');
 let fpsCap = 30;
 
 // ---------------------------------------------------------------- renderer and scene
+// Numeric-only diagnostic markers, consumed locally by the test shell.
+function renderProbe() {}
+const probeContactBattles = new WeakSet();
+let lastSlowProbe = -Infinity, battleStartWall = -Infinity, contactWall = -Infinity;
+let prevFrameMs = 0, prevSteps = 0, prevSimMs = 0, prevPrepMs = 0, prevRenderMs = 0, prevMeasured = false;
+addEventListener('visibilitychange', () => { prevMeasured = false; });
+let lastPanProbe = -Infinity, probeNewGeometry = 0, probeNewTexture = 0;
+function probePan(now, dx, dz) {
+    if (!S.sides[0] || document.hidden || now-lastPanProbe<1500 || Math.abs(dx)+Math.abs(dz)<0.01) return;
+    lastPanProbe=now;
+    renderProbe('PAN', [now,S.t,S.battle?.n||0,cam.tx,cam.tz,cam.dist,dx*100,dz*100]);
+}
 const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
 renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 1.75));
 renderer.setSize(innerWidth, innerHeight);
@@ -47,12 +70,63 @@ THREE.ShaderChunk.tonemapping_pars_fragment = THREE.ShaderChunk.tonemapping_pars
     }`);
 renderer.toneMapping = THREE.CustomToneMapping; renderer.toneMappingExposure = 1.24;
 renderer.outputColorSpace = THREE.SRGBColorSpace;
+const reviewSoftwareRenderer=DEVICE_REVIEW&&(()=>{try{const gl=renderer.getContext(),dbg=gl.getExtension('WEBGL_debug_renderer_info');return !!dbg&&/swiftshader|llvmpipe|software/i.test(gl.getParameter(dbg.UNMASKED_RENDERER_WEBGL));}catch(_){return false;}})();
 document.body.prepend(renderer.domElement);
+let loadSaveFence = false, loadPrepared = false;
+let recovery = 0, recoveryAttempts = 0;
+// Lower the GPU budget only after genuine context loss. This is a session flag, not a saved-game preference.
+let recoveryGraphics = false;
+try { recoveryGraphics = sessionStorage.getItem('saladin-graphics-safe-v1') === '1'; } catch (_) {}
+function rememberRecoveryGraphics() {
+    recoveryGraphics = true;
+    try { sessionStorage.setItem('saladin-graphics-safe-v1', '1'); } catch (_) {}
+}
+function applyRecoveryGraphics() {
+    if (!recoveryGraphics) return;
+    renderer.setPixelRatio(Math.min(0.85, renderer.getPixelRatio()));
+    renderer.shadowMap.enabled = false;
+}
+
+function recoveryScreen(next, key) {
+    recovery = next;
+    $('render-recovery-status').textContent = L(key);
+    $('render-recovery-resume').hidden = next !== 3;
+    $('render-recovery').hidden = false;
+    $(next === 3 ? 'render-recovery-resume' : 'render-recovery-menu').focus();
+}
+renderer.domElement.addEventListener('webglcontextlost', (event) => {
+    event.preventDefault();
+    renderProbe('LOST', [performance.now()]);
+    rememberRecoveryGraphics();
+    if (recovery !== 4) recoveryScreen(1, 'graphicsLost');
+});
+renderer.domElement.addEventListener('webglcontextrestored', () => {
+    renderProbe('RESTORE', [performance.now()]);
+    if (recovery === 1) {
+        recovery = 2; recoveryAttempts = 0;
+        try { applyRecoveryGraphics(); } catch (_) {}
+    }
+});
+$('render-recovery-resume').onclick = () => {
+    if (recovery === 3) { recovery = 0; $('render-recovery').hidden = true; }
+};
+$('render-recovery-menu').onclick = () => {
+    // Keep the save fence up during pagehide. Remove automatic jumps back into the failed view.
+    try { for (const key of ['loadsave','resume','castlego','raid','qbgo']) sessionStorage.removeItem(key); sessionStorage.setItem('introSeen','1'); } catch (_) {}
+    const u = new URL(location.href); u.search = ''; u.hash = ''; location.replace(u.href);
+};
 const scene = new THREE.Scene();
 const FOG = new THREE.Color('#cfc6ad');
 scene.fog = new THREE.Fog(FOG, 110, 300);
 scene.background = FOG;
-const camera = new THREE.PerspectiveCamera(42, innerWidth / innerHeight, 0.5, 700);
+// a phone looks less far (the far zoom over the whole map uploaded thousands of models at once in the middle
+// of a battle: renders of 5–7 s, the memory past 700 MB, and Android closed the game)
+const PHONE_VIEW = matchMedia('(pointer: coarse)').matches;
+const MAX_DIST = PHONE_VIEW ? 118 : 200;
+let inputProfile=PHONE_VIEW?'touch':'pc', pcGraphics='quality';
+const reviewKeys=new Map();let reviewOrder=null;
+const isReviewPC=()=>DEVICE_REVIEW&&inputProfile==='pc';
+const camera = new THREE.PerspectiveCamera(42, innerWidth / innerHeight, 0.5, PHONE_VIEW ? 340 : 700);
 
 // light: a warm afternoon sun from the west, a cool sky, warm bounce off the ground
 const SUN_DIR = new THREE.Vector3(-0.62, 0.62, 0.32).normalize();
@@ -103,7 +177,7 @@ if (W.CFG.sea !== undefined) for (const [x, z, r] of [[-126, -30, 0.4], [-134, 2
     const s = boatModel(); s.scale.setScalar(2.6); s.position.set(x, W.WATER_Y - 0.3, z); s.rotation.y = r; scene.add(s); harbour.push(s);
 }
 await W.loadStep(0.87);
-const crowd = createCrowd(scene);
+const crowd = createCrowd(scene, (type, args) => renderProbe(type, [performance.now(), ...args]));
 const heroes = createHeroes(scene);
 { const iv = setInterval(() => { if (heroes.ready) { clearInterval(iv); heroes.warm(renderer, camera); } }, 1000); }
 const fishes = createFish(scene, W);
@@ -226,9 +300,9 @@ const LV_KEY = { cav: 'horse', mangonel: 'siege', springald: 'siege', ballista: 
 function lvKey(k) { return LV_KEY[k] || k; }
 // how hard the computer plays: when his first army comes, how big the waves are, how fast he arms, how tough his men are
 const DIFF = {
-    easy: { first: 900, gap: 420, size: 0.5, cap: 0.6, arms: 0.6, dmg: 0.8, hp: 0.8, qb: 0.7 },
-    normal: { first: 600, gap: 300, size: 1, cap: 1, arms: 1, dmg: 1, hp: 1, qb: 1 },
-    hard: { first: 360, gap: 220, size: 1.5, cap: 1.3, arms: 1.35, dmg: 1.15, hp: 1.15, qb: 1.3 }
+    easy: { first: 600, gap: 240, size: 0.45, cap: 0.6, arms: 0.6, dmg: 0.8, hp: 0.8, qb: 0.7 },
+    normal: { first: 420, gap: 160, size: 0.7, cap: 1, arms: 1, dmg: 1, hp: 1, qb: 1 },
+    hard: { first: 300, gap: 110, size: 1.0, cap: 1.3, arms: 1.35, dmg: 1.15, hp: 1.15, qb: 1.3 }
 };
 let diffPick = (() => { try { return localStorage.getItem('diff') || 'normal'; } catch (e) { return 'normal'; } })();
 function D() { return DIFF[S.diff] || DIFF.normal; }
@@ -311,6 +385,7 @@ function crewMul(p) {
 }
 function workMul(side) { return 1 / hpMul(side, 'work', 0.12); }
 const byId = new Map();
+const ruins = new Set();
 function newSide(id, style, ai) {
     const res = {};
     for (const k of Object.keys(RES)) res[k] = 0;
@@ -403,6 +478,158 @@ function costText(cost) {
     return parts.length ? parts.join(' · ') : L('free');
 }
 
+// ---- every model is sent to the graphics card a little at a time, not when the camera first sees it.
+// The phone logs showed renders of 5 s carrying 2,200–3,500 new models at once: the battle view swinging over
+// the enemy's castle, seen then for the first time. A new building is drawn once (out of sight, past the
+// screen's edge) within a few frames of being made; a loaded game is drawn whole behind the loading screen.
+const warmQ = [];
+function warmLater(obj) { if (obj && !PHONE_VIEW) warmQ.push(obj); }
+function warmTake() {
+    const out = [];
+    let budget = 60;   // desktop only; the phone has a bound on actual new scene geometries
+    while (warmQ.length && budget > 0) {
+        const o = warmQ.pop();
+        if (!o || (!o.parent && o !== scene)) continue;
+        if (o.isMesh || o.isPoints || o.isLine) { if (o.frustumCulled && o.visible) { o.frustumCulled = false; out.push(o); budget--; } }
+        if (o.children && o.children.length) for (let i = o.children.length - 1; i >= 0; i--) warmQ.push(o.children[i]);
+    }
+    return out;
+}
+function warmAll() {
+    // the whole world, a little each frame after loading (b107 drew it all in one go behind the loading
+    // screen: 5,000 models in one frame, and the phone's graphics crashed before the game appeared)
+    warmQ.length = 0;
+    if (PHONE_VIEW || DEVICE_REVIEW) return; // do not force offscreen geometry into the phone render passes
+    for (let i = scene.children.length - 1; i >= 0; i--) warmQ.push(scene.children[i]);
+}
+// An original tree cell once occupied by a structure stays closed to regrowth.
+// Keep only candidate tree cells, not every empty cell in the castle grid.
+const groveClosed = new Set();
+const groveArmy = new Set();
+const GROVE_EDGE = 7;
+let groveZoneT = 0, groveBattle = null;
+function groveZoneKey(x, z) { return (x + 256) * 1024 + z + 256; }
+function noteGroveFootprint(cells) {
+    const cancel = new Set();
+    for (const [i,j] of cells) {
+        const k = W.idx(i,j);
+        if (W.treeAt[k] >= 0) groveClosed.add(k);
+        for (let v=j-1; v<=j+1; v++) for (let u=i-1; u<=i+1; u++) if (W.inGrid(u,v)) {
+            const t = W.trees[W.treeAt[W.idx(u,v)]];
+            if (t?.grow !== undefined) cancel.add(t);
+        }
+    }
+    for (const t of cancel) clearGroveSapling(t);
+}
+function clearGroveSapling(t) {
+    forest.userData.cancelGrowth(t); W.flags[t.k] &= ~W.F_TREE;
+}
+function refreshGroveArmy(dt) {
+    groveZoneT -= dt;
+    if (groveZoneT > 0 && groveBattle === S.battle) return;
+    groveZoneT = 0.35; groveBattle = S.battle; groveArmy.clear();
+    for (const p of S.people) if (!p.dead && !p.boarded && (p.role === 'soldier' || p.role === 'lord')) {
+        groveArmy.add(groveZoneKey(Math.floor(p.x/GROVE_EDGE), Math.floor(p.z/GROVE_EDGE)));
+    }
+    if (S.battle) {
+        const keep = S.sides[1-S.battle.att]?.keep;
+        if (keep?.alive) {
+            const i = Math.floor(keep.x/GROVE_EDGE), j = Math.floor(keep.z/GROVE_EDGE);
+            for (let dz=-2; dz<=2; dz++) for (let dx=-2; dx<=2; dx++) groveArmy.add(groveZoneKey(i+dx,j+dz));
+        }
+    }
+}
+function groveEligible(t) {
+    if (QB || RAID || S.qb || S.raid || groveClosed.has(t.k)) return false;
+    const i = t.k % W.N, j = (t.k / W.N) | 0;
+    for (let v=j-1; v<=j+1; v++) for (let u=i-1; u<=i+1; u++) if (W.inGrid(u,v) && W.occ[W.idx(u,v)] >= 0) return false;
+    const x = Math.floor(t.x/GROVE_EDGE), z = Math.floor(t.z/GROVE_EDGE);
+    for (let dz=-1; dz<=1; dz++) for (let dx=-1; dx<=1; dx++) if (groveArmy.has(groveZoneKey(x+dx,z+dz))) return false;
+    return true;
+}
+// Bridge parts share a saved construction clock; only a completed whole span opens.
+const bridgeWorks = new Map();
+function bridgeOpen(b) { return b?.alive && b.def.bridge && b.rise >= 1 && (!b.bridgeWork || b.bridgeWork.ready); }
+let bridgeRevision = 0, spanRevision = -1;
+const crossingSpanAt = new Map(), crossingSpans = new Map();
+function refreshCrossingSpans() {
+    if (spanRevision === bridgeRevision) return;
+    spanRevision = bridgeRevision; crossingSpanAt.clear(); crossingSpans.clear();
+    const at = new Map();
+    for (const b of S.buildings) if (bridgeOpen(b)) for (const [i,j] of b.cells) at.set(W.idx(i,j), b);
+    const visited = new Set();
+    for (const [k,b] of at) {
+        if (visited.has(k)) continue;
+        const axis = b.bridgeWork ? b.bridgeWork.axis : Math.abs(Math.sin(b.mesh.rotation.y)) > .5 ? 0 : 1;
+        const dx = axis === 0 ? 1 : 0, dz = axis === 1 ? 1 : 0;
+        const cells = [k]; visited.add(k);
+        for (const sign of [-1,1]) for (let v=1; v<=24; v++) {
+            const i=b.i0+sign*dx*v, j=b.j0+sign*dz*v, q = W.idx(i,j), other = at.get(q);
+            if (!W.inGrid(i,j) || !other || visited.has(q) || (b.bridgeWork && other.bridgeWork !== b.bridgeWork)) break;
+            visited.add(q); if (sign<0) cells.unshift(q); else cells.push(q);
+        }
+        const [lo,hi] = [cells[0],cells.at(-1)];
+        const a = [lo%W.N-dx, (lo/W.N|0)-dz], z = [hi%W.N+dx,(hi/W.N|0)+dz];
+        const validLanding = ([i,j]) => W.inGrid(i,j) && !(W.flags[W.idx(i,j)] & (W.F_WATER|W.F_FORD|W.F_EDGE)) && W.occ[W.idx(i,j)] < 0;
+        const ends = [W.cellCenter(...a),W.cellCenter(...z)];
+        const banks = ends.map(e=>riverBank(...e));
+        const key = 'bridge:'+cells.join(',');
+        const span = { key,cells,ends,banks,through:cells.length>1 && validLanding(a) && validLanding(z) && banks[0]!==banks[1] };
+        crossingSpans.set(key,span); for (const q of cells) crossingSpanAt.set(q,span);
+    }
+}
+function preferredCrossing(men, x, z, bank) {
+    if (!bank) return null;
+    let a=0,b=0,n=0;
+    for (const p of men) if (riverBank(p.x,p.z)!==bank) { a+=p.x;b+=p.z;n++; }
+    if (!n) return null;
+    a/=n; b/=n;
+    refreshCrossingSpans();
+    let best=null, score=Infinity;
+    for (const span of crossingSpans.values()) if (span.through) {
+        const i=span.banks[0]===bank ? 1 : 0;
+        const near=span.ends[i], far=span.ends[1-i];
+        const d1=Math.hypot(a-near[0],b-near[1]), d2=Math.hypot(x-far[0],z-far[1]);
+        const d=d1+d2+span.cells.length*W.CELL;
+        if (d1<=38 && d2<=38 && d<=Math.hypot(a-x,b-z)+23 && d<score) { best=span; score=d; }
+    }
+    return best;
+}
+function spanPass(pass,key) {
+    return k => {
+        if ((W.flags[k] & (W.F_WATER|W.F_FORD)) && crossingSpanAt.get(k)?.key!==key) return -1;
+        return pass(k);
+    };
+}
+function setBridgePart(b, meta) {
+    const [key, index, count, axis, time, ready] = meta;
+    if (typeof key !== 'string' || !Number.isInteger(index) || !Number.isInteger(count) || index < 0 ||
+        index >= count || count > 20 || (axis !== 0 && axis !== 1) || !Number.isFinite(time)) return;
+    let w = bridgeWorks.get(key);
+    if (!w) { w = { key, parts: new Map(), count, axis, time: Math.max(0, time), ready: !!ready }; bridgeWorks.set(key, w); }
+    b.bridgeWork = w; b.bridgeIndex = index; w.parts.set(index, b);
+    b.mesh.rotation.y = axis === 0 ? Math.PI / 2 : 0;
+    // Geometry comes in on the chosen approach and leaves to the far landing.
+    b.mesh.traverse(o => {
+        if (o.name === 'bridge-ramp-in') o.visible = index === 0;
+        if (o.name === 'bridge-ramp-out') o.visible = index === count - 1;
+    });
+}
+function bridgeTick(dt) {
+    for (const [key, w] of bridgeWorks) {
+        if (!w.parts.size) { bridgeWorks.delete(key); continue; }
+        if (w.ready || w.parts.size !== w.count) continue;
+        w.time += dt;
+        let complete = true;
+        for (const [index, b] of w.parts) {
+            if (!b.alive) { complete = false; continue; }
+            b.rise = Math.max(0, Math.min(1, (w.time - index * 0.32) / 2.7));
+            b.mesh.scale.y = 0.02 + b.rise * 0.98;
+            complete &&= b.rise >= 1;
+        }
+        if (complete) { w.ready = true; pathVer++; bridgeRevision++; }
+    }
+}
 function addBuilding(side, kind, i0, j0, instant = false) {
     const def = DEF[kind];
     const [x, z] = centreOf(i0, j0, def.w, def.d);
@@ -436,17 +663,18 @@ function addBuilding(side, kind, i0, j0, instant = false) {
         for (const ob of replaced) removeBuilding(ob);
         if (ON_WALL.has(kind) && replaced.size) wallUp = true;
     }
-    scene.add(mesh);
+    scene.add(mesh); warmLater(mesh);
     const hp0 = Math.round(def.hp * buildingMul(side, kind));
     const b = { id: S.nextId++, side, kind, def, i0, j0, x, z, y, mesh, hp: hp0, maxHp: hp0, rise: instant ? 1 : 0, worker: null, alive: true,
         note: '', t: 0, grow: 0, busy: 0, cells };
     for (const [i, j] of cells) W.occ[W.idx(i, j)] = b.id;
+    noteGroveFootprint(cells);
     if (wallUp) raiseOnWall(b);
-    S.buildings.push(b); byId.set(b.id, b); torchDirty = true; pathVer++;
+    S.buildings.push(b); byId.set(b.id, b); torchDirty = true; pathVer++; if (def.bridge) bridgeRevision++;
     // a wall piece laid beside a gate: the gate turns to meet it
-    if (kind === 'wall') for (const o of S.buildings) if (o.kind === 'gate' && o.side === side && Math.abs(o.i0 - i0) <= 3 && Math.abs(o.j0 - j0) <= 3) o.mesh.rotation.y = gateTurn(o.i0, o.j0, o.def.w, o.def.d);
+    if (kind === 'wall') for (const o of S.buildings) if (o.kind === 'gate' && !o.chainGateAxis && o.side === side && Math.abs(o.i0 - i0) <= 3 && Math.abs(o.j0 - j0) <= 3) o.mesh.rotation.y = gateTurn(o.i0, o.j0, o.def.w, o.def.d);
     if (def.moat) for (const o of S.buildings) if (o.def.moat && o.alive && Math.abs(o.i0 - i0) + Math.abs(o.j0 - j0) <= 1) o.mesh.rotation.y = moatTurn(o.i0, o.j0);
-    if (def.bridge) for (const o of S.buildings) if (o.def.bridge && o.alive && Math.abs(o.i0 - i0) + Math.abs(o.j0 - j0) <= 1) o.mesh.rotation.y = bridgeTurn(o.i0, o.j0);
+    if (def.bridge) for (const o of S.buildings) if (o.def.bridge && o.alive && !o.bridgeWork && Math.abs(o.i0 - i0) + Math.abs(o.j0 - j0) <= 1) o.mesh.rotation.y = bridgeTurn(o.i0, o.j0);
     dressBuilding(b);
     if (kind === 'dock') { const bm = boatModel(); scene.add(bm); b.boat = { mesh: bm, state: 'home', t: 0, x, z, home: null, catch: 0 }; placeBoatHome(b); }
     if (kind === 'shipyard') { const sm = shipModel(S.sides[side] && S.sides[side].style === 'cr' ? '#8e2a20' : '#2f5a3a'); sm.scale.setScalar(1.35); scene.add(sm); b.ship = { mesh: sm, state: 'dock', x, z, home: null, aboard: [] }; placeShipHome(b); }
@@ -501,19 +729,25 @@ function doorOf(b) {
     const zf = b.z + b.def.d * W.CELL / 2 + 0.9;
     return [b.x + (b.kind === 'keep' ? 0 : 0), Math.min(W.HALF - 4, zf)];
 }
+function retireBuildingVisual(b) {
+    scene.remove(b.mesh);
+    releaseBuildingAssets(b.mesh);
+}
 function removeBuilding(b, ruined = false) {
     if (!b.alive) return;
     if (S.battle && (b.kind === 'gate' || b.kind === 'keep' || b.kind === 'tower') && Math.hypot(b.x - cam.tx, b.z - cam.tz) < 60) { slowMo(1.1); shake(0.5); }
-    b.alive = false; pathVer++;
-    if (b.boat) { scene.remove(b.boat.mesh); b.boat = null; }
-    if (b.ship) { for (const p of b.ship.aboard || []) { p.boarded = null; p.fig.visible = true; p.hp = 0; } scene.remove(b.ship.mesh); b.ship = null; }
+    b.alive = false; pathVer++; if (b.def.bridge) bridgeRevision++;
+    if (b.bridgeWork) b.bridgeWork.parts.delete(b.bridgeIndex);
+    byId.delete(b.id); battleDecor.delete(b);
+    if (b.boat) { scene.remove(b.boat.mesh); releaseBuildingAssets(b.boat.mesh); b.boat = null; }
+    if (b.ship) { for (const p of b.ship.aboard || []) { p.boarded=null; p.fig.visible=true; if(p.machine)p.machine.visible=true; p.hp=0; } scene.remove(b.ship.mesh); releaseBuildingAssets(b.ship.mesh); b.ship = null; }
     for (let i = sheep.length - 1; i >= 0; i--) if (sheep[i].fold === b) sheep.splice(i, 1);
     for (const [i, j] of b.cells) W.occ[W.idx(i, j)] = -1;
     if (b.worker) { releaseWorker(b.worker); b.worker = null; }
     if (ruined) {
-        b.fallT = 0;
+        b.fallT = 0; ruins.add(b);
         dust(b.x, b.y + 1, b.z, 14, 2.5);
-    } else { scene.remove(b.mesh); }
+    } else { retireBuildingVisual(b); }
     S.buildings = S.buildings.filter(o => o !== b);
     if (b.side === 0 && typeof menu !== 'undefined' && menu && !RAID) setTimeout(() => { if (!placing) fillMenu(); }, 0);
     if (b.kind === 'keep') {
@@ -551,6 +785,7 @@ function troopPortrait(troop) {
     const key = name + ':' + S.sides[0].style;
     if (portraitCache[key]) return portraitCache[key];
     const P = 192;
+    let R = null, f = null, m = null;
     try {
         if (!portraitRig) {
             // a small studio: warm key light from the front-left, a cool rim from behind that lights the edges,
@@ -563,8 +798,7 @@ function troopPortrait(troop) {
             const rt = new THREE.WebGLRenderTarget(P, P, { samples: 4 }); rt.texture.colorSpace = THREE.SRGBColorSpace;
             portraitRig = { sc, crowd: createCrowd(sc), cam: new THREE.PerspectiveCamera(24, 1, 0.1, 120), rt };
         }
-        const R = portraitRig;
-        let f = null, m = null;
+        R = portraitRig;
         const look = new THREE.Vector3(), camP = new THREE.Vector3();
         if (tr.model) {
             m = makeBuilding(tr.model, S.sides[0].style); m.rotation.y = -0.65; R.sc.add(m);
@@ -578,12 +812,17 @@ function troopPortrait(troop) {
         }
         R.cam.position.copy(camP); R.cam.lookAt(look); R.cam.updateMatrixWorld();
         if (f) R.crowd.update(R.cam);
-        const prevT = renderer.getRenderTarget(), prevC = renderer.getClearColor(new THREE.Color()), prevA = renderer.getClearAlpha(), sh = renderer.shadowMap.enabled;
-        renderer.shadowMap.enabled = false;
-        renderer.setRenderTarget(R.rt); renderer.setClearColor(0x000000, 0); renderer.clear(); renderer.render(R.sc, R.cam);
-        const buf = new Uint8Array(P * P * 4); renderer.readRenderTargetPixels(R.rt, 0, 0, P, P, buf);
-        renderer.setRenderTarget(prevT); renderer.setClearColor(prevC, prevA); renderer.shadowMap.enabled = sh;
-        if (f) R.crowd.remove(f); if (m) R.sc.remove(m);
+        const prevT = renderer.getRenderTarget(), prevFace = renderer.getActiveCubeFace(), prevMip = renderer.getActiveMipmapLevel();
+        const prevC = renderer.getClearColor(new THREE.Color()), prevA = renderer.getClearAlpha(), sh = renderer.shadowMap.enabled;
+        const buf = new Uint8Array(P * P * 4);
+        try {
+            renderer.shadowMap.enabled = false;
+            renderer.setRenderTarget(R.rt); renderer.setClearColor(0x000000, 0); renderer.clear(); renderer.render(R.sc, R.cam);
+            renderer.readRenderTargetPixels(R.rt, 0, 0, P, P, buf);
+        } finally {
+            renderer.shadowMap.enabled = sh;
+            try { renderer.setRenderTarget(prevT, prevFace, prevMip); } finally { renderer.setClearColor(prevC, prevA); }
+        }
         // the figure alone, upright
         const fig = document.createElement('canvas'); fig.width = fig.height = P;
         const fx = fig.getContext('2d'), img = fx.createImageData(P, P);
@@ -611,6 +850,10 @@ function troopPortrait(troop) {
         x.strokeStyle = ring; x.lineWidth = 5; x.beginPath(); x.arc(r, r, r - 3.5, 0, Math.PI * 2); x.stroke();
         return (portraitCache[key] = c.toDataURL('image/png'));
     } catch (e) { return (portraitCache[key] = ''); }
+    finally {
+        if (f && R) R.crowd.remove(f);
+        if (m && R) { R.sc.remove(m); releaseBuildingAssets(m); }
+    }
 }
 function troopPic(t) { const u = troopPortrait(t); return u ? `<img class="pt" src="${u}" alt="">` : `<i>${SICON[t] || (TROOPS[t].weapon ? RES[TROOPS[t].weapon].icon : '⚔️')}</i>`; }
 function figFor(side, troop) {
@@ -655,6 +898,27 @@ function mergeStatic(root, skip) {
     }
     return made;
 }
+// Battle ranks only change the visible trim. Keep its roof raycasts and mesh uploads out of the dispatch step.
+const battleDecor = new Set();
+function refreshBattleDecor() {
+    if (!battleDecor.size) return;
+    const t = performance.now();
+    let done = 0;
+    for (const b of battleDecor) {
+        battleDecor.delete(b);
+        if (b.alive && b.mesh?.parent === scene && byId.get(b.id) === b) dressBuilding(b);
+        if (++done >= 2 || performance.now() - t >= 3) break;
+    }
+}
+function dropOwnedDecor(b) {
+    const u = b.mesh.userData, g = u.deco;
+    if (!g) return;
+    b.mesh.remove(g); u.deco = null;
+    const mats = new Set(), geoms = new Set();
+    g.traverse(o => { if (!o.isMesh) return; if (o.geometry) geoms.add(o.geometry); if (o.material) mats.add(o.material); });
+    for (const geom of geoms) geom.dispose();
+    for (const mat of mats) mat.dispose();
+}
 function dressBuilding(b) {
     if (!b.mesh || !b.alive) return;
     const town = !/keep|wall|gate|tower|farm|garden|moat|campfire|stockpile|sheepfold/.test(b.kind) && !b.def.line;
@@ -663,7 +927,7 @@ function dressBuilding(b) {
     const lv = lvOf(b.side, key), u = b.mesh.userData;
     if (u.decoLv === lv) return;
     u.decoLv = lv;
-    if (u.deco) { b.mesh.remove(u.deco); u.deco = null; }
+    if (u.deco) dropOwnedDecor(b);
     if (lv <= 1) return;
     const sy = b.mesh.scale.y; b.mesh.scale.y = 1; b.mesh.updateMatrixWorld(true);
     const box = new THREE.Box3().setFromObject(b.mesh); b.mesh.scale.y = sy;
@@ -707,7 +971,10 @@ function dressBuilding(b) {
         // from level 3 the keep grows corner turrets, at level 5 a great dome (or spire) crowns it
         const stoneM = new THREE.MeshStandardMaterial({ color: S.sides[b.side].style === 'ay' ? '#d9c39a' : '#bdb6a8', roughness: 0.9 });
         if (lv >= 3) for (const [sx, sz] of [[-1, -1], [1, 1], [1, -1], [-1, 1]]) {
-            const tw = new THREE.Mesh(new THREE.CylinderGeometry(0.9, 1.05, top * 0.95, 10), stoneM); tw.position.set(cx + sx * (hx + 0.2), top * 0.475, cz + sz * (hz + 0.2)); tw.castShadow = true; g.add(tw);
+            // Upright upgrade trim must not occupy a passage the base building doesn't own.
+            const ix=b.def.w*W.CELL/2-1.15, iz=b.def.d*W.CELL/2-1.15;
+            const tx=THREE.MathUtils.clamp(cx+sx*(hx+.2),-ix,ix), tz=THREE.MathUtils.clamp(cz+sz*(hz+.2),-iz,iz);
+            const tw = new THREE.Mesh(new THREE.CylinderGeometry(0.9, 1.05, top * 0.95, 10), stoneM); tw.position.set(tx, top * 0.475, tz); tw.castShadow = true; g.add(tw);
             const cap = new THREE.Mesh(new THREE.ConeGeometry(1.15, 1.6, 10), lv >= 4 ? gold : new THREE.MeshStandardMaterial({ color: '#7a3a2a', roughness: 0.8 })); cap.position.set(tw.position.x, top * 0.95 + 0.8, tw.position.z); g.add(cap);
         }
         if (lv >= 5) {
@@ -719,7 +986,11 @@ function dressBuilding(b) {
         }
     } else if (town) {
         // the town round a strong keep looks better kept: a dressed stone footing, then a pennant, then a gilded finial
-        if (lv >= 3) { const base = new THREE.Mesh(new THREE.BoxGeometry(hx * 2 + 0.25, 0.35, hz * 2 + 0.25), new THREE.MeshStandardMaterial({ color: '#b9ab90', roughness: 0.95 })); base.position.set(cx, 0.12, cz); base.receiveShadow = true; g.add(base); }
+        if(lv>=3){
+            const hw=b.def.w*W.CELL/2,hd=b.def.d*W.CELL/2;
+            const left=Math.max(-hw,cx-hx-.125),right=Math.min(hw,cx+hx+.125),near=Math.max(-hd,cz-hz-.125),far=Math.min(hd,cz+hz+.125);
+            if(right>left&&far>near){const base=new THREE.Mesh(new THREE.BoxGeometry(right-left,.35,far-near),new THREE.MeshStandardMaterial({color:'#b9ab90',roughness:.95}));base.position.set((left+right)/2,.12,(near+far)/2);base.receiveShadow=true;g.add(base);}
+        }
         if (lv >= 4) flag(cx + hx * 0.6, cz + hz * 0.6, 1.4, 0.7);
         if (lv >= 5) { const fin = new THREE.Mesh(new THREE.ConeGeometry(0.16, 0.6, 6), gold); fin.position.set(cx, roof + 0.3, cz); g.add(fin); }
     } else if (b.kind === 'tower' && lv >= 2) flag(cx, cz, 2.4, 1.1);
@@ -736,48 +1007,223 @@ function addSoldier(side, troop, x, z) {
     return p;
 }
 
+// ---------------------------------------------------------------- reserves
+// An army larger than this device can draw is kept as a number: the men past the field limit wait in the
+// reserve (by troop), and each time the field thins one of them marches out of the barracks. The battle is
+// still fought by every man; the phone only ever draws as many as it can hold. Engines never wait.
+// how many foot soldiers a side keeps on the field: a phone that runs smoothly shows a fuller battle, one that
+// struggles fewer (the rest wait in the reserve); a computer shows many more
+let FIELD_CAP = PHONE_VIEW ? 170 : 320;
+function fieldCapNow() { return PHONE_VIEW ? (PERF.lv >= 4 ? 110 : PERF.lv >= 3 ? 135 : PERF.lv >= 2 ? 155 : 180) : 320; }
+function fieldFoot(side) { let n = 0; for (const p of S.people) if (p.side === side && p.role === 'soldier' && !p.dead && !TROOPS[p.troop].siege) n++; return n; }
+function reserveOf(side) { const sd = S.sides[side]; return sd.reserve || (sd.reserve = {}); }
+// Mobile siege gets a separate field budget. No production limit, and no change to ordinary Quick Battle or Online.
+const SIEGE_FIELD_CAP=12;
+function castleSiegeRules() { return !PEACE && !S.qb && !S.raid; }
+function fieldSiege(side) { return soldiersOf(side).reduce((n,p)=>n+(TROOPS[p.troop].siege?1:0),0); }
+function waitingSiege(side) { return S.sides[side]?.siegeReserve?.length || 0; }
+function siegeQueue(sd) { return sd.siegeReserve || (sd.siegeReserve=[]); }
+function reserveN(side) { const r = S.sides[side]?.reserve; let n = waitingSiege(side); if (r) for (const k in r) n += r[k]; return n; }
+// Display only: pull from the same finished reserves used by the top army total.
+function rosterWaitingByType(side) {
+    const sd = S.sides[side], by = Object.create(null);
+    for (const [t,n] of Object.entries(sd?.reserve || {})) if (Object.hasOwn(TROOPS,t) && Number.isFinite(n) && n > 0) by[t]=n;
+    for (const [t] of sd?.siegeReserve || []) if (TROOPS[t]?.siege) by[t]=(by[t]||0)+1;
+    return by;
+}
+function castleSiegeSpawn(sd, t) {
+    const bar=storesOf(sd.id,'barracks')[0], keep=sd.keep;
+    if (!keep?.alive) return null;
+    const [x,z]=bar ? doorOf(bar) : [keep.x+6,keep.z+6];
+    const pass=passFor({side:sd.id,role:'soldier',troop:t,order:'move'});
+    const crowdHere=S.people.filter(p=>!p.dead&&Math.hypot(p.x-x,p.z-z)<20);
+    return ringFind(x,z,15,(xx,zz)=>{
+        if (W.isWater(xx,zz) || (W.CFG.river && riverBank(xx,zz)!==riverBank(keep.x,keep.z))) return false;
+        const [i,j]=W.cellOf(xx,zz);
+        return W.inGrid(i,j) && pass(W.idx(i,j))>=0 && !crowdHere.some(p=>Math.hypot(p.x-xx,p.z-zz)<(p.machine?2.5:1.4));
+    });
+}
+let siegeReserveT=0;
+function siegeReserveTick(dt) {
+    if (!castleSiegeRules() || S.over || !S.sides.some(sd=>sd?.siegeReserve?.length)) return;
+    siegeReserveT-=dt;
+    if (siegeReserveT>0) return;
+    siegeReserveT=.35;
+    for (const sd of S.sides) {
+        const item=sd.siegeReserve?.[0];
+        if (!item || sd.lost || fieldSiege(sd.id)>=SIEGE_FIELD_CAP) continue;
+        const [t,hp,crew]=item, pos=castleSiegeSpawn(sd,t);
+        if (!pos) continue;
+        const p=addSoldier(sd.id,t,...pos);
+        if (hp!==null) p.hp=hp; // Keep exact saved condition for old equipment, even after upgrades.
+        addMachine(p);
+        sd.siegeReserve.shift();
+        if (crew) attachSiegeEscort(p);
+        const battle=S.battle;
+        if (battle?.att===sd.id && !(rally && sd.id===0)) {
+            const b=battle.men.find(m=>!m.dead && m.goalB?.alive)?.goalB || S.sides[1-sd.id]?.keep;
+            if (b?.alive) { p.order='attack'; p.goalB=p.targetB=b; walkTo(p,b.x,b.z); battle.men.push(p); }
+        }
+    }
+}
+let reserveT = 0, rosterNoticeBattle = null;
+function reserveTickWar(dt) {
+    if (!(dt > 0)) return;
+    FIELD_CAP = fieldCapNow();  // A rendered frame can arrive while simulation time is stopped.
+    if ((reserveT -= dt) > 0) return;
+    reserveT = 0.5;
+    // the war has an end: a foe with no barracks left and not one soldier, in the field or in reserve,
+    // gives up his castle (no more endless back and forth once his army is truly gone)
+    const foe = S.sides[1];
+    if (foe && !foe.lost && !PEACE && !S.battle && S.t > 300 && !storesOf(1, 'barracks').length && !fieldFoot(1) && !reserveN(1)
+        && !S.people.some(p => p.side === 1 && p.role === 'soldier' && !p.dead)) { castleFalls(1); return; }
+    for (let side = 0; side < S.sides.length; side++) {
+        const sd = S.sides[side], footReserve=sd?.reserve;
+        if (!sd || sd.lost || !footReserve || !Object.values(footReserve).some(n=>n>0)) continue;
+        const waiting=Object.values(footReserve).reduce((n,k)=>n+k,0);
+        let room = FIELD_CAP - fieldFoot(side);
+        if (room <= 0) {
+            if (side === 0 && S.battle && rosterNoticeBattle !== S.battle && !document.hidden) {
+                rosterNoticeBattle = S.battle;
+                floatText(cam.tx, W.groundHeight(cam.tx, cam.tz) + 2.6, cam.tz,
+                    L('selArmyWaitingBattle', menN(waiting)), 'army-arrived army-waiting-battle');
+            }
+            continue;
+        }
+        if (side === 0 && S.battle) rosterNoticeBattle = S.battle;
+        const bar = storesOf(side, 'barracks')[0];
+        let [dx, dz] = bar ? doorOf(bar) : [sd.keep.x + 6, sd.keep.z + 6];
+        // the reserve is part of the army in the field, not reinforcements from home: when the army is out,
+        // they step out at the back of its ranks (open ground, no enemy close), so they look as if they had
+        // marched with it all along
+        const B0 = S.battle, out = (B0 && B0.att === side ? B0.men : soldiersOf(side)).filter(o => !o.dead && !o.boarded && !TROOPS[o.troop].siege);
+        const sp = armyRear(side, out, dx, dz);
+        let near = false;
+        if (sp) { dx = sp[0]; dz = sp[1]; near = true; }
+        const r = reserveOf(side);
+        let arrived = 0;
+        for (let n = 0; n < Math.min(room, 3); n++) {
+            // the troop with the most men waiting comes first, so the field keeps the army's mix
+            let t = null; for (const k in r) if (r[k] > 0 && (!t || r[k] > r[t])) t = k;
+            if (!t) break;
+            r[t]--; if (!r[t]) delete r[t];
+            const p = addSoldier(side, t, dx + (n - 1) * 1.2, dz + (near ? 0 : 1));
+            arrived++;
+            const B = S.battle;
+            if (B && B.att === side) {
+                // his side is on the attack: the fresh man follows the assault
+                const lead = B.men.find(o => !o.dead && o.goalB && o.goalB.alive);
+                const goal = lead ? lead.goalB : S.sides[1 - side] && S.sides[1 - side].keep;
+                if (goal && goal.alive) { p.order = 'attack'; p.goalB = goal; p.targetB = goal; walkTo(p, goal.x, goal.z); B.men.push(p); continue; }
+            }
+            if (near) { p.post = [dx, dz]; p.order = null; continue; }   // he stands with the army where it is
+            const rr = sd.rally || [sd.keep.x + 10, sd.keep.z + 12], k2 = fieldFoot(side);
+            const gx = rr[0] + (k2 % 6) * 1.3 - 3, gz = rr[1] + Math.floor(k2 / 6) % 12 * 1.3;
+            p.post = [gx, gz]; p.order = 'move'; walkTo(p, gx, gz);
+        }
+        if (arrived && !document.hidden && Math.hypot(dx - cam.tx, dz - cam.tz) < cam.dist * 1.1) {
+            markArmyArrival(side, dx, dz, arrived);
+        }
+    }
+}
+
+// the back of an army in the field: behind its middle, away from where it faces (its goal, or the enemy),
+// on ground a man can stand on with no enemy close. null when the army is at home (by the barracks).
+function armyRear(side, men, homeX, homeZ) {
+    if (men.length < 3) return null;
+    let cx = 0, cz = 0; for (const o of men) { cx += o.x; cz += o.z; } cx /= men.length; cz /= men.length;
+    if (Math.hypot(cx - homeX, cz - homeZ) < 40) return null;
+    const goal = (men.find(o => o.goalB && o.goalB.alive) || {}).goalB || (S.sides[1 - side] && S.sides[1 - side].keep);
+    let fx = goal ? goal.x - cx : 0, fz = goal ? goal.z - cz : 1; const fl = Math.hypot(fx, fz) || 1; fx /= fl; fz /= fl;
+    let spread = 0; for (const o of men) spread = Math.max(spread, (o.x - cx) * -fx + (o.z - cz) * -fz);
+    const pass = passFor({ side, role: 'soldier', order: 'move' });
+    const foes = S.people.filter(o => !o.dead && o.side !== side && (o.role === 'soldier' || o.role === 'lord'));
+    const ok = (x, z) => { const [i, j] = W.cellOf(x, z); if (!W.inGrid(i, j) || pass(W.idx(i, j)) < 0 || W.isWater(x, z)) return false; for (const e of foes) if (Math.abs(e.x - x) < 15 && Math.abs(e.z - z) < 15 && Math.hypot(e.x - x, e.z - z) < 15) return false; return true; };
+    for (const back of [Math.min(spread, 20) + 4, 8, 3]) { const q = ringFind(cx - fx * back, cz - fz * back, 10, ok); if (q) return q; }
+    return null;
+}
+
+// Keep a dry Move on its intended riverbank unless a unit starts across it.
+function riverBank(x, z) { return W.CFG.river ? (z < W.riverZ(x) ? -1 : 1) : 0; }
+const riverBanks = W.CFG.river ? new Int8Array(W.N * W.N) : null;
+if (riverBanks) for (let i = 0; i < W.N; i++) {
+    const river = W.riverZ(W.cellCenter(i, 0)[0]);
+    for (let j = 0; j < W.N; j++) riverBanks[W.idx(i, j)] = W.cellCenter(i, j)[1] < river ? -1 : 1;
+}
 // the cost of stepping onto a cell for this person
 function passFor(p) {
     const side = p.side, breach = p.role === 'soldier' || p.role === 'lord';
     return (k) => {
+        const bank = p.order === 'move' && p.commandMove?.bank;
+        const span = p.order === 'move' && p.commandMove?.span;
+        if (span && (W.flags[k] & (W.F_WATER | W.F_FORD)) && crossingSpanAt.get(k)?.key !== span) return -1;
+        if (bank && riverBanks[k] !== bank) return -1;
         const f = W.flags[k];
-        if (f & (W.F_WATER | W.F_EDGE)) { const bb = W.occ[k] >= 0 ? byId.get(W.occ[k]) : null; return bb && bb.alive && bb.def.bridge && !(f & W.F_EDGE) ? 0 : -1; }
+        if (f & (W.F_WATER | W.F_EDGE)) { const bb = W.occ[k] >= 0 ? byId.get(W.occ[k]) : null; return bridgeOpen(bb) && !(f & W.F_EDGE) ? 0 : -1; }
         const bid = W.occ[k];
         if (bid >= 0) {
             const b = byId.get(bid);
             if (!b || !b.alive) return 0;
             if (b.kind === 'campfire') return 0.5;
             if (b.def.moat) return 4;
-            if (b.def.bridge) return 0;
+            if (b.def.bridge) return bridgeOpen(b) ? 0 : -1;
             if (b.kind === 'farm') return 0.3;
             if (b.def.gate && sameTeam(b.side, side) && b.gateMode !== 'shut') return 0;
             if (b.climb && b.climb[side] && /wall|tower/.test(b.kind)) return 2;
             if (breach && b.side !== side && p.order === 'attack') return /wall|gate/.test(b.kind) ? 14 : 30;
             return -1;
         }
-        return (f & W.F_TREE) ? 0.4 : (f & W.F_FORD ? 1.5 : 0);
+        return ((f & W.F_TREE) ? 0.4 : (f & W.F_FORD ? 1.5 : 0)) + (bank && (f & W.F_SHORE) ? 0.65 : 0);
     };
 }
 // Paths are shared out: each step of the game may look at so many cells, and a man whose turn has not come
 // waits a moment for his path (a whole army ordered to attack used to search all at once and freeze the
 // game for a second). Men setting out from the same spot to the same place share one search for a while.
+// Large Castle marches can choose a dry exit that doesn't squeeze through a one-tile pinch.
+// The collision grid itself never changes, and a usable narrow route remains a fallback.
+let trafficVer=-1;
+const neckMemo=new Int8Array(W.N*W.N), trafficBase=passFor({side:0,role:'soldier',order:'move'});
+function castleNeck(k){
+    if(trafficVer!==pathVer){trafficVer=pathVer;neckMemo.fill(0);}
+    if(neckMemo[k])return neckMemo[k]===2;
+    const i=k%W.N,j=(k/W.N)|0,b=W.occ[k]>=0?byId.get(W.occ[k]):null,wet=W.flags[k]&(W.F_WATER|W.F_FORD);
+    let n=false;
+    if(i>0&&i<W.N-1&&j>0&&j<W.N-1&&!wet&&!(b?.def.gate||b?.def.bridge)&&trafficBase(k)>=0){
+        const x=k-1,y=k+1,a=k-W.N,c=k+W.N;
+        n=((W.occ[x]>=0||W.occ[y]>=0)&&trafficBase(x)<0&&trafficBase(y)<0)||
+          ((W.occ[a]>=0||W.occ[c]>=0)&&trafficBase(a)<0&&trafficBase(c)<0);
+    }
+    neckMemo[k]=n?2:1;return n;
+}
+const wideRoadPass=base=>k=>castleNeck(k)?-1:base(k);
+function moveRoadPass(p){return p.commandMove?.wide?(p._widePass||=(wideRoadPass(passFor(p)))):passFor(p);}
+function broadCastleRoad(field,base,men,cx,cz){
+    if(!field)return null;
+    // Sample representatives from across the roster, not only the first few men standing side by side.
+    const stride=Math.max(1,Math.floor(men.length/12));let pinch=false;
+    for(let i=0;i<men.length&&!pinch;i+=stride){const p=men[i],r=W.fieldRoad(field,p.x,p.z,base);pinch=!!r?.reached&&r.cells.some(castleNeck);}
+    if(!pinch)return null;
+    const dry=wideRoadPass(base),alt=W.distField(cx,cz,dry,44000);
+    for(const p of men){const k=W.idx(...W.cellOf(p.x,p.z));if(base(k)>=0&&Number.isFinite(field.D[k])&&(!Number.isFinite(alt.D[k])||alt.D[k]>field.D[k]*1.65+10))return null;}
+    return {alt,dry};
+}
 const PATH_BUDGET = 7000;
 let pathBudget = PATH_BUDGET, pathVer = 0;
 const pathQ = new Set(), pathCache = new Map();
 function pathKey(p, x, z) {
     const [si, sj] = W.cellOf(p.x, p.z), [ti, tj] = W.cellOf(x, z);
     const sh = Math.abs(ti - si) + Math.abs(tj - sj) > 40 ? 3 : 1;   // far off: men from the same quarter share a route
-    return p.side + '|' + (p.order === 'attack' ? 'a' : p.role === 'soldier' || p.role === 'lord' ? 's' : 'w') + '|' + (si >> sh) + ',' + (sj >> sh) + '|' + ti + ',' + tj;
+    return (p.commandMove?.wide?'w|':'')+p.side + '|' + (p.commandMove?.bank || 0) + '|' + (p.commandMove?.span || '') + '|' + (p.order === 'attack' ? 'a' : p.role === 'soldier' || p.role === 'lord' ? 's' : 'w') + '|' + (si >> sh) + ',' + (sj >> sh) + '|' + ti + ',' + tj;
 }
 function setPath(p, r, x, z) {
     p.path = r.pts.slice(); p.pi = 0; p.pathCells = r.cells;
-    if (!p.path.length) p.path = [[x, z]];
+    if (!p.path.length) p.path = p.commandMove && p.order === 'move' && !r.reached ? [] : [[x, z]];
 }
 // a road already found by one of his comrades to the same place: he walks straight to the nearest point of it
 // he can reach, and follows it from there. A whole army ordered at once used to search one road per man, so
 // most of them stood waiting their turn (orders seemed to need two or three taps, half the army stayed)
 const routes = new Map();
-function routeKey(p, x, z, di = 0, dj = 0) { const [ti, tj] = W.cellOf(x, z); return p.side + '|' + (p.order === 'attack' ? 'a' : p.role === 'soldier' || p.role === 'lord' ? 's' : 'w') + '|' + ((ti >> 2) + di) + ',' + ((tj >> 2) + dj); }   // goals within a few metres share
+function routeKey(p, x, z, di = 0, dj = 0) { const [ti, tj] = W.cellOf(x, z); return (p.commandMove?.wide?'w|':'')+p.side + '|' + (p.commandMove?.bank || 0) + '|' + (p.commandMove?.span || '') + '|' + (p.order === 'attack' ? 'a' : p.role === 'soldier' || p.role === 'lord' ? 's' : 'w') + '|' + ((ti >> 2) + di) + ',' + ((tj >> 2) + dj); }   // goals within a few metres share
 function borrowRoute(p, x, z) {
     const list = [];
     for (let di = -1; di <= 1; di++) for (let dj = -1; dj <= 1; dj++) { const l = routes.get(routeKey(p, x, z, di, dj)); if (l) list.push(...l); }
@@ -790,7 +1236,7 @@ function borrowRoute(p, x, z) {
         // the road ends near his own place in the ranks: the last steps go to it
         const e = out.pts[out.pts.length - 1];
         if (Math.hypot(e[0] - x, e[1] - z) > 0.8) {
-            if (!lineClear({ x: e[0], z: e[1], side: p.side, role: p.role, order: p.order, troop: p.troop }, x, z)) continue;
+            if (!lineClear({ x: e[0], z: e[1], side: p.side, role: p.role, order: p.order, troop: p.troop, commandMove:p.commandMove?.wide?p.commandMove:null }, x, z)) continue;
             const [ci, cj] = W.cellOf(x, z); out.pts.push([x, z]); out.cells.push(W.idx(ci, cj));
         }
         return out;
@@ -803,10 +1249,20 @@ function keepRoute(p, x, z, r) {
     if (!list) { list = []; routes.set(k, list); if (routes.size > 300) routes.delete(routes.keys().next().value); }
     list.unshift({ r, t: S.t, ver: pathVer }); if (list.length > 6) list.length = 6;
 }
+// his road from the army's road map, ending at his own place in the ranks when that is a clear step away
+function fieldRoad(p, F, pass, x, z) {
+    const r = W.fieldRoad(F, p.x, p.z, pass);
+    if (!r || !r.reached) return null;
+    if (!r.pts.length) { r.pts.push([x, z]); const [ci, cj] = W.cellOf(x, z); r.cells.push(W.idx(ci, cj)); return r; }
+    const e = r.pts[r.pts.length - 1];
+    if (Math.hypot(e[0] - x, e[1] - z) > 0.8 && lineClear({ x: e[0], z: e[1], side: p.side, role: p.role, order: p.order, troop: p.troop, commandMove:p.commandMove?.wide?p.commandMove:null }, x, z)) { const [ci, cj] = W.cellOf(x, z); r.pts.push([x, z]); r.cells.push(W.idx(ci, cj)); }
+    else if (Math.hypot(e[0] - x, e[1] - z) <= 0.8) r.pts[r.pts.length - 1] = [x, z];
+    return r;
+}
 function walkTo(p, x, z, force = false) {
     const key = pathKey(p, x, z), hit = pathCache.get(key);
-    if (hit && hit.ver === pathVer && S.t - hit.t < 4) { setPath(p, hit.r, x, z); p.pathWait = null; pathQ.delete(p); return hit.r.reached; }
-    if (p.role === 'soldier' || p.role === 'lord') { const br = borrowRoute(p, x, z); if (br) { setPath(p, br, x, z); p.pathWait = null; pathQ.delete(p); return br.reached; } }
+    if (hit && hit.ver === pathVer && S.t - hit.t < 4 && (hit.r.reached || !p.commandMove || p.commandMove.attempts < 2)) { setPath(p, hit.r, x, z); p.pathWait = null; pathQ.delete(p); return hit.r.reached; }
+    if (p.role === 'soldier' || p.role === 'lord') { const br = borrowRoute(p, x, z); if (br && (br.reached || !p.commandMove)) { setPath(p, br, x, z); p.pathWait = null; pathQ.delete(p); return br.reached; } }
     if (!force && pathBudget <= 0 && p.role === 'soldier') {
         // no effort left this step: he stands and his path comes in a later step
         p.path = [[p.x, p.z]]; p.pi = 0; p.pathCells = null; p.pathWait = [x, z]; pathQ.add(p);
@@ -815,7 +1271,7 @@ function walkTo(p, x, z, force = false) {
     // soldiers search greedier (a near-best road found with far less effort): an army of them otherwise
     // searched the whole map each time it was ordered against a walled castle
     const sol = p.role === 'soldier' || p.role === 'lord';
-    const r = W.findPath(p.x, p.z, x, z, passFor(p), sol ? 14000 : 42000, sol ? 2.2 : 1.05);
+    const r = W.findPath(p.x, p.z, x, z, moveRoadPass(p), sol ? 14000 : 42000, sol ? 2.2 : 1.05);
     pathBudget -= W.pathNodes;
     pathCache.set(key, { r, t: S.t, ver: pathVer });
     if (sol) keepRoute(p, x, z, r);
@@ -825,7 +1281,7 @@ function walkTo(p, x, z, force = false) {
 }
 // can he walk straight from where he stands to (x, z)? water, buildings and walls in the way say no
 function lineClear(p, x, z) {
-    const pass = passFor(p), d = Math.hypot(x - p.x, z - p.z), n = Math.ceil(d / (W.CELL * 0.7));
+    const pass = moveRoadPass(p), d = Math.hypot(x - p.x, z - p.z), n = Math.ceil(d / (W.CELL * 0.7));
     for (let s = 1; s < n; s++) {
         const [i, j] = W.cellOf(p.x + (x - p.x) * s / n, p.z + (z - p.z) * s / n);
         if (!W.inGrid(i, j)) return false;
@@ -859,7 +1315,7 @@ function stepPerson(p, dt) {
         p.act = p.queue.shift() || null;
         if (!p.act) return false;
         if (p.act.do === 'walk') walkTo(p, p.act.x, p.act.z);
-        if (p.act.do === 'work') p.act.left = p.act.t;
+        if (p.act.do === 'work' && (!p.act.paidSiege || p.act.left===undefined)) p.act.left = p.act.t;
     }
     const a = p.act;
     if (a.do === 'walk') {
@@ -890,8 +1346,34 @@ function faceTo(p, x, z, dt) {
     const d = Math.atan2(Math.sin(want - p.rot), Math.cos(want - p.rot));
     p.rot += d * Math.min(1, dt * 8);
 }
+// Walk each crossed cell, including turns at corners that a coarse sampler can miss.
+function moveGridClear(p, x0, z0, x1, z1, maxCost = Infinity, waterOnly = false) {
+    const [gi, gj] = W.cellOf(x1, z1);
+    let [i, j] = W.cellOf(x0, z0);
+    if (i === gi && j === gj) return true;
+    const dx = x1 - x0, dz = z1 - z0, ix = Math.sign(dx), iz = Math.sign(dz);
+    const [cx, cz] = W.cellCenter(i, j), rx = dx ? W.CELL / Math.abs(dx) : Infinity,
+        rz = dz ? W.CELL / Math.abs(dz) : Infinity;
+    let tx = dx ? (cx + ix * W.CELL / 2 - x0) / dx : Infinity,
+        tz = dz ? (cz + iz * W.CELL / 2 - z0) / dz : Infinity;
+    const pass = maxCost===1&&p.commandMove?.wide?moveRoadPass(p):p._pass || (p._pass = passFor(p));
+    const ok = (a, b) => { if (!W.inGrid(a, b)) return false; const k = W.idx(a, b); if (waterOnly) return safeWaterCell(k); const c = pass(k); return c >= 0 && c <= maxCost; };
+    for (let n = 0; n < W.N * 2; n++) {
+        if (i === gi) tx = Infinity;
+        if (j === gj) tz = Infinity;
+        if (Math.abs(tx - tz) < 1e-8) {
+            if (!ok(i + ix, j) || !ok(i, j + iz)) return false;
+            i += ix; j += iz; tx += rx; tz += rz;
+        } else if (tx < tz) { i += ix; tx += rx; }
+        else { j += iz; tz += rz; }
+        if (!ok(i, j)) return false;
+        if (i === gi && j === gj) return true;
+    }
+    return false;
+}
 // a straight line between two points crosses only open ground
 function clearWay(p, x0, z0, x1, z1) {
+    if (p.commandMove) return moveGridClear(p, x0, z0, x1, z1, 1);
     const pass = p._pass || (p._pass = passFor(p));
     const d = Math.hypot(x1 - x0, z1 - z0), n = Math.ceil(d / 0.8);
     for (let i = 1; i < n; i++) {
@@ -916,7 +1398,7 @@ function solidFor(p, x, z) {
 function moveAlong(p, dt) {
     if (!p.path || p.pi >= p.path.length) return true;
     // skip the next corner when the one after it can be reached in a straight line
-    if (p.pi + 1 < p.path.length && (p.smoothT = (p.smoothT || 0) - dt) <= 0) {
+    if (p.pi + 1 < p.path.length && !(p.commandMove && p._lane >= 0) && (p.smoothT = (p.smoothT || 0) - dt) <= 0) {
         p.smoothT = 0.25;
         const [nx, nz] = p.path[p.pi + 1];
         if (Math.hypot(nx - p.x, nz - p.z) < 14 && clearWay(p, p.x, p.z, nx, nz)) p.pi++;
@@ -925,12 +1407,53 @@ function moveAlong(p, dt) {
     const dx = tx - p.x, dz = tz - p.z, d = Math.hypot(dx, dz);
     const ck = W.idx(...W.cellOf(p.x, p.z)), cb = W.occ[ck] >= 0 ? byId.get(W.occ[ck]) : null;
     let step = p.speed * dt * (W.flags[ck] & W.F_FORD ? 0.6 : 1) * (cb && cb.def.moat ? 0.35 : 1);
-    if (p.march) { step = marchStep(p, step, dt); if (Math.hypot(p.x - p.march.g.x, p.z - p.march.g.z) < 12) p.march = null; }
+    if (p.march) { step = marchStep(p, step, dt); if (p.march.g.mode !== 'move' && Math.hypot(p.x - p.march.g.x, p.z - p.march.g.z) < 12) p.march = null; }
+    const approach = p.crossingStage;
+    const stageGap = approach && Math.hypot(p.x-approach.x,p.z-approach.z)-approach.gap;
+    if (p.crossingWait && !(stageGap > .08) && !p.target && (p.order === 'move' || p.order === 'attack')) {
+        // Keep the original heading while queued. Looking at a nearby waypoint
+        // after every little sideways push makes an engine appear to spin.
+        p.fig.walk = 0; p.fig.pose = 'stand'; return false;
+    }
+    if (p.crossingWait && approach) step=Math.min(step,Math.max(0,stageGap));
+    if (p.laneBrake && p.march?.g.mode === 'move') step *= 0.38;
     const nx = d <= step ? tx : p.x + dx / d * step, nz = d <= step ? tz : p.z + dz / d * step;
+    if (p.side === 0 && !p.commandMove?.bank && !p.target && (p.order === 'move' || p.order === 'attack')) {
+        const nextK = W.idx(...W.cellOf(nx,nz));
+        if (nextK !== ck) {
+            const lane = waterLane(nextK);
+            const mark = p.crossingMark;
+            if (lane && lane !== waterLane(ck) && (!mark || mark.key!==lane || !mark.pass || mark.out)) {
+                p._entryK=nextK; p.fig.walk=0; p.fig.pose='stand'; return false;
+            }
+            if (lane) p._entryK=-1;
+        }
+    }
+    if (p.commandMove && p.order === 'move' && !p.target && !moveGridClear(p, p.x, p.z, nx, nz)) {
+        const [cx, cz] = W.cellCenter(...W.cellOf(p.x, p.z));
+        if (p.commandMove.turnCell !== ck && Math.hypot(cx-p.x, cz-p.z) > 0.12) {
+            p.commandMove.turnCell = ck;
+            p.path = [[cx, cz], ...p.path.slice(p.pi)];
+            p.pathCells = [ck, ...(p.pathCells || []).slice(p.pi)]; p.pi = 0; p.smoothT = 0.7;
+        } else if (p.commandMove.attempts < 3) queueCommandPath(p);
+        else { p.path = []; p.pi = 0; }
+        p.fig.walk = 0; return false;
+    }
+    // Active combat, patrol and other ground paths respect water as well. Do not
+    // change their targets or cap their ordinary wall/terrain costs.
+    if ((p.role === 'soldier' || p.role === 'lord') && !p.boarded && !p.onWall && !p.climb && (p.order !== 'ferry' || localFerry()) &&
+        !moveGridClear(p, p.x, p.z, nx, nz, Infinity, true)) {
+        p.fig.walk = 0;
+        if (p.repath <= 0 || !p.pathCells) {
+            const goal = p.target ? [p.target.x, p.target.z] : p.path.at(-1);
+            walkTo(p, ...goal); p.repath = 1.5;
+        }
+        return false;
+    }
     // never through a wall: a short cut that runs into one becomes a proper path (through the gate or the breach)
     if ((p.role === 'soldier' || p.role === 'lord') && !p.climb && (W.cellOf(nx, nz)[0] !== W.cellOf(p.x, p.z)[0] || W.cellOf(nx, nz)[1] !== W.cellOf(p.x, p.z)[1]) && solidFor(p, nx, nz) && !solidFor(p, p.x, p.z)) {
         const cellOnPath = p.pathCells && p.pathCells[p.pi] === W.idx(...W.cellOf(nx, nz));
-        if (!cellOnPath) { if ((p.repath || 0) <= 0) { const last = p.path[p.path.length - 1]; walkTo(p, last[0], last[1]); p.repath = 1; } p.fig.walk = 0; return false; }
+        if (!cellOnPath) { if ((p.repath || 0) <= 0) { const last = p.commandMove && !p.target && p.order === 'move' ? p.commandMove.to : p.path[p.path.length - 1]; walkTo(p, last[0], last[1]); p.repath = 1; } p.fig.walk = 0; return false; }
         p.fig.walk = 0; return false;   // the wall on the path: he stands and breaks it (soldierTick does the striking)
     }
     const lastStep = p.pi === p.path.length - 1;
@@ -939,7 +1462,7 @@ function moveAlong(p, dt) {
     p.y = W.groundHeight(p.x, p.z);
     if (p.y < W.WATER_Y) p.y = W.WATER_Y - 0.35;   // wading the ford
     // on a bridge: up on its deck
-    { const [ci, cj] = W.cellOf(p.x, p.z), ob = W.inGrid(ci, cj) ? byId.get(W.occ[W.idx(ci, cj)]) : null; if (ob && ob.alive && ob.def.bridge && ob.rise >= 1) p.y = ob.y + 0.42; }
+    { const [ci, cj] = W.cellOf(p.x, p.z), ob = W.inGrid(ci, cj) ? byId.get(W.occ[W.idx(ci, cj)]) : null; if (bridgeOpen(ob)) p.y = ob.y + 0.42; }
     // over a wall by a ladder or a siege tower: up on the wall walk
     { const [ci, cj] = W.cellOf(p.x, p.z), ob = W.inGrid(ci, cj) ? byId.get(W.occ[W.idx(ci, cj)]) : null; if (ob && ob.climb && ob.climb[p.side] && WALL_TOP[ob.kind]) p.y = ob.y + WALL_TOP[ob.kind]; }
     faceTo(p, tx, tz, dt);
@@ -1187,7 +1710,8 @@ function waterPath(x0, z0, x1, z1) {
     return out;
 }
 let ferryPick = false, shipSteer = null;
-// ---- the troop ship: no limit on the men; it loads at its yard, then he sends it anywhere on the water
+const localFerry = () => !S.raid && !S.qb && !RESERVE_ONLY;
+// ---- the troop ship: it loads at its yard, then he sends it anywhere on the water
 // (a tap on water: it sails there and waits; a tap on land: it sails to the nearest beach and lands them),
 // he can land one kind of soldier at a time, and send it home. A tap on the ship or the yard opens its panel.
 function shipOf(yard) { return yard && yard.ship; }
@@ -1197,32 +1721,78 @@ function boardPoint(sh) {
 }
 function shoreNear(x, z, r = 10) { return ringFind(x, z, r, (a, b) => !W.isWater(a, b) && !solidAt(a, b)); }
 function solidAt(x, z) { const [i, j] = W.cellOf(x, z); if (!W.inGrid(i, j)) return true; const id = W.occ[W.idx(i, j)]; const ob = id >= 0 ? byId.get(id) : null; return !!(ob && ob.alive && /wall|tower|keep/.test(ob.kind)); }
+// Strict dry landing for a specific shore. Hull/cargo are game state, not path arrays.
+function ferryTile(x,z,bank=0) {
+    const [i,j]=W.cellOf(x,z);
+    if (!W.inGrid(i,j) || (bank && riverBank(x,z)!==bank) || W.isWater(x,z)) return false;
+    const k=W.idx(i,j);
+    return !(W.flags[k] & (W.F_EDGE|W.F_WATER|W.F_FORD)) && W.occ[k]<0;
+}
+function ferryDryNear(x,z,r,bank=0) {
+    if (ferryTile(x,z,bank)) return [x,z];
+    return ringFind(x,z,r,(a,b)=>ferryTile(a,b,bank));
+}
+function ferryClearUnit(p) {
+    p.commandMove=null; p.manualPost=false; p.march=null; p.crossingMark=null; p.crossingWait=false;
+    p._entryK=-1; p.target=null; p.goalB=null; p.targetB=null; p.siegeB=null;
+    p.path=null; p.pathCells=null; p.pathWait=null; p.pi=0; pathQ.delete(p);
+}
+function ferryApproach(p,bp) {
+    leaveWall(p);
+    if (p.docked) { if (p.docked.climb) delete p.docked.climb[p.side]; p.docked=null; pathVer++; }
+    ferryClearUnit(p);
+    p.order='ferry'; p.held=true;
+    walkTo(p,...bp);
+}
+function ferryCarry(p,sh) {
+    ferryClearUnit(p);
+    p.boarded=sh; p.order='ferry'; p.fig.visible=false; p.held=true;
+    if (p.machine) p.machine.visible=false;
+    p.x=sh.x; p.z=sh.z;
+    if (!sh.aboard.includes(p)) sh.aboard.push(p);
+}
+function ferrySetAshore(p,x,z) {
+    ferryClearUnit(p);
+    p.x=x;p.z=z;p.y=W.groundHeight(x,z);p.boarded=null;p.order=null;p.held=true;
+    p.post=[x,z];p.fig.visible=true;if(p.machine){p.machine.visible=true;p.ferryLanding=true;}
+}
 function loadShip(yard, men) {
     const sh = shipOf(yard); if (!sh) return;
     if (sh.state === 'sail') { toast(L('ferryBusy'), true); return; }
-    const bp = boardPoint(sh);
-    const all = men.filter(p => !TROOPS[p.troop].siege && p.role === 'soldier' && !p.dead && !p.boarded);
+    const safe=localFerry();
+    const raw=boardPoint(sh), bp=safe && raw ? ferryDryNear(raw[0],raw[1],9,riverBank(yard.x,yard.z)) : raw;
+    const all = [...new Set(men)].filter(p => !p.civilGuard && (safe || !TROOPS[p.troop].siege) && p.role === 'soldier' && !p.dead && !p.boarded && (!safe || p.side===yard.side));
     if (!bp || !all.length) { toast(L(all.length ? 'ferryNoShore' : 'aNone'), true); return; }
     sh.aboard = sh.aboard || [];
+    if (safe && sh.loading) for (const p of sh.loading.men) if (!p.boarded && p.order==='ferry' && !all.includes(p)) {
+        ferryClearUnit(p); p.order=null; p.held=true;
+    }
+    if (safe) sh.safeShore=bp.slice();
     sh.loading = { men: all, bp, t: 0 };
     sh.state = 'load';
-    for (const p of all) { leaveWall(p); p.order = 'ferry'; p.held = true; p.march = null; walkTo(p, bp[0], bp[1]); }
+    for (const p of all) if (safe) ferryApproach(p,bp);
+    else { leaveWall(p); p.order = 'ferry'; p.held = true; p.march = null; walkTo(p, bp[0], bp[1]); }
     toast(L('shipLoading', menN(all.length)));
 }
-function sailShip(yard, x, z, unload, then) {
+function sailShip(yard, x, z, unload, then, silent=false) {
     const sh = shipOf(yard); if (!sh) return false;
     let wx = x, wz = z, land = null;
+    const safe=localFerry(), show=(k,bad=false)=>{if(!silent)toast(L(k),bad);};
     if (!W.isWater(x, z)) {
         // to land: the nearest water next to that shore, and the beach where they step off
-        const wl = ringFind(x, z, 30, deep); if (!wl) { toast(L('ferryNoShore'), true); return false; }
-        wx = wl[0]; wz = wl[1]; land = shoreNear(wl[0], wl[1], 8) || [x, z];
+        const wl = ringFind(x,z,30,(a,b)=>deep(a,b)&&(!safe||onBigWater(a,b)));
+        if (!wl) { show('ferryNoShore',true); return false; }
+        wx=wl[0]; wz=wl[1];
+        land=safe ? ferryDryNear(wx,wz,16,riverBank(x,z)) : shoreNear(wx,wz,8)||[x,z];
+        if (safe && unload && !land) { show('shipNoBeach',true); return false; }
     } else if (!deep(x, z)) { const wl = ringFind(x, z, 8, deep); if (wl) { wx = wl[0]; wz = wl[1]; } }
     const path = waterPath(sh.x, sh.z, wx, wz);
-    if (!path) { toast(L('ferryNoWay'), true); return false; }
+    if (!path) { show('ferryNoWay',true); return false; }
+    if (safe && unload && land && Math.hypot(path.at(-1)[0]-land[0],path.at(-1)[1]-land[1])>19) { show('shipNoBeach',true); return false; }
     sh.way = path; sh.wi = 1; sh.state = 'sail';
     sh.dest = { x, z, land, unload: unload && !!land, then: then || null };
-    if (!W.isWater(x, z)) marker(x, z, '#6fb7e0');
-    toast(L(path.partial ? 'shipPartial' : 'shipSails'), !!path.partial);
+    if (!silent && !W.isWater(x,z)) marker(x,z,'#6fb7e0');
+    show(path.partial ? 'shipPartial' : 'shipSails', !!path.partial);
     return true;
 }
 function steerShip(yard, x, z) {
@@ -1232,12 +1802,52 @@ function steerShip(yard, x, z) {
 // men step off: all, or only one kind; they need a beach close by
 function stopLoading(yard) {
     const sh = shipOf(yard); if (!sh || sh.state !== 'load' || !sh.loading) return;
-    for (const p of sh.loading.men) if (!p.boarded) { p.order = null; p.held = false; p.path = null; }
+    for (const p of sh.loading.men) if (!p.boarded && (!localFerry() || p.order==='ferry')) {
+        if (localFerry()) ferryClearUnit(p);
+        p.order=null; p.held=localFerry(); p.path=null;
+    }
     sh.loading = null; sh.state = 'dock';
     if (sh.aboard.length) { shipSteer = yard; toast(L('shipReady'), true); }
 }
+function landFerryCargo(yard,troop,goto,anyway) {
+    const sh=yard.ship;
+    // Stop/cancel only after a legal beach is known, so a bad click at sea cannot overwrite a valid trip.
+    const requested=Array.isArray(goto)?goto:null;
+    const desired=sh.dest?.land, bank=requested?riverBank(...requested):desired?riverBank(...desired):0;
+    let land=desired && Math.hypot(desired[0]-sh.x,desired[1]-sh.z)<=19 && ferryTile(...desired,bank) ? desired : ferryDryNear(sh.x,sh.z,17,bank);
+    if (!land && anyway && Math.hypot(sh.x-sh.home[0],sh.z-sh.home[1])<15) land=ferryDryNear(yard.x,yard.z,18,riverBank(yard.x,yard.z));
+    if (!land) { toast(L('shipNoBeach'),true); return 0; }
+    if (sh.state==='load') stopLoading(yard);
+    sh.state='dock'; sh.dest=null;
+    const off=sh.aboard.filter(p=>!p.dead&&(!troop||p.troop===troop));
+    const used=new Set(), placed=[], heavySlots=[];
+    const coast=S.people.filter(p=>!p.dead&&!p.boarded&&Math.hypot(p.x-land[0],p.z-land[1])<20);
+    const occ=new Set(coast.map(p=>W.idx(...W.cellOf(p.x,p.z))));
+    for(const p of coast) if(p.machine)heavySlots.push([p.x,p.z]);
+    let candidate=0; const slide=machine=>{
+        for (;candidate<780;candidate++) {
+            const n=candidate, a=n*2.39996323, r=Math.sqrt(n)*.73;
+            const x=land[0]+Math.cos(a)*r,z=land[1]+Math.sin(a)*r;
+            if (Math.hypot(x-sh.x,z-sh.z)>19 || !ferryTile(x,z,bank||riverBank(...land))) continue;
+            const k=W.idx(...W.cellOf(x,z));
+            if (used.has(k)||occ.has(k)||heavySlots.some(([a,b])=>Math.hypot(x-a,z-b)<(machine?2.5:1.4))) continue;
+            used.add(k); if(machine)heavySlots.push([x,z]); candidate++; return [x,z];
+        }
+        return null;
+    };
+    for (const p of off) { const pos=slide(!!p.machine); if (!pos) break; ferrySetAshore(p,...pos); placed.push(p); }
+    sh.aboard=sh.aboard.filter(p=>!p.dead&&p.boarded===sh);
+    if (placed.length) {
+        sh.safeShore=land.slice();
+        if (requested) order(0,'move',...requested,null,placed);
+        toast(L('ferryLand',menN(placed.length)));
+    }
+    if (placed.length<off.length) toast(L('shipLandingWait'),true);
+    return placed.length;
+}
 function unloadShip(yard, troop, goto, anyway = false) {
     const sh = shipOf(yard); if (!sh || !sh.aboard || !sh.aboard.length) return 0;
+    if (localFerry()) return landFerryCargo(yard,troop,goto,anyway);
     if (sh.state === 'load') stopLoading(yard);
     if (sh.state === 'sail') { sh.state = 'dock'; sh.dest = null; }
     let land = (sh.dest && sh.dest.land && Math.hypot(sh.dest.land[0] - sh.x, sh.dest.land[1] - sh.z) < 25 ? sh.dest.land : null) || shoreNear(sh.x, sh.z, 16);
@@ -1268,13 +1878,17 @@ function ferryTick(dt) {
         if (sh.state === 'load' && sh.loading) {
             const ld = sh.loading; ld.t += dt;
             ld.men = ld.men.filter(p => !p.dead && p.order === 'ferry');
-            for (const p of ld.men) if (!p.boarded && (Math.hypot(p.x - ld.bp[0], p.z - ld.bp[1]) < 10 || (!(p.path && p.pi < p.path.length) && Math.hypot(p.x - ld.bp[0], p.z - ld.bp[1]) < 18))) { p.boarded = sh; p.fig.visible = false; sh.aboard.push(p); }
+            if (localFerry()) {
+                for (const p of ld.men) if (!p.boarded && !W.isWater(p.x,p.z) && riverBank(p.x,p.z)===riverBank(...ld.bp) &&
+                    Math.hypot(p.x-ld.bp[0],p.z-ld.bp[1])<3.2 && moveGridClear(p,p.x,p.z,...ld.bp,Infinity,true)) ferryCarry(p,sh);
+            } else for (const p of ld.men) if (!p.boarded && (Math.hypot(p.x - ld.bp[0], p.z - ld.bp[1]) < 10 || (!(p.path && p.pi < p.path.length) && Math.hypot(p.x - ld.bp[0], p.z - ld.bp[1]) < 18))) { p.boarded = sh; p.fig.visible = false; sh.aboard.push(p); }
             const waiting = ld.men.filter(p => !p.boarded);
             if (!waiting.length || ld.t > 45) {
-                for (const p of waiting) { p.order = null; p.held = false; }
+                for (const p of waiting) { if (localFerry()) ferryClearUnit(p); p.order=null; p.held=localFerry(); }
                 sh.loading = null;
                 sh.state = 'dock';
                 if (!(ld.auto && sh.aboard.length && sailShip(b, ld.auto.x, ld.auto.z, true, 'home')) && sh.aboard.length) { shipSteer = b; toast(L('shipReady'), true); }
+                if (waiting.length && localFerry()) toast(L('shipBoardWait'),true);
             }
         } else if (sh.state === 'sail') {
             const w = sh.way[sh.wi]; const dx = w[0] - sh.x, dz = w[1] - sh.z, d = Math.hypot(dx, dz), stp = 6 * dt;
@@ -1284,7 +1898,7 @@ function ferryTick(dt) {
                 sh.state = 'dock';
                 const ds = sh.dest || {};
                 if (ds.unload) unloadShip(b, null, [ds.x, ds.z]);
-                if (ds.then === 'home') { sh.dest = null; sailShip(b, sh.home[0], sh.home[1], false); }
+                if (ds.then === 'home' && (!localFerry() || !sh.aboard.length)) { sh.dest=null; sailShip(b,sh.home[0],sh.home[1],false); }
             }
         }
         for (const p of sh.aboard) { p.x = sh.x; p.z = sh.z; }
@@ -1567,6 +2181,19 @@ function tickSmoke(dt) {
 // ---------------------------------------------------------------- floating text
 const labels = $('labels');
 const floaters = [];
+function markArmyArrival(side, x, z, count) {
+    const sd = S.sides[side], label = side === 0 ? 'armyArrived' : 'enemyArmyArrived';
+    const last = floaters.find(f => f.armySide === side);
+    if (last && last.side === sd && last.t < 0.85 && Math.hypot(x - last.x, z - last.z) < 6) {
+        last.arrivals += count;
+        last.el.textContent = L(label, menN(last.arrivals));
+        return;
+    }
+    if (last) { last.el.remove(); floaters.splice(floaters.indexOf(last), 1); }
+    floatText(x, W.groundHeight(x, z) + 2.6, z, L(label, menN(count)), side === 0 ? 'army-arrived' : 'army-arrived enemy-arrived');
+    Object.assign(floaters[floaters.length - 1], { side: sd, armySide: side, arrivals: count });
+}
+
 function floatText(x, y, z, text, cls = '') {
     if (floaters.length > 12) { const o = floaters.shift(); o.el.remove(); }
     const el = document.createElement('span'); el.textContent = text; if (cls) el.className = cls;
@@ -1577,7 +2204,7 @@ function tickFloaters(dt) {
     for (let i = floaters.length - 1; i >= 0; i--) {
         const f = floaters[i];
         f.t += dt;
-        if (f.t > 1.8) { f.el.remove(); floaters.splice(i, 1); continue; }
+        if (f.t > 1.8 || (f.side && f.side !== S.sides[f.armySide])) { f.el.remove(); floaters.splice(i, 1); continue; }
         _v.set(f.x, f.y + f.t * 1.2, f.z).project(camera);
         if (_v.z > 1) { f.el.style.opacity = 0; continue; }
         f.el.style.transform = `translate(${(_v.x * 0.5 + 0.5) * innerWidth}px, ${(-_v.y * 0.5 + 0.5) * innerHeight}px) translate(-50%,-50%)`;
@@ -1601,7 +2228,7 @@ function audio() {
         for (let i = 1; i <= 6; i++) load('step', `step_${i}.ogg`);
         for (let i = 1; i <= 2; i++) load('whoosh', `whoosh_${i}.ogg`);
         load('ratchet', 'ratchet_1.ogg');
-        load('takbir_film', 'takbir_film.ogg?v=b52'); load('takbir_short', 'takbir_short.ogg?v=b52'); load('fall_roar', 'fall_roar.ogg?v=b52');   // the owner's own recording of the army's takbir
+        load('takbir_film', 'takbir_film.ogg?v=b140-box-recovery3'); load('takbir_short', 'takbir_short.ogg?v=b140-box-recovery3'); load('fall_roar', 'fall_roar.ogg?v=b140-box-recovery3');   // the owner's own recording of the army's takbir
         SND.start(actx);
     } catch (e) { actx = null; }
     return actx;
@@ -1695,6 +2322,11 @@ function hurt(target, dmg, bySide) {
     if (target.dead || !target.alive && target.kind) return;
     // man against man the fight lasts longer (blows land at two thirds), so he has time to see it and join it
     const pace = !target.kind && (target.role === 'soldier' || target.role === 'lord') ? 0.65 : 1;
+    if (S.battle && !probeContactBattles.has(S.battle) && dmg > 0 && (bySide === 0 || bySide === 1) && bySide !== target.side && (target.kind || target.role === 'soldier' || target.role === 'lord')) {
+        probeContactBattles.add(S.battle);
+        contactWall=performance.now();
+        renderProbe('CONTACT', [performance.now(), S.t, S.battle.n, S.battle.att, bySide, target.kind ? 1 : 0, target.x, target.z, cam.tx, cam.tz, cam.dist]);
+    }
     target.hp -= target.kind ? dmg : dmg * pace * buffArmor(target) * (target.role === 'soldier' ? armorMul(target.side) / (isFoe(target.side) ? D().hp : 1) : 1);
     if (!target.kind && S.battle && !S.battle.clashed && target.role === 'soldier' && Math.hypot(target.x - cam.tx, target.z - cam.tz) < 45) { S.battle.clashed = true; slowMo(1.3); shake(0.25); }
     if (!target.kind && target.fig && dmg > 0) target.fig.hitT = 0.35;   // he staggers under the blow
@@ -1729,6 +2361,10 @@ function kill(p) {
         if (k === 1 || k === 5 || k === 10 || k % 10 === 0) floatBig(L('killN', menN(k)));
     }
     p.dead = true; p.deadT = 0; p.queue.length = 0; p.act = null; p.carry = null;
+    if (p.machine && (castleSiegeRules() || S.qb?.reserve)) {
+        // The replaced wreck must not keep consuming rendering slots. Keep the usual fallen figure.
+        scene.remove(p.machine); releaseBuildingAssets(p.machine); p.machine=null;
+    }
     p.fig.walk = 0; p.fig.pose = 'stand';
     if (p.home) { p.home.worker = null; p.home = null; }
     if (p.claim) { p.claim.claimed = null; p.claim = null; }
@@ -1800,6 +2436,11 @@ function breachTick(p, dt, tr, foes) {
 function swing(p) { p.fig.swingT = 0; p.fig.thrust = p.troop === 'spear' || p.troop === 'cav'; }
 function soldierTick(p, dt, foes) {
     const tr = TROOPS[p.troop];
+    const guardHome = p.civilGuard ? S.sides[p.side].keep : null;
+    const guardLocal = guardHome && Math.hypot(p.x-guardHome.x,p.z-guardHome.z) <= CIVIL_GUARD_RADIUS+4;
+    if (guardHome && p.target && !civilGuardFoe(p.target,guardHome,guardLocal)) {
+        p.target=null; p.thinkT=0; clearGuardRoad(p);
+    }
     if (p.boarded) { p.fig.walk = 0; return; }                         // aboard the ship: carried, not fighting
     if (p.order === 'ferry') { if (p.path && p.pi < p.path.length) moveAlong(p, dt); else { p.fig.walk = 0; p.fig.pose = 'stand'; } return; }
     if (p.down) { if (p.path && p.pi < p.path.length) moveAlong(p, dt); else { p.fig.walk = 0; p.fig.pose = 'stand'; } return; }
@@ -1807,7 +2448,11 @@ function soldierTick(p, dt, foes) {
     if (wallTick(p, dt)) return;
     if (tr.breach) {
         if ((p.order === 'attack' || p.docked) && breachTick(p, dt, tr, foes)) return;
-        if (tr.breach !== 'tower') { if (p.path && p.pi < p.path.length) moveAlong(p, dt); else { p.fig.walk = 0; p.fig.pose = 'stand'; } return; }
+        if (tr.breach !== 'tower') {
+            if (p.path && p.pi < p.path.length) moveAlong(p, dt);
+            else { if (p.order === 'move' && p.commandMove && !p.pathWait) settleGroundMove(p); p.fig.walk = 0; p.fig.pose = 'stand'; }
+            return;
+        }
     }
     const dm = dmgOf(p);
     p.cool -= dt; p.thinkT -= dt; p.repath -= dt;
@@ -1816,25 +2461,40 @@ function soldierTick(p, dt, foes) {
         p.thinkT = 0.5 + Math.random() * 0.3;
         const sight = (p.onWall ? (tr.ranged ? 26 : 3) : tr.siege ? tr.range : p.order === 'attack' ? 22 : (tr.ranged ? 20 : 14)) * (tr.ranged && !tr.siege ? viewK() : 1);
         let best = null, bd = sight;
-        for (const o of foes) {
-            if (o.down) continue;
-            if (o.onWall && !tr.ranged) continue;   // a man on the wall-walk is out of reach of a blade
-            const d = Math.hypot(o.x - p.x, o.z - p.z) + (o.role === 'soldier' || o.role === 'lord' ? 0 : 6);
-            if (d < bd) { bd = d; best = o; }
+        const px=p.x, pz=p.z;
+        for (let i=0;i<foes.length;i++) {
+            const o=foes[i], dx=o.x-px;
+            if (p.commandMove?.bank && riverBank(o.x, o.z) !== p.commandMove.bank) continue;
+            if(dx>bd || dx< -bd || (guardHome && !civilGuardFoe(o,guardHome,guardLocal))) continue;
+            const dz=o.z-pz;
+            if(dz>bd || dz< -bd || o.down || (o.onWall && !tr.ranged)) continue;
+            const penalty = o.role === 'soldier' || o.role === 'lord' ? 0 : 6;
+            const radius=bd-penalty;
+            if(radius<=0 || dx*dx+dz*dz > radius*radius+1e-7) continue;
+            // Keep the original hypot and strict comparison at the decision boundary and for ties.
+            const d=Math.hypot(dx,dz)+penalty;
+            if(d<bd){bd=d;best=o;}
         }
         // a guard does not chase a man across the map: only those near his post
         if (best && p.order !== 'attack' && p.post && Math.hypot(best.x - p.post[0], best.z - p.post[1]) > 30) best = null;
         // men at home go out to meet anyone who comes near the castle
-        if (!best && p.order !== 'attack' && p.role === 'soldier') {
+        if (!best && !p.commandMove && p.order !== 'attack' && p.role === 'soldier') {
             const rl = S.sides[p.side].rally, home = S.qb && rl ? { x: rl[0], z: rl[1] } : seatOf(p.side) || { x: p.x, z: p.z };
             let bd2 = 1e9;
-            for (const o of foes) {
-                if (o.role !== 'soldier' && o.role !== 'lord') continue;
-                if (Math.hypot(o.x - home.x, o.z - home.z) > 42) continue;
-                const d = Math.hypot(o.x - p.x, o.z - p.z);
-                if (d < bd2) { bd2 = d; best = o; }
+            for (let i=0;i<foes.length;i++) {
+                const o=foes[i], hx=o.x-home.x;
+                if(hx>42 || hx< -42 || (guardHome && !civilGuardFoe(o,guardHome,guardLocal))) continue;
+                const hz=o.z-home.z;
+                if(hz>42 || hz< -42 || (o.role !== 'soldier' && o.role !== 'lord')) continue;
+                const h2=hx*hx+hz*hz;
+                if(h2>1764+1e-7 || (h2>1764-1e-7 && Math.hypot(hx,hz)>42)) continue;
+                const dx=o.x-px, dz=o.z-pz;
+                if(dx>bd2 || dx< -bd2 || dz>bd2 || dz< -bd2 || dx*dx+dz*dz>bd2*bd2+1e-7) continue;
+                const d=Math.hypot(dx,dz);
+                if(d<bd2){bd2=d;best=o;}
             }
         }
+        if(guardHome&&p.target&&!best)clearGuardRoad(p);
         p.target = best;
         if (!best && p.order === 'attack') {
             // the enemy's buildings, the keep last
@@ -1844,6 +2504,7 @@ function soldierTick(p, dt, foes) {
     }
     const t = p.target && !p.target.dead && !p.target.down ? p.target : null;
     if (t) {
+        if (p.order === 'move' && p.commandMove) p.commandMove.interrupted = true;
         const d = Math.hypot(t.x - p.x, t.z - p.z);
         // a little slack on the reach, so two men who meet strike instead of shuffling round each other
         // each weapon fights at its own length: the spearman holds the foe at the point of his spear, the
@@ -1856,7 +2517,13 @@ function soldierTick(p, dt, foes) {
             if (p.chaseT > 1.2) {
                 if (p.chaseD !== undefined && p.chaseD - d < 0.35 && d < 9) {
                     let alt = null, ad = 9;
-                    for (const o of foes) { if (o === t || o.down || o.dead) continue; const od = Math.hypot(o.x - p.x, o.z - p.z); if (od < ad) { ad = od; alt = o; } }
+                    for (const o of foes) {
+                        if (o === t || o.down || o.dead || (guardHome && !civilGuardFoe(o,guardHome,guardLocal)) || (p.commandMove?.bank && riverBank(o.x, o.z) !== p.commandMove.bank)) continue;
+                        const dx = o.x - p.x, dz = o.z - p.z;
+                        if (Math.abs(dx) > ad || Math.abs(dz) > ad) continue;
+                        const od = Math.hypot(dx, dz);
+                        if (od < ad) { ad = od; alt = o; }
+                    }
                     if (alt) { p.target = alt; p.thinkT = 1.5; }
                     else { p.holdT = 1.2; }
                 }
@@ -1867,7 +2534,7 @@ function soldierTick(p, dt, foes) {
         if (d > reach) {
             if (d < 7 || !p.path || p.repath <= 0) {
                 // open ground between them: straight at him, no search needed
-                if (d < 7 || (d < 34 && lineClear(p, t.x, t.z))) { p.path = [[t.x, t.z]]; p.pi = 0; p.pathCells = null; p.repath = 0.4; }
+                if (d < 34 && lineClear(p, t.x, t.z) && moveGridClear(p, p.x, p.z, t.x, t.z, Infinity, true)) { p.path = [[t.x, t.z]]; p.pi = 0; p.pathCells = null; p.repath = 0.4; }
                 else { walkTo(p, t.x, t.z); p.repath = 1.4 + Math.random() * 0.6; }
             }
             moveAlong(p, dt);
@@ -1877,7 +2544,10 @@ function soldierTick(p, dt, foes) {
             p.fig.pose = tr.ranged ? 'aim' : 'strike'; p.fig.workT += dt;
             // the blow lands only when he faces the man he strikes at; a melee man too close steps back to his reach
             const want = Math.atan2(t.x - p.x, t.z - p.z), off = Math.abs(Math.atan2(Math.sin(want - p.rot), Math.cos(want - p.rot)));
-            if (!tr.ranged && !tr.siege && d < tr.range * 0.55 && !p.onWall) { p.x -= Math.sin(want) * dt * 1.2; p.z -= Math.cos(want) * dt * 1.2; }
+            if (!tr.ranged && !tr.siege && d < tr.range * 0.55 && !p.onWall) {
+                const x = p.x - Math.sin(want)*dt*1.2, z = p.z - Math.cos(want)*dt*1.2;
+                if (dryPush(p, x, z)) { p.x = x; p.z = z; }
+            }
             if (p.cool <= 0 && off < 0.45) {
                 p.cool = tr.cd * (0.85 + Math.random() * 0.3);
                 if (tr.heavy) { if (d >= (tr.minR || 0)) { p.fireT = 1; p.aimRot = Math.atan2(t.x - p.x, t.z - p.z); fireHeavy(p, t, tr.heavy, dm); } }
@@ -1888,18 +2558,25 @@ function soldierTick(p, dt, foes) {
         }
         return;
     }
+    if (guardHome) {
+        if (p.path && p.pi < p.path.length) { moveAlong(p,dt*(guardLocal ? .68 : 1)); p.fig.pose='stand'; return; }
+        if(!p.pathWait && S.t >= (p.guardNext||0)) civilGuardNext(p);
+        p.fig.walk=0; p.fig.pose='guard'; return;
+    }
     // no man to fight: march, or break what is in the way, or stand
     if (p.order === 'patrol') {
         if (p.path && p.pi < p.path.length) { moveAlong(p, dt * 0.55); p.fig.pose = 'stand'; return; }   // a steady marching pace
         patrolNext(p); p.fig.walk = 0; p.fig.pose = 'guard'; return;
     }
+    if (p.order !== 'move') p.commandMove = null;
     if (p.order === 'attack' || p.order === 'move') {
+        if (p.commandMove?.interrupted) queueCommandPath(p);
         // the wall or gate on the next step of the path is the target now
         if (p.path && p.pi < p.path.length && p.pathCells) {
             const k = p.pathCells[p.pi];
             const bid = k !== undefined ? W.occ[k] : -1;
             const b = bid >= 0 ? byId.get(bid) : null;
-            if (b && b.alive && !b.def.moat && b.side !== p.side && !(b.def.gate && b.side === p.side)) {
+            if (b && b.alive && !b.def.moat && !b.def.bridge && b.side !== p.side && !(b.def.gate && b.side === p.side)) {
                 const [cx, cz] = W.cellCenter(k % W.N, (k / W.N) | 0);
                 const d = Math.hypot(cx - p.x, cz - p.z);
                 if (d < 3.3) {
@@ -1920,7 +2597,12 @@ function soldierTick(p, dt, foes) {
             if (!p.path || p.pi >= p.path.length || p.repath <= 0) { walkTo(p, b.x, b.z); p.repath = 4; }
         }
         if (p.path && p.pi < p.path.length) { moveAlong(p, dt); return; }
-        if (p.order === 'move') { p.order = null; p.post = [p.x, p.z]; p.idleT = 0; }
+        // still waiting for his road to be found: he keeps his order (losing it here made him "idle", the
+        // patrol took him, and part of an army ordered at once never went)
+        if (p.pathWait) return;
+        if (p.order === 'move') {
+            settleGroundMove(p);
+        }
         else if (p.order === 'attack' && !(p.targetB && p.targetB.alive && p.targetB.hp > 1)) {
             const nb = nextTargetB(p);
             if (nb) { p.goalB = nb; p.targetB = nb; walkTo(p, nb.x, nb.z); }
@@ -1930,13 +2612,22 @@ function soldierTick(p, dt, foes) {
     if (p.onWall && wallPace(p, dt)) return;
     p.fig.walk = 0; p.fig.pose = 'guard';
 }
+function settleGroundMove(p) {
+    const cmd = p.commandMove;
+    if (cmd && Math.hypot(p.x - cmd.to[0], p.z - cmd.to[1]) > 1.1) {
+        if (cmd.attempts < 3) { if (S.t >= cmd.after) queueCommandPath(p); return; }
+        if (!cmd.g.failureSaid) { cmd.g.failureSaid = true; toast(L(ONCASTLE||S.raid?'armyMoveBlocked':'armyMoveRouteFailed'),true); }
+    }
+    p.commandMove = null; p.march = null; p.laneBrake = false; p.crossingWait = false;
+    p.order = null; p.post = [p.x, p.z]; p.idleT = 0;
+}
 // ---------------------------------------------------------------- the watch
 // men with nothing to do keep watch: archers pace the wall-walk, the rest march round the castle in small
 // columns. Any order of his ends it; an enemy near is fought, then the round goes on.
-function patrolRing() {
+function patrolRing(side=0) {
     // inside his walls, a few steps in from them; round the keep when there are no walls yet
-    const k = S.sides[0].keep; let R = 0;
-    for (const b of S.buildings) if (b.side === 0 && b.alive && (b.kind === 'wall' || b.kind === 'gate' || b.kind === 'tower')) R = Math.max(R, Math.hypot(b.x - k.x, b.z - k.z));
+    const k = S.sides[side].keep; let R = 0;
+    for (const b of S.buildings) if (b.side === side && b.alive && (b.kind === 'wall' || b.kind === 'gate' || b.kind === 'tower')) R = Math.max(R, Math.hypot(b.x - k.x, b.z - k.z));
     return R ? Math.max(11, Math.min(R - 5, 50)) : 18;
 }
 function patrolNext(p) {
@@ -1974,7 +2665,7 @@ function patrolTick(dt) {
     const idle = [];
     for (const p of soldiersOf(0)) {
         const tr = TROOPS[p.troop];
-        const free = !p.order && !p.held && !p.onWall && !p.climb && !p.pinned && !p.boarded && !p.escort && !tr.siege && !tr.breach && !(p.path && p.pi < p.path.length) && !(armySel && chosenMen().includes(p));
+        const free = !p.civilGuard && !p.order && !p.held && !p.manualPost && !p.onWall && !p.climb && !p.pinned && !p.boarded && !p.escort && !tr.siege && !tr.breach && !(p.path && p.pi < p.path.length) && !(armySel && chosenMen().includes(p));
         p.idleT = free ? (p.idleT || 0) + 3 : 0;
         if (free && p.idleT >= 3) idle.push(p);
     }
@@ -2020,7 +2711,7 @@ function nextTargetB(p) {
     // what an attacking army goes for: towers and the keep first, then anything of the enemy's
     let best = null, bd = 1e9;
     for (const b of S.buildings) {
-        if (sameTeam(b.side, p.side) || !b.alive || b.hp <= 1 || b.kind === 'campfire' || b.kind === 'wall' || b.def.moat) continue;
+        if (sameTeam(b.side, p.side) || !b.alive || b.hp <= 1 || b.kind === 'campfire' || b.kind === 'wall' || b.def.moat || b.def.bridge) continue;
         let d = Math.hypot(b.x - p.x, b.z - p.z);
         if (b.kind === 'keep') d -= 25;
         if (d < bd) { bd = d; best = b; }
@@ -2053,7 +2744,7 @@ function gateTick(b, dt, foesBySide) {
 }
 const GATE_ENGINES = ['mangonel', 'ballista', 'springald'].filter(k => DEF[k] && DEF[k].heavy);
 function mountEngine(b, kind) {
-    if (b.engineMesh) { b.mesh.remove(b.engineMesh); b.engineMesh = null; }
+    if (b.engineMesh) { b.mesh.remove(b.engineMesh); releaseBuildingAssets(b.engineMesh); b.engineMesh = null; }
     b.engine = kind || null;
     if (!kind) return;
     const m = makeBuilding(kind, S.sides[b.side].style); m.position.set(0, 6.45, 0); m.scale.setScalar(0.85);
@@ -2087,15 +2778,19 @@ function heavyTick(b, dt, foesBySide) {
 function addMachine(p) {
     const m = makeBuilding(TROOPS[p.troop].model, S.sides[p.side].style);
     try { mergeStatic(m); } catch (e) { /* stays in its parts */ }   // an engine was ~30 separate draws; its moving parts are kept apart
-    m.position.set(p.x, p.y, p.z);
+    m.position.set(p.x, p.y, p.z); warmLater(m);
     scene.add(m);
     p.machine = m;
 }
 function syncMachines(dt) {
     for (const p of S.people) {
-        const m = p.machine; if (!m) continue;
+        const m = p.machine; if (!m || (p.boarded && localFerry())) continue;
         const fx = Math.sin(p.rot), fz = Math.cos(p.rot);
-        const x = p.x + fx * 1.9, z = p.z + fz * 1.9;
+        let x=p.x+fx*1.9,z=p.z+fz*1.9;
+        if(p.ferryLanding) {
+            if (ferryTile(x,z,riverBank(p.x,p.z))) p.ferryLanding=false;
+            else { x=p.x;z=p.z; }
+        }
         const moved = Math.hypot(x - m.position.x, z - m.position.z);
         m.position.set(x, W.groundHeight(x, z), z);
         const want = (p.aimRot !== undefined && p.fig.walk < 0.5 ? p.aimRot : p.rot) + (TROOPS[p.troop].heavy === 'stone' ? Math.PI : 0);
@@ -2145,7 +2840,7 @@ function manWalls(only) {
     const room = new Map(spots.map(b => [b, b.kind === 'tower' ? 4 : b.kind === 'gate' ? 2 : 1]));
     for (const p of S.people) { const b = p.onWall || p.climb; if (b && room.has(b)) room.set(b, room.get(b) - 1); }
     // only men who shoot go up onto the walls: archers, slingers, fire throwers; horsemen and blades stay below
-    const men = (only || soldiersOf(0)).filter(p => TROOPS[p.troop].ranged && !TROOPS[p.troop].siege && !p.onWall && !p.climb && !p.dead);
+    const men = (only || soldiersOf(0)).filter(p => !p.civilGuard && TROOPS[p.troop].ranged && !TROOPS[p.troop].siege && !p.onWall && !p.climb && !p.dead);
     // the free places go round the castle, so the men spread along the whole wall instead of crowding one corner
     const slots = [];
     for (const [b, n] of room) for (let i = 0; i < n; i++) slots.push(b);
@@ -2178,6 +2873,7 @@ function wallTick(p, dt) {
     if (p.climb) {
         const b = p.climb;
         if (!b.alive) { p.climb = null; return false; }
+        if (p.pathWait) { p.fig.walk = 0; return true; }
         if (Math.hypot(b.x - p.x, b.z - p.z) < 1.3 || (!p.path || p.pi >= p.path.length)) {
             p.onWall = b; p.climb = null; p.path = null;
             const here = S.people.filter(o => o !== p && o.onWall === b).length, a = here * Math.PI / 2 + 0.6;
@@ -2198,6 +2894,133 @@ function wallTick(p, dt) {
 function soldiersOf(side) { return S.people.filter(p => p.side === side && !p.dead && (p.role === 'soldier')); }
 // before an assault his army gathers in one place on the way, in its ranks, and only then sets off together
 let rally = null;
+// Move groups own reachable, separated final spots. Do not mistake a shared path to
+// the center of a formation for reaching the individual's slot.
+function validMoveSlots(men, x, z, shape = formation, local = false) {
+    const bank = riverBank(x, z);
+    const probe = { side: 0, role: 'soldier', order: 'move' }, pass = passFor(probe);
+    const bankProbe={...probe,commandMove:{bank}};let bankPass=bank?passFor(bankProbe):pass;
+    const ground = (x, z) => {
+        const [i, j] = W.cellOf(x, z);
+        return W.inGrid(i, j) && (!bank || (riverBank(x, z) === bank && riverBanks[W.idx(i, j)] === bank)) && !W.isWater(x, z) && pass(W.idx(i, j)) >= 0 && !solidFor(probe, x, z);
+    };
+    const anchor = ground(x, z) ? [x, z] : ringFind(x, z, 14, ground);
+    if (!anchor) return null;
+    const [cx, cz] = anchor, shapeSlots = shape === 'spread' ? null : formationSpots(men, cx, cz, shape);
+    const needSame = !!bank && men.some(p => riverBank(p.x, p.z) === bank);
+    const needCross = !bank || !needSame || men.some(p => riverBank(p.x, p.z) !== bank);
+    let sameF=men.length>8&&needSame?W.distField(cx,cz,bankPass,44000):null;
+    const preferred = needCross && !local ? preferredCrossing(men, cx, cz, bank) : null;
+    let crossPass=preferred?spanPass(pass,preferred.key):pass;
+    let F=(men.length>8||!!preferred)&&needCross?W.distField(cx,cz,crossPass,44000):null;
+    const wantsWide=!local&&!S.qb&&!S.raid&&men.length>8&&(!W.CFG.river||!needCross);
+    const broad=wantsWide?broadCastleRoad(bank?sameF:F,bank?bankPass:crossPass,men,cx,cz):null;
+    if(broad){if(bank){sameF=broad.alt;bankPass=broad.dry;}else{F=broad.alt;crossPass=broad.dry;}}
+    const used = new Map(), jobs = new Map(), gap = 1.05;
+    const clearFromAnchor = { ...bankProbe, x: cx, z: cz };
+    const unplaced = [];
+    let spill = 0;
+    const spillMax = Math.min(1440, men.length * 8);
+    const free = (a, b, connected = false) => {
+        if (!ground(a, b)) return false;
+        const u = Math.floor(a / gap), v = Math.floor(b / gap);
+        for (let i = u - 1; i <= u + 1; i++) for (let j = v - 1; j <= v + 1; j++) {
+            const q = used.get(i * 8192 + j);
+            if (q && (q[0] - a) ** 2 + (q[1] - b) ** 2 < gap * gap) return false;
+        }
+        const field = sameF || F;
+        return connected && field ? Number.isFinite(field.D[W.idx(...W.cellOf(a, b))]) : lineClear(clearFromAnchor, a, b);
+    };
+    for (let i = 0; i < men.length; i++) {
+        const p = men[i], a = i * 2.39996323, r = 1.3 * Math.sqrt(i),
+            point = shapeSlots?.get(p) || [cx + Math.cos(a) * r, cz + Math.sin(a) * r];
+        let q = free(...point) ? point : null;
+        // A short bounded search, not another map search per soldier.
+        for (let k = 1; !q && k <= 40; k++) {
+            const r = 1.2 * Math.sqrt(k), a = (i + k) * 2.39996323;
+            const u = point[0] + r * Math.cos(a), v = point[1] + r * Math.sin(a);
+            if (free(u, v)) q = [u, v];
+        }
+        if (!q) { unplaced.push(p); continue; }
+        used.set(Math.floor(q[0] / gap) * 8192 + Math.floor(q[1] / gap), q);
+        jobs.set(p, q);
+    }
+    // Prefer direct access from the anchor. For ranks that hit clutter, fill spare
+    // connected ground with one bounded spiral, without stretching local regroup.
+    if (!local) for (const p of unplaced) {
+        while (spill < spillMax) {
+            const n = ++spill, r = 1.05 * Math.sqrt(n), a = n * 2.39996323;
+            const u = cx + r * Math.cos(a), v = cz + r * Math.sin(a);
+            if (!free(u, v, true)) continue;
+            const q = [u, v];
+            used.set(Math.floor(u / gap) * 8192 + Math.floor(v / gap), q);
+            jobs.set(p, q); break;
+        }
+    }
+    return { anchor, jobs, pass:crossPass, preferred,F,sameF,bank,bankPass,wide:!!broad };
+}
+function groupMove(men, x, z, shape = formation, allRequired = false) {
+    if (!men.length) return 0;
+    const plan = validMoveSlots(men, x, z, shape, allRequired);
+    if (!plan || !plan.jobs.size || (allRequired && plan.jobs.size !== men.length)) return 0;
+    const [cx, cz] = plan.anchor;
+    const walkers = men.filter(p => plan.jobs.has(p) && !TROOPS[p.troop].siege);
+    const g = { men: walkers, avg: 0, t: -1, x: cx, z: cz, mode: 'move', failureSaid: false, partialDest:plan.jobs.size<men.length };
+    const v = walkers.length ? Math.min(...walkers.map(p => p.speed)) : 0;
+    for (const [p, [gx, gz]] of plan.jobs) {
+        p.order = 'move'; p.goalB = null; p.targetB = null; p.target = null; p.thinkT = 0;
+        p.held = !S.battle; p.manualPost = true; p.post = [gx, gz];
+        const bank = riverBank(p.x, p.z) === plan.bank ? plan.bank : 0;
+        const F = bank ? plan.sameF : plan.F, pass = bank ? plan.bankPass : plan.pass;
+        p.commandMove = { to: p.post, attempts: 0, after: 0, interrupted: false, bank, wide:plan.wide, span: !bank && plan.preferred ? plan.preferred.key : '', g };
+        p.crossingMark = null; p.crossingWait = false; p._entryK=-1;
+        p.march = !TROOPS[p.troop].siege && walkers.length > 1 ? { g, v } : null;
+        const direct = (!F || Math.hypot(p.x - gx, p.z - gz) < 14) && clearWay(p, p.x, p.z, gx, gz);
+        let road = direct ? { pts: [[gx, gz]], cells: [W.idx(...W.cellOf(gx, gz))] } : F && fieldRoad(p, F, plan.wide?pass:TROOPS[p.troop].siege ? passFor(p) : pass, gx, gz);
+        let end = road?.pts[road.pts.length - 1];
+        if (end && F && !TROOPS[p.troop].siege && Math.hypot(end[0] - gx, end[1] - gz) >= 0.85) {
+            // Walk around the same obstacle on the far side of the anchor, using the existing field.
+            const leg = W.fieldRoad(F, gx, gz, pass);
+            if (leg?.reached) {
+                for (let k = leg.cells.length - 2; k >= 0; k--) {
+                    road.pts.push(leg.pts[k]); road.cells.push(leg.cells[k]);
+                }
+                const last = road.pts.at(-1);
+                if (clearWay(p, last[0], last[1], gx, gz)) {
+                    end = [gx, gz]; road.pts.push(end); road.cells.push(W.idx(...W.cellOf(gx, gz)));
+                }
+            }
+        }
+        if (end && Math.hypot(end[0] - gx, end[1] - gz) < 0.85) {
+            setPath(p, road, gx, gz); p.pathWait = null; pathQ.delete(p);
+        } else queueCommandPath(p);
+    }
+    return plan.jobs.size;
+}
+function queueCommandPath(p) {
+    const cmd = p.commandMove;
+    if (cmd.span) {
+        refreshCrossingSpans();
+        if (!crossingSpans.get(cmd.span)?.through || (cmd.attempts >= 2 && !p._waterNow)) cmd.span = '';
+    }
+    if(cmd.wide&&cmd.attempts>=1)cmd.wide=false; // dynamic block: retry so a remaining narrow legal exit isn't lost
+    cmd.attempts++; cmd.after = S.t + 0.55; cmd.interrupted = false;
+    p.path = null; p.pi = 0; p.pathCells = null; p.pathWait = cmd.to; pathQ.add(p);
+}
+function changeSelectedFormation() {
+    formation = FORMS[(FORMS.indexOf(formation) + 1) % FORMS.length];
+    const eligible = chosenMen().filter(p => !p.boarded && !p.onWall && !p.climb && !p.docked && !p.down && !p.target && (!p.order || p.order === 'move' || p.order === 'patrol'));
+    let n = 0;
+    if (!S.paused && !S.battle && !rally && !S.qb && !S.raid && eligible.length >= 2) {
+        const x = eligible.reduce((a, p) => a + p.x, 0) / eligible.length, z = eligible.reduce((a, p) => a + p.z, 0) / eligible.length;
+        // A local regroup should never fetch an already split army from the other side of the map.
+        const near = eligible.filter(p => Math.hypot(p.x-x, p.z-z) < 32);
+        if (near.length === eligible.length) n = groupMove(near, x, z, formation, true);
+    }
+    if (n) savePlayerIntentSoon();
+    toast(L(n ? 'formApplied' : 'formNextMove', L('form_' + formation)));
+    fillSelBar();
+}
 function gatherFirst(men, targetB) {
     const foot = men.filter(p => !TROOPS[p.troop].siege);
     if (foot.length < 4) return false;
@@ -2207,53 +3030,137 @@ function gatherFirst(men, targetB) {
     const dx = targetB.x - cx, dz = targetB.z - cz, dl = Math.hypot(dx, dz) || 1, k = Math.min(15, dl * 0.3);
     const spot = ringFind(cx + dx / dl * k, cz + dz / dl * k, 20, (a, b) => !W.isWater(a, b) && !solidAt(a, b));
     if (!spot) return false;
-    const was = formation; formation = 'line';
-    const spots = formationSpots(men, spot[0], spot[1]);
-    formation = was;
-    let lead = 0;
-    for (const p of men.slice().sort((a, b) => Math.hypot(a.x - cx, a.z - cz) - Math.hypot(b.x - cx, b.z - cz))) { const [gx, gz] = spots.get(p); p.order = 'move'; p.goalB = null; p.targetB = null; p.target = null; p.held = true; p.march = null; let f = false; if (lead < 10 && !borrowRoute(p, gx, gz)) { f = true; lead++; } walkTo(p, gx, gz, f); p.post = [gx, gz]; }
+    if (S.qb || S.raid) {
+        const was = formation; formation = 'line';
+        const spots = formationSpots(men, spot[0], spot[1]);
+        formation = was;
+        let lead = 0;
+        // one road map to the gathering place serves the whole army (as for any big order)
+        const gpass = passFor({ side: 0, role: 'soldier', order: 'move' }), gF = W.distField(spot[0], spot[1], gpass, 44000);
+        for (const p of men.slice().sort((a, b) => Math.hypot(a.x - cx, a.z - cz) - Math.hypot(b.x - cx, b.z - cz))) {
+            const [gx, gz] = spots.get(p); p.order = 'move'; p.goalB = null; p.targetB = null; p.target = null; p.held = true; p.march = null; p.post = [gx, gz];
+            const road = fieldRoad(p, gF, gpass, gx, gz);
+            if (road) { setPath(p, road, gx, gz); p.pathWait = null; pathQ.delete(p); continue; }
+            let f = false; if (lead < 10 && !borrowRoute(p, gx, gz)) { f = true; lead++; } walkTo(p, gx, gz, f);
+        }
+    } else {
+        if (groupMove(men, spot[0], spot[1], 'line', true) !== men.length) return false;
+        for (const p of men) p.held = true;
+    }
     rally = { men: men.slice(), targetB, x: spot[0], z: spot[1], t: 0 };
     toast(L('aGather'));
     return true;
 }
+// Home-castle protection. The roster is independent of battle orders and does not add units.
+const CIVIL_GUARD_RADIUS=42, CIVIL_GUARD_MAX=110; // never above the lowest existing field-foot budget
+function civilGuardMode(){return !S.qb&&!S.raid&&!RESERVE_ONLY;}
+function civilGuardFoe(o,home,local){
+    return local&&(o.role==='soldier'||o.role==='lord')&&!o.boarded&&!o.dead&&!o.down&&
+        Math.hypot(o.x-home.x,o.z-home.z)<=CIVIL_GUARD_RADIUS&&(!W.CFG.river||riverBank(o.x,o.z)===riverBank(home.x,home.z));
+}
+function civilGuardEligible(p,side=0){
+    const tr=TROOPS[p.troop];
+    return p.side===side&&p.role==='soldier'&&!p.dead&&tr&&!tr.siege&&!tr.mounted&&!p.boarded&&p.order!=='ferry'&&
+        !p.escort&&!p.climb&&!p.onWall&&!p.pinned;
+}
+function clearGuardRoad(p){
+    pathQ.delete(p); p.path=null; p.pathCells=null; p.pathWait=null; p.pi=0;
+    p.crossingMark=null;p.crossingWait=false;p._entryK=-1;p.laneBrake=false;
+}
+function setCivilGuard(p,on){
+    if(on){
+        for(const g of new Set([p.commandMove?.g,p.march?.g,rally,S.battle?.att===0?S.battle:null])) if(g?.men)g.men=g.men.filter(o=>o!==p);
+    }
+    clearGuardRoad(p);
+    p.civilGuard=on; p.target=p.targetB=p.goalB=null;p.held=!on;p.manualPost=!on;
+    p.commandMove=p.march=p.patrol=null;p.post=on?null:[p.x,p.z];p.order=on?'civilGuard':null;
+    p.thinkT=0;p.repath=0;p.idleT=0;p.guardNext=0;p.guardStep=p.id%12;p.fig.scale=1;
+}
+function civilGuardNext(p){
+    const k=S.sides[p.side].keep;if(!k?.alive)return;
+    const base=p.guardStep||0, ring=Math.min(30,patrolRing(p.side)), bank=riverBank(k.x,k.z), pass=passFor(p);
+    p.guardNext=S.t+1.15;
+    for(let i=0;i<12;i++){
+        const n=(base+(p.id%2?i+1:11-i))%12,a=n*Math.PI/6;
+        for(const r of [ring,Math.max(9,ring-7)]){
+            const x=k.x+r*Math.cos(a),z=k.z+r*Math.sin(a),[ci,cj]=W.cellOf(x,z);
+            if(!W.inGrid(ci,cj)||pass(W.idx(ci,cj))<0||W.isWater(x,z)||(W.CFG.river&&riverBank(x,z)!==bank))continue;
+            p.guardStep=n; walkTo(p,x,z); return;
+        }
+    }
+}
 function rallyTick(dt) {
     if (!rally) return;
-    const R = rally; R.t += dt;
-    const live = R.men.filter(p => !p.dead && !p.boarded);
+    const R = rally;
+    if ((R.resumeUntil || 0) > S.t) return;
+    R.t += dt;
+    const live = R.men.filter(p => !p.dead && !p.boarded && !p.civilGuard);
     if (!live.length || !R.targetB.alive) { rally = null; return; }
-    const there = live.filter(p => !(p.path && p.pi < p.path.length) || Math.hypot(p.x - R.x, p.z - R.z) < 9).length;
+    const there = live.filter(p => Math.hypot(p.x - R.x, p.z - R.z) < 9 || (!p.pathWait && !p.commandMove && !(p.path && p.pi < p.path.length))).length;
     if (there >= live.length * 0.85 || R.t > 16) { rally = null; order(0, 'attack', R.targetB.x, R.targetB.z, R.targetB, live, true); toast(L('aCharge')); }
 }
 function order(side, kind, x, z, targetB = null, list = null, gathered = false) {
+    const timed=kind==='attack' && targetB && targetB.side!==side, t0=timed?performance.now():0;
+    const result=issueOrder(side, kind, x, z, targetB, list, gathered);
+    if (timed) renderProbe('ATTACK', [t0, S.t, S.battle?.n || 0, side, performance.now()-t0, result ?? -1]);
+    if (side===0 && (kind==='move'||kind==='attack')) savePlayerIntentSoon();
+    return result;
+}
+function issueOrder(side, kind, x, z, targetB, list, gathered) {
     let men = list || (side === 0 ? freeMen() : soldiersOf(side));
+    if (side===0 && list) men=men.filter(p=>!p.civilGuard);
     // men aboard a ship that is not under sail are put ashore first, so the order reaches the whole army
     // (they used to stay hidden on board, and only part of the army answered)
     if (side === 0) for (const b of S.buildings) if (b.ship && b.ship.aboard && b.ship.aboard.length && b.ship.state !== 'sail' && b.ship.aboard.some(p => men.includes(p))) unloadShip(b, null, null, true);
     men = men.filter(p => !p.boarded);
-    for (const p of men) leaveWall(p);
+    for (const p of men) { p.commandMove = null; p.crossingWait = false; p.crossingMark = null; p._entryK=-1; if (side===0) p.manualPost=false; leaveWall(p); }
     if (kind === 'attack' && targetB && targetB.side !== side && men.length) startBattle(side, men);
     if (side === 0 && kind === 'attack' && targetB && !gathered && gatherFirst(men, targetB)) return men.length;
     if (side === 0 && kind !== 'attack') rally = null;
+    if (side === 0 && kind === 'move' && !S.qb && !S.raid) {
+        // Even a unit that cannot get a new slot must stop obeying the old order.
+        for (const p of men) {
+            p.order = null; p.goalB = null; p.targetB = null; p.target = null;
+            p.path = null; p.pathCells = null; p.pi = 0; p.pathWait = null; pathQ.delete(p);
+            p.post = [p.x, p.z]; p.held = true; p.march = null; p.crossingWait = false;
+        }
+        const n = groupMove(men, x, z);
+        if (n < men.length) toast(ONCASTLE||S.raid?L('armyMoveBlocked'):L('armyMoveNoSlots',menN(men.length-n)),true);
+        return n;
+    }
     const spots = side === 0 && kind === 'move' && formation !== 'spread' ? formationSpots(men, x, z) : null;
     // the men nearest the middle of the army find the road first and the rest share it; a few roads are found
     // at once even past this step's share of path work, so a big army sets off together on the first tap
     if (men.length > 8) { let cx = 0, cz = 0; for (const p of men) { cx += p.x; cz += p.z; } cx /= men.length; cz /= men.length; men = men.slice().sort((a, b) => Math.hypot(a.x - cx, a.z - cz) - Math.hypot(b.x - cx, b.z - cz)); }
     let lead = 0;
+    // a big army: one road map from the goal serves every man (no man waits for his own search)
+    let field = null, fpass = null;
+    if (men.length > 10) {
+        fpass = passFor({ side, role: 'soldier', order: kind });
+        let gx0 = kind === 'attack' && targetB ? targetB.x : x, gz0 = kind === 'attack' && targetB ? targetB.z : z;
+        // the map is drawn from a cell he can stand on (a goal in the water drew a map of nothing)
+        if (!(kind === 'attack' && targetB)) { const ok = (a, b) => { const [ci, cj] = W.cellOf(a, b); return W.inGrid(ci, cj) && fpass(W.idx(ci, cj)) >= 0; }; if (!ok(gx0, gz0)) { const q = ringFind(gx0, gz0, 30, ok); if (q) { gx0 = q[0]; gz0 = q[1]; } } }
+        field = W.distField(gx0, gz0, fpass, 44000);
+    }
     men.forEach((p, i) => {
         const a = (i / Math.max(1, men.length)) * Math.PI * 2, r = 1.2 + Math.sqrt(i) * 0.9;
         const [gx, gz] = spots ? spots.get(p) : [x + Math.cos(a) * r, z + Math.sin(a) * r];
         p.order = kind; p.goalB = targetB; p.targetB = targetB; p.target = null; p.thinkT = 0;
         const tx = kind === 'attack' && targetB ? targetB.x : gx, tz = kind === 'attack' && targetB ? targetB.z : gz;
-        let force = false;
-        if (side === 0 && lead < 10 && !borrowRoute(p, tx, tz)) { force = true; lead++; }
-        walkTo(p, tx, tz, force);
+        const road = field && !TROOPS[p.troop].siege ? fieldRoad(p, field, fpass, tx, tz) : field ? fieldRoad(p, field, passFor(p), tx, tz) : null;
+        if (road) { setPath(p, road, tx, tz); p.pathWait = null; pathQ.delete(p); }
+        else {
+            let force = false;
+            if (side === 0 && lead < 10 && !borrowRoute(p, tx, tz)) { force = true; lead++; }
+            walkTo(p, tx, tz, force);
+        }
         p.post = [gx, gz];
     });
     // an army sent out marches as one body: at the pace of its slowest foot (engines go at their own),
     // and whoever gets ahead slows until the rest catch up; the charge itself is at full speed
     for (const p of men) p.held = side === 0 && kind === 'move' && !S.battle;
     const walkers = men.filter(p => !TROOPS[p.troop].siege);
-    if ((kind === 'attack' || kind === 'move') && walkers.length > 1) {
+    if (kind === 'attack' && walkers.length > 1) {   // only an assault marches as one body; a move or the way home goes at each man's pace
         const g = { men: walkers, avg: 0, t: -1, x: kind === 'attack' && targetB ? targetB.x : x, z: kind === 'attack' && targetB ? targetB.z : z };
         const v = Math.min(...walkers.map(p => p.speed));
         for (const p of walkers) p.march = { g, v };
@@ -2264,6 +3171,16 @@ function marchStep(p, step, dt) {
     const m = p.march;
     if (!m || p.target) return step;
     const g = m.g;
+    if (g.mode === 'move') {
+        const distance = (o) => { const d = o.commandMove?.to; return d ? Math.hypot(o.x - d[0], o.z - d[1]) : 0; };
+        if (S.t - g.t >= 0.18 || g.t < 0) {
+            let n = 0, sum = 0; g.t = S.t;
+            for (const o of g.men) if (!o.dead && o.march?.g === g && !o.pathWait) { sum += distance(o); n++; }
+            g.avg = n ? sum / n : 0;
+        }
+        const near = distance(p), pace = Math.min(p.speed, m.v);
+        return Math.min(step, pace * dt * (near > 1.5 && near < g.avg - 7 ? 0.52 : 1));
+    }
     if (g.t !== S.t) {
         g.t = S.t; let n = 0, sum = 0;
         for (const o of g.men) if (!o.dead && o.march && o.march.g === g) { sum += Math.hypot(o.x - g.x, o.z - g.z); n++; }
@@ -2271,13 +3188,13 @@ function marchStep(p, step, dt) {
     }
     let v = Math.min(p.speed, m.v);
     const mine = Math.hypot(p.x - g.x, p.z - g.z);
-    if (mine < g.avg - 5) v *= 0.3;   // ahead of the body: wait for them
+    if (mine < g.avg - 14) v *= 0.6;   // far ahead of the body: slow to let them close up (it was 0.3 from 5 m: half the army crawled)
     return Math.min(step, v * dt);
 }
 // ---- formations: the chosen men take their places when they move (the spread is the old crowd)
 let formation = 'spread';
 const FORMS = ['spread', 'line', 'ring'], FORM_IC = { spread: '✳️', line: '▤', ring: '⭕' };
-function formationSpots(men, x, z) {
+function formationSpots(men, x, z, shape = formation) {
     const out = new Map(), n = men.length;
     let cx = 0, cz = 0; for (const p of men) { cx += p.x; cz += p.z; } cx /= n; cz /= n;
     let dx = x - cx, dz = z - cz; const dl = Math.hypot(dx, dz); if (dl < 0.5) { dx = 0; dz = 1; } else { dx /= dl; dz /= dl; }
@@ -2285,7 +3202,7 @@ function formationSpots(men, x, z) {
     const kindOf = p => { const t = TROOPS[p.troop]; return t.siege ? 'siege' : p.troop === 'cav' ? 'cav' : t.ranged ? 'ranged' : 'melee'; };
     const by = { melee: [], ranged: [], cav: [], siege: [] }; for (const p of men) by[kindOf(p)].push(p);
     const put = (p, lat, dep) => out.set(p, [x + dx * dep + rx * lat, z + dz * dep + rz * lat]);
-    if (formation === 'line') {
+    if (shape === 'line') {
         // the foot in front, the archers in rows behind them, the horse on both wings, engines at the back
         const wide = Math.max(6, Math.ceil(Math.sqrt(n) * 1.6));
         const rows = (list, d0) => { list.forEach((p, i) => { const row = Math.floor(i / wide), w = Math.min(wide, list.length - row * wide); put(p, ((i % wide) - (w - 1) / 2) * gap, d0 - row * gap); }); return d0 - Math.ceil(list.length / wide) * gap; };
@@ -2301,6 +3218,17 @@ function formationSpots(men, x, z) {
         ring(by.melee, R1); ring(by.ranged, Math.max(1.4, R1 - 1.8)); ring([...by.cav, ...by.siege], Math.max(0.6, R1 - 3.4));
     }
     return out;
+}
+function attachSiegeEscort(p) {
+    let amount=0;
+    for (let k=0;k<2;k++) {
+        const q=S.people.find(o=>o.side===p.side && o.role==='peasant' && !o.dead && !o.reserved);
+        if (!q) break;
+        q.queue.length=0; q.act=null; q.role='soldier'; q.troop='spear';
+        q.hp=q.maxHp=Math.round(TROOPS.spear.hp*hpMul(p.side,'spear',.15)); q.speed=TROOPS.spear.speed;
+        setFig(q,TROOPS.spear.fig[S.sides[p.side].style]); q.escort=p; amount++;
+    }
+    return amount;
 }
 function train(side, troop) {
     const sd = S.sides[side], tr = TROOPS[troop];
@@ -2323,30 +3251,61 @@ function train(side, troop) {
     sd.res.gold -= tr.gold || 0;
     idle.sort((a, b) => Math.hypot(a.x - bar.x, a.z - bar.z) - Math.hypot(b.x - bar.x, b.z - bar.z));
     const p = idle[0];
-    p.reserved = true; p.queue.length = 0; p.act = null;
-    const [dx, dz] = doorOf(bar);
-    p.queue.push(A.walk(dx, dz), A.work(2, 'stand'), A.call(() => {
-        p.reserved = false; p.role = 'soldier'; p.troop = troop; p.hp = p.maxHp = Math.round(tr.hp * hpMul(side, troop, 0.15)); p.speed = tr.speed * drillMul(side);
-        setFig(p, figFor(side, troop));
-        if (tr.siege) {
-            addMachine(p);
-            // two men walk with every engine to guard its crew
-            for (let k = 0; k < 2; k++) {
-                const q = S.people.find(o => o.side === side && o.role === 'peasant' && !o.dead && !o.reserved);
-                if (!q) break;
-                q.queue.length = 0; q.act = null;
-                q.role = 'soldier'; q.troop = 'spear'; q.hp = q.maxHp = Math.round(TROOPS.spear.hp * hpMul(side, 'spear', 0.15)); q.speed = TROOPS.spear.speed;
-                setFig(q, TROOPS.spear.fig[sd.style]);
-                q.escort = p;
-            }
-        }
-        const r = sd.rally || [sd.keep.x + 10, sd.keep.z + 12];
-        const n = soldiersOf(side).length;
-        const gx = r[0] + (n % 6) * 1.3 - 3, gz = r[1] + Math.floor(n / 6) * 1.3;
-        p.post = [gx, gz]; p.order = 'move'; walkTo(p, gx, gz);
-        if (side === 0) toast(L('tJoined', tn(troop), menN(1)));
-    }));
+    queuePaidRecruit(p, troop, bar, doorOf(bar));
+    if(p.paidSiege)savePlayerIntentSoon();
     return null;
+}
+// A Castle player's paid siege job has one actual trainee. Loading reconstructs the remaining work without calling train() again.
+function paidSiegeCheckpointMode(){return !S.qb&&!S.raid&&!RESERVE_ONLY;}
+function localPaidSiege(side,tr) { return side===0&&tr.siege&&paidSiegeCheckpointMode(); }
+function queuePaidRecruit(p,troop,bar,at,walk=true,left=2) {
+    const tr=TROOPS[troop], side=p.side, sd=S.sides[side];
+    p.reserved=true; p.queue.length=0; p.act=null;
+    if(localPaidSiege(side,tr)){p.path=null;p.pathCells=null;p.pathWait=null;p.pi=0;pathQ.delete(p);}
+    const job={troop,bar,at,walk:walk?A.walk(...at):null,work:left>0?A.work(left,'stand'):null};
+    if (localPaidSiege(side,tr)) { p.paidSiege=job; if(job.work)job.work.paidSiege=true; }
+    if(job.walk)p.queue.push(job.walk);
+    if(job.work)p.queue.push(job.work);
+    let done=false;
+    job.finish=A.call(()=>{
+        if(done||p.dead||!p.reserved||(localPaidSiege(side,tr)&&p.paidSiege!==job))return false;
+        if(p.hudRecruitJob===job)p.hudRecruitJob=null;
+        done=true;
+        const tracked=p.paidSiege===job;
+        if(tracked)p.paidSiege=null;
+        finishPaidRecruit(p,troop,sd);
+        if(tracked)savePlayerIntentSoon();
+    });
+    p.queue.push(job.finish);
+    if(side===0){p.hudRecruitJob=job;refreshRecruitTraining();}
+}
+function finishPaidRecruit(p,troop,sd) {
+    const tr=TROOPS[troop], side=p.side;
+    if (tr.siege && castleSiegeRules() && fieldSiege(side)>=SIEGE_FIELD_CAP) {
+        siegeQueue(sd).push([troop,null,true]);
+        p.dead=true; p.remove=true;
+        if (side===0) armyRecruited(1);
+        return;
+    }
+    if (!ONCASTLE && !tr.siege && fieldFoot(side) >= FIELD_CAP) {
+        const r = reserveOf(side); r[troop] = (r[troop] || 0) + 1;
+        p.dead = true; p.remove = true;
+        if (side === 0) armyRecruited(1);
+        return;
+    }
+    p.reserved = false; p.role = 'soldier'; p.troop = troop; p.hp = p.maxHp = Math.round(tr.hp * hpMul(side, troop, 0.15)); p.speed = tr.speed * drillMul(side);
+    setFig(p, figFor(side, troop));
+    let joined = 1;
+    if (tr.siege) {
+        addMachine(p);
+        // Two actual infantry escorts, when hands are free. While the machine waits, it does not create a crew on the field.
+        joined+=attachSiegeEscort(p);
+    }
+    const r = sd.rally || [sd.keep.x + 10, sd.keep.z + 12];
+    const n = soldiersOf(side).length;
+    const gx = r[0] + (n % 6) * 1.3 - 3, gz = r[1] + Math.floor(n / 6) * 1.3;
+    p.post = [gx, gz]; p.order = 'move'; walkTo(p, gx, gz);
+    if (side === 0) armyRecruited(joined);
 }
 
 // ---------------------------------------------------------------- the economy clock
@@ -2481,7 +3440,7 @@ function aiTick(side, dt) {
         const A = D().arms;
         if (m > 3) { sd.res.spear += (0.22 + m * 0.012) * A; sd.res.bow += (0.14 + m * 0.008) * A; if (m > 9) sd.res.sword += (0.08 + m * 0.006) * A; }
         const cap = Math.min(160, Math.round((6 + Math.floor(m * 2.2)) * D().cap));
-        for (const tr of ['sword', 'spear', 'archer']) if (soldiersOf(side).length < cap && !train(side, tr)) break;
+        for (const tr of ['sword', 'spear', 'archer']) if (soldiersOf(side).length + reserveN(side) < cap && !train(side, tr)) break;
         if (m > 7 && Math.random() < 0.35) { const t = ['cav', 'slinger', 'naft', 'assassin'][Math.random() * 4 | 0]; for (const [r, n] of Object.entries(TROOPS[t].cost)) sd.res[r] = (sd.res[r] || 0) + n; train(side, t); }
         if (m > 11 && Math.random() < 0.25) { sd.res.iron += 4; sd.res.wood += 30; train(side, Math.random() < 0.5 ? 'mangonel' : 'springald'); }
         if (m > 6 && S.buildings.some(b => b.side === 0 && b.alive && /wall|gate/.test(b.kind)) && Math.random() < 0.4) {
@@ -2489,24 +3448,28 @@ function aiTick(side, dt) {
             for (const [r, n] of Object.entries(TROOPS[t].cost)) sd.res[r] = (sd.res[r] || 0) + n; train(side, t);
         }
     }
-    // waves: the first after about eight minutes, then every four, each a little larger
-    // (none in training, and the clock waits while the coach is still teaching the first castle)
-    if (side === 1 && (PEACE || coachOn)) return;
+    // Campaign waves only. Keep the serialized active battle intact; wait if one is still going.
+    if (side === 1 && (PEACE || coachOn || S.raid || S.qb || S.over)) return;
     sd.waveT += dt;
-    const first = q.has('fast') ? 60 : D().first;
+    const due = campaignWaveDue(sd.waves, q.has('fast'));
+    if (S.battle || sd.waveT <= due - 45) return;
     const men = soldiersOf(side);
-    const due = sd.waves ? D().gap : first;
-    if (side === 1 && !sd.warned && sd.waveT > due - 45 && men.length >= 6) { sd.warned = true; toast(L('tGather', sideName(sd)), true); }
-    if (sd.waveT > due && men.length >= 6) {
+    const fresh = men.filter(p => p.order !== 'attack');
+    const defenders = soldiersOf(0).length + reserveN(0);
+    const ready = campaignWaveSize(sd.waves, defenders, men.length, men.length - fresh.length, FIELD_CAP, D().size);
+    if (!ready) return;
+    if (side === 1 && !sd.warned && sd.waveT > due - 45) { sd.warned = true; toast(L('tGather', sideName(sd)), true); }
+    if (sd.waveT > due) {
+        const foe = S.sides[1 - side].keep;
+        const allowed = ready;
+        const dispatchT0=performance.now();
+        const go = fresh.filter(p=>side!==0||!p.civilGuard).slice(-allowed);
+        if(!go.length)return;
         sd.waveT = 0; sd.waves = (sd.waves || 0) + 1; sd.warned = false;
         if (side === 1) { S.speed = 1; $('speed').textContent = L('speed', 1); }
-        const foe = S.sides[1 - side].keep;
-        // the first waves are a test of the walls, the later ones are the war
-        const size = Math.max(2, Math.round((3 + sd.waves * 3) * D().size));
-        const keepHome = men.slice(0, Math.max(3, men.length - size));
-        const go = men.filter(p => !keepHome.includes(p));
         for (const p of go) { p.order = 'attack'; p.goalB = foe; p.targetB = foe; walkTo(p, foe.x, foe.z); }
         startBattle(side, go);
+        renderProbe('ATTACK',[dispatchT0, S.t, S.battle?.n || 0, side, performance.now()-dispatchT0, go.length]);
         if (side === 1) { toast(L('tWave', sideName(sd), menN(go.length)), true); }
     }
 }
@@ -2563,6 +3526,7 @@ function setupSide(side, style, ai) {
 function castleFalls(side) {
     if (S.fallen !== undefined || S.over) return;
     S.fallen = side;
+    if (S.sides[side]) S.sides[side].reserve = null;   // a fallen castle's reserve scatters with it
     const k = S.sides[side].keep;
     banner(side === 0 ? L('fallH0') : L('fallH1'), side === 0 ? L('fallP0', sideName(S.sides[1])) : L('fallP1', sideName(S.sides[1])));
     if (side === 1) {
@@ -2636,8 +3600,11 @@ function raidBegin(r) {
     if (r.def.ai) aiCastle(r.def.lvl || 1, k1);
     else ON.raidStart(r.def.id).catch(() => { /* an older server: the defender just learns of it afterwards */ });
     S.sides[1].rally = [k1.x, k1.z + 10];
-    for (const [, role, troop, x, z, hp, post] of d.people || []) {
-        if (role === 'soldier' && TROOPS[troop]) { const p = addSoldier(1, troop, x, z); p.hp = Math.min(p.maxHp, hp || p.maxHp); p.post = post || [x, z]; if (TROOPS[troop].siege) addMachine(p); }
+    const rows=Array.isArray(d.people)?d.people:[], protect=ON.castleGuardRows(d,TROOPS,CIVIL_GUARD_MAX);
+    for (let i=0;i<rows.length;i++) {
+        const row=rows[i];if(!Array.isArray(row))continue;
+        const [,role,troop,x,z,hp,post]=row;
+        if (role === 'soldier' && Object.hasOwn(TROOPS,troop)) { const p = addSoldier(1, troop, x, z); p.hp = Math.min(p.maxHp, hp || p.maxHp); p.post = post || [x, z]; if (TROOPS[troop].siege) addMachine(p); if(protect.has(i)&&civilGuardEligible(p,1))setCivilGuard(p,true); }
         else if (role === 'lord') { const p = addPerson(1, 'lord', x, z, TROOPS.lord.fig[foeStyle]); p.troop = 'lord'; p.maxHp = TROOPS.lord.hp; p.hp = p.maxHp; p.speed = TROOPS.lord.speed; p.post = [x, z]; S.sides[1].lord = p; }
     }
     if (!S.sides[1].lord) { const p = addPerson(1, 'lord', k1.x, k1.z + 7, TROOPS.lord.fig[foeStyle]); p.troop = 'lord'; p.maxHp = p.hp = TROOPS.lord.hp; p.speed = TROOPS.lord.speed; p.post = [p.x, p.z]; S.sides[1].lord = p; }
@@ -2799,12 +3766,15 @@ function openDeletePanel(backupOnly = false) {
 async function openOnline() {
     $('start').classList.remove('on');
     $('online').classList.add('on');
-    const box = $('on-body'), p = ON.profile(), sv = onlineSave();
+    const box = $('on-body'), p = ON.profile(), sv = onlineSave(p);
+    let guardBanner='';try{guardBanner=sessionStorage.getItem('castle-guard-notice')||'';}catch{}
+    const signedOutNotice=()=>{if(!guardBanner.startsWith('recovery-')&&guardBanner!=='reenter')return;const n=document.createElement('p');n.id='guard-notice';n.setAttribute('role','status');n.textContent=guardBanner==='reenter'?L('recoverReenter'):L('recoverSignIn');box.prepend(n);appendRecoveryLocale(box);};
     const myLeader = (sv && sv.sides && sv.sides[0].leader) || (sv && sv.sides && sv.sides[0].style === 'cr' ? 'richard' : 'saladin');
     const myStyle = (sv && sv.sides && sv.sides[0].style) || 'ay';
     if (!p && ON.googleReady()) {
         // sign in with his Google account: the same player on any phone; then the name the others will see
         box.innerHTML = `<p>${L('onGoogleHello')}</p><button class="go gbtn" id="on-google">${L('onGoogle')}</button><p class="note" id="on-msg"></p>`;
+        signedOutNotice();
         $('on-google').onclick = async () => {
             $('on-msg').textContent = L('onWait');
             try {
@@ -2819,6 +3789,7 @@ async function openOnline() {
     }
     if (!p) {
         box.innerHTML = `<p>${L('onHello')}</p><input id="on-name" maxlength="24" placeholder="${L('onNameHint')}"><button class="go" id="on-join">${L('onJoin')}</button><p class="note" id="on-msg"></p>`;
+        signedOutNotice();
         $('on-join').onclick = async () => {
             const name = ($('on-name').value || '').trim(); if (!name) { $('on-msg').textContent = L('onNameHint'); return; }
             $('on-msg').textContent = L('onWait');
@@ -2831,18 +3802,23 @@ async function openOnline() {
         <button class="go" id="on-up">${sv && sv.sides ? L('onMyCastle') : L('onBuildCastle')}</button>
         <button class="go2" id="on-ready" style="display:none"></button>
         <p class="note" id="on-ready-why"></p>
-        <p class="note">${L('onAutoNote')}</p>
+        <p class="note">${LANG==='ar'?'قلعة الأونلاين منفصلة عن الحملة. عشان تنشر تغييراتك دوس حفظ ونشر.':'Your Online castle is separate from the campaign. Use Save and publish when you want changes to go online.'}</p>
         <button type="button" id="on-delete">${privacyCopy().remove}</button>
         <div class="langs"><button data-ot="foes" class="${onTab === 'foes' ? 'on' : ''}">${L('onFoes')}</button><button data-ot="top" class="${onTab === 'top' ? 'on' : ''}">${L('onTop')}</button><button data-ot="att" class="${onTab === 'att' ? 'on' : ''}">${L('onAtt')}</button><button data-ot="msgs" class="${onTab === 'msgs' ? 'on' : ''}">${L('onMsgs')}${unreadN ? ` <i class="unread">${unreadN}</i>` : ''}</button><button data-ot="ally" class="${onTab === 'ally' ? 'on' : ''}">${L('onAlly')}</button></div>
         <div id="on-list"><p class="note">${L('onWait')}</p></div>`;
     $('on-delete').hidden = !!p.google;
     $('on-delete').onclick = () => openDeletePanel();
     box.querySelectorAll('[data-ot]').forEach(b => b.onclick = () => { onTab = b.dataset.ot; openOnline(); });
-    // his castle in the online world is his own castle game: he goes in, builds and defends it; it is sent to the server by itself
-    $('on-up').onclick = () => {
-        try { sessionStorage.setItem('introSeen', '1'); } catch (e) { /* storage off */ }
-        const u = new URL(location.href); u.search = ''; u.hash = ''; u.searchParams.set('oncastle', '1'); showLoading(); location.href = u.href;
-    };
+    // A remote mismatch is resolved through the recovery panel, never a repeating redirect.
+    const recoveryNeeded=guardBanner.startsWith('conflict') || guardBanner.startsWith('recovery-');
+    if (recoveryNeeded) {
+        $('on-up').textContent=LANG==='ar'?'خيارات استرداد القلعة':'Castle recovery options';
+        $('on-up').onclick=()=>{const pane=$('castle-recovery');if(pane)pane.scrollIntoView({block:'nearest'});};
+        showCastleRecovery(box,p,guardBanner);
+    } else {
+        if(guardBanner){try{sessionStorage.removeItem('castle-guard-notice');}catch{}const n=document.createElement('p');n.id='guard-notice';n.setAttribute('role','status');n.textContent=guardText(guardBanner);box.prepend(n);if(guardBanner==='reenter')appendRecoveryLocale(box);}
+        $('on-up').onclick=enterOnlineCastle;
+    }
     try {
         const m = await ON.me();
         // build mode (protected) or in battles; an older server has no such switch
@@ -2851,8 +3827,10 @@ async function openOnline() {
             $('on-state').innerHTML = `<p class="onstate ${ready ? 'war' : 'build'}">${ready ? L('onStateWar') : L('onStateBuild')}</p>${shield ? `<p class="note">${L('onShield', new Date(shield).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }))}</p>` : ''}`;
             const rb = $('on-ready'); rb.style.display = ''; rb.textContent = ready ? L('onBackBuild') : L('onGoWar');
             rb.classList.toggle('war', ready);
+            if(recoveryNeeded&&!ready)rb.disabled=true;
             $('on-ready-why').textContent = ready ? L('onReadyWhyWar') : L('onReadyWhyBuild');
             rb.onclick = async () => {
+                if(recoveryNeeded&&!ready)return;
                 if (!ready && !(sv && sv.sides)) { toast(L('onBuildFirst'), true); return; }
                 if (!ready && !confirm(L('onGoWarQ'))) return;
                 rb.disabled = true;
@@ -2860,7 +3838,7 @@ async function openOnline() {
                 openOnline();
             };
         }
-        if (sv && sv.sides) ON.upload(sv, myLeader, myStyle).catch(() => { /* offline: next save tries again */ });
+        // Do not republish a castle simply for opening the lobby.
         $('on-me').textContent = m ? L('onMe', esc2(m.name || p.name), m.trophies, m.rank, m.wins, m.losses) : p.name;
         livePing().then(r => { if (r && r.online && $('on-me')) $('on-me').textContent += '  ·  ' + L('onOnlineN', r.online); });
         const list = $('on-list');
@@ -2874,10 +3852,12 @@ async function openOnline() {
             list.innerHTML = foes.length ? foes.map(f => `<div class="onrow"><span class="ldot" style="--c:${(LDR[f.leader] || {}).col || '#999'}"></span><b>${f.online ? '🟢 ' : ''}${esc2(f.name)}${f.ai ? ` <i class="aitag">🤖 ${L('onAiTag')}</i>` : ''}</b><small>${LDR[f.leader] ? ldrName(f.leader) : ''} · 🏆 ${f.trophies} · 💪 ${f.power} · ${L('mp_' + (f.map || 'green'))}</small>${f.ai ? '' : `<button data-line="${esc2(f.id)}" class="mini">✉️</button>`}<button data-raid="${esc2(f.id)}">${L('onAttack')}</button></div>`).join('') : `<p class="note">${L('onNoFoes')}</p>`;
             list.querySelectorAll('[data-line]').forEach(b => b.onclick = () => pickLine({ to: b.dataset.line }));
             list.querySelectorAll('[data-raid]').forEach(b => b.onclick = async () => {
+                const guards=ON.castleGuardRows(sv,TROOPS,CIVIL_GUARD_MAX);
+                const army=ON.raidArmy(sv,guards,TROOPS);
+                if(guards.size&&!army.length){toast(L('civilGuardNoRaid'),true);return;}
                 b.disabled = true; b.textContent = L('onWait');
                 try {
                     const c = b.dataset.raid.startsWith('ai-') ? aiRivals(m ? m.trophies : 1000, myStyle).find(x => x.id === b.dataset.raid) : await ON.castle(b.dataset.raid);
-                    const army = sv && sv.people ? sv.people.filter(q2 => q2[0] === 0 && q2[1] === 'soldier').map(q2 => q2[2]) : [];
                     sessionStorage.setItem('raid', JSON.stringify({ def: { id: c.id, name: c.name, leader: c.leader, style: c.style, trophies: c.trophies, ai: !!c.ai, lvl: c.lvl }, data: c.data || {}, army, leader: myLeader, style: myStyle }));
                     const u = new URL(location.href); u.search = ''; u.hash = ''; u.searchParams.set('mode', 'raid'); u.searchParams.set('map', c.map || 'green');
                     showLoading(); location.href = u.href;
@@ -2914,7 +3894,7 @@ async function openOnline() {
         if ($('on-list')) $('on-list').innerHTML = `<p class="note">${L('onOffline')}</p>`;
     }
 }
-$('mm-online').onclick = () => { audio(); openOnline(); };
+$('mm-online').onclick = () => { if(ISOLATED_LARGE)return;audio();openOnline(); };
 $('on-back').onclick = () => { $('online').classList.remove('on'); showMenu('main'); };
 
 // ---------------------------------------------------------------- the victory film
@@ -2925,7 +3905,6 @@ let FILM = null;
 const smooth = t => t * t * (3 - 2 * t);
 function playFilm(keys, lines, onEnd) {
     FILM = { t: 0, keys, lines, onEnd, shown: -1, shot: false };
-    adBanner(false);
     voiceOver('takbir_film', 0.95);   // the army's takbir runs under the whole film
     cam.goal = null;
     document.body.classList.add('libmode');
@@ -3089,8 +4068,8 @@ const cam = { tx: W.SEATS[0].x + 6, tz: W.SEATS[0].z + 6, dist: 52, yaw: 0.55, p
 let camMoving = 0, FOG_FAR = 1;
 function placeCamera() {
     const CB = W.HALF - 8; cam.tx = Math.max(-CB, Math.min(CB, cam.tx)); cam.tz = Math.max(-CB, Math.min(CB, cam.tz));
-    cam.dist = Math.max(14, Math.min(200, cam.dist));
-    scene.fog.near = (cam.dist + 70) * FOG_FAR * (1 - 0.85 * stormK); scene.fog.far = (cam.dist + 320) * FOG_FAR * (1 - 0.7 * stormK);
+    cam.dist = Math.max(14, Math.min(DEVICE_REVIEW?(inputProfile==='pc'?230:118):MAX_DIST, cam.dist));
+    scene.fog.near = (cam.dist + 70) * FOG_FAR * (1 - 0.85 * stormK); scene.fog.far = (cam.dist + 320) * FOG_FAR * (1 - 0.7 * stormK); if (PHONE_VIEW) { scene.fog.far = Math.min(scene.fog.far, camera.far * 0.97); scene.fog.near = Math.min(scene.fog.near, scene.fog.far * 0.55); }
     // the height the camera looks at glides over hills and banks instead of jumping with every bump
     const ty0 = Math.max(0, W.groundHeight(cam.tx, cam.tz));
     cam.ty = cam.ty === undefined ? ty0 : cam.ty + (ty0 - cam.ty) * 0.12;
@@ -3111,14 +4090,21 @@ function placeCamera() {
 }
 
 // ---------------------------------------------------------------- input
-const ray = new THREE.Raycaster(), ndc = new THREE.Vector2();
+const ray = new THREE.Raycaster(), ndc = new THREE.Vector2(), bridgeClickPlane = new THREE.Plane(new THREE.Vector3(0, 1, 0), -W.WATER_Y);
 function groundAt(cx, cy) {
     ndc.set(cx / innerWidth * 2 - 1, -(cy / innerHeight) * 2 + 1);
     ray.setFromCamera(ndc, camera);
     const hit = ray.intersectObject(terrain, false)[0];
+    if (placing?.kind === 'bridge' && hit && hit.point.y < W.WATER_Y + 0.06) {
+        const p = ray.ray.intersectPlane(bridgeClickPlane, new THREE.Vector3());
+        if (p && (W.flags[W.idx(...W.cellOf(p.x, p.z))] & (W.F_WATER | W.F_FORD))) return p;
+    }
     return hit ? hit.point : null;
 }
 const touches = new Map();
+const PLACE_TAP_SLOP = 9; // CSS pixels from contact, not accumulated tremor
+const BOX_HOLD_SLOP = 10;
+const coarsePlacement = () => matchMedia('(pointer: coarse)').matches;
 let gesture = null;
 const cv = renderer.domElement;
 cv.addEventListener('contextmenu', e => e.preventDefault());
@@ -3130,33 +4116,35 @@ cv.addEventListener('pointerdown', (e) => {
     cam.goal = null;
     if (cine) { cine = false; $('cinebar').classList.remove('on'); }
     touches.set(e.pointerId, { x: e.clientX, y: e.clientY, x0: e.clientX, y0: e.clientY, t0: performance.now(), btn: e.button, touch: e.pointerType !== 'mouse' });
-    if (touches.size === 1 && placing && e.pointerType !== 'mouse' && e.button === 0 && placing.ghosts.length && (!DEF[placing.kind].line || placing.wallStart)) {
-        // a finger that lands on the building picks it up
+    if (touches.size === 1 && placing && e.pointerType !== 'mouse' && e.button === 0) {
+        const g = gesture = { multi:false, moved:0, placeTouch:placing };
+        if (placing.kind === 'bridge' || placing.chain) return;
+        const def = DEF[placing.kind];
+        if (def.line && !placing.wallStart) { g.canDrawWall=true; return; }
+        if (!placing.ghosts.length) return;
+        // Proximity only makes the preview eligible for a drag. A stationary tap must still aim at the ground.
         const v = ghostAim.clone().project(camera);
         const sx = (v.x + 1) / 2 * innerWidth, sy = (1 - v.y) / 2 * innerHeight;
-        const reach = 70 + DEF[placing.kind].w * 8 * 36 / Math.max(20, cam.dist);
-        if (Math.hypot(sx - e.clientX, sy - e.clientY) < reach) { gesture = { multi: false, moved: 0, drag: true, dx: sx - e.clientX, dy: sy - e.clientY }; return; }
+        const reach = 70 + def.w * 8 * 36 / Math.max(20, cam.dist);
+        if (Math.hypot(sx - e.clientX, sy - e.clientY) < reach) g.pickup = [sx - e.clientX, sy - e.clientY];
+        return;
     }
-    if (touches.size === 1 && placing && DEF[placing.kind].line && !placing.wallStart && e.pointerType !== 'mouse' && e.button === 0) {
-        // draw a wall with one stroke: it starts where the finger lands, ends where it lifts
-        const p = groundAt(e.clientX, e.clientY);
-        if (p) {
-            const [i, j] = W.cellOf(p.x, p.z);
-            placing.wallStart = [i, j]; placing.i0 = i; placing.j0 = j; placing.pinned = false;
-            $('place-hint').textContent = L('pWallEnd'); refreshGhost();
-            gesture = { multi: false, moved: 0, wallDraw: true }; return;
-        }
-    }
-    if (touches.size === 2) {
+    if (touches.size >= 2) {
+        dragAt = null;
+        if(gesture?.lp)clearTimeout(gesture.lp);
+        if(touches.size>2 && gesture?.multi)return;
         const [a, b] = [...touches.values()];
         gesture = { d: Math.hypot(a.x - b.x, a.y - b.y), ang: Math.atan2(b.y - a.y, b.x - a.x), dist: cam.dist, yaw: cam.yaw, multi: true };
     } else {
         gesture = { multi: false, moved: 0 };
         if (touches.size === 1 && !placing && S.sides[0] && e.button === 0) {
-            const g0 = gesture, x0 = e.clientX, y0 = e.clientY;
-            g0.lp = setTimeout(() => {
-                if (gesture !== g0 || g0.moved > 10 || touches.size !== 1) return;
-                g0.box = { x0, y0, x1: x0, y1: y0 };
+            const g0=gesture,x0=e.clientX,y0=e.clientY;
+            g0.boxPointer=e.pointerId;g0.holdTouch=e.pointerType!=='mouse';
+            if(isReviewPC()&&e.pointerType==='mouse'){g0.pcBox={x0,y0,x1:x0,y1:y0,add:e.shiftKey};return;}
+            g0.lp=setTimeout(()=>{
+                if(gesture!==g0||g0.moved>BOX_HOLD_SLOP||touches.size!==1||placing)return;
+                g0.lp=null;
+                g0.box={x0,y0,x1:x0,y1:y0};
                 const bx = $('selbox'); bx.style.display = 'block'; drawBox(g0.box);
                 try { navigator.vibrate && navigator.vibrate(25); } catch (er) { /* no vibration */ }
             }, 450);
@@ -3174,12 +4162,14 @@ function finishBox(b) {
     if (r - l < 12 || bt - t < 12) return;
     const v = new THREE.Vector3(), ids = new Set();
     for (const p of soldiersOf(0)) {
+        if(p.civilGuard||p.pinned||p.boarded)continue;
         v.set(p.x, p.y + 1, p.z).project(camera);
         if (v.z > 1) continue;
         const sx = (v.x + 1) / 2 * innerWidth, sy = (1 - v.y) / 2 * innerHeight;
         if (sx >= l && sx <= r && sy >= t && sy <= bt) ids.add(p.id);
     }
     if (!ids.size) { toast(L('selNone'), true); return; }
+    if(b.add&&isReviewPC()&&armySel)for(const p of chosenMen())if(!p.boarded)ids.add(p.id);
     selectArmy(false); selTypes.clear(); boxSel = ids; selectArmy(true, true);
     toast(L('selBoxed', menN(ids.size)));
 }
@@ -3188,10 +4178,10 @@ cv.addEventListener('pointermove', (e) => {
     const t = touches.get(e.pointerId);
     if (!t) {
         // a mouse with no button down carries the building along
-        if (placing && e.pointerType === 'mouse' && !placing.pinned && (!DEF[placing.kind].line || placing.wallStart)) { const p = groundAt(e.clientX, e.clientY); if (p) aimAt(p); }
+        if (placing && e.pointerType === 'mouse' && (placing.kind === 'bridge' || (!placing.pinned && (!DEF[placing.kind].line || placing.wallStart)))) { const p = groundAt(e.clientX, e.clientY); if (p) aimAt(p); }
         return;
     }
-    const dx = e.clientX - t.x, dy = e.clientY - t.y;
+    let dx = e.clientX - t.x, dy = e.clientY - t.y;
     t.x = e.clientX; t.y = e.clientY;
     if (touches.size >= 2 && gesture && gesture.multi) {
         const [a, b] = [...touches.values()];
@@ -3200,8 +4190,32 @@ cv.addEventListener('pointermove', (e) => {
         cam.yaw = gesture.yaw - (ang - gesture.ang);
         return;
     }
-    if (!gesture) return;
+    if (!gesture || gesture.multi) return;
+    if (gesture.placeTouch) {
+        if (gesture.placeTouch !== placing) return;
+        if (!gesture.active && Math.hypot(e.clientX - t.x0, e.clientY - t.y0) <= PLACE_TAP_SLOP) return;
+        if (!gesture.active) {
+            gesture.active = true;
+            if (gesture.pickup) { gesture.drag = true; [gesture.dx,gesture.dy] = gesture.pickup; }
+            else if (gesture.canDrawWall) {
+                const p=groundAt(t.x0,t.y0);
+                if(p){
+                    placing.wallStart=W.cellOf(p.x,p.z); [placing.i0,placing.j0]=placing.wallStart;
+                    placing.pinned=false;
+                    $('place-hint').textContent=L('pWallEnd'); refreshGhost(); gesture.wallDraw=true;
+                }
+            }
+            gesture.moved = PLACE_TAP_SLOP;
+        }
+    }
+    if(gesture.pcBox&&!gesture.box&&Math.hypot(e.clientX-t.x0,e.clientY-t.y0)>5){gesture.box=gesture.pcBox;$('selbox').style.display='block';}
     if (gesture.box) { gesture.box.x1 = e.clientX; gesture.box.y1 = e.clientY; drawBox(gesture.box); return; }
+    if(gesture.lp&&gesture.holdTouch){
+        // Minor trembling should not pan the view, and a deliberate drag must never turn into a rectangle.
+        const x=e.clientX-t.x0,y=e.clientY-t.y0;
+        if(Math.hypot(x,y)<=BOX_HOLD_SLOP)return;
+        clearTimeout(gesture.lp);gesture.lp=null;dx=x;dy=y;
+    }
     if (gesture.wallDraw && placing) { const p = groundAt(e.clientX, e.clientY); if (p) aimAt(p); return; }
     gesture.moved += Math.hypot(dx, dy);
     if (gesture.drag && placing) {
@@ -3218,8 +4232,10 @@ cv.addEventListener('pointermove', (e) => {
         // drag the ground under the finger
         const k = cam.dist * 0.0021 * (900 / Math.max(500, innerHeight));
         const sy = Math.sin(cam.yaw), cy = Math.cos(cam.yaw);
-        cam.tx -= (dx * cy + dy * sy) * k * 1.0;
-        cam.tz -= (-dx * sy + dy * cy) * k * 1.25;
+        const mx=-(dx * cy + dy * sy) * k * 1.0, mz=-(-dx * sy + dy * cy) * k * 1.25;
+        cam.tx += mx;
+        cam.tz += mz;
+        probePan(performance.now(), mx, mz);
     }
 });
 function endPointer(e) {
@@ -3227,119 +4243,126 @@ function endPointer(e) {
     touches.delete(e.pointerId);
     if (!t) return;
     if (gesture && gesture.lp) clearTimeout(gesture.lp);
-    if (gesture && gesture.box) { finishBox(gesture.box); gesture = null; return; }
+    if (gesture?.box && gesture.boxPointer===e.pointerId) {
+        gesture.box.x1=e.clientX;gesture.box.y1=e.clientY;finishBox(gesture.box);gesture=null;return;
+    }
     if (gesture && gesture.drag) { dragAt = null; if (touches.size === 0) gesture = null; return; }
     if (gesture && gesture.wallDraw) {
         if (placing) { const p = groundAt(e.clientX, e.clientY); if (p) aimAt(p); placing.pinned = true; $('place-hint').textContent = L('pWallOk'); }
         if (touches.size === 0) gesture = null;
         return;
     }
-    if (gesture && !gesture.multi && gesture.moved < 8 && performance.now() - t.t0 < 600 && t.btn !== 2) tap(e.clientX, e.clientY, !t.touch);
+    if (gesture?.placeTouch && !gesture.multi) {
+        if (gesture.placeTouch === placing && !gesture.active && Math.hypot(e.clientX - t.x0, e.clientY - t.y0) <= PLACE_TAP_SLOP) tap(e.clientX, e.clientY);
+    }
+    else if (gesture && !gesture.multi && gesture.moved < 8 && performance.now() - t.t0 < 600 && t.btn !== 2) tap(e.clientX, e.clientY, !t.touch);
     // on a computer: left-click gives the order, right-click lets the men go
     else if (gesture && !gesture.multi && gesture.moved < 8 && t.btn === 2 && armySel) { selectArmy(false); toast(L('selCleared')); }
     if (touches.size === 0) gesture = null;
 }
 cv.addEventListener('pointerup', endPointer);
-cv.addEventListener('pointercancel', (e) => { touches.delete(e.pointerId); if (gesture && gesture.box) finishBox(gesture.box); else $('selbox').style.display = 'none'; gesture = null; });
-// a finger lifted off the canvas (over a button, outside the window, or a cancelled touch) still ends the box
-for (const ev of ['pointerup', 'pointercancel', 'touchend', 'touchcancel']) addEventListener(ev, () => {
-    if (gesture && gesture.box) { const b = gesture.box; gesture = null; touches.clear(); finishBox(b); }
-    else if ($('selbox').style.display === 'block' && !(gesture && gesture.box)) $('selbox').style.display = 'none';
-}, true);
+function cancelPointer(e) {
+    if (!touches.delete(e.pointerId)) return;
+    if (gesture?.lp) clearTimeout(gesture.lp);
+    $('selbox').style.display='none';
+    dragAt = null; gesture = null;
+}
+cv.addEventListener('pointercancel', cancelPointer);
+cv.addEventListener('lostpointercapture', cancelPointer);
+// Pointer capture normally returns release to the canvas. If it ends on another element, finish only that same pointer.
+addEventListener('pointerup',e=>{if(gesture?.box&&e.target!==cv&&gesture.boxPointer===e.pointerId)endPointer(e);},true);
+addEventListener('pointercancel',e=>{if(e.target!==cv&&touches.has(e.pointerId))cancelPointer(e);},true);
 cv.addEventListener('wheel', (e) => { cam.dist *= Math.exp(e.deltaY * 0.0012); e.preventDefault(); }, { passive: false });
 addEventListener('keydown', (e) => {
+    if(DEVICE_REVIEW&&e.target?.closest?.('input,textarea,select,[contenteditable=true],dialog[open]'))return;
     const k = e.key.toLowerCase(), s = 4;
+    if(isReviewPC()&&!e.altKey&&!e.metaKey&&/^[1-9]$/.test(k)&&S.sides[0]&&!$('start').classList.contains('on')){
+        e.preventDefault();if(e.repeat)return;
+        if(e.ctrlKey){const ids=armySel?chosenMen().filter(p=>!p.boarded).map(p=>p.id):[];if(ids.length){reviewKeys.set(k,new Set(ids));toast(L('rvGroupSaved',k,ids.length));}return;}
+        const stored=reviewKeys.get(k);if(!stored)return;
+        const ids=new Set(freeMen().filter(p=>!p.boarded&&stored.has(p.id)).map(p=>p.id));if(!ids.size){reviewKeys.delete(k);return;}
+        cancelPlace();selectArmy(false);boxSel=ids;selectArmy(true,true);toast(L('rvGroupSelected',k,ids.size));return;
+    }
+    if(DEVICE_REVIEW&&e.ctrlKey)return;
     if (k === 'w' || k === 'arrowup') cam.tz -= s; if (k === 's' || k === 'arrowdown') cam.tz += s;
     if (k === 'a' || k === 'arrowleft') cam.tx -= s; if (k === 'd' || k === 'arrowright') cam.tx += s;
     if (k === 'q') cam.yaw += 0.1; if (k === 'e') cam.yaw -= 0.1;
-    if (k === 'escape') cancelPlace();
+    if (k === 'escape') { if(DEVICE_REVIEW&&document.fullscreenElement)return; if(placing)cancelPlace();else if(reviewOrder){reviewOrder=null;}else if(DEVICE_REVIEW&&armySel)selectArmy(false); }
     if (k === 'p' || k === ' ') { e.preventDefault(); pause(!S.paused); }
 });
 
 // ---------------------------------------------------------------- placing buildings
 
-// ---------------------------------------------------------------- the best ground for each building
-// When a building is chosen the land lights up: a soft gold over every cell it may stand on when it
-// needs special ground (clay, the iron hill, the shore), and three bright beacons on the best spots.
-function glowTex() {
-    const c = document.createElement('canvas'); c.width = c.height = 128;
-    const x = c.getContext('2d');
-    const gr = x.createRadialGradient(64, 64, 8, 64, 64, 63);
-    gr.addColorStop(0, 'rgba(255,226,140,0.6)'); gr.addColorStop(0.55, 'rgba(255,200,90,0.3)'); gr.addColorStop(1, 'rgba(255,190,80,0)');
-    x.fillStyle = gr; x.fillRect(0, 0, 128, 128);
-    x.strokeStyle = 'rgba(255,240,190,0.95)'; x.lineWidth = 5; x.strokeRect(6, 6, 116, 116);
-    return new THREE.CanvasTexture(c);
+// A local placement map: each marker is the centre of one possible full footprint.
+// A bounded, reused mesh instead of scanning and sorting the entire world on every selection.
+const ZONE_RADIUS = PHONE_VIEW ? 8 : 10;
+const zoneGeo = new THREE.PlaneGeometry(W.CELL * 0.84, W.CELL * 0.84); zoneGeo.rotateX(-Math.PI / 2);
+const zone = new THREE.InstancedMesh(zoneGeo, new THREE.MeshBasicMaterial({ color: 0xffffff,
+    transparent: true, opacity: 0.38, depthWrite: false }), (ZONE_RADIUS * 2 + 1) ** 2);
+zone.name = 'placement-validity'; zone.count = 0; zone.visible = false; zone.frustumCulled = false; zone.renderOrder = 3; scene.add(zone);
+const zoneMatrix = new THREE.Matrix4(), goodLand = new THREE.Color('#69e48a'), badLand = new THREE.Color('#f05046');
+zone.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
+let lastPlaced = null, lastWallTail=null, suggestClock = 0, suggestAge = 0, suggestCell = '';
+function viewAnchor(def, tx=cam.tx, tz=cam.tz) {
+    // Nearest tile anchor for this footprint's centre, whether its width is odd or even.
+    return [Math.round((tx + W.HALF) / W.CELL - def.w / 2), Math.round((tz + W.HALF) / W.CELL - def.d / 2)];
 }
-const beaconMat = new THREE.MeshBasicMaterial({ map: glowTex(), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending });
-const beamMat = new THREE.MeshBasicMaterial({ color: '#ffd77a', transparent: true, opacity: 0.22, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide });
-const beacons = [];
-for (let n = 0; n < 3; n++) {
-    const g = new THREE.Group();
-    const pad = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), beaconMat); pad.rotation.x = -Math.PI / 2; pad.renderOrder = 4;
-    const beam = new THREE.Mesh(new THREE.CylinderGeometry(0.6, 1.1, 9, 16, 1, true), beamMat); beam.position.y = 4.5;
-    g.add(pad, beam); g.userData.pad = pad; g.userData.beam = beam; g.visible = false; scene.add(g); beacons.push(g);
+function adjacentRecent(i, j, def) {
+    const p = lastPlaced;
+    if (!p) return false;
+    const [x, z] = centreOf(p.i, p.j, p.w, p.d);
+    if (Math.hypot(x - cam.tx, z - cam.tz) > W.CELL * (ZONE_RADIUS - 1)) return false;
+    const xTouch = i + def.w === p.i || p.i + p.w === i;
+    const zTouch = j + def.d === p.j || p.j + p.d === j;
+    return (xTouch && j < p.j + p.d && p.j < j + def.d) || (zTouch && i < p.i + p.w && p.i < i + def.w);
 }
-const zoneMat = new THREE.MeshBasicMaterial({ color: '#ffd36a', transparent: true, opacity: 0.2, depthWrite: false });
-const zoneGeo = new THREE.PlaneGeometry(W.CELL * 0.94, W.CELL * 0.94); zoneGeo.rotateX(-Math.PI / 2);
-const zone = new THREE.InstancedMesh(zoneGeo, zoneMat, W.N * W.N);
-zone.count = 0; zone.frustumCulled = false; zone.renderOrder = 3; scene.add(zone);
-let bestSpots = [];
-function spotScore(kind, x, z) {
-    const sd = S.sides[0], k = sd.keep;
-    const dk = Math.hypot(x - k.x, z - k.z);
-    const near = (kinds, r = 60) => { let b = r; for (const o of S.buildings) if (o.side === 0 && o.alive && kinds.includes(o.kind)) b = Math.min(b, Math.hypot(o.x - x, o.z - z)); return b; };
-    switch (kind) {
-        case 'woodcutter': {
-            let n = 0; for (const t of W.trees) if (t.alive && Math.abs(t.x - x) < 12 && Math.abs(t.z - z) < 12) n++;
-            return Math.min(n, 30) * 2 - dk * 0.25 - near(['woodcutter'], 20) * -0.3;
-        }
-        case 'hunter': { let n = 0; for (const d of S.deer) if (!d.dead && Math.hypot(d.x - x, d.z - z) < 30) n++; return n * 6 - dk * 0.2; }
-        case 'claypit': case 'mine': case 'fisher': return -dk - near([kind], 30) * -0.4;
-        case 'kiln': return -near(['claypit']) * 1.2 - dk * 0.3;
-        case 'mill': return -near(['farm', 'stockpile']) - dk * 0.2;
-        case 'bakery': return -near(['mill', 'granary']) - dk * 0.2;
-        case 'bowyer': case 'spearmaker': case 'smith': return -near(['armory', 'stockpile']) - dk * 0.3;
-        case 'farm': return -Math.abs(dk - 26) - near(['farm'], 16) * -0.3;
-        case 'house': return -Math.abs(dk - 16);
-        case 'tower': case 'gate': return -Math.abs(dk - 24);
-        case 'barracks': return -Math.abs(dk - 18) - near(['armory']) * 0.5;
-        default: return -Math.abs(dk - 14);
-    }
-}
+function placementFocus() { return placing?.guideCam && placing.guideCam===cam.goal ? cam.goal : [cam.tx,cam.tz]; }
 function suggest(kind) {
-    const def = DEF[kind];
-    bestSpots = [];
+    const def=DEF[kind], [tx,tz]=placementFocus(), [ci,cj]=viewAnchor(def,tx,tz), founded=[];
     zone.count = 0;
-    for (const b of beacons) b.visible = false;
-    if (def.line) return;
-    const cand = [];
-    const special = !!def.need;
-    const m = new THREE.Matrix4();
-    for (let j0 = 1; j0 < W.N - def.d; j0++) for (let i0 = 1; i0 < W.N - def.w; i0++) {
-        if (placeProblem(0, kind, i0, j0)) continue;
-        const [x, z] = centreOf(i0, j0, def.w, def.d);
-        cand.push([spotScore(kind, x, z), i0, j0, x, z]);
-        if (special) for (let a = 0; a < def.w; a++) for (let c = 0; c < def.d; c++) {
-            if (zone.count >= W.N * W.N) continue;
-            const [cx, cz] = W.cellCenter(i0 + a, j0 + c);
-            m.makeTranslation(cx, W.groundHeight(cx, cz) + 0.09, cz);
-            zone.setMatrixAt(zone.count++, m);
-        }
+    for (let j = cj - ZONE_RADIUS; j <= cj + ZONE_RADIUS; j++) for (let i = ci - ZONE_RADIUS; i <= ci + ZONE_RADIUS; i++) {
+        if (!W.inGrid(i, j)) continue;
+        const [x, z] = centreOf(i, j, def.w, def.d);
+        if (Math.abs(x) >= W.HALF || Math.abs(z) >= W.HALF) continue;
+        const prob = placeProblem(0, kind, i, j);
+        if (!prob) founded.push({ i, j, d: Math.hypot(x - tx, z - tz), recent: adjacentRecent(i, j, def) });
+        const y = Math.max(W.groundHeight(x, z), W.isWater(x, z) ? W.WATER_Y : -Infinity);
+        zoneMatrix.makeTranslation(x, y + 0.23, z);
+        zone.setMatrixAt(zone.count, zoneMatrix);
+        zone.setColorAt(zone.count++, prob ? badLand : goodLand);
     }
-    zone.instanceMatrix.needsUpdate = true;
-    cand.sort((a, b) => b[0] - a[0]);
-    for (const c of cand) {
-        if (bestSpots.every(s => Math.hypot(s[3] - c[3], s[4] - c[4]) > 10)) bestSpots.push(c);
-        if (bestSpots.length === 3) break;
-    }
-    bestSpots.forEach((s, n) => {
-        const b = beacons[n];
-        b.position.set(s[3], W.groundHeight(s[3], s[4]) + 0.1, s[4]);
-        b.userData.pad.scale.set(def.w * W.CELL + 1.2, def.d * W.CELL + 1.2, 1);
-        b.visible = true;
-    });
+    zone.visible = zone.count > 0; zone.instanceMatrix.needsUpdate = true;
+    if (zone.instanceColor) zone.instanceColor.needsUpdate = true;
+    suggestCell = [ci, cj, pathVer, kind].join('/'); suggestAge = 0; suggestClock = 0.22;
+    placing.localSpots = founded.sort((a, b) => Number(b.recent) - Number(a.recent) || a.d - b.d || a.j - b.j || a.i - b.i);
+    const empty=$('place-local-empty');
+    const key=placing.guideMiss?'pGuideNoSite':'pLocalEmpty';
+    if (empty.dataset.i18n!==key) { empty.dataset.i18n=key; empty.textContent=L(key); }
+    if(placing.localSpots.length) { placing.guideMiss=false; empty.hidden=true; }
+    else empty.hidden=false;
 }
-function clearSuggest() { zone.count = 0; for (const b of beacons) b.visible = false; bestSpots = []; }
+function suggestTick(dt) {
+    if (!placing || document.hidden) return;
+    if (placing.chain) {
+        suggestClock -= dt;
+        if (suggestClock <= 0) { suggestClock = .22; refreshWallChain(); }
+        return;
+    }
+    if (placing.kind === 'bridge' && !placing.moving) {
+        suggestClock -= dt;
+        if (placing.bridgeTile && suggestClock <= 0) { suggestClock = 0.22; refreshBridge(true); }
+        return;
+    }
+    suggestClock -= dt; suggestAge += dt;
+    if (suggestClock > 0) return;
+    const [ci, cj] = viewAnchor(DEF[placing.kind],...placementFocus());
+    if (suggestAge >= 0.72 || [ci, cj, pathVer, placing.kind].join('/') !== suggestCell) {
+        suggest(placing.kind);
+        // Rules can change while hovering without moving the pointer (e.g. a tree is felled).
+        refreshGhost(true);
+    }
+}
+function clearSuggest() { zone.count = 0; zone.visible = false; }
 let placing = null;   // { kind, i0, j0, ghost, a: [i,j] for walls, b }
 const ghostMat = new THREE.MeshStandardMaterial({ color: '#7fd07f', transparent: true, opacity: 0.55, depthWrite: false });
 const badMat = new THREE.MeshStandardMaterial({ color: '#e06a5a', transparent: true, opacity: 0.55, depthWrite: false });
@@ -3348,46 +4371,122 @@ function ghostOf(kind) {
     g.traverse(o => { if (o.isMesh) { o.material = ghostMat; o.castShadow = false; } });
     return g;
 }
-function startPlace(kind) {
+// Limit automatic site seeking to the four explicitly requested build cards.
+const RESOURCE_SITE_GUIDE = new Set(['claypit','kiln','mine','fisher']);
+function resourceSite(kind){
+    const keep=S.sides[0]?.keep;if(!keep?.alive)return null;
+    const def=DEF[kind], [ci,cj]=W.cellOf(keep.x,keep.z), reach=Math.ceil(70/W.CELL)+1;
+    const kb=riverBank(keep.x,keep.z), pass=passFor({side:0,role:'peasant'});
+    let best=null, bestRank=4, bestD=Infinity;
+    for(let j=Math.max(1,cj-reach);j<=Math.min(W.N-def.d-1,cj+reach);j++)for(let i=Math.max(1,ci-reach);i<=Math.min(W.N-def.w-1,ci+reach);i++){
+        const [x,z]=centreOf(i,j,def.w,def.d);
+        if((x-keep.x)**2+(z-keep.z)**2>70**2)continue;
+        const bank=(kb&&riverBank(x,z)!==kb)?1:0;
+        const d=(x-cam.tx)**2+(z-cam.tz)**2;
+        // Prefer the castle bank, then a clear work entrance. Fall back only to actual legal footprints.
+        const [ei,ej]=W.cellOf(x,Math.min(W.HALF-4,z+def.d*W.CELL/2+.9));
+        const rank=bank*2+Number(!W.inGrid(ei,ej)||pass(W.idx(ei,ej))<0);
+        if(rank>bestRank||(rank===bestRank&&d>=bestD)||placeProblem(0,kind,i,j))continue;
+        best=[i,j,x,z];bestRank=rank;bestD=d;
+    }
+    return best;
+}
+function startPlace(kind, fromBuildCard=false, afterBuild=false) {
     cancelPlace();
     const def = DEF[kind];
-    placing = { kind, ghosts: [], cells: [] };
-    // start where the camera looks
-    const [i, j] = W.cellOf(cam.tx, cam.tz);
-    placing.i0 = i - Math.floor(def.w / 2); placing.j0 = j - Math.floor(def.d / 2);
-    suggest(kind);
-    if (bestSpots.length) {
-        // the building starts on the best spot; the view goes there if it is off to one side
-        const s = bestSpots[0];
-        placing.i0 = s[1]; placing.j0 = s[2];
-        if (Math.hypot(s[3] - cam.tx, s[4] - cam.tz) > cam.dist * 0.45) cam.goal = [s[3], s[4]];
-    }
+    placing = { kind, ghosts: [], cells: [], useWallTail:fromBuildCard||afterBuild };
+    cam.goal = null;
+    if (cine) { cine = false; cineFollow = null; $('cinebar').classList.remove('on'); }
+    [placing.i0, placing.j0] = viewAnchor(def);
+    $('place-legend').hidden = !!def.bridge;
+    placing.guided=fromBuildCard&&RESOURCE_SITE_GUIDE.has(kind)&&!S.qb&&!S.raid;
+    const found=placing.guided?resourceSite(kind):null;
+    if(found){
+        const [i,j,x,z]=found;placing.i0=i;placing.j0=j;
+        placing.guideCam=cam.goal=[x,z,Math.min(55,cam.dist)];
+        placing.pinned=true;
+    } else if(placing.guided)placing.guideMiss=true;
+    if (!def.bridge) suggest(kind); else $('place-local-empty').hidden = true;
+    const near = placing.localSpots?.[0];
+    if (!found && near) { placing.i0 = near.i; placing.j0 = near.j; }
     $('place').classList.add('on');
     $('place-name').textContent = bn(kind);
     $('place-cost').textContent = costText(def.cost) + (def.line ? L('perPiece') : '');
     $('place-info').textContent = infoOf(kind);
-    $('place-hint').textContent = def.line ? L('pWallStart') : L('pDrag');
+    $('place-hint').textContent = def.line ? L('pWallStart') : L(placing.guided||coarsePlacement() ? 'pTouchChoose' : 'pDrag');
     arrow.visible = true; foot.visible = true;
     if (def.line) placing.wallStart = null;
     $('wallpad').style.display = def.line && !def.bridge ? '' : 'none';
+    $('wall-chain-open').hidden = kind !== 'wall' || !matchMedia('(any-pointer: coarse)').matches;
+    $('wall-chain').hidden = true;
     if (def.line && !def.bridge) wallDefault();
-    if (def.bridge) $('place-hint').textContent = L('pBridgeHint');
+    if (coachOn && GOALS[goalI]?.key==='g9' && fromBuildCard && ['wall','tower'].includes(kind) && !(kind==='wall' && placing.resumeTail)) coachDefenseSpot(false);
+    if (def.bridge) {
+        $('place-hint').textContent = L(matchMedia('(pointer: coarse)').matches ? 'pBridgeHint' : 'pBridgeHintPC'); arrow.visible = false; foot.visible = false;
+    }
     hidePanels();
     refreshGhost();
+    paintDefenseGuide();
 }
 // a wall is laid out at once: it carries on from the last piece he built (or starts where he is looking),
 // six pieces long, and the arrows shift it, stretch it, shorten it or turn it until it sits right
+// This is a client-side preview default. It never moves a real wall or changes save/server data.
+const ownWallTail=b=>b?.alive&&b.side===0&&(b.kind==='wall'||b.kind==='gate')&&b.cells.every(([i,j])=>W.occ[W.idx(i,j)]===b.id);
+function storeWallTail(b,dir,end){if(ownWallTail(b))lastWallTail={b,dir:dir.slice(),end:end.slice()};}
+function readWallTail(){
+    if(ownWallTail(lastWallTail?.b))return lastWallTail;
+    const b=S.buildings.findLast(ownWallTail);if(!b)return null;
+    const a=[];
+    const note=(i,j,dx,dz)=>{if(!W.inGrid(i,j))return;const q=byId.get(W.occ[W.idx(i,j)]);if(q?.id<b.id&&ownWallTail(q))a.push({q,dir:[dx,dz],i,j});};
+    const xAxis=b.kind==='wall'||Math.abs(Math.sin(b.mesh.rotation.y))<.5, zAxis=b.kind==='wall'||!xAxis;
+    if(xAxis)for(let j=b.j0;j<b.j0+b.def.d;j++){note(b.i0-1,j,1,0);note(b.i0+b.def.w,j,-1,0);}
+    if(zAxis)for(let i=b.i0;i<b.i0+b.def.w;i++){note(i,b.j0-1,0,1);note(i,b.j0+b.def.d,0,-1);}
+    a.sort((x,y)=>y.q.id-x.q.id);
+    const prev=a[0],sd=screenDir('right');
+    const dir=prev?.dir||(b.kind==='wall'?sd:xAxis?[sd[0]||1,0]:[0,sd[1]||1]);
+    const [dx,dz]=dir;
+    const end=[dx>0?b.i0+b.def.w-1:dx<0?b.i0:prev?.i??b.i0,dz>0?b.j0+b.def.d-1:dz<0?b.j0:prev?.j??b.j0];
+    storeWallTail(b,dir,end);return lastWallTail;
+}
 function wallDefault() {
-    const lw = S.lastLine && S.lastLine[placing.kind], free = (i, j) => W.inGrid(i, j) && !placeProblem(0, placing.kind, i, j);
-    let a = null, dir = null;
+    const kind = placing.kind, lw = S.lastLine && S.lastLine[kind], here = viewAnchor(DEF[kind]);
+    const free = (i, j) => W.inGrid(i, j) && !placeProblem(0, kind, i, j);
+    const long = ([i, j], [dx, dz]) => {
+        let n = 0;
+        while (n < 6 && free(i + dx * n, j + dz * n)) n++;
+        return n;
+    };
+    if(kind==='wall'&&placing.useWallTail){
+        const tail=readWallTail();
+        if(tail){
+            const [dx,dz]=tail.dir,[ei,ej]=tail.end,a=[ei+dx,ej+dz];
+            const n=Math.max(0,long(a,tail.dir)-1);
+            placing.wallStart=a;placing.i0=a[0]+dx*n;placing.j0=a[1]+dz*n;placing.pinned=true;placing.resumeTail=true;
+            const [x,z]=W.cellCenter(a[0],a[1]);
+            if(Math.hypot(x-cam.tx,z-cam.tz)>cam.dist*.38){placing.guideCam=cam.goal=[x,z,Math.min(cam.dist,70)];suggest(kind);}
+            $('place-hint').textContent=L('pWallTail');return;
+        }
+    }
+    const right = screenDir('right'), down = screenDir('down');
+    const options = [right, down, [-right[0], -right[1]], [-down[0], -down[1]]];
+    let a = null, dir = null, n = 0, continuation = false;
     if (lw) {
         const [ei, ej] = lw.end;
-        // straight on first, then turning left or right
-        for (const d of [lw.dir, [lw.dir[1], -lw.dir[0]], [-lw.dir[1], lw.dir[0]]]) if (free(ei + d[0], ej + d[1])) { a = [ei + d[0], ej + d[1]]; dir = d; break; }
+        if (Math.max(Math.abs(ei - here[0]), Math.abs(ej - here[1])) <= ZONE_RADIUS - 2) {
+            for (const d of [lw.dir, [lw.dir[1], -lw.dir[0]], [-lw.dir[1], lw.dir[0]]]) {
+                const c = [ei + d[0], ej + d[1]], len = long(c, d);
+                if (len) { a = c; dir = d; n = len; continuation = true; break; }
+            }
+        }
     }
-    if (!a) { const [ci, cj] = W.cellOf(cam.tx, cam.tz); a = [ci, cj]; const r = screenDir('right'); dir = r; }
-    placing.wallStart = a; placing.i0 = a[0] + dir[0] * 5; placing.j0 = a[1] + dir[1] * 5; placing.pinned = true;
-    $('place-hint').textContent = L(lw ? 'pWallCont' : 'pWallPad');
+    if (!a) {
+        const near = placing.localSpots[0];
+        a = near ? [near.i, near.j] : here;
+        for (const d of options) { const len = long(a, d); if (len > n) { dir = d; n = len; } }
+    }
+    const d = dir || right, len = Math.max(0, n - 1);
+    placing.wallStart = a; placing.i0 = a[0] + d[0] * len; placing.j0 = a[1] + d[1] * len; placing.pinned = true;
+    $('place-hint').textContent = L(continuation ? 'pWallCont' : 'pWallPad');
 }
 // the grid direction that looks like up/down/left/right on the screen from where the camera stands
 function screenDir(which) {
@@ -3399,6 +4498,7 @@ function wallNudge(cmd) {
     if (!placing || !DEF[placing.kind].line) return;
     if (!placing.wallStart) wallDefault();
     const a = placing.wallStart, b = [placing.i0, placing.j0];
+    if(['left','right','up','down'].includes(cmd))placing.resumeTail=false;
     const len = Math.max(Math.abs(b[0] - a[0]), Math.abs(b[1] - a[1]));
     const dir = len ? [Math.sign(b[0] - a[0]), Math.sign(b[1] - a[1])] : screenDir('right');
     if (['up', 'down', 'left', 'right'].includes(cmd)) {
@@ -3409,18 +4509,26 @@ function wallNudge(cmd) {
     else if (cmd === 'turn') { const nd = [-dir[1], dir[0]]; placing.i0 = a[0] + nd[0] * len; placing.j0 = a[1] + nd[1] * len; }
     placing.pinned = true;
     refreshGhost();
-    const [mx, mz] = W.cellCenter((a[0] + placing.i0) >> 1, (a[1] + placing.j0) >> 1);
-    if (Math.hypot(mx - cam.tx, mz - cam.tz) > cam.dist * 0.4) cam.goal = [mx, mz];
 }
 document.querySelectorAll('#wallpad [data-wn]').forEach(b => b.onclick = () => wallNudge(b.dataset.wn));
 function cancelPlace() {
     if (!placing) return;
     if (placing.moving && !placing.moved) for (const [i, j] of placing.moving.cells) W.occ[W.idx(i, j)] = placing.moving.id;
     for (const g of placing.ghosts) killGhost(g);
-    placing = null;
+    if(placing.guideCam && cam.goal===placing.guideCam)cam.goal=null;
+    if(placing.chain&&wallChainVisual){wallChainVisual.visible=false;wallChainVisual.count=0;}
+    if(placing.chain?.gateGhost)killGhost(placing.chain.gateGhost);
+    placing = null; dragAt = null;
+    $('place-ok').dataset.i18n = 'buildHere'; $('place-ok').textContent=L('buildHere');
     arrow.visible = false; foot.visible = false;
     clearSuggest();
-    $('place').classList.remove('on');
+    $('place-why').classList.remove('bridge-valid');
+    $('wall-chain').hidden = true;
+    $('wall-chain-open').hidden = true;
+    $('defense-spot').hidden = true;
+    $('place-no').dataset.i18n = 'cancel'; $('place-no').textContent = L('cancel');
+    $('place-legend').hidden = false;
+    $('place').classList.remove('on','wall-chain-mode','defense-coach');
 }
 // the golden arrow and the footprint that follow the building being placed
 const arrow = new THREE.Group();
@@ -3438,8 +4546,232 @@ let ghostTop = 4;
 // ghosts are throwaway: free their GPU buffers when they leave the scene, or a long wall drag
 // exhausts the context (white screen). Ghost geometries are made fresh per ghost; materials are shared.
 function killGhost(g) { scene.remove(g); g.traverse(o => { if (o.isMesh && o.geometry) o.geometry.dispose(); }); }
-function refreshGhost() {
+function bridgePlan(i, j) {
+    const wet = (a, b) => {
+        if (!W.inGrid(a, b)) return false;
+        const k = W.idx(a, b), ob = byId.get(W.occ[k]);
+        return !!(W.flags[k] & (W.F_WATER | W.F_FORD)) || !!(ob?.alive && ob.def.moat);
+    };
+    const land = (a, b) => {
+        if (!W.inGrid(a, b) || wet(a, b)) return false;
+        const k = W.idx(a, b), ob = byId.get(W.occ[k]);
+        return !(W.flags[k] & (W.F_EDGE | W.F_TREE)) && !(ob?.alive) && !W.isWater(...W.cellCenter(a,b));
+    };
+    if (!wet(i, j)) return { why: 'pBridgeLand' };
+    const [tx,tz] = W.cellCenter(i,j);
+    const river = W.CFG.river && Math.abs(tz - W.riverZ(tx)) < 8 && !!(W.flags[W.idx(i,j)] & (W.F_WATER | W.F_FORD));
+    const options = [];
+    let blocked = false;
+    for (let axis = 0; axis <= 1; axis++) {
+        const ix = axis === 0 ? 1 : 0, iz = axis === 1 ? 1 : 0;
+        let a = 0, b = 0;
+        while (a > -20 && wet(i + (a-1)*ix, j + (a-1)*iz)) a--;
+        while (b < 20 && wet(i + (b+1)*ix, j + (b+1)*iz)) b++;
+        if (b-a+1 > 20 || !land(i+(a-1)*ix,j+(a-1)*iz) || !land(i+(b+1)*ix,j+(b+1)*iz)) continue;
+        if (river && riverBank(...W.cellCenter(i+(a-1)*ix,j+(a-1)*iz)) === riverBank(...W.cellCenter(i+(b+1)*ix,j+(b+1)*iz))) continue;
+        const spots = Array.from({length:b-a+1}, (_, q) => [i+(a+q)*ix, j+(a+q)*iz]);
+        if (spots.some(([u,v]) => placeProblem(0, 'bridge', u, v))) { blocked = true; continue; }
+        options.push({ axis, spots });
+    }
+    options.sort((a, b) => a.spots.length - b.spots.length || a.axis - b.axis);
+    return options[0] || { why: blocked ? 'pBridgeBlocked' : 'pBridgeBanks' };
+}
+const bridgeGoodGhost = new THREE.MeshBasicMaterial({ color: '#82f5a2', transparent: true, opacity: .78, depthWrite: false });
+const bridgeBadGhost = new THREE.MeshBasicMaterial({ color: '#fb907e', transparent: true, opacity: .65, depthWrite: false });
+function refreshBridge(revalidate = false) {
+    const tile = placing.bridgeTile, plan = tile ? bridgePlan(...tile) : null;
+    const spots = plan?.spots || (tile ? [tile] : []);
+    const mark = JSON.stringify([plan?.axis, !!plan?.spots, spots]);
+    if (mark !== placing.bridgeMark) {
+        for (const g of placing.ghosts) killGhost(g);
+        placing.ghosts = [];
+        for (const [index, [i,j]] of spots.entries()) {
+            const g = ghostOf('bridge'), [x,z] = W.cellCenter(i,j);
+            g.position.set(x, Math.max(W.WATER_Y + .12, W.groundHeight(x,z)), z);
+            g.rotation.y = plan?.axis === 0 ? Math.PI/2 : 0;
+            g.traverse(o => {
+                if (o.isMesh) { o.material = plan?.spots ? bridgeGoodGhost : bridgeBadGhost; o.renderOrder = 3; }
+                if (o.name === 'bridge-ramp-in') o.visible = !!plan?.spots && index === 0;
+                if (o.name === 'bridge-ramp-out') o.visible = !!plan?.spots && index === spots.length-1;
+            });
+            scene.add(g); placing.ghosts.push(g);
+        }
+        placing.bridgeMark = mark;
+    }
+    placing.spots = plan?.spots || [];
+    const total = placing.spots.length;
+    const afford = total && canAfford(0, DEF.bridge.cost, total);
+    $('place-cost').textContent = total ? costText(Object.fromEntries(Object.entries(DEF.bridge.cost).map(([k,v]) => [k,v*total]))) : costText(DEF.bridge.cost) + L('perPiece');
+    $('place-ok').disabled = !afford;
+    $('place-why').classList.toggle('bridge-valid', !!afford);
+    $('place-why').textContent = !tile ? '' : plan?.why ? L(plan.why) : !afford ? L('pNoRes') : L('pBridgePieces', total);
+}
+function buildBridge() {
+    if (!placing.bridgeTile) return;
+    const plan = bridgePlan(...placing.bridgeTile), n = plan.spots?.length || 0;
+    if (!n || !canAfford(0, DEF.bridge.cost, n)) { refreshBridge(); return; }
+    const key = 'bridge/' + plan.axis + '/' + plan.spots[0].join('/') + '/' + n + '/' + S.nextId + '/' + Math.round(S.t*1000);
+    for (const [index,[i,j]] of plan.spots.entries()) {
+        pay(0, DEF.bridge.cost);
+        const b = addBuilding(0, 'bridge', i, j);
+        setBridgePart(b, [key,index,n,plan.axis,0,0]);
+        b.mesh.scale.y = 0.02;
+    }
+    PR.event('built'); cancelPlace(); refreshBar(); fillMenu();
+}
+// Keep the original draft. A new section, once built, anchors to its actual last wall tile.
+let wallChainVisual=null;
+const wallChainMatrix=new THREE.Matrix4(), wallChainGood=new THREE.Color('#82f5a2'), wallChainBad=new THREE.Color('#fb907e');
+function chainVisual(){
+    if(wallChainVisual)return wallChainVisual;
+    // One low-poly crenellated mesh batch for the entire draft instead of creating one model per tile per edit.
+    const blocks=[new THREE.BoxGeometry(2.02,4.45,1.8).translate(0,2.225,0)];
+    for(const x of [-.73,0,.73])for(const z of [-.68,.68])blocks.push(new THREE.BoxGeometry(.43,.55,.43).translate(x,4.72,z));
+    const geo=mergeGeometries(blocks);for(const part of blocks)part.dispose();
+    // Storage for a legacy prefix and one complete straight continuation across the grid. Not a build limit.
+    const mesh=new THREE.InstancedMesh(geo,new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.67,depthWrite:false}),W.N*2);
+    mesh.name='wall-chain-preview';mesh.count=0;mesh.visible=false;mesh.renderOrder=3;mesh.frustumCulled=false;
+    mesh.instanceMatrix.setUsage(THREE.DynamicDrawUsage);scene.add(mesh);wallChainVisual=mesh;return mesh;
+}
+function startWallChain() {
+    if (!placing || placing.kind !== 'wall' || placing.moving || placing.chain) return;
+    const seed=(placing.spots?.length ? placing.spots : [[placing.i0,placing.j0]]).map(a=>a.slice());
+    const last=seed.at(-1), prev=seed.at(-2);
+    const dir=prev ? [last[0]-prev[0],last[1]-prev[1]] : (placing.resumeTail?readWallTail()?.dir:null)||screenDir('right');
+    placing.chain={seed,last:null,dir,turn:'straight',len:seed.length};
+    for (const g of placing.ghosts) killGhost(g);
+    placing.ghosts=[];clearSuggest();arrow.visible=false;foot.visible=false;
+    $('place-legend').hidden=true; $('place-local-empty').hidden=true;
+    $('wallpad').style.display='none'; $('wall-chain-open').hidden=true; $('wall-chain').hidden=false;
+    $('place').classList.add('wall-chain-mode');
+    $('place-info').textContent=L('pChainInfo');refreshWallChain();paintDefenseGuide();
+}
+function wallChainPlan(c) {
+    if (c.last && (!c.last.alive || byId.get(c.last.id)!==c.last || !['wall','gate'].includes(c.last.kind) || c.last.side!==0 || !c.last.cells.every(([i,j])=>W.occ[W.idx(i,j)]===c.last.id))) return {spots:[],lost:true};
+    const [x,z]=c.dir;
+    const dir=c.turn==='left'?[z,-x]:c.turn==='right'?[-z,x]:[x,z];
+    const seed=c.seed, base=c.last?chainFace(c,dir):seed.at(-1), [dx,dz]=dir;
+    const spots=seed.slice(0,c.len);
+    for(let n=1;n<=c.len-seed.length;n++)spots.push([base[0]+dx*n,base[1]+dz*n]);
+    const used=new Set();
+    const problem=([i,j])=>used.has(i+':'+j)?L('pChainDuplicate'):placeProblem(0,'wall',i,j);
+    const probs=spots.map(q=>{const why=problem(q);used.add(q.join(':'));return why;});
+    const n=c.len-seed.length+1;
+    const next=c.len<seed.length?seed[c.len]:[base[0]+dx*n,base[1]+dz*n];
+    return {spots,probs,why:probs.find(Boolean),stop:problem(next),dir,base};
+}
+function chainFace(c,[dx,dz]){
+    const b=c.last;
+    if(b.kind==='wall')return [b.i0,b.j0];
+    const [i,j]=c.anchor;
+    return [dx>0?b.i0+b.def.w-1:dx<0?b.i0:i,dz>0?b.j0+b.def.d-1:dz<0?b.j0:j];
+}
+function gateChainPlan(c,wall){
+    if(!c.gateOn||wall.lost)return null;
+    const pending=!c.last||c.wallEdited;
+    if(pending&&!wall.spots.length)return null;
+    const tip=wall.spots.at(-1),prev=wall.spots.at(-2);
+    const [u,v]=pending&&tip&&prev?[tip[0]-prev[0],tip[1]-prev[1]]:c.dir;
+    const dir=c.gateHeading||(c.gateTurn==='left'?[v,-u]:c.gateTurn==='right'?[-v,u]:[u,v]),[dx,dz]=dir;
+    const [x,z]=pending?wall.spots.at(-1):chainFace(c,dir),def=DEF.gate;
+    const i=x+(dx>0?1:dx<0?-def.w:0),j=z+(dz>0?1:dz<0?-def.d:0);
+    const cells=footprintCells(i,j,def.w,def.d);
+    const chosen=pending?new Set(wall.spots.map(q=>q.join(':'))):null;
+    const overlap=cells.some(([a,b])=>W.inGrid(a,b)&&(W.occ[W.idx(a,b)]>=0||chosen?.has(a+':'+b)));
+    return {i,j,dir,far:[x+dx*def.w,z+dz*def.d],pending,why:overlap?L('pBuilding'):placeProblem(0,'gate',i,j)};
+}
+function toggleChainGate(){
+    const c=placing?.chain;if(!c)return;
+    c.gateOn=!c.gateOn;c.gateHeading=null;c.gateTurn='straight';
+    refreshWallChain();
+}
+function refreshWallChain() {
+    const c=placing?.chain;if(!c)return;
+    const plan=wallChainPlan(c), len=plan.spots.length, gate=gateChainPlan(c,plan);
+    const show=gate&&!gate.pending?[]:plan.spots;
+    const affordable=len&&canAfford(0,DEF.wall.cost,len), gateAfford=gate&&canAfford(0,DEF.gate.cost);
+    const mark=JSON.stringify([show,plan.probs,pathVer,gate?.i,gate?.j,gate?.dir]);
+    if(mark!==c.mark){
+        const mesh=chainVisual();let n=0;
+        for(const [index,[i,j]] of show.entries()){
+            if(!W.inGrid(i,j))continue;
+            const [x,z]=W.cellCenter(i,j),toward=show[index+1]||show[index-1]||plan.base;
+            const a=(toward[1]!==j||(toward[0]===i&&!plan.dir[0]))?Math.PI/2:0;
+            wallChainMatrix.makeRotationY(a);wallChainMatrix.setPosition(x,W.groundHeight(x,z)+.08,z);
+            mesh.setMatrixAt(n,wallChainMatrix);mesh.setColorAt(n++,plan.probs[index]?wallChainBad:wallChainGood);
+        }
+        mesh.count=n;mesh.visible=n>0;mesh.instanceMatrix.needsUpdate=true;if(mesh.instanceColor)mesh.instanceColor.needsUpdate=true;
+        const tip=show.at(-1);arrow.visible=!!tip&&W.inGrid(...tip)&&!gate;
+        if(arrow.visible){const [x,z]=W.cellCenter(...tip);ghostAim.set(x,W.groundHeight(x,z),z);ghostTop=5.1;}
+        c.mark=mark;
+    }
+    if(gate){
+        if(!c.gateGhost){c.gateGhost=ghostOf('gate');c.gateGhost.name='wall-chain-gate-preview';scene.add(c.gateGhost);}
+        const [x,z]=centreOf(gate.i,gate.j,DEF.gate.w,DEF.gate.d);
+        c.gateGhost.rotation.y=gate.dir[0]?0:Math.PI/2;
+        c.gateGhost.position.set(x,W.groundHeight(x,z)+.05,z);
+        const material=gate.why||(!gate.pending&&!gateAfford)?bridgeBadGhost:bridgeGoodGhost;
+        if(c.gateMaterial!==material){c.gateGhost.traverse(o=>{if(o.isMesh){o.material=material;o.renderOrder=3;}});c.gateMaterial=material;}
+    }else if(c.gateGhost){killGhost(c.gateGhost);c.gateGhost=null;c.gateMaterial=null;}
+    placing.spots=plan.spots;
+    const ok=gate?(!gate.why&&(gate.pending?(affordable&&!plan.why):gateAfford)):!!(len&&affordable&&!plan.why);
+    const build=$('place-ok'), key=gate?(gate.pending?'pChainBuildWallFirst':'pChainBuildGate'):'buildHere';
+    build.disabled=!ok;build.dataset.i18n=key;build.textContent=L(key);
+    $('place-name').textContent=bn(gate?'gate':'wall');
+    $('place-cost').textContent=gate&&!gate.pending?costText(DEF.gate.cost):len?costText({bricks:DEF.wall.cost.bricks*len}):'';
+    $('place-hint').textContent=L(gate?(gate.pending?'pChainGateAfterDraft':'pChainGateReady'):c.last?(c.last.kind==='gate'?'pChainPastGate':'pChainNext'):'pChainFirst');
+    $('place-why').classList.toggle('bridge-valid',!!ok);
+    $('place-why').textContent=plan.lost?L('pChainLost'):gate?.why?L('pChainBlockedGate',gate.why):gate&&!gate.pending?(!gateAfford?L('pNoRes'):''):plan.why?L('pChainBlocked',plan.why):len&&!affordable?L('pNoRes'):plan.stop&&!gate?L('pChainStop',plan.stop):L('pChainQuoted',len);
+    $('wall-chain-count').textContent=show.length;
+    $('place-no').dataset.i18n=c.last?'pChainDone':'cancel';$('place-no').textContent=L($('place-no').dataset.i18n);
+    document.querySelectorAll('#wall-chain [data-chain]').forEach(button=>{
+        const key=button.dataset.chain;
+        button.disabled=!len||(key==='less'&&(c.gateOn||c.len<=1))||(key==='more'&&(c.gateOn||!!(plan.stop||plan.why)));
+        if(key==='gate'){const k=c.gateOn?'pChainExtend':'pChainGate';button.dataset.i18n=k;button.textContent=L(k);}
+        else if(key!=='less'&&key!=='more')button.setAttribute('aria-pressed',String(key===(c.gateOn?c.gateTurn:c.turn)));
+    });
+}
+
+function buildWallChain() {
+    const c=placing.chain,plan=wallChainPlan(c),n=plan.spots.length,gate=gateChainPlan(c,plan);
+    if(gate?.why){refreshWallChain();return;}
+    if(gate&&!gate.pending){
+        if(!canAfford(0,DEF.gate.cost)){refreshWallChain();return;}
+        pay(0,DEF.gate.cost);const b=addBuilding(0,'gate',gate.i,gate.j);
+        b.chainGateAxis=gate.dir[0]?1:2;b.mesh.rotation.y=b.chainGateAxis===1?0:Math.PI/2;
+        c.last=b;c.anchor=gate.far;c.dir=gate.dir;c.gateOn=false;c.gateHeading=null;c.seed=[];c.len=1;c.wallEdited=false;c.turn='straight';
+        lastPlaced={i:b.i0,j:b.j0,w:b.def.w,d:b.def.d};
+        (S.lastLine=S.lastLine||{}).wall={end:c.anchor.slice(),dir:c.dir.slice()};storeWallTail(b,c.dir,c.anchor);
+        PR.event('built');refreshWallChain();refreshBar();fillMenu();savePlayerIntentSoon();return;
+    }
+    if(!n||plan.why||!canAfford(0,DEF.wall.cost,n)){refreshWallChain();return;}
+    let last;
+    for(const [i,j] of plan.spots){pay(0,DEF.wall.cost);last=addBuilding(0,'wall',i,j);}
+    PR.event('built');
+    const prev=plan.spots.at(-2)||(c.last?plan.base:null);
+    c.dir=prev?[last.i0-prev[0],last.j0-prev[1]]:plan.dir;
+    c.last=last;c.anchor=[last.i0,last.j0];c.seed=[];c.len=1;c.wallEdited=false;c.turn='straight';
+    if(gate){c.gateHeading=gate.dir;c.gateTurn='straight';}
+    lastPlaced={i:last.i0,j:last.j0,w:1,d:1};
+    (S.lastLine=S.lastLine||{}).wall={end:[last.i0,last.j0],dir:c.dir.slice()};storeWallTail(last,c.dir,c.anchor);
+    refreshWallChain();refreshBar();fillMenu();savePlayerIntentSoon();
+}
+$('wall-chain-open').onclick=startWallChain;
+document.querySelectorAll('#wall-chain [data-chain]').forEach(button=>button.onclick=()=>{
+    const c=placing?.chain;if(!c||button.disabled)return;
+    const key=button.dataset.chain;
+    if(key==='gate'){toggleChainGate();return;}
+    if(key==='more'){
+        const plan=wallChainPlan(c);if(plan.lost||plan.why||plan.stop){refreshWallChain();return;}c.len++;c.wallEdited=true;
+    } else if(key==='less'){c.len=Math.max(1,c.len-1);c.wallEdited=true;}
+    else if(c.gateOn){c.gateTurn=key;c.gateHeading=null;}
+    else c.turn=key;
+    refreshWallChain();
+});
+function refreshGhost(revalidate = false) {
     if (!placing) return;
+    if (placing.chain) { refreshWallChain(); return; }
+    if (placing.kind === 'bridge' && !placing.moving) { refreshBridge(revalidate); return; }
     const def = DEF[placing.kind];
     if (!def.line) {
         // one building: keep the same ghost and let it glide to the new cell
@@ -3464,29 +4796,29 @@ function refreshGhost() {
         $('place-why').textContent = !afford ? L('pNoRes') : (prob || '');
         return;
     }
-    for (const g of placing.ghosts) killGhost(g);
-    placing.ghosts = [];
     let spots = [];
     if (def.line) {
         if (!placing.wallStart) { spots = [[placing.i0, placing.j0]]; }
         else spots = lineCells(placing.wallStart, [placing.i0, placing.j0]);
     } else spots = [[placing.i0, placing.j0]];
+    const same = revalidate && placing.spots?.length === spots.length && spots.every(([i, j], n) => i === placing.spots[n][0] && j === placing.spots[n][1]);
+    if (!same) { for (const g of placing.ghosts) killGhost(g); placing.ghosts = []; }
     placing.spots = spots;
-    let okAll = true, why = '';
-    for (const [i, j] of spots) {
-        const prob = placeProblem(0, placing.kind, i, j);
-        const g = ghostOf(placing.kind);
+    let okAll = true, why = '', n = 0;
+    for (let q = 0; q < spots.length; q++) {
+        const [i, j] = spots[q], prob = placeProblem(0, placing.kind, i, j);
+        if (prob) { okAll = false; why = prob; } else n++;
         const [x, z] = centreOf(i, j, def.w, def.d);
+        const g = placing.ghosts[q] || ghostOf(placing.kind);
         g.position.set(x, W.groundHeight(x, z) + 0.05, z);
-        if (prob) { okAll = false; why = prob; g.traverse(o => { if (o.isMesh) o.material = badMat; }); }
-        scene.add(g); placing.ghosts.push(g);
+        g.traverse(o => { if (o.isMesh) o.material = prob ? badMat : ghostMat; });
+        if (!placing.ghosts[q]) { scene.add(g); placing.ghosts.push(g); }
     }
     const last = placing.ghosts[placing.ghosts.length - 1];
     if (last) { ghostAim.copy(last.position); ghostTop = 4.5; }
     foot.scale.set(0.001, 0.001, 1);
-    const n = spots.filter(([i, j]) => !placeProblem(0, placing.kind, i, j)).length;
     const afford = canAfford(0, def.cost, Math.max(1, n));
-    $('place-ok').disabled = !(n > 0 && afford) || (def.line && !placing.wallStart);
+    $('place-ok').disabled = !(n > 0 && afford) || (def.line && !placing.wallStart) || (placing.resumeTail&&!okAll);
     $('place-why').textContent = !afford ? L('pNoRes') : (okAll ? (def.line && placing.wallStart ? L('pPieces', n) : '') : why);
 }
 function lineCells(a, b) {
@@ -3506,7 +4838,8 @@ function startMove(b) {
     placing.moving = b;
     $('place-name').textContent = L('moveT', bn(b.kind));
     $('place-cost').textContent = L('free');
-    $('place-hint').textContent = L('moveHint');
+    $('place-ok').dataset.i18n = 'moveHere'; $('place-ok').textContent=L('moveHere');
+    $('place-hint').textContent = L(coarsePlacement() ? 'pTouchMove' : 'moveHint');
     refreshGhost();
 }
 function relocate(b, i0, j0) {
@@ -3521,6 +4854,7 @@ function relocate(b, i0, j0) {
     Object.assign(b, { i0, j0, x, z, y, cells });
     b.mesh.position.set(x, y, z);
     for (const [i, j] of cells) W.occ[W.idx(i, j)] = b.id;
+    noteGroveFootprint(cells);
     b.fishSpot = null;
     if (b.kind === 'campfire') for (const p of S.people) if (p.side === 0 && p.role === 'peasant' && !p.dead) walkTo(p, x + (Math.random() - 0.5) * 6, z + (Math.random() - 0.5) * 6);
     if (b.worker) { const p = b.worker; p.queue.length = 0; p.act = null; p.carry = null; }
@@ -3529,40 +4863,53 @@ function relocate(b, i0, j0) {
 }
 function commitPlace() {
     if (!placing) return;
+    if (placing.chain) { buildWallChain(); return; }
+    if (placing.kind === 'bridge' && !placing.moving) { buildBridge(); return; }
     const def = DEF[placing.kind];
     if (placing.moving) {
         const b = placing.moving, [i0, j0] = placing.spots[0];
         if (placeProblem(0, b.kind, i0, j0)) return;
         relocate(b, i0, j0);
+        lastPlaced = { i: i0, j: j0, w: def.w, d: def.d };
         placing.moved = true;
         cancelPlace();
         toast(L('moved', bn(b.kind)));
         return;
     }
-    let built = 0;
+    if(placing.resumeTail&&placing.spots.some(([i,j])=>placeProblem(0,placing.kind,i,j)))return;
+    let built = 0, lastBuilt=null; const placed = [];
     for (const [i, j] of placing.spots) {
         if (placeProblem(0, placing.kind, i, j)) continue;
         if (!canAfford(0, def.cost)) { toast(L('pRanOut'), true); break; }
         pay(0, def.cost);
-        addBuilding(0, placing.kind, i, j); PR.event('built');
-        built++;
+        lastBuilt=addBuilding(0, placing.kind, i, j); PR.event('built');
+        lastPlaced = { i, j, w: def.w, d: def.d };
+        placed.push([i, j]); built++;
     }
     if (built) dust(...centreOf(placing.spots[0][0], placing.spots[0][1], def.w, def.d).flatMap((v, i) => i === 0 ? [v, 0.5] : [v]), 6, 2);
     const kind = placing.kind;
-    if (def.line && built && placing.spots.length) {
-        const sp = placing.spots, e = sp[sp.length - 1], p2 = sp[sp.length - 2] || placing.wallStart || e;
+    if (def.line && built) {
+        const e = placed[placed.length - 1], last = placing.spots.findIndex(([i,j]) => i === e[0] && j === e[1]);
+        const p2 = placing.spots[last - 1] || placing.wallStart || e;
         const d = [Math.sign(e[0] - p2[0]), Math.sign(e[1] - p2[1])];
-        (S.lastLine = S.lastLine || {})[kind] = { end: e.slice(), dir: d[0] || d[1] ? d : [1, 0] };
+        (S.lastLine = S.lastLine || {})[kind] = { end:e.slice(),dir:d[0]||d[1]?d:screenDir('right') };
+        if(kind==='wall')storeWallTail(lastBuilt,S.lastLine.wall.dir,e);
+    } else if(kind==='gate' && lastBuilt){
+        lastWallTail=null;readWallTail();
     }
     cancelPlace();
-    if (def.line) startPlace(kind);   // keep drawing walls until he says stop
+    if (def.line) startPlace(kind,false,built>0);   // keep drawing walls until he says stop
     refreshBar();
     fillMenu();   // the count on its button goes up at once (1, 2, 3…), not only after another tab is opened
 }
 function aimAt(p) {
-    if (!placing) return;
+    if (!placing || placing.chain) return;
     const def = DEF[placing.kind];
     const [i, j] = W.cellOf(p.x, p.z);
+    if (def.bridge && !placing.moving) {
+        if (placing.bridgeTile?.[0] !== i || placing.bridgeTile?.[1] !== j) { placing.bridgeTile = [i,j]; refreshBridge(); }
+        return;
+    }
     const i0 = def.line ? i : i - Math.floor(def.w / 2) + (def.w % 2 ? 0 : (p.x - W.cellCenter(i, j)[0] > 0 ? 1 : 0));
     const j0 = def.line ? j : j - Math.floor(def.d / 2) + (def.d % 2 ? 0 : (p.z - W.cellCenter(i, j)[1] > 0 ? 1 : 0));
     if (i0 === placing.i0 && j0 === placing.j0) return;
@@ -3579,11 +4926,23 @@ function tap(cx, cy, mouse = false) {
         if (f) { cineFollow = f; toast(L('cineFollow', f.side === 0 ? tn(f.troop) : L('cineFoe'))); return; }
     }
     if (placing) {
+        if(DEVICE_REVIEW)mouse=false;
         const def = DEF[placing.kind];
         const [i, j] = W.cellOf(p.x, p.z);
         const build = () => { if (!$('place-ok').disabled) commitPlace(); else toast($('place-why').textContent || L('pNoRes'), true); };
+        if (placing.chain) return; // terrain taps never discard a wall draft
+        if (def.bridge && !placing.moving) {
+            placing.bridgeTile = [i,j]; refreshBridge();
+            if (mouse && !$('place-ok').disabled) build();
+            return;
+        }
         if (def.line) {
             if (!placing.wallStart) { placing.wallStart = [i, j]; placing.i0 = i; placing.j0 = j; placing.pinned = false; $('place-hint').textContent = L('pWallEnd'); refreshGhost(); return; }
+            if(placing.kind==='wall'&&placing.resumeTail&&!placing.spots.some(([a,b])=>a===i&&b===j)){
+                const [a,b]=placing.wallStart;
+                placing.wallStart=[i,j];placing.i0+=i-a;placing.j0+=j-b;placing.resumeTail=false;
+                $('place-hint').textContent=L('pWallOk');refreshGhost();return;
+            }
             // a tap on the far side of the castle (the wall would cut through the keep or other buildings to get
             // there) moves the whole wall to that spot instead, same length and direction
             {
@@ -3595,21 +4954,19 @@ function tap(cx, cy, mouse = false) {
                     refreshGhost(); return;
                 }
             }
-            // the end of the wall: a mouse builds at once, a finger taps the same end again to build
-            const same = placing.pinned && i === placing.i0 && j === placing.j0;
+            // A touch only places the wall preview. Keep the existing desktop shortcut.
             placing.i0 = i; placing.j0 = j; refreshGhost();
-            if (mouse || same) { build(); return; }
+            if (mouse) { build(); return; }
             placing.pinned = true; $('place-hint').textContent = L('pWallOk');
             return;
         }
-        // one click fixes the building in place; a second click on it builds it
+        // Mouse keeps the existing two-click shortcut; a touch always previews and never commits.
         const onIt = placing.pinned && i >= placing.i0 && i < placing.i0 + def.w && j >= placing.j0 && j < placing.j0 + def.d;
-        if (onIt) { build(); return; }
-        placing.i0 = i - Math.floor(def.w / 2) + (def.w % 2 ? 0 : (p.x - W.cellCenter(i, j)[0] > 0 ? 1 : 0));
-        placing.j0 = j - Math.floor(def.d / 2) + (def.d % 2 ? 0 : (p.z - W.cellCenter(i, j)[1] > 0 ? 1 : 0));
+        if (mouse && onIt && !placing.guided) { build(); return; }
+        aimAt(p);
         placing.pinned = true;
-        $('place-hint').textContent = L('pPinned');
-        refreshGhost();
+        $('place-hint').textContent = L(mouse && !placing.guided ? 'pPinned' : placing.moving ? 'pTouchMove' : 'pTouchChoose');
+        if (!mouse || placing.guided) placing.ghosts[0]?.position.copy(ghostAim); // draw at the tapped tile on the next frame
         return;
     }
     if (ferryPick) { ferryPick = false; startFerry(chosenMen(), p.x, p.z); return; }
@@ -3617,7 +4974,7 @@ function tap(cx, cy, mouse = false) {
     // a tap on a ship opens its yard's panel
     { const sy = S.buildings.find(o => o.side === 0 && o.alive && o.ship && Math.hypot(o.ship.x - p.x, o.ship.z - p.z) < 8); if (sy && !armySel) { showInfo(sy); return; } }
     // a soldier of ours under the finger: select the army
-    const near = S.people.find(o => o.side === 0 && !o.dead && (o.role === 'soldier') && Math.hypot(o.x - p.x, o.z - p.z) < 1.8);
+    const near = S.people.find(o => o.side === 0 && !o.dead && (o.role === 'soldier') && !o.civilGuard && Math.hypot(o.x - p.x, o.z - p.z) < 1.8);
     if (near) { selectArmy(true); return; }
     const [i, j] = W.cellOf(p.x, p.z);
     const bid = W.occ[W.idx(i, j)];
@@ -3625,6 +4982,8 @@ function tap(cx, cy, mouse = false) {
     orderClick = false;
     if (armySel) {
         const men = chosenMen();
+        if(DEVICE_REVIEW&&reviewOrder==='move'){reviewOrder=null;order(0,'move',p.x,p.z,null,men);marker(p.x,p.z,'#f2d27a');return;}
+        if(DEVICE_REVIEW&&reviewOrder==='attack'){const foe=b&&!sameTeam(b.side,0)?b:nextTargetB({x:p.x,z:p.z,side:0});if(foe?.alive){reviewOrder=null;order(0,'attack',foe.x,foe.z,foe,men);marker(foe.x,foe.z,'#e05a40');}else toast(L('rvAttackTip'),true);return;}
         if (b && !sameTeam(b.side, 0)) { order(0, 'attack', b.x, b.z, b, men); toast(L('aGoing')); marker(b.x, b.z, '#e05a40'); }
         else {
             const foe = S.people.find(o => !sameTeam(o.side, 0) && !o.dead && Math.hypot(o.x - p.x, o.z - p.z) < 2.5);
@@ -3687,37 +5046,109 @@ const bar = $('bar'), tabs = $('tabs'), menu = $('menu');
 let tab = 'castle', armySel = false;
 // which of the army is chosen: by kind (spears, swords, horse…) and/or by a box drawn on the ground
 let selTypes = new Set(), boxSel = null;
-function freeMen() { return soldiersOf(0).filter(p => !p.pinned); }
+function freeMen() { return soldiersOf(0).filter(p => !p.pinned && !p.civilGuard); }
 function chosenMen() {
     let m = freeMen();
     if (selTypes.size) m = m.filter(p => selTypes.has(p.troop));
     if (boxSel) m = m.filter(p => boxSel.has(p.id));
     return m;
 }
+// Waiting equipment is counted as owned, not selectable. A map-box selection remains field-only.
+function paintSelectionTotal(el, n) {
+    const all = el.querySelector('[data-st="*"]');
+    if (!all) return;
+    const waiting=boxSel||S.qb||S.raid ? 0 : reserveN(0), siege=waiting ? waitingSiege(0) : 0;
+    all.querySelector('b').textContent=menN(n+waiting);
+    const foot=all.querySelector('.sel-reserve-foot'), engines=all.querySelector('.sel-reserve-machines');
+    foot.hidden=waiting===siege; engines.hidden=!siege;
+    if(waiting>siege)foot.textContent=L('selFootReserveShort',menN(waiting-siege));
+    if(siege)engines.textContent=L('selSiegeReserveShort',siege);
+    all.querySelector('b').classList.toggle('sel-recruited',!boxSel&&performance.now()<recruitUntil);
+}
 function fillSelBar() {
-    const el = $('selbar');
-    document.body.classList.toggle('selon', armySel);
-    if (!armySel) { el.classList.remove('on'); return; }
-    const all = boxSel ? freeMen().filter(p => boxSel.has(p.id)) : freeMen();
-    const by = {}; for (const p of all) by[p.troop] = (by[p.troop] || 0) + 1;
-    const icon = t => SICON[t] || (TROOPS[t].weapon ? RES[TROOPS[t].weapon].icon : '⚔️');
-    const num = t => SIEGE.includes(t) || BREACH.includes(t) ? by[t] : menN(by[t]);
-    const html = `<button data-st="*" class="${selTypes.size ? '' : 'on'}">${L('selAll')} <b>${menN(all.length)}</b></button>` +
-        Object.keys(by).map(t => `<button data-st="${t}" title="${tn(t)}" class="${selTypes.has(t) ? 'on' : ''}">${troopPortrait(t) ? `<img class="pt" src="${troopPortrait(t)}" alt="">` : icon(t)}<span class="nm"> ${tn(t)}</span> <b>${num(t)}</b></button>`).join('') +
-        `<button data-st="form" class="form" title="${L('aForm')}">${FORM_IC[formation]}<span class="nm"> ${L('form_' + formation)}</span></button>` +
-        `<button data-st="x" class="x">✖</button><small>${boxSel ? L('selBoxHint') : L('selHint')}</small>`;
-    if (el.dataset.sig === html) return;
-    el.dataset.sig = html; el.innerHTML = html; el.classList.add('on');
-    el.querySelectorAll('[data-st]').forEach(b => b.onclick = () => {
-        const t = b.dataset.st;
-        if (t === 'x') { selectArmy(false); return; }
-        // the formation lives with the chosen men now, not in the crowded army row
-        if (t === 'form') { formation = FORMS[(FORMS.indexOf(formation) + 1) % FORMS.length]; toast(L('formOk', L('form_' + formation))); fillSelBar(); return; }
-        if (t === '*') selTypes.clear(); else if (selTypes.has(t)) selTypes.delete(t); else selTypes.add(t);
-        fillSelBar(); fillMenu();
+    const el=$('selbar');
+    document.body.classList.toggle('selon',armySel);
+    if (!armySel) {
+        el.classList.remove('on');
+        if(el.querySelector('.sel-types'))el.querySelector('.sel-types').scrollTop=0;
+        return;
+    }
+    const all=boxSel ? freeMen().filter(p=>boxSel.has(p.id)) : freeMen(), by=Object.create(null);
+    for (const p of all) by[p.troop]=(by[p.troop]||0)+1;
+    const scope=!boxSel&&!S.qb&&!S.raid;
+    const inReserve=scope ? rosterWaitingByType(0) : Object.create(null);
+    const allTypes=[...new Set([...Object.keys(by),...Object.keys(inReserve)])];
+    if (tab==='siege') allTypes.sort((a,b)=>Number(!!TROOPS[b].siege)-Number(!!TROOPS[a].siege));
+    const icon=t=>SICON[t]||(TROOPS[t].weapon?RES[TROOPS[t].weapon].icon:'⚔️');
+    const chips=allTypes.map(t=>{
+        const on=by[t]||0, wait=inReserve[t]||0, heavy=!!TROOPS[t].siege;
+        const split=scope&&(heavy||wait>0), count=n=>heavy?n:menN(n);
+        const title=split?L('selSiegeTypeFull',tn(t),count(on+wait),count(on),count(wait)):tn(t);
+        const portrait=troopPortrait(t);
+        return `<button type="button" data-st="${t}" title="${esc(title)}" aria-label="${esc(title)}" ${on?'':'disabled'} class="${on&&selTypes.has(t)?'on':''} ${split?'sel-siege':''}">
+            ${portrait?`<img class="pt" src="${portrait}" alt="">`:`<span class="sel-icon" aria-hidden="true">${icon(t)}</span>`}
+            <b>${count(on+wait)}</b>${split?`<span class="sel-split"><span>${L('selFieldShort',count(on))}</span><span>${L('selTypeReserveShort',count(wait))}</span></span>`:''}</button>`;
+    }).join('');
+    const html=`<button type="button" data-st="*" class="sel-all ${selTypes.size?'':'on'}"><span>${L('selAll')} <b></b></span><span class="sel-reserve-foot" hidden></span><span class="sel-reserve-machines" hidden></span></button>
+        <div class="sel-types" aria-label="${esc(L('aSelect'))}">${chips}</div>
+        <button type="button" data-st="form" class="form" title="${esc(L('aForm'))}">${FORM_IC[formation]} <span class="formation-label">${L('aForm')}</span></button>
+        <button type="button" data-st="x" class="x" aria-label="${esc(L('close'))}">✖</button>`;
+    if(el.dataset.sig===html){paintSelectionTotal(el,all.length);return;}
+    const scroll=el.querySelector('.sel-types')?.scrollTop||0, focus=el.contains(document.activeElement)?document.activeElement.dataset.st:null;
+    el.dataset.sig=html;el.innerHTML=html;el.classList.add('on');
+    el.querySelector('.sel-types').scrollTop=scroll;
+    paintSelectionTotal(el,all.length);
+    if(focus){const b=[...el.querySelectorAll('[data-st]')].find(b=>b.dataset.st===focus);if(b&&!b.disabled)b.focus({preventScroll:true});}
+    el.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>{
+        const t=b.dataset.st;
+        if(t==='x'){selectArmy(false);return;}
+        if(t==='form'){changeSelectedFormation();return;}
+        if(t==='*')selTypes.clear();else if(selTypes.has(t))selTypes.delete(t);else selTypes.add(t);
+        fillSelBar();fillMenu();
     });
 }
 let barPrev = null;
+let armyHudSide = null, recruitUntil = 0, recruitPulse = 0;
+function resetArmyPulse() {
+    if (armyHudSide !== S.sides[0]) { armyHudSide = S.sides[0]; recruitUntil = 0; recruitPulse = 0; }
+}
+function armyTotal(side = 0) {
+    let n = reserveN(side);
+    for (const p of S.people) if (p.side === side && p.role === 'soldier' && !p.dead) n++;
+    return n;
+}
+// Count accepted orders, not the display multiplier or combat-ready people.
+function recruitTrainingCount() {
+    let n=0;
+    for(const p of S.people){
+        const finish=p.hudRecruitJob?.finish;
+        if(p.side===0 && !p.dead && p.reserved && finish && (p.act===finish || p.queue.includes(finish)))n++;
+    }
+    return n;
+}
+function recruitTrainingCopy(n){return L('armyTrainingCount','\u2066+'+n.toLocaleString('en-US')+'\u2069');}
+function refreshRecruitTraining(){
+    const el=bar.querySelector('[data-recruit-pending]');
+    if(!el)return;
+    const n=recruitTrainingCount(), text=n ? recruitTrainingCopy(n) : '';
+    if(el.textContent!==text)el.textContent=text;
+    el.hidden=!n;
+}
+function armyRecruited(n) {
+    refreshRecruitTraining();
+    resetArmyPulse();
+    const now = performance.now();
+    recruitPulse = (now < recruitUntil ? recruitPulse : 0) + n;
+    recruitUntil = now + 2200;
+    const hud = bar.querySelector('[data-r="army"]');
+    if (!hud) return;  // the next normal HUD fill still contains the accurate total
+    const total = armyTotal();
+    hud.classList.add('up');
+    hud.querySelector('b').textContent = menN(total);
+    hud.querySelector('i').textContent = '+' + menN(recruitPulse);
+    if (barPrev) barPrev.army = total;
+    if (armySel && !boxSel) fillSelBar();
+}
 function refreshBar() {
     const sd = S.sides[0];
     if (!sd) return;
@@ -3725,22 +5156,26 @@ function refreshBar() {
     const food = FOODS.reduce((s, f) => s + r[f], 0);
     const idleN = S.people.filter(p => p.side === 0 && p.role === 'peasant' && !p.dead && !p.reserved && !p.leaving).length;
     const arms = WEAPONS.reduce((s, f) => s + r[f], 0);
+    resetArmyPulse();
+    const added = performance.now() < recruitUntil ? recruitPulse : 0;
+    const training = recruitTrainingCount();
     // every count with its name under it, and a green flash when it goes up
     const items = [
         ['wood', '🪵', rn('wood'), r.wood], ['clay', '🟫', rn('clay'), r.clay], ['bricks', '🧱', rn('bricks'), r.bricks], ['iron', '⛓️', rn('iron'), r.iron],
-        ['army', '🛡️', L('c_army'), menN(soldiersOf(0).length)], ['food', '🍞', L('c_food'), food], ['arms', '⚔️', L('c_arms'), arms], ['idle', '👷', L('idleShort'), idleN],
+        ['army', added ? '+' + menN(added) : '🛡️', L('armyTotal'), armyTotal()], ['food', '🍞', L('c_food'), food], ['arms', '⚔️', L('c_arms'), arms], ['idle', '👷', L('idleShort'), idleN],
         ['pop', '👥', L('popShort'), `${sd.pop || 0}/${sd.cap || 0}`], ['mood', sd.popularity >= 60 ? '😊' : sd.popularity >= 45 ? '😐' : '😠', L('moodShort'), Math.round(sd.popularity)],
         ['glory', '⭐', rankOf(), S.glory]];
     barPrev = barPrev || {};
     bar.innerHTML = items.map(([k, ic, name, v]) => {
         const n = typeof v === 'number' ? Math.floor(v) : v;
-        const up = typeof v === 'number' && barPrev[k] !== undefined && n > barPrev[k];
+        const up = (k === 'army' && !!added) || (typeof v === 'number' && barPrev[k] !== undefined && n > barPrev[k]);
         const low = (k === 'idle' && !n) || (k === 'mood' && sd.popularity < 50) || (k === 'food' && n < 5);
         barPrev[k] = n;
-        return `<span data-r="${k}" class="${up ? 'up' : ''} ${low ? 'low' : ''}"><i>${ic}</i><b>${n}</b><small>${esc(name)}</small></span>`;
+        return `<span data-r="${k}" class="${up ? 'up' : ''} ${low ? 'low' : ''}"><i>${ic}</i><b>${k === 'army' ? menN(n) : n}</b><small>${esc(name)}</small>${k === 'army' ? `<em class="army-training" data-recruit-pending${training ? '' : ' hidden'}>${training ? esc(recruitTrainingCopy(training)) : ''}</em>` : ''}</span>`;
     }).join('');
     if ($('stock').classList.contains('on')) fillStock();
     if (openInfo) showInfo(openInfo, true);
+    if ($('civil-guard').open) refreshCivilGuard();
     if ((tab === 'army' || tab === 'siege') && menu.dataset.tab === tab) fillMenu();
     fillSelBar();
 }
@@ -3754,7 +5189,7 @@ $('stock').addEventListener('click', () => $('stock').classList.remove('on'));
 function fillTabs() {
     const min = $('dock').classList.contains('min');
     tabs.innerHTML = [...CATS.flatMap(c => c.id === 'army' ? [c, { id: 'siege' }] : [c]), { id: 'up' }].map(c => `<button data-c="${c.id}" class="${c.id === tab && !min ? 'on' : ''}">${L('c_' + c.id)}</button>`).join('') + `<button class="fold" data-fold>${min ? '▲' : '▼'}</button>`;
-    tabs.querySelectorAll('[data-c]').forEach(b => b.onclick = () => { tab = b.dataset.c; $('dock').classList.remove('min'); fillTabs(); fillMenu(); });
+    tabs.querySelectorAll('[data-c]').forEach(b => b.onclick = () => { tab = b.dataset.c; $('dock').classList.remove('min'); fillTabs(); fillMenu(); if (armySel) fillSelBar(); });
     tabs.querySelector('[data-fold]').onclick = () => { $('dock').classList.toggle('min'); fillTabs(); };
 }
 // the row of buttons scrolls sideways with the mouse wheel and by dragging it
@@ -3799,13 +5234,15 @@ function fillMenu() {
         const sd = S.sides[0], heavyTab = tab === 'siege', isHeavy = t => SIEGE.includes(t) || BREACH.includes(t);
         const men = soldiersOf(0);
         const count = (t) => men.filter(p => p.troop === t).length;
+        const guards = civilGuardMode() ? men.filter(p=>p.civilGuard).length : 0;
         // the orders come first: the leader's power, pick the army, to the walls, home, attack
         const cmds = `${(() => { const id = leaderOf(0), a = ABIL[id], left = Math.ceil(abilityLeft(0)); return a ? `<button class="item cmd ${left ? 'poor' : 'gold'}" data-cmd="ability"><i>${a.ic}</i><span>${L('ab_' + id)}</span><small>${left ? '⏳ ' + left : L('abReady')}</small></button>` : ''; })()}
-            <button class="item cmd tr ${armySel ? 'on' : ''}" data-cmd="sel"><i>🎯</i><span>${armySel ? L('aSelected') : L('aSelect')}</span><small>${armySel ? menN(chosenMen().length) : L('aCount', menN(men.length))}</small></button>
+            <button class="item cmd tr ${armySel ? 'on' : ''}" data-cmd="sel"><i>🎯</i><span>${armySel ? L('aSelected') : L('aSelect')}</span><small>${armySel ? menN(chosenMen().length) : L('aCount', menN(men.length-guards))}</small></button>
+            ${civilGuardMode()&&!heavyTab ? `<button class="item cmd ${guards?'on':''}" data-cmd="guard"><i>🛡️</i><span>${L('civilGuard')}</span><small>${L('civilGuardCount',menN(guards))}</small></button>` : ''}
             ${S.qb ? `<button class="item cmd danger" data-cmd="charge"><i>⚔️</i><span>${L('qbCharge')}</span><small>${L('qbChargeSub')}</small></button>
             <button class="item cmd ${S.qb.hold ? 'on' : ''}" data-cmd="hold"><i>🛡️</i><span>${L('qbHold')}</span><small>${L('qbHoldSub')}</small></button>
             <button class="item cmd ${qbMany > 1 ? 'on' : ''}" data-cmd="many"><i>✖️</i><span>${L('qbMany')}</span><small>×${qbMany}</small></button>
-            ${S.qb.reinf ? '' : `<button class="item cmd gold" data-cmd="reinf"><i>📺</i><span>${L('qbReinf')}</span><small>${L('qbReinfSub')}</small></button>`}` : `<button class="item cmd danger" data-cmd="attack"><i>⚔️</i><span>${L('aAttack')}</span><small>${L('aAttackSub', sideName(S.sides[1]))}</small></button>
+            ${S.qb.reserve || S.qb.reinf ? '' : `<button class="item cmd gold" data-cmd="reinf"><i>📺</i><span>${L('qbReinf')}</span><small>${L('qbReinfSub')}</small></button>`}` : `<button class="item cmd danger" data-cmd="attack"><i>⚔️</i><span>${L('aAttack')}</span><small>${L('aAttackSub', sideName(S.sides[1]))}</small></button>
             <button class="item cmd" data-cmd="home"><i>🏰</i><span>${L('aHome')}</span><small>${L('aHomeSub')}</small></button>
             <button class="item cmd" data-cmd="walls"><i>🧱</i><span>${L('aWalls')}</span><small>${L('aWallsSub')}</small></button>
             ${(() => { const pinned = soldiersOf(0).filter(p => p.pinned).length, up = soldiersOf(0).filter(p => (p.onWall || p.climb) && !p.pinned).length;
@@ -3815,8 +5252,8 @@ function fillMenu() {
             ${S.raid && !S.raid.reinf ? `<button class="item cmd gold" data-cmd="rreinf"><i>📺</i><span>${L('qbReinf')}</span><small>${L('qbReinfSub')}</small></button>` : ''}`}`;
         const sep = '<span class="msep"></span>';
         const qbBtns = S.qb ? Object.keys(QB_COST).filter(t => isHeavy(t) === heavyTab).map(t => {
-            const c = QB_COST[t] * qbMany, can = S.qb.sup[0] >= QB_COST[t], n = Math.floor(S.qb.sup[0] / QB_COST[t]);
-            return `<button class="item tr ${can ? '' : 'poor'}" data-raise="${t}">${troopPic(t)}<span>${tn(t)}</span><small>📦 ${c}</small><em class="can ${n ? '' : 'zero'}">${n}</em></button>`;
+            const c = QB_COST[t] * qbMany, canRecruit = !S.qb.reserve || qbCamp(0).length > 0, can = canRecruit && S.qb.sup[0] >= QB_COST[t], n = canRecruit ? Math.floor(S.qb.sup[0] / QB_COST[t]) : 0;
+            return `<button class="item tr ${can ? '' : 'poor'}" data-raise="${t}" ${S.qb.reserve && !can ? 'disabled' : ''}>${troopPic(t)}<span>${tn(t)}</span><small>📦 ${c}</small><em class="can ${n ? '' : 'zero'}">${n}</em></button>`;
         }).join('') : '';
         // every troop says plainly what it needs and what is missing, and where that comes from
         const idleN = S.people.filter(p => p.side === 0 && p.role === 'peasant' && !p.dead && !p.reserved).length;
@@ -3829,12 +5266,15 @@ function fillMenu() {
             return '';
         };
         const canN = need => !hasBar ? 0 : Math.max(0, Math.min(idleN, ...Object.entries(need).map(([k, v]) => Math.floor((sd.res[k] || 0) / v))));
+        const owned = !S.qb&&!S.raid ? rosterWaitingByType(0) : null;
+        if(owned)for(const p of soldiersOf(0))owned[p.troop]=(owned[p.troop]||0)+1;
         const troops = S.qb ? [] : ['spear', 'archer', 'sword', ...NEWT, ...SIEGE, ...BREACH].filter(t => isHeavy(t) === heavyTab).map(t => {
             const tr = TROOPS[t], need = tr.cost || { [tr.weapon]: 1 };
             const ok = hasBar && idleN > 0 && canAfford(0, need);
             const ic = tr.cost ? SICON[t] : RES[tr.weapon].icon;
             const n = canN(need);
-            return `<button class="item tr ${ok ? '' : 'poor'}" data-train="${t}">${troopPic(t)}<span>${tn(t)}</span><small>${costText(need)}</small>${why(need)}<em class="can ${n ? '' : 'zero'}">${n}</em></button>`;
+            const count = !owned ? '' : `<small class="army-owned">${L('armyTypeOwned',tr.siege?(owned[t]||0):menN(owned[t]||0))}</small>`;
+            return `<button class="item tr ${ok ? '' : 'poor'}" data-train="${t}">${troopPic(t)}<span>${tn(t)}</span>${count}<small>${costText(need)}</small>${why(need)}<em class="can ${n ? '' : 'zero'}">${n}</em></button>`;
         }).join('');
         const html = cmds + sep + qbBtns + troops;
         // the same buttons are left alone, so a finger on one is not lost when the bar refreshes
@@ -3852,19 +5292,21 @@ function fillMenu() {
             const c = b.dataset.cmd, sd0 = S.sides[0];
             if (c === 'sel') selectArmy(!armySel);
             if (c === 'ability') { if (!useAbility(0)) toast(L('abWait', Math.ceil(abilityLeft(0))), true); }
-            if (c === 'charge') { S.qb.hold = false; const m = armySel ? chosenMen() : soldiersOf(0); m.forEach(qbSend); toast(L('aSent', menN(m.length))); }
+            if (c === 'charge') { if(S.qb.large){if(S.qb.large.phase==='ready'){S.qb.large.phase='combat';$('review-charge').hidden=true;S.qb.hold=false;S.qb.large.send=S.people.filter(p=>p.role==='soldier'&&!p.dead);fillMenu();}return;} if (S.qb.reserve && S.qb.reserve.phase === 'forming') { startReserveCombat(); return; } S.qb.hold = false; const m = armySel ? chosenMen() : soldiersOf(0); m.forEach(qbSend); toast(L('aSent', menN(m.length))); }
+            if(S.qb?.large && ['hold','many','reinf'].includes(c))return;
             if (c === 'many') qbMany = qbMany === 1 ? 5 : 1;
             // a rewarded ad, once per battle: eight more men at the rally point
             // the same offer in an online raid: eight more men, once per raid
             if (c === 'rreinf' && S.raid && !S.raid.reinf) showAd('raid', () => { S.raid.reinf = true; const r = S.sides[0].rally; const k = S.sides[1].keep; ['spear', 'spear', 'sword', 'sword', 'archer', 'archer', 'cav', 'cav'].forEach((t, n) => { const p = addSoldier(0, t, r[0] + (n % 4) * 1.5 - 2, r[1] + Math.floor(n / 4) * 1.5); if (k) { p.order = 'attack'; p.goalB = p.targetB = k; walkTo(p, k.x, k.z); } }); toast(L('adOk')); fillMenu(); });
-            if (c === 'reinf' && !S.qb.reinf) showAd('qb', () => { S.qb.reinf = true; const r = S.sides[0].rally || [S.sides[0].keep.x, S.sides[0].keep.z]; ['spear', 'spear', 'sword', 'sword', 'archer', 'archer', 'cav', 'cav'].forEach((t, n) => { const p = addSoldier(0, t, r[0] + (n % 4) * 1.5 - 2, r[1] + Math.floor(n / 4) * 1.5); if (!S.qb.hold) qbSend(p); }); toast(L('adOk')); fillMenu(); });
-            if (c === 'hold') { S.qb.hold = !S.qb.hold; if (S.qb.hold) { const [rx, rz] = S.sides[0].rally; (armySel ? chosenMen() : soldiersOf(0)).forEach((p, i) => { p.order = 'move'; p.goalB = p.targetB = null; walkTo(p, rx + 14 + (i % 4) * 1.5, rz - 10 + (i * 1.3) % 20); }); } else soldiersOf(0).forEach(qbSend); }
+            if (c === 'reinf' && !S.qb.reserve && !S.qb.reinf) showAd('qb', () => { S.qb.reinf = true; const r = S.sides[0].rally || [S.sides[0].keep.x, S.sides[0].keep.z]; ['spear', 'spear', 'sword', 'sword', 'archer', 'archer', 'cav', 'cav'].forEach((t, n) => { const p = addSoldier(0, t, r[0] + (n % 4) * 1.5 - 2, r[1] + Math.floor(n / 4) * 1.5); if (!S.qb.hold) qbSend(p); }); toast(L('adOk')); fillMenu(); });
+            if (c === 'hold') { if (S.qb.reserve && S.qb.reserve.phase === 'forming') return; S.qb.hold = !S.qb.hold; if (S.qb.hold) { const [rx, rz] = S.sides[0].rally; (armySel ? chosenMen() : soldiersOf(0)).forEach((p, i) => { p.order = 'move'; p.goalB = p.targetB = null; walkTo(p, rx + 14 + (i % 4) * 1.5, rz - 10 + (i * 1.3) % 20); }); } else soldiersOf(0).forEach(qbSend); }
             if (c === 'ferry') { if (!armySel) selectArmy(true); ferryPick = true; toast(L('ferryPick')); }
-            if (c === 'pin') { let n = 0; for (const p of soldiersOf(0)) if ((p.onWall || p.climb) && !p.pinned) { p.pinned = true; n++; } toast(L('pinOk', menN(n))); if (coachOn && n) { tut.pinned = true; setTimeout(tickGoal, 50); } }
-            if (c === 'unpin') { let n = 0; for (const p of soldiersOf(0)) if (p.pinned) { p.pinned = false; n++; } toast(L('unpinOk', menN(n))); if (coachOn && n) { tut.unpinned = true; setTimeout(tickGoal, 50); } }
+            if (c === 'pin') { let n = 0; for (const p of soldiersOf(0)) if ((p.onWall || p.climb) && !p.pinned) { p.pinned = true; n++; } if (n) savePlayerIntentSoon(); toast(L('pinOk', menN(n))); if (coachOn && n) { tut.pinned = true; setTimeout(tickGoal, 50); } }
+            if (c === 'unpin') { let n = 0; for (const p of soldiersOf(0)) if (p.pinned) { p.pinned = false; n++; } if (n) savePlayerIntentSoon(); toast(L('unpinOk', menN(n))); if (coachOn && n) { tut.unpinned = true; setTimeout(tickGoal, 50); } }
             if (c === 'form') { formation = FORMS[(FORMS.indexOf(formation) + 1) % FORMS.length]; toast(L('formOk', L('form_' + formation))); }
-            if (c === 'walls') { const n = manWalls(armySel ? chosenMen() : null); selectArmy(false); toast(n ? L('aWallsOk', menN(n)) : L('aWallsNone'), !n); if (coachOn) { if (tut.def) tut.walled = true; else tut.climbed = true; setTimeout(tickGoal, 50); } }
-            if (c === 'home') { const hm = armySel ? chosenMen() : null; order(0, 'move', sd0.rally[0], sd0.rally[1], null, hm); for (const p of hm || freeMen()) p.held = false; selectArmy(false); toast(L('aGoingHome')); }
+            if (c === 'guard') openCivilGuard();
+            if (c === 'walls') { const n = manWalls(armySel ? chosenMen() : null); if (n) savePlayerIntentSoon(); selectArmy(false); toast(n ? L('aWallsOk', menN(n)) : L('aWallsNone'), !n); if (coachOn) { if (tut.def) tut.walled = true; else tut.climbed = true; setTimeout(tickGoal, 50); } }
+            if (c === 'home') { const hm = armySel ? chosenMen() : null; order(0, 'move', sd0.rally[0], sd0.rally[1], null, hm); for (const p of hm || freeMen()) { p.held = false; p.manualPost=false; } selectArmy(false); toast(L('aGoingHome')); }
             if (c === 'attack') { const n = order(0, 'attack', S.sides[1].keep.x, S.sides[1].keep.z, S.sides[1].keep, armySel ? chosenMen() : null); selectArmy(false); toast(n ? L('aSent', menN(n)) : L('aNone'), !n); if (n && coachOn) { tut.sent = true; setTimeout(tickGoal, 50); } if (n) setTimeout(cineOn, 600); }
             fillMenu();
         });
@@ -3876,7 +5318,11 @@ function fillMenu() {
     menu.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
         const k = b.dataset.k;
         if (ONE_IS_ENOUGH.includes(k) && count(k) >= 1) toast(L('dupWarn', bn(k), count(k)), true);
-        startPlace(k);
+        if(k==='gate'&&placing?.kind==='wall'&&!placing.moving&&coarsePlacement()){
+            if(!placing.chain)startWallChain();
+            if(placing.chain){if(!placing.chain.gateOn)toggleChainGate();return;}
+        }
+        startPlace(k,true);
     });
 }
 // the build and upgrade cards light up (or grey out) by themselves when wood, bricks… come back or run out,
@@ -3925,11 +5371,44 @@ const ICON = { bridge: '🌉', shipyard: '⚓', mangtower: '🏯', khan: '🐪',
 function selectArmy(on, quiet = false) {
     armySel = on;
     if (!on) { selTypes.clear(); boxSel = null; }
-    for (const p of soldiersOf(0)) p.fig.scale = on ? 1.08 : 1;
+    for (const p of soldiersOf(0)) p.fig.scale = on && !p.civilGuard ? 1.08 : 1;
     if (on) { tab = 'army'; fillTabs(); fillMenu(); if (!quiet) toast(L(lastMouse ? 'aSelHintPC' : 'aSelHint')); }
     else if (tab === 'army' || tab === 'siege') fillMenu();
     $('selbar').dataset.sig = ''; fillSelBar();
 }
+function civilGuardChoices(){
+    const guards=soldiersOf(0).filter(p=>p.civilGuard);
+    const eligible=armySel?chosenMen().filter(p=>civilGuardEligible(p)):[];
+    return {guards,eligible,add:eligible.slice(0,Math.max(0,CIVIL_GUARD_MAX-guards.length))};
+}
+function refreshCivilGuard(){
+    const {guards,eligible,add}=civilGuardChoices();
+    const by=new Map();for(const p of guards)by.set(p.troop,(by.get(p.troop)||0)+1);
+    $('guard-roster').textContent=guards.length?L('civilGuardCount',menN(guards.length))+': '+[...by].map(([t,n])=>tn(t)+' '+menN(n)).join(' · '):L('civilGuardZero');
+    $('guard-hint').textContent=eligible.length>add.length?L('civilGuardLimit',menN(CIVIL_GUARD_MAX)):armySel&&!eligible.length?L('civilGuardNone'):L('civilGuardInfo');
+    const assign=$('guard-assign');assign.textContent=armySel?L('civilGuardAssign',menN(add.length)):L('civilGuardPick');assign.disabled=armySel&&!add.length;
+    const release=$('guard-release');release.hidden=!guards.length;release.textContent=L('civilGuardRelease',menN(guards.length));
+}
+function openCivilGuard(){
+    if(!civilGuardMode())return;
+    cancelPlace();hidePanels();refreshCivilGuard();
+    if(!$('civil-guard').open)$('civil-guard').showModal();
+}
+$('guard-close').onclick=()=>$('civil-guard').close();
+$('guard-assign').onclick=()=>{
+    if(!civilGuardMode())return;
+    if(!armySel){$('civil-guard').close();selectArmy(true);return;}
+    const {add}=civilGuardChoices();if(!add.length)return;
+    for(const p of add)setCivilGuard(p,true);
+    $('civil-guard').close();selectArmy(false);refreshBar();savePlayerIntentSoon();
+    toast(L('civilGuardAssigned',menN(add.length)));
+};
+$('guard-release').onclick=()=>{
+    const {guards}=civilGuardChoices();if(!guards.length)return;
+    for(const p of guards)setCivilGuard(p,false);
+    $('civil-guard').close();refreshBar();savePlayerIntentSoon();
+    toast(L('civilGuardReleased',menN(guards.length)));
+};
 let openInfo = null;
 function showInfo(b, quiet = false) {
     openInfo = b;
@@ -3976,7 +5455,7 @@ function showInfo(b, quiet = false) {
         }
     }
     const hp = b.maxHp ? `<div class="hp"><i style="width:${Math.max(0, b.hp / b.maxHp * 100)}%"></i></div>` : '';
-    const html = `<h3>${bn(b.kind)}</h3>${hp}${body}<div class="row end">${b.side === 0 && !/keep|wall/.test(b.kind) && b.rise >= 1 ? `<button data-move>↔ ${L('move')}</button>` : ''}${b.side === 0 && !/keep|campfire/.test(b.kind) ? `<button class="danger" data-del>${L('demolish')}</button>` : ''}<button data-close>${L('close')}</button></div>`;
+    const html = `<h3>${bn(b.kind)}</h3>${hp}${body}<div class="row end">${b.side === 0 && !/keep|wall/.test(b.kind) && !b.bridgeWork && b.rise >= 1 ? `<button data-move>↔ ${L('move')}</button>` : ''}${b.side === 0 && !/keep|campfire/.test(b.kind) ? `<button class="danger" data-del>${L('demolish')}</button>` : ''}<button data-close>${L('close')}</button></div>`;
     if (quiet && el.dataset.sig === html) return;
     el.dataset.sig = html;
     el.innerHTML = html;
@@ -4054,7 +5533,7 @@ function toast(text, bad = false) {
     toastT = 3.2;
 }
 $('place-ok').onclick = commitPlace;
-$('place-no').onclick = () => { if (coachOn && placing && !placing.moving) { coachSkip.add(placing.kind); setTimeout(tickGoal, 30); } cancelPlace(); };
+$('place-no').onclick = () => { if (coachOn && placing && !placing.moving && GOALS[goalI]?.key!=='g9') { coachSkip.add(placing.kind); setTimeout(tickGoal, 30); } cancelPlace(); };
 $('speed').onclick = () => { S.speed = S.speed === 1 ? 2 : S.speed === 2 ? 4 : 1; $('speed').textContent = L('speed', S.speed); };
 $('mute').onclick = () => { muted = !muted; SND.setMuted(muted); setPref('muted', muted ? '1' : ''); $('mute').textContent = muted ? '🔇' : '🔊'; };
 $('end-menu').onclick = () => { try { sessionStorage.setItem('introSeen', '1'); } catch (e) { /* storage off */ } const u = new URL(location.href); u.search = ''; u.hash = ''; location.href = u.href; };
@@ -4072,6 +5551,7 @@ function applyQuality() {
     const low = pref('quality', 'high') === 'low';
     renderer.setPixelRatio(low ? 1 : Math.min(devicePixelRatio || 1, 1.75));
     renderer.shadowMap.enabled = !low;
+    applyRecoveryGraphics();
     scene.traverse(o => { if (o.material) { const m = Array.isArray(o.material) ? o.material : [o.material]; m.forEach(x => { x.needsUpdate = true; }); } });
     renderer.setSize(innerWidth, innerHeight);
 }
@@ -4092,6 +5572,7 @@ function applyUi() {
     document.body.classList.toggle('compact', ui === 'small' || ui === 'tiny' || (ui === 'auto' && Math.min(innerWidth, innerHeight) < 560));
     document.body.classList.toggle('tiny', ui === 'tiny');
     document.body.classList.toggle('portrait', innerHeight > innerWidth);
+    if(DEVICE_REVIEW)applyDeviceReview();
 }
 addEventListener('resize', () => applyUi());
 // how the phone is held: landscape, portrait, or turn with the phone
@@ -4101,7 +5582,41 @@ function applyOrient() {
     try { if (screen.orientation && screen.orientation.lock && v !== 'auto') screen.orientation.lock(v).catch(() => {}); } catch (e) { /* not allowed outside fullscreen */ }
 }
 applyOrient();
+function savedDifficulty(value) { return Object.prototype.hasOwnProperty.call(DIFF, value) ? value : 'normal'; }
+function updateStorySettings() {
+    const api = window.AndroidNotify, section = $('story-settings');
+    if (RESERVE_ONLY || !section || !api?.testStoryNotification) return;
+    try {
+        api.storyCopy(L('storyNoticeTitle'), L('storyNoticeBody'));
+        const enabled = api.storyOptedIn(), blocked = api.storyAccess() !== 'allowed';
+        section.hidden = false;
+        const toggle = $('story-toggle'), permission = $('story-permission');
+        toggle.textContent = L(enabled ? 'storyDisable' : 'storyEnable');
+        toggle.setAttribute('aria-pressed', String(enabled));
+        $('story-status').textContent = L(enabled ? (blocked ? 'storyBlocked' : 'storyOn') : 'storyOff');
+        permission.hidden = !blocked;
+        toggle.onclick = () => api.setStoryEnabled(!enabled);
+        permission.onclick = () => api.openNotificationSettings();
+        $('story-test').onclick = () => {
+            $('story-test-status').hidden = true;
+            api.testStoryNotification(L('storyTestTitle'), L('storyTestBody'));
+        };
+    } catch (_) { section.hidden = true; }
+}
+window.refreshStorySettings = result => {
+    if (!$('settings')?.classList.contains('on')) return;
+    updateStorySettings();
+    const status = $('story-test-status');
+    if (!result || !status) return;
+    status.textContent = L(result === 'sent' ? 'storyTestSent' : result === 'blocked' ? 'storyBlocked' : 'storyTestFailed');
+    status.hidden = false;
+};
 function fillSettings() {
+    updateStorySettings();
+    const stored = savedGame(), playDiff = S.sides[0] ? S.diff : stored?.sides ? stored.diff : null;
+    const label = $('set-difficulty');
+    label.hidden = QB || RAID || (playDiff === null && !S.sides[0]);
+    label.textContent = `${L('dfTitle')}: ${L('df_' + savedDifficulty(playDiff))}`;
     const opt = (box, items, cur, fn) => {
         $(box).innerHTML = items.map(([v, label]) => `<button data-v="${v}" class="${v === cur ? 'on' : ''}">${label}</button>`).join('');
         $(box).querySelectorAll('[data-v]').forEach(b => b.onclick = () => { fn(b.dataset.v); fillSettings(); });
@@ -4141,6 +5656,55 @@ else if (pref('quality', 'high') !== 'low') {
     scene.traverse(o => { const m = o.material; if (m && m.map) { m.map.anisotropy = renderer.capabilities.getMaxAnisotropy(); m.map.needsUpdate = true; } });
     FOG_FAR = 1.35;
 }
+function applyDeviceReview(force=false){
+    if(!DEVICE_REVIEW)return;
+    const mode=window.__reviewMode||pref('rv-input','auto'),fine=matchMedia('(any-pointer: fine)').matches||!matchMedia('(pointer: coarse)').matches;
+    const want=mode==='auto'?(fine&&innerWidth>=760?'pc':'touch'):mode;
+    const picture=window.__reviewPicture||pref('rv-picture','quality');
+    const changed=want!==inputProfile||picture!==pcGraphics;
+    inputProfile=want;pcGraphics=picture;
+    document.body.classList.toggle('review-pc',want==='pc');document.body.classList.toggle('review-touch',want==='touch');
+    for(const b of document.querySelectorAll('[data-rv-mode]'))b.setAttribute('aria-pressed',String(b.dataset.rvMode===mode));
+    for(const b of document.querySelectorAll('[data-rv-picture]'))b.setAttribute('aria-pressed',String(b.dataset.rvPicture===picture));
+    if(!changed&&!force)return;
+    if(recoveryGraphics){applyRecoveryGraphics();return;}
+    const dpr=devicePixelRatio||1;
+    renderer.setPixelRatio(Math.min(want==='pc'&&picture==='quality'?2:want==='pc'?1.25:1.15,dpr));
+    renderer.setSize(innerWidth,innerHeight);
+    camera.far=want==='pc'?(picture==='quality'?820:660):340;camera.updateProjectionMatrix();
+    const lowRiskLab=(reviewSoftwareRenderer||window.__SALADIN_HOSTED)&&document.body.classList.contains('review-large')&&picture==='balanced';
+    renderer.shadowMap.enabled=!lowRiskLab;
+    if(lowRiskLab){renderer.setPixelRatio(Math.min(dpr, .9));renderer.setSize(innerWidth,innerHeight);}
+    const n=want==='pc'&&picture==='quality'?4096:want==='pc'?2048:1024;
+    if(sun.shadow.mapSize.x!==n){sun.shadow.mapSize.set(n,n);if(sun.shadow.map){sun.shadow.map.dispose();sun.shadow.map=null;}}
+    FOG_FAR=want==='pc'&&picture==='quality'?1.5:want==='pc'?1.3:1;
+    renderer.shadowMap.needsUpdate=true;fpsCap=want==='pc'&&!lowRiskLab?60:30;
+    PERFResetLater();
+}
+function PERFResetLater(){queueMicrotask(()=>{PERF.lv=0;PERF.ema=0;PERF.slowT=0;PERF.fastT=0;PERF.every=2;PERF.lazyShadow=false;PERF.ratio0=renderer.getPixelRatio();PERF.shadow0=sun.shadow.mapSize.x;});}
+if(DEVICE_REVIEW){
+    document.body.classList.add('device-review');
+    if(ISOLATED_LARGE){$('p-save').hidden=true;for(const id of ['cont','mm-new','mm-online','mm-train','mm-qb','mm-reserves','mm-intro','mm-medals','start-medals','medalbtn','gift'])$(id).hidden=true;}
+    const settings=$('review-settings');settings.hidden=true;
+    $('review-tools').hidden=false;$('mm-large').hidden=false;
+    for(const b of document.querySelectorAll('[data-rv-mode]'))b.onclick=()=>{setPref('rv-input',b.dataset.rvMode);window.__reviewMode=b.dataset.rvMode;applyDeviceReview(true);};
+    for(const b of document.querySelectorAll('[data-rv-picture]'))b.onclick=()=>{setPref('rv-picture',b.dataset.rvPicture);window.__reviewPicture=b.dataset.rvPicture;applyDeviceReview(true);};
+    $('review-fold').onclick=()=>{document.body.classList.toggle('review-fold');$('review-fold').setAttribute('aria-expanded',String(!document.body.classList.contains('review-fold')));};
+    $('review-full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen();}catch{showReviewTip('rvFullLimited');}};
+    const zoomTo=()=>{const people=armySel?chosenMen():[];if(people.length){cam.goal=[people.reduce((x,p)=>x+p.x,0)/people.length,people.reduce((z,p)=>z+p.z,0)/people.length,50];}else $('see-home').click();};
+    $('review-army-map').onclick=zoomTo;
+    $('review-move').onclick=()=>{cancelPlace();document.body.classList.remove('review-panel-open');if(!armySel)selectArmy(true,true);reviewOrder='move';toast(L('rvMoveTip'));};
+    $('review-attack').onclick=()=>{cancelPlace();document.body.classList.remove('review-panel-open');if(!armySel)selectArmy(true,true);reviewOrder='attack';toast(L('rvAttackTip'));};
+    $('review-defend').onclick=()=>{reviewOrder=null;cancelPlace();const keep=S.sides[0]?.keep;if(!keep?.alive){toast(L('rvDefendOwnOnly'));return;}document.body.classList.remove('review-panel-open');if(attackers.length)$('alert-def').click();else{const [x,z]=S.sides[0].rally;const n=order(0,'move',x,z,null,armySel?chosenMen():null);if(n)toast(L('rvDefendRally'));}};
+    $('review-build').onclick=()=>{reviewOrder=null;document.body.classList.toggle('review-panel-open');$('dock').classList.remove('min');};
+    $('review-start-settings').hidden=false;$('review-start-settings').onclick=()=>{settings.hidden=!settings.hidden;};
+    $('review-guide').onclick=()=>{settings.hidden=!settings.hidden;};
+    $('review-settings-close').onclick=()=>settings.hidden=true;
+    $('review-charge').onclick=()=>{const b=menu.querySelector('[data-cmd=charge]');if(b)b.click();$('review-charge').hidden=true;};
+    window.__reviewMode=pref('rv-input','auto');window.__reviewPicture=pref('rv-picture','quality');
+    applyDeviceReview(true);
+}
+function showReviewTip(key){const e=$('review-tip');if(e){e.textContent=L(key);e.hidden=false;clearTimeout(e.hide);e.hide=setTimeout(()=>e.hidden=true,4000);}}
 applyUi();
 addEventListener('resize', applyUi);
 let chosen = 'ay';
@@ -4162,6 +5726,7 @@ $('go').onclick = () => {
 };
 let castleMe = null, castleFoe = null, castleMap = W.MAP;
 function begin(style, me, foe) {
+    lastWallTail=null;bridgeWorks.clear(); groveClosed.clear(); groveArmy.clear(); groveZoneT = 0;
     S.diff = diffPick;
     me = me || castleMe || (style === 'cr' ? 'richard' : 'saladin');
     foe = foe || castleFoe || (LDR[me].style === 'ay' ? 'richard' : 'saladin');
@@ -4176,6 +5741,7 @@ function begin(style, me, foe) {
     toast(L('beginHint', sideName(S.sides[1])));
     $('mapwrap').classList.add('on');
     let seen = false; try { seen = !!localStorage.getItem('lesson1'); } catch (e) { /* storage may be off */ }
+    if (ISOLATED_LARGE) return;
     if (!q.has('auto')) startCoach(TRAIN);
     else if (!seen) openLesson();
 }
@@ -4183,8 +5749,8 @@ function begin(style, me, foe) {
 // ---------------------------------------------------------------- the quick battle
 // Two armies on open ground, no castle and no economy: he picks his men with a budget of points,
 // the computer gets the same budget, and the fight is to the last man.
-const QB = q.get('mode') === 'battle' || location.hash === '#battle';
-const RAID = q.get('mode') === 'raid';   // an online attack on another player's castle
+const QB = !ISOLATED_LARGE && (RESERVE_ONLY || q.get('mode') === 'battle' || location.hash === '#battle');
+const RAID = !ISOLATED_LARGE && q.get('mode') === 'raid';   // an online attack on another player's castle
 // ---------------------------------------------------------------- the main menu
 // carry on the saved game, start a new castle, or set up a quick battle; missions, settings, the opening
 function drawNewDiff() { $('diff-new').innerHTML = diffRow('dr-new'); wireDiff($('diff-new'), drawNewDiff); }
@@ -4201,6 +5767,7 @@ function drawNewPick() {
 // the very first time the game is opened, it goes straight into the training lesson (once only); after that
 // the main menu opens as always, and the lesson stays in «وضع التدريب»
 function firstTimeTraining() {
+    if(ISOLATED_LARGE)return false;
     if (TRAIN || ONCASTLE || QB || RAID) return false;
     let first = false;
     try { first = !localStorage.getItem('saladin-tut-done') && !localStorage.getItem('saladin-save-1') && !localStorage.getItem('saladin-train-1') && !localStorage.getItem('saladin-first-train'); } catch (e) { return false; }
@@ -4222,7 +5789,12 @@ function showMenu(view) {
 $('mm-new').onclick = () => { audio(); showMenu('new'); };
 $('new-back').onclick = () => showMenu('main');
 $('mm-qb').onclick = () => { audio(); openArmyPick(); };
-$('qb-back').onclick = () => { $('qb').classList.remove('on'); showMenu('main'); };
+const reserveMenu = () => { const u = new URL(location.href); u.search = ''; u.hash = ''; location.replace(u.href); };
+$('mm-reserves').onclick = () => {
+    const u = new URL(location.href); u.search = ''; u.hash = ''; u.searchParams.set('mode', 'reserves'); u.searchParams.set('lang', LANG);
+    location.href = u.href;
+};
+$('qb-back').onclick = () => { if (RESERVE_ONLY) { reserveMenu(); return; } $('qb').classList.remove('on'); showMenu('main'); };
 $('mm-medals').onclick = () => openMedals();
 $('mm-set').onclick = () => openSettings();
 $('mm-intro').onclick = () => { try { sessionStorage.removeItem('introSeen'); } catch (e) { /* storage off */ } const u = new URL(location.href); u.search = ''; u.hash = ''; location.replace(u.href); };
@@ -4243,12 +5815,38 @@ const LEADERS = [
 ];
 const LDR = Object.fromEntries(LEADERS.map(l => [l.id, l]));
 const ldrName = id => L('ld_' + id);
-let qbMe = null, qbFoes = [], qbMap = W.MAP, qbAlly = 'ffa';
+let qbMe = null, qbFoes = [], qbMap = W.MAP, qbAlly = 'ffa', reserveCap = 100, largeChoice=0;
+const largeSizes=[160,320,480,640];
+$('mm-large').onclick=()=>{
+    if(!DEVICE_REVIEW||S.sides[0])return;
+    if(!ISOLATED_LARGE){const u=new URL(location.href);u.search='';u.hash='';u.searchParams.set('large-battle','1');u.searchParams.set('map','green');u.searchParams.set('lang',LANG);location.href=u.href;return;}
+    $('start').classList.remove('on');$('review-lab').hidden=false;
+};
+$('review-lab-back').onclick=()=>{const u=new URL(location.href);u.search='';u.hash='';location.href=u.href;};
+for(const b of document.querySelectorAll('[data-rv-size]'))b.onclick=()=>{
+    const n=+b.dataset.rvSize;if(!ISOLATED_LARGE||!largeSizes.includes(n)||S.sides[0])return;
+    if(inputProfile!=='pc'&&n!==160){showReviewTip('rvPcOnly');return;}
+    if(inputProfile==='pc')window.__reviewPicture='balanced';
+    largeChoice=n;qbMe='saladin';qbFoes=['richard'];qbAlly='ffa';$('review-lab').hidden=true;showLoading();
+    withLoading(beginQuick);
+};
 function openArmyPick() {
     $('start').classList.remove('on');
     if (!qbMe) {
         qbMe = chosen === 'cr' ? 'richard' : 'saladin';
         qbFoes = [chosen === 'cr' ? 'saladin' : 'richard'];
+    }
+    if (RESERVE_ONLY) {
+        qbMe = 'saladin'; qbFoes = ['richard']; qbMap = W.MAP; qbAlly = 'ffa';
+        const drawReserve = () => {
+            $('reserve-heading').textContent = reserveText('احتياطي صلاح الدين', 'Saladin Reserves');
+            $('qb-left').textContent = reserveText('معركة اختيارية • صلاح الدين ضد ريتشارد • حفظ قلعتك منفصل', 'Optional battle • Saladin vs Richard • Your castle save stays separate');
+            $('qb-list').innerHTML = `<p>${reserveText('لكل طرف 180 وحدة جاهزة. العدد اللي على الأرض محدود، والباقي احتياطي. تقدر تجنّد وحدات إضافية من الإمداد المتاح. الإمداد في التجربة دي محدود.', 'Each side starts with 180 units. The field limit does not cap reserves. You can recruit more with your remaining supplies, which are finite in this test.')}</p>
+                <h4>${reserveText('الحد على الأرض لكل طرف', 'Field limit per side')}</h4><div class="langs">${[100, 150].map(n => `<button data-limit="${n}" class="${n === reserveCap ? 'on' : ''}">${n}</button>`).join('')}</div>
+                <p>${reserveText('استنى تجهيز الجيشين وبعدين اضغط هجوم. آخر ثكنة بتوقف التجنيد الجديد بس؛ الاحتياطي الجاهز ينزل من نقطة بديلة.', 'Wait for both armies to form, then Charge. Losing the last barracks stops new recruitment only. Existing reserves use a fallback entry.')}</p>`;
+            $('qb-list').querySelectorAll('[data-limit]').forEach(b => b.onclick = () => { reserveCap = +b.dataset.limit; drawReserve(); });
+        };
+        drawReserve(); $('qb').classList.add('on'); return;
     }
     const draw = () => {
         const chip = (id, attr, on) => `<button class="ldr ${on ? 'on' : ''}" ${attr}="${id}" style="--c:${LDR[id].col}"><i></i>${ldrName(id)}<small>${L(LDR[id].style === 'ay' ? 'sideAy' : 'sideCr')}</small></button>`;
@@ -4281,6 +5879,7 @@ function openArmyPick() {
     $('qb').classList.add('on');
 }
 $('qb-go').onclick = () => {
+    if (RESERVE_ONLY) audio();
     $('qb').classList.remove('on');
     if (qbMap === W.MAP) { beginQuick(); return; }
     // another field: the land is made anew, so the page loads again on it and the battle starts at once
@@ -4321,6 +5920,9 @@ function beginQuick() {
     for (const t of W.trees) if (t.alive && t.x > cx0 && t.x < cx1 && t.z > cz0 && t.z < cz1) { forest.userData.clear(t); W.flags[t.k] &= ~W.F_TREE; t.qbCleared = true; }
     S.diff = diffPick;
     S.qb = { t: 0, over: false, sup: ids.map(() => 90), raised: ids.map(() => 0), ally: ids.length > 2 ? qbAlly : 'ffa' };
+    if (RESERVE_ONLY) { S.qb.reserve = makeReserve(reserveCap); S.qb.hold = true; }
+    const lab=ISOLATED_LARGE&&largeChoice?{size:largeChoice,spawn:[0,0],released:0,phase:'prepare',t:0}:null;
+    if(lab){S.qb.large=lab;S.qb.hold=true;document.body.classList.add('review-large');applyDeviceReview(true);}
     // the alliances: every man for himself, all of them against you, or the first of them at your side
     if (S.qb.ally === 'vsyou') for (let s = 1; s < ids.length; s++) S.sides[s].team = 1;
     if (S.qb.ally === 'ally') { S.sides[0].team = 0; S.sides[1].team = 0; for (let s = 2; s < ids.length; s++) S.sides[s].team = 1; S.qb.betrayT = 150 + Math.random() * 120; }
@@ -4334,13 +5936,18 @@ function beginQuick() {
             const b = addBuilding(side, 'barracks', sp[0], sp[1], true);
             if (b) { b.maxHp = b.hp = 1600; plantFlag(b, S.sides[side].col); }
         }
-        for (let i = 0; i < 4; i++) qbRaise(side, i < 3 ? 'spear' : 'archer', true);
+        if(lab) continue;
+        if (S.qb.reserve) {
+            // Identical starting mix on both sides, with a few real engines. Free pre-enlistment is scenario setup only.
+            const types = ['spear','archer','spear','sword','slinger','spear','archer','cav','sword','spear','archer','slinger'];
+            for (let i = 0; i < 180; i++) qbRaise(side, i % 60 === 30 ? 'springald' : types[i % types.length], true);
+        } else for (let i = 0; i < 4; i++) qbRaise(side, i < 3 ? 'spear' : 'archer', true);
     }
     S.paused = false;
     document.body.classList.add('qbmode');
     tab = 'army'; fillTabs(); fillMenu(); refreshBar();
     $('mapwrap').classList.add('on');
-    cam.tx = ids.length > 2 ? QB_MID[0] : (QB_SPOTS[0][0] + QB_SPOTS[1][0]) / 2; cam.tz = ids.length > 2 ? QB_MID[1] : (QB_SPOTS[0][1] + QB_SPOTS[1][1]) / 2; cam.dist = ids.length > 2 ? 110 : 90; cam.yaw = 0;
+    cam.tx = ids.length > 2 ? QB_MID[0] : (QB_SPOTS[0][0] + QB_SPOTS[1][0]) / 2; cam.tz = ids.length > 2 ? QB_MID[1] : (QB_SPOTS[0][1] + QB_SPOTS[1][1]) / 2; cam.dist = lab&&inputProfile==='pc' ? 150 : ids.length > 2 ? 110 : 90; cam.yaw = 0;if(lab&&inputProfile==='pc')cam.pitch=1.04;
     banner(L('mp_' + W.MAP), L('qbStart2'));
     if (W.CFG.wells) setTimeout(() => toast(L('thirstHint')), 6000);
     S.t = 528;   // a battle on the field starts on a summer morning
@@ -4382,6 +5989,12 @@ function qbRaise(side, k, free = false) {
     const cost = QB_COST[k];
     if (!free && S.qb.sup[side] < cost) return false;
     const camp = qbCamp(side); if (!camp.length) return false;
+    if(S.qb.large)return false;
+    if (S.qb.reserve) {
+        if (!free) S.qb.sup[side] -= cost;
+        enlist(S.qb.reserve, side, k); S.qb.raised[side]++;
+        return true;
+    }
     const b = camp[Math.random() * camp.length | 0], face = side === 0 ? 1 : -1;
     let x = b.x + face * 4 + (Math.random() - 0.5) * 2, z = b.z + (Math.random() - 0.5) * 4;
     for (let t = 0; t < 10 && W.isWater(x, z); t++) x -= face;
@@ -4397,17 +6010,148 @@ function qbRaise(side, k, free = false) {
 }
 function qbSend(p) {
     const foe = S.buildings.filter(b => !sameTeam(b.side, p.side) && b.kind === 'barracks' && b.alive && b.hp > 1);
-    if (!foe.length) return;
+    if (!foe.length) { if (S.qb.reserve) reservePursue(p); return; }
     let best = foe[0], bd = 1e9;
     for (const b of foe) { const d = Math.hypot(b.x - p.x, b.z - p.z); if (d < bd) { bd = d; best = b; } }
     leaveWall(p);
     p.order = 'attack'; p.goalB = best; p.targetB = best; p.target = null; p.thinkT = 0; p.post = null;
     walkTo(p, best.x, best.z);
 }
+function reservePoint(side, camps, occupied) {
+    const [rx, rz] = S.sides[side].rally, dx = QB_MID[0] - rx, dz = QB_MID[1] - rz;
+    const mag = Math.hypot(dx, dz) || 1, ux = dx / mag, uz = dz / mag;
+    const pass = passFor({ side, role:'soldier', order:'move' });
+    // If barracks remain, only sweep their exit areas. With no barracks, use the rear rally edge.
+    const bases = camps.length ? camps.map(b => [b.x, b.z, Math.max(b.def.w, b.def.d) * W.CELL / 2 + 2]) : [[rx - 15 * ux, rz - 15 * uz, 0]];
+    for (const [x, z, edge] of bases) for (const distance of [0, 2, 4, 6]) for (const lane of [0,-2,2,-4,4,-6,6,-8,8]) {
+        const [i,j] = W.cellOf(x + (edge + distance) * ux - lane * uz, z + (edge + distance) * uz + lane * ux);
+        const k = W.idx(i,j);
+        if (!W.inGrid(i,j) || pass(k) < 0 || occupied.has(k)) continue;
+        const forward = Math.abs(ux) >= Math.abs(uz) ? [i+Math.sign(ux),j] : [i,j+Math.sign(uz)];
+        if (!W.inGrid(...forward) || pass(W.idx(...forward)) < 0) continue;
+        return { k, pos: W.cellCenter(i,j) };
+    }
+    return null;
+}
+function reservePursue(p, target) {
+    target ||= S.people.find(o => !o.dead && o.role === 'soldier' && o.side !== p.side);
+    const pos = target ? [target.x, target.z] : S.sides[1-p.side].rally;
+    leaveWall(p); p.order = 'attack'; p.goalB = p.targetB = null; p.target = null; p.post = null;
+    walkTo(p, ...pos);
+}
+function startReserveCombat() {
+    const Q = S.qb, R = Q.reserve;
+    if (R.phase !== 'forming') return;
+    // Early Charge is allowed if there is an army to command; no roster is discarded.
+    if (!soldiersOf(0).length) return;
+    R.phase = 'combat'; Q.hold = false;
+    for (const p of S.people) if (!p.dead && p.role === 'soldier') qbSend(p);
+    fillMenu();
+}
+function reserveTick(dt) {
+    const Q = S.qb, R = Q.reserve;
+    const camps = [qbCamp(0), qbCamp(1)];
+    const active = [soldiersOf(0), soldiersOf(1)];
+    let men = active.map(a => a.length);
+    const siege=active.map(a=>a.reduce((n,p)=>n+(TROOPS[p.troop].siege?1:0),0));
+    R.deployIn -= dt;
+    if (R.deployIn <= 0) {
+        R.deployIn = .12;
+        const occupied = new Set(S.people.filter(p => !p.dead).map(p => W.idx(...W.cellOf(p.x,p.z))));
+        for (let side=0; side<2; side++) for (let i=0; i<4; i++) {
+            if (!deployNext(R, side, men[side], k => {
+                const spot = reservePoint(side, camps[side], occupied);
+                if (!spot) return false;
+                occupied.add(spot.k);
+                const p = addSoldier(side, k, ...spot.pos);
+                if (TROOPS[k].siege) { addMachine(p); siege[side]++; } // Reserve Battle has no additional escort entities.
+                if (R.phase === 'forming' || (side === 0 && Q.hold)) {
+                    const [rx,rz] = S.sides[side].rally, n = R.deployed[side] % 150;
+                    const dir = side === 0 ? 1 : -1;
+                    p.order = 'move';
+                    walkTo(p, rx + dir*(12 + Math.floor(n/19)*2.5), rz + ((n%19)-9)*2.3);
+                } else qbSend(p);
+                return true;
+            }, k=>!TROOPS[k].siege || siege[side]<SIEGE_FIELD_CAP)) break;
+            men[side]++;
+        }
+    }
+    if (R.phase === 'combat' && (R.regroupIn -= dt) <= 0) {
+        R.regroupIn = 1.5;
+        // Route troops whose original target camp is gone toward the closest remaining enemy group.
+        for (let side=0; side<2; side++) {
+            if ((side === 0 && Q.hold) || camps[1-side].length) continue;
+            let budget = 16;
+            const enemies = active[1-side];
+            for (const p of active[side]) {
+                const walking = p.path && p.pi < p.path.length;
+                if (budget <= 0 || p.dead || (p.target && !p.target.dead) || walking) continue;
+                let target = null, best = Infinity;
+                for (const e of enemies) { const d = (e.x-p.x)**2 + (e.z-p.z)**2; if (d < best) { best = d; target = e; } }
+                if (target) { reservePursue(p, target); budget--; }
+            }
+        }
+    }
+    if (R.phase === 'combat' && (Q.aiTime = (Q.aiTime || 0) - dt) <= 0) {
+        Q.aiTime = 1;
+        const sd = S.sides[1], plan = LDR[sd.leader].plan;
+        if (camps[1].length) {
+            for (let i=0; i<plan.length; i++) {
+                const k = plan[(sd.plan+i)%plan.length];
+                if (QB_COST[k] <= Q.sup[1] && qbRaise(1,k)) { sd.plan += i+1; break; }
+            }
+        }
+    }
+    const end = R.phase === 'combat' ? elimination(R, men) : null;
+    if ((Q.hud = (Q.hud || 0) - dt) <= 0 || end) {
+        Q.hud = .3;
+        const label = reserveText('على الأرض', 'Field'), rest = reserveText('احتياطي', 'Reserve');
+        $('qbhud').innerHTML = `<span class="sup">📦 ${Math.floor(Q.sup[0])}</span>` + S.sides.map((sd,i) =>
+            `<span class="reserve-side" style="border-color:${sd.col}"><b>${ldrName(sd.leader)}</b> ${label} ${men[i]}/${R.cap} · ${rest} ${R.queues[i].length} · ${L('reserveSiegeSummary',siege[i],SIEGE_FIELD_CAP,R.queues[i].filter(k=>TROOPS[k].siege).length)}</span>`).join('');
+        if (!camps[0].length) $('qbhud').insertAdjacentHTML('beforeend', `<span class="reserve-notice">${reserveText('ثكناتك سقطت: احتياطيك يدخل من الخلف', 'Your barracks fell: your reserves enter from the rear')}</span>`);
+        fillMenu();
+    }
+    if (!end) return;
+    Q.over = true; R.phase = 'finished'; S.paused = true; S.battle = null;
+    $('qbend-h').textContent = end === 'draw' ? reserveText('تعادل', 'Draw') : end === 'win' ? L('qbWonH') : L('qbLostH');
+    $('qbend-p').textContent = reserveText('انتهت المعركة بنفاد الوحدات على الأرض وفي الاحتياطي.', 'The battle ended when an army ran out of both field units and reserves.');
+    $('qbend').classList.add('on');
+}
+
+function largeBattleTick(Q,dt){
+    const R=Q.large;
+    const live=()=>S.sides.map((_,side)=>soldiersOf(side).length);
+    if(R.phase==='prepare'){
+        if(!R.points)R.points=S.sides.map(sd=>{
+            const [x,z]=sd.rally,[i,j]=W.cellOf(x,z),sign=x<QB_MID[0]?1:-1,pass=passFor({side:sd.id,role:'soldier',order:'move'}),list=[];
+            for(let d=4;d<44&&list.length<R.size;d++)for(let c=0;c<51&&list.length<R.size;c++){
+                const kx=i+sign*d,kz=j+(c%2?1:-1)*Math.ceil(c/2);if(!W.inGrid(kx,kz)||pass(W.idx(kx,kz))!==0)continue;
+                const pos=W.cellCenter(kx,kz);if(W.isWater(...pos))continue;list.push(pos);
+            }
+            return list;
+        });
+        if(R.points.some(a=>a.length<R.size)){R.phase='blocked';toast(L('rvDryArea'),true);}
+        const types=['spear','archer','spear','sword','slinger','cav','spear','archer','sword','spear','archer','cav'];
+        if(R.phase==='prepare')for(let side=0;side<2;side++)for(let n=0;n<16&&R.spawn[side]<R.size;n++){
+            const ix=R.spawn[side]++,t=ix%80===39?'springald':types[ix%types.length];
+            const p=addSoldier(side,t,...R.points[side][ix]);if(TROOPS[t].siege)addMachine(p);p.rot=side===0?Math.PI/2:-Math.PI/2;p.held=true;
+        }
+        if(R.spawn.every(n=>n===R.size)){R.phase='ready';Q.hud=0;$('review-charge').hidden=false;toast(L('rvReady'));}
+    }
+    if(R.phase==='combat'&&R.send){for(let n=0;n<24&&R.released<R.send.length;n++){const p=R.send[R.released++];if(!p.dead){p.held=false;qbSend(p);}}if(R.released>=R.send.length)R.send=null;}
+    if(R.phase==='combat'&&(R.t-=dt)<=0){
+        R.t=.3;const n=live();for(let side=0;side<2;side++)if(!qbCamp(1-side).length){const own=soldiersOf(side),foe=soldiersOf(1-side),targets=foe[0];if(targets)for(const p of own.slice(R.retarget||0,(R.retarget||0)+20))if(!p.target&&!p.pathWait&&(!p.path||p.pi>=p.path.length))reservePursue(p,targets);}
+        R.retarget=((R.retarget||0)+20)%Math.max(20,R.size);
+        if(n.some(a=>!a)){R.phase='finished';Q.over=true;S.paused=true;S.battle=null;$('qbend-h').textContent=n[0]?L('qbWonH'):L('qbLostH');$('qbend-p').textContent=L('rvBattleDone',n[0],n[1]);$('qbend').classList.add('on');}
+    }
+    if((Q.hud=(Q.hud||0)-dt)<=0){Q.hud=.2;const n=live();$('qbhud').textContent=L('rvLabCount',n[0],n[1],Math.max(0,R.size-R.spawn[0]),Math.max(0,R.size-R.spawn[1]));}
+}
 function qbTick(dt) {
     if (!S.qb || S.qb.over) return;
     const Q = S.qb, n = S.sides.length;
     Q.t += dt;
+    if(Q.large){largeBattleTick(Q,dt);return;}
+    if (Q.reserve) { reserveTick(dt); return; }
     if (W.CFG.wells && (Q.thirst = (Q.thirst || 0) - dt) <= 0) {
         Q.thirst = 1;
         for (const p of S.people) {
@@ -4493,7 +6237,7 @@ const GOALS = [
     { key: 'g7', tab: 'arms', kinds: () => [!(has('spearmaker') || has('bowyer')) && 'spearmaker', !has('armory') && 'armory'], done: () => (has('spearmaker') || has('bowyer')) && has('armory') },
     { key: 'g8', tab: () => has('barracks') ? 'army' : 'arms', kind: 'barracks', troops: () => ['spear'].filter(t => (tut.tr[t] || 0) < 2), done: () => has('barracks') && (coachOn ? (tut.tr.spear || 0) >= 2 : soldiersOf(0).length >= 3) },
     { key: 'g6', tab: 'food', kinds: () => [!has('mill') && 'mill', !has('bakery') && 'bakery'], done: () => has('bakery') },
-    { key: 'g9', tab: 'castle', kinds: () => [count('wall') < 12 && 'wall', !has('tower') && 'tower'], done: () => count('wall') >= 12 && has('tower') },
+    { key: 'g9', tab: 'castle', kinds: () => [!wallLessonBuilt() && 'wall', !has('tower') && 'tower'], done: () => wallLessonBuilt() && has('tower') },
     // every weapon workshop, the mosque, then every kind of soldier and the siege engines
     { key: 'g17', tab: 'arms', kinds: () => ['bowyer', 'smith', 'stable', 'potter'].filter(k => !has(k)), done: () => !coachOn || ['bowyer', 'smith', 'stable', 'potter'].every(k => has(k) || coachSkip.has(k)) },
     { key: 'g18', tab: 'castle', kind: 'worship', done: () => !coachOn || has('worship') },
@@ -4544,6 +6288,7 @@ function count(k) { return S.buildings.filter(b => b.side === 0 && b.kind === k 
 let goalI = 0;
 function tickGoal() {
     const el = $('goal');
+    if (ONCASTLE) { el.style.display = 'none'; return; } // first-launch lessons stay in Training
     const before = goalI;
     while (goalI < GOALS.length && (GOALS[goalI].done() || (coachOn && coachSkipped(GOALS[goalI])))) goalI++;
     if (coachOn && goalI > before && goalI < GOALS.length) { toast(L('cGood', goalI, GOALS.length)); floatBig('✅'); }
@@ -4563,7 +6308,7 @@ $('goal').onclick = () => { const go = GOALS[goalI]; if (!go) return; tab = goTa
 let coachOn = false;
 function tutDone() { try { return !!localStorage.getItem('saladin-tut-done'); } catch (e) { return true; } }
 function startCoach(force) {
-    if (S.qb || S.raid || (!force && tutDone())) return;
+    if (ONCASTLE || S.qb || S.raid || (!force && tutDone())) return;
     coachOn = true; document.body.classList.add('coach');
     try { localStorage.setItem('lesson1', '1'); } catch (e) { /* storage off */ }
     $('coach-show').textContent = L('cShow'); $('coach-skip').textContent = L('cSkip');
@@ -4584,27 +6329,77 @@ $('coach-show').onclick = () => {
 };
 $('coach-skip').onclick = () => { stopCoach(); tickGoal(); toast(L('cSkipped')); };
 
-// the coach lays out a straight line of twelve walls in front of the keep, where nothing is in the way
-function coachWallLine() {
-    const k = S.sides[0].keep, [ci, cj] = W.cellOf(k.x, k.z), k1 = S.sides[1] && S.sides[1].keep;
-    const toward = k1 ? [Math.sign(k1.x - k.x), Math.sign(k1.z - k.z)] : [1, 0];
-    let best = null;
-    for (let r = 7; r <= 22 && !best; r++) for (const [dx, dz, ax] of [[toward[0], 0, 'j'], [0, toward[1], 'i'], [-toward[0], 0, 'j'], [0, -toward[1], 'i']]) {
-        if (!dx && !dz) continue;
-        for (const off of [0, -3, 3, -6, 6]) {
-            const i0 = ci + dx * r + (ax === 'i' ? off - 6 : 0), j0 = cj + dz * r + (ax === 'j' ? off - 6 : 0);
-            const cells = []; for (let t = 0; t < 12; t++) cells.push(ax === 'i' ? [i0 + t, j0] : [i0, j0 + t]);
-            if (cells.every(([i, j]) => W.inGrid(i, j) && !placeProblem(0, 'wall', i, j))) { best = cells; break; }
-        }
-        if (best) break;
-    }
-    if (!best) return;
-    const [a, b] = [best[0], best[11]];
-    placing.wallStart = a; placing.i0 = b[0]; placing.j0 = b[1]; placing.pinned = true;
-    $('place-hint').textContent = L('cWallSet');
-    refreshGhost();
-    const [mx, mz] = W.cellCenter((a[0] + b[0]) >> 1, (a[1] + b[1]) >> 1); cam.tx = mx; cam.tz = mz;
+// The defense coach suggests positions; the regular editor and its validation still own every build.
+function wallLessonBuilt() {
+    if (!coachOn) return count('wall')>=12;
+    if (count('wall')>=12) tut.wallLessonBuilt=true;
+    return !!tut.wallLessonBuilt;
 }
+function coachDefenseSpot(moveCamera=true) {
+    if (!placing || placing.chain || placing.moving || !['wall','tower'].includes(placing.kind)) return false;
+    const k = S.sides[0]?.keep;
+    if (!k) return false;
+    const [ci,cj]=W.cellOf(k.x,k.z);
+    const foe=S.sides[1]?.keep; const [fx,fz]=foe ? [foe.x-k.x,foe.z-k.z] : [1,0];
+    const headings=(Math.abs(fx)>=Math.abs(fz)?[[Math.sign(fx)||1,0],[0,Math.sign(fz)||1]]:[[0,Math.sign(fz)||1],[Math.sign(fx)||1,0]]);
+    const directions=[...headings,...headings.map(([x,z])=>[-x,-z])];
+    let best=null;
+    if (placing.kind==='wall') {
+        // Keep the wall several clear tiles beyond the keep footprint, prefer its open front.
+        // A straight starter section leaves a route around each end while the player learns gates.
+        for (const [rank,[dx,dz]] of directions.entries()) for (const r of [11,10,12,9,13,8,14,7,15,16,17]) for (const off of [0,-2,2,-4,4]) {
+            const mi=ci+dx*r-dz*off, mj=cj+dz*r+dx*off;
+            const cells=Array.from({length:12},(_,t)=>[mi-dz*(t-5),mj+dx*(t-5)]);
+            const valid=cells.every(([i,j])=>!placeProblem(0,'wall',i,j));
+            const open=(i,j)=>!placeProblem(0,'wall',i,j);
+            if (!valid || !cells.every(([i,j])=>open(i-dx,j-dz)) || !cells.some(([i,j])=>open(i-2*dx,j-2*dz))) continue;
+            const score=rank*32+Math.abs(r-11)*3+Math.abs(off);
+            if (!best || score<best.score) best={score,a:cells[0],b:cells.at(-1),center:[mi,mj]};
+        }
+    } else {
+        const walls=S.buildings.filter(b=>b.side===0&&b.alive&&b.kind==='wall');
+        const towers=S.buildings.filter(b=>b.side===0&&b.alive&&b.kind==='tower');
+        const occupied=new Set(walls.map(w=>w.i0+':'+w.j0));
+        let seen=new Set();
+        for (const w of walls) for(let j=w.j0-2;j<=w.j0+1;j++) for(let i=w.i0-2;i<=w.i0+1;i++) {
+            const key=i+':'+j; if (seen.has(key)) continue;seen.add(key);
+            const cells=footprintCells(i,j,2,2);
+            if (cells.some(([a,b])=>occupied.has(a+':'+b))||placeProblem(0,'tower',i,j)) continue;
+            const ax=i+.5, az=j+.5, far=Math.hypot(ax-ci,az-cj);
+            if(far<6)continue;
+            const near=walls.filter(w=>cells.some(([a,b])=>Math.abs(a-w.i0)+Math.abs(b-w.j0)===1));
+            if(!near.length)continue;
+            const isEnd=near.some(w=>[[1,0],[-1,0],[0,1],[0,-1]].filter(([x,z])=>occupied.has((w.i0+x)+':'+(w.j0+z))).length<=1);
+            const inside=(ax-ci)*(w.i0-ci)+(az-cj)*(w.j0-cj)<(w.i0-ci)**2+(w.j0-cj)**2;
+            const crowded=towers.some(q=>Math.hypot(q.i0-i,q.j0-j)<5);
+            const score=(isEnd?0:35)+(inside?0:7)+(crowded?28:0)+Math.abs(far-12);
+            if (!best || score<best.score) best={score,center:[i,j]};
+        }
+    }
+    if (!best) return false;
+    const [i,j]=best.center;
+    if (best.a) { placing.wallStart=best.a;[placing.i0,placing.j0]=best.b;placing.resumeTail=false; }
+    else { placing.i0=i;placing.j0=j; }
+    placing.pinned=true;
+    if (moveCamera || !placing.resumeTail) {
+        const [x,z]=W.cellCenter(i,j); placing.guideCam=cam.goal=[x,z,Math.min(60,cam.dist)];
+    }
+    if (moveCamera) { refreshGhost(); paintDefenseGuide(); }
+    return true;
+}
+function paintDefenseGuide() {
+    const active=coachOn && GOALS[goalI]?.key==='g9' && placing && !placing.moving;
+    $('place').classList.toggle('defense-coach',!!active);
+    const spot=$('defense-spot'); spot.hidden=!active||!!placing.chain||!['wall','tower'].includes(placing.kind);
+    if(!active)return;
+    if(placing.kind==='wall' && !placing.chain) {
+        $('place-info').textContent=L('cDefenseWall');
+        $('place-hint').textContent=L($('wall-chain-open').hidden?'cDefenseDesktop':'cDefenseNext');
+        $('place-legend').hidden=true; // the short coach copy already explains green
+    }
+    if(placing.kind==='tower')$('place-info').textContent=L('cDefenseTower');
+}
+$('defense-spot').onclick=()=>{if(!coachDefenseSpot())toast(L('cDefenseNoSpot'),true);};
 // the coach's battle: a handful of spearmen walk out of the enemy keep towards his castle
 function tutWave() {
     const k1 = S.sides[1] && S.sides[1].keep, k0 = S.sides[0].keep;
@@ -4667,10 +6462,11 @@ function coachTick() {
     const why = $('coach-why');
     // 1. he is placing a building: move it, then "build here"
     // enough walls: the endless wall drawing stops and the lesson moves on (to the tower)
-    if (placing && !placing.moving && gk && placing.kind !== gk && (DEF[placing.kind].line || !placing.pinned)) { cancelPlace(); return; }
+    if (placing?.chain) { if(go.key==='g9')why.textContent=L('cDefenseChain');coachAim(null);return; }
+    if (go.key!=='g9' && placing && !placing.moving && gk && placing.kind !== gk && (DEF[placing.kind].line || !placing.pinned)) { cancelPlace(); return; }
     if (placing) {
         const line = DEF[placing.kind] && DEF[placing.kind].line;
-        if (line && !placing.coachTried) { placing.coachTried = true; coachWallLine(); }
+        if (go.key==='g9') { why.textContent=L('gw9'); coachAim(null); paintDefenseGuide(); return; }
         if (line && !placing.pinned) { coachAim($('place-hint'), L(placing.wallStart ? 'cWallEnd' : 'cWallStart')); return; }
         // the price of what he is placing comes up quickly too
         if ($('place-ok').disabled && (placing.cells || []).length !== -1) {
@@ -4753,12 +6549,12 @@ setInterval(coachTick, 250);
 // while the coach teaches, the bottom bar and the top buttons only answer the one thing the hand points at
 const COACH_LOCK = '#tabs, #menu, #tools, #goal, #lcol .row, #selbar';
 function coachGate(e) {
-    if (!coachOn || S.raid || S.qb) return;
+    if (!coachOn || S.raid || S.qb || GOALS[goalI]?.key==='g9') return;
     const t = e.target.closest && e.target.closest('button, .item');
     if (!t || !t.closest(COACH_LOCK)) return;
     if (aimEl && (t === aimEl || t.contains(aimEl) || aimEl.contains(t))) return;
     if (coachOk && coachOk.isConnected && (t === coachOk || coachOk.contains(t))) return;
-    if (['mute', 'pausebtn', 'setbtn'].includes(t.id)) return;   // sound, pause (new training, leave) and settings always work
+    if (t.dataset.cmd==='guard' || ['mute', 'pausebtn', 'setbtn'].includes(t.id)) return;   // sound, pause (new training, leave) and settings always work
     if (menu.contains(t) && !tabs.contains(t) && e.type === 'pointerdown') return;   // let the row scroll
     e.stopPropagation(); e.preventDefault();
     if (e.type === 'click') { toast(L('cFollow'), true); finger.classList.remove('shake'); void finger.offsetWidth; finger.classList.add('shake'); }
@@ -4774,9 +6570,11 @@ window.__coach = { aim: () => aimEl, step: () => GOALS[goalI] && GOALS[goalI].ke
 function startBattle(side, men) {
     if (S.battle) return;
     S.battle = { n: ++S.battleN, att: side, men: men.slice(), t: S.t, kills: 0 };
+    battleStartWall=performance.now();
+    renderProbe('START',[performance.now(), S.t, S.battle.n, side, men.length, cam.tx, cam.tz, cam.dist]);
     setTimeout(() => { try { saveGame(); } catch (e) { /* the save never stops a battle */ } }, 0);   // a save as each battle starts
     for (const sd of S.sides) { const l = sd && sd.lord; if (l && l.down) { l.down = false; l.hp = Math.max(l.hp, l.maxHp * 0.5); } }   // a new battle: both lords on their feet
-    for (const b of S.buildings) if (b.side !== 0) dressBuilding(b);
+    for (const b of S.buildings) if (b.side !== 0) battleDecor.add(b);
     // the cry as they set out
     if (actx) for (let i = 0; i < 4; i++) { const p = men[i % men.length]; setTimeout(() => snd('draw', p.x, p.z, 0.6), i * 140); }
     banner(L('bStart', S.battleN), side === 0 ? L('bStartA', sideName(S.sides[1])) : L('bStartD', sideName(S.sides[1])));
@@ -4893,14 +6691,10 @@ function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<'
 const pendingAds = {};
 // ---- ad spots: the game names the moment, the app decides (caps, which ad unit). See android/ADS-PLAN.md.
 //   interstitial breaks: castle_battle_end, war_end, qb_end, raid_end
-//   banner: hidden during the opening film and the victory films, shown otherwise
-function adSpot(name) { try { if (window.AndroidAds && typeof window.AndroidAds.spot === 'function') window.AndroidAds.spot(name); } catch (e) { /* no ads in this build */ } }
-// the banner lives on the menus only: it goes away as soon as a game, the intro or a film is on screen
-let bannerOn = null;
-setInterval(() => { let on = false; try { on = !!($('start') && $('start').classList.contains('on')) && !intro && !FILM && !$('online').classList.contains('on'); } catch (e) { return; /* still loading */ } if (on !== bannerOn) { bannerOn = on; adBanner(on); } }, 700);
-function adBanner(on) { try { if (window.AndroidAds && typeof window.AndroidAds.banner === 'function') window.AndroidAds.banner(!!on); } catch (e) { /* no ads */ } }
+function adSpot(name) { if (RESERVE_ONLY||ISOLATED_LARGE) return; try { if (window.AndroidAds && typeof window.AndroidAds.spot === 'function') window.AndroidAds.spot(name); } catch (e) { /* no ads in this build */ } }
 function showAd(tag, onReward) {
     if (window.AndroidAds && typeof window.AndroidAds.showRewarded === 'function') {
+        if (Object.keys(pendingAds).length) return;
         pendingAds[tag] = onReward;
         try { window.AndroidAds.showRewarded(tag); } catch (e) { delete pendingAds[tag]; toast(L('adFail'), true); }
         return;
@@ -4923,10 +6717,10 @@ $('gift').title = L('adGiftText');
 // ---------------------------------------------------------------- the battle view
 // the camera rides along with the fighting, low and close, slowly circling
 const BH = { keep: 16, tower: 11, mangtower: 11, gate: 10, wall: 7, worship: 12, barracks: 7, armory: 7 };
-let cineLift = 0;
+let cineLift = 0, cineCountT = 0;
 let cine = false, cineShot = 0, cineShotT = 0, cineFollow = null, slowT = 0;
 function slowMo(sec) { slowT = Math.max(slowT, sec); }
-function cineOn() { if (!S.battle) return; cine = true; cam.goal = null; cineShot = 0; cineShotT = 0; cineFollow = null; $('cinebar').classList.add('on'); }
+function cineOn() { if (!S.battle) return; cine = true; cam.goal = null; cineShot = 0; cineShotT = 0; cineCountT = 0; cineFollow = null; $('cinebar').classList.add('on'); }
 function cineTick(dt) {
     $('cinebtn').style.display = S.battle ? '' : 'none';
     if (!cine) return;
@@ -4977,8 +6771,13 @@ function cineTick(dt) {
         wantP += cineLift * 0.5; wantD += cineLift * 8;
     }
     cam.dist += (wantD - cam.dist) * k; cam.pitch += (wantP - cam.pitch) * k;
-    const theirs = soldiersOf(1).filter(p => B.men.includes(p) || Math.hypot(p.x - mx, p.z - mz) < 40).length;
-    $('cine-n').textContent = L('bVs', menN(soldiersOf(0).length), menN(theirs));
+    if ((cineCountT -= dt) <= 0) {
+        cineCountT = 0.3;
+        if (S.qb || S.raid) {
+            const theirs = soldiersOf(1).filter(p => B.men.includes(p) || Math.hypot(p.x - mx, p.z - mz) < 40).length;
+            $('cine-n').textContent = L('bVs', menN(armyTotal()), menN(theirs + reserveN(1)));
+        } else $('cine-n').textContent = L('armyVsTotal', menN(armyTotal(0)), menN(armyTotal(1)));
+    }
 }
 $('cinebtn').onclick = cineOn;
 $('cine-x').onclick = () => { cine = false; cineFollow = null; $('cinebar').classList.remove('on'); };
@@ -5169,34 +6968,361 @@ $('alert-def').onclick = () => {
 // The game is written to the browser's storage: every minute, when he pauses, and when the app
 // goes to the background. Men at work come back as peasants and find their jobs again.
 // training mode: its own save, no enemy waves, and a way to carry the castle into the real game
-const TRAIN = q.has('train');
+const TRAIN = !ISOLATED_LARGE && q.has('train');
 // the online castle: built in peace (no waves), it is the castle the other players see and attack
-const ONCASTLE = q.has('oncastle');
+const ONCASTLE = !ISOLATED_LARGE && q.has('oncastle');
 const ONLINE_SAVE = 'saladin-oncastle-1';
-const SAVE_KEY = TRAIN ? 'saladin-train-1' : ONCASTLE ? ONLINE_SAVE : 'saladin-save-1';
+let guardOwnerReady=false,guardLegacyMode=false;
+const castleGuard=makeCastleGuard({sourceKey:ONLINE_SAVE,transport:async (op,payload,body)=>{
+    if(RECOVERY_VIEW)throw Error('Recovery draft cannot reach the castle server');
+    const r=await fetch(ON.API+'/castle-owner/'+op,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:payload.id,secret:payload.secret,...body})});
+    if(!r.ok)throw Object.assign(Error('Castle check failed'),{status:r.status});
+    return r.json();
+}});
+function guardText(kind){
+    if(kind==='reenter')return L('recoverReenter');
+    const ar=LANG==='ar';
+    if(kind==='conflict')return ar?'اتحفظت تغييرات الجهاز، لكن النسخة المنشورة اتغيّرت. ما نشرناش تغييراتك. ارجع للأونلاين وشوف خيارات الاسترداد.':'Your changes were saved on this device, but the published copy changed. Your changes were not published. Return to Online for recovery options.';
+    return ar?'تعذّر فتح حفظ القلعة. جرّب تاني من هنا.':'Could not open the castle save. Try again from here.';
+}
+function appendRecoveryLocale(parent){
+    if(LANG==='ar'||LANG==='en')return;
+    const n=document.createElement('p');n.className='note recovery-language';n.textContent=L('recoverLocale');parent.prepend(n);
+}
+function guardReturn(kind){try{sessionStorage.setItem('castle-guard-notice',kind);sessionStorage.setItem('openOnline','1');}catch{}const u=new URL(location.href);u.search='';u.hash='';location.replace(u.href);}
+function enterOnlineCastle(map){
+    try{sessionStorage.setItem('introSeen','1');sessionStorage.setItem('castle-guard-user-open','1');sessionStorage.removeItem('castle-guard-notice');}catch{}
+    const u=new URL(location.href);u.search='';u.hash='';u.searchParams.set('oncastle','1');u.searchParams.set('map',recoveryMap(typeof map==='string'?map:onlineSave()?.map));showLoading();location.href=u.href;
+}
+function readRecoveryDraft(id,kind){const key=draftKey(id,kind);if(!key)return null;try{const data=JSON.parse(localStorage.getItem(key)||'null');return isDraft(data)?data:null;}catch{return null;}}
+function readPublishedForRecovery(snapshot){return fromPublished(snapshot,{defaults:(side,style)=>newSide(side,style,false),buildings:DEF,units:TROOPS,levels:S.lv,leaders:LDR,resources:RES,lang:LANG});}
+function stageRecoveryDraft(p,kind,source){
+    if(p.id!==ON.profile()?.id)return false;
+    const key=draftKey(p.id,kind);if(!key)return false;
+    let saved=readRecoveryDraft(p.id,kind);
+    if(!saved){
+        const data=kind==='published'?readPublishedForRecovery(source):source;
+        if(!isDraft(data))return false;
+        try{if(localStorage.getItem(key)!==null)return false;localStorage.setItem(key,JSON.stringify(data));saved=data;}catch{return false;}
+    }
+    try{sessionStorage.setItem('introSeen','1');}catch{}
+    const u=new URL(location.href);u.search='';u.hash='';u.searchParams.set('oncastle','1');u.searchParams.set('recovery-draft',kind);u.searchParams.set('map',recoveryMap(saved.map));showLoading();location.href=u.href;return true;
+}
+function saveRecoveryDownload(data,label){
+    const href=URL.createObjectURL(new Blob([JSON.stringify(data)],{type:'application/json'}));const a=document.createElement('a');a.href=href;a.download='saladin-'+label+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(href),60000);
+}
+async function showCastleRecovery(box,p,reason){
+    const ar=LANG==='ar', say=(a,b)=>ar?a:b, pane=document.createElement('section');pane.id='castle-recovery';pane.setAttribute('aria-labelledby','castle-recovery-title');
+    const head=document.createElement('h3');head.id='castle-recovery-title';head.textContent=say('استرداد القلعة','Castle recovery');pane.append(head);
+    const status=document.createElement('p');status.setAttribute('role','status');status.textContent=reason==='conflict-missing-local'?say('فيه قلعة منشورة، لكن مفيش حفظ لها على الجهاز ده.','A published castle exists, but this device has no copy.'):
+        reason==='recovery-invalid-route'?L('recoverInvalidRoute'):reason==='recovery-draft-unavailable'?L('recoverDraftUnavailable'):
+        reason==='conflict-other-owner'?L('recoverForeign'):reason==='recovery-return'?say('مسودات الاسترداد منفصلة عن النشر.','Recovery drafts are separate from publishing.'):
+        say('حفظ الجهاز والقلعة المنشورة مش متطابقين. ما استبدلناش أي نسخة.','This device save and the published castle do not match. Neither copy was replaced.');
+    pane.append(status);appendRecoveryLocale(pane);const note=document.createElement('p');note.textContent=say('تقدر تفتح مسودة منفصلة على الجهاز من أي نسخة متاحة. المسودة مش هتنشر أونلاين. نسخة النشر مش حفظ كامل، ومش فيها الأوامر أو الأعمال اللي كانت لسه شغّالة.','Open a separate local draft from either available copy. A recovery draft cannot publish online. The published copy is not a full save: it does not include orders or work in progress.');pane.append(note);
+    const buttons=document.createElement('div');buttons.className='castle-recovery-actions';pane.append(buttons);box.prepend(pane);
+    const add=(id,label,go)=>{const b=document.createElement('button');b.type='button';b.id=id;b.textContent=label;b.onclick=go;buttons.append(b);};
+    add('recovery-recheck',say('جرّب فتح قلعة الأونلاين تاني','Try opening Online Castle again'),enterOnlineCastle);
+    const result=await castleGuard.inspectRecovery(p);if(!box.contains(pane)||ON.profile()?.id!==p.id)return;
+    if(result.otherOwner&&!['recovery-invalid-route','recovery-draft-unavailable','conflict-other-owner'].includes(reason))status.textContent=L('recoverForeign');
+    if(result.otherOwner&&['recovery-invalid-route','recovery-draft-unavailable'].includes(reason)){const n=document.createElement('p');n.textContent=L('recoverForeign');pane.append(n);}
+    const open=(kind,source,a,b)=>{const exists=!!readRecoveryDraft(p.id,kind);if(!exists&&!source)return;add('recovery-open-'+kind,say(a,b),()=>{
+        if(!stageRecoveryDraft(p,kind,source))status.textContent=say('ما قدرناش نفتح المسودة. تقدر تنزّل النسخة المتاحة من غير ما تغيّرها.','The draft could not be opened. You can still download the available copy without changing it.');
+    });};
+    open('device',result.local,'افتح مسودة من حفظ الجهاز','Open device recovery draft');
+    open('published',result.published,'افتح مسودة من القلعة المنشورة','Open published recovery draft');
+    if(result.local)add('recovery-download-device',say('نزّل حفظ الجهاز','Download device save'),()=>{if(ON.profile()?.id===p.id)saveRecoveryDownload(result.local,'device-save');});
+    if(result.published)add('recovery-download-published',say('نزّل القلعة المنشورة','Download published snapshot'),()=>{if(ON.profile()?.id===p.id)saveRecoveryDownload(result.published,'published-snapshot');});
+    if(result.legacy&&result.published&&!result.otherOwner&&(result.local||readPublishedForRecovery(result.published))){
+        const hasLocal=!!result.local;
+        add('recovery-continue-online',hasLocal?say('كمّل أونلاين من حفظ الجهاز','Continue Online from device save'):say('ابدأ حفظ أونلاين من القلعة المنشورة','Start an Online save from the published copy'),async e=>{
+            if(ON.profile()?.id!==p.id)return;
+            const decision=hasLocal?say('هنحتفظ بحفظ الجهاز زي ما هو وبنسخة من القلعة المنشورة. القلعة المنشورة مش هتتغير دلوقتي. لو دوست حفظ ونشر بعدين، تغييرات الجهاز ممكن تحل محلها. تكمل؟','We will keep this device save and a backup of the published snapshot. Nothing changes online now. If you use Save and publish later, this device copy can replace what is published. Continue?'):
+                say('هننشئ حفظ على الجهاز من القلعة المنشورة من غير نشر أي تغيير. النسخة مش حفظ كامل، ومش فيها الأوامر أو الأعمال اللي لسه شغّالة. تكمل؟','Create a device save from the published castle without publishing a change. This is not a full backup and cannot restore orders or work in progress. Continue?');
+            if(!confirm(decision))return;
+            e.currentTarget.disabled=true;
+            const r=await castleGuard.prepareOnlineRecovery(p,result,hasLocal?null:readPublishedForRecovery(result.published)).catch(()=>({kind:'storage'}));
+            if(ON.profile()?.id!==p.id||!box.contains(pane))return;
+            if(r.kind==='ready')enterOnlineCastle(hasLocal?result.local?.map:result.published?.map);
+            else {const b=$('recovery-continue-online');if(b)b.disabled=false;status.textContent=r.kind==='changed'?say('النسخ اتغيّرت وإنت بتراجعها. أعد التحقق قبل ما تختار.','The copies changed while you were reviewing them. Recheck before choosing.'):
+                say('ما قدرناش نبدأ من النسخة دي. ما نشرناش أي تغيير.','We could not start from this copy. Nothing was published.');}
+        });
+    }
+    if(result.kind==='offline'){const warning=document.createElement('p');warning.textContent=say('تعذّر التحقق من النسخة المنشورة دلوقتي. أي نسخة على الجهاز لسه متاحة.','The published copy could not be checked right now. Any device copy is still available.');pane.append(warning);}
+}
+
+
+let SAVE_KEY = ISOLATED_LARGE?'saladin-isolated-large-unused':TRAIN?'saladin-train-1':ONCASTLE?ONLINE_SAVE:'saladin-save-1';
 const PEACE = TRAIN || ONCASTLE;
-function onlineSave() { try { return JSON.parse(localStorage.getItem(ONLINE_SAVE) || 'null'); } catch (e) { return null; } }
+function onlineSave(p=ON.profile()) { return castleGuard.deviceFor(p).local; }
 let lastSync = 0;
 let wiping = false;   // a fresh training castle: nothing may save the old one on the way out
-function saveGame(quiet = true) {
-    if (wiping) return false;
+// Persist intent, not live paths or model IDs. Array positions refer only to this checkpoint's own rows.
+let intentSaveT = 0;
+function savePlayerIntentSoon() {
+    if (S.qb || S.raid || loadSaveFence || recovery || intentSaveT) return;
+    // Intent checkpoints stay on this device. Existing normal and manual Online sync remains unchanged.
+    intentSaveT = setTimeout(() => { intentSaveT = 0; saveGame(true,false); }, 350);
+}
+const savedXY = (p) => Array.isArray(p) && p.length === 2 && p.every(v => typeof v === 'number' && Number.isFinite(v) && Math.abs(v) < W.HALF + 48);
+function savePlayerOrders(living, standing) {
+    const pi = new Map(living.map((p,i)=>[p,i])), bi = new Map(standing.map((b,i)=>[b,i]));
+    const groups = [], keys = new Map(), rows = [];
+    const group = p => {
+        const g = p.commandMove?.g || p.march?.g;
+        if (!g || !savedXY([g.x,g.z])) return -1;
+        if (!keys.has(g)) { keys.set(g,groups.length); groups.push([g.x,g.z]); }
+        return keys.get(g);
+    };
+    for (const [i,p] of living.entries()) {
+        if (p.side!==0 || p.role!=='soldier' || p.civilGuard || p.boarded || p.escort || p.order==='ferry') continue;
+        const to = p.order==='move' ? p.commandMove?.to || p.post || p.path?.at(-1) : null;
+        const type = p.order==='move' ? 1 : p.order==='attack' ? 2 : 0;
+        const wall = p.onWall || p.climb, bits = (p.held?1:0) | (p.pinned?2:0) | (p.climb?4:0) | (p.manualPost?8:0) | (wall?16:0);
+        if (type || bits || wall) rows.push([i,type,bits,wall ? (bi.get(wall)??-1) : -1,
+            type===2 ? (bi.get(p.goalB)??-1) : -1, type===1 && savedXY(to) ? to : null, group(p)]);
+    }
+    const refs = members => members.flatMap(p => pi.has(p) && !p.civilGuard ? [pi.get(p)] : []);
+    const R = rally ? [refs(rally.men),bi.get(rally.targetB)??-1,rally.x,rally.z,rally.t] : null;
+    const B = S.battle?.att===0 ? [refs(S.battle.men),S.battle.n,S.battle.t,S.battle.kills] : null;
+    return { rows, groups, rally:R, battle:B };
+}
+function restorePlayerOrders(data, people, standing, shift) {
+    if (!data || !Array.isArray(data.rows) || shift) return 0;
+    const groups = new Map(), active = new Set(); let missing=0;
+    const targetAt = i => { const b=Number.isInteger(i) && i>=0 ? standing[i] : null; return b?.alive && !sameTeam(0,b.side) ? b : null; };
+    const groupFor = (id, type, p, point) => {
+        const key = Number.isInteger(id) && id>=0 ? type+':'+id : type+':one:'+p.id;
+        let g = groups.get(key);
+        if (g) return g;
+        const at = Array.isArray(data.groups) && savedXY(data.groups[id]) ? data.groups[id] : point;
+        g={mode:type===1?'move':'attack',men:[], avg:0,t:-1,x:at[0],z:at[1],failureSaid:false};
+        groups.set(key,g); return g;
+    };
+    const staged=[];
+    for (const row of data.rows) {
+        if (!Array.isArray(row)) continue;
+        const [i,type,bits,wi,bi,to,gi]=row, p=people[i];
+        if (!Number.isInteger(i) || i<0 || !p || p.dead || p.side!==0 || p.role!=='soldier' || active.has(p)) continue;
+        active.add(p);
+        p.held=!!(bits&1); p.manualPost=!!(bits&8);
+        if ((bits&16) || (Number.isInteger(wi) && wi>=0)) {
+            const wall=Number.isInteger(wi) && wi>=0 ? standing[wi] : null;
+            if (!wall?.alive || !sameTeam(wall.side,p.side) || !WALL_TOP[wall.kind]) { p.held=true; p.post=[p.x,p.z]; missing++; continue; }
+            p.pinned=!!(bits&2);
+            if (bits&4) { p.climb=wall; p.pathWait=[wall.x,wall.z]; pathQ.add(p); }
+            else { p.onWall=wall; p.y=wall.y+WALL_TOP[wall.kind]; }
+            continue;
+        }
+        if (type===1 && savedXY(to)) {
+            p.order='move'; p.post=to.slice();
+            const g=groupFor(gi,type,p,to);
+            const bank=riverBank(p.x,p.z)===riverBank(...to) ? riverBank(...to) : 0;
+            p.commandMove={to:p.post,bank,span:'',attempts:0,after:0,interrupted:false,g};
+            staged.push(p); g.men.push(p);
+        } else if (type===2) {
+            const b=targetAt(bi);
+            if (!b) { p.held=true; p.post=[p.x,p.z]; missing++; continue; }
+            p.order='attack'; p.goalB=b;p.targetB=b; p.pathWait=[b.x,b.z];
+            pathQ.add(p); groupFor(gi,type,p,[b.x,b.z]).men.push(p);
+        } else if (type===1 || (bits&6)) { p.held=true; p.post=[p.x,p.z]; missing++; }
+    }
+    const refs = list => Array.isArray(list) ? [...new Set(list.filter(i=>Number.isInteger(i)&&i>=0).map(i=>people[i]).filter(p=>p?.side===0&&p.role==='soldier'&&!p.dead))] : [];
+    if (Array.isArray(data.rally)) {
+        const [list,bi,x,z,t]=data.rally, b=targetAt(bi), men=refs(list).filter(p=>p.order==='move');
+        if (b && men.length && savedXY([x,z]) && Number.isFinite(t)) {
+            for (const p of men) p.held=true;
+            rally={targetB:b,men,x,z,t:Math.max(0,t),resumeUntil:S.t+.7};
+        } else if (men.length) {
+            for (const p of men) {
+                p.held=true; p.order=null; p.post=[p.x,p.z];
+                p.commandMove.g.men=p.commandMove.g.men.filter(m=>m!==p);
+                p.commandMove=null;
+            }
+            missing++;
+        }
+    }
+    for (const g of groups.values()) {
+        if (g.mode==='move' && g.men.length) {
+            const span=preferredCrossing(g.men,g.x,g.z,riverBank(g.x,g.z));
+            if (span) for (const p of g.men) if (!p.commandMove.bank) p.commandMove.span=span.key;
+        }
+        g.men=g.men.filter(p=>!TROOPS[p.troop].siege);
+        if (g.men.length>1) {
+            const v=Math.min(...g.men.map(p=>p.speed));
+            for (const p of g.men) p.march={g,v};
+        }
+    }
+    for (const p of staged) if (p.commandMove) queueCommandPath(p);
+    if (!S.battle && Array.isArray(data.battle)) {
+        const [list,n,t,kills]=data.battle, men=refs(list).filter(p=>p.order==='attack'||p.order==='move');
+        if (men.length && Number.isFinite(n) && Number.isFinite(t) && t<=S.t) {
+            S.battle={att:0,men,n,t,kills:Number.isFinite(kills)?kills:0}; battleT=0;
+        }
+    }
+    return missing;
+}
+// The checkpoint names referenced passengers and their hull by row index. Route waypoints are always rebuilt.
+function saveFerries(living,standing) {
+    const pi=new Map(living.map((p,i)=>[p,i]));
+    const fallback=new Map(), states=[];
+    if (!localFerry()) return {fallback,states};
+    const refs=men=>men.flatMap(p=>pi.has(p)?[pi.get(p)]:[]);
+    for (const [i,yard] of standing.entries()) {
+        const sh=yard.ship;
+        if (yard.side!==0 || !sh || !savedXY([sh.x,sh.z])) continue;
+        const aboard=(sh.aboard||[]).filter(p=>!p.dead&&p.boarded===sh);
+        const loading=sh.state==='load'&&sh.loading?safeLoadState(sh.loading):null;
+        const sail=sh.state==='sail'&&sh.dest&&savedXY([sh.dest.x,sh.dest.z])
+            ? [sh.dest.x,sh.dest.z,!!sh.dest.unload,sh.dest.then==='home'] : null;
+        const safe=sh.safeShore&&savedXY(sh.safeShore)?sh.safeShore : ferryDryNear(yard.x,yard.z,17,riverBank(yard.x,yard.z));
+        if (safe) for(const p of aboard) fallback.set(p,safe);
+        if (!aboard.length&&!loading&&!sail&&Math.hypot(sh.x-sh.home[0],sh.z-sh.home[1])<.15) continue;
+        states.push([i,[sh.x,sh.z],refs(aboard),loading,sail,safe,Number.isFinite(sh.mesh.rotation.y)?sh.mesh.rotation.y:0]);
+    }
+    return {fallback,states};
+    function safeLoadState(ld) {
+        const waiting=refs(ld.men.filter(p=>!p.dead&&!p.boarded&&p.order==='ferry'));
+        const auto=ld.auto&&savedXY([ld.auto.x,ld.auto.z])?[ld.auto.x,ld.auto.z]:null;
+        return savedXY(ld.bp)&&Number.isFinite(ld.t)?[ld.bp,waiting,Math.min(Math.max(0,ld.t),45),auto]:null;
+    }
+}
+function restoreFerries(rows,people,standing,shift) {
+    if (!localFerry()||!Array.isArray(rows)) return 0;
+    let warnings=0;
+    const seen=new Set(), usedYards=new Set();
+    const refs=indices=>Array.isArray(indices)?[...new Set(indices.filter(i=>Number.isInteger(i)&&i>=0).map(i=>people[i]))]
+        .filter(p=>p?.side===0&&p.role==='soldier'&&!p.dead&&!seen.has(p)):[];
+    for (const row of rows) {
+        if (!Array.isArray(row)) continue;
+        const [i,position,cargo,loading,sail,lastShore,heading]=row;
+        const yard=Number.isInteger(i)&&i>=0?standing[i]:null, sh=yard?.ship;
+        const passengers=refs(cargo), waiting=refs(loading?.[1]).filter(p=>!passengers.includes(p));
+        for(const p of [...passengers,...waiting])seen.add(p);
+        const keep=S.sides[0]?.keep, safe=savedXY(lastShore)&&!shift?lastShore:null;
+        const wet=!shift&&savedXY(position)&&wetCell(...W.cellOf(...position));
+        const canRecover=!!(yard?.alive&&yard.side===0&&sh&&wet&&!usedYards.has(yard));
+        if(!canRecover) { fallback(passengers,waiting,safe,keep); continue; }
+        usedYards.add(yard);
+        [sh.x,sh.z]=position;
+        sh.safeShore=safe;
+        if(Number.isFinite(heading))sh.mesh.rotation.y=heading;
+        if (Array.isArray(loading) && savedXY(loading[0]) && Number.isFinite(loading[2]) && ferryTile(...loading[0],riverBank(yard.x,yard.z)) &&
+            Math.hypot(loading[0][0]-sh.x,loading[0][1]-sh.z)<=20) {
+            sh.state='load';
+            sh.loading={men:[...passengers,...waiting],bp:loading[0],t:Math.max(0,Math.min(45,loading[2]))};
+            if(savedXY(loading[3]))sh.loading.auto={x:loading[3][0],z:loading[3][1]};
+            for(const p of waiting)ferryApproach(p,sh.loading.bp);
+        } else if (sail!==null && (!Array.isArray(sail)||!savedXY(sail.slice(0,2))||!sailShip(yard,sail[0],sail[1],sail[2]===true,sail[3]===true?'home':null,true))) {
+            fallback(passengers,waiting,safe,keep);
+            [sh.x,sh.z]=sh.home; sh.state='dock'; sh.dest=null;
+            continue;
+        } else if (loading!==null) {
+            fallback(passengers,waiting,safe,keep);
+            [sh.x,sh.z]=sh.home; sh.state='dock'; sh.dest=null;
+            continue;
+        }
+        for(const p of passengers)ferryCarry(p,sh);
+    }
+    return warnings;
+    function fallback(cargo,waiting,safe,keep) {
+        if(cargo.length||waiting.length)warnings++;
+        for(const p of cargo) {
+            const here=[p.x,p.z];
+            const loc=(safe&&ferryDryNear(...safe,18,riverBank(...safe)))||ferryDryNear(...here,16,riverBank(...here))||
+                (keep?.alive&&ferryDryNear(keep.x+5,keep.z+5,35,riverBank(keep.x,keep.z)));
+            if(loc)ferrySetAshore(p,...loc);else { ferryClearUnit(p);p.order=null;p.held=true; }
+        }
+        for(const p of waiting) { ferryClearUnit(p);p.order=null;p.held=true; }
+    }
+}
+function savePaidSiegeJobs(living,standing) {
+    if(!paidSiegeCheckpointMode())return [];
+    const index=new Map(standing.map((b,i)=>[b,i]));
+    return living.flatMap((p,i)=>{
+        const job=p.paidSiege;
+        if(!job||!p.reserved||p.role!=='peasant'||!localPaidSiege(p.side,TROOPS[job.troop]||{}))return [];
+        const inQueue=a=>!!a&&(p.act===a||p.queue.includes(a));
+        const left=inQueue(job.work)?Math.max(0,Math.min(2,job.work.left??job.work.t)):0;
+        return [[i,job.troop,index.get(job.bar)??-1,job.at,inQueue(job.walk),left]];
+    });
+}
+function restorePaidSiegeJobs(rows,people,standing,shift,peopleRows) {
+    if(!paidSiegeCheckpointMode()||!Array.isArray(rows))return;
+    const seen=new Set();
+    for(const row of rows){
+        if(!Array.isArray(row))continue;
+        const [i,t,b,at,walk,left]=row,p=people[i];
+        if(!Number.isInteger(i)||i<0||!p||seen.has(p)||p.side!==0||p.role!=='peasant'||p.dead||p.reserved||
+            typeof t!=='string'||!Object.hasOwn(TROOPS,t)||!TROOPS[t].siege||typeof walk!=='boolean'||!Number.isFinite(left)||left<0||left>2)continue;
+        const barr=Number.isInteger(b)&&b>=0?standing[b]:null;
+        const validBarr=barr?.alive&&barr.kind==='barracks'&&barr.side===p.side?barr:null;
+        const newAt=(!shift&&savedXY(at)&&!W.isWater(...at)?at:null)||
+            (validBarr?doorOf(validBarr):null)||
+            (savedXY([p.x,p.z])&&!W.isWater(p.x,p.z)?[p.x,p.z]:S.sides[p.side]?.rally);
+        if(!savedXY(newAt))continue;
+        const hp=peopleRows[i]?.[5];
+        if(Number.isFinite(hp)&&hp>0)p.hp=hp;
+        seen.add(p);
+        queuePaidRecruit(p,t,validBarr,newAt,walk,left);
+    }
+}
+let restoredOrderWarning=0, restoredFerryWarning=0;
+function saveGame(quiet = true, syncOnline = true, baselineOnly = false) {
+    if(ISOLATED_LARGE)return false;
+    if (ONCASTLE && !guardOwnerReady) return false;
+    if (wiping || RESERVE_ONLY || loadSaveFence || recovery || renderer.getContext().isContextLost()) return false;
     if (!S.sides[0] || S.over || S.qb || S.raid) return false;
+    const pendingAllowed=paidSiegeCheckpointMode();
+    const living = S.people.filter(p=>!p.dead&&(!p.reserved||(pendingAllowed&&p.paidSiege))&&p.role!=='trader');
+    const standing = S.buildings.filter(b => b.alive);
+    const ferries=saveFerries(living,standing), paidSiegeJobs=savePaidSiegeJobs(living,standing);
+    const civilGuards=civilGuardMode()?living.flatMap((p,i)=>p.civilGuard?[i]:[]):[];
+    const chainGates=standing.flatMap((b,i)=>b.kind==='gate'&&b.side===0&&b.chainGateAxis?[[i,b.chainGateAxis]]:[]);
     const data = {
         v: 1, n: W.N, map: W.MAP, warN: S.warN || 1, t: S.t, diff: S.diff, goalI, lang: LANG, glory: S.glory, record: S.record, lv: S.lv, battleN: S.battleN, giftT: S.giftT,
         sides: S.sides.map(sd => ({ leader: sd.leader, col: sd.col, style: sd.style, ai: sd.ai, res: sd.res, popularity: sd.popularity, tax: sd.tax, foodT: sd.foodT, armyT: sd.armyT, waveT: sd.waveT,
-            plan: sd.plan, buildT: sd.buildT, waves: sd.waves || 0, towerN: sd.towerN || 0, rally: sd.rally, ring: sd.ring || null, lost: sd.lost })),
-        buildings: S.buildings.filter(b => b.alive).map(b => [b.side, b.kind, b.i0, b.j0, Math.round(b.hp), +b.rise.toFixed(3), +(b.grow || 0).toFixed(3), b.engine || 0, b.gateMode || 0, b.wallUp ? 1 : 0]),
-        people: S.people.filter(p => !p.dead && !p.reserved && p.role !== 'trader').map(p => [p.side, p.role === 'worker' ? 'peasant' : p.role, p.troop, +p.x.toFixed(2), +p.z.toFixed(2), Math.round(p.hp), p.post ? p.post.map(v => +v.toFixed(1)) : null]),
-        felled: W.trees.filter(t => !t.alive).map(t => t.id), treeV: W.TREE_LAYOUT
+            plan: sd.plan, buildT: sd.buildT, waves: sd.waves || 0, towerN: sd.towerN || 0, rally: sd.rally, ring: sd.ring || null, lost: sd.lost, reserve: sd.reserve || null,
+            ...(castleSiegeRules() && sd.siegeReserve?.length ? { siegeReserve: sd.siegeReserve } : {}) })),
+        buildings: standing.map(b => [b.side, b.kind, b.i0, b.j0, Math.round(b.hp), +b.rise.toFixed(3), +(b.grow || 0).toFixed(3), b.engine || 0, b.gateMode || 0, b.wallUp ? 1 : 0, ...(b.bridgeWork ? [[b.bridgeWork.key, b.bridgeIndex, b.bridgeWork.count, b.bridgeWork.axis, +b.bridgeWork.time.toFixed(3), b.bridgeWork.ready ? 1 : 0]] : [])]),
+        people: living.map(p => {
+            const [x,z]=ferries.fallback.get(p)||[p.x,p.z];
+            return [p.side,p.role==='worker'?'peasant':p.role,p.troop,+x.toFixed(2),+z.toFixed(2),Math.round(p.hp),p.post?p.post.map(v=>+v.toFixed(1)):null];
+        }),
+        ...(ferries.states.length?{ferryTrips:ferries.states}:{}),
+        ...(paidSiegeJobs.length?{paidSiegeJobs}:{}),
+        ...(civilGuards.length?{civilGuards}:{}),
+        ...(chainGates.length?{chainGates}:{}),
+        felled: W.trees.filter(t => !t.alive || t.grow !== undefined).map(t => t.id), treeV: W.TREE_LAYOUT,
+        groveClosed: [...groveClosed].sort((a,b) => a-b),
+        playerOrders: savePlayerOrders(living,standing),
+        castleView: [cam.tx,cam.tz,cam.dist,cam.pitch,cam.yaw].map(v=>+v.toFixed(3))
     };
+    if (!PEACE) {
+        const ids = new Map(standing.map((b, i) => [b, i]));
+        const rows = living.flatMap((p, i) => p.side === 1 && p.role === 'soldier' && p.order === 'attack' ? [[i, ids.get(p.goalB) ?? -1]] : []);
+        if (rows.length) data.enemyRaidOrders = rows;
+    }
+    const wave = S.battle;
+    if (!PEACE && wave?.att === 1) {
+        const members = new Set(wave.men);
+        const rows = living.flatMap((p, i) => p.side === 1 && p.role === 'soldier' && members.has(p) ? [[i, p.order === 'attack']] : []);
+        if (rows.length) data.enemyWave = { rows, n: wave.n, t: wave.t, kills: wave.kills };
+    }
+    if (baselineOnly) { if(ONCASTLE)castleGuard.baseline(data); return true; }
     try { localStorage.setItem(SAVE_KEY, JSON.stringify(data)); } catch (e) { return false; }
-    if (!quiet) toast(L('saved'));
+    if (!quiet) toast(guardLegacyMode?(LANG==='ar'?'اتحفظت على الجهاز. جاري التحقق من النشر…':'Saved on this device. Checking publication…'):L('saved'));
     // signed in to the online game: the world sees his castle as it is now (at most every 3 minutes, or at once on a hand save)
-    if (ONCASTLE && ON.profile() && S.sides[0] && (!quiet || Date.now() - lastSync > 180e3)) { lastSync = Date.now(); ON.upload(data, S.sides[0].leader || (S.sides[0].style === 'cr' ? 'richard' : 'saladin'), S.sides[0].style || 'ay').catch(() => { lastSync = 0; }); }
+    if (syncOnline && ONCASTLE && !RECOVERY_VIEW && ON.profile() && S.sides[0] && (!quiet || guardLegacyMode || Date.now() - lastSync > 180e3)) {
+        lastSync=Date.now();
+        castleGuard.write(ON.profile(),data,{quiet,leader:S.sides[0].leader,style:S.sides[0].style}).then(o=>{if(o.kind==='conflict'){toast(guardText('conflict'),true);sessionStorage.setItem('castle-guard-notice','conflict');}else if(o.kind==='offline'||o.kind==='storage'){lastSync=0;if(!quiet)toast(LANG==='ar'?'اتحفظت القلعة على الجهاز، لكن ما قدرناش نأكد المزامنة. جرّب تاني.':'Castle saved on this device. Sync could not be confirmed. Try again.',true);}else if(!quiet&&guardLegacyMode){const ar=LANG==='ar';if(o.kind==='synced')toast(ar?'القلعة اتنشرت أونلاين.':'Castle published online.');else if(o.kind==='unchanged')toast(ar?'اتحفظت على الجهاز. مفيش تغيير جديد يتنشر.':'Saved on this device. Nothing new to publish.');else toast(ar?'اتحفظت على الجهاز بس. جرّب النشر تاني.':'Saved on this device only. Try publishing again.',true);}});
+    }
     return true;
 }
-function savedGame() { try { const s = localStorage.getItem(SAVE_KEY); return s ? JSON.parse(s) : null; } catch (e) { return null; } }
+function savedGame() { if(ISOLATED_LARGE||(ONCASTLE&&!guardOwnerReady))return null;try { const s = localStorage.getItem(SAVE_KEY); return s ? JSON.parse(s) : null; } catch (e) { return null; } }
 function loadGame(data) {
+    lastWallTail=null;
+    loadSaveFence = true; loadPrepared = false; showLoading();
+    renderProbe('LOAD', [performance.now(), 1, data.people?.length || 0, data.buildings?.length || 0]);
     S.t = data.t;
     S.diff = data.diff || 'normal';
     S.warN = data.warN || 1;
@@ -5205,16 +7331,28 @@ function loadGame(data) {
         const sd = newSide(side, o.style, o.ai);
         for (const k of Object.keys(RES)) if (typeof o.res[k] !== 'number' || !isFinite(o.res[k])) o.res[k] = 0;
         Object.assign(sd, { res: o.res, popularity: o.popularity, tax: o.tax, foodT: o.foodT, armyT: o.armyT, waveT: o.waveT, plan: o.plan, buildT: o.buildT,
-            waves: o.waves, towerN: o.towerN, rally: o.rally, ring: o.ring, lost: o.lost, leader: o.leader, col: o.col });
+            waves: o.waves, towerN: o.towerN, rally: o.rally, ring: o.ring, lost: o.lost, leader: o.leader, col: o.col, reserve: o.reserve && typeof o.reserve === 'object' ? o.reserve : null });
+        if (castleSiegeRules() && Array.isArray(o.siegeReserve)) sd.siegeReserve=o.siegeReserve.filter(row=>Array.isArray(row)
+            && typeof row[0]==='string' && Object.hasOwn(TROOPS,row[0]) && TROOPS[row[0]].siege
+            && (row[1]===null || (Number.isFinite(row[1]) && row[1]>0))).map(([kind,hp,crew])=>[kind,hp,crew===true]);
         S.sides[side] = sd;
     });
+    siegeReserveT=0;
     const shift = (W.N - (data.n || 96)) / 2, mapShift = shift * W.CELL;
+    groveClosed.clear(); groveArmy.clear(); groveZoneT = 0;
+    if (!shift && data.treeV === W.TREE_LAYOUT && Array.isArray(data.groveClosed)) {
+        for (const k of data.groveClosed) if (Number.isInteger(k) && k >= 0 && W.treeAt[k] >= 0) groveClosed.add(k);
+    }
     if (!shift && data.felled && data.treeV === W.TREE_LAYOUT) for (const id of data.felled) { const t = W.trees[id]; if (t && t.alive) { t.alive = false; forest.userData.fell(t); W.flags[t.k] &= ~W.F_TREE; } }
-    for (let [side, kind, i0, j0, hp, rise, grow, engine, gmode, wup] of data.buildings) {
+    bridgeWorks.clear();
+    const loadedBuildings = [];
+    for (let [bi, [side, kind, i0, j0, hp, rise, grow, engine, gmode, wup, bridgeMeta]] of data.buildings.entries()) {
         i0 += shift; j0 += shift;
         if (placeProblem(side, kind, i0, j0) === L('pBuilding')) continue;
         const b = addBuilding(side, kind, i0, j0, true);
+        loadedBuildings[bi] = b;
         b.hp = hp; b.rise = rise; b.grow = grow;
+        if (b.def.bridge && Array.isArray(bridgeMeta)) setBridgePart(b, bridgeMeta);
         if (engine && DEF[engine]) mountEngine(b, engine);
         if (gmode) b.gateMode = gmode;
         if (wup) raiseOnWall(b);
@@ -5222,25 +7360,98 @@ function loadGame(data) {
         if (kind === 'keep') S.sides[side].keep = b;
         if (kind === 'campfire') S.sides[side].fire = b;
     }
-    for (const b of S.buildings) if (b.kind === 'wall') b.mesh.rotation.y = wallTurn(b.i0, b.j0); else if (b.kind === 'gate') b.mesh.rotation.y = gateTurn(b.i0, b.j0, b.def.w, b.def.d);
+    if(Array.isArray(data.chainGates))for(const row of data.chainGates){
+        if(!Array.isArray(row)||!Number.isInteger(row[0])||!([1,2].includes(row[1])))continue;
+        const b=loadedBuildings[row[0]];if(b?.kind==='gate'&&b.side===0)b.chainGateAxis=row[1];
+    }
+    for (const b of S.buildings) if (b.kind === 'wall') b.mesh.rotation.y = wallTurn(b.i0, b.j0); else if (b.kind === 'gate') b.mesh.rotation.y = b.chainGateAxis?(b.chainGateAxis===1?0:Math.PI/2):gateTurn(b.i0, b.j0, b.def.w, b.def.d);
     for (const sd of S.sides) if (!sd.keep) {   // the keep had fallen: a stand-in so the AI and the camera still have a centre
         const [x, z] = [W.SEATS[sd.id].x, W.SEATS[sd.id].z]; sd.keep = { x, z, y: 0, alive: false, side: sd.id, kind: 'keep', def: DEF.keep };
     }
-    for (const [side, role, troop, x, z, hp, post] of data.people) {
+    const resumeRaids = !PEACE && !S.qb && !S.raid;
+    const wave = resumeRaids ? data.enemyWave : null;
+    const raidRows = resumeRaids && Array.isArray(data.enemyRaidOrders)
+        ? new Map(data.enemyRaidOrders.filter(row => Array.isArray(row) && Number.isInteger(row[0]) && row[0] >= 0 && row[0] < data.people.length && Number.isInteger(row[1]))) : null;
+    const resumeRows = Array.isArray(wave?.rows) && Number.isFinite(wave.n) && Number.isFinite(wave.t) && wave.t <= S.t
+        ? new Map(wave.rows.filter(row => Array.isArray(row) && Number.isInteger(row[0]) && row[0] >= 0 && row[0] < data.people.length && typeof row[1] === 'boolean')) : null;
+    const waveMen = [], raidOrders = [], loadedPeople = [];
+    const savedActive=new Set(Array.isArray(data.playerOrders?.rows) ? data.playerOrders.rows.flatMap(r=>Array.isArray(r)&&Number.isInteger(r[0])?[r[0]]:[]) : []);
+    const keepIdleOrder = new Set(), parkedSiege=new Set();
+    const guardRows=new Set(civilGuardMode()&&Array.isArray(data.civilGuards)?data.civilGuards.filter(i=>Number.isInteger(i)&&i>=0):[]);
+    const passengers=new Set(Array.isArray(data.ferryTrips)?data.ferryTrips.flatMap(r=>Array.isArray(r?.[2])?r[2]:[]):[]);
+    if (castleSiegeRules()) {
+        for (const sd of S.sides) {
+            const ids=data.people.flatMap(([side,role,troop],i)=>side===sd.id&&role==='soldier'&&TROOPS[troop]?.siege?[i]:[]);
+            const priority=i=>sd.id===0 ? passengers.has(i)?2:Number(savedActive.has(i)) : Number(resumeRows?.has(i)||raidRows?.has(i));
+            ids.sort((a,b)=>priority(b)-priority(a)||a-b);
+            for(const i of ids.slice(SIEGE_FIELD_CAP)) {
+                const row=data.people[i], hp=row[5];
+                parkedSiege.add(i); siegeQueue(sd).push([row[2],Number.isFinite(hp)&&hp>0?hp:null,false]);
+            }
+        }
+    }
+    for (const [i, [side, role, troop, x, z, hp, post]] of data.people.entries()) {
+        if (parkedSiege.has(i)) continue;
         const sd = S.sides[side];
-        if (role === 'soldier') { const p = addSoldier(side, troop, x, z); p.hp = hp; if (post) p.post = post; if (TROOPS[troop].siege) addMachine(p); }
+        if (role === 'soldier') {
+            const p = addSoldier(side, troop, x, z); p.hp = hp; if (post) p.post = post; if (TROOPS[troop].siege) addMachine(p);
+            loadedPeople[i]=p; if (side===0 && (savedActive.has(i) || (guardRows.has(i)&&civilGuardEligible(p)))) keepIdleOrder.add(p);
+            if (side === 1 && resumeRows?.has(i)) waveMen.push(p);
+            if (side === 1 && (raidRows?.has(i) || (!raidRows && resumeRows?.get(i) === true))) {
+                raidOrders.push([p, loadedBuildings[raidRows?.get(i)]]);
+            }
+        }
         else if (role === 'lord') {
             const p = addPerson(side, 'lord', x, z, TROOPS.lord.fig[sd.style]);
             p.troop = 'lord'; p.maxHp = Math.round(TROOPS.lord.hp * hpMul(side, 'lord', 0.2)); p.hp = hp; p.speed = TROOPS.lord.speed; p.post = post || [x, z]; sd.lord = p;
-        } else addPerson(side, 'peasant', x, z);
+        } else { const p=addPerson(side,'peasant',x,z); loadedPeople[i]=p; }
     }
+    const target = S.sides[0].keep;
+    if (waveMen.length && target.alive && !S.sides[1].lost) {
+        // Continue the same battle, not a new wave: no levy, banner, save, or counter increment.
+        S.battle = { n: wave.n, att: 1, men: waveMen, t: wave.t, kills: Number.isFinite(wave.kills) ? wave.kills : 0 };
+        battleT = 0;
+    }
+    if (target.alive && !S.sides[1].lost) for (const [p, savedGoal] of raidOrders) {
+        const goal = savedGoal?.alive && savedGoal.side === 0 ? savedGoal : target;
+        p.order = 'attack'; p.goalB = goal; p.targetB = goal;
+        walkTo(p, goal.x, goal.z);
+    }
+    // a game saved before the reserves (or on a bigger screen) may hold more foot soldiers than this device
+    // draws: the extra ones go to the reserve at once, the men at home first (never a wave on its way), so the
+    // army keeps its full number and the field its limit
+    if (!ONCASTLE && !S.qb && !S.raid) for (let side = 0; side < S.sides.length; side++) {
+        if (!S.sides[side]) continue;
+        const foot = S.people.filter(p => p.side === side && p.role === 'soldier' && !p.dead && !TROOPS[p.troop].siege && !p.escort);
+        let extra = foot.length - fieldCapNow();
+        if (extra <= 0) continue;
+        const k = S.sides[side].keep;
+        const busy = new Set([...(S.battle ? S.battle.men : []), ...keepIdleOrder]);
+        const protectedGuards=new Set([...guardRows].map(i=>loadedPeople[i]).filter(p=>p&&civilGuardEligible(p)).slice(0,CIVIL_GUARD_MAX));
+        const savePriority=p=>protectedGuards.has(p)?2:busy.has(p)?1:0;
+        foot.sort((a, b) => savePriority(a)-savePriority(b) || (k ? Math.hypot(a.x - k.x, a.z - k.z) - Math.hypot(b.x - k.x, b.z - k.z) : 0));
+        const r = reserveOf(side);
+        for (const p of foot) { if (extra-- <= 0) break; r[p.troop] = (r[p.troop] || 0) + 1; p.dead = true; p.remove = true; p.fig.visible = false; }
+    }
+    rally=null;
+    restoredOrderWarning=restorePlayerOrders(data.playerOrders,loadedPeople,loadedBuildings,shift);
+    restoredFerryWarning=restoreFerries(data.ferryTrips,loadedPeople,loadedBuildings,shift);
+    restorePaidSiegeJobs(data.paidSiegeJobs,loadedPeople,loadedBuildings,shift,data.people);
+    let restoredGuards=0;
+    for(const i of guardRows){const p=loadedPeople[i];if(p&&civilGuardEligible(p)&&restoredGuards<CIVIL_GUARD_MAX){setCivilGuard(p,true);restoredGuards++;}}
     spawnDeer();
     goalI = data.goalI || 0;
     $('start').classList.remove('on');
     S.paused = false;
     fillTabs(); fillMenu(); refreshBar();
     $('mapwrap').classList.add('on');
-    const k = S.sides[0].keep; cam.tx = k.x + 6; cam.tz = k.z + 6;
+    const k = S.sides[0].keep; cam.tx = k.x + 6; cam.tz = k.z + 6; cam.goal=null;
+    const view=data.castleView;
+    if (!shift && Array.isArray(view) && view.length===5 && view.every(Number.isFinite) && savedXY(view.slice(0,2))) {
+        [cam.tx,cam.tz]=view; cam.dist=Math.max(18,Math.min(260,view[2])); cam.pitch=Math.max(.5,Math.min(1.35,view[3])); cam.yaw=view[4];
+    }
+    loadPrepared = true;
+    renderProbe('LOAD', [performance.now(), 2, S.people.length, S.buildings.length]);
 }
 let autoT = 60;
 // leaving the game (home button, another app, screen off) silences it and stops it; coming back carries on.
@@ -5261,26 +7472,50 @@ window.__appPause = goAway; window.__appResume = comeBack;
 // the phone's back button: close what is open, pause a running game, or step back to the main menu;
 // false means there is nothing left to close and the app goes to the background
 window.__appBack = () => {
-    const open = (id) => { const el = document.getElementById(id); return el && el.classList.contains('on') ? el : null; };
-    if (S.sides[0] && !S.over) { pause(!S.paused); return true; }
-    if (open('qb')) { $('qb').classList.remove('on'); showMenu('main'); return true; }
-    if ($('newgame') && $('newgame').style.display !== 'none' && open('start')) { showMenu('main'); return true; }
-    if (open('intro')) { const s = $('intro-skip'); if (s) s.click(); return true; }
-    return false;
+    if (loadSaveFence || recovery) return true;
+    const open = id => $(id)?.classList.contains('on');
+    const use = id => { const el = $(id); if (el && !el.disabled) el.click(); return true; };
+    // Most recent inner sheet first. Reuse its close action so it can restore the pause state.
+    const deletion = $('delete-account');
+    if (deletion?.open) { const cancel = deletion.querySelector('.delete-cancel'); if (cancel && !cancel.disabled) cancel.click(); return true; }
+    const line = document.querySelector('.linepick');
+    if (line) { line.querySelector('.x')?.click(); return true; }
+    if (adHold || FILM) return true;
+    if ($('civil-guard')?.open) { $('civil-guard').close(); return true; }
+    if (open('settings')) return use('set-close');
+    if (open('medals')) return use('md-close');
+    if (open('tut')) return use('tut-skip');
+    if (open('online')) return use('on-back');
+    if (open('qbend')) return use('qbend-menu');
+    if (open('qb')) return use('qb-back');
+    if (open('intro')) return use('intro-skip');
+    if (open('result')) return use('res-go');
+    if (open('end')) return use('end-menu');
+    if (open('start') && $('newgame').style.display !== 'none') return use('new-back');
+    if (placing) { cancelPlace(); return true; }
+    if (open('info')) { hidePanels(); return true; }
+    if (cine) return use('cine-x');
+    if (S.sides[0] && !S.over) {
+        if (open('pause') && (TRAIN || ONCASTLE)) return use('p-exit');
+        pause(!open('pause')); return true;
+    }
+    // A negative response is deliberately reserved for the actual root menu, never a loading state.
+    return !(open('start') && $('mm').style.display !== 'none');
 };
 addEventListener('pagehide', () => saveGame());
 // the pause card
 // the dark «preparing the land» card: shown over a heavy step so the screen never goes blank or white
 let arriving = false;
-try { arriving = !!(sessionStorage.getItem('castlego') || sessionStorage.getItem('loadsave')) || RAID; } catch (e) { /* storage off */ }
+try { arriving = !ISOLATED_LARGE&&(!!(sessionStorage.getItem('castlego') || sessionStorage.getItem('loadsave')) || RAID); } catch (e) { /* storage off */ }
 function showLoading() { const el = $('loading'); if (el) el.style.display = ''; }
-function hideLoading() { const el = $('loading'); if (el) el.style.display = 'none'; }
+function hideLoading() { if (loadSaveFence) return; try { warmAll(); } catch (e) { /* the world is drawn bit by bit instead */ } const el = $('loading'); if (el) el.style.display = 'none'; }
 let loadingHeld = false;   // a castle is opening behind the card: it lifts the card itself
 function withLoading(fn) {
     loadingHeld = true;
     showLoading();
     requestAnimationFrame(() => requestAnimationFrame(() => {   // let the card paint first
-        try { fn(); } finally { requestAnimationFrame(() => requestAnimationFrame(hideLoading)); }
+        try { fn(); } catch (e) { softErr(e); recoveryScreen(4, 'graphicsFailed'); }
+        finally { requestAnimationFrame(() => requestAnimationFrame(hideLoading)); }
     }));
 }
 function pause(on) {
@@ -5314,21 +7549,14 @@ $('p-move').onclick = () => {
     toast(L('trMoved'));
     const u = new URL(location.href); u.search = ''; u.hash = ''; setTimeout(() => location.replace(u.href), 700);
 };
-$('p-moveon').onclick = () => {
-    if (!saveGame()) return;
-    if (onlineSave() && !confirm(L('trMoveOnQ'))) return;
-    try { const d = JSON.parse(localStorage.getItem('saladin-train-1')); localStorage.setItem(ONLINE_SAVE, JSON.stringify(d)); sessionStorage.setItem('introSeen', '1'); } catch (e) { return; }
-    toast(L('trMovedOn'));
-    const u = new URL(location.href); u.search = ''; u.hash = ''; u.searchParams.set('oncastle', '1'); setTimeout(() => location.replace(u.href), 700);
-};
 $('p-trnew').onclick = () => { if (!confirm(L('trNewQ'))) return; wiping = true; try { localStorage.removeItem('saladin-train-1'); sessionStorage.setItem('introSeen', '1'); } catch (e) { /* storage off */ } location.reload(); };
-$('p-exit').onclick = () => { if (!S.qb && !S.over) saveGame(); try { sessionStorage.setItem('introSeen', '1'); } catch (e) { /* storage off */ } const u = new URL(location.href); u.search = ''; u.hash = ''; location.href = u.href; };
+$('p-exit').onclick = () => { if (!S.qb && !S.over) saveGame(); try { sessionStorage.setItem('introSeen', '1');if(RECOVERY_VIEW){sessionStorage.setItem('openOnline','1');sessionStorage.setItem('castle-guard-notice','recovery-return');} } catch (e) { /* storage off */ } const u = new URL(location.href); u.search = ''; u.hash = ''; location.href = u.href; };
 $('p-help').onclick = () => { $('pause').classList.remove('on'); openLesson(); lessonWasPaused = false; };
 {
     const sv = savedGame();
     if (sv && sv.sides) {
         $('cont').style.display = '';
-        $('cont-sub').textContent = L('savedAt', Math.max(1, Math.round(sv.t / 60)));
+        $('cont-sub').textContent = L('savedAt', Math.max(1, Math.round(sv.t / 60))) + ' · ' + L('df_' + savedDifficulty(sv.diff));
         $('cont').onclick = () => {
             audio();
             // the save as it is now (a war won or lost since the page opened has removed it)
@@ -5373,7 +7601,7 @@ $('help').onclick = openLesson;
 function camStep(k) {
     cam.goal = null;
     if (k === 'in') cam.dist = Math.max(14, cam.dist * 0.8);
-    if (k === 'out') cam.dist = Math.min(200, cam.dist * 1.25);
+    if (k === 'out') cam.dist = Math.min(DEVICE_REVIEW?(inputProfile==='pc'?230:118):MAX_DIST, cam.dist * 1.25);
     if (k === 'left') cam.yaw += 0.35;
     if (k === 'right') cam.yaw -= 0.35;
     if (k === 'reset') { const kp = S.sides[0] && S.sides[0].keep; cam.yaw = 0.55; cam.pitch = 0.92; cam.goal = kp ? [kp.x + 6, kp.z + 6, 52] : [cam.tx, cam.tz, 52]; }
@@ -5404,14 +7632,32 @@ let acc = 0;
 // in the same session, so it does not flicker between levels.
 renderer.shadowMap.autoUpdate = false;
 const PERF = { lv: 0, ema: 0, slowT: 0, n: 0, every: 2 };
+let probeUntil = 0, probeFar = false, probeLevel = -1;
+function probeFrame(now) {
+    if (!S.sides[0] || S.paused || document.hidden) return;
+    const far = !cine && cam.dist >= 145 && S.people.length > 140;
+    const kind = PERF.lv !== probeLevel ? 'QUALITY' : far !== probeFar ? 'LOD' : now >= probeUntil ? 'BATTLE' : '';
+    if (!kind) return;
+    if (kind !== 'QUALITY' && kind !== 'LOD') probeUntil = now + 15000;
+    probeLevel = PERF.lv; probeFar = far;
+    const info = renderer.info;
+    renderProbe(kind, [now, S.t, S.battle?.n || 0, S.people.length, crowd.figures.size, far ? 1 : 0, cam.dist, PERF.lv,
+        renderer.getPixelRatio()*100, sun.shadow.mapSize.x, renderer.shadowMap.enabled ? 1 : 0,
+        info.memory.geometries, info.memory.textures, info.programs?.length || 0, info.render.calls, info.render.triangles, PERF.ema,
+        camera.position.x, camera.position.z, cam.tx, cam.tz, probeNewGeometry, probeNewTexture]);
+}
 function perfTick(dtMs) {
     PERF.n++;
+    if (recoveryGraphics) return; // keep the lowered GPU load for the rest of this browser session
     // shadows are refreshed every frame while the view moves (else they lag and jump), every few frames when it is still
     if (camMoving > 0) camMoving--;
-    if (renderer.shadowMap.enabled && ((camMoving > 0 && !PERF.lazyShadow) || PERF.n % PERF.every === 0)) renderer.shadowMap.needsUpdate = true;
+    // the battle view moves the camera every frame: on a phone that redrew every shadow every frame, so there
+    // the shadows keep their own pace while it follows the battle
+    if (S.qb?.large?.size>=480){if(renderer.shadowMap.enabled && PERF.n % (pcGraphics==='quality'?4:8)===0)renderer.shadowMap.needsUpdate=true;}
+    else if (renderer.shadowMap.enabled && ((camMoving > 0 && !PERF.lazyShadow && !(cam.dist >= 145 && S.people.length > 140) && !(cine && PHONE_VIEW)) || PERF.n % PERF.every === 0)) renderer.shadowMap.needsUpdate = true;
     // a very slow frame counts too (it was skipped as a hiccup over 400 ms, so a phone at 1–2 frames a second
     // never stepped its quality down); only a gap of seconds (the app in the background) is left out
-    if (!S.sides[0] || S.paused || document.hidden || dtMs > 4000) return;
+    if (loadSaveFence || !S.sides[0] || S.paused || document.hidden || dtMs > 4000) return;
     dtMs = Math.min(dtMs, 1000);
     const target = 1000 / fpsCap;
     PERF.ema = PERF.ema ? PERF.ema * 0.95 + dtMs * 0.05 : dtMs;
@@ -5448,32 +7694,99 @@ function warmShaders() {
     try { if (renderer.compileAsync) return renderer.compileAsync(scene, camera).then(done, done); renderer.compile(scene, camera); done(); } catch (e) { done(); }
     return Promise.resolve();
 }
+applyRecoveryGraphics();
+function drawBattlefield() {
+    const limit = PHONE_VIEW ? { remaining: 64, viewDeferred: false } : null;
+    const warmed = PHONE_VIEW ? [] : warmTake();
+    renderer.coldSceneGeometryLimit = limit;
+    try {
+        renderer.render(scene, camera);
+        return !renderer.getContext().isContextLost() && renderer.info.render.calls > 0 && !limit?.viewDeferred;
+    } finally {
+        renderer.coldSceneGeometryLimit = null;
+        for (const o of warmed) o.frustumCulled = true;
+    }
+}
 function frame(now) {
+    if (recovery) {
+        if (now - last < 1000 / fpsCap - 2) { requestAnimationFrame(frame); return; }
+        last = now;
+        if (recovery === 2 && !document.hidden) {
+            try {
+                renderer.shadowMap.needsUpdate = true;
+                if (drawBattlefield()) recoveryScreen(3, 'graphicsReady');
+                else if (++recoveryAttempts >= 90) recoveryScreen(4, 'graphicsFailed');
+            } catch (e) { softErr(e); recoveryScreen(4, 'graphicsFailed'); }
+        }
+        requestAnimationFrame(frame); return;
+    }
     if (now - last < 1000 / fpsCap - 2) { requestAnimationFrame(frame); return; }
+    const frameGap = now - last, frameT0 = performance.now();
+    let simSteps = 0, simMs = 0, prepMs = 0, renderMs = 0;
+    try { refreshBattleDecor(); } catch (e) { softErr(e); }
     perfTick(now - last);
+    probeFrame(now);
     const real = Math.min(0.1, (now - last) / 1000), wall = Math.min(1, (now - last) / 1000);   // wall: the clock on the wall, for the messages
     last = now;
-    if (!S.paused && !S.over) {
+    if (!adHold && !loadSaveFence && !S.paused && !S.over) {
         acc += real * S.speed;
         let steps = 0;
         // a slow phone runs at most four steps a frame and lets the rest go, instead of falling further behind
         const maxSteps = 4 + Math.ceil(S.speed * 1.2);
         // one fault in a step must never stop the whole game (it used to freeze the screen): note it and go on
         pathFrame = true;
+        const simT0 = performance.now();
         while (acc >= FIXED && steps < maxSteps) { try { simulate(FIXED); } catch (e) { softErr(e); } acc -= FIXED; steps++; }
+        simMs = performance.now() - simT0; simSteps = steps;
         if (steps >= maxSteps) acc = 0;
     }
+    const prepT0 = performance.now();
     try { animate(real); placeCamera(); shakeTick(real); } catch (e) { softErr(e); }
+    prepMs = performance.now() - prepT0;
     // nothing to draw anew while a full-screen ad is up; with the game paused and the view still, a few frames
     // a second are enough (the phone's graphics rest under the result card and the menus)
     const idle = S.paused && camMoving <= 0 && !intro && !FILM && !placing;
-    if (!adHold && (!idle || PERF.n % 8 === 0)) renderer.render(scene, camera);
+    if (!adHold && (loadSaveFence || !idle || PERF.n % 8 === 0)) {
+        const registr = renderer.info.registrations || { geometries: 0, textures: 0 }, g = registr.geometries, t = registr.textures;
+        const renderT0 = performance.now();
+        try {
+            if (drawBattlefield() && loadSaveFence && loadPrepared) {
+                loadSaveFence = false; if(ONCASTLE)saveGame(true,false,true); hideLoading();
+                if (restoredFerryWarning) { toast(L('shipSaveRecovered'),true); restoredFerryWarning=0; restoredOrderWarning=0; }
+                else if (restoredOrderWarning) { toast(L('saveOrdersHeld'),true); restoredOrderWarning=0; }
+                renderProbe('LOAD', [performance.now(), 3, renderer.info.registrations.geometries - g]);
+            }
+        } catch (e) {
+            softErr(e); recoveryScreen(4, 'graphicsFailed');
+            requestAnimationFrame(frame); return;
+        }
+        renderMs = performance.now() - renderT0;
+        // Last completed main scene render only; excludes portraits and measures registrations, not bytes.
+        probeNewGeometry=registr.geometries-g; probeNewTexture=registr.textures-t;
+    }
     // tell the brand screen the opening film is on screen (two frames drawn), so it can step aside
     if (!window.__introDrawn) { const io = document.getElementById('intro'); if (!io || io.classList.contains('on') || S.sides[0]) { introFrames++; if (introFrames >= 2) window.__introDrawn = true; } }
     barT -= real;
     if (barT <= 0 && S.sides[0]) { barT = 0.5; fitBar(); refreshBar(); tickGoal(); if (!S.qb && PR.bank() > 0) { const gl = PR.takeBank(); S.glory += gl; toast(L('bankIn', gl)); } }
-    if (!S.paused && !S.over && S.sides[0]) { autoT -= real; if (autoT <= 0) { autoT = 30; saveGame(); } }
+    if (!loadSaveFence && !S.paused && !S.over && S.sides[0]) { autoT -= real; if (autoT <= 0) { autoT = 30; saveGame(); } }
     toastT -= wall; if (toastT <= 0) $('toast').className = '';
+    const frameEnd = performance.now();
+    const measure = !!S.sides[0] && !document.hidden && !adHold;
+    if (measure) {
+        const frameMs = frameEnd - frameT0;
+        const gap = prevMeasured ? frameGap : 0;
+        if ((gap > 80 || frameMs > 50) && now - lastSlowProbe >= 250) {
+            lastSlowProbe = now;
+            const recent = t => frameEnd - t <= 2500 ? 1 : 0;
+            // The gap precedes this frame. Previous phase durations are separate from the current ones.
+            renderProbe('SLOW', [now, S.t, S.battle?.n || 0, gap, frameMs, simSteps, simMs, prepMs, renderMs,
+                prevMeasured ? prevFrameMs : -1, prevMeasured ? prevSteps : -1, prevMeasured ? prevSimMs : -1,
+                prevMeasured ? prevPrepMs : -1, prevMeasured ? prevRenderMs : -1,
+                recent(lastPanProbe), recent(battleStartWall), recent(contactWall), probeNewGeometry, probeNewTexture]);
+        }
+        prevFrameMs=frameMs; prevSteps=simSteps; prevSimMs=simMs; prevPrepMs=prepMs; prevRenderMs=renderMs;
+    }
+    prevMeasured=measure;
     requestAnimationFrame(frame);
 }
 let adHold = false;
@@ -5486,14 +7799,16 @@ function simulate(dt) {
     raidTick();
     pathTick();
     abilityAI(dt);
+    siegeReserveTick(dt);
     if (!S.qb) battleTick(dt);
     if (S.giftT > 0) S.giftT -= dt;
     ecoT += dt;
     if (ecoT >= 0.25) { if (!S.qb) { for (let s = 0; s < 2; s++) economyTick(s, ecoT); aiTick(1, ecoT); } ecoT = 0; }
     qbTick(dt);
     // buildings rise, crops grow, workshops burn
+    bridgeTick(dt);
     for (const b of S.buildings) {
-        if (b.rise < 1) {
+        if (b.rise < 1 && !b.bridgeWork) {
             b.rise = Math.min(1, b.rise + dt / (b.kind === 'wall' ? 1.2 : 3.5));
             b.mesh.scale.y = 0.02 + b.rise * 0.98;
             if (Math.random() < dt * 6) dust(b.x + (Math.random() - 0.5) * b.def.w * 2, b.y + 0.3, b.z + (Math.random() - 0.5) * b.def.d * 2, 1, 0.5);
@@ -5539,7 +7854,7 @@ function simulate(dt) {
         else { peasantTick(p, dt); fleeCheck(p, foes[p.side], dt); }
     }
     if (S.people.some(p => p.remove)) {
-        for (const p of S.people) if (p.remove) { crowd.remove(p.fig); if (p.machine) scene.remove(p.machine); }
+        for (const p of S.people) if (p.remove) { crowd.remove(p.fig); if (p.machine) { scene.remove(p.machine); releaseBuildingAssets(p.machine); p.machine = null; } }
         S.people = S.people.filter(p => !p.remove);
     }
     // at high speed or with a great crowd the men are kept apart every other step (with a firmer push)
@@ -5556,84 +7871,285 @@ function fleeCheck(p, foes, dt) {
         if (o.role !== 'soldier') continue;
         if (Math.hypot(o.x - p.x, o.z - p.z) < 6) {
             const k = S.sides[p.side].keep;
+            const job=p.paidSiege;
+            if(job&&p.act){
+                if(p.act===job.walk)p.queue.unshift(job.walk);
+                else if(p.act===job.work){job.walk=A.walk(...job.at);p.queue.unshift(job.walk,job.work);}
+            }
             p.queue.unshift(A.walk(k.x + (Math.random() - 0.5) * 6, k.z + 8 * (p.side ? -1 : 1)));
             p.act = null;
             return;
         }
     }
 }
-// men do not stand inside each other
-function separate(kp = 1) {
-    const list = S.people.filter(p => !p.dead && !p.onWall && !p.climb && (p.role === 'soldier' || p.role === 'lord'));
-    // men are sorted into metre squares and only neighbours are compared (all pairs grew with the square of the army)
-    const grid = new Map(), key = (x, z) => ((x + 512) | 0) * 4096 + ((z + 512) | 0);
-    for (const p of list) { const k = key(p.x, p.z); const c = grid.get(k); if (c) c.push(p); else grid.set(k, [p]); const [ci, cj] = W.cellOf(p.x, p.z); p._wade = W.inGrid(ci, cj) && !!(W.flags[W.idx(ci, cj)] & (W.F_FORD | W.F_WATER)); }
-    const pairs = [];
-    for (const a of list) {
-        const ax0 = (a.x + 512) | 0, az0 = (a.z + 512) | 0;
-        for (let u = -1; u <= 1; u++) for (let v = -1; v <= 1; v++) {
-            const c = grid.get((ax0 + u) * 4096 + az0 + v); if (!c) continue;
-            for (const b of c) if (b.id > a.id) pairs.push(a, b);
+// A ford, bridge or gate is a single lane for clustered ground troops. Mark the
+// approach as well as the deck, since engines used to jam on the last dry point.
+function crossingCell(k) {
+    const b = W.occ[k] >= 0 ? byId.get(W.occ[k]) : null;
+    return !!(W.flags[k] & W.F_FORD) || !!(b?.alive && b.rise >= 1 && (bridgeOpen(b) || (b.def.gate && b.gateMode !== 'shut')));
+}
+function waterLane(k) {
+    const span = crossingSpanAt.get(k);
+    if (span) return span.key;
+    if (!W.CFG.river || !(W.flags[k] & W.F_FORD)) return '';
+    const x = W.cellCenter(k%W.N,k/W.N|0)[0]; let best=0;
+    for (let i=1;i<W.FORDS.length;i++) if (Math.abs(x-W.FORDS[i].x)<Math.abs(x-W.FORDS[best].x)) best=i;
+    return 'ford:'+best;
+}
+function crossingIntent(p, cell) {
+    p._lane = -1; p._laneNow = false; p._waterKey = ''; p._waterNow = false; p.crossingStage=null;
+    if (p.side !== 0 || p.boarded || p.docked || p.down || p.target ||
+        (p.order !== 'move' && p.order !== 'attack') || !p.path || p.pi >= p.path.length) return;
+    const here = crossingCell(cell);
+    p._laneNow = here;
+    let wet = waterLane(cell);
+    p._waterNow = !!wet;
+    if (!wet && p._entryK >= 0) wet = waterLane(p._entryK);
+    for (let j = p.pi; j < Math.min(p.pi + 5, p.path.length); j++) {
+        const q = p.path[j];
+        if ((p.x-q[0])**2 + (p.z-q[1])**2 > 6.5**2) break;
+        const k = p.pathCells?.[j] ?? W.idx(...W.cellOf(...q));
+        if (crossingCell(k)) { p._lane = k; if (!wet) wet=waterLane(k); break; }
+    }
+    if (p._lane<0 && here) p._lane = cell;
+    if (!p.commandMove?.bank) p._waterKey=wet;
+}
+let crossingSerial=0;
+const crossingQueues=new Map();
+function advanceWaterQueues(lanes) {
+    for (const key of crossingQueues.keys()) if (!lanes.has(key)) crossingQueues.delete(key);
+    for (const [key,list] of lanes) {
+        let gate=crossingQueues.get(key);
+        if (!gate) { gate={head:null,dir:0,batch:0}; crossingQueues.set(key,gate); }
+        const now=S.t;
+        for (const p of list) {
+            let m=p.crossingMark;
+            if (!m || m.key!==key || now-m.seen>.7 || (m.out && p._entryK>=0)) {
+                const q=p.commandMove?.to || (p.goalB ? [p.goalB.x,p.goalB.z] : p.path.at(-1));
+                m=p.crossingMark={key, ticket:++crossingSerial, dir:riverBank(...q)||1, seen:now,
+                    x:p.x,z:p.z,progress:now, pass:p._waterNow, at:null, out:false};
+            }
+            m.seen=now;
+            if (p._waterNow && m.pass && !m.at) m.at=[p.x,p.z];
+            if (m.at && !p._waterNow) m.out=true;
+            if ((p.x-m.x)**2+(p.z-m.z)**2>.25**2) { m.x=p.x;m.z=p.z;m.progress=now; }
+            if (m.pass && !m.out && now-m.progress>4.5) {
+                if (gate.head===p) gate.head=null;
+                if (p.order==='move' && p.commandMove && !p.pathWait) {
+                    if (p.commandMove.attempts<3) queueCommandPath(p);
+                    else { p.path=[];p.pi=0; settleGroundMove(p); }
+                } else p.repath=0;
+                m.pass=false;m.at=null;m.ticket=++crossingSerial;m.progress=now;m.retryAt=now+1.2;
+            }
+        }
+        const head=gate.head;
+        if (head) {
+            const m=head.crossingMark;
+            if (head._waterKey!==key || !list.includes(head) || m.out || (m.at && Math.hypot(head.x-m.at[0],head.z-m.at[1])>=1.15)) gate.head=null;
+        }
+        const inside=list.filter(p=>p.crossingMark.pass&&!p.crossingMark.out);
+        if (!gate.dir && inside.length) gate.dir=inside[0].crossingMark.dir;
+        const span=crossingSpans.get(key), canStage=!S.raid && !!span?.through && list.length>=5;
+        const a=[], b=[];
+        for (const p of list) {
+            const m=p.crossingMark;
+            if (m.pass || m.out || (m.retryAt||0)>now || p.pathWait) continue;
+            (m.dir===gate.dir?a:b).push(p);
+        }
+        const sorted=q=>q.sort((p,r)=>p.crossingMark.ticket-r.crossingMark.ticket);
+        const dock=d=>{const k=span.cells[span.banks[0]===d?span.cells.length-1:0];return W.cellCenter(k%W.N,k/W.N|0);};
+        const ready=q=>{
+            sorted(q);
+            if (!canStage || q.length<2) return q[0]||null;
+            const [x,z]=dock(q[0].crossingMark.dir);
+            const front=q.slice(0,8).find(p=>Math.hypot(p.x-x,p.z-z)<=2.1 || p._entryK>=0);
+            // Only the first eight can trade places at this entrance. The tail cannot jump the queue.
+            return front || q[0];
+        };
+        let next=ready(a), other=ready(b);
+        if (!gate.head && (!other || gate.batch<8 || !inside.length)) {
+            if (other && !inside.length && (!next || gate.batch>=8 || !gate.dir)) {
+                gate.dir=other.crossingMark.dir; gate.batch=0; next=other;
+            }
+            if (next) {
+                const m=next.crossingMark;
+                m.pass=true; m.progress=now; m.at=next._waterNow?[next.x,next.z]:null;
+                gate.head=next; gate.batch++;
+            }
+        }
+        if (canStage) for (const q of [a,b]) {
+            if (!q.length) continue;
+            const [x,z]=dock(q[0].crossingMark.dir);
+            let gap=1.65, n=0;
+            for (const p of q) {
+                if (p.crossingMark.pass || p._waterNow || p.order!=='move') continue;
+                if (n++>=5) break;
+                p.crossingStage={x,z,gap};
+                gap+=TROOPS[p.troop].siege?1.05:.74;
+            }
+        }
+        for (const p of list) {
+            const m=p.crossingMark;
+            if (!m.pass && !m.out) {
+                p.crossingWait=true;
+                const g=p.commandMove?.g;
+                if (canStage && g && !g.bridgeNotice && !g.failureSaid && !g.partialDest && list.length>=16 && inside.length && gate.batch>=3) {
+                    g.bridgeNotice=true;
+                    toast(L('armyMoveBridgeQueue'));
+                }
+            }
         }
     }
-    for (let q = 0; q < pairs.length; q += 2) {
-        const a = pairs[q], b = pairs[q + 1];
-        // men wading a ford or crossing a bridge file through close together instead of shoving each other
-        // sideways into the deep water (that was the jostling at every crossing)
-        if ((a._wade || b._wade) && a.side === b.side) continue;
-        const dx = b.x - a.x, dz = b.z - a.z, d = Math.hypot(dx, dz);
-        if (d > 0.001 && d < 0.75) {
-            // two men on the move slip past each other sideways instead of shoving to a stop
-            const am = a.fig.walk > 0.5, bm = b.fig.walk > 0.5;
-            const push = Math.min(0.3, (0.75 - d) * (am && bm ? 0.18 : 0.4) * kp);
-            let nx = dx / d, nz = dz / d;
-            // only two men walking head-on into each other step aside; men going the same way just keep apart
-            const headOn = Math.cos(a.rot - b.rot) < -0.4;
-            if (am && bm && a.side === b.side && headOn) { const sx = -Math.cos(a.rot), sz = Math.sin(a.rot); const s = Math.sign(nx * sx + nz * sz) || 1; nx = sx * s; nz = sz * s; }
-            const wa = am && !bm ? 0.3 : 1, wb = bm && !am ? 0.3 : 1;
-            const ax = a.x - nx * push * wa, az = a.z - nz * push * wa, bx = b.x + nx * push * wb, bz = b.z + nz * push * wb;
-            if (!solidFor(a, ax, az) || solidFor(a, a.x, a.z)) { a.x = ax; a.z = az; }
-            if (!solidFor(b, bx, bz) || solidFor(b, b.x, b.z)) { b.x = bx; b.z = bz; }
+}
+function safeWaterCell(k) {
+    const b = W.occ[k] >= 0 ? byId.get(W.occ[k]) : null;
+    if (b?.alive && b.def.bridge) return !!bridgeOpen(b);
+    return !(W.flags[k] & W.F_WATER);
+}
+function dryPush(p, x, z) {
+    const [i, j] = W.cellOf(x, z), k = W.idx(i,j), old = W.idx(...W.cellOf(p.x,p.z));
+    // A collision push may separate shapes within a lane, but it must never put
+    // a waiting unit on the deck or dislodge a unit from its crossing lane.
+    if (k!==old && waterLane(k)!==waterLane(old)) return false;
+    return W.inGrid(i, j) && safeWaterCell(k) &&
+        (!p.commandMove?.bank || riverBank(x, z) === p.commandMove.bank);
+}
+function returnToBank(p, k) {
+    if (safeWaterCell(k) || p.order === 'ferry' || (p.bankRetry || 0) > S.t) return;
+    const bank = p.commandMove?.bank || riverBank(p.x, p.z), pass = p._pass || (p._pass = passFor(p));
+    const q = ringFind(p.x, p.z, 18, (x, z) => (!bank || riverBank(x, z) === bank) &&
+        dryPush(p, x, z) && !W.isWater(x, z) && pass(W.idx(...W.cellOf(x, z))) >= 0 && !solidFor(p, x, z));
+    if (!q) { p.bankRetry = S.t + 1.5; return; }
+    p.x = q[0]; p.z = q[1]; p.y = W.groundHeight(...q);
+    if (p.commandMove && p.order === 'move' && !p.target && p.commandMove.attempts < 3) queueCommandPath(p);
+    else if (p.order !== 'attack' && !p.commandMove && !p.target) {
+        p.path = null; p.pathCells = null; p.pathWait = null; pathQ.delete(p); p.post = q;
+    }
+}
+// men do not stand inside each other
+function separate(kp = 1) {
+    const list = S.people.filter(p => !p.dead && !p.boarded && !p.onWall && !p.climb && (p.role === 'soldier' || p.role === 'lord'));
+    // men are sorted into metre squares and only neighbours are compared (all pairs grew with the square of the army)
+    refreshCrossingSpans();
+    const grid = new Map(), lanes=new Map(), cells = new Int32Array(list.length * 2);
+    for (let i = 0; i < list.length; i++) {
+        const p = list[i];
+        returnToBank(p, W.idx(...W.cellOf(p.x, p.z)));
+        const x = (p.x + 512) | 0, z = (p.z + 512) | 0;
+        cells[i * 2] = x; cells[i * 2 + 1] = z;
+        const k = x * 4096 + z, c = grid.get(k);
+        if (c) c.push(p); else grid.set(k, [p]);
+        const [ci, cj] = W.cellOf(p.x, p.z);
+        p._wade = W.inGrid(ci, cj) && !!(W.flags[W.idx(ci, cj)] & (W.F_FORD | W.F_WATER));
+        p.laneBrake = false; p.crossingWait = false;
+        crossingIntent(p, W.inGrid(ci, cj) ? W.idx(ci, cj) : -1);
+        if (p._waterKey) { const bin=lanes.get(p._waterKey); if (bin) bin.push(p); else lanes.set(p._waterKey,[p]); }
+        const occ = p.march?.g.mode === 'move' && W.inGrid(ci, cj) ? byId.get(W.occ[W.idx(ci, cj)]) : null;
+        p._narrow = p._wade || !!(occ?.alive && (occ.def.bridge || occ.def.gate));
+    }
+    advanceWaterQueues(lanes);
+    for (let i = 0; i < list.length; i++) {
+        const a = list[i], ax0 = cells[i * 2], az0 = cells[i * 2 + 1];
+        for (let u = -1; u <= 1; u++) for (let v = -1; v <= 1; v++) {
+            const c = grid.get((ax0 + u) * 4096 + az0 + v);
+            if (!c) continue;
+            for (const b of c) {
+                if (!(b.id > a.id)) continue;
+                if (a._waterKey && a._waterKey===b._waterKey) continue;
+                if (a.side === b.side && a._lane >= 0 && b._lane >= 0 &&
+                    (a._lane === b._lane || a._laneNow || b._laneNow)) {
+                    const dx = b.x - a.x, dz = b.z - a.z;
+                    const gap = (TROOPS[a.troop]?.siege || TROOPS[b.troop]?.siege) ? 1.1 : 0.68;
+                    if (dx*dx + dz*dz < gap*gap) {
+                        // Two units converging on one dry approach point, or
+                        // one unit already in the crossing, must not shove.
+                        const av = a.path[a.pi], bv = b.path[b.pi];
+                        const ix = av[0]-a.x, iz = av[1]-a.z, jx = bv[0]-b.x, jz = bv[1]-b.z;
+                        const samePoint = Math.abs(av[0]-bv[0]) < 0.21 && Math.abs(av[1]-bv[1]) < 0.21;
+                        if (samePoint || ix*jx + iz*jz > 0 || a._laneNow !== b._laneNow) {
+                            let bAhead;
+                            if (a._laneNow !== b._laneNow) bAhead = b._laneNow;
+                            else if (samePoint) {
+                                const da = ix*ix + iz*iz, db = jx*jx + jz*jz;
+                                bAhead = db < da - 0.005;
+                            } else bAhead = dx*(ix+jx) + dz*(iz+jz) > 0;
+                            if (bAhead) a.crossingWait = true; else b.crossingWait = true;
+                            continue;
+                        }
+                    }
+                }
+                // men wading a ford or crossing a bridge file through close together instead of shoving each other
+                // sideways into the deep water (that was the jostling at every crossing)
+                if (a.side === b.side && (a._narrow || b._narrow) && a.march?.g.mode === 'move' && a.march.g === b.march?.g) {
+                    const dx = b.x - a.x, dz = b.z - a.z;
+                    if (dx*dx + dz*dz < 0.92 ** 2 && Math.cos(a.rot - b.rot) > 0.78) {
+                        const along = dx * Math.sin(a.rot) + dz * Math.cos(a.rot);
+                        if (along > 0.28) a.laneBrake = true;
+                        if (along < -0.28) b.laneBrake = true;
+                        if (Math.abs(along) > 0.28) continue;
+                    }
+                }
+                if ((a._wade || b._wade) && a.side === b.side) continue;
+                const dx = b.x - a.x, dz = b.z - a.z;
+                if (Math.abs(dx) > 0.75 || Math.abs(dz) > 0.75) continue;
+                const d = Math.hypot(dx, dz);
+                if (d > 0.001 && d < 0.75) {
+                    // two men on the move slip past each other sideways instead of shoving to a stop
+                    const am = a.fig.walk > 0.5, bm = b.fig.walk > 0.5;
+                    const push = Math.min(0.3, (0.75 - d) * (am && bm ? 0.18 : 0.4) * kp);
+                    let nx = dx / d, nz = dz / d;
+                    // only two men walking head-on into each other step aside; men going the same way just keep apart
+                    const headOn = Math.cos(a.rot - b.rot) < -0.4;
+                    if (am && bm && a.side === b.side && headOn) { const sx = -Math.cos(a.rot), sz = Math.sin(a.rot); const s = Math.sign(nx * sx + nz * sz) || 1; nx = sx * s; nz = sz * s; }
+                    const wa = am && !bm ? 0.3 : 1, wb = bm && !am ? 0.3 : 1;
+                    const ax = a.x - nx * push * wa, az = a.z - nz * push * wa, bx = b.x + nx * push * wb, bz = b.z + nz * push * wb;
+                    if ((!solidFor(a, ax, az) || solidFor(a, a.x, a.z)) && dryPush(a, ax, az)) { a.x = ax; a.z = az; }
+                    if ((!solidFor(b, bx, bz) || solidFor(b, b.x, b.z)) && dryPush(b, bx, bz)) { b.x = bx; b.z = bz; }
+                }
+            }
         }
     }
 }
 let clock = 0, stockT = 0, regrowT = 6, wetNow = 0, coverNow = 0.4, wasNight = false, wasWet = false;
+function tickGrove(dt) {
+    if (dt > 0) refreshGroveArmy(dt);
+    // Cancel existing saplings before their next growth or maturity update.
+    forest.userData.tick(dt, groveEligible, t => { W.flags[t.k] &= ~W.F_TREE; });
+    regrowT -= dt;
+    if (regrowT > 0) return;
+    regrowT = 6;
+    if (QB || RAID || S.qb || S.raid) return;
+    for (const t of W.trees) {
+        if (t.alive || t.grow !== undefined || t.claimed || groveClosed.has(t.k)) continue;
+        t.downT = (t.downT || 0) + 6;
+        if (t.downT < 200 || Math.random() > 0.15 || !groveEligible(t)) continue;
+        t.downT = 0; forest.userData.regrow(t);
+    }
+    for (const t of forest.userData.growing) if (!t.alive && t.grow > 0.6 && groveEligible(t)) { t.alive = true; W.flags[t.k] |= W.F_TREE; }
+}
 function animate(dt) {
     clock += dt;
     water.userData.tick(clock);
-    forest.userData.tick(dt * (S.paused ? 0 : S.speed));
+    tickGrove(dt * (S.paused ? 0 : S.speed));
     seeTick(dt);
-    if (S.sides[0] && !S.paused && !S.qb) { chopTick(dt * S.speed); patrolTick(dt * S.speed); prodTick(dt * S.speed); }
-    regrowT -= dt * (S.paused ? 0 : S.speed);
-    if (regrowT <= 0) {
-        regrowT = 6;
-        for (const t of W.trees) {
-            if (t.alive || t.grow !== undefined || t.claimed) continue;
-            t.downT = (t.downT || 0) + 6;
-            if (t.downT < 200 || Math.random() > 0.15) continue;
-            if (W.occ[t.k] >= 0) continue;   // a building stands there now
-            t.downT = 0; forest.userData.regrow(t);
-        }
-        // a sapling that has grown past half becomes wood again for the woodcutters
-        for (const t of forest.userData.growing) if (!t.alive && t.grow > 0.6) { t.alive = true; W.flags[t.k] |= W.F_TREE; }
-    }
+    if (S.sides[0] && !S.paused && !S.qb && !loadSaveFence) { chopTick(dt * S.speed); patrolTick(dt * S.speed); prodTick(dt * S.speed); }
     seasonTick(dt);
     for (const p of S.people) {
         const f = p.fig;
         f.x = p.x; f.y = p.y; f.z = p.z; f.rot = p.rot; f.carry = p.carry;
     }
     syncMachines(dt);
-    crowd.update(camera);
+    crowd.update(camera, !cine && cam.dist >= 145 && S.people.length > 140);
     heroes.enabled = pref('quality', 'high') !== 'low';
     heroes.tick(crowd, { x: cam.tx, z: cam.tz }, cam.dist);
     beasts.deer(S.deer, dt);
     if (slowT > 0) slowT -= dt;
-    const sdt = dt * (S.paused ? 0 : S.speed) * (slowT > 0 ? 0.3 : 1);
+    const sdt = dt * (S.paused || adHold ? 0 : S.speed) * (slowT > 0 ? 0.3 : 1);
     graze(sheep, sdt, W); graze(camels, sdt, W);
     beasts.sheep(sheep, dt); beasts.camel(camels, dt);
     fishes.tick(sdt, (x, z) => { if (Math.abs(x - cam.tx) < 40 && Math.abs(z - cam.tz) < 40) { for (let i = 0; i < 4; i++) puff(x, W.WATER_Y + 0.15, z, 0.35, 0.7, 0.8, 0); if (actx && Math.random() < 0.4) SND.splash(x, z); } });
     boatsTick(sdt);
-    ferryTick(sdt); rallyTick(sdt);
+    ferryTick(sdt); rallyTick(sdt); if (!S.qb && !S.raid) reserveTickWar(sdt);
     caravanTick(sdt);
     for (let i = 0; i < harbour.length; i++) { harbour[i].position.y = W.WATER_Y - 0.3 + Math.sin(clock * 0.9 + i) * 0.12; harbour[i].rotation.z = Math.sin(clock * 0.7 + i * 2) * 0.03; }
     // the weather follows the season: clear summers, rain in the winter
@@ -5696,14 +8212,14 @@ function animate(dt) {
                 u.cropMat.color.setRGB(0.42 + g * 0.36, 0.5 + g * 0.17, 0.22 + g * 0.08);
             }
         }
-        if (b.fallT !== undefined) {
-            b.fallT += dt;
-            b.mesh.position.y = b.y + (b.lift || 0) - b.fallT * 2.2; b.mesh.rotation.z = Math.sin(b.id) * b.fallT * 0.05;
-            if (b.fallT > 3) { scene.remove(b.mesh); b.fallT = undefined; }
-        }
     }
-    // a ruined building is gone from the list but still sinks
-    for (const b of ruins) { /* reserved */ void b; }
+    // Ruins are no longer live buildings or save rows, but retain their visual for the fall only.
+    for (const b of ruins) {
+        b.fallT += dt;
+        b.mesh.position.y = b.y + (b.lift || 0) - b.fallT * 2.2;
+        b.mesh.rotation.z = Math.sin(b.id) * b.fallT * 0.05;
+        if (b.fallT >= 3) { ruins.delete(b); retireBuildingVisual(b); b.fallT = undefined; }
+    }
     tickSmoke(dt);
     tickFloaters(dt);
     if (markerT > 0) { markerT -= dt; markerMesh.material.opacity = Math.min(1, markerT); markerMesh.scale.setScalar(1 + (1.2 - markerT) * 0.4); if (markerT <= 0) markerMesh.visible = false; }
@@ -5712,7 +8228,7 @@ function animate(dt) {
         const g = placing.ghosts[0], k = 1 - Math.exp(-dt * 16);
         g.position.lerp(ghostAim, k);
     }
-    for (const bc of beacons) if (bc.visible) { const p = 0.75 + Math.sin(clock * 4) * 0.25; bc.userData.beam.material.opacity = 0.14 + p * 0.12; bc.userData.beam.scale.set(p, 1, p); }
+
     if (arrow.visible) {
         const base = placing && placing.ghosts.length && !DEF[placing.kind].line ? placing.ghosts[0].position : ghostAim;
         arrow.position.set(base.x, base.y + ghostTop + 0.8 + Math.abs(Math.sin(clock * 3.2)) * 0.9, base.z);
@@ -5736,8 +8252,11 @@ function animate(dt) {
         const k = 1 - Math.exp(-dt * 4);
         cam.tx += (cam.goal[0] - cam.tx) * k; cam.tz += (cam.goal[1] - cam.tz) * k;
         if (cam.goal[2]) cam.dist += (cam.goal[2] - cam.dist) * k;
-        if (Math.hypot(cam.goal[0] - cam.tx, cam.goal[1] - cam.tz) < 0.3) cam.goal = null;
+        if (Math.hypot(cam.tx - cam.goal[0], cam.tz - cam.goal[1]) < 0.3 && (!cam.goal[2] || Math.abs(cam.dist - cam.goal[2]) < 0.25)) {
+            cam.tx = cam.goal[0]; cam.tz = cam.goal[1]; if (cam.goal[2]) cam.dist = cam.goal[2]; cam.goal = null;
+        }
     }
+    suggestTick(dt);
     miniTick(dt);
     alertTick(dt);
     cineTick(dt);
@@ -5745,7 +8264,6 @@ function animate(dt) {
     ringsTick(); teamRingsTick();
     introTick(dt);
 }
-const ruins = [];
 addEventListener('resize', () => { renderer.setSize(innerWidth, innerHeight); camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); });
 camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix();
 placeCamera();
@@ -5774,6 +8292,7 @@ const INTRO = [
 const INTRO_LINES = [[1.2, 'in1'], [5.2, 'in2'], [9.6, 'in3']];
 let intro = null;
 function introWanted() {
+    if(ISOLATED_LARGE)return false;
     if (QB || RAID || q.has('auto') || q.has('nointro')) return false;
     try { if (sessionStorage.getItem('resume') || sessionStorage.getItem('introSeen')) return false; } catch (e) { return false; }
     return true;
@@ -5782,7 +8301,6 @@ let introFrames = 0;
 function startIntro() {
     try { sessionStorage.setItem('introSeen', '1'); } catch (e) { /* storage off */ }
     audio();
-    adBanner(false);
     document.body.classList.add('intro');
     $('intro-tap').classList.add('gone');
     // the column: horsemen in front, spearmen and archers behind, marching east along the valley
@@ -5853,24 +8371,28 @@ if (introWanted()) {
 }
 else { $('intro').remove(); if (!arriving && !(QB || q.has('auto')) && firstTimeTraining()) { /* off to the lesson */ } else if (!arriving) $('start').classList.add('on'); }
 if (QB) document.body.classList.add('qbmode');
-if (q.has('auto') && !QB) begin(q.get('auto') === 'cr' ? 'cr' : 'ay');
-if (!QB && !q.has('auto')) { try { const cg = JSON.parse(sessionStorage.getItem('castlego') || 'null'); if (cg) { sessionStorage.removeItem('castlego'); castleMe = cg.me; castleFoe = cg.foe; castleMap = W.MAP; $('start').classList.remove('on'); withLoading(() => begin(null, cg.me, cg.foe)); } } catch (e) { /* a broken note */ } }
-if (QB) { try { const go = JSON.parse(sessionStorage.getItem('qbgo') || 'null'); if (!go) { $('start').classList.remove('on'); openArmyPick(); } if (go) { qbMe = go.me; qbFoes = go.foes; qbAlly = go.ally || 'ffa'; $('start').classList.remove('on'); beginQuick(); } } catch (e) { /* a broken note: the start card stays */ } }
+if(ISOLATED_LARGE){$('start').classList.remove('on');$('review-lab').hidden=false;}
+if (!ISOLATED_LARGE && !RECOVERY_VIEW && q.has('auto') && !QB) begin(q.get('auto') === 'cr' ? 'cr' : 'ay');
+if (!ISOLATED_LARGE && !ONCASTLE && !QB && !q.has('auto')) { try { const cg = JSON.parse(sessionStorage.getItem('castlego') || 'null'); if (cg) { sessionStorage.removeItem('castlego'); castleMe = cg.me; castleFoe = cg.foe; castleMap = W.MAP; $('start').classList.remove('on'); withLoading(() => begin(null, cg.me, cg.foe)); } } catch (e) { /* a broken note */ } }
+if (QB) { try { const go = RESERVE_ONLY ? null : JSON.parse(sessionStorage.getItem('qbgo') || 'null'); if (!go) { $('start').classList.remove('on'); openArmyPick(); } if (go) { qbMe = go.me; qbFoes = go.foes; qbAlly = go.ally || 'ffa'; $('start').classList.remove('on'); beginQuick(); } } catch (e) { /* a broken note: the start card stays */ } }
 else if (RAID) {
     let r = null; try { r = JSON.parse(sessionStorage.getItem('raid') || 'null'); } catch (e) { r = null; }
     if (r && r.data) { try { sessionStorage.removeItem('raid'); } catch (e) { /* storage off */ } withLoading(() => raidBegin(r)); }
     else { const u = new URL(location.href); u.search = ''; location.replace(u.href); }
 }
-else { let r = null; try { r = sessionStorage.getItem('resume'); sessionStorage.removeItem('resume'); } catch (e) { /* storage may be off */ } if (r) { const sv = savedGame(); if (sv) loadGame(sv); } }
-try { if (sessionStorage.getItem('openOnline') && !QB && !RAID) { sessionStorage.removeItem('openOnline'); setTimeout(openOnline, 0); } } catch (e) { /* storage off */ }
+else if(!ISOLATED_LARGE&&!RECOVERY_VIEW){ let r = null; try { r = sessionStorage.getItem('resume'); sessionStorage.removeItem('resume'); } catch (e) { /* storage may be off */ } if (r) { const sv = savedGame(); if (sv) withLoading(() => loadGame(sv)); } }
+try { if (!ISOLATED_LARGE && sessionStorage.getItem('openOnline') && !QB && !RAID) { sessionStorage.removeItem('openOnline'); setTimeout(openOnline, 0); } } catch (e) { /* storage off */ }
 
 // a test hook: lets a script look at the state and step the clock
-window.__game = { animate, camera, startFerry, loadShip, sailShip, unloadShip, cineOn, get rally() { return rally; }, get cine() { return cine; }, filmT: () => (FILM ? FILM.t : -1), filmSkip: (s) => { if (FILM) FILM.t += s; }, continueWar, renderer, scene, troopPortrait, TROOPS, upgrade, castleFalls, S, cam, begin, simulate, order, train, addSoldier, addMachine, useAbility, startPlace, commitPlace, placeProblem, addBuilding, findSpot, W, frameOnce: () => { animate(0.016); placeCamera(); renderer.render(scene, camera); } };
+window.__game = { saveGame, passFor, animate, camera, startFerry, loadShip, sailShip, unloadShip, cineOn, get rally() { return rally; }, get cine() { return cine; }, filmT: () => (FILM ? FILM.t : -1), filmSkip: (s) => { if (FILM) FILM.t += s; }, continueWar, renderer, scene, troopPortrait, TROOPS, reserveQA: (location.hostname === '127.0.0.1' && q.has('qa')) ? { qbRaise, reserveTick, kill, hurt, step: (dt) => { pathFrame = true; simulate(dt); }, occupied: reservePoint, bridgePlan, defenseCoach: { go: () => { startCoach(true); goalI=GOALS.findIndex(x=>x.key==='g9'); tickGoal(); }, preview: () => placing && ({kind:placing.kind,spots:placing.spots?.map(x=>x.slice()),chain:!!placing.chain}), hint:coachDefenseSpot }, grove: { step: tickGrove, eligible: groveEligible, closed: groveClosed, fell(t) { t.alive = false; forest.userData.fell(t); W.flags[t.k] &= ~W.F_TREE; } }, removeBuilding } : null, upgrade, castleFalls, S, cam, begin, simulate, order, train, addSoldier, addMachine, useAbility, startPlace, commitPlace, placeProblem, addBuilding, findSpot, W, frameOnce: () => { animate(0.016); placeCamera(); renderer.render(scene, camera); } };
 
 // ---- news from the online world when the game opens, and the phone's reminders
 (async () => {
+    if(ISOLATED_LARGE||RECOVERY_VIEW)return;
     const p = ON.profile();
-    try { if (window.AndroidNotify) window.AndroidNotify.setup(p ? p.id : '', JSON.stringify({ title: L('ntTitle'), attacked: L('ntAttacked'), held: L('ntHeld'), daily: [L('ntDaily1'), L('ntDaily2'), L('ntDaily3'), L('ntDaily4')] })); } catch (e) { /* an old app */ }
+    if (RESERVE_ONLY) return;
+    updateStorySettings();
+    try { if (window.AndroidNotify) window.AndroidNotify.setup(p ? p.id : '', JSON.stringify({ title: L('ntTitle'), attacked: L('ntAttacked'), held: L('ntHeld') })); } catch (e) { /* an old app */ }
     if (!p) return;
     const m = await ON.me().catch(e => { if (e.httpStatus === 404 && e.message === 'no such player') ON.forgetDeleted(p.id); return null; }); if (!m || !m.attacks) return;
     let seen = 0; try { seen = +localStorage.getItem('saladin-att-seen') || 0; } catch (e) { /* storage off */ }
@@ -5885,12 +8407,32 @@ $('mm-train').onclick = () => { audio(); try { sessionStorage.setItem('introSeen
 try { if (localStorage.getItem('saladin-train-1')) $('mm-train-sub').textContent = L('mmTrainCont'); } catch (e) { /* storage off */ }
 if (ONCASTLE) {
     document.body.classList.add('oncastle');
-    const pr = ON.profile();
-    $('trainbadge').textContent = pr && pr.ready ? L('ocBadgeWar') : L('ocBadgeBuild');
-    const sv = savedGame();
-    $('start').classList.remove('on');
-    if (sv && sv.sides) withLoading(() => loadGame(sv));
-    else { const sv1 = (() => { try { return JSON.parse(localStorage.getItem('saladin-save-1') || 'null'); } catch (e) { return null; } })(); begin(sv1 && sv1.sides && sv1.sides[0].style === 'cr' ? 'cr' : (chosen === 'cr' ? 'cr' : 'ay')); }
+    const p=ON.profile();
+    $('trainbadge').textContent=p&&p.ready?L('ocBadgeWar'):L('ocBadgeBuild');
+    $('start').classList.remove('on');showLoading();
+    const userRequested=sessionStorage.getItem('castle-guard-user-open')==='1'; sessionStorage.removeItem('castle-guard-user-open');
+    if(RECOVERY_VIEW){
+        const kind=q.get('recovery-draft'),key=draftKey(p?.id,kind),data=key?readRecoveryDraft(p.id,kind):null;
+        if(!data||recoveryMap(data.map)!==W.MAP)guardReturn('recovery-draft-unavailable');
+        else{
+            SAVE_KEY=key;guardOwnerReady=true;
+            $('trainbadge').textContent=LANG==='ar'?'مسودة استرداد على الجهاز فقط، مش للنشر.':'Recovery draft on this device only. Not published.';
+            $('p-save').textContent=LANG==='ar'?'احفظ المسودة على الجهاز':'Save recovery draft on this device';
+            withLoading(()=>loadGame(data));
+        }
+    }else if(!userRequested)guardReturn('reenter');
+    else castleGuard.open(p).then(result=>{
+        if(result.kind!=='ready'){guardReturn(result.kind==='conflict'?'conflict-'+(result.reason||'different'):result.kind);return;}
+
+        guardOwnerReady=true;
+        guardLegacyMode=result.legacy===true;
+        if (guardLegacyMode) {
+            $('trainbadge').textContent=LANG==='ar'?'القلعة أونلاين: النشر يدوي. النسخ القديمة تقدر تغيّر القلعة المنشورة.':'Online castle: publish manually. Older clients can still change the published castle.';
+            $('p-save').textContent=LANG==='ar'?'احفظ وانشر القلعة':'Save and publish castle';
+        }
+        if(result.save?.sides)withLoading(()=>loadGame(result.save));
+        else withLoading(()=>{begin(chosen==='cr'?'cr':'ay');});
+    },()=>guardReturn('offline'));
 }
 if (TRAIN) {
     document.body.classList.add('trainmode');
@@ -5903,7 +8445,7 @@ if (TRAIN) {
 // ---- live: every half minute the game says it is here; an attack on his castle that starts now is told at once
 let liveSeen = 0; try { liveSeen = +localStorage.getItem('saladin-live-seen') || 0; } catch (e) { /* storage off */ }
 async function livePing() {
-    if (!ON.profile() || RAID || QB) return null;
+    if (ISOLATED_LARGE||RECOVERY_VIEW||!ON.profile() || RAID || QB) return null;
     let r = null; try { r = await ON.ping(); } catch (e) { return null; }
     const fresh = (r && r.incoming || []).filter(a => a.started > liveSeen);
     if (fresh.length) {
