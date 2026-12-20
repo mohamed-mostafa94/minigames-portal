@@ -18,6 +18,8 @@
       var box = boxes[i];
       var el = box.firstElementChild;
       if (!el || !el.id || box.getAttribute('data-done') === '1') continue;
+      /* a phone-only band asks for nothing on a computer (20 Dec) */
+      if (box.closest('.hd-wrap') && !window.matchMedia('(max-width:720px)').matches) continue;
       box.setAttribute('data-done', '1');
       box.__pgAskedAt = Date.now();
       /* the slot is display:none until it holds an ad (.pg-ad:has(>div:empty)), and an ad cannot be

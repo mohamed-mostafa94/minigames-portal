@@ -365,3 +365,11 @@ html[dir=rtl] .stage[data-portrait="1"] .st-frame iframe{transform:translateX(-5
 }
 .st-grip{position:absolute;z-index:3;top:0;bottom:0;right:0;width:22px;touch-action:pan-y;background:linear-gradient(90deg,transparent,rgba(0,0,0,.28))}
 .st-grip::after{content:"";position:absolute;top:50%;left:50%;width:5px;height:56px;margin:-28px 0 0 -2.5px;border-radius:3px;background:rgba(255,255,255,.75);box-shadow:0 0 0 1px rgba(0,0,0,.25)}
+
+/* the header banner above the header: 728x90 on a wide screen, 320x50 on a phone (the old build's own sizes) */
+.pg-ad-hd{max-width:728px;min-height:90px;margin:16px auto 18px}
+.pg-ad-hd>div{min-height:90px;width:100%}
+@media (max-width:720px){.pg-ad-hd{max-width:320px;min-height:50px;margin:12px auto}.pg-ad-hd>div{min-height:50px}}
+/* the game page's header banner is a phone band only: on a computer the page has no header ad */
+.hd-wrap{display:none}
+@media (max-width:720px){.hd-wrap{display:block}.hd-ad{max-width:320px;min-height:50px;margin:12px auto}.hd-ad>div{min-height:50px;width:320px}}
