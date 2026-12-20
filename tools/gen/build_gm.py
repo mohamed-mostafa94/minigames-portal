@@ -41,6 +41,23 @@ def poster_px(slug):
 #   --gar / --garr / --garp  aspect ratio for the frame
 #   --gpos / --gposr         poster crop ratio
 SPECS = {
+    "rope-chef-cut-and-cook": dict(
+        title="Rope Chef",
+        alt="rope chef",
+        category=("Puzzle & Brain", "ألغاز وذكاء", "Réflexion"),
+        embed="https://html5.gamemonetize.co/0yuepzc11uav54ju65dhiy7rahfkxr7w/",
+        w=1280, h=720,
+        fig=("Rope Chef dish 2, Poached Chicken: a chicken swinging on a brown rope from a peg above a dark pot of steaming orange broth, Nibbs the chef in a white toque sitting beside the pot, five red hearts and the dish name with its target icon along the top, a scissors counter reading x1 and a timer at the top right, a ghost 1 badge under it, and Singapore Hawker, 2. Swing Low, Sweet Chicken named at the top left",
+             "Rope Chef الطبق الثاني، Poached Chicken: فرخة بتتمرجح على حبل بني من مسمار فوق حلّة غامقة فيها شوربة برتقالية بتطلّع بخار، ونِبس الشيف بقبعة بيضا قاعد جنب الحلّة، وفوق على الطول خمس قلوب حمرا واسم الطبق مع أيقونة هدفه، وعدّاد مقص ×1 وتايمر فوق يمين، وبادج ghost 1 تحته، ومكتوب فوق شمال Singapore Hawker و2. Swing Low, Sweet Chicken",
+             "Rope Chef, plat 2, Poached Chicken : un poulet qui se balance au bout d'une corde brune partant d'un piton au-dessus d'une marmite sombre au bouillon orange fumant, Nibbs le chef en toque blanche assis à côté, cinq cœurs rouges et le nom du plat avec l'icône de sa cible sur le bord supérieur, un compteur de ciseaux ×1 et un chrono en haut à droite, un badge ghost 1 en dessous, et Singapore Hawker, 2. Swing Low, Sweet Chicken en haut à gauche"),
+        poster=(1280, 720),
+        genre_en="Puzzle & Brain",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – mobile and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – mobile et ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Mouse or finger", "فأرة أو إصبع", "Souris ou doigt"),
+        control2=("Click the rope to cut it", "اضغط على الحبل لقطعه", "Cliquez sur la corde pour la couper"),
+    ),
     "save-the-pets": dict(
         title="Save the Pets",
         alt="save the pets",

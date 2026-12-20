@@ -12607,6 +12607,24 @@
     "ar": "Save the Pets",
     "fr": "Save the Pets"
    }
+  },
+  {
+   "slug": "rope-chef-cut-and-cook",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Rope Chef online, play Rope Chef free, no download",
+    "ar": "Rope Chef عبر الإنترنت، العب Rope Chef مجاناً وبدون تحميل",
+    "fr": "Rope Chef en ligne, jouez à Rope Chef gratuit, sans téléchargement"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Rope Chef",
+    "ar": "Rope Chef",
+    "fr": "Rope Chef"
+   }
   }
  ]
 }

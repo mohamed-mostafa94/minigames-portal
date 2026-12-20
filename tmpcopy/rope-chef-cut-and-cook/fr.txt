@@ -1,0 +1,32 @@
+==TITLE
+Rope Chef - Jouez gratuitement en ligne
+==DESC
+Jouez à Rope Chef gratuitement en ligne, sans téléchargement. Coupez la corde au bon moment pour que l'ingrédient tombe dans la marmite, puis lisez la carte de score.
+==LEDE
+Un ingrédient pend au bout d'une corde au-dessus d'une marmite. Un clic coupe la corde, et le balancement décide si le plat tombe juste.
+==ALT
+rope chef
+==ARTICLE
+<h2 class="sec">Ce qu'est Rope Chef</h2>
+<p>Rope Chef est un jeu de timing à une seule commande. Un ingrédient pend au bout d'une corde au-dessus d'une marmite, et il faut couper la corde au moment qui l'y fait tomber. Il n'y a rien à diriger et rien à courir : un clic sur la corde, puis on regarde ce que le balancement et la gravité font du reste.</p>
+<h2 class="sec">L'écran de l'image</h2>
+<p>La zone de jeu est un panneau vertical sur un fond pêche quadrillé. Une corde brune part d'un piton en haut et descend vers l'ingrédient, ici un poulet qui se balance au bout. Sur le bord supérieur : cinq cœurs rouges, le nom du plat avec l'icône de sa cible, un compteur de ciseaux affichant ×1, un chrono et un petit badge « ghost 1 ». Sous le panneau, une marmite sombre au bouillon orange fume, et Nibbs le chef, une boule de pâte avec une toque blanche, est assis à côté. En haut à gauche, l'étape est nommée : Singapore Hawker, 1. Rice to Meet You.</p>
+<h2 class="sec">Comment se fait un plat</h2>
+<p>On clique sur la corde et elle est coupée. L'ingrédient tombe, et s'il atterrit dans la marmite le plat est fait. Au premier plat, Steamed Rice, une boule de riz pendait droit au-dessus de la marmite et un seul clic l'a fait tomber : l'icône de la cible a pris une coche verte, le compteur de ciseaux est passé de ×1 à ×0, et une carte a recouvert la zone de jeu.</p>
+<h2 class="sec">La carte après un plat</h2>
+<p>La carte affiche Steamed Rice done! avec un petit tableau : deux étoiles sur trois, Time 9.1s / par 4s, Cuts to spare 0 et Total stars ★2 +2. En dessous, une ligne indique 1/4 grab every spice star in the hawker centre, et trois boutons attendent : Next dish en vert, Replay for stars en orange et World map en brun.</p>
+<p>Cette carte est ce que le jeu dit le plus clairement de son score : un plat a un temps de référence, les coupes restantes sont comptées, et les étoiles valent le retour, ce qui est le rôle du bouton orange.</p>
+<h2 class="sec">Le deuxième plat</h2>
+<p>Next dish a chargé Poached Chicken, numéro 2. Swing Low, Sweet Chicken. Cette fois le poulet se balance au bout de la corde au lieu de pendre immobile : la coupe doit venir en fin de balancement, pas n'importe quand. Le compteur de ciseaux était revenu à ×1 et les cœurs toujours à cinq.</p>
+<h2 class="sec">Ce que l'écran garde</h2>
+<p>Trois compteurs traversent chaque plat : les cinq cœurs en haut à gauche, les ciseaux en haut à droite et le chrono. L'écran de titre porte aussi le compte du jeu lui-même : 14 cuisines et 50 plats, avec le nom de Nibbs le chef en dessous.</p>
+<p>Deux choses à l'écran ne sont pas expliquées par les deux premiers plats, et cette page ne les explique pas non plus : ce qui retire un cœur, et ce que compte le badge ghost 1.</p>
+<h2 class="sec">Sur téléphone et sur ordinateur</h2>
+<p>Le jeu est construit en 1280 par 720, un cadre horizontal. Il a été joué ici à la souris, où un clic suffit à tout l'input du jeu. Un doigt sur un téléphone fait le même tap unique, mais la version tactile n'a pas été testée pour cette page.</p>
+<h2 class="sec">Pour qui</h2>
+<p>Un petit jeu rapide autour d'un seul clic bien placé, avec une carte de score qui donne envie de refaire le même plat. Un plat dure quelques secondes, donc il tient dans une pause, et les étoiles lui donnent plus de profondeur que sa commande unique ne le laisse croire. Si vous voulez bouger, viser ou explorer, il n'y a rien de tout cela : le jeu entier est le moment où on lâche la corde.</p>
+==FAQ
+<details><summary>Rope Chef est-il gratuit ?</summary><p>Oui. Rope Chef est gratuit, tourne dans le navigateur et ne demande ni téléchargement ni inscription.</p></details>
+<details><summary>Comment jouer ?</summary><p>Cliquez sur la corde pour la couper. L'ingrédient tombe, et le plat est fait s'il atterrit dans la marmite.</p></details>
+<details><summary>À quoi servent les étoiles ?</summary><p>La carte après chaque plat montre jusqu'à trois étoiles, le temps face au temps de référence et les coupes restantes. Replay for stars sur la même carte permet de revenir au plat pour un meilleur score.</p></details>
+<details><summary>Fonctionne-t-il sur téléphone ?</summary><p>Le jeu est construit en 1280 par 720, un cadre horizontal. Il a été joué à la souris pour cette page, et la version tactile n'a pas été testée.</p></details>

@@ -1,0 +1,32 @@
+==TITLE
+Rope Chef - Play Rope Chef Free Online
+==DESC
+Play Rope Chef online for free, no download. Cut the rope at the right moment so the ingredient lands in the pot, then read the card the game gives you.
+==LEDE
+An ingredient hangs from a rope above a pot. One click cuts the rope, and the swing decides whether the dish lands.
+==ALT
+rope chef
+==ARTICLE
+<h2 class="sec">What Rope Chef is</h2>
+<p>Rope Chef is a timing game with one control. An ingredient hangs from a rope above a pot, and your job is to cut the rope at the moment that drops it in. There is nothing to steer and nothing to run: one click on the rope, and then you watch what the swing and gravity do with it.</p>
+<h2 class="sec">The screen in the frame</h2>
+<p>The play area is a tall panel on a peach background with a faint grid. A brown rope runs from a peg at the top down to the ingredient, which in this frame is a chicken swinging on the end of it. Along the top edge sit five red hearts, the dish name with its target icon, a scissors counter reading x1, a timer, and a small badge reading ghost 1. Under the panel a dark pot of orange broth steams, and Nibbs the chef, a round dumpling in a white toque, sits beside it. The top left names the stop: Singapore Hawker, 1. Rice to Meet You.</p>
+<h2 class="sec">How a dish works</h2>
+<p>Click the rope and it is cut. The ingredient drops, and if it lands in the pot the dish is done. On the first dish, Steamed Rice, a ball of rice hung straight down over the pot and one click dropped it in: the target icon at the top took a green check, the scissors counter went from x1 to x0, and a card covered the play area.</p>
+<h2 class="sec">The card after a dish</h2>
+<p>The card reads Steamed Rice done! and gives the score in a small table: two of the three stars, Time 9.1s / par 4s, Cuts to spare 0, and Total stars 2 +2. Under it a line reads 1/4 grab every spice star in the hawker centre, and three buttons wait: Next dish in green, Replay for stars in orange, and World map in brown.</p>
+<p>That card is the clearest statement of what the game scores. A dish has a par time, the cuts you have left are counted, and the stars are worth going back for, which is what the orange button is for.</p>
+<h2 class="sec">The second dish</h2>
+<p>Next dish loaded Poached Chicken, numbered 2. Swing Low, Sweet Chicken. This time the chicken swings on the rope instead of hanging still, so the cut has to come at the end of a swing rather than whenever you like. The scissors counter was back to x1 and the hearts were still five.</p>
+<h2 class="sec">What the screen keeps</h2>
+<p>Three counters run through every dish: the five hearts at the top left, the scissors at the top right, and the timer. The title screen also carries the game's own count of its content: 14 cuisines and 50 dishes, with Nibbs the chef named underneath.</p>
+<p>Two things on the screen are not explained by the first two dishes, and this page does not explain them either: what takes a heart, and what the ghost 1 badge counts.</p>
+<h2 class="sec">On a phone and on a desktop</h2>
+<p>The game is built at 1280 by 720, a landscape frame. It was played here with a mouse, where a click is all the input the game needs. A finger on a phone makes the same single tap, though the touch build was not tested for this page.</p>
+<h2 class="sec">Who it suits</h2>
+<p>This is a small, quick game about one well-timed click, with a score card that gives you a reason to try the same dish again. A dish takes seconds, so it fits a short break, and the stars give it more depth than the single control suggests. If you want to move, aim or explore, there is none of that here: the whole game is the moment you let go.</p>
+==FAQ
+<details><summary>Is Rope Chef free to play?</summary><p>Yes. Rope Chef is free, runs in your browser and needs no download or sign-up.</p></details>
+<details><summary>How do I play?</summary><p>Click the rope to cut it. The ingredient falls, and the dish is done if it lands in the pot.</p></details>
+<details><summary>What are the stars for?</summary><p>The card after a dish shows up to three stars, the time against par, and the cuts you had to spare. Replay for stars on the same card lets you go back for a better score.</p></details>
+<details><summary>Does it work on a phone?</summary><p>The game is built at 1280 by 720, a landscape frame. It was played with a mouse for this page, and the touch build was not tested.</p></details>
