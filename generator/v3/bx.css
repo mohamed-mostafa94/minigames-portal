@@ -113,7 +113,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 @media (min-width:1440px){.gl{grid-template-columns:minmax(0,1fr) 250px 300px}.gl-ad{display:flex;flex-direction:column;gap:14px;position:sticky;top:130px}}
 .side-g{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .side-g .cd-t{font-size:12px}
-.ad{display:grid;place-items:center;border-radius:var(--rs);background:color-mix(in srgb,var(--card) 60%,transparent);border:1px dashed var(--line);overflow:hidden}
+.ad{display:grid;place-items:center;border-radius:var(--rs);background:transparent;border:0;overflow:hidden}
 .ad-r{width:300px;min-height:250px}
 .ad-sky{width:300px;min-height:600px}
 .ad-1{min-height:250px;margin-top:14px}
