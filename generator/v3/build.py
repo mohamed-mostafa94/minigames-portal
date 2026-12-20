@@ -335,7 +335,7 @@ def head(l, *, title, desc, canonical_path, alt_paths, extra_head='', og_image=N
         return f'<!doctype html><html lang="{l}" dir="{"rtl" if l == "ar" else "ltr"}"><head>{common}{keep}<meta name="twitter:card" content="summary_large_image">{css}{keep_site}{boot}{extra_head}</head>'
     alts = ''.join(f'<link rel="alternate" hreflang="{x}" href="{SITE}/{PRE[x]}{alt_paths}">' for x in LANGS) + \
            f'<link rel="alternate" hreflang="x-default" href="{SITE}/{alt_paths}">'
-    og = og_image or f'{SITE}/assets/og-home.jpg'
+    og = og_image or f'{SITE}/assets/og/home.jpg'
     return (f'<!doctype html><html lang="{l}" dir="{"rtl" if l == "ar" else "ltr"}"><head>{common}'
             f'<title>{esc(title)}</title><meta name="description" content="{esc(desc)}">'
             f'<link rel="canonical" href="{SITE}/{canonical_path}">{alts}'
@@ -345,7 +345,10 @@ def head(l, *, title, desc, canonical_path, alt_paths, extra_head='', og_image=N
 
 
 def header(l, alt_path, active=''):
-    langs = ''.join(f'<a href="/{PRE[x]}{alt_path}" hreflang="{x}" lang="{x}"{" aria-current=\"true\"" if x == l else ""}>{T["lang_short"][x]}</a>' for x in LANGS)
+    # python3.10 on this box cannot parse a backslash inside an f-string expression (3.12 can),
+    # so this line is written with %-formatting instead. Same output, buildable here.
+    langs = ''.join('<a href="/%s%s" hreflang="%s" lang="%s"%s>%s</a>'
+                    % (PRE[x], alt_path, x, x, ' aria-current="true"' if x == l else '', T['lang_short'][x]) for x in LANGS)
     pills = ''.join(f'<a class="pill{" on" if active == c else ""}" href="{href(l, f"category/{c}/")}">{ico(c)}<span>{esc(CATDATA[c][l]["name"])}</span></a>' for c in CATS)
     return (f'<header class="hd"><div class="hd-in">'
             f'<a class="brand" href="{href(l)}" aria-label="Box Games"><img src="/assets/mark.v3.svg" width="32" height="32" alt=""><b>Box <span>Games</span></b></a>'
@@ -400,8 +403,9 @@ def logo(g):
 
 def card(l, g, lazy=True):
     name = gname(l, g)
+    lazy_attr = ' loading="lazy"' if lazy else ''   # python3.10 cannot hold a backslash inside an f-string expression
     return (f'<a class="cd" href="{href(l, "game/" + g["slug"] + "/")}" title="{esc(name)}">'
-            f'<span class="cd-im">{"<i class=" + chr(34) + "kb" + chr(34) + " title=" + chr(34) + esc(t(l, "pc_only")) + chr(34) + ">⌨</i>" if g["slug"] in PC else ""}<img src="{A(thumb(g))}" alt="{esc(name)}" width="480" height="360"{" loading=\"lazy\"" if lazy else ""} decoding="async"></span>'
+            f'<span class="cd-im">{"<i class=" + chr(34) + "kb" + chr(34) + " title=" + chr(34) + esc(t(l, "pc_only")) + chr(34) + ">⌨</i>" if g["slug"] in PC else ""}<img src="{A(thumb(g))}" alt="{esc(name)}" width="480" height="360"{lazy_attr} decoding="async"></span>'
             f'<span class="cd-t">{esc(name)}</span></a>')
 
 
@@ -567,8 +571,11 @@ def page_game(l, g, by_cat, games):
     prose = re.sub(r'((?:data-)?src=")(/assets/[^"]+)"', _fix_img, prose)
     prose = re.sub(r'src="(\.\./)+assets/', lambda m: f'src="{A("/assets/")}', prose)
     ctrl = fix_html(r.get('CTRL', ''))
-    body += (f'<article class="txt bx-fold game-txt"><h1>{esc(title)}</h1>{ctrl}{prose}'
-             f'<button type="button" class="bx-more" data-more="{esc(t(l, "read_more"))}" data-less="{esc(t(l, "read_less"))}">{esc(t(l, "read_more"))}</button></article></main>')
+    # 20 Dec 2026: the game header must not be cut at 330px, and the controls block belongs at the
+    # end of the content after the article, not between the title and it. The fold clipped the
+    # header at 330px (measured: header content 2804-16423px) so the reader got a title, a cut and
+    # a "Read more" button. Same order as tools/gen/fix_game_layout.py.
+    body += (f'<article class="txt game-txt"><h1>{esc(title)}</h1>{prose}{ctrl}</article></main>')
     h = head(l, title='', desc='', canonical_path='', alt_paths='', raw=r,
              extra_head=f'<link rel="preload" as="image" href="{A(logo(g))}" fetchpriority="high">')
     h = h.replace('<link rel="manifest" href="/site.webmanifest">', f'<link rel="manifest" href="/{PRE[l]}game/{g["slug"]}/app.webmanifest">')
@@ -805,6 +812,13 @@ def gate():
         if hdr_noidx: bad.append('_headers carries a site-wide noindex')
         if re.search(r'(?m)^Disallow:\s*/\s*$', rob): bad.append('robots.txt blocks the whole site')
         if maps < 1000: bad.append(f'sitemaps list only {maps} pages')
+    # 20 Dec 2026: a game page without a <figure> in its body shipped once (rope-chef-cut-and-cook):
+    # the three shots were uploaded and returned 200, but the article never referenced them, so the
+    # page had no screenshot at all. The in-game shot is a requirement, not decoration - fail the build.
+    gp = [p for p in pages if re.search(r'/(?:game|ar/game|fr/game)/[^/]+/index\.html$', p.as_posix())]
+    nofig = [p for p in gp if '<figure' not in p.read_text(encoding='utf-8', errors='ignore')]
+    if nofig:
+        bad.append(f'{len(nofig)} game pages carry no <figure>, e.g. {nofig[0].relative_to(OUT)}')
     print(('GATE ' + ('preview' if PREVIEW else 'production') + ': ') + ('OK' if not bad else 'FAILED: ' + '; '.join(bad)) + f'  ({maps} URLs in sitemaps)')
     if bad:
         sys.exit(1)
