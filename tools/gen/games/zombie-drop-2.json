@@ -1,50 +1,50 @@
 {
- "slug": "zombie-drop-2",
- "name": "Zombie Drop 2",
- "publisher": "GameMonetize",
- "category": "Puzzle",
- "platform": "Computer",
- "player_size": [
-  1280,
-  720
- ],
- "embed": "https://html5.gamemonetize.co/1vw7b9870yqbvqlay8ul0jvidy9gf25w/?gamedomain=https://boxgames.online/",
- "og_image": "https://boxgames.online/assets/shots/zombie-drop-2-1-v1.webp",
- "icon": {
-  "240": "/assets/icons/v2/zombie-drop-2-240.webp",
-  "120": "/assets/icons/v2/zombie-drop-2-120.webp"
- },
- "lede": {
-  "en": "The goal is written on the level: break the blocks, land on the metal platform, remove every block. One zombie, seven blocks, and gravity doing the rest.",
-  "ar": "الهدف مكتوب جوه المستوى: كسّر البلوكات، نزّل الزومبي على المنصة المعدنية، وشيل كل البلوكات. زومبي واحد، وسبع بلوكات، والجاذبية بتكمّل.",
-  "fr": "Le but est écrit sur le niveau : casser les blocs, poser le zombie sur la plateforme métallique, retirer tous les blocs. Un zombie, sept blocs, et la gravité fait le reste."
- },
- "controls": {
-  "en": [
-   "Mouse",
-   "Tap the blocks to break them; pause, home, restart and the level arrows are buttons on screen"
+  "slug": "zombie-drop-2",
+  "name": "Zombie Drop 2",
+  "publisher": "GameMonetize",
+  "category": "Puzzle",
+  "platform": "Computer",
+  "player_size": [
+    1280,
+    720
   ],
-  "ar": [
-   "الماوس",
-   "دوس على البلوكات عشان تتكسر؛ والإيقاف والرئيسية والإعادة وأسهم المستوى أزرار على الشاشة"
-  ],
-  "fr": [
-   "Souris",
-   "Tapez les blocs pour les casser ; pause, accueil, recommencer et les flèches de niveau sont des boutons à l'écran"
-  ]
- },
- "meta": {
-  "en": {
-   "title": "Zombie Drop 2 - Break the Blocks and Land the Zombie",
-   "description": "A cartoon zombie stands on a stack of crates above a metal platform. Tap the blocks away, keep him from dropping early, and finish the level. Free in the browser."
+  "embed": "https://html5.gamemonetize.co/1vw7b9870yqbvqlay8ul0jvidy9gf25w/?gamedomain=https://boxgames.online/",
+  "og_image": "https://boxgames.online/assets/shots/zombie-drop-2-1-v1.webp",
+  "icon": {
+    "240": "/assets/icons/v2/zombie-drop-2-240.webp",
+    "120": "/assets/icons/v2/zombie-drop-2-120.webp"
   },
-  "ar": {
-   "title": "Zombie Drop 2: كسّر البلوكات ونزّل الزومبي",
-   "description": "زومبي كرتوني واقف على كوم بلوكات فوق منصة معدنية. كسّر البلوكات، خلّيه ينزل على المنصة، وخلّص المستوى. مجانية في المتصفح."
+  "lede": {
+    "en": "The goal is written on the level: break the blocks, land on the metal platform, remove every block. One zombie, seven blocks, and gravity doing the rest.",
+    "ar": "الهدف مكتوب داخل المستوى: حطّم المكعبات، وأنزل الزومبي على المنصة المعدنية، وأزل كل المكعبات. زومبي واحد، وسبعة مكعبات، والجاذبية تكمل الباقي.",
+    "fr": "Le but est écrit sur le niveau : casser les blocs, poser le zombie sur la plateforme métallique, retirer tous les blocs. Un zombie, sept blocs, et la gravité fait le reste."
   },
-  "fr": {
-   "title": "Zombie Drop 2 : casse les blocs et fais tomber le zombie",
-   "description": "Un zombie cartoon sur une pile de caisses au-dessus d'une plateforme métallique. Casse les blocs, fais-le descendre au bon endroit et termine le niveau."
+  "controls": {
+    "en": [
+      "Mouse",
+      "Tap the blocks to break them; pause, home, restart and the level arrows are buttons on screen"
+    ],
+    "ar": [
+      "الماوس",
+      "انقر على المكعبات لتحطيمها؛ والإيقاف والرئيسية والإعادة وأسهم المستوى أزرار على الشاشة"
+    ],
+    "fr": [
+      "Souris",
+      "Tapez les blocs pour les casser ; pause, accueil, recommencer et les flèches de niveau sont des boutons à l'écran"
+    ]
+  },
+  "meta": {
+    "en": {
+      "title": "Zombie Drop 2 - Break the Blocks and Land the Zombie",
+      "description": "A cartoon zombie stands on a stack of crates above a metal platform. Tap the blocks away, keep him from dropping early, and finish the level. Free in the browser."
+    },
+    "ar": {
+      "title": "Zombie Drop 2: حطّم المكعبات وأنزل الزومبي",
+      "description": "زومبي كرتوني يقف على كومة من المكعبات فوق منصة معدنية. حطّم المكعبات، وأنزله على المنصة، وأنهِ المستوى. اللعبة مجانية في المتصفح."
+    },
+    "fr": {
+      "title": "Zombie Drop 2 : casse les blocs et fais tomber le zombie",
+      "description": "Un zombie cartoon sur une pile de caisses au-dessus d'une plateforme métallique. Casse les blocs, fais-le descendre au bon endroit et termine le niveau."
+    }
   }
- }
 }

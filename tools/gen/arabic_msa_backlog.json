@@ -2595,6 +2595,23 @@
       "فيه": 2
     }
   },
+  "ar/game/rope-chef-cut-and-cook/index.html": {
+    "hard": {
+      "إزاي": 2,
+      "إيه": 4,
+      "اللي": 9,
+      "ده": 1,
+      "عايز": 2,
+      "عشان": 3,
+      "لسه": 1,
+      "مش": 4,
+      "مفيش": 4
+    },
+    "warn": {
+      "حاجة": 4,
+      "كمان": 2
+    }
+  },
   "ar/game/rotative-pipes-puzzle/index.html": {
     "hard": {},
     "warn": {
@@ -2636,6 +2653,12 @@
     "hard": {},
     "warn": {
       "يعني": 2
+    }
+  },
+  "ar/game/save-the-pets/index.html": {
+    "hard": {},
+    "warn": {
+      "فيه": 1
     }
   },
   "ar/game/save-the-planet/index.html": {
@@ -3491,22 +3514,10 @@
     }
   },
   "ar/game/zombie-drop-2/index.html": {
-    "hard": {
-      "إزاي": 1,
-      "إيه": 2,
-      "اللي": 13,
-      "ده": 1,
-      "عشان": 2,
-      "كده": 1,
-      "لسه": 1,
-      "مش": 3,
-      "مفيش": 1
-    },
+    "hard": {},
     "warn": {
-      "حاجة": 3,
-      "زي": 1,
-      "فيه": 3,
-      "كمان": 1
+      "فيه": 2,
+      "يعني": 1
     }
   },
   "ar/game/zombie-fortress-defense-empire/index.html": {
