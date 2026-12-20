@@ -172,8 +172,12 @@ def order():
 # from ORDER: the feed knows nothing about them and would file them wherever it likes, and the
 # other lanes keep re-applying this by hand to the rendered pages after each build. Stated once
 # here, a rebuild puts them back where they belong instead of undoing the last hand edit.
-OWN_LEAD = ["2048", "snake", "alnaji", "arrowmiz", "block-puzzle-2026", "snake-2026",
-            "box-games-sudoku", "box-games-jawahir"]
+# Mohamed, 20 Dec 2026: "لعبة صلاح الدين أهم لعبة في الألعاب، المفروض تبقى أول واحدة" -
+# so Saladin leads, then his other games in the order he gave: 2048, snake, sudoku, jawahir,
+# alnaji, arrowmiz, block-puzzle-2026. This is the default every list is built from, so a new
+# batch cannot push his games down again.
+OWN_LEAD = ["stronghold-saladin-online", "2048", "snake", "box-games-sudoku", "box-games-jawahir",
+            "alnaji", "arrowmiz", "block-puzzle-2026", "snake-2026"]
 ORDER = order()
 _lead = [g for _slug in OWN_LEAD for g in ORDER if g["slug"] == _slug]
 ORDER = _lead + [g for g in ORDER if g["slug"] not in OWN_LEAD]
