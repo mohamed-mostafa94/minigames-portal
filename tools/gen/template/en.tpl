@@ -118,7 +118,7 @@ if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded'
  --line:#25304A;--txt:#E8ECF5;--dim:#93A0B8;--mut:#93A0B8;--acc:#C6F94D;--onacc:#0A0A0B;--teal:#2DD4BF;
  --glass:var(--glass);color-scheme:dark}
 :root[data-theme="light"]{--bg1:#F4F5F7;--bg2:#FFFFFF;--bg:#F4F5F7;--card:#FFFFFF;--sf:#FFFFFF;
- --line:#DDE1E8;--txt:#15181D;--dim:#5A6270;--mut:#5A6270;--acc:#4C7A00;--onacc:#FFFFFF;--teal:#0F766E;color-scheme:light}</style><link rel="stylesheet" href="/assets/box-privacy.v1.css">
+ --line:#DDE1E8;--txt:#15181D;--dim:#5A6270;--mut:#5A6270;--acc:#4C7A00;--onacc:#FFFFFF;--teal:#0F766E;color-scheme:light}.hd-ad{display:none}@media (max-width:720px){.hd-ad{display:block;min-height:252px;margin:6px 0 10px}}</style><link rel="stylesheet" href="/assets/box-privacy.v1.css">
 <script src="/assets/box-privacy.v1.js" defer></script>
 </head>
 <body data-lang="en" data-ar="https://boxgames.online/ar/game/box-tower/" data-fr="https://boxgames.online/fr/game/box-tower/"><div class="b2-pageveil" aria-hidden="true"></div>
@@ -135,6 +135,7 @@ if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded'
     <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
   </a>
 </header>
+<div class="ad pg-ad ad-1 hd-ad" data-ad="banner_1"><div id="pgad-hd"></div></div>
 
 <nav class="crumbs" aria-label="breadcrumb">
   <a href="../../">Box Games</a> ‹ <a href="../../category/arcade/">Arcade</a> ‹ <span>Box Tower</span>
