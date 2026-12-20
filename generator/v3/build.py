@@ -168,7 +168,7 @@ def added_game(a):
             'CANONICAL': f'<link rel="canonical" href="{url}">', 'HREFLANG': alts,
             'OG_TITLE': f'<meta property="og:title" content="{html.escape(title, quote=True)}">',
             'OG_DESC': f'<meta property="og:description" content="{html.escape(desc, quote=True)}">',
-            'OG_URL': f'<meta property="og:url" content="{url}">', 'OG_IMAGE': f'<meta property="og:image" content="{html.escape(absu(share or cover or (a.get("icon") or "")), quote=True)}">',
+            'OG_URL': f'<meta property="og:url" content="{url}">', 'OG_IMAGE': f'<meta property="og:image" content="{html.escape(absu(_og_for(slug, share, cover, a)), quote=True)}">',
             'JSONLD': f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>',
             'H1': f'<h1>{html.escape(title)}</h1>',
             'FRAME': f'<iframe data-src="{html.escape(src, quote=True)}" data-gw="{a.get("w", 800)}" data-gh="{a.get("h", 600)}"></iframe>',
@@ -222,6 +222,14 @@ def _assets():
         return set('/' + str(p.relative_to(SRC)) for p in (SRC / 'assets').rglob('*') if p.is_file())
     return set('/' + x.strip() for x in open(_AL, encoding='utf-8')) if _AL.exists() else set()
 ASSETS = _assets()
+
+
+def _og_for(slug, share, cover, a):
+    """A game's own 1200x630 share card wins over a raw screenshot or the logo."""
+    card = f'/assets/og/{slug}.jpg'
+    if (SRC / card.lstrip('/')).exists():
+        return card
+    return share or cover or (a.get('icon') or '')
 
 
 def real_img(path, slug, kind):
@@ -904,6 +912,29 @@ def copy_repo():
     h.write_text(txt, encoding='utf-8')
 
 
+def og_cards():
+    """A game's own card at assets/og/<slug>.jpg is the picture its page shares."""
+    fixed = 0
+    for lang in LANGS:
+        for f in (OUT / PRE[lang] / 'game').glob('*/index.html'):
+            slug = f.parent.name
+            card = f'/assets/og/{slug}.jpg'
+            if not (SRC / card.lstrip('/')).exists():
+                continue
+            t = f.read_text(encoding='utf-8')
+            url = SITE + card
+            m = re.search(r'<meta property="og:image" content="([^"]*)">', t)
+            if m and m.group(1) == url:
+                continue
+            if m:
+                t = t[:m.start()] + f'<meta property="og:image" content="{url}">' + t[m.end():]
+            else:
+                t = t.replace('<meta name="twitter:card"', f'<meta property="og:image" content="{url}"><meta name="twitter:card"', 1)
+            f.write_text(t, encoding='utf-8')
+            fixed += 1
+    return fixed
+
+
 def gate():
     """The four surfaces Google reads, checked on the finished site: meta robots, X-Robots-Tag, robots.txt, sitemaps."""
     bad = []
@@ -1034,6 +1065,9 @@ def main():
     (OUT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
                                      + ''.join(f'<sitemap><loc>{SITE}/sitemap-{l}.xml</loc></sitemap>' for l in LANGS) + '</sitemapindex>', encoding='utf-8')
     (OUT / 'robots.txt').write_text('User-agent: *\nDisallow: /\n' if PREVIEW else f'User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: {SITE}/sitemap.xml\n', encoding='utf-8')
+    fixed = og_cards()
+    if fixed:
+        print('share cards: %d game pages point at their own 1200x630 card' % fixed)
     if SKIPPED:
         print('kept as they are in the repo (hand-made pages):', ', '.join(sorted(set(SKIPPED))))
     print(f'built {n} pages ({len(games)} games x {len(LANGS)} languages, {len(CATS)} categories){" [PREVIEW: noindex]" if PREVIEW else ""}')
