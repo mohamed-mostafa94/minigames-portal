@@ -96,6 +96,13 @@ passes() {
   else
     run_pass robots      no  python3 tools/gen/apply_robots.py
   fi
+
+  # 5. Card URLs carry their own content. /assets/*.webp is immutable for a year, so a
+  #    replaced card at a fixed path is invisible to every browser that already saw it
+  #    (Mohamed, 20 Dec 2026: three new cards, no visible change). Stamping the URL with
+  #    the file's sha1 makes a new file a new URL, and an unchanged file keeps its own.
+  #    Idempotent by construction: the stamp is the file's hash, not a counter.
+  run_pass cards       no  python3 tools/gen/stamp_card_versions.py
 }
 
 if [ "$VERIFY_ONLY" = "0" ]; then
