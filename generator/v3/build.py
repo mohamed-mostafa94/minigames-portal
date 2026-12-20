@@ -368,7 +368,7 @@ def footer(l):
             f'<p class="copy">© 2026 Box Games · boxgames.online</p></footer>'
             f'<div class="ins" id="ins" hidden><img src="/assets/mark.v3.svg" alt="" width="36" height="36"><p data-ios="{esc(t(l, "install_ios"))}">{esc(t(l, "install_site"))}</p>'
             f'<button type="button" class="abtn abtn-p" id="insy">{esc(t(l, "install"))}</button><button type="button" class="abtn" id="insn">{esc(t(l, "later"))}</button></div>'
-            f'<script src="/assets/bx.{ASSET_HASH["js"]}.js" defer></script><script src="/assets/pg-ads.v4.js" defer></script><script src="/assets/box-privacy.v1.js" defer></script></body></html>')
+            f'<script src="/assets/bx.{ASSET_HASH["js"]}.js" defer></script><script src="/assets/pg-ads.v3.js" defer></script><script src="/assets/box-privacy.v1.js" defer></script></body></html>')
 
 
 def short_name(n):
@@ -415,7 +415,7 @@ def row(l, title, gs, more=None, icon=None, lazy=True):
             f'<div class="rw-s">{cards}</div></section>')
 
 
-# where: (Playgama ad type, element id, size class read by pg-ads.v4.js)
+# where: (Playgama ad type, element id, size class read by pg-ads.v3.js)
 ADS = {'game': ('banner_1', 'pgad1', ''), 'list': ('banner_2', 'pgad2', ''),
        'side_l': ('banner_2', 'pgad-l', 'pg-ad-tall'), 'side_r': ('banner_3', 'pgad-r', 'pg-ad-sq'),
        'fs': ('banner_3', 'pgad-fs', 'pg-ad-sq')}
@@ -823,7 +823,7 @@ def main():
         b = (HERE / f).read_bytes()
         ASSET_HASH[k] = hashlib.sha1(b).hexdigest()[:8]
         (OUT / 'assets' / f'bx.{ASSET_HASH[k]}.{k}').write_bytes(b)
-    shutil.copy(HERE / 'pg-ads.v4.js', OUT / 'assets' / 'pg-ads.v4.js')
+    shutil.copy(HERE / 'pg-ads.v3.js', OUT / 'assets' / 'pg-ads.v3.js')
     shutil.copy(HERE / 'mark.v3.svg', OUT / 'assets' / 'mark.v3.svg')
     shutil.copy(HERE / 'sw.js', OUT / 'sw.js')
     (OUT / ADMIN_PATH).mkdir(exist_ok=True)
