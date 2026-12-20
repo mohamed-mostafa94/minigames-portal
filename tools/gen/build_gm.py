@@ -41,6 +41,23 @@ def poster_px(slug):
 #   --gar / --garr / --garp  aspect ratio for the frame
 #   --gpos / --gposr         poster crop ratio
 SPECS = {
+    "save-the-pets": dict(
+        title="Save the Pets",
+        alt="save the pets",
+        category=("Puzzle & Brain", "ألغاز وذكاء", "Réflexion"),
+        embed="https://html5.gamemonetize.co/r24jzargiki5u4t9a8e5pubeyfxvar59/",
+        w=540, h=960,
+        fig=("Save the Pets level 1: a heart-shaped pit cut into red brick with a strip of grass along its top edge, a cream and tan Shiba sitting at the bottom of the pit, a wooden hive hanging above and to the right, four bees in the air between the hive and the pit, a black barrier line drawn in the pit above the dog's head, a LEVEL 1 badge and a coin counter reading X0 along the top, a yellow pencil meter cut into three under the badge, three empty star slots, and a small alarm clock on the right reading 8",
+             "Save the Pets المرحلة 1: حفرة على شكل قلب مقطوعة في طوب أحمر وفوق حافتها شريط من العشب، وكلب شيبا بلون الكريم والبيج يجلس في قاع الحفرة، وخلية خشبية تتدلّى في الأعلى إلى اليمين، وأربع نحلات في الهواء بين الخلية والحفرة، وخط حاجز أسود مرسوم داخل الحفرة فوق رأس الكلب، وعلى طول الأعلى شارة LEVEL 1 وعدّاد عملات يقرأ X0، وتحتهما عدّاد قلم أصفر مقسوم إلى ثلاثة، وثلاثة مواضع نجوم فارغة، وعلى اليمين ساعة منبّه صغيرة على الرقم 8",
+             "Save the Pets niveau 1 : une fosse en forme de cœur creusée dans la brique rouge avec une frange d'herbe sur son bord, un shiba crème et fauve assis au fond, une ruche en bois suspendue en haut à droite, quatre abeilles en l'air entre la ruche et la fosse, un trait de barrière noir tracé dans la fosse au-dessus de la tête du chien, un badge LEVEL 1 et un compteur de pièces à X0 sur le bord supérieur, une jauge de crayon jaune coupée en trois sous le badge, trois emplacements d'étoiles vides, et un petit réveil à droite affichant 8"),
+        poster=(540, 960),
+        genre_en="Puzzle & Brain",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – mobile and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – mobile et ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Mouse or finger", "فأرة أو إصبع", "Souris ou doigt"),
+        control2=("Drag on the board to draw the barrier", "اسحب على اللوحة لرسم الحاجز", "Faites glisser sur le plateau pour tracer la barrière"),
+    ),
     "the-visitor": dict(
         title="The Visitor",
         alt="the visitor",

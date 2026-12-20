@@ -12589,6 +12589,24 @@
     "ar": "Road Chase: Zombie Shooter",
     "fr": "Road Chase: Zombie Shooter"
    }
+  },
+  {
+   "slug": "save-the-pets",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Save the Pets online, play Save the Pets free, no download",
+    "ar": "Save the Pets عبر الإنترنت، العب Save the Pets مجاناً وبدون تحميل",
+    "fr": "Save the Pets en ligne, jouez à Save the Pets gratuit, sans téléchargement"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Save the Pets",
+    "ar": "Save the Pets",
+    "fr": "Save the Pets"
+   }
   }
  ]
 }
