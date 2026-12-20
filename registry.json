@@ -25,16 +25,17 @@
    "category": "racing",
    "assigned_at": 1797523869,
    "backfilled": true,
-   "status": "available",
+   "status": "published",
    "assigned_to": null,
-   "tested_at": null,
+   "tested_at": "2026-12-20",
    "tested_by": null,
    "input": null,
-   "published_at": null,
+   "published_at": "2026-12-20T00:15:00+00:00",
    "reason": {
-    "date": "2026-12-17",
-    "reason": "New page from the 17 Dec racing batch. Held noindex until a play test shows the game rendering in the frame; there is no play evidence for it yet.",
-    "evidence": "Batch added 2026-12-17 through batch-A/batch-B; no play-test row with a screenshot exists for this slug in tools/gen/play_tests.json."
+    "date": "2026-12-20",
+    "reason": "Published after a real play test and a three-language article written from it, with three gameplay figures.",
+    "evidence": "tools/gen/play_tests.json tests['1-speed-click']; assets/shots/1-speed-click-2..4-v1.webp",
+    "recheck": ""
    },
    "note": null,
    "source": "gamemonetize"

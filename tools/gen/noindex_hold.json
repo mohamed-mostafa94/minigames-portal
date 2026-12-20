@@ -260,11 +260,6 @@
    "reason": "New page from the 17 Dec racing batch. Held noindex until a play test shows the game rendering in the frame; there is no play evidence for it yet.",
    "evidence": "Batch added 2026-12-17 through batch-A/batch-B; no play-test row with a screenshot exists for this slug in tools/gen/play_tests.json."
   },
-  "1-speed-click": {
-   "date": "2026-12-17",
-   "reason": "New page from the 17 Dec racing batch. Held noindex until a play test shows the game rendering in the frame; there is no play evidence for it yet.",
-   "evidence": "Batch added 2026-12-17 through batch-A/batch-B; no play-test row with a screenshot exists for this slug in tools/gen/play_tests.json."
-  },
   "hustle--drift-in-zil": {
    "date": "2026-12-17",
    "reason": "New page from the 17 Dec racing batch. Held noindex until a play test shows the game rendering in the frame; there is no play evidence for it yet.",
@@ -338,6 +333,11 @@
    "slug": "help-me-brain-tricky-story",
    "date": "2026-12-15",
    "decision": "The pink-garment stick figure is not a female character (Mohamed, through Main, 15 Dec 2026), so the women-in-art rule does not apply. Not a hold."
+  },
+  {
+   "slug": "1-speed-click",
+   "date": "2026-12-20",
+   "decision": "Released from the play-evidence hold: a real play test on the live site on 20 Dec 2026 shows the game running (record in tools/gen/play_tests.json, frames assets/shots/1-speed-click-2..4-v1.webp), and the article was rewritten in three languages from that run."
   }
  ],
  "sprunki-2c27-1": {
