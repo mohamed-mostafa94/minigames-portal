@@ -23,6 +23,8 @@ python3 tools/gen/fix_nodl_hreflang.py
 python3 tools/gen/move_list_prose.py
 python3 tools/gen/fix_fr_categorie_row.py
 python3 tools/gen/fix_footer_cards.py
+# Pages applies only the first 100 rules of _redirects; a rule past that line is dead.
+python3 tools/gen/check_redirects.py
 python3 tools/gen/make_sitemaps.py
 python3 tools/gen/sync_counts.py
 python3 tools/gen/sync_home_meta.py

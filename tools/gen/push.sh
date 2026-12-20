@@ -172,6 +172,14 @@ if ! python3 tools/gen/redirects_vs_pages.py; then
   exit 1
 fi
 
+# Main, 20 Dec 2026: Pages applies the first 100 rules of _redirects and silently drops the rest.
+# A 15-rule block pushed at 21:09 had only its first two rules apply, and the site said nothing.
+# This fails the push, not the deploy, so a rule that cannot apply never reaches the edge.
+if ! python3 tools/gen/check_redirects.py; then
+  echo "PUSH BLOCKED: _redirects has more rules than Pages will apply (see above)."
+  exit 1
+fi
+
 if ! python3 tools/gen/dup_gate.py --sources --changed; then
   echo "PUSH BLOCKED: two desk files carry the same sentence (see SRC-DUP above)."
   exit 1
