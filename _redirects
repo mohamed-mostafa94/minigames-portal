@@ -153,21 +153,37 @@
 /fr/game/your-obby-labyrinth* /fr/category/arcade/ 301
 # END GENERATED RETIRED GAME REDIRECTS
 
-# legacy paths 2026-12-20 (Main, before the AdSense review): the common old spellings answered 404
-# while the real page was one segment away. One 301 per path per language, wildcard so both the
-# bare and the trailing-slash form are covered.
-/privacy-policy* /privacy/ 301
-/terms-of-service* /terms/ 301
-/terms-of-use* /terms/ 301
-/about-us* /about/ 301
-/contact-us* /contact/ 301
-/ar/privacy-policy* /ar/privacy/ 301
-/ar/terms-of-service* /ar/terms/ 301
-/ar/terms-of-use* /ar/terms/ 301
-/ar/about-us* /ar/about/ 301
-/ar/contact-us* /ar/contact/ 301
-/fr/privacy-policy* /fr/privacy/ 301
-/fr/terms-of-service* /fr/terms/ 301
-/fr/terms-of-use* /fr/terms/ 301
-/fr/about-us* /fr/about/ 301
-/fr/contact-us* /fr/contact/ 301
+# legacy paths 2026-12-20 (Main, before the AdSense review): the old spellings answered 404 while the
+# real page sat one segment away. STATIC rules on purpose - Pages caps wildcard/placeholder rules at
+# 100 and this file already has 98 of them; static rules are exact paths with a 2,000 cap.
+# Both the bare and the trailing-slash form are listed because an exact rule matches only one.
+/privacy-policy /privacy/ 301
+/privacy-policy/ /privacy/ 301
+/terms-of-service /terms/ 301
+/terms-of-service/ /terms/ 301
+/terms-of-use /terms/ 301
+/terms-of-use/ /terms/ 301
+/about-us /about/ 301
+/about-us/ /about/ 301
+/contact-us /contact/ 301
+/contact-us/ /contact/ 301
+/ar/privacy-policy /ar/privacy/ 301
+/ar/privacy-policy/ /ar/privacy/ 301
+/ar/terms-of-service /ar/terms/ 301
+/ar/terms-of-service/ /ar/terms/ 301
+/ar/terms-of-use /ar/terms/ 301
+/ar/terms-of-use/ /ar/terms/ 301
+/ar/about-us /ar/about/ 301
+/ar/about-us/ /ar/about/ 301
+/ar/contact-us /ar/contact/ 301
+/ar/contact-us/ /ar/contact/ 301
+/fr/privacy-policy /fr/privacy/ 301
+/fr/privacy-policy/ /fr/privacy/ 301
+/fr/terms-of-service /fr/terms/ 301
+/fr/terms-of-service/ /fr/terms/ 301
+/fr/terms-of-use /fr/terms/ 301
+/fr/terms-of-use/ /fr/terms/ 301
+/fr/about-us /fr/about/ 301
+/fr/about-us/ /fr/about/ 301
+/fr/contact-us /fr/contact/ 301
+/fr/contact-us/ /fr/contact/ 301
