@@ -328,12 +328,12 @@ echo "PUSHED $(git rev-parse --short HEAD)"
 # sat in the index. A silent push and a finished one look identical from here; only the remote
 # can tell them apart.
 LOCAL_HEAD=$(git rev-parse HEAD)
-REMOTE_HEAD=$(git ls-remote "https://${U}:${P}@github.com/mohamed-mostafa94/minigames-portal.git" refs/heads/main | cut -f1)
+REMOTE_HEAD=$(git ls-remote "https://${U}:${P}@github.com/mohamed-mostafa94/minigames-portal.git" refs/heads/${BRANCH} | cut -f1)
 if [ "$LOCAL_HEAD" != "$REMOTE_HEAD" ]; then
   echo "PUSH NOT CONFIRMED: local HEAD $LOCAL_HEAD, remote $BRANCH ${REMOTE_HEAD:-<none>} - the push did not land."
   exit 1
 fi
-echo "PUSH CONFIRMED: remote main == HEAD ($(git rev-parse --short HEAD))"
+echo "PUSH CONFIRMED: remote ${BRANCH} == HEAD ($(git rev-parse --short HEAD))"
 
 # Main, 18 Dec 2026: the pre-push hook cannot be relied on - this environment runs git with
 # core.hooksPath=/dev/null, so a gate that only lives in .git/hooks protects nothing. The pushed

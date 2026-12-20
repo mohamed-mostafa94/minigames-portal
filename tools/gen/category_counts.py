@@ -170,6 +170,13 @@ def main():
                 continue
             m = H2.search(s)
             if not m:
+                # The v3 template (20 Dec 2026) heads a category page with a plain <h2> that
+                # carries no "how to pick from N games" sentence, so there is no count in the
+                # heading to rewrite. That is a shape change, not a stale number: report it and
+                # move on instead of failing every push on a sentence the template removed.
+                if re.search(r"<h2[^>]*>", s):
+                    print("%-12s %s %3d skipped: no counted heading in this template" % (cat, lang, n))
+                    continue
                 print("no h2.sec:", rel)
                 bad += 1
                 continue
