@@ -91,6 +91,28 @@ def ctrl_row(text, icon=None):
 GLEDE_DERIVED = []
 
 
+def dedupe_h2(prose, title, lang='en'):
+    """Stop the page title repeating itself. Measured 20 Dec 2026: 275 of 2049 game pages (en 98,
+    ar 79, fr 98) opened with the h1 and then an h2 inside the article that began with the same words,
+    so the reader saw the title twice. Strip the repeated words; keep the rest of the heading. English
+    and French headings start with a capital, Arabic is left exactly as authored (Mohamed, 20 Dec)."""
+    t = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', title or ''))).strip()
+    if not t:
+        return prose
+    m = re.search(r'<h2\b[^>]*>(.*?)</h2>', prose or '', re.S)
+    if not m:
+        return prose
+    head = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', m.group(1)))).strip()
+    if not head.lower().startswith(t.lower()):
+        return prose
+    rest = head[len(t):].lstrip(' :\u2014-\u2013\u060c').strip()
+    if lang in ('en', 'fr') and rest:
+        rest = rest[0].upper() + rest[1:]
+    if len(rest) >= 8:
+        return prose[:m.start()] + '<h2 class="sec">%s</h2>' % html.escape(rest) + prose[m.end():]
+    return prose[:m.start()] + prose[m.end():]
+
+
 def glede_of(r, prose):
     """The opening line, only when someone wrote one. Never derived (main, 20 Dec 2026)."""
     return (r.get('GLEDE') or '').strip()
@@ -605,6 +627,7 @@ def page_game(l, g, by_cat, games):
              f'<section class="rw rel"><div class="rw-h"><h2>{ico(c)}{esc(t(l, "more_like"))}</h2>'
              f'<a class="rw-more" href="{href(l, f"category/{c}/")}">{esc(t(l, "show_all"))}</a></div><div class="grid rel-g">{more}</div></section>')
     prose = fix_html(r.get('PROSE', ''))
+    prose = dedupe_h2(prose, title, l)
     def _fix_img(m):
         u = m.group(2)
         mm = re.match(r'/assets/(icons|shots|posters)/(?:v2/)?([a-z0-9-]+?)-(?:\d+)', u)
