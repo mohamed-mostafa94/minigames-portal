@@ -12097,6 +12097,48 @@
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": "Christmas game: Mohamed rejected Christmas games in his own voice message of 13 Dec 2026 01:38 (content policy rule 7).",
    "note": null
+  },
+  {
+   "slug": "save-the-pets",
+   "title": "Save the Pets",
+   "category": "puzzle",
+   "assigned_at": 1797758510,
+   "backfilled": false,
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": "2026-12-20",
+   "tested_by": null,
+   "input": null,
+   "published_at": "2026-12-20T09:00:00+00:00",
+   "reason": {
+    "date": "2026-12-20",
+    "reason": "Page built and live in three languages; three gameplay figures captured from the game itself and verified 200 on the preview.",
+    "evidence": "assets/shots/save-the-pets-1..3-v1.webp; /game/save-the-pets/ 200 on preview-rules-20261220",
+    "recheck": ""
+   },
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "rope-chef-cut-and-cook",
+   "title": "Rope Chef",
+   "category": "puzzle",
+   "assigned_at": 1797758510,
+   "backfilled": false,
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": "2026-12-20",
+   "tested_by": null,
+   "input": null,
+   "published_at": "2026-12-20T09:00:00+00:00",
+   "reason": {
+    "date": "2026-12-20",
+    "reason": "Page built and live in three languages; three gameplay figures captured from the game itself and verified 200 on the preview.",
+    "evidence": "assets/shots/rope-chef-cut-and-cook-1..3-v1.webp; /game/rope-chef-cut-and-cook/ 200 on preview-rules-20261220",
+    "recheck": ""
+   },
+   "note": null,
+   "source": "gamemonetize"
   }
  ]
 }

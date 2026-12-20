@@ -112,14 +112,22 @@ def card(slug, lang, prefix, ver):
 
 
 def grid_span(s, anchor):
-    at = s.index(anchor)
+    """The span of the grid that holds `anchor`, or None when this page does not have that anchor.
+
+    20 Dec 2026: this used to be `s.index(anchor)`, so one page whose markup had moved took the
+    whole run down with a bare ValueError that named neither the page nor the anchor. A page we
+    cannot place a card in is now reported and skipped; the other pages still get their cards.
+    """
+    at = s.find(anchor)
+    if at < 0:
+        return None
     open_at = s.rindex("<div", 0, at)
     depth, i = 0, open_at
     while True:
         nxt_o = s.find("<div", i + 1)
         nxt_c = s.find("</div>", i + 1)
         if nxt_c < 0:
-            raise SystemExit("unbalanced grid at %d" % open_at)
+            return None
         if 0 <= nxt_o < nxt_c:
             depth += 1
             i = nxt_o
@@ -176,7 +184,11 @@ def main(argv):
             # card is already there, and only checking the first form added it a second time.
             if ('%sgame/%s/"' % (prefix, slug)) in s or ('"%sgame/%s/"' % (prefix.lstrip('/'), slug)) in s:
                 continue
-            a, b = grid_span(s, anchor)
+            span = grid_span(s, anchor)
+            if not span:
+                print("   %-34s SKIPPED: anchor not found: %s" % (path, anchor[:70]))
+                continue
+            a, b = span
             p.write_text(s[:b] + card(slug, lang, prefix, ver) + s[b:], encoding="utf-8")
             touched.append(path)
         for lang in ("en", "ar", "fr"):
