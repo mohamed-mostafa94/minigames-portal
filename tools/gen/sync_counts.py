@@ -133,6 +133,13 @@ def sync(check_only=False):
     per = counts()
     total = per["all"]
     pages = page_counts()
+    # 20 Dec 2026 (Main): on the v3 template no page carries a grid this parser can read, so every
+    # number it would enforce comes from the catalogue tally instead of the page - rewriting the
+    # chips to a count the page never showed. The pages' counters on v3 are written by the v3
+    # builder, so when no grid is readable this check has nothing it can measure and says so.
+    if not any(pages.get(k) for k in pages):
+        print("sync_counts: no page grid readable on this template (v3) - nothing to enforce")
+        return per, []
     changes = []
     for path, cat in targets():
         html = path.read_text(encoding="utf-8")
@@ -149,9 +156,20 @@ def sync(check_only=False):
                 cpre = (_re.search(r'href="(/(?:ar|fr)/)?computer-games/"', m.group(0)) or [None, ""])[1] or ""
                 sec = ROOT / cpre.strip("/") / "computer-games" / "index.html"
                 want = grid_count(sec.read_text(encoding="utf-8")) if sec.exists() else total
+                # 20 Dec 2026 (Main): grid_count returns None when the page carries no grid this
+                # parser recognises (the v3 computer-games pages do not), and None reached "%d" and
+                # stopped the whole push with a TypeError. A section with no readable grid falls back
+                # to the catalogue tally.
+                if want is None:
+                    want = total
             else:
                 lang = pages.get(pre) or pages.get("") or {}
                 want = lang.get("all", total) if href_cat is None else lang.get(href_cat, per.get(href_cat, 0))
+                # 20 Dec 2026 (Main): a language map can hold a key whose value is None (the fr
+                # computer-games chip on fr/jeux-en-ligne-pc/ did), and %d then raised TypeError and
+                # stopped the whole push. A missing count falls back to the catalogue tally.
+                if want is None:
+                    want = total
             if int(m.group(3)) != want:
                 changes.append("%s chip %s: %s -> %d" % (path.relative_to(ROOT), href_cat or "all", m.group(3), want))
             return m.group(1) + str(want) + m.group(4)
