@@ -2,8 +2,7 @@
 # that slug. The page files stay (nothing deleted) and answer noindex; the URL goes straight to the
 # page that shows a working game. First in the file on purpose: it must never fall off the cap.
 /game/grass-cutting-puzzle* /game/lawn-mower-puzzle/ 301
-/ar/game/grass-cutting-puzzle* /ar/game/lawn-mower-puzzle/ 301
-/fr/game/grass-cutting-puzzle* /fr/game/lawn-mower-puzzle/ 301
+/:lang/game/grass-cutting-puzzle* /:lang/game/lawn-mower-puzzle/ 301
 # /popular/ and /new-games/ answered 404 to an outside audit on 13 December. The site has no
 # popularity ranking and no dated feed, so both spellings land on the full games list in the
 # visitor's own language rather than on an error page. Placed at the top of the file on purpose:
@@ -25,8 +24,7 @@
 /ar/game/8ball/ /ar/games/ 301
 /fr/game/8ball/ /fr/games/ 301
 /game/ran-and-jump-jumbo-runner* /game/ran-and-jump-jambo-runner/ 301
-/ar/game/ran-and-jump-jumbo-runner* /ar/game/ran-and-jump-jambo-runner/ 301
-/fr/game/ran-and-jump-jumbo-runner* /fr/game/ran-and-jump-jambo-runner/ 301
+/:lang/game/ran-and-jump-jumbo-runner* /:lang/game/ran-and-jump-jambo-runner/ 301
 /category/puzzle-brain* /category/puzzle/ 301
 /ar/category/puzzle-brain* /ar/category/puzzle/ 301
 /fr/category/puzzle-brain* /fr/category/puzzle/ 301
@@ -76,8 +74,7 @@
 # apart. Brick Breaker Classic Arcade Fun is the page that stays, so the duplicate's address
 # answers 301 in the visitor's own language instead of serving a second copy of the same game.
 /game/cartoon-bricks* /game/brick-breaker-classic-arcade-fun/ 301
-/ar/game/cartoon-bricks* /ar/game/brick-breaker-classic-arcade-fun/ 301
-/fr/game/cartoon-bricks* /fr/game/brick-breaker-classic-arcade-fun/ 301
+/:lang/game/cartoon-bricks* /:lang/game/brick-breaker-classic-arcade-fun/ 301
 # Join Pusher 3D never painted: two clean sessions, ninety seconds each, left an empty grey loader
 # bar. That is the game, so it comes off the site and its addresses point at the games list rather
 # than answering 404 to anything already linking to them.
@@ -114,14 +111,11 @@
 /ar/game/crazy-chicken-jump* /ar/game/grass-cutting-puzzle/ 301
 /fr/game/crazy-chicken-jump* /fr/game/grass-cutting-puzzle/ 301
 /game/chocolate-block* /game/candy-blocks-game/ 301
-/ar/game/chocolate-block* /ar/game/candy-blocks-game/ 301
-/fr/game/chocolate-block* /fr/game/candy-blocks-game/ 301
+/:lang/game/chocolate-block* /:lang/game/candy-blocks-game/ 301
 /game/clockhead* /game/clock-head/ 301
-/ar/game/clockhead* /ar/game/clock-head/ 301
-/fr/game/clockhead* /fr/game/clock-head/ 301
+/:lang/game/clockhead* /:lang/game/clock-head/ 301
 /game/jumperbot* /game/jumper-bot/ 301
-/ar/game/jumperbot* /ar/game/jumper-bot/ 301
-/fr/game/jumperbot* /fr/game/jumper-bot/ 301
+/:lang/game/jumperbot* /:lang/game/jumper-bot/ 301
 
 # Internal prototype and test trees are not pages of the site (Main, 16 Dec 2026 01:58): they
 # answer a 301 to the home page instead of a 200 with half-built markup. Explicit rules, because a
@@ -137,8 +131,7 @@
 
 # BEGIN GENERATED RETIRED GAME REDIRECTS
 /game/santa-runner-online* /category/arcade/ 301
-/ar/game/santa-runner-online* /ar/category/arcade/ 301
-/fr/game/santa-runner-online* /fr/category/arcade/ 301
+/:lang/game/santa-runner-online* /:lang/category/arcade/ 301
 /game/shadow-duel* /category/arcade/ 301
 /ar/game/shadow-duel* /ar/category/arcade/ 301
 /fr/game/shadow-duel* /fr/category/arcade/ 301
@@ -154,36 +147,15 @@
 # END GENERATED RETIRED GAME REDIRECTS
 
 # legacy paths 2026-12-20 (Main, before the AdSense review): the old spellings answered 404 while the
-# real page sat one segment away. STATIC rules on purpose - Pages caps wildcard/placeholder rules at
-# 100 and this file already has 98 of them; static rules are exact paths with a 2,000 cap.
-# Both the bare and the trailing-slash form are listed because an exact rule matches only one.
-/privacy-policy /privacy/ 301
-/privacy-policy/ /privacy/ 301
-/terms-of-service /terms/ 301
-/terms-of-service/ /terms/ 301
-/terms-of-use /terms/ 301
-/terms-of-use/ /terms/ 301
-/about-us /about/ 301
-/about-us/ /about/ 301
-/contact-us /contact/ 301
-/contact-us/ /contact/ 301
-/ar/privacy-policy /ar/privacy/ 301
-/ar/privacy-policy/ /ar/privacy/ 301
-/ar/terms-of-service /ar/terms/ 301
-/ar/terms-of-service/ /ar/terms/ 301
-/ar/terms-of-use /ar/terms/ 301
-/ar/terms-of-use/ /ar/terms/ 301
-/ar/about-us /ar/about/ 301
-/ar/about-us/ /ar/about/ 301
-/ar/contact-us /ar/contact/ 301
-/ar/contact-us/ /ar/contact/ 301
-/fr/privacy-policy /fr/privacy/ 301
-/fr/privacy-policy/ /fr/privacy/ 301
-/fr/terms-of-service /fr/terms/ 301
-/fr/terms-of-service/ /fr/terms/ 301
-/fr/terms-of-use /fr/terms/ 301
-/fr/terms-of-use/ /fr/terms/ 301
-/fr/about-us /fr/about/ 301
-/fr/about-us/ /fr/about/ 301
-/fr/contact-us /fr/contact/ 301
-/fr/contact-us/ /fr/contact/ 301
+# real page sat one segment away. Wildcard rules on purpose - one rule covers the bare and the
+# trailing-slash form, and :lang covers /ar and /fr. This file is capped at 100 rules by Pages
+# (measured: rule 101 onwards is ignored), so seven old en/ar/fr triples were folded into one en
+# rule plus one :lang rule each to make room.
+/privacy-policy* /privacy/ 301
+/terms-of-* /terms/ 301
+/about-us* /about/ 301
+/contact-us* /contact/ 301
+/:lang/privacy-policy* /:lang/privacy/ 301
+/:lang/terms-of-* /:lang/terms/ 301
+/:lang/about-us* /:lang/about/ 301
+/:lang/contact-us* /:lang/contact/ 301
