@@ -4,6 +4,16 @@
 /game/grass-cutting-puzzle* /game/lawn-mower-puzzle/ 301
 /ar/game/grass-cutting-puzzle* /ar/game/lawn-mower-puzzle/ 301
 /fr/game/grass-cutting-puzzle* /fr/game/lawn-mower-puzzle/ 301
+# duplicate pages 2026-12-20: the site had two pages for one GameMonetize game
+# (same provider id), so both cards carried identical art. The older page stays and the
+# newer one 301s to it. Nothing is deleted; the newer page answers noindex and leaves the
+# sitemap. Placed at the top with the other must-not-fall-off rules.
+/game/draw-the-bridge-2* /game/draw-the-bridge/ 301
+/ar/game/draw-the-bridge-2* /ar/game/draw-the-bridge/ 301
+/fr/game/draw-the-bridge-2* /fr/game/draw-the-bridge/ 301
+/game/spin-rush* /game/spinrush/ 301
+/ar/game/spin-rush* /ar/game/spinrush/ 301
+/fr/game/spin-rush* /fr/game/spinrush/ 301
 # /popular/ and /new-games/ answered 404 to an outside audit on 13 December. The site has no
 # popularity ranking and no dated feed, so both spellings land on the full games list in the
 # visitor's own language rather than on an error page. Placed at the top of the file on purpose:
