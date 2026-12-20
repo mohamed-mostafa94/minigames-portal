@@ -1,0 +1,35 @@
+{
+ "added": true,
+ "at": "2026-12-20T12:47:50.937Z",
+ "slug": "zz-test-admin-20261220",
+ "cat": "arcade",
+ "embed": "https://example.com/zz-test-game.html",
+ "w": 800,
+ "h": 600,
+ "name": {
+  "ar": "",
+  "en": "ZZ Test Admin Check",
+  "fr": ""
+ },
+ "title": {
+  "ar": "",
+  "en": "ZZ Test Admin Check - temporary page for an admin save test",
+  "fr": ""
+ },
+ "desc": {
+  "ar": "",
+  "en": "Temporary test entry written by the admin panel to prove the GitHub save works. Deleted right after the check.",
+  "fr": ""
+ },
+ "body": {
+  "ar": "",
+  "en": "This is a temporary test record. It exists only to confirm that the admin panel can write a game file to the repository.\n\nIt will be deleted immediately after the check.",
+  "fr": ""
+ },
+ "controls": {
+  "ar": "",
+  "en": "Arrow keys and space",
+  "fr": ""
+ },
+ "icon": "/assets/icons/added/zz-test-admin-20261220.png"
+}
