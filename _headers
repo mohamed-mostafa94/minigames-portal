@@ -120,3 +120,16 @@
 
 /sitemap-fr.xml
   Cache-Control: public, max-age=0, must-revalidate
+
+# new template (generator/v3)
+/assets/bx.*
+  Cache-Control: public, max-age=31536000, immutable
+
+/sitemap-en.xml
+  Cache-Control: public, max-age=0, must-revalidate
+
+/sitemap-ar.xml
+  Cache-Control: public, max-age=0, must-revalidate
+
+/sitemap-fr.xml
+  Cache-Control: public, max-age=0, must-revalidate
