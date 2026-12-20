@@ -374,6 +374,10 @@ html[dir=rtl] .stage[data-portrait="1"] .st-frame iframe{transform:translateX(-5
    2. The Read more button sat on top of the last two lines of the folded text. The fold now reserves
       the button's height inside its own max-height, so no line can end up behind the button. */
 .pg-ad:not(:has(iframe)){border:0;background:transparent}
-.bx-fold{padding-bottom:64px;box-sizing:border-box}
-/* 20 Dec 2026 (Main): the button sits in the flow after the folded text, never on top of it. */
+.bx-fold{padding-bottom:0;box-sizing:border-box}
+/* 20 Dec 2026 (Main): the button lives inside the card, in the flow, right after the folded text -
+   never on top of it and never outside the card on the page background. */
+.bx-card{margin:28px 0 8px;padding:20px 22px;border-radius:var(--r);background:var(--card);border:1px solid var(--line);color:var(--ink)}
+.bx-card>.bx-fold{margin:0;padding:0;border:0;border-radius:0;background:transparent}
 .bx-more{position:static;bottom:auto;left:auto;transform:none;display:block;margin:16px auto 0}
+@media(max-width:720px){.bx-card{padding:16px}}

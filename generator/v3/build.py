@@ -461,7 +461,7 @@ def page_home(l, games, by_cat, featured):
     body += (f'<section class="cats"><h2>{esc(t(l, "categories"))}</h2><div class="cats-g">'
              + ''.join(f'<a href="{href(l, f"category/{c}/")}">{ico(c)}<b>{esc(CATDATA[c][l]["name"])}</b><small>{esc(t(l, "n_games", len(by_cat[c])))}</small></a>' for c in CATS)
              + '</div></section>')
-    body += f'<section class="txt bx-fold">{data["body"]}</section><button type="button" class="bx-more" data-more="{esc(t(l, "read_more"))}" data-less="{esc(t(l, "read_less"))}">{esc(t(l, "read_more"))}</button></main>'
+    body += f'<div class="bx-card"><section class="txt bx-fold">{data["body"]}</section><button type="button" class="bx-more" data-more="{esc(t(l, "read_more"))}" data-less="{esc(t(l, "read_less"))}">{esc(t(l, "read_more"))}</button></div></main>'
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "WebSite", "name": "Box Games", "url": f"{SITE}/{PRE[l]}", "inLanguage": l},
         {"@type": "Organization", "name": "Box Games", "url": SITE, "logo": f"{SITE}/assets/mark.svg"}]}
@@ -483,7 +483,7 @@ def page_cat(l, c, gs):
             f'<a class="pill" href="{href(l, "tag/" + x["slug"] + "/")}">{esc(x["label"].get(l) or x["label"]["en"])}</a>' for x in subs) + '</nav>'
     body += '<div class="grid">' + ''.join(card(l, g, i > 11) for i, g in enumerate(gs)) + '</div>'
     body += ad('list', 'ad-2')
-    body += f'<section class="txt bx-fold">{d["body"]}</section><button type="button" class="bx-more" data-more="{esc(t(l, "read_more"))}" data-less="{esc(t(l, "read_less"))}">{esc(t(l, "read_more"))}</button></main>'
+    body += f'<div class="bx-card"><section class="txt bx-fold">{d["body"]}</section><button type="button" class="bx-more" data-more="{esc(t(l, "read_more"))}" data-less="{esc(t(l, "read_less"))}">{esc(t(l, "read_more"))}</button></div></main>'
     items = [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/{PRE[l]}game/{g['slug']}/", "name": untag(g['lang'][l]['H1'])} for i, g in enumerate(gs[:60])]
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "CollectionPage", "name": d['title'], "url": f"{SITE}/{PRE[l]}{path}", "inLanguage": l, "description": d['desc']},
@@ -567,8 +567,8 @@ def page_game(l, g, by_cat, games):
     prose = re.sub(r'((?:data-)?src=")(/assets/[^"]+)"', _fix_img, prose)
     prose = re.sub(r'src="(\.\./)+assets/', lambda m: f'src="{A("/assets/")}', prose)
     ctrl = fix_html(r.get('CTRL', ''))
-    body += (f'<article class="txt bx-fold game-txt"><h1>{esc(title)}</h1>{ctrl}{prose}</article>'
-             f'<button type="button" class="bx-more" data-more="{esc(t(l, "read_more"))}" data-less="{esc(t(l, "read_less"))}">{esc(t(l, "read_more"))}</button></main>')
+    body += (f'<div class="bx-card"><article class="txt bx-fold game-txt"><h1>{esc(title)}</h1>{ctrl}{prose}</article>'
+             f'<button type="button" class="bx-more" data-more="{esc(t(l, "read_more"))}" data-less="{esc(t(l, "read_less"))}">{esc(t(l, "read_more"))}</button></div></main>')
     h = head(l, title='', desc='', canonical_path='', alt_paths='', raw=r,
              extra_head=f'<link rel="preload" as="image" href="{A(logo(g))}" fetchpriority="high">')
     h = h.replace('<link rel="manifest" href="/site.webmanifest">', f'<link rel="manifest" href="/{PRE[l]}game/{g["slug"]}/app.webmanifest">')
@@ -698,8 +698,8 @@ def page_listing(l, rel, games):
            f'<div class="lead">{fix_html(lead)}</div><small>{esc(t(l, "n_games", len(cards)))}</small></section>'
            f'<div class="grid">{"".join(cards)}</div>{ad("list", "ad-2")}')
     if untag(body_txt):
-        out += (f'<section class="txt bx-fold">{body_txt}</section><button type="button" class="bx-more" data-more="{esc(t(l, "read_more"))}" '
-                f'data-less="{esc(t(l, "read_less"))}">{esc(t(l, "read_more"))}</button>')
+        out += (f'<div class="bx-card"><section class="txt bx-fold">{body_txt}</section><button type="button" class="bx-more" data-more="{esc(t(l, "read_more"))}" '
+                f'data-less="{esc(t(l, "read_less"))}">{esc(t(l, "read_more"))}</button></div>')
     return keep_head(l, keep) + '<body class="pg-list">' + header(l, rel + '/', rel if rel in ('games', 'computer-games') else '') + out + '</main>' + footer(l)
 
 
