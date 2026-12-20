@@ -375,3 +375,5 @@ html[dir=rtl] .stage[data-portrait="1"] .st-frame iframe{transform:translateX(-5
       the button's height inside its own max-height, so no line can end up behind the button. */
 .pg-ad:not(:has(iframe)){border:0;background:transparent}
 .bx-fold{padding-bottom:64px;box-sizing:border-box}
+/* 20 Dec 2026 (Main): the button sits in the flow after the folded text, never on top of it. */
+.bx-more{position:static;bottom:auto;left:auto;transform:none;display:block;margin:16px auto 0}

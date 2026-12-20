@@ -5,7 +5,7 @@ Mohamed, 20 Dec 2026 01:58 (telegram 189106833, with a screenshot of
 /game/stronghold-saladin-online/): the two ads beside the game are both square units, one
 above and one below, and the lower one was shipping tall. It was written as
 `pg-ad-tall ad-sky` (300x600, then 160x600 once .ad-sky landed) while the square above it
-is `pg-ad-sq ad-r` (300x250). pg-ads.v3.js picks the requested size from the box's class,
+is `pg-ad-sq ad-r` (300x250). pg-ads.v4.js picks the requested size from the box's class,
 so the fix is the class, and the id has to differ or the second request reuses the first.
 
     python3 fix_rail_square.py            # from the repository root

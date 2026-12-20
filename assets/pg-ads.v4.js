@@ -12,6 +12,25 @@
   var boxes = document.querySelectorAll('.pg-ad[data-ad]');
   if (!boxes.length) return;
   var started = false;
+
+  /* 20 Dec 2026 (Main, superseding the 17 Dec "the box keeps its height" rule): reserve the slot
+     while an ad can still arrive, then fold it to zero. A box that never fills must not leave a
+     hole on a phone; a box that fills is untouched. */
+  function collapseIfEmpty(box) {
+    setTimeout(function () {
+      if (box.querySelector('iframe')) return;
+      try { box.style.setProperty('display', 'none', 'important'); } catch (e) {}
+      if (!box.__pgWatch && window.MutationObserver) {
+        box.__pgWatch = new MutationObserver(function () {
+          if (box.querySelector('iframe')) {
+            try { box.style.removeProperty('display'); } catch (e) {}
+            box.__pgWatch.disconnect(); box.__pgWatch = null;
+          }
+        });
+        box.__pgWatch.observe(box, { childList: true, subtree: true });
+      }
+    }, 3000);
+  }
   function requestAll() {
     if (!window.pgAds || typeof window.pgAds.requestPageAd !== 'function') return;
     for (var i = 0; i < boxes.length; i++) {
@@ -24,6 +43,7 @@
          painted into a box that is not laid out - reveal it for the request, and the 3s sweep puts
          it back to none if no creative arrives. */
       try { box.style.setProperty('display', 'block', 'important'); } catch (e0) {}
+      collapseIfEmpty(box);
       try {
         // v1.2: the size has to match the box, or the SDK serves a 728x90 creative into a 390px
         // container and the ad is cropped (measured on 390: iframe 728x90 inside a 390 box).

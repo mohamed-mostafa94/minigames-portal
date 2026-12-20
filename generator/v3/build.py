@@ -368,7 +368,7 @@ def footer(l):
             f'<p class="copy">© 2026 Box Games · boxgames.online</p></footer>'
             f'<div class="ins" id="ins" hidden><img src="/assets/mark.v3.svg" alt="" width="36" height="36"><p data-ios="{esc(t(l, "install_ios"))}">{esc(t(l, "install_site"))}</p>'
             f'<button type="button" class="abtn abtn-p" id="insy">{esc(t(l, "install"))}</button><button type="button" class="abtn" id="insn">{esc(t(l, "later"))}</button></div>'
-            f'<script src="/assets/bx.{ASSET_HASH["js"]}.js" defer></script><script src="/assets/pg-ads.v3.js" defer></script><script src="/assets/box-privacy.v1.js" defer></script></body></html>')
+            f'<script src="/assets/bx.{ASSET_HASH["js"]}.js" defer></script><script src="/assets/pg-ads.v4.js" defer></script><script src="/assets/box-privacy.v1.js" defer></script></body></html>')
 
 
 def short_name(n):
@@ -415,7 +415,7 @@ def row(l, title, gs, more=None, icon=None, lazy=True):
             f'<div class="rw-s">{cards}</div></section>')
 
 
-# where: (Playgama ad type, element id, size class read by pg-ads.v3.js)
+# where: (Playgama ad type, element id, size class read by pg-ads.v4.js)
 ADS = {'game': ('banner_1', 'pgad1', ''), 'list': ('banner_2', 'pgad2', ''),
        'side_l': ('banner_2', 'pgad-l', 'pg-ad-tall'), 'side_r': ('banner_3', 'pgad-r', 'pg-ad-sq'),
        'fs': ('banner_3', 'pgad-fs', 'pg-ad-sq')}
@@ -461,7 +461,7 @@ def page_home(l, games, by_cat, featured):
     body += (f'<section class="cats"><h2>{esc(t(l, "categories"))}</h2><div class="cats-g">'
              + ''.join(f'<a href="{href(l, f"category/{c}/")}">{ico(c)}<b>{esc(CATDATA[c][l]["name"])}</b><small>{esc(t(l, "n_games", len(by_cat[c])))}</small></a>' for c in CATS)
              + '</div></section>')
-    body += f'<section class="txt bx-fold">{data["body"]}<button type="button" class="bx-more" data-more="{esc(t(l, "read_more"))}" data-less="{esc(t(l, "read_less"))}">{esc(t(l, "read_more"))}</button></section></main>'
+    body += f'<section class="txt bx-fold">{data["body"]}</section><button type="button" class="bx-more" data-more="{esc(t(l, "read_more"))}" data-less="{esc(t(l, "read_less"))}">{esc(t(l, "read_more"))}</button></main>'
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "WebSite", "name": "Box Games", "url": f"{SITE}/{PRE[l]}", "inLanguage": l},
         {"@type": "Organization", "name": "Box Games", "url": SITE, "logo": f"{SITE}/assets/mark.svg"}]}
@@ -483,7 +483,7 @@ def page_cat(l, c, gs):
             f'<a class="pill" href="{href(l, "tag/" + x["slug"] + "/")}">{esc(x["label"].get(l) or x["label"]["en"])}</a>' for x in subs) + '</nav>'
     body += '<div class="grid">' + ''.join(card(l, g, i > 11) for i, g in enumerate(gs)) + '</div>'
     body += ad('list', 'ad-2')
-    body += f'<section class="txt bx-fold">{d["body"]}<button type="button" class="bx-more" data-more="{esc(t(l, "read_more"))}" data-less="{esc(t(l, "read_less"))}">{esc(t(l, "read_more"))}</button></section></main>'
+    body += f'<section class="txt bx-fold">{d["body"]}</section><button type="button" class="bx-more" data-more="{esc(t(l, "read_more"))}" data-less="{esc(t(l, "read_less"))}">{esc(t(l, "read_more"))}</button></main>'
     items = [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/{PRE[l]}game/{g['slug']}/", "name": untag(g['lang'][l]['H1'])} for i, g in enumerate(gs[:60])]
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "CollectionPage", "name": d['title'], "url": f"{SITE}/{PRE[l]}{path}", "inLanguage": l, "description": d['desc']},
@@ -567,8 +567,8 @@ def page_game(l, g, by_cat, games):
     prose = re.sub(r'((?:data-)?src=")(/assets/[^"]+)"', _fix_img, prose)
     prose = re.sub(r'src="(\.\./)+assets/', lambda m: f'src="{A("/assets/")}', prose)
     ctrl = fix_html(r.get('CTRL', ''))
-    body += (f'<article class="txt bx-fold game-txt"><h1>{esc(title)}</h1>{ctrl}{prose}'
-             f'<button type="button" class="bx-more" data-more="{esc(t(l, "read_more"))}" data-less="{esc(t(l, "read_less"))}">{esc(t(l, "read_more"))}</button></article></main>')
+    body += (f'<article class="txt bx-fold game-txt"><h1>{esc(title)}</h1>{ctrl}{prose}</article>'
+             f'<button type="button" class="bx-more" data-more="{esc(t(l, "read_more"))}" data-less="{esc(t(l, "read_less"))}">{esc(t(l, "read_more"))}</button></main>')
     h = head(l, title='', desc='', canonical_path='', alt_paths='', raw=r,
              extra_head=f'<link rel="preload" as="image" href="{A(logo(g))}" fetchpriority="high">')
     h = h.replace('<link rel="manifest" href="/site.webmanifest">', f'<link rel="manifest" href="/{PRE[l]}game/{g["slug"]}/app.webmanifest">')
@@ -698,8 +698,8 @@ def page_listing(l, rel, games):
            f'<div class="lead">{fix_html(lead)}</div><small>{esc(t(l, "n_games", len(cards)))}</small></section>'
            f'<div class="grid">{"".join(cards)}</div>{ad("list", "ad-2")}')
     if untag(body_txt):
-        out += (f'<section class="txt bx-fold">{body_txt}<button type="button" class="bx-more" data-more="{esc(t(l, "read_more"))}" '
-                f'data-less="{esc(t(l, "read_less"))}">{esc(t(l, "read_more"))}</button></section>')
+        out += (f'<section class="txt bx-fold">{body_txt}</section><button type="button" class="bx-more" data-more="{esc(t(l, "read_more"))}" '
+                f'data-less="{esc(t(l, "read_less"))}">{esc(t(l, "read_more"))}</button>')
     return keep_head(l, keep) + '<body class="pg-list">' + header(l, rel + '/', rel if rel in ('games', 'computer-games') else '') + out + '</main>' + footer(l)
 
 
@@ -823,7 +823,7 @@ def main():
         b = (HERE / f).read_bytes()
         ASSET_HASH[k] = hashlib.sha1(b).hexdigest()[:8]
         (OUT / 'assets' / f'bx.{ASSET_HASH[k]}.{k}').write_bytes(b)
-    shutil.copy(HERE / 'pg-ads.v3.js', OUT / 'assets' / 'pg-ads.v3.js')
+    shutil.copy(HERE / 'pg-ads.v4.js', OUT / 'assets' / 'pg-ads.v4.js')
     shutil.copy(HERE / 'mark.v3.svg', OUT / 'assets' / 'mark.v3.svg')
     shutil.copy(HERE / 'sw.js', OUT / 'sw.js')
     (OUT / ADMIN_PATH).mkdir(exist_ok=True)
