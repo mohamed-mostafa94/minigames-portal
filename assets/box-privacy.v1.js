@@ -114,7 +114,7 @@
     if(allowButton)allowButton.hidden=hasGPC()||on;
     if(withdrawButton)withdrawButton.hidden=!on;
   }
-  function apply(){if(hasGPC())stop();else start();paint();}
+  function apply(){if(hasGPC()||read()?.analytics!==true)stop();else start();paint();}
   function hide(){if(bar)bar.hidden=true;}
   function show(){if(bar){bar.hidden=false;bar.classList.toggle('bg-privacy-unsaved',unsaved);paint();}}
   function save(analytics){
@@ -213,5 +213,9 @@
   window.addEventListener('storage',e=>{if(e.key===key||e.key===null)apply();});
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount,{once:true});else mount();
 })();
-/* v1.1.1 (19 Dec 2026, Main): the file bytes are the cache key, so this comment is what gives the
-   corrected wording a URL the edge has never served. Nothing else in this file changed. */
+/* v1.1.2 (20 Dec 2026, from Mohamed): Google Analytics must not load before the visitor agrees.
+   apply() used to start it on every visit unless the browser sent a privacy signal, so _ga and
+   _ga_VQQ0YD6HRC were written before any choice. It now starts only when the stored choice is
+   analytics:true; a refusal, no choice at all, or a privacy signal keeps the tag out of the page.
+   The bytes are the cache key, so this comment is also what gives the new file a URL the edge
+   has never served. */
