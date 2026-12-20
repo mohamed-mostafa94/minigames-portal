@@ -13,10 +13,3 @@
 /game/your-obby-labyrinth* /category/arcade/ 301
 /ar/game/your-obby-labyrinth* /ar/category/arcade/ 301
 /fr/game/your-obby-labyrinth* /fr/category/arcade/ 301
-# 2026-12-20 duplicate pages -> 301 to the older page (same provider game id)
-/game/draw-the-bridge-2* /game/draw-the-bridge/ 301
-/ar/game/draw-the-bridge-2* /ar/game/draw-the-bridge/ 301
-/fr/game/draw-the-bridge-2* /fr/game/draw-the-bridge/ 301
-/game/spin-rush* /game/spinrush/ 301
-/ar/game/spin-rush* /ar/game/spinrush/ 301
-/fr/game/spin-rush* /fr/game/spinrush/ 301

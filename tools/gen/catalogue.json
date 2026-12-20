@@ -3,13 +3,13 @@
  "counts": {
   "strategy": 27,
   "action": 73,
-  "puzzle": 225,
+  "puzzle": 227,
   "shooting": 40,
   "two-player": 15,
   "arcade": 206,
   "sports": 38,
   "racing": 66,
-  "all": 687
+  "all": 689
  },
  "games": [
   {
