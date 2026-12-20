@@ -240,6 +240,7 @@ def real_img(path, slug, kind):
 NOINDEX = set()   # held games: page built, marked noindex, left out of lists and sitemaps
 ADDED = set()     # games written from the admin panel: they are not in tools/gen/catalogue.json
 ADDED_NAME = {}
+HAVE = {}         # per language: the paths this build really produces (the language switch links only to those)
 
 
 def repo_rules():
@@ -432,6 +433,11 @@ def head(l, *, title, desc, canonical_path, alt_paths, extra_head='', og_image=N
 def header(l, alt_path, active=''):
     def _langlink(x):
         cur = ' aria-current="true"' if x == l else ''
+        if alt_path not in HAVE.get(x, ()):
+            # that page does not exist in this language (measured 20 Dec: /fr/games-without-download/, /games-like/2048/ ...):
+            # show the language as unavailable instead of a link that lands on a 404
+            return (f'<span class="lng-off" hreflang="{x}" lang="{x}" aria-disabled="true" '
+                    f'style="opacity:.4;cursor:default;text-decoration:line-through" title="{T["lang_short"][x]} — unavailable">{T["lang_short"][x]}</span>')
         return f'<a href="/{PRE[x]}{alt_path}" hreflang="{x}" lang="{x}"{cur}>{T["lang_short"][x]}</a>'
     langs = ''.join(_langlink(x) for x in LANGS)
     pills = ''.join(f'<a class="pill{" on" if active == c else ""}" href="{href(l, f"category/{c}/")}">{ico(c)}<span>{esc(CATDATA[c][l]["name"])}</span></a>' for c in CATS)
@@ -958,6 +964,14 @@ def main():
     own = [games[x] for x in OWN if x in games and x not in NOINDEX]
     spread = listed   # then the most played games, best first
     featured = [games[s] for s in curated if s in games] or list({g['slug']: g for g in own + spread}.values())[:18]
+    # which paths this build really writes in each language: the header's language switch reads it
+    for _l in LANGS:
+        HAVE[_l] = {'', 'search/'} | {f'category/{c}/' for c in CATS}
+        HAVE[_l] |= {f'{_n}/' for _n in STATIC if (LEG / PRE[_l] / _n / 'index.html').exists()}
+        HAVE[_l] |= {f'{_p}/' for _p in listing_paths(_l)}
+        HAVE[_l] |= {f'{_p}/' for _p in own_paths(_l)}
+        HAVE[_l] |= {f'game/{_s}/' for _s in games if _l in games[_s]['lang']}
+
     n = 0
     urls = {l: [] for l in LANGS}
     for l in LANGS:
