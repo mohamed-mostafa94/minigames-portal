@@ -118,6 +118,13 @@
 
   arm();
 
+  /* 20 Dec 2026: the 3 s window starts with the document, not with the ad request, so a slot whose
+     SDK never arrives (blocked, offline, slow) still folds instead of leaving a hole. */
+  (function () {
+    var all = document.querySelectorAll('.pg-ad[data-ad]');
+    for (var i = 0; i < all.length; i++) collapseIfEmpty(all[i]);
+  })();
+
   /* v4 (Main, 17 Dec 2026 21:02, decision): the reserved box stays. v1.4 collapsed an empty slot
      3 s after its request so the page would not show a white band; measured on /game/chase-road/
      that collapse produced CLS 0.234 at 49 s and 0.067 at 53 s, for a page total of 0.309 against
