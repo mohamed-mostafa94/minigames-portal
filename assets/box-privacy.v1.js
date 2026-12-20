@@ -115,8 +115,11 @@
     if(withdrawButton)withdrawButton.hidden=!on;
   }
   function apply(){if(hasGPC())stop();else start();paint();}
-  function hide(){if(bar)bar.hidden=true;}
-  function show(){if(bar){bar.hidden=false;bar.classList.toggle('bg-privacy-unsaved',unsaved);paint();}}
+  function hide(){if(bar)bar.hidden=true;reserve();}
+  /* 2026-12-20 (from Mohamed): the bar never covers a card. While it is on screen the page
+     reserves its height at the bottom, so the last row of cards stays reachable. */
+  function reserve(){const h=(bar&&!bar.hidden)?bar.offsetHeight:0;document.documentElement.style.setProperty('--bg-privacy-h',h+'px');}
+  function show(){if(bar){bar.hidden=false;bar.classList.toggle('bg-privacy-unsaved',unsaved);paint();reserve();}}
   function save(analytics){
     const on=analytics&&!hasGPC();
     const payload=JSON.stringify({version:1,at:Date.now(),analytics:on});
@@ -126,7 +129,10 @@
     start();
     unsaved=!stored;
     if(bar)bar.classList.toggle('bg-privacy-unsaved',unsaved);
-    if(stored)hide(); else {if(bar)bar.hidden=false;paint();}
+    /* 2026-12-20 (from Mohamed): the button works even when the browser refuses to store
+       anything - it closes the bar at once and the choice is simply not remembered. Storage
+       is a convenience, never a condition for the bar to close. */
+    hide();
   }
   function paintGate(){
     if(!bar)return;
@@ -144,7 +150,7 @@
        exactly as before; what changes is the record: nothing is written until the visitor clicks. */
     if(!gated){adsChosen=false;window.bgAdsConsent='unknown';if(!read()&&!hasGPC())show();return;}
     gateMode=true;
-    if(bar){bar.hidden=false;paintGate();}
+    if(bar){bar.hidden=false;paintGate();reserve();}
   }
   /* The visitor's country decides whether the gate exists at all. No answer, a slow answer and a
      broken answer all mean gated: one tap too many is cheaper than an identifier we were not
@@ -186,7 +192,8 @@
     /* 2026-12-19 (Main, from Mohamed): this is a notice with a way out, not a consent question.
        Continue closes the bar and changes nothing; Go back returns to the previous page. Neither
        writes a record and neither touches the ads or the analytics. */
-    const line2=node('p',null,'bg-privacy-line2');line2.textContent=words[4];
+    /* 2026-12-20 (from Mohamed): one line of text and two buttons. The second sentence
+       (words[4]) left the bar; the same words still open the choice from the privacy button. */
     const cont=node('button',words[2],'bg-privacy-option');cont.type='button';
     cont.addEventListener('click',()=>{save(true);});
     const back=node('button',words[3],'bg-privacy-option');back.type='button';
@@ -204,7 +211,7 @@
     const no=node('button',gateWords[2],'bg-privacy-option');no.dataset.choice='reject';no.type='button';
     no.addEventListener('click',()=>{save(false);setAds(false);});
     gateActions.append();
-    bar.append(line,line2,actions,gateActions);document.body.append(bar);
+    bar.append(line,actions,gateActions);document.body.append(bar);
     document.addEventListener('click',event=>{const source=event.target?.closest?.('[data-bg-privacy-open]');if(source){event.preventDefault();show();}});
     apply();
     /* which bar shows depends on the country, so nothing shows until /api/geo answers */
