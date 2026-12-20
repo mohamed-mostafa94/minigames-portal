@@ -134,7 +134,7 @@ EXTRA = {}
 def added_game(a):
     """a game added from the admin page: turned into the same fields every other game page has"""
     slug = a['slug']
-    out = {'slug': slug, 'extra': {'category': a.get('cat'), 'icon': {'240': a.get('icon')}, 'embed': a.get('embed')}}
+    out = {'slug': slug, 'extra': {'category': a.get('cat'), 'icon': {'240': a.get('icon')}, 'embed': a.get('embed'), 'cover': a.get('cover') or ''}}
     from urllib.parse import quote
     for l in LANGS:
         url = f'{SITE}/{PRE[l]}game/{slug}/'
@@ -143,6 +143,19 @@ def added_game(a):
         desc = (a.get('desc') or {}).get(l) or ''
         body = (a.get('body') or {}).get(l) or ''
         ctrl = (a.get('controls') or {}).get(l) or ''
+        # the fields Mohamed asked for by name (20 Dec): faq, facts, images, cover, share image, credit
+        faq = (a.get('faq') or {}).get(l) or []
+        facts = (a.get('facts') or {}).get(l) or []
+        imgs = (a.get('images') or {}).get(l) or []
+        credit = (a.get('credit') or {}).get(l) or ''
+        cover = a.get('cover') or ''
+        share = a.get('share') or ''
+        absu = lambda p: (SITE + p) if p.startswith('/') else p
+        figs = ''.join(
+            f'<figure><img src="{html.escape(im.get("path", ""), quote=True)}" alt="{html.escape(im.get("alt", ""), quote=True)}" loading="lazy" decoding="async">'
+            + (f'<figcaption>{html.escape(im.get("caption", ""))}</figcaption>' if im.get('caption') else '') + '</figure>'
+            for im in imgs if isinstance(im, dict) and im.get('path'))
+        cred_p = f'<p class="b2-credit">{html.escape(credit)}</p>' if credit else ''
         alts = ''.join(f'<link rel="alternate" hreflang="{x}" href="{SITE}/{PRE[x]}game/{slug}/">' for x in LANGS) + \
             f'<link rel="alternate" hreflang="x-default" href="{SITE}/game/{slug}/">'
         ld = {"@context": "https://schema.org", "@type": "VideoGame", "name": name, "url": url, "description": desc, "inLanguage": l,
@@ -155,12 +168,14 @@ def added_game(a):
             'CANONICAL': f'<link rel="canonical" href="{url}">', 'HREFLANG': alts,
             'OG_TITLE': f'<meta property="og:title" content="{html.escape(title, quote=True)}">',
             'OG_DESC': f'<meta property="og:description" content="{html.escape(desc, quote=True)}">',
-            'OG_URL': f'<meta property="og:url" content="{url}">', 'OG_IMAGE': f'<meta property="og:image" content="{SITE}{a.get("icon") or ""}">',
+            'OG_URL': f'<meta property="og:url" content="{url}">', 'OG_IMAGE': f'<meta property="og:image" content="{html.escape(absu(share or cover or (a.get("icon") or "")), quote=True)}">',
             'JSONLD': f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>',
             'H1': f'<h1>{html.escape(title)}</h1>',
             'FRAME': f'<iframe data-src="{html.escape(src, quote=True)}" data-gw="{a.get("w", 800)}" data-gh="{a.get("h", 600)}"></iframe>',
-            'POSTER': f'<img class="poster-logo" src="{a.get("icon") or ""}">',
-            'PROSE': f'<div class="article">{paras}</div>',
+            'POSTER': (f'<img class="poster-bg" src="{html.escape(cover, quote=True)}"><img class="poster-logo" src="{a.get("icon") or ""}">'
+                       if cover else f'<img class="poster-logo" src="{a.get("icon") or ""}">'),
+            'PROSE': f'<div class="article">{paras}{figs}{cred_p}</div>',
+            'FAQ': faq, 'FACTS': facts, 'IMAGES': imgs,
             'CTRL': f'<div class="ctrl"><span>🎮</span><span>{html.escape(ctrl)}</span></div>' if ctrl else '',
             'CHIP': ''}
     return out
@@ -223,6 +238,8 @@ def real_img(path, slug, kind):
             return sorted(hits, key=lambda x: ('/v2/' in x, ver(x)))[-1]
     return path
 NOINDEX = set()   # held games: page built, marked noindex, left out of lists and sitemaps
+ADDED = set()     # games written from the admin panel: they are not in tools/gen/catalogue.json
+ADDED_NAME = {}
 
 
 def repo_rules():
@@ -256,6 +273,8 @@ def load_games():
         for f in sorted((V3 / 'games').glob('*.json')):
             gj = json.load(open(f, encoding='utf-8'))
             if gj.get('added'):
+                ADDED.add(gj['slug'])
+                ADDED_NAME[gj['slug']] = gj.get('name') or {}
                 gj = added_game(gj)
             for l in LANGS:
                 if gj.get(l):
@@ -283,7 +302,7 @@ def load_games():
         if not m:
             continue
         slug = m.group(1)
-        if slug in DROP or any(w in slug for w in THEMES) or (CATALOGUE and slug not in CATALOGUE):
+        if slug in DROP or any(w in slug for w in THEMES) or (CATALOGUE and slug not in CATALOGUE and slug not in ADDED):
             continue
         if slug in HELD:
             NOINDEX.add(slug)
@@ -303,7 +322,7 @@ def load_games():
         cg = CATALOGUE.get(slug) or {}
         g['cat'] = cg.get('cat') if cg.get('cat') in CATS else ex.get('category') if ex.get('category') in CATS else CHIP2CAT.get(chip, 'arcade')
         g['cats'] = [c for c in (cg.get('listed_in') or [g['cat']]) if c in CATS] or [g['cat']]
-        g['name'] = cg.get('name') or {}
+        g['name'] = cg.get('name') or ADDED_NAME.get(slug) or {}
         icon = re.search(r'class="poster-logo"[^>]*? src="([^"]+)"', poster_html)
         icon = ('/' + re.sub(r'^(\.\./)+', '', icon.group(1))) if icon else None
         if isinstance(ex.get('icon'), dict):
@@ -316,6 +335,8 @@ def load_games():
                 g['icon'] = vs[-1][1]
         shot = re.search(r'class="poster-bg"[^>]*? src="([^"]+)"', poster_html) or re.search(r'class="poster-bg" src="([^"]+)"', poster_html)
         g['shot'] = ('/' + re.sub(r'^(\.\./)+', '', shot.group(1))) if shot else ''
+        if ex.get('cover'):
+            g['cover'] = ex['cover']   # a game added from the panel brings its own cover picture
         if g['shot'] and ASSETS and g['shot'] not in ASSETS:
             g['shot'] = real_img(g['shot'], slug, 'shots') if real_img(g['shot'], slug, 'shots') in ASSETS else ''
         fr = re.search(r'data-src="([^"]+)"', frame_html)
@@ -588,7 +609,7 @@ def page_game(l, g, by_cat, games):
     body = header(l, path, c)
     crumbs = (f'<nav class="crumbs" aria-label="breadcrumb"><a href="{href(l)}">{esc(t(l, "home"))}</a><span>›</span>'
               f'<a href="{href(l, f"category/{c}/")}">{esc(CATDATA[c][l]["name"])}</a><span>›</span><span>{esc(name)}</span></nav>')
-    shot = A(thumb(g))   # small (about 10 KB) and blurred behind the logo anyway
+    shot = A(g.get('cover') or thumb(g))   # small (about 10 KB) and blurred behind the logo anyway
     stage = (f'<div class="qr" id="qr" hidden><div class="qr-in"><b>{esc(t(l, "on_phone"))}</b><div id="qrc"></div><p>{esc(t(l, "qr_note"))}</p><button type="button" class="abtn" id="qrx">✕</button></div></div>'
              f'<div class="stage" id="stage" style="--ar:{aspect}" data-portrait="{1 if g["portrait"] else 0}">'
              f'<div class="st-frame" style="--bg:url({shot})"><iframe id="gf" title="{esc(name)}" data-src="{esc(src)}" allow="fullscreen; autoplay; gamepad; clipboard-write" allowfullscreen></iframe><i class="st-grip" aria-hidden="true"></i>'

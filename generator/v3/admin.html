@@ -28,6 +28,9 @@ button.on{outline:2px solid var(--acc)}button:disabled{opacity:.5;cursor:wait}
 .logo{display:flex;gap:12px;align-items:center}.logo img{width:96px;height:96px;border-radius:20px;object-fit:cover;background:var(--card2)}
 .lang[hidden]{display:none}
 .steps{margin:0;padding-inline-start:18px;color:var(--dim);font-size:13px}
+.bad{outline:2px solid var(--bad)!important;border-color:var(--bad)!important}
+.hint{color:var(--dim);font-size:12px;margin:2px 0 0}
+.warn{color:#fbbf24}
 </style>
 </head>
 <body>
@@ -58,6 +61,10 @@ button.on{outline:2px solid var(--acc)}button:disabled{opacity:.5;cursor:wait}
       </div>
       <label>لوجو اللعبة (مربع، PNG أو WebP)</label>
       <div class="logo"><img id="lp" alt=""><input id="logo" type="file" accept="image/png,image/webp,image/jpeg"></div>
+      <div class="row">
+        <div><label for="cover">الغلاف (رابط صورة كبيرة)</label><input id="cover" placeholder="https://... أو /assets/..."></div>
+        <div><label for="share">صورة المشاركة (اللي تظهر على واتساب وفيسبوك)</label><input id="share" placeholder="https://... أو /assets/..."></div>
+      </div>
     </div>
 
     <div class="card">
@@ -73,6 +80,13 @@ button.on{outline:2px solid var(--acc)}button:disabled{opacity:.5;cursor:wait}
         <label>الوصف القصير لجوجل (140-160 حرف)</label><textarea data-f="desc"></textarea>
         <label>التحكم</label><input data-f="controls">
         <label>المقال (فقرات، سطر فاضي بين كل فقرة)</label><textarea class="big" data-f="body"></textarea>
+        <label>الأسئلة الشائعة</label><textarea data-f="faq"></textarea>
+        <p class="hint">سطر لكل سؤال: السؤال | الجواب</p>
+        <label>البيانات</label><textarea data-f="facts"></textarea>
+        <p class="hint">سطر لكل بيان: التسمية | القيمة</p>
+        <label>الصور</label><textarea data-f="images"></textarea>
+        <p class="hint">سطر لكل صورة: رابط الصورة | وصفها | الكريدت (اختياري)</p>
+        <label>الكريدت</label><input data-f="credit" placeholder="المصدر أو حقوق الصور، لو فيه">
       </div>
     </div>
 
@@ -150,17 +164,50 @@ button.on{outline:2px solid var(--acc)}button:disabled{opacity:.5;cursor:wait}
 
   $('save').addEventListener('click', function () {
     grab();
+    // every missing field is marked before anything is sent, not after
+    var missing = [];
+    document.querySelectorAll('.bad').forEach(function (x) { x.classList.remove('bad'); });
+    function need(el, msg) { if (!el) return; el.classList.add('bad'); missing.push(msg); }
     var slug = slugify($('slug').value);
-    if (!slug) return say($('smsg'), 'اكتب عنوان الصفحة.', 'err');
-    if (!/^https:\/\//.test($('embed').value)) return say($('smsg'), 'لينك اللعبة لازم يبدأ بـ https://', 'err');
-    if (!data.en.name) return say($('smsg'), 'الاسم بالإنجليزي مطلوب (تبويب English).', 'err');
-    if (!icon) return say($('smsg'), 'اختار لوجو للعبة.', 'err');
+    if (!slug) need($('slug'), 'عنوان الصفحة');
+    if (!/^https:\/\//.test($('embed').value)) need($('embed'), 'لينك اللعبة (لازم يبدأ بـ https://)');
+    if (!icon) need($('logo'), 'لوجو اللعبة');
+    if (!data.en.name) need($('app'), 'الاسم بالإنجليزي (تبويب English)');
+    LANGS.forEach(function (l) {
+      if (!(data[l].title || '').trim()) missing.push('العنوان — ' + l);
+      if (!(data[l].desc || '').trim()) missing.push('الوصف — ' + l);
+      if (!(data[l].body || '').trim()) missing.push('المقال — ' + l);
+    });
+    var rows = function (l, f) {
+      return String(data[l][f] || '').split('\n').map(function (x) { return x.split('|').map(function (y) { return y.trim(); }); })
+        .filter(function (p) { return p[0]; });
+    };
+    var faq = {}, facts = {}, images = {}, credit = {};
+    LANGS.forEach(function (l) {
+      faq[l] = rows(l, 'faq').filter(function (p) { return p[1]; }).map(function (p) { return { q: p[0], a: p[1] }; });
+      facts[l] = rows(l, 'facts').filter(function (p) { return p[1]; }).map(function (p) { return { label: p[0], value: p[1] }; });
+      images[l] = rows(l, 'images').filter(function (p) { return /^(https?:\/\/|\/)/.test(p[0]); })
+        .map(function (p) { return { path: p[0], alt: p[1] || '', caption: p[1] || '', credit: p[2] || '' }; });
+      credit[l] = (data[l].credit || '').trim();
+      if (!faq[l].length) missing.push('الأسئلة الشائعة — ' + l);
+      if (!images[l].length) missing.push('الصور — ' + l);
+    });
+    var cover = $('cover').value.trim(), share = $('share').value.trim();
+    if (!cover) need($('cover'), 'الغلاف');
+    [['cover', cover], ['share', share]].forEach(function (p) {
+      if (p[1] && !/^(https?:\/\/|\/)/.test(p[1])) missing.push((p[0] === 'cover' ? 'الغلاف' : 'صورة المشاركة') + ' لازم تكون رابط يبدأ بـ https:// أو /');
+    });
+    if (missing.length) {
+      say($('smsg'), 'ناقص قبل الحفظ (' + missing.length + '): ' + missing.slice(0, 12).join(' · ') + (missing.length > 12 ? ' …' : ''), 'err');
+      return;
+    }
     var pick = function (f) { var o = {}; LANGS.forEach(function (l) { o[l] = data[l][f] || ''; }); return o; };
     var game = { slug: slug, cat: $('cat').value, embed: $('embed').value.trim(), w: +$('w').value || 800, h: +$('h').value || 600,
-      name: pick('name'), title: pick('title'), desc: pick('desc'), body: pick('body'), controls: pick('controls') };
+      name: pick('name'), title: pick('title'), desc: pick('desc'), body: pick('body'), controls: pick('controls'),
+      faq: faq, facts: facts, images: images, credit: credit, cover: cover, share: share || cover };
     var b = this; b.disabled = true; say($('smsg'), 'بيحفظ...');
     api('save', { game: game, icon: icon }).then(function (j) {
-      say($('smsg'), 'اتحفظت ✓ الصفحة هتظهر خلال دقايق على /game/' + j.slug + '/', 'ok');
+      say($('smsg'), 'اتحفظت ✓ على فرع ' + (j.branch || '') + ' — الصفحة هتظهر خلال ٣–٥ دقايق على /game/' + j.slug + '/ (مش فوري)', 'ok');
     }).catch(function (e) { say($('smsg'), 'ماتحفظتش: ' + e.message, 'err'); }).then(function () { b.disabled = false; });
   });
 })();
