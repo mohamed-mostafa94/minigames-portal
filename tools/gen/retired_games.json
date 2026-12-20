@@ -26,12 +26,14 @@
   "santa-runner-online": {
     "date": "2026-12-13",
     "reason": "Retired by owner; out of scope under the site's holiday-content policy.",
-    "redirect": "/category/arcade/"
+    "redirect": "/category/arcade/",
+    "evidence": "Measured on production boxgames.online 2026-12-20: /game/santa-runner-online/, /ar/game/santa-runner-online/ and /fr/game/santa-runner-online/ all return 301 to /category/arcade/ (the retired slug serves no page of its own), and the slug appears 0 times in sitemap-games.xml (200, 1170810 bytes)."
   },
   "snaklaus": {
     "date": "2026-12-13",
     "reason": "Owner decision: removed from the site together with the other holiday-themed games.",
-    "redirect": "/category/arcade/"
+    "redirect": "/category/arcade/",
+    "evidence": "Measured on production boxgames.online 2026-12-20: /game/snaklaus/, /ar/game/snaklaus/ and /fr/game/snaklaus/ all return 301 to /category/arcade/ (the retired slug serves no page of its own), and the slug appears 0 times in sitemap-games.xml (200, 1170810 bytes)."
   },
   "veg2f874uzu82mvtikks8arw746amvwa": {
     "date": "2026-12-14",
