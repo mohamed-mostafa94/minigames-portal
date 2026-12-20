@@ -215,5 +215,10 @@
   "en": "Scan with your phone camera to open this game on it.",
   "ar": "امسح الكود بكاميرا الموبايل لتفتح اللعبة عليه.",
   "fr": "Scannez avec l'appareil photo de votre téléphone pour ouvrir ce jeu."
+ },
+ "controls": {
+  "en": "Controls",
+  "ar": "التحكم",
+  "fr": "Commandes"
  }
 }

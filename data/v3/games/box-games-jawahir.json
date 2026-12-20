@@ -1,1 +1,142 @@
-{"slug":"box-games-jawahir","en":{"TITLE":"<title>Jawahir 2026: play this match-3 gem game online in the browser, no</title>","DESC":"<meta name=\"description\" content=\"Jawahir 2026 is an endless match-3 gem game you play in the browser: swap neighbouring gems, chain the cascades, beat your best score. Free, no download.\">","CANONICAL":"<link rel=\"canonical\" href=\"https://boxgames.online/game/box-games-jawahir/\">","HREFLANG":"<link rel=\"alternate\" hreflang=\"en\" href=\"https://boxgames.online/game/box-games-jawahir/\">\n<link rel=\"alternate\" hreflang=\"ar\" href=\"https://boxgames.online/ar/game/box-games-jawahir/\">\n<link rel=\"alternate\" hreflang=\"fr\" href=\"https://boxgames.online/fr/game/box-games-jawahir/\">\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://boxgames.online/game/box-games-jawahir/\">","H1":"<h1>'+esc(d.h1)+'</h1>"},"ar":{"TITLE":"<title>Jawahir 2026، لعبة جواهر 2026: العب لعبة مطابقة الجواهر أونلاين في</title>","CANONICAL":"<link rel=\"canonical\" href=\"https://boxgames.online/game/box-games-jawahir/\">","HREFLANG":"<link rel=\"alternate\" hreflang=\"en\" href=\"https://boxgames.online/game/box-games-jawahir/\">\n<link rel=\"alternate\" hreflang=\"ar\" href=\"https://boxgames.online/ar/game/box-games-jawahir/\">\n<link rel=\"alternate\" hreflang=\"fr\" href=\"https://boxgames.online/fr/game/box-games-jawahir/\">\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://boxgames.online/game/box-games-jawahir/\">","H1":"<h1>'+esc(d.h1)+'</h1>"},"fr":{"TITLE":"<title>Jawahir 2026 : jouer à ce jeu de gemmes match-3 en ligne dans le</title>","CANONICAL":"<link rel=\"canonical\" href=\"https://boxgames.online/game/box-games-jawahir/\">","HREFLANG":"<link rel=\"alternate\" hreflang=\"en\" href=\"https://boxgames.online/game/box-games-jawahir/\">\n<link rel=\"alternate\" hreflang=\"ar\" href=\"https://boxgames.online/ar/game/box-games-jawahir/\">\n<link rel=\"alternate\" hreflang=\"fr\" href=\"https://boxgames.online/fr/game/box-games-jawahir/\">\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://boxgames.online/game/box-games-jawahir/\">","H1":"<h1>'+esc(d.h1)+'</h1>"}}
+{
+ "slug": "box-games-jawahir",
+ "en": {
+  "TITLE": "<title>Jawahir 2026: play this match-3 gem game online in the browser, no</title>",
+  "DESC": "<meta name=\"description\" content=\"Jawahir 2026 is an endless match-3 gem game you play in the browser: swap neighbouring gems, chain the cascades, beat your best score. Free, no download.\">",
+  "CANONICAL": "<link rel=\"canonical\" href=\"https://boxgames.online/game/box-games-jawahir/\">",
+  "HREFLANG": "<link rel=\"alternate\" hreflang=\"en\" href=\"https://boxgames.online/game/box-games-jawahir/\">\n<link rel=\"alternate\" hreflang=\"ar\" href=\"https://boxgames.online/ar/game/box-games-jawahir/\">\n<link rel=\"alternate\" hreflang=\"fr\" href=\"https://boxgames.online/fr/game/box-games-jawahir/\">\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://boxgames.online/game/box-games-jawahir/\">",
+  "H1": "<h1>'+esc(d.h1)+'</h1>",
+  "FAQ": [
+   {
+    "q": "Can I play Jawahir 2027 without downloading anything?",
+    "a": "Yes. The game runs inside the browser tab, so there is no file to install and no store page to visit. Open the page and the board is ready."
+   },
+   {
+    "q": "How do I score points?",
+    "a": "Swap two neighbouring gems so that three or more of the same colour line up in a row or a column. They clear, the gems above fall, and anything that lines up on the way down scores as well."
+   },
+   {
+    "q": "What happens if a swap matches nothing?",
+    "a": "Nothing scores. There is no clock and no limit on moves, so a swap that lines nothing up costs you nothing but the second it took."
+   },
+   {
+    "q": "Is my best score saved?",
+    "a": "Yes, it is kept in the browser on your device. The score itself starts again at zero every time you open the game."
+   },
+   {
+    "q": "Does the game have levels?",
+    "a": "It has a level number in the header that rises as you play, and a bar that fills with your score. There is no set of stages to finish: the game is endless."
+   },
+   {
+    "q": "Is there an Arabic version?",
+    "a": "Yes, with English and French. The interface follows the language you choose and keeps it for the next visit."
+   }
+  ],
+  "IMAGES": [
+   {
+    "path": "/assets/play/box-games-jawahir-1.webp?v=d45b8e9284",
+    "alt": "Jawahir 2027 opening board with an eight by eight grid of coloured gems, Score 0, Best 100 and Level 1 in the header, and a Settings button",
+    "caption": "The board at the start of a run: eight by eight gems, Score 0, and the Settings button in the corner.",
+    "credit": ""
+   },
+   {
+    "path": "/assets/play/box-games-jawahir-2.webp?v=5c904a60e6",
+    "alt": "Jawahir 2027 board after one swap, with Score 60 in the header, the level bar under the score filled in green, and gems refilling the cleared spaces",
+    "caption": "After a single swap: Score 60, a short green bar beside the level, and the gaps refilling from the top.",
+    "credit": ""
+   }
+  ]
+ },
+ "ar": {
+  "TITLE": "<title>Jawahir 2026، لعبة جواهر 2026: العب لعبة مطابقة الجواهر أونلاين في</title>",
+  "CANONICAL": "<link rel=\"canonical\" href=\"https://boxgames.online/game/box-games-jawahir/\">",
+  "HREFLANG": "<link rel=\"alternate\" hreflang=\"en\" href=\"https://boxgames.online/game/box-games-jawahir/\">\n<link rel=\"alternate\" hreflang=\"ar\" href=\"https://boxgames.online/ar/game/box-games-jawahir/\">\n<link rel=\"alternate\" hreflang=\"fr\" href=\"https://boxgames.online/fr/game/box-games-jawahir/\">\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://boxgames.online/game/box-games-jawahir/\">",
+  "H1": "<h1>'+esc(d.h1)+'</h1>",
+  "FAQ": [
+   {
+    "q": "هل أستطيع لعب لعبة جواهر 2027 بدون تحميل أي شيء؟",
+    "a": "نعم. تعمل اللعبة داخل علامة تبويب المتصفح، فلا ملف تثبته ولا صفحة متجر تزورها. افتح الصفحة فتكون اللوحة جاهزة للتبديل الأول."
+   },
+   {
+    "q": "كيف أجمع النقاط؟",
+    "a": "بدّل جوهرتين متجاورتين بحيث تصطف ثلاث من اللون نفسه أو أكثر في صف أو عمود. فتختفي، وتنزل الجواهر التي فوقها، وكل ما يصطف أثناء النزول يُحسب أيضًا، وهذا هو مصدر معظم النقاط في الجولة."
+   },
+   {
+    "q": "ماذا يحدث إذا لم يطابق التبديل شيئًا؟",
+    "a": "لا شيء يُحسب. ولا توجد ساعة ولا حد للحركات، فالتبديل الذي لا يصطف شيئًا لا يكلفك أكثر من الثانية التي أخذه، ولا يخصم من رصيدك."
+   },
+   {
+    "q": "هل تُحفظ أفضل نتيجة؟",
+    "a": "نعم، تبقى في المتصفح على جهازك. أما النتيجة نفسها فتبدأ من الصفر كل مرة تفتح فيها اللعبة، فلا تنتظر أن تجد جولتك السابقة كما تركتها، فالرقم يخص هذا المتصفح وحده."
+   },
+   {
+    "q": "هل في اللعبة مستويات؟",
+    "a": "في العنوان رقم مستوى يرتفع مع اللعب، وشريط يمتلئ مع النتيجة. ولا توجد مجموعة مراحل تنهيها: اللعبة لا نهائية، والرقم يرتفع ما دمت تلعب، ولا شيء يُفتح لك بعد عدد معين من النقاط."
+   },
+   {
+    "q": "هل هناك نسخة عربية؟",
+    "a": "نعم، ومعها الإنجليزية والفرنسية. تتبع الواجهة اللغة التي تختارها وتحتفظ بها للزيارة التالية، دون أن يتغير شيء في اللوحة أو النتيجة."
+   }
+  ],
+  "IMAGES": [
+   {
+    "path": "/assets/play/box-games-jawahir-1.webp?v=d45b8e9284",
+    "alt": "لوحة لعبة جواهر 2027 في بداية الجولة وفيها شبكة من ثمانية في ثمانية من الجواهر الملونة، والنتيجة 0 وأفضل نتيجة 100 والمستوى 1 في الأعلى، وزر الإعدادات",
+    "caption": "اللوحة في بداية الجولة: جواهر ثمانية في ثمانية، والنتيجة 0، وزر الإعدادات في الزاوية.",
+    "credit": ""
+   },
+   {
+    "path": "/assets/play/box-games-jawahir-2.webp?v=5c904a60e6",
+    "alt": "لوحة لعبة جواهر 2027 بعد تبديل واحد والنتيجة 60 في الأعلى وشريط المستوى تحتها ممتلئ بالأخضر والجواهر تملأ الفراغات",
+    "caption": "بعد تبديل واحد: النتيجة 60، وشريط أخضر قصير بجانب المستوى، والفراغات تُملأ من أعلى اللوحة.",
+    "credit": ""
+   }
+  ]
+ },
+ "fr": {
+  "TITLE": "<title>Jawahir 2026 : jouer à ce jeu de gemmes match-3 en ligne dans le</title>",
+  "CANONICAL": "<link rel=\"canonical\" href=\"https://boxgames.online/game/box-games-jawahir/\">",
+  "HREFLANG": "<link rel=\"alternate\" hreflang=\"en\" href=\"https://boxgames.online/game/box-games-jawahir/\">\n<link rel=\"alternate\" hreflang=\"ar\" href=\"https://boxgames.online/ar/game/box-games-jawahir/\">\n<link rel=\"alternate\" hreflang=\"fr\" href=\"https://boxgames.online/fr/game/box-games-jawahir/\">\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://boxgames.online/game/box-games-jawahir/\">",
+  "H1": "<h1>'+esc(d.h1)+'</h1>",
+  "FAQ": [
+   {
+    "q": "Puis-je jouer à Jawahir 2027 sans rien télécharger ?",
+    "a": "Oui. Le jeu tourne dans l'onglet du navigateur : aucun fichier à installer, aucune page de boutique à visiter. Ouvrez la page et le plateau est prêt."
+   },
+   {
+    "q": "Comment gagner des points ?",
+    "a": "Échangez deux gemmes voisines pour aligner trois gemmes de la même couleur ou plus sur une ligne ou une colonne. Elles disparaissent, celles du dessus tombent, et tout ce qui s'aligne pendant la chute compte aussi."
+   },
+   {
+    "q": "Que se passe-t-il si un échange n'aligne rien ?",
+    "a": "Rien ne marque. Il n'y a ni horloge ni limite de coups, donc un échange qui n'aligne rien ne coûte que la seconde qu'il a prise."
+   },
+   {
+    "q": "Mon meilleur score est-il gardé ?",
+    "a": "Oui, il est conservé dans le navigateur de votre appareil. Le score, lui, repart de zéro chaque fois que vous ouvrez le jeu."
+   },
+   {
+    "q": "Le jeu a-t-il des niveaux ?",
+    "a": "Il y a un numéro de niveau dans l'en-tête qui monte au fil du jeu, et une barre qui se remplit avec le score. Il n'y a pas de suite d'étapes à finir : le jeu est sans fin."
+   },
+   {
+    "q": "Existe-t-il une version arabe ?",
+    "a": "Oui, avec l'anglais et le français. L'interface suit la langue choisie et la garde pour la visite suivante."
+   }
+  ],
+  "IMAGES": [
+   {
+    "path": "/assets/play/box-games-jawahir-1.webp?v=d45b8e9284",
+    "alt": "Plateau de Jawahir 2027 en début de partie avec une grille de huit sur huit de gemmes colorées, Score 0, Best 100 et Level 1 en haut, et un bouton Settings",
+    "caption": "Le plateau au début d'une partie : huit sur huit de gemmes, Score 0, et le bouton Settings dans le coin.",
+    "credit": ""
+   },
+   {
+    "path": "/assets/play/box-games-jawahir-2.webp?v=5c904a60e6",
+    "alt": "Plateau de Jawahir 2027 après un échange, avec Score 60 en haut, la barre de niveau remplie en vert, et les gemmes qui comblent les espaces vides",
+    "caption": "Après un seul échange : Score 60, une courte barre verte à côté du niveau, et les trous comblés depuis le haut.",
+    "credit": ""
+   }
+  ]
+ }
+}

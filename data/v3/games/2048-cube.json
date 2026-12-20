@@ -1,1 +1,82 @@
-{"slug":"2048-cube","en":{"TITLE":"<title>2048 Cube Merge Block: Shoot and Merge Cubes Down One Lane</title>","DESC":"<meta name=\"description\" content=\"2048 Cube Merge Block is a one-lane number game: swipe up to fire cubes, merge matching numbers, and beat the clock to the target.\">","CANONICAL":"<link rel=\"canonical\" href=\"https://boxgames.online/game/2048-cube/\">","HREFLANG":"<link rel=\"alternate\" hreflang=\"en\" href=\"https://boxgames.online/game/2048-cube/\">\n<link rel=\"alternate\" hreflang=\"ar\" href=\"https://boxgames.online/ar/game/2048-cube/\">\n<link rel=\"alternate\" hreflang=\"fr\" href=\"https://boxgames.online/fr/game/2048-cube/\">\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://boxgames.online/game/2048-cube/\">","H1":"<h1>'+esc(d.h1)+'</h1>"},"ar":{"TITLE":"<title>2048 Cube Merge Block، دمج المكعبات في ممر واحد</title>","CANONICAL":"<link rel=\"canonical\" href=\"https://boxgames.online/game/2048-cube/\">","HREFLANG":"<link rel=\"alternate\" hreflang=\"en\" href=\"https://boxgames.online/game/2048-cube/\">\n<link rel=\"alternate\" hreflang=\"ar\" href=\"https://boxgames.online/ar/game/2048-cube/\">\n<link rel=\"alternate\" hreflang=\"fr\" href=\"https://boxgames.online/fr/game/2048-cube/\">\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://boxgames.online/game/2048-cube/\">","H1":"<h1>'+esc(d.h1)+'</h1>"},"fr":{"TITLE":"<title>2048 Cube Merge Block : fusionner des cubes dans un couloir</title>","CANONICAL":"<link rel=\"canonical\" href=\"https://boxgames.online/game/2048-cube/\">","HREFLANG":"<link rel=\"alternate\" hreflang=\"en\" href=\"https://boxgames.online/game/2048-cube/\">\n<link rel=\"alternate\" hreflang=\"ar\" href=\"https://boxgames.online/ar/game/2048-cube/\">\n<link rel=\"alternate\" hreflang=\"fr\" href=\"https://boxgames.online/fr/game/2048-cube/\">\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://boxgames.online/game/2048-cube/\">","H1":"<h1>'+esc(d.h1)+'</h1>"}}
+{
+ "slug": "2048-cube",
+ "en": {
+  "TITLE": "<title>2048 Cube Merge Block: Shoot and Merge Cubes Down One Lane</title>",
+  "DESC": "<meta name=\"description\" content=\"2048 Cube Merge Block is a one-lane number game: swipe up to fire cubes, merge matching numbers, and beat the clock to the target.\">",
+  "CANONICAL": "<link rel=\"canonical\" href=\"https://boxgames.online/game/2048-cube/\">",
+  "HREFLANG": "<link rel=\"alternate\" hreflang=\"en\" href=\"https://boxgames.online/game/2048-cube/\">\n<link rel=\"alternate\" hreflang=\"ar\" href=\"https://boxgames.online/ar/game/2048-cube/\">\n<link rel=\"alternate\" hreflang=\"fr\" href=\"https://boxgames.online/fr/game/2048-cube/\">\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://boxgames.online/game/2048-cube/\">",
+  "H1": "<h1>'+esc(d.h1)+'</h1>",
+  "IMAGES": [
+   {
+    "path": "/assets/play/2048-cube-tutorial-v1.webp?v=c7d4a72513",
+    "alt": "A tutorial screen inside 2048 Cube Merge Block: LEVEL 1, Shoot: 0, a timer reading 80 and a progress bar at the top, a blue target cube numbered 4 with a 0/4 counter below it, English instructions in the middle explaining how to move the cube side to side to shoot at matching cubes and merge them, a column of coloured icons on the left, and a green 2 cube with left and right arrows and 1/2 at the bottom",
+    "caption": "The first tutorial page: the English text explains moving, shooting and merging, with the player's 2 cube at the bottom.",
+    "credit": ""
+   },
+   {
+    "path": "/assets/play/2048-cube-shoot4-v1.webp?v=28213b89ef",
+    "alt": "A moment in 2048 Cube Merge Block after four shots: LEVEL 1, Shoot: 4, timer 65 and a 1/4 target counter at the top, a blue 4 cube and a green 2 cube gathered at the doorway, and the green 2 cube the player controls at the bottom of the lane",
+    "caption": "After four shots: the counter reads Shoot: 4, and cubes have started to gather at the doorway.",
+    "credit": ""
+   },
+   {
+    "path": "/assets/play/2048-cube-merge8-v1.webp?v=5f6536cd9f",
+    "alt": "A successful merge in 2048 Cube Merge Block: a large orange Good across the middle of the screen, LEVEL 1, Shoot: 8, timer 59 and a 1/4 target counter at the top, a green 8 cube by the doorway with a blue 4 cube beside it, and the green 2 cube at the bottom of the lane",
+    "caption": "The merge working: two 4s became an 8, \"Good\" appeared mid-screen, and the counter reached 1/4.",
+    "credit": ""
+   }
+  ]
+ },
+ "ar": {
+  "TITLE": "<title>2048 Cube Merge Block، دمج المكعبات في ممر واحد</title>",
+  "CANONICAL": "<link rel=\"canonical\" href=\"https://boxgames.online/game/2048-cube/\">",
+  "HREFLANG": "<link rel=\"alternate\" hreflang=\"en\" href=\"https://boxgames.online/game/2048-cube/\">\n<link rel=\"alternate\" hreflang=\"ar\" href=\"https://boxgames.online/ar/game/2048-cube/\">\n<link rel=\"alternate\" hreflang=\"fr\" href=\"https://boxgames.online/fr/game/2048-cube/\">\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://boxgames.online/game/2048-cube/\">",
+  "H1": "<h1>'+esc(d.h1)+'</h1>",
+  "IMAGES": [
+   {
+    "path": "/assets/play/2048-cube-tutorial-v1.webp?v=c7d4a72513",
+    "alt": "شاشة شرح داخل 2048 Cube Merge Block: في الأعلى LEVEL 1 وShoot: 0 ومؤقت 80 وشريط تقدم، وتحته مكعبة هدف زرقاء برقم 4 وعداد 0/4، وفي وسط الشاشة نص إنجليزي يشرح تحريك المكعبة من جانب إلى آخر وإطلاق المكعبات ودمجها، وعلى اليسار عمود أيقونات ملونة، وفي الأسفل مكعبة خضراء برقم 2 وأسهم يمين ويسار ورقم 1/2",
+    "caption": "شاشة الشرح الأولى: النص الإنجليزي يشرح الحركة والإطلاق والدمج، وأسفل الشاشة مكعبة اللاعب برقم 2.",
+    "credit": ""
+   },
+   {
+    "path": "/assets/play/2048-cube-shoot4-v1.webp?v=28213b89ef",
+    "alt": "لقطة من 2048 Cube Merge Block بعد أربع طلقات: في الأعلى LEVEL 1 وShoot: 4 والمؤقت 65 وعداد الهدف 1/4، وفي الممر مكعبة زرقاء برقم 4 ومكعبة خضراء برقم 2 عند الباب، وفي الأسفل المكعبة الخضراء التي يتحكم فيها اللاعب برقم 2",
+    "caption": "بعد أربع طلقات: العدّاد أعلى الشاشة يكتب Shoot: 4، والمكعبات بدأت تتجمع عند باب الممر.",
+    "credit": ""
+   },
+   {
+    "path": "/assets/play/2048-cube-merge8-v1.webp?v=5f6536cd9f",
+    "alt": "لقطة من 2048 Cube Merge Block فيها دمج ناجح: كلمة Good برتقالية كبيرة في وسط الشاشة، وفي الأعلى LEVEL 1 وShoot: 8 والمؤقت 59 وعداد الهدف 1/4، وفي الممر مكعبة خضراء برقم 8 بجانب الباب ومكعبة زرقاء برقم 4، وفي الأسفل المكعبة الخضراء برقم 2",
+    "caption": "الدمج يعمل: مكعبتان 4 صارتا مكعبة 8، وكلمة Good ظهرت في وسط الشاشة، والعدّاد وصل إلى 1/4.",
+    "credit": ""
+   }
+  ]
+ },
+ "fr": {
+  "TITLE": "<title>2048 Cube Merge Block : fusionner des cubes dans un couloir</title>",
+  "CANONICAL": "<link rel=\"canonical\" href=\"https://boxgames.online/game/2048-cube/\">",
+  "HREFLANG": "<link rel=\"alternate\" hreflang=\"en\" href=\"https://boxgames.online/game/2048-cube/\">\n<link rel=\"alternate\" hreflang=\"ar\" href=\"https://boxgames.online/ar/game/2048-cube/\">\n<link rel=\"alternate\" hreflang=\"fr\" href=\"https://boxgames.online/fr/game/2048-cube/\">\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://boxgames.online/game/2048-cube/\">",
+  "H1": "<h1>'+esc(d.h1)+'</h1>",
+  "IMAGES": [
+   {
+    "path": "/assets/play/2048-cube-tutorial-v1.webp?v=c7d4a72513",
+    "alt": "Un ecran de tutoriel dans 2048 Cube Merge Block : LEVEL 1, Shoot: 0, un minuteur a 80 et une barre de progression en haut, un cube cible bleu numero 4 avec un compteur 0/4, un texte anglais au centre qui explique comment deplacer le cube d'un cote a l'autre pour tirer sur les cubes du meme numero et les fusionner, une colonne d'icones colorees a gauche, et un cube vert 2 avec des fleches gauche et droite et 1/2 en bas",
+    "caption": "La premiere page du tutoriel : le texte anglais explique le deplacement, le tir et la fusion, avec le cube 2 du joueur en bas.",
+    "credit": ""
+   },
+   {
+    "path": "/assets/play/2048-cube-shoot4-v1.webp?v=28213b89ef",
+    "alt": "Un moment de 2048 Cube Merge Block apres quatre tirs : LEVEL 1, Shoot: 4, minuteur a 65 et compteur de cible a 1/4 en haut, un cube bleu 4 et un cube vert 2 rassembles devant la porte, et le cube vert 2 du joueur en bas du couloir",
+    "caption": "Apres quatre tirs : le compteur affiche Shoot: 4 et les cubes commencent a s'accumuler devant la porte.",
+    "credit": ""
+   },
+   {
+    "path": "/assets/play/2048-cube-merge8-v1.webp?v=5f6536cd9f",
+    "alt": "Une fusion reussie dans 2048 Cube Merge Block : un grand Good orange au milieu de l'ecran, LEVEL 1, Shoot: 8, minuteur a 59 et compteur de cible a 1/4 en haut, un cube vert 8 pres de la porte avec un cube bleu 4 a cote, et le cube vert 2 en bas du couloir",
+    "caption": "La fusion en action : deux 4 ont donne un 8, « Good » est apparu au centre et le compteur est monte a 1/4.",
+    "credit": ""
+   }
+  ]
+ }
+}

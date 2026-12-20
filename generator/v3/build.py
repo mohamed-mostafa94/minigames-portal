@@ -54,6 +54,48 @@ esc = lambda s: html.escape(str(s), quote=True)
 untag = lambda s: html.unescape(re.sub(r'<[^>]+>', '', s or '')).strip()
 
 
+# ---- control-row icons (Mohamed, 20 Dec 2026): inline SVG, not an emoji glyph ----
+_SVG = ('<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" '
+        'stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">%s</svg>')
+ICON_MOUSE = _SVG % '<rect x="6" y="2.5" width="12" height="19" rx="6"/><path d="M12 2.5v5.5"/>'
+ICON_KEYBOARD = _SVG % '<rect x="2" y="6" width="20" height="12" rx="2.5"/><path d="M6 10h.01M9.5 10h.01M13 10h.01M16.5 10h.01M8 14h8"/>'
+ICON_TOUCH = _SVG % '<rect x="9.4" y="2.8" width="5.2" height="9.4" rx="2.6"/><rect x="4" y="15.6" width="16" height="5" rx="1.8"/>'
+ICON_GAMEPAD = _SVG % ('<path d="M7.5 7h9a5.5 5.5 0 0 1 5.4 4.5l.6 3.6A3 3 0 0 1 19.6 19c-1 0-1.7-.5-2.4-1.3l-1-1.2H7.8l-1 1.2C6.1 18.5 5.4 19 4.4 19a3 3 0 0 1-2.9-3.9l.6-3.6A5.5 5.5 0 0 1 7.5 7z"/>'
+                '<path d="M7 10.5v3M5.5 12h3"/><circle cx="16" cy="11" r=".9" fill="currentColor" stroke="none"/><circle cx="18" cy="13.4" r=".9" fill="currentColor" stroke="none"/>')
+ICON_PHONE = _SVG % '<rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.5 5.5h3"/>'
+ICON_BY_GLYPH = {'\U0001F5B1': ICON_MOUSE, '\u2328': ICON_KEYBOARD, '\U0001F446': ICON_TOUCH,
+                 '\U0001F3AE': ICON_GAMEPAD, '\U0001F4F1': ICON_PHONE, '\U0001F4BB': ICON_KEYBOARD}
+
+
+def icon_for(glyph, text=''):
+    """The SVG for a migrated control row; falls back on the words when the glyph is unknown."""
+    g = html.unescape((glyph or '')).replace('\ufe0f', '').strip()
+    if g in ICON_BY_GLYPH:
+        return ICON_BY_GLYPH[g]
+    low = (text or '').lower()
+    for word, icon in (('mouse', ICON_MOUSE), ('keyboard', ICON_KEYBOARD), ('key', ICON_KEYBOARD),
+                       ('finger', ICON_TOUCH), ('tap', ICON_TOUCH), ('touch', ICON_TOUCH),
+                       ('phone', ICON_PHONE), ('mobile', ICON_PHONE)):
+        if word in low:
+            return icon
+    return ICON_GAMEPAD
+
+
+def ctrl_row(text, icon=None):
+    text = (text or '').strip()
+    if not text:
+        return ''
+    return '<div class="ctrl"><span>%s</span><span>%s</span></div>' % (icon or ICON_GAMEPAD, html.escape(text))
+
+
+GLEDE_DERIVED = []
+
+
+def glede_of(r, prose):
+    """The opening line, only when someone wrote one. Never derived (main, 20 Dec 2026)."""
+    return (r.get('GLEDE') or '').strip()
+
+
 def A(path):
     """An asset URL: the site's own, or from ASSET_BASE in a preview."""
     path = '/' + path.lstrip('/')
@@ -345,7 +387,10 @@ def head(l, *, title, desc, canonical_path, alt_paths, extra_head='', og_image=N
 
 
 def header(l, alt_path, active=''):
-    langs = ''.join(f'<a href="/{PRE[x]}{alt_path}" hreflang="{x}" lang="{x}"{" aria-current=\"true\"" if x == l else ""}>{T["lang_short"][x]}</a>' for x in LANGS)
+    def _langlink(x):
+        cur = ' aria-current="true"' if x == l else ''
+        return f'<a href="/{PRE[x]}{alt_path}" hreflang="{x}" lang="{x}"{cur}>{T["lang_short"][x]}</a>'
+    langs = ''.join(_langlink(x) for x in LANGS)
     pills = ''.join(f'<a class="pill{" on" if active == c else ""}" href="{href(l, f"category/{c}/")}">{ico(c)}<span>{esc(CATDATA[c][l]["name"])}</span></a>' for c in CATS)
     return (f'<header class="hd"><div class="hd-in">'
             f'<a class="brand" href="{href(l)}" aria-label="Box Games"><img src="/assets/mark.v3.svg" width="32" height="32" alt=""><b>Box <span>Games</span></b></a>'
@@ -401,7 +446,7 @@ def logo(g):
 def card(l, g, lazy=True):
     name = gname(l, g)
     return (f'<a class="cd" href="{href(l, "game/" + g["slug"] + "/")}" title="{esc(name)}">'
-            f'<span class="cd-im">{"<i class=" + chr(34) + "kb" + chr(34) + " title=" + chr(34) + esc(t(l, "pc_only")) + chr(34) + ">⌨</i>" if g["slug"] in PC else ""}<img src="{A(thumb(g))}" alt="{esc(name)}" width="480" height="360"{" loading=\"lazy\"" if lazy else ""} decoding="async"></span>'
+            f'<span class="cd-im">{"<i class=" + chr(34) + "kb" + chr(34) + " title=" + chr(34) + esc(t(l, "pc_only")) + chr(34) + ">⌨</i>" if g["slug"] in PC else ""}<img src="{A(thumb(g))}" alt="{esc(name)}" width="480" height="360"{(" loading=" + chr(34) + "lazy" + chr(34)) if lazy else ""} decoding="async"></span>'
             f'<span class="cd-t">{esc(name)}</span></a>')
 
 
@@ -566,9 +611,31 @@ def page_game(l, g, by_cat, games):
         return m.group(1) + (real_img(u, mm.group(2), mm.group(1)) if mm else u) + '"'
     prose = re.sub(r'((?:data-)?src=")(/assets/[^"]+)"', _fix_img, prose)
     prose = re.sub(r'src="(\.\./)+assets/', lambda m: f'src="{A("/assets/")}', prose)
+    # 20 Dec 2026 (Mohamed, via main): the fold is intended behaviour - it wraps the article so the
+    # cut lands inside the running text, and the big controls block sits at the end of it.
+    # Order: h1, lede, article, faq, controls block, facts, Read more. Everything comes from the
+    # migrated data (data/v3/games/<slug>.json), never from a page written by hand.
     ctrl = fix_html(r.get('CTRL', ''))
-    body += (f'<article class="txt bx-fold game-txt"><h1>{esc(title)}</h1>{ctrl}{prose}'
+    glede = glede_of(r, prose)
+    if glede and not (r.get('GLEDE') or '').strip():
+        GLEDE_DERIVED.append(g["slug"])
+    glede_html = f'<p class="b2-glede">{esc(glede)}</p>' if glede else ''
+    faq_html = ''
+    if r.get('FAQ'):
+        faq_html = ('<div class="faq">' + ''.join(
+            f'<details><summary>{esc(x.get("q", ""))}</summary><p>{esc(x.get("a", ""))}</p></details>'
+            for x in r['FAQ'] if (x.get('q') or '').strip()) + '</div>')
+    rows = r.get('CONTROLS') or []
+    ctl_rows = ''.join(ctrl_row(c.get('text', ''), icon_for(c.get('icon', ''), c.get('text', ''))) for c in rows)
+    if not ctl_rows and ctrl:
+        ctl_rows = ctrl
+    b2ctl = f'<div class="b2-ctl"><h2>{esc(t(l, "controls"))}</h2>{ctl_rows}</div>' if ctl_rows else ''
+    facts = ''.join(f'<div><b>{esc(f.get("label", ""))}</b> <span>{esc(f.get("value", ""))}</span></div>'
+                    for f in (r.get('FACTS') or []) if (f.get('label') or '').strip())
+    b2facts = f'<div class="b2-facts">{facts}</div>' if facts else ''
+    body += (f'<article class="txt bx-fold game-txt"><h1>{esc(title)}</h1>{glede_html}{prose}{faq_html}{b2ctl}{b2facts}'
              f'<button type="button" class="bx-more" data-more="{esc(t(l, "read_more"))}" data-less="{esc(t(l, "read_less"))}">{esc(t(l, "read_more"))}</button></article></main>')
+
     h = head(l, title='', desc='', canonical_path='', alt_paths='', raw=r,
              extra_head=f'<link rel="preload" as="image" href="{A(logo(g))}" fetchpriority="high">')
     h = h.replace('<link rel="manifest" href="/site.webmanifest">', f'<link rel="manifest" href="/{PRE[l]}game/{g["slug"]}/app.webmanifest">')
