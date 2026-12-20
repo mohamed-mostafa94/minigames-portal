@@ -102,6 +102,9 @@ passes() {
   #    (Mohamed, 20 Dec 2026: three new cards, no visible change). Stamping the URL with
   #    the file's sha1 makes a new file a new URL, and an unchanged file keeps its own.
   #    Idempotent by construction: the stamp is the file's hash, not a counter.
+  #    A language page takes <slug>-<lang>.webp when that cover exists (Saladin has an
+  #    Arabic cover and an English one), so the swap runs before the stamp, not after.
+  run_pass lang-cards  no  python3 tools/gen/apply_lang_cards.py
   run_pass cards       no  python3 tools/gen/stamp_card_versions.py
 }
 
