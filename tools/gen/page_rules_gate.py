@@ -36,6 +36,10 @@ def main():
             idx[lang] = {e[0] for e in json.load(open(os.path.join(ROOT, 'assets', 'bx-index-%s.json' % lang), encoding='utf-8'))}
         except (OSError, ValueError):
             idx[lang] = set()
+    try:
+        house = set(json.load(open(os.path.join(ROOT, 'tools', 'gen', 'house_icons.json'), encoding='utf-8')))
+    except (OSError, ValueError):
+        house = set()
     bad = {k: [] for k in ('icon', 'share', 'figures', 'fusha', 'index', 'ads', 'missing')}
     for slug in pub:
         for lang in LANGS:
@@ -44,8 +48,12 @@ def main():
                 bad['missing'].append('%s[%s]' % (slug, lang))
                 continue
             h = open(p, encoding='utf-8').read()
-            if 'icons/v2/%s-' % slug not in h and 'icons/%s-' % slug not in h:
-                bad['icon'].append('%s[%s]' % (slug, lang))
+            # the icon rule is about whose art the game carries, not about an HTML path: the page
+            # loads its icon from the listing grids, and the apple-touch-icon points at a thumb. A
+            # violation is a published game whose icon is still the publisher's art, read from the
+            # house-icon manifest (Main, 20 Dec 02:49).
+            if lang == 'en' and slug not in house:
+                bad['icon'].append(slug)
             m = re.search(r'og:image" content="([^"]+)"', h)
             if not m or ('/assets/og/%s-share-' % slug) not in m.group(1):
                 bad['share'].append('%s[%s]' % (slug, lang))
