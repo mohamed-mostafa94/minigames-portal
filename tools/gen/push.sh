@@ -272,6 +272,16 @@ if ! python3 tools/gen/holds_respected.py; then
   exit 1
 fi
 
+# Main, 20 Dec 2026 02:44: the search reads assets/bx-index-<lang>.json and the file is written by the
+# v3 builder only. 1-speed-click was published and on its pages but never in the index, so the search
+# answered 650 games while the registry held 651. The index is rebuilt here and the push stops if it
+# still disagrees with the registry.
+python3 tools/gen/make_search_index.py >/dev/null || { echo "PUSH BLOCKED: could not rebuild the search index."; exit 1; }
+if ! python3 tools/gen/search_index_gate.py; then
+  echo "PUSH BLOCKED: the search index disagrees with the registry."
+  exit 1
+fi
+
 # A push that is not a fast-forward is a rewrite of history someone else may be standing on.
 # This refuses it here, so no script and no habit can force-update main.
 git fetch -q origin "$BRANCH" || { echo "PUSH BLOCKED: could not read origin/$BRANCH"; exit 1; }
