@@ -2981,6 +2981,30 @@ def _input_emoji(text):
     return "\U0001F446" if any(k in text.lower() for k in touch) else "\u2328\ufe0f"
 
 
+def fix_figure_aspect(s):
+    """Give every figure image height:auto.
+
+    The width and height attributes on an <img> are presentational hints, so a
+    max-width alone shrinks the width and leaves the height at its pixel value:
+    a 1280x720 shot drew at 640x720, and a 540x960 shot at 360x960 (measured on
+    the live pages, 20 Dec 2026). A page built here must never ship that.
+    """
+    n = [0]
+
+    def one(m):
+        tag = m.group(0)
+        st = re.search(r'style="([^"]*)"', tag)
+        if st:
+            if "height:auto" in st.group(1):
+                return tag
+            n[0] += 1
+            return tag[:st.start(1)] + st.group(1).rstrip(";") + ";height:auto" + tag[st.end(1):]
+        n[0] += 1
+        return tag[:-1] + ' style="height:auto">'
+
+    return re.sub(r"<figure><img[^>]*>", one, s), n[0]
+
+
 def build(slug, lang, dry=False):
     """Build one page on the new shell.
 
@@ -3198,7 +3222,7 @@ def _legacy_build(slug, lang, dry=False):
     # figcaption put a machine-written description of the screenshot into the article body for a
     # visitor to read, on every page this builder writes.
     fig = ('<figure><img src="' + apre + '/shots/%s-1-v1.webp" width="%d" height="%d" loading="lazy" alt="%s" '
-           'style="max-width:min(%dpx,100%%)"></figure>\n'
+           'style="max-width:min(%dpx,100%%);height:auto"></figure>\n'
            % (slug, spec["poster"][0], spec["poster"][1], alt, spec["poster"][0]))
     hs = [m.start() for m in re.finditer(r'<h2 class="sec">', s)]
     if len(hs) < 3:
@@ -3323,6 +3347,9 @@ def _legacy_build(slug, lang, dry=False):
     # will dress it because they only look for a page that already has the b2 bar. Put the bar on
     # here, from a page b2.py built, so this family ships the same chrome as every other page.
     s = b2chrome.apply(s, lang, slug)
+    s, _aspect_fixed = fix_figure_aspect(s)
+    if _aspect_fixed:
+        print(f"  {lang}: {_aspect_fixed} figure image(s) given height:auto")
     out.write_text(s, encoding="utf-8")
     # The frame renders at --gpos, so --gpos must be the poster file's own pixel
     # pair: any other pair crops or letterboxes the poster. --gar is a different
