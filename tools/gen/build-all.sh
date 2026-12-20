@@ -106,6 +106,11 @@ passes() {
   #    Arabic cover and an English one), so the swap runs before the stamp, not after.
   run_pass lang-cards  no  python3 tools/gen/apply_lang_cards.py
   run_pass cards       no  python3 tools/gen/stamp_card_versions.py
+
+  # 6. PlayGama in front of the third-party catalogue (Mohamed, 20 Dec 2026: the ads deal
+  #    rides on it). Order only: the owner's own games keep the lead they already have,
+  #    every tile that was on a page stays on it, and no game page is opened by this pass.
+  run_pass playgama     no  python3 tools/gen/prioritize_playgama.py
 }
 
 if [ "$VERIFY_ONLY" = "0" ]; then
