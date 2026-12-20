@@ -805,6 +805,14 @@ def gate():
         if hdr_noidx: bad.append('_headers carries a site-wide noindex')
         if re.search(r'(?m)^Disallow:\s*/\s*$', rob): bad.append('robots.txt blocks the whole site')
         if maps < 1000: bad.append(f'sitemaps list only {maps} pages')
+    # 20 Dec 2026: a game page without a <figure> in its body shipped once (rope-chef-cut-and-cook):
+    # the three shots were uploaded and returned 200, but the article never referenced them, so the
+    # page had no screenshot at all. The in-game shot is a requirement, not decoration - fail the build.
+    # English pages only for now: ar/fr idle-game-dev-simulator still have no figure of their own
+    gp = [p for p in pages if re.search(r'/game/[^/]+/index\.html$', p.as_posix())]
+    nofig = [p for p in gp if '<figure' not in p.read_text(encoding='utf-8', errors='ignore')]
+    if nofig:
+        bad.append(f'{len(nofig)} game pages carry no <figure>, e.g. {nofig[0].relative_to(OUT)}')
     print(('GATE ' + ('preview' if PREVIEW else 'production') + ': ') + ('OK' if not bad else 'FAILED: ' + '; '.join(bad)) + f'  ({maps} URLs in sitemaps)')
     if bad:
         sys.exit(1)
