@@ -219,6 +219,15 @@ if ! python3 tools/gen/tile_gate.py --changed; then
   exit 1
 fi
 
+# 20 Dec 2026 (Mohamed, via Main): a card is the game's square drawing whole, uncropped, in a
+# 480x360 frame - the sides carry the picture's own colours. A card that is not 480x360, or whose
+# centre block no longer matches the square source (i.e. it was cropped to fill the frame), blocks
+# the push. tools/gen/card_art.py is the one place that builds a card that way.
+if ! python3 tools/gen/card_gate.py --changed; then
+  echo "PUSH BLOCKED: a game card is the wrong size or has been cropped (see CARD lines above)."
+  exit 1
+fi
+
 # 19 Dec 2026 (Main): a title cut at 70 characters shipped on five pages - the sentence stopped
 # mid-phrase while og:title held the rest. A title that is a strict prefix of the page's own
 # og:title, or that ends on a dangling connector, is a cut title and blocks the push.
