@@ -12589,6 +12589,42 @@
     "ar": "Road Chase: Zombie Shooter",
     "fr": "Road Chase: Zombie Shooter"
    }
+  },
+  {
+   "slug": "save-the-pets",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Save the Pets - Play Save the Pets Free Online",
+    "ar": "Save the Pets - العب مجاناً عبر الإنترنت",
+    "fr": "Save the Pets - Jouez gratuitement en ligne"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Save the Pets",
+    "ar": "Save the Pets",
+    "fr": "Save the Pets"
+   }
+  },
+  {
+   "slug": "rope-chef-cut-and-cook",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Rope Chef - Play Rope Chef Free Online",
+    "ar": "Rope Chef - العب مجاناً عبر الإنترنت",
+    "fr": "Rope Chef - Jouez gratuitement en ligne"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Rope Chef",
+    "ar": "Rope Chef",
+    "fr": "Rope Chef"
+   }
   }
  ]
 }

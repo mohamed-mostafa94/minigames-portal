@@ -1,0 +1,186 @@
+{
+ "slug": "save-the-pets",
+ "en": {
+  "TITLE": "<title>Save the Pets - Play Save the Pets Free Online</title>",
+  "DESC": "<meta name=\"description\" content=\"Play Save the Pets online for free, no download. Draw a barrier with a limited pencil and keep a small dog safe from the bees until the clock runs out.\">",
+  "CANONICAL": "<link rel=\"canonical\" href=\"https://boxgames.online/game/save-the-pets/\">",
+  "HREFLANG": "<link rel=\"alternate\" hreflang=\"en\" href=\"https://boxgames.online/game/save-the-pets/\"><link rel=\"alternate\" hreflang=\"ar\" href=\"https://boxgames.online/ar/game/save-the-pets/\"><link rel=\"alternate\" hreflang=\"fr\" href=\"https://boxgames.online/fr/game/save-the-pets/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://boxgames.online/game/save-the-pets/\">",
+  "H1": "<h1>Save the Pets</h1>",
+  "FRAME": "<iframe data-src=\"../../play-ext/?u=https%3A%2F%2Fhtml5.gamemonetize.co%2Fr24jzargiki5u4t9a8e5pubeyfxvar59%2F%3Fgamedomain%3Dhttps%3A%2F%2Fboxgames.online%2F&t=Save%20the%20Pets&w=540&h=960&l=en&nr=1\" data-gw=\"540\" data-gh=\"960\"></iframe>",
+  "PROSE": "<div class=\"article\"><h2 class=\"sec\">What Save the Pets is</h2>\n<p>Save the Pets is a drawing game with one job: keep a small dog alive while bees try to reach it. The first level gives you a pet at the bottom of a pit, a hive above it, and a pencil. You drag across the board and the game draws a line where your hand goes. That line is the only thing between the bees and the dog, and the clock counts down whether you draw or not.</p>\n<h2 class=\"sec\">The screen in the frame</h2>\n<p>The board is a slice through the ground: a band of red brick with a strip of grass on its top edge, and a heart-shaped pit cut out of it. The pet sits at the bottom, a cream and tan Shiba with its ears up and paws tucked in. Up and to the right hangs a wooden hive with a dark hole in it. Along the top run a LEVEL 1 badge, a coin counter at X0, a back arrow and a circular restart button.</p>\n<p>Under the badge is the pencil meter, a yellow bar with a sharpened pencil at its left end, and under that three empty star slots. A small alarm clock on the right reads 8, and four bees are already in the air between the hive and the pit, drifting towards the dog.</p>\n<figure><img src=\"/assets/shots/save-the-pets-2-v1.webp\" width=\"540\" height=\"960\" loading=\"lazy\" alt=\"Save the Pets level 1 at the start: a heart-shaped pit cut into red brick, a cream and tan Shiba sitting at the bottom, a wooden hive hanging above and to the right, a yellow pencil meter and three empty star slots along the top, and a LEVEL 1 badge beside a coin counter at X0\" style=\"max-width:min(360px,100%);height:auto\"></figure>\n<h2 class=\"sec\">How the barrier works</h2>\n<p>Press anywhere on the board and drag, and the line follows your hand until you let go. It stays where you leave it. The pencil meter is the limit: it drains as you draw and does not refill during a level, so the length of the line is a decision. A long wall spends most of the level's ink on one problem; a short angled stroke keeps ink for whatever the hive sends next.</p>\n<p>The line is drawn from the pet rather than the hive, so the barrier always sits in the pet's own space. You are not blocking the hive, you are shielding the dog, and the bees come at it from more than one side.</p>\n<h2 class=\"sec\">Bees, the clock and the stars</h2>\n<p>The hive does not empty itself at once. Bees leave a few at a time, drift rather than fly straight, and change height on the way down, so a wall that stops the first wave may not stop the next one. The clock starts at eight and counts down; the three stars at the top sit empty, and the first level does not show what fills them. The coin counter sits at zero on a fresh profile, and what the coins buy is not shown, so this page does not claim it.</p>\n<figure><img src=\"/assets/shots/save-the-pets-3-v1.webp\" width=\"540\" height=\"960\" loading=\"lazy\" alt=\"Save the Pets level 1 in play: bees coming down from the hive towards the pit, a black barrier line drawn above the dog, the pencil meter partly used and the alarm clock reading 7\" style=\"max-width:min(360px,100%);height:auto\"></figure>\n<h2 class=\"sec\">Failing, and starting again</h2>\n<p>When the bees get through, the level ends on a LEVEL FAIL card: the dog's face close up with red stings on it, three grey stars on a ribbon, and two buttons, RESTART in yellow and SKIP in blue. Restart brings the same level back with the pencil meter full. Skip sits beside it, and this page does not claim what it does. </p>\n<h2 class=\"sec\">On a phone and on a desktop</h2>\n<p>The game is built at 540 by 960, a tall portrait frame, the shape of a phone held upright. It was played here with a mouse; the drag is the same gesture a finger makes, but the touch build was not tested. On a desktop the tall frame leaves empty space at the sides of the window.</p>\n<h2 class=\"sec\">Doing well</h2>\n<p><b>Watch the bees before you draw.</b> The first ones show the path the rest will take, and a wall built after they commit beats a wall built on a guess.</p>\n<p><b>Keep ink back.</b> Half a line saved for the last few seconds is usually worth more than a full line at the start.</p>\n<p><b>Angle the line.</b> A slanted stroke sheds a bee sideways; a flat one gives it a shelf to come over.</p>\n<h2 class=\"sec\">Who it suits</h2>\n<p>A quiet drawing puzzle for someone who likes a physical idea, ink that runs out, and a pet to keep alive. It asks for a steady hand more than a fast one, and a level's clock runs seconds, so it fits a queue or a bus ride.</p></div>",
+  "GLEDE": "A dog sits in a heart-shaped pit, bees come down from a hive above it, and you have one pencil. Draw the line that keeps the pet safe.",
+  "FAQ": [
+   {
+    "q": "Is Save the Pets free to play?",
+    "a": "Yes. Save the Pets is free, runs in your browser and needs no download or sign-up."
+   },
+   {
+    "q": "How do I draw the barrier?",
+    "a": "Press on the board and drag. The line follows your hand and stays where you let go. The pencil meter at the top drains as you draw and does not refill during a level."
+   },
+   {
+    "q": "What happens when the bees reach the pet?",
+    "a": "The level ends on a LEVEL FAIL card with RESTART and SKIP. Restart brings the same level back with the pencil meter full, and nothing is lost."
+   },
+   {
+    "q": "Does it work on a phone?",
+    "a": "Yes. The game is built at 540 by 960, a portrait frame, and it plays with a finger without turning the phone sideways."
+   }
+  ],
+  "FACTS": [
+   {
+    "label": "Platform",
+    "value": "Browser – mobile and desktop"
+   }
+  ],
+  "CONTROLS": [
+   {
+    "icon": "",
+    "text": "Mouse or finger"
+   },
+   {
+    "icon": "",
+    "text": "Drag on the board to draw the barrier"
+   }
+  ],
+  "IMAGES": [
+   {
+    "path": "/assets/shots/save-the-pets-2-v1.webp",
+    "alt": "Save the Pets level 1 at the start: a heart-shaped pit cut into red brick, a cream and tan Shiba sitting at the bottom, a wooden hive hanging above and to the right, a yellow pencil meter and three empty star slots along the top, and a LEVEL 1 badge beside a coin counter at X0",
+    "caption": "",
+    "credit": ""
+   },
+   {
+    "path": "/assets/shots/save-the-pets-3-v1.webp",
+    "alt": "Save the Pets level 1 in play: bees coming down from the hive towards the pit, a black barrier line drawn above the dog, the pencil meter partly used and the alarm clock reading 7",
+    "caption": "",
+    "credit": ""
+   }
+  ]
+ },
+ "ar": {
+  "TITLE": "<title>Save the Pets - العب مجاناً عبر الإنترنت</title>",
+  "DESC": "<meta name=\"description\" content=\"العب Save the Pets مجاناً عبر الإنترنت وبدون تحميل. ارسم حاجزاً بقلم محدود الحبر وأبقِ الكلب الصغير بعيداً عن النحل حتى ينتهي الوقت.\">",
+  "CANONICAL": "<link rel=\"canonical\" href=\"https://boxgames.online/ar/game/save-the-pets/\">",
+  "HREFLANG": "<link rel=\"alternate\" hreflang=\"en\" href=\"https://boxgames.online/game/save-the-pets/\"><link rel=\"alternate\" hreflang=\"ar\" href=\"https://boxgames.online/ar/game/save-the-pets/\"><link rel=\"alternate\" hreflang=\"fr\" href=\"https://boxgames.online/fr/game/save-the-pets/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://boxgames.online/game/save-the-pets/\">",
+  "H1": "<h1>Save the Pets</h1>",
+  "FRAME": "<iframe data-src=\"../../../play-ext/?u=https%3A%2F%2Fhtml5.gamemonetize.co%2Fr24jzargiki5u4t9a8e5pubeyfxvar59%2F%3Fgamedomain%3Dhttps%3A%2F%2Fboxgames.online%2F&t=Save%20the%20Pets&w=540&h=960&l=ar&nr=1\" data-gw=\"540\" data-gh=\"960\"></iframe>",
+  "PROSE": "<div class=\"article\"><h2 class=\"sec\">ما هي لعبة Save the Pets</h2>\n<p>Save the Pets لعبة رسم لها مهمة واحدة: أن تُبقي كلباً صغيراً على قيد الحياة بينما تحاول النحل الوصول إليه. المرحلة الأولى تعطيك حيواناً أليفاً في قاع حفرة، وخلية فوقه، وقلماً. تسحب إصبعك أو مؤشر الفأرة على اللوحة، فترسم اللعبة خطاً حيث تمرّ يدك، وهذا الخط هو الشيء الوحيد الذي يفصل بين النحل والكلب. لا شيء تقفز فوقه، ولا شيء تطلقه، ولا شيء تجمعه، والساعة تنقص سواء رسمت أم لم ترسم.</p>\n<h2 class=\"sec\">المشهد في اللقطة</h2>\n<p>اللوحة قطاع في الأرض: شريط من الطوب الأحمر يمتد في النصف السفلي وفوقه خط من العشب، والحفرة المقطوعة فيه على شكل قلب. يجلس الحيوان في قاع الحفرة، كلب شيبا بلون الكريم والبيج وأذناه مرفوعتان وكفّاه مطويتان. في الأعلى إلى اليمين تتدلّى خلية خشبية فيها ثقب داكن مستدير. وعلى طول أعلى الكادر شارة LEVEL 1 وعدّاد عملات يقرأ X0 وسهم رجوع وزر إعادة تشغيل دائري.</p>\n<p>تحت الشارة عدّاد القلم: شريط أصفر طويل في طرفه الأيسر قلم مبري، وفاصلان يقسمانه إلى ثلاثة. وتحته ثلاثة مواضع نجوم فارغة. وعلى اليمين ساعة منبّه صغيرة تُنقص وقت المرحلة، وهي في هذه اللقطة على الرقم 8. أربع نحلات في الهواء بين الخلية والحفرة تهبط نحو الكلب، وخط أسود مرسوم داخل الحفرة فوق رأسه مباشرة.</p>\n<figure><img src=\"/assets/shots/save-the-pets-2-v1.webp\" width=\"540\" height=\"960\" loading=\"lazy\" alt=\"Save the Pets المرحلة 1 في البداية: حفرة على شكل قلب في طوب أحمر، وكلب شيبا في قاعها، وخلية خشبية في الأعلى إلى اليمين، وعدّاد قلم أصفر وثلاثة مواضع نجوم فارغة في الأعلى، وشارة LEVEL 1 بجانب عدّاد عملات على X0\" style=\"max-width:min(360px,100%);height:auto\"></figure>\n<h2 class=\"sec\">كيف يعمل الحاجز</h2>\n<p>اضغط في أي مكان على اللوحة واسحب، فيتبع الخط يدك حتى ترفعها، ويبقى حيث تركته. وعدّاد القلم هو الحد: ينقص كلما رسمت ولا يُعاد ملؤه داخل المرحلة، فطول الخط قرار لا تفصيل. ارسم جداراً طويلاً فتكون قد أنفقت معظم حبر المرحلة على مشكلة واحدة، وارسم خطاً قصيراً مائلاً فتحتفظ بحبر لما ترسله الخلية بعد ذلك.</p>\n<p>الخط يُرسم من الحيوان لا من الخلية، فالحاجز يقع دائماً في مساحة الحيوان نفسه. هذه هي النقطة التي تحتاج مرحلة أو مرحلتين لتعتادها: أنت لا تسدّ الخلية، بل تحمي الكلب، والنحل يأتيه من أكثر من جهة.</p>\n<h2 class=\"sec\">النحل والساعة والنجوم</h2>\n<p>الخلية لا تفرغ نفسها دفعة واحدة. يخرج النحل قليلاً في كل مرة، وينزلق ولا يطير في خط مستقيم، ويغيّر ارتفاعه في الطريق. والجدار الذي يوقف الموجة الأولى ليس بالضرورة الجدار الذي يوقف التي بعدها. الساعة في الزاوية هي طول المرحلة: المرحلة الأولى تبدأ على الرقم ثمانية وتنقص. والنجوم الثلاثة في الأعلى فارغة، والمرحلة الأولى لا تُظهر ما يملؤها.</p>\n<p>عدّاد العملات في أعلى اليمين هو عملة اللعبة، وهو على الصفر في ملف جديد. وما تشتريه العملات لا يظهر في المرحلة الأولى، فالصفحة لا تدّعي شيئاً عنه.</p>\n<figure><img src=\"/assets/shots/save-the-pets-3-v1.webp\" width=\"540\" height=\"960\" loading=\"lazy\" alt=\"Save the Pets المرحلة 1 أثناء اللعب: نحل ينزل من الخلية نحو الحفرة، وخط حاجز أسود مرسوم فوق الكلب، وعدّاد القلم مستهلك جزئياً وساعة المنبّه على 7\" style=\"max-width:min(360px,100%);height:auto\"></figure>\n<h2 class=\"sec\">الفشل والبدء من جديد</h2>\n<p>حين ينجح النحل في المرور تنتهي المرحلة ببطاقة LEVEL FAIL: وجه الكلب عن قرب وعليه لسعات حمراء، وثلاثة نجوم رمادية على شريط، وزرّان، RESTART بالأصفر وSKIP بالأزرق. زر RESTART يعيد المرحلة نفسها وعدّاد القلم ممتلئ. وزر SKIP بجانبه، والصفحة لا تدّعي ما يفعله. وإعادة التشغيل لا تكلّف شيئاً.</p>\n<h2 class=\"sec\">على الهاتف وعلى الحاسب</h2>\n<p>اللعبة مبنية على 540 في 960، أي كادر طولي مرتفع بشكل الهاتف وهو منتصب. وقد جُرّبت هنا بالفأرة؛ والسحب هو نفس الحركة التي يصنعها الإصبع، لكن نسخة اللمس لم تُجرَّب. وعلى الحاسب يترك الكادر الطولي فراغاً على جانبي النافذة.</p>\n<h2 class=\"sec\">كيف تُتقنها</h2>\n<p><b>راقب النحل قبل أن ترسم.</b> النحلات الأولى تكشف المسار الذي ستسلكه البقية، والجدار الذي تبنيه بعد أن تكشف مسارها أفضل من جدار مبني على تخمين.</p>\n<p><b>احتفظ ببعض الحبر.</b> العدّاد هو ميزانية المرحلة الحقيقية، ونصف خط تدخره للثواني الأخيرة غالباً أغلى من خط كامل في البداية.</p>\n<p><b>اجعل الخط مائلاً لا أفقياً.</b> الخط المائل يصرِف النحلة إلى الجانب، أما الأفقي فيمنحها سطحاً تتجاوزه.</p>\n<p><b>أعد التشغيل بدل مصارعة خط سيئ.</b> المرحلة تعود بقلم ممتلئ، والجدار الخاطئ لا يُمحى.</p>\n<h2 class=\"sec\">لمن تناسب</h2>\n<p>هذه أحجية رسم صغيرة وهادئة لمن يحب فكرة ملموسة، وحبراً ينفد، وحيواناً يحافظ على حياته. تطلب يداً ثابتة أكثر مما تطلب يداً سريعة، وساعة المرحلة الأولى ثماني ثوانٍ، فتناسب الانتظار في طابور أو رحلة في الحافلة. وإن كنت تريد قصة أو مطاردة نقاط أو لعبة تشرح نفسها بإسهاب، فهذه ليست كذلك: تعطيك قلماً وكلباً وخلية، ثم تبتعد عن طريقك.</p></div>",
+  "GLEDE": "كلب في قاع حفرة على شكل قلب، ونحل ينزل من خلية فوقه، وقلم واحد في يدك. ارسم الخط الذي يحمي الحيوان الأليف.",
+  "FAQ": [
+   {
+    "q": "هل Save the Pets مجانية؟",
+    "a": "نعم. Save the Pets مجانية، تعمل في المتصفح ولا تحتاج إلى تحميل أو تسجيل."
+   },
+   {
+    "q": "كيف أرسم الحاجز؟",
+    "a": "اضغط على اللوحة واسحب. الخط يتبع يدك ويبقى حيث ترفعها، وعدّاد القلم في الأعلى ينقص كلما رسمت ولا يُعاد ملؤه داخل المرحلة."
+   },
+   {
+    "q": "ماذا يحدث حين يصل النحل إلى الحيوان؟",
+    "a": "تنتهي المرحلة ببطاقة LEVEL FAIL فيها RESTART وSKIP. زر RESTART يعيد المرحلة نفسها وعدّاد القلم ممتلئ، ولا شيء يضيع."
+   },
+   {
+    "q": "هل تعمل على الهاتف؟",
+    "a": "نعم. اللعبة مبنية على 540 في 960، كادر طولي، وتُلاعب بالإصبع دون تدوير الهاتف."
+   }
+  ],
+  "FACTS": [
+   {
+    "label": "الجهاز",
+    "value": "المتصفّح – هاتف وحاسب"
+   }
+  ],
+  "CONTROLS": [
+   {
+    "icon": "🖱️",
+    "text": "فأرة أو إصبع"
+   },
+   {
+    "icon": "🖱️",
+    "text": "اسحب على اللوحة لرسم الحاجز"
+   }
+  ],
+  "IMAGES": [
+   {
+    "path": "/assets/shots/save-the-pets-2-v1.webp",
+    "alt": "Save the Pets المرحلة 1 في البداية: حفرة على شكل قلب في طوب أحمر، وكلب شيبا في قاعها، وخلية خشبية في الأعلى إلى اليمين، وعدّاد قلم أصفر وثلاثة مواضع نجوم فارغة في الأعلى، وشارة LEVEL 1 بجانب عدّاد عملات على X0",
+    "caption": "",
+    "credit": ""
+   },
+   {
+    "path": "/assets/shots/save-the-pets-3-v1.webp",
+    "alt": "Save the Pets المرحلة 1 أثناء اللعب: نحل ينزل من الخلية نحو الحفرة، وخط حاجز أسود مرسوم فوق الكلب، وعدّاد القلم مستهلك جزئياً وساعة المنبّه على 7",
+    "caption": "",
+    "credit": ""
+   }
+  ]
+ },
+ "fr": {
+  "TITLE": "<title>Save the Pets - Jouez gratuitement en ligne</title>",
+  "DESC": "<meta name=\"description\" content=\"Jouez à Save the Pets gratuitement en ligne, sans téléchargement. Tracez une barrière avec un crayon à l'encre limitée et gardez un petit chien hors de portée des abeilles jusqu'à la fin du chrono.\">",
+  "CANONICAL": "<link rel=\"canonical\" href=\"https://boxgames.online/fr/game/save-the-pets/\">",
+  "HREFLANG": "<link rel=\"alternate\" hreflang=\"en\" href=\"https://boxgames.online/game/save-the-pets/\"><link rel=\"alternate\" hreflang=\"ar\" href=\"https://boxgames.online/ar/game/save-the-pets/\"><link rel=\"alternate\" hreflang=\"fr\" href=\"https://boxgames.online/fr/game/save-the-pets/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://boxgames.online/game/save-the-pets/\">",
+  "H1": "<h1>Save the Pets</h1>",
+  "FRAME": "<iframe data-src=\"../../../play-ext/?u=https%3A%2F%2Fhtml5.gamemonetize.co%2Fr24jzargiki5u4t9a8e5pubeyfxvar59%2F%3Fgamedomain%3Dhttps%3A%2F%2Fboxgames.online%2F&t=Save%20the%20Pets&w=540&h=960&l=fr&nr=1\" data-gw=\"540\" data-gh=\"960\"></iframe>",
+  "PROSE": "<div class=\"article\"><h2 class=\"sec\">Ce qu'est Save the Pets</h2>\n<p>Save the Pets est un jeu de dessin avec une seule mission : garder un petit chien en vie pendant que des abeilles tentent de l'atteindre. Le premier niveau donne un animal au fond d'une fosse, une ruche au-dessus et un crayon. On fait glisser un doigt ou la souris sur le plateau et le jeu trace un trait là où passe la main. Ce trait est la seule chose entre les abeilles et le chien, et le chrono descend que l'on dessine ou non.</p>\n<h2 class=\"sec\">L'écran de l'image</h2>\n<p>Le plateau est une coupe du sol : une bande de briques rouges avec une frange d'herbe sur son bord supérieur, et une fosse creusée en forme de cœur. L'animal est au fond, un shiba crème et fauve, oreilles dressées, pattes rentrées. En haut à droite pend une ruche en bois percée d'un trou sombre. Sur le bord supérieur défilent un badge LEVEL 1, un compteur de pièces à X0, une flèche de retour et un bouton de redémarrage rond.</p>\n<p>Sous le badge se trouve la jauge du crayon, une barre jaune avec un crayon taillé à son extrémité gauche ; dessous, trois emplacements d'étoiles vides. À droite, un petit réveil affiche 8, et quatre abeilles sont déjà en l'air entre la ruche et la fosse.</p>\n<figure><img src=\"/assets/shots/save-the-pets-2-v1.webp\" width=\"540\" height=\"960\" loading=\"lazy\" alt=\"Save the Pets niveau 1 au départ : une fosse en forme de cœur dans la brique rouge, un shiba crème et fauve au fond, une ruche en bois en haut à droite, une jauge de crayon jaune et trois emplacements d'étoiles vides en haut, et un badge LEVEL 1 près d'un compteur de pièces à X0\" style=\"max-width:min(360px,100%);height:auto\"></figure>\n<h2 class=\"sec\">Comment marche la barrière</h2>\n<p>On appuie n'importe où sur le plateau et on fait glisser : le trait suit la main jusqu'au relâchement et reste où on l'a laissé. La jauge du crayon est la limite : elle se vide à mesure qu'on dessine et ne se remplit pas pendant un niveau, donc la longueur du trait est une décision. Un long mur consomme presque toute l'encre du niveau sur un seul problème ; un trait court et incliné en garde pour ce que la ruche enverra ensuite.</p>\n<p>Le trait part de l'animal et non de la ruche : la barrière est toujours dans l'espace de l'animal. On ne bloque pas la ruche, on protège le chien, et les abeilles arrivent de plusieurs côtés.</p>\n<h2 class=\"sec\">Abeilles, chrono et étoiles</h2>\n<p>La ruche ne se vide pas d'un coup. Les abeilles sortent par petits groupes, dérivent au lieu de voler droit et changent d'altitude en descendant : un mur qui arrête la première vague n'arrête pas forcément la suivante. Le réveil dans le coin donne la durée du niveau : le premier niveau part de huit et descend. Les trois étoiles en haut restent vides, et le premier niveau ne montre pas ce qui les remplit. Le compteur de pièces reste à zéro sur un profil neuf, et ce que les pièces achètent n'apparaît pas au premier niveau, donc cette page ne l'affirme pas.</p>\n<figure><img src=\"/assets/shots/save-the-pets-3-v1.webp\" width=\"540\" height=\"960\" loading=\"lazy\" alt=\"Save the Pets niveau 1 en jeu : des abeilles descendent de la ruche vers la fosse, un trait de barrière noir est tracé au-dessus du chien, la jauge du crayon est entamée et le réveil affiche 7\" style=\"max-width:min(360px,100%);height:auto\"></figure>\n<h2 class=\"sec\">Échouer, et repartir</h2>\n<p>Quand les abeilles passent, le niveau se termine sur une carte LEVEL FAIL : le visage du chien en gros plan avec des piqûres rouges, trois étoiles grises sur un ruban, et deux boutons, RESTART en jaune et SKIP en bleu. RESTART remet le même niveau avec la jauge pleine. SKIP est à côté, et cette page ne dit pas ce qu'il fait. Redémarrer ne coûte rien.</p>\n<h2 class=\"sec\">Sur téléphone et sur ordinateur</h2>\n<p>Le jeu est construit en 540 par 960, un cadre vertical, la forme d'un téléphone tenu droit. Il a été joué ici à la souris ; le glissement est le même geste qu'avec un doigt, mais la version tactile n'a pas été testée. Sur ordinateur, le cadre laisse du vide sur les côtés de la fenêtre.</p>\n<h2 class=\"sec\">Bien jouer</h2>\n<p><b>Regardez les abeilles avant de dessiner.</b> Les premières montrent le chemin que prendront les autres ; un mur construit après leur départ vaut mieux qu'un mur construit au hasard.</p>\n<p><b>Gardez de l'encre.</b> Une demi-ligne gardée pour les dernières secondes vaut souvent plus qu'une ligne entière au départ.</p>\n<p><b>Inclinez le trait.</b> Un trait oblique dévie l'abeille sur le côté ; un trait plat lui offre un rebord à franchir.</p>\n<h2 class=\"sec\">Pour qui</h2>\n<p>Un casse-tête de dessin calme, pour qui aime une idée physique, de l'encre qui s'épuise et un animal à garder en vie. Il demande une main régulière plus qu'une main rapide, et le premier niveau dure huit secondes.</p></div>",
+  "GLEDE": "Un chien au fond d'une fosse en forme de cœur, des abeilles qui descendent d'une ruche au-dessus, et un seul crayon. Tracez la ligne qui protège l'animal.",
+  "FAQ": [
+   {
+    "q": "Save the Pets est-il gratuit ?",
+    "a": "Oui. Save the Pets est gratuit, tourne dans le navigateur et ne demande ni téléchargement ni inscription."
+   },
+   {
+    "q": "Comment tracer la barrière ?",
+    "a": "Appuyez sur le plateau et faites glisser. Le trait suit la main et reste où vous le relâchez ; la jauge du crayon en haut se vide à mesure et ne se remplit pas pendant un niveau."
+   },
+   {
+    "q": "Que se passe-t-il quand les abeilles atteignent l'animal ?",
+    "a": "Le niveau se termine sur une carte LEVEL FAIL avec RESTART et SKIP. RESTART ramène le même niveau avec la jauge pleine, et rien n'est perdu."
+   },
+   {
+    "q": "Fonctionne-t-il sur téléphone ?",
+    "a": "Oui. Le jeu est construit en 540 par 960, un cadre vertical, et se joue au doigt sans tourner le téléphone."
+   }
+  ],
+  "FACTS": [
+   {
+    "label": "Plateforme",
+    "value": "Navigateur – mobile et ordinateur"
+   }
+  ],
+  "CONTROLS": [
+   {
+    "icon": "🖱️",
+    "text": "Souris ou doigt"
+   },
+   {
+    "icon": "🖱️",
+    "text": "Faites glisser sur le plateau pour tracer la barrière"
+   }
+  ],
+  "IMAGES": [
+   {
+    "path": "/assets/shots/save-the-pets-2-v1.webp",
+    "alt": "Save the Pets niveau 1 au départ : une fosse en forme de cœur dans la brique rouge, un shiba crème et fauve au fond, une ruche en bois en haut à droite, une jauge de crayon jaune et trois emplacements d'étoiles vides en haut, et un badge LEVEL 1 près d'un compteur de pièces à X0",
+    "caption": "",
+    "credit": ""
+   },
+   {
+    "path": "/assets/shots/save-the-pets-3-v1.webp",
+    "alt": "Save the Pets niveau 1 en jeu : des abeilles descendent de la ruche vers la fosse, un trait de barrière noir est tracé au-dessus du chien, la jauge du crayon est entamée et le réveil affiche 7",
+    "caption": "",
+    "credit": ""
+   }
+  ]
+ },
+ "extra": {
+  "category": "puzzle",
+  "icon": {
+   "240": "/assets/icons/v2/save-the-pets-240.webp"
+  },
+  "embed": "https%3A%2F%2Fhtml5.gamemonetize.co%2Fr24jzargiki5u4t9a8e5pubeyfxvar59%2F%3Fgamedomain%3Dhttps%3A%2F%2Fboxgames.online%2F",
+  "w": 540,
+  "h": 960
+ }
+}

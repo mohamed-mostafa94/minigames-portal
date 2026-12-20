@@ -1,0 +1,204 @@
+{
+ "slug": "rope-chef-cut-and-cook",
+ "en": {
+  "TITLE": "<title>Rope Chef - Play Rope Chef Free Online</title>",
+  "DESC": "<meta name=\"description\" content=\"Play Rope Chef online for free, no download. Cut the rope at the right moment so the ingredient lands in the pot, then read the card the game gives you.\">",
+  "CANONICAL": "<link rel=\"canonical\" href=\"https://boxgames.online/game/rope-chef-cut-and-cook/\">",
+  "HREFLANG": "<link rel=\"alternate\" hreflang=\"en\" href=\"https://boxgames.online/game/rope-chef-cut-and-cook/\"><link rel=\"alternate\" hreflang=\"ar\" href=\"https://boxgames.online/ar/game/rope-chef-cut-and-cook/\"><link rel=\"alternate\" hreflang=\"fr\" href=\"https://boxgames.online/fr/game/rope-chef-cut-and-cook/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://boxgames.online/game/rope-chef-cut-and-cook/\">",
+  "H1": "<h1>Rope Chef</h1>",
+  "FRAME": "<iframe data-src=\"../../play-ext/?u=https%3A%2F%2Fhtml5.gamemonetize.co%2F0yuepzc11uav54ju65dhiy7rahfkxr7w%2F%3Fgamedomain%3Dhttps%3A%2F%2Fboxgames.online%2F&t=Rope%20Chef&w=540&h=960&l=en&nr=1\" data-gw=\"540\" data-gh=\"960\"></iframe>",
+  "PROSE": "<div class=\"article\"><h2 class=\"sec\">What Rope Chef is</h2>\n<p>Rope Chef is a timing game with one control. An ingredient hangs from a rope above a pot, and your job is to cut the rope at the moment that drops it in. There is nothing to steer and nothing to run: one click on the rope, and then you watch what the swing and gravity do with it.</p>\n<h2 class=\"sec\">The screen in the frame</h2>\n<p>The play area is a tall panel on a peach background with a faint grid. A brown rope runs from a peg at the top down to the ingredient, which in this frame is a chicken swinging on the end of it. Along the top edge sit five red hearts, the dish name with its target icon, a scissors counter reading x1, a timer, and a small badge reading ghost 1. Under the panel a dark pot of orange broth steams, and Nibbs the chef, a round dumpling in a white toque, sits beside it. The top left names the stop: Singapore Hawker, 1. Rice to Meet You.</p>\n<figure><img src=\"/assets/shots/rope-chef-cut-and-cook-1-v1.webp\" width=\"1280\" height=\"720\" loading=\"lazy\" alt=\"Rope Chef dish 2, Poached Chicken: a chicken hanging on a rope from a peg, swinging above a pot of orange broth with steam rising, Nibbs the chef in a white toque beside the pot, five red hearts and a scissors counter at x1 along the top, the timer at 14.1s, and the stop named Singapore Hawker, 2. Swing Low, Sweet Chicken\" style=\"max-width:min(640px,100%);height:auto\"></figure>\n<h2 class=\"sec\">How a dish works</h2>\n<p>Click the rope and it is cut. The ingredient drops, and if it lands in the pot the dish is done. On the first dish, Steamed Rice, a ball of rice hung straight down over the pot and one click dropped it in: the target icon at the top took a green check, the scissors counter went from x1 to x0, and a card covered the play area.</p>\n<h2 class=\"sec\">The card after a dish</h2>\n<p>The card reads Steamed Rice done! and gives the score in a small table: two of the three stars, Time 9.1s / par 4s, Cuts to spare 0, and Total stars 2 +2. Under it a line reads 1/4 grab every spice star in the hawker centre, and three buttons wait: Next dish in green, Replay for stars in orange, and World map in brown.</p>\n<figure><img src=\"/assets/shots/rope-chef-cut-and-cook-2-v1.webp\" width=\"1280\" height=\"720\" loading=\"lazy\" alt=\"The Steamed Rice done card in Rope Chef: two of the three stars filled, Time 9.1s / par 4s, Cuts to spare 0, Total stars 2 +2, the line 1/4 grab every spice star in the hawker centre, and the Next dish, Replay for stars and World map buttons\" style=\"max-width:min(640px,100%);height:auto\"></figure>\n<p>That card is the clearest statement of what the game scores. A dish has a par time, the cuts you have left are counted, and the stars are worth going back for, which is what the orange button is for.</p>\n<h2 class=\"sec\">The second dish</h2>\n<p>Next dish loaded Poached Chicken, numbered 2. Swing Low, Sweet Chicken. This time the chicken swings on the rope instead of hanging still, so the cut has to come at the end of a swing rather than whenever you like. The scissors counter was back to x1 and the hearts were still five.</p>\n<figure><img src=\"/assets/shots/rope-chef-cut-and-cook-3-v1.webp\" width=\"1280\" height=\"720\" loading=\"lazy\" alt=\"Rope Chef dish 2 at the start: the chicken swinging on its rope above the steaming pot at 3.9s, five hearts and a scissors counter at x1, Nibbs the chef beside the pot\" style=\"max-width:min(640px,100%);height:auto\"></figure>\n<h2 class=\"sec\">What the screen keeps</h2>\n<p>Three counters run through every dish: the five hearts at the top left, the scissors at the top right, and the timer. The title screen also carries the game's own count of its content: 14 cuisines and 50 dishes, with Nibbs the chef named underneath.</p>\n<p>Two things on the screen are not explained by the first two dishes, and this page does not explain them either: what takes a heart, and what the ghost 1 badge counts.</p>\n<h2 class=\"sec\">On a phone and on a desktop</h2>\n<p>The game is built at 1280 by 720, a landscape frame. It was played here with a mouse, where a click is all the input the game needs. A finger on a phone makes the same single tap, though the touch build was not tested for this page.</p>\n<h2 class=\"sec\">Who it suits</h2>\n<p>This is a small, quick game about one well-timed click, with a score card that gives you a reason to try the same dish again. A dish takes seconds, so it fits a short break, and the stars give it more depth than the single control suggests. If you want to move, aim or explore, there is none of that here: the whole game is the moment you let go.</p></div>",
+  "GLEDE": "An ingredient hangs from a rope above a pot. One click cuts the rope, and the swing decides whether the dish lands.",
+  "FAQ": [
+   {
+    "q": "Is Rope Chef free to play?",
+    "a": "Yes. Rope Chef is free, runs in your browser and needs no download or sign-up."
+   },
+   {
+    "q": "How do I play?",
+    "a": "Click the rope to cut it. The ingredient falls, and the dish is done if it lands in the pot."
+   },
+   {
+    "q": "What are the stars for?",
+    "a": "The card after a dish shows up to three stars, the time against par, and the cuts you had to spare. Replay for stars on the same card lets you go back for a better score."
+   },
+   {
+    "q": "Does it work on a phone?",
+    "a": "The game is built at 1280 by 720, a landscape frame. It was played with a mouse for this page, and the touch build was not tested."
+   }
+  ],
+  "FACTS": [
+   {
+    "label": "Platform",
+    "value": "Browser – mobile and desktop"
+   }
+  ],
+  "CONTROLS": [
+   {
+    "icon": "🖱️",
+    "text": "Mouse or finger"
+   },
+   {
+    "icon": "🖱️",
+    "text": "Click the rope to cut it"
+   }
+  ],
+  "IMAGES": [
+   {
+    "path": "/assets/shots/rope-chef-cut-and-cook-1-v1.webp",
+    "alt": "Rope Chef dish 2, Poached Chicken: a chicken hanging on a rope from a peg, swinging above a pot of orange broth with steam rising, Nibbs the chef in a white toque beside the pot, five red hearts and a scissors counter at x1 along the top, the timer at 14.1s, and the stop named Singapore Hawker, 2. Swing Low, Sweet Chicken",
+    "caption": "",
+    "credit": ""
+   },
+   {
+    "path": "/assets/shots/rope-chef-cut-and-cook-2-v1.webp",
+    "alt": "The Steamed Rice done card in Rope Chef: two of the three stars filled, Time 9.1s / par 4s, Cuts to spare 0, Total stars 2 +2, the line 1/4 grab every spice star in the hawker centre, and the Next dish, Replay for stars and World map buttons",
+    "caption": "",
+    "credit": ""
+   },
+   {
+    "path": "/assets/shots/rope-chef-cut-and-cook-3-v1.webp",
+    "alt": "Rope Chef dish 2 at the start: the chicken swinging on its rope above the steaming pot at 3.9s, five hearts and a scissors counter at x1, Nibbs the chef beside the pot",
+    "caption": "",
+    "credit": ""
+   }
+  ]
+ },
+ "ar": {
+  "TITLE": "<title>Rope Chef - العب مجاناً عبر الإنترنت</title>",
+  "DESC": "<meta name=\"description\" content=\"العب Rope Chef مجاناً عبر الإنترنت وبدون تحميل. اقطع الحبل في اللحظة المناسبة حتى يقع المكوّن في الحلّة، ثم اقرأ بطاقة النتيجة.\">",
+  "CANONICAL": "<link rel=\"canonical\" href=\"https://boxgames.online/ar/game/rope-chef-cut-and-cook/\">",
+  "HREFLANG": "<link rel=\"alternate\" hreflang=\"en\" href=\"https://boxgames.online/game/rope-chef-cut-and-cook/\"><link rel=\"alternate\" hreflang=\"ar\" href=\"https://boxgames.online/ar/game/rope-chef-cut-and-cook/\"><link rel=\"alternate\" hreflang=\"fr\" href=\"https://boxgames.online/fr/game/rope-chef-cut-and-cook/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://boxgames.online/game/rope-chef-cut-and-cook/\">",
+  "H1": "<h1>Rope Chef</h1>",
+  "FRAME": "<iframe data-src=\"../../../play-ext/?u=https%3A%2F%2Fhtml5.gamemonetize.co%2F0yuepzc11uav54ju65dhiy7rahfkxr7w%2F%3Fgamedomain%3Dhttps%3A%2F%2Fboxgames.online%2F&t=Rope%20Chef&w=540&h=960&l=ar&nr=1\" data-gw=\"540\" data-gh=\"960\"></iframe>",
+  "PROSE": "<div class=\"article\"><h2 class=\"sec\">ما هي لعبة Rope Chef</h2>\n<p>Rope Chef لعبة توقيت بتحكّم واحد. مكوّن متدلٍّ من حبل فوق حلّة، ومهمتك إنك تقطع الحبل في اللحظة اللي تخلي المكوّن يقع جوّاها. مفيش حاجة توجّهها ومفيش حاجة تجري وراها: ضغطة واحدة على الحبل، وبعدها تتفرّج على المرجوحة والجذب. مفيش شخصية بتتحرك ولا شاشة تخطيط: اللوحة والحلّة والحبل وخلاص.</p>\n<h2 class=\"sec\">المشهد في اللقطة</h2>\n<p>منطقة اللعب لوحة طولية على خلفية خوخية فيها شبكة باهتة. حبل بني نازل من مسمار في الأعلى لمكوّن، وهو في اللقطة دي فرخة بتتمرجح في آخره. وعلى طول الحافة العلوية خمس قلوب حمرا، واسم الطبق مع أيقونة هدفه، وعدّاد مقص مكتوب عليه ×1، وتايمر، وبادج صغير مكتوب عليه ghost 1. وتحت اللوحة حلّة غامقة فيها شوربة برتقالية بتطلّع بخار، وجنبها نِبس الشيف، عجينة مدوّرة بقبعة بيضا. وعلى الشمال فوق اسم المحطة: Singapore Hawker، و1. Rice to Meet You. واللوحة محاطة بخط أبيض رفيع، والمكوّن في نصها فوق الحلّة مباشرة.</p>\n<figure><img src=\"/assets/shots/rope-chef-cut-and-cook-1-v1.webp\" width=\"1280\" height=\"720\" loading=\"lazy\" alt=\"لعبة Rope Chef، الطبق التاني Poached Chicken: فرخة معلّقة بحبل على مسمار بتترجح فوق حلّة شوربة برتقالي والبخار طالع منها، ونِبس الشيف بالطاقية البيضا جنب الحلّة، وفوق الشاشة خمس قلوب ومقص ×1، والمؤقّت على 14.1 ثانية، ومكتوب فوق Singapore Hawker · 2. Swing Low, Sweet Chicken\" style=\"max-width:min(640px,100%);height:auto\"></figure>\n<h2 class=\"sec\">إزاي الطبق بيتعمل</h2>\n<p>تضغط على الحبل فيتقطع. المكوّن يقع، ولو نزل في الحلّة يبقى الطبق خلص. في الطبق الأول، Steamed Rice، كانت كورة رز متدلّية على طول فوق الحلّة، وضغطة واحدة نزّلتها: أيقونة الهدف فوق أخدت علامة صح خضرا، وعدّاد المقص نزل من ×1 لـ×0، وظهر كارت غطّى منطقة اللعب. ولو المكوّن ما نزلش في الحلّة، الصفحة دي ما شافتهوش، فمش هتقول إيه اللي بيحصل ساعتها.</p>\n<h2 class=\"sec\">الكارت بعد الطبق</h2>\n<p>الكارت مكتوب عليه Steamed Rice done!، وفيه جدول صغير بالنتيجة: نجمتين من تلاتة، وTime 9.1s / par 4s، وCuts to spare 0، وTotal stars ★2 +2. وتحته سطر بيقول 1/4 grab every spice star in the hawker centre، وتلات أزرار: Next dish أخضر، وReplay for stars برتقالي، وWorld map بني.</p>\n<figure><img src=\"/assets/shots/rope-chef-cut-and-cook-2-v1.webp\" width=\"1280\" height=\"720\" loading=\"lazy\" alt=\"كارت Steamed Rice done في Rope Chef: نجمتين من تلاتة، والوقت 9.1 ثانية مقابل 4، والقصّات المتبقية 0، وإجمالي النجوم 2 +2، وسطر 1/4 grab every spice star in the hawker centre، وزرارات Next dish و Replay for stars و World map\" style=\"max-width:min(640px,100%);height:auto\"></figure>\n<p>والكارت ده أوضح تصريح من اللعبة نفسها عن طريقة حساب النتيجة: للطبق وقت مرجعي (par)، وعدد القطعات المتبقية بيتحسب، والنجوم تستاهل إنك ترجع ليها، وده اللي الزرار البرتقالي معمول عشانه. والنتيجة بتتكتب على الكارت بعد الطبق، مش على الشاشة وإنت بتلعب.</p>\n<h2 class=\"sec\">الطبق التاني</h2>\n<p>زر Next dish فتح Poached Chicken، رقم 2. Swing Low, Sweet Chicken. المرة دي الفرخة بتتمرجح على الحبل بدل ما تكون واقفة، فالقطعة لازم تيجي في آخر المرجوحة مش في أي وقت. وعدّاد المقص رجع ×1، والقلوب لسه خمسة، والتايمر في بداية الطبق كان 3.9. والمقص في إيدك والحبل واحد، فكل المحاولة ضغطة واحدة في وقتها.</p>\n<figure><img src=\"/assets/shots/rope-chef-cut-and-cook-3-v1.webp\" width=\"1280\" height=\"720\" loading=\"lazy\" alt=\"بداية الطبق التاني في Rope Chef: الفرخة بتترجح على الحبل فوق الحلّة والبخار طالع عند 3.9 ثانية، وخمس قلوب ومقص ×1، ونِبس الشيف جنب الحلّة\" style=\"max-width:min(640px,100%);height:auto\"></figure>\n<h2 class=\"sec\">التحكّم</h2>\n<p>اللعبة كلها ضغطة واحدة على الحبل. مفيش أزرار تحريك ولا كيبورد داخل اللعب. الأزرار التلاتة اللي تحت، Next dish وReplay for stars وWorld map، بتظهر على كارت النتيجة بعد الطبق مش أثناء اللعب.</p>\n<h2 class=\"sec\">اللي الشاشة بتحفظه</h2>\n<p>تلات عدّادات ماشية في كل طبق: القلوب الخمسة فوق شمال، والمقص فوق يمين، والتايمر. وشاشة العنوان فيها عدّ اللعبة لمحتواها: 14 مطبخ و50 طبق، ومكتوب تحتها اسم نِبس الشيف.</p>\n<p>وفيه حاجتين على الشاشة الطبقين الأول والتاني ما فسّروهاش، والصفحة دي مش هتفسّرها كمان: إيه اللي بياخد قلب، وإيه اللي بيعدّه بادج ghost 1.</p>\n<h2 class=\"sec\">على الهاتف وعلى الحاسب</h2>\n<p>اللعبة مبنية على 1280 في 720، كادر أفقي. اتلعبت هنا بالفأرة، والضغطة هي كل الإدخال اللي اللعبة محتاجاه. الإصبع على الهاتف بيعمل نفس الضغطة الواحدة، لكن نسخة اللمس ما اتجربتش عشان الصفحة دي.</p>\n<h2 class=\"sec\">لمن تناسب</h2>\n<p>لعبة صغيرة وسريعة عن ضغطة واحدة في وقتها، ومعاها كارت نتيجة بيديك سبب تعيد نفس الطبق. الطبق بياخد ثواني، فتناسب فاصل قصير، والنجوم بتدّيها عمق أكتر من التحكّم الواحد. ولو عايز تتحرك أو تصوّب أو تستكشف، مفيش حاجة من دي هنا: اللعبة كلها هي اللحظة اللي تسيب فيها الحبل. ومناسب كمان لو عايز حاجة تخلص في نص دقيقة وتقدر تعيدها على طول من غير ما تحس إنك ضيّعت وقت، لأن إعادة الطبق زر واحد على الكارت. والنجوم التلاتة سقف واضح، فبتعرف إنت ناقصك إيه بالظبط قبل ما تعيد.</p></div>",
+  "GLEDE": "مكوّن متدلٍّ من حبل فوق حلّة. ضغطة واحدة تقطع الحبل، وحركة التأرجح تحدد ما إذا كان الطبق سيقع في مكانه.",
+  "FAQ": [
+   {
+    "q": "هل Rope Chef مجانية؟",
+    "a": "نعم. Rope Chef مجانية، تعمل في المتصفح ولا تحتاج إلى تحميل أو تسجيل."
+   },
+   {
+    "q": "إزاي ألعب؟",
+    "a": "اضغط على الحبل فيتقطع. المكوّن يقع، والطبق يخلص لو نزل في الحلّة."
+   },
+   {
+    "q": "النجوم دي بتاعة إيه؟",
+    "a": "الكارت بعد كل طبق بيوضح لحد تلات نجوم، والوقت مقابل الوقت المرجعي، وعدد القطعات المتبقية. وزر Replay for stars على نفس الكارت بيرجّعك لنفس الطبق عشان نتيجة أحسن."
+   },
+   {
+    "q": "هل تعمل على الهاتف؟",
+    "a": "اللعبة مبنية على 1280 في 720، كادر أفقي. اتلعبت بالفأرة عشان الصفحة دي، ونسخة اللمس ما اتجربتش."
+   }
+  ],
+  "FACTS": [
+   {
+    "label": "الجهاز",
+    "value": "المتصفّح – هاتف وحاسب"
+   }
+  ],
+  "CONTROLS": [
+   {
+    "icon": "🖱️",
+    "text": "فأرة أو إصبع"
+   },
+   {
+    "icon": "🖱️",
+    "text": "اضغط على الحبل لقطعه"
+   }
+  ],
+  "IMAGES": [
+   {
+    "path": "/assets/shots/rope-chef-cut-and-cook-1-v1.webp",
+    "alt": "لعبة Rope Chef، الطبق التاني Poached Chicken: فرخة معلّقة بحبل على مسمار بتترجح فوق حلّة شوربة برتقالي والبخار طالع منها، ونِبس الشيف بالطاقية البيضا جنب الحلّة، وفوق الشاشة خمس قلوب ومقص ×1، والمؤقّت على 14.1 ثانية، ومكتوب فوق Singapore Hawker · 2. Swing Low, Sweet Chicken",
+    "caption": "",
+    "credit": ""
+   },
+   {
+    "path": "/assets/shots/rope-chef-cut-and-cook-2-v1.webp",
+    "alt": "كارت Steamed Rice done في Rope Chef: نجمتين من تلاتة، والوقت 9.1 ثانية مقابل 4، والقصّات المتبقية 0، وإجمالي النجوم 2 +2، وسطر 1/4 grab every spice star in the hawker centre، وزرارات Next dish و Replay for stars و World map",
+    "caption": "",
+    "credit": ""
+   },
+   {
+    "path": "/assets/shots/rope-chef-cut-and-cook-3-v1.webp",
+    "alt": "بداية الطبق التاني في Rope Chef: الفرخة بتترجح على الحبل فوق الحلّة والبخار طالع عند 3.9 ثانية، وخمس قلوب ومقص ×1، ونِبس الشيف جنب الحلّة",
+    "caption": "",
+    "credit": ""
+   }
+  ]
+ },
+ "fr": {
+  "TITLE": "<title>Rope Chef - Jouez gratuitement en ligne</title>",
+  "DESC": "<meta name=\"description\" content=\"Jouez à Rope Chef gratuitement en ligne, sans téléchargement. Coupez la corde au bon moment pour que l'ingrédient tombe dans la marmite, puis lisez la carte de score.\">",
+  "CANONICAL": "<link rel=\"canonical\" href=\"https://boxgames.online/fr/game/rope-chef-cut-and-cook/\">",
+  "HREFLANG": "<link rel=\"alternate\" hreflang=\"en\" href=\"https://boxgames.online/game/rope-chef-cut-and-cook/\"><link rel=\"alternate\" hreflang=\"ar\" href=\"https://boxgames.online/ar/game/rope-chef-cut-and-cook/\"><link rel=\"alternate\" hreflang=\"fr\" href=\"https://boxgames.online/fr/game/rope-chef-cut-and-cook/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://boxgames.online/game/rope-chef-cut-and-cook/\">",
+  "H1": "<h1>Rope Chef</h1>",
+  "FRAME": "<iframe data-src=\"../../../play-ext/?u=https%3A%2F%2Fhtml5.gamemonetize.co%2F0yuepzc11uav54ju65dhiy7rahfkxr7w%2F%3Fgamedomain%3Dhttps%3A%2F%2Fboxgames.online%2F&t=Rope%20Chef&w=540&h=960&l=fr&nr=1\" data-gw=\"540\" data-gh=\"960\"></iframe>",
+  "PROSE": "<div class=\"article\"><h2 class=\"sec\">Ce qu'est Rope Chef</h2>\n<p>Rope Chef est un jeu de timing à une seule commande. Un ingrédient pend au bout d'une corde au-dessus d'une marmite, et il faut couper la corde au moment qui l'y fait tomber. Il n'y a rien à diriger et rien à courir : un clic sur la corde, puis on regarde ce que le balancement et la gravité font du reste.</p>\n<h2 class=\"sec\">L'écran de l'image</h2>\n<p>La zone de jeu est un panneau vertical sur un fond pêche quadrillé. Une corde brune part d'un piton en haut et descend vers l'ingrédient, ici un poulet qui se balance au bout. Sur le bord supérieur : cinq cœurs rouges, le nom du plat avec l'icône de sa cible, un compteur de ciseaux affichant ×1, un chrono et un petit badge « ghost 1 ». Sous le panneau, une marmite sombre au bouillon orange fume, et Nibbs le chef, une boule de pâte avec une toque blanche, est assis à côté. En haut à gauche, l'étape est nommée : Singapore Hawker, 1. Rice to Meet You.</p>\n<figure><img src=\"/assets/shots/rope-chef-cut-and-cook-1-v1.webp\" width=\"1280\" height=\"720\" loading=\"lazy\" alt=\"Rope Chef, plat 2 Poached Chicken : un poulet suspendu à une corde au-dessus d'une marmite de bouillon orange fumante, Nibbs le chef en toque blanche à côté de la marmite, cinq cœurs rouges et un compteur de ciseaux à x1 en haut, le chrono à 14,1 s, et l'étape nommée Singapore Hawker, 2. Swing Low, Sweet Chicken\" style=\"max-width:min(640px,100%);height:auto\"></figure>\n<h2 class=\"sec\">Comment se fait un plat</h2>\n<p>On clique sur la corde et elle est coupée. L'ingrédient tombe, et s'il atterrit dans la marmite le plat est fait. Au premier plat, Steamed Rice, une boule de riz pendait droit au-dessus de la marmite et un seul clic l'a fait tomber : l'icône de la cible a pris une coche verte, le compteur de ciseaux est passé de ×1 à ×0, et une carte a recouvert la zone de jeu.</p>\n<h2 class=\"sec\">La carte après un plat</h2>\n<p>La carte affiche Steamed Rice done! avec un petit tableau : deux étoiles sur trois, Time 9.1s / par 4s, Cuts to spare 0 et Total stars ★2 +2. En dessous, une ligne indique 1/4 grab every spice star in the hawker centre, et trois boutons attendent : Next dish en vert, Replay for stars en orange et World map en brun.</p>\n<figure><img src=\"/assets/shots/rope-chef-cut-and-cook-2-v1.webp\" width=\"1280\" height=\"720\" loading=\"lazy\" alt=\"La carte Steamed Rice done dans Rope Chef : deux étoiles sur trois, Time 9.1s / par 4s, Cuts to spare 0, Total stars 2 +2, la ligne 1/4 grab every spice star in the hawker centre, et les boutons Next dish, Replay for stars et World map\" style=\"max-width:min(640px,100%);height:auto\"></figure>\n<p>Cette carte est ce que le jeu dit le plus clairement de son score : un plat a un temps de référence, les coupes restantes sont comptées, et les étoiles valent le retour, ce qui est le rôle du bouton orange.</p>\n<h2 class=\"sec\">Le deuxième plat</h2>\n<p>Next dish a chargé Poached Chicken, numéro 2. Swing Low, Sweet Chicken. Cette fois le poulet se balance au bout de la corde au lieu de pendre immobile : la coupe doit venir en fin de balancement, pas n'importe quand. Le compteur de ciseaux était revenu à ×1 et les cœurs toujours à cinq.</p>\n<figure><img src=\"/assets/shots/rope-chef-cut-and-cook-3-v1.webp\" width=\"1280\" height=\"720\" loading=\"lazy\" alt=\"Début du plat 2 de Rope Chef : le poulet suspendu à sa corde au-dessus de la marmite fumante à 3,9 s, cinq cœurs et un compteur de ciseaux à x1, Nibbs le chef à côté de la marmite\" style=\"max-width:min(640px,100%);height:auto\"></figure>\n<h2 class=\"sec\">Ce que l'écran garde</h2>\n<p>Trois compteurs traversent chaque plat : les cinq cœurs en haut à gauche, les ciseaux en haut à droite et le chrono. L'écran de titre porte aussi le compte du jeu lui-même : 14 cuisines et 50 plats, avec le nom de Nibbs le chef en dessous.</p>\n<p>Deux choses à l'écran ne sont pas expliquées par les deux premiers plats, et cette page ne les explique pas non plus : ce qui retire un cœur, et ce que compte le badge ghost 1.</p>\n<h2 class=\"sec\">Sur téléphone et sur ordinateur</h2>\n<p>Le jeu est construit en 1280 par 720, un cadre horizontal. Il a été joué ici à la souris, où un clic suffit à tout l'input du jeu. Un doigt sur un téléphone fait le même tap unique, mais la version tactile n'a pas été testée pour cette page.</p>\n<h2 class=\"sec\">Pour qui</h2>\n<p>Un petit jeu rapide autour d'un seul clic bien placé, avec une carte de score qui donne envie de refaire le même plat. Un plat dure quelques secondes, donc il tient dans une pause, et les étoiles lui donnent plus de profondeur que sa commande unique ne le laisse croire. Si vous voulez bouger, viser ou explorer, il n'y a rien de tout cela : le jeu entier est le moment où on lâche la corde.</p></div>",
+  "GLEDE": "Un ingrédient pend au bout d'une corde au-dessus d'une marmite. Un clic coupe la corde, et le balancement décide si le plat tombe juste.",
+  "FAQ": [
+   {
+    "q": "Rope Chef est-il gratuit ?",
+    "a": "Oui. Rope Chef est gratuit, tourne dans le navigateur et ne demande ni téléchargement ni inscription."
+   },
+   {
+    "q": "Comment jouer ?",
+    "a": "Cliquez sur la corde pour la couper. L'ingrédient tombe, et le plat est fait s'il atterrit dans la marmite."
+   },
+   {
+    "q": "À quoi servent les étoiles ?",
+    "a": "La carte après chaque plat montre jusqu'à trois étoiles, le temps face au temps de référence et les coupes restantes. Replay for stars sur la même carte permet de revenir au plat pour un meilleur score."
+   },
+   {
+    "q": "Fonctionne-t-il sur téléphone ?",
+    "a": "Le jeu est construit en 1280 par 720, un cadre horizontal. Il a été joué à la souris pour cette page, et la version tactile n'a pas été testée."
+   }
+  ],
+  "FACTS": [
+   {
+    "label": "Plateforme",
+    "value": "Navigateur – mobile et ordinateur"
+   }
+  ],
+  "CONTROLS": [
+   {
+    "icon": "🖱️",
+    "text": "Souris ou doigt"
+   },
+   {
+    "icon": "🖱️",
+    "text": "Cliquez sur la corde pour la couper"
+   }
+  ],
+  "IMAGES": [
+   {
+    "path": "/assets/shots/rope-chef-cut-and-cook-1-v1.webp",
+    "alt": "Rope Chef, plat 2 Poached Chicken : un poulet suspendu à une corde au-dessus d'une marmite de bouillon orange fumante, Nibbs le chef en toque blanche à côté de la marmite, cinq cœurs rouges et un compteur de ciseaux à x1 en haut, le chrono à 14,1 s, et l'étape nommée Singapore Hawker, 2. Swing Low, Sweet Chicken",
+    "caption": "",
+    "credit": ""
+   },
+   {
+    "path": "/assets/shots/rope-chef-cut-and-cook-2-v1.webp",
+    "alt": "La carte Steamed Rice done dans Rope Chef : deux étoiles sur trois, Time 9.1s / par 4s, Cuts to spare 0, Total stars 2 +2, la ligne 1/4 grab every spice star in the hawker centre, et les boutons Next dish, Replay for stars et World map",
+    "caption": "",
+    "credit": ""
+   },
+   {
+    "path": "/assets/shots/rope-chef-cut-and-cook-3-v1.webp",
+    "alt": "Début du plat 2 de Rope Chef : le poulet suspendu à sa corde au-dessus de la marmite fumante à 3,9 s, cinq cœurs et un compteur de ciseaux à x1, Nibbs le chef à côté de la marmite",
+    "caption": "",
+    "credit": ""
+   }
+  ]
+ },
+ "extra": {
+  "category": "puzzle",
+  "icon": {
+   "240": "/assets/icons/v2/rope-chef-cut-and-cook-240.webp"
+  },
+  "embed": "https%3A%2F%2Fhtml5.gamemonetize.co%2F0yuepzc11uav54ju65dhiy7rahfkxr7w%2F%3Fgamedomain%3Dhttps%3A%2F%2Fboxgames.online%2F",
+  "w": 540,
+  "h": 960
+ }
+}
