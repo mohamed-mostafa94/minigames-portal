@@ -500,7 +500,7 @@ def card(l, g, lazy=True):
 
 
 def row(l, title, gs, more=None, icon=None, lazy=True):
-    cards = ''.join(card(l, g, lazy or i >= 6) for i, g in enumerate(gs))   # only what the first screen shows loads at once
+    cards = ''.join(card(l, g, False) for g in gs)   # a row is swiped sideways, and a lazy image inside a sideways scroller stays blank until it is swiped: every card in a row loads at once (20 Dec)
     if more:
         cards += f'<a class="cd cd-all" href="{more}"><span class="cd-im">{ico(icon or "star")}<b>{esc(t(l, "all_games"))}</b></span><span class="cd-t">&nbsp;</span></a>'
     mlink = f'<a class="rw-more" href="{more}">{esc(t(l, "show_all"))}</a>' if more else ''
