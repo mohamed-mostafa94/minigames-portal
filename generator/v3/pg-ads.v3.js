@@ -100,6 +100,34 @@
 
   arm();
 
+  /* v5 (Main, 20 Dec 2026 19:00): a box that has no creative 3 s after its request collapses,
+     so the page never shows a white band where an ad was meant to be. The earlier v4 decision
+     (17 Dec 21:02) kept the reserved height because a hard collapse measured CLS 0.234/0.067;
+     this one shrinks the band over 250 ms instead of snapping it shut, and the CLS is measured
+     again before it goes anywhere near production. */
+  var SWEEP_AT = 3000;
+  function sweep() {
+    var boxes = document.querySelectorAll('.pg-ad[data-ad]');
+    for (var i = 0; i < boxes.length; i++) {
+      var box = boxes[i];
+      if (box.getAttribute('data-done') !== '1' || box.getAttribute('data-gone') === '1') continue;
+      if (Date.now() - (box.__pgAskedAt || 0) < SWEEP_AT) continue;
+      var el = box.firstElementChild;
+      if (el && (el.children.length || el.innerHTML.trim())) continue;   /* a creative landed: leave it */
+      box.setAttribute('data-gone', '1');
+      try {
+        box.style.transition = 'height .25s ease, min-height .25s ease, margin .25s ease, opacity .25s ease';
+        box.style.overflow = 'hidden';
+        box.style.height = '0px';
+        box.style.minHeight = '0px';
+        box.style.margin = '0px auto';
+        box.style.opacity = '0';
+      } catch (e1) {}
+    }
+    if (!boxes.length) clearInterval(sweepTimer);
+  }
+  var sweepTimer = setInterval(sweep, 500);
+
   /* v4 (Main, 17 Dec 2026 21:02, decision): the reserved box stays. v1.4 collapsed an empty slot
      3 s after its request so the page would not show a white band; measured on /game/chase-road/
      that collapse produced CLS 0.234 at 49 s and 0.067 at 53 s, for a page total of 0.309 against
