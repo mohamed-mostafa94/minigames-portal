@@ -935,6 +935,28 @@ def og_cards():
     return fixed
 
 
+def header_ads():
+    """The banner above the header, on the home, category and game pages."""
+    home = '<div class="pg-ad pg-ad-hd" data-ad="banner_4" aria-hidden="true"><div id="pgadhd"></div></div>'
+    game = ('<div class="hd-wrap"><div class="ad pg-ad pg-ad-hd hd-ad" data-ad="banner_1" aria-hidden="true">'
+            '<div id="pgad-hd"></div></div></div>')
+    n = 0
+    for lang in LANGS:
+        pre = OUT / PRE[lang] if PRE[lang] else OUT
+        targets = [pre / 'index.html'] + sorted(pre.glob('category/*/index.html')) + sorted(pre.glob('game/*/index.html'))
+        for f in targets:
+            if not f.exists():
+                continue
+            t = f.read_text(encoding='utf-8')
+            if 'pg-ad-hd' in t or '</header>' not in t:
+                continue
+            block = game if '/game/' in f.as_posix() else home
+            t = t.replace('</header>', '</header>' + block, 1)
+            f.write_text(t, encoding='utf-8')
+            n += 1
+    return n
+
+
 def gate():
     """The four surfaces Google reads, checked on the finished site: meta robots, X-Robots-Tag, robots.txt, sitemaps."""
     bad = []
@@ -1065,6 +1087,9 @@ def main():
     (OUT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
                                      + ''.join(f'<sitemap><loc>{SITE}/sitemap-{l}.xml</loc></sitemap>' for l in LANGS) + '</sitemapindex>', encoding='utf-8')
     (OUT / 'robots.txt').write_text('User-agent: *\nDisallow: /\n' if PREVIEW else f'User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: {SITE}/sitemap.xml\n', encoding='utf-8')
+    had = header_ads()
+    if had:
+        print('header ad: %d pages' % had)
     fixed = og_cards()
     if fixed:
         print('share cards: %d game pages point at their own 1200x630 card' % fixed)

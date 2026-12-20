@@ -1,22 +1,30 @@
 #!/usr/bin/env python3
-"""1200x630 share cards: the game's art large, on a blurred copy of itself, with its name.
+"""1200x630 share cards: the game's own logo, large, on a blurred copy of itself.
 
-The background is the game's own art, blown up and blurred, so the card never looks empty;
-the art itself sits whole in the frame (nothing cropped), and the name and the site's name
-sit in a strip at the bottom where a 500px preview still reads them.
+The source is the game's logo (the picture the site already shows on its card and in its
+logo), never a screenshot: a screenshot carries the publisher's badge, and a card that
+shares another platform's name is not ours to share. The logo sits whole in the frame and
+the name and the site's name sit in a strip at the bottom, where a 500px preview reads them.
 
     python3 tools/gen/make_og_cards_text.py <slug> [<slug> ...]
 """
-import glob, json, pathlib, sys
+import json, pathlib, sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 W, H = 1200, 630
 STRIP = 118
-ART_BOX = (W - 120, H - STRIP - 26)
-ART_Y = 14
+ART_BOX = (W - 140, H - STRIP - 24)
+ART_Y = 12
 ACCENT = (255, 138, 61)
 FONT = '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
+
+def source(slug):
+    for name in (f'{slug}-512.webp', f'{slug}-i.webp', f'{slug}.webp'):
+        p = ROOT / 'assets/thumbs/v3' / name
+        if p.exists():
+            return p
+    return None
 
 def cover(im, w, h):
     s = max(w / im.width, h / im.height)
@@ -31,35 +39,30 @@ def fit(draw, text, size, max_w):
         size -= 2
     return ImageFont.truetype(FONT, 20)
 
-def card(tile_path, out_path, name, site='BOX GAMES'):
-    art = Image.open(tile_path).convert('RGB')
-    bg = cover(art, W, H).filter(ImageFilter.GaussianBlur(34))
-    bg = ImageEnhance.Brightness(bg).enhance(0.42)
-    bg = ImageEnhance.Color(bg).enhance(0.85)
+def card(src_path, out_path, name, site='BOX GAMES'):
+    logo = Image.open(src_path).convert('RGBA')
+    flat = Image.new('RGB', logo.size, (18, 26, 36)); flat.paste(logo, mask=logo.getchannel('A'))
+    bg = cover(flat, W, H).filter(ImageFilter.GaussianBlur(36))
+    bg = ImageEnhance.Brightness(bg).enhance(0.40)
+    bg = ImageEnhance.Color(bg).enhance(0.9)
     im = bg.convert('RGBA')
     bw, bh = ART_BOX
-    s = min(bw / art.width, bh / art.height, 1.0)
-    tw, th = max(1, int(art.width * s)), max(1, int(art.height * s))
-    tile = art.resize((tw, th), Image.LANCZOS).convert('RGBA')
+    s = min(bw / logo.width, bh / logo.height)
+    tw, th = max(1, int(logo.width * s)), max(1, int(logo.height * s))
+    tile = logo.resize((tw, th), Image.LANCZOS)
     x, y = (W - tw) // 2, ART_Y + (bh - th) // 2
     sh = Image.new('RGBA', (W, H), (0, 0, 0, 0))
-    sh.paste(Image.new('RGBA', (tw, th), (0, 0, 0, 160)), (x, y + 8))
-    im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(20)))
+    sh.paste(Image.new('RGBA', (tw, th), (0, 0, 0, 170)), (x, y + 10))
+    im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(22)))
     im.paste(tile, (x, y), tile)
     d = ImageDraw.Draw(im)
-    ny = ART_Y + bh + 8
+    ny = ART_Y + bh + 10
     f_name = fit(d, name, 48, W - 100)
-    d.text((W // 2 + 2, ny + 2), name, font=f_name, fill=(0, 0, 0, 170), anchor='ma')
+    d.text((W // 2 + 2, ny + 2), name, font=f_name, fill=(0, 0, 0, 180), anchor='ma')
     d.text((W // 2, ny), name, font=f_name, fill=(255, 255, 255), anchor='ma')
     f_site = ImageFont.truetype(FONT, 27)
     d.text((W // 2, ny + f_name.size + 12), site, font=f_site, fill=ACCENT, anchor='ma')
     im.convert('RGB').save(out_path, 'JPEG', quality=88, optimize=True, progressive=True)
-
-def tile_for(slug):
-    shots = sorted(glob.glob(str(ROOT / f'assets/shots/{slug}-1-v*.webp'))) or sorted(glob.glob(str(ROOT / f'assets/shots/{slug}*.webp')))
-    if shots: return shots[-1]
-    t = ROOT / f'assets/thumbs/v3/{slug}.webp'
-    return str(t) if t.exists() else None
 
 def name_for(slug):
     p = ROOT / f'data/v3/games/{slug}.json'
@@ -74,7 +77,7 @@ def name_for(slug):
 if __name__ == '__main__':
     out = ROOT / 'assets/og'
     for slug in sys.argv[1:]:
-        t = tile_for(slug)
-        if not t: print('no tile', slug); continue
-        card(t, str(out / f'{slug}.jpg'), name_for(slug))
-        print('card', slug, '<-', t.split('/')[-1])
+        src = source(slug)
+        if not src: print('no logo', slug); continue
+        card(str(src), str(out / f'{slug}.jpg'), name_for(slug))
+        print('card', slug, '<-', src.name)
