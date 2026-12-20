@@ -115,6 +115,16 @@ fi
 # A staged-but-uncommitted change is the same defect from the other side: `git diff` is
 # empty when everything is staged, so this branch was skipped and the push reported
 # "Everything up-to-date" while 666 modified pages sat in the index (17 Dec 2026).
+# Main, 20 Dec 2026 02:44: the search reads assets/bx-index-<lang>.json and the file is written by the
+# v3 builder only. 1-speed-click was published and on its pages but never in the index, so the search
+# answered 650 games while the registry held 651. The index is rebuilt here and the push stops if it
+# still disagrees with the registry.
+python3 tools/gen/make_search_index.py >/dev/null || { echo "PUSH BLOCKED: could not rebuild the search index."; exit 1; }
+if ! python3 tools/gen/search_index_gate.py; then
+  echo "PUSH BLOCKED: the search index disagrees with the registry."
+  exit 1
+fi
+
 if ! git diff --quiet || ! git diff --cached --quiet; then
   echo "GENERATED FILES COMMITTED BEFORE PUSH:"
   { git diff --name-only; git diff --cached --name-only; } | sort -u | sed 's/^/  /'
@@ -123,7 +133,7 @@ if ! git diff --quiet || ! git diff --cached --quiet; then
   # unreviewed tiles and 515 rewritten pages that must never have been staged at all. Only the
   # paths a push is allowed to carry are added, by name, and anything else is printed and left alone.
   ALL_PATHS=$( { git diff --name-only; git diff --cached --name-only; } | sort -u )
-  ADD_PATHS=$(printf '%s\n' "$ALL_PATHS" | grep -vE '^tmpcopy/' | grep -E '\.html$|^games/.*\.json$|^tools/gen/.*\.json$|^tools/gen/.*\.(py|sh|js)$|^tools/gen/hooks/.*$|^[^/]+\.xml$|^sitemap[^/]*\.xml$|^assets/.*\.(webp|png|svg|jpg)$|^registry\.json$' || true)
+  ADD_PATHS=$(printf '%s\n' "$ALL_PATHS" | grep -vE '^tmpcopy/' | grep -E '\.html$|^games/.*\.json$|^tools/gen/.*\.json$|^tools/gen/.*\.(py|sh|js)$|^tools/gen/hooks/.*$|^[^/]+\.xml$|^sitemap[^/]*\.xml$|^assets/.*\.(webp|png|svg|jpg)$|^assets/bx-index-[a-z]{2}\.json$|^registry\.json$' || true)
   SKIP_PATHS=$(printf '%s\n' "$ALL_PATHS" | grep -vE '\.html$|^games/.*\.json$|^tools/gen/.*\.json$|^tools/gen/.*\.(py|sh|js)$|^tools/gen/hooks/.*$|^tools/gen/.*\.(py|sh|js)$|^tools/gen/hooks/.*$|^[^/]+\.xml$|^sitemap[^/]*\.xml$|^assets/.*\.(webp|png|svg|jpg)$|^registry\.json$' || true)
   if [ -n "$SKIP_PATHS" ]; then
     echo "NOT COMMITTED (not a page, game json, sitemap, asset or registry):"
@@ -269,16 +279,6 @@ fi
 # decision, the registry, the pages and the sitemap disagree.
 if ! python3 tools/gen/holds_respected.py; then
   echo "PUSH BLOCKED: a held game is published, indexable, or in a sitemap (see HOLD VIOLATION)."
-  exit 1
-fi
-
-# Main, 20 Dec 2026 02:44: the search reads assets/bx-index-<lang>.json and the file is written by the
-# v3 builder only. 1-speed-click was published and on its pages but never in the index, so the search
-# answered 650 games while the registry held 651. The index is rebuilt here and the push stops if it
-# still disagrees with the registry.
-python3 tools/gen/make_search_index.py >/dev/null || { echo "PUSH BLOCKED: could not rebuild the search index."; exit 1; }
-if ! python3 tools/gen/search_index_gate.py; then
-  echo "PUSH BLOCKED: the search index disagrees with the registry."
   exit 1
 fi
 
