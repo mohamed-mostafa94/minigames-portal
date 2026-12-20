@@ -15,9 +15,20 @@ def category_label(lang, slug):
     href = f'{prefix}/category/{slug}/'
     src = (ROOT / href.strip('/') / 'index.html').read_text(encoding='utf-8')
     chip = re.search(r'<a class="b2-ch\s+on" href="' + re.escape(href) + r'"><span>([^<>]+)</span>', src)
-    if not chip:
-        raise ValueError(f'missing active category label: {href}')
-    return unescape(chip[1]).strip()
+    if chip:
+        return unescape(chip[1]).strip()
+    # 20 Dec 2026 (Main): the v3 category page carries no b2-ch chip, so every metadata check that
+    # needed a category label raised ValueError and stopped preflight. The page's own <h1> is the
+    # category's full name on v3, and an anchor marked current for the same href is the next best.
+    for pat in (r'<a[^>]+aria-current="[^"]*"[^>]+href="' + re.escape(href) + r'"[^>]*>([^<>]+)<',
+                r'<a[^>]+href="' + re.escape(href) + r'"[^>]+aria-current="[^"]*"[^>]*>([^<>]+)<',
+                r'<h1[^>]*>([^<>]+)</h1>'):
+        m = re.search(pat, src)
+        if m:
+            label = unescape(m[1]).strip()
+            if label:
+                return label
+    raise ValueError(f'missing active category label: {href}')
 
 
 def catalogue_categories(root=ROOT):

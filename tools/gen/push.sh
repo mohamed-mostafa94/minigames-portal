@@ -158,7 +158,11 @@ if ! python3 tools/gen/sync_counts.py --check >/dev/null; then
   exit 1
 fi
 
-if ! python3 tools/gen/preflight.py --changed; then
+# 20 Dec 2026 (Main): --changed compares against origin/main, so on live-v3 it judged every page the
+# branch has ever changed (688 paths) and the run was killed by the kernel for memory (measured:
+# anon-rss 1.66 GB on a 1.99 GB box). Judged against the branch it actually pushes, the same gate
+# reads 2 paths and finishes in 3.3 s.
+if ! python3 tools/gen/preflight.py --range origin/$BRANCH HEAD; then
   echo "PUSH BLOCKED: preflight rejected one or more games (see report above)."
   exit 1
 fi
