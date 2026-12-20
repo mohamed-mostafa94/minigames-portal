@@ -111,6 +111,12 @@ passes() {
   #    rides on it). Order only: the owner's own games keep the lead they already have,
   #    every tile that was on a page stays on it, and no game page is opened by this pass.
   run_pass playgama     no  python3 tools/gen/prioritize_playgama.py
+
+  # 7. The front page is the owner's eight and then PlayGama, to the same 146 tiles it already
+  #    carried, each shelf keeping its own category so a heading never lies about what is under
+  #    it. Runs after the order pass: it rewrites shelf contents from the registry, not from
+  #    whatever the last pass left behind.
+  run_pass home-fill    no  python3 tools/gen/home_playgama_fill.py
 }
 
 if [ "$VERIFY_ONLY" = "0" ]; then
