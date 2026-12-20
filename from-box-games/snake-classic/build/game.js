@@ -74,34 +74,53 @@
   }
 
   /* --------------------------------------------------------------- layout */
+  var viewportReady = false;
   function resize() {
+    var width = Math.floor(cvs.clientWidth), height = Math.floor(cvs.clientHeight);
+    // A hidden or still-opening player can briefly expose an unusably small iframe.
+    if (width < 72 || height < 120) { viewportReady = false; return false; }
     DPR = Math.min(window.devicePixelRatio || 1, 3);
-    W = Math.floor(cvs.clientWidth);
-    H = Math.floor(cvs.clientHeight);
+    W = width;
+    H = height;
     cvs.width = Math.floor(W * DPR);
     cvs.height = Math.floor(H * DPR);
     ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+    viewportReady = true;
+    return true;
   }
   function layout() {
     PAD = Math.round(W * 0.045);
     HUDTOP = Math.round(PAD * 0.6);
     HUDH = Math.round(Math.min(56, Math.max(40, H * 0.07)));
     HEADER = HUDTOP + HUDH + 36;
-    /* one content column: full width on a phone, a comfortable 620 px column on a desktop */
-    G.colW = Math.min(W, 620);
-    G.colX = Math.round((W - G.colW) / 2);
-    var cell = Math.floor((G.colW - PAD * 2) / COLS);
-    var rows = Math.max(10, Math.floor((H - HEADER - PAD) / cell));
-    if (rows * cell > H - HEADER - PAD) {
-      rows = 10;
-      cell = Math.max(8, Math.floor((H - HEADER - PAD) / rows));
+    var wide = W > H * 1.15;
+    if (wide) {
+      /* desktop/landscape: fill the height, use the width, no 620px column cap */
+      var cellW = Math.floor((H - HEADER - PAD) / 10);
+      cellW = Math.min(cellW, Math.floor((W - PAD * 2) / COLS));
+      var rowsW = Math.max(10, Math.floor((H - HEADER - PAD) / cellW));
+      G.colW = Math.min(W, COLS * cellW + PAD * 2);
+      G.colX = Math.round((W - G.colW) / 2);
+      var cell = cellW;
+      var rows = rowsW;
+    } else {
+      /* one content column: full width on a phone, a comfortable 620 px column on a desktop */
+      G.colW = Math.min(W, 620);
+      G.colX = Math.round((W - G.colW) / 2);
+      /* portrait: board fills the frame nearly edge to edge */
+      var cell = Math.floor((G.colW - 16) / COLS);
+      var rows = Math.max(10, Math.floor((H - HEADER - 8) / cell));
+      if (rows * cell > H - HEADER - 8) {
+        rows = 10;
+        cell = Math.max(8, Math.floor((H - HEADER - 8) / rows));
+      }
     }
     G.cell = cell; G.rows = rows;
     G.bw = cell * COLS; G.bh = cell * rows;
     G.ox = Math.round((W - G.bw) / 2);
-    G.oy = Math.round(HEADER + Math.max(0, (H - HEADER - PAD - G.bh) / 2));
+    G.oy = Math.round(HEADER + Math.max(0, (H - HEADER - 8 - G.bh) / 2));
   }
-  window.addEventListener('resize', function () { resize(); layout(); });
+  window.addEventListener('resize', function () { if (resize()) layout(); });
 
   /* ----------------------------------------------------------------- game */
   function startGame(mode) {
@@ -469,12 +488,16 @@
   function frame(now) {
     var dt = Math.min(0.05, (now - last) / 1000);
     last = now;
+    if (!viewportReady) {
+      // Keep requesting frames until the nested player has measured itself.
+      if (!resize()) { requestAnimationFrame(frame); return; }
+      layout();
+    }
     update(dt);
     draw();
     requestAnimationFrame(frame);
   }
 
-  resize();
-  layout();
+  if (resize()) layout();
   requestAnimationFrame(frame);
 })();
