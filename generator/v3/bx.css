@@ -378,11 +378,11 @@ html[dir=rtl] .stage[data-portrait="1"] .st-frame iframe{transform:translateX(-5
 .st-ic.st-card{aspect-ratio:4/3;width:min(48%,300px);border-radius:16px}
 @media (max-width:720px){.st-ic.st-card{width:min(62%,240px)}}
 
-/* 21 Dec 2026: full screen on a computer: the ads sit in their own column on the right, the full height of the screen
+/* 21 Dec 2026: full screen on a computer (the box lives inside .st-frame, so it is pushed out past the frame's right edge into the stage's padding): the ads sit in their own column on the right, the full height of the screen
    (a tall 300x600 and a 300x250 under it), and the game and its bar get the rest of the width - nothing covers the game */
 @media (min-width:1100px) and (pointer:fine){
   .stage.full.on,.stage:fullscreen.on{padding-right:320px;box-sizing:border-box}
   .stage.full.on .fs-ad,.stage:fullscreen.on .fs-ad{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
-    position:absolute;top:0;bottom:0;right:0;left:auto;width:320px;background:#0b0e12;border-left:1px solid #1d232c;z-index:5}
+    position:absolute;top:0;bottom:auto;right:-320px;left:auto;width:320px;height:100vh;height:100dvh;box-sizing:border-box;background:#0b0e12;border-left:1px solid #1d232c;z-index:5}
 }
 @media (min-width:1100px) and (pointer:fine) and (max-height:899px){.stage.full.on .fs-ad .ad-fsc,.stage:fullscreen.on .fs-ad .ad-fsc{display:none!important}}
