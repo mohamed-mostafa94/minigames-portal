@@ -30,7 +30,7 @@ def _assets():
         _SHADE = Image.new('RGBA', (W, H), (0, 0, 0, 0))
         d = ImageDraw.Draw(_SHADE)
         for y in range(H // 2, H):
-            d.line([(0, y), (W, y)], fill=(11, 14, 30, int(170 * (y - H // 2) / (H // 2))))
+            d.line([(0, y), (W, y)], fill=(11, 14, 30, int(110 * ((y - H // 2) / (H // 2)) ** 1.6)))
     return _MARK, _SHADE
 
 
@@ -42,9 +42,12 @@ def make(src, out):
         im = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS)
         x, y = (im.width - W) // 2, (im.height - H) // 2
         im = im.crop((x, y, x + W, y + H))
-    im = ImageEnhance.Contrast(im).enhance(1.15)
-    im = ImageEnhance.Color(im).enhance(1.25)
-    warm = Image.blend(im, Image.new('RGB', (W, H), ORANGE), 0.22)
+    # 22 Dec 2026 (Mohamed): brighter, more vivid colours for the cards made from now on
+    im = ImageEnhance.Color(im).enhance(1.5)
+    im = ImageEnhance.Contrast(im).enhance(1.12)
+    im = ImageEnhance.Brightness(im).enhance(1.06)
+    im = ImageEnhance.Sharpness(im).enhance(1.3)
+    warm = Image.blend(im, Image.new('RGB', (W, H), ORANGE), 0.10)
     grad = Image.linear_gradient('L').rotate(90).resize((W, H)).point(lambda v: int(v * 0.6))
     im = Image.composite(warm, im, grad).convert('RGBA')
     im.alpha_composite(shade)
