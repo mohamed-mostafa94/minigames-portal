@@ -29,7 +29,7 @@ jobs:
           q = json.load(open('data/v3/queue.json')) if os.path.exists('data/v3/queue.json') else {}
           st, items = q.get('settings', {}), q.get('items', [])
           waiting = any(x.get('status') in (None, '', 'waiting') for x in items)
-          force = '${{ inputs.force }}' == 'true'
+          force = '${{ inputs.force }}' == 'true' or any(x.get('now') and x.get('status') in (None, '', 'waiting') for x in items)
           last = q.get('last_done'); every = int(st.get('every_minutes') or 240)
           ok = waiting and (force or not st.get('paused')) and (force or not last or
                (datetime.datetime.now(datetime.timezone.utc) - datetime.datetime.fromisoformat(last)).total_seconds() >= every * 60 - 90)

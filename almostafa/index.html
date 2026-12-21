@@ -91,7 +91,9 @@ button.sm{padding:5px 10px;font-size:13px}button:disabled{opacity:.5;cursor:wait
       <div id="newonly">
         <div class="row3">
           <div><label for="embed">لينك اللعبة (الزق لينك صفحة اللعبة على Playgama)</label><input id="embed" placeholder="https://playgama.com/game/..." dir="ltr">
-            <button class="sm p" id="imp" style="margin-top:6px">⬇ هات بيانات اللعبة من اللينك</button></div>
+            <button class="sm p" id="imp" style="margin-top:6px">⬇ هات بيانات اللعبة من اللينك</button>
+            <button class="sm" id="full" style="margin-top:6px">🎮 العبها وصوّرها واكتب منها وانشرها كاملة</button>
+            <div id="fullmsg"></div></div>
           <div><label for="w">عرض اللعبة</label><input id="w" type="number" value="800"></div>
           <div><label for="h">ارتفاعها</label><input id="h" type="number" value="600"></div>
         </div>
@@ -466,6 +468,43 @@ button.sm{padding:5px 10px;font-size:13px}button:disabled{opacity:.5;cursor:wait
   }
   function fromUrl(dataUrl, max, square) { return fetch(dataUrl).then(function (r) { return r.blob(); }).then(function (b) { return shrink(b, max, square); }); }
   $('imp').onclick = doImport;
+
+  // ---------------------------------------------------------------- the whole game by the GitHub job: plays it, screenshots, writes from them, publishes
+  var fullTimer = null;
+  function doFull() {
+    var link = $('embed').value.trim();
+    var m = link.match(/playgama\.com\/(?:[a-z]{2}\/)?(?:export\/)?game\/([a-z0-9-]+)/i);
+    if (!m) return msg('fullmsg', 'err', 'الزق لينك اللعبة من Playgama الأول.');
+    var slug = m[1].toLowerCase();
+    var have = INDEX.some(function (g) { return g.slug === slug; });
+    var redo = false;
+    if (have) { if (!confirm('اللعبة دي موجودة على الموقع. أعيد لعبها وتصويرها وكتابتها من الأول وأستبدل الموضوع الحالي؟')) return; redo = true; }
+    var btn = $('full'); btn.disabled = true;
+    msg('fullmsg', 'info', 'ببعتها للتشغيل…');
+    api('queue', { now: link, redo: redo, notes: $('notes') ? $('notes').value : '' }).then(function (r) {
+      msg('fullmsg', 'ok', r.started === true
+        ? 'اشتغلت دلوقتي: بيفتح اللعبة ويلعب ويصوّر، وجيمناي بيكتب من الصور (550 كلمة على الأقل لكل لغة)، وبعدين ينشرها. ده بياخد حوالي 3–5 دقايق، والصفحة تظهر بعدها بحوالي 5 دقايق. سيب الصفحة دي مفتوحة وهقولك هنا.'
+        : 'اتحطت أول واحدة في الطابور، وهتشتغل في أول فحص (كل ربع ساعة تقريبًا). سيب الصفحة دي مفتوحة وهقولك هنا.');
+      watch(r.queue.items[0].url);
+    }).catch(function (e) { msg('fullmsg', 'err', esc(e.message)); }).then(function () { btn.disabled = false; });
+  }
+  function watch(u) {
+    clearInterval(fullTimer);
+    var t0 = Date.now();
+    fullTimer = setInterval(function () {
+      if (Date.now() - t0 > 45 * 60000) return clearInterval(fullTimer);
+      api('queue').then(function (q) {
+        var it = q.items.filter(function (x) { return x.url === u; })[0]; if (!it || it.status === 'waiting') return;
+        clearInterval(fullTimer);
+        if (it.status === 'published') {
+          var l = 'https://boxgames.online/ar/game/' + it.slug + '/';
+          msg('fullmsg', 'ok', '✅ اتنشرت كاملة' + (it.shots ? ' ومعاها ' + it.shots + ' صور من جوه اللعبة' : ' (اللعبة كانت بطيئة فاتكتبت من غير صور من جواها)') +
+            '. الصفحة بتتبني دلوقتي وهتظهر خلال حوالي 5 دقايق: <a target="_blank" href="' + l + '">' + l + '</a>');
+        } else msg('fullmsg', 'err', 'ماتنشرتش: ' + esc(it.reason || it.status) + ' — تقدر تجرّب تاني من صفحة النشر التلقائي.');
+      }).catch(function () {});
+    }, 20000);
+  }
+  $('full').onclick = doFull;
   $('embed').addEventListener('paste', function () { setTimeout(function () { if (/playgama\.com\/(?:[a-z]{2}\/)?game\//.test($('embed').value)) doImport(); }, 50); });
 
   // ---------------------------------------------------------------- AI

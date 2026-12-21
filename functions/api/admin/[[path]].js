@@ -321,7 +321,7 @@ export async function onRequest({ request, env, params }) {
     }
     if (what === 'queue' && request.method === 'POST') {
       needGh();
-      const { add, notes, settings, remove, retry, approve, reject } = await request.json();
+      const { add, notes, settings, remove, retry, approve, reject, now, redo } = await request.json();
       const q = (await readJson(env, 'data/v3/queue.json')) || { settings: { every_minutes: 240, mode: 'auto', min_words: 550 }, items: [] };
       const out = [];
       if (settings) {
@@ -334,6 +334,17 @@ export async function onRequest({ request, env, params }) {
         if (!m || seen.has(m[1].toLowerCase())) continue;
         seen.add(m[1].toLowerCase());
         q.items.push({ url: 'https://playgama.com/game/' + m[1].toLowerCase(), notes: notes || '', status: 'waiting', added_at: new Date().toISOString() });
+      }
+      // «انشرها كاملة دلوقتي»: the link goes first in line marked now, so the next run makes it whatever the interval,
+      // pause or approve mode; redo lets it rewrite a game that is already on the site
+      let nowItem = null;
+      if (now) {
+        const m = String(now).match(/playgama\.com\/(?:[a-z]{2}\/)?(?:export\/)?game\/([a-z0-9-]+)/i);
+        if (!m) return json({ error: 'not a Playgama game link' }, 400);
+        const u = 'https://playgama.com/game/' + m[1].toLowerCase();
+        q.items = q.items.filter(x => x.url !== u);
+        nowItem = { url: u, notes: notes || '', status: 'waiting', now: true, redo: !!redo, added_at: new Date().toISOString() };
+        q.items.unshift(nowItem);
       }
       if (remove) q.items = q.items.filter(x => x.url !== remove);
       if (retry) q.items.forEach(x => { if (x.url === retry) { x.status = 'waiting'; x.reason = ''; } });
@@ -348,8 +359,14 @@ export async function onRequest({ request, env, params }) {
         it.status = 'published';
       }
       out.push({ path: 'data/v3/queue.json', data: b64(JSON.stringify(q, null, 1)) });
-      const sha = await commit(env, out, approve ? 'admin: publish ' + approve : 'admin: auto-publish queue');
-      return json({ ok: true, commit: sha, queue: q });
+      const sha = await commit(env, out, approve ? 'admin: publish ' + approve : nowItem ? 'admin: make now ' + nowItem.url : 'admin: auto-publish queue');
+      let started = null;
+      if (nowItem) {
+        // start the GitHub job right away (the token needs Actions: write); without it the 15-minute check picks it up
+        const d = await gh(env, '/actions/workflows/auto-publish.yml/dispatches', { method: 'POST', body: JSON.stringify({ ref: branch(env), inputs: { force: true } }) });
+        started = d.ok ? true : (d.body.message || String(d.status));
+      }
+      return json({ ok: true, commit: sha, queue: q, started });
     }
     if (what === 'write' && request.method === 'POST') {
       const g = await request.json();

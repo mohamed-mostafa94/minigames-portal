@@ -297,7 +297,7 @@ def webp(raw, path, max_w=None, square=None):
 def make(item, settings, key):
     g = read_playgama(item['url'])
     slug = g['slug']
-    if (REPO / f'data/v3/games/{slug}.json').exists() or (REPO / f'data/v3/drafts/{slug}.json').exists():
+    if not item.get('redo') and ((REPO / f'data/v3/games/{slug}.json').exists() or (REPO / f'data/v3/drafts/{slug}.json').exists()):
         raise ValueError('this game is already on the site')
     low = (slug + ' ' + g['name']).lower()
     hit = [w for w in THEMES if w in low]
@@ -364,13 +364,17 @@ def main():
     q = json.load(open(Q, encoding='utf-8'))
     st = q.setdefault('settings', {})
     items = q.setdefault('items', [])
+    # a link sent with «انشرها كاملة دلوقتي» goes first, whatever the interval or pause
+    item = next((x for x in items if x.get('now') and x.get('status') in (None, '', 'waiting')), None)
+    if item:
+        force = True
     if st.get('paused') and not force:
         log('paused'); return
     every = int(st.get('every_minutes') or 240)
     last = q.get('last_done')
     if last and not force and (NOW - datetime.datetime.fromisoformat(last)).total_seconds() < every * 60 - 90:
         log('not yet: next game after', every, 'minutes from', last); return
-    item = next((x for x in items if x.get('status') in (None, '', 'waiting')), None)
+    item = item or next((x for x in items if x.get('status') in (None, '', 'waiting')), None)
     if not item:
         log('nothing waiting'); return
     if not key:
@@ -379,7 +383,9 @@ def main():
         try:
             rec = make(item, st, key)
             slug = rec['slug']
-            if st.get('mode') == 'approve':
+            if rec['slug'] and item.get('redo'):
+                (REPO / f'data/v3/drafts/{slug}.json').unlink(missing_ok=True)
+            if st.get('mode') == 'approve' and not item.get('now'):
                 (REPO / 'data/v3/drafts').mkdir(parents=True, exist_ok=True)
                 json.dump(rec, open(REPO / f'data/v3/drafts/{slug}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
                 item['status'] = 'ready'
@@ -392,6 +398,7 @@ def main():
             item['status'], item['reason'] = 'failed', str(e)[:300]
             log('failed:', e)
     item['done_at'] = NOW.isoformat()
+    item.pop('now', None); item.pop('redo', None)
     if item.get('status') in ('published', 'ready'):
         q['last_done'] = NOW.isoformat()   # a failed link does not hold up the next one
     json.dump(q, open(Q, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
