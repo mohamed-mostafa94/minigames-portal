@@ -40,4 +40,9 @@ jobs:
           git add -A
           git diff --cached --quiet && { echo "nothing changed"; exit 0; }
           git commit -m "site-build: pages from ${GITHUB_SHA::7}"
-          git push
+          # the admin page may save while the site builds: take its commit first, then push (three tries)
+          for i in 1 2 3; do
+            git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep 7
+          done
+          exit 1
