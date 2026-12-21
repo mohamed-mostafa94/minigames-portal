@@ -68,7 +68,9 @@ async function commit(env, files, message) {
   }
   const t = await gh(env, '/git/trees', { method: 'POST', body: JSON.stringify({ base_tree: c.body.tree.sha, tree }) });
   if (!t.ok) throw new Error('GitHub tree: ' + (t.body.message || t.status));
-  const nc = await gh(env, '/git/commits', { method: 'POST', body: JSON.stringify({ message, tree: t.body.sha, parents: [head] }) });
+  // [CF-Pages-Skip]: Cloudflare does not publish this commit by itself; the site build that follows makes the pages and that commit is published.
+  // Without it every save was published twice in a row, and the new page waited behind the first one (about 10 minutes instead of 5).
+  const nc = await gh(env, '/git/commits', { method: 'POST', body: JSON.stringify({ message: message + ' [CF-Pages-Skip]', tree: t.body.sha, parents: [head] }) });
   if (!nc.ok) throw new Error('GitHub commit: ' + (nc.body.message || nc.status));
   const up = await gh(env, '/git/refs/heads/' + encodeURIComponent(br), { method: 'PATCH', body: JSON.stringify({ sha: nc.body.sha }) });
   if (!up.ok) throw new Error('GitHub could not move the branch (someone saved at the same moment? try again): ' + (up.body.message || up.status));

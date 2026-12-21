@@ -5,7 +5,7 @@ name: site-build
 on:
   push:
     branches: [main, preview-template-v3]
-    paths: ['data/v3/**', 'generator/v3/**', 'assets/icons/added/**', 'assets/content/**']
+    paths: ['data/v3/**', 'generator/v3/**', 'assets/icons/added/**', 'assets/content/**', '!data/v3/queue.json', '!data/v3/drafts/**']
   workflow_dispatch:
 permissions:
   contents: write
