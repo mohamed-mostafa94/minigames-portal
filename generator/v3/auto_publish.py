@@ -185,27 +185,33 @@ def kw_text(k):
 # ---------------------------------------------------------------- Gemini
 def gemini(parts, key):
     last = 'no model answered'
-    for model in [os.environ.get('AI_MODEL'), 'gemini-3.5-flash', 'gemini-3.5-flash-lite']:
-        if not model:
-            continue
-        for attempt in range(2):
-            body = json.dumps({'contents': [{'parts': parts}], 'generationConfig': {'responseMimeType': 'application/json', 'temperature': 0.6}}).encode()
-            req = urllib.request.Request(f'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}',
-                                         data=body, headers={'content-type': 'application/json'})
-            try:
-                with urllib.request.urlopen(req, timeout=180) as r:
-                    j = json.load(r)
-                text = ''.join(p.get('text', '') for p in j['candidates'][0]['content']['parts'])
-                m = re.search(r'\{[\s\S]*\}', text)
-                return json.loads(m.group(0) if m else text)
-            except urllib.error.HTTPError as e:
-                last = f'{model}: {e.code} {e.read()[:300]!r}'
-                if e.code in (404,) or 'no longer available' in last:
-                    break
-                time.sleep(20)
-            except Exception as e:
-                last = f'{model}: {e}'
-                time.sleep(10)
+    # Gemini is often "high demand" for a few minutes: go round all the models up to three times, waiting longer each time
+    models = [m for m in [os.environ.get('AI_MODEL'), 'gemini-3.5-flash', 'gemini-3.5-flash-lite', 'gemini-3.5-pro'] if m]
+    gone = set()
+    for round_ in range(3):
+      if round_:
+          log('gemini busy, waiting', 60 * round_, 's'); time.sleep(60 * round_)
+      for model in models:
+          if model in gone:
+              continue
+          for attempt in range(2):
+              body = json.dumps({'contents': [{'parts': parts}], 'generationConfig': {'responseMimeType': 'application/json', 'temperature': 0.6}}).encode()
+              req = urllib.request.Request(f'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}',
+                                           data=body, headers={'content-type': 'application/json'})
+              try:
+                  with urllib.request.urlopen(req, timeout=180) as r:
+                      j = json.load(r)
+                  text = ''.join(p.get('text', '') for p in j['candidates'][0]['content']['parts'])
+                  m = re.search(r'\{[\s\S]*\}', text)
+                  return json.loads(m.group(0) if m else text)
+              except urllib.error.HTTPError as e:
+                  last = f'{model}: {e.code} {e.read()[:300]!r}'
+                  if e.code in (404,) or 'no longer available' in last:
+                      gone.add(model); break
+                  time.sleep(20)
+              except Exception as e:
+                  last = f'{model}: {e}'
+                  time.sleep(10)
     raise RuntimeError(last)
 
 
@@ -395,6 +401,13 @@ def main():
             item['slug'], item['shots'], item['reason'] = slug, rec['shots'], ''
             log('done:', item['status'], slug, 'screenshots kept:', rec['shots'])
         except Exception as e:
+            busy = re.search(r'\b(429|500|503)\b|high demand|UNAVAILABLE', str(e))
+            if busy and item.get('tries', 0) < 3:
+                item['tries'] = item.get('tries', 0) + 1
+                item['status'], item['reason'] = 'waiting', 'جيميناي كان مشغول، هيتجرّب تاني في الفحص الجاي'
+                log('gemini busy, back in line:', e)
+                json.dump(q, open(Q, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+                return
             item['status'], item['reason'] = 'failed', str(e)[:300]
             log('failed:', e)
     item['done_at'] = NOW.isoformat()
