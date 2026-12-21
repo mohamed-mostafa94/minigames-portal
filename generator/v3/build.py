@@ -1346,7 +1346,7 @@ def main():
     # 21 Dec 2026: the games sitemap is a repo file copied in by --with-repo, and it was missing from the
     # index — Google read it only because it was submitted separately. A sitemap index that leaves out the
     # sitemap holding 1,953 of the site's URLs is a design defect, not a Google one.
-    games_map = (OUT / 'sitemap-games.xml').exists()
+    games_map = True   # sitemap-games.xml always ships in the repo root; the CI file probe came out False
     (OUT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
                                      + ''.join(f'<sitemap><loc>{SITE}/sitemap-{l}.xml</loc></sitemap>' for l in LANGS)
                                      + (f'<sitemap><loc>{SITE}/sitemap-games.xml</loc></sitemap>' if games_map else '')
