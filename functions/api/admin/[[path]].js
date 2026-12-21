@@ -86,7 +86,7 @@ async function ask(env, prompt) {
         body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.6 } })
       });
       const j = await r.json().catch(() => ({}));
-      if (!r.ok) { last = (j.error && j.error.message) || ('AI error ' + r.status); if (r.status === 404 || /no longer available|not found|not supported/i.test(last)) continue; throw new Error(last); }
+      if (!r.ok) { last = (j.error && j.error.message) || ('AI error ' + r.status); if (r.status === 404 || r.status === 429 || r.status >= 500 || /no longer available|not found|not supported|high demand|overloaded|unavailable/i.test(last)) continue; throw new Error(last); }
       text = ((j.candidates || [])[0] || {}).content ? j.candidates[0].content.parts.map(p => p.text).join('') : '';
       break;
     }
