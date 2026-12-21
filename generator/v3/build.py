@@ -223,7 +223,7 @@ def _assets():
     return set('/' + x.strip() for x in open(_AL, encoding='utf-8')) if _AL.exists() else set()
 ASSETS = _assets()
 # pictures the build made a moment ago (admin-page cards, uploads) are on disk but not yet in git's list
-for _d in ('assets/thumbs/a', 'assets/thumbs/v3', 'assets/icons/added', 'assets/content'):
+for _d in ('assets/thumbs/a', 'assets/thumbs/v3', 'assets/thumbs/v4', 'assets/icons/added', 'assets/content'):
     if (SRC / _d).is_dir():
         ASSETS |= set('/' + str(p.relative_to(SRC)) for p in (SRC / _d).rglob('*') if p.is_file())
 
@@ -593,6 +593,9 @@ def gname(l, g):
 def thumb(g):
     if g['slug'] in AHASH and f'/assets/thumbs/a/{g["slug"]}-{AHASH[g["slug"]]}.webp' in ASSETS:
         return f'/assets/thumbs/a/{g["slug"]}-{AHASH[g["slug"]]}.webp'
+    t4 = f'/assets/thumbs/v4/{g["slug"]}.webp'   # 21 Dec: the last logo-on-blur cards redone to fill the whole card like the rest
+    if t4 in ASSETS:
+        return t4
     t = f'/assets/thumbs/v3/{g["slug"]}.webp'   # versioned folder: a changed picture gets a new address, never a stale cache
     return t if t in ASSETS else g['icon']
 
