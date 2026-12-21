@@ -90,7 +90,8 @@ button.sm{padding:5px 10px;font-size:13px}button:disabled{opacity:.5;cursor:wait
       </div>
       <div id="newonly">
         <div class="row3">
-          <div><label for="embed">لينك اللعبة (Playgama أو GameMonetize أو GamePix)</label><input id="embed" placeholder="https://..." dir="ltr"></div>
+          <div><label for="embed">لينك اللعبة (الزق لينك صفحة اللعبة على Playgama)</label><input id="embed" placeholder="https://playgama.com/game/..." dir="ltr">
+            <button class="sm p" id="imp" style="margin-top:6px">⬇ هات بيانات اللعبة من اللينك</button></div>
           <div><label for="w">عرض اللعبة</label><input id="w" type="number" value="800"></div>
           <div><label for="h">ارتفاعها</label><input id="h" type="number" value="600"></div>
         </div>
@@ -422,11 +423,34 @@ button.sm{padding:5px 10px;font-size:13px}button:disabled{opacity:.5;cursor:wait
     shrink(f, 1280, null).then(function (url) { S.files.cover = { url: url }; $('coverimg').src = url; });
   };
 
+  // ---------------------------------------------------------------- reading the game from its Playgama link
+  function doImport() {
+    var link = $('embed').value.trim(); if (!/playgama\.com/.test(link)) return msg('aimsg', 'err', 'الزق لينك اللعبة من Playgama الأول.');
+    var btn = $('imp'); btn.disabled = true; msg('aimsg', 'info', 'بجيب بيانات اللعبة من Playgama…');
+    api('import?url=' + encodeURIComponent(link)).then(function (g) {
+      if (g.exists) msg('aimsg', 'err', 'اللعبة دي موجودة عندنا بالفعل (' + esc(g.slug) + ').');
+      S.slug = g.slug; $('slug').value = g.slug; S.cat = g.cat; $('cat').value = g.cat; drawTags();
+      S.embed = g.embed; $('embed').value = g.embed; S.w = g.w; S.h = g.h; $('w').value = g.w; $('h').value = g.h;
+      ['en', 'fr'].forEach(function (l) { if (!L(l).name) L(l).name = g.name; });
+      $('about').value = g.about || ''; $('ctrlin').value = (g.controls || '').replace(/\n/g, ' · ');
+      var jobs = [];
+      if (g.icon) jobs.push(fromUrl(g.icon, 512, 512).then(function (u) { S.files.logo = { url: u }; $('logoimg').src = u; }));
+      if (g.cover) jobs.push(fromUrl(g.cover, 1280, null).then(function (u) { S.files.cover = { url: u }; $('coverimg').src = u; }));
+      return Promise.all(jobs).then(function () {
+        setLang(LANG);
+        if (!g.exists) msg('aimsg', 'ok', 'اتجاب: الاسم والوصف والتحكم والقسم (' + esc(CATN[g.cat]) + ') والمقاس والأيقونة والغلاف. اكتب اللي شفته وانت بتلعب في الخانة التانية، وبعدين اضغط «اكتب الموضوع».');
+      });
+    }).catch(function (e) { msg('aimsg', 'err', esc(e.message)); }).then(function () { btn.disabled = false; });
+  }
+  function fromUrl(dataUrl, max, square) { return fetch(dataUrl).then(function (r) { return r.blob(); }).then(function (b) { return shrink(b, max, square); }); }
+  $('imp').onclick = doImport;
+  $('embed').addEventListener('paste', function () { setTimeout(function () { if (/playgama\.com\/(?:[a-z]{2}\/)?game\//.test($('embed').value)) doImport(); }, 50); });
+
   // ---------------------------------------------------------------- AI
   $('aiw').onclick = function () {
     grab();
-    var name = S.lang.en.name || S.lang.ar.name || S.slug;
-    if (!name) return msg('aimsg', 'err', 'اكتب اسم اللعبة الأول (في أي لغة).');
+    var name = S.lang.en.name || S.lang.ar.name || S.lang.fr.name || (S.slug || '').replace(/-/g, ' ');
+    if (!name) return msg('aimsg', 'err', 'الزق لينك اللعبة واضغط «هات بيانات اللعبة» الأول، أو اكتب اسمها.');
     this.disabled = true; msg('aimsg', 'info', 'بيكتب… ده بياخد من 20 لـ 60 ثانية.');
     var btn = this;
     api('write', { name: name, cat: S.cat, about: $('about').value, notes: $('notes').value, controls: $('ctrlin').value, keyword: $('kw').value })

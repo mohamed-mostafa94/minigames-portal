@@ -14,6 +14,7 @@
 // POST /api/admin/save              {slug, kind:'added'|'edit', record, files:[{path, data(base64)}]} -> one commit
 // GET  /api/admin/ads               the ad settings (data/v3/ads.json)
 // POST /api/admin/ads               {slots} -> data/v3/ads.json
+// GET  /api/admin/import?url=...    reads a Playgama game page: name, text, controls, category, size, logo and cover
 // POST /api/admin/write             AI: a whole article in en/ar/fr from the facts given
 // POST /api/admin/translate         AI: one language's fields into the other two
 // After a save, the repo's build (GitHub Actions) makes the pages and Cloudflare publishes them (about 2-4 minutes).
@@ -137,6 +138,54 @@ ${RULES}
 Source (${from}): ${JSON.stringify(src)}
 Answer with JSON only, the same keys for each target language: {"<lang>":{"name":"","title":"","desc":"","h1":"","body":"","faq":[{"q":"","a":""}],"controls":""}}`;
 
+
+// ---------------------------------------------------------------- reading a game from its Playgama page
+const PG_CLID = 'p_0c7475ba-8686-4b0c-b124-759cb9eedd57';
+function untagHtml(h) {
+  return h.replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ').replace(/<br\s*\/?>/gi, '\n').replace(/<\/(p|li|h[1-6]|div)>/gi, '\n')
+    .replace(/<li[^>]*>/gi, '- ').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&#x27;/g, "'")
+    .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;/g, ' ').replace(/[ \t]+/g, ' ').replace(/\n\s*\n+/g, '\n').trim();
+}
+function guessCat(text) {
+  const t = text.toLowerCase();
+  const rules = [['two-player', /2 player|two player|2-player/], ['racing', /racing|driving|\bcar\b|moto|bike|drift/], ['shooting', /shooting|shooter|sniper|\bgun/],
+    ['sports', /sports|football|soccer|basketball|golf|tennis|billiard|bowling/], ['strategy', /strategy|tower defense|tycoon|idle/],
+    ['puzzle', /puzzle|merge|match|sort|mahjong|logic|word/], ['action', /action|fighting|parkour|obby/]];
+  for (const [c, re] of rules) if (re.test(t)) return c;
+  return 'arcade';
+}
+async function asB64(url) {
+  const r = await fetch(url); if (!r.ok) return null;
+  const buf = new Uint8Array(await r.arrayBuffer()); let s = '';
+  for (let i = 0; i < buf.length; i += 0x8000) s += String.fromCharCode.apply(null, buf.subarray(i, i + 0x8000));
+  return 'data:' + (r.headers.get('content-type') || 'image/png') + ';base64,' + btoa(s);
+}
+async function importGame(link) {
+  const m = String(link || '').match(/playgama\.com\/(?:[a-z]{2}\/)?(?:export\/)?game\/([a-z0-9-]+)/i);
+  if (!m) throw Object.assign(new Error('only Playgama links can be read for now (playgama.com/game/...)'), { code: 400 });
+  const slug = m[1].toLowerCase();
+  const r = await fetch('https://playgama.com/game/' + slug, { headers: { 'user-agent': 'Mozilla/5.0 (boxgames-admin)', 'accept-language': 'en' } });
+  if (!r.ok) throw new Error('Playgama answered ' + r.status + ' for this game');
+  const html = await r.text();
+  const name = untagHtml(((html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || [])[1]) || '') || slug.replace(/-/g, ' ');
+  const text = untagHtml(html);
+  const a = text.search(/\nAbout /), b = text.search(/\n(Games You Might Like|Similar games|Related)/);
+  const about = a >= 0 ? text.slice(a, b > a ? b : a + 6000).trim().slice(0, 6000) : '';
+  const meta = (k) => ((text.match(new RegExp(k + ':\\s*([^\\n]+)')) || [])[1] || '').trim();
+  const orient = meta('Game Orientation'), cats = meta('Categories');
+  const portrait = /portrait/i.test(orient) && !/landscape/i.test(orient);
+  const ctl = about.match(/\nControls\n([\s\S]*?)(\n[A-Z][^\n]{0,40}\n(?!-)|$)/);
+  const img = (kind) => (html.match(new RegExp('https://static\\.playgama\\.com/p-img/pg/' + slug + '/' + kind + '/[a-f0-9]+')) || [])[0];
+  const icon = img('icon'), cover = img('big_preview') || img('big-preview') || (html.match(/https:\/\/static\.playgama\.com\/p-img\/pg\/preview\/[a-f0-9]+/) || [])[0];
+  return {
+    slug, name, cat: guessCat(cats + ' ' + name), cats, orientation: orient, developer: meta('Developer'),
+    embed: 'https://playgama.com/export/game/' + slug + '?clid=' + PG_CLID,
+    w: portrait ? 720 : 1280, h: portrait ? 1280 : 720,
+    about, controls: ctl ? ctl[1].trim().slice(0, 800) : '',
+    icon: icon ? await asB64(icon + '?width=512') : null, cover: cover ? await asB64(cover + '?width=1280') : null
+  };
+}
+
 // ---------------------------------------------------------------- the calls
 export async function onRequest({ request, env, params }) {
   if (!env.ADMIN_KEY) return json({ error: 'ADMIN_KEY is not set in Cloudflare (Production)' }, 503);
@@ -206,6 +255,12 @@ export async function onRequest({ request, env, params }) {
       }
       const sha = await commit(env, [{ path: 'data/v3/ads.json', data: b64(JSON.stringify({ slots: clean, at: new Date().toISOString() }, null, 1)) }], 'admin: ad settings');
       return json({ ok: true, commit: sha });
+    }
+    if (what === 'import' && request.method === 'GET') {
+      const got = await importGame(url.searchParams.get('url'));
+      const have = await readJson(env, 'data/v3/games/' + got.slug + '.json').catch(() => null);
+      got.exists = !!have;
+      return json(got);
     }
     if (what === 'write' && request.method === 'POST') {
       const g = await request.json();
