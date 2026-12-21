@@ -1,6 +1,6 @@
 # Builds the site with the new template (generator/v3) whenever its data or code changes,
 # for example when a game is added from the admin page, and commits the pages. Cloudflare Pages then publishes them.
-# On any branch other than main the build is a preview build: noindex everywhere.
+# On any branch other than main and preview-template-v3 (the live site) the build is a preview build: noindex everywhere.
 name: site-build
 on:
   push:
@@ -25,7 +25,8 @@ jobs:
         run: python3 generator/v3/thumbs_added.py
       - name: Build
         run: |
-          FLAG=""; [ "${GITHUB_REF_NAME}" != "main" ] && FLAG="--preview"
+          # preview-template-v3 has been the live site's production branch since 20 Dec: it builds open to search like main
+          FLAG=""; case "${GITHUB_REF_NAME}" in main|preview-template-v3) ;; *) FLAG="--preview" ;; esac
           python3 generator/v3/build.py --src . --out /tmp/site $FLAG
           rm -f assets/bx.*.css assets/bx.*.js
           cp -r /tmp/site/. .
