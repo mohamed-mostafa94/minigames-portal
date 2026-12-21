@@ -10,3 +10,6 @@
 - `exclusions.py`: المواضيع الممنوعة.
 
 ماتضيفش ألعاب جديدة هنا ولا في `registry.json`: اللعبة الجديدة بتتضاف من اللوحة (/almostafa/) وبتظهر في كل القوايم والسايت ماب لوحدها.
+
+مهم: `make_dist.py` و `unpublished.txt` هما أمر البناء بتاع Cloudflare Pages (Build command: `python3 tools/gen/make_dist.py`).
+لو اتشالوا، Cloudflare مش هينشر أي تحديث. `unpublished.txt` فيه صفحات موجودة في git بس ماتتنشرش.
