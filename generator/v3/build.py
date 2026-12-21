@@ -323,6 +323,7 @@ def apply_edit(gj, ov):
             r['CTRL'] = f'<div class="ctrl"><span>🎮</span><span>{html.escape(ct)}</span></div>'
     return gj
 ADDED_NAME = {}
+ADDED_AT = {}
 HAVE = {}         # per language: the paths this build really produces (the language switch links only to those)
 
 
@@ -370,6 +371,7 @@ def load_games():
                 gj = apply_edit(gj, EDITS[gj['slug']])
             if gj.get('added'):
                 ADDED.add(gj['slug'])
+                ADDED_AT[gj['slug']] = str(gj.get('at') or '')
                 ADDED_NAME[gj['slug']] = gj.get('name') or {}
                 gj = added_game(gj)
             for l in LANGS:
@@ -948,7 +950,13 @@ def page_listing(l, rel, games):
     grid = block(main, 'b2-g')
     seen, cards = set(), []
     extra_tag = TAGADD.get(rel.rstrip('/').split('/')[-1], []) if rel.startswith('tag') else []
-    for slug in re.findall(r'/game/([a-z0-9-]+)/', grid) + extra_tag:
+    order = re.findall(r'/game/([a-z0-9-]+)/', grid) + extra_tag
+    if rel == 'games':
+        # «all games» lists every game: the ones added from the admin page are not in the old page's list,
+        # so they go first, newest first, then the old list, then anything else on the site
+        added = sorted((s_ for s_ in games if s_ in ADDED), key=lambda s_: ADDED_AT.get(s_, ''), reverse=True)
+        order = added + order + sorted(games)
+    for slug in order:
         if slug in games and slug not in seen and slug not in NOINDEX:
             seen.add(slug); cards.append(card(l, games[slug], len(cards) > 11))
     body_txt = fix_html(block(main, 'b2-body'))
