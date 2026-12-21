@@ -1,7 +1,7 @@
 {
  "settings": {
   "every_minutes": 240,
-  "mode": "approve",
+  "mode": "auto",
   "min_words": 550,
   "paused": false
  },
