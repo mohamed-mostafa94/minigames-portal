@@ -24,6 +24,7 @@ PG_CLID = 'p_0c7475ba-8686-4b0c-b124-759cb9eedd57'
 CATS = ['action', 'arcade', 'puzzle', 'racing', 'shooting', 'sports', 'strategy', 'two-player']
 THEMES = ('christmas', 'santa', 'easter', 'halloween', 'diwali', 'hanukkah', 'ramadan', 'eid', 'music', 'dance', 'song',
           'rhythm', 'melody', 'incredibox', 'sprunki', 'dress-up', 'dress up', 'girl', 'princess', 'makeup', 'pregnant', 'kiss', 'dating')
+STOCK = re.compile(r'\b(dive into|delve|immerse|embark|thrilling|exhilarating|captivating|unleash|seamless|in conclusion|look no further|game-changer|a testament to|buckle up|plongez|embarquez|palpitant|captivant|en conclusion|ne cherchez plus)\b|انغمس|رحلة مثيرة|تجربة لا تُنسى|عالم من المتعة|في الختام|مغامرة شيقة', re.I)
 MUSIC = re.compile(r'\b(music|musical|song|songs|soundtrack|melody|musique|chanson)\b|موسيق|أغني|اغني', re.I)
 UA = {'user-agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36', 'accept-language': 'en'}
 NOW = datetime.datetime.now(datetime.timezone.utc)
@@ -184,17 +185,33 @@ What the publisher says (facts you may use, and only these): {g['about'][:5000] 
 Notes from the site owner: {notes or '(none)'}
 
 The pictures attached are, in order: picture 1 the game's logo, picture 2 its cover, then {n_shots} screenshot(s) our own test browser took while opening and playing the game (numbered 3 and up).
-Look at the screenshots carefully and describe what they really show (screens, buttons, counters, what the player sees), in the past tense, as "in our test" / "when we opened the game". Never claim anything the pictures and the publisher text do not show. If a screenshot shows only an ad or a loading screen, say nothing about it.
+Look at the screenshots carefully: they are our own session with the game. Describe what they really show (screens, buttons, counters, what the player sees) as the session we played. If a screenshot shows only an ad or a loading screen, do not describe it. With no screenshots, write from the publisher text and do not claim a play session beyond it.
+
+HOW TO WRITE (this matters as much as the facts):
+Voice and experience
+- Write as the Box Games editor who actually opened and played the game, in the first person plural ("we", "نحن/جرّبنا", "nous"). Report what happened in the session in the past tense: what the first screen showed, what we pressed, what went well, where we failed, what surprised us. Use the screenshots and the owner's notes as the record of that session; never claim a moment that the pictures, the notes or the publisher text do not support.
+- Be concrete: real names of buttons, counters, modes and levels as they appear; numbers we actually saw (a score, a level number, a timer). One honest drawback or annoyance if we saw one (an ad before the game, a fiddly control, a slow start).
+- Sound like a person talking to a friend who asked "is it any good?": short and long sentences mixed, a plain opinion where we have one, no hype.
+- Never use stock AI phrases. Banned in English: dive into, delve, immerse, embark, journey, thrilling, exhilarating, captivating, unleash, elevate, seamless, in conclusion, overall, whether you're a ... or a ..., look no further, game-changer, a testament to, buckle up, get ready to. Banned in Arabic: انغمس، رحلة مثيرة، تجربة لا تُنسى، عالم من المتعة، في الختام، بشكل عام، سواء كنت ... أو ...، استعد لـ، لا مثيل لها، مغامرة شيقة. Banned in French: plongez, embarquez, palpitant, captivant, en conclusion, dans l'ensemble, que vous soyez ... ou ..., ne cherchez plus.
+- No sentence that would fit any other game. If a paragraph could be pasted onto another game's page, rewrite it with details from this one.
+
+What Google rewards (people-first, helpful content)
+- Answer the searcher first: the opening paragraph (2-3 sentences) says what the game is, what you do in it and whether it is worth trying, and contains the main keyword naturally.
+- Main keyword: "<game name> online" / "<game name> free" in the language; secondary keywords: the genre ("car racing game", "لعبة سباق سيارات", "jeu de course"), "play in the browser", "no download", "on phone". Put the main keyword in the title, the h1, the first paragraph and one <h2>; secondary keywords where they fit. Never stuff: a keyword at most once per paragraph.
+- Clear structure a reader can scan: <h2> sections in this order where they apply: what the game is; our first session (what we saw); how to play (steps as <ol><li>); controls on computer and on phone (<ul>); tips from our run (<ul>); who will enjoy it, and who may not; <h3> inside a section only when it helps.
+- Short paragraphs (2-4 sentences). Each section adds something new; no repeating.
+- The title: the name first, then the benefit the searcher wants (free, online, no download) in natural words, 50-62 characters, not all caps, no "|" chains.
+- The description: a sentence a person would click: what you do + one concrete detail from our session + free in the browser. 140-158 characters.
+- FAQ: questions people really type in search (is it free, does it work on phone, how to play / controls, how to get a higher score, can you save progress, is it safe for kids if it fits); answers 1-3 sentences, direct, from the facts.
+- Arabic: Modern Standard Arabic as written on good Arabic sites (clear, not stiff, not dialect, not literal translation from English); the game's Latin name in brackets the first time. French: natural French for France, not a calque of the English.
+- Never mention music, songs or soundtracks. No claims nobody can check ("the best game ever", "millions of players").
 
 Write for each of en, ar, fr:
 - name: the game's name in that language (keep the original in en and fr; in ar, an Arabic rendering)
-- title: SEO page title, 50-62 characters, the name first
-- desc: meta description, 140-158 characters
-- h1: page heading, e.g. "<name> - play free online, no download"
-- body: the article as simple HTML, at least {min_words + 80} words: an opening paragraph, then <h2> sections (what the game is, what we saw when we played, how to play, controls on computer and phone, tips, who will enjoy it), <h3> and <ul><li> where they help, <strong> sparingly, no <h1>, no links, no classes, no images. Where a screenshot fits, put the marker [[SHOT3]], [[SHOT4]] or [[SHOT5]] alone on its own line between paragraphs (only for screenshots you keep).
-- faq: 4-6 questions people search for, each {{"q":"","a":""}}
+- title, desc, h1 (e.g. "<name> - play free online, no download")
+- body: the article as simple HTML, at least {min_words + 100} words: <p>, <h2>, <h3>, <ul>/<ol><li>, <strong> sparingly; no <h1>, no links, no classes, no images. Where a screenshot fits, put the marker [[SHOT3]], [[SHOT4]] or [[SHOT5]] alone on its own line between paragraphs (only for screenshots you keep), next to the text that describes that moment.
+- faq: 4-6 questions, each {{"q":"","a":""}}
 - controls: one short line
-Rules: Arabic is Modern Standard Arabic suited to search (not dialect), with the game's Latin name in brackets the first time. French is natural French. Never mention music, songs or soundtracks. No claims nobody can check ("the best game ever").
 
 Also judge every picture: for each picture number say whether it shows a woman or a girl (any female person or character), and whether it is only an ad or a loading/blank screen.
 Answer with JSON only:
@@ -220,6 +237,8 @@ def check(r, min_words):
         if len((r.get('faq') or {}).get(l) or []) < 3: bad.append(f'faq {l} has fewer than 3 questions')
         blob = ' '.join(str((r.get(k) or {}).get(l) or '') for k in ('title', 'desc', 'h1', 'body', 'controls')) + json.dumps((r.get('faq') or {}).get(l) or [], ensure_ascii=False)
         if MUSIC.search(blob): bad.append(f'{l} mentions music')
+        st = sorted(set(m.group(0).lower() for m in STOCK.finditer(blob)))
+        if st: bad.append(f'{l} uses stock phrases: ' + ', '.join(st[:5]))
     return bad
 
 

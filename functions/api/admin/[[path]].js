@@ -115,26 +115,45 @@ const RULES = `Rules for every language:
 - Never mention music, songs or soundtracks.
 - Never say the game is "the best" or make claims nobody can check.`;
 
+const STYLE = `HOW TO WRITE (this matters as much as the facts):
+Voice and experience
+- Write as the Box Games editor who actually opened and played the game, in the first person plural ("we", "نحن/جرّبنا", "nous"). Report what happened in the session in the past tense: what the first screen showed, what we pressed, what went well, where we failed, what surprised us. Use the screenshots and the owner's notes as the record of that session; never claim a moment that the pictures, the notes or the publisher text do not support.
+- Be concrete: real names of buttons, counters, modes and levels as they appear; numbers we actually saw (a score, a level number, a timer). One honest drawback or annoyance if we saw one (an ad before the game, a fiddly control, a slow start).
+- Sound like a person talking to a friend who asked "is it any good?": short and long sentences mixed, a plain opinion where we have one, no hype.
+- Never use stock AI phrases. Banned in English: dive into, delve, immerse, embark, journey, thrilling, exhilarating, captivating, unleash, elevate, seamless, in conclusion, overall, whether you're a ... or a ..., look no further, game-changer, a testament to, buckle up, get ready to. Banned in Arabic: انغمس، رحلة مثيرة، تجربة لا تُنسى، عالم من المتعة، في الختام، بشكل عام، سواء كنت ... أو ...، استعد لـ، لا مثيل لها، مغامرة شيقة. Banned in French: plongez, embarquez, palpitant, captivant, en conclusion, dans l'ensemble, que vous soyez ... ou ..., ne cherchez plus.
+- No sentence that would fit any other game. If a paragraph could be pasted onto another game's page, rewrite it with details from this one.
+
+What Google rewards (people-first, helpful content)
+- Answer the searcher first: the opening paragraph (2-3 sentences) says what the game is, what you do in it and whether it is worth trying, and contains the main keyword naturally.
+- Main keyword: "<game name> online" / "<game name> free" in the language; secondary keywords: the genre ("car racing game", "لعبة سباق سيارات", "jeu de course"), "play in the browser", "no download", "on phone". Put the main keyword in the title, the h1, the first paragraph and one <h2>; secondary keywords where they fit. Never stuff: a keyword at most once per paragraph.
+- Clear structure a reader can scan: <h2> sections in this order where they apply: what the game is; our first session (what we saw); how to play (steps as <ol><li>); controls on computer and on phone (<ul>); tips from our run (<ul>); who will enjoy it, and who may not; <h3> inside a section only when it helps.
+- Short paragraphs (2-4 sentences). Each section adds something new; no repeating.
+- The title: the name first, then the benefit the searcher wants (free, online, no download) in natural words, 50-62 characters, not all caps, no "|" chains.
+- The description: a sentence a person would click: what you do + one concrete detail from our session + free in the browser. 140-158 characters.
+- FAQ: questions people really type in search (is it free, does it work on phone, how to play / controls, how to get a higher score, can you save progress, is it safe for kids if it fits); answers 1-3 sentences, direct, from the facts.
+- Arabic: Modern Standard Arabic as written on good Arabic sites (clear, not stiff, not dialect, not literal translation from English); the game's Latin name in brackets the first time. French: natural French for France, not a calque of the English.
+- Never mention music, songs or soundtracks. No claims nobody can check ("the best game ever", "millions of players").
+`;
+
 const WRITE = (g) => `You write a game page for Box Games (boxgames.online), a free browser games site in English, Arabic and French.
 Game: ${g.name}
 Category: ${g.cat}
-What the publisher says about it: ${g.about || '(nothing given)'}
+What the publisher says (facts you may use): ${g.about || '(nothing given)'}
 Controls: ${g.controls || '(not given)'}
-What the site owner saw when he played it: ${g.notes || '(nothing yet)'}
-Focus keyword (optional): ${g.keyword || '(none)'}
+What the site owner saw when he played it (this is the session you report): ${g.notes || '(nothing yet: report only what the publisher text supports, and do not invent a play session)'}
+Focus keyword (optional): ${g.keyword || '(choose the natural one)'}
+
+${STYLE}
 
 Write, for each of en, ar, fr:
-- name: the game's name as shown in that language (keep the original name in en and fr)
-- title: the SEO page title, 50-62 characters, the game's name first
-- desc: the meta description, 140-158 characters, says what the player does and that it is free in the browser
-- h1: the page heading, a little longer than the name (e.g. "<name> - play free online, no download")
-- body: the article as simple HTML (600-900 words): an opening paragraph, then <h2> sections such as what the game is, how to play, controls on computer and phone, tips, who will enjoy it; <h3> inside a section where it helps; <ul><li> for steps or tips; <strong> sparingly. No <h1>, no images, no links, no classes.
-- faq: 4-6 questions people search for, each {"q":"","a":""}, answers 1-3 sentences
+- name: the game's name in that language (keep the original in en and fr)
+- title, desc, h1 (h1 a little longer than the name, e.g. "<name> - play free online, no download")
+- body: the article as simple HTML, 650-900 words: <p>, <h2>, <h3>, <ul>/<ol><li>, <strong> sparingly; no <h1>, no images, no links, no classes
+- faq: 4-6 questions, each {"q":"","a":""}
 - controls: one short line
-${RULES}
 Answer with JSON only: {"name":{"en":"","ar":"","fr":""},"title":{...},"desc":{...},"h1":{...},"body":{...},"faq":{"en":[{"q":"","a":""}],"ar":[],"fr":[]},"controls":{...}}`;
 
-const TRANSLATE = (src, from) => `Translate this Box Games game page from ${from} into the other two of en, ar, fr. Keep the HTML tags of "body" exactly; translate the words only. Adapt titles and descriptions to each language's search habits and keep their lengths (title 50-62 characters, desc 140-158).
+const TRANSLATE = (src, from) => `Translate this Box Games game page from ${from} into the other two of en, ar, fr. Keep the HTML tags of "body" exactly; translate the words only. Adapt titles and descriptions to each language's search habits and keep their lengths (title 50-62 characters, desc 140-158). Keep the first-person play report and its concrete details; write as a native editor of that language would, not as a translator.\n${STYLE}
 ${RULES}
 Source (${from}): ${JSON.stringify(src)}
 Answer with JSON only, the same keys for each target language: {"<lang>":{"name":"","title":"","desc":"","h1":"","body":"","faq":[{"q":"","a":""}],"controls":""}}`;
