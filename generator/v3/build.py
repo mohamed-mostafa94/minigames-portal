@@ -162,7 +162,7 @@ def added_game(a):
               "genre": a.get('cat'), "gamePlatform": ["Web Browser"], "applicationCategory": "Game", "operatingSystem": "Web Browser",
               "image": SITE + (a.get('icon') or '')}
         src = '../../' + ('../' if l != 'en' else '') + f'play-ext/?u={quote(a["embed"], safe="")}&t={quote(name)}&w={a.get("w", 800)}&h={a.get("h", 600)}&l={l}&nr=1'
-        paras = ''.join(f'<p>{html.escape(x.strip())}</p>' for x in body.split('\n\n') if x.strip()) if '<' not in body else body
+        paras = ''.join(f'<p>{html.escape(x.strip())}</p>' for x in body.split('\n\n') if x.strip()) if '<' not in body else clean_body(body)
         out[l] = {
             'TITLE': f'<title>{html.escape(title)}</title>', 'DESC': f'<meta name="description" content="{html.escape(desc, quote=True)}">',
             'CANONICAL': f'<link rel="canonical" href="{url}">', 'HREFLANG': alts,
@@ -247,6 +247,77 @@ def real_img(path, slug, kind):
     return path
 NOINDEX = set()   # held games: page built, marked noindex, left out of lists and sitemaps
 ADDED = set()     # games written from the admin panel: they are not in tools/gen/catalogue.json
+CHANGED = set()   # games whose admin-page record is newer than the sitemap (their lastmod becomes today)
+EDITS = {}        # data/v3/edits/<slug>.json: changes made from the admin page to a game that came from the old site
+TAGADD = {}       # tag slug -> games the admin page put in that tag
+AHASH = {}        # slug -> the short hash of the logo picked on the admin page (its cards: assets/thumbs/a/<slug>-<hash>*.webp)
+
+CLEAN_OK = {'h2', 'h3', 'h4', 'p', 'ul', 'ol', 'li', 'strong', 'b', 'em', 'i', 'a', 'figure', 'img', 'figcaption', 'blockquote', 'br', 'table', 'thead', 'tbody', 'tr', 'th', 'td'}
+def clean_body(h):
+    """the text written in the admin editor: only plain article tags stay, links and pictures keep their safe attributes"""
+    def tag(m):
+        close, name, attrs = m.group(1), m.group(2).lower(), m.group(3) or ''
+        if name not in CLEAN_OK:
+            return ''
+        if close:
+            return f'</{name}>'
+        keep = []
+        for k, v in re.findall(r'([a-zA-Z-]+)\s*=\s*"([^"]*)"', attrs):
+            k = k.lower()
+            if name == 'a' and k == 'href' and re.match(r'^(https?://|/)', v):
+                keep.append(f'href="{v}"')
+                if v.startswith('http') and not v.startswith(SITE):
+                    keep.append('rel="noopener" target="_blank"')
+            elif name == 'img' and k in ('src', 'alt', 'width', 'height') and (k != 'src' or re.match(r'^(https://|/)', v)):
+                keep.append(f'{k}="{v}"')
+            elif k == 'class' and re.fullmatch(r'[a-z0-9 _-]{1,60}', v):
+                keep.append(f'class="{v}"')
+        if name == 'img':
+            keep += ['loading="lazy"', 'decoding="async"']
+        return f'<{name}{(" " + " ".join(keep)) if keep else ""}>'
+    h = re.sub(r'<(script|style|iframe)[^>]*>.*?</\1>', '', h or '', flags=re.S | re.I)
+    return fix_html(re.sub(r'<(/?)([a-zA-Z0-9]+)([^>]*)>', tag, h))
+
+
+_PREV = None
+def _prev_lastmod(slug):
+    """the lastmod the repo's English sitemap gives a game ('' when it has none)"""
+    global _PREV
+    if _PREV is None:
+        f = SRC / 'sitemap-en.xml'
+        _PREV = dict(re.findall(r'<loc>[^<]*/game/([^/<]+)/</loc><lastmod>([^<]+)</lastmod>', f.read_text(encoding='utf-8'))) if f.exists() else {}
+    return _PREV.get(slug, '')
+
+
+def apply_edit(gj, ov):
+    """puts the admin page's changes over a game's own data, language by language"""
+    for l in LANGS:
+        r = gj.get(l)
+        if not r:
+            continue
+        ti = (ov.get('title') or {}).get(l)
+        de = (ov.get('desc') or {}).get(l)
+        h1 = (ov.get('h1') or {}).get(l)
+        bo = (ov.get('body') or {}).get(l)
+        fq = (ov.get('faq') or {}).get(l)
+        ct = (ov.get('controls') or {}).get(l)
+        if ti:
+            r['TITLE'] = f'<title>{html.escape(ti)}</title>'
+            for k, tagname in (('OG_TITLE', 'property="og:title"'), ('TW_TITLE', 'name="twitter:title"')):
+                r[k] = f'<meta {tagname} content="{html.escape(ti, quote=True)}">'
+        if de:
+            r['DESC'] = f'<meta name="description" content="{html.escape(de, quote=True)}">'
+            for k, tagname in (('OG_DESC', 'property="og:description"'), ('TW_DESC', 'name="twitter:description"')):
+                r[k] = f'<meta {tagname} content="{html.escape(de, quote=True)}">'
+        if h1:
+            r['H1'] = f'<h1>{html.escape(h1)}</h1>'
+        if bo:
+            r['PROSE'] = clean_body(bo)
+        if fq is not None and ov.get('faq'):
+            r['FAQ'] = [x for x in fq if x.get('q') and x.get('a')]
+        if ct:
+            r['CTRL'] = f'<div class="ctrl"><span>🎮</span><span>{html.escape(ct)}</span></div>'
+    return gj
 ADDED_NAME = {}
 HAVE = {}         # per language: the paths this build really produces (the language switch links only to those)
 
@@ -277,10 +348,22 @@ def repo_rules():
 def load_games():
     global DROP, HELD, THEMES
     DROP, HELD, THEMES = repo_rules()
+    ADCFG.update(_adcfg())
     if (V3 / 'games').is_dir():
         rows = {l: {} for l in LANGS}
+        for f in sorted((V3 / 'edits').glob('*.json')) if (V3 / 'edits').is_dir() else []:
+            EDITS[f.stem] = json.load(open(f, encoding='utf-8'))
         for f in sorted((V3 / 'games').glob('*.json')):
             gj = json.load(open(f, encoding='utf-8'))
+            ov = gj if gj.get('added') else EDITS.get(gj.get('slug'), {})
+            for tg in ov.get('tags') or []:
+                TAGADD.setdefault(tg, []).append(gj['slug'])
+            if ov.get('icon') and (gj.get('added') or ov.get('icon_set')):
+                AHASH[gj['slug']] = hashlib.md5(ov['icon'].encode()).hexdigest()[:8]
+            if ov.get('at'):
+                CHANGED.add(gj['slug']) if ov['at'][:10] >= _prev_lastmod(gj['slug']) else None
+            if not gj.get('added') and gj.get('slug') in EDITS:
+                gj = apply_edit(gj, EDITS[gj['slug']])
             if gj.get('added'):
                 ADDED.add(gj['slug'])
                 ADDED_NAME[gj['slug']] = gj.get('name') or {}
@@ -365,8 +448,22 @@ def load_games():
             g['lang'][l] = rr
             fl = re.search(r'data-src="([^"]+)"', rr.get('FRAME') or rr.get('STAGE', ''))
             g.setdefault('ext_l', {})[l] = '/' + re.sub(r'^(\.\./)+', '', html.unescape(fl.group(1))) if fl else g['ext']
+        ov = EDITS.get(slug) or {}
+        if ov.get('cat') in CATS:
+            g['cat'] = ov['cat']
+            g['cats'] = [ov['cat']] + [c for c in g['cats'] if c != ov['cat']]
+        if ov.get('name'):
+            g['name'] = {**g.get('name', {}), **{k: v for k, v in ov['name'].items() if v}}
+        if ov.get('icon_set') and ov.get('icon'):
+            g['icon'] = ov['icon']
         if len(g['lang']) == 3:
             games[slug] = g
+    # games the admin page put in a sub-category: they show on that category page's tag too
+    for c, v in SUBTAGS.items():
+        for x in v.get('tags', []):
+            for sl in TAGADD.get(x['slug'], []):
+                if sl not in x['games']:
+                    x['games'].append(sl)
     return games
 
 
@@ -490,12 +587,16 @@ def gname(l, g):
 
 
 def thumb(g):
+    if g['slug'] in AHASH and f'/assets/thumbs/a/{g["slug"]}-{AHASH[g["slug"]]}.webp' in ASSETS:
+        return f'/assets/thumbs/a/{g["slug"]}-{AHASH[g["slug"]]}.webp'
     t = f'/assets/thumbs/v3/{g["slug"]}.webp'   # versioned folder: a changed picture gets a new address, never a stale cache
     return t if t in ASSETS else g['icon']
 
 
 def logo(g):
     """the game's logo alone: square, frame removed (made by make_thumbs.py)"""
+    if g['slug'] in AHASH and f'/assets/thumbs/a/{g["slug"]}-{AHASH[g["slug"]]}-i.webp' in ASSETS:
+        return f'/assets/thumbs/a/{g["slug"]}-{AHASH[g["slug"]]}-i.webp'
     t = f'/assets/thumbs/v3/{g["slug"]}-i.webp'
     return t if t in ASSETS else g['icon']
 
@@ -523,7 +624,27 @@ ADS = {'game': ('banner_1', 'pgad1', ''), 'list': ('banner_2', 'pgad2', ''),
        'fs': ('banner_3', 'pgad-fs', 'pg-ad-sq')}
 
 
+# the admin page's ad settings (data/v3/ads.json): each place on or off, Playgama or a pasted ad code
+ADCFG = {}
+def _adcfg():
+    f = V3 / 'ads.json'
+    return (json.load(open(f, encoding='utf-8')).get('slots') or {}) if f.exists() else {}
+
+
+def ad_code(where, cls):
+    """'' when the place is switched off, the pasted code when the place is set to one, None for the usual Playgama ad"""
+    c = ADCFG.get(where) or {}
+    if c.get('on') is False:
+        return ''
+    if c.get('mode') == 'code' and (c.get('code') or '').strip():
+        return f'<div class="ad ad-code {cls}">{c["code"]}</div>'
+    return None
+
+
 def ad(where, cls):
+    got = ad_code(where, cls)
+    if got is not None:
+        return got
     typ, el, size = ADS[where]
     return f'<div class="ad pg-ad {size} {cls}" data-ad="{typ}"><div id="{el}"></div></div>'
 
@@ -669,6 +790,11 @@ def page_game(l, g, by_cat, games):
         return m.group(1) + (real_img(u, mm.group(2), mm.group(1)) if mm else u) + '"'
     prose = re.sub(r'((?:data-)?src=")(/assets/[^"]+)"', _fix_img, prose)
     prose = re.sub(r'src="(\.\./)+assets/', lambda m: f'src="{A("/assets/")}', prose)
+    art_ad = ad_code('article', 'ad-art')   # a place inside the article, after its second paragraph; off unless set on the admin page
+    if art_ad and (ADCFG.get('article') or {}).get('on'):
+        parts = prose.split('</p>', 2)
+        if len(parts) == 3:
+            prose = parts[0] + '</p>' + parts[1] + '</p>' + art_ad + parts[2]
     # 20 Dec 2026 (Mohamed, via main): the fold is intended behaviour - it wraps the article so the
     # cut lands inside the running text, and the big controls block sits at the end of it.
     # Order: h1, lede, article, faq, controls block, facts, Read more. Everything comes from the
@@ -814,7 +940,8 @@ def page_listing(l, rel, games):
         lead += prose.group(0)
     grid = block(main, 'b2-g')
     seen, cards = set(), []
-    for slug in re.findall(r'/game/([a-z0-9-]+)/', grid):
+    extra_tag = TAGADD.get(rel.rstrip('/').split('/')[-1], []) if rel.startswith('tag') else []
+    for slug in re.findall(r'/game/([a-z0-9-]+)/', grid) + extra_tag:
         if slug in games and slug not in seen and slug not in NOINDEX:
             seen.add(slug); cards.append(card(l, games[slug], len(cards) > 11))
     body_txt = fix_html(block(main, 'b2-body'))
@@ -943,14 +1070,21 @@ def header_ads():
     n = 0
     for lang in LANGS:
         pre = OUT / PRE[lang] if PRE[lang] else OUT
-        targets = [pre / 'index.html'] + sorted(pre.glob('category/*/index.html')) + sorted(pre.glob('game/*/index.html'))
+        # the agreed rule (20 Dec): home, categories, game pages, the lists, the tag pages and the static pages
+        lists = ('games', 'computer-games', 'games-like', 'games-without-download', 'privacy', 'about', 'faq', 'terms', 'cookie-policy', 'contact')
+        targets = [pre / 'index.html'] + sorted(pre.glob('category/*/index.html')) + sorted(pre.glob('game/*/index.html')) + \
+            [pre / x / 'index.html' for x in lists] + sorted(pre.glob('tag/*/index.html'))
         for f in targets:
             if not f.exists():
                 continue
             t = f.read_text(encoding='utf-8')
             if 'pg-ad-hd' in t or '</header>' not in t:
                 continue
-            block = game if '/game/' in f.as_posix() else home
+            where = 'header_game' if '/game/' in f.as_posix() else 'header_home'
+            got = ad_code(where, 'ad-hdc')
+            block = (game if '/game/' in f.as_posix() else home) if got is None else got
+            if not block:
+                continue
             t = t.replace('</header>', '</header>' + block, 1)
             f.write_text(t, encoding='utf-8')
             n += 1
@@ -971,7 +1105,13 @@ def gate():
         if WITH_REPO and not hdr_noidx: bad.append('_headers has no site-wide noindex')
         if 'Disallow: /' not in rob: bad.append('robots.txt does not block')
     else:
-        if noidx: bad.append(f'{len(noidx)} pages carry noindex, e.g. {noidx[0].relative_to(OUT)}')
+        def meant(pth):   # pages that are noindex on purpose: the admin page, an installed game's own page, search, held games
+            rel = pth.relative_to(OUT).as_posix()
+            parts = rel.split('/')
+            return (ADMIN_PATH in parts or rel.endswith('/app/index.html') or 'search' in parts or '404' in rel
+                    or any(parts[i] == 'game' and i + 1 < len(parts) and parts[i + 1] in NOINDEX for i in range(len(parts))))
+        stray = [p for p in noidx if not meant(p)]
+        if stray: bad.append(f'{len(stray)} pages carry noindex, e.g. {stray[0].relative_to(OUT)}')
         if hdr_noidx: bad.append('_headers carries a site-wide noindex')
         if re.search(r'(?m)^Disallow:\s*/\s*$', rob): bad.append('robots.txt blocks the whole site')
         if maps < 1000: bad.append(f'sitemaps list only {maps} pages')
@@ -1081,8 +1221,15 @@ def main():
         (OUT / 'assets' / f'bx-index-{l}.json').write_text(json.dumps(idx, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     # sitemaps: one per language plus the index; the static pages are listed too (they live in the repo)
     for l in LANGS:
-        extra = [f'{SITE}/{PRE[l]}{p}/' for p in STATIC if f'{SITE}/{PRE[l]}{p}/' not in urls[l]] + [f'{SITE}/{PRE[l]}game/{x}/' for x in sorted(set(SKIPPED))]
-        locs = ''.join(f'<url><loc>{u}</loc></url>' for u in urls[l] + extra)
+        extra = [f'{SITE}/{PRE[l]}{p}/' for p in STATIC if p != 'search' and f'{SITE}/{PRE[l]}{p}/' not in urls[l]] + [f'{SITE}/{PRE[l]}game/{x}/' for x in sorted(set(SKIPPED))]
+        # lastmod: the date the repo's sitemap already gives a page; today for a new page or a game changed on the admin page
+        import datetime
+        today = datetime.date.today().isoformat()
+        prev = {}
+        if (SRC / f'sitemap-{l}.xml').exists():
+            prev = dict(re.findall(r'<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>', (SRC / f'sitemap-{l}.xml').read_text(encoding='utf-8')))
+        fresh = {f'{SITE}/{PRE[x]}game/{sl}/' for sl in CHANGED for x in LANGS}
+        locs = ''.join(f'<url><loc>{u}</loc><lastmod>{today if u in fresh else prev.get(u, today)}</lastmod></url>' for u in urls[l] + extra if not u.endswith('/search/'))
         (OUT / f'sitemap-{l}.xml').write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{locs}</urlset>', encoding='utf-8')
     (OUT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
                                      + ''.join(f'<sitemap><loc>{SITE}/sitemap-{l}.xml</loc></sitemap>' for l in LANGS) + '</sitemapindex>', encoding='utf-8')
