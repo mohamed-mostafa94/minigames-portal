@@ -383,7 +383,7 @@ html[dir=rtl] .stage[data-portrait="1"] .st-frame iframe{transform:translateX(-5
    nothing covers the game. Margins on the frame and the bar, not padding on the stage: a real :fullscreen element
    gets the browser's own sizing rules and the padding did not hold there. */
 @media (min-width:1100px) and (pointer:fine){
-  .stage.full.on .st-frame,.stage:fullscreen.on .st-frame,.stage.full.on .st-bar,.stage:fullscreen.on .st-bar{margin-right:320px!important;width:auto!important}
+  .stage.full.on .st-frame,.stage:fullscreen.on .st-frame,.stage.full.on .st-bar,.stage:fullscreen.on .st-bar{margin-left:0!important;margin-right:320px!important;width:calc(100% - 320px)!important;max-width:none!important}
   .stage.full.on .fs-ad,.stage:fullscreen.on .fs-ad{display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:14px;
     position:fixed!important;top:0!important;right:0!important;bottom:0!important;left:auto!important;width:320px;height:100vh;height:100dvh;
     box-sizing:border-box;background:#0b0e12;border-left:1px solid #1d232c;z-index:6}
