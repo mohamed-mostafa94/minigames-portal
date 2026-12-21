@@ -822,7 +822,8 @@ def page_game(l, g, by_cat, games):
              f'<div class="st-frame" style="--bg:url({shot})"><iframe id="gf" title="{esc(name)}" data-src="{esc(src)}" allow="fullscreen; autoplay; gamepad; clipboard-write" allowfullscreen></iframe><i class="st-grip" aria-hidden="true"></i>'
              f'<button class="st-poster" id="play" type="button" aria-label="{esc(t(l, "play"))} {esc(name)}">'
              f'<img class="st-bg" src="{shot}" alt="" aria-hidden="true" decoding="async">'
-             f'<img class="st-ic" src="{A(logo(g))}" alt="{esc(name)}" width="240" height="240" decoding="async" fetchpriority="high">'
+             # 21 Dec 2026: the player shows the same picture as the game's card in the lists, at the card's shape
+             f'<img class="st-ic st-card" src="{A(thumb(g))}" alt="{esc(name)}" width="480" height="360" decoding="async" fetchpriority="high">'
              f'<span class="st-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>{esc(t(l, "play"))}</span>'
              f'<span class="st-sub">{esc(t(l, "play_sub"))}</span></button>'
              + (f'<div class="st-pc" id="pcn" hidden><b>⌨ {esc(t(l, "pc_only"))}</b><p>{esc(t(l, "pc_note"))}</p>'
@@ -834,7 +835,7 @@ def page_game(l, g, by_cat, games):
              f'<div class="st-side st-side-l">{"".join(card(l, x) for x in rel[:8])}</div>'
              f'<div class="st-side st-side-r">{"".join(card(l, x) for x in rel[8:16])}</div>'
              f'<i class="st-edge" id="sedge" aria-hidden="true"></i><button class="st-x" id="fsx" type="button" aria-label="{esc(t(l, "exit_full"))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg><b>Box Games</b></button></div>'
-             f'<div class="st-bar"><div class="st-name"><img src="{A(logo(g))}" alt="" width="40" height="40"><div><p class="st-title" dir="auto">{esc(name)}</p>'
+             f'<div class="st-bar"><div class="st-name"><img src="{A(thumb(g))}" alt="" width="40" height="40" style="object-fit:cover"><div><p class="st-title" dir="auto">{esc(name)}</p>'
              f'<a class="chip" href="{href(l, f"category/{c}/")}">{esc(CATDATA[c][l]["name"])}</a></div></div>'
              f'<div class="st-act"><span class="rt" id="rt" data-g="{g["slug"]}">'
              f'<button class="abtn rt-b" data-v="1" type="button" aria-label="{esc(t(l, "like"))}"><svg viewBox="0 0 24 24"><path d="M7 10v10H4V10zm3 10h7.2a2 2 0 0 0 2-1.6l1.2-6A2 2 0 0 0 18.4 10H14l.8-4a1.8 1.8 0 0 0-3.3-1.3L10 9z"/></svg><b class="rt-n"></b></button>'
@@ -895,7 +896,7 @@ def page_game(l, g, by_cat, games):
     og_fill = '' if 'og:image' in (r.get('OG_IMAGE') or '') else \
         f'<meta property="og:image" content="{SITE}{A(thumb(g))}"><meta name="twitter:image" content="{SITE}{A(thumb(g))}">'   # a few games had no share picture
     h = head(l, title='', desc='', canonical_path='', alt_paths='', raw=r,
-             extra_head=f'<link rel="preload" as="image" href="{A(logo(g))}" fetchpriority="high">' + og_fill)
+             extra_head=f'<link rel="preload" as="image" href="{A(thumb(g))}" fetchpriority="high">' + og_fill)
     h = h.replace('<link rel="manifest" href="/site.webmanifest">', f'<link rel="manifest" href="/{PRE[l]}game/{g["slug"]}/app.webmanifest">')
     h = h.replace('<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon-180.png">', f'<link rel="apple-touch-icon" href="{A(logo(g))}">')
     if g['slug'] in NOINDEX:

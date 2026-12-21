@@ -373,3 +373,7 @@ html[dir=rtl] .stage[data-portrait="1"] .st-frame iframe{transform:translateX(-5
 /* the game page's header banner is a phone band only: on a computer the page has no header ad */
 .hd-wrap{display:none}
 @media (max-width:720px){.hd-wrap{display:block}.hd-ad{max-width:320px;min-height:50px;margin:12px auto}.hd-ad>div{min-height:50px;width:320px}}
+
+/* 21 Dec 2026: the player's picture is the game's card (4:3), the same one as in the lists */
+.st-ic.st-card{aspect-ratio:4/3;width:min(48%,300px);border-radius:16px}
+@media (max-width:720px){.st-ic.st-card{width:min(62%,240px)}}
