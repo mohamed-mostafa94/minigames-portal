@@ -68,9 +68,15 @@ def read_playgama(link):
     page = get(f'https://playgama.com/game/{slug}')
     name = untag((re.search(r'<h1[^>]*>([\s\S]*?)</h1>', page, re.I) or [None, slug.replace('-', ' ')])[1]) or slug
     text = untag(page)
-    a = re.search(r'\nAbout ', text)
-    b = re.search(r'\n(Games You Might Like|Similar games|Related)', text)
-    about = text[a.start(): b.start() if b and a and b.start() > a.start() else (a.start() + 6000 if a else 0)].strip()[:6000] if a else ''
+    # the description: from its "About ..." heading to the "Games You Might Like" heading
+    a = re.search(r'<h2[^>]*>\s*About ', page, re.I)
+    about = ''
+    if a:
+        rest = page[a.start():]
+        b = re.search(r'<h2[^>]*>\s*(Games You Might Like|Similar|Related|More games)', rest, re.I)
+        about = untag(rest[:b.start()] if b else rest[:20000])[:6000]
+    if not about:
+        about = H.unescape((re.search(r'<meta name="description" content="([^"]*)"', page) or [None, ''])[1])
     meta = lambda k: ((re.search(k + r':\s*([^\n]+)', text) or [None, ''])[1]).strip()
     orient, cats = meta('Game Orientation'), meta('Categories')
     portrait = 'portrait' in orient.lower() and 'landscape' not in orient.lower()

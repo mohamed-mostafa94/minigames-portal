@@ -170,12 +170,15 @@ async function importGame(link) {
   const html = await r.text();
   const name = untagHtml(((html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || [])[1]) || '') || slug.replace(/-/g, ' ');
   const text = untagHtml(html);
-  const a = text.search(/\nAbout /), b = text.search(/\n(Games You Might Like|Similar games|Related)/);
-  const about = a >= 0 ? text.slice(a, b > a ? b : a + 6000).trim().slice(0, 6000) : '';
+  // the description: from its "About ..." heading to the "Games You Might Like" heading
+  const ai = html.search(/<h2[^>]*>\s*About /i);
+  let bi = ai >= 0 ? html.slice(ai).search(/<h2[^>]*>\s*(Games You Might Like|Similar|Related|More games)/i) : -1;
+  const aboutHtml = ai >= 0 ? html.slice(ai, bi > 0 ? ai + bi : ai + 20000) : '';
+  const about = (untagHtml(aboutHtml) || ((html.match(/<meta name="description" content="([^"]*)"/) || [])[1] || '')).slice(0, 6000);
   const meta = (k) => ((text.match(new RegExp(k + ':\\s*([^\\n]+)')) || [])[1] || '').trim();
   const orient = meta('Game Orientation'), cats = meta('Categories');
   const portrait = /portrait/i.test(orient) && !/landscape/i.test(orient);
-  const ctl = about.match(/\nControls\n([\s\S]*?)(\n[A-Z][^\n]{0,40}\n(?!-)|$)/);
+  const ctl = about.match(/Controls\s*\n([\s\S]*?)(\n(?:Games You|Tips|Similar)[^\n]*|$)/);
   const img = (kind) => (html.match(new RegExp('https://static\\.playgama\\.com/p-img/pg/' + slug + '/' + kind + '/[a-f0-9]+')) || [])[0];
   const icon = img('icon'), cover = img('big_preview') || img('big-preview') || (html.match(/https:\/\/static\.playgama\.com\/p-img\/pg\/preview\/[a-f0-9]+/) || [])[0];
   return {
