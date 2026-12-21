@@ -31,3 +31,11 @@
 - الصفحات الثابتة (about وfaq وprivacy وterms وcookie-policy وcontact) لسه بالشكل القديم لحد ما يوصل الريبو كامل.
 - صفحتين معمولين باليد: 2048-cube وbox-games-jawahir.
 - لوجو موحد: `assets/mark.svg` والـ favicons و`assets/og-home.jpg`.
+
+## لوحة الأدمن الجديدة (21 ديسمبر)
+- كل تعديل في الموقع لازم يتعمل في المولّد (generator/v3) أو في الداتا (data/v3)، مش في صفحات HTML مباشرة. أي صفحة تتعدل بإيدك هترجع زي ما كانت أول ما الموقع يتبني من جديد.
+- لعبة جديدة من اللوحة: data/v3/games/<slug>.json (added: true).
+- تعديل لعبة قديمة من اللوحة: data/v3/edits/<slug>.json فوق داتا اللعبة الأصلية. الداتا الأصلية ما بتتلمسش، ولو مسحت ملف التعديل اللعبة بترجع زي ما كانت.
+- صور جوه الموضوع: assets/content/<slug>/. الأيقونات: assets/icons/added/. كروت الأيقونات اللي بتترفع من اللوحة: assets/thumbs/a/ (بيعملها generator/v3/thumbs_added.py).
+- الإعلانات: data/v3/ads.json (كل مكان: شغال أو مقفول، Playgama أو كود).
+- فرع preview-template-v3 هو فرع الموقع الحي، والبناء عليه مفتوح لجوجل.

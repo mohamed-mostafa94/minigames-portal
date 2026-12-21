@@ -1,20 +1,27 @@
-// /api/admin/* — the back of the admin page (/admin/). Every call needs the admin key.
+// /api/admin/* — the back of the admin page (/almostafa/). Every call needs the admin key.
 //
-// Settings (Cloudflare Pages > Settings > Variables and Secrets, for Production and Preview):
+// Settings (Cloudflare Pages > Settings > Variables and Secrets, for Production):
 //   ADMIN_KEY       the password typed on the admin page (a long random string)
 //   GITHUB_TOKEN    a fine-grained GitHub token: this repo only, "Contents: Read and write"
 //   GITHUB_REPO     owner/name, e.g. mohamed-mostafa94/minigames-portal
-//   SITE_BRANCH     the branch a new game is written to (main for the live site)
-//   GEMINI_API_KEY  or ANTHROPIC_API_KEY: for the "write the description" button (one is enough)
+//   SITE_BRANCH     the branch the live site is built from (preview-template-v3 since 20 Dec)
+//   GEMINI_API_KEY  or ANTHROPIC_API_KEY: for the AI buttons (one is enough)
 //   AI_MODEL        optional: the model name to use
 //
-// POST /api/admin/describe  {name, cat, about, controls, notes} -> {title, desc, body, controls} in en/ar/fr (a draft)
-// POST /api/admin/save      {game, icon?:{data(base64), ext}} -> writes data/v3/games/<slug>.json (+ the icon) to GitHub;
-//                           the repo's build (GitHub Actions) then makes the pages and Cloudflare publishes them.
-// GET  /api/admin/check     {ok, ai, github}: what is set up
+// GET  /api/admin/check             what is set up
+// GET  /api/admin/meta              categories, sub-categories (tags), ad places
+// GET  /api/admin/game?slug=x       {base, edit}: the game's own record and the admin page's changes to it
+// POST /api/admin/save              {slug, kind:'added'|'edit', record, files:[{path, data(base64)}]} -> one commit
+// GET  /api/admin/ads               the ad settings (data/v3/ads.json)
+// POST /api/admin/ads               {slots} -> data/v3/ads.json
+// POST /api/admin/write             AI: a whole article in en/ar/fr from the facts given
+// POST /api/admin/translate         AI: one language's fields into the other two
+// After a save, the repo's build (GitHub Actions) makes the pages and Cloudflare publishes them (about 2-4 minutes).
 
 const SLUG = /^[a-z0-9][a-z0-9-]{1,79}$/;
 const CATS = ['action', 'arcade', 'puzzle', 'racing', 'shooting', 'sports', 'strategy', 'two-player'];
+const AD_PLACES = ['header_home', 'header_game', 'game', 'side_r', 'side_l', 'fs', 'list', 'article'];
+const FILE_OK = /^assets\/(icons\/added|content)\/[a-z0-9][a-z0-9\/._-]{2,140}\.(webp|png|jpg|jpeg)$/;
 
 function json(obj, status) {
   return new Response(JSON.stringify(obj), { status: status || 200, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
@@ -24,7 +31,9 @@ function same(a, b) {   // compare without leaking the length of the match throu
   let d = 0; for (let i = 0; i < a.length; i++) d |= a.charCodeAt(i) ^ b.charCodeAt(i);
   return d === 0;
 }
-function b64(str) { return btoa(unescape(encodeURIComponent(str))); }
+function b64(str) { const u = new TextEncoder().encode(str); let s = ''; for (let i = 0; i < u.length; i += 0x8000) s += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000)); return btoa(s); }
+function unb64(s) { const b = atob(s); const u = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return new TextDecoder().decode(u); }
+const branch = (env) => env.SITE_BRANCH || 'preview-template-v3';
 
 async function gh(env, path, init) {
   const r = await fetch('https://api.github.com/repos/' + env.GITHUB_REPO + path, Object.assign({}, init, {
@@ -33,30 +42,39 @@ async function gh(env, path, init) {
   const body = await r.json().catch(() => ({}));
   return { ok: r.ok, status: r.status, body };
 }
-async function putFile(env, path, content64, message) {
-  const branch = env.SITE_BRANCH || 'main';
-  const cur = await gh(env, '/contents/' + path + '?ref=' + encodeURIComponent(branch), { method: 'GET' });
-  const sha = cur.ok ? cur.body.sha : undefined;
-  return gh(env, '/contents/' + path, { method: 'PUT', body: JSON.stringify({ message, content: content64, branch, sha }) });
+async function readJson(env, path) {
+  const r = await gh(env, '/contents/' + path + '?ref=' + encodeURIComponent(branch(env)), { method: 'GET' });
+  if (r.status === 404) return null;
+  if (!r.ok) throw new Error('GitHub: ' + (r.body.message || r.status));
+  if (r.body.content) return JSON.parse(unb64(r.body.content.replace(/\n/g, '')));
+  // a file over 1 MB comes without its content: fetch it as a blob
+  const bl = await gh(env, '/git/blobs/' + r.body.sha, { method: 'GET' });
+  return JSON.parse(unb64(bl.body.content.replace(/\n/g, '')));
+}
+// several files in one commit (git data API), so the site is built once per save
+async function commit(env, files, message) {
+  const br = branch(env);
+  const ref = await gh(env, '/git/ref/heads/' + encodeURIComponent(br), { method: 'GET' });
+  if (!ref.ok) throw new Error('GitHub branch ' + br + ': ' + (ref.body.message || ref.status));
+  const head = ref.body.object.sha;
+  const c = await gh(env, '/git/commits/' + head, { method: 'GET' });
+  const tree = [];
+  for (const f of files) {
+    const b = await gh(env, '/git/blobs', { method: 'POST', body: JSON.stringify({ content: f.data, encoding: 'base64' }) });
+    if (!b.ok) throw new Error('GitHub refused ' + f.path + ': ' + (b.body.message || b.status));
+    tree.push({ path: f.path, mode: '100644', type: 'blob', sha: b.body.sha });
+  }
+  const t = await gh(env, '/git/trees', { method: 'POST', body: JSON.stringify({ base_tree: c.body.tree.sha, tree }) });
+  if (!t.ok) throw new Error('GitHub tree: ' + (t.body.message || t.status));
+  const nc = await gh(env, '/git/commits', { method: 'POST', body: JSON.stringify({ message, tree: t.body.sha, parents: [head] }) });
+  if (!nc.ok) throw new Error('GitHub commit: ' + (nc.body.message || nc.status));
+  const up = await gh(env, '/git/refs/heads/' + encodeURIComponent(br), { method: 'PATCH', body: JSON.stringify({ sha: nc.body.sha }) });
+  if (!up.ok) throw new Error('GitHub could not move the branch (someone saved at the same moment? try again): ' + (up.body.message || up.status));
+  return nc.body.sha;
 }
 
-const PROMPT = (g) => `You write game pages for Box Games, a free browser games site in English, Arabic and French.
-Game: ${g.name}
-Category: ${g.cat}
-What the publisher says about it: ${g.about || '(nothing given)'}
-Controls: ${g.controls || '(not given)'}
-What the site owner saw when he played it: ${g.notes || '(nothing yet)'}
-
-Write, for each of en, ar, fr:
-- title: the page title, 50-65 characters, the game's name first
-- desc: a meta description, 140-160 characters
-- body: 4-6 short paragraphs (300-450 words) on what the game is, how to play, the controls on computer and phone, tips, and who will enjoy it. Use only the facts above; never invent features, numbers or levels. Where the owner's notes say what he saw, include it plainly.
-- controls: one short line
-Arabic is Modern Standard Arabic suited to search, not dialect; keep the game's name in Latin letters in brackets after its Arabic name. Never mention music.
-Answer with JSON only: {"title":{"en":"","ar":"","fr":""},"desc":{...},"body":{...},"controls":{...}}`;
-
-async function describe(env, g) {
-  const prompt = PROMPT(g);
+// ---------------------------------------------------------------- AI
+async function ask(env, prompt) {
   let text = '';
   if (env.GEMINI_API_KEY) {
     const model = env.AI_MODEL || 'gemini-2.5-flash';
@@ -70,7 +88,7 @@ async function describe(env, g) {
   } else if (env.ANTHROPIC_API_KEY) {
     const r = await fetch('https://api.anthropic.com/v1/messages', {
       method: 'POST', headers: { 'content-type': 'application/json', 'x-api-key': env.ANTHROPIC_API_KEY, 'anthropic-version': '2023-06-01' },
-      body: JSON.stringify({ model: env.AI_MODEL || 'claude-sonnet-4-5', max_tokens: 4000, messages: [{ role: 'user', content: prompt }] })
+      body: JSON.stringify({ model: env.AI_MODEL || 'claude-sonnet-4-5', max_tokens: 12000, messages: [{ role: 'user', content: prompt }] })
     });
     const j = await r.json();
     if (!r.ok) throw new Error((j.error && j.error.message) || 'AI error');
@@ -82,41 +100,119 @@ async function describe(env, g) {
   return JSON.parse(m ? m[0] : text);
 }
 
+const RULES = `Rules for every language:
+- Use only the facts given; never invent features, modes, numbers, levels, awards or prices.
+- Arabic is Modern Standard Arabic suited to search (not dialect); keep the game's name in Latin letters in brackets after its Arabic name the first time.
+- French is natural French, not a word-for-word copy of the English.
+- Never mention music, songs or soundtracks.
+- Never say the game is "the best" or make claims nobody can check.`;
+
+const WRITE = (g) => `You write a game page for Box Games (boxgames.online), a free browser games site in English, Arabic and French.
+Game: ${g.name}
+Category: ${g.cat}
+What the publisher says about it: ${g.about || '(nothing given)'}
+Controls: ${g.controls || '(not given)'}
+What the site owner saw when he played it: ${g.notes || '(nothing yet)'}
+Focus keyword (optional): ${g.keyword || '(none)'}
+
+Write, for each of en, ar, fr:
+- name: the game's name as shown in that language (keep the original name in en and fr)
+- title: the SEO page title, 50-62 characters, the game's name first
+- desc: the meta description, 140-158 characters, says what the player does and that it is free in the browser
+- h1: the page heading, a little longer than the name (e.g. "<name> - play free online, no download")
+- body: the article as simple HTML (600-900 words): an opening paragraph, then <h2> sections such as what the game is, how to play, controls on computer and phone, tips, who will enjoy it; <h3> inside a section where it helps; <ul><li> for steps or tips; <strong> sparingly. No <h1>, no images, no links, no classes.
+- faq: 4-6 questions people search for, each {"q":"","a":""}, answers 1-3 sentences
+- controls: one short line
+${RULES}
+Answer with JSON only: {"name":{"en":"","ar":"","fr":""},"title":{...},"desc":{...},"h1":{...},"body":{...},"faq":{"en":[{"q":"","a":""}],"ar":[],"fr":[]},"controls":{...}}`;
+
+const TRANSLATE = (src, from) => `Translate this Box Games game page from ${from} into the other two of en, ar, fr. Keep the HTML tags of "body" exactly; translate the words only. Adapt titles and descriptions to each language's search habits and keep their lengths (title 50-62 characters, desc 140-158).
+${RULES}
+Source (${from}): ${JSON.stringify(src)}
+Answer with JSON only, the same keys for each target language: {"<lang>":{"name":"","title":"","desc":"","h1":"","body":"","faq":[{"q":"","a":""}],"controls":""}}`;
+
+// ---------------------------------------------------------------- the calls
 export async function onRequest({ request, env, params }) {
-  if (!env.ADMIN_KEY) return json({ error: 'ADMIN_KEY is not set in Cloudflare' }, 503);
+  if (!env.ADMIN_KEY) return json({ error: 'ADMIN_KEY is not set in Cloudflare (Production)' }, 503);
   if (!same(request.headers.get('x-admin-key') || '', env.ADMIN_KEY)) return json({ error: 'wrong key' }, 401);
   const what = (params.path || []).join('/');
+  const url = new URL(request.url);
+  const needGh = () => { if (!(env.GITHUB_TOKEN && env.GITHUB_REPO)) throw Object.assign(new Error('GITHUB_TOKEN / GITHUB_REPO are not set in Cloudflare'), { code: 503 }); };
   try {
     if (what === 'check' && request.method === 'GET') {
-      return json({ ok: true, ai: !!(env.GEMINI_API_KEY || env.ANTHROPIC_API_KEY), github: !!(env.GITHUB_TOKEN && env.GITHUB_REPO), branch: env.SITE_BRANCH || 'main' });
+      return json({ ok: true, ai: !!(env.GEMINI_API_KEY || env.ANTHROPIC_API_KEY), github: !!(env.GITHUB_TOKEN && env.GITHUB_REPO), branch: branch(env) });
     }
-    if (what === 'describe' && request.method === 'POST') {
-      const g = await request.json();
-      if (!g.name) return json({ error: 'name is needed' }, 400);
-      return json(await describe(env, g));
+    if (what === 'meta' && request.method === 'GET') {
+      needGh();
+      const sub = await readJson(env, 'generator/v3/subtags.json');
+      const tags = {};
+      for (const c of CATS) tags[c] = ((sub && sub.cats && sub.cats[c] && sub.cats[c].tags) || []).map(t => ({ slug: t.slug, label: t.label }));
+      return json({ cats: CATS, tags, places: AD_PLACES });
+    }
+    if (what === 'game' && request.method === 'GET') {
+      needGh();
+      const slug = url.searchParams.get('slug') || '';
+      if (!SLUG.test(slug)) return json({ error: 'bad slug' }, 400);
+      const [base, edit] = await Promise.all([readJson(env, 'data/v3/games/' + slug + '.json'), readJson(env, 'data/v3/edits/' + slug + '.json')]);
+      if (!base) return json({ error: 'no game with this slug' }, 404);
+      return json({ base, edit });
     }
     if (what === 'save' && request.method === 'POST') {
-      if (!(env.GITHUB_TOKEN && env.GITHUB_REPO)) return json({ error: 'GITHUB_TOKEN / GITHUB_REPO are not set' }, 503);
-      const { game, icon } = await request.json();
-      if (!game || !SLUG.test(game.slug || '')) return json({ error: 'bad slug' }, 400);
-      if (!CATS.includes(game.cat)) return json({ error: 'bad category' }, 400);
-      if (!/^https:\/\//.test(game.embed || '')) return json({ error: 'the game link must start with https://' }, 400);
-      if (!(game.name && game.name.en)) return json({ error: 'the English name is needed' }, 400);
-      if (icon && icon.data) {
-        const ext = /^(webp|png|jpg|jpeg)$/.test(icon.ext) ? icon.ext : 'png';
-        const path = 'assets/icons/added/' + game.slug + '.' + ext;
-        const r = await putFile(env, path, icon.data, 'admin: logo for ' + game.slug);
-        if (!r.ok) return json({ error: 'GitHub refused the logo: ' + (r.body.message || r.status) }, 502);
-        game.icon = '/' + path;
+      needGh();
+      const { slug, kind, record, files } = await request.json();
+      if (!SLUG.test(slug || '')) return json({ error: 'bad slug (small English letters, numbers and -)' }, 400);
+      if (!record || typeof record !== 'object') return json({ error: 'nothing to save' }, 400);
+      if (record.cat && !CATS.includes(record.cat)) return json({ error: 'bad category' }, 400);
+      const out = [];
+      for (const f of files || []) {
+        if (!FILE_OK.test(f.path || '') || f.path.indexOf('..') >= 0) return json({ error: 'bad file name: ' + f.path }, 400);
+        if (!f.data || f.data.length > 4 * 1024 * 1024) return json({ error: 'a picture is too big (4 MB at most): ' + f.path }, 400);
+        out.push({ path: f.path, data: f.data });
       }
-      if (!game.icon) return json({ error: 'a logo is needed' }, 400);
-      const rec = Object.assign({ added: true, at: new Date().toISOString() }, game);
-      const r = await putFile(env, 'data/v3/games/' + game.slug + '.json', b64(JSON.stringify(rec, null, 1)), 'admin: add ' + game.slug);
-      if (!r.ok) return json({ error: 'GitHub refused the game: ' + (r.body.message || r.status) }, 502);
-      return json({ ok: true, slug: game.slug, branch: env.SITE_BRANCH || 'main' });
+      const rec = Object.assign({}, record, { slug, at: new Date().toISOString() });
+      if (kind === 'added') {
+        if (!/^https:\/\//.test(rec.embed || '')) return json({ error: 'the game link must start with https://' }, 400);
+        if (!(rec.name && rec.name.en)) return json({ error: 'the English name is needed' }, 400);
+        if (!rec.icon) return json({ error: 'a logo is needed' }, 400);
+        if (!CATS.includes(rec.cat)) return json({ error: 'pick a category' }, 400);
+        rec.added = true;
+        out.push({ path: 'data/v3/games/' + slug + '.json', data: b64(JSON.stringify(rec, null, 1)) });
+      } else if (kind === 'edit') {
+        delete rec.added;
+        out.push({ path: 'data/v3/edits/' + slug + '.json', data: b64(JSON.stringify(rec, null, 1)) });
+      } else {
+        return json({ error: 'kind must be added or edit' }, 400);
+      }
+      const sha = await commit(env, out, 'admin: ' + (kind === 'added' ? 'game ' : 'changes to ') + slug);
+      return json({ ok: true, slug, commit: sha, branch: branch(env) });
+    }
+    if (what === 'ads' && request.method === 'GET') {
+      needGh();
+      return json((await readJson(env, 'data/v3/ads.json')) || { slots: {} });
+    }
+    if (what === 'ads' && request.method === 'POST') {
+      needGh();
+      const { slots } = await request.json();
+      const clean = {};
+      for (const k of AD_PLACES) {
+        const s = (slots || {})[k] || {};
+        clean[k] = { on: s.on !== false, mode: s.mode === 'code' ? 'code' : 'playgama', code: String(s.code || '').slice(0, 20000) };
+      }
+      const sha = await commit(env, [{ path: 'data/v3/ads.json', data: b64(JSON.stringify({ slots: clean, at: new Date().toISOString() }, null, 1)) }], 'admin: ad settings');
+      return json({ ok: true, commit: sha });
+    }
+    if (what === 'write' && request.method === 'POST') {
+      const g = await request.json();
+      if (!g.name) return json({ error: 'the game name is needed' }, 400);
+      return json(await ask(env, WRITE(g)));
+    }
+    if (what === 'translate' && request.method === 'POST') {
+      const { from, src } = await request.json();
+      if (!['en', 'ar', 'fr'].includes(from) || !src) return json({ error: 'from and src are needed' }, 400);
+      return json(await ask(env, TRANSLATE(src, from)));
     }
     return json({ error: 'not found' }, 404);
   } catch (e) {
-    return json({ error: String(e.message || e) }, 500);
+    return json({ error: String(e.message || e) }, e.code || 500);
   }
 }

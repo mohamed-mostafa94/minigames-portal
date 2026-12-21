@@ -170,7 +170,7 @@ def added_game(a):
             'OG_DESC': f'<meta property="og:description" content="{html.escape(desc, quote=True)}">',
             'OG_URL': f'<meta property="og:url" content="{url}">', 'OG_IMAGE': f'<meta property="og:image" content="{html.escape(absu(_og_for(slug, share, cover, a)), quote=True)}">',
             'JSONLD': f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>',
-            'H1': f'<h1>{html.escape(title)}</h1>',
+            'H1': f'<h1>{html.escape((a.get("h1") or {}).get(l) or title)}</h1>',
             'FRAME': f'<iframe data-src="{html.escape(src, quote=True)}" data-gw="{a.get("w", 800)}" data-gh="{a.get("h", 600)}"></iframe>',
             'POSTER': (f'<img class="poster-bg" src="{html.escape(cover, quote=True)}"><img class="poster-logo" src="{a.get("icon") or ""}">'
                        if cover else f'<img class="poster-logo" src="{a.get("icon") or ""}">'),
@@ -222,6 +222,10 @@ def _assets():
         return set('/' + str(p.relative_to(SRC)) for p in (SRC / 'assets').rglob('*') if p.is_file())
     return set('/' + x.strip() for x in open(_AL, encoding='utf-8')) if _AL.exists() else set()
 ASSETS = _assets()
+# pictures the build made a moment ago (admin-page cards, uploads) are on disk but not yet in git's list
+for _d in ('assets/thumbs/a', 'assets/thumbs/v3', 'assets/icons/added', 'assets/content'):
+    if (SRC / _d).is_dir():
+        ASSETS |= set('/' + str(p.relative_to(SRC)) for p in (SRC / _d).rglob('*') if p.is_file())
 
 
 def _og_for(slug, share, cover, a):
@@ -1194,7 +1198,7 @@ def main():
         (OUT / PRE[l] / '404.html').write_text(page_404(l, featured), encoding='utf-8')
         for g in order:
             put(f'game/{g["slug"]}/', page_game(l, g, by_cat, games))
-            big = f'/assets/thumbs/v3/{g["slug"]}-512.webp'
+            big = f'/assets/thumbs/a/{g["slug"]}-{AHASH[g["slug"]]}-512.webp' if g['slug'] in AHASH else f'/assets/thumbs/v3/{g["slug"]}-512.webp'
             icons = [{"src": logo(g), "sizes": "256x256", "type": "image/webp"}]
             if big in ASSETS:
                 icons.append({"src": big, "sizes": "512x512", "type": "image/webp"})

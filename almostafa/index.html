@@ -9,207 +9,520 @@
 <style>
 :root{--bg:#0B0E12;--card:#151A21;--card2:#1B212A;--line:#232A35;--ink:#E9EEF6;--dim:#9AA6B8;--acc:#FF7A45;--ok:#22C55E;--bad:#f87171}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
-.wrap{max-width:920px;margin:auto;padding:18px}
-h1{font-size:22px;margin:0 0 4px;display:flex;align-items:center;gap:10px}h1 img{width:32px}
+.wrap{max-width:1040px;margin:auto;padding:14px}
+h1{font-size:21px;margin:0;display:flex;align-items:center;gap:10px}h1 img{width:30px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
 .dim{color:var(--dim);font-size:13px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:14px 0}
-.card h2{font-size:17px;margin:0 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:12px 0}
+.card h2{font-size:16px;margin:0 0 8px}
 label{display:block;font-weight:700;font-size:13px;margin:10px 0 4px}
 input,select,textarea{width:100%;font:inherit;color:var(--ink);background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:9px 11px}
-textarea{min-height:90px;resize:vertical}textarea.big{min-height:200px}
-input:focus,select:focus,textarea:focus{outline:2px solid var(--acc);border-color:transparent}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:640px){.row{grid-template-columns:1fr}}
-.tabs{display:flex;gap:6px;margin:6px 0 0}.tabs button{flex:1}
-button{font:inherit;font-weight:700;border:0;border-radius:10px;padding:10px 16px;cursor:pointer;background:var(--card2);color:var(--ink);border:1px solid var(--line)}
+textarea{min-height:80px;resize:vertical}
+input:focus,select:focus,textarea:focus,.ed:focus{outline:2px solid var(--acc);border-color:transparent}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.row3{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px}
+@media(max-width:680px){.row,.row3{grid-template-columns:1fr}}
+button{font:inherit;font-weight:700;border-radius:10px;padding:9px 14px;cursor:pointer;background:var(--card2);color:var(--ink);border:1px solid var(--line)}
 button.p{background:var(--acc);border-color:var(--acc);color:#fff}button.g{background:var(--ok);border-color:var(--ok);color:#fff}
-button.on{outline:2px solid var(--acc)}button:disabled{opacity:.5;cursor:wait}
-.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
-.msg{padding:10px 12px;border-radius:10px;margin-top:10px;font-size:14px}.msg.ok{background:#14532d}.msg.err{background:#7f1d1d}.msg.info{background:#1e3a5f}
-.logo{display:flex;gap:12px;align-items:center}.logo img{width:96px;height:96px;border-radius:20px;object-fit:cover;background:var(--card2)}
-.lang[hidden]{display:none}
-.steps{margin:0;padding-inline-start:18px;color:var(--dim);font-size:13px}
-.bad{outline:2px solid var(--bad)!important;border-color:var(--bad)!important}
-.hint{color:var(--dim);font-size:12px;margin:2px 0 0}
-.warn{color:#fbbf24}
+button.sm{padding:5px 10px;font-size:13px}button:disabled{opacity:.5;cursor:wait}
+.nav{display:flex;gap:6px;flex-wrap:wrap}.nav button.on,.lt button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.msg{padding:9px 12px;border-radius:10px;margin-top:10px;font-size:14px}.msg.ok{background:#14532d}.msg.err{background:#7f1d1d}.msg.info{background:#1e3a5f}
+.hint{color:var(--dim);font-size:12px;margin:3px 0 0}.cnt{float:left;font-weight:400;color:var(--dim)}.cnt.badc{color:var(--bad)}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px;margin-top:10px}
+.it{display:flex;gap:10px;align-items:center;background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:7px;cursor:pointer;text-align:start}
+.it img{width:44px;height:44px;border-radius:10px;object-fit:cover;flex:none;background:#000}.it b{display:block;font-size:14px;line-height:1.3}.it small{color:var(--dim)}
+.pics{display:flex;gap:16px;flex-wrap:wrap}.pic{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.pic img{background:var(--card2);border:1px dashed var(--line);object-fit:cover}.pic .sq{width:110px;height:110px;border-radius:22px}.pic .wd{width:196px;height:110px;border-radius:12px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tags label{display:inline-flex;gap:5px;align-items:center;font-weight:400;margin:0;background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:4px 10px}
+.tags input{width:auto}
+.lt{display:flex;gap:6px;margin-bottom:6px}.lt button{flex:1}
+.tb{display:flex;flex-wrap:wrap;gap:4px;background:var(--card2);border:1px solid var(--line);border-bottom:0;border-radius:10px 10px 0 0;padding:6px;position:sticky;top:0;z-index:2}
+.tb button{padding:4px 9px;font-size:13px}
+.ed{min-height:320px;background:#fff;color:#111;border:1px solid var(--line);border-radius:0 0 10px 10px;padding:14px 16px;overflow:auto;line-height:1.75}
+.ed h2{font-size:21px;margin:18px 0 6px}.ed h3{font-size:17px;margin:14px 0 4px}.ed img{max-width:100%;height:auto;display:block;margin:10px auto;border-radius:8px}
+.ed figure{margin:12px 0;text-align:center}.ed figcaption{font-size:13px;color:#555}
+.ed[dir=ltr]{text-align:left}
+.faq .q{display:grid;grid-template-columns:1fr auto;gap:6px;margin-bottom:8px;background:var(--card2);border-radius:10px;padding:8px}
+.faq .q textarea{min-height:50px}
+.serp{background:#fff;color:#202124;border-radius:12px;padding:12px 14px;font-family:Arial,sans-serif;direction:ltr;text-align:left}
+.serp[dir=rtl]{direction:rtl;text-align:right}.serp .u{font-size:12px;color:#4d5156}.serp .t{font-size:19px;color:#1a0dab;margin:2px 0;line-height:1.3}.serp .d{font-size:13px;color:#4d5156}
+.save{position:sticky;bottom:0;background:linear-gradient(transparent,var(--bg) 30%);padding:14px 0 10px}
+.slot{background:var(--card2);border-radius:12px;padding:10px;margin-bottom:10px}.slot .h{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.slot textarea{font-family:monospace;font-size:12px;direction:ltr;min-height:70px}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <h1><img src="/assets/mark.v3.svg" alt="">لوحة بوكس جيمز</h1>
-  <p class="dim">إضافة لعبة جديدة للموقع بالتلت لغات. بعد الحفظ، الموقع بيتبني لوحده ويتنشر خلال دقايق.</p>
+  <div class="top">
+    <h1><img src="/assets/mark.v3.svg" alt="">لوحة بوكس جيمز</h1>
+    <nav class="nav" id="nav" hidden>
+      <button data-v="games" class="on">الألعاب</button><button data-v="new">+ لعبة جديدة</button><button data-v="ads">أماكن الإعلانات</button>
+    </nav>
+  </div>
 
   <div class="card" id="login">
     <h2>الدخول</h2>
     <label for="key">كلمة سر اللوحة</label>
     <input id="key" type="password" autocomplete="current-password">
-    <div class="bar"><button class="p" id="go">دخول</button><span class="dim" id="who"></span></div>
+    <div class="bar"><button class="p" id="go">دخول</button></div>
     <div id="lmsg"></div>
   </div>
+  <div id="status"></div>
 
-  <div id="app" hidden>
+  <!-- ===================== the games -->
+  <section id="v-games" hidden>
     <div class="card">
-      <h2>١. بيانات اللعبة</h2>
+      <h2>كل الألعاب</h2>
+      <input id="q" placeholder="ابحث باسم اللعبة أو عنوانها…">
+      <p class="hint">اضغط على أي لعبة عشان تعدّل كلامها أو صورها أو قسمها.</p>
+      <div class="list" id="list"></div>
+    </div>
+  </section>
+
+  <!-- ===================== the editor (new game and changes) -->
+  <section id="v-edit" hidden>
+    <div class="card">
+      <h2 id="etitle">لعبة جديدة</h2>
       <div class="row">
-        <div><label for="embed">لينك اللعبة (من Playgama أو GameMonetize أو GamePix)</label><input id="embed" placeholder="https://..."></div>
-        <div><label for="slug">عنوان الصفحة (إنجليزي صغير وشرطات)</label><input id="slug" placeholder="my-new-game"></div>
+        <div><label for="slug">عنوان الصفحة في اللينك (إنجليزي صغير وشرطات)</label><input id="slug" placeholder="my-new-game" dir="ltr"><p class="hint" id="slugh"></p></div>
+        <div><label for="cat">القسم</label><select id="cat"></select></div>
       </div>
-      <div class="row">
-        <div><label for="cat">القسم</label>
-          <select id="cat"><option value="action">أكشن</option><option value="arcade">أركيد</option><option value="puzzle">ألغاز</option><option value="racing">سباقات</option>
-          <option value="shooting">تصويب</option><option value="sports">رياضة</option><option value="strategy">استراتيجية</option><option value="two-player">لاعبين اثنين</option></select></div>
-        <div class="row"><div><label for="w">عرض اللعبة</label><input id="w" type="number" value="800"></div><div><label for="h">ارتفاعها</label><input id="h" type="number" value="600"></div></div>
+      <div id="newonly">
+        <div class="row3">
+          <div><label for="embed">لينك اللعبة (Playgama أو GameMonetize أو GamePix)</label><input id="embed" placeholder="https://..." dir="ltr"></div>
+          <div><label for="w">عرض اللعبة</label><input id="w" type="number" value="800"></div>
+          <div><label for="h">ارتفاعها</label><input id="h" type="number" value="600"></div>
+        </div>
+        <p class="hint">اللعبة اللي بالطول: الارتفاع أكبر من العرض (مثلاً 720 × 1280).</p>
       </div>
-      <label>لوجو اللعبة (مربع، PNG أو WebP)</label>
-      <div class="logo"><img id="lp" alt=""><input id="logo" type="file" accept="image/png,image/webp,image/jpeg"></div>
-      <div class="row">
-        <div><label for="cover">الغلاف (رابط صورة كبيرة)</label><input id="cover" placeholder="https://... أو /assets/..."></div>
-        <div><label for="share">صورة المشاركة (اللي تظهر على واتساب وفيسبوك)</label><input id="share" placeholder="https://... أو /assets/..."></div>
+      <label>التصنيفات الفرعية (التاجات)</label>
+      <div class="tags" id="tags"></div>
+    </div>
+
+    <div class="card">
+      <h2>الصور</h2>
+      <div class="pics">
+        <div class="pic"><img class="sq" id="logoimg" alt=""><input type="file" id="logo" accept="image/*" hidden>
+          <button class="sm" onclick="$('logo').click()">رفع الأيقونة</button><span class="hint">مربعة. بتتقص وتتظبط 512×512 لوحدها، والكارت بيتعمل بنفس شكل كروت الرئيسية.</span></div>
+        <div class="pic"><img class="wd" id="coverimg" alt=""><input type="file" id="cover" accept="image/*" hidden>
+          <button class="sm" onclick="$('cover').click()">رفع غلاف بالعرض (اختياري)</button><span class="hint">لو موجود، الكارت بياخده كامل بدل الأيقونة.</span></div>
       </div>
     </div>
 
     <div class="card">
-      <h2>٢. الوصف</h2>
-      <label for="about">وصف الناشر (انسخه من صفحة اللعبة عندهم)</label><textarea id="about"></textarea>
-      <label for="notes">تجربتك انت (اللي شفته لما لعبت: ده اللي بيخلي المحتوى حصري)</label><textarea id="notes"></textarea>
-      <div class="bar"><button class="g" id="ai">✨ اكتب الوصف تلقائي</button><span class="dim">بيكتب مسودة بالتلت لغات، راجعها وعدّل قبل الحفظ</span></div>
+      <h2>الكتابة بالذكاء الاصطناعي</h2>
+      <div class="row">
+        <div><label for="about">اللي الناشر بيقوله عن اللعبة</label><textarea id="about" placeholder="انسخ وصف اللعبة من موقع Playgama أو غيره"></textarea></div>
+        <div><label for="notes">اللي انت شفته وانت بتلعبها</label><textarea id="notes" placeholder="مثلاً: فيها 3 عوالم، التحكم بالأسهم…"></textarea></div>
+      </div>
+      <div class="row">
+        <div><label for="ctrlin">التحكم</label><input id="ctrlin" placeholder="الماوس أو اللمس / الأسهم والمسافة"></div>
+        <div><label for="kw">الكلمة المفتاحية (اختياري)</label><input id="kw" placeholder="مثلاً: لعبة كرة سلة اون لاين"></div>
+      </div>
+      <div class="bar">
+        <button class="p" id="aiw">✨ اكتب الموضوع كامل بالتلت لغات</button>
+        <button id="ait">🌐 ترجم اللغة المفتوحة للغتين التانيين</button>
+      </div>
+      <p class="hint">الذكاء الاصطناعي بيكتب: الاسم، عنوان جوجل، الوصف، العنوان الكبير، الموضوع بعناوين، والأسئلة الشائعة. راجع الكلام قبل الحفظ.</p>
       <div id="aimsg"></div>
-      <div class="tabs"><button data-l="ar" class="on">العربي</button><button data-l="en">English</button><button data-l="fr">Français</button></div>
-      <div class="lang" data-l="ar">
-        <label>اسم اللعبة</label><input data-f="name">
-        <label>عنوان الصفحة لجوجل</label><input data-f="title">
-        <label>الوصف القصير لجوجل (140-160 حرف)</label><textarea data-f="desc"></textarea>
-        <label>التحكم</label><input data-f="controls">
-        <label>المقال (فقرات، سطر فاضي بين كل فقرة)</label><textarea class="big" data-f="body"></textarea>
-        <label>الأسئلة الشائعة</label><textarea data-f="faq"></textarea>
-        <p class="hint">سطر لكل سؤال: السؤال | الجواب</p>
-        <label>البيانات</label><textarea data-f="facts"></textarea>
-        <p class="hint">سطر لكل بيان: التسمية | القيمة</p>
-        <label>الصور</label><textarea data-f="images"></textarea>
-        <p class="hint">سطر لكل صورة: رابط الصورة | وصفها | الكريدت (اختياري)</p>
-        <label>الكريدت</label><input data-f="credit" placeholder="المصدر أو حقوق الصور، لو فيه">
-      </div>
     </div>
 
     <div class="card">
-      <h2>٣. الحفظ والنشر</h2>
-      <ol class="steps"><li>«حفظ ونشر» بيحفظ اللعبة في GitHub.</li><li>GitHub بيبني صفحاتها بالتلت لغات وصورتها.</li><li>Cloudflare بينشرها. كل ده بياخد حوالي ٣ لـ ٥ دقايق.</li></ol>
-      <div class="bar"><button class="p" id="save">حفظ ونشر</button><span class="dim" id="branch"></span></div>
+      <div class="lt" id="lt"><button data-l="ar" class="on">عربي</button><button data-l="en">English</button><button data-l="fr">Français</button></div>
+      <div class="row">
+        <div><label for="f-name">اسم اللعبة</label><input id="f-name"></div>
+        <div><label for="f-h1">العنوان الكبير في الصفحة (H1)</label><input id="f-h1"></div>
+      </div>
+      <label for="f-title">عنوان جوجل (SEO) <span class="cnt" id="c-title"></span></label><input id="f-title">
+      <label for="f-desc">وصف جوجل <span class="cnt" id="c-desc"></span></label><textarea id="f-desc" style="min-height:60px"></textarea>
+      <label>شكلها في جوجل</label>
+      <div class="serp" id="serp"><div class="u"></div><div class="t"></div><div class="d"></div></div>
+
+      <label>الموضوع</label>
+      <div class="tb" id="tb">
+        <button data-c="h2">عنوان H2</button><button data-c="h3">عنوان H3</button><button data-c="p">فقرة</button>
+        <button data-c="bold"><b>B</b></button><button data-c="italic"><i>I</i></button>
+        <button data-c="ul">• قائمة</button><button data-c="ol">1. قائمة</button>
+        <button data-c="link">🔗 لينك</button><button data-c="img">🖼 صورة</button><button data-c="clear">مسح التنسيق</button>
+      </div>
+      <div class="ed" id="ed" contenteditable="true"></div>
+      <input type="file" id="imgin" accept="image/*" hidden>
+      <p class="hint">«اقرأ المزيد» بيتعمل لوحده في الصفحة: أول جزء من الموضوع بيظهر، والباقي بيفتح بالزرار. الصور بتتصغر لوحدها وتتحط في النص.</p>
+
+      <label>الأسئلة الشائعة (بتظهر في جوجل كمان)</label>
+      <div class="faq" id="faq"></div>
+      <button class="sm" id="faqadd">+ سؤال</button>
+
+      <label for="f-ctrl">سطر التحكم</label><input id="f-ctrl">
+    </div>
+
+    <div class="save">
+      <div class="bar"><button class="g" id="save">💾 حفظ ونشر</button><a id="view" class="dim" target="_blank" hidden>فتح الصفحة على الموقع</a></div>
       <div id="smsg"></div>
     </div>
-  </div>
+  </section>
+
+  <!-- ===================== ads -->
+  <section id="v-ads" hidden>
+    <div class="card">
+      <h2>أماكن الإعلانات</h2>
+      <p class="hint">كل مكان: تشغيل أو قفل، ويا إعلان Playgama زي دلوقتي، يا كود أي شركة تانية (AdSense مثلاً) تلزقه هنا. مكان «جوه الموضوع» بيشتغل بالكود بس.</p>
+      <div id="slots"></div>
+      <div class="bar"><button class="g" id="adsave">💾 حفظ الإعلانات</button></div>
+      <div id="amsg"></div>
+    </div>
+  </section>
 </div>
+
 <script>
 (function () {
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
-  var LANGS = ['ar', 'en', 'fr'], data = { ar: {}, en: {}, fr: {} }, cur = 'ar', key = '', icon = null;
-  // one set of fields; switching the tab saves what is typed and shows the other language
-  var box = document.querySelector('.lang');
-  function grab() { box.querySelectorAll('[data-f]').forEach(function (x) { data[cur][x.dataset.f] = x.value; }); }
-  function show() { box.querySelectorAll('[data-f]').forEach(function (x) { x.value = data[cur][x.dataset.f] || ''; x.dir = cur === 'ar' ? 'rtl' : 'ltr'; }); }
-  document.querySelectorAll('.tabs button').forEach(function (b) {
-    b.addEventListener('click', function () {
-      grab(); cur = b.dataset.l; show();
-      document.querySelectorAll('.tabs button').forEach(function (x) { x.classList.toggle('on', x === b); });
-    });
-  });
-  function say(el, text, kind) { el.innerHTML = ''; if (!text) return; var d = document.createElement('div'); d.className = 'msg ' + (kind || 'info'); d.textContent = text; el.appendChild(d); }
+  window.$ = $;
+  var KEY = '', META = null, INDEX = [], LANG = 'ar';
+  var CATN = { action: 'أكشن', arcade: 'أركيد', puzzle: 'ألغاز', racing: 'سباقات', shooting: 'تصويب', sports: 'رياضة', strategy: 'استراتيجية', 'two-player': 'لاعبين اثنين' };
+  var PLACES = { header_home: 'بانر فوق الهيدر (الرئيسية والأقسام والقوائم)', header_game: 'بانر فوق الهيدر في صفحة اللعبة (موبايل)', game: 'تحت اللعبة', side_r: 'جنب اللعبة 300×250 (كمبيوتر)', side_l: 'جنب اللعبة الطويل 300×600 (كمبيوتر)', fs: 'جوه ملء الشاشة (كمبيوتر)', list: 'وسط صفحات الأقسام والقوائم', article: 'جوه الموضوع بعد تاني فقرة (كود بس)' };
+  var PRE = { en: '', ar: 'ar/', fr: 'fr/' };
+  // the game being edited
+  var S = null;
+
+  function msg(el, kind, text) { $(el).innerHTML = text ? '<div class="msg ' + kind + '">' + text + '</div>' : ''; }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function api(path, body) {
-    return fetch('/api/admin/' + path, { method: body ? 'POST' : 'GET', headers: { 'x-admin-key': key, 'content-type': 'application/json' }, body: body ? JSON.stringify(body) : undefined })
-      .then(function (r) { return r.json().then(function (j) { if (!r.ok) throw new Error(j.error || r.status); return j; }); });
+    return fetch('/api/admin/' + path, { method: body ? 'POST' : 'GET', headers: { 'x-admin-key': KEY, 'content-type': 'application/json' }, body: body ? JSON.stringify(body) : undefined })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { if (!r.ok) throw new Error(j.error || ('خطأ ' + r.status)); return j; }); });
   }
-  try { key = sessionStorage.getItem('bg_admin') || ''; } catch (e) {}
+  function untag(s) { var d = document.createElement('div'); d.innerHTML = s || ''; return (d.textContent || '').trim(); }
+  function attr(s, name) { var m = (s || '').match(new RegExp(name + '="([^"]*)"')); return m ? untag(m[1]) : ''; }
+
+  // ---------------------------------------------------------------- login
   function login() {
-    api('check').then(function (j) {
-      try { sessionStorage.setItem('bg_admin', key); } catch (e) {}
-      $('login').hidden = true; $('app').hidden = false;
-      $('branch').textContent = 'هيتحفظ على فرع: ' + j.branch;
-      if (!j.ai) say($('aimsg'), 'زرار الوصف التلقائي محتاج مفتاح GEMINI_API_KEY أو ANTHROPIC_API_KEY في إعدادات Cloudflare.', 'err');
-      if (!j.github) say($('smsg'), 'الحفظ محتاج GITHUB_TOKEN و GITHUB_REPO في إعدادات Cloudflare.', 'err');
-    }).catch(function (e) { say($('lmsg'), e.message === 'wrong key' ? 'كلمة السر غلط.' : 'مش قادر أوصل للوحة: ' + e.message, 'err'); });
+    KEY = $('key').value.trim();
+    if (!KEY) return;
+    $('go').disabled = true;
+    api('check').then(function (c) {
+      try { sessionStorage.setItem('bx_admin', KEY); } catch (e) {}
+      $('login').hidden = true; $('nav').hidden = false;
+      var miss = [];
+      if (!c.github) miss.push('مفتاح GitHub (الحفظ مش هيشتغل)');
+      if (!c.ai) miss.push('مفتاح الذكاء الاصطناعي (زراير الكتابة مش هتشتغل)');
+      msg('status', miss.length ? 'err' : 'ok', miss.length ? 'ناقص في إعدادات Cloudflare: ' + miss.join('، ') : 'كله جاهز. الحفظ بينشر على فرع ' + esc(c.branch) + '.');
+      return Promise.all([c.github ? api('meta') : Promise.resolve(null), loadIndex()]);
+    }).then(function (r) { META = r && r[0]; fillCats(); show('games'); })
+      .catch(function (e) { msg('lmsg', 'err', e.message === 'wrong key' ? 'كلمة السر غلط' : esc(e.message)); })
+      .then(function () { $('go').disabled = false; });
   }
-  $('go').addEventListener('click', function () { key = $('key').value.trim(); login(); });
-  $('key').addEventListener('keydown', function (e) { if (e.key === 'Enter') { key = $('key').value.trim(); login(); } });
-  if (key) login();
+  $('go').onclick = login;
+  $('key').onkeydown = function (e) { if (e.key === 'Enter') login(); };
+  try { var k = sessionStorage.getItem('bx_admin'); if (k) { $('key').value = k; login(); } } catch (e) {}
 
-  // the page address from the game link or the English name
-  function slugify(s) { return (s || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 70); }
-  $('embed').addEventListener('change', function () {
-    var u = this.value, m = u.match(/playgama\.com\/export\/game\/([^/?]+)/) || u.match(/gamepix\.com\/([^/]+)\/embed/);
-    if (m && !$('slug').value) $('slug').value = slugify(m[1]);
-  });
-  $('logo').addEventListener('change', function () {
-    var f = this.files[0]; if (!f) return;
-    if (f.size > 1.5e6) { alert('اللوجو أكبر من 1.5 ميجا'); this.value = ''; return; }
-    var rd = new FileReader();
-    rd.onload = function () { $('lp').src = rd.result; icon = { data: String(rd.result).split(',')[1], ext: (f.type.split('/')[1] || 'png').replace('jpeg', 'jpg') }; };
-    rd.readAsDataURL(f);
+  // ---------------------------------------------------------------- views
+  function show(v) {
+    ['games', 'edit', 'ads'].forEach(function (x) { $('v-' + x).hidden = x !== v; });
+    [].forEach.call($('nav').children, function (b) { b.classList.toggle('on', b.dataset.v === v || (v === 'edit' && b.dataset.v === 'new' && S && S.kind === 'new')); });
+    window.scrollTo(0, 0);
+  }
+  $('nav').onclick = function (e) {
+    var v = e.target.dataset.v; if (!v) return;
+    if (v === 'new') { openNew(); }
+    else if (v === 'ads') { loadAds(); show('ads'); }
+    else show(v);
+  };
+
+  // ---------------------------------------------------------------- the list
+  function loadIndex() {
+    return Promise.all(['en', 'ar'].map(function (l) { return fetch('/assets/bx-index-' + l + '.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).catch(function () { return []; }); }))
+      .then(function (r) {
+        var ar = {}; r[1].forEach(function (x) { ar[x[0]] = x[1]; });
+        INDEX = r[0].map(function (x) { return { slug: x[0], name: x[1], ar: ar[x[0]] || '', logo: x[2], cat: x[3] }; });
+        renderList();
+      });
+  }
+  function renderList() {
+    var q = $('q').value.trim().toLowerCase();
+    var rows = INDEX.filter(function (g) { return !q || (g.slug + ' ' + g.name + ' ' + g.ar).toLowerCase().indexOf(q) >= 0; }).slice(0, 120);
+    $('list').innerHTML = rows.map(function (g) {
+      return '<button class="it" data-s="' + esc(g.slug) + '"><img loading="lazy" src="' + esc(g.logo) + '" alt=""><span><b>' + esc(g.ar || g.name) + '</b><small>' + esc(g.name) + ' · ' + esc(CATN[g.cat] || g.cat) + '</small></span></button>';
+    }).join('') || '<p class="dim">مفيش نتايج.</p>';
+  }
+  $('q').oninput = renderList;
+  $('list').onclick = function (e) { var b = e.target.closest('.it'); if (b) openGame(b.dataset.s); };
+
+  // ---------------------------------------------------------------- categories and tags
+  function fillCats() {
+    $('cat').innerHTML = Object.keys(CATN).map(function (c) { return '<option value="' + c + '">' + CATN[c] + '</option>'; }).join('');
+    $('cat').onchange = function () { if (S) { S.cat = $('cat').value; drawTags(); } };
+  }
+  function drawTags() {
+    var list = (META && META.tags && META.tags[S.cat]) || [];
+    $('tags').innerHTML = list.length ? list.map(function (t) {
+      return '<label><input type="checkbox" value="' + esc(t.slug) + '"' + (S.tags.indexOf(t.slug) >= 0 ? ' checked' : '') + '>' + esc((t.label && (t.label.ar || t.label.en)) || t.slug) + '</label>';
+    }).join('') : '<span class="hint">القسم ده مالوش تصنيفات فرعية.</span>';
+  }
+  $('tags').onchange = function () { S.tags = [].map.call($('tags').querySelectorAll('input:checked'), function (i) { return i.value; }); };
+
+  // ---------------------------------------------------------------- a game in the editor
+  function blank() { return { en: {}, ar: {}, fr: {} }; }
+  function L(l) { return S.lang[l]; }
+  function openNew() {
+    S = { kind: 'new', slug: '', cat: 'arcade', tags: [], lang: blank(), icon: '', cover: '', files: {}, base: null, w: 800, h: 600, embed: '' };
+    ['en', 'ar', 'fr'].forEach(function (l) { S.lang[l] = { name: '', title: '', desc: '', h1: '', body: '', faq: [], controls: '' }; });
+    $('etitle').textContent = 'لعبة جديدة'; $('slug').disabled = false; $('newonly').hidden = false; $('view').hidden = true;
+    fillForm(); show('edit');
+  }
+  function openGame(slug) {
+    msg('status', 'info', 'بفتح اللعبة…');
+    api('game?slug=' + encodeURIComponent(slug)).then(function (r) {
+      msg('status', '', '');
+      var b = r.base, e = r.edit || {}, ix = INDEX.filter(function (x) { return x.slug === slug; })[0] || {};
+      S = { kind: b.added ? 'added' : 'edit', slug: slug, base: b, files: {}, tags: (b.added ? b.tags : e.tags) || [], lang: blank() };
+      ['en', 'ar', 'fr'].forEach(function (l) {
+        var x;
+        if (b.added) {
+          x = { name: (b.name || {})[l] || '', title: (b.title || {})[l] || '', desc: (b.desc || {})[l] || '', h1: (b.h1 || {})[l] || '',
+                body: (b.body || {})[l] || '', faq: (b.faq || {})[l] || [], controls: (b.controls || {})[l] || '' };
+          if (x.body && x.body.indexOf('<') < 0) x.body = x.body.split(/\n\n+/).map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('');
+        } else {
+          var r0 = b[l] || {};
+          x = { name: (e.name || {})[l] || (l === 'ar' ? ix.ar : ix.name) || '', title: (e.title || {})[l] || untag(r0.TITLE), desc: (e.desc || {})[l] || attr(r0.DESC, 'content'),
+                h1: (e.h1 || {})[l] || untag(r0.H1), body: (e.body || {})[l] || fixPaths(r0.PROSE || ''), faq: (e.faq || {})[l] || r0.FAQ || [],
+                controls: (e.controls || {})[l] || untag(r0.CTRL) };
+        }
+        S.lang[l] = x;
+      });
+      S.cat = (b.added ? b.cat : e.cat) || ix.cat || 'arcade';
+      S.icon = (b.added ? b.icon : (e.icon_set && e.icon)) || '';
+      S.cover = (b.added ? b.cover : e.cover) || '';
+      S.shownLogo = S.icon || ix.logo || '';
+      S.embed = b.embed || ''; S.w = b.w || 800; S.h = b.h || 600;
+      $('etitle').textContent = 'تعديل: ' + (S.lang.ar.name || S.lang.en.name || slug);
+      $('slug').disabled = true; $('newonly').hidden = !b.added;
+      $('view').hidden = false; $('view').href = '/' + PRE[LANG] + 'game/' + slug + '/';
+      fillForm(); show('edit');
+    }).catch(function (er) { msg('status', 'err', esc(er.message)); });
+  }
+  // pictures in old articles are written relative to the page (../../assets/...): the editor and the site want /assets/...
+  function fixPaths(h) { return h.replace(/(src|href)="(?:\.\.\/)+/g, '$1="/').replace(/ data-src="([^"]+)"/g, ' src="$1"'); }
+
+  function fillForm() {
+    $('slug').value = S.slug; $('cat').value = S.cat; $('embed').value = S.embed || ''; $('w').value = S.w || 800; $('h').value = S.h || 600;
+    $('logoimg').src = S.files.logo ? S.files.logo.url : (S.shownLogo || S.icon || 'data:,');
+    $('coverimg').src = S.files.cover ? S.files.cover.url : (S.cover || 'data:,');
+    ['about', 'notes', 'kw'].forEach(function (k) { $(k).value = ''; }); $('ctrlin').value = '';
+    msg('smsg', '', ''); msg('aimsg', '', '');
+    drawTags(); setLang(LANG);
+  }
+  function grab() {   // what is on screen into S, for the open language
+    if (!S) return;
+    var x = L(LANG);
+    x.name = $('f-name').value.trim(); x.h1 = $('f-h1').value.trim(); x.title = $('f-title').value.trim(); x.desc = $('f-desc').value.trim();
+    x.body = $('ed').innerHTML.trim(); x.controls = $('f-ctrl').value.trim();
+    x.faq = [].map.call($('faq').querySelectorAll('.q'), function (q) { return { q: q.querySelector('.qq').value.trim(), a: q.querySelector('.qa').value.trim() }; }).filter(function (f) { return f.q || f.a; });
+    S.slug = $('slug').value.trim().toLowerCase(); S.cat = $('cat').value; S.embed = $('embed').value.trim(); S.w = +$('w').value || 800; S.h = +$('h').value || 600;
+  }
+  function setLang(l) {
+    LANG = l;
+    [].forEach.call($('lt').children, function (b) { b.classList.toggle('on', b.dataset.l === l); });
+    var x = L(l), dir = l === 'ar' ? 'rtl' : 'ltr';
+    $('f-name').value = x.name || ''; $('f-h1').value = x.h1 || ''; $('f-title').value = x.title || ''; $('f-desc').value = x.desc || '';
+    $('ed').innerHTML = x.body || ''; $('f-ctrl').value = x.controls || '';
+    ['f-name', 'f-h1', 'f-title', 'f-desc', 'f-ctrl'].forEach(function (k) { $(k).dir = dir; });
+    $('ed').dir = dir; $('serp').dir = dir;
+    drawFaq(x.faq || []); counts();
+    if (S.kind !== 'new') $('view').href = '/' + PRE[l] + 'game/' + S.slug + '/';
+  }
+  $('lt').onclick = function (e) { var l = e.target.dataset.l; if (l && S) { grab(); setLang(l); } };
+
+  function counts() {
+    var t = $('f-title').value, d = $('f-desc').value;
+    $('c-title').textContent = t.length + ' حرف (الأحسن 50-62)'; $('c-title').className = 'cnt' + (t.length && (t.length < 40 || t.length > 65) ? ' badc' : '');
+    $('c-desc').textContent = d.length + ' حرف (الأحسن 140-158)'; $('c-desc').className = 'cnt' + (d.length && (d.length < 110 || d.length > 165) ? ' badc' : '');
+    var s = $('serp');
+    s.querySelector('.u').textContent = 'boxgames.online › ' + PRE[LANG] + 'game › ' + ($('slug').value || 'slug');
+    s.querySelector('.t').textContent = t || $('f-name').value || 'عنوان الصفحة';
+    s.querySelector('.d').textContent = d || 'وصف الصفحة في جوجل…';
+  }
+  ['f-title', 'f-desc', 'f-name', 'slug'].forEach(function (k) { $(k).addEventListener('input', counts); });
+  $('slug').addEventListener('input', function () {
+    var v = this.value.toLowerCase(); var ok = /^[a-z0-9][a-z0-9-]{1,79}$/.test(v);
+    $('slugh').textContent = !v ? '' : !ok ? 'حروف إنجليزي صغيرة وأرقام وشرطة بس' : INDEX.some(function (g) { return g.slug === v; }) ? 'العنوان ده موجود لعبة بيه' : 'boxgames.online/game/' + v + '/';
   });
 
-  $('ai').addEventListener('click', function () {
+  // ---------------------------------------------------------------- FAQ
+  function drawFaq(list) {
+    $('faq').innerHTML = '';
+    (list.length ? list : []).forEach(addQ);
+  }
+  function addQ(f) {
+    var d = document.createElement('div'); d.className = 'q';
+    d.innerHTML = '<div><input class="qq" placeholder="السؤال"><textarea class="qa" placeholder="الإجابة"></textarea></div><button class="sm" title="حذف">✕</button>';
+    d.querySelector('.qq').value = (f && f.q) || ''; d.querySelector('.qa').value = (f && f.a) || '';
+    d.querySelector('.qq').dir = d.querySelector('.qa').dir = LANG === 'ar' ? 'rtl' : 'ltr';
+    d.querySelector('button').onclick = function () { d.remove(); };
+    $('faq').appendChild(d);
+  }
+  $('faqadd').onclick = function () { addQ(null); };
+
+  // ---------------------------------------------------------------- the text editor
+  $('tb').onmousedown = function (e) { e.preventDefault(); };   // keep the place in the text when a button is pressed
+  $('tb').onclick = function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    var c = b.dataset.c; $('ed').focus();
+    if (c === 'h2' || c === 'h3' || c === 'p') document.execCommand('formatBlock', false, c);
+    else if (c === 'bold' || c === 'italic') document.execCommand(c);
+    else if (c === 'ul') document.execCommand('insertUnorderedList');
+    else if (c === 'ol') document.execCommand('insertOrderedList');
+    else if (c === 'clear') { document.execCommand('removeFormat'); document.execCommand('formatBlock', false, 'p'); }
+    else if (c === 'link') { var u = prompt('اللينك (https://… أو /game/…)'); if (u && /^(https?:\/\/|\/)/.test(u)) document.execCommand('createLink', false, u); }
+    else if (c === 'img') { saveSel(); $('imgin').click(); }
+  };
+  var SEL = null;
+  function saveSel() { var s = window.getSelection(); SEL = s.rangeCount ? s.getRangeAt(0).cloneRange() : null; }
+  $('imgin').onchange = function () {
+    var f = this.files[0]; this.value = ''; if (!f) return;
+    shrink(f, 1000, null).then(function (url) {
+      var alt = prompt('وصف الصورة (مهم لجوجل)') || '';
+      var fig = '<figure><img src="' + url + '" alt="' + esc(alt) + '">' + (alt ? '<figcaption>' + esc(alt) + '</figcaption>' : '') + '</figure><p><br></p>';
+      $('ed').focus();
+      if (SEL) { var s = window.getSelection(); s.removeAllRanges(); s.addRange(SEL); }
+      document.execCommand('insertHTML', false, fig);
+    });
+  };
+  // pasted text comes in plain, so other sites' styles never reach the page
+  $('ed').addEventListener('paste', function (e) {
+    var t = (e.clipboardData || window.clipboardData).getData('text/plain'); if (!t) return;
+    e.preventDefault();
+    document.execCommand('insertHTML', false, t.split(/\n\s*\n/).map(function (p) { return '<p>' + esc(p).replace(/\n/g, '<br>') + '</p>'; }).join(''));
+  });
+
+  // ---------------------------------------------------------------- pictures: made small in the browser before they are sent
+  function shrink(file, max, square) {
+    return new Promise(function (ok, bad) {
+      var img = new Image();
+      img.onload = function () {
+        var w = img.naturalWidth, h = img.naturalHeight, sx = 0, sy = 0, sw = w, sh = h;
+        if (square) { var s = Math.min(w, h); sx = (w - s) / 2; sy = (h - s) / 2; sw = sh = s; w = h = Math.min(s, square); }
+        else { var k = Math.min(1, max / Math.max(w, h)); w = Math.round(w * k); h = Math.round(h * k); }
+        var c = document.createElement('canvas'); c.width = w; c.height = h;
+        c.getContext('2d').drawImage(img, sx, sy, sw, sh, 0, 0, w, h);
+        ok(c.toDataURL('image/webp', 0.86));
+        URL.revokeObjectURL(img.src);
+      };
+      img.onerror = function () { bad(new Error('الصورة مش بتفتح')); };
+      img.src = URL.createObjectURL(file);
+    });
+  }
+  $('logo').onchange = function () {
+    var f = this.files[0]; this.value = ''; if (!f) return;
+    shrink(f, 512, 512).then(function (url) { S.files.logo = { url: url }; $('logoimg').src = url; });
+  };
+  $('cover').onchange = function () {
+    var f = this.files[0]; this.value = ''; if (!f) return;
+    shrink(f, 1280, null).then(function (url) { S.files.cover = { url: url }; $('coverimg').src = url; });
+  };
+
+  // ---------------------------------------------------------------- AI
+  $('aiw').onclick = function () {
     grab();
-    var name = data.en.name || data.ar.name || data.fr.name || $('slug').value.replace(/-/g, ' ');
-    if (!name) { say($('aimsg'), 'اكتب اسم اللعبة الأول.', 'err'); return; }
-    var b = this; b.disabled = true; say($('aimsg'), 'بيكتب... (حوالي ٢٠ ثانية)');
-    api('describe', { name: name, cat: $('cat').value, about: $('about').value, notes: $('notes').value, controls: data.en.controls || data.ar.controls || '' })
-      .then(function (j) {
-        LANGS.forEach(function (l) {
-          ['title', 'desc', 'body', 'controls'].forEach(function (f) { if (j[f] && j[f][l]) data[l][f] = j[f][l]; });
-          if (!data[l].name) data[l].name = name;
+    var name = S.lang.en.name || S.lang.ar.name || S.slug;
+    if (!name) return msg('aimsg', 'err', 'اكتب اسم اللعبة الأول (في أي لغة).');
+    this.disabled = true; msg('aimsg', 'info', 'بيكتب… ده بياخد من 20 لـ 60 ثانية.');
+    var btn = this;
+    api('write', { name: name, cat: S.cat, about: $('about').value, notes: $('notes').value, controls: $('ctrlin').value, keyword: $('kw').value })
+      .then(function (r) {
+        ['en', 'ar', 'fr'].forEach(function (l) {
+          var x = L(l);
+          ['name', 'title', 'desc', 'h1', 'body', 'controls'].forEach(function (k) { if (r[k] && r[k][l]) x[k] = r[k][l]; });
+          if (r.faq && r.faq[l]) x.faq = r.faq[l];
         });
-        show(); say($('aimsg'), 'المسودة جاهزة. راجع التلت لغات وعدّل اللي محتاج.', 'ok');
-      }).catch(function (e) { say($('aimsg'), 'حصلت مشكلة: ' + e.message, 'err'); })
-      .then(function () { b.disabled = false; });
-  });
-
-  $('save').addEventListener('click', function () {
+        if (!S.slug && S.kind === 'new') { S.slug = (S.lang.en.name || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); $('slug').value = S.slug; }
+        setLang(LANG); msg('aimsg', 'ok', 'اتكتب. راجع كل لغة وعدّل اللي محتاج قبل الحفظ.');
+      }).catch(function (e) { msg('aimsg', 'err', esc(e.message)); }).then(function () { btn.disabled = false; });
+  };
+  $('ait').onclick = function () {
     grab();
-    // every missing field is marked before anything is sent, not after
+    var src = L(LANG); if (!src.body && !src.title) return msg('aimsg', 'err', 'اللغة المفتوحة فاضية.');
+    var btn = this; btn.disabled = true; msg('aimsg', 'info', 'بيترجم…');
+    api('translate', { from: LANG, src: { name: src.name, title: src.title, desc: src.desc, h1: src.h1, body: src.body.replace(/src="data:[^"]+"/g, 'src="IMG"'), faq: src.faq, controls: src.controls } })
+      .then(function (r) {
+        ['en', 'ar', 'fr'].forEach(function (l) {
+          if (l === LANG || !r[l]) return;
+          var x = L(l), y = r[l];
+          ['name', 'title', 'desc', 'h1', 'controls'].forEach(function (k) { if (y[k]) x[k] = y[k]; });
+          if (y.faq) x.faq = y.faq;
+          if (y.body) { var imgs = (src.body.match(/src="[^"]+"/g) || []), i = 0; x.body = y.body.replace(/src="IMG"|src="[^"]*"/g, function (m) { return imgs[i++] || m; }); }
+        });
+        msg('aimsg', 'ok', 'اتترجم للغتين التانيين.');
+      }).catch(function (e) { msg('aimsg', 'err', esc(e.message)); }).then(function () { btn.disabled = false; });
+  };
+
+  // ---------------------------------------------------------------- save
+  $('save').onclick = function () {
+    grab();
+    var slug = S.slug, files = [], stamp = Date.now().toString(36);
+    if (!/^[a-z0-9][a-z0-9-]{1,79}$/.test(slug)) return msg('smsg', 'err', 'عنوان الصفحة في اللينك غلط.');
+    if (S.kind === 'new' && INDEX.some(function (g) { return g.slug === slug; })) return msg('smsg', 'err', 'فيه لعبة بنفس العنوان.');
     var missing = [];
-    document.querySelectorAll('.bad').forEach(function (x) { x.classList.remove('bad'); });
-    function need(el, msg) { if (!el) return; el.classList.add('bad'); missing.push(msg); }
-    var slug = slugify($('slug').value);
-    if (!slug) need($('slug'), 'عنوان الصفحة');
-    if (!/^https:\/\//.test($('embed').value)) need($('embed'), 'لينك اللعبة (لازم يبدأ بـ https://)');
-    if (!icon) need($('logo'), 'لوجو اللعبة');
-    if (!data.en.name) need($('app'), 'الاسم بالإنجليزي (تبويب English)');
-    LANGS.forEach(function (l) {
-      if (!(data[l].title || '').trim()) missing.push('العنوان — ' + l);
-      if (!(data[l].desc || '').trim()) missing.push('الوصف — ' + l);
-      if (!(data[l].body || '').trim()) missing.push('المقال — ' + l);
+    ['ar', 'en', 'fr'].forEach(function (l) { var x = L(l); if (!x.title || !x.desc || !x.body) missing.push({ ar: 'العربي', en: 'الإنجليزي', fr: 'الفرنساوي' }[l]); });
+    if (missing.length && !confirm('ناقص عنوان أو وصف أو موضوع في: ' + missing.join('، ') + '. تحفظ برضه؟')) return;
+    // pictures in the articles: each new one gets its own file and a new name
+    var n = 0;
+    ['en', 'ar', 'fr'].forEach(function (l) {
+      L(l).body = L(l).body.replace(/src="(data:image\/[a-z]+;base64,([^"]+))"/g, function (m, url, data) {
+        var path = 'assets/content/' + slug + '/' + stamp + '-' + (++n) + '.webp';
+        files.push({ path: path, data: data });
+        return 'src="/' + path + '"';
+      });
     });
-    var rows = function (l, f) {
-      return String(data[l][f] || '').split('\n').map(function (x) { return x.split('|').map(function (y) { return y.trim(); }); })
-        .filter(function (p) { return p[0]; });
-    };
-    var faq = {}, facts = {}, images = {}, credit = {};
-    LANGS.forEach(function (l) {
-      faq[l] = rows(l, 'faq').filter(function (p) { return p[1]; }).map(function (p) { return { q: p[0], a: p[1] }; });
-      facts[l] = rows(l, 'facts').filter(function (p) { return p[1]; }).map(function (p) { return { label: p[0], value: p[1] }; });
-      images[l] = rows(l, 'images').filter(function (p) { return /^(https?:\/\/|\/)/.test(p[0]); })
-        .map(function (p) { return { path: p[0], alt: p[1] || '', caption: p[1] || '', credit: p[2] || '' }; });
-      credit[l] = (data[l].credit || '').trim();
-      if (!faq[l].length) missing.push('الأسئلة الشائعة — ' + l);
-      if (!images[l].length) missing.push('الصور — ' + l);
-    });
-    var cover = $('cover').value.trim(), share = $('share').value.trim();
-    if (!cover) need($('cover'), 'الغلاف');
-    [['cover', cover], ['share', share]].forEach(function (p) {
-      if (p[1] && !/^(https?:\/\/|\/)/.test(p[1])) missing.push((p[0] === 'cover' ? 'الغلاف' : 'صورة المشاركة') + ' لازم تكون رابط يبدأ بـ https:// أو /');
-    });
-    if (missing.length) {
-      say($('smsg'), 'ناقص قبل الحفظ (' + missing.length + '): ' + missing.slice(0, 12).join(' · ') + (missing.length > 12 ? ' …' : ''), 'err');
-      return;
+    var icon = S.icon, cover = S.cover;
+    if (S.files.logo) { icon = '/assets/icons/added/' + slug + '-' + stamp + '.webp'; files.push({ path: icon.slice(1), data: S.files.logo.url.split(',')[1] }); }
+    if (S.files.cover) { cover = '/assets/content/' + slug + '/cover-' + stamp + '.webp'; files.push({ path: cover.slice(1), data: S.files.cover.url.split(',')[1] }); }
+    var per = function (k) { var o = {}; ['en', 'ar', 'fr'].forEach(function (l) { o[l] = L(l)[k]; }); return o; };
+    var rec = { cat: S.cat, tags: S.tags, name: per('name'), title: per('title'), desc: per('desc'), h1: per('h1'), body: per('body'), faq: per('faq'), controls: per('controls') };
+    var kind = S.kind === 'edit' ? 'edit' : 'added';
+    if (kind === 'added') {
+      if (!/^https:\/\//.test(S.embed)) return msg('smsg', 'err', 'حط لينك اللعبة (https://…).');
+      if (!icon) return msg('smsg', 'err', 'ارفع أيقونة اللعبة.');
+      rec = Object.assign({}, S.base || {}, rec, { embed: S.embed, w: S.w, h: S.h, icon: icon, cover: cover || '' });
+    } else {
+      if (S.files.logo) { rec.icon = icon; rec.icon_set = true; } else if (S.icon) { rec.icon = S.icon; rec.icon_set = true; }
+      if (cover) rec.cover = cover;
     }
-    var pick = function (f) { var o = {}; LANGS.forEach(function (l) { o[l] = data[l][f] || ''; }); return o; };
-    var game = { slug: slug, cat: $('cat').value, embed: $('embed').value.trim(), w: +$('w').value || 800, h: +$('h').value || 600,
-      name: pick('name'), title: pick('title'), desc: pick('desc'), body: pick('body'), controls: pick('controls'),
-      faq: faq, facts: facts, images: images, credit: credit, cover: cover, share: share || cover };
-    var b = this; b.disabled = true; say($('smsg'), 'بيحفظ...');
-    api('save', { game: game, icon: icon }).then(function (j) {
-      say($('smsg'), 'اتحفظت ✓ على فرع ' + (j.branch || '') + ' — الصفحة هتظهر خلال ٣–٥ دقايق على /game/' + j.slug + '/ (مش فوري)', 'ok');
-    }).catch(function (e) { say($('smsg'), 'ماتحفظتش: ' + e.message, 'err'); }).then(function () { b.disabled = false; });
-  });
+    var btn = $('save'); btn.disabled = true; msg('smsg', 'info', 'بيحفظ…');
+    api('save', { slug: slug, kind: kind, record: rec, files: files }).then(function (r) {
+      S.files = {}; S.icon = icon; S.cover = cover; if (S.kind === 'new') { S.kind = 'added'; S.base = rec; $('slug').disabled = true; }
+      setLang(LANG);
+      $('view').hidden = false; $('view').href = '/' + PRE[LANG] + 'game/' + slug + '/';
+      msg('smsg', 'ok', 'اتحفظ ✔ الموقع بيتبني دلوقتي وهيتحدث خلال 3-5 دقايق. اللينك: <a target="_blank" href="/' + PRE[LANG] + 'game/' + esc(slug) + '/">boxgames.online/' + PRE[LANG] + 'game/' + esc(slug) + '/</a>');
+    }).catch(function (e) { msg('smsg', 'err', esc(e.message)); }).then(function () { btn.disabled = false; });
+  };
+
+  // ---------------------------------------------------------------- ads
+  var ADS = null;
+  function loadAds() {
+    msg('amsg', 'info', 'بيحمّل…');
+    api('ads').then(function (r) {
+      ADS = r.slots || {}; msg('amsg', '', '');
+      $('slots').innerHTML = Object.keys(PLACES).map(function (k) {
+        var s = ADS[k] || { on: k !== 'article', mode: 'playgama', code: '' };
+        return '<div class="slot" data-k="' + k + '"><div class="h"><b>' + PLACES[k] + '</b>' +
+          '<span><label style="display:inline;margin:0"><input type="checkbox" class="on" style="width:auto"' + (s.on !== false && !(k === 'article' && !ADS[k]) ? ' checked' : '') + '> شغال</label> ' +
+          '<select class="mode" style="width:auto"><option value="playgama"' + (s.mode !== 'code' ? ' selected' : '') + '>Playgama</option><option value="code"' + (s.mode === 'code' ? ' selected' : '') + '>كود</option></select></span></div>' +
+          '<textarea class="code" placeholder="الزق كود الإعلان هنا" ' + (s.mode === 'code' ? '' : 'hidden') + '>' + esc(s.code || '') + '</textarea></div>';
+      }).join('');
+    }).catch(function (e) { msg('amsg', 'err', esc(e.message)); });
+  }
+  $('slots').onchange = function (e) { if (e.target.classList.contains('mode')) e.target.closest('.slot').querySelector('.code').hidden = e.target.value !== 'code'; };
+  $('adsave').onclick = function () {
+    var slots = {};
+    [].forEach.call($('slots').querySelectorAll('.slot'), function (d) {
+      slots[d.dataset.k] = { on: d.querySelector('.on').checked, mode: d.querySelector('.mode').value, code: d.querySelector('.code').value };
+    });
+    var btn = this; btn.disabled = true; msg('amsg', 'info', 'بيحفظ…');
+    api('ads', { slots: slots }).then(function () { msg('amsg', 'ok', 'اتحفظ ✔ الموقع هيتحدث خلال 3-5 دقايق.'); })
+      .catch(function (e) { msg('amsg', 'err', esc(e.message)); }).then(function () { btn.disabled = false; });
+  };
 })();
 </script>
 </body>
