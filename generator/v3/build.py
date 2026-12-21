@@ -223,7 +223,7 @@ def _assets():
     return set('/' + x.strip() for x in open(_AL, encoding='utf-8')) if _AL.exists() else set()
 ASSETS = _assets()
 # pictures the build made a moment ago (admin-page cards, uploads) are on disk but not yet in git's list
-for _d in ('assets/thumbs/a', 'assets/thumbs/v3', 'assets/thumbs/v4', 'assets/icons/added', 'assets/content'):
+for _d in ('assets/thumbs/a', 'assets/thumbs/v3', 'assets/thumbs/v4', 'assets/thumbs/v5', 'assets/icons/added', 'assets/content'):
     if (SRC / _d).is_dir():
         ASSETS |= set('/' + str(p.relative_to(SRC)) for p in (SRC / _d).rglob('*') if p.is_file())
 
@@ -649,6 +649,33 @@ def gname(l, g):
 
 
 def thumb(g):
+    """the game's card: the picture below, in the Box Games style (22 Dec 2026, generator/v3/brand/card.py);
+    the branded copy's name carries a hash of the picture it was made from, so a new picture gets a new card"""
+    base = _thumb_base(g)
+    if not base.startswith('/assets/'):
+        return base
+    out = f'/assets/thumbs/v5/{g["slug"]}-{hashlib.md5(base.encode()).hexdigest()[:8]}.webp'
+    if out in ASSETS:
+        return out
+    if (SRC / base.lstrip('/')).exists():
+        try:
+            import importlib.util
+            global _BRAND
+            if _BRAND is None:
+                spec = importlib.util.spec_from_file_location('brand_card', HERE / 'brand' / 'card.py')
+                _BRAND = importlib.util.module_from_spec(spec); spec.loader.exec_module(_BRAND)
+            _BRAND.make(SRC / base.lstrip('/'), SRC / out.lstrip('/'))
+            ASSETS.add(out)
+            return out
+        except Exception as e:
+            print('brand card failed', g['slug'], e)
+    return base
+
+
+_BRAND = None
+
+
+def _thumb_base(g):
     if g['slug'] in AHASH and f'/assets/thumbs/a/{g["slug"]}-{AHASH[g["slug"]]}.webp' in ASSETS:
         return f'/assets/thumbs/a/{g["slug"]}-{AHASH[g["slug"]]}.webp'
     t4 = f'/assets/thumbs/v4/{g["slug"]}.webp'   # 21 Dec: the last logo-on-blur cards redone to fill the whole card like the rest
