@@ -614,7 +614,7 @@ def card(l, g, lazy=True):
     name = gname(l, g)
     return (f'<a class="cd" href="{href(l, "game/" + g["slug"] + "/")}" title="{esc(name)}">'
             f'<span class="cd-im">{"<i class=" + chr(34) + "kb" + chr(34) + " title=" + chr(34) + esc(t(l, "pc_only")) + chr(34) + ">⌨</i>" if g["slug"] in PC else ""}<img src="{A(thumb(g))}" alt="{esc(name)}" width="480" height="360"{(" loading=" + chr(34) + "lazy" + chr(34)) if lazy else ""} decoding="async"></span>'
-            f'<span class="cd-t">{esc(name)}</span></a>')
+            f'<span class="cd-t" dir="auto">{esc(name)}</span></a>')
 
 
 def row(l, title, gs, more=None, icon=None, lazy=True):
@@ -766,12 +766,12 @@ def page_game(l, g, by_cat, games):
                 f'<span class="st-pc-b"><button type="button" class="abtn abtn-p" id="pcs">{esc(t(l, "send_pc"))}</button>'
                 f'<button type="button" class="abtn" id="pcp">{esc(t(l, "play_anyway"))}</button></span></div>' if g['slug'] in PC else '')
              + f'<div class="st-load" id="ld" hidden><span class="ld-brand"><img src="/assets/mark.v3.svg" alt="" width="52" height="52"><b>Box <span>Games</span></b></span>'
-             f'<span class="ld-bar"><i id="ldb"></i></span><span class="ld-name">{esc(name)}</span></div>'
+             f'<span class="ld-bar"><i id="ldb"></i></span><span class="ld-name" dir="auto">{esc(name)}</span></div>'
              f'<div class="fs-ad">{ad("fs", "ad-fsc")}</div><button class="sb-show" id="sb" type="button" aria-label="{esc(t(l, "hide_bar"))}">▲</button>'
              f'<div class="st-side st-side-l">{"".join(card(l, x) for x in rel[:8])}</div>'
              f'<div class="st-side st-side-r">{"".join(card(l, x) for x in rel[8:16])}</div>'
              f'<i class="st-edge" id="sedge" aria-hidden="true"></i><button class="st-x" id="fsx" type="button" aria-label="{esc(t(l, "exit_full"))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg><b>Box Games</b></button></div>'
-             f'<div class="st-bar"><div class="st-name"><img src="{A(logo(g))}" alt="" width="40" height="40"><div><p class="st-title">{esc(name)}</p>'
+             f'<div class="st-bar"><div class="st-name"><img src="{A(logo(g))}" alt="" width="40" height="40"><div><p class="st-title" dir="auto">{esc(name)}</p>'
              f'<a class="chip" href="{href(l, f"category/{c}/")}">{esc(CATDATA[c][l]["name"])}</a></div></div>'
              f'<div class="st-act"><span class="rt" id="rt" data-g="{g["slug"]}">'
              f'<button class="abtn rt-b" data-v="1" type="button" aria-label="{esc(t(l, "like"))}"><svg viewBox="0 0 24 24"><path d="M7 10v10H4V10zm3 10h7.2a2 2 0 0 0 2-1.6l1.2-6A2 2 0 0 0 18.4 10H14l.8-4a1.8 1.8 0 0 0-3.3-1.3L10 9z"/></svg><b class="rt-n"></b></button>'
