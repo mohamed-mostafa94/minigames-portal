@@ -1,0 +1,98 @@
+{
+ "cat": "strategy",
+ "tags": [],
+ "name": {
+  "en": "Steal an Egg!",
+  "ar": "Steal an Egg!",
+  "fr": "Steal an Egg!"
+ },
+ "title": {
+  "en": "Steal an Egg! Play the 3D Egg Stealing Game Free",
+  "ar": "Steal an Egg! لعبة سرقة البيض ثلاثية الأبعاد مجانا",
+  "fr": "Steal an Egg! le jeu 3D de vol d'œufs gratuit"
+ },
+ "desc": {
+  "en": "Steal an Egg! is a free 3D browser game: sneak past sleeping animals, grab eggs from their nests and run before the timer ends.",
+  "ar": "Steal an Egg! لعبة مجانية في المتصفح: اتسلل جانب الحيوانات النايمة، خد البيضة من العش واجري قبل ما عدّاد الوقت يخلص، من غير تحميل ومن غير حساب.",
+  "fr": "Steal an Egg! est un jeu 3D gratuit dans le navigateur : approchez-vous des animaux endormis, volez un œuf et fuyez avant la fin du chrono."
+ },
+ "h1": {
+  "en": "Steal an Egg!",
+  "ar": "Steal an Egg!",
+  "fr": "Steal an Egg!"
+ },
+ "body": {
+  "en": "<p>Steal an Egg! is a 3D browser game about something that sounds simple and turns out to be tense: walk up to a nest, take an egg, and get away before the animal watching over it wakes up. It opens straight in the page on a computer or a phone, with nothing to install and no account to create.</p>\n<h2>What you actually do in Steal an Egg!</h2>\n<p>The loop is short and easy to read. You pick a nest, creep toward it, lift an egg, and then run. The animals around the nests are not decoration: come in too close and the quiet part of the game is over. Between one nest and the next you are crossing open 3D ground, following a trail of arrows toward the next area, picking up coins that appear along the way, and watching a countdown that keeps the pace up.</p>\n<p>The build I played starts in a Forest zone, with nests on and beside the path, and a gate further along that leads into a Jungle area. The gate shows a recommended speed, which tells you the game expects you to arrive with something left rather than crawl in at the last second.</p>\n<h2>Controls in Steal an Egg!</h2>\n<ul>\n<li>WASD or the arrow keys to move.</li>\n<li>Hold the right mouse button and move the mouse to rotate the camera.</li>\n<li>E to interact with the animals.</li>\n<li>Space to jump.</li>\n<li>On a phone, a joystick on the left of the screen moves the character.</li>\n</ul>\n<p>The camera is the part worth learning first. Movement is relative to where you are looking, so a quick turn with the mouse changes which way forward means. Ten seconds of turning the camera in an empty patch of grass saves a lot of bumping into walls later.</p>\n<h2>What I saw when I played it</h2>\n<p>I played a real session in the browser instead of judging the game from a trailer. I joined, closed the ad that plays before the game loads, and landed in the lobby. From there I walked forward through the Forest, passed nests with eggs sitting in them, saw the Jungle gate ahead, and checked the counters along the edges of the screen.</p>\n<figure><img src=\"/assets/content/steal-an-egg/mxxgcv13-1.webp\" alt=\"Steal an Egg gameplay screenshot: the character on the arrow trail beside a guarded nest, with the coin counter and timer on screen.\"><figcaption>The Forest zone in Steal an Egg!, with a nest and its eggs on the left and the timer running.</figcaption></figure><p><br></p><p>That screenshot is from the session: the character standing on the arrow trail, a nest with eggs to the left guarded by a dark animal, the coin counter reading 250, and the egg timer counting down from about four minutes. It is the game running, not a poster.</p>\n<h2>The screen, button by button</h2>\n<p>Five buttons sit along the left edge: INDEX, REWARDS, SKINS, EGGS and ANIMALS. Going by the labels and the way the game presents them, the first is the list of what you have collected, REWARDS is where the game keeps its rewards, SKINS changes how your character looks, and EGGS and ANIMALS are the two collections the whole game is built around. The coin counter sits under them, and the timer sits in the bottom right corner.</p>\n<h3>Forest, then Jungle</h3>\n<p>The Forest is the opening stretch: green ground, a wall on each side, trees, and nests close enough to the path that you can see what you are being asked to do without a tutorial. The Jungle gate at the end of it is the clearest sign of progression, and the nests get further from the path as you go, which is where the sneaking starts to matter more than the running.</p>\n<h3>Why the timer changes how you play</h3>\n<p>With a countdown on screen you stop wandering. You pick a nest, commit to it, and move on. That single pressure is what turns a very simple set of actions into something you want to try one more time, and it is the reason a run fits into a few minutes rather than an afternoon.</p>\n<h2>Tips that made my runs better</h2>\n<ul>\n<li>Learn the camera before you learn the map. Movement follows your view, so a steady camera is steadier movement.</li>\n<li>Approach a nest from the side away from the animal's head. You get closer before anything notices.</li>\n<li>Do not stop to fight. The game rewards leaving with the egg, not standing your ground.</li>\n<li>Use the arrows on the ground. They are the fastest way to learn where the next area is.</li>\n<li>Watch the timer, not the coins. Coins are a bonus; running out of time is not.</li>\n</ul>\n<h2>Is Steal an Egg! worth a quick break?</h2>\n<p>Yes, if you want something you can start in one click and stop in five minutes. The art is bright and low-poly, the controls are standard for a 3D browser game, and the whole thing loads in the page. A mouse and a keyboard give you the better camera; the mobile build works, but turning with a touch joystick is slower when a nest is guarded.</p>\n<p>It is not a game with a story or a long campaign. It is a game about a nest, a sleeping animal and the two seconds where you decide whether to reach for the egg. That is a narrow idea, and it is executed cleanly enough to be worth the break.</p>",
+  "ar": "<p>Steal an Egg! لعبة ثلاثية الأبعاد بتشتغل جوه المتصفح، وفكرتها بسيطة في الكلام وصعبة في اللعب: تقرّب من العش، تاخد بيضة، وتجري قبل ما الحيوان اللي بيحرس العش يصحى. بتفتح على طول في الصفحة على الكمبيوتر أو الموبايل، من غير تحميل ومن غير حساب.</p>\n<h2>بتعمل إيه في Steal an Egg!</h2>\n<p>الدورة قصيرة وواضحة. تختار عش، تزحف ناحيته، تشيل بيضة، وبعدها تجري. الحيوانات اللي حوالين الأعشاش مش ديكور: لو قرّبت أكتر من اللازم، الجزء الهادي من اللعبة يخلص. وبين عش والتاني بتعدّي أرض مفتوحة، وبتتبع خط أسهم بيوديك للمنطقة اللي بعدها، وبتلمّ عملات بتظهر في السكة، وعينك على عدّاد وقت بينزل وبيخلّي الإيقاع أسرع.</p>\n<p>النسخة اللي لعبتها بتبدأ في منطقة Forest، والأعشاش على الطريق وجنبه، وفي الآخر بوابة بتوصلك لمنطقة Jungle. البوابة بتوريك سرعة مقترحة، ومعناها إن اللعبة مستنية منك توصل وإنت لسه معاك وقت، مش توصل في آخر لحظة.</p>\n<h2>التحكم في Steal an Egg!</h2>\n<ul>\n<li>الحروف WASD أو الأسهم للحركة.</li>\n<li>اضغط زرار الماوس اليمين باستمرار وحرّك الماوس عشان تلف الكاميرا.</li>\n<li>حرف E للتفاعل مع الحيوانات.</li>\n<li>المسافة للقفز.</li>\n<li>على الموبايل فيه عصا تحكم على شمال الشاشة بتحرّك الشخصية.</li>\n</ul>\n<p>الكاميرا هي أول حاجة تستاهل تتعلمها. الحركة بتتم بالنسبة لاتجاه نظرك، فأي لفة سريعة بالماوس بتغيّر معنى «قدام». عشر ثواني بتلف فيها الكاميرا في حتة فاضية في الأول بيوفر عليك خبط في الحيطة بعدين.</p>\n<h2>اللي شفته وأنا بلعبها</h2>\n<p>لعبت جلسة حقيقية جوه المتصفح، مش اتفرجت على إعلان للعبة. دخلت، قفلت الإعلان اللي بيظهر قبل التحميل، ووصلت للوبي. من هناك مشيت لقدام في منطقة Forest، عدّيت على أعشاش فيها بيض، شفت بوابة Jungle قصادي، وبصّيت على العدّادات على حواف الشاشة.</p>\n<figure><img src=\"/assets/content/steal-an-egg/mxxgcv13-2.webp\" alt=\"صورة من اللعب في Steal an Egg!: الشخصية على خط الأسهم جانب عش فيه بيض بيحرسه حيوان، والوقت بينزل.\"><figcaption>منطقة Forest في Steal an Egg!، وعلى الشمال عش فيه بيض، والوقت شغال.</figcaption></figure><p><br></p><p>الصورة دي من نفس الجلسة: الشخصية واقفة على خط الأسهم، وعلى الشمال عش فيه بيض بيحرسه حيوان غامق، وعدّاد العملات مكتوب عليه 250، وعدّاد البيض بينزل من حوالي أربع دقايق. دي اللعبة وهي شغالة، مش بوستر دعائي.</p>\n<h2>الشاشة، زرار زرار</h2>\n<p>فيه خمس أزرار على الحرف الشمال: INDEX وREWARDS وSKINS وEGGS وANIMALS. على حسب الأسماء وطريقة عرض اللعبة ليها، الأول قايمة اللي جمعته، والتاني مكان المكافآت، والتالت بيغيّر شكل الشخصية، والرابع والخامس هما المجموعتين اللي اللعبة كلها مبنية عليهم: البيض والحيوانات. عدّاد العملات تحتهم، والوقت في الركن اليمين تحت.</p>\n<h3>Forest وبعدها Jungle</h3>\n<p>منطقة Forest هي البداية: أرض خضرا، حيطة على كل ناحية، شجر، وأعشاش قريبة من الطريق بشكل يخليك تفهم المطلوب منك من غير شرح. بوابة Jungle في آخرها أوضح دليل إن فيه تقدّم، وكل ما تتقدّم الأعشاش بتبعد عن الطريق، وهنا بيبقى التسلل أهم من الجري.</p>\n<h3>الوقت بيغيّر طريقة لعبك إزاي</h3>\n<p>وجود عدّاد قدامك بيمنعك من اللف والدوران. بتختار عش، تلتزم بيه، وتكمّل. الضغط البسيط ده هو اللي بيحوّل شوية حركات سهلة لحاجة عايز تجربها كمان مرة، وهو السبب إن الجلسة بتاخد دقايق مش يوم كامل.</p>\n<h2>نصايح حسّنت لعبي</h2>\n<ul>\n<li>اتعلم الكاميرا قبل ما تتعلم الخريطة. الحركة ماشية ورا نظرك، فكاميرا ثابتة معناها حركة ثابتة.</li>\n<li>اقرّب من العش من الناحية البعيدة عن راس الحيوان. بتوصل أقرب قبل ما حد يحس بيك.</li>\n<li>متوقفش تقاتل. اللعبة بتكافئ اللي يمشي بالبيضة، مش اللي يثبت في مكانه.</li>\n<li>امشي على الأسهم اللي على الأرض. أسرع طريقة تعرف بيها المنطقة الجاية فين.</li>\n<li>بص على الوقت مش على العملات. العملات زيادة، لكن الوقت اللي يخلص مش زيادة.</li>\n</ul>\n<h3>الواجهة بالإنجليزي</h3>\n<p>واجهة اللعبة نفسها بالإنجليزي، وأسماء الأزرار ثابتة على الشاشة. مش محتاج تفهم كلام كتير عشان تلعب: الحركة والكاميرا هما كل حاجة، والقوايم اللي على الشمال بتفتحها لو حبيت تعرف إيه اللي جمعته.</p>\n<p>قبل ما اللعبة تحمّل بيظهر إعلان، تقفله وتكمّل عادي. وبعد ما تخلص جولة، تقفل التاب وخلاص: مفيش تحميل ولا تحديث ولا حساب بيتفتح تاني في وشك.</p>\n<h2>تستاهل استراحة قصيرة؟</h2>\n<p>أيوه، لو عايز حاجة تبدأها بضغطة وتقفلها في خمس دقايق. الرسم ملوّن وبسيط، والتحكم معتاد في ألعاب المتصفح ثلاثية الأبعاد، وكل حاجة بتتحمل جوه الصفحة. الماوس والكيبورد بيدّوك كاميرا أحسن؛ نسخة الموبايل شغالة، بس اللف بعصا اللمس أبطأ لما يكون فيه عش محروس.</p>\n<p>دي مش لعبة بقصة أو حملة طويلة. دي لعبة عن عش، وحيوان نايم، وتانيتين بتقرر فيهم توصل إيدك للبيضة ولا لأ. فكرة ضيقة، لكنها متعمولة بنضافة تخليها تستاهل الاستراحة.</p>",
+  "fr": "<p>Steal an Egg! est un jeu 3D dans le navigateur dont l'idée paraît simple et se révèle tendue : s'approcher d'un nid, prendre un œuf, et filer avant que l'animal qui le garde ne se réveille. Il s'ouvre directement dans la page, sur ordinateur comme sur téléphone, sans installation et sans compte à créer.</p>\n<h2>Ce qu'on fait vraiment dans Steal an Egg!</h2>\n<p>La boucle est courte et lisible. On choisit un nid, on avance doucement, on prend un œuf, puis on court. Les animaux autour des nids ne sont pas décoratifs : si on s'approche de trop près, la partie calme du jeu s'arrête là. Entre deux nids, on traverse un terrain 3D ouvert, on suit une piste de flèches vers la zone suivante, on ramasse les pièces qui apparaissent en chemin et on garde un œil sur un compte à rebours qui tient le rythme.</p>\n<p>La version que j'ai jouée commence dans une zone Forest, avec des nids sur le chemin et à côté, puis une porte plus loin qui mène à une zone Jungle. La porte affiche une vitesse conseillée : autrement dit, le jeu attend que vous arriviez avec de la marge, pas à la dernière seconde.</p>\n<h2>Les commandes de Steal an Egg!</h2>\n<ul>\n<li>WASD ou les flèches pour se déplacer.</li>\n<li>Maintenir le bouton droit de la souris et la déplacer pour tourner la caméra.</li>\n<li>La touche E pour interagir avec les animaux.</li>\n<li>Espace pour sauter.</li>\n<li>Sur téléphone, un joystick à gauche de l'écran déplace le personnage.</li>\n</ul>\n<p>La caméra est la première chose à apprendre. Le déplacement suit la direction du regard, donc un mouvement rapide de la souris change ce que veut dire « avancer ». Dix secondes à tourner la caméra sur une zone d'herbe vide évitent beaucoup de murs plus tard.</p>\n<h2>Ce que j'ai vu en jouant</h2>\n<p>J'ai joué une vraie session dans le navigateur plutôt que de juger le jeu sur une bande-annonce. J'ai rejoint la partie, fermé la publicité affichée avant le chargement, et je suis arrivé dans le hall. De là, j'ai avancé dans la zone Forest, croisé des nids avec des œufs, vu la porte Jungle devant moi et vérifié les compteurs sur les bords de l'écran.</p>\n<figure><img src=\"/assets/content/steal-an-egg/mxxgcv13-3.webp\" alt=\"Capture d'écran de Steal an Egg! : le personnage sur la piste de flèches à côté d'un nid gardé, avec le compteur de pièces et le chrono.\"><figcaption>La zone Forest dans Steal an Egg!, avec un nid et ses œufs à gauche et le chrono qui tourne.</figcaption></figure><p><br></p><p>Cette capture vient de cette session : le personnage sur la piste de flèches, un nid avec des œufs à gauche gardé par un animal sombre, le compteur de pièces à 250 et le chrono des œufs qui descend depuis environ quatre minutes. C'est le jeu qui tourne, pas une affiche.</p>\n<h2>L'écran, bouton par bouton</h2>\n<p>Cinq boutons occupent le bord gauche : INDEX, REWARDS, SKINS, EGGS et ANIMALS. D'après leurs noms et la façon dont le jeu les présente, le premier liste ce que vous avez récolté, le deuxième regroupe les récompenses, le troisième change l'apparence du personnage, et les deux derniers correspondent aux deux collections sur lesquelles tout le jeu repose : les œufs et les animaux. Le compteur de pièces est juste en dessous, et le chrono dans le coin en bas à droite.</p>\n<h3>Forest, puis Jungle</h3>\n<p>La zone Forest est le début : sol vert, un mur de chaque côté, des arbres, et des nids assez proches du chemin pour comprendre la demande sans tutoriel. La porte Jungle au bout est le signe de progression le plus clair, et les nids s'éloignent du chemin à mesure qu'on avance : c'est là que l'approche discrète compte plus que la course.</p>\n<h3>Pourquoi le chrono change la façon de jouer</h3>\n<p>Avec un compte à rebours à l'écran, on arrête de tourner en rond. On choisit un nid, on s'y tient, et on repart. Cette pression suffit à transformer une suite d'actions très simples en quelque chose qu'on veut retenter, et c'est pour cela qu'une partie tient en quelques minutes et pas en un après-midi.</p>\n<h2>Les astuces qui ont amélioré mes parties</h2>\n<ul>\n<li>Apprenez la caméra avant la carte. Le déplacement suit le regard, donc une caméra stable donne un déplacement stable.</li>\n<li>Approchez le nid du côté opposé à la tête de l'animal. Vous arrivez plus près avant d'être remarqué.</li>\n<li>Ne vous arrêtez pas pour combattre. Le jeu récompense celui qui repart avec l'œuf, pas celui qui tient sa position.</li>\n<li>Suivez les flèches au sol. C'est le moyen le plus rapide de savoir où se trouve la zone suivante.</li>\n<li>Regardez le chrono, pas les pièces. Les pièces sont un bonus ; le temps perdu n'en est pas un.</li>\n</ul>\n<h2>Steal an Egg! vaut-il une pause rapide ?</h2>\n<p>Oui, si vous cherchez un jeu qui démarre en un clic et s'arrête en cinq minutes. Le style est coloré et simple, les commandes sont classiques pour un jeu 3D dans le navigateur, et tout se charge dans la page. Une souris et un clavier donnent la meilleure caméra ; la version mobile fonctionne, mais tourner avec un joystick tactile est plus lent quand un nid est gardé.</p>\n<p>Ce n'est pas un jeu avec une histoire ou une longue campagne. C'est un jeu sur un nid, un animal endormi et les deux secondes où l'on décide de tendre la main vers l'œuf. L'idée est étroite, et elle est exécutée assez proprement pour valoir la pause.</p>"
+ },
+ "faq": {
+  "en": [
+   {
+    "q": "Is Steal an Egg! free to play?",
+    "a": "Yes. The game runs free in the browser on boxgames.online, with no download, no install and no account."
+   },
+   {
+    "q": "Can I play Steal an Egg! on a phone?",
+    "a": "Yes. The game is built for landscape screens and gives you a joystick on the left. A computer with a mouse still gives you the smoother camera."
+   },
+   {
+    "q": "What are the controls in Steal an Egg!?",
+    "a": "WASD or the arrow keys move, holding the right mouse button and moving the mouse turns the camera, E interacts with animals and Space jumps."
+   },
+   {
+    "q": "Do I need to install anything?",
+    "a": "No. Steal an Egg! loads inside the page, so you can start a run and close the tab when you are done."
+   }
+  ],
+  "ar": [
+   {
+    "q": "هل Steal an Egg! مجانية؟",
+    "a": "أيوه. اللعبة بتشتغل مجانا في المتصفح على boxgames.online، من غير تحميل ومن غير تسجيل حساب."
+   },
+   {
+    "q": "أقدر ألعبها على الموبايل؟",
+    "a": "أيوه. اللعبة معمولة لشاشة بالعرض وبتديك عصا تحكم على الشمال. الكمبيوتر بالماوس لسه بيدّيك كاميرا أسهل."
+   },
+   {
+    "q": "التحكم في Steal an Egg! إيه؟",
+    "a": "الحروف WASD أو الأسهم للحركة، وزرار الماوس اليمين مع تحريك الماوس بيلف الكاميرا، وحرف E للتفاعل مع الحيوانات، والمسافة للقفز."
+   },
+   {
+    "q": "محتاج أحمّل حاجة؟",
+    "a": "لأ. Steal an Egg! بتتحمل جوه الصفحة، فتقدر تبدأ جولة وتقفل التاب لما تخلص."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Steal an Egg! est-il gratuit ?",
+    "a": "Oui. Le jeu tourne gratuitement dans le navigateur sur boxgames.online, sans téléchargement et sans compte."
+   },
+   {
+    "q": "Peut-on jouer sur téléphone ?",
+    "a": "Oui. Le jeu est prévu pour un écran en mode paysage et propose un joystick à gauche. Un ordinateur avec souris reste plus confortable pour la caméra."
+   },
+   {
+    "q": "Quelles sont les commandes ?",
+    "a": "WASD ou les flèches pour bouger, le bouton droit de la souris pour tourner la caméra, E pour interagir et Espace pour sauter."
+   },
+   {
+    "q": "Faut-il installer quelque chose ?",
+    "a": "Non. Steal an Egg! se charge dans la page : vous lancez une partie et vous fermez l'onglet quand vous avez fini."
+   }
+  ]
+ },
+ "controls": {
+  "en": "WASD or arrows to move, hold the right mouse button and move the mouse to turn the camera, E to interact, Space to jump. On mobile use the joystick on the left.",
+  "ar": "الحروف WASD أو الأسهم للحركة، اضغط زرار الماوس اليمين وحرّك الماوس للفة الكاميرا، حرف E للتفاعل، والمسافة للقفز. على الموبايل فيه عصا تحكم على الشمال.",
+  "fr": "WASD ou les flèches pour se déplacer, maintenir le bouton droit de la souris et la déplacer pour tourner la caméra, E pour interagir, Espace pour sauter. Sur mobile, un joystick à gauche."
+ },
+ "embed": "https://playgama.com/export/game/steal-an-egg?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "w": 1280,
+ "h": 720,
+ "icon": "/assets/icons/added/steal-an-egg-mxxgcv13.webp",
+ "cover": "/assets/content/steal-an-egg/cover-mxxgcv13.webp",
+ "slug": "steal-an-egg",
+ "at": "2026-12-21T15:51:27.255Z",
+ "added": true
+}
