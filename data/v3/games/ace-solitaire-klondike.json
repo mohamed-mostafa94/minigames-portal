@@ -1,0 +1,103 @@
+{
+ "cat": "arcade",
+ "tags": [
+  "solitaire",
+  "cards",
+  "klondike",
+  "classic"
+ ],
+ "name": {
+  "ar": "Ace Solitaire: Klondike",
+  "en": "Ace Solitaire: Klondike",
+  "fr": "Ace Solitaire: Klondike"
+ },
+ "title": {
+  "ar": "لعبة سوليتير Ace Solitaire: Klondike أونلاين مجانًا",
+  "en": "Ace Solitaire: Klondike - Free Online Solitaire Game",
+  "fr": "Ace Solitaire : Klondike, solitaire gratuit en ligne"
+ },
+ "desc": {
+  "ar": "العب سوليتير Klondike أونلاين مجانًا في المتصفح من غير تحميل: توزيع ٧ أعمدة، أربع خانات أساس، تلميح وزر رجوع. ابدأ اللعب في ثانية.",
+  "en": "Play Klondike solitaire free online in your browser with no download: a seven-column deal, four foundations, hint and undo. Start playing in seconds.",
+  "fr": "Jouez au solitaire Klondike gratuitement en ligne dans votre navigateur, sans téléchargement : sept colonnes, quatre fondations, indice et annulation."
+ },
+ "h1": {
+  "ar": "لعبة Ace Solitaire: Klondike — سوليتير في المتصفح",
+  "en": "Ace Solitaire: Klondike - Classic Solitaire in Your Browser",
+  "fr": "Ace Solitaire : Klondike, le solitaire classique dans le navigateur"
+ },
+ "body": {
+  "ar": "<p>Ace Solitaire: Klondike هي لعبة سوليتير كلاسيك بتفتح في المتصفح على طول، من غير تحميل ومن غير ما تعمل حساب. أول ما تدخل بتلاقي طربيزة خضرا فاضية ومكتوب في نصها \"Tap to start\"، وتحتها سبع خانات فاضية في الصف. تدوس، فالكروت تتوزع قدامك وتبدأ تلعب.</p>\n<figure><img src=\"/assets/content/ace-solitaire-klondike/7a4c09cd-1.webp\" alt=\"شاشة بداية Ace Solitaire: Klondike وطاولة خضرا فاضية مكتوب عليها Tap to start\" loading=\"lazy\"><figcaption>أول ما تفتح: سبع خانات فاضية وزرار التلميح والرجوع على الشمال</figcaption></figure>\n<h2>الشكل اللي قدامك</h2>\n<p>اللعبة مقسومة لثلاث صفوف. فوق على الشمال كومة الكروت المقلوبة اللي بتسحب منها، وجنبها أربع خانات الأساس وعليهم رموز الأنواع: ♥ و♦ و♠ و♣. في النص الصف اللي بيتوزع، وفيه سبع أعمدة. وعلى الجنبين أزرار صغيرة: على الشمال علامة استفهام للتلميح، وسهم للرجوع خطوة، وزرار لعبة جديدة. وعلى اليمين قائمة، وإعدادات، وتغيير شكل الطاولة.</p>\n<h2>التوزيع</h2>\n<p>التوزيع في Klondike ثابت ومش عشوائي في شكله: العمود الأول بياخد كارت واحد، والتاني اتنين، والتالت تلاتة، وهكذا لحد السابع اللي بياخد سبعة. الكارت الأخير في كل عمود بيبقى مكشوف، والباقي مقلوب. يعني أول ما تبدأ عندك ٢٨ كارت على الطاولة، و٢٤ في الكومة اللي بتسحب منها.</p>\n<p>الكروت بتتوزع عشوائي كل جولة، فمفيش جولة شبه التانية. جرّبتها أكتر من مرة وكل مرة طلعت توزيعة مختلفة تمامًا — مرة العمود الأول طلع ٤♥ والثاني ٩♥ والتالت Q♥، ومرة تانية طلع K♦ و٤♠ و٩♦. ده اللي بيخلي اللعبة تتلعب كل مرة من الأول.</p>\n<figure><img src=\"/assets/content/ace-solitaire-klondike/7a4c09cd-2.webp\" alt=\"توزيعة سوليتير Klondike حقيقية بسبع أعمدة أعلاها ٤♥ و٩♥ وQ♥\" loading=\"lazy\"><figcaption>التوزيع ١..٧ في سبع أعمدة، وآخر كارت في كل عمود مكشوف</figcaption></figure>\n<h2>إزاي تكسب</h2>\n<p>الهدف إنك تنقل الـ٥٢ كارت على أربع خانات الأساس اللي فوق، كل خانة لنوع واحد، ومرتبين من الإيدس (A) لحد الملك (K). أول ما آخر كارت يطلع على الأساس، الجولة خلصت.</p>\n<h2>القواعد اللي بتحكم النقل</h2>\n<ul>\n<li>في الأعمدة بتنزّل بالترتيب تنازلي وبتبدّل اللون: الكارت الأحمر على الأسود، والأسود على الأحمر. يعني ٧♥ تنزل على ٨♠ أو ٨♣، ومش تنزل على ٨♦.</li>\n<li>على الأساس بتطلع بالترتيب تصاعدي وبنفس النوع: A ثم 2 ثم 3، ولازم نفس الرمز.</li>\n<li>العمود الفاضي في الطاولة بياخد الملك بس، أو سلسلة بتبدأ بملك.</li>\n<li>لما تفك كارت مقلوب، بيتقلب لوحده وبيبقى متاح.</li>\n<li>السحب من الكومة بيكشف كارت واحد كل مرة. لما الكومة تخلص، بتترجع تلف تاني وتفضل تسحب.</li>\n</ul>\n<h2>حاجات في اللعبة بتوفر عليك وقت</h2>\n<p>فيه زرار التلميح (علامة الاستفهام) اللي بيوريك نقل متاح لما تكون واقف. وزرار الرجوع بيرجّعك خطوة لورا لو غلطت — وده مهم جدًا في السوليتير، لأن نقلة واحدة غلط ممكن تقفل عليك الجولة كلها. وفيه زرار لعبة جديدة لو التوزيعة طلعت صعبة من أولها.</p>\n<figure><img src=\"/assets/content/ace-solitaire-klondike/7a4c09cd-3.webp\" alt=\"توزيعة تانية في Ace Solitaire بأعمدة أعلاها K♦ و٤♠ و٩♦\" loading=\"lazy\"><figcaption>كل جولة توزيعة جديدة — هنا K♦ و٤♠ و٩♦ في أول تلات أعمدة</figcaption></figure>\n<h2>نصايح بتفرق فعلًا</h2>\n<ol>\n<li><strong>افتح المقلوب الأول.</strong> أهم حاجة في Klondike مش تجميع الأساس، هي إنك تكشف الكروت المقلوبة. كل كارت مقلوب بيتقلب بيديك اختيارات جديدة.</li>\n<li><strong>متحطش الإيدس على الأساس بدري أوي.</strong> الإيدس اللي على الأساس بيقفل الخانة لحد ما يجي الـ٢، وممكن تكون محتاجه على الطاولة.</li>\n<li><strong>حافظ على الأعمدة متوازنة.</strong> لو عمود فضى تمامًا، متحطش فيه ملك على طول لمجرد إنك تقدر — سيب المكان لحد ما تحتاجه فعلًا.</li>\n<li><strong>استخدم الرجوع.</strong> مفيش عقاب على الرجوع، فلو مش متأكد من نقلة، جرّبها وارجع.</li>\n<li><strong>ابص على العمود السابع.</strong> فيه سبع كروت وواحد بس مكشوف، وفكّه بيدي أكتر فايدة في اللعبة.</li>\n</ol>\n<h2>على أي جهاز</h2>\n<p>اللعبة بتشتغل في المتصفح على الكمبيوتر والموبايل والتابلت، والتحكم كله ضغط وسحب — مفيش كيبورد. قبل ما تبدأ بيظهر إعلان قصير وبتقفله بزرار Close Ad، وبعد كده اللعبة بتمشي عادي. لو عايز تحفظ تقدمك، فيه خيار تسجيل دخول على Playgama، ومن غير حساب كل جولة بتبدأ من الأول.</p>\n<h2>الخلاصة</h2>\n<p>Ace Solitaire: Klondike مش بتقدم حاجة جديدة على السوليتير اللي تعرفه، وده بالظبط سبب حلاوتها: نفس القواعد، نفس الإحساس، بس بتفتح في ثانية من غير تحميل ومن غير إعلانات بتقطع اللعب كل شوية. لو بتحب تلعب خمس دقايق في البريك أو قبل النوم، دي واحدة من أنضف النسخ اللي هتلاقيها في المتصفح.</p>",
+  "en": "<p>Ace Solitaire: Klondike is a classic solitaire game that opens straight in your browser with no download and no account. You land on an empty green table with \"Tap to start\" across the middle and seven empty slots in a row underneath. Tap once, the cards deal themselves, and you are playing.</p>\n<figure><img src=\"/assets/content/ace-solitaire-klondike/7a4c09cd-1.webp\" alt=\"The Ace Solitaire: Klondike start screen with an empty green table reading Tap to start\" loading=\"lazy\"><figcaption>On open: seven empty columns with the hint and undo buttons on the left</figcaption></figure>\n<h2>What is on the table</h2>\n<p>The game splits into three rows. Top left is the stock of face-down cards you draw from, with four foundation slots beside it marked with the suit symbols: hearts, diamonds, spades and clubs. The middle holds the tableau, seven columns wide. Down the sides are small buttons: a question mark for a hint, an arrow to take back a move, and a new-game button on the left; a menu, settings and a table-theme switch on the right.</p>\n<h2>The deal</h2>\n<p>A Klondike deal is fixed in shape rather than random in layout. The first column gets one card, the second two, the third three, and so on up to seven. The last card in each column is face up and the rest are face down, so you start with 28 cards on the table and 24 in the stock.</p>\n<p>The cards themselves are shuffled fresh every game, so no two deals look alike. I opened it several times and got a completely different table each run. One deal gave 4 of hearts, 9 of hearts and the queen of hearts as the top cards of the first three columns; another gave the king of diamonds, 4 of spades and 9 of diamonds. That is what makes every game start from scratch.</p>\n<figure><img src=\"/assets/content/ace-solitaire-klondike/7a4c09cd-2.webp\" alt=\"A real Klondike solitaire deal across seven columns topped by 4 of hearts, 9 of hearts and the queen of hearts\" loading=\"lazy\"><figcaption>The deal runs one to seven across seven columns, with the last card of each face up</figcaption></figure>\n<h2>How you win</h2>\n<p>Get all 52 cards onto the four foundations, one suit per foundation, in order from ace up to king. When the last card lands on a foundation, the game is done.</p>\n<h2>The rules that govern a move</h2>\n<ul>\n<li>In the tableau you build downward in alternating colours: a red card goes on a black one, and a black card on a red one. A 7 of hearts goes on an 8 of spades or clubs, never on an 8 of diamonds.</li>\n<li>On the foundations you build upward in the same suit: ace, then 2, then 3, and the suit has to match.</li>\n<li>An empty column accepts a king only, or a run that starts with a king.</li>\n<li>When you clear the card covering a face-down card, it turns over by itself and becomes playable.</li>\n<li>Drawing from the stock reveals one card at a time. When the stock runs out, it recycles and you keep drawing.</li>\n</ul>\n<h2>Things in the game that save you time</h2>\n<p>The hint button shows you an available move when you are stuck. The undo button takes back one move, which matters a lot in solitaire, because a single careless placement can close off the whole game. And there is a new-game button for when a deal looks hopeless from the first row.</p>\n<figure><img src=\"/assets/content/ace-solitaire-klondike/7a4c09cd-3.webp\" alt=\"A second Ace Solitaire deal with the king of diamonds, 4 of spades and 9 of diamonds on top\" loading=\"lazy\"><figcaption>Every game deals fresh: here the king of diamonds, 4 of spades and 9 of diamonds lead the first three columns</figcaption></figure>\n<h2>Tips that actually change the outcome</h2>\n<ol>\n<li><strong>Turn over face-down cards first.</strong> The most important thing in Klondike is not building foundations, it is exposing hidden cards. Every card you flip gives you options you did not have.</li>\n<li><strong>Do not rush your aces onto the foundations.</strong> An ace sitting on a foundation locks that slot until the 2 arrives, and you may need the ace on the tableau.</li>\n<li><strong>Keep your columns balanced.</strong> If a column empties, do not drop a king in just because you can. Leave the space until you need it.</li>\n<li><strong>Use undo freely.</strong> There is no penalty, so if a move is uncertain, try it and take it back.</li>\n<li><strong>Watch the seventh column.</strong> It holds seven cards with only one exposed, and clearing it pays back more than anything else on the table.</li>\n</ol>\n<h2>On any device</h2>\n<p>The game runs in a browser on desktop, phone and tablet, and every control is tap and drag, with no keyboard needed. A short ad plays before the game starts and you close it with the Close Ad button; after that it runs normally. If you want your progress saved, there is a Playgama sign-in, and without an account every game starts fresh.</p>\n<h2>The verdict</h2>\n<p>Ace Solitaire: Klondike adds nothing new to the solitaire you already know, and that is exactly the appeal: the same rules, the same feel, but it opens in a second with no download and no ads interrupting every few moves. For a five-minute break or a wind-down before bed, it is one of the cleaner versions you will find in a browser.</p>",
+  "fr": "<p>Ace Solitaire: Klondike est un solitaire classique qui s'ouvre directement dans votre navigateur, sans téléchargement et sans compte. Vous arrivez sur une table verte vide avec « Tap to start » au milieu et sept emplacements vides en dessous. Un appui, les cartes se distribuent, et vous jouez.</p>\n<figure><img src=\"/assets/content/ace-solitaire-klondike/7a4c09cd-1.webp\" alt=\"L'écran de démarrage d'Ace Solitaire : Klondike, table verte vide avec Tap to start\" loading=\"lazy\"><figcaption>À l'ouverture : sept colonnes vides et les boutons indice et annulation à gauche</figcaption></figure>\n<h2>Ce que vous avez sur la table</h2>\n<p>Le jeu se divise en trois zones. En haut à gauche, le talon de cartes face cachée dans lequel vous piochez, entouré de quatre fondations marquées des symboles : cœur, carreau, pique et trèfle. Au centre, le tableau sur sept colonnes. Sur les côtés, de petits boutons : un point d'interrogation pour l'indice, une flèche pour annuler un coup et une nouvelle partie à gauche ; un menu, les réglages et un changement de thème à droite.</p>\n<h2>La distribution</h2>\n<p>La distribution au Klondike est fixe dans sa forme. La première colonne reçoit une carte, la deuxième deux, la troisième trois, et ainsi de suite jusqu'à sept. La dernière carte de chaque colonne est face visible et les autres face cachée : vous commencez donc avec 28 cartes sur la table et 24 dans le talon.</p>\n<p>Les cartes, elles, sont mélangées à chaque partie, si bien que deux donnes ne se ressemblent jamais. J'ai ouvert le jeu plusieurs fois et j'ai obtenu une table complètement différente à chaque essai. Une donne affichait le 4 de cœur, le 9 de cœur et la dame de cœur en haut des trois premières colonnes ; une autre le roi de carreau, le 4 de pique et le 9 de carreau. C'est ce qui fait repartir chaque partie de zéro.</p>\n<figure><img src=\"/assets/content/ace-solitaire-klondike/7a4c09cd-2.webp\" alt=\"Une vraie donne de solitaire Klondike sur sept colonnes, surmontées du 4 de cœur, du 9 de cœur et de la dame de cœur\" loading=\"lazy\"><figcaption>La distribution va de un à sept sur sept colonnes, la dernière carte de chacune étant visible</figcaption></figure>\n<h2>Comment gagner</h2>\n<p>Il faut amener les 52 cartes sur les quatre fondations, une couleur par fondation, dans l'ordre de l'as au roi. Quand la dernière carte rejoint une fondation, la partie est terminée.</p>\n<h2>Les règles qui encadrent un déplacement</h2>\n<ul>\n<li>Sur le tableau, on descend en alternant les couleurs : une carte rouge sur une noire, et une noire sur une rouge. Un 7 de cœur va sur un 8 de pique ou de trèfle, jamais sur un 8 de carreau.</li>\n<li>Sur les fondations, on monte dans la même couleur : as, puis 2, puis 3, et la couleur doit correspondre.</li>\n<li>Une colonne vide n'accepte qu'un roi, ou une suite qui commence par un roi.</li>\n<li>Quand vous libérez la carte qui recouvre une carte face cachée, celle-ci se retourne d'elle-même et devient jouable.</li>\n<li>Piocher dans le talon révèle une carte à la fois. Quand le talon est vide, il se recycle et vous continuez à piocher.</li>\n</ul>\n<h2>Ce qui vous fait gagner du temps</h2>\n<p>Le bouton d'indice montre un déplacement possible quand vous êtes bloqué. Le bouton d'annulation revient un coup en arrière, ce qui compte beaucoup au solitaire : un seul placement malheureux peut fermer toute la partie. Et il y a un bouton de nouvelle partie quand une donne paraît perdue d'avance.</p>\n<figure><img src=\"/assets/content/ace-solitaire-klondike/7a4c09cd-3.webp\" alt=\"Une seconde donne d'Ace Solitaire avec le roi de carreau, le 4 de pique et le 9 de carreau en tête\" loading=\"lazy\"><figcaption>Chaque partie redistribue : ici le roi de carreau, le 4 de pique et le 9 de carreau ouvrent les trois premières colonnes</figcaption></figure>\n<h2>Des conseils qui changent vraiment le résultat</h2>\n<ol>\n<li><strong>Retournez d'abord les cartes cachées.</strong> L'essentiel au Klondike n'est pas de remplir les fondations, mais d'exposer des cartes. Chaque carte retournée vous donne des options que vous n'aviez pas.</li>\n<li><strong>Ne posez pas vos as trop tôt.</strong> Un as sur une fondation bloque cet emplacement jusqu'à l'arrivée du 2, alors que vous pourriez avoir besoin de cet as sur le tableau.</li>\n<li><strong>Gardez des colonnes équilibrées.</strong> Si une colonne se vide, n'y mettez pas un roi simplement parce que c'est possible. Laissez la place jusqu'au moment où vous en aurez besoin.</li>\n<li><strong>Utilisez l'annulation sans hésiter.</strong> Il n'y a aucune pénalité : en cas de doute, essayez le coup puis revenez en arrière.</li>\n<li><strong>Surveillez la septième colonne.</strong> Elle contient sept cartes dont une seule visible, et la dégager rapporte plus que tout le reste de la table.</li>\n</ol>\n<h2>Sur n'importe quel appareil</h2>\n<p>Le jeu tourne dans un navigateur sur ordinateur, téléphone et tablette, et tout se joue au toucher et au glissement, sans clavier. Une courte publicité passe avant le début, que l'on ferme avec le bouton Close Ad ; ensuite tout roule normalement. Si vous voulez conserver votre progression, une connexion Playgama est proposée ; sans compte, chaque partie repart de zéro.</p>\n<h2>Le verdict</h2>\n<p>Ace Solitaire: Klondike n'ajoute rien au solitaire que vous connaissez déjà, et c'est précisément son intérêt : les mêmes règles, la même sensation, mais il s'ouvre en une seconde sans téléchargement et sans publicités qui coupent le jeu toutes les deux minutes. Pour une pause de cinq minutes ou avant de dormir, c'est l'une des versions les plus propres que vous trouverez dans un navigateur.</p>"
+ },
+ "faq": {
+  "ar": [
+   {
+    "q": "هل لعبة Ace Solitaire محتاجة تحميل؟",
+    "a": "لأ. بتفتح في المتصفح على طول، ومش محتاجة تحميل ولا تسجيل حساب."
+   },
+   {
+    "q": "إيه الفرق بينها وبين السوليتير العادي؟",
+    "a": "مفيش فرق في القواعد. دي Klondike الكلاسيكي بنفس التوزيع سبع أعمدة وأربع خانات أساس، بس بتشتغل في المتصفح."
+   },
+   {
+    "q": "بتشتغل على الموبايل؟",
+    "a": "أيوه. التحكم كله ضغط وسحب على الكروت، وشغال باللمس زي الماوس."
+   },
+   {
+    "q": "هل فيه حفظ للتقدم؟",
+    "a": "لو سجلت دخول على Playgama بيتحفظ تقدمك. من غير حساب، كل جولة بتبدأ من الأول بتوزيعة جديدة."
+   }
+  ],
+  "en": [
+   {
+    "q": "Does Ace Solitaire need a download?",
+    "a": "No. It opens straight in your browser with nothing to install and no account to create."
+   },
+   {
+    "q": "How is it different from normal solitaire?",
+    "a": "The rules are the same. This is classic Klondike with the seven-column deal and four foundations, running in a browser."
+   },
+   {
+    "q": "Does it work on mobile?",
+    "a": "Yes. Every control is a tap or a drag on the cards, which works with touch exactly as it does with a mouse."
+   },
+   {
+    "q": "Does it save your progress?",
+    "a": "Signing in to Playgama saves your progress. Without an account, each game starts fresh with a new deal."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Faut-il télécharger Ace Solitaire ?",
+    "a": "Non. Le jeu s'ouvre directement dans le navigateur, sans installation ni création de compte."
+   },
+   {
+    "q": "Quelle différence avec un solitaire classique ?",
+    "a": "Les règles sont identiques. C'est le Klondike classique avec ses sept colonnes et ses quatre fondations, qui tourne dans un navigateur."
+   },
+   {
+    "q": "Fonctionne-t-il sur mobile ?",
+    "a": "Oui. Tout se joue en touchant ou en glissant les cartes, ce qui fonctionne au doigt comme à la souris."
+   },
+   {
+    "q": "La progression est-elle sauvegardée ?",
+    "a": "Une connexion à Playgama sauvegarde votre progression. Sans compte, chaque partie repart de zéro avec une nouvelle donne."
+   }
+  ]
+ },
+ "controls": {
+  "ar": "ماوس أو لمس: اضغط على الكارت وانقله، واسحب من الكومة عشان تكشف كارت جديد.",
+  "en": "Mouse or touch: tap a card to move it, and draw from the stock for a new card.",
+  "fr": "Souris ou tactile : touchez une carte pour la déplacer et piochez dans le talon pour une nouvelle carte."
+ },
+ "embed": "https://playgama.com/export/game/ace-solitaire-klondike?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "w": 1280,
+ "h": 720,
+ "icon": "/assets/icons/added/ace-solitaire-klondike-7a4c09cd.webp",
+ "cover": "/assets/content/ace-solitaire-klondike/cover-7a4c09cd.webp",
+ "slug": "ace-solitaire-klondike",
+ "at": "2026-12-21T23:53:51.735Z",
+ "added": true
+}
