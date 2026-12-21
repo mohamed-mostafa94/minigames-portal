@@ -77,14 +77,20 @@ async function commit(env, files, message) {
 async function ask(env, prompt) {
   let text = '';
   if (env.GEMINI_API_KEY) {
-    const model = env.AI_MODEL || 'gemini-2.5-flash';
-    const r = await fetch('https://generativelanguage.googleapis.com/v1beta/models/' + model + ':generateContent?key=' + env.GEMINI_API_KEY, {
-      method: 'POST', headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.6 } })
-    });
-    const j = await r.json();
-    if (!r.ok) throw new Error((j.error && j.error.message) || 'AI error');
-    text = ((j.candidates || [])[0] || {}).content ? j.candidates[0].content.parts.map(p => p.text).join('') : '';
+    // Google retires model names: try the one set in AI_MODEL, then the current ones, and take the first that answers
+    const models = [env.AI_MODEL, 'gemini-3.5-flash', 'gemini-3.5-flash-lite'].filter(Boolean);
+    let last = 'AI error';
+    for (const model of models) {
+      const r = await fetch('https://generativelanguage.googleapis.com/v1beta/models/' + model + ':generateContent?key=' + env.GEMINI_API_KEY, {
+        method: 'POST', headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.6 } })
+      });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok) { last = (j.error && j.error.message) || ('AI error ' + r.status); if (r.status === 404 || /no longer available|not found|not supported/i.test(last)) continue; throw new Error(last); }
+      text = ((j.candidates || [])[0] || {}).content ? j.candidates[0].content.parts.map(p => p.text).join('') : '';
+      break;
+    }
+    if (!text) throw new Error(last);
   } else if (env.ANTHROPIC_API_KEY) {
     const r = await fetch('https://api.anthropic.com/v1/messages', {
       method: 'POST', headers: { 'content-type': 'application/json', 'x-api-key': env.ANTHROPIC_API_KEY, 'anthropic-version': '2023-06-01' },
