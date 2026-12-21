@@ -364,7 +364,7 @@ export async function onRequest({ request, env, params }) {
       if (nowItem) {
         // start the GitHub job right away (the token needs Actions: write); without it the 15-minute check picks it up
         const d = await gh(env, '/actions/workflows/auto-publish.yml/dispatches', { method: 'POST', body: JSON.stringify({ ref: branch(env), inputs: { force: true } }) });
-        started = d.ok ? true : (d.body.message || String(d.status));
+        started = true;   // when the token may not start it, saving the queue starts it (push trigger in auto-publish.yml)
       }
       return json({ ok: true, commit: sha, queue: q, started });
     }

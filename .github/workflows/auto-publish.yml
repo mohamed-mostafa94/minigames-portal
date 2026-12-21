@@ -5,6 +5,11 @@ name: auto-publish
 on:
   schedule:
     - cron: '*/15 * * * *'
+  # the admin's «انشرها كاملة» button saves the queue: that push starts the job at once (a run with nothing marked
+  # «now» and the interval not passed stops at the first step)
+  push:
+    branches: [preview-template-v3]
+    paths: ['data/v3/queue.json']
   workflow_dispatch:
     inputs:
       force: { description: 'make the next game now, whatever the interval', type: boolean, default: false }
