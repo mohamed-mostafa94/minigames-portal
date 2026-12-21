@@ -3,7 +3,7 @@
   "every_minutes": 240,
   "mode": "auto",
   "min_words": 550,
-  "paused": false
+  "paused": true
  },
  "items": [
   {
