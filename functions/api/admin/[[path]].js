@@ -15,6 +15,7 @@
 // GET  /api/admin/ads               the ad settings (data/v3/ads.json)
 // POST /api/admin/ads               {slots} -> data/v3/ads.json
 // GET  /api/admin/import?url=...    reads a Playgama game page: name, text, controls, category, size, logo and cover
+// GET/POST /api/admin/queue         the auto-publish queue: add links, settings, retry, remove, approve, reject
 // POST /api/admin/write             AI: a whole article in en/ar/fr from the facts given
 // POST /api/admin/translate         AI: one language's fields into the other two
 // After a save, the repo's build (GitHub Actions) makes the pages and Cloudflare publishes them (about 2-4 minutes).
@@ -261,6 +262,42 @@ export async function onRequest({ request, env, params }) {
       const have = await readJson(env, 'data/v3/games/' + got.slug + '.json').catch(() => null);
       got.exists = !!have;
       return json(got);
+    }
+    if (what === 'queue' && request.method === 'GET') {
+      needGh();
+      return json((await readJson(env, 'data/v3/queue.json')) || { settings: { every_minutes: 240, mode: 'auto', min_words: 550 }, items: [] });
+    }
+    if (what === 'queue' && request.method === 'POST') {
+      needGh();
+      const { add, notes, settings, remove, retry, approve, reject } = await request.json();
+      const q = (await readJson(env, 'data/v3/queue.json')) || { settings: { every_minutes: 240, mode: 'auto', min_words: 550 }, items: [] };
+      const out = [];
+      if (settings) {
+        q.settings = { every_minutes: Math.max(15, Math.min(10080, parseInt(settings.every_minutes, 10) || 240)), mode: settings.mode === 'approve' ? 'approve' : 'auto',
+                       min_words: Math.max(300, Math.min(2000, parseInt(settings.min_words, 10) || 550)), paused: !!settings.paused };
+      }
+      const seen = new Set(q.items.map(x => (x.url.match(/game\/([a-z0-9-]+)/i) || [])[1]));
+      for (const line of String(add || '').split(/\n+/)) {
+        const u = line.trim(); const m = u.match(/playgama\.com\/(?:[a-z]{2}\/)?(?:export\/)?game\/([a-z0-9-]+)/i);
+        if (!m || seen.has(m[1].toLowerCase())) continue;
+        seen.add(m[1].toLowerCase());
+        q.items.push({ url: 'https://playgama.com/game/' + m[1].toLowerCase(), notes: notes || '', status: 'waiting', added_at: new Date().toISOString() });
+      }
+      if (remove) q.items = q.items.filter(x => x.url !== remove);
+      if (retry) q.items.forEach(x => { if (x.url === retry) { x.status = 'waiting'; x.reason = ''; } });
+      if (reject) q.items.forEach(x => { if (x.url === reject) { x.status = 'rejected'; } });
+      if (approve) {
+        const it = q.items.find(x => x.url === approve && x.status === 'ready');
+        if (!it || !it.slug) return json({ error: 'nothing ready for this link' }, 400);
+        const d = await readJson(env, 'data/v3/drafts/' + it.slug + '.json');
+        if (!d) return json({ error: 'the draft is missing' }, 404);
+        d.at = new Date().toISOString();
+        out.push({ path: 'data/v3/games/' + it.slug + '.json', data: b64(JSON.stringify(d, null, 1)) });
+        it.status = 'published';
+      }
+      out.push({ path: 'data/v3/queue.json', data: b64(JSON.stringify(q, null, 1)) });
+      const sha = await commit(env, out, approve ? 'admin: publish ' + approve : 'admin: auto-publish queue');
+      return json({ ok: true, commit: sha, queue: q });
     }
     if (what === 'write' && request.method === 'POST') {
       const g = await request.json();

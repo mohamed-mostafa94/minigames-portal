@@ -57,7 +57,7 @@ button.sm{padding:5px 10px;font-size:13px}button:disabled{opacity:.5;cursor:wait
   <div class="top">
     <h1><img src="/assets/mark.v3.svg" alt="">لوحة بوكس جيمز</h1>
     <nav class="nav" id="nav" hidden>
-      <button data-v="games" class="on">الألعاب</button><button data-v="new">+ لعبة جديدة</button><button data-v="ads">أماكن الإعلانات</button>
+      <button data-v="games" class="on">الألعاب</button><button data-v="new">+ لعبة جديدة</button><button data-v="auto">النشر التلقائي</button><button data-v="ads">أماكن الإعلانات</button>
     </nav>
   </div>
 
@@ -164,6 +164,27 @@ button.sm{padding:5px 10px;font-size:13px}button:disabled{opacity:.5;cursor:wait
     </div>
   </section>
 
+
+  <!-- ===================== automatic publishing -->
+  <section id="v-auto" hidden>
+    <div class="card">
+      <h2>النشر التلقائي</h2>
+      <p class="hint">الزق لينكات ألعاب من Playgama (لينك في كل سطر). كل فترة، GitHub بياخد أول لينك: يجيب بيانات اللعبة، ويفتحها وياخد صور من جوه اللعب (ولو اتأخرت يكمل من غير صور)، وجيميناي يكتب الموضوع من الصور بالتلت لغات، وبعدين فحص: كل الخانات موجودة، الموضوع مش أقل من الحد الأدنى للكلمات، الطول مظبوط لجوجل، مفيش موسيقى ولا ستات في الصور. اللي يفشل مايتنشرش ويتكتب جنبه السبب.</p>
+      <label for="qadd">اللينكات</label><textarea id="qadd" dir="ltr" placeholder="https://playgama.com/game/formula-racing-3"></textarea>
+      <label for="qnotes">ملاحظات من تجربتك (اختياري، بتتحط مع اللينكات دي)</label><input id="qnotes">
+      <div class="bar"><button class="p" id="qgo">+ ضيف للقايمة</button></div>
+      <div class="row3" style="margin-top:8px">
+        <div><label for="qevery">لعبة كل</label><select id="qevery"><option value="15">ربع ساعة</option><option value="30">نص ساعة</option><option value="60">ساعة</option><option value="120">ساعتين</option><option value="240">4 ساعات</option><option value="360">6 ساعات</option><option value="720">12 ساعة</option><option value="1440">يوم</option></select></div>
+        <div><label for="qmode">بعد ما تجهز</label><select id="qmode"><option value="auto">تتنشر لوحدها</option><option value="approve">تستنى موافقتي</option></select></div>
+        <div><label for="qmin">أقل عدد كلمات</label><input id="qmin" type="number" value="550"></div>
+      </div>
+      <label style="display:inline-flex;gap:6px;align-items:center"><input type="checkbox" id="qpause" style="width:auto"> إيقاف مؤقت</label>
+      <div class="bar"><button id="qsave">حفظ الإعدادات</button></div>
+      <div id="qmsg"></div>
+      <div id="qlist" style="margin-top:12px"></div>
+    </div>
+  </section>
+
   <!-- ===================== ads -->
   <section id="v-ads" hidden>
     <div class="card">
@@ -220,7 +241,7 @@ button.sm{padding:5px 10px;font-size:13px}button:disabled{opacity:.5;cursor:wait
 
   // ---------------------------------------------------------------- views
   function show(v) {
-    ['games', 'edit', 'ads'].forEach(function (x) { $('v-' + x).hidden = x !== v; });
+    ['games', 'edit', 'ads', 'auto'].forEach(function (x) { $('v-' + x).hidden = x !== v; });
     [].forEach.call($('nav').children, function (b) { b.classList.toggle('on', b.dataset.v === v || (v === 'edit' && b.dataset.v === 'new' && S && S.kind === 'new')); });
     window.scrollTo(0, 0);
   }
@@ -228,6 +249,7 @@ button.sm{padding:5px 10px;font-size:13px}button:disabled{opacity:.5;cursor:wait
     var v = e.target.dataset.v; if (!v) return;
     if (v === 'new') { openNew(); }
     else if (v === 'ads') { loadAds(); show('ads'); }
+    else if (v === 'auto') { loadQueue(); show('auto'); }
     else show(v);
   };
 
@@ -520,6 +542,41 @@ button.sm{padding:5px 10px;font-size:13px}button:disabled{opacity:.5;cursor:wait
       $('view').hidden = false; $('view').href = '/' + PRE[LANG] + 'game/' + slug + '/';
       msg('smsg', 'ok', 'اتحفظ ✔ الموقع بيتبني دلوقتي وهيتحدث خلال 3-5 دقايق. اللينك: <a target="_blank" href="/' + PRE[LANG] + 'game/' + esc(slug) + '/">boxgames.online/' + PRE[LANG] + 'game/' + esc(slug) + '/</a>');
     }).catch(function (e) { msg('smsg', 'err', esc(e.message)); }).then(function () { btn.disabled = false; });
+  };
+
+
+  // ---------------------------------------------------------------- automatic publishing
+  var STN = { waiting: '⏳ مستنية', ready: '👀 جاهزة تستنى موافقتك', published: '✅ اتنشرت', failed: '❌ فشلت', rejected: '🚫 اترفضت' };
+  function drawQueue(q) {
+    var st = q.settings || {};
+    $('qevery').value = String(st.every_minutes || 240); $('qmode').value = st.mode || 'auto'; $('qmin').value = st.min_words || 550; $('qpause').checked = !!st.paused;
+    var items = (q.items || []).slice().reverse();
+    $('qlist').innerHTML = items.length ? items.map(function (x) {
+      var name = (x.url.match(/game\/([a-z0-9-]+)/) || [])[1] || x.url;
+      var link = x.slug && x.status === 'published' ? ' · <a target="_blank" href="/ar/game/' + esc(x.slug) + '/">افتح</a>' : '';
+      var acts = (x.status === 'ready' ? '<button class="sm g" data-a="approve">انشر</button> <button class="sm" data-a="reject">ارفض</button> ' : '') +
+                 (x.status === 'failed' ? '<button class="sm" data-a="retry">جرّب تاني</button> ' : '') +
+                 (x.status !== 'published' ? '<button class="sm" data-a="remove">شيل</button>' : '');
+      return '<div class="slot" data-u="' + esc(x.url) + '"><div class="h"><b dir="ltr">' + esc(name) + '</b><span>' + (STN[x.status] || esc(x.status)) + link +
+        (x.shots != null && x.status !== 'failed' ? ' · صور من اللعب: ' + x.shots : '') + '</span></div>' +
+        (x.reason ? '<p class="hint warn">' + esc(x.reason) + '</p>' : '') + '<div class="bar" style="margin-top:4px">' + acts + '</div></div>';
+    }).join('') : '<p class="dim">القايمة فاضية.</p>';
+  }
+  function loadQueue() { msg('qmsg', 'info', 'بيحمّل…'); api('queue').then(function (q) { msg('qmsg', '', ''); drawQueue(q); }).catch(function (e) { msg('qmsg', 'err', esc(e.message)); }); }
+  function sendQueue(body, okText) {
+    msg('qmsg', 'info', 'بيحفظ…');
+    return api('queue', body).then(function (r) { drawQueue(r.queue); msg('qmsg', 'ok', okText); }).catch(function (e) { msg('qmsg', 'err', esc(e.message)); });
+  }
+  $('qgo').onclick = function () {
+    var t = $('qadd').value.trim(); if (!t) return;
+    sendQueue({ add: t, notes: $('qnotes').value.trim() }, 'اتضافت ✔ أول لعبة بتبدأ خلال ربع ساعة تقريبًا، والباقي حسب الفترة.').then(function () { $('qadd').value = ''; $('qnotes').value = ''; });
+  };
+  $('qsave').onclick = function () { sendQueue({ settings: { every_minutes: $('qevery').value, mode: $('qmode').value, min_words: $('qmin').value, paused: $('qpause').checked } }, 'الإعدادات اتحفظت ✔'); };
+  $('qlist').onclick = function (e) {
+    var a = e.target.dataset.a; if (!a) return;
+    var u = e.target.closest('.slot').dataset.u, b = {}; b[a] = u;
+    if (a === 'remove' && !confirm('تشيل اللينك ده من القايمة؟')) return;
+    sendQueue(b, a === 'approve' ? 'اتنشرت ✔ الموقع هيتحدث خلال 3-5 دقايق.' : 'تم ✔');
   };
 
   // ---------------------------------------------------------------- ads

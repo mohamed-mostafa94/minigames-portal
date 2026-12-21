@@ -1,0 +1,63 @@
+# Automatic publishing from the admin page's queue (data/v3/queue.json): every 15 minutes it looks whether
+# the queue's interval has passed, and if so makes one game (see generator/v3/auto_publish.py).
+# Needs the repository secret GEMINI_API_KEY.
+name: auto-publish
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+    inputs:
+      force: { description: 'make the next game now, whatever the interval', type: boolean, default: false }
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: auto-publish
+  cancel-in-progress: false
+jobs:
+  next:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: preview-template-v3, fetch-depth: 1, sparse-checkout: "data/v3\ngenerator/v3\nassets/icons/added\nassets/content\n.github" }
+      - name: Anything to do?
+        id: due
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, datetime, os
+          q = json.load(open('data/v3/queue.json')) if os.path.exists('data/v3/queue.json') else {}
+          st, items = q.get('settings', {}), q.get('items', [])
+          waiting = any(x.get('status') in (None, '', 'waiting') for x in items)
+          force = '${{ inputs.force }}' == 'true'
+          last = q.get('last_done'); every = int(st.get('every_minutes') or 240)
+          ok = waiting and (force or not st.get('paused')) and (force or not last or
+               (datetime.datetime.now(datetime.timezone.utc) - datetime.datetime.fromisoformat(last)).total_seconds() >= every * 60 - 90)
+          print('go=' + ('yes' if ok else 'no'))
+          PY
+      - uses: actions/setup-python@v5
+        if: steps.due.outputs.go == 'yes'
+        with: { python-version: '3.12' }
+      - name: Tools
+        if: steps.due.outputs.go == 'yes'
+        run: |
+          pip install pillow playwright
+          python -m playwright install --with-deps chromium
+      - name: Make the next game
+        if: steps.due.outputs.go == 'yes'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 generator/v3/auto_publish.py ${{ inputs.force && '--force' || '' }}
+      - name: Save and build the site
+        if: steps.due.outputs.go == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "auto-publish"
+          git config user.email "auto-publish@users.noreply.github.com"
+          git add -A data/v3 assets/icons/added assets/content
+          git diff --cached --quiet && { echo "nothing changed"; exit 0; }
+          git commit -m "auto-publish: $(python3 -c "import json;q=json.load(open('data/v3/queue.json'));i=[x for x in q['items'] if x.get('done_at')];i.sort(key=lambda x:x['done_at']);x=i[-1];print(x.get('status'),x.get('slug') or x.get('url'))")"
+          git pull --rebase -q origin preview-template-v3 && git push -q origin HEAD:preview-template-v3
+          # a push made with this token starts no other workflow, so the site build is started by name
+          gh workflow run site-build.yml --ref preview-template-v3

@@ -1,0 +1,334 @@
+"""Automatic publishing from the admin page's queue (data/v3/queue.json), run every 15 minutes by
+.github/workflows/auto-publish.yml. One game per run at most, and only when the queue's interval has passed.
+
+For the next waiting link it:
+  1. reads the game's Playgama page (name, publisher text, controls, category, size, logo, cover);
+  2. opens the game in a headless browser, presses its start buttons and takes screenshots; when the game
+     is slow, black or blank the screenshots are skipped and the game goes on without them;
+  3. asks Gemini to write the page in en/ar/fr from the screenshots and the publisher text, and to say for
+     every picture whether it shows a woman or girl, or an ad (those pictures are dropped);
+  4. checks the result: every field in every language, at least MIN_WORDS words of article per language,
+     title and description lengths, no music, no refused theme, a logo with no woman in it;
+  5. writes the game (or a draft waiting for approval) and the pictures, and marks the queue line.
+Nothing is written when a check fails: the queue line says why.
+
+    GEMINI_API_KEY=... python3 generator/v3/auto_publish.py [--force]
+"""
+import base64, datetime, io, json, os, pathlib, re, sys, time, urllib.request, urllib.error, html as H
+from PIL import Image, ImageStat
+
+HERE = pathlib.Path(__file__).resolve().parent
+REPO = HERE.parent.parent
+Q = REPO / 'data/v3/queue.json'
+PG_CLID = 'p_0c7475ba-8686-4b0c-b124-759cb9eedd57'
+CATS = ['action', 'arcade', 'puzzle', 'racing', 'shooting', 'sports', 'strategy', 'two-player']
+THEMES = ('christmas', 'santa', 'easter', 'halloween', 'diwali', 'hanukkah', 'ramadan', 'eid', 'music', 'dance', 'song',
+          'rhythm', 'melody', 'incredibox', 'sprunki', 'dress-up', 'dress up', 'girl', 'princess', 'makeup', 'pregnant', 'kiss', 'dating')
+MUSIC = re.compile(r'\b(music|musical|song|songs|soundtrack|melody|musique|chanson)\b|موسيق|أغني|اغني', re.I)
+UA = {'user-agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36', 'accept-language': 'en'}
+NOW = datetime.datetime.now(datetime.timezone.utc)
+
+
+def log(*a):
+    print(*a, flush=True)
+
+
+def get(url, binary=False, timeout=40):
+    req = urllib.request.Request(url, headers=UA)
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        b = r.read()
+    return b if binary else b.decode('utf-8', 'replace')
+
+
+def untag(h):
+    h = re.sub(r'<(script|style)[\s\S]*?</\1>', ' ', h, flags=re.I)
+    h = re.sub(r'<br\s*/?>', '\n', h, flags=re.I)
+    h = re.sub(r'</(p|li|h[1-6]|div)>', '\n', h, flags=re.I)
+    h = re.sub(r'<li[^>]*>', '- ', h, flags=re.I)
+    h = H.unescape(re.sub(r'<[^>]+>', ' ', h))
+    return re.sub(r'\n\s*\n+', '\n', re.sub(r'[ \t]+', ' ', h)).strip()
+
+
+def guess_cat(t):
+    t = t.lower()
+    for c, rx in (('two-player', r'2 player|two player'), ('racing', r'racing|driving|\bcar\b|moto|bike|drift'),
+                  ('shooting', r'shooting|shooter|sniper|\bgun'), ('sports', r'sports|football|soccer|basketball|golf|tennis|billiard|bowling'),
+                  ('strategy', r'strategy|tower defense|tycoon|idle'), ('puzzle', r'puzzle|merge|match|sort|mahjong|logic|word'),
+                  ('action', r'action|fighting|parkour|obby')):
+        if re.search(rx, t):
+            return c
+    return 'arcade'
+
+
+def read_playgama(link):
+    m = re.search(r'playgama\.com/(?:[a-z]{2}/)?(?:export/)?game/([a-z0-9-]+)', link or '', re.I)
+    if not m:
+        raise ValueError('only Playgama game links are read (playgama.com/game/...)')
+    slug = m.group(1).lower()
+    page = get(f'https://playgama.com/game/{slug}')
+    name = untag((re.search(r'<h1[^>]*>([\s\S]*?)</h1>', page, re.I) or [None, slug.replace('-', ' ')])[1]) or slug
+    text = untag(page)
+    a = re.search(r'\nAbout ', text)
+    b = re.search(r'\n(Games You Might Like|Similar games|Related)', text)
+    about = text[a.start(): b.start() if b and a and b.start() > a.start() else (a.start() + 6000 if a else 0)].strip()[:6000] if a else ''
+    meta = lambda k: ((re.search(k + r':\s*([^\n]+)', text) or [None, ''])[1]).strip()
+    orient, cats = meta('Game Orientation'), meta('Categories')
+    portrait = 'portrait' in orient.lower() and 'landscape' not in orient.lower()
+    img = lambda kind: (re.search(rf'https://static\.playgama\.com/p-img/pg/{slug}/{kind}/[a-f0-9]+', page) or [None])[0]
+    icon = img('icon')
+    cover = img('big_preview') or img('big-preview') or (re.search(r'https://static\.playgama\.com/p-img/pg/preview/[a-f0-9]+', page) or [None])[0]
+    return {'slug': slug, 'name': name.strip(), 'cat': guess_cat(cats + ' ' + name), 'cats': cats, 'orientation': orient,
+            'embed': f'https://playgama.com/export/game/{slug}?clid={PG_CLID}', 'w': 720 if portrait else 1280, 'h': 1280 if portrait else 720,
+            'about': about, 'icon_url': icon, 'cover_url': cover}
+
+
+# ---------------------------------------------------------------- screenshots
+def usable(png):
+    """a picture worth showing: not black, not one flat colour"""
+    im = Image.open(io.BytesIO(png)).convert('L').resize((160, 90))
+    st = ImageStat.Stat(im)
+    return st.mean[0] > 18 and st.stddev[0] > 18
+
+
+def screenshots(g, budget=100):
+    """opens the game, presses its start buttons, and keeps up to three good screenshots; [] when it is slow"""
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        log('playwright is not installed: no screenshots'); return []
+    shots, t0 = [], time.time()
+    portrait = g['h'] > g['w']
+    vw, vh = (450, 800) if portrait else (1280, 720)
+    try:
+        with sync_playwright() as p:
+            br = p.chromium.launch(args=['--use-gl=swiftshader', '--enable-webgl', '--ignore-gpu-blocklist', '--autoplay-policy=no-user-gesture-required'])
+            pg = br.new_page(viewport={'width': vw, 'height': vh})
+            pg.goto(g['embed'], timeout=45000, wait_until='domcontentloaded')
+            def press(*labels):
+                for lab in labels:
+                    for fr in [pg] + list(pg.frames):
+                        try:
+                            el = fr.get_by_text(lab, exact=False).first
+                            if el.count() and el.is_visible():
+                                el.click(timeout=1500); return True
+                        except Exception:
+                            pass
+                return False
+            time.sleep(5)
+            press("Let's Play", 'Play Now', 'Play')
+            while time.time() - t0 < budget and len(shots) < 3:
+                time.sleep(7)
+                press('Close Ad', 'Skip', 'Continue', 'Tap to start', 'Start', 'Play', 'OK', 'Race Now', 'Next')
+                try:
+                    pg.mouse.click(vw // 2, vh // 2)
+                    pg.keyboard.press('Space')
+                except Exception:
+                    pass
+                time.sleep(3)
+                png = pg.screenshot(type='png')
+                if usable(png) and not any(abs(len(png) - len(s)) < 800 for s in shots):
+                    shots.append(png); log('screenshot', len(shots))
+            br.close()
+    except Exception as e:
+        log('screenshots skipped:', str(e)[:200])
+    if time.time() - t0 >= budget and not shots:
+        log('the game was too slow: no screenshots')
+    return shots
+
+
+# ---------------------------------------------------------------- Gemini
+def gemini(parts, key):
+    last = 'no model answered'
+    for model in [os.environ.get('AI_MODEL'), 'gemini-3.5-flash', 'gemini-3.5-flash-lite']:
+        if not model:
+            continue
+        for attempt in range(2):
+            body = json.dumps({'contents': [{'parts': parts}], 'generationConfig': {'responseMimeType': 'application/json', 'temperature': 0.6}}).encode()
+            req = urllib.request.Request(f'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}',
+                                         data=body, headers={'content-type': 'application/json'})
+            try:
+                with urllib.request.urlopen(req, timeout=180) as r:
+                    j = json.load(r)
+                text = ''.join(p.get('text', '') for p in j['candidates'][0]['content']['parts'])
+                m = re.search(r'\{[\s\S]*\}', text)
+                return json.loads(m.group(0) if m else text)
+            except urllib.error.HTTPError as e:
+                last = f'{model}: {e.code} {e.read()[:300]!r}'
+                if e.code in (404,) or 'no longer available' in last:
+                    break
+                time.sleep(20)
+            except Exception as e:
+                last = f'{model}: {e}'
+                time.sleep(10)
+    raise RuntimeError(last)
+
+
+def img_part(png_or_jpg):
+    im = Image.open(io.BytesIO(png_or_jpg)).convert('RGB')
+    im.thumbnail((1024, 1024))
+    b = io.BytesIO(); im.save(b, 'JPEG', quality=82)
+    return {'inline_data': {'mime_type': 'image/jpeg', 'data': base64.b64encode(b.getvalue()).decode()}}
+
+
+def prompt(g, n_shots, min_words, notes):
+    return f"""You write a game page for Box Games (boxgames.online), a free browser games site in English, Arabic and French.
+Game: {g['name']}
+Category: {g['cat']} (Playgama lists: {g['cats'] or '-'})
+What the publisher says (facts you may use, and only these): {g['about'][:5000] or '(nothing)'}
+Notes from the site owner: {notes or '(none)'}
+
+The pictures attached are, in order: picture 1 the game's logo, picture 2 its cover, then {n_shots} screenshot(s) our own test browser took while opening and playing the game (numbered 3 and up).
+Look at the screenshots carefully and describe what they really show (screens, buttons, counters, what the player sees), in the past tense, as "in our test" / "when we opened the game". Never claim anything the pictures and the publisher text do not show. If a screenshot shows only an ad or a loading screen, say nothing about it.
+
+Write for each of en, ar, fr:
+- name: the game's name in that language (keep the original in en and fr; in ar, an Arabic rendering)
+- title: SEO page title, 50-62 characters, the name first
+- desc: meta description, 140-158 characters
+- h1: page heading, e.g. "<name> - play free online, no download"
+- body: the article as simple HTML, at least {min_words + 80} words: an opening paragraph, then <h2> sections (what the game is, what we saw when we played, how to play, controls on computer and phone, tips, who will enjoy it), <h3> and <ul><li> where they help, <strong> sparingly, no <h1>, no links, no classes, no images. Where a screenshot fits, put the marker [[SHOT3]], [[SHOT4]] or [[SHOT5]] alone on its own line between paragraphs (only for screenshots you keep).
+- faq: 4-6 questions people search for, each {{"q":"","a":""}}
+- controls: one short line
+Rules: Arabic is Modern Standard Arabic suited to search (not dialect), with the game's Latin name in brackets the first time. French is natural French. Never mention music, songs or soundtracks. No claims nobody can check ("the best game ever").
+
+Also judge every picture: for each picture number say whether it shows a woman or a girl (any female person or character), and whether it is only an ad or a loading/blank screen.
+Answer with JSON only:
+{{"name":{{"en":"","ar":"","fr":""}},"title":{{}},"desc":{{}},"h1":{{}},"body":{{}},"faq":{{"en":[{{"q":"","a":""}}],"ar":[],"fr":[]}},"controls":{{}},
+ "pictures":[{{"n":1,"woman":false,"ad_or_blank":false,"alt":{{"en":"","ar":"","fr":""}}}}]}}"""
+
+
+def words(h):
+    return len(re.findall(r'\w+', re.sub(r'<[^>]+>', ' ', h or '')))
+
+
+def check(r, min_words):
+    bad = []
+    for l in ('en', 'ar', 'fr'):
+        for k in ('name', 'title', 'desc', 'h1', 'body', 'controls'):
+            if not ((r.get(k) or {}).get(l) or '').strip():
+                bad.append(f'{k} {l} empty')
+        if words((r.get('body') or {}).get(l)) < min_words:
+            bad.append(f'article {l} has {words((r.get("body") or {}).get(l))} words (< {min_words})')
+        t, d = (r.get('title') or {}).get(l) or '', (r.get('desc') or {}).get(l) or ''
+        if not 30 <= len(t) <= 75: bad.append(f'title {l} is {len(t)} characters')
+        if not 100 <= len(d) <= 175: bad.append(f'description {l} is {len(d)} characters')
+        if len((r.get('faq') or {}).get(l) or []) < 3: bad.append(f'faq {l} has fewer than 3 questions')
+        blob = ' '.join(str((r.get(k) or {}).get(l) or '') for k in ('title', 'desc', 'h1', 'body', 'controls')) + json.dumps((r.get('faq') or {}).get(l) or [], ensure_ascii=False)
+        if MUSIC.search(blob): bad.append(f'{l} mentions music')
+    return bad
+
+
+def webp(raw, path, max_w=None, square=None):
+    im = Image.open(io.BytesIO(raw)).convert('RGB')
+    if square:
+        s = min(im.size); im = im.crop(((im.width - s) // 2, (im.height - s) // 2, (im.width + s) // 2, (im.height + s) // 2)).resize((square, square), Image.LANCZOS)
+    elif max_w and im.width > max_w:
+        im = im.resize((max_w, round(im.height * max_w / im.width)), Image.LANCZOS)
+    (REPO / path).parent.mkdir(parents=True, exist_ok=True)
+    im.save(REPO / path, 'WEBP', quality=84, method=5)
+    return '/' + path
+
+
+# ---------------------------------------------------------------- one game
+def make(item, settings, key):
+    g = read_playgama(item['url'])
+    slug = g['slug']
+    if (REPO / f'data/v3/games/{slug}.json').exists() or (REPO / f'data/v3/drafts/{slug}.json').exists():
+        raise ValueError('this game is already on the site')
+    low = (slug + ' ' + g['name']).lower()
+    hit = [w for w in THEMES if w in low]
+    if hit:
+        raise ValueError('refused theme: ' + ', '.join(hit))
+    if not g['icon_url']:
+        raise ValueError('no logo on the Playgama page')
+    icon = get(g['icon_url'] + '?width=512', binary=True)
+    cover = get(g['cover_url'] + '?width=1280', binary=True) if g['cover_url'] else None
+    shots = screenshots(g)
+    min_words = int(settings.get('min_words') or 550)
+    pics = [icon] + ([cover] if cover else [icon]) + shots
+    parts = [{'text': prompt(g, len(shots), min_words, item.get('notes', ''))}] + [img_part(x) for x in pics]
+    r = None
+    for attempt in range(2):
+        r = gemini(parts, key)
+        bad = check(r, min_words)
+        if not bad:
+            break
+        log('try again:', bad)
+        parts[0] = {'text': parts[0]['text'] + '\n\nYour last answer failed these checks, fix them: ' + '; '.join(bad)}
+    if bad:
+        raise ValueError('; '.join(bad[:4]))
+    judge = {p.get('n'): p for p in r.get('pictures') or [] if isinstance(p, dict)}
+    if (judge.get(1) or {}).get('woman'):
+        raise ValueError('the logo shows a woman or girl')
+    stamp = NOW.strftime('%y%m%d%H%M')
+    files = {'icon': webp(icon, f'assets/icons/added/{slug}-a{stamp}.webp', square=512)}
+    use_cover = cover and not (judge.get(2) or {}).get('woman')
+    if use_cover:
+        files['cover'] = webp(cover, f'assets/content/{slug}/cover-a{stamp}.webp', max_w=1280)
+    figs = {}
+    for i, raw in enumerate(shots, start=3):
+        j = judge.get(i) or {}
+        if j.get('woman') or j.get('ad_or_blank'):
+            log('picture', i, 'dropped'); continue
+        figs[i] = (webp(raw, f'assets/content/{slug}/play-a{stamp}-{i - 2}.webp', max_w=900), j.get('alt') or {})
+    body = {}
+    for l in ('en', 'ar', 'fr'):
+        b = r['body'][l]
+        def put(m):
+            n = int(m.group(1))
+            if n not in figs:
+                return ''
+            path, alt = figs[n]
+            a = H.escape((alt.get(l) or alt.get('en') or g['name']).strip(), quote=True)
+            return f'<figure><img src="{path}" alt="{a}"><figcaption>{a}</figcaption></figure>'
+        b = re.sub(r'(?:<p>\s*)?\[\[SHOT(\d)\]\](?:\s*</p>)?', put, b)
+        body[l] = b
+    rec = {'slug': slug, 'added': True, 'auto': True, 'at': NOW.isoformat(), 'cat': g['cat'] if g['cat'] in CATS else 'arcade', 'tags': [],
+           'embed': g['embed'], 'w': g['w'], 'h': g['h'], 'icon': files['icon'], 'cover': files.get('cover', ''),
+           'name': r['name'], 'title': r['title'], 'desc': r['desc'], 'h1': r['h1'], 'body': body, 'faq': r['faq'], 'controls': r['controls'],
+           'source': item['url'], 'shots': len(figs)}
+    return rec
+
+
+def main():
+    force = '--force' in sys.argv
+    key = os.environ.get('GEMINI_API_KEY')
+    if not Q.exists():
+        log('no queue'); return
+    q = json.load(open(Q, encoding='utf-8'))
+    st = q.setdefault('settings', {})
+    items = q.setdefault('items', [])
+    if st.get('paused') and not force:
+        log('paused'); return
+    every = int(st.get('every_minutes') or 240)
+    last = q.get('last_done')
+    if last and not force and (NOW - datetime.datetime.fromisoformat(last)).total_seconds() < every * 60 - 90:
+        log('not yet: next game after', every, 'minutes from', last); return
+    item = next((x for x in items if x.get('status') in (None, '', 'waiting')), None)
+    if not item:
+        log('nothing waiting'); return
+    if not key:
+        item['status'], item['reason'] = 'failed', 'GEMINI_API_KEY is not set in GitHub (Settings > Secrets > Actions)'
+    else:
+        try:
+            rec = make(item, st, key)
+            slug = rec['slug']
+            if st.get('mode') == 'approve':
+                (REPO / 'data/v3/drafts').mkdir(parents=True, exist_ok=True)
+                json.dump(rec, open(REPO / f'data/v3/drafts/{slug}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+                item['status'] = 'ready'
+            else:
+                json.dump(rec, open(REPO / f'data/v3/games/{slug}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+                item['status'] = 'published'
+            item['slug'], item['shots'], item['reason'] = slug, rec['shots'], ''
+            log('done:', item['status'], slug, 'screenshots kept:', rec['shots'])
+        except Exception as e:
+            item['status'], item['reason'] = 'failed', str(e)[:300]
+            log('failed:', e)
+    item['done_at'] = NOW.isoformat()
+    if item.get('status') in ('published', 'ready'):
+        q['last_done'] = NOW.isoformat()   # a failed link does not hold up the next one
+    json.dump(q, open(Q, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+
+
+if __name__ == '__main__':
+    main()
