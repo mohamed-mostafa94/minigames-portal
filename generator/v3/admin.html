@@ -307,8 +307,8 @@ button.sm{padding:5px 10px;font-size:13px}button:disabled{opacity:.5;cursor:wait
 
   function fillForm() {
     $('slug').value = S.slug; $('cat').value = S.cat; $('embed').value = S.embed || ''; $('w').value = S.w || 800; $('h').value = S.h || 600;
-    $('logoimg').src = S.files.logo ? S.files.logo.url : (S.shownLogo || S.icon || 'data:,');
-    $('coverimg').src = S.files.cover ? S.files.cover.url : (S.cover || 'data:,');
+    $('logoimg').src = S.files.logo ? S.files.logo.url : (S.shownLogo || S.icon || 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7');
+    $('coverimg').src = S.files.cover ? S.files.cover.url : (S.cover || 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7');
     ['about', 'notes', 'kw'].forEach(function (k) { $(k).value = ''; }); $('ctrlin').value = '';
     msg('smsg', '', ''); msg('aimsg', '', '');
     drawTags(); setLang(LANG);
