@@ -1246,8 +1246,14 @@ def main():
         fresh = {f'{SITE}/{PRE[x]}game/{sl}/' for sl in CHANGED for x in LANGS}
         locs = ''.join(f'<url><loc>{u}</loc><lastmod>{today if u in fresh else prev.get(u, today)}</lastmod></url>' for u in urls[l] + extra if not u.endswith('/search/'))
         (OUT / f'sitemap-{l}.xml').write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{locs}</urlset>', encoding='utf-8')
+    # 21 Dec 2026: the games sitemap is a repo file copied in by --with-repo, and it was missing from the
+    # index — Google read it only because it was submitted separately. A sitemap index that leaves out the
+    # sitemap holding 1,953 of the site's URLs is a design defect, not a Google one.
+    games_map = (OUT / 'sitemap-games.xml').exists()
     (OUT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-                                     + ''.join(f'<sitemap><loc>{SITE}/sitemap-{l}.xml</loc></sitemap>' for l in LANGS) + '</sitemapindex>', encoding='utf-8')
+                                     + ''.join(f'<sitemap><loc>{SITE}/sitemap-{l}.xml</loc></sitemap>' for l in LANGS)
+                                     + (f'<sitemap><loc>{SITE}/sitemap-games.xml</loc></sitemap>' if games_map else '')
+                                     + '</sitemapindex>', encoding='utf-8')
     (OUT / 'robots.txt').write_text('User-agent: *\nDisallow: /\n' if PREVIEW else f'User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: {SITE}/sitemap.xml\n', encoding='utf-8')
     had = header_ads()
     if had:
