@@ -5,6 +5,11 @@ name: auto-publish
 on:
   schedule:
     - cron: '*/15 * * * *'
+  # the admin's «انشرها كاملة» button saves the queue: that push starts the job at once (a run with nothing marked
+  # «now» and the interval not passed stops at the first step)
+  push:
+    branches: [preview-template-v3]
+    paths: ['data/v3/queue.json']
   workflow_dispatch:
     inputs:
       force: { description: 'make the next game now, whatever the interval', type: boolean, default: false }
@@ -21,6 +26,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { ref: preview-template-v3, fetch-depth: 1, sparse-checkout: "data/v3\ngenerator/v3\nassets/icons/added\nassets/content\n.github" }
+      - name: Scheduled games whose time has come
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(python3 generator/v3/publish_scheduled.py | tail -1)
+          if [ "$n" != "0" ]; then
+            git config user.name "auto-publish"
+            git config user.email "auto-publish@users.noreply.github.com"
+            git add -A data/v3
+            git commit -q -m "[CF-Pages-Skip] scheduled: $n game(s) published"
+            git pull --rebase -q origin preview-template-v3 && git push -q origin HEAD:preview-template-v3
+            gh workflow run site-build.yml --ref preview-template-v3
+          fi
       - name: Anything to do?
         id: due
         run: |
@@ -29,7 +47,7 @@ jobs:
           q = json.load(open('data/v3/queue.json')) if os.path.exists('data/v3/queue.json') else {}
           st, items = q.get('settings', {}), q.get('items', [])
           waiting = any(x.get('status') in (None, '', 'waiting') for x in items)
-          force = '${{ inputs.force }}' == 'true'
+          force = '${{ inputs.force }}' == 'true' or any(x.get('now') and x.get('status') in (None, '', 'waiting') for x in items)
           last = q.get('last_done'); every = int(st.get('every_minutes') or 240)
           ok = waiting and (force or not st.get('paused')) and (force or not last or
                (datetime.datetime.now(datetime.timezone.utc) - datetime.datetime.fromisoformat(last)).total_seconds() >= every * 60 - 90)
@@ -57,7 +75,7 @@ jobs:
           git config user.email "auto-publish@users.noreply.github.com"
           git add -A data/v3 assets/icons/added assets/content
           git diff --cached --quiet && { echo "nothing changed"; exit 0; }
-          git commit -m "auto-publish: $(python3 -c "import json;q=json.load(open('data/v3/queue.json'));i=[x for x in q['items'] if x.get('done_at')];i.sort(key=lambda x:x['done_at']);x=i[-1];print(x.get('status'),x.get('slug') or x.get('url'))")"
+          git commit -m "[CF-Pages-Skip] auto-publish: $(python3 -c "import json;q=json.load(open('data/v3/queue.json'));i=[x for x in q['items'] if x.get('done_at')];i.sort(key=lambda x:x['done_at']);x=i[-1];print(x.get('status'),x.get('slug') or x.get('url'))")"
           git pull --rebase -q origin preview-template-v3 && git push -q origin HEAD:preview-template-v3
           # a push made with this token starts no other workflow, so the site build is started by name
           gh workflow run site-build.yml --ref preview-template-v3
