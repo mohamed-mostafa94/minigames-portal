@@ -8,7 +8,7 @@
  },
  "title": {
   "en": "Steal an Egg! Play the 3D Egg Stealing Game Free",
-  "ar": "Steal an Egg! لعبة سرقة البيض ثلاثية الأبعاد مجانا",
+  "ar": "لعبة سرقة البيض ثلاثية الأبعاد Steal an Egg! مجانا",
   "fr": "Steal an Egg! le jeu 3D de vol d'œufs gratuit"
  },
  "desc": {
@@ -93,6 +93,6 @@
  "icon": "/assets/icons/added/steal-an-egg-mxxgcv13.webp",
  "cover": "/assets/content/steal-an-egg/cover-mxxgcv13.webp",
  "slug": "steal-an-egg",
- "at": "2026-12-21T15:51:27.255Z",
+ "at": "2026-12-21T16:02:34.567Z",
  "added": true
 }
