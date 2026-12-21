@@ -20,9 +20,9 @@ import sys
 ROOT = pathlib.Path(".")
 OUT = ROOT / "dist"
 # 22 Dec 2026: Cloudflare Pages takes at most 20,000 files in a deployment and the site reached 20,098.
-# These trees are build inputs and notes, never fetched by a visitor (data/ is read by the build and by the admin
+# These trees are build inputs and notes, never fetched by a visitor (data/v3/ is read by the build; data/bo-latest.json, written by another bot, stays published and by the admin
 # through the GitHub API; proto/ is redirected to the home page in _redirects): about 960 files left out.
-SKIP_PREFIXES = ("tools/", "tmpcopy/", "data/", "generator/", "docs/", "proto/", ".github/")
+SKIP_PREFIXES = ("tools/", "tmpcopy/", "data/v3/", "generator/", "docs/", "proto/", ".github/")
 SKIP_EXACT = {"deploy.zip"}
 
 
