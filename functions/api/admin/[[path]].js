@@ -75,6 +75,34 @@ async function commit(env, files, message) {
   return nc.body.sha;
 }
 
+// ---------------------------------------------------------------- what people type in Google
+const GENRE = { action: ['action game', 'لعبة أكشن', "jeu d'action"], arcade: ['arcade game', 'لعبة أركيد', "jeu d'arcade"], puzzle: ['puzzle game', 'لعبة ألغاز', 'jeu de puzzle'],
+  racing: ['racing game', 'لعبة سباق', 'jeu de course'], shooting: ['shooting game', 'لعبة تصويب', 'jeu de tir'], sports: ['sports game', 'لعبة رياضية', 'jeu de sport'],
+  strategy: ['strategy game', 'لعبة استراتيجية', 'jeu de stratégie'], 'two-player': ['2 player game', 'لعبة لاعبين', 'jeu 2 joueurs'] };
+async function suggest(q, hl) {
+  try {
+    const r = await fetch('https://suggestqueries.google.com/complete/search?client=firefox&hl=' + hl + '&q=' + encodeURIComponent(q), { headers: { 'user-agent': 'Mozilla/5.0' } });
+    if (!r.ok) return [];
+    const j = JSON.parse(await r.text());
+    return (j[1] || []).slice(0, 8);
+  } catch (e) { return []; }
+}
+async function keywords(name, cat) {
+  const g = GENRE[cat] || GENRE.arcade, out = {};
+  const plan = { en: [name, name + ' game', g[0] + ' online'], ar: [name, 'لعبة ' + name, g[1] + ' اون لاين'], fr: [name + ' jeu', g[2] + ' en ligne'] };
+  for (const l of Object.keys(plan)) {
+    const all = (await Promise.all(plan[l].map(q => suggest(q, l)))).flat();
+    out[l] = [...new Set(all.map(x => String(x).toLowerCase()))].slice(0, 15);
+  }
+  return out;
+}
+const KW = (k) => k && Object.values(k).some(a => a.length) ? `
+Real Google searches (autocomplete) to cover, per language. Pick the main keyword from these (the closest to the game's name + "online/free/game"), and work 4-8 of the others in naturally: in the h2s, the body, and as FAQ questions when they are questions. Never paste a phrase that reads badly; reword it into a natural sentence. Ignore any that are about another game or not relevant.
+en: ${(k.en || []).join(' | ') || '-'}
+ar: ${(k.ar || []).join(' | ') || '-'}
+fr: ${(k.fr || []).join(' | ') || '-'}
+` : '';
+
 // ---------------------------------------------------------------- AI
 async function ask(env, prompt) {
   let text = '';
@@ -142,7 +170,7 @@ What the publisher says (facts you may use): ${g.about || '(nothing given)'}
 Controls: ${g.controls || '(not given)'}
 What the site owner saw when he played it (this is the session you report): ${g.notes || '(nothing yet: report only what the publisher text supports, and do not invent a play session)'}
 Focus keyword (optional): ${g.keyword || '(choose the natural one)'}
-
+${KW(g.kw)}
 ${STYLE}
 
 Write, for each of en, ar, fr:
@@ -324,7 +352,10 @@ export async function onRequest({ request, env, params }) {
     if (what === 'write' && request.method === 'POST') {
       const g = await request.json();
       if (!g.name) return json({ error: 'the game name is needed' }, 400);
-      return json(await ask(env, WRITE(g)));
+      g.kw = await keywords(g.name, g.cat);
+      const out = await ask(env, WRITE(g));
+      out.keywords = g.kw;
+      return json(out);
     }
     if (what === 'translate' && request.method === 'POST') {
       const { from, src } = await request.json();

@@ -483,7 +483,8 @@ button.sm{padding:5px 10px;font-size:13px}button:disabled{opacity:.5;cursor:wait
           if (r.faq && r.faq[l]) x.faq = r.faq[l];
         });
         if (!S.slug && S.kind === 'new') { S.slug = (S.lang.en.name || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); $('slug').value = S.slug; }
-        setLang(LANG); msg('aimsg', 'ok', 'اتكتب. راجع كل لغة وعدّل اللي محتاج قبل الحفظ.');
+        var k = r.keywords || {}, kl = (k.ar || []).concat(k.en || []).slice(0, 12);
+        setLang(LANG); msg('aimsg', 'ok', 'اتكتب. راجع كل لغة وعدّل اللي محتاج قبل الحفظ.' + (kl.length ? '<br><small>كلمات بحث جوجل اللي اتغطت: ' + kl.map(esc).join(' · ') + '</small>' : ''));
       }).catch(function (e) { msg('aimsg', 'err', esc(e.message)); }).then(function () { btn.disabled = false; });
   };
   $('ait').onclick = function () {

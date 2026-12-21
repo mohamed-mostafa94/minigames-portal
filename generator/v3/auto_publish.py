@@ -143,6 +143,45 @@ def screenshots(g, budget=100):
     return shots
 
 
+# ---------------------------------------------------------------- what people type in Google
+GENRE = {'action': ('action game', 'لعبة أكشن', "jeu d'action"), 'arcade': ('arcade game', 'لعبة أركيد', "jeu d'arcade"), 'puzzle': ('puzzle game', 'لعبة ألغاز', 'jeu de puzzle'),
+         'racing': ('racing game', 'لعبة سباق', 'jeu de course'), 'shooting': ('shooting game', 'لعبة تصويب', 'jeu de tir'), 'sports': ('sports game', 'لعبة رياضية', 'jeu de sport'),
+         'strategy': ('strategy game', 'لعبة استراتيجية', 'jeu de stratégie'), 'two-player': ('2 player game', 'لعبة لاعبين', 'jeu 2 joueurs')}
+
+
+def suggest(q, hl):
+    try:
+        from urllib.parse import quote
+        t = get(f'https://suggestqueries.google.com/complete/search?client=firefox&hl={hl}&q={quote(q)}', timeout=15)
+        return (json.loads(t)[1] or [])[:8]
+    except Exception:
+        return []
+
+
+def keywords(name, cat):
+    g = GENRE.get(cat, GENRE['arcade'])
+    plan = {'en': [name, name + ' game', g[0] + ' online'], 'ar': [name, 'لعبة ' + name, g[1] + ' اون لاين'], 'fr': [name + ' jeu', g[2] + ' en ligne']}
+    out = {}
+    for l, qs in plan.items():
+        seen = []
+        for q in qs:
+            for x in suggest(q, l):
+                x = str(x).lower()
+                if x not in seen:
+                    seen.append(x)
+        out[l] = seen[:15]
+    return out
+
+
+def kw_text(k):
+    if not any(k.values()):
+        return ''
+    return ('\nReal Google searches (autocomplete) to cover, per language. Pick the main keyword from these (the closest to the game\'s name + "online/free/game"), '
+            'and work 4-8 of the others in naturally: in the h2s, the body, and as FAQ questions when they are questions. Never paste a phrase that reads badly; '
+            'reword it into a natural sentence. Ignore any that are about another game or not relevant.\n'
+            + '\n'.join(f'{l}: ' + (' | '.join(k.get(l) or []) or '-') for l in ('en', 'ar', 'fr')) + '\n')
+
+
 # ---------------------------------------------------------------- Gemini
 def gemini(parts, key):
     last = 'no model answered'
@@ -177,12 +216,13 @@ def img_part(png_or_jpg):
     return {'inline_data': {'mime_type': 'image/jpeg', 'data': base64.b64encode(b.getvalue()).decode()}}
 
 
-def prompt(g, n_shots, min_words, notes):
+def prompt(g, n_shots, min_words, notes, kw=''):
     return f"""You write a game page for Box Games (boxgames.online), a free browser games site in English, Arabic and French.
 Game: {g['name']}
 Category: {g['cat']} (Playgama lists: {g['cats'] or '-'})
 What the publisher says (facts you may use, and only these): {g['about'][:5000] or '(nothing)'}
 Notes from the site owner: {notes or '(none)'}
+{kw}
 
 The pictures attached are, in order: picture 1 the game's logo, picture 2 its cover, then {n_shots} screenshot(s) our own test browser took while opening and playing the game (numbered 3 and up).
 Look at the screenshots carefully: they are our own session with the game. Describe what they really show (screens, buttons, counters, what the player sees) as the session we played. If a screenshot shows only an ad or a loading screen, do not describe it. With no screenshots, write from the publisher text and do not claim a play session beyond it.
@@ -270,7 +310,9 @@ def make(item, settings, key):
     shots = screenshots(g)
     min_words = int(settings.get('min_words') or 550)
     pics = [icon] + ([cover] if cover else [icon]) + shots
-    parts = [{'text': prompt(g, len(shots), min_words, item.get('notes', ''))}] + [img_part(x) for x in pics]
+    kw = kw_text(keywords(g['name'], g['cat']))
+    log('google suggestions:', kw[:300])
+    parts = [{'text': prompt(g, len(shots), min_words, item.get('notes', ''), kw)}] + [img_part(x) for x in pics]
     r = None
     for attempt in range(2):
         r = gemini(parts, key)
