@@ -1,0 +1,103 @@
+{
+ "cat": "strategy",
+ "tags": [
+  "tower-defense",
+  "castle",
+  "defense",
+  "arcade"
+ ],
+ "name": {
+  "ar": "The Last Wall",
+  "en": "The Last Wall",
+  "fr": "The Last Wall"
+ },
+ "title": {
+  "ar": "لعبة The Last Wall: لعبة دفاع عن القلعة أونلاين مجانًا",
+  "en": "The Last Wall: Free Online Castle Defense Game",
+  "fr": "The Last Wall : jeu de défense de château gratuit"
+ },
+ "desc": {
+  "ar": "العب The Last Wall أونلاين مجانًا: دافع عن قلعتك بعرّام بيصوّب لوحده، واشتري ترقيات الهجوم والدفاع، واضرب نقطة الضعف بضرر ×2.5. من غير تحميل.",
+  "en": "Play The Last Wall online for free: defend your castle with a self-aiming ballista, buy attack and defense upgrades, and hit weak spots for 2.5x damage. No download.",
+  "fr": "Jouez à The Last Wall en ligne gratuitement : défendez votre château avec une baliste automatique, améliorez attaque et défense et frappez les zones faibles pour 2,5× de dégâts."
+ },
+ "h1": {
+  "ar": "لعبة The Last Wall — دافع عن آخر سور في قلعتك",
+  "en": "The Last Wall: Hold the Line at Your Castle",
+  "fr": "The Last Wall : tenez la ligne à votre château"
+ },
+ "body": {
+  "ar": "<p>The Last Wall لعبة دفاع عن قلعة بتشتغل جوه المتصفح على طول، من غير تحميل ومن غير تسجيل. انت واقف على سور القلعة وراكب عليه عرّام، وموجات من الأعداء بتطلع عليك من الضلمة. اللي بيفرقها عن غيرها إنك مش بتصوّب بنفسك: العرّام بيصوّب ويضرب لوحده، وانت اللي بتاخد القرارات — فين تحط الدهب، وإمتى تسيب السور ياخد الضرب، وإيه نقطة الضعف اللي تدوس عليها.</p>\n<figure><img src=\"/assets/content/the-last-wall/7974b3c6-1.webp\" alt=\"بانل ترقيات الهجوم في The Last Wall وفيه Damage وFire Rate وRange وCritical\" loading=\"lazy\"><figcaption>تاب Attack: Damage بـ٥ دهب بيرفع الضرر من ١٠ لـ١٢</figcaption></figure>\n<h2>إيه اللي قدامك على الشاشة</h2>\n<p>الشاشة مقسومة تلات حتت. على الشمال بانل الترقيات، وفيه تابين: Attack و Defense. في النص الساحة اللي بيطلع منها الأعداء، وفيها فوق رقم الموجة وأفضل نتيجة وعدد الأعداء الباقيين. وتحت شريط صحة السور مكتوب عليه 100/100، وجنبه شريط تقدم الجولة.</p>\n<p>لما يظهر عدو جديد أول مرة، بتطلعلك لافتة صغيرة مكتوب عليها NEW ENEMY قبل ما يدخل الساحة. دي أهم إشارة في اللعبة، لأن كل نوع جديد بيتصرف غير اللي قبله، ولو مش واخد بالك منه بتلاقي السور نزل نصه.</p>\n<h2>التحكم: انت مش بتصوّب</h2>\n<p>دي الحاجة اللي لازم تفهمها من الأول. العرّام بيصوّب ويضرب أوتوماتيك، ومكتوب على الشاشة حرفيًا \"Your ballista aims and fires on its own\". انت اللي بتعمله حاجتين بس: تدوس على نقطة الضعف اللي بتنوّر في الأعداء، وتشتري ترقيات وانت بتلعب من غير ما توقف الجولة. أي حاجة تانية مش مطلوبة منك.</p>\n<h2>شجرة الهجوم: هنا بيتحسم أغلب الشغل</h2>\n<p>في تاب Attack أربع ترقيات، وكل واحدة بتزيد بمستوى:</p>\n<ul>\n<li><strong>Damage</strong> — بيبدأ على 10، وأول ترقية بتكلف 5 دهب. جربتها ونزلت من 10 لـ12.</li>\n<li><strong>Fire Rate</strong> — بيبدأ 1.25 طلقة في الثانية، وأول ترقية بـ6 لـ8 دهب. بعد الترقية بقى 1.36، والترقية اللي بعدها طلعت بـ11.</li>\n<li><strong>Range</strong> — المدى 390، والترقية بـ9 دهب.</li>\n<li><strong>Critical</strong> — بيبدأ 0%، والترقية بـ7 دهب.</li>\n</ul>\n<p>لاحظ إن سعر الترقية بيزيد بعد كل مستوى، فمش هتقدر تشتري كل حاجة. ده اللي بيخلي اللعبة قرارات مش ضغط زراير.</p>\n<h2>شجرة الدفاع: بتفيد لما تلاقي نفسك بتخسر بسرعة</h2>\n<p>تاب Defense فيه أربع كمان:</p>\n<ul>\n<li><strong>Wall HP</strong> — صحة السور بتبدأ 100، والترقية بـ5 دهب.</li>\n<li><strong>Wall Repair</strong> — بيبدأ 0.0 في الثانية، يعني مفيش إصلاح خالص، والترقية بـ6.</li>\n<li><strong>Gold Bonus</strong> — بيبدأ +0%، والترقية بـ12 دهب، أغلى حاجة في التاب.</li>\n<li><strong>Armor</strong> — بيبدأ 0%، والترقية بـ9.</li>\n</ul>\n<p>لو بتخسر بدري، غالبًا مشكلتك مش في الضرر، مشكلتك إن السور بياخد ضرب أسرع من اللي بتقتل بيه. ساعتها Defense هو المكان الصح.</p>\n<figure><img src=\"/assets/content/the-last-wall/7974b3c6-2.webp\" alt=\"تاب الدفاع في The Last Wall وفيه Wall HP وWall Repair وGold Bonus وArmor\" loading=\"lazy\"><figcaption>تاب Defense: Wall HP ١٠٠ بـ٥ دهب، وWall Repair بـ٦، وGold Bonus بـ١٢، وArmor بـ٩</figcaption></figure>\n<h2>نقطة الضعف: ×2.5</h2>\n<p>الأعداء فيهم نقطة مضيئة، واللعبة بتقولك إن الضرب فيها بيعمل ضرر ×2.5. النقطة دي مش ثابتة في مكانها، وبتتحرك مع العدو، فانت بتدوس عليها وانت شايفها. لما تدوس صح، الضربة بتبان على الشاشة وبتوفر عليك ثواني كتير من الضرب العادي. لو سبتها، العدو بيمشي ويوصل للسور.</p>\n<h2>نصايح من اللي جربته</h2>\n<ol>\n<li>ابدأ بـ<strong>Damage</strong>. أول ترقية بـ5 دهب بس، وبتنقل الضرر من 10 لـ12 — أرخص تحسين في اللعبة كلها.</li>\n<li>بعدها <strong>Fire Rate</strong>. ضرر أعلى بسرعة أبطأ مش هيلحق الموجة، والسرعة بتخلي الضربات العادية كفاية لوحدها.</li>\n<li><strong>Range</strong> قبل <strong>Critical</strong>. المدى بيخليك تضرب الأعداء وهم لسه بعيدين عن السور، والكريتيكال نسبة مش مضمونة.</li>\n<li>سيب <strong>Wall Repair</strong> لآخر حاجة. تجيب إصلاح بدل ضرر معناه إنك بتصلّح سور بيتكسر أسرع.</li>\n<li>راقب <strong>NEW ENEMY</strong>. أول مرة يظهر نوع جديد، متصرفش كل الدهب — سيب حاجة في إيدك.</li>\n</ol>\n<h2>بتشتغل على أي جهاز</h2>\n<p>اللعبة بتفتح في المتصفح على الكمبيوتر والموبايل والتابلت، مش محتاجة أي تحميل ولا حساب. جرّبتها على Chrome والتحميل أخد ثواني، بس في إعلان بيظهر قبل ما اللعبة تبدأ وبتقفله زرار Close Ad. بعد كده اللعبة بتمشي عادي.</p>\n<figure><img src=\"/assets/content/the-last-wall/7974b3c6-3.webp\" alt=\"نقطة الضعف المضيئة على عدو في The Last Wall وسهم بيشاور عليها\" loading=\"lazy\"><figcaption>نقطة الضعف بتنوّر على العدو، والضرب فيها بيعمل ضرر ×٢.٥</figcaption></figure>\n<h2>الخلاصة</h2>\n<p>The Last Wall بسيطة في ظاهرها: عرّام بيضرب لوحده وانت بتشتري ترقيات. بس القرار الحقيقي فيها إن الدهب محدود، والاختيار بين ضرر وسرعة ومدى وصحة سور هو اللي بيحدد توصل للموجة الكام. لو بتحب ألعاب الدفاع اللي بتتلعب في دقايق من غير تحميل، دي واحدة من أنضفهم.</p>",
+  "en": "<p>The Last Wall is a castle-defense game that runs straight in your browser with no download and no sign-up. You stand on the castle wall behind a ballista while waves of enemies come at you out of the dark. What sets it apart is that you never aim: the ballista tracks and fires by itself, and your job is the decisions — where the gold goes, when to let the wall take a hit, and which weak spot to tap.</p>\n<figure><img src=\"/assets/content/the-last-wall/7974b3c6-1.webp\" alt=\"The Last Wall attack upgrade panel showing Damage, Fire Rate, Range and Critical\" loading=\"lazy\"><figcaption>The Attack tab: Damage costs 5 gold and takes damage from 10 to 12</figcaption></figure>\n<h2>What you are looking at</h2>\n<p>The screen splits into three parts. The upgrade panel sits on the left with two tabs, Attack and Defense. The arena is in the middle, with the wave number, your best score and the enemies remaining across the top. Along the bottom is the wall health bar reading 100/100, next to the run's progress bar.</p>\n<p>When a new enemy type appears for the first time, a small NEW ENEMY banner flashes before it enters the arena. That is the most important signal in the game, because each new type behaves differently from the last, and if you miss it you will watch half your wall disappear.</p>\n<h2>Controls: you are not aiming</h2>\n<p>This is the thing to understand first. The ballista aims and fires on its own, and the game says so on screen: \"Your ballista aims and fires on its own.\" You do two things only: tap the glowing weak spot on enemies, and buy upgrades mid-run without pausing. Nothing else is asked of you.</p>\n<h2>The Attack tree: where most of the work gets done</h2>\n<p>Attack holds four upgrades, each levelling up:</p>\n<ul>\n<li><strong>Damage</strong> — starts at 10, and the first level costs 5 gold. I bought it and watched it go from 10 to 12.</li>\n<li><strong>Fire Rate</strong> — starts at 1.25 shots per second for 6 to 8 gold. After one level it read 1.36, and the next level cost 11.</li>\n<li><strong>Range</strong> — 390 for 9 gold.</li>\n<li><strong>Critical</strong> — starts at 0% for 7 gold.</li>\n</ul>\n<p>Note that the price climbs after every level, so you cannot buy everything. That is what makes this a game of decisions rather than button-mashing.</p>\n<h2>The Defense tree: for when you are losing too fast</h2>\n<p>Defense holds four more:</p>\n<ul>\n<li><strong>Wall HP</strong> — starts at 100 for 5 gold.</li>\n<li><strong>Wall Repair</strong> — starts at 0.0 per second, meaning no repair at all, for 6 gold.</li>\n<li><strong>Gold Bonus</strong> — starts at +0% for 12 gold, the priciest item in the tab.</li>\n<li><strong>Armor</strong> — starts at 0% for 9 gold.</li>\n</ul>\n<p>If you are falling apart early, your problem is usually not damage. It is that the wall is taking hits faster than you are killing. That is when Defense is the right place to spend.</p>\n<figure><img src=\"/assets/content/the-last-wall/7974b3c6-2.webp\" alt=\"The Last Wall defense upgrade panel showing Wall HP, Wall Repair, Gold Bonus and Armor\" loading=\"lazy\"><figcaption>The Defense tab: Wall HP starts at 100 for 5 gold, with Repair, Gold Bonus and Armor alongside</figcaption></figure>\n<h2>Weak spots: 2.5x damage</h2>\n<p>Enemies carry a glowing weak spot, and the game tells you hits there deal 2.5x damage. It does not stay put — it moves with the enemy, so you tap it while you can see it. Land it and the hit shows on screen and saves you several seconds of ordinary firing. Miss it and the enemy keeps walking to your wall.</p>\n<h2>Tips from actually playing it</h2>\n<ol>\n<li>Start with <strong>Damage</strong>. The first level costs only 5 gold and takes damage from 10 to 12 — the cheapest improvement in the game.</li>\n<li>Then <strong>Fire Rate</strong>. More damage at a slow rate will not keep up with a wave, and speed makes your ordinary shots enough on their own.</li>\n<li><strong>Range</strong> before <strong>Critical</strong>. Range lets you hit enemies while they are still far from the wall, whereas Critical is a chance, not a guarantee.</li>\n<li>Leave <strong>Wall Repair</strong> for last. Buying repair instead of damage means you are patching a wall that is breaking faster.</li>\n<li>Watch for <strong>NEW ENEMY</strong>. The first time a new type shows up, do not spend every coin — keep something in hand.</li>\n</ol>\n<h2>Plays on any device</h2>\n<p>The game opens in a browser on desktop, phone and tablet, with nothing to install and no account. I ran it in Chrome and it loaded in seconds, though an ad plays before the game starts and you close it with the Close Ad button. After that it runs normally.</p>\n<figure><img src=\"/assets/content/the-last-wall/7974b3c6-3.webp\" alt=\"A glowing weak spot on an enemy in The Last Wall with an arrow pointing at it\" loading=\"lazy\"><figcaption>The weak spot glows on the enemy and hits there deal 2.5x damage</figcaption></figure>\n<h2>The verdict</h2>\n<p>The Last Wall looks simple: a ballista fires itself and you buy upgrades. But the real decision is that gold is limited, and the choice between damage, speed, range and wall health is what decides how deep you get. If you like defense games you can play in a few minutes with no install, this is one of the cleaner ones.</p>",
+  "fr": "<p>The Last Wall est un jeu de défense de château qui tourne directement dans votre navigateur, sans téléchargement et sans inscription. Vous êtes sur le rempart derrière une baliste, et des vagues d'ennemis arrivent de l'obscurité. Sa particularité : vous ne visez jamais. La baliste suit et tire toute seule, et votre rôle, ce sont les décisions — où passe l'or, quand laisser le mur encaisser, et quelle zone faible toucher.</p>\n<figure><img src=\"/assets/content/the-last-wall/7974b3c6-1.webp\" alt=\"Panneau d'améliorations Attack de The Last Wall avec Damage, Fire Rate, Range et Critical\" loading=\"lazy\"><figcaption>L'onglet Attack : Damage coûte 5 pièces et fait passer les dégâts de 10 à 12</figcaption></figure>\n<h2>Ce que vous avez sous les yeux</h2>\n<p>L'écran se divise en trois parties. Le panneau d'améliorations est à gauche, avec deux onglets, Attack et Defense. L'arène est au centre, avec le numéro de vague, votre meilleur score et le nombre d'ennemis restants en haut. En bas, la barre de vie du mur affiche 100/100, à côté de la barre de progression de la partie.</p>\n<p>Quand un nouveau type d'ennemi apparaît pour la première fois, un petit bandeau NEW ENEMY clignote avant qu'il entre dans l'arène. C'est le signal le plus important du jeu : chaque nouveau type se comporte différemment du précédent, et si vous le manquez, vous verrez la moitié de votre mur disparaître.</p>\n<h2>Commandes : vous ne visez pas</h2>\n<p>C'est la première chose à comprendre. La baliste vise et tire automatiquement, et le jeu l'écrit à l'écran : « Your ballista aims and fires on its own ». Vous ne faites que deux choses : toucher la zone faible qui brille sur les ennemis, et acheter des améliorations en pleine partie sans mettre en pause. Rien d'autre ne vous est demandé.</p>\n<h2>L'arbre Attack : l'essentiel du travail</h2>\n<p>Attack contient quatre améliorations, chacune avec des niveaux :</p>\n<ul>\n<li><strong>Damage</strong> — commence à 10, et le premier niveau coûte 5 pièces d'or. Je l'ai acheté et il est passé de 10 à 12.</li>\n<li><strong>Fire Rate</strong> — commence à 1,25 tir par seconde pour 6 à 8 pièces. Après un niveau, il affichait 1,36, et le niveau suivant coûtait 11.</li>\n<li><strong>Range</strong> — 390 pour 9 pièces.</li>\n<li><strong>Critical</strong> — commence à 0 % pour 7 pièces.</li>\n</ul>\n<p>Notez que le prix monte après chaque niveau : vous ne pourrez pas tout acheter. C'est ce qui en fait un jeu de décisions plutôt qu'un jeu de clics frénétiques.</p>\n<h2>L'arbre Defense : quand vous perdez trop vite</h2>\n<p>Defense en contient quatre autres :</p>\n<ul>\n<li><strong>Wall HP</strong> — commence à 100 pour 5 pièces.</li>\n<li><strong>Wall Repair</strong> — commence à 0,0 par seconde, donc aucune réparation, pour 6 pièces.</li>\n<li><strong>Gold Bonus</strong> — commence à +0 % pour 12 pièces, l'élément le plus cher de l'onglet.</li>\n<li><strong>Armor</strong> — commence à 0 % pour 9 pièces.</li>\n</ul>\n<p>Si vous vous effondrez tôt, le problème n'est généralement pas les dégâts : c'est que le mur encaisse plus vite que vous ne tuez. C'est là que Defense devient le bon investissement.</p>\n<figure><img src=\"/assets/content/the-last-wall/7974b3c6-2.webp\" alt=\"Panneau d'améliorations Defense de The Last Wall avec Wall HP, Wall Repair, Gold Bonus et Armor\" loading=\"lazy\"><figcaption>L'onglet Defense : Wall HP commence à 100 pour 5 pièces, avec Repair, Gold Bonus et Armor</figcaption></figure>\n<h2>Zones faibles : dégâts ×2,5</h2>\n<p>Les ennemis portent une zone faible lumineuse, et le jeu indique que les coups à cet endroit infligent 2,5 fois plus de dégâts. Elle ne reste pas en place : elle bouge avec l'ennemi, donc vous la touchez pendant que vous la voyez. Réussissez-la et le coup s'affiche à l'écran en vous faisant gagner plusieurs secondes de tir ordinaire. Ratez-la et l'ennemi continue sa route vers votre mur.</p>\n<h2>Conseils après y avoir vraiment joué</h2>\n<ol>\n<li>Commencez par <strong>Damage</strong>. Le premier niveau ne coûte que 5 pièces et fait passer les dégâts de 10 à 12 : la meilleure affaire du jeu.</li>\n<li>Ensuite <strong>Fire Rate</strong>. Plus de dégâts à cadence lente ne suivra pas une vague, alors que la cadence rend vos tirs ordinaires suffisants.</li>\n<li><strong>Range</strong> avant <strong>Critical</strong>. La portée vous fait toucher les ennemis encore loin du mur, tandis que le critique reste une chance.</li>\n<li>Gardez <strong>Wall Repair</strong> pour la fin. Acheter de la réparation au lieu des dégâts, c'est réparer un mur qui se casse plus vite.</li>\n<li>Surveillez <strong>NEW ENEMY</strong>. À l'apparition d'un nouveau type, ne dépensez pas tout : gardez de quoi réagir.</li>\n</ol>\n<h2>Sur n'importe quel appareil</h2>\n<p>Le jeu s'ouvre dans un navigateur sur ordinateur, téléphone et tablette, sans installation ni compte. Je l'ai lancé dans Chrome et il s'est chargé en quelques secondes, avec une publicité avant le début que l'on ferme avec le bouton Close Ad. Ensuite, tout roule normalement.</p>\n<figure><img src=\"/assets/content/the-last-wall/7974b3c6-3.webp\" alt=\"Une zone faible lumineuse sur un ennemi dans The Last Wall, signalée par une flèche\" loading=\"lazy\"><figcaption>La zone faible brille sur l'ennemi et les coups y infligent 2,5 fois plus de dégâts</figcaption></figure>\n<h2>Le verdict</h2>\n<p>The Last Wall paraît simple : une baliste tire toute seule et vous achetez des améliorations. Mais la vraie décision, c'est que l'or est limité, et le choix entre dégâts, cadence, portée et solidité du mur détermine jusqu'où vous allez. Si vous aimez les jeux de défense qui se jouent en quelques minutes sans installation, celui-ci est l'un des plus propres.</p>"
+ },
+ "faq": {
+  "ar": [
+   {
+    "q": "هل لعبة The Last Wall محتاجة تحميل؟",
+    "a": "لأ. بتفتح في المتصفح على طول من غير تحميل ومن غير تسجيل حساب."
+   },
+   {
+    "q": "هل اللعبة مجانية؟",
+    "a": "أيوه، مجانية بالكامل وبتلعبها أونلاين."
+   },
+   {
+    "q": "بتشتغل على الموبايل؟",
+    "a": "أيوه. التحكم كله ضغط على نقطة الضعف وشراء ترقيات، وده شغال باللمس زي الماوس."
+   },
+   {
+    "q": "هل فيه حفظ للتقدم؟",
+    "a": "مفيش حفظ من غير حساب. لو سجلت دخول على Playgama بيتحفظ تقدمك، وغير كده كل جولة بتبدأ من الموجة الأولى بترقيات المستوى صفر."
+   }
+  ],
+  "en": [
+   {
+    "q": "Does The Last Wall need a download?",
+    "a": "No. It opens straight in your browser with nothing to install and no account to create."
+   },
+   {
+    "q": "Is the game free?",
+    "a": "Yes, it is completely free to play online."
+   },
+   {
+    "q": "Does it work on mobile?",
+    "a": "Yes. Everything you do is tapping a weak spot or buying an upgrade, which works with touch exactly as it does with a mouse."
+   },
+   {
+    "q": "Does it save your progress?",
+    "a": "Not without an account. Signing in to Playgama saves your progress; otherwise every run starts at wave one with all upgrades at level zero."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Faut-il télécharger The Last Wall ?",
+    "a": "Non. Le jeu s'ouvre directement dans le navigateur, sans installation ni création de compte."
+   },
+   {
+    "q": "Le jeu est-il gratuit ?",
+    "a": "Oui, il est entièrement gratuit et se joue en ligne."
+   },
+   {
+    "q": "Fonctionne-t-il sur mobile ?",
+    "a": "Oui. Tout se fait en touchant une zone faible ou en achetant une amélioration, ce qui fonctionne au doigt comme à la souris."
+   },
+   {
+    "q": "La progression est-elle sauvegardée ?",
+    "a": "Pas sans compte. En vous connectant à Playgama, votre progression est sauvegardée ; sinon chaque partie repart de la vague une avec toutes les améliorations au niveau zéro."
+   }
+  ]
+ },
+ "controls": {
+  "ar": "ماوس أو لمس: اضغط على نقطة الضعف المضيئة، واشتري الترقيات من بانل الشمال.",
+  "en": "Mouse or touch: tap the glowing weak spot, and buy upgrades from the left-hand panel.",
+  "fr": "Souris ou tactile : touchez la zone faible lumineuse et achetez les améliorations dans le panneau de gauche."
+ },
+ "embed": "https://playgama.com/export/game/the-last-wall?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "w": 1280,
+ "h": 720,
+ "icon": "/assets/icons/added/the-last-wall-7974b3c6.webp",
+ "cover": "/assets/content/the-last-wall/cover-7974b3c6.webp",
+ "slug": "the-last-wall",
+ "at": "2026-12-21T19:58:39.632Z",
+ "added": true
+}
