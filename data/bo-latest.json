@@ -1,13 +1,18 @@
 {
- "generated_at": "2026-12-19T11:18:25Z",
+ "generated_at": "2026-12-21T23:22:42Z",
  "source": "https://www.sgg.gov.ma/BulletinOfficiel.aspx (BO list JSON endpoint)",
  "agency": "SGG — Bulletin Officiel (Morocco)",
  "latest": {
-  "num": "7566",
-  "date": "2026-12-03",
-  "pdf": "https://www.sgg.gov.ma/BO/FR/2873/2026/BO_7566_Fr.pdf"
+  "num": "7568-bis",
+  "date": "2026-12-11",
+  "pdf": "https://www.sgg.gov.ma/BO/FR/2873/2026/BO_7568-bis_Fr.pdf"
  },
  "recent": [
+  {
+   "num": "7568-bis",
+   "date": "2026-12-11",
+   "pdf": "https://www.sgg.gov.ma/BO/FR/2873/2026/BO_7568-bis_Fr.pdf"
+  },
   {
    "num": "7566",
    "date": "2026-12-03",
@@ -62,11 +67,6 @@
    "num": "7532",
    "date": "2026-08-06",
    "pdf": "https://www.sgg.gov.ma/BO/FR/2873/2026/BO_7532_Fr.pdf"
-  },
-  {
-   "num": "7526",
-   "date": "2026-07-16",
-   "pdf": "https://www.sgg.gov.ma/BO/FR/2873/2026/BO_7526_Fr.pdf"
   }
  ]
 }
