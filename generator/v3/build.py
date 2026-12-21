@@ -504,11 +504,51 @@ def href(l, path=''):
     return '/' + PRE[l] + path
 
 
+_DANGLE = re.compile(r'(?:\s+(?:في|من|إلى|على|عن|مع|و|and|or|the|a|of|in|to|out of|into|with|for|de|des|du|la|le|les|en|et|dans|à|au|un|une|par|pour|sur))+\s*$|[\s،,:;\-–—]+$', re.I)
+_SEP = re.compile(r'\s*(?:،|,|:| - | – | — |\|)\s*')
+
+
+def clean_title(t):
+    """21 Dec 2026: 25 game titles were cut in mid-phrase when they were written («... مجاناً في», «... gratuitement en»,
+    «... out of»). A title that ends on a dangling word loses that word; when what is left still reads as a cut
+    phrase, it ends at its last separator instead."""
+    t = (t or '').strip()
+    if not t or not _DANGLE.search(t):
+        return t
+    cut = t
+    for _ in range(4):
+        nxt = _DANGLE.sub('', cut).strip()
+        if nxt == cut:
+            break
+        cut = nxt
+    if re.search(r'(?:مجاناً|مجانا|gratuitement|gratuit|free|online|en ligne|أونلاين)$', cut, re.I):
+        return cut
+    parts = [m.start() for m in _SEP.finditer(t)]
+    for i in reversed(parts):
+        if i >= 20:
+            return t[:i].strip()
+    return cut
+
+
+def clean_desc(d):
+    """a description over 165 characters is cut by Google in mid-sentence: end it at its last full stop or comma before 160"""
+    d = (d or '').strip()
+    if len(d) <= 165:
+        return d
+    cut = d[:160]
+    for sep in ('. ', '، ', ', ', '؛ ', '; ', ': '):
+        i = cut.rfind(sep)
+        if i >= 90:
+            return cut[:i].rstrip('،,;:؛ ') + ('.' if sep != '. ' else '.')
+    return cut[:cut.rfind(' ')].rstrip('،,;:؛ ') + '…'
+
+
 def head(l, *, title, desc, canonical_path, alt_paths, extra_head='', og_image=None, raw=None):
     """raw: a game page's own head strings, kept word for word."""
     robots = '<meta name="robots" content="noindex,nofollow">' if PREVIEW else '<meta name="robots" content="index,follow,max-image-preview:large">'
     css = f'<link rel="stylesheet" href="/assets/bx.{ASSET_HASH["css"]}.css">'
-    keep_site = ('<link rel="stylesheet" href="/assets/box-privacy.v1.css">'
+    keep_site = ('<link rel="preconnect" href="https://playgama.com"><link rel="dns-prefetch" href="https://playgama.com">'
+                 '<link rel="stylesheet" href="/assets/box-privacy.v1.css">'
                  '<link rel="manifest" href="/site.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon-180.png">'
                  "<script>(function(){try{document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a)return;"
                  "var h=a.getAttribute('href')||'';var m=h.match(/^\\/(ar|fr)(\\/|$)/);if(m)localStorage.setItem('bg_lang',m[1]);"
@@ -526,12 +566,28 @@ def head(l, *, title, desc, canonical_path, alt_paths, extra_head='', og_image=N
               f'<link rel="icon" href="/assets/mark.v3.svg" type="image/svg+xml"><link rel="icon" href="/assets/favicon-48.png" sizes="48x48">'
               f'<link rel="apple-touch-icon" href="/assets/favicon-192.png">')
     if raw:
+        raw = dict(raw)
+        if raw.get('TITLE'):
+            mt = re.search(r'<title>(.*?)</title>', raw['TITLE'], re.S)
+            if mt:
+                cur = html.unescape(mt.group(1)).strip()
+                fixed = clean_title(cur)
+                if fixed != cur:
+                    # the og:title often holds the full sentence the title was cut from: use it when it is not too long
+                    og = re.search(r'content="([^"]*)"', raw.get('OG_TITLE', ''))
+                    og = html.unescape(og.group(1)).strip() if og else ''
+                    if og.startswith(cur) and len(og) <= 80 and clean_title(og) == og:
+                        fixed = og
+                    raw['TITLE'] = raw['TITLE'].replace(mt.group(0), f'<title>{esc(fixed)}</title>', 1)
+        if raw.get('DESC'):
+            raw['DESC'] = re.sub(r'(<meta name="description" content=")([^"]*)(")', lambda m: m.group(1) + esc(clean_desc(html.unescape(m.group(2)))) + m.group(3), raw['DESC'], count=1)
         keep = ''.join(raw.get(k, '') for k in ('TITLE', 'DESC', 'CANONICAL', 'HREFLANG', 'OG_TITLE', 'OG_DESC', 'OG_URL', 'OG_IMAGE', 'OG_IMAGE_ALT',
                                                 'TW_TITLE', 'TW_DESC', 'TW_IMAGE', 'TW_IMAGE_ALT', 'JSONLD', 'BUILD'))
         keep = keep.replace('<meta property="og:title"', '<meta property="og:type" content="website"><meta property="og:site_name" content="Box Games"><meta property="og:title"', 1)
         return f'<!doctype html><html lang="{l}" dir="{"rtl" if l == "ar" else "ltr"}"><head>{common}{keep}<meta name="twitter:card" content="summary_large_image">{css}{keep_site}{boot}{extra_head}</head>'
     alts = ''.join(f'<link rel="alternate" hreflang="{x}" href="{SITE}/{PRE[x]}{alt_paths}">' for x in LANGS) + \
            f'<link rel="alternate" hreflang="x-default" href="{SITE}/{alt_paths}">'
+    desc = clean_desc(desc)
     og = og_image or f'{SITE}/assets/og/home.jpg'   # the card lives at assets/og/home.jpg; og-home.jpg never existed (20 Dec)
     return (f'<!doctype html><html lang="{l}" dir="{"rtl" if l == "ar" else "ltr"}"><head>{common}'
             f'<title>{esc(title)}</title><meta name="description" content="{esc(desc)}">'
@@ -573,7 +629,7 @@ def footer(l):
             f'<p class="copy">© 2026 Box Games · boxgames.online</p></footer>'
             f'<div class="ins" id="ins" hidden><img src="/assets/mark.v3.svg" alt="" width="36" height="36"><p data-ios="{esc(t(l, "install_ios"))}">{esc(t(l, "install_site"))}</p>'
             f'<button type="button" class="abtn abtn-p" id="insy">{esc(t(l, "install"))}</button><button type="button" class="abtn" id="insn">{esc(t(l, "later"))}</button></div>'
-            f'<script src="/assets/bx.{ASSET_HASH["js"]}.js" defer></script><script src="/assets/pg-ads.v3.js" defer></script><script src="/assets/box-privacy.v1.js" defer></script></body></html>')
+            f'<script src="/assets/bx.{ASSET_HASH["js"]}.js" defer></script><script src="/assets/pg-ads.v4.js" defer></script><script src="/assets/box-privacy.v1.js" defer></script></body></html>')
 
 
 def short_name(n):
@@ -685,6 +741,10 @@ def page_home(l, games, by_cat, featured):
     data = CATDATA['_home'][l]
     body = header(l, '', 'home')
     body += (f'<main class="mn"><section class="hero"><h1>{esc(data["h1"])}</h1><p>{esc(data["intro"])}</p></section>')
+    # «continue playing»: empty in the page (Google sees nothing), filled by bx.js from this browser's own history
+    body += (f'<section class="rw" id="recent" hidden><div class="rw-h"><h2>{ico("star")}{esc(t(l, "continue"))}</h2>'
+             f'<span class="rw-nav"><button type="button" class="ibtn rw-l" aria-label="‹">‹</button><button type="button" class="ibtn rw-r" aria-label="›">›</button></span></div>'
+             f'<div class="rw-s"></div></section>')
     body += row(l, t(l, 'featured'), featured[:18], None, 'star', lazy=False)
     for c in CATS:
         gs = by_cat[c]
@@ -829,8 +889,10 @@ def page_game(l, g, by_cat, games):
     body += (f'<article class="txt bx-fold game-txt"><h1>{esc(title)}</h1>{glede_html}{prose}{faq_html}{b2ctl}{b2facts}'
              f'<button type="button" class="bx-more" data-more="{esc(t(l, "read_more"))}" data-less="{esc(t(l, "read_less"))}">{esc(t(l, "read_more"))}</button></article></main>')
 
+    og_fill = '' if 'og:image' in (r.get('OG_IMAGE') or '') else \
+        f'<meta property="og:image" content="{SITE}{A(thumb(g))}"><meta name="twitter:image" content="{SITE}{A(thumb(g))}">'   # a few games had no share picture
     h = head(l, title='', desc='', canonical_path='', alt_paths='', raw=r,
-             extra_head=f'<link rel="preload" as="image" href="{A(logo(g))}" fetchpriority="high">')
+             extra_head=f'<link rel="preload" as="image" href="{A(logo(g))}" fetchpriority="high">' + og_fill)
     h = h.replace('<link rel="manifest" href="/site.webmanifest">', f'<link rel="manifest" href="/{PRE[l]}game/{g["slug"]}/app.webmanifest">')
     h = h.replace('<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon-180.png">', f'<link rel="apple-touch-icon" href="{A(logo(g))}">')
     if g['slug'] in NOINDEX:
@@ -866,6 +928,16 @@ def pc_games():
     return set(re.findall(r'/game/([a-z0-9-]+)/', block(got[1], 'b2-g')))
 
 
+STATIC_TITLES = {
+    'about': {'en': 'About Box Games: Free Online Games, No Download', 'ar': 'عن بوكس جيمز: ألعاب مجانية أونلاين بدون تحميل', 'fr': 'À propos de Box Games : jeux gratuits en ligne'},
+    'faq': {'en': 'FAQ: Playing Free Games on Box Games', 'ar': 'الأسئلة الشائعة عن اللعب على بوكس جيمز', 'fr': 'Questions fréquentes sur Box Games'},
+    'contact': {'en': 'Contact Box Games: Questions and Suggestions', 'ar': 'تواصل معنا: أسئلة واقتراحات | بوكس جيمز', 'fr': 'Contacter Box Games : questions et suggestions'},
+    'privacy': {'en': 'Privacy Policy | Box Games', 'ar': 'سياسة الخصوصية | بوكس جيمز', 'fr': 'Politique de confidentialité | Box Games'},
+    'terms': {'en': 'Terms of Use | Box Games', 'ar': 'شروط الاستخدام | بوكس جيمز', 'fr': "Conditions d'utilisation | Box Games"},
+    'cookie-policy': {'en': 'Cookie Policy | Box Games', 'ar': 'سياسة ملفات تعريف الارتباط | بوكس جيمز', 'fr': 'Politique de cookies | Box Games'},
+}
+
+
 def page_static(l, name):
     """about, faq, privacy, terms, cookie-policy, contact: their own head and text, kept word for word,
     inside the new header and footer."""
@@ -881,6 +953,12 @@ def page_static(l, name):
     if not main:
         return None
     inner = fix_html(main.group(1))
+    # 21 Dec 2026: the old heads of these pages ended their titles in «— لعبة مجانية» / «— free browser game»,
+    # copied from the game pages' pattern; a page about privacy or contact is not a free game. Each gets its own title.
+    own = STATIC_TITLES.get(name, {}).get(l)
+    if own:
+        keep = re.sub(r'<title>.*?</title>', f'<title>{esc(own)}</title>', keep, count=1, flags=re.S)
+        keep = re.sub(r'(<meta (?:property="og:title"|name="twitter:title") content=")[^"]*', lambda m: m.group(1) + esc(own), keep)
     h = head(l, title='', desc='', canonical_path='', alt_paths='', raw={'TITLE': keep})
     title = untag(re.search(r'<h1[^>]*>(.*?)</h1>', inner, re.S).group(1)) if '<h1' in inner else name
     crumbs = f'<nav class="crumbs" aria-label="breadcrumb"><a href="{href(l)}">{esc(t(l, "home"))}</a><span>›</span><span>{esc(title)}</span></nav>'
@@ -918,6 +996,7 @@ def block(htm, cls):
 
 
 def keep_head(l, keep, robots_from_page=True):
+    keep = re.sub(r'(<meta name="description" content=")([^"]*)(")', lambda m: m.group(1) + esc(clean_desc(html.unescape(m.group(2)))) + m.group(3), keep, count=1)
     own = re.search(r'<meta name="robots" content="([^"]*)"[^>]*>', keep)
     keep = re.sub(r'<meta name="robots"[^>]*>', '', keep)
     h = head(l, title='', desc='', canonical_path='', alt_paths='', raw={'TITLE': keep})
@@ -979,6 +1058,23 @@ def page_own(l, rel):
     inner = re.sub(r'<style[^>]*>.*?</style>', '', fix_html(main), flags=re.S)
     h1 = re.search(r'<h1[^>]*>(.*?)</h1>', inner, re.S)
     title = untag(h1.group(1)) if h1 else 'Box Games'
+    if True:
+        # a game or app page here carried the hub's description word for word (3 pages with one text): its own first paragraph instead
+        hub = old_page(l, 'from-box-games')
+        hd = re.search(r'<meta name="description" content="([^"]*)"', hub[0]) if hub else None
+        md = re.search(r'<meta name="description" content="([^"]*)"', keep)
+        gp = old_page(l, 'games')
+        gd = re.search(r'<meta name="description" content="([^"]*)"', gp[0]) if gp else None
+        if md and ((hd and hd.group(1) == md.group(1)) or (gd and gd.group(1) == md.group(1))):
+            txt = ''
+            for p_ in re.findall(r'<(?:p|li)[^>]*>(.*?)</(?:p|li)>', inner, re.S):
+                piece = re.sub(r'\s+', ' ', untag(p_)).strip()
+                if len(piece) >= 25:
+                    txt = (txt + ' ' + piece).strip()
+                if len(txt) >= 90:
+                    break
+            if len(txt) >= 50:
+                keep = keep.replace(md.group(0), f'<meta name="description" content="{esc(clean_desc(txt))}"', 1)
     return keep_head(l, keep) + '<body class="pg-own">' + header(l, rel + '/') + \
         f'<main class="mn">{crumbs_for(l, title)}<div class="own">{inner}</div></main>' + footer(l)
 
@@ -1148,7 +1244,8 @@ def main():
         b = (HERE / f).read_bytes()
         ASSET_HASH[k] = hashlib.sha1(b).hexdigest()[:8]
         (OUT / 'assets' / f'bx.{ASSET_HASH[k]}.{k}').write_bytes(b)
-    shutil.copy(HERE / 'pg-ads.v3.js', OUT / 'assets' / 'pg-ads.v3.js')
+    shutil.copy(HERE / 'pg-ads.v3.js', OUT / 'assets' / 'pg-ads.v3.js')   # pages still cached with the old name
+    shutil.copy(HERE / 'pg-ads.v4.js', OUT / 'assets' / 'pg-ads.v4.js')
     shutil.copy(HERE / 'mark.v3.svg', OUT / 'assets' / 'mark.v3.svg')
     shutil.copy(HERE / 'sw.js', OUT / 'sw.js')
     (OUT / ADMIN_PATH).mkdir(exist_ok=True)

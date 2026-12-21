@@ -299,12 +299,56 @@ def webp(raw, path, max_w=None, square=None):
     return '/' + path
 
 
+# ---------------------------------------------------------------- the games already on the site
+def _norm(x):
+    x = re.sub(r'(?:-[0-9a-f]{4}-\d+|-playgama)$', '', (x or '').lower())
+    return re.sub(r'[^a-z0-9]+', '', x)
+
+
+_HAVE = None
+
+
+def on_site():
+    """{normalised name or Playgama slug: our slug} for every game on the site, so a Playgama game that is
+    already here under another address or another spelling is not published twice"""
+    global _HAVE
+    if _HAVE is not None:
+        return _HAVE
+    _HAVE = {}
+    for f in list((REPO / 'data/v3/games').glob('*.json')) + list((REPO / 'data/v3/drafts').glob('*.json')) + list((REPO / 'data/v3/scheduled').glob('*.json')):
+        try:
+            d = json.load(open(f, encoding='utf-8'))
+        except Exception:
+            continue
+        txt = json.dumps(d, ensure_ascii=False)
+        for m in re.finditer(r'playgama\.com/export/game/([a-z0-9-]+)', txt):
+            _HAVE[_norm(m.group(1))] = f.stem
+        names = []
+        if isinstance(d.get('name'), dict):
+            names.append(d['name'].get('en'))
+        en = d.get('en') if isinstance(d.get('en'), dict) else {}
+        for k in ('JSONLD', 'H1', 'OG_IMAGE_ALT'):
+            m = re.search(r'"name"\s*:\s*"([^"]+)"', en.get(k, '')) if k == 'JSONLD' else re.search(r'>([^<]+)<', en.get(k, ''))
+            if m:
+                names.append(re.split(r'\s+[–—-]\s+|:\s|\sonline\b', m.group(1))[0])
+        for n in names:
+            if n and len(_norm(n)) >= 5:
+                _HAVE[_norm(n)] = f.stem
+        _HAVE[_norm(f.stem)] = f.stem
+    return _HAVE
+
+
 # ---------------------------------------------------------------- one game
 def make(item, settings, key):
     g = read_playgama(item['url'])
     slug = g['slug']
     if not item.get('redo') and ((REPO / f'data/v3/games/{slug}.json').exists() or (REPO / f'data/v3/drafts/{slug}.json').exists()):
         raise ValueError('this game is already on the site')
+    if not item.get('redo'):
+        have = on_site()
+        same = have.get(_norm(slug)) or have.get(_norm(g['name']))
+        if same:
+            raise ValueError('already on the site as /game/' + same + '/')
     low = (slug + ' ' + g['name']).lower()
     hit = [w for w in THEMES if w in low]
     if hit:

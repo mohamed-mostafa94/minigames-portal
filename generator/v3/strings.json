@@ -220,5 +220,10 @@
   "en": "Controls",
   "ar": "التحكم",
   "fr": "Commandes"
+ },
+ "continue": {
+  "en": "Continue playing",
+  "ar": "تابع اللعب",
+  "fr": "Continuer à jouer"
  }
 }

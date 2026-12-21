@@ -267,7 +267,7 @@ export async function onRequest({ request, env, params }) {
     }
     if (what === 'save' && request.method === 'POST') {
       needGh();
-      const { slug, kind, record, files } = await request.json();
+      const { slug, kind, record, files, publish_at } = await request.json();
       if (!SLUG.test(slug || '')) return json({ error: 'bad slug (small English letters, numbers and -)' }, 400);
       if (!record || typeof record !== 'object') return json({ error: 'nothing to save' }, 400);
       if (record.cat && !CATS.includes(record.cat)) return json({ error: 'bad category' }, 400);
@@ -284,6 +284,16 @@ export async function onRequest({ request, env, params }) {
         if (!rec.icon) return json({ error: 'a logo is needed' }, 400);
         if (!CATS.includes(rec.cat)) return json({ error: 'pick a category' }, 400);
         rec.added = true;
+        // a publish time in the future: the game waits in data/v3/scheduled/ and the GitHub job that runs about
+        // every half hour moves it to data/v3/games/ once the time has come (generator/v3/publish_scheduled.py)
+        const when = publish_at ? new Date(publish_at) : null;
+        if (when && isNaN(when)) return json({ error: 'bad publish time' }, 400);
+        if (when && when.getTime() > Date.now() + 5 * 60000) {
+          rec.publish_at = when.toISOString();
+          out.push({ path: 'data/v3/scheduled/' + slug + '.json', data: b64(JSON.stringify(rec, null, 1)) });
+          const sha = await commit(env, out, 'admin: scheduled ' + slug + ' for ' + rec.publish_at + ' [CF-Pages-Skip]');
+          return json({ ok: true, slug, commit: sha, scheduled: rec.publish_at });
+        }
         out.push({ path: 'data/v3/games/' + slug + '.json', data: b64(JSON.stringify(rec, null, 1)) });
       } else if (kind === 'edit') {
         delete rec.added;
@@ -293,6 +303,34 @@ export async function onRequest({ request, env, params }) {
       }
       const sha = await commit(env, out, 'admin: ' + (kind === 'added' ? 'game ' : 'changes to ') + slug);
       return json({ ok: true, slug, commit: sha, branch: branch(env) });
+    }
+    if (what === 'scheduled' && request.method === 'GET') {
+      needGh();
+      const r = await gh(env, '/contents/data/v3/scheduled?ref=' + encodeURIComponent(branch(env)), { method: 'GET' });
+      const list = r.ok && Array.isArray(r.body) ? r.body.filter(f => /\.json$/.test(f.name)) : [];
+      const items = [];
+      for (const f of list.slice(0, 60)) {
+        const d = await readJson(env, 'data/v3/scheduled/' + f.name).catch(() => null);
+        if (d) items.push({ slug: d.slug, name: (d.name && (d.name.ar || d.name.en)) || d.slug, publish_at: d.publish_at });
+      }
+      items.sort((a, b) => String(a.publish_at).localeCompare(String(b.publish_at)));
+      return json({ items });
+    }
+    if (what === 'scheduled' && request.method === 'POST') {
+      needGh();
+      const { cancel, now } = await request.json();
+      const slug = cancel || now;
+      if (!SLUG.test(slug || '')) return json({ error: 'bad slug' }, 400);
+      const d = await readJson(env, 'data/v3/scheduled/' + slug + '.json');
+      if (!d) return json({ error: 'not scheduled' }, 404);
+      const br = branch(env);
+      const cur = await gh(env, '/contents/data/v3/scheduled/' + slug + '.json?ref=' + encodeURIComponent(br), { method: 'GET' });
+      if (now) {   // publish it now: one commit that adds the game and removes the schedule
+        delete d.publish_at; d.at = new Date().toISOString();
+        await commit(env, [{ path: 'data/v3/games/' + slug + '.json', data: b64(JSON.stringify(d, null, 1)) }], 'admin: game ' + slug);
+      }
+      await gh(env, '/contents/data/v3/scheduled/' + slug + '.json', { method: 'DELETE', body: JSON.stringify({ message: 'admin: ' + (now ? 'published' : 'cancelled') + ' schedule ' + slug + ' [CF-Pages-Skip]', sha: cur.body.sha, branch: br }) });
+      return json({ ok: true });
     }
     if (what === 'ads' && request.method === 'GET') {
       needGh();

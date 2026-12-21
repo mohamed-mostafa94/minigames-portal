@@ -161,6 +161,8 @@ button.sm{padding:5px 10px;font-size:13px}button:disabled{opacity:.5;cursor:wait
     </div>
 
     <div class="save">
+      <div id="whenbox"><label for="when">موعد النشر (اختياري، للعبة الجديدة بس)</label><input id="when" type="datetime-local" style="max-width:260px">
+        <p class="hint">سيبه فاضي عشان تتنشر دلوقتي. لو حطيت موعد، اللعبة تستنى وتتنشر لوحدها في الموعد (بتأخير لحد نص ساعة تقريبًا).</p></div>
       <div class="bar"><button class="g" id="save">💾 حفظ ونشر</button><a id="view" class="dim" target="_blank" hidden>فتح الصفحة على الموقع</a></div>
       <div id="smsg"></div>
     </div>
@@ -184,6 +186,11 @@ button.sm{padding:5px 10px;font-size:13px}button:disabled{opacity:.5;cursor:wait
       <div class="bar"><button id="qsave">حفظ الإعدادات</button></div>
       <div id="qmsg"></div>
       <div id="qlist" style="margin-top:12px"></div>
+    </div>
+    <div class="card">
+      <h2>🗓 المواضيع المجدولة</h2>
+      <p class="hint">الألعاب اللي حفظتها من «+ لعبة جديدة» بموعد نشر. بتتنشر لوحدها لما ييجي ميعادها.</p>
+      <div id="schmsg"></div><div id="schlist"></div>
     </div>
   </section>
 
@@ -293,7 +300,7 @@ button.sm{padding:5px 10px;font-size:13px}button:disabled{opacity:.5;cursor:wait
   function openNew() {
     S = { kind: 'new', slug: '', cat: 'arcade', tags: [], lang: blank(), icon: '', cover: '', files: {}, base: null, w: 800, h: 600, embed: '' };
     ['en', 'ar', 'fr'].forEach(function (l) { S.lang[l] = { name: '', title: '', desc: '', h1: '', body: '', faq: [], controls: '' }; });
-    $('etitle').textContent = 'لعبة جديدة'; $('slug').disabled = false; $('newonly').hidden = false; $('view').hidden = true;
+    $('etitle').textContent = 'لعبة جديدة'; $('slug').disabled = false; $('newonly').hidden = false; $('whenbox').hidden = false; $('view').hidden = true;
     fillForm(); show('edit');
   }
   function openGame(slug) {
@@ -322,7 +329,7 @@ button.sm{padding:5px 10px;font-size:13px}button:disabled{opacity:.5;cursor:wait
       S.shownLogo = S.icon || ix.logo || '';
       S.embed = b.embed || ''; S.w = b.w || 800; S.h = b.h || 600;
       $('etitle').textContent = 'تعديل: ' + (S.lang.ar.name || S.lang.en.name || slug);
-      $('slug').disabled = true; $('newonly').hidden = !b.added;
+      $('slug').disabled = true; $('newonly').hidden = !b.added; $('whenbox').hidden = true;
       $('view').hidden = false; $('view').href = '/' + PRE[LANG] + 'game/' + slug + '/';
       fillForm(); show('edit');
     }).catch(function (er) { msg('status', 'err', esc(er.message)); });
@@ -576,7 +583,13 @@ button.sm{padding:5px 10px;font-size:13px}button:disabled{opacity:.5;cursor:wait
       if (cover) rec.cover = cover;
     }
     var btn = $('save'); btn.disabled = true; msg('smsg', 'info', 'بيحفظ…');
-    api('save', { slug: slug, kind: kind, record: rec, files: files }).then(function (r) {
+    var when = S.kind === 'new' && $('when').value ? new Date($('when').value) : null;
+    api('save', { slug: slug, kind: kind, record: rec, files: files, publish_at: when ? when.toISOString() : '' }).then(function (r) {
+      if (r.scheduled) {
+        S.files = {}; $('when').value = '';
+        msg('smsg', 'ok', '🗓 اتجدولت ✔ هتتنشر لوحدها يوم ' + esc(new Date(r.scheduled).toLocaleString('ar-EG')) + '. تقدر تشوفها أو تلغيها من صفحة «النشر التلقائي».');
+        return;
+      }
       S.files = {}; S.icon = icon; S.cover = cover; if (S.kind === 'new') { S.kind = 'added'; S.base = rec; $('slug').disabled = true; }
       setLang(LANG);
       $('view').hidden = false; $('view').href = '/' + PRE[LANG] + 'game/' + slug + '/';
@@ -602,7 +615,23 @@ button.sm{padding:5px 10px;font-size:13px}button:disabled{opacity:.5;cursor:wait
         (x.reason ? '<p class="hint warn">' + esc(x.reason) + '</p>' : '') + '<div class="bar" style="margin-top:4px">' + acts + '</div></div>';
     }).join('') : '<p class="dim">القايمة فاضية.</p>';
   }
-  function loadQueue() { msg('qmsg', 'info', 'بيحمّل…'); api('queue').then(function (q) { msg('qmsg', '', ''); drawQueue(q); }).catch(function (e) { msg('qmsg', 'err', esc(e.message)); }); }
+  function loadSched() {
+    api('scheduled').then(function (r) {
+      $('schlist').innerHTML = r.items.length ? r.items.map(function (x) {
+        return '<div class="slot" data-s="' + esc(x.slug) + '"><div class="h"><b>' + esc(x.name) + '</b><span>' + esc(new Date(x.publish_at).toLocaleString('ar-EG')) +
+          '</span></div><div class="bar"><button class="sm g" data-b="now">انشرها دلوقتي</button> <button class="sm" data-b="cancel">إلغاء الجدولة</button></div></div>';
+      }).join('') : '<p class="hint">مافيش مواضيع مجدولة.</p>';
+    }).catch(function (e) { msg('schmsg', 'err', esc(e.message)); });
+  }
+  $('schlist').addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-b]'); if (!b) return;
+    var slug = b.closest('.slot').dataset.s, a = b.dataset.b;
+    if (a === 'cancel' && !confirm('ألغي جدولة اللعبة دي؟ (مش هتتنشر)')) return;
+    b.disabled = true; var body = {}; body[a] = slug;
+    api('scheduled', body).then(function () { msg('schmsg', 'ok', a === 'now' ? 'اتنشرت، الصفحة هتظهر خلال 5 دقايق.' : 'اتلغت الجدولة.'); loadSched(); })
+      .catch(function (e) { msg('schmsg', 'err', esc(e.message)); b.disabled = false; });
+  });
+  function loadQueue() { loadSched(); msg('qmsg', 'info', 'بيحمّل…'); api('queue').then(function (q) { msg('qmsg', '', ''); drawQueue(q); }).catch(function (e) { msg('qmsg', 'err', esc(e.message)); }); }
   function sendQueue(body, okText) {
     msg('qmsg', 'info', 'بيحفظ…');
     return api('queue', body).then(function (r) { drawQueue(r.queue); msg('qmsg', 'ok', okText); }).catch(function (e) { msg('qmsg', 'err', esc(e.message)); });
