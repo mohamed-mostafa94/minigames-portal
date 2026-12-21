@@ -116,7 +116,8 @@ def main():
             print('no logo file for', slug, icon); continue
         logo = trim(logo)
         cv = load(cover) if cover else None
-        card = cover_fill(cv, W, H).convert('RGB') if cv is not None and cv.width > cv.height else card_from_logo(logo, name)
+        # the home page's card style: the picture fills the whole card (the cover when there is one, else the logo cropped to 4:3)
+        card = cover_fill(cv if cv is not None and cv.width > cv.height else logo, W, H).convert('RGB')
         card.save(f'{stem}.webp', 'WEBP', quality=80, method=5)
         logo.resize((256, 256), Image.LANCZOS).save(f'{stem}-i.webp', 'WEBP', quality=85, method=5)
         logo.resize((512, 512), Image.LANCZOS).save(f'{stem}-512.webp', 'WEBP', quality=85, method=5)
