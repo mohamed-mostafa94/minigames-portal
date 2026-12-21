@@ -688,8 +688,10 @@ def row(l, title, gs, more=None, icon=None, lazy=True):
 
 # where: (Playgama ad type, element id, size class read by pg-ads.v3.js)
 ADS = {'game': ('banner_1', 'pgad1', ''), 'list': ('banner_2', 'pgad2', ''),
-       'side_l': ('banner_2', 'pgad-l', 'pg-ad-tall'), 'side_r': ('banner_3', 'pgad-r', 'pg-ad-sq'),
-       'fs': ('banner_3', 'pgad-fs', 'pg-ad-sq'), 'fs2': ('banner_2', 'pgad-fs2', 'pg-ad-tall')}
+       # 22 Dec 2026: beside the game on the page, two 300x250 (a 300x600 under a 300x250 was cut at the bottom);
+       # in full screen, two 300x600 in the column so the ads fill its whole height
+       'side_l': ('banner_2', 'pgad-l', 'pg-ad-sq'), 'side_r': ('banner_3', 'pgad-r', 'pg-ad-sq'),
+       'fs': ('banner_3', 'pgad-fs', 'pg-ad-tall'), 'fs2': ('banner_2', 'pgad-fs2', 'pg-ad-tall')}
 
 
 # the admin page's ad settings (data/v3/ads.json): each place on or off, Playgama or a pasted ad code
