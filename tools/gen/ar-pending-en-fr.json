@@ -1,6 +1,0 @@
-{
- "note": "Arabic pages that are written and cannot be indexed until their en and fr pages pass the content gate. A page here is finished work waiting on another desk, not unfinished work. Update with every batch.",
- "updated": "2026-12-14",
- "pending": [],
- "_cleared": "2026-12-14: the list emptied. hexa-stack-sort, water-sort-color-puzzle-game, snake-io-war, room-sort-floor-plan, snowboard-game-party, chick-escape, car-ramp-3d, brainrot-baseball-home-run-flight each now passes the content gate in ar, en and fr, carries index,follow in all three languages and is listed in sitemap-games.xml; none of them is in noindex_hold.json any more. The rows said 'en/fr empty', and that stopped being true when the other desk wrote them."
-}

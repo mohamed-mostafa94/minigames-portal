@@ -1,4 +1,0 @@
-# Posters the gate flags but that carry no title on row 0. One line per slug: slug<TAB>date<TAB>why<TAB>evidence
-# A line here is a recorded judgement, not a mute: the gate prints ALLOW for each one on every run.
-escapethepolice	2026-12-16	row 0 carries the game's own HUD ("Score: 70", "0"), not a title; nothing to move inside a band	/downloads/poster-tops.png (top 140px of both posters, shown to Main 16 Dec 12:32)
-roadracer2	2026-12-16	row 0 carries the game's own HUD ("SCORE: 202", "HIGH SCORE: 0"), not a title	/downloads/poster-tops.png
