@@ -662,6 +662,9 @@ def logo(g):
     """the game's logo alone: square, frame removed (made by make_thumbs.py)"""
     if g['slug'] in AHASH and f'/assets/thumbs/a/{g["slug"]}-{AHASH[g["slug"]]}-i.webp' in ASSETS:
         return f'/assets/thumbs/a/{g["slug"]}-{AHASH[g["slug"]]}-i.webp'
+    t4 = f'/assets/thumbs/v4/{g["slug"]}-i.webp'   # 21 Dec: a logo redone (box-games-jawahir's was a blank picture placeholder)
+    if t4 in ASSETS:
+        return t4
     t = f'/assets/thumbs/v3/{g["slug"]}-i.webp'
     return t if t in ASSETS else g['icon']
 
@@ -1307,6 +1310,8 @@ def main():
         for g in order:
             put(f'game/{g["slug"]}/', page_game(l, g, by_cat, games))
             big = f'/assets/thumbs/a/{g["slug"]}-{AHASH[g["slug"]]}-512.webp' if g['slug'] in AHASH else f'/assets/thumbs/v3/{g["slug"]}-512.webp'
+            if g['slug'] not in AHASH and f'/assets/thumbs/v4/{g["slug"]}-512.webp' in ASSETS:
+                big = f'/assets/thumbs/v4/{g["slug"]}-512.webp'
             icons = [{"src": logo(g), "sizes": "256x256", "type": "image/webp"}]
             if big in ASSETS:
                 icons.append({"src": big, "sizes": "512x512", "type": "image/webp"})
