@@ -298,4 +298,29 @@
     if (navigator.share) navigator.share({ title: t, url: u }).catch(function () {});
     else if (navigator.clipboard) navigator.clipboard.writeText(u).then(function () { toast(TXT.copied); });
   });
+
+  // ---- continue playing: the games this visitor opened, kept in this browser only, shown first on the home page
+  (function () {
+    var KEY = 'bx_recent', got = [];
+    try { got = JSON.parse(localStorage.getItem(KEY) || '[]') || []; } catch (e) { got = []; }
+    var m = location.pathname.match(/\/game\/([a-z0-9-]+)\/?$/);
+    if (doc.body.classList.contains('pg-game') && m) {
+      got = [m[1]].concat(got.filter(function (x) { return x !== m[1]; })).slice(0, 12);
+      try { localStorage.setItem(KEY, JSON.stringify(got)); } catch (e) {}
+      return;
+    }
+    var box = $('recent');
+    if (!box || !got.length) return;
+    games(function (all) {
+      var by = {}; all.forEach(function (x) { by[x[0]] = x; });
+      var html = got.filter(function (s) { return by[s]; }).map(function (s) {
+        var x = by[s], name = String(x[1]).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; });
+        return '<a class="cd" href="' + PRE + 'game/' + s + '/" title="' + name + '"><span class="cd-im"><img src="' + (x[5] || x[2]) +
+          '" alt="' + name + '" width="480" height="360" decoding="async"></span><span class="cd-t" dir="auto">' + name + '</span></a>';
+      }).join('');
+      if (!html) return;
+      box.querySelector('.rw-s').innerHTML = html;
+      box.hidden = false;
+    });
+  })();
 })();
