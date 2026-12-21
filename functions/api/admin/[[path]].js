@@ -22,7 +22,7 @@
 
 const SLUG = /^[a-z0-9][a-z0-9-]{1,79}$/;
 const CATS = ['action', 'arcade', 'puzzle', 'racing', 'shooting', 'sports', 'strategy', 'two-player'];
-const AD_PLACES = ['header_home', 'header_game', 'game', 'side_r', 'side_l', 'fs', 'list', 'article'];
+const AD_PLACES = ['header_home', 'header_game', 'game', 'side_r', 'side_l', 'fs', 'fs2', 'list', 'article'];
 const FILE_OK = /^assets\/(icons\/added|content)\/[a-z0-9][a-z0-9\/._-]{2,140}\.(webp|png|jpg|jpeg)$/;
 
 function json(obj, status) {

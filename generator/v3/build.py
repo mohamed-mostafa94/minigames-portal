@@ -689,7 +689,7 @@ def row(l, title, gs, more=None, icon=None, lazy=True):
 # where: (Playgama ad type, element id, size class read by pg-ads.v3.js)
 ADS = {'game': ('banner_1', 'pgad1', ''), 'list': ('banner_2', 'pgad2', ''),
        'side_l': ('banner_2', 'pgad-l', 'pg-ad-tall'), 'side_r': ('banner_3', 'pgad-r', 'pg-ad-sq'),
-       'fs': ('banner_3', 'pgad-fs', 'pg-ad-sq')}
+       'fs': ('banner_3', 'pgad-fs', 'pg-ad-sq'), 'fs2': ('banner_2', 'pgad-fs2', 'pg-ad-tall')}
 
 
 # the admin page's ad settings (data/v3/ads.json): each place on or off, Playgama or a pasted ad code
@@ -831,7 +831,7 @@ def page_game(l, g, by_cat, games):
                 f'<button type="button" class="abtn" id="pcp">{esc(t(l, "play_anyway"))}</button></span></div>' if g['slug'] in PC else '')
              + f'<div class="st-load" id="ld" hidden><span class="ld-brand"><img src="/assets/mark.v3.svg" alt="" width="52" height="52"><b>Box <span>Games</span></b></span>'
              f'<span class="ld-bar"><i id="ldb"></i></span><span class="ld-name" dir="auto">{esc(name)}</span></div>'
-             f'<div class="fs-ad">{ad("fs", "ad-fsc")}</div><button class="sb-show" id="sb" type="button" aria-label="{esc(t(l, "hide_bar"))}">▲</button>'
+             f'<div class="fs-ad">{ad("fs2", "ad-fsc2")}{ad("fs", "ad-fsc")}</div><button class="sb-show" id="sb" type="button" aria-label="{esc(t(l, "hide_bar"))}">▲</button>'
              f'<div class="st-side st-side-l">{"".join(card(l, x) for x in rel[:8])}</div>'
              f'<div class="st-side st-side-r">{"".join(card(l, x) for x in rel[8:16])}</div>'
              f'<i class="st-edge" id="sedge" aria-hidden="true"></i><button class="st-x" id="fsx" type="button" aria-label="{esc(t(l, "exit_full"))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg><b>Box Games</b></button></div>'
