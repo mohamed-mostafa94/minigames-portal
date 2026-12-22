@@ -1,0 +1,103 @@
+{
+ "cat": "strategy",
+ "tags": [
+  "strategy",
+  "builder",
+  "casual",
+  "browser"
+ ],
+ "name": {
+  "ar": "Treasure Roll",
+  "en": "Treasure Roll",
+  "fr": "Treasure Roll"
+ },
+ "title": {
+  "ar": "لعبة Treasure Roll أونلاين مجانًا — ابنِ قريتك بالزهر",
+  "en": "Treasure Roll - Free Online Village Builder Game",
+  "fr": "Treasure Roll, jeu de construction de village gratuit"
+ },
+ "desc": {
+  "ar": "العب Treasure Roll أونلاين مجانًا في المتصفح: اصرف الكوينز على بناء القرية، ولما تخلص ارمي الزهر تكسب. ٢٠ نجمة تفتح أرض جديدة.",
+  "en": "Play Treasure Roll free online: spend coins building your village, then roll the dice to earn more. Twenty stars open a new land.",
+  "fr": "Jouez à Treasure Roll gratuitement : dépensez vos pièces pour bâtir le village, puis lancez les dés pour en gagner. Vingt étoiles ouvrent une nouvelle terre."
+ },
+ "h1": {
+  "ar": "لعبة Treasure Roll — بناء قرية وكوينز من الزهر",
+  "en": "Treasure Roll - Build a Village, Earn Coins From the Dice",
+  "fr": "Treasure Roll, bâtir un village et gagner des pièces aux dés"
+ },
+ "body": {
+  "ar": "<p>Treasure Roll لعبة بناء قرية فوق طبقة حظ: بتصرف كوينز عشان تبني، والكوينز بتجيلك من رمي زهر. الطبقتين مربوطين ببعض — كل بناء بياخد نجمة، وكل ٢٠ نجمة بتفتح أرض جديدة.</p>\n<figure><img src=\"/assets/content/treasure-roll/7bff0457-1.webp\" alt=\"بداية Treasure Roll على خريطة Forest Lake: خمس قطع أرض بأسعار بالكوينز و١٣٩ ألف كوينز مع اللاعب\" loading=\"lazy\"></figure>\n<h2>البداية: أرض اسمها Forest Lake</h2>\n<p>أول ما بتفتح اللعبة بتلاقي نفسك على خريطة بحيرة اسمها Forest Lake، ومعاك ١٣٩ ألف كوينز. قدامك خمس أو ست قطع أرض فاضية، وكل قطعة مكتوب عليها سعرها بالكوينز: ١٢٦ ألف، ١٥١، ١٦٨، ٢١٠، ٢٥٢، و٣٣٦ ألف لرصيف خشب على الماية.</p>\n<p>في الأول مفيش غير قطعة واحدة مسموح لك بيها، واللعبة بتorfعلك إيد بتشاور عليها وبتقولك «يلا نبني أول قرية». باقي القطع أسعارها مقفولة فوق طاقتك، وده اللي بيمشي اللعبة: كل ما تبني أكتر، الأسعار تطلع، فتحتاج تكسب أكتر.</p>\n<h2>كل بناء = نجمة</h2>\n<p>أول بناء بيكلفك ١٢٦ ألف من الـ١٣٩ اللي معاك، فبيفضلك ١٣ ألف بس. وبمجرد ما البناء يخلص، اللعبة بتقولك بالحرف: «البناء نجمة! ٢٠ نجمة — أرض جديدة». النجمة بتظهر فوق في الشريط، والقطعة اللي بنيت عليها بتتحول من أرض فاضية لخيمة واقفة، وسعرها الجديد بيطلع ١٥١ ألف.</p>\n<p>وجنب النجوم فيه صندوق بيتعدّ: ٠/٢٠ قبل أول بناء، و١/٢٠ بعده. يعني عدّادين بيمشوا مع بعض — نجمة لكل بناء، وصندوق بيتجمع لحد ٢٠.</p>\n<figure><img src=\"/assets/content/treasure-roll/7bff0457-2.webp\" alt=\"بعد أول بناء: خيمة على القطعة، نجمة في الشريط، وعدّاد الصندوق ١/٢٠\" loading=\"lazy\"></figure>\n<h2>لما الكوينز تخلص</h2>\n<p>بعد أول بناء الكوينز بتاعتك بتبقى ١٣ ألف، وأرخص قطعة فاضلة ١٥١ ألف. ساعتها اللعبة مش بتسيبك واقف: بتطلعلك رسالة «محتاج كوينز أكتر — اسحب للزهر» وإيد بتشاور على زرار الزهر تحت على اليمين، ومكتوب عليه ٥٠.</p>\n<p>يعني اللعبة بتقولك بصراحة: مش هتبني بالكوينز اللي معاك، هتخرج تكسب. وده اللي بيخلي الطبقتين متوصلين — البناء بياكل، والزهر بيغذّي.</p>\n<h2>شاشة الزهر</h2>\n<p>لما تضغط على الزهر بتطلع شاشة اسمها Treasure Master، وفيها:</p>\n<p>· تلات بلاطات بشكل ماكينة سلوت: واحدة عليها عملة ونجمة، وواحدة عليها شاكوش، وواحدة عليها خريطة كنز.<br>· ميزان فوق بيقول ٥٠/٥٠ ومكتوب تحته Full، وجنبه زرار + .<br>· زرار أخضر كبير مكتوب عليه Roll، وإيد بتشاور عليه.<br>· فوق على الشمال شارة بعدّاد وقت ٣٠:٠٠.<br>· وسطر جايزة مكتوب فيه Gnome Gem ٣٤٨ ألف.</p>\n<p>الفكرة واضحة من غير شرح: البلاطات التلاتة هي اللي بتحدد المكسب، والميزان اللي مكتوب عليه Full معناه إنك مش محتاج تستنى عشان ترمي — الرمية متاحة.</p>\n<figure><img src=\"/assets/content/treasure-roll/7bff0457-3.webp\" alt=\"شاشة الزهر Treasure Master: تلات بلاطات، ميزان ٥٠/٥٠ مكتوب عليه Full، وزرار Roll أخضر\" loading=\"lazy\"></figure>\n<h2>التحكم</h2>\n<p>ماوس أو لمس. ضغطة واحدة على القطعة عشان تبني، وضغطة واحدة على الزرار عشان ترمي. مفيش سحب ولا إعدادات معقدة، وفيه زرار إعدادات صغير فوق على اليمين لو عايز تقفل الصوت.</p>\n\n<h2>الشريط اللي فوق</h2>\n<p>فوق على الشمال فيه تلات عدّادات مش عدّادين: الكوينز اللي معاك وجنبها زرار + ، بعدها النجوم اللي جمعتها من البناء، وبعدها عدّاد تالت بيبدأ فاضي وبيتملى برقم مكافأة بيتعدّ قدامك. تحتهم على الشمال صندوق خشب مكتوب تحته ٠/٢٠. وفوق على اليمين زرار إعدادات صغير.</p>\n<p>العدّاد التالت ده هو اللي بيكسبك: أول ما تبني، بيظهر رقم مكافأة وبيبدأ يتحرك لفوق — يعني المكسب مش بييجي مرة واحدة، بيتعدّ قدامك وانت واقف.</p>\n<h2>الأسعار بتطلع مع كل بناء</h2>\n<p>القطعة اللي بنيت عليها كانت ١٢٦ ألف، وبعد البناء بقى سعرها ١٥١ ألف. يعني مش بس بتصرف الكوينز — الأرض نفسها بتغلى بعد كل تحسين، والأرخص بيبقى أغلى، والرصيف اللي على الماية بـ٣٣٦ ألف بيفضل آخر حاجة.</p>\n<p>ده معناه إن اللعبة مش بتخليك تبني بسرعة في أول دقيقة وبعدها تقف. كل خطوة بتفتح اللي بعدها بسعر أعلى، فإيقاع اللعب بيمشي بين البناء والكسب بالتبادل.</p>\n<h2>لمين اللعبة دي</h2>\n<p>لو بتحب ألعاب البناء اللي بتكبر قدامك شبر شبر، وبتستحمل فكرة إنك تستنى أو ترجع ترمي عشان تجمع، دي بتديك الاتنين في نفس الشاشة. ومش لعبة سريعة: مفيش مؤقّت بيقتلك ومفيش خسارة لو قفلت الصفحة.</p>\n<h2>نصايح سريعة</h2>\n<p>متبنيش أول حاجة تشوفها وتجري — بص على أسعار القطع كلها الأول، لأن أرخص قطعة هي اللي بتفتحلك الطريق. ولما الكوينز تقل، روح للزهر بدل ما تقعد تحاول على قطعة مش قادر عليها. وخلي عينك على عدّاد النجوم: ٢٠ نجمة هي البوابة للأرض اللي بعدها.</p>\n<p>اللعبة بتفتح في المتصفح على طول، على الكمبيوتر والموبايل، من غير تحميل.</p>",
+  "en": "<p>Treasure Roll is a village builder sitting on top of a luck layer: you spend coins to build, and the coins come from rolling dice. The two halves are wired together — every build earns a star, and twenty stars open a new land.</p>\n<figure><img src=\"/assets/content/treasure-roll/7bff0457-1.webp\" alt=\"The start of Treasure Roll on the Forest Lake map: five empty plots priced in coins and 139K coins in hand\" loading=\"lazy\"></figure>\n<h2>Where you start: a place called Forest Lake</h2>\n<p>The game opens on a lakeside map named Forest Lake with 139K coins in hand. Around you sit five or six empty plots, each with its price written on it in coins: 126K, 151K, 168K, 210K, 252K, and 336K for a wooden pier out on the water.</p>\n<p>Only one plot is open to you at the start, and the game puts a pointing hand on it with a line of dialogue: let's build our first village. Everything else is priced past what you hold, and that is the whole engine of the game — the more you build, the higher the next price goes, so you have to keep earning.</p>\n<h2>Every build is a star</h2>\n<p>The first build costs 126K of your 139K, which leaves you 13K. The moment it finishes, the game says it plainly: a build is a star, and twenty stars means a new land. The star appears in the bar at the top, the plot you paid for turns from bare ground into a standing tent, and its new price reads 151K.</p>\n<p>Next to the stars there is a chest counter: 0/20 before your first build, 1/20 after it. So two counters move together — one star per build, and a chest that fills toward twenty.</p>\n<figure><img src=\"/assets/content/treasure-roll/7bff0457-2.webp\" alt=\"After the first build: a tent on the plot, a star in the top bar and the chest counter at 1/20\" loading=\"lazy\"></figure>\n<h2>When the coins run out</h2>\n<p>After that first build you are down to 13K and the cheapest remaining plot is 151K. The game does not leave you stuck there. It puts up a message telling you that you need more coins and to swipe to the dice, with a hand pointing at the dice button in the bottom right corner, marked 50.</p>\n<p>That is the game being honest about its own loop: you are not going to build your way forward on the coins you have, you are going to step out and earn. Building spends, rolling feeds.</p>\n<h2>The dice screen</h2>\n<p>Tapping the dice opens a screen titled Treasure Master. On it:</p>\n<p>· Three tiles shaped like slot reels: one carries a coin and a star, one a hammer, one a treasure map.<br>· A meter above reading 50/50 with the word Full underneath it, and a plus button beside it.<br>· A large green Roll button with a hand pointing at it.<br>· A timer badge in the top left counting from 30:00.<br>· A prize line reading Gnome Gem 348K.</p>\n<p>The idea needs no explaining: the three tiles decide what you win, and a meter sitting at Full means you do not have to wait your turn — the roll is available now.</p>\n<figure><img src=\"/assets/content/treasure-roll/7bff0457-3.webp\" alt=\"The Treasure Master dice screen: three reel tiles, a 50/50 meter marked Full and the green Roll button\" loading=\"lazy\"></figure>\n<h2>Controls</h2>\n<p>Mouse or touch. One tap on a plot to build it, one tap on the button to roll. There is nothing to drag and no complicated setup, and a small settings button sits in the top right if you want the sound off.</p>\n<h2>Who it suits</h2>\n<p>If you like builders that grow in front of you a piece at a time, and you do not mind the idea of stepping away to earn before you can spend again, this gives you both on one screen. It is not a fast game: nothing is timing you out, and closing the page does not cost you the village.</p>\n<h2>Quick tips</h2>\n<p>Do not build the first thing you see and run — read every plot price first, because the cheapest plot is the one that opens the path. When the coins get thin, go to the dice instead of tapping a plot you cannot afford. And keep an eye on the star counter: twenty stars is the gate to the next land.</p>\n<p>The game opens straight in your browser on desktop and mobile, with nothing to install.</p>",
+  "fr": "<p>Treasure Roll est un jeu de construction de village posé sur une couche de hasard : vous dépensez des pièces pour bâtir, et les pièces viennent des dés. Les deux moitiés sont liées — chaque construction rapporte une étoile, et vingt étoiles ouvrent une nouvelle terre.</p>\n<figure><img src=\"/assets/content/treasure-roll/7bff0457-1.webp\" alt=\"Le début de Treasure Roll sur la carte Forest Lake : cinq parcelles vides avec leurs prix et 139K pièces en poche\" loading=\"lazy\"></figure>\n<h2>Le point de départ : Forest Lake</h2>\n<p>Le jeu s'ouvre sur une carte au bord d'un lac nommée Forest Lake, avec 139K pièces en poche. Autour de vous, cinq ou six parcelles vides, chacune avec son prix affiché en pièces : 126K, 151K, 168K, 210K, 252K, et 336K pour un ponton de bois sur l'eau.</p>\n<p>Une seule parcelle est accessible au départ, et le jeu pose une main pointée dessus avec une réplique : construisons notre premier village. Tout le reste coûte plus que ce que vous possédez, et c'est là tout le moteur du jeu — plus vous bâtissez, plus le prix suivant monte, donc il faut gagner.</p>\n<h2>Chaque construction est une étoile</h2>\n<p>La première construction coûte 126K sur vos 139K, il vous reste 13K. Dès qu'elle se termine, le jeu le dit clairement : une construction est une étoile, et vingt étoiles donnent une nouvelle terre. L'étoile apparaît dans la barre du haut, la parcelle payée passe du terrain nu à une tente dressée, et son nouveau prix affiche 151K.</p>\n<p>À côté des étoiles, un compteur de coffre : 0/20 avant la première construction, 1/20 après. Deux compteurs avancent donc ensemble — une étoile par construction, et un coffre qui se remplit jusqu'à vingt.</p>\n<figure><img src=\"/assets/content/treasure-roll/7bff0457-2.webp\" alt=\"Après la première construction : une tente sur la parcelle, une étoile dans la barre et le coffre à 1/20\" loading=\"lazy\"></figure>\n<h2>Quand les pièces manquent</h2>\n<p>Après cette première construction, il vous reste 13K et la parcelle la moins chère est à 151K. Le jeu ne vous laisse pas bloqué : un message indique qu'il faut plus de pièces et invite à glisser vers les dés, avec une main pointée sur le bouton des dés en bas à droite, marqué 50.</p>\n<p>C'est le jeu qui avoue sa boucle : vous n'avancerez pas avec les pièces en poche, il faut sortir en gagner. Construire dépense, lancer nourrit.</p>\n<h2>L'écran des dés</h2>\n<p>Une pression sur les dés ouvre un écran intitulé Treasure Master :</p>\n<p>· Trois tuiles en forme de rouleaux de machine à sous : une pièce et une étoile, un marteau, une carte au trésor.<br>· Une jauge indiquant 50/50 avec le mot Full en dessous, et un bouton plus à côté.<br>· Un grand bouton vert Roll, désigné par une main.<br>· Un badge de minuteur en haut à gauche, à partir de 30:00.<br>· Une ligne de gain indiquant Gnome Gem 348K.</p>\n<p>L'idée se passe d'explication : les trois tuiles décident du gain, et une jauge pleine signifie que vous n'avez pas à attendre votre tour — le lancer est disponible tout de suite.</p>\n<figure><img src=\"/assets/content/treasure-roll/7bff0457-3.webp\" alt=\"L'écran des dés Treasure Master : trois tuiles, une jauge 50/50 marquée Full et le bouton vert Roll\" loading=\"lazy\"></figure>\n<h2>Commandes</h2>\n<p>Souris ou tactile. Une pression sur une parcelle pour construire, une pression sur le bouton pour lancer. Rien à faire glisser et aucun réglage compliqué, avec un petit bouton de réglages en haut à droite pour couper le son.</p>\n<h2>Pour qui</h2>\n<p>Si vous aimez les jeux de construction qui grandissent pièce par pièce, et que l'idée de sortir gagner avant de pouvoir dépenser ne vous dérange pas, ce jeu offre les deux sur un seul écran. Ce n'est pas un jeu rapide : aucun chronomètre ne vous élimine, et fermer la page ne coûte pas le village.</p>\n<h2>Conseils rapides</h2>\n<p>Ne construisez pas la première parcelle venue pour partir aussitôt — lisez d'abord tous les prix, car la parcelle la moins chère est celle qui ouvre la voie. Quand les pièces se raréfient, passez aux dés plutôt que de toucher une parcelle hors de portée. Et gardez un œil sur le compteur d'étoiles : vingt étoiles, c'est la porte de la terre suivante.</p>\n<p>Le jeu s'ouvre directement dans le navigateur, sur ordinateur et sur mobile, sans installation.</p>"
+ },
+ "faq": {
+  "ar": [
+   {
+    "q": "هل لعبة Treasure Roll محتاجة تحميل؟",
+    "a": "لأ. بتفتح في المتصفح على طول، من غير تحميل ولا تسجيل، وبتشتغل على الكمبيوتر والموبايل."
+   },
+   {
+    "q": "إزاي بتكسب كوينز في اللعبة؟",
+    "a": "من شاشة الزهر اللي اسمها Treasure Master. لما الكوينز تقل، اللعبة بتقولك تروح للزهر وتضغط Roll، والبلاطات التلاتة هي اللي بتحدد المكسب."
+   },
+   {
+    "q": "إيه معنى النجوم؟",
+    "a": "كل بناء بيديك نجمة واحدة، واللعبة بتقول إن ٢٠ نجمة بتفتح أرض جديدة. النجوم بتظهر في الشريط اللي فوق."
+   },
+   {
+    "q": "هل التقدّم بيتحفظ لو قفلت الصفحة؟",
+    "a": "اللعبة شغالة في المتصفح، والقفل مش بيوقف حاجة في اللعب نفسه. بس متعتمدش على حفظ تلقائي لحساب — اللعب كله جوه الجلسة."
+   }
+  ],
+  "en": [
+   {
+    "q": "Does Treasure Roll need a download?",
+    "a": "No. It opens straight in your browser with nothing to install and no sign-up, on desktop and mobile."
+   },
+   {
+    "q": "How do you earn coins?",
+    "a": "On the dice screen titled Treasure Master. When your coins run low the game points you to the dice and the Roll button, and the three tiles decide what you win."
+   },
+   {
+    "q": "What do the stars mean?",
+    "a": "Every build earns one star, and the game states that twenty stars open a new land. The stars sit in the bar across the top."
+   },
+   {
+    "q": "Does progress save if you close the page?",
+    "a": "The game runs in the browser and closing it does not interrupt play itself, but do not count on an automatic account save — everything happens inside the session."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Faut-il télécharger Treasure Roll ?",
+    "a": "Non. Le jeu s'ouvre directement dans le navigateur, sans installation ni inscription, sur ordinateur comme sur mobile."
+   },
+   {
+    "q": "Comment gagner des pièces ?",
+    "a": "Sur l'écran des dés intitulé Treasure Master. Quand les pièces manquent, le jeu vous dirige vers les dés et le bouton Roll, et les trois tuiles décident du gain."
+   },
+   {
+    "q": "Que signifient les étoiles ?",
+    "a": "Chaque construction rapporte une étoile, et le jeu indique que vingt étoiles ouvrent une nouvelle terre. Les étoiles s'affichent dans la barre du haut."
+   },
+   {
+    "q": "La progression est-elle sauvegardée si je ferme la page ?",
+    "a": "Le jeu tourne dans le navigateur et la fermeture n'interrompt pas le jeu lui-même, mais ne comptez pas sur une sauvegarde automatique de compte : tout se passe dans la session."
+   }
+  ]
+ },
+ "controls": {
+  "ar": "ماوس أو لمس: ضغطة على القطعة عشان تبني، وضغطة على زرار Roll عشان ترمي الزهر.",
+  "en": "Mouse or touch: tap a plot to build, tap the Roll button to throw the dice.",
+  "fr": "Souris ou tactile : touchez une parcelle pour construire, touchez le bouton Roll pour lancer les dés."
+ },
+ "embed": "https://playgama.com/export/game/treasure-roll?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "w": 1280,
+ "h": 720,
+ "icon": "/assets/icons/added/treasure-roll-7bff0457.webp",
+ "cover": "/assets/content/treasure-roll/cover-7bff0457.webp",
+ "slug": "treasure-roll",
+ "at": "2026-12-22T07:48:58.708Z",
+ "added": true
+}
