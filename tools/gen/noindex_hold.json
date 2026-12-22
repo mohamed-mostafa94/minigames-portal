@@ -157,12 +157,6 @@
    "evidence": "",
    "recheck": "RE-CHECK LIST: retest the embed; when a round starts, remove this entry and the page returns to the index and the sitemap on the next build."
   },
-  "idle-game-dev-simulator": {
-   "date": "2026-12-16",
-   "reason": "Image rule, permanent: the cover poster carries a large female face and the game's own staff and customer characters are women, so no cover replacement can clear it. The page stays out of the index and the sitemap permanently. Supersedes the earlier no-input play-test reason.",
-   "evidence": "Main confirmed the poster and the in-game characters on 16 Dec 2026. Poster asset: assets/posters/idle-game-dev-simulator-l.webp. Registry row set to rejected + permanent in the same patch.",
-   "recheck": "never: permanent image exclusion. Do not lift this when a play test starts working."
-  },
   "trap-the-convoy": {
    "date": "2026-12-16",
    "evidence": "Excluded from the GamePix content batch by Main's decision on 16 Dec 2026 (final; not to be counted in any counter). No reason was given with the decision, so none is recorded here. The Arabic copy written for it was removed the same day and no page, catalogue record or sitemap line was ever created."
@@ -188,27 +182,12 @@
    "reason": "The page carries no written article in any language (0 words of body in en, ar, fr) yet was serving index,follow and sitting in sitemap-games.xml as an empty page. Held until the three articles are written (Main, 17 Dec 2026). The possible gambling flag is closed: the publisher's own description says it is a pixel-art game where you tap or click to steer a warrior past enemies and collect coins, not a slot machine.",
    "evidence": "Measured 2026-12-17 in this tree: div.article word count en=118, ar=90, fr=148 (game/the-tribal-warrior-of-fortune/index.html, ar/game/the-tribal-warrior-of-fortune/index.html, fr/game/the-tribal-warrior-of-fortune/index.html)."
   },
-  "deadly-descent": {
-   "date": "2026-12-17",
-   "reason": "New page from the 17 Dec racing batch. Held noindex until a play test shows the game rendering in the frame; there is no play evidence for it yet.",
-   "evidence": "Batch added 2026-12-17 through batch-A/batch-B; no play-test row with a screenshot exists for this slug in tools/gen/play_tests.json."
-  },
   "motorcycle-racer-road-mayhem": {
    "date": "2026-12-17",
    "reason": "New page from the 17 Dec racing batch. Held noindex until a play test shows the game rendering in the frame; there is no play evidence for it yet.",
    "evidence": "Batch added 2026-12-17 through batch-A/batch-B; no play-test row with a screenshot exists for this slug in tools/gen/play_tests.json."
   },
   "never-leave-the-road": {
-   "date": "2026-12-17",
-   "reason": "New page from the 17 Dec racing batch. Held noindex until a play test shows the game rendering in the frame; there is no play evidence for it yet.",
-   "evidence": "Batch added 2026-12-17 through batch-A/batch-B; no play-test row with a screenshot exists for this slug in tools/gen/play_tests.json."
-  },
-  "car-destruction-king": {
-   "date": "2026-12-17",
-   "reason": "New page from the 17 Dec racing batch. Held noindex until a play test shows the game rendering in the frame; there is no play evidence for it yet.",
-   "evidence": "Batch added 2026-12-17 through batch-A/batch-B; no play-test row with a screenshot exists for this slug in tools/gen/play_tests.json."
-  },
-  "car-crash-test-king": {
    "date": "2026-12-17",
    "reason": "New page from the 17 Dec racing batch. Held noindex until a play test shows the game rendering in the frame; there is no play evidence for it yet.",
    "evidence": "Batch added 2026-12-17 through batch-A/batch-B; no play-test row with a screenshot exists for this slug in tools/gen/play_tests.json."
@@ -235,27 +214,12 @@
    "evidence": "Positive control in the same session, right after attempt 1: cars-vs-keyboard (previously +37s) loaded and animated at +45s with its game HUD. Browser, lease, network and Playgama player were all working while this game stayed on its loader. Method: t0=date +%s at page open, screenshot every ~20s, lease L-dl33cqer34upogvtiozj4y4fq4eeoj2f config-b tab 2. Measured by QA reviewer (measured) - builder to inject.",
    "recheck": "Recheck only with a fresh play test that reaches play in the frame; the loader staying on screen for two minutes in two attempts is the reason it is held."
   },
-  "car-crush-realistic-destruction": {
-   "date": "2026-12-17",
-   "reason": "New page from the 17 Dec racing batch. Held noindex until a play test shows the game rendering in the frame; there is no play evidence for it yet.",
-   "evidence": "Batch added 2026-12-17 through batch-A/batch-B; no play-test row with a screenshot exists for this slug in tools/gen/play_tests.json."
-  },
   "wrong-lane-on-the-edge": {
    "date": "2026-12-17",
    "reason": "New page from the 17 Dec racing batch. Held noindex until a play test shows the game rendering in the frame; there is no play evidence for it yet.",
    "evidence": "Batch added 2026-12-17 through batch-A/batch-B; no play-test row with a screenshot exists for this slug in tools/gen/play_tests.json."
   },
-  "bimka-the-master-of-destruction": {
-   "date": "2026-12-17",
-   "reason": "New page from the 17 Dec racing batch. Held noindex until a play test shows the game rendering in the frame; there is no play evidence for it yet.",
-   "evidence": "Batch added 2026-12-17 through batch-A/batch-B; no play-test row with a screenshot exists for this slug in tools/gen/play_tests.json."
-  },
   "extreme-car-driving-simulator-classic": {
-   "date": "2026-12-17",
-   "reason": "New page from the 17 Dec racing batch. Held noindex until a play test shows the game rendering in the frame; there is no play evidence for it yet.",
-   "evidence": "Batch added 2026-12-17 through batch-A/batch-B; no play-test row with a screenshot exists for this slug in tools/gen/play_tests.json."
-  },
-  "draw-crash-race": {
    "date": "2026-12-17",
    "reason": "New page from the 17 Dec racing batch. Held noindex until a play test shows the game rendering in the frame; there is no play evidence for it yet.",
    "evidence": "Batch added 2026-12-17 through batch-A/batch-B; no play-test row with a screenshot exists for this slug in tools/gen/play_tests.json."
@@ -338,6 +302,41 @@
    "slug": "1-speed-click",
    "date": "2026-12-20",
    "decision": "Released from the play-evidence hold: a real play test on the live site on 20 Dec 2026 shows the game running (record in tools/gen/play_tests.json, frames assets/shots/1-speed-click-2..4-v1.webp), and the article was rewritten in three languages from that run."
+  },
+  {
+   "slug": "bimka-the-master-of-destruction",
+   "date": "2026-12-22",
+   "decision": "play test 22/12 — اللعبة فتحت ووصلت للعب، ٣ كادرات محفوظة، والكادرات من شاشة اللعبة التفاعلية (Main، 22 ديسمبر 2026)."
+  },
+  {
+   "slug": "car-crash-test-king",
+   "date": "2026-12-22",
+   "decision": "play test 22/12 — اللعبة فتحت ووصلت للعب، ٣ كادرات محفوظة، والكادرات من شاشة اللعبة التفاعلية (Main، 22 ديسمبر 2026)."
+  },
+  {
+   "slug": "car-crush-realistic-destruction",
+   "date": "2026-12-22",
+   "decision": "play test 22/12 — اللعبة فتحت ووصلت للعب، ٣ كادرات محفوظة، والكادرات من داخل اللعب نفسه (Main، 22 ديسمبر 2026)."
+  },
+  {
+   "slug": "car-destruction-king",
+   "date": "2026-12-22",
+   "decision": "play test 22/12 — اللعبة فتحت ووصلت للعب، ٣ كادرات محفوظة، والكادرات من شاشة اللعبة التفاعلية (Main، 22 ديسمبر 2026)."
+  },
+  {
+   "slug": "deadly-descent",
+   "date": "2026-12-22",
+   "decision": "play test 22/12 — اللعبة فتحت ووصلت للعب، ٣ كادرات محفوظة، والكادرات من داخل اللعب نفسه (Main، 22 ديسمبر 2026)."
+  },
+  {
+   "slug": "draw-crash-race",
+   "date": "2026-12-22",
+   "decision": "play test 22/12 — اللعبة فتحت ووصلت للعب، ٣ كادرات محفوظة، والكادرات من داخل اللعب نفسه (Main، 22 ديسمبر 2026)."
+  },
+  {
+   "slug": "idle-game-dev-simulator",
+   "date": "2026-12-22",
+   "decision": "play test 22/12 — اللعبة فتحت ووصلت للعب، ٣ كادرات محفوظة، والكادرات من داخل اللعب نفسه (Main، 22 ديسمبر 2026)."
   }
  ],
  "sprunki-2c27-1": {
