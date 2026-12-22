@@ -1465,7 +1465,45 @@ def main():
     # 21 Dec 2026: the games sitemap is a repo file copied in by --with-repo, and it was missing from the
     # index — Google read it only because it was submitted separately. A sitemap index that leaves out the
     # sitemap holding 1,953 of the site's URLs is a design defect, not a Google one.
-    games_map = True   # sitemap-games.xml always ships in the repo root; the CI file probe came out False
+    # 22 Dec 2026 (main): sitemap-games.xml كان **ملف مخزّن في الريبو** بيتنسخ بالـ--with-repo، فكل لعبة
+    # نزلت بعد آخر مرة اتكتب ما دخلتوش أبدًا (مقيس: ١٨ لعبة index ناقصة، وواحدة كل يوم بعد كده).
+    # بقى **مخرج بناء**: كل صفحة لعبة كتبها البناء وrobots بتاعتها index، بالشكل نفسه
+    # (xhtml alternates + image) عشان نضيف مش نستبدل شكل.
+    _gm_urls = []
+    _gm_pages = 0
+    for _slug in sorted(_p.parent.name for _p in (OUT / 'game').glob('*/index.html')):
+        _en = OUT / 'game' / _slug / 'index.html'
+        try:
+            _h = _en.read_text(encoding='utf-8', errors='ignore')[:8000]
+        except Exception:
+            continue
+        _m = re.search(r'<meta name="robots" content="([^"]*)"', _h)
+        _held = bool(_m and 'noindex' in _m.group(1))
+        _mi = re.search(r'<meta property="og:image" content="([^"]+)"', _h)
+        _img = _mi.group(1) if _mi else ''
+        if _held:
+            continue          # اللعبة الموقوفة ما بتدخلش السايتماب (ولا صفحاتها)
+        for _l in LANGS:
+            _gm_pages += 1
+            _alts = ''.join(f'<xhtml:link rel="alternate" hreflang="{_x}" href="{SITE}/{PRE[_x]}game/{_slug}/"/>'
+                            for _x in LANGS)
+            _alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE}/game/{_slug}/"/>'
+            _gm_urls.append(f'<url><loc>{SITE}/{PRE[_l]}game/{_slug}/</loc>{_alts}'
+                            + (f'<image:image><image:loc>{_img}</image:loc></image:image>' if _img else '')
+                            + '</url>')
+    (OUT / 'sitemap-games.xml').write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        'xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
+        + ''.join(_gm_urls) + '\n</urlset>\n', encoding='utf-8')
+    # بوابة (main 22/12 15:30): عدد <loc> = عدد صفحات الألعاب اللي robots بتاعتها index × ١
+    # (كل لعبة عندها ٣ صفحات، وكلها بتدخل؛ والصفحة الموقوفة ما بتدخلش). أي اختلاف = البناء يفشل.
+    _gm_n = sum(1 for _u in _gm_urls if '<loc>' in _u)
+    if _gm_n != _gm_pages:
+        print(f'GATE FAILED: sitemap-games.xml فيه {_gm_n} <loc> والمفروض {_gm_pages} '
+              f'(صفحات الألعاب المفتوحة) — الفرق {_gm_n - _gm_pages}', flush=True)
+        raise SystemExit(2)
+    print(f'SITEMAP-GAMES: {_gm_n} <loc> = {_gm_pages} صفحة مفتوحة (NOINDEX مستثنى)')
+    games_map = True   # the file is now a build output, and it is listed in the sitemap index
     (OUT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
                                      + ''.join(f'<sitemap><loc>{SITE}/sitemap-{l}.xml</loc></sitemap>' for l in LANGS)
                                      + (f'<sitemap><loc>{SITE}/sitemap-games.xml</loc></sitemap>' if games_map else '')
