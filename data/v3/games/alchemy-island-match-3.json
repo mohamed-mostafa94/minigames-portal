@@ -1,0 +1,115 @@
+{
+ "cat": "puzzle",
+ "tags": [
+  "puzzle",
+  "match-3",
+  "casual",
+  "browser"
+ ],
+ "name": {
+  "ar": "Alchemy Island: Match 3",
+  "en": "Alchemy Island: Match 3",
+  "fr": "Alchemy Island: Match 3"
+ },
+ "title": {
+  "ar": "Alchemy Island: Match 3 - لعبة مطابقة أعشاب مجانية أونلاين",
+  "en": "Alchemy Island: Match 3 - Free Online Match 3 Puzzle Game",
+  "fr": "Alchemy Island: Match 3, jeu de matching gratuit en ligne"
+ },
+ "desc": {
+  "ar": "العب Alchemy Island: Match 3 مجانًا: طابق المكوّنات في ورشة كيمياء قديمة، اجمع النجوم وأعِد بناء الجزيرة. تعمل في المتصفح بلا تحميل.",
+  "en": "Play Alchemy Island: Match 3 free online: match ingredients in an old alchemy workshop, earn Wish Stars and restore the island. Runs in your browser, no download.",
+  "fr": "Jouez à Alchemy Island: Match 3 gratuitement : alignez les ingrédients dans un vieil atelier d'alchimie, gagnez des Wish Stars et restaurez l'île. Dans le navigateur, sans téléchargement."
+ },
+ "h1": {
+  "ar": "Alchemy Island: Match 3 - مطابقة المكوّنات وإحياء ورشة الألكيميا",
+  "en": "Alchemy Island: Match 3 - Match Ingredients, Restore the Workshop",
+  "fr": "Alchemy Island: Match 3, aligner les ingrédients et restaurer l'atelier"
+ },
+ "body": {
+  "ar": "<p>Alchemy Island: Match 3 لعبة مطابقة كلاسيكية محطوطة جوه ورشة كيمياء قديمة على جزيرة مسحورة. انت بتلعب مع قط اسمه Astra بيحاول يرجّع الورشة المهجورة لحياتها، وكل مطابقة بتعملها بتغذّي المخزون وبتقرّب الورشة خطوة من إنها تبقى شغالة تاني.</p>\n<figure><img src=\"/assets/content/alchemy-island-match-3/7cdf50c5-1.webp\" alt=\"لوحة Alchemy Island: Match 3 — شبكة ٨×٨ من مكوّنات الألكيميا وعدّاد ٣ حركات\" loading=\"lazy\"></figure>\n<h2>اللوحة: ٨ × ٨ وخمس مكوّنات</h2>\n<p>أول ما اللعبة تفتح بتلاقي قدامك شبكة ٨ في ٨ مربعات، وفيها خمس أنواع مكوّنات بس — وده اللي بيخلي اللوحة تتقرا بسرعة:</p>\n<p>· بلورة خضرا بشكل أعشاب متجمعة.<br>· عملة ذهبية.<br>· قطعة زرقا عليها أثر كفّ حيوان.<br>· زجاجة دواء حمرا.<br>· جوهرة بنفسجي مائل للأزرق.</p>\n<p>الخلفية مش خلفية: الورشة نفسها هي اللي بتبان ورا اللوحة — رفوف كتب، وأزازيز وأدوات على الرفوف، وشباك مفتوح على ضوء دافي، وطاولة خشب. يعني انت مش بتلعب على شاشة فاضية، انت بتلعب جوه المكان اللي المفروض تصلّحه.</p>\n<h2>الحركة: سحب مش ضغط</h2>\n<p>عشان تعمل مطابقة، بتسحب المكوّن وتحطه على المكوّن اللي جنبه. لو الصف بقى تلاتة من نفس النوع أو أكتر، بيتشالوا من اللوحة والمكوّنات اللي فوق بيتزحلقوا مكانهم. السحب بيتم بالماوس على الكمبيوتر، وبالإصبع على الموبايل.</p>\n<p>الفرق بين السحب والضغط مهم هنا: الضغط على مكوّن لوحده مش بيعمل حاجة، لازم تسحبه على اللي جنبه — يمين أو شمال أو فوق أو تحت. أول مرة تلعب فيها هتحاول تضغط مرتين وتستنى حاجة تحصل، ومش هتحصل.</p>\n<h2>عدّاد الحركات</h2>\n<p>فوق على الشمال فيه عدّاد مكتوب عليه «3 moves» — الحركات المتبقية. كل سحب بيعمل مطابقة بيتحسب حركة، أما السحب اللي مبيعملش مطابقة فالمكوّن بيرجع مكانه والحركة مبتتحسبش. يعني الغلط مش بيكلّفك حركة، بس بيضيّع عليك فرصة في مستوى حركاته معدودة.</p>\n<p>وكل مستوى بيطلب منك هدف معين قبل ما الحركات تخلص. يعني اللعبة مش بتسيبك تطابق على مزاجك: عندك عدد حركات محدد، وجواه لازم توصل للهدف. وده اللي بيحوّل اللعبة من تسلية لشيء محتاج تفكير — كل حركة ليها تمن، والسحب العشوائي بيقرّبك من الخسارة.</p>\n<figure><img src=\"/assets/content/alchemy-island-match-3/7cdf50c5-2.webp\" alt=\"لحظة اختفاء مطابقة من اللوحة في Alchemy Island: Match 3 بعد حركة واحدة\" loading=\"lazy\"></figure>\n<h2>النجوم والمخزون</h2>\n<p>المكوّنات اللي بتشيلها من اللوحة مش بتروح على الأرض: بتدخل المخزون. ومعاها بتكسب Wish Stars، والنجوم دي هي العملة اللي بتدفع بيها ترميم الورشة قطعة قطعة. فالمطابقة عندها سبب — انت بتجمع مواد، والمواد بتبني.</p>\n<p>وفي الورشة بتركّب المواد على وصفات: كل وصفة بتطلعلك معزّز جديد، من القنابل للجرعات. والمعزّزات دي بتتستخدم بعدين في المستويات الصعبة، وبتقدر تجمع أكتر من واحد وتخليهم يشتغلوا مع بعض في سلسلة انفجارات على اللوحة.</p>\n<h2>بين المستويات: الخريطة والورشة</h2>\n<p>لما تخلص مستوى، مش بتتنقل على طول للي بعده: بترجع للخريطة والورشة. هناك بتستلم المكافآت وبتصرف النجوم، وبتفتح ركن جديد من الجزيرة. وأول ما تفتح الخريطة بيطلعلك صندوق مكافأة الزيارة اليومية — جوهرة، وتقدر تضاعفها بمشاهدة إعلان. الجزيرة نفسها مقسومة لمناطق، وكل منطقة بتيجي بألغازها وتركيباتها — يعني التقدّم مش بس أرقام مستويات، ده مكان بيكبر.</p>\n<figure><img src=\"/assets/content/alchemy-island-match-3/7cdf50c5-3.webp\" alt=\"خريطة جزيرة Alchemy Island: Match 3 بمباني مقفولة محتاجة ترميم\" loading=\"lazy\"></figure>\n<h2>التحكم</h2>\n<p>ماوس أو لمس. اسحب مكوّن على المكوّن اللي جنبه عشان تبدّلهم. فوق على اليمين سهم أصفر بيرجّعك للقائمة، وتحت على اليمين زرار إعدادات صغير للصوت والإعدادات.</p>\n<h2>حاجات تستحق تعرفها قبل ما تبدأ</h2>\n<p>· اللعبة من تطوير Nebula Lab، ونزلت على Playgama في نوفمبر ٢٠٢٦.<br>· بتشتغل في المتصفح على الكمبيوتر والموبايل، من غير تحميل، وبالطول وبالعرض.<br>· اللغات المدعومة: إنجليزي وروسي وتركي. مفيش عربي، فاللي مش مرتاح للإنجليزي هيلاقي أسماء الأزرار والوصفات بالإنجليزي.<br>· التصنيف العمري ٦+، ومفيش اشتراك ولا شراء إجباري عشان تلعب.<br>· فيها وضع لانهائي (endless) للّي خلص المستويات العادية وعايز يفضل يلعب.</p>\n<h2>نصايح سريعة</h2>\n<p>ابص على اللوحة كلها قبل أول سحب — في مطابقة واحدة على الأقل موجودة دايمًا، بس مش دايمًا أوضحها هو الأحسن. من أول حركة فكّر في اللي بعدها: السحب اللي بيعمل مطابقة وبيسيب مطابقة تانية جاهزة أحسن من سحب واحد كبير. ولما الحركات تقل، استخدم معزّز بدل ما تحاول تلحق الهدف بحركة واحدة.</p>\n<p>ولو الهدف بعيد والحركات خلصت، متقلقش: أعِد المستوى. الخسارة هنا بتعلّمك اللوحة، مش بتأخد منك حاجة.</p>",
+  "en": "<p>Alchemy Island: Match 3 is a classic matching game set inside an old alchemy workshop on a magical island. You play alongside a cat named Astra, trying to bring a long-abandoned workshop back to life, and every match feeds the inventory and moves the restoration forward.</p>\n<figure><img src=\"/assets/content/alchemy-island-match-3/7cdf50c5-1.webp\" alt=\"Alchemy Island: Match 3 board: an 8x8 grid of alchemy ingredients with 3 moves left\" loading=\"lazy\"></figure>\n<h2>The board: eight by eight, five ingredients</h2>\n<p>The game opens on a grid of eight squares by eight, holding only five kinds of piece, which is what makes the board quick to read:</p>\n<p>· A green crystal shaped like a cluster of herbs.<br>· A gold coin.<br>· A blue tile carrying an animal paw print.<br>· A red potion bottle.<br>· A violet-blue gem.</p>\n<p>The workshop itself sits behind the board — shelves of books, bottles and tools, a window open onto warm light, a wooden table. You are matching inside the room you are meant to repair.</p>\n<h2>The move: a drag, not a tap</h2>\n<p>To make a match you drag a piece onto the one beside it. If the line reaches three of the same kind or more, they clear off the board and the pieces above slide down into the gap. Drag with the mouse on desktop, or a finger on mobile.</p>\n<p>Tapping a piece on its own does nothing: you have to drag it onto a neighbour, left, right, up or down. The first time you play you will tap twice and wait, and nothing will happen.</p>\n<h2>The move counter</h2>\n<p>In the top left sits a counter reading three moves, meaning moves remaining. A drag that forms a match spends one; a swap that forms nothing slides the piece back and costs you nothing. The mistake is free, but it still burns a chance.</p>\n<p>Each level asks for a specific goal before the moves run out. You have a fixed number of moves and a target inside them, which turns it from a distraction into something that needs thought: every move has a price.</p>\n<figure><img src=\"/assets/content/alchemy-island-match-3/7cdf50c5-2.webp\" alt=\"A match clearing on the Alchemy Island: Match 3 board after one move\" loading=\"lazy\"></figure>\n<h2>Stars and the inventory</h2>\n<p>Cleared pieces go into your inventory. Alongside them you earn Wish Stars, and the stars are the currency that pays for restoring the workshop piece by piece. Matching has a reason behind it: the materials build.</p>\n<p>In the workshop you combine those materials against recipes, and each recipe produces a new booster, from bombs to potions. Those boosters carry you through the harder levels, and you can set off more than one together for a chain of clears.</p>\n<h2>Between levels: the map and the workshop</h2>\n<p>Finishing a level does not drop you straight into the next one: you go back to the map, claim rewards, spend stars and open another corner of the island. The map also hands you a daily-visit reward, a gem, which you can double by watching an ad. The island itself is divided into locations, each with its own puzzles and combinations, so progress is not only a level number going up, it is a place getting bigger.</p>\n<figure><img src=\"/assets/content/alchemy-island-match-3/7cdf50c5-3.webp\" alt=\"The Alchemy Island: Match 3 map with locked buildings waiting to be restored\" loading=\"lazy\"></figure>\n<h2>Controls</h2>\n<p>Mouse or touch. Drag a piece onto its neighbour to swap the two. A yellow arrow in the top right goes back to the menu, and a small settings button sits in the bottom right.</p>\n<h2>Worth knowing before you start</h2>\n<p>· The game is by Nebula Lab and landed on Playgama in November 2026.<br>· It runs in the browser on desktop and mobile, in landscape and portrait, with nothing to install.<br>· Supported languages are English, Russian and Turkish. There is no Arabic, so button names and recipes stay in English.<br>· Age rating is 6+, with no subscription or forced purchase.<br>· An endless mode exists for players who have finished the regular levels.</p>\n<h2>Quick tips</h2>\n<p>Look over the whole board before your first drag — there is always a match available, but not always the obvious one. Think one move ahead: a drag that clears a line and leaves a second match ready is worth more than one big clear. And when the moves get thin, spend a booster rather than trying to hit the target in a single move.</p>\n<p>If the goal is still far off when the moves run out, replay the level: losing teaches you the board and costs you nothing.</p>",
+  "fr": "<p>Alchemy Island: Match 3 est un jeu de matching classique installé dans un vieil atelier d'alchimie, sur une île magique. Vous jouez aux côtés d'un chat nommé Astra, qui tente de rendre vie à un atelier abandonné : chaque alignement nourrit l'inventaire et fait avancer la restauration.</p>\n<figure><img src=\"/assets/content/alchemy-island-match-3/7cdf50c5-1.webp\" alt=\"Plateau d'Alchemy Island: Match 3 : grille 8x8 d'ingrédients d'alchimie avec 3 coups restants\" loading=\"lazy\"></figure>\n<h2>Le plateau : huit sur huit, cinq ingrédients</h2>\n<p>Le jeu s'ouvre sur une grille de huit cases sur huit, avec seulement cinq sortes de pièces, ce qui rend le plateau rapide à lire :</p>\n<p>· Un cristal vert en forme de touffe d'herbes.<br>· Une pièce d'or.<br>· Une tuile bleue portant une empreinte de patte.<br>· Une fiole de potion rouge.<br>· Une gemme violet-bleu.</p>\n<p>L'atelier se tient derrière le plateau — étagères de livres, fioles et outils, une fenêtre ouverte sur une lumière chaude, une table en bois. On aligne des pièces dans la pièce qu'on est censé réparer.</p>\n<h2>Le coup : un glissement, pas un clic</h2>\n<p>Pour réaliser un alignement, on fait glisser une pièce sur celle d'à côté. Si la ligne atteint trois pièces identiques ou plus, elles disparaissent et les pièces du dessus descendent dans le vide. Le glissement se fait à la souris ou au doigt.</p>\n<p>Cliquer sur une pièce seule ne fait rien : il faut la faire glisser sur une voisine, à gauche, à droite, en haut ou en bas. La première fois, on clique deux fois en attendant, et il ne se passe rien.</p>\n<h2>Le compteur de coups</h2>\n<p>En haut à gauche se trouve un compteur indiquant trois coups, c'est-à-dire les coups restants. Un glissement qui forme un alignement coûte un coup ; un échange qui ne forme rien remet la pièce en place et ne coûte rien. L'erreur est gratuite, mais elle brûle une chance.</p>\n<p>Chaque niveau demande un objectif précis avant que les coups ne s'épuisent. On dispose d'un nombre fixe de coups et d'une cible à atteindre à l'intérieur, ce qui transforme la distraction en réflexion : chaque coup a un prix.</p>\n<figure><img src=\"/assets/content/alchemy-island-match-3/7cdf50c5-2.webp\" alt=\"Un alignement qui disparaît sur le plateau d'Alchemy Island: Match 3 après un coup\" loading=\"lazy\"></figure>\n<h2>Étoiles et inventaire</h2>\n<p>Les pièces retirées entrent dans l'inventaire. En plus, vous gagnez des Wish Stars, et ces étoiles sont la monnaie qui paie la restauration de l'atelier, pièce par pièce. L'alignement a donc une raison d'être : les matériaux construisent.</p>\n<p>Dans l'atelier, ces matériaux se combinent selon des recettes, et chaque recette donne un nouveau bonus, de la bombe à la potion. Ce sont eux qui portent les niveaux difficiles, et l'on peut en déclencher plusieurs ensemble pour une réaction en chaîne.</p>\n<h2>Entre deux niveaux : la carte et l'atelier</h2>\n<p>Terminer un niveau ne vous jette pas dans le suivant : vous revenez à la carte, réclamez les récompenses, dépensez les étoiles et ouvrez un nouveau coin de l'île. La carte offre aussi une récompense de visite quotidienne, une gemme, que l'on peut doubler en regardant une publicité. L'île elle-même est divisée en zones, chacune avec ses énigmes et ses combinaisons : la progression n'est pas seulement un numéro de niveau qui monte, c'est un lieu qui s'agrandit.</p>\n<figure><img src=\"/assets/content/alchemy-island-match-3/7cdf50c5-3.webp\" alt=\"La carte d'Alchemy Island: Match 3 avec des bâtiments verrouillés à restaurer\" loading=\"lazy\"></figure>\n<h2>Commandes</h2>\n<p>Souris ou tactile. Faites glisser une pièce sur sa voisine pour les échanger. Une flèche jaune en haut à droite ramène au menu, et un petit bouton de réglages se trouve en bas à droite.</p>\n<h2>À savoir avant de commencer</h2>\n<p>· Le jeu est développé par Nebula Lab et arrivé sur Playgama en novembre 2026.<br>· Il tourne dans le navigateur sur ordinateur et mobile, sans installation.<br>· Les langues prises en charge sont l'anglais, le russe et le turc. Il n'y a pas d'arabe : les noms de boutons et les recettes restent en anglais.<br>· Classification 6+, sans abonnement ni achat obligatoire.<br>· Un mode sans fin existe après les niveaux classiques.</p>\n<h2>Conseils rapides</h2>\n<p>Regardez tout le plateau avant le premier glissement : il y a toujours un alignement possible, pas toujours le plus évident. Pensez un coup à l'avance : un glissement qui laisse un second alignement prêt vaut mieux qu'un gros effacement. Et quand les coups se raréfient, dépensez un bonus plutôt que de tenter la cible en un seul coup.</p>\n<p>Si l'objectif reste loin quand les coups s'épuisent, rejouez le niveau : perdre apprend le plateau et ne coûte rien.</p>"
+ },
+ "faq": {
+  "ar": [
+   {
+    "q": "هل Alchemy Island: Match 3 محتاجة تحميل؟",
+    "a": "لأ. بتفتح على طول في المتصفح على الكمبيوتر والموبايل، من غير تحميل ومن غير تسجيل."
+   },
+   {
+    "q": "إزاي أعمل مطابقة؟",
+    "a": "اسحب المكوّن وحطه على المكوّن اللي جنبه بالماوس أو بالإصبع. الضغط على مكوّن لوحده مش بيعمل حاجة — لازم سحب. تلاتة من نفس النوع أو أكتر بيتشالوا من اللوحة."
+   },
+   {
+    "q": "النجوم بتعمل إيه؟",
+    "a": "المطابقات بتدخل المخزون وبتكسبك Wish Stars، والنجوم هي اللي بتدفع ترميم الورشة قطعة قطعة. وفي الورشة بتركّب المواد على وصفات تطلعلك معزّزات."
+   },
+   {
+    "q": "اللعبة فيها عربي؟",
+    "a": "لأ. اللغات المدعومة إنجليزي وروسي وتركي، فأسماء الأزرار والوصفات هتفضل بالإنجليزي."
+   },
+   {
+    "q": "اللعبة مجانية؟",
+    "a": "أيوه. مفيش اشتراك ولا شراء إجباري عشان تلعب، والتصنيف العمري ٦+."
+   }
+  ],
+  "en": [
+   {
+    "q": "Does Alchemy Island: Match 3 need a download?",
+    "a": "No. It opens straight in your browser on desktop and mobile, with nothing to install and no sign-up."
+   },
+   {
+    "q": "How do you make a match?",
+    "a": "Drag a piece onto the one beside it with the mouse or your finger. Tapping a single piece does nothing — it has to be a drag. Three or more of the same kind clear off the board."
+   },
+   {
+    "q": "What are Wish Stars for?",
+    "a": "Cleared pieces go into your inventory and earn Wish Stars, and the stars pay for restoring the workshop piece by piece. In the workshop you combine materials against recipes to make boosters."
+   },
+   {
+    "q": "Is there an Arabic version?",
+    "a": "No. The supported languages are English, Russian and Turkish, so button names and recipes stay in English."
+   },
+   {
+    "q": "Is the game free?",
+    "a": "Yes. There is no subscription and no forced purchase to play, and the age rating is 6+."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Faut-il télécharger Alchemy Island: Match 3 ?",
+    "a": "Non. Le jeu s'ouvre directement dans le navigateur, sur ordinateur comme sur mobile, sans installation ni inscription."
+   },
+   {
+    "q": "Comment réaliser un alignement ?",
+    "a": "Faites glisser une pièce sur celle d'à côté, à la souris ou au doigt. Cliquer sur une pièce seule ne fait rien : il faut un glissement. Trois pièces identiques ou plus disparaissent du plateau."
+   },
+   {
+    "q": "À quoi servent les Wish Stars ?",
+    "a": "Les pièces retirées entrent dans l'inventaire et rapportent des Wish Stars, et ces étoiles paient la restauration de l'atelier pièce par pièce. Dans l'atelier, les matériaux se combinent selon des recettes pour créer des bonus."
+   },
+   {
+    "q": "Existe-t-il une version arabe ?",
+    "a": "Non. Les langues prises en charge sont l'anglais, le russe et le turc : les noms de boutons et les recettes restent en anglais."
+   },
+   {
+    "q": "Le jeu est-il gratuit ?",
+    "a": "Oui. Aucun abonnement ni achat obligatoire pour jouer, et la classification par âge est 6+."
+   }
+  ]
+ },
+ "controls": {
+  "ar": "ماوس أو لمس: اسحب مكوّن على المكوّن اللي جنبه عشان تبدّلهم وتعمل مطابقة.",
+  "en": "Mouse or touch: drag a piece onto its neighbour to swap the two and form a match.",
+  "fr": "Souris ou tactile : faites glisser une pièce sur sa voisine pour les échanger et former un alignement."
+ },
+ "embed": "https://playgama.com/export/game/alchemy-island-match-3?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "w": 1280,
+ "h": 720,
+ "icon": "/assets/icons/added/alchemy-island-match-3-7cdf50c5.webp",
+ "cover": "/assets/content/alchemy-island-match-3/cover-7cdf50c5.webp",
+ "slug": "alchemy-island-match-3",
+ "at": "2026-12-22T11:53:58.980Z",
+ "added": true
+}
