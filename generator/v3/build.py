@@ -654,7 +654,8 @@ def thumb(g):
     base = _thumb_base(g)
     if not base.startswith('/assets/'):
         return base
-    out = f'/assets/thumbs/v5/{g["slug"]}-{hashlib.md5(base.encode()).hexdigest()[:8]}.webp'
+    # BRAND_VER is part of the name: a new card style (22 Dec 2026: vivid colours) gives every card a new address
+    out = f'/assets/thumbs/v5/{g["slug"]}-{hashlib.md5((base + BRAND_VER).encode()).hexdigest()[:8]}.webp'
     if out in ASSETS:
         return out
     if (SRC / base.lstrip('/')).exists():
@@ -673,6 +674,7 @@ def thumb(g):
 
 
 _BRAND = None
+BRAND_VER = '|vivid1'
 
 
 def _thumb_base(g):
