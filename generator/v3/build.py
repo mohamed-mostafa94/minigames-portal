@@ -543,11 +543,18 @@ def clean_desc(d):
     return cut[:cut.rfind(' ')].rstrip('،,;:؛ ') + '…'
 
 
-def head(l, *, title, desc, canonical_path, alt_paths, extra_head='', og_image=None, raw=None):
+def head(l, *, title, desc, canonical_path, alt_paths, extra_head='', og_image=None, raw=None, noindex=False):
     """raw: a game page's own head strings, kept word for word."""
     # 22 Dec 2026 (main): max-snippet:-1 — the whole snippet is ours to show, not a 160-char cut.
-    robots = ('<meta name="robots" content="noindex,nofollow">' if PREVIEW else
-              '<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">')
+    # The held-page flag is decided here, at generation time. It used to be a string replace on
+    # the finished HTML, which silently stopped matching the moment the index string changed -
+    # and 27 held games went live as index,follow with nobody noticing.
+    if PREVIEW:
+        robots = '<meta name="robots" content="noindex,nofollow">'
+    elif noindex:
+        robots = '<meta name="robots" content="noindex,follow">'
+    else:
+        robots = '<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">'
     css = f'<link rel="stylesheet" href="/assets/bx.{ASSET_HASH["css"]}.css">'
     keep_site = ('<link rel="preconnect" href="https://playgama.com"><link rel="dns-prefetch" href="https://playgama.com">'
                  '<link rel="stylesheet" href="/assets/box-privacy.v1.css">'
@@ -989,11 +996,10 @@ def page_game(l, g, by_cat, games):
     og_fill = '' if 'og:image' in (r.get('OG_IMAGE') or '') else \
         f'<meta property="og:image" content="{SITE}{A(thumb(g))}"><meta name="twitter:image" content="{SITE}{A(thumb(g))}">'   # a few games had no share picture
     h = head(l, title='', desc='', canonical_path='', alt_paths='', raw=r,
-             extra_head=f'<link rel="preload" as="image" href="{A(thumb(g))}" fetchpriority="high">' + og_fill)
+             extra_head=f'<link rel="preload" as="image" href="{A(thumb(g))}" fetchpriority="high">' + og_fill,
+             noindex=(g['slug'] in NOINDEX))
     h = h.replace('<link rel="manifest" href="/site.webmanifest">', f'<link rel="manifest" href="/{PRE[l]}game/{g["slug"]}/app.webmanifest">')
     h = h.replace('<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon-180.png">', f'<link rel="apple-touch-icon" href="{A(logo(g))}">')
-    if g['slug'] in NOINDEX:
-        h = h.replace('content="index,follow,max-image-preview:large"', 'content="noindex,follow"')
     return h + '<body class="pg-game">' + body + footer(l)
 
 
@@ -1320,6 +1326,20 @@ def gate():
                     or any(parts[i] == 'game' and i + 1 < len(parts) and parts[i + 1] in NOINDEX for i in range(len(parts))))
         stray = [p for p in noidx if not meant(p)]
         if stray: bad.append(f'{len(stray)} pages carry noindex, e.g. {stray[0].relative_to(OUT)}')
+        # 22 Dec 2026 (main): the other direction - a held page that is NOT noindex is a page
+        # Google may index while it is deliberately kept out of the site. Count them: the build
+        # fails when the number of noindex game pages is not held x languages.
+        held = []
+        for p in pages:
+            parts = p.relative_to(OUT).as_posix().split('/')
+            if len(parts) >= 3 and 'game' in parts[:-1] and parts[-2] in NOINDEX:
+                held.append(p)
+        miss = [p for p in held if 'name="robots" content="noindex' not in p.read_text(encoding='utf-8', errors='ignore')[:4000]]
+        if miss:
+            bad.append(f'{len(miss)} held pages are not noindex, e.g. {miss[0].relative_to(OUT)}')
+        if len(held) != len(NOINDEX) * len(LANGS):
+            bad.append(f'held pages built {len(held)}, expected {len(NOINDEX) * len(LANGS)}')
+        print(f'held: {len(NOINDEX)} slugs, {len(held)} pages noindex-checked')
         if hdr_noidx: bad.append('_headers carries a site-wide noindex')
         if re.search(r'(?m)^Disallow:\s*/\s*$', rob): bad.append('robots.txt blocks the whole site')
         if maps < 1000: bad.append(f'sitemaps list only {maps} pages')
