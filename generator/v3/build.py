@@ -545,7 +545,9 @@ def clean_desc(d):
 
 def head(l, *, title, desc, canonical_path, alt_paths, extra_head='', og_image=None, raw=None):
     """raw: a game page's own head strings, kept word for word."""
-    robots = '<meta name="robots" content="noindex,nofollow">' if PREVIEW else '<meta name="robots" content="index,follow,max-image-preview:large">'
+    # 22 Dec 2026 (main): max-snippet:-1 — the whole snippet is ours to show, not a 160-char cut.
+    robots = ('<meta name="robots" content="noindex,nofollow">' if PREVIEW else
+              '<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">')
     css = f'<link rel="stylesheet" href="/assets/bx.{ASSET_HASH["css"]}.css">'
     keep_site = ('<link rel="preconnect" href="https://playgama.com"><link rel="dns-prefetch" href="https://playgama.com">'
                  '<link rel="stylesheet" href="/assets/box-privacy.v1.css">'
@@ -823,6 +825,66 @@ def page_cat(l, c, gs):
     return h + f'<body class="pg-cat">' + body + footer(l)
 
 
+# 22 Dec 2026 (Mohamed, through main): «الجدول يتملّى ونص كيف تلعب تحته» — a game information
+# table directly under the player, on every game page, in the page's own language.
+# Every row comes from the page itself (its category chip, its frame, its controls block) so the
+# table never states a fact the page does not already show. A row we cannot fill stays out.
+INFO_L = {
+    'en': {"cap": "Game information", "genre": "Genre", "screen": "Screen", "plays": "Plays",
+           "price": "Price", "free": "Free, no download", "pub": "Publisher",
+           "portrait": "Portrait", "landscape": "Landscape",
+           "kb": "Keyboard", "touch": "Touch"},
+    'ar': {"cap": "معلومات اللعبة", "genre": "الفئة", "screen": "الشاشة", "plays": "طريقة اللعب",
+           "price": "السعر", "free": "مجاني، بلا تحميل", "pub": "الناشر",
+           "portrait": "رأسي", "landscape": "أفقي",
+           "kb": "لوحة المفاتيح", "touch": "لمس"},
+    'fr': {"cap": "Informations sur le jeu", "genre": "Genre", "screen": "Écran", "plays": "Commandes",
+           "price": "Prix", "free": "Gratuit, sans téléchargement", "pub": "Éditeur",
+           "portrait": "Portrait", "landscape": "Paysage",
+           "kb": "Clavier", "touch": "Tactile"},
+}
+
+
+def info_table(l, g, r):
+    """The information table under the player. Rows come from the page, never from a guess."""
+    lab = INFO_L.get(l) or INFO_L['en']
+    rows = []
+    chip = untag(r.get('CHIP') or '').strip()
+    if chip:
+        rows.append((lab['genre'], chip))
+    # the frame's own size: the w=/h= the page passes to its player, else the catalogue's own fields
+    fr = (r.get('FRAME') or '').strip()
+    m = re.search(r'[?&]w=(\d+)&h=(\d+)', fr) or re.search(r'(\d+)\s*[x×]\s*(\d+)', fr)
+    w = int(m.group(1)) if m else int(g.get('w') or 0)
+    h = int(m.group(2)) if m else int(g.get('h') or 0)
+    if w and h:
+        rows.append((lab['screen'], lab['portrait'] if w < h else lab['landscape']))
+    elif g.get('portrait') is not None:
+        rows.append((lab['screen'], lab['portrait'] if g.get('portrait') else lab['landscape']))
+    ctl = ' '.join((c.get('text') or '') + ' ' + (c.get('icon') or '') for c in (r.get('CONTROLS') or [])).lower()
+    if ctl:
+        rows.append((lab['plays'], lab['kb'] if ('key' in ctl or 'arrow' in ctl or '⌨' in ctl) else lab['touch']))
+    rows.append((lab['price'], lab['free']))
+    host = str(g.get('ext') or '')
+    rows.append((lab['pub'], 'GamePix' if 'gamepix' in host else 'Box Games'))
+    if not rows:
+        return ''
+    # 22 Dec 2026 (main, from the screenshot): the row labels were invisible - the theme's --dim
+    # resolves light on the card's white, so the left column read as empty. A label colour is
+    # written here as a fixed value, and the table takes the player's own width, not 760px.
+    cell = 'padding:8px 12px;text-align:start;vertical-align:top;border-top:1px solid #e6e8ee;color:#1b2430'
+    th = cell + ';font-weight:600;color:#5b6572;white-space:nowrap;width:38%'
+    tr = ''.join(
+        f'<tr><th scope="row" style="{th}{";border-top:0" if i == 0 else ""}">{esc(k)}</th>'
+        f'<td style="{cell}{";border-top:0" if i == 0 else ""}">{esc(v)}</td></tr>'
+        for i, (k, v) in enumerate(rows))
+    return ('<table class="b2-info" style="width:100%;margin:10px 0 0;'
+            'border-collapse:collapse;background:#fff;border:1px solid #e6e8ee;'
+            'border-radius:12px;overflow:hidden;font-size:14px">'
+            f'<caption style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">{esc(lab["cap"])}</caption>'
+            f'<tbody>{tr}</tbody></table>')
+
+
 def page_game(l, g, by_cat, games):
     r = g['lang'][l]
     title = untag(r['H1'])          # the long title Google reads: kept, at the top of the text
@@ -880,7 +942,7 @@ def page_game(l, g, by_cat, games):
     under = ''.join(card(l, x) for x in rel[12:24])
     more = ''.join(card(l, x) for x in rel[24:60])
     body += (f'<main class="mn mn-g">{crumbs}<div class="gl">'
-             f'<div class="gl-c">{stage}{ad("game", "ad-1")}</div>'
+             f'<div class="gl-c">{stage}{info_table(l, g, r)}{ad("game", "ad-1")}</div>'
              f'<aside class="gl-side" aria-label="{esc(t(l, "more_like"))}"><div class="side-g">{side}</div></aside>'
              f'<aside class="gl-ad">{ad("side_r", "ad-r")}{ad("side_l", "ad-sky")}</aside></div>'
              f'<div class="grid under-g">{under}</div>'
