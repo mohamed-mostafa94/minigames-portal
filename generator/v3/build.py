@@ -163,6 +163,17 @@ def added_game(a):
               "image": SITE + (a.get('icon') or '')}
         src = '../../' + ('../' if l != 'en' else '') + f'play-ext/?u={quote(a["embed"], safe="")}&t={quote(name)}&w={a.get("w", 800)}&h={a.get("h", 600)}&l={l}&nr=1'
         paras = ''.join(f'<p>{html.escape(x.strip())}</p>' for x in body.split('\n\n') if x.strip()) if '<' not in body else clean_body(body)
+        # 22 Dec 2026 (main, from the live measurement): every admin-added game shipped with a
+        # 3-row info table because added_game() hard-coded CHIP='' and never set CONTROLS.
+        # The genre row reads CHIP and the plays row reads CONTROLS, so the two rows could never
+        # appear on an added game whatever its record held. Measured live: the 7 added games had
+        # 3 rows, 2048 (old pipeline) had 5. The data was already there; the row was missing.
+        _chip = ''
+        try:
+            _chip = (CATDATA.get(a.get('cat')) or {}).get(l, {}).get('name') or ''
+        except Exception:
+            _chip = ''
+        _ctrls = [{'text': _x.strip()} for _x in re.split(r'[·|•]', ctrl) if _x.strip()]
         out[l] = {
             'TITLE': f'<title>{html.escape(title)}</title>', 'DESC': f'<meta name="description" content="{html.escape(desc, quote=True)}">',
             'CANONICAL': f'<link rel="canonical" href="{url}">', 'HREFLANG': alts,
@@ -177,7 +188,7 @@ def added_game(a):
             'PROSE': f'<div class="article">{paras}{figs}{cred_p}</div>',
             'FAQ': faq, 'FACTS': facts, 'IMAGES': imgs,
             'CTRL': f'<div class="ctrl"><span>🎮</span><span>{html.escape(ctrl)}</span></div>' if ctrl else '',
-            'CHIP': ''}
+            'CHIP': _chip, 'CONTROLS': _ctrls}
     return out
 
 
