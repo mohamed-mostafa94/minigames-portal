@@ -1,0 +1,110 @@
+{
+ "cat": "puzzle",
+ "tags": [],
+ "name": {
+  "ar": "Wonder Puzzle",
+  "en": "Wonder Puzzle",
+  "fr": "Wonder Puzzle"
+ },
+ "title": {
+  "ar": "Wonder Puzzle، لفّ الأربع قطع لحد ما الصورة ترجع كاملة",
+  "en": "Wonder Puzzle - Rotate Four Pieces Back Into One Photo",
+  "fr": "Wonder Puzzle - Remettez quatre morceaux en une seule photo"
+ },
+ "desc": {
+  "ar": "العب Wonder Puzzle مجاناً في متصفحك: لفّ قطع الصورة الأربع المبعثرة لحد ما ترجع صورة واحدة كاملة. بدون تحميل، على الكمبيوتر والموبايل.",
+  "en": "Play Wonder Puzzle online for free: turn the four scrambled pieces of a photograph until the picture is whole again. No download, on desktop and mobile.",
+  "fr": "Jouez à Wonder Puzzle gratuitement dans votre navigateur : tournez les quatre morceaux mélangés d'une photo jusqu'à retrouver l'image entière. Sans téléchargement, sur ordinateur et mobile."
+ },
+ "h1": {
+  "ar": "لعبة Wonder Puzzle أونلاين – أربع قطع ولازم ترجع صورة واحدة",
+  "en": "Wonder Puzzle online - turn four pieces back into one photograph",
+  "fr": "Wonder Puzzle en ligne - quatre morceaux à remettre en une seule photo"
+ },
+ "body": {
+  "ar": "<p>Wonder Puzzle بتاخد صورة فوتوغرافية، تقطعها أربع قطع مربعة، وتلخبطهم. كل دوسة بتلفّ القطعة ربع لفة. رجّع الأربع لترتيبهم وترجع الصورة زي ما كانت. دي اللعبة كلها، وهي أصعب مما تبدو، لأن القطعة لوحدها نادراً ما تبان غلط: كثيب مقلوب على جنبه يفضل شكله كثيب.</p>\n<figure><img src=\"/assets/content/wonder-puzzle/7e244d1d-1.webp\" alt=\"شاشة Wonder Puzzle في البداية: صورة صحراء بالليل مقسومة أربع قطع مبعثرة في شبكة ٢×٢\" loading=\"lazy\"></figure>\n<p>فتحناها ودوسنا Play، لقينا قايمة بأربع اختيارات: Play و Levels و Daily Puzzle و About. زرار Play بينزّلك على أول صورة: صحراء بالليل، والمجرة فوق، وجبال على خط الأفق، وكثبان وفيها خط أثر أقدام قاطع الصورة من قدام. الصورة مقسومة أربع قطع، كل قطعة في ركن من شبكة ٢×٢، وكل واحدة ملفوفة بزاوية عشوائية.</p>\n<p>أول دقيقة عدّت وحش. دوسنا على قطعة، اتلفّت، ومفيش حاجة اتغيّرت في الشكل. ده الفخ: السما سما في أي زاوية، والرمل رمل في أي زاوية، فالعين مش لاقية حاجة تتعلق بيها. اللي فضّح الترتيب في الآخر هو الأفق: الجبال مش بتستوي غير لما القطعة تبقى واقفة صح، وأول ما قطعة واحدة يبقى أفقها مستوي، باقي الصورة يبقى لها مرجع.</p>\n<figure><img src=\"/assets/content/wonder-puzzle/7e244d1d-2.webp\" alt=\"قطعتان من صورة الصحراء اتظبطوا والأفق بقى مستوي، وقطعتان لسه مقلوبتين\" loading=\"lazy\"></figure>\n<p>والمفارقة إن اللعبة مش بتديك أي إشارة إن القطعة بقت صح: مفيش صوت، ومفيش علامة، ومفيش لمعة. اللي بيتغيّر هو الصورة نفسها. عشان كده أول جولة بتكون تجربة عين مش تجربة دوس: انت بتقارن حرف القطعة بالحرف اللي جنبه، ولو الخط ما كملش، يبقى واحدة منهم محتاجة لفة. ومع الوقت بتتعلم تقرا الصورة قبل ما تدوس.</p>\n<p>الجولة بتمشي كده: بص على الأربع قطع، واختار اللي فيها أقوى علامة — خط أفق، حرف كثيب، ظل غامق — ولفّها لحد ما العلامة دي تبقى أفقية. بعد كده خد القطعة اللي جنبها ولفّها لحد ما حرفها يتطابق معاها. قطعتين اتظبطوا معناهم إن عندك اتجاه، والباقي شغل قصير. اللعبة مش بتقولك القطعة صح امتى؛ الصورة هي اللي بتقول.</p>\n<p>التحكم حركة واحدة: دوسة فأرة على الكمبيوتر، أو لمسة على الموبايل، والقطعة بتلفّ ربع لفة. مفيش حاجة تتسحب، ولا نتيجة تجري وراها، ولا عدّاد وقت ضدك، فاللفّة الغلط بتكلفك دوسة وبس. الأزرار اللي على يمين الشاشة للصوت والموسيقى وباقي أدوات اللعبة، والرقم اللي في الركن هو الصورة اللي انت فيها.</p>\n<figure><img src=\"/assets/content/wonder-puzzle/7e244d1d-3.webp\" alt=\"الصورة مكتملة: سما المجرة فوق، وجبال على الأفق، وكثبان وأثر أقدام بيوصل من قطعة للي بعدها\" loading=\"lazy\"></figure>\n<p>حاجة كمان لاحظناها: القطع الأربع كلها بنفس الحجم، والفرق بينهم في المحتوى بس. يعني مفيش قطعة أسهل من التانية، واللي بيحدد ترتيب الشغل هو الصورة اللي جوّاها مش مكانها في الشبكة. عشان كده بنبدأ بالقطعة اللي فيها أفق أو حرف واضح، وبعدها بنمشي على الجار.</p>\n<p>وفي القايمة باب تالت اسمه Daily Puzzle، بين Levels و About: بيدخّلك على شاشة مكتوب عليها «New pictures every day!» وفيها أربع فئات — Cat و Dog و Dessert و Abstract — كل فئة صور جديدة كل يوم، وزرار Back بيرجّعك للقايمة. يعني مش مرحلة زيادة جوّه نفس المسار، ده باب منفصل للصور اليومية. واللعبة بتشتغل في الوضع الأفقي واللوح بيملا الشاشة، فالتفاصيل الصغيرة — خط الجبل، حرف الكثيب، ظل الأثر — بتبان أوضح لما تلفّ الموبايل على جنبه.</p>\n<p>الصحراء لما تكمّل هي المكافأة: سما وجبال وكثبان في إطار واحد متصل، وأثر الأقدام خارج من قطعة وداخل في اللي جنبها. اللحظة اللي الأثر يتصل فيها هي اللعبة كلها.</p>\n<p>حاجتين نقولهم لأي حد بيبدأ: ابدأ بالأفق مش بالقطعة اللي شكلها أحلى، واحكم على الخط الفاصل مش على القطعة نفسها — ربع الصورة ممكن يبقى مثالي لوحده ويفضل غلط لو حرفه مش مكمّل في اللي جنبه. ولو قطعة رافضة تظبط، لفّ اللي جنبها: الغلط ساعات يكون خطوة ورا القطعة اللي بتبصلها، وابص على اللوح من بعيد شوية قبل ما تقرر: العين بتشوف الاتصال أسرع من الإيد.</p>\n<p>تناسب مين: أي حد عايز خمس دقايق هادية، وأي حد بيحب اللحظة اللي الحاجة الملخبطة بتترتب فيها. ومتناسبش مين: اللي عايز سرعة أو نتيجة أو لغز يقاومه. دي هادية وقصيرة، بتلعب في المتصفح من غير تحميل ولا تثبيت، ونفس الأربع قطع مستنياك في الصورة اللي بعدها.</p>",
+  "en": "<p>Wonder Puzzle takes a photograph, cuts it into four squares and scrambles them. Every click turns one piece a quarter turn. Put the four back the right way round and the photograph returns. That is the whole game, and it is harder than it sounds, because a piece on its own rarely looks wrong: a dune turned on its side still looks like a dune.</p>\n<figure><img src=\"/assets/content/wonder-puzzle/7e244d1d-1.webp\" alt=\"The opening screen of Wonder Puzzle: a night desert photograph cut into four scrambled pieces in a two by two grid\" loading=\"lazy\"></figure>\n<p>We opened it, pressed Play and found a menu with four choices: Play, Levels, Daily Puzzle and About. Play drops you into the first picture, a desert at night with the Milky Way overhead, mountains along the horizon and dunes with a line of footprints crossing the foreground. The photograph is cut into four, each quarter sitting in its own corner of a two by two grid, each one turned to a random angle.</p>\n<p>Our first minute went badly. We clicked a piece, it turned, and nothing looked different. That is the trap: sky is sky at every angle and sand is sand at every angle, so the eye has nothing to grab. What gave it away in the end was the horizon. Mountains only sit flat when a piece is upright, and once one piece has a level horizon the rest of the picture has a reference point.</p>\n<figure><img src=\"/assets/content/wonder-puzzle/7e244d1d-2.webp\" alt=\"Two pieces of the desert picture lined up with a level horizon, two still turned the wrong way\" loading=\"lazy\"></figure>\n<p>A round goes like this: look at the four pieces, pick the one carrying the strongest feature, a horizon line, a ridge, a hard shadow, and turn it until that feature runs level. Then take the piece beside it and turn it until its edge matches. Two pieces aligned give you a direction, and from there the job is short. The game never tells you when a piece is right. The picture tells you.</p>\n<p>The controls are one gesture: click a piece with the mouse, or tap it on a phone, and it turns a quarter turn. Nothing to drag, no score to chase, no timer running against you, so a wrong turn costs one click and nothing else. The buttons down the right side of the screen handle sound, music and the game's own tools, and the number in the corner is the picture you are on.</p>\n<figure><img src=\"/assets/content/wonder-puzzle/7e244d1d-3.webp\" alt=\"The completed picture: the Milky Way above, mountains on the horizon, and a footprint trail running from one piece into the next\" loading=\"lazy\"></figure>\n<p>The four pieces are the same size and the same shape; the only thing that separates them is what is printed on them, so there is no easier piece to start with, only a clearer one.</p>\n<p>Daily Puzzle, one step further down the same menu, opens a screen promising new pictures every day and splits them into four themes: cat, dog, dessert and abstract. Each theme is its own set of photographs, and a Back button returns you to the menu.</p>\n<p>The finished desert is the reward: sky, mountains and dunes in one continuous frame, with the footprint trail running out of one piece and into the next. That moment when the trail lines up is the whole point of the game.</p>\n<p>Two things we would tell anyone starting. Begin with the horizon, not with the piece that looks prettiest, and judge the seam rather than the piece: a quarter that looks perfect on its own is still wrong if its ridge does not continue into its neighbour. If a piece refuses to fit, turn the neighbour instead; the mistake is often one step behind the one you are staring at.</p>\n<p>Who it suits: anyone who wants five quiet minutes, and anyone who likes the moment a scrambled thing clicks into place. Who it does not suit: players who want speed, scoring or a puzzle that fights back. This one is calm and short, it plays in the browser with nothing to download and nothing to install, and the same four pieces are waiting for you on the next picture.</p>",
+  "fr": "<p>Wonder Puzzle prend une photographie, la coupe en quatre carrés et mélange les morceaux. Chaque clic fait tourner un morceau d'un quart de tour. Remettez les quatre dans le bon sens et la photo revient. C'est tout le jeu, et c'est plus difficile qu'il n'y paraît, parce qu'un morceau seul a rarement l'air faux : une dune couchée sur le côté reste une dune.</p>\n<figure><img src=\"/assets/content/wonder-puzzle/7e244d1d-1.webp\" alt=\"L'écran d'ouverture de Wonder Puzzle : une photo de désert la nuit coupée en quatre morceaux mélangés dans une grille de deux sur deux\" loading=\"lazy\"></figure>\n<p>Nous l'avons ouvert, appuyé sur Play, et trouvé un menu de quatre choix : Play, Levels, Daily Puzzle et About. Play vous dépose directement sur la première image, un désert de nuit avec la Voie lactée au-dessus, des montagnes à l'horizon et des dunes traversées par une ligne de pas. La photo est coupée en quatre, chaque quart occupe un coin d'une grille de deux sur deux, et chacun est tourné selon un angle au hasard.</p>\n<p>Notre première minute s'est mal passée. Nous avons cliqué un morceau, il a tourné, et rien ne semblait avoir changé. C'est le piège : le ciel est du ciel à n'importe quel angle et le sable est du sable à n'importe quel angle, l'œil n'a rien à quoi s'accrocher. Ce qui a tranché, à la fin, c'est l'horizon. Les montagnes ne s'aplatissent que lorsque le morceau est dans le bon sens, et dès qu'un morceau a un horizon bien horizontal, le reste de l'image a un repère.</p>\n<figure><img src=\"/assets/content/wonder-puzzle/7e244d1d-2.webp\" alt=\"Deux morceaux de la photo du désert alignés avec un horizon bien horizontal, deux encore tournés dans le mauvais sens\" loading=\"lazy\"></figure>\n<p>Une manche se joue ainsi : regardez les quatre morceaux, prenez celui qui porte la marque la plus forte, une ligne d'horizon, une crête, une ombre nette, et tournez-le jusqu'à ce que cette marque soit horizontale. Prenez ensuite le morceau voisin et tournez-le jusqu'à ce que son bord corresponde. Deux morceaux alignés donnent une direction, et le reste va vite. Le jeu ne vous dit jamais qu'un morceau est juste. C'est l'image qui le dit.</p>\n<p>Les commandes tiennent en un geste : un clic de souris sur un morceau, ou un appui sur un téléphone, et il tourne d'un quart de tour. Rien à faire glisser, aucun score à poursuivre, aucun chronomètre contre vous, donc un mauvais tour ne coûte qu'un clic. Les boutons à droite de l'écran servent au son, à la musique et aux outils du jeu, et le nombre dans le coin indique l'image en cours.</p>\n<figure><img src=\"/assets/content/wonder-puzzle/7e244d1d-3.webp\" alt=\"La photo terminée : la Voie lactée en haut, des montagnes à l'horizon et une trace de pas qui passe d'un morceau au suivant\" loading=\"lazy\"></figure>\n<p>Les quatre morceaux ont la même taille et la même forme ; seule l'image qu'ils portent les distingue, donc il n'y a pas de morceau plus facile qu'un autre, seulement un morceau plus lisible.</p>\n<p>Daily Puzzle, un cran plus bas dans le même menu, ouvre un écran qui annonce de nouvelles images chaque jour, rangées en quatre thèmes : chat, chien, dessert et abstrait. Chaque thème a ses propres photos, et un bouton Back ramène au menu.</p>\n<p>Le désert terminé est la récompense : ciel, montagnes et dunes dans un seul cadre continu, avec la trace de pas qui sort d'un morceau et entre dans le suivant. Ce moment où la trace se raccorde, c'est tout le jeu.</p>\n<p>Deux conseils pour qui commence : partez de l'horizon, pas du morceau le plus joli, et jugez la jointure plutôt que le morceau. Un quart peut sembler parfait seul et rester faux si sa crête ne continue pas chez le voisin. Et si un morceau refuse de s'ajuster, tournez le voisin : l'erreur se trouve souvent un cran derrière celui que vous fixez.</p>\n<p>Pour qui c'est : ceux qui veulent cinq minutes tranquilles, et ceux qui aiment l'instant où une chose mélangée se remet en place. Pour qui ce n'est pas : les joueurs qui veulent de la vitesse, un score ou un puzzle qui résiste. Celui-ci est calme et court, il se joue dans le navigateur sans téléchargement ni installation, et les mêmes quatre morceaux vous attendent sur l'image suivante.</p>"
+ },
+ "faq": {
+  "ar": [
+   {
+    "q": "هل Wonder Puzzle مجانية؟",
+    "a": "نعم، مجانية بالكامل. تعمل من المتصفح مباشرة بدون تحميل ولا تثبيت ولا تسجيل حساب."
+   },
+   {
+    "q": "إزاي بلعبها؟",
+    "a": "دوس على أي واحدة من القطع الأربع فبتلفّ ربع لفة. كمّل لحد ما الأربع قطع يرجعوا صورة واحدة متصلة."
+   },
+   {
+    "q": "بتشتغل على الموبايل؟",
+    "a": "أيوة. القطع بتستجيب للمسة زي دوسة الفأرة بالظبط، واللوح كله بيدخل في الشاشة في الوضع الأفقي."
+   },
+   {
+    "q": "فيها وقت أو نتيجة؟",
+    "a": "لأ. مفيش عدّاد بينزل ولا نتيجة بتتحسب، فتقدر تسيب القطع نص محلولة وترجع لها بعدين."
+   },
+   {
+    "q": "إيه هي Daily Puzzle؟",
+    "a": "باب في القايمة بين Levels و About، بيدخّلك على صور يومية جديدة بأربع فئات: Cat و Dog و Dessert و Abstract، مع زرار Back للرجوع."
+   }
+  ],
+  "en": [
+   {
+    "q": "Is Wonder Puzzle free?",
+    "a": "Yes. It runs in the browser with no download, no install and no account."
+   },
+   {
+    "q": "How do you play it?",
+    "a": "Click or tap any of the four pieces to turn it a quarter turn. Keep turning until the four pieces form one continuous photograph."
+   },
+   {
+    "q": "Does it work on a phone?",
+    "a": "Yes. The pieces respond to a tap exactly as they do to a mouse click, and the whole board fits the screen in landscape."
+   },
+   {
+    "q": "Is there a timer or a score?",
+    "a": "No. Nothing counts down and nothing is scored, so you can leave a piece half finished and come back to it."
+   },
+   {
+    "q": "What is the Daily Puzzle?",
+    "a": "A separate picture from the main levels, offered on the menu next to Play. It opens a picture of its own, separate from the numbered levels."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Wonder Puzzle est-il gratuit ?",
+    "a": "Oui. Il tourne dans le navigateur, sans téléchargement, sans installation et sans compte."
+   },
+   {
+    "q": "Comment y jouer ?",
+    "a": "Cliquez ou touchez l'un des quatre morceaux pour le faire tourner d'un quart de tour. Continuez jusqu'à ce qu'ils reforment une photo continue."
+   },
+   {
+    "q": "Fonctionne-t-il sur téléphone ?",
+    "a": "Oui. Les morceaux réagissent à un appui comme à un clic, et le plateau entier tient à l'écran en mode paysage."
+   },
+   {
+    "q": "Y a-t-il un chronomètre ou un score ?",
+    "a": "Non. Rien ne compte à rebours et rien n'est noté, vous pouvez laisser un morceau à moitié tourné et revenir plus tard."
+   },
+   {
+    "q": "Qu'est-ce que le Daily Puzzle ?",
+    "a": "Une image distincte des niveaux principaux, proposée dans le menu à côté de Play. Il ouvre une image à part, distincte des niveaux numérotés."
+   }
+  ]
+ },
+ "controls": {
+  "ar": "دوس على القطعة بفأرة الكمبيوتر أو بصباعك على الموبايل، وكل دوسة بتلفّها ربع لفة · كمّل لحد ما الأربع قطع يبقوا صورة واحدة",
+  "en": "Click or tap a piece to turn it a quarter turn · keep going until the four pieces form one picture",
+  "fr": "Cliquez ou touchez un morceau pour le faire tourner d'un quart de tour · continuez jusqu'à ce que les quatre morceaux reforment une seule photo"
+ },
+ "embed": "https://playgama.com/export/game/wonder-puzzle?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "w": 1280,
+ "h": 720,
+ "icon": "/assets/icons/added/wonder-puzzle-7e244d1d.webp",
+ "cover": "/assets/content/wonder-puzzle/cover-7e244d1d.webp",
+ "slug": "wonder-puzzle",
+ "at": "2026-12-22T17:48:56.914Z",
+ "added": true
+}
