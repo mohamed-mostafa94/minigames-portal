@@ -1,0 +1,103 @@
+{
+ "cat": "puzzle",
+ "tags": [
+  "puzzle",
+  "matching",
+  "casual",
+  "browser"
+ ],
+ "name": {
+  "ar": "Screw Match",
+  "en": "Screw Match",
+  "fr": "Screw Match"
+ },
+ "title": {
+  "ar": "لعبة Screw Match أونلاين مجانًا — ألغاز المسامير والصناديق",
+  "en": "Screw Match - Free Online Screw Puzzle Game",
+  "fr": "Screw Match, jeu de puzzle de vis gratuit en ligne"
+ },
+ "desc": {
+  "ar": "العب Screw Match أونلاين مجانًا في المتصفح من غير تحميل: مسامير ملوّنة على ألواح، وكل صندوق بياخد لون واحد. رتّب ضغطاتك قبل ما الصناديق تقفل.",
+  "en": "Play Screw Match free online in your browser with no download: coloured screws on yellow plates and one colour per box. Plan the order before the boxes lock.",
+  "fr": "Jouez à Screw Match gratuitement, sans téléchargement : des vis colorées et une couleur par boîte. Planifiez l'ordre des touches."
+ },
+ "h1": {
+  "ar": "لعبة Screw Match — ألغاز ترتيب المسامير في المتصفح",
+  "en": "Screw Match - A Screw-Ordering Puzzle in Your Browser",
+  "fr": "Screw Match, un puzzle d'ordre de vis dans le navigateur"
+ },
+ "body": {
+  "ar": "<p>Screw Match لعبة ألغاز بسيطة الفكرة وصعبة الترتيب: قدامك ألواح صفراء مركّبة فيها مسامير ملوّنة، وفوقهم صناديق تجميع. كل مسمار بتضغط عليه بيطلع من اللوح ويروح الصندوق، وكل صندوق بياخد لون واحد بس. خلّص المسامير كلها قبل ما الصناديق تقفل عليك.</p>\n<figure><img src=\"/assets/content/screw-match/7b27bf94-1.webp\" alt=\"بداية المستوى الأول في Screw Match: 11 مسمار على ألواح صفراء وثلاثة صناديق تجميع فوق\" loading=\"lazy\"></figure>\n<h2>إزاي بتتلعب</h2>\n<p>اضغط على أي مسمار في اللوح، وهو بيطلع من مكانه ويروح الصندوق المفتوح فوق. العدد اللي جنب اسم المستوى فوق بيقولك فاضل كام مسمار — في المستوى الأول بيبدأ من ١١ وينزل مع كل ضغطة لحد ما يوصل صفر.</p>\n<p>الصناديق بتتملى بالترتيب. أول صندوق بيفتحلك التاني، والتالت مقفول بقفل لحد ما التانيين يخلصوا. الصندوق الواحد بياخد تلات مسامير وبعدها بيتفضّى ويسيب مكانه للي بعده.</p>\n<h2>القاعدة اللي بتفرق</h2>\n<p>الصندوق بياخد لون واحد. لو دخل عليه مسمار بلون تاني، الصندوق بيتقفل عليك ومش هينفع تكمّل عليه — وده اللي بيحوّل اللعبة من ضغط عشوائي لتخطيط. قبل ما تضغط، بص على لون الصندوق المفتوح وبص على المسامير اللي فاضلة، وابدأ باللون اللي الصندوق مستنيه.</p>\n<figure><img src=\"/assets/content/screw-match/7b27bf94-2.webp\" alt=\"منتصف المستوى: خمس مسامير فاضلة والعدّاد نزل من 11 لـ5\" loading=\"lazy\"></figure>\n<h2>اللي بعد كل مستوى</h2>\n<p>لما تخلّص مسامير المستوى، بتطلعلك شاشة «Well Done!» وفيها ٥٠ كوين، وزرار تجميع، وخيار إنك تتفرج على فيديو وتاخد الكوينز تلات مرات. الكوينز دي هي العملة اللي بتتجمّع في اللعبة.</p>\n<p>وفي القائمة الرئيسية فيه تحدي يومي بعدّاد وقت، وصندوقين مكافآت بعدّاد كمان، ولوحة متصدرين. التحدي اليومي بيتغيّر كل يوم، فلو خلّصت المستويات العادية وعايز حاجة جديدة، ده مكانك.</p>\n<figure><img src=\"/assets/content/screw-match/7b27bf94-3.webp\" alt=\"شاشة إتمام المستوى الأول: Well Done و50 كوين وزرار تجميع\" loading=\"lazy\"></figure>\n<h2>التحكم</h2>\n<p>ماوس أو لمس: ضغطة واحدة على المسمار. مفيش سحب ولا أزرار — ضغطة واحدة وخلاص، فبتشتغل على الموبايل بنفس سهولة الكمبيوتر.</p>\n<h2>لحد فين اللعبة بتصعب</h2>\n<p>المستوى الأول بيتعلّمك القاعدة في ١١ مسمار، وبعد كده الألواح بتتراكب أكتر والمسامير بتتوزّع بشكل بيخلي ترتيب الضغط هو اللي يفرق. اللي بيوقع الناس مش إنهم مش عارفين يضغطوا — إنهم بيضغطوا بالترتيب الغلط ويلاقوا الصندوق اللي محتاجينه مقفول.</p>\n<h2>لمين اللعبة دي</h2>\n<p>لو بتحب ألعاب الترتيب والتخطيط اللي بتفكّر فيها خطوتين لقدام، زي ألعاب المطابقة وألعاب الفك والتركيب، دي بتديك نفس الإحساس في دقايق. مناسبة لجلسة قصيرة على الموبايل، ومفيهاش وقت مضغوط ولا سرعة — كل ضغطة بوقتها.</p>\n\n<h2>إزاي تقرا اللوحة قبل أول ضغطة</h2>\n<p>اللوح مش مستطيل واحد — ده كذا لوح صغيرة متلاصقة، وكل لوح فيه مسمارين أو تلاتة. أول ما تضغط مسمار، مكانه بيفضل فاضي على شكل دايرة بيضا، فبتقدر تشوف بعينك إيه اللي اتشال وإيه اللي فاضل. المسامير اللي على لوح واحد بتتشال كلها لوحدها، واللوح نفسه بيفضل مكانه.</p>\n<p>فوق الصناديق فيه صف نقط صغير بيوريك كل صندوق وصّل لفين. لما تلاقي الصف ده بيتحرك، اعرف إنك ماشي صح وإن الصندوق قرب يتملى. ولو الصناديق كلها قفلت، مفيش رجوع — الضغطة اللي ضاعت ضاعت.</p>\n<h2>الكوينز والتحدي اليومي</h2>\n<p>كل مستوى بيخلص بـ٥٠ كوين، وفيه خيار إنك تتفرج على فيديو وتاخدهم تلات مرات. الكوينز بتتجمّع في القائمة الرئيسية، وجنبها تحدي يومي بعدّاد وقت وصندوقين مكافآت بعدّادات مختلفة ولوحة متصدرين. التحدي اليومي بيتغيّر، فلو خلّصت المستويات العادية وعايز حاجة جديدة كل يوم، ده اللي تبدأ بيه.</p>\n<h2>تلات أخطاء بتخسّرك المستوى</h2>\n<p>الأول: إنك تضغط أي مسمار قريب من إيدك من غير ما تبص على لونه. التاني: إنك تسيب مسمار اللون المفتوح لآخر اللوح وتضغط اللي حواليه الأول، فتلاقي الصندوق محتاج لون وأنت مش لاقيه في مكان سهل. التالت: إنك تستعجل وتضغط مسمارين ورا بعض من غير ما تشوف الصندوق اتغيّر ولا لأ — بين كل ضغطة وضغطة بص على الصندوق المفتوح تاني.</p>\n<h2>مش لعبة سرعة</h2>\n<p>مفيش مؤقّت في المستوى، ومفيش حد بيجريك. اللعبة كلها على التفكير مش على رد الفعل، وده اللي بيخليها مناسبة لو عايز تفصل خمس دقايق بين شغلتين من غير ما تتوتر. تقدر تقف في نص المستوى وتفكر، ومفيش حاجة هتقع منك.</p>\n<h2>نصايح سريعة</h2>\n<p>ابدأ بالمسامير اللي لونها هو لون الصندوق المفتوح حالًا، ومتضغطش مسمار لونه مش موجود في الصندوق الحالي حتى لو شكله سهل. ولو لقيت نفسك واقف، بص على المسامير الفاضلة كلها الأول وحدّد ترتيب الألوان قبل أول ضغطة.</p>\n<p>اللعبة بتفتح في المتصفح على طول من غير تحميل، وبتشتغل على الكمبيوتر والموبايل. حفظ التقدّم بيحتاج تسجيل دخول — من غيره كل جلسة بتبدأ من المستوى الأول.</p>",
+  "en": "<p>Screw Match is a puzzle with a simple idea and a surprisingly tight order of operations: yellow plates hold coloured screws, and collection boxes sit above them. Every screw you tap leaves the plate and drops into a box, and each box only takes one colour. Clear every screw before the boxes lock you out.</p>\n<figure><img src=\"/assets/content/screw-match/7b27bf94-1.webp\" alt=\"The start of Level 1 in Screw Match: 11 screws on yellow plates and three collection boxes above\" loading=\"lazy\"></figure>\n<h2>How a level plays</h2>\n<p>Tap any screw on the plate and it lifts out of its hole and goes into the open box at the top. The number next to the level name tells you how many screws are left: Level 1 starts at 11 and counts down with every tap until it reaches zero.</p>\n<p>The boxes fill in sequence. The first box opens the second, and the third stays locked behind a padlock until the first two are done. Each box holds three screws, then empties and makes room for the next one.</p>\n<h2>The rule that decides the level</h2>\n<p>A box takes one colour only. If a screw of a different colour goes in, the box shuts on you and you cannot keep filling it. That single rule is what turns the game from tapping into planning. Before you tap, look at the colour of the open box, look at the screws you still have, and start with the colour the box is waiting for.</p>\n<figure><img src=\"/assets/content/screw-match/7b27bf94-2.webp\" alt=\"Mid-level: five screws left and the counter down from 11 to 5\" loading=\"lazy\"></figure>\n<h2>What happens when you finish</h2>\n<p>Clear the last screw and a \"Well Done!\" panel appears with 50 coins, a collect button, and the option to watch a video and take the coins three times over. Coins are the game's currency and they build up across levels.</p>\n<p>The main menu also carries a daily challenge with a countdown timer, two reward chests on their own timers, and a leaderboard. The daily challenge resets, so it is the place to go once you have worked through the standard levels.</p>\n<figure><img src=\"/assets/content/screw-match/7b27bf94-3.webp\" alt=\"The Level 1 completion screen: Well Done, 50 coins and a collect button\" loading=\"lazy\"></figure>\n<h2>Controls</h2>\n<p>Mouse or touch: one tap per screw. There is no dragging and there are no buttons to manage, which is why it works just as well on a phone as on a desktop.</p>\n<h2>Where the difficulty comes from</h2>\n<p>Level 1 teaches the rule with 11 screws. After that the plates get more crowded and the colours get distributed in ways that make the order of your taps the thing that matters. What catches people out is not the tapping, it is tapping in the wrong order and finding the box they need already shut.</p>\n<h2>Who it suits</h2>\n<p>If you like ordering and planning puzzles that ask you to think two moves ahead, the same instinct that drives matching and assembly games, this gives you that in a couple of minutes. It fits a short session on a phone, and there is no timer pressure and no speed requirement: every tap happens when you decide it does.</p>\n<h2>Quick tips</h2>\n<p>Start with the screws that match the colour of the box that is open right now, and do not tap a screw of another colour just because it looks easy to reach. If you get stuck, stop and read the whole remaining board before your next tap, then commit to an order of colours. Undoing a jammed box is not on the table, so the planning has to happen before the first tap.</p>\n<p>The game opens straight in your browser with nothing to install, on desktop and mobile. Saving progress needs a sign-in, so without one every session starts again at Level 1.</p>",
+  "fr": "<p>Screw Match est un puzzle à l'idée simple et à l'ordre des coups étonnamment strict : des plaques jaunes portent des vis colorées, et des boîtes de collecte sont posées au-dessus. Chaque vis touchée quitte sa plaque et tombe dans une boîte, et chaque boîte n'accepte qu'une seule couleur. Videz toutes les vis avant que les boîtes ne se verrouillent.</p>\n<figure><img src=\"/assets/content/screw-match/7b27bf94-1.webp\" alt=\"Le début du niveau 1 dans Screw Match : 11 vis sur des plaques jaunes et trois boîtes de collecte au-dessus\" loading=\"lazy\"></figure>\n<h2>Comment se joue un niveau</h2>\n<p>Touchez une vis sur la plaque : elle sort de son trou et rejoint la boîte ouverte en haut. Le nombre à côté du nom du niveau indique combien de vis restent — le niveau 1 démarre à 11 et descend à chaque touche jusqu'à zéro.</p>\n<p>Les boîtes se remplissent dans l'ordre. La première ouvre la deuxième, et la troisième reste fermée par un cadenas tant que les deux premières ne sont pas terminées. Chaque boîte contient trois vis, puis se vide et laisse la place à la suivante.</p>\n<h2>La règle qui décide du niveau</h2>\n<p>Une boîte n'accepte qu'une couleur. Si une vis d'une autre couleur y entre, la boîte se ferme et vous ne pouvez plus la remplir. C'est cette règle unique qui transforme le jeu : on ne tape plus au hasard, on planifie. Avant de toucher, regardez la couleur de la boîte ouverte, regardez les vis qui restent, et commencez par la couleur attendue.</p>\n<figure><img src=\"/assets/content/screw-match/7b27bf94-2.webp\" alt=\"Milieu du niveau : cinq vis restantes et le compteur descendu de 11 à 5\" loading=\"lazy\"></figure>\n<h2>À la fin d'un niveau</h2>\n<p>Après la dernière vis, un panneau « Well Done! » apparaît avec 50 pièces, un bouton de collecte et la possibilité de regarder une vidéo pour prendre les pièces trois fois. Les pièces sont la monnaie du jeu et s'accumulent au fil des niveaux.</p>\n<p>Le menu principal propose aussi un défi quotidien avec un compte à rebours, deux coffres de récompense avec leurs propres minuteurs, et un classement. Le défi quotidien se renouvelle, c'est donc là qu'il faut aller une fois les niveaux classiques terminés.</p>\n<figure><img src=\"/assets/content/screw-match/7b27bf94-3.webp\" alt=\"L'écran de fin du niveau 1 : Well Done, 50 pièces et un bouton de collecte\" loading=\"lazy\"></figure>\n<h2>Commandes</h2>\n<p>Souris ou tactile : une touche par vis. Aucun glisser-déposer, aucun bouton à gérer, ce qui explique qu'il fonctionne aussi bien sur téléphone que sur ordinateur.</p>\n<h2>D'où vient la difficulté</h2>\n<p>Le niveau 1 enseigne la règle avec 11 vis. Ensuite les plaques se chargent et les couleurs se répartissent de façon à rendre l'ordre des touches décisif. Ce qui piège les joueurs, ce n'est pas le geste, c'est de toucher dans le mauvais ordre et de trouver la boîte dont on a besoin déjà fermée.</p>\n<h2>Pour qui</h2>\n<p>Si vous aimez les puzzles d'ordre et de planification qui demandent d'anticiper deux coups, le même réflexe que dans les jeux d'association et d'assemblage, ce jeu vous le donne en quelques minutes. Il convient à une courte session sur téléphone, sans chronomètre ni exigence de vitesse : chaque touche arrive quand vous le décidez.</p>\n<h2>Conseils rapides</h2>\n<p>Commencez par les vis de la couleur de la boîte ouverte, et ne touchez pas une vis d'une autre couleur simplement parce qu'elle est facile à atteindre. Si vous bloquez, arrêtez-vous, lisez tout le plateau restant avant la touche suivante, puis fixez un ordre de couleurs. Une boîte refermée ne se rouvre pas, la planification doit donc précéder la première touche.</p>\n<p>Le jeu s'ouvre directement dans le navigateur, sans installation, sur ordinateur et sur mobile. La sauvegarde de la progression demande une connexion à un compte : sans cela, chaque session repart du niveau 1.</p>"
+ },
+ "faq": {
+  "ar": [
+   {
+    "q": "هل لعبة Screw Match محتاجة تحميل؟",
+    "a": "لأ. بتفتح في المتصفح على طول، ومش محتاجة تحميل ولا تثبيت، وبتشتغل على الكمبيوتر والموبايل."
+   },
+   {
+    "q": "إيه اللي بيخلي الصندوق يقفل؟",
+    "a": "لو دخل على الصندوق مسمار بلون غير لونه. كل صندوق بياخد لون واحد بس، وبعدها بيتقفل ومش هينفع تكمّل عليه."
+   },
+   {
+    "q": "إزاي بحفظ تقدّمي؟",
+    "a": "حفظ التقدّم بيحتاج تسجيل دخول. من غير حساب كل جلسة بتبدأ من المستوى الأول من جديد."
+   },
+   {
+    "q": "هل فيه وقت أو مؤقّت في المستوى؟",
+    "a": "لأ، المستويات مفيهاش مؤقّت. بتضغط كل مسمار في الوقت اللي تحدده، والضغط كله على ترتيب الضغطات مش على السرعة."
+   }
+  ],
+  "en": [
+   {
+    "q": "Does Screw Match need a download?",
+    "a": "No. It opens straight in your browser with nothing to install, and it works on desktop and mobile."
+   },
+   {
+    "q": "What makes a box lock?",
+    "a": "A screw of the wrong colour going in. Each box takes one colour only, then it shuts and you cannot keep filling it."
+   },
+   {
+    "q": "How do I save my progress?",
+    "a": "Saving needs a sign-in. Without an account every session starts again from Level 1."
+   },
+   {
+    "q": "Is there a timer in a level?",
+    "a": "No. Levels have no countdown. You tap each screw when you decide to, and the challenge is the order of your taps rather than your speed."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Faut-il télécharger Screw Match ?",
+    "a": "Non. Le jeu s'ouvre directement dans le navigateur, sans installation, sur ordinateur comme sur mobile."
+   },
+   {
+    "q": "Qu'est-ce qui ferme une boîte ?",
+    "a": "Une vis d'une autre couleur. Chaque boîte n'accepte qu'une couleur, puis elle se ferme et vous ne pouvez plus la remplir."
+   },
+   {
+    "q": "Comment sauvegarder ma progression ?",
+    "a": "La sauvegarde demande une connexion à un compte. Sans compte, chaque session repart du niveau 1."
+   },
+   {
+    "q": "Y a-t-il un chronomètre dans un niveau ?",
+    "a": "Non. Les niveaux n'ont pas de compte à rebours. Vous touchez chaque vis quand vous le décidez, et la difficulté vient de l'ordre des touches, pas de la vitesse."
+   }
+  ]
+ },
+ "controls": {
+  "ar": "ماوس أو لمس: ضغطة واحدة على المسمار عشان يطلع من اللوح ويروح الصندوق المفتوح. مفيش سحب ولا أزرار.",
+  "en": "Mouse or touch: one tap on a screw to lift it off the plate and into the open box. No dragging, no buttons.",
+  "fr": "Souris ou tactile : une touche sur une vis pour la sortir de la plaque et l'envoyer dans la boîte ouverte. Aucun glisser-déposer, aucun bouton."
+ },
+ "embed": "https://playgama.com/export/game/screw-match?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "w": 720,
+ "h": 1280,
+ "icon": "/assets/icons/added/screw-match-7b27bf94.webp",
+ "cover": "/assets/content/screw-match/cover-7b27bf94.webp",
+ "slug": "screw-match",
+ "at": "2026-12-22T03:53:50.488Z",
+ "added": true
+}
