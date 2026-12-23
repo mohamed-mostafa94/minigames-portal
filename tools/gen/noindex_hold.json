@@ -137,11 +137,6 @@
    "evidence": "Live read 2026-12-16 without a cache-buster: en/ar/fr all served index,follow and sitemap-games.xml carried 3 medieval-pong lines. Main, 16 Dec 2026: close the index now, do not wait.",
    "recheck": "only after the reviewer says whether the figure appears in the gameplay; if it does not, restore index,follow with the new cover and a play_tests record"
   },
-  "sprunki-2c27-1": {
-   "date": "2026-12-17",
-   "reason": "music game (Sprunki/Incredibox: drag sounds into a mix). Music is off Mohamed's sites. Page copy and description both name it a music mixing game.",
-   "evidence": "Read https://boxgames.online/game/sprunki-2c27-1/ on 17 Dec 2026 09:57 EET: page title 'Sprunki Incredibox Original: drag, stack, listen', H1 'Sprunki Music Creation Game', meta description 'Music mix with characters: drag sounds layer over layer and make your own rhythm...'. The page's own words name it a music mixing game."
-  },
   "motorcycle-racer-road-mayhem": {
    "date": "2026-12-17",
    "reason": "New page from the 17 Dec racing batch. Held noindex until a play test shows the game rendering in the frame; there is no play evidence for it yet.",
@@ -335,6 +330,11 @@
    "slug": "sky-color-online-game",
    "date": "2026-12-23",
    "decision": "Opened by the owner's own instruction (Mohamed, through Main, 23 Dec 2026 17:02): \"open all the games and send them to me, I will look at them all and tell you\". Every held game is released except the music game sprunki-2c27-1, which stays closed."
+  },
+  {
+   "slug": "sprunki-2c27-1",
+   "date": "2026-12-23",
+   "decision": "Deleted outright, not held (Mohamed, through Main, 23 Dec 2026): any music game is deleted completely - 404, not noindex, not redirected."
   }
  ],
  "sprunki-2c27-1": {
