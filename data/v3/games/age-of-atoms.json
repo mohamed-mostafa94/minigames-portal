@@ -1,0 +1,102 @@
+{
+ "cat": "strategy",
+ "tags": [
+  "strategy",
+  "rts",
+  "survival"
+ ],
+ "name": {
+  "ar": "Age of Atoms",
+  "en": "Age of Atoms",
+  "fr": "Age of Atoms"
+ },
+ "title": {
+  "ar": "Age of Atoms - استراتيجية وقت حقيقي في أرض قفر داخل المتصفح",
+  "en": "Age of Atoms - Wasteland Real-Time Strategy in Your Browser",
+  "fr": "Age of Atoms - Strategie en temps reel dans les terres desertes"
+ },
+ "desc": {
+  "ar": "العب Age of Atoms مجانًا: استراتيجية وقت حقيقي في أرض قفر، مستوطنين وجمع موارد ومعقل للمغيرين تخلص عليه. من غير تحميل.",
+  "en": "Play Age of Atoms online for free: a wasteland real-time strategy game with settlers, gathering and a raider stronghold to take down. No download.",
+  "fr": "Jouez a Age of Atoms gratuitement : un jeu de strategie en temps reel dans les terres desertes, avec colons, recolte et une forteresse a faire tomber. Sans telechargement."
+ },
+ "h1": {
+  "ar": "Age of Atoms: ابني مستوطنة من بونكر في الصحراء",
+  "en": "Age of Atoms: build a settlement out of a bunker in the desert",
+  "fr": "Age of Atoms : batir une colonie a partir d'un bunker dans le desert"
+ },
+ "body": {
+  "ar": "<p>Age of Atoms لعبة استراتيجية بالوقت الحقيقي بتشتغل في تاب المتصفح من غير أي تحميل. بتبدأ ببونكر وشوية مستوطنين وقطعة صحراء متشققة، وتخلص وإنت بتدير مستوطنة صغيرة قدام معقل للمغيرين في التلال. كل حاجة على شاشة واحدة: الخريطة فوق، لوحة الأوامر تحت، والخريطة المصغّرة في الركن.</p>\n<p>شاشة البداية بتقولك إنت داخل على إيه قبل ما تلتزم. تحت الشعار مكتوب إنها استراتيجية وقت حقيقي في أرض قفر، والقائمة بتسألك تختار مستوى خطر المغيرين: سهل، عادي، أو صعب. بعدها يا إما تدوس على الخروج من البونكر وتبدأ، يا تفتح طريقة اللعب وتاخد فكرة سريعة، يا تختار وضع المشاهدة لو عايز تلف الخريطة من غير ضغط الساعة. أنا اخترت عادي، لأن السهل غالبًا معناه إن العدو مش هييجي، والصعب غالبًا معناه إن أول موجة توصلك قبل ما تجيب العامل التاني.</p>\n<figure><img src=\"/assets/content/age-of-atoms/1b0892-1.webp\" alt=\"شاشة بداية Age of Atoms: شعار نيون فوق مدينة خربة وقائمة اختيار مستوى الخطر\" loading=\"lazy\"></figure>\n<p>بتطلع من البونكر على خريطة مفلطحة والشمس فيها قوية. البونكر نفسه صندوق خرسانة قصير بقبة بيضا على السطح، قاعد على رقعة رمل فاتحة. طريق بحارتين بيعدي جنبه، متشقق في النص، والعربيات المكسورة مدفوعة على الجنب. حواليك موتيلات ميتة ومحطة بنزين طلمباتها لسه واقفة. الصبار والشجيرات الناشفة مبعوترين في كل حتة، ودول أول حاجة هتهمك، لأنهم أكل ومواد بناء.</p>\n<p>الشريط العلوي هو اللي اللعبة عايشة فيه فعلًا. من الشمال لليمين: أكل، سكراب، طاقة، سكان، وعدد المستوطنين. أنا بدأت بميتين أكل وميتين سكراب ومية وخمسين طاقة وخمس مستوطنين من حد أقصى عشرة. جنبهم شارة مكتوب عليها عصر النبّاشين، ودي مستوى تقدمك، وساعة بدأت تسعة وتلاتة وتلاتين الصبح. جنب الساعة زرار للسرعة، وأيقونة شمس بتقولك فاضل قد إيه نهار. كل رقم في الشريط بيتحرك. لو رقم واقف، يبقى في حاجة غلط في اقتصادك.</p>\n<figure><img src=\"/assets/content/age-of-atoms/1b0892-2.webp\" alt=\"بداية اللعب: البونكر على أرض صحراوية والطريق المتشقق والمستوطنين\" loading=\"lazy\"></figure>\n<p>أول شغلانة هي التشغيل. اللعبة بتقولها بصراحة: اختار مستوطن بكليك شمال، وبعدها كليك يمين على شجرة أو شجيرة أو حطام أو معدن عشان تبعته يجمع. الكليك على أرض فاضية مش بيعمل حاجة، ولوحة الأوامر في نص الشاشة هتفضل تقول «مفيش حاجة متحددة» لحد ما تختار وحدة فعلًا. لو سحبت مربع حوالين كذا مستوطن بتحدد المجموعة كلها، ودي طريقة تحريك خمسة مع بعض بدل واحد واحد. الخريطة المصغّرة في الركن اليمين تحت صورة حيّة للخريطة: كليك على أي حتة فيها والكاميرا تنط هناك، وده بيوفر سحب كتير لما قاعدتك تبقى بره الشاشة.</p>\n<p>الهدف مكتوب على الشاشة من أول دقيقة: اجمع وابني وكبّر، وبعدها احرق معقل المغيرين في تلال الرماد الشمال شرقية. السلسلة دي واضحة. كل اللي بتعمله في الأول بيتحوّل من شجيرات وسكراب لمباني ومستوطنين أكتر، ولو خسرت مستوطن في الطريق البديل بيتبني من الأكل والسكراب اللي جمعته، وكل اللي بتعمله في الآخر بيتحوّل لجيش يمشي شمال شرق ويخلص الموضوع. الساعة ماشية وإنت بتفكر، فاللعبة بتكافئ اللي عنده خطة أكتر من اللي بيدوس بسرعة.</p>\n<p>والكاميرا بتتحرك بالسحب أو من الخريطة المصغّرة، والمشهد بيفضل واضح مهما بعدت. اللعبة مش بتطلب منك تسجيل ولا بتحمّل أي حاجة على جهازك، وكل حاجة بتحصل جوه التاب.</p>\n<figure><img src=\"/assets/content/age-of-atoms/1b0892-3.webp\" alt=\"الخريطة بعد دقائق: الموارد في الشريط العلوي والخريطة المصغّرة في الركن\" loading=\"lazy\"></figure>\n<p>اللي عجبني إنها مقروءة. الخريطة مرسومة بيكسل نضيف بزاوية كاميرا ثابتة، الوحدات صغيرة بس واضحة، والواجهة بتغيب عن الطريق لحد ما تختار حاجة. مفيش شرح إجباري لازم تقفله، ولا نافذة بتطلب منك تقيّم اللعبة، ولا إعلان بيغطي مساحة اللعب. اللوحة اللي تحت الخريطة فضلت بنفس الحجم طول ما لعبت، والخريطة مليت الشباك.</p>\n<p>Age of Atoms للناس اللي بيحبوا أول عشر دقايق في أي لعبة استراتيجية أكتر من آخر عشر دقايق: تلاقي مكان، تحدد تبني إيه الأول، وتشوف كام مستوطن بيحوّلوا أرض فاضية لحاجة. لو عايز حملة بقصة، دي مش هي. لو عايز اقتصاد صغير في أرض قفر تديره نص ساعة في تاب، بتعمل الشغل، ومن غير ما تطلب منك حساب.</p>",
+  "en": "<p>Age of Atoms is a real-time strategy game that runs in a browser tab with nothing to install. You start with a bunker, a handful of settlers and a stretch of cracked desert, and you end up commanding a small settlement against a raider stronghold in the hills. Everything fits on one screen: map on top, command panel underneath, minimap in the corner.</p>\n<p>The title screen tells you what you are getting into before you commit. Under the logo it says wasteland real-time strategy, and the menu asks you to pick a raider threat level: easy, normal or hard. From there you either press leave the bunker to start, open how to play for a short briefing, or pick sightseeing mode if you would rather look around the map without the pressure of a clock. I took normal, because easy usually means the enemy never arrives and hard usually means the first wave arrives before you have a second worker.</p>\n<figure><img src=\"/assets/content/age-of-atoms/1b0892-1.webp\" alt=\"Age of Atoms title screen: neon logo over a ruined city with the raider threat menu\" loading=\"lazy\"></figure>\n<p>You come out of the bunker into a flat, sun-bleached map. The bunker itself is a squat concrete box with a white dome on the roof, sitting on a pale apron of sand. A cracked two-lane road runs past it, with wrecks pushed onto the shoulder. Around you are dead motels and a fuel station with the pumps still standing. Cacti and dry scrub are scattered everywhere, and those are the first thing you will care about, because they are food and material.</p>\n<p>The top bar is where the game actually lives. Left to right: food, scrap, power, population, and a settler count. I started on two hundred food, two hundred scrap, one hundred and fifty power and five settlers out of a cap of ten. Next to that sits a badge reading scavenger era, which is your tech level, and a clock that started at nine thirty-three in the morning. A speed control sits beside the clock, and a sun icon tells you how much daylight is left. Everything on that bar moves. If a number is stuck, something is wrong with your economy.</p>\n<figure><img src=\"/assets/content/age-of-atoms/1b0892-2.webp\" alt=\"Opening minutes: the bunker on cracked desert ground with settlers and the road\" loading=\"lazy\"></figure>\n<p>The first order of business is work. The game tells you plainly: select a settler with a left click, then right click a tree, a bush, a wreck or an ore patch to send them gathering. Clicking empty ground does nothing, and the command panel says nothing selected until you pick a unit. Dragging a box around several settlers selects the group, and that is how you move five people at once instead of one at a time. The minimap in the bottom right corner is a live picture of the map: click a spot on it and the camera jumps there, which saves a lot of dragging when your base is off screen.</p>\n<p>The objective is written on the screen from the first minute: gather, build and grow, then burn down the raider stronghold in the north-east ash hills. That is a clear enough chain. Everything you do early is about turning scrub and scrap into buildings and more settlers, and everything you do late is about having enough of an army to walk north-east and finish the job. The clock keeps running while you think, so a plan beats fast clicking.</p>\n<figure><img src=\"/assets/content/age-of-atoms/1b0892-3.webp\" alt=\"A few minutes in: the resource bar on top and the minimap in the corner\" loading=\"lazy\"></figure>\n<p>What I liked is how readable it is. The map is clean pixel art with a fixed camera angle, units are small but distinct, and the interface stays out of the way until you select something. No tutorial overlay to dismiss, no popup asking for a rating, no advert over the play area. The panel under the map stays the same size the whole time I played, and the map filled the window.</p>\n<p>Age of Atoms is for people who like the first ten minutes of a strategy game more than the last ten: finding a base, working out what to build first, and watching a few settlers turn a patch of nothing into something. If you want a campaign with a story, this is not it. If you want a compact wasteland economy to push around for half an hour in a browser tab, it does the job, and it does it without asking you for an account.</p>",
+  "fr": "<p>Age of Atoms est un jeu de strategie en temps reel qui tourne dans un onglet de navigateur, sans rien installer. On commence avec un bunker, une poignee de colons et un morceau de desert craquele, et on finit a la tete d'une petite colonie face a une forteresse de pillards dans les collines. Tout tient sur un seul ecran : la carte en haut, le panneau de commandes en dessous, la mini-carte dans le coin.</p>\n<p>L'ecran titre annonce la couleur avant de s'engager. Sous le logo, il est ecrit strategie en temps reel dans les terres desertes, et le menu demande de choisir un niveau de menace : facile, normal ou difficile. Ensuite, soit on appuie sur sortir du bunker pour commencer, soit on ouvre comment jouer pour un briefing court, soit on prend le mode visite pour regarder la carte sans la pression de l'horloge. J'ai choisi normal, parce que facile veut souvent dire que l'ennemi n'arrive jamais, et difficile veut souvent dire que la premiere vague arrive avant le deuxieme ouvrier.</p>\n<figure><img src=\"/assets/content/age-of-atoms/1b0892-1.webp\" alt=\"Ecran titre d'Age of Atoms : logo neon sur une ville en ruine et le menu de menace\" loading=\"lazy\"></figure>\n<p>On sort du bunker sur une carte plate et brulante. Le bunker lui-meme est un bloc de beton trapu avec un dome blanc sur le toit, pose sur une etendue de sable clair. Une route a deux voies passe a cote, fissuree au milieu, avec des epaves poussees sur le bas-cote. Autour, des motels morts et une station-service dont les pompes tiennent encore debout. Des cactus et des buissons secs sont disperses partout, et ce sont eux qui comptent d'abord, parce qu'ils sont nourriture et materiau.</p>\n<p>La barre du haut, c'est la ou le jeu vit vraiment. De gauche a droite : nourriture, ferraille, energie, population, et le nombre de colons. J'ai commence avec deux cents de nourriture, deux cents de ferraille, cent cinquante d'energie et cinq colons sur un maximum de dix. A cote, un badge indique l'ere des recuperateurs, votre niveau technique, et une horloge qui demarrait a neuf heures trente-trois. Un controle de vitesse est juste a cote, et une icone de soleil dit combien de jour il reste. Tout bouge sur cette barre. Si un chiffre reste bloque, votre economie a un probleme.</p>\n<figure><img src=\"/assets/content/age-of-atoms/1b0892-2.webp\" alt=\"Les premieres minutes : le bunker sur le desert craquele, les colons et la route\" loading=\"lazy\"></figure>\n<p>La premiere tache, c'est le travail. Le jeu le dit clairement : selectionnez un colon d'un clic gauche, puis faites un clic droit sur un arbre, un buisson, une epave ou un filon pour l'envoyer ramasser. Cliquer sur le sol ne fait rien, et le panneau de commandes au centre de l'ecran affiche rien de selectionne tant qu'aucune unite n'est choisie. Un rectangle glisse autour de plusieurs colons selectionne le groupe, et c'est comme ca qu'on deplace cinq personnes d'un coup. La mini-carte en bas a droite est une image vivante de la carte : un clic dessus et la camera saute a cet endroit, ce qui evite de glisser quand la base sort de l'ecran.</p>\n<p>L'objectif est ecrit des la premiere minute : ramasser, construire, grandir, puis bruler la forteresse des pillards dans les collines de cendres au nord-est. La chaine est claire. Tout ce qu'on fait au debut transforme buissons et ferraille en batiments et colons, et tout ce qu'on fait a la fin sert a avoir assez d'armee pour monter au nord-est. L'horloge tourne pendant qu'on reflechit, donc le jeu recompense un plan plus qu'un clic rapide.</p>\n<figure><img src=\"/assets/content/age-of-atoms/1b0892-3.webp\" alt=\"Quelques minutes plus tard : la barre de ressources et la mini-carte\" loading=\"lazy\"></figure>\n<p>Ce que j'ai aime, c'est la lisibilite. La carte est dessinee en pixel art net avec un angle de camera fixe, les unites sont petites mais distinctes, et l'interface reste en arriere-plan tant qu'on ne selectionne rien. Pas de tutoriel obligatoire a fermer, pas de fenetre demandant une note, pas de publicite sur la zone de jeu. Le panneau sous la carte garde la meme taille, et la carte remplissait la fenetre.</p>\n<p>Age of Atoms est pour ceux qui preferent les dix premieres minutes d'un jeu de strategie aux dix dernieres : trouver une base, decider quoi construire d'abord, et regarder quelques colons transformer un bout de rien en quelque chose. Si vous cherchez une campagne avec une histoire, ce n'est pas ici. Si vous voulez une petite economie de terres desertes a pousser pendant une demi-heure dans un onglet, ca fait le travail, sans demander de compte.</p>"
+ },
+ "faq": {
+  "ar": [
+   {
+    "q": "هل Age of Atoms مجانية؟",
+    "a": "أيوه. بتشتغل في المتصفح من صفحتها هنا، من غير تحميل ومن غير حساب."
+   },
+   {
+    "q": "بتشتغل على الموبايل؟",
+    "a": "مبنية على كليك الماوس وتحديد بالمربع وخريطة مصغّرة، فالأجهزة المكتبية بالماوس هي الطريقة الطبيعية للعبها."
+   },
+   {
+    "q": "اللعبة بتاخد وقت قد إيه؟",
+    "a": "مفيش مدة ثابتة. الساعة بتبدأ الصبح وإنت بتمشي براحتك: اجمع، ابني، وبعدها اطلع على معقل المغيرين في الشمال الشرقي."
+   },
+   {
+    "q": "مستويات الصعوبة التلاتة بتغيّر إيه؟",
+    "a": "خطر المغيرين. السهل بيديك فرصة تبني، والعادي بيحافظ على الضغط، والصعب بيجيب المغيرين بدري."
+   }
+  ],
+  "en": [
+   {
+    "q": "Is Age of Atoms free to play?",
+    "a": "Yes. It runs in the browser on the game's own page here, with no download and no account."
+   },
+   {
+    "q": "Can I play it on a phone?",
+    "a": "It is built around mouse clicks, box selection and a minimap, so a desktop or laptop with a mouse is the natural way to play it."
+   },
+   {
+    "q": "How long is a game?",
+    "a": "There is no fixed length. The clock runs from the morning and you push at your own pace: gather, build, then go after the raider stronghold in the north-east."
+   },
+   {
+    "q": "What do the three difficulty levels change?",
+    "a": "The raider threat level. Easy gives you room to build, normal keeps the pressure on, and hard sends the raiders early."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Age of Atoms est-il gratuit ?",
+    "a": "Oui. Il tourne dans le navigateur sur sa page ici, sans telechargement ni compte."
+   },
+   {
+    "q": "Peut-on y jouer sur telephone ?",
+    "a": "Le jeu repose sur les clics, la selection au rectangle et la mini-carte : un ordinateur avec une souris est la facon naturelle d'y jouer."
+   },
+   {
+    "q": "Combien de temps dure une partie ?",
+    "a": "Il n'y a pas de duree fixe. L'horloge demarre le matin et vous avancez a votre rythme : ramasser, construire, puis attaquer la forteresse au nord-est."
+   },
+   {
+    "q": "Que changent les trois niveaux de difficulte ?",
+    "a": "Le niveau de menace des pillards. Facile laisse le temps de construire, normal maintient la pression, difficile amene les pillards tot."
+   }
+  ]
+ },
+ "controls": {
+  "ar": "كليك شمال تختار مستوطن، وكليك يمين على شجرة أو شجيرة أو حطام أو معدن يبعته يجمع. اسحب مربع لتحديد كذا وحدة، وكليك على الخريطة المصغّرة ينقل الكاميرا، وزرار السرعة جنب الساعة بيغيّر الإيقاع.",
+  "en": "Left click to select a settler, right click a tree, bush, wreck or ore to gather. Drag a box to select several units, click the minimap to move the camera, and use the speed button next to the clock to change the pace.",
+  "fr": "Clic gauche pour selectionner un colon, clic droit sur un arbre, un buisson, une epave ou un filon pour le mettre au travail. Glissez un rectangle pour selectionner plusieurs unites, cliquez la mini-carte pour deplacer la camera, et utilisez le bouton de vitesse a cote de l'horloge."
+ },
+ "embed": "https://play.gamepix.com/age-of-atoms/embed?sid=99N79&w=1280&h=720&l=en&nr=1",
+ "w": "1280",
+ "h": "720",
+ "icon": "/assets/icons/added/age-of-atoms-1b0892.webp",
+ "cover": "/assets/content/age-of-atoms/cover-1b0892.webp",
+ "slug": "age-of-atoms",
+ "at": "2026-12-23T11:06:22.225Z",
+ "added": true
+}
