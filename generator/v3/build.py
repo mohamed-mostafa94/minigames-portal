@@ -169,6 +169,32 @@ CATALOGUE = {}
 EXTRA = {}
 
 
+IMG_SKIPPED = []   # pictures an edit named that are not in the repo: never written into a page (Main 23 Dec 06:08)
+
+def add_figs(prose, figs, where='end'):
+    """Pictures an admin edit adds: they go in, nothing comes out, and nothing else in the text is touched.
+    where: 'end' (default) | 'start' | 'after:N' (after the Nth </p>). Main 23 Dec 06:08."""
+    if not figs:
+        return prose
+    if where == 'start':
+        return figs + prose
+    if isinstance(where, str) and where.startswith('after:'):
+        try:
+            n = int(where.split(':', 1)[1])
+        except ValueError:
+            n = 0
+        if n > 0:
+            i = 0
+            for _ in range(n):
+                j = prose.find('</p>', i)
+                if j < 0:
+                    i = -1
+                    break
+                i = j + 4
+            if i > 0:
+                return prose[:i] + figs + prose[i:]
+    return prose + figs
+
 def added_game(a):
     """a game added from the admin page: turned into the same fields every other game page has"""
     slug = a['slug']
@@ -371,6 +397,18 @@ def apply_edit(gj, ov):
             r['H1'] = f'<h1>{html.escape(html.unescape(h1))}</h1>'
         if bo:
             r['PROSE'] = clean_body(bo)
+        im = (ov.get('images') or {}).get(l) or []
+        if im:
+            figs = ''.join(
+                f'<figure><img src="{html.escape(x.get("path", ""), quote=True)}" alt="{html.escape(x.get("alt", ""), quote=True)}" loading="lazy" decoding="async">'
+                + (f'<figcaption>{html.escape(x.get("caption", ""))}</figcaption>' if x.get('caption') else '') + '</figure>'
+                for x in im if isinstance(x, dict) and x.get('path') and (not ASSETS or x['path'] in ASSETS))
+            for x in im:
+                if isinstance(x, dict) and x.get('path') and ASSETS and x['path'] not in ASSETS:
+                    IMG_SKIPPED.append((gj.get('slug') or '', l, x['path']))
+            if figs:
+                r['PROSE'] = add_figs(r.get('PROSE') or '', figs, (ov.get('images_where') or {}).get(l) or 'end')
+                r['IMAGES'] = list(r.get('IMAGES') or []) + [x for x in im if isinstance(x, dict) and x.get('path')]
         if fq is not None and ov.get('faq'):
             r['FAQ'] = [x for x in fq if x.get('q') and x.get('a')]
         if ct:
