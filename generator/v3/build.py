@@ -42,6 +42,44 @@ ADMIN_PATH = 'almostafa'   # the admin page's address (not in robots.txt, so the
 LANGS = ['en', 'ar', 'fr']
 PRE = {'en': '', 'ar': 'ar/', 'fr': 'fr/'}
 CATS = ['action', 'arcade', 'puzzle', 'racing', 'shooting', 'sports', 'strategy', 'two-player']
+# --- Arabic titles: Mohamed's rule is "the Arabic name first, the English name beside it"
+# (his example: «لعبة كمين القافلة - Trap The Convoy عبر الإنترنت»). Main 23 Dec 05:55.
+_AR_RE = re.compile(r'[\u0600-\u06FF]')
+_LAT_RE = re.compile(r'[A-Za-z]')
+_AR_TRIM = ' \t،:؛,;|-–—'
+
+def ar_split_title(t):
+    """(the Latin game name at the head, the Arabic text after it) — or None when the title is not that shape"""
+    m = _AR_RE.search(t)
+    if not m:
+        return None
+    head = t[:m.start()].rstrip(_AR_TRIM).strip()
+    rest = t[m.start():].lstrip(_AR_TRIM).strip()
+    if not head or not rest or not _LAT_RE.search(head) or _AR_RE.search(head):
+        return None
+    if ',' in head or '،' in head:          # a name that carries a comma is not moved (Main 23 Dec 05:55)
+        return None
+    if head.lower() in rest.lower():        # the name is repeated in the Arabic text: leave the title alone
+        return None
+    return head, rest
+
+def ar_title(t):
+    """an Arabic title, Arabic first: the Latin name moves to the end after a dash"""
+    t = html.unescape(t).strip()
+    sp = ar_split_title(t)
+    return f'{sp[1]} - {sp[0]}' if sp else t
+
+def ar_card(t):
+    """the Arabic name for a card, read out of the Arabic title. None when it cannot be read cleanly."""
+    t = html.unescape(t).strip()
+    sp = ar_split_title(t)
+    name = sp[1] if sp else t
+    if not _AR_RE.search(name) or _LAT_RE.search(name):
+        return None
+    if len(name) > 40 or '،' in name or ':' in name:
+        return None
+    return name.strip()
+
 CHIP2CAT = {'action': 'action', 'action & arcade': 'action', 'arcade': 'arcade', 'fun': 'arcade', '': 'arcade',
             'puzzle': 'puzzle', 'puzzle & brain': 'puzzle', 'racing': 'racing', 'shooting': 'shooting',
             'sports': 'sports', 'strategy': 'strategy', 'two player': 'two-player'}
@@ -140,6 +178,8 @@ def added_game(a):
         url = f'{SITE}/{PRE[l]}game/{slug}/'
         name = (a.get('name') or {}).get(l) or a['name']['en']
         title = (a.get('title') or {}).get(l) or name
+        if l == 'ar':
+            title = ar_title(title)
         desc = (a.get('desc') or {}).get(l) or ''
         body = (a.get('body') or {}).get(l) or ''
         ctrl = (a.get('controls') or {}).get(l) or ''
@@ -317,15 +357,18 @@ def apply_edit(gj, ov):
         fq = (ov.get('faq') or {}).get(l)
         ct = (ov.get('controls') or {}).get(l)
         if ti:
+            ti = ar_title(ti) if l == 'ar' else html.unescape(ti).strip()
             r['TITLE'] = f'<title>{html.escape(ti)}</title>'
             for k, tagname in (('OG_TITLE', 'property="og:title"'), ('TW_TITLE', 'name="twitter:title"')):
                 r[k] = f'<meta {tagname} content="{html.escape(ti, quote=True)}">'
+            if not h1:      # Main 23 Dec 05:55: an Arabic page never keeps an English-only h1
+                r['H1'] = f'<h1>{html.escape(ti)}</h1>'
         if de:
             r['DESC'] = f'<meta name="description" content="{html.escape(de, quote=True)}">'
             for k, tagname in (('OG_DESC', 'property="og:description"'), ('TW_DESC', 'name="twitter:description"')):
                 r[k] = f'<meta {tagname} content="{html.escape(de, quote=True)}">'
         if h1:
-            r['H1'] = f'<h1>{html.escape(h1)}</h1>'
+            r['H1'] = f'<h1>{html.escape(html.unescape(h1))}</h1>'
         if bo:
             r['PROSE'] = clean_body(bo)
         if fq is not None and ov.get('faq'):
@@ -385,6 +428,7 @@ def load_games():
                 ADDED_AT[gj['slug']] = str(gj.get('at') or '')
                 ADDED_NAME[gj['slug']] = gj.get('name') or {}
                 gj = added_game(gj)
+            gj = normalize_ar(gj)
             for l in LANGS:
                 if gj.get(l):
                     rows[l][PRE[l] + f'game/{gj["slug"]}/index.html'] = gj[l]
@@ -652,6 +696,26 @@ def footer(l):
             f'<script src="/assets/bx.{ASSET_HASH["js"]}.js" defer></script><script src="/assets/pg-ads.v4.js" defer></script><script src="/assets/box-privacy.v1.js" defer></script></body></html>')
 
 
+def normalize_ar(gj):
+    """an Arabic page never keeps an English-only h1, and its title leads with the Arabic name.
+    The data keeps what the desk wrote; this is the template's rule applied at build time (Main 23 Dec 05:55)."""
+    ar = gj.get('ar')
+    if not ar:
+        return gj
+    ti = untag(ar.get('TITLE') or '')
+    if not ti or not _AR_RE.search(ti):
+        return gj
+    new = ar_title(ti)
+    if new != ti:
+        ar['TITLE'] = f'<title>{html.escape(new)}</title>'
+        for k, tag in (('OG_TITLE', 'property="og:title"'), ('TW_TITLE', 'name="twitter:title"')):
+            if ar.get(k):
+                ar[k] = f'<meta {tag} content="{html.escape(new, quote=True)}">'
+    if not _AR_RE.search(untag(ar.get('H1') or '')):
+        ar['H1_ORIG'] = ar.get('H1') or ''   # the card names keep reading the old h1 until the card change ships
+        ar['H1'] = f'<h1>{html.escape(new)}</h1>'
+    return gj
+
 def short_name(n):
     """The name on a card: the page title without its long tail
     ("Basket Champs online – play free, no download" -> "Basket Champs")."""
@@ -664,8 +728,15 @@ def short_name(n):
     return n.strip()
 
 
+AR_CARD_NAMES = False   # the Arabic card name is a separate change, shipped on its own (Main 23 Dec 05:57)
+
 def gname(l, g):
-    return (g.get('name') or {}).get(l) or short_name(untag(g['lang'][l]['H1']))
+    nm = (g.get('name') or {}).get(l)
+    if AR_CARD_NAMES and l == 'ar' and (not nm or not _AR_RE.search(str(nm))):
+        c = ar_card(untag(g['lang'][l]['H1']))
+        if c:
+            return c
+    return nm or short_name(untag(g['lang'][l].get('H1_ORIG') or g['lang'][l]['H1']))
 
 
 def thumb(g):
@@ -967,7 +1038,7 @@ def page_game(l, g, by_cat, games):
              f'<section class="rw rel"><div class="rw-h"><h2>{ico(c)}{esc(t(l, "more_like"))}</h2>'
              f'<a class="rw-more" href="{href(l, f"category/{c}/")}">{esc(t(l, "show_all"))}</a></div><div class="grid rel-g">{more}</div></section>')
     prose = fix_html(r.get('PROSE', ''))
-    prose = dedupe_h2(prose, title, l)
+    prose = dedupe_h2(prose, untag(r.get('H1_ORIG') or r['H1']), l)   # the h2 strip reads the name the desk wrote, not the reordered title
     def _fix_img(m):
         u = m.group(2)
         mm = re.match(r'/assets/(icons|shots|posters)/(?:v2/)?([a-z0-9-]+?)-(?:\d+)', u)
