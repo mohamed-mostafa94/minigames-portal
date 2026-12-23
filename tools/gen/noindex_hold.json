@@ -279,6 +279,12 @@
    "date": "2026-12-17",
    "reason": "New racing page, held from search pending checked play evidence.",
    "evidence": "New page at game/road-chase-zombie-shooter/index.html and language copies; no screenshot-backed play result was supplied to this publishing step."
+  },
+  "connect-3": {
+   "date": "2026-12-23",
+   "reason": "The game never starts. Three attempts on the provider embed: the OK, PLAY NOW! gate was clicked, an ad appeared at about 5 seconds, and there were still zero canvases after 25 seconds. A page that promises a game and never opens it is worse than no page.",
+   "evidence": "Measured 2026-12-23 by the read-only check harness against /play-ext/ on our own wrapper, Chromium with software WebGL, one game at a time.",
+   "recheck": ""
   }
  },
  "content_holds": {},
