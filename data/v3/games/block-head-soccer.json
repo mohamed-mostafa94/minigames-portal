@@ -1,0 +1,102 @@
+{
+ "cat": "two-player",
+ "tags": [
+  "two-player",
+  "soccer",
+  "local-multiplayer"
+ ],
+ "name": {
+  "ar": "Block Head Soccer",
+  "en": "Block Head Soccer",
+  "fr": "Block Head Soccer"
+ },
+ "title": {
+  "ar": "Block Head Soccer - كورة للاعبين الاتنين في المتصفح",
+  "en": "Block Head Soccer - Two-Player Football in Your Browser",
+  "fr": "Block Head Soccer - Football a deux joueurs dans le navigateur"
+ },
+ "desc": {
+  "ar": "العب Block Head Soccer مجانًا: لاعبين مكعبات وكورة واحدة وملعب صغير. كورة للاعبين على نفس الجهاز من غير تحميل ومن غير حساب.",
+  "en": "Play Block Head Soccer online for free: two blocky players, one ball and one small pitch. A local two-player football game with no download and no account.",
+  "fr": "Jouez a Block Head Soccer gratuitement : deux joueurs en blocs, un ballon et un petit terrain. Un jeu de football local a deux, sans telechargement ni compte."
+ },
+ "h1": {
+  "ar": "Block Head Soccer: راسين مكعبين وكورة واحدة وشاشة واحدة",
+  "en": "Block Head Soccer: two block heads, one ball, one keyboard",
+  "fr": "Block Head Soccer : deux tetes en blocs, un ballon, un ecran"
+ },
+ "body": {
+  "ar": "<p>Block Head Soccer لعبة كورة للاعبين الاتنين بتشتغل في تاب المتصفح ومطلوبة منها حاجة واحدة: كليك. اتنين مكعبات برؤوس كبيرة واقفين على طرفي ملعب صغير، كورة بتنزل بينهم، والنتيجة في مستطيل أحمر على جنب ومستطيل أزرق على الجنب التاني. دي الفكرة كلها، وهي شغالة.</p>\n<p>أول شاشة مش منيو، دي شاشة انضمام. شريط أسود في النص مكتوب عليه الاسم بحروف برتقالي تقيلة، وتحته سهمين كبار: واحد مكتوب عليه ١P بالأحمر، وواحد ٢P بالأزرق. دوس على السهم الأحمر تاخد الناحية الشمال، والأزرق تاخد اليمين. ونفس الشخص يقدر ياخد الناحيتين لو عايز يخبط الكورة لوحده، واللعبة بتبدأ أول ما الناحيتين تدخل.</p>\n<figure><img src=\"/assets/content/block-head-soccer/2d538f-1.webp\" alt=\"شاشة الانضمام في Block Head Soccer: شريط أسود بالاسم وسهمين ١P أحمر و٢P أزرق\" loading=\"lazy\"></figure>\n<p>اللي بتشوفه ملعب ٣D صغير تحت غروب. السما برتقالي مفلطح، والنور جاي منخفض، وصبّار أشجار مكعبة واقف في الخلف. مفيش مدرجات ولا جمهور ولا تعليق ولا حكم. كل جون إطار أبيض بشبكة من المكعبات، وكل لاعب شخصية صغيرة متجمعة من مكعبات ملوّنة وراس فوقها: أحمر في طرف وأزرق في الطرف التاني. الكاميرا قاعد ورا اللعب وفوقه وبتتحرك مع الكورة، وده بيخلي الملعب يبان أكبر مما هو.</p>\n<p>النتيجة هي الحاجة الوحيدة على الشاشة اللي مش من الملعب، وصعب تغوت عليها: مستطيل أحمر تحت شمال، ومستطيل أزرق تحت يمين، ورقم أبيض كبير في كل واحد. وأنا بلعب، الأحمر خد هدف بدري واللوحتين اتحدّثوا في نفس اللحظة. زرار إيقاف مؤقت في الركن اليمين فوق، شريطين أبيضين، وهو الحاجة الوحيدة من الواجهة على الملعب.</p>\n<figure><img src=\"/assets/content/block-head-soccer/2d538f-2.webp\" alt=\"بداية المباراة: لاعب أحمر ولاعب أزرق على ملعب غروب والكرة في النص\" loading=\"lazy\"></figure>\n<p>الكورة هنا فيزياء بسيطة مش محاكاة. الكورة ليها وزن: بتطلع عالي في البداية، بتنزل، بتضرب في القايم، وبتفضل تتدحرج لحد ما تقف لو محدش لحقها. الشخصيات بتتحرك في خطوط مستقيمة وبتلف في مكانها، فالمهارة في إنك توصل للكورة من الزاوية الصح مش في التمرير. وعشان إنتوا اتنين وكورة واحدة، كل لمسة بتبقى مبارزة، واللعبة في أحسن حالاتها لما الاتنين بيجروا ورا نفس الكورة في اتجاه نفس الجون.</p>\n<p>الملعب صغير عن قصد، والكاميرا بتقرب وتبعد حسب مكان الكورة، فساعات بتحس إنك جوه اللعب وساعات بتشوف الملعب كله من فوق. أحسن حاجة فيه إنه اتنين على نفس الجهاز مش أونلاين: مفيش نت يستنى، ولا حد بيسيب الماتش في النص، والخنقة والضحك في نفس الأوضة. والكورة لو طلعت بره الخطوط بترجع تاني في نص الملعب، فاللعب ما بيقفش خالص.</p>\n<p>وهي بتفكّر بألعاب الكورة القديمة اللي كانت بتتقسم فيها الشاشة نصين. اللي بيلعبها أول مرة بيفهمها في نص دقيقة: حرّك، الحَق الكورة، سجّل. مفيش عملات ولا شراء ولا حاجة تتفتح بعدين، وده اللي بيخليها مناسبة لما يكون معاك حد عايز تلعب معاه خمس دقايق ومش عايز تشرحله حاجة.</p>\n<p>وهي قصيرة كمان. مفيش موسم ولا تشكيلة ولا تطوير، ومفيش سبب تكمّل بعد ما النتيجة تحسم، غير إنك عايز الهدف اللي بعده. وده مش شكوى: لعبة في المتصفح بتديك ملعب وكورة وصاحب في عشر ثواني، بتعمل حاجة كتير من ألعاب الكورة اللي فيها مية منيو مش بتعملها.</p>\n<figure><img src=\"/assets/content/block-head-soccer/2d538f-3.webp\" alt=\"النتيجة ١-٠ للأحمر مع الكاميرا قريبة من جون الفريق الأزرق\" loading=\"lazy\"></figure>\n<p>أكتر حاجة عجبتني إن مفيش حاجة واقفة في الطريق. مفيش تحميل ولا حساب ولا إعلان فوق الملعب ولا شرح بيقولك كل زرار بيعمل إيه. الملعب كله ملي الشباك، والنتيجة تتقري من آخر الأوضة، واللعبة بدأت من أول كليك على سهم الانضمام. واللي معجبنيش الكاميرا: في كام لقطة بتتحرك لدرجة إن واحد من الجونين يخرج من الكادر، ولما اتنين بيلعبوا على شاشة واحدة ده خسارة حقيقية، لأن اللي بيدافع عن الجون ده مش شايفه.</p>\n<p>Block Head Soccer لاتنين على جهاز واحد خمس دقايق في المرة، وهي صريحة في ده. لو لوحدك، تقدر تاخد الناحيتين وتعتبرها تمرين، بس اللعبة مش بتدّعي إنها مسيرة كورة للاعب واحد. اختار ناحية، اجري ورا الكورة، وشوف مين هيزهق الأول.</p>",
+  "en": "<p>Block Head Soccer is a two-player football game that runs in a browser tab and asks for nothing but a click. Two blocky characters with oversized heads stand at opposite ends of a small field, a ball drops between them, and the score sits in a red panel on one side and a blue panel on the other. That is the whole idea, and it works.</p>\n<p>The first screen is a join screen, not a menu. A black band across the middle carries the name in chunky orange letters, and below it are two big white arrows: one labelled 1P in red, one labelled 2P in blue. Click the red arrow to take the left side, the blue arrow for the right. Both sides can be taken by the same person if you just want to knock the ball about, and the game starts as soon as the sides are in.</p>\n<figure><img src=\"/assets/content/block-head-soccer/2d538f-1.webp\" alt=\"Block Head Soccer join screen: black banner with the title and red 1P and blue 2P arrows\" loading=\"lazy\"></figure>\n<p>What you get is a small 3D field under a sunset. The sky is a flat orange, the light comes in low, and a row of blocky trees stands along the back. There are no stands, no crowd, no commentary, and no referee. Each goal is a white frame with a net made of blocks, and each player is a small figure built out of coloured cubes with a head on top: red at one end, blue at the other. The camera sits behind and above the action and drifts as the ball moves, which makes the field feel bigger than it is.</p>\n<p>The score is the only thing on the screen that is not part of the field, and it is hard to miss: a red rectangle in the bottom left, a blue rectangle in the bottom right, and a big white digit in each. When I played, the red side went one up early and the panels updated immediately. A pause button sits in the top right corner, two white bars, and it is the only piece of interface on the field.</p>\n<figure><img src=\"/assets/content/block-head-soccer/2d538f-2.webp\" alt=\"Kick-off: the red and blue block players on a sunset pitch with the ball in the middle\" loading=\"lazy\"></figure>\n<p>Football here is simple physics rather than a simulation. The ball has weight: it loops up at kick-off, drops, bounces off a post, and rolls to a stop if nobody gets to it. The characters move in straight lines and turn on the spot, so the skill is in arriving at the ball at the right angle rather than in dribbling. Because there are only two of you and one ball, every touch is a duel, and the game is at its best when both players are chasing the same loose ball towards the same goal.</p>\n<p>It is also short. There is no season, no squad, no upgrades, and no reason to keep playing once the score is settled, except that you want the next goal. That is not a complaint: a browser game that gives you a pitch, a ball and a friend in ten seconds is doing something most football games with a hundred menus do not.</p>\n<figure><img src=\"/assets/content/block-head-soccer/2d538f-3.webp\" alt=\"One nil to the red side, camera close to the blue goal\" loading=\"lazy\"></figure>\n<p>What I liked most is how little gets in the way. There is no download, no account, no advert over the pitch, and no tutorial telling me which button does what. The whole field fills the window, the score is legible from across a room, and the game started on the first click of the join arrow. What I did not like is the camera: on a couple of shots it swings far enough that one of the goals leaves the frame, and with two people playing on one screen that is a real cost, because the player defending that goal cannot see it.</p>\n<p>Block Head Soccer is for two people sharing one machine for five minutes at a time, and it is honest about that. If you are on your own, you can still take both sides and use it as a bit of practice, but the game is not pretending to be a single-player football career. Pick a side, chase the ball, and see who gets bored first.</p>",
+  "fr": "<p>Block Head Soccer est un jeu de football a deux joueurs qui tourne dans un onglet de navigateur et ne demande qu'un clic. Deux personnages en blocs avec des tetes surdimensionnees se font face aux deux bouts d'un petit terrain, un ballon tombe entre eux, et le score s'affiche dans un panneau rouge d'un cote et un panneau bleu de l'autre. C'est toute l'idee, et elle fonctionne.</p>\n<p>Le premier ecran est un ecran de connexion, pas un menu. Une bande noire au milieu porte le nom en grosses lettres orange, et dessous il y a deux grandes fleches blanches : une marquee 1P en rouge, une marquee 2P en bleu. Cliquez la fleche rouge pour prendre le cote gauche, la bleue pour le droit. Une meme personne peut prendre les deux cotes si elle veut juste taper dans le ballon, et la partie demarre des que les cotes sont pris.</p>\n<figure><img src=\"/assets/content/block-head-soccer/2d538f-1.webp\" alt=\"Ecran de connexion de Block Head Soccer : bandeau noir, fleches 1P rouge et 2P bleue\" loading=\"lazy\"></figure>\n<p>Ce qu'on obtient, c'est un petit terrain 3D sous un coucher de soleil. Le ciel est orange uni, la lumiere arrive de bas, et une rangee d'arbres en blocs tient le fond. Pas de tribunes, pas de foule, pas de commentaire, pas d'arbitre. Chaque but est un cadre blanc avec un filet en blocs, et chaque joueur est une petite silhouette faite de cubes colores avec une tete dessus : rouge d'un cote, bleu de l'autre. La camera se place derriere et au-dessus de l'action et derive avec le ballon, ce qui fait paraitre le terrain plus grand qu'il n'est.</p>\n<p>Le score est la seule chose a l'ecran qui ne fait pas partie du terrain, et il est impossible a manquer : un rectangle rouge en bas a gauche, un rectangle bleu en bas a droite, et un grand chiffre blanc dans chacun. Quand j'ai joue, le cote rouge a marque tot et les panneaux se sont mis a jour tout de suite. Un bouton pause se trouve en haut a droite, deux barres blanches, et c'est la seule interface sur le terrain.</p>\n<figure><img src=\"/assets/content/block-head-soccer/2d538f-2.webp\" alt=\"Coup d'envoi : les joueurs rouge et bleu sur un terrain au coucher du soleil\" loading=\"lazy\"></figure>\n<p>Le football ici, c'est de la physique simple plutot qu'une simulation. Le ballon a du poids : il monte haut au coup d'envoi, retombe, rebondit sur un poteau, et roule jusqu'a s'arreter si personne n'arrive. Les personnages avancent en ligne droite et pivotent sur place, donc l'habilete est d'arriver sur le ballon sous le bon angle, pas de dribbler. Comme vous n'etes que deux avec un seul ballon, chaque touche est un duel, et le jeu est au meilleur quand les deux courent apres le meme ballon vers le meme but.</p>\n<p>Il est aussi court. Pas de saison, pas d'effectif, pas d'ameliorations, et aucune raison de continuer une fois le score regle, sauf l'envie du but suivant. Ce n'est pas une critique : un jeu de navigateur qui donne un terrain, un ballon et un ami en dix secondes fait ce que beaucoup de jeux de football a cent menus ne font pas.</p>\n<figure><img src=\"/assets/content/block-head-soccer/2d538f-3.webp\" alt=\"Un a zero pour le cote rouge, camera proche du but bleu\" loading=\"lazy\"></figure>\n<p>Ce que j'ai aime, c'est le peu de choses qui genent. Pas de telechargement, pas de compte, pas de publicite sur le terrain, pas de tutoriel pour dire quel bouton fait quoi. Le terrain remplit la fenetre, le score se lit depuis l'autre bout de la piece, et la partie a demarre au premier clic sur la fleche. Ce que je n'ai pas aime, c'est la camera : sur quelques plans elle bouge assez pour sortir un des buts du cadre, et a deux sur un seul ecran c'est un vrai cout, parce que le joueur qui defend ce but ne le voit plus.</p>\n<p>Block Head Soccer est pour deux personnes qui partagent une machine cinq minutes de suite, et il l'assume. Seul, on peut prendre les deux cotes et s'en servir d'entrainement, mais le jeu ne pretend pas etre une carriere solo. Choisissez un cote, courez apres le ballon, et voyez qui s'ennuie le premier.</p>"
+ },
+ "faq": {
+  "ar": [
+   {
+    "q": "هل Block Head Soccer للاعبين الاتنين؟",
+    "a": "أيوه. معمولة لاتنين على جهاز واحد: واحد ياخد الأحمر وواحد ياخد الأزرق، وكل واحد بيدافع عن جون."
+   },
+   {
+    "q": "أقدر ألعبها لوحدي؟",
+    "a": "تقدر تاخد الناحيتين بنفسك، بس اللعبة معمولة حوالين اتنين بيجروا ورا نفس الكورة."
+   },
+   {
+    "q": "محتاج أحمّل حاجة؟",
+    "a": "لأ. بتشتغل في المتصفح من الصفحة دي، من غير حساب ومن غير تثبيت."
+   },
+   {
+    "q": "الماتش بيخلص إمتى؟",
+    "a": "مفيش ساعة ولا موسم. بتلعبوا لحد ما واحد يزهق، والنتيجة بتفضل في المستطيلين اللي تحت."
+   }
+  ],
+  "en": [
+   {
+    "q": "Is Block Head Soccer two-player?",
+    "a": "Yes. It is built for two people on one machine: one takes the red side, one takes the blue side, and each defends a goal."
+   },
+   {
+    "q": "Can I play it alone?",
+    "a": "You can take both sides yourself, but the game is designed around two players chasing the same ball."
+   },
+   {
+    "q": "Do I need to download anything?",
+    "a": "No. It runs in the browser on this page, with no account and no install."
+   },
+   {
+    "q": "How does a match end?",
+    "a": "There is no clock or season. You play until one of you has had enough, and the score stays in the two corner panels."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Block Head Soccer se joue-t-il a deux ?",
+    "a": "Oui. Il est fait pour deux personnes sur une machine : l'une prend le cote rouge, l'autre le bleu, et chacune defend un but."
+   },
+   {
+    "q": "Peut-on y jouer seul ?",
+    "a": "On peut prendre les deux cotes, mais le jeu est pense pour deux joueurs qui courent apres le meme ballon."
+   },
+   {
+    "q": "Faut-il telecharger quelque chose ?",
+    "a": "Non. Il tourne dans le navigateur sur cette page, sans compte et sans installation."
+   },
+   {
+    "q": "Comment se termine un match ?",
+    "a": "Il n'y a ni chrono ni saison. On joue jusqu'a ce que l'un abandonne, et le score reste dans les deux panneaux du bas."
+   }
+  ]
+ },
+ "controls": {
+  "ar": "دوس على السهم الأحمر ١P أو الأزرق ٢P في شاشة الانضمام عشان تاخد ناحية. بعدها اللاعبين بيتشاركوا شاشة واحدة، وكل واحد بيدافع عن جون.",
+  "en": "Click the red 1P arrow or the blue 2P arrow on the join screen to take a side. Both players then share one screen, each with their own goal to defend.",
+  "fr": "Cliquez la fleche rouge 1P ou la fleche bleue 2P sur l'ecran de connexion pour prendre un cote. Les deux joueurs partagent ensuite un seul ecran, chacun avec son but a defendre."
+ },
+ "embed": "https://play.gamepix.com/block-head-soccer/embed?sid=99N79&w=1280&h=720&l=en&nr=1",
+ "w": "1280",
+ "h": "720",
+ "icon": "/assets/icons/added/block-head-soccer-2d538f.webp",
+ "cover": "/assets/content/block-head-soccer/cover-2d538f.webp",
+ "slug": "block-head-soccer",
+ "at": "2026-12-23T11:26:20.684Z",
+ "added": true
+}
