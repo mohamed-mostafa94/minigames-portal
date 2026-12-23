@@ -1,0 +1,103 @@
+{
+ "cat": "puzzle",
+ "tags": [
+  "puzzle",
+  "physics",
+  "sheep",
+  "timing"
+ ],
+ "name": {
+  "ar": "Crazy Sheep",
+  "en": "Crazy Sheep",
+  "fr": "Crazy Sheep"
+ },
+ "title": {
+  "ar": "Crazy Sheep - حرّك الأرض تحت الخروف لحد ما يعدّي",
+  "en": "Crazy Sheep - Move the Ground Under a Sheep Until It Crosses",
+  "fr": "Crazy Sheep - Deplacez le sol sous un mouton jusqu'a la traversee"
+ },
+ "desc": {
+  "ar": "العب Crazy Sheep مجانًا: دوس عشان تحرّك مكعب على الفجوة وتخلي الخروف يعدّي عليه. لغز بدوسة واحدة وجوّه المتصفح.",
+  "en": "Play Crazy Sheep online for free: tap to slide a block across the gap and let the sheep walk over it. A one-tap timing puzzle that runs in the browser.",
+  "fr": "Jouez a Crazy Sheep gratuitement : touchez pour faire glisser un bloc sur le vide et laisser le mouton passer dessus. Un puzzle de timing a un seul geste, dans le navigateur."
+ },
+ "h1": {
+  "ar": "Crazy Sheep: لغز بدوسة واحدة بتحرّك فيها الأرض مش الخروف",
+  "en": "Crazy Sheep: a one-tap puzzle where you move the ground, not the sheep",
+  "fr": "Crazy Sheep : un puzzle a un geste ou l'on deplace le sol, pas le mouton"
+ },
+ "body": {
+  "ar": "<p>Crazy Sheep بتفتح على المستوى الأول من غير أي منيو قدامه. الشاشة الأولى كلها سما: أزرق فاتح، وسحاب أبيض مفلطح، ولوحة رمادية في نص فوق مكتوب عليها Level 1، وزرار شير صغير في الركن اليمين. وتلت الشاشة اللي تحت هو الأرض: تراب بني بحرف عشب، ومقطّع حتت: حرف على الشمال واقف عليه خروف أبيض، وبعده فجوة، وبعده حرف أوطى في النص، وعلى اليمين جبل أعلى منه بقمة خضرا. وفي نص الشاشة، جوّه برواز أخضر على الأرض، فيه مكعب مكتوب عليه رقم ١.</p>\n<figure><img src=\"/assets/content/crazy-sheep/2cdfffc-1.webp\" alt=\"بداية المستوى الأول في Crazy Sheep: خروف على حرف عشب على الشمال، وفجوة، ومكعب مكتوب عليه ١ في برواز أخضر تحت\" loading=\"lazy\"></figure>\n<p>ولوحة رمادية بتغطي جزء من اللوح وبتشرح اللعبة كلها في تلات سطور: «١. دوس على الشاشة عشان المكعب يبدأ يتحرك. ٢. دوس تاني عشان توقف حركته. الخروف هيحاول يعدّي للآخر.» ومفيش زرار بيقفلها. بتروح لما تدوس، والدوس هو التحكم الوحيد في اللعبة.</p>\n<p>فأول حاجة عملتها إني دوست في نص الشاشة، والمكعب بدأ ينزلق. والخروف كمان بدأ يمشي. نزل من طرف الحرف ووقع في الفجوة، والشاشة رجعت بسطر واحد: Try again. دي كانت أول محاولة كلها، حوالي أربع ثواني.</p>\n<p>المحاولة التانية مشيت غير كده. دوست عشان المكعب يتحرك ودوست تاني عشان يوقف، والمكعب وقف على الفجوة بالعرض، فبقى الحرفين حتة واحدة متصلة وعليها عشب. والخروف طلع ومشي على المكان اللي كانت فيه الفجوة، وكمّل لحد ما وقف على الحرف الجديد والجبل اللي على اليمين قدامه.</p>\n<figure><img src=\"/assets/content/crazy-sheep/2cdfffc-2.webp\" alt=\"الخروف واقف على الحرف اللي بقى في نص الفجوة بعد ما المكعب اتحرك\" loading=\"lazy\"></figure>\n<p>دي الميكانيكا كلها، وهي ميكانيكا حلوة: إنت مش بتسوق الخروف، إنت بتحرّك الأرض اللي تحته. الخروف بيمشي لوحده ومش داري إن العالم ممكن يتظبط. فكل مستوى بيبقى مسألة توقيت مش مسألة قفز، والتوقيت قصير، لأن المكعب بيمشي بسرعة ثابتة وإنت بتوقفه في المكان اللي عايز السطح يبقى فيه.</p>\n<figure><img src=\"/assets/content/crazy-sheep/2cdfffc-3.webp\" alt=\"الخروف كمّل على الحرف الجديد وقرب من الجبل اللي على اليمين\" loading=\"lazy\"></figure>\n<p>والتعليم نفسه بيغطي جزء من اللوح، يعني أول ما اللعبة تفتح مش شايف الخروف كويس ولا شايف الفجوة كلها. وبيختفي أول ما تدوس، وبعد كده مفيش أي تلميح على الشاشة يقولك تعمل إيه لو وقعت غير سطر Try again. وده مقبول في لعبة تحكمها دوسة واحدة، لأن مفيش حاجة تنسيها ولا زرار تنساه.</p>\n<p>واللي معرفتش أطلعه في الوقت اللي لعبته: الرقم اللي على المكعب بيعد إيه. فضل ١ في كل المحاولات، ومفيش مكعب تاني برقم ظهر في المستوى الأول. ووصف الناشر نفسه بيتكلم عن بناء جسر من كذا حاجة، وعن إن الخروف بيرفض السطح غير المستوي، وده بيوحي إن المستويات اللي بعد كده بتطلب منك تركّب أو تصفّ أكتر من قطعة. المستوى الأول ما اداني غير واحدة.</p>\n<p>وفيه حاجتين واقفين قدام اللعبة. إعلان بيشتغل قبل ما اللوح يظهر، ولوحة إعلان كمان ظهرت فوق على الشمال جوّه الكادر، فوق السما، في أكتر من جلسة. واللوح نفسه بيبان صغير على شاشة عريضة لأن اللعبة معمولة تطول.</p>\n<p>وشكلها مفلطح ونضيف. مفيش خامات بتتخانق مع بعضها، ومفيش واجهة غير لوحة المستوى وعدّاد المكعب، والفجوة بتتقري إنها فجوة من غير ما حد يقولك. والخروف شكل أبيض ليه وش، سهل تتابعه. والحاجة الوحيدة اللي الرسم مش بيعملها إنه يقولك أي حرف آمن، فالوقعة الأولى تخمين مش غلطة شفتها جاية.</p>\n<p>هاتف ولا حاسوب: مدخل اللعبة الوحيد دوسة في أي مكان على الشاشة، وده بيخليها لعبة هاتف في الأساس. اشتغلت في شريط طويل في متصفح الكمبيوتر، ودوسة الماوس عملت نفس اللي بيعمله الصباع. مفيش حاجة تمسكها ولا تسحبها ولا تصوّبها، فالشاشة الصغيرة مش بتكلفك حاجة هنا.</p>\n<p>واللي الصفحة دي مش بتدّعيه: عدد المستويات، ولا العدّاد بيعد إيه، ولا إذا كان فيه نقاط، ولا إزاي بناء الجسر بيشتغل بعدين، لأن جلسة واحدة على المستوى الأول مش بتورّي حاجة من ده. وكل اللي فوق من الجلسة دي على نسخة المتصفح. ولو عايز تعرف باقي المستويات شكلها إيه، اللعبة نفسها هي اللي هتوريك، مش الصفحة دي.</p>",
+  "en": "<p>Crazy Sheep opens on Level 1 with no menu in front of it. The whole first screen is sky: pale blue, flat white clouds, a grey plate at the top centre reading Level 1, and a small share button in the right corner. Along the bottom third sits the ground, brown earth with a grass rim, and it is broken into pieces: a ledge on the left with a white sheep standing on it, a gap, a lower ledge in the middle, and a taller cliff on the right with a green top. In the middle of the screen, sitting in a green frame on the ground, is a block with the number 1 on it.</p>\n<figure><img src=\"/assets/content/crazy-sheep/2cdfffc-1.webp\" alt=\"The start of Level 1 in Crazy Sheep: the sheep on a grass ledge at the left, a gap, and a block numbered 1 in a green frame at the bottom\" loading=\"lazy\"></figure>\n<p>A grey panel covers part of the board and explains the entire game in three lines: \"1. Tap on screen to start block movement. 2. Tap again to stop its movement. The sheep will try to pass to the finish.\" There is no button to close it. It goes when you tap, which is also the only control the game has.</p>\n<p>So the first thing I did was tap the middle of the screen, and the block started sliding. So did the sheep. It walked off the edge of its ledge, dropped into the gap, and the screen came back with a single line: Try again. That was the whole first attempt, about four seconds long.</p>\n<p>The second attempt went differently. I tapped to set the block moving and tapped again to stop it, and the block came to rest across the gap, turning two separate ledges into one continuous surface with grass on top. The sheep walked out, crossed where the gap had been, and kept going until it stood on the new ledge with the right cliff ahead of it.</p>\n<figure><img src=\"/assets/content/crazy-sheep/2cdfffc-2.webp\" alt=\"The sheep standing on the ledge that now fills the gap after the block moved\" loading=\"lazy\"></figure>\n<p>That is the whole mechanic, and it is a good one: you are not steering the sheep, you are moving the ground under it. The sheep walks on its own and has no idea the world can be rearranged. Each level is therefore a timing problem rather than a platforming problem, and the timing is short, because the block moves at a fixed speed and you stop it where you want the surface to be.</p>\n<figure><img src=\"/assets/content/crazy-sheep/2cdfffc-3.webp\" alt=\"The sheep further along the new ledge, with the cliff on the right ahead of it\" loading=\"lazy\"></figure>\n<p>What I could not work out in the time I played: what the number on the block counts. It stayed at 1 through every attempt, and no other numbered block appeared on Level 1. The publisher's own description talks about building a bridge out of several objects, and about the sheep refusing an uneven surface, which suggests later levels ask you to stack or line up more than one piece. Level 1 only ever gave me one.</p>\n<p>Two things sit in front of the game. An ad plays before the board appears, and an ad panel also appeared in the top left of the frame, over the sky, in more than one session. The board itself looks small on a wide screen because the game is built to run tall.</p>\n<p>Visually it is flat and clean. No textures fight each other, there is no interface beyond the level plate and the block counter, and the gap reads as a hole without anything telling you it is one. The sheep is a white shape with a face, easy to keep track of. The one thing the art does not do is tell you which ledges are safe, so the first fall is a guess rather than a mistake you saw coming.</p>\n<p>Phone or computer: the game's only input is a tap anywhere on the screen, which makes it a phone game first. It ran in a tall strip in a desktop browser and a mouse click did what a finger does. There is nothing to hold, nothing to drag and nothing to aim, so a small screen costs you nothing here.</p>\n<p>What this page does not claim: how many levels there are, what the counter counts, whether there is a score, or how the later bridge-building works, because one session on Level 1 does not show any of it. Everything above is from that session on the browser version.</p>",
+  "fr": "<p>Crazy Sheep s'ouvre sur le niveau 1 sans menu devant. Tout le premier ecran est du ciel : bleu pale, nuages blancs plats, une plaque grise en haut au centre avec Level 1, et un petit bouton de partage dans le coin droit. Le tiers inferieur est le sol, une terre brune avec un bord d'herbe, et il est casse en morceaux : une corniche a gauche avec un mouton blanc dessus, un vide, une corniche plus basse au milieu, et une falaise plus haute a droite avec un sommet vert. Au milieu de l'ecran, dans un cadre vert pose sur le sol, il y a un bloc avec le chiffre 1.</p>\n<figure><img src=\"/assets/content/crazy-sheep/2cdfffc-1.webp\" alt=\"Le debut du niveau 1 de Crazy Sheep : le mouton sur une corniche d'herbe a gauche, un vide, et un bloc numerote 1 dans un cadre vert en bas\" loading=\"lazy\"></figure>\n<p>Un panneau gris couvre une partie du plateau et explique tout le jeu en trois lignes : commencer le mouvement du bloc en touchant l'ecran, l'arreter en touchant encore, et le mouton essaiera de passer jusqu'a l'arrivee. Aucun bouton ne le ferme. Il part quand vous touchez, ce qui est aussi le seul controle du jeu.</p>\n<p>La premiere chose que j'ai faite a donc ete de toucher le milieu de l'ecran, et le bloc s'est mis a glisser. Le mouton aussi. Il a quitte le bord de sa corniche, est tombe dans le vide, et l'ecran est revenu avec une seule ligne : Try again. C'etait toute la premiere tentative, environ quatre secondes.</p>\n<p>La deuxieme tentative s'est deroulee autrement. J'ai touche pour lancer le bloc et touche encore pour l'arreter, et le bloc s'est immobilise en travers du vide, transformant deux corniches separees en une seule surface continue avec de l'herbe dessus. Le mouton est sorti, a traverse la ou etait le vide, et a continue jusqu'a se tenir sur la nouvelle corniche, la falaise de droite devant lui.</p>\n<figure><img src=\"/assets/content/crazy-sheep/2cdfffc-2.webp\" alt=\"Le mouton sur la corniche qui comble maintenant le vide apres le deplacement du bloc\" loading=\"lazy\"></figure>\n<p>C'est toute la mecanique, et elle est bonne : vous ne dirigez pas le mouton, vous deplacez le sol sous lui. Le mouton marche tout seul et ignore que le monde peut etre rearrange. Chaque niveau est donc un probleme de timing plutot qu'un probleme de plateforme, et le timing est court, parce que le bloc avance a vitesse fixe et que vous l'arretez la ou vous voulez la surface.</p>\n<figure><img src=\"/assets/content/crazy-sheep/2cdfffc-3.webp\" alt=\"Le mouton plus loin sur la nouvelle corniche, avec la falaise de droite devant lui\" loading=\"lazy\"></figure>\n<p>Ce que je n'ai pas reussi a comprendre pendant ma session : ce que compte le chiffre sur le bloc. Il est reste a 1 a chaque tentative, et aucun autre bloc numerote n'est apparu au niveau 1. La description de l'editeur parle de construire un pont avec plusieurs objets, et du mouton qui refuse une surface inegale, ce qui suggere que les niveaux suivants demandent d'empiler ou d'aligner plus d'une piece. Le niveau 1 ne m'en a jamais donne qu'une.</p>\n<p>Deux choses se placent devant le jeu. Une publicite passe avant que le plateau apparaisse, et un panneau publicitaire est aussi apparu en haut a gauche du cadre, sur le ciel, dans plus d'une session. Le plateau lui-meme parait petit sur un ecran large parce que le jeu est fait pour etre haut.</p>\n<p>Visuellement c'est plat et propre. Aucune texture ne se bat avec une autre, il n'y a pas d'interface en dehors de la plaque de niveau et du compteur de blocs, et le vide se lit comme un trou sans que rien ne vous le dise. La seule chose que le dessin ne fait pas, c'est dire quelles corniches sont sures, donc la premiere chute est une supposition et pas une erreur qu'on voyait venir.</p>\n<p>Telephone ou ordinateur : la seule entree du jeu est un toucher n'importe ou sur l'ecran, ce qui en fait d'abord un jeu de telephone. Il a tourne dans une bande haute dans un navigateur de bureau, et un clic de souris a fait ce que fait un doigt. Il n'y a rien a tenir, rien a faire glisser et rien a viser, donc le petit ecran ne coute rien ici.</p>\n<p>Ce que cette page n'affirme pas : combien il y a de niveaux, ce que compte le compteur, s'il y a un score, ni comment fonctionne la construction du pont plus tard, parce qu'une session au niveau 1 ne montre rien de tout cela. Tout ce qui precede vient de cette session sur la version navigateur.</p>"
+ },
+ "faq": {
+  "ar": [
+   {
+    "q": "Crazy Sheep نوعها إيه؟",
+    "a": "لعبة ألغاز مبنية على التوقيت. إنت مش بتتحكم في الخروف، إنت بتحرّك مكعب عشان الأرض اللي تحته تبقى متصلة، والخروف بيمشي عليها لوحده."
+   },
+   {
+    "q": "التحكم إيه؟",
+    "a": "تحكم واحد: دوس في أي مكان على الشاشة عشان المكعب يبدأ يتحرك، ودوس تاني عشان توقفه. ودوسة الماوس بتعمل نفس الحاجة على الكمبيوتر."
+   },
+   {
+    "q": "لو الخروف وقع بيحصل إيه؟",
+    "a": "الشاشة بتطلع Try again وبتبدأ المحاولة من الأول. في أول محاولة الخروف نزل من الحرف قبل ما المكعب يبقى في مكانه."
+   },
+   {
+    "q": "بتشتغل على الهاتف؟",
+    "a": "أيوه. المدخل الوحيد دوسة، واللعبة معمولة تطول، فهي أنسب للهاتف من شاشة كمبيوتر عريضة."
+   }
+  ],
+  "en": [
+   {
+    "q": "What kind of game is Crazy Sheep?",
+    "a": "A puzzle game built on timing. You do not control the sheep; you move a block so the ground under it becomes continuous, and the sheep walks across on its own."
+   },
+   {
+    "q": "What are the controls?",
+    "a": "One control: tap anywhere on the screen to start the block moving, tap again to stop it. A mouse click does the same thing on a computer."
+   },
+   {
+    "q": "What happens if the sheep falls?",
+    "a": "The screen shows Try again and you start the attempt over. In my first attempt the sheep walked off the ledge before the block was in place."
+   },
+   {
+    "q": "Does it work on a phone?",
+    "a": "Yes. The only input is a tap, and the game is built tall, so it suits a phone better than a wide desktop screen."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Quel genre de jeu est Crazy Sheep ?",
+    "a": "Un jeu de puzzle base sur le timing. Vous ne dirigez pas le mouton : vous deplacez un bloc pour rendre le sol continu sous lui, et le mouton traverse tout seul."
+   },
+   {
+    "q": "Quelles sont les commandes ?",
+    "a": "Une seule : toucher n'importe ou sur l'ecran pour lancer le bloc, toucher encore pour l'arreter. Un clic de souris fait la meme chose sur ordinateur."
+   },
+   {
+    "q": "Que se passe-t-il si le mouton tombe ?",
+    "a": "L'ecran affiche Try again et la tentative recommence. Dans ma premiere tentative, le mouton a quitte la corniche avant que le bloc soit en place."
+   },
+   {
+    "q": "Fonctionne-t-il sur telephone ?",
+    "a": "Oui. La seule entree est un toucher, et le jeu est fait pour etre haut, donc il convient mieux a un telephone qu'a un ecran large."
+   }
+  ]
+ },
+ "controls": {
+  "ar": "دوس في أي مكان على الشاشة عشان المكعب يبدأ يتحرك، ودوس تاني عشان توقفه. الخروف بيمشي لوحده وهيحاول يوصل للآخر. مفيش أي حاجة تانية.",
+  "en": "Tap anywhere on the screen to start the block moving and tap again to stop it. The sheep walks on its own and will try to reach the finish. Nothing else is used.",
+  "fr": "Touchez n'importe ou sur l'ecran pour lancer le bloc et touchez encore pour l'arreter. Le mouton marche seul et essaiera d'atteindre l'arrivee. Rien d'autre ne sert."
+ },
+ "embed": "https://playgama.com/export/game/crazy-sheep?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "w": 720,
+ "h": 1280,
+ "icon": "/assets/icons/added/crazy-sheep-2cdfffc.webp",
+ "cover": "/assets/content/crazy-sheep/cover-2cdfffc.webp",
+ "slug": "crazy-sheep",
+ "at": "2026-12-23T23:41:05.288Z",
+ "added": true
+}
