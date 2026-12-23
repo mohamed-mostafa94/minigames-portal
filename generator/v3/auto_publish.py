@@ -83,7 +83,12 @@ def read_playgama(link):
     portrait = 'portrait' in orient.lower() and 'landscape' not in orient.lower()
     img = lambda kind: (re.search(rf'https://static\.playgama\.com/p-img/pg/{slug}/{kind}/[a-f0-9]+', page) or [None])[0]
     icon = img('icon')
-    cover = img('big_preview') or img('big-preview') or (re.search(r'https://static\.playgama\.com/p-img/pg/preview/[a-f0-9]+', page) or [None])[0]
+    # the cover: the page's own "cover art" picture, never the "_og" share picture (Playgama's frame and name are on it)
+    pv_re = r'https://static\.playgama\.com/p-img/pg/preview/([a-f0-9]+)(?![a-f0-9])'
+    art = next((t for t in re.findall(r'<img\b[^>]*>', page, re.I) if 'cover art' in t.lower() and re.search(pv_re, t)), '')
+    pv = re.search(pv_re, art) or re.search(pv_re, page)
+    cover = img('big_preview') or img('big-preview') or (pv and 'https://static.playgama.com/p-img/pg/preview/' + pv.group(1))
+    icon = icon or cover   # no logo on the page: a square from the clean cover (webp(square=512) crops, never stretches)
     return {'slug': slug, 'name': name.strip(), 'cat': guess_cat(cats + ' ' + name), 'cats': cats, 'orientation': orient,
             'embed': f'https://playgama.com/export/game/{slug}?clid={PG_CLID}', 'w': 720 if portrait else 1280, 'h': 1280 if portrait else 720,
             'about': about, 'icon_url': icon, 'cover_url': cover}

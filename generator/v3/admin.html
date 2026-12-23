@@ -429,6 +429,14 @@ button.sm{padding:5px 10px;font-size:13px}button:disabled{opacity:.5;cursor:wait
   });
 
   // ---------------------------------------------------------------- pictures: made small in the browser before they are sent
+  // Playgama's share picture (purple frame + "playgama" badge) must never be a game's picture on our site
+  function pgFramed(img) {
+    var c = document.createElement('canvas'); c.width = 60; c.height = 30; var x = c.getContext('2d');
+    x.drawImage(img, 0, 0, 60, 30);
+    function frac(y) { var d = x.getImageData(0, y, 60, 1).data, n = 0; for (var i = 0; i < d.length; i += 4) { var r = d[i], g = d[i + 1], b = d[i + 2]; if (b >= 38 && b > r * 1.5 && b > g * 2.5 && r < 110 && g < 60) n++; } return n / 60; }
+    return frac(0) > .8 && frac(29) > .8;
+  }
+  var PG_FRAME_MSG = 'الصورة دي صورة المشاركة بتاعة Playgama (إطار بنفسجي ومكتوب عليها playgama). استخدم «اقرأ من Playgama» أو ارفع صورة من غير الإطار.';
   function shrink(file, max, square) {
     return new Promise(function (ok, bad) {
       var img = new Image();
@@ -437,6 +445,7 @@ button.sm{padding:5px 10px;font-size:13px}button:disabled{opacity:.5;cursor:wait
         if (square) { var s = Math.min(w, h); sx = (w - s) / 2; sy = (h - s) / 2; sw = sh = s; w = h = Math.min(s, square); }
         else { var k = Math.min(1, max / Math.max(w, h)); w = Math.round(w * k); h = Math.round(h * k); }
         var c = document.createElement('canvas'); c.width = w; c.height = h;
+        if (pgFramed(img)) { URL.revokeObjectURL(img.src); return bad(new Error('pg-frame')); }
         c.getContext('2d').drawImage(img, sx, sy, sw, sh, 0, 0, w, h);
         ok(c.toDataURL('image/webp', 0.86));
         URL.revokeObjectURL(img.src);
@@ -447,11 +456,11 @@ button.sm{padding:5px 10px;font-size:13px}button:disabled{opacity:.5;cursor:wait
   }
   $('logo').onchange = function () {
     var f = this.files[0]; this.value = ''; if (!f) return;
-    shrink(f, 512, 512).then(function (url) { S.files.logo = { url: url }; $('logoimg').src = url; });
+    shrink(f, 512, 512).then(function (url) { S.files.logo = { url: url }; $('logoimg').src = url; }).catch(function (e) { alert(e.message === 'pg-frame' ? PG_FRAME_MSG : e.message); });
   };
   $('cover').onchange = function () {
     var f = this.files[0]; this.value = ''; if (!f) return;
-    shrink(f, 1280, null).then(function (url) { S.files.cover = { url: url }; $('coverimg').src = url; });
+    shrink(f, 1280, null).then(function (url) { S.files.cover = { url: url }; $('coverimg').src = url; }).catch(function (e) { alert(e.message === 'pg-frame' ? PG_FRAME_MSG : e.message); });
   };
 
   // ---------------------------------------------------------------- reading the game from its Playgama link
@@ -467,6 +476,7 @@ button.sm{padding:5px 10px;font-size:13px}button:disabled{opacity:.5;cursor:wait
       var jobs = [];
       if (g.icon) jobs.push(fromUrl(g.icon, 512, 512).then(function (u) { S.files.logo = { url: u }; $('logoimg').src = u; }));
       if (g.cover) jobs.push(fromUrl(g.cover, 1280, null).then(function (u) { S.files.cover = { url: u }; $('coverimg').src = u; }));
+      if (!g.icon && g.cover) jobs.push(fromUrl(g.cover, 512, 512).then(function (u) { S.files.logo = { url: u }; $('logoimg').src = u; }));   // no logo on Playgama: a square from the clean cover
       return Promise.all(jobs).then(function () {
         setLang(LANG);
         if (!g.exists) msg('aimsg', 'ok', 'اتجاب: الاسم والوصف والتحكم والقسم (' + esc(CATN[g.cat]) + ') والمقاس والأيقونة والغلاف. اكتب اللي شفته وانت بتلعب في الخانة التانية، وبعدين اضغط «اكتب الموضوع».');

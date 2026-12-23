@@ -229,7 +229,11 @@ async function importGame(link) {
   const portrait = /portrait/i.test(orient) && !/landscape/i.test(orient);
   const ctl = about.match(/Controls\s*\n([\s\S]*?)(\n(?:Games You|Tips|Similar)[^\n]*|$)/);
   const img = (kind) => (html.match(new RegExp('https://static\\.playgama\\.com/p-img/pg/' + slug + '/' + kind + '/[a-f0-9]+')) || [])[0];
-  const icon = img('icon'), cover = img('big_preview') || img('big-preview') || (html.match(/https:\/\/static\.playgama\.com\/p-img\/pg\/preview\/[a-f0-9]+/) || [])[0];
+  // the cover: the page's own "cover art" picture, never the "_og" share picture (it has Playgama's frame and name on it)
+  const PV = /https:\/\/static\.playgama\.com\/p-img\/pg\/preview\/([a-f0-9]+)(?![a-f0-9])/;
+  const art = (html.match(/<img\b[^>]*>/gi) || []).find((t) => /cover art/i.test(t) && PV.test(t));
+  const pv = (art && art.match(PV)) || html.match(PV);
+  const icon = img('icon'), cover = img('big_preview') || img('big-preview') || (pv ? 'https://static.playgama.com/p-img/pg/preview/' + pv[1] : null);
   return {
     slug, name, cat: guessCat(cats + ' ' + name), cats, orientation: orient, developer: meta('Developer'),
     embed: 'https://playgama.com/export/game/' + slug + '?clid=' + PG_CLID,
