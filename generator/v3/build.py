@@ -84,6 +84,11 @@ CHIP2CAT = {'action': 'action', 'action & arcade': 'action', 'arcade': 'arcade',
             'puzzle': 'puzzle', 'puzzle & brain': 'puzzle', 'racing': 'racing', 'shooting': 'shooting',
             'sports': 'sports', 'strategy': 'strategy', 'two player': 'two-player'}
 STATIC = ['about', 'faq', 'privacy', 'terms', 'cookie-policy', 'contact']
+# 23 Dec 2026: pages the site has and Google may index, but which no sitemap listed (measured live:
+# all 200 + index,follow). /jeux-en-ligne-pc/ exists in French only; its English twin is a 404.
+EXTRA_PAGES = {'en': ['embed', 'from-box-games/arrowmiz'],
+               'ar': ['embed', 'from-box-games/arrowmiz'],
+               'fr': ['embed', 'from-box-games/arrowmiz', 'jeux-en-ligne-pc']}
 
 T = json.load(open(HERE / 'strings.json', encoding='utf-8'))
 CATDATA = json.load(open(HERE / 'categories.json', encoding='utf-8'))
@@ -1466,6 +1471,8 @@ def gate():
     hdr_noidx = bool(re.search(r'(?m)^/\*\s*\n\s+X-Robots-Tag:[^\n]*noindex', hdr))
     rob = (OUT / 'robots.txt').read_text(encoding='utf-8')
     maps = sum((OUT / f'sitemap-{l}.xml').read_text(encoding='utf-8').count('<loc>') for l in LANGS)
+    if (OUT / 'sitemap-games.xml').exists():
+        maps += (OUT / 'sitemap-games.xml').read_text(encoding='utf-8').count('<loc>')
     if PREVIEW:
         if len(noidx) < len(pages) * 0.99: bad.append(f'meta noindex on {len(noidx)}/{len(pages)} pages only')
         if WITH_REPO and not hdr_noidx: bad.append('_headers has no site-wide noindex')
@@ -1604,7 +1611,7 @@ def main():
         (OUT / 'assets' / f'bx-index-{l}.json').write_text(json.dumps(idx, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     # sitemaps: one per language plus the index; the static pages are listed too (they live in the repo)
     for l in LANGS:
-        extra = [f'{SITE}/{PRE[l]}{p}/' for p in STATIC if p != 'search' and f'{SITE}/{PRE[l]}{p}/' not in urls[l]] + [f'{SITE}/{PRE[l]}game/{x}/' for x in sorted(set(SKIPPED))]
+        extra = [f'{SITE}/{PRE[l]}{p}/' for p in STATIC + EXTRA_PAGES.get(l, []) if p != 'search' and f'{SITE}/{PRE[l]}{p}/' not in urls[l]] + [f'{SITE}/{PRE[l]}game/{x}/' for x in sorted(set(SKIPPED))]
         # lastmod: the date the repo's sitemap already gives a page; today for a new page or a game changed on the admin page
         import datetime
         today = datetime.date.today().isoformat()
@@ -1612,7 +1619,9 @@ def main():
         if (SRC / f'sitemap-{l}.xml').exists():
             prev = dict(re.findall(r'<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>', (SRC / f'sitemap-{l}.xml').read_text(encoding='utf-8')))
         fresh = {f'{SITE}/{PRE[x]}game/{sl}/' for sl in CHANGED for x in LANGS}
-        locs = ''.join(f'<url><loc>{u}</loc><lastmod>{today if u in fresh else prev.get(u, today)}</lastmod></url>' for u in urls[l] + extra if not u.endswith('/search/'))
+        # 23 Dec 2026 (main): a game URL was listed twice - here and in sitemap-games.xml (2,022 duplicates).
+        # The game belongs to sitemap-games.xml only, which carries the hreflang alternates and the picture.
+        locs = ''.join(f'<url><loc>{u}</loc><lastmod>{today if u in fresh else prev.get(u, today)}</lastmod></url>' for u in urls[l] + extra if not u.endswith('/search/') and '/game/' not in u)
         (OUT / f'sitemap-{l}.xml').write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{locs}</urlset>', encoding='utf-8')
     # 21 Dec 2026: the games sitemap is a repo file copied in by --with-repo, and it was missing from the
     # index — Google read it only because it was submitted separately. A sitemap index that leaves out the
@@ -1623,6 +1632,16 @@ def main():
     # (xhtml alternates + image) عشان نضيف مش نستبدل شكل.
     fixed = og_cards(games)   # before the games sitemap: it lists each page's share picture
     print('share pictures: %d game pages share their Box Games picture' % fixed)
+    # 23 Dec 2026 (main): the games sitemap carried no lastmod, so Google had no change signal on the
+    # 2,022 URLs that matter most. Each URL keeps the date its own language sitemap already recorded,
+    # and a URL with none gets today rather than a wrong older date.
+    import datetime as _dt
+    _today = _dt.date.today().isoformat()
+    _prevlm = {}
+    for _l in LANGS:
+        _f = SRC / f'sitemap-{_l}.xml'
+        if _f.exists():
+            _prevlm[_l] = dict(re.findall(r'<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>', _f.read_text(encoding='utf-8')))
     _gm_urls = []
     _gm_pages = 0
     for _slug in sorted(_p.parent.name for _p in (OUT / 'game').glob('*/index.html')):
@@ -1642,7 +1661,8 @@ def main():
             _alts = ''.join(f'<xhtml:link rel="alternate" hreflang="{_x}" href="{SITE}/{PRE[_x]}game/{_slug}/"/>'
                             for _x in LANGS)
             _alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE}/game/{_slug}/"/>'
-            _gm_urls.append(f'<url><loc>{SITE}/{PRE[_l]}game/{_slug}/</loc>{_alts}'
+            _loc = f'{SITE}/{PRE[_l]}game/{_slug}/'
+            _gm_urls.append(f'<url><loc>{_loc}</loc><lastmod>{_prevlm.get(_l, {}).get(_loc, _today)}</lastmod>{_alts}'
                             + (f'<image:image><image:loc>{_img}</image:loc></image:image>' if _img else '')
                             + '</url>')
     (OUT / 'sitemap-games.xml').write_text(
