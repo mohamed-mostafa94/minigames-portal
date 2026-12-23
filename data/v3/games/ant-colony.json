@@ -1,0 +1,102 @@
+{
+ "cat": "strategy",
+ "tags": [
+  "strategy",
+  "management",
+  "ants"
+ ],
+ "name": {
+  "ar": "Ant Colony",
+  "en": "Ant Colony",
+  "fr": "Ant Colony"
+ },
+ "title": {
+  "ar": "Ant Colony - ابنِ مستعمرة نمل وروح بيها للحرب",
+  "en": "Ant Colony - Build an Ant Colony and Send It to Battle",
+  "fr": "Ant Colony - Batissez une colonie de fourmis et menez-la au combat"
+ },
+ "desc": {
+  "ar": "العب Ant Colony مجانًا: اجمع التوت والبرسيم والمشروم، اعمل نمل، وابعت جيشك للمعركة. من غير تحميل ومن غير حساب وجوّه المتصفح.",
+  "en": "Play Ant Colony online for free: collect berries, leaves and mushrooms, create ants and send your army to battle. No download, no account, runs in the browser.",
+  "fr": "Jouez a Ant Colony gratuitement : recoltez framboises, trefle et champignons, creez des fourmis et envoyez votre armee au combat. Sans telechargement ni compte, dans le navigateur."
+ },
+ "h1": {
+  "ar": "Ant Colony: مستعمرة نمل بتكبر في المتصفح وتنزل معركتها",
+  "en": "Ant Colony: raise an ant colony and take it to battle in the browser",
+  "fr": "Ant Colony : une colonie de fourmis qui grandit dans le navigateur"
+ },
+ "body": {
+  "ar": "<p>Ant Colony بتفتح على مربع اسم وهو معلّق فوق مستعمرة شغالة وراه من أول ثانية. النمل بيدخل ويطلع من كومة بنّية في نص الشاشة، وفيه خنافس سودا واقفة فوقها، وعدّادات الموارد اللي في الشريط اللي فوق بتزيد وتقل قبل ما تكتب حرف واحد. بتكتب اسم، بتدوس Ready، والمربع بيختفي. دي التحضيرات كلها.</p>\n<figure><img src=\"/assets/content/ant-colony/1c13c06-1.webp\" alt=\"مستعمرة نمل بنّية في نص أرض رملية وفوقها خنافس سودا، والعدّادات فوق ١٠٠٠٠\" loading=\"lazy\"></figure>\n<p>اللوح شاشة واحدة. فضاء رملي واسع، وكومة نمل بنّية كبيرة في النص وفيها فتحة غامقة على قمتها، وحجر متفرّق حوالين القاعدة، ونمل بيمشي في خطوط بيعملها بنفسه حواليها. مفيش حاجة بتتزحلق ومفيش حاجة مستخبية ورا منيو.</p>\n<p>الشريط اللي فوق شايل كل حاجة. وش شخصيتك واسمك على الشمال، وبعدين تلات كروت موارد: توت، وبرسيم، وشريحة مشروم فاتحة، وتحت كل واحد رقم. اللي عندي كان ٩٩٩٣ وفضل يطلع لحد ١٠٠٠٠، وده شكله مخزن مليان من أول ثانية وخد مني وقت عشان أثق فيه. جنبهم أيقونة خنفسة وعليها رقم ٣٢، وعلى اليمين لوحة سودا صغيرة فيها شكل أخضر وسحابتين زرقا، وتحتها زرارين زووم.</p>\n<p>العمود الشمال هو مكان اللعب: Help وTop players وColony وزرار أخضر مكتوب عليه To Battle!. والعمود اليمين للتنظيم: Settings، وزرار Create وعليه شارة زائد، وBank.</p>\n<p>دوست على Create الأول. بتفتح لوحة اسمها Create Ants، وفوقها التلات موارد متكررة، وتحتها تلات كروت نمل جنب بعض. كل كرت بيقول النملة دي بتجمع إيه: Berries ولا Leaves ولا Mushrooms. وتحت كل كرت سطر أيقونات تكلفة وجنبهم ناقص وزائد بيبدأوا من صفر، وسطر تحتهم مكتوب Choose the number of units you want to create! والأسعار مش زي بعض: نملة التوت عايزة ٥٠ توت بس ٣٠٠ برسيم و٣٠٠ مشروم، والتنين التانيين بيعكسوا الأرقام دي. خد مني لحظة عشان أقرا سطر التكلفة على إنه تلات أسعار مختلفة مش زينة.</p>\n<figure><img src=\"/assets/content/ant-colony/1c13c06-2.webp\" alt=\"لوحة Create Ants وفيها تلات كروت نمل وأسعارها وعدّادات الموارد فوق\" loading=\"lazy\"></figure>\n<p>معنى الكروت هو الجزء المهم. نملة بتجيب توت، ونملة بتجيب برسيم، ونملة بتجيب مشروم، يعني التلات عدّادات اللي فوق تلات خطوط توريد منفصلة، وكل نملة بتشتريها بتغذي واحد فيهم. ودي الدورة: تصرف عشان تضيف جامعين، الجامعين بيرفعوا العدّادات، والعدّادات بتدفع تمن النمل اللي بعدهم.</p>\n<p>واللعبة مش بتقف عشان اللوحة مفتوحة. النمل فضل بيدخل ويطلع من الكومة، والعدّادات فوق فضلت بتتحرك من ٩٩٥ لـ١٠٠٠٠ وأنا واقف أقرا الأسعار، والخنافس السودا قعدت مكانها فوق الكومة. يعني اللي بيحصل في الخلفية شغال بجد مش صورة ثابتة، وده اللي خلاني أثق إن المستعمرة بتشتغل من غيري. وحتى العدّاد اللي جنب أيقونة الخنفسة، اللي كان ٣٢، ده على الأرجح عدد الحشرات اللي معاك، وهو نفس الرقم اللي طلع في شاشة المعركة بعدين جنب اسمي.</p>\n<p>وبعدين دوست على To Battle!. شاشة VS بتدخل فوق المستعمرة: وشي واسمي على الشمال ومعايا ٣٢، ووش الخصم على اليمين ومعه ١٦، وعلى اليمين عمود مكتوب عليه Available loot وفيه ١١٣٥ توت و١٦٧٧ برسيم و٤٤٧٠ مشروم. الشاشة كلها جوه شمس مشعّة، والنمل فضل ماشي وراها. وقفت عند كده، فمش هقدر أقولك المعركة بتحسم إزاي، بس اللعبة بتحط عدد جيشك والجايزة على الترابيزة قبل ما تبدأ.</p>\n<figure><img src=\"/assets/content/ant-colony/1c13c06-3.webp\" alt=\"شاشة VS وفيها اسم اللاعب وجيشه ٣٢ قصاد الخصم ١٦ وعمود Available loot\" loading=\"lazy\"></figure>\n<p>اللي ماشي: اللعبة فعلاً شاشة واحدة، والرسم مفلطح ودافي، والأرقام كبيرة تقراها بنظرة. ومفيش إعلان قدام اللعبة ولا طلب تحميل، ومربع الاسم هو الحاجة الوحيدة اللي واقفة بينك وبين المستعمرة.</p>\n<p>واللي مش ماشي: كروت الموارد مفيهاش أسماء، صور بس، فحتّى تفتح Create Ants إنت بتخمّن الشريحة اللي شكلها ليمون دي إيه. والعدّادات اللي بتبدأ من ١٠٠٠٠ من غير ما تصرف حاجة بتحس إنها رقم فاضل من التجارب. ولوحة الخريطة السودا في الركن صغيرة ومش مكتوب عليها حاجة، وزرارين الزووم تحتها مش بيدّوك أي إحساس إنت بتزوّم على إيه. ومربع اسم قدام لعبة شغالة already حركة أولى غريبة.</p>\n<p>Ant Colony لعبة إدارة بطيئة، مش لعبة رد فعل. لو بتحب تشوف تلات أرقام بتطلع وتحوّلهم لجيش أكبر، الدورة واضحة في كليكتين. ادّيها خمس دقايق وهتعرف إذا كان الإيقاع ده على مزاجك ولا لأ.</p>",
+  "en": "<p>Ant Colony opens on a name box floating over a colony that is already alive behind it. Ants are walking in and out of a brown mound in the middle of the screen, two black beetles sit on top of it, and the resource counters in the top bar are already ticking up and down before you have typed a single letter. You enter a name, press Ready, and the box disappears. That is the whole setup.</p>\n<figure><img src=\"/assets/content/ant-colony/1c13c06-1.webp\" alt=\"A brown ant mound on sandy ground with black beetles on top and the three resource counters at 10,000\" loading=\"lazy\"></figure>\n<p>The board is one screen. A wide sandy clearing, a big brown ant-hill in the middle with a dark hole at its peak, stones scattered around the base, and ants moving along paths of their own around it. Nothing scrolls and nothing hides behind a menu.</p>\n<p>The top bar carries everything. Your character's face and name on the left, then three resource cards: raspberries, clover and a pale mushroom slice, each with a number under it. Mine sat at 9,993 and kept climbing to 10,000, which looked like a full store from the first second and took a while to trust. Next to them is a beetle icon with the number 32, and a small black panel on the right with a green shape and two blue clouds inside it, plus zoom buttons underneath.</p>\n<p>The left column is where you play: Help, Top players, Colony, and a green To Battle! button. The right column is housekeeping: Settings, a Create button with a plus badge, and Bank.</p>\n<p>I pressed Create first. A panel called Create Ants opens with the three resources repeated at the top and three ant cards side by side. Each card says what that ant collects: Berries, Leaves, Mushrooms. Under each one sits a line of cost icons with a minus and a plus pair starting at zero, and a line across the bottom reads Choose the number of units you want to create! The prices are not the same for the three: the berry ant wanted 50 berries but 300 leaves and 300 mushrooms, and the other two swap that around. It took me a moment to read the cost line as three separate prices rather than decoration.</p>\n<figure><img src=\"/assets/content/ant-colony/1c13c06-2.webp\" alt=\"The Create Ants panel with three ant cards, their prices and the resource counters above\" loading=\"lazy\"></figure>\n<p>What the cards mean is the important part. One ant brings berries, one brings leaves, one brings mushrooms, so the three counters in the top bar are three separate supply lines and every ant you buy feeds one of them. That is the loop: spend to add collectors, collectors raise the counters, the counters pay for the next ants.</p>\n<p>Then I pressed To Battle! A VS screen slides in over the colony: my face and name on the left with my 32, the enemy's face on the right with 16, and a column headed Available loot on the right showing 1,135 berries, 1,677 clover and 4,470 mushrooms. The whole thing sits inside a sunburst and the ants keep walking behind it. I stopped there, so I cannot tell you how a battle resolves, only that the game puts your army count and the prize on the table before it starts.</p>\n<figure><img src=\"/assets/content/ant-colony/1c13c06-3.webp\" alt=\"The VS screen showing the player with 32 against the enemy with 16 and an Available loot column\" loading=\"lazy\"></figure>\n<p>What works: it is genuinely one screen, the art is flat and warm, and the numbers are big enough to read at a glance. There is no ad in front of the game and no download prompt, and the name box is the only thing standing between you and the colony.</p>\n<p>What does not: the resource cards carry no names, only pictures, so until you open Create Ants you are guessing what that lemon-looking slice is. Counters starting at 10,000 with nothing spent feels like a value left over from testing. The black map panel in the corner is tiny and unlabelled, and the zoom buttons under it give you no sense of what you are zooming on. A name box in front of a game that is already running is also a strange first move.</p>\n<p>Ant Colony is a slow management game, not a reflex one. If you like watching three numbers climb and turning them into a bigger army, the loop is clear within two clicks. Give it five minutes and you will know whether the pace suits you.</p>",
+  "fr": "<p>Ant Colony s'ouvre sur une boite de nom flottant au-dessus d'une colonie deja vivante derriere elle. Les fourmis entrent et sortent d'un monticule brun au milieu de l'ecran, deux scarabees noirs sont poses dessus, et les compteurs de ressources de la barre du haut montent et descendent deja avant que vous ayez tape une seule lettre. Vous entrez un nom, vous appuyez sur Ready, et la boite disparait. Toute la preparation est la.</p>\n<figure><img src=\"/assets/content/ant-colony/1c13c06-1.webp\" alt=\"Une fourmiliere brune sur du sable avec des scarabees noirs dessus et les trois compteurs a 10 000\" loading=\"lazy\"></figure>\n<p>Le plateau tient sur un ecran : une large clairiere de sable, une grande fourmiliere brune au centre avec un trou sombre a son sommet, des pierres eparpillees autour, et des fourmis qui suivent leurs propres chemins. Rien ne defile.</p>\n<p>La barre du haut porte tout. Le visage et le nom de votre personnage a gauche, puis trois cartes de ressource : framboises, trefle et une tranche de champignon pale, chacune avec un nombre en dessous. Le mien affichait 9 993 et grimpait vers 10 000, ce qui ressemblait a un stock plein des la premiere seconde et m'a mis du temps a inspirer confiance. A cote, une icone de scarabee avec le nombre 32, et un petit panneau noir a droite avec une forme verte et deux nuages bleus dedans, plus des boutons de zoom en dessous.</p>\n<p>La colonne de gauche, c'est le jeu : Help, Top players, Colony et un bouton vert To Battle!. La colonne de droite, c'est l'intendance : Settings, un bouton Create avec un badge plus, et Bank.</p>\n<p>J'ai appuye sur Create d'abord. Un panneau Create Ants s'ouvre avec les trois ressources repetees en haut et trois cartes de fourmi cote a cote. Chaque carte dit ce que cette fourmi recolte : Berries, Leaves, Mushrooms. Sous chacune se trouve une ligne d'icones de cout avec un moins et un plus partant de zero, et une ligne en bas affiche Choose the number of units you want to create! Les prix ne sont pas les memes : la fourmi a framboises demandait 50 framboises mais 300 trefles et 300 champignons, et les deux autres inversent ces nombres. Il m'a fallu un instant pour lire cette ligne de cout comme trois prix separes et non comme une decoration.</p>\n<figure><img src=\"/assets/content/ant-colony/1c13c06-2.webp\" alt=\"Le panneau Create Ants avec trois cartes de fourmi, leurs prix et les compteurs au-dessus\" loading=\"lazy\"></figure>\n<p>Ce que les cartes signifient est le point important. Une fourmi rapporte des framboises, une rapporte du trefle, une rapporte des champignons : les trois compteurs du haut sont donc trois filieres separees et chaque fourmi achetee alimente l'une d'elles. C'est la boucle : depenser pour ajouter des recolteurs, les recolteurs font monter les compteurs, les compteurs paient les fourmis suivantes.</p>\n<p>Puis j'ai appuye sur To Battle!. Un ecran VS glisse sur la colonie : mon visage et mon nom a gauche avec mon 32, le visage de l'ennemi a droite avec 16, et une colonne intitulee Available loot a droite affichant 1 135 framboises, 1 677 trefles et 4 470 champignons. Le tout baigne dans un soleil rayonnant et les fourmis continuent de marcher derriere. Je me suis arrete la, donc je ne peux pas vous dire comment une bataille se resout, seulement que le jeu pose votre effectif et le butin sur la table avant de commencer.</p>\n<figure><img src=\"/assets/content/ant-colony/1c13c06-3.webp\" alt=\"L'ecran VS montrant le joueur avec 32 face a l'ennemi avec 16 et une colonne Available loot\" loading=\"lazy\"></figure>\n<p>Ce qui marche : c'est vraiment un seul ecran, le dessin est plat et chaleureux, et les nombres sont assez grands pour se lire d'un coup d'oeil. Aucune publicite devant le jeu, aucune invitation a telecharger, et la boite de nom est la seule chose entre vous et la colonie.</p>\n<p>Ce qui ne marche pas : les cartes de ressource n'ont pas de noms, seulement des images, donc avant d'ouvrir Create Ants vous devinez ce qu'est cette tranche qui ressemble a un citron. Des compteurs qui partent de 10 000 sans rien avoir depense ressemblent a une valeur oubliee apres les tests. Le panneau de carte noir dans le coin est minuscule et sans etiquette, et les boutons de zoom ne donnent aucune idee de ce qu'on zoome.</p>\n<p>Ant Colony est un jeu de gestion lent, pas de reflexe. Si vous aimez voir trois nombres monter et les transformer en armee, la boucle est claire en deux clics.</p>"
+ },
+ "faq": {
+  "ar": [
+   {
+    "q": "Ant Colony نوعها إيه؟",
+    "a": "لعبة إدارة بطيئة. بتجمع تلات موارد، وتصرفهم على نمل بيجمع كل واحد منهم مورد واحد، وبتكبّر جيشك من العدّادات."
+   },
+   {
+    "q": "أعمل نمل إزاي؟",
+    "a": "دوس Create على اليمين. لوحة Create Ants بتعرض تلات أنواع، كل واحدة بتجمع توت أو برسيم أو مشروم، ولكل واحدة سعرها. اختار الرقم بالناقص والزائد وبعدين دوس Create."
+   },
+   {
+    "q": "النمل بنفس السعر؟",
+    "a": "لأ. نملة التوت كانت بـ٥٠ توت بس ٣٠٠ برسيم و٣٠٠ مشروم في جلستي، والتنين التانيين بيعكسوا الأرقام دي."
+   },
+   {
+    "q": "فيه إعلان ولا تحميل؟",
+    "a": "مفيش إعلان قدام اللعبة ومفيش تحميل. بتفتح على المستعمرة على طول وبتطلب اسم لاعب الأول."
+   }
+  ],
+  "en": [
+   {
+    "q": "What kind of game is Ant Colony?",
+    "a": "A slow management game. You collect three resources, spend them on ants that gather more of one resource each, and build an army from the counters."
+   },
+   {
+    "q": "How do I make ants?",
+    "a": "Press Create on the right. The Create Ants panel shows three ants, each collecting berries, leaves or mushrooms, with its own price. Choose a number with minus and plus, then press Create."
+   },
+   {
+    "q": "Do the ants cost the same?",
+    "a": "No. The berry ant cost 50 berries but 300 leaves and 300 mushrooms in my session, and the other two swap those numbers around."
+   },
+   {
+    "q": "Is there an ad or a download?",
+    "a": "No ad before the game and no download. It opens straight into the colony and asks for a player name first."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Quel genre de jeu est Ant Colony ?",
+    "a": "Un jeu de gestion lent. Vous recoltez trois ressources, les depensez en fourmis qui en rapportent chacune une, et construisez une armee a partir des compteurs."
+   },
+   {
+    "q": "Comment creer des fourmis ?",
+    "a": "Appuyez sur Create a droite. Le panneau Create Ants montre trois fourmis, chacune recolte des framboises, du trefle ou des champignons, avec son propre prix. Choisissez un nombre avec moins et plus, puis appuyez sur Create."
+   },
+   {
+    "q": "Les fourmis coutent-elles la meme chose ?",
+    "a": "Non. La fourmi a framboises coutait 50 framboises mais 300 trefles et 300 champignons dans ma session, et les deux autres inversent ces nombres."
+   },
+   {
+    "q": "Y a-t-il une publicite ou un telechargement ?",
+    "a": "Pas de publicite avant le jeu et pas de telechargement. Il s'ouvre directement sur la colonie et demande d'abord un nom de joueur."
+   }
+  ]
+ },
+ "controls": {
+  "ar": "دوس Create عشان تفتح لوحة Create Ants، اختار عدد كل نوع نمل بالناقص والزائد، وبعدين دوس Create. زرار To Battle! بيفتح شاشة المعركة وفيها عدد جيشك والجايزة.",
+  "en": "Click Create to open the Create Ants panel, pick how many of each ant you want with the minus and plus buttons, then press Create. To Battle! opens the battle screen with your army size and the loot on offer.",
+  "fr": "Appuyez sur Create pour ouvrir le panneau Create Ants, choisissez le nombre de chaque fourmi avec moins et plus, puis appuyez sur Create. To Battle! ouvre l'ecran de combat avec la taille de votre armee et le butin."
+ },
+ "embed": "https://play.gamepix.com/ant-colony/embed?sid=99N79&w=1280&h=720&l=en&nr=1",
+ "w": "1280",
+ "h": "720",
+ "icon": "/assets/icons/added/ant-colony-1c13c06.webp",
+ "cover": "/assets/content/ant-colony/cover-1c13c06.webp",
+ "slug": "ant-colony",
+ "at": "2026-12-23T18:47:31.655Z",
+ "added": true
+}
