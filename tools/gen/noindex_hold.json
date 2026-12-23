@@ -7,12 +7,6 @@
    "reason": "The game's cover art is a girl with a ponytail and a chef hat, and the in-game queue of customers shows long-haired figures in skirts. The registry row is `removed` for that reason; the page was still serving index,follow.",
    "evidence": "Read 2026-12-16: registry.json row roll-rush-ice-cream-tycoon status=removed, reason='The game's cover art is a girl with a ponytail and a chef hat.'; assets/shots/roll-rush-ice-cream-tycoon-1-v1.webp inspected at 910x910 shows a ponytailed character at the stall and a queue with long hair and skirts; /tmp/live/roll-rush-ice-cream-tycoon__en.html meta robots = index,follow. Main, 16 Dec 2026: keep the page live, close the indexing until Mohamed decides."
   },
-  "sky-color-online-game": {
-   "date": "2026-12-14",
-   "reason": "three or more ads before the first move and the board resets (14 Dec 2026). Hidden, not deleted: the page stays and plays, it just does not go into the index or the sitemap.",
-   "evidence": "",
-   "recheck": ""
-  },
   "sunleaf": {
    "date": "2026-12-15",
    "reason": "no page exists: /game/sunleaf/ returns 410 Gone in en, ar and fr, and the game was never published. The registry entry is status=rejected by the owner's rule (the game's protagonist is a girl), so this is a settled rejection, not an ads problem. Checked 15 Dec 2026: sunleaf appears in no sitemap and on no listing page. The earlier reason here (three ads back to back inside our own embed) was wrong for this slug. Nothing is deleted; the registry record and its rejection reason stay.",
@@ -58,12 +52,6 @@
   "night-shift": {
    "date": "2026-12-15",
    "reason": "a woman is in the game's own art (15 Dec 2026, Main). Mohamed's rule: a game with a female character comes off the site entirely, not just its icon. Held by name so no language can build it; the catalogue record and its assets were removed the same day.",
-   "evidence": "",
-   "recheck": ""
-  },
-  "steal-a-bird": {
-   "date": "2026-12-15",
-   "reason": "stealing mechanic - needs Mohamed's decision (Main, 15 Dec 2026 13:33: the two games share the same mechanic, so one cannot stay indexed while the other is held for the same reason). الصفحة تفضل موجودة ومخبأة لحد قرار محمد.",
    "evidence": "",
    "recheck": ""
   },
@@ -139,24 +127,6 @@
    "evidence": "",
    "recheck": ""
   },
-  "hatch-or-steal-online": {
-   "date": "2026-12-15",
-   "reason": "stealing mechanic - needs Mohamed's decision (Main, 15 Dec 2026 13:33: the two games share the same mechanic, so one cannot stay indexed while the other is held for the same reason). الصفحة تفضل موجودة ومخبأة لحد قرار محمد.",
-   "evidence": "stealing mechanic - needs Mohamed's decision (Main, 15 Dec 2026 13:33: the two games share the same mechanic, so one cannot stay indexed while the other is held for the same reason). الصفحة تفضل موجودة ومخبأة لحد قرار محمد.",
-   "recheck": ""
-  },
-  "nuts-and-bolts-screw-puzzle": {
-   "date": "2026-12-15",
-   "reason": "Read at https://boxgames.online/game/nuts-and-bolts-screw-puzzle/ in the site player, config-a, 13:40-13:48 EET. Load 1: the game's own NUTS AND BOLTS SCREW PUZZLE loader counted 1% then 2% over about 3.5 minutes and never advanced; clicks changed nothing. Load 2 (reload): after about 60 seconds its own title screen appeared with a Play now button and the puzzle board behind it; pressing Play restarted the same loader at 1% and it stayed at 1% for more than four minutes with a second click. The puzzle never started. Hidden temporarily, not deleted: the page stays and the hold lifts on a retest that reaches the puzzle.",
-   "evidence": "Read at https://boxgames.online/game/nuts-and-bolts-screw-puzzle/ in the site player, config-a, 13:40-13:48 EET. Load 1: the game's own NUTS AND BOLTS SCREW PUZZLE loader counted 1% then 2% over about 3.5 minutes and never advanced; clicks changed nothing. Load 2 (reload): after about 60 seconds its own title screen appeared with a Play now button and the puzzle board behind it; pressing Play restarted the same loader at 1% and it stayed at 1% for more than four minutes with a second click. The puzzle never started. Hidden temporarily, not deleted: the page stays and the hold lifts on a retest that reaches the puzzle.",
-   "recheck": ""
-  },
-  "fail-run-online": {
-   "date": "2026-12-15",
-   "reason": "The loader never finished: the game's own title screen (name, character, progress bar) stayed with the bar empty for more than two minutes, on both the site embed and the publisher's own frame opened directly (games.builds.gamepix.com/1GLJJ0/...), and a click on the screen changed nothing. No round was ever reached (15 Dec 2026, real Chrome, config-h). Hidden, not deleted: the page stays, it just does not go into the index or the sitemap. RE-CHECK LIST: retest the embed; when a round starts, remove this entry and the page returns to the index and the sitemap on the next build.",
-   "evidence": "",
-   "recheck": "RE-CHECK LIST: retest the embed; when a round starts, remove this entry and the page returns to the index and the sitemap on the next build."
-  },
   "trap-the-convoy": {
    "date": "2026-12-16",
    "evidence": "Excluded from the GamePix content batch by Main's decision on 16 Dec 2026 (final; not to be counted in any counter). No reason was given with the decision, so none is recorded here. The Arabic copy written for it was removed the same day and no page, catalogue record or sitemap line was ever created."
@@ -172,16 +142,6 @@
    "reason": "music game (Sprunki/Incredibox: drag sounds into a mix). Music is off Mohamed's sites. Page copy and description both name it a music mixing game.",
    "evidence": "Read https://boxgames.online/game/sprunki-2c27-1/ on 17 Dec 2026 09:57 EET: page title 'Sprunki Incredibox Original: drag, stack, listen', H1 'Sprunki Music Creation Game', meta description 'Music mix with characters: drag sounds layer over layer and make your own rhythm...'. The page's own words name it a music mixing game."
   },
-  "save-the-earth-with-slaps": {
-   "date": "2026-12-17",
-   "reason": "The page carries no written article in any language (0 words of body in en, ar, fr); it was serving index,follow and sitting in sitemap-games.xml as an empty page. Held until the three articles are written (Main, 17 Dec 2026).",
-   "evidence": "Measured 2026-12-17 in this tree: div.article word count en=156, ar=37, fr=155 (game/save-the-earth-with-slaps/index.html, ar/game/save-the-earth-with-slaps/index.html, fr/game/save-the-earth-with-slaps/index.html)."
-  },
-  "the-tribal-warrior-of-fortune": {
-   "date": "2026-12-17",
-   "reason": "The page carries no written article in any language (0 words of body in en, ar, fr) yet was serving index,follow and sitting in sitemap-games.xml as an empty page. Held until the three articles are written (Main, 17 Dec 2026). The possible gambling flag is closed: the publisher's own description says it is a pixel-art game where you tap or click to steer a warrior past enemies and collect coins, not a slot machine.",
-   "evidence": "Measured 2026-12-17 in this tree: div.article word count en=118, ar=90, fr=148 (game/the-tribal-warrior-of-fortune/index.html, ar/game/the-tribal-warrior-of-fortune/index.html, fr/game/the-tribal-warrior-of-fortune/index.html)."
-  },
   "motorcycle-racer-road-mayhem": {
    "date": "2026-12-17",
    "reason": "New page from the 17 Dec racing batch. Held noindex until a play test shows the game rendering in the frame; there is no play evidence for it yet.",
@@ -192,12 +152,6 @@
    "reason": "New page from the 17 Dec racing batch. Held noindex until a play test shows the game rendering in the frame; there is no play evidence for it yet.",
    "evidence": "Batch added 2026-12-17 through batch-A/batch-B; no play-test row with a screenshot exists for this slug in tools/gen/play_tests.json."
   },
-  "chase-road": {
-   "date": "2026-12-17",
-   "reason": "Blocked from listings and held noindex under the site rule against games premised on theft and evading police.",
-   "evidence": "Batch added 2026-12-17 through batch-A/batch-B; no play-test row with a screenshot exists for this slug in tools/gen/play_tests.json. Main relayed the gameplay check and confirmed the exclusion on 2026-12-17.",
-   "recheck": "Do not lift on a successful play test; this is a content-rule hold."
-  },
   "crazy-road-mountain-pass": {
    "date": "2026-12-17",
    "reason": "New page from the 17 Dec racing batch. Held noindex until a play test shows the game rendering in the frame; there is no play evidence for it yet.",
@@ -207,12 +161,6 @@
    "date": "2026-12-17",
    "reason": "New page from the 17 Dec racing batch. Held noindex until a play test shows the game rendering in the frame; there is no play evidence for it yet.",
    "evidence": "Batch added 2026-12-17 through batch-A/batch-B; no play-test row with a screenshot exists for this slug in tools/gen/play_tests.json."
-  },
-  "formula-car-circuit-racing": {
-   "date": "2026-12-17",
-   "reason": "Never became playable. Two attempts: page open t0, ad closed +17s (attempt 1) / +21s (attempt 2), Playgama loader still on screen at +45, +62, +81, +101, +121 (attempt 1) and +60, +146 (attempt 2). No game frame at any probe.",
-   "evidence": "Positive control in the same session, right after attempt 1: cars-vs-keyboard (previously +37s) loaded and animated at +45s with its game HUD. Browser, lease, network and Playgama player were all working while this game stayed on its loader. Method: t0=date +%s at page open, screenshot every ~20s, lease L-dl33cqer34upogvtiozj4y4fq4eeoj2f config-b tab 2. Measured by QA reviewer (measured) - builder to inject.",
-   "recheck": "Recheck only with a fresh play test that reaches play in the frame; the loader staying on screen for two minutes in two attempts is the reason it is held."
   },
   "wrong-lane-on-the-edge": {
    "date": "2026-12-17",
@@ -264,12 +212,6 @@
    "reason": "New racing page, held from search pending checked play evidence.",
    "evidence": "New page at game/obby-supercar-race-on-keyboard/index.html and language copies; no screenshot-backed play result was supplied to this publishing step."
   },
-  "wild-horse-simulator-racing-games": {
-   "date": "2026-12-17",
-   "reason": "Blocked from listings and held noindex under the site rule against games with a luck-wheel spin mechanic.",
-   "evidence": "New page at game/wild-horse-simulator-racing-games/index.html and language copies; no screenshot-backed play result was supplied to this publishing step. Main relayed the content check confirming a spin wheel on 2026-12-17.",
-   "recheck": "Do not lift on a successful play test; this is a content-rule hold."
-  },
   "obby-drive-your-car-as-far-as-possible": {
    "date": "2026-12-17",
    "reason": "New racing page, held from search pending checked play evidence.",
@@ -280,10 +222,10 @@
    "reason": "New racing page, held from search pending checked play evidence.",
    "evidence": "New page at game/road-chase-zombie-shooter/index.html and language copies; no screenshot-backed play result was supplied to this publishing step."
   },
-  "connect-3": {
+  "steal-a-bird": {
    "date": "2026-12-23",
-   "reason": "The game never starts. Three attempts on the provider embed: the OK, PLAY NOW! gate was clicked, an ad appeared at about 5 seconds, and there were still zero canvases after 25 seconds. A page that promises a game and never opens it is worse than no page.",
-   "evidence": "Measured 2026-12-23 by the read-only check harness against /play-ext/ on our own wrapper, Chromium with software WebGL, one game at a time.",
+   "reason": "Held back from the opening round: the owner asked for a new share (OG) picture made from a screenshot inside the game, and every change now goes to him before it goes live. The page opens once the picture is approved.",
+   "evidence": "Main, 23 Dec 2026 17:02, relaying Mohamed.",
    "recheck": ""
   }
  },
@@ -343,6 +285,56 @@
    "slug": "idle-game-dev-simulator",
    "date": "2026-12-22",
    "decision": "play test 22/12 — اللعبة فتحت ووصلت للعب، ٣ كادرات محفوظة، والكادرات من داخل اللعب نفسه (Main، 22 ديسمبر 2026)."
+  },
+  {
+   "slug": "chase-road",
+   "date": "2026-12-23",
+   "decision": "Opened by the owner's own instruction (Mohamed, through Main, 23 Dec 2026 17:02): \"open all the games and send them to me, I will look at them all and tell you\". Every held game is released except the music game sprunki-2c27-1, which stays closed."
+  },
+  {
+   "slug": "hatch-or-steal-online",
+   "date": "2026-12-23",
+   "decision": "Opened by the owner's own instruction (Mohamed, through Main, 23 Dec 2026 17:02): \"open all the games and send them to me, I will look at them all and tell you\". Every held game is released except the music game sprunki-2c27-1, which stays closed."
+  },
+  {
+   "slug": "wild-horse-simulator-racing-games",
+   "date": "2026-12-23",
+   "decision": "Opened by the owner's own instruction (Mohamed, through Main, 23 Dec 2026 17:02): \"open all the games and send them to me, I will look at them all and tell you\". Every held game is released except the music game sprunki-2c27-1, which stays closed."
+  },
+  {
+   "slug": "save-the-earth-with-slaps",
+   "date": "2026-12-23",
+   "decision": "Opened by the owner's own instruction (Mohamed, through Main, 23 Dec 2026 17:02): \"open all the games and send them to me, I will look at them all and tell you\". Every held game is released except the music game sprunki-2c27-1, which stays closed."
+  },
+  {
+   "slug": "the-tribal-warrior-of-fortune",
+   "date": "2026-12-23",
+   "decision": "Opened by the owner's own instruction (Mohamed, through Main, 23 Dec 2026 17:02): \"open all the games and send them to me, I will look at them all and tell you\". Every held game is released except the music game sprunki-2c27-1, which stays closed."
+  },
+  {
+   "slug": "connect-3",
+   "date": "2026-12-23",
+   "decision": "Opened by the owner's own instruction (Mohamed, through Main, 23 Dec 2026 17:02): \"open all the games and send them to me, I will look at them all and tell you\". Every held game is released except the music game sprunki-2c27-1, which stays closed."
+  },
+  {
+   "slug": "fail-run-online",
+   "date": "2026-12-23",
+   "decision": "Opened by the owner's own instruction (Mohamed, through Main, 23 Dec 2026 17:02): \"open all the games and send them to me, I will look at them all and tell you\". Every held game is released except the music game sprunki-2c27-1, which stays closed."
+  },
+  {
+   "slug": "formula-car-circuit-racing",
+   "date": "2026-12-23",
+   "decision": "Opened by the owner's own instruction (Mohamed, through Main, 23 Dec 2026 17:02): \"open all the games and send them to me, I will look at them all and tell you\". Every held game is released except the music game sprunki-2c27-1, which stays closed."
+  },
+  {
+   "slug": "nuts-and-bolts-screw-puzzle",
+   "date": "2026-12-23",
+   "decision": "Opened by the owner's own instruction (Mohamed, through Main, 23 Dec 2026 17:02): \"open all the games and send them to me, I will look at them all and tell you\". Every held game is released except the music game sprunki-2c27-1, which stays closed."
+  },
+  {
+   "slug": "sky-color-online-game",
+   "date": "2026-12-23",
+   "decision": "Opened by the owner's own instruction (Mohamed, through Main, 23 Dec 2026 17:02): \"open all the games and send them to me, I will look at them all and tell you\". Every held game is released except the music game sprunki-2c27-1, which stays closed."
   }
  ],
  "sprunki-2c27-1": {
