@@ -89,6 +89,9 @@ STATIC = ['about', 'faq', 'privacy', 'terms', 'cookie-policy', 'contact']
 EXTRA_PAGES = {'en': ['embed', 'from-box-games/arrowmiz'],
                'ar': ['embed', 'from-box-games/arrowmiz'],
                'fr': ['embed', 'from-box-games/arrowmiz', 'jeux-en-ligne-pc']}
+# 23 Dec 2026: root-level pages that carry no language prefix (measured live: 200, own title and h1,
+# no canonical and no noindex), so they are listed once as absolute URLs instead of per language.
+ROOT_EXTRA = ['play/saladin/castle']
 
 T = json.load(open(HERE / 'strings.json', encoding='utf-8'))
 CATDATA = json.load(open(HERE / 'categories.json', encoding='utf-8'))
@@ -1615,6 +1618,8 @@ def main():
     # sitemaps: one per language plus the index; the static pages are listed too (they live in the repo)
     for l in LANGS:
         extra = [f'{SITE}/{PRE[l]}{p}/' for p in STATIC + EXTRA_PAGES.get(l, []) if p != 'search' and f'{SITE}/{PRE[l]}{p}/' not in urls[l]] + [f'{SITE}/{PRE[l]}game/{x}/' for x in sorted(set(SKIPPED))]
+        if l == 'en':
+            extra += [f'{SITE}/{p}' for p in ROOT_EXTRA if f'{SITE}/{p}' not in urls[l]]
         # lastmod: the date the repo's sitemap already gives a page; today for a new page or a game changed on the admin page
         import datetime
         today = datetime.date.today().isoformat()
