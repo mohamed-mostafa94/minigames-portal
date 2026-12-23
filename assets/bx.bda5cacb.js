@@ -202,7 +202,17 @@
       frame.src = frame.dataset.src;
     }
     stage.classList.add('on');
+    awake();
   }
+  // the screen stays on while a game is open (23 Dec 2026): taken when the game starts, taken again whenever the
+  // visitor comes back to the tab (the browser lets it go when the tab is hidden), let go when the page closes
+  var lock = null;
+  function awake() {
+    if (!('wakeLock' in navigator) || lock || doc.visibilityState !== 'visible' || !stage.classList.contains('on')) return;
+    navigator.wakeLock.request('screen').then(function (l) { lock = l; l.addEventListener('release', function () { lock = null; }); }).catch(function () {});
+  }
+  doc.addEventListener('visibilitychange', awake);
+  ['click', 'touchstart'].forEach(function (ev) { stage.addEventListener(ev, awake, { passive: true }); });
   function full(on) {
     if (on) {
       var el = stage, req = el.requestFullscreen || el.webkitRequestFullscreen;
