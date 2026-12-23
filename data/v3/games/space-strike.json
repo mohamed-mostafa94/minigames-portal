@@ -1,0 +1,103 @@
+{
+ "cat": "shooting",
+ "tags": [
+  "shooting",
+  "space",
+  "arcade",
+  "shooter"
+ ],
+ "name": {
+  "ar": "Space Strike",
+  "en": "Space Strike",
+  "fr": "Space Strike"
+ },
+ "title": {
+  "ar": "Space Strike - طيّر مركبة فوق اللافا واضرب اللي جاي",
+  "en": "Space Strike - Fly a Ship Over Lava and Shoot What Comes",
+  "fr": "Space Strike - Pilotez au-dessus de la lave et tirez"
+ },
+ "desc": {
+  "ar": "العب Space Strike مجانًا: طيّر مركبة فوق كوكب لافا، اجمع العملات والجواهر، واضرب الوحوش اللي جاية عليك. من غير تحميل وجوّه المتصفح.",
+  "en": "Play Space Strike online for free: fly a ship over a lava planet, collect coins and gems, and shoot the creatures coming at you. No download, runs in the browser.",
+  "fr": "Jouez a Space Strike gratuitement : pilotez un vaisseau au-dessus d'une planete de lave, ramassez pieces et gemmes et tirez sur les creatures qui arrivent. Sans telechargement, dans le navigateur."
+ },
+ "h1": {
+  "ar": "Space Strike: شوتر فضائي في المتصفح فوق كوكب لافا",
+  "en": "Space Strike: a browser space shooter over a lava planet",
+  "fr": "Space Strike : un shoot them up spatial dans le navigateur"
+ },
+ "body": {
+  "ar": "<p>Space Strike بتفتح على منيو، مش على مركبة. أعلى الشاشة فيه صف أرقام قبل ما تدوس أي حاجة: شارة مكتوب عليها مستوى ١، وجنبها راس وحش بنفسجي وعليها 0/5، وعدّاد عملات مكتوب عليه ١٠٠٠٠، وعدّاد جواهر مكتوب عليه ١٠، وجير في الركن. وتحتهم خمس أزرار: SHOP وHANGAR وLUCKY SPIN وMAP وزرار أصفر عريض START. وفي نص الشاشة مركبة برتقالي صغيرة معلّقة فوق كوكب صخري فيه شقوق لافا، ووحش بنفسجي عايم فوق المركبة ومستني.</p>\n<figure><img src=\"/assets/content/space-strike/251442e-1.webp\" alt=\"منيو Space Strike وفيه شريط علوي بعدّادات العملات والجواهر وزراير SHOP وHANGAR وLUCKY SPIN وMAP وSTART\" loading=\"lazy\"></figure>\n<p>الجير بيفتح لوحة إعدادات فيها مفتاحين، Sound Fx وMusic، وزرار Help. والمنيو كله كده: تلات أماكن تصرف فيها، ومكان تشوف فيه خريطة، ومكان تبدأ منه.</p>\n<p>START مش بيبدأ المستوى. بيشغّل إعلان الأول. قفلته، ورجعت اللعبة بتعليم بدل المستوى: تلات كروت ثابتة بتقول التحكم. Ultimate هو SHIFT. Shot هو SPACE. الحركة أسهم الاتجاهات الأربعة. ومفيش أي شرح لـUltimate بيعمل إيه، ومفيش كرت لأي حاجة تانية، والتلات كروت على خلفية غامقة وزرار Done واحد. ده كل اللي اللعبة بتعلّمه.</p>\n<figure><img src=\"/assets/content/space-strike/251442e-2.webp\" alt=\"شاشة التحكم: Ultimate بـSHIFT وShot بـSPACE والحركة بالأسهم\" loading=\"lazy\"></figure>\n<p>والزراير التانية في المنيو ما فتحتهاش. SHOP وHANGAR وLUCKY SPIN وMAP كلهم موجودين على نفس السطر بنفس الحجم، وSTART هو الوحيد اللي بلون مختلف ولونه أصفر، وده بيقول من غير كلام إن اللعبة عايزاك تدوس عليه. والوحش البنفسجي اللي فوق المركبة واقف في نفس مكانه في كل لقطة أخدتها، مش بيتحرك ولا بيهجم، وده خلاني أفتكر إنه جزء من الخلفية أو إنه بيستنى مني حاجة مش واضحة.</p>\n<p>وبعدين المستوى. منظر جانبي لسطح كوكب، جبال رمادي-أزرق ورا، وقنوات لافا محفورة في صخر غامق، ومنصات صخر واقفة فوق اللافا. مركبتك عايمة. والعملات والجواهر الخضرا متفرقة في أقواس وخطوط، وبعضها فوق قناة لافا على طول، والأعداء بييجوا من اليمين: وحوش بنفسجي عايمة في مكانها، وحاجة زي منشار بيلف وبيتحرك على الأرض.</p>\n<p>لو دوست سهم فوق المركبة بتتحرك، وSPACE بيضرب. سندت السهم ودوست Space كام ثانية، والشاشة قالت لي حاجات كتير مرة واحدة. العملات طلعت من ١٠٣٥٠ لـ١١٧٩٣. والجواهر من ١٠ لـ٣٠. وعدّاد فوق كان 1/20 وفضل زي ما هو، وواحد تاني كان 0/5 وفضل زي ما هو، وشريط أخضر تحت نزل من 100/100 لـ70/100، وشريط أزرق طلع من 10/100 لـ40/100.</p>\n<figure><img src=\"/assets/content/space-strike/251442e-3.webp\" alt=\"مستوى في Space Strike: مركبة فوق صخور ولافا، عملات وجواهر وأعداء بنفسجي\" loading=\"lazy\"></figure>\n<p>ولوحة الإعدادات فيها مفتاحين بس، واحد للصوت وواحد للموسيقى، وزرار Help جنبهم. المفتاحين شكلهم شغالين من الأول، ومش محتاج تظبط حاجة عشان تلعب. والحاجة اللي مش موجودة في اللوحة أكتر من اللي موجودة: مفيش حساسية تحكم، مفيش جودة رسم، مفيش اختيار لغة — يعني اللعبة مبنية على إنك تدوس START وتلعب على طول.</p>\n<p>معنى الشرايط مش مكتوب في أي مكان لقيته. الأخضر بينزل وأنا بتضرب فيه، فده يوحي إنه صحة، والأزرق بيطلع وأنا بجمع، فده يوحي إنه طاقة أو شحن، بس ده قراءة مش حقيقة، واللعبة مش بتسمّي ولا واحد فيهم. و1/20 شكله عدّاد مراحل و0/5 شكله هدف، والاتنين مكانوش بيتحركوا في الوقت اللي لعبته.</p>\n<p>اللي ماشي: اللعبة تتقرا بنظرة. اللافا بتتقري خطر من غير ما حد يقول، والعملات بتتقري إنها تتلم، ومكان المركبة بالنسبة للأرض مش ملتبس أبدًا. والمنيو صغير وصادق في اللي بيبيعه، ولوحة الإعدادات مفتاحين مش صفحة اختيارات.</p>\n<p>واللي مش ماشي: التعليم بيعلّم الأزرار وبس. مش بيقول إن Ultimate ليه تمن، ولا إذا كان الشريط الأزرق بيملاه، ولا العدّاد بيعد إيه. والإعلان اللي قبل START أطول من التعليم نفسه. والشريط اللي فوق بيبدأ بـ١٠٠٠٠ عملة و١٠ جواهر، وده شكله رقم فاضل من التجارب مش أول جلسة.</p>\n<p>هاتف ولا حاسوب: اللعبة معمولة بالعرض، والناشر بيذكر أزرار أسهم على الشاشة وزرار ضرب للمس. ولاعبة جانبية تحت منها لافا محتاجة رؤية واسعة، ونسخة الهاتف بتغطي جزء من الرؤية دي بإبهامك.</p>\n<p>واللي الصفحة دي مش بتدّعيه: مش بتسمّي الشرايط ولا المهمة ولا أسعار الترقيات، لأن اللعبة نفسها مش بتسميهم، والرقم المخترع أسوأ من الناقص. وكل اللي هنا من جلسة واحدة على نسخة المتصفح.</p>",
+  "en": "<p>Space Strike opens on a menu, not on a ship. The top of the screen carries a row of numbers before you have pressed anything: a badge showing level 1, a purple monster head with 0/5 beside it, a coin counter reading 10,000, a gem counter reading 10, and a gear in the corner. Underneath them sit five buttons: SHOP, HANGAR, LUCKY SPIN, MAP and a wide yellow START. A small orange ship hangs in the middle of the frame over a rocky planet with lava running through it, and a purple creature floats above the ship, waiting.</p>\n<figure><img src=\"/assets/content/space-strike/251442e-1.webp\" alt=\"The Space Strike menu with the coin and gem counters on the top bar and the SHOP, HANGAR, LUCKY SPIN, MAP and START buttons\" loading=\"lazy\"></figure>\n<p>The gear opens a settings panel with two switches, Sound Fx and Music, and a Help button. That is the whole menu: three places to spend, one place to look at a map, and one place to start.</p>\n<p>START does not begin the level. It plays an ad first. I closed it and the game came back with a tutorial instead of a level: three static cards naming the controls. Ultimate is SHIFT. Shot is SPACE. Movement is the four arrow keys. There is no explanation of what Ultimate does, and no card for anything else, and the three cards sit on a dark background with a single Done button. That is the entire teaching the game does.</p>\n<figure><img src=\"/assets/content/space-strike/251442e-2.webp\" alt=\"The control screen: Ultimate on SHIFT, Shot on SPACE and movement on the arrow keys\" loading=\"lazy\"></figure>\n<p>Then the level. It is a side-on view of a planet surface, blue-grey mountains behind, lava channels cut into dark rock, and platforms of rock standing above the lava. Your ship hovers. Coins and green gems are scattered in arcs and lines, some of them sitting directly over a lava channel, and enemies come at you from the right: purple creatures that float in place, and a spinning saw-like thing that moves along the ground.</p>\n<p>Holding the up arrow moves the ship and SPACE fires. I held the arrow and tapped space for a few seconds and the screen told me a lot at once. Coins went from 10,350 to 11,793. Gems went from 10 to 30. A counter at the top read 1/20 and stayed there, another read 0/5 and stayed there, and a green bar at the bottom went from 100/100 to 70/100 while a blue bar went from 10/100 to 40/100.</p>\n<figure><img src=\"/assets/content/space-strike/251442e-3.webp\" alt=\"A Space Strike level: the ship over rock and lava with coins, gems and purple enemies\" loading=\"lazy\"></figure>\n<p>What the bars mean is not stated anywhere I could find. The green one dropping while I was being shot at suggests health, and the blue one climbing while I collected suggests energy or charge, but that is a reading, not a fact, and the game never labels either of them. The 1/20 looks like a stage counter and the 0/5 like a mission objective, and neither moved in the time I played.</p>\n<p>What works: the game is legible at a glance. The lava reads as danger without a label, the coins read as pickups, and the ship's position relative to the ground is never in doubt. The menu is small and honest about what it sells, and the settings panel is two switches rather than a page of options.</p>\n<p>What does not: the tutorial teaches the keys and nothing else. It does not tell you that Ultimate has a cost, whether the blue bar fills it, or what the mission counter is counting. The ad in front of START is longer than the tutorial. And the top bar starts at 10,000 coins and 10 gems, which reads like a value carried over from testing rather than a first session.</p>\n<p>Phone or computer: the game is built landscape, and the publisher lists on-screen arrow buttons and a shot button for touch. A side-scroller with lava underneath wants a wide view, and the phone version covers part of that view with your thumbs.</p>\n<p>What this page does not claim: it does not name the bars, the mission or the upgrade prices, because the game does not name them and an invented number would be worse than a missing one. Everything here is from one session on the browser version.</p>",
+  "fr": "<p>Space Strike s'ouvre sur un menu, pas sur un vaisseau. Le haut de l'ecran porte une rangee de nombres avant que vous ayez touche quoi que ce soit : un badge indiquant le niveau 1, une tete de monstre violette avec 0/5 a cote, un compteur de pieces a 10 000, un compteur de gemmes a 10, et un engrenage dans le coin. En dessous, cinq boutons : SHOP, HANGAR, LUCKY SPIN, MAP et un large START jaune. Un petit vaisseau orange flotte au milieu de l'ecran au-dessus d'une planete rocheuse traversee de lave, et une creature violette flotte au-dessus du vaisseau, immobile.</p>\n<figure><img src=\"/assets/content/space-strike/251442e-1.webp\" alt=\"Le menu de Space Strike avec les compteurs de pieces et de gemmes et les boutons SHOP, HANGAR, LUCKY SPIN, MAP et START\" loading=\"lazy\"></figure>\n<p>L'engrenage ouvre un panneau de reglages avec deux interrupteurs, Sound Fx et Music, et un bouton Help. C'est tout le menu : trois endroits ou depenser, un endroit ou regarder une carte, et un endroit ou commencer.</p>\n<p>START ne lance pas le niveau. Il joue d'abord une publicite. Je l'ai fermee et le jeu est revenu avec un tutoriel au lieu du niveau : trois cartes fixes qui nomment les commandes. Ultimate, c'est SHIFT. Shot, c'est SPACE. Le deplacement, ce sont les quatre fleches. Aucune explication de ce que fait Ultimate, aucune carte pour autre chose, et les trois cartes tiennent sur un fond sombre avec un seul bouton Done. C'est tout ce que le jeu enseigne.</p>\n<figure><img src=\"/assets/content/space-strike/251442e-2.webp\" alt=\"L'ecran des commandes : Ultimate sur SHIFT, Shot sur SPACE et le deplacement sur les fleches\" loading=\"lazy\"></figure>\n<p>Puis le niveau. Une vue de profil d'une surface planetaire, des montagnes bleu-gris derriere, des coulees de lave creusees dans la roche sombre, et des plateformes de roche au-dessus de la lave. Votre vaisseau flotte. Des pieces et des gemmes vertes sont dispersees en arcs et en lignes, certaines juste au-dessus d'une coulee de lave, et les ennemis arrivent par la droite : des creatures violettes qui flottent sur place, et une chose en forme de scie qui tourne et avance au sol.</p>\n<p>Maintenir la fleche haut deplace le vaisseau et SPACE tire. J'ai tenu la fleche et tapote space quelques secondes et l'ecran m'a dit beaucoup de choses d'un coup. Les pieces sont passees de 10 350 a 11 793. Les gemmes de 10 a 30. Un compteur en haut affichait 1/20 et n'a pas bouge, un autre affichait 0/5 et n'a pas bouge non plus, et une barre verte en bas est passee de 100/100 a 70/100 pendant qu'une barre bleue montait de 10/100 a 40/100.</p>\n<figure><img src=\"/assets/content/space-strike/251442e-3.webp\" alt=\"Un niveau de Space Strike : le vaisseau au-dessus de la roche et de la lave, avec pieces, gemmes et ennemis violets\" loading=\"lazy\"></figure>\n<p>Ce que signifient les barres n'est ecrit nulle part. La verte baisse pendant que je me faisais toucher, ce qui suggere la sante, et la bleue monte pendant que je ramassais, ce qui suggere une energie, mais c'est une lecture, pas un fait, et le jeu n'en nomme aucune. Le 1/20 ressemble a un compteur de niveau et le 0/5 a un objectif, et aucun des deux n'a bouge pendant ma session.</p>\n<p>Ce qui marche : le jeu se lit d'un coup d'oeil. La lave se lit comme un danger sans etiquette, les pieces comme des objets a ramasser, et la position du vaisseau par rapport au sol n'est jamais ambigue. Le menu est petit et honnete sur ce qu'il vend, et les reglages tiennent en deux interrupteurs.</p>\n<p>Ce qui ne marche pas : le tutoriel enseigne les touches et rien d'autre. Il ne dit pas si Ultimate a un cout, si la barre bleue le remplit, ni ce que compte le compteur de mission. La publicite devant START est plus longue que le tutoriel. Et la barre du haut demarre a 10 000 pieces et 10 gemmes, ce qui ressemble a une valeur heritee des tests plutot qu'a une premiere session.</p>\n<p>Telephone ou ordinateur : le jeu est concu en paysage, et l'editeur annonce des fleches a l'ecran et un bouton de tir pour le tactile. Un jeu de defilement horizontal avec de la lave en dessous veut une vue large, et la version mobile en cache une partie avec les pouces.</p>\n<p>Ce que cette page n'affirme pas : elle ne nomme ni les barres, ni la mission, ni le prix des ameliorations, parce que le jeu ne les nomme pas et qu'un chiffre invente serait pire qu'un chiffre manquant. Tout ici vient d'une session sur la version navigateur.</p>"
+ },
+ "faq": {
+  "ar": [
+   {
+    "q": "Space Strike نوعها إيه؟",
+    "a": "شوتر أركيد أفقي. بتطيّر مركبة فوق كوكب لافا، بتجمع عملات وجواهر، وبتضرب الوحوش اللي بتيجي من اليمين."
+   },
+   {
+    "q": "التحكم إيه؟",
+    "a": "الأسهم بتحرك المركبة، وسهم فوق بيرفعها، وSPACE بيضرب، وSHIFT هو Ultimate. اللعبة بتعرض ده على تلات كروت قبل أول مستوى ومش بتشرح أي حاجة تانية."
+   },
+   {
+    "q": "بتشتغل على الهاتف؟",
+    "a": "الناشر بيذكر أزرار أسهم وزرار ضرب للمس، واللعبة معمولة بالعرض."
+   },
+   {
+    "q": "فيه إعلان قبل اللعبة؟",
+    "a": "أيوه. دوس START شغّل إعلان في جلستي قبل ما المستوى يبدأ."
+   }
+  ],
+  "en": [
+   {
+    "q": "What kind of game is Space Strike?",
+    "a": "A horizontal arcade shooter. You fly a ship over a lava planet, collect coins and gems and shoot the creatures that come at you from the right."
+   },
+   {
+    "q": "What are the controls?",
+    "a": "The arrow keys move the ship, the up arrow lifts it, SPACE fires and SHIFT is the Ultimate move. The game shows these on three cards before the first level and explains nothing further."
+   },
+   {
+    "q": "Does it work on a phone?",
+    "a": "The publisher lists on-screen arrow buttons and a shot button for touch, and the game is built landscape."
+   },
+   {
+    "q": "Is there an ad before the game?",
+    "a": "Yes. Pressing START played an ad in my session before the level began."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Quel genre de jeu est Space Strike ?",
+    "a": "Un shoot them up horizontal. Vous pilotez un vaisseau au-dessus d'une planete de lave, ramassez pieces et gemmes et tirez sur les creatures qui viennent de la droite."
+   },
+   {
+    "q": "Quelles sont les commandes ?",
+    "a": "Les fleches deplacent le vaisseau, la fleche haut le souleve, SPACE tire et SHIFT est l'Ultimate. Le jeu montre ces touches sur trois cartes avant le premier niveau et n'explique rien de plus."
+   },
+   {
+    "q": "Fonctionne-t-il sur telephone ?",
+    "a": "L'editeur annonce des fleches et un bouton de tir a l'ecran pour le tactile, et le jeu est concu en paysage."
+   },
+   {
+    "q": "Y a-t-il une publicite avant le jeu ?",
+    "a": "Oui. Appuyer sur START a lance une publicite dans ma session avant le debut du niveau."
+   }
+  ]
+ },
+ "controls": {
+  "ar": "الأسهم بتحرك المركبة، وسهم فوق بيرفعها، وSPACE بيضرب، وSHIFT هو Ultimate. على الهاتف الناشر بيحط أزرار أسهم وزرار ضرب على الشاشة.",
+  "en": "Arrow keys move the ship, the up arrow lifts it, SPACE fires and SHIFT is Ultimate. On a phone the publisher puts arrow buttons and a shot button on the screen.",
+  "fr": "Les fleches deplacent le vaisseau, la fleche haut le souleve, SPACE tire et SHIFT est l'Ultimate. Sur telephone, l'editeur place des fleches et un bouton de tir a l'ecran."
+ },
+ "embed": "https://playgama.com/export/game/space-strike?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "w": "1280",
+ "h": "720",
+ "icon": "/assets/icons/added/space-strike-251442e.webp",
+ "cover": "/assets/content/space-strike/cover-251442e.webp",
+ "slug": "space-strike",
+ "at": "2026-12-23T21:24:50.917Z",
+ "added": true
+}
