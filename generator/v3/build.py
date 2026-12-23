@@ -1373,26 +1373,58 @@ def copy_repo():
     h.write_text(txt, encoding='utf-8')
 
 
-def og_cards():
-    """A game's own card at assets/og/<slug>.jpg is the picture its page shares."""
+SHARE_VER = '|share1'   # the share picture's style (23 Dec 2026): a new style gives every picture a new address
+_SHARE = None
+
+
+def share_card(g):
+    """the game's 1200x630 share picture in the Box Games style (generator/v3/brand/share.py), made from the
+    game's best clean picture: its cover, else its card picture, else its logo; never Playgama's framed picture"""
+    global _SHARE
+    import importlib.util
+    if _SHARE is None:
+        spec = importlib.util.spec_from_file_location('brand_share', HERE / 'brand' / 'share.py')
+        _SHARE = importlib.util.module_from_spec(spec); spec.loader.exec_module(_SHARE)
+        spec = importlib.util.spec_from_file_location('fix_pg_frames', HERE / 'fix_pg_frames.py')
+        _SHARE.pg = importlib.util.module_from_spec(spec); spec.loader.exec_module(_SHARE.pg)
+    name = gname('en', g)
+    for src in (g.get('cover') or '', _thumb_base(g), g.get('icon') or ''):
+        if not src.startswith('/assets/') or not (SRC / src.lstrip('/')).is_file() or _SHARE.pg.framed_file(src):
+            continue
+        out = f'/assets/og/v2/{g["slug"]}-{hashlib.md5((src + name + SHARE_VER).encode()).hexdigest()[:8]}.jpg'
+        if out in ASSETS or (SRC / out.lstrip('/')).is_file():
+            return out
+        try:
+            _SHARE.make(SRC / src.lstrip('/'), SRC / out.lstrip('/'), name)
+            ASSETS.add(out)
+            return out
+        except Exception as e:
+            print('share picture failed', g['slug'], src, e)
+    return ''
+
+
+def og_cards(games):
+    """Every game page shares its Box Games share picture (og:image and twitter:image, 1200x630)."""
     fixed = 0
-    for lang in LANGS:
-        for f in (OUT / PRE[lang] / 'game').glob('*/index.html'):
-            slug = f.parent.name
-            card = f'/assets/og/{slug}.jpg'
-            if not (SRC / card.lstrip('/')).exists():
+    for slug, g in games.items():
+        card = share_card(g)
+        if not card:
+            continue
+        url = SITE + card
+        tags = (f'<meta property="og:image" content="{url}"><meta property="og:image:width" content="1200">'
+                f'<meta property="og:image:height" content="630"><meta name="twitter:image" content="{url}">')
+        for lang in LANGS:
+            f = OUT / PRE[lang] / 'game' / slug / 'index.html'
+            if not f.is_file():
                 continue
             t = f.read_text(encoding='utf-8')
-            url = SITE + card
-            m = re.search(r'<meta property="og:image" content="([^"]*)">', t)
-            if m and m.group(1) == url:
-                continue
-            if m:
-                t = t[:m.start()] + f'<meta property="og:image" content="{url}">' + t[m.end():]
+            t2 = re.sub(r'<meta (?:property="og:image(?::width|:height|:secure_url|:type)?"|name="twitter:image(?::src)?") content="[^"]*"\s*/?>', '', t)
+            if '<meta name="twitter:card"' in t2:
+                t2 = t2.replace('<meta name="twitter:card"', tags + '<meta name="twitter:card"', 1)
             else:
-                t = t.replace('<meta name="twitter:card"', f'<meta property="og:image" content="{url}"><meta name="twitter:card"', 1)
-            f.write_text(t, encoding='utf-8')
-            fixed += 1
+                t2 = t2.replace('</head>', tags + '</head>', 1)
+            if t2 != t:
+                f.write_text(t2, encoding='utf-8'); fixed += 1
     return fixed
 
 
@@ -1589,6 +1621,8 @@ def main():
     # نزلت بعد آخر مرة اتكتب ما دخلتوش أبدًا (مقيس: ١٨ لعبة index ناقصة، وواحدة كل يوم بعد كده).
     # بقى **مخرج بناء**: كل صفحة لعبة كتبها البناء وrobots بتاعتها index، بالشكل نفسه
     # (xhtml alternates + image) عشان نضيف مش نستبدل شكل.
+    fixed = og_cards(games)   # before the games sitemap: it lists each page's share picture
+    print('share pictures: %d game pages share their Box Games picture' % fixed)
     _gm_urls = []
     _gm_pages = 0
     for _slug in sorted(_p.parent.name for _p in (OUT / 'game').glob('*/index.html')):
@@ -1632,9 +1666,6 @@ def main():
     had = header_ads()
     if had:
         print('header ad: %d pages' % had)
-    fixed = og_cards()
-    if fixed:
-        print('share cards: %d game pages point at their own 1200x630 card' % fixed)
     if SKIPPED:
         print('kept as they are in the repo (hand-made pages):', ', '.join(sorted(set(SKIPPED))))
     print(f'built {n} pages ({len(games)} games x {len(LANGS)} languages, {len(CATS)} categories){" [PREVIEW: noindex]" if PREVIEW else ""}')
