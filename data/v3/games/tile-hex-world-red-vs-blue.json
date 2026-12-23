@@ -1,0 +1,102 @@
+{
+ "cat": "strategy",
+ "tags": [
+  "strategy",
+  "hex",
+  "building"
+ ],
+ "name": {
+  "ar": "Tile Hex World Red vs Blue",
+  "en": "Tile Hex World Red vs Blue",
+  "fr": "Tile Hex World Red vs Blue"
+ },
+ "title": {
+  "ar": "Tile Hex World Red vs Blue - بناء جزيرة سداسية في المتصفح",
+  "en": "Tile Hex World Red vs Blue - Hex Island Builder in Your Browser",
+  "fr": "Tile Hex World Red vs Blue - Constructeur d'ile en hexagones"
+ },
+ "desc": {
+  "ar": "العب Tile Hex World Red vs Blue مجانًا: اقطع شجر، اعمل بلاطات، وكبّر جزيرتك السداسية لحد علم العدو. من غير تحميل ومن غير حساب.",
+  "en": "Play Tile Hex World Red vs Blue online for free: chop trees, make tiles and grow your hex island toward the enemy flag. No download, no account.",
+  "fr": "Jouez a Tile Hex World Red vs Blue gratuitement : coupez des arbres, fabriquez des tuiles et agrandissez votre ile en hexagones vers le drapeau ennemi. Sans telechargement ni compte."
+ },
+ "h1": {
+  "ar": "Tile Hex World Red vs Blue: جزيرة سداسية بتكبر بلاطة ورا بلاطة",
+  "en": "Tile Hex World Red vs Blue: grow a hex island one tile at a time",
+  "fr": "Tile Hex World Red vs Blue : une ile en hexagones qui grandit tuile par tuile"
+ },
+ "body": {
+  "ar": "<p>Tile Hex World Red vs Blue بتنزّلك على جزيرة سداسية صغيرة في نص بحر أزرق فاتح، وبتطلب منك تبني طريقك للجزيرة التانية. كل حاجة معمولة من سداسيات: الأرض اللي واقف عليها، والشجر اللي بتقطعه، والبلاطات اللي بتحطها عشان الجزيرة تكبر، والمية اللي بتحاول تعديها. دي لعبة أرض كرتونية، وكلها بتدخل في شاشة واحدة.</p>\n<p>مفيش منيو تعدي منه. اللعبة بتفتح على طول على Level 1 ومكتوب في نص الشاشة المطلوب منك، وتحت فيه عصاية مدوّرة عليها علامة لا نهائية ومكتوب فوقها MOVE TO PLAY. من غير حساب، ومن غير أي طلب تحميل، ومن غير إعلان بيغطي اللوح وأنا بلعب. واللعبة بتحمّل في كام ثانية.</p>\n<figure><img src=\"/assets/content/tile-hex-world-red-vs-blue/1273636-1.webp\" alt=\"جزيرة سداسية خضرا فيها كوخ وماكينة صفرا ومنصة زرقا، وخط متقطّع حوالين الخريطة\" loading=\"lazy\"></figure>\n<p>الجزيرة اللي بتبدأ عليها كام سداسية خضرا فيها كذا كتلة شجر غامقة، وكوخ سقفه برتقالي، وماكينة صفرا شبه منشار، ومنصة زرقا مدوّرة على حافة المية. فيه خط متقطّع بيلف الخريطة كلها زي سور، وبعيد شوية عنه فيه جزيرة أصغر عليها علم أحمر على عمود. شريط العدّادات اللي فوق بينتهي بنفس العلم الأحمر، وده بيقولك الخانة رايحة فين من غير كلمة شرح واحدة.</p>\n<p>الأرقام قعدة في الأركان. عدّادين على الشمال، واحد عليه جذع خشب وواحد عليه خرزة خضرا؛ واتنين على اليمين، واحد فيهم أزرق وأخضر. الأربعة بدأوا صفر. تحت الاتنين اليمين فيه ترس إعدادات، وعلى الحيطة اليمين علبة هدية مكتوب عليها REWARD وعليها شارة صغيرة. مفيش حاجة مكتوب عليها اسمها، فأول دقيقة بتقضيها تفهم أي رقم بتاع مين. والخريطة كلها بتدخل في شاشة واحدة من غير تمرير.</p>\n<p>المشي سحب. بتحط المؤشر على العصاية اللي تحت الشاشة وتشدها في الاتجاه اللي عايزه، والعامل الصغير اللي لابس بالطو بنفسجي بيمشي ناحيتها. الكاميرا بتمشي وراه، والخريطة بتطلع أكبر من الشباك: اسحب شمال فالجزيرة تزحف يمين، اسحب تحت فالمباني تطلع لفوق. ده كنترول موبايل قاعد على لعبة كمبيوتر، وخد مني كام سحبة عشان أبطّل أعانده.</p>\n<p>أول مهمة CUT A TREE، وتحتها عدّاد صغير مكتوب عليه صفر من ستاشر. مشّيت العامل جوّه الشجر وقطعت. الشجرة اختفت وبقت سداسية جذع بنّي، والعدّاد اتحرك، ورقم الخشب في الشمال فوق طلع من صفر لعشرة. ده كان الدرس كله: الشجر هو المصدر، والمصدر هو الرقم، والرقم هو اللي بيدفع تمن اللي بعده.</p>\n<figure><img src=\"/assets/content/tile-hex-world-red-vs-blue/1273636-2.webp\" alt=\"العامل البنفسجي واقف على طرف الجزيرة والعدّاد فوق بيقول MAKE A TILE\" loading=\"lazy\"></figure>\n<p>أول ما الخشب دخل، المهمة اتغيّرت لـMAKE A TILE. أنا موصلتش أبعد من كده في جلستي، بس شكل اللعبة كان واضح من أول خطوتين. اقطع، اجمع، اصرف، والجزيرة بتكبر سداسية ورا سداسية لحد ما توصل للجزيرة اللي فيها العلم. شبكة السداسيات هي الخريطة وهي العملة في نفس الوقت، ودي حيلة شيك وهي السبب إن اللعبة كلها بتتقري بنظرة.</p>\n<p>اللي عجبني إن مفيش حاجة واقفة بينك وبين اللوح. مفيش شرائح تعليم، ولا صندوق كلام، ولا منيو بناء فتح في وشي. الرسم مفلطح وفاتح، والشجر بيبان على العشب، والجذع اللي بيفضل بعد القطع بيقولك بالظبط إنت عملت إيه. والألوان محدودة، أخضر وأزرق وبرتقالي، فالعين بترتاح على اللوح.</p>\n<figure><img src=\"/assets/content/tile-hex-world-red-vs-blue/1273636-3.webp\" alt=\"جذوع شجر بنّية مكان الشجر المقطوع ورقم الخشب في الشمال فوق عشرة\" loading=\"lazy\"></figure>\n<p>اللي معجبنيش هو قد إيه الشاشة سايبة حاجات من غير شرح. الأربع عدّادات مفيهمش أيقونة تقول أحمر ولا أزرق، وسطر المهمة بيقولك تعمل إيه ومش بيقول إزاي، وعلبة REWARD قاعدة من أول ثانية من غير ما تقول بتدي إيه. وعلى الكمبيوتر العصاية بتحس إنها موبايل متسيّب على الترابيزة، وخط سطر المهمة صغير لدرجة إنك بتقرّب عينك عليه على اللابتوب.</p>\n<p>Tile Hex World Red vs Blue لعبة بناء وتوسّع لعشر دقايق هادية. بتشتغل في التاب، وبتفتح بكليك واحد، ومش طالبة منك غير ماوس وشوية صبر على العصاية. لو عاجبك إنك تشوف خريطة بتتملي سداسية ورا سداسية، أول مهمتين هيمشوا بسهولة. وجرّبها دقيقة واحدة، هتعرف على طول إذا كانت على مزاجك ولا لأ.</p>",
+  "en": "<p>Tile Hex World Red vs Blue drops you on a small hex island in the middle of a bright blue sea and asks you to build your way to the other one. Everything is made of hexagons: the ground, the trees you chop, the tiles you place to grow the island. It is a territory game with a cartoon face, and the whole of it fits on one screen.</p>\n<p>There is no menu to get through. The game opens straight into Level 1 with an objective written across the middle of the screen and a round stick at the bottom, with a small infinity symbol and the words MOVE TO PLAY above it. No account, no download prompt, no ad covering the board while I played.</p>\n<figure><img src=\"/assets/content/tile-hex-world-red-vs-blue/1273636-1.webp\" alt=\"A green hex island with a hut, a yellow machine and a blue platform inside a dashed map border\" loading=\"lazy\"></figure>\n<p>The island you start on is a handful of green hexes with a few dark clumps of trees, an orange-roofed hut, a yellow machine that looks like a saw bench, and a round blue platform near the water. A dashed line runs around the whole map like a fence, and just outside it sits a smaller island with a red flag on a pole. The counter bar across the top ends in that same red flag.</p>\n<p>The corners hold the numbers. Two counters on the left, a log and a green bead; two more on the right, one of them blue and green. All four started at zero. A gear sits under the right-hand pair, and a gift box marked REWARD hangs on the right edge with a small badge on it. Nothing is labelled, so the first minute is spent working out which number belongs to which side.</p>\n<p>Walking is a drag. You put the pointer on the stick at the bottom and pull in the direction you want, and the worker in the purple coat walks that way. The camera follows him, and the map turns out to be bigger than the window: pull left and the island slides right, pull down and the buildings climb toward the top of the screen. It is a phone control sitting on a desktop game, and it took me a few pulls to stop fighting it.</p>\n<p>The first objective is CUT A TREE, with a small counter underneath reading zero of sixteen. I walked the worker into the trees and chopped. The tree disappeared into a brown stump hex, the counter moved, and the log number in the top left went from zero to ten. That was the whole lesson: the trees are the resource, and the number pays for the next thing.</p>\n<figure><img src=\"/assets/content/tile-hex-world-red-vs-blue/1273636-2.webp\" alt=\"The purple worker at the edge of the island with the MAKE A TILE objective on screen\" loading=\"lazy\"></figure>\n<p>As soon as the wood came in, the objective changed to MAKE A TILE. I did not get further than that in my session, but the shape of the game was already clear from the first two steps. Chop, collect, spend, and the island grows by one hex at a time until it reaches the island with the flag. The hex grid is the map and the currency at once, which is why the whole thing reads at a glance.</p>\n<p>What I liked is how little stands between you and the board. No tutorial slides, no dialogue box, no menu in my face. The art is flat and bright, the trees are obvious against the grass, and the stump left behind after a chop tells you exactly what you just did.</p>\n<figure><img src=\"/assets/content/tile-hex-world-red-vs-blue/1273636-3.webp\" alt=\"Brown stump hexes where trees were cut and the wood counter at ten in the top left\" loading=\"lazy\"></figure>\n<p>What I did not like is how much the screen leaves unexplained. The four counters have no icons that say red or blue, the objective line tells you what to do but never how, and the REWARD box sits there from the first second without saying what it gives. On a desktop the drag stick feels like a phone left on the table, and the text on the objective line is small enough to squint at on a laptop.</p>\n<p>Tile Hex World Red vs Blue is a build-and-expand game for a quiet ten minutes. It runs in the tab, starts in one click, and asks for nothing but a mouse and a little patience with the stick. If you like watching a map fill up one tile at a time, the first two objectives go down easy.</p>",
+  "fr": "<p>Tile Hex World Red vs Blue vous depose sur une petite ile en hexagones au milieu d'une mer bleu vif et vous demande de construire un chemin vers l'autre. Tout est fait d'hexagones : le sol, les arbres que vous coupez, les tuiles qui agrandissent l'ile. C'est un jeu de territoire au dessin cartoon, et tout tient sur un ecran.</p>\n<p>Il n'y a pas de menu a traverser. Le jeu s'ouvre directement sur le Level 1 avec un objectif ecrit au milieu de l'ecran et un stick rond en bas, avec un petit symbole infini et les mots MOVE TO PLAY au-dessus. Pas de compte, pas de telechargement propose, pas de publicite qui couvre le plateau pendant ma session.</p>\n<figure><img src=\"/assets/content/tile-hex-world-red-vs-blue/1273636-1.webp\" alt=\"Une ile en hexagones verts avec une cabane, une machine jaune et une plateforme bleue dans une bordure pointillee\" loading=\"lazy\"></figure>\n<p>L'ile de depart est une poignee d'hexagones verts avec quelques massifs d'arbres sombres, une cabane au toit orange, une machine jaune qui ressemble a un banc de scie et une plateforme ronde bleue pres de l'eau. Une ligne pointillee fait le tour de la carte comme une cloture, et juste en dehors se trouve une ile plus petite avec un drapeau rouge sur un mat. La barre de compteurs en haut se termine par ce meme drapeau rouge, ce qui dit ou va le niveau.</p>\n<p>Les nombres sont dans les coins. Deux compteurs a gauche, une buche et une bille verte ; deux autres a droite, dont un bleu et vert. Les quatre partent de zero. Un engrenage se trouve sous la paire de droite, et une boite cadeau marquee REWARD pend sur le bord droit avec un petit badge. Rien n'est etiquete, donc la premiere minute sert a comprendre quel nombre appartient a quel camp.</p>\n<p>Marcher est un glisser. Vous posez le pointeur sur le stick en bas et vous tirez dans la direction voulue, et l'ouvrier au manteau violet marche par la. La camera le suit, et la carte se revele plus grande que la fenetre : tirez a gauche et l'ile glisse a droite, tirez vers le bas et les batiments montent vers le haut de l'ecran. C'est une commande de telephone posee sur un jeu d'ordinateur, et il m'a fallu quelques tirages pour arreter de me battre avec.</p>\n<p>Le premier objectif est CUT A TREE, avec un petit compteur en dessous a zero sur seize. J'ai amene l'ouvrier dans les arbres et j'ai coupe. L'arbre a laisse un hexagone de souche brun, le compteur a bouge, et le nombre de buches en haut a gauche est passe de zero a dix. C'etait toute la lecon : les arbres sont la ressource, et le nombre paie la suite.</p>\n<figure><img src=\"/assets/content/tile-hex-world-red-vs-blue/1273636-2.webp\" alt=\"L'ouvrier violet au bord de l'ile avec l'objectif MAKE A TILE a l'ecran\" loading=\"lazy\"></figure>\n<p>Des que le bois est arrive, l'objectif est devenu MAKE A TILE. Je ne suis pas alle plus loin dans ma session, mais la forme du jeu etait deja claire des les deux premieres etapes. Couper, recolter, depenser, et l'ile grandit d'un hexagone a la fois jusqu'a atteindre l'ile au drapeau. La grille hexagonale est a la fois la carte et la monnaie, et c'est pourquoi tout se lit d'un coup d'oeil.</p>\n<p>Ce que j'ai aime, c'est le peu de choses entre vous et le plateau. Pas de diapositives de tutoriel, pas de boite de dialogue, pas de menu de construction ouvert au visage. Le dessin est plat et lumineux, les arbres ressortent sur l'herbe, et la souche laissee apres une coupe dit exactement ce que vous venez de faire.</p>\n<figure><img src=\"/assets/content/tile-hex-world-red-vs-blue/1273636-3.webp\" alt=\"Des hexagones de souches brunes a la place des arbres coupes et le compteur de buches a dix\" loading=\"lazy\"></figure>\n<p>Ce que je n'ai pas aime, c'est tout ce que l'ecran laisse sans explication. Les quatre compteurs n'ont aucune icone qui dise rouge ou bleu, la ligne d'objectif dit quoi faire mais jamais comment, et la boite REWARD est la des la premiere seconde sans dire ce qu'elle donne. Le stick glissant fait penser a un telephone oublie sur la table, et le texte de l'objectif est assez petit pour qu'on plisse les yeux sur un portable.</p>\n<p>Tile Hex World Red vs Blue est un jeu de construction et d'expansion pour dix minutes tranquilles. Il tourne dans l'onglet, demarre en un clic, et ne demande qu'une souris et un peu de patience avec le stick. Si vous aimez voir une carte se remplir une tuile a la fois, les deux premiers objectifs passent tout seuls.</p>"
+ },
+ "faq": {
+  "ar": [
+   {
+    "q": "Tile Hex World Red vs Blue نوعها إيه؟",
+    "a": "لعبة أرض بشبكة سداسية. بتبدأ على جزيرة صغيرة، بتقطع شجر وتاخد خشب، وتصرفه على بلاطات جديدة عشان الجزيرة تكبر ناحية علم العدو."
+   },
+   {
+    "q": "أتحرك إزاي؟",
+    "a": "اسحب العصاية المدوّرة اللي تحت الشاشة في الاتجاه اللي عايزه. العامل بيمشي ناحيتها والكاميرا بتمشي وراه."
+   },
+   {
+    "q": "أجيب خشب إزاي؟",
+    "a": "امشي في الشجرة. بتتحول لسداسية جذع والعدّاد بتاع الخشب فوق على الشمال بيزيد. في جلستي أول شجرة رفعت العدّاد من صفر لعشرة."
+   },
+   {
+    "q": "محتاجة تحميل ولا حساب؟",
+    "a": "لأ. بتفتح على طول على Level 1 في التاب وبتشتغل بكليك واحد."
+   }
+  ],
+  "en": [
+   {
+    "q": "What kind of game is Tile Hex World Red vs Blue?",
+    "a": "A hex-grid territory game. You start on a small island, cut trees for wood and spend it to place new tiles, growing the island toward the enemy flag."
+   },
+   {
+    "q": "How do I move?",
+    "a": "Drag the round stick at the bottom of the screen in the direction you want to go. The worker walks that way and the camera follows him."
+   },
+   {
+    "q": "How do I get wood?",
+    "a": "Walk into a tree. It turns into a stump hex and the wood counter in the top left goes up. In my session the first tree took the counter from zero to ten."
+   },
+   {
+    "q": "Does it need a download or an account?",
+    "a": "No. It opens straight into Level 1 in the browser tab and starts in one click."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Quel genre de jeu est Tile Hex World Red vs Blue ?",
+    "a": "Un jeu de territoire sur grille hexagonale. Vous partez sur une petite ile, coupez des arbres pour du bois et le depensez en nouvelles tuiles pour agrandir l'ile vers le drapeau ennemi."
+   },
+   {
+    "q": "Comment se deplacer ?",
+    "a": "Glissez le stick rond en bas de l'ecran dans la direction voulue. L'ouvrier marche par la et la camera le suit."
+   },
+   {
+    "q": "Comment obtenir du bois ?",
+    "a": "Marchez dans un arbre. Il devient un hexagone de souche et le compteur de buches en haut a gauche monte. Dans ma session, le premier arbre l'a fait passer de zero a dix."
+   },
+   {
+    "q": "Faut-il un telechargement ou un compte ?",
+    "a": "Non. Le jeu s'ouvre directement sur le Level 1 dans l'onglet et demarre en un clic."
+   }
+  ]
+ },
+ "controls": {
+  "ar": "اسحب العصاية المدوّرة اللي تحت الشاشة عشان تمشي. امشي في الشجرة عشان تقطعها، والخشب بيدخل العدّاد اللي فوق على الشمال. سطر المهمة في النص بيقول الخطوة اللي بعدها.",
+  "en": "Drag the round stick at the bottom of the screen to walk. Walk into a tree to cut it, and the wood goes into the counter at the top left. The objective line in the middle names the next step.",
+  "fr": "Glissez le stick rond en bas de l'ecran pour marcher. Marchez dans un arbre pour le couper, et le bois entre dans le compteur en haut a gauche. La ligne d'objectif au milieu nomme l'etape suivante."
+ },
+ "embed": "https://play.gamepix.com/tile-hex-world-red-vs-blue/embed?sid=99N79&w=1280&h=720&l=en&nr=1",
+ "w": "1280",
+ "h": "720",
+ "icon": "/assets/icons/added/tile-hex-world-red-vs-blue-1273636.webp",
+ "cover": "/assets/content/tile-hex-world-red-vs-blue/cover-1273636.webp",
+ "slug": "tile-hex-world-red-vs-blue",
+ "at": "2026-12-23T15:59:17.089Z",
+ "added": true
+}
