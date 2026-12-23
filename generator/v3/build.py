@@ -998,7 +998,10 @@ def info_table(l, g, r):
         rows.append((lab['plays'], lab['kb'] if ('key' in ctl or 'arrow' in ctl or '⌨' in ctl) else lab['touch']))
     rows.append((lab['price'], lab['free']))
     host = str(g.get('ext') or '')
-    rows.append((lab['pub'], 'GamePix' if 'gamepix' in host else 'Box Games'))
+    pub = ('GamePix' if 'gamepix' in host else
+           'Playgama' if 'playgama' in host else
+           'GameMonetize' if 'gamemonetize' in host else 'Box Games')
+    rows.append((lab['pub'], pub))
     if not rows:
         return ''
     # 22 Dec 2026 (main, from the screenshot): the row labels were invisible - the theme's --dim
