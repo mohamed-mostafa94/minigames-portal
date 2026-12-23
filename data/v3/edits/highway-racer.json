@@ -1,0 +1,94 @@
+{
+ "cat": "racing",
+ "tags": [
+  "car-games"
+ ],
+ "name": {
+  "en": "Highway Racer",
+  "ar": "هايواي ريسر",
+  "fr": "Highway Racer"
+ },
+ "title": {
+  "en": "Highway Racer: endless 3D highway driving, free online",
+  "ar": "لعبة هايواي ريسر: قيادة على الطريق السريع أونلاين مجانًا",
+  "fr": "Highway Racer : conduite 3D sans fin, gratuit en ligne"
+ },
+ "desc": {
+  "en": "Play Highway Racer free in your browser: weave through taxis, buses and trucks, pass close for +100 points and keep above 100 for the High Speed bonus.",
+  "ar": "العب هايواي ريسر مجانًا في المتصفح: راوغ سيارات الأجرة والحافلات والشاحنات، ومرّ قريبًا لتربح 100 نقطة، وحافظ على سرعة فوق 100 لمكافأة السرعة.",
+  "fr": "Jouez à Highway Racer gratuitement : faufilez-vous entre taxis, bus et camions, frôlez-les pour +100 points et restez au-dessus de 100 pour le bonus."
+ },
+ "h1": {
+  "en": "Highway Racer - play free online, no download",
+  "ar": "هايواي ريسر - العب مجانًا أونلاين بدون تحميل",
+  "fr": "Highway Racer - jouer gratuitement en ligne, sans téléchargement"
+ },
+ "body": {
+  "en": "<p>Highway Racer is an endless 3D driving game: you take one car onto a long straight highway and see how far and how fast you can go before the traffic stops you. We played a full run in the browser before writing this page, so what follows is what the game actually shows, not just the publisher's list.</p><h2>What you see when it starts</h2><p>A short Playgama ad plays first, then the garage screen opens with your car (an orange coupe), a cash counter at 0 and two big buttons: <strong>Garage</strong> and <strong>Race Now</strong>. Above them a green button offers +5000 cash if you watch an ad; you can ignore it and race straight away.</p><figure><img src=\"/assets/content/highway-racer/r1-menu.webp\" alt=\"Highway Racer start screen with the Garage and Race Now buttons\"><figcaption>Highway Racer start screen with the Garage and Race Now buttons</figcaption></figure><h2>Our first run</h2><p>Race Now drops you onto a six-lane highway under a clear sky, with guard rails, power poles and a pale, frosty road surface. The car picks up speed by itself at the start; four counters sit on the screen: <strong>Score</strong>, <strong>Speed</strong>, <strong>Distance</strong> and, once you pass about 100, a <strong>High Speed</strong> bonus that keeps adding up.</p><p>Traffic is the whole game: yellow taxis, red hatchbacks, green buses and box trucks all drive the same way you do. Each time we slipped past a car close up, a <strong>+100</strong> popped up under our car and the score jumped. Squeezing between a bus and a truck gave the biggest gains, and the score climbed from 0 to 327 in just over one kilometre.</p><figure><img src=\"/assets/content/highway-racer/r1-near-miss.webp\" alt=\"A close pass in Highway Racer gives +100 points\"><figcaption>A close pass in Highway Racer gives +100 points</figcaption></figure><p>One thing we noticed: when we stopped pressing the gas, the speed fell quickly (from 114 down to around 50), so on a keyboard keep the up arrow held and only let go when a gap closes.</p><figure><img src=\"/assets/content/highway-racer/r1-traffic.webp\" alt=\"Passing between a bus and a box truck in Highway Racer\"><figcaption>Passing between a bus and a box truck in Highway Racer</figcaption></figure><h2>Controls</h2><ul><li>Arrow keys or A / D to steer, W or the up arrow to speed up, S or the down arrow to brake.</li><li>The on-screen buttons stay visible on a computer too: left and right arrows, a headlight button, brake and gas pedals.</li><li>According to the publisher: Shift or N for nitro, Space for the handbrake, C to change the camera and P or Esc to pause. On phones you can pick touch buttons, a steering wheel or tilt in the settings.</li></ul><h2>What else is in the game</h2><p>The publisher lists four modes (One Way, Two Way with oncoming traffic, Time Attack and Bomb, where slowing down starts a timer), three roads (Sunny, Night and Rainy) and a garage where the cash from close passes buys new cars and upgrades to speed, handling, brakes and nitro. Our run was in the first mode on the sunny road.</p><h2>Tips from our run</h2><ul><li>Stay in the middle lanes: you can dodge to either side.</li><li>Pass close, but leave a car's width when a bus is next to a truck.</li><li>Keep the speed above 100 to keep the High Speed bonus running.</li></ul>",
+  "ar": "<p>هايواي ريسر (Highway Racer) لعبة قيادة ثلاثية الأبعاد بلا نهاية: تقود سيارة واحدة على طريق سريع طويل، والهدف أن تقطع أطول مسافة بأعلى سرعة قبل أن توقفك حركة المرور. جرّبنا اللعبة كاملة في المتصفح قبل كتابة هذه الصفحة، فما يلي هو ما يظهر في اللعبة فعلًا، لا مجرد قائمة الناشر.</p><h2>ماذا ترى عند البداية</h2><p>يظهر إعلان قصير من Playgama أولًا، ثم تُفتح شاشة المرآب وعليها سيارتك (كوبيه برتقالية) وعدّاد النقود على صفر وزرّان كبيران: <strong>Garage</strong> و<strong>Race Now</strong>. وفوقهما زر أخضر يمنحك 5000 نقطة نقود إذا شاهدت إعلانًا، ويمكنك تجاهله والبدء مباشرة.</p><figure><img src=\"/assets/content/highway-racer/r1-menu.webp\" alt=\"شاشة البداية في لعبة هايواي ريسر وزرّا المرآب وابدأ السباق\"><figcaption>شاشة البداية في لعبة هايواي ريسر وزرّا المرآب وابدأ السباق</figcaption></figure><h2>أول جولة لنا</h2><p>زر Race Now ينقلك إلى طريق سريع من ست حارات تحت سماء صافية، بين حواجز معدنية وأعمدة كهرباء وأرضية باهتة كأن عليها صقيعًا. تزيد السيارة سرعتها وحدها في البداية، وعلى الشاشة أربعة عدّادات: <strong>النقاط</strong> و<strong>السرعة</strong> و<strong>المسافة</strong>، ثم عدّاد <strong>السرعة العالية</strong> الذي يظهر بعد تجاوز 100 تقريبًا ويستمر في الزيادة.</p><p>حركة المرور هي جوهر اللعبة: سيارات أجرة صفراء وسيارات حمراء وحافلات خضراء وشاحنات صناديق، كلها تسير في اتجاهك. وفي كل مرة مررنا بجوار سيارة عن قرب ظهرت <strong>+100</strong> تحت سيارتنا وقفزت النقاط. المرور بين حافلة وشاحنة أعطى أكبر زيادة، ووصلت النقاط من صفر إلى 327 في مسافة تزيد قليلًا على كيلومتر واحد.</p><figure><img src=\"/assets/content/highway-racer/r1-near-miss.webp\" alt=\"المرور القريب في هايواي ريسر يمنح 100 نقطة\"><figcaption>المرور القريب في هايواي ريسر يمنح 100 نقطة</figcaption></figure><p>ملاحظة من تجربتنا: عندما توقفنا عن الضغط على البنزين هبطت السرعة سريعًا (من 114 إلى نحو 50)، لذلك اضغط على السهم العلوي باستمرار في لوحة المفاتيح، ولا تتركه إلا عندما تضيق الفجوة.</p><figure><img src=\"/assets/content/highway-racer/r1-traffic.webp\" alt=\"المرور بين حافلة وشاحنة في هايواي ريسر\"><figcaption>المرور بين حافلة وشاحنة في هايواي ريسر</figcaption></figure><h2>التحكم</h2><ul><li>الأسهم أو A وD للتوجيه، وW أو السهم العلوي للتسارع، وS أو السهم السفلي للفرامل.</li><li>تبقى أزرار الشاشة ظاهرة على الكمبيوتر أيضًا: سهما اليمين واليسار وزر الأضواء ودواستا الفرامل والبنزين.</li><li>بحسب الناشر: Shift أو N للنيترو، والمسافة لفرامل اليد، وC لتغيير الكاميرا، وP أو Esc للإيقاف المؤقت. وعلى الهاتف يمكنك اختيار أزرار اللمس أو المقود أو الإمالة من الإعدادات.</li></ul><h2>ما الذي تضمه اللعبة أيضًا</h2><p>يذكر الناشر أربعة أوضاع (اتجاه واحد، واتجاهان مع سيارات قادمة، وسباق ضد الوقت، ووضع القنبلة الذي يبدأ فيه مؤقّت إذا أبطأت)، وثلاثة طرق (مشمس وليلي وممطر)، ومرآبًا تشتري فيه بالنقود التي تجمعها سيارات جديدة وتحسينات للسرعة والتحكم والفرامل والنيترو. كانت جولتنا في الوضع الأول على الطريق المشمس.</p><h2>نصائح من تجربتنا</h2><ul><li>ابقَ في الحارات الوسطى لتتمكن من المراوغة إلى الجهتين.</li><li>مرّ قريبًا من السيارات، لكن اترك مسافة سيارة عندما تكون حافلة بجانب شاحنة.</li><li>حافظ على السرعة فوق 100 ليستمر عدّاد السرعة العالية.</li><li>لو الطريق زحم، امسك حارة واحدة بدل ما تتنقل بين الاتنين، وغيّرها بس لما تكون فيه مساحة واضحة.</li></ul><p>أول جولة بتخلص بسرعة، لكن اللي بيفرق بعد كده إنك تعرف الطريق: فين بيتزحم وفين بيفضى، وإمتى تستخدم النيترو بدل ما تسيبه لآخر لحظة.</p>",
+  "fr": "<p>Highway Racer est un jeu de conduite 3D sans fin : vous prenez une voiture sur une longue autoroute et vous cherchez à aller le plus loin et le plus vite possible avant que la circulation ne vous arrête. Nous avons joué une partie complète dans le navigateur avant d'écrire cette page : ce qui suit décrit ce que le jeu montre vraiment, pas seulement la liste de l'éditeur.</p><h2>Ce que l'on voit au lancement</h2><p>Une courte publicité Playgama passe d'abord, puis l'écran du garage s'ouvre avec votre voiture (un coupé orange), un compteur d'argent à 0 et deux grands boutons : <strong>Garage</strong> et <strong>Race Now</strong>. Au-dessus, un bouton vert propose +5000 d'argent contre une publicité ; vous pouvez l'ignorer et partir tout de suite.</p><figure><img src=\"/assets/content/highway-racer/r1-menu.webp\" alt=\"Écran de départ de Highway Racer avec les boutons Garage et Race Now\"><figcaption>Écran de départ de Highway Racer avec les boutons Garage et Race Now</figcaption></figure><h2>Notre première partie</h2><p>Race Now vous place sur une autoroute à six voies sous un ciel dégagé, entre glissières et poteaux électriques, sur un bitume pâle comme givré. La voiture accélère seule au départ ; quatre compteurs s'affichent : <strong>Score</strong>, <strong>Speed</strong>, <strong>Distance</strong> et, au-delà d'environ 100, un bonus <strong>High Speed</strong> qui continue de grimper.</p><p>Tout le jeu tient dans la circulation : taxis jaunes, citadines rouges, bus verts et camions fourgons roulent dans le même sens que vous. Chaque fois que nous avons frôlé une voiture, un <strong>+100</strong> est apparu sous la nôtre et le score a bondi. Se glisser entre un bus et un camion rapportait le plus, et le score est passé de 0 à 327 en un peu plus d'un kilomètre.</p><figure><img src=\"/assets/content/highway-racer/r1-near-miss.webp\" alt=\"Un dépassement serré dans Highway Racer rapporte +100 points\"><figcaption>Un dépassement serré dans Highway Racer rapporte +100 points</figcaption></figure><p>Une remarque : dès que nous avons relâché l'accélérateur, la vitesse est vite tombée (de 114 à environ 50). Au clavier, gardez la flèche du haut enfoncée et ne la lâchez que si un passage se ferme.</p><figure><img src=\"/assets/content/highway-racer/r1-traffic.webp\" alt=\"Passage entre un bus et un camion dans Highway Racer\"><figcaption>Passage entre un bus et un camion dans Highway Racer</figcaption></figure><h2>Commandes</h2><ul><li>Flèches ou A / D pour tourner, W ou flèche du haut pour accélérer, S ou flèche du bas pour freiner.</li><li>Les boutons à l'écran restent visibles sur ordinateur aussi : flèches gauche et droite, phares, pédales de frein et d'accélérateur.</li><li>Selon l'éditeur : Shift ou N pour la nitro, Espace pour le frein à main, C pour la caméra, P ou Échap pour la pause. Sur téléphone, on choisit dans les réglages entre boutons tactiles, volant ou inclinaison.</li></ul><h2>Le reste du jeu</h2><p>L'éditeur annonce quatre modes (One Way, Two Way avec circulation en face, Time Attack et Bomb, où ralentir déclenche un minuteur), trois routes (Sunny, Night et Rainy) et un garage où l'argent des dépassements serrés achète de nouvelles voitures et des améliorations de vitesse, de tenue de route, de freins et de nitro. Notre partie s'est jouée dans le premier mode, sur la route ensoleillée.</p><h2>Nos conseils</h2><ul><li>Restez sur les voies du milieu pour pouvoir esquiver des deux côtés.</li><li>Frôlez les voitures, mais gardez une largeur de voiture quand un bus longe un camion.</li><li>Restez au-dessus de 100 pour garder le bonus High Speed.</li></ul>"
+ },
+ "faq": {
+  "en": [
+   {
+    "q": "Is Highway Racer free?",
+    "a": "Yes. It runs free in the browser on Box Games, with nothing to install. A short ad plays before the game starts."
+   },
+   {
+    "q": "How do you get points in Highway Racer?",
+    "a": "Drive far, keep your speed up and pass other cars close: each close pass showed +100 in our run, and above about 100 a High Speed bonus keeps adding up."
+   },
+   {
+    "q": "Can I play Highway Racer on a phone?",
+    "a": "Yes. On-screen buttons for steering, brake and gas are part of the game, and the publisher says you can switch to a steering wheel or tilt in the settings."
+   },
+   {
+    "q": "What is the +5000 cash button?",
+    "a": "It gives in-game cash for the garage in exchange for watching an ad. It is optional; you can race without it."
+   }
+  ],
+  "ar": [
+   {
+    "q": "هل لعبة هايواي ريسر مجانية؟",
+    "a": "نعم، تعمل مجانًا في المتصفح على Box Games دون أي تثبيت، ويظهر إعلان قصير قبل بدء اللعبة."
+   },
+   {
+    "q": "كيف أجمع النقاط في هايواي ريسر؟",
+    "a": "اقطع مسافة أطول وحافظ على سرعتك ومرّ قريبًا من السيارات: كل مرور قريب أظهر +100 في جولتنا، وفوق 100 تقريبًا تستمر مكافأة السرعة العالية في الزيادة."
+   },
+   {
+    "q": "هل يمكن لعب هايواي ريسر على الهاتف؟",
+    "a": "نعم، فأزرار التوجيه والفرامل والبنزين موجودة على الشاشة، ويذكر الناشر أنه يمكن التبديل إلى المقود أو الإمالة من الإعدادات."
+   },
+   {
+    "q": "ما زر 5000 نقود؟",
+    "a": "يمنحك نقودًا داخل اللعبة لاستخدامها في المرآب مقابل مشاهدة إعلان، وهو اختياري ويمكنك السباق من دونه."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Highway Racer est-il gratuit ?",
+    "a": "Oui, il se joue gratuitement dans le navigateur sur Box Games, sans rien installer. Une courte publicité passe avant le départ."
+   },
+   {
+    "q": "Comment marquer des points dans Highway Racer ?",
+    "a": "Roulez loin, gardez de la vitesse et frôlez les voitures : chaque dépassement serré affichait +100 dans notre partie, et au-delà d'environ 100 un bonus High Speed s'ajoute."
+   },
+   {
+    "q": "Peut-on jouer à Highway Racer sur téléphone ?",
+    "a": "Oui. Les boutons de direction, de frein et d'accélérateur sont à l'écran, et l'éditeur indique qu'on peut passer au volant ou à l'inclinaison dans les réglages."
+   },
+   {
+    "q": "À quoi sert le bouton +5000 ?",
+    "a": "Il donne de l'argent pour le garage en échange d'une publicité. Il est facultatif, on peut courir sans."
+   }
+  ]
+ },
+ "controls": {
+  "en": "Arrow keys or WASD; on-screen pedals on phones",
+  "ar": "الأسهم أو WASD، ودواسات على الشاشة في الهاتف",
+  "fr": "Flèches ou WASD ; pédales à l'écran sur téléphone"
+ },
+ "slug": "highway-racer",
+ "at": "2026-12-23T07:10:13.477Z"
+}
