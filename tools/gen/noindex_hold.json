@@ -187,11 +187,6 @@
    "reason": "New racing page, held from search pending checked play evidence.",
    "evidence": "New page at game/m5-cs-winter-drift/index.html and language copies; no screenshot-backed play result was supplied to this publishing step."
   },
-  "cars-vs-keyboard": {
-   "date": "2026-12-17",
-   "reason": "New racing page, held from search pending checked play evidence.",
-   "evidence": "New page at game/cars-vs-keyboard/index.html and language copies; no screenshot-backed play result was supplied to this publishing step."
-  },
   "extreme-car-driving-stunts": {
    "date": "2026-12-17",
    "reason": "New racing page, held from search pending checked play evidence.",
@@ -335,6 +330,11 @@
    "slug": "sprunki-2c27-1",
    "date": "2026-12-23",
    "decision": "Deleted outright, not held (Mohamed, through Main, 23 Dec 2026): any music game is deleted completely - 404, not noindex, not redirected."
+  },
+  {
+   "slug": "cars-vs-keyboard",
+   "date": "2026-12-23",
+   "decision": "Opened after three real in-game screenshots replaced the publisher cover in en/ar/fr."
   }
  ],
  "sprunki-2c27-1": {
