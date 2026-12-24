@@ -1,0 +1,104 @@
+{
+ "cat": "puzzle",
+ "tags": [
+  "puzzle",
+  "sorting",
+  "colors",
+  "logic",
+  "casual"
+ ],
+ "name": {
+  "ar": "Bolts and Nuts Sorting",
+  "en": "Bolts and Nuts Sorting",
+  "fr": "Bolts and Nuts Sorting"
+ },
+ "title": {
+  "ar": "Bolts and Nuts Sorting - انقل مجموعات اللون بين القوالب",
+  "en": "Bolts and Nuts Sorting - Move Colour Groups Between Bolts",
+  "fr": "Bolts and Nuts Sorting - Deplacez les groupes de couleur entre les boulons"
+ },
+ "desc": {
+  "ar": "العب Bolts and Nuts Sorting مجانًا: اضغط على أنبوب فتخرج مجموعة اللون العليا، ثم اضغط على أنبوب آخر فتنزل عليه. لغز ترتيب صواميل داخل المتصفح.",
+  "en": "Play Bolts and Nuts Sorting online for free: tap a bolt, its top colour group lifts, tap another bolt and the nuts slide across. A calm colour sorting puzzle in the browser.",
+  "fr": "Jouez a Bolts and Nuts Sorting gratuitement : touchez un boulon, son groupe de couleur du dessus se souleve, touchez un autre boulon et les ecrous glissent dessus. Un puzzle de tri calme dans le navigateur."
+ },
+ "h1": {
+  "ar": "Bolts and Nuts Sorting: أربعة قوالب وصواميل ملوّنة وضغطة تنقلها",
+  "en": "Bolts and Nuts Sorting: four bolts, coloured nuts and one tap to move them",
+  "fr": "Bolts and Nuts Sorting : quatre boulons, des ecrous colores et un toucher pour les deplacer"
+ },
+ "body": {
+  "ar": "<p>تفتح Bolts and Nuts Sorting على طاولة نجارة، مرسومة لا مصوّرة: عروق الخشب غليظة على السطح، ودرج تحته، ونافذة بنورها الناعم على اليسار، وصندوق عدّة أحمر على اليمين. والصواميل مبعثرة على الطاولة، أزرق وأصفر وأحمر وأخضر، وزر أخضر كبير مكتوب عليه Play في وسطها. ضغطة واحدة فتجد نفسك على اللوحة.</p>\n<p>واللوحة تحتفظ بالورشة نفسها خلفها وتضيف شريطًا رفيعًا في الأعلى: Level: 1 في الوسط، وزر بيت دائري على اليسار، وأيقونة سماعة على اليمين. وأمامك أربعة قوالب بيضاء واقفة على الطاولة، كل واحد مسمار نقي على قاعدة عريضة. والاثنان اللذان على اليسار يحملان أبراجًا من الصواميل الملوّنة، والاثنان اللذان على اليمين فارغان.</p>\n<figure><img src=\"/assets/content/bolts-and-nuts-sorting/6fff117-1.webp\" alt=\"أول المستوى الأول: أربع قوالب على طاولة نجارة، اتنين شايلين صواميل ملوّنة واتنين فاضيين، وفوق Level: 1\" loading=\"lazy\"></figure>\n<p>وفي المستوى الأول الأبراج سهلة القراءة. أقصى أنبوب على اليسار يحمل أصفر وأحمر وأصفر وأحمر من الأعلى إلى الأسفل، أربع صواميل بألوان متبدّلة. والأنبوب الذي بجانبه يحمل أصفر وأصفر وأحمر وأحمر، أي أنه مرتّب أصلًا. والصواميل السائبة الزرقاء والصفراء والحمراء والخضراء مرمية خلفهما على الطاولة، لم تُركّب على شيء بعد.</p>\n<p>وفي آخر الشاشة ثلاثة أزرار دائرية: واحد عليه مسمار وعليه شارة حمراء صغيرة، وواحد عليه صامولة وبجانبه ٣ حمراء، وواحد سهم أزرق دائري. لم أضغط على أي منها في جلستي، فكل ما أستطيع قوله بصدق إنها موجودة وشكلها كذلك.</p>\n<p>والضغط هو التحكم كله، وهو يعمل على الأنابيب لا على الصواميل واحدة واحدة. تضغط على أنبوب، فتخرج منه مجموعة الصواميل العليا من اللون نفسه وتبقى معلّقة فوقه، وهذا ما يريك ما تحمله. وتضغط على أنبوب آخر، فتنزل المجموعة عليه. ولا شيء تسحبه ولا تصوّبه ولا تمسكه.</p>\n<figure><img src=\"/assets/content/bolts-and-nuts-sorting/6fff117-2.webp\" alt=\"بعد ما دوست على الأنبوب التاني: صامولتين أصفر طلعوا من القلاووظ وفضلوا معلّقين فوقه\" loading=\"lazy\"></figure>\n<p>وفعلت ذلك بالضبط. ضغطت على الأنبوب الثاني، فخرجت منه الصامولتان الصفراوان، ثم ضغطت على الأنبوب الثالث فنزلتا عليه. وبقيت الصواميل الحمراء على الأنبوب الثاني، أي أن الذي يتحرك هو مجموعة اللون العليا لا البرج كله. وبعدها في الجلسة نفسها صارت اللوحة فيها أصفر على الأنبوب الثالث وأحمر موزّعًا على الاثنين الأولين، وهذا هو اللعب يعمل كما يبدو في شكله.</p>\n<p>وشيء يستحق أن تعرفه قبل أن تبدأ: الضغط بعيدًا عن الأنبوب لا يفعل شيئًا على الإطلاق. في محاولة سابقة لي وقعت ضغطتان على الطاولة الفارغة بين الأنابيب، ولم تتغير الشاشة ولا بكسل واحد. والأنابيب نفسها أهداف عريضة، فالمسألة ليست دقة زائدة، لكن اللعبة لا تردّ على لمسة خاطئة.</p>\n<figure><img src=\"/assets/content/bolts-and-nuts-sorting/6fff117-3.webp\" alt=\"بعد النقلة: الأصفر نزل على الأنبوب التالت والأحمر فضل متقسّم على الأول والتاني\" loading=\"lazy\"></figure>\n<p>وشيء عملي: الصواميل المرمية على الطاولة ليست ديكورًا، لأنها تريك الألوان التي لم تتحرك بعد. وفي المستوى الأول كان عندي أصفر وأحمر على الأنبوبين الأيسرين، فأول ما فعلته أنني بحثت عن أنبوب فارغ أبدأ النقل عليه، والاثنان اللذان على اليمين كانا فارغين، وهذا ما جعل النقلة الأولى سهلة ومفهومة من أول مرة. وفي المستوى الأول كان الأنبوب الفارغ أهم شيء على الطاولة، لأنه بدونه لا مكان تبدأ النقل عليه.</p>\n<p>وفي تفصيلة تفرق في القراءة السريعة: الأنابيب الأربعة مصطفّة على خط واحد، والقوالب الفارغة بيضاء ناصعة وسط الخشب البني، فتعرف من نظرة واحدة أيها مشغول وأيها فارغ. وحين تختار أنبوبًا تخرج منه مجموعة اللون العليا وتبقى معلّقة في الهواء فوقه، فاللعبة تُريك ما تحمله قبل أن تنقله، لا تطلب منك أن تتذكره.</p>\n<p>والذي لم أستطع التأكد منه، ولن أدّعي به: ماذا تفعل الأزرار الثلاثة في الأسفل، لأنني لم أضغط عليها؛ وهل الـ٣ الحمراء عدد تلميحات كما يبدو شكلها؛ وهل تصلح مجموعة صواميل لأن تُوضع على أنبوب فيه لون آخر، لأنني لم أنقل إلا إلى أنبوب فارغ؛ وكم مستوى؛ وهل الفوز أن يحمل كل أنبوب لونًا واحدًا، وهذه قراءة من اللوحة لا شيء قالته اللعبة. أنا بقيت في المستوى الأول.</p>\n<p>والشكل دافئ وهادئ. خشب مرسوم، ونور نافذة ناعم، وصواميل بلاستيك لامعة فيها لمعة على جانب واحد، وثلاثة ألوان أساسية قوية وسط كل ذلك البني. والنتيجة أن اللوحة تُقرأ بسرعة: العين تلتقط الأبراج والألوان قبل أن تقرأ أي رقم، وهذا مناسب للغز كل قراره أي لون ينزل على أي مسمار.</p>",
+  "en": "<p>Bolts and Nuts Sorting opens on a wooden workbench, painted rather than photographed: thick grain across the top, a drawer underneath, a window with soft light on the left and a red toolbox on the right. Loose nuts lie scattered over the bench, blue and yellow and red and green, and a big green Play button sits in the middle of them. One press and you are on the board.</p>\n<p>The board keeps the same workshop behind it and adds a thin top bar: Level: 1 in the centre, a round home button on the left, a speaker icon on the right. In front, four white bolts stand upright on the bench, each one a clean threaded screw on a wide base. The two on the left carry stacks of coloured nuts. The two on the right are bare.</p>\n<figure><img src=\"/assets/content/bolts-and-nuts-sorting/6fff117-1.webp\" alt=\"The start of level one: four bolts on a wooden workbench, two loaded with coloured nuts and two bare, with Level: 1 above\" loading=\"lazy\"></figure>\n<p>On level one the stacks are easy to read. The leftmost bolt holds yellow, red, yellow, red from the top down, four nuts in alternating colours. The bolt beside it holds yellow, yellow, red, red, which is already sorted. Loose nuts in blue, yellow, red and green lie behind them on the bench, not yet on any bolt.</p>\n<p>Along the bottom of the screen sit three round buttons: one with a bolt on it and a small red badge, one with a nut on it and a red 3, and a blue circular arrow. I pressed none of them in my session, so all I can honestly tell you is that they are there and what they look like.</p>\n<p>Tapping is the whole control, and it works on bolts rather than on single nuts. Tap a bolt and the top group of nuts of the same colour lifts off the screw and hovers above it, which is how you see what you have picked up. Tap a second bolt and that group slides down onto it. There is nothing to drag, nothing to aim and nothing to hold.</p>\n<figure><img src=\"/assets/content/bolts-and-nuts-sorting/6fff117-2.webp\" alt=\"After tapping the second bolt: its two yellow nuts have lifted off the screw and hang above it\" loading=\"lazy\"></figure>\n<p>I did exactly that. I tapped the second bolt, its two yellow nuts came up off the screw, and then I tapped the third bolt and the yellow pair settled there. The red nuts stayed behind on the second bolt, so what moves is the colour group on top, not the whole stack. Later in the same session the board showed yellow on the third bolt and red split across the first two, which is the game working as it looks like it should.</p>\n<p>One thing worth knowing before you start: a tap that misses a bolt does nothing at all. In an earlier run of mine two taps landed on the empty bench between the bolts and the screen did not change by a single pixel. The bolts themselves are wide targets, so it is not fiddly, but the game will not respond to a stray touch.</p>\n<figure><img src=\"/assets/content/bolts-and-nuts-sorting/6fff117-3.webp\" alt=\"After the move: the yellow pair has settled on the third bolt and the reds stay split across the first two\" loading=\"lazy\"></figure>\n<p>What I could not confirm, and will not pretend to: what the three bottom buttons do, since I never pressed them; whether the red 3 is a count of hints, as it looks; whether a nut group can be placed on a bolt holding a different colour, because I only ever moved onto a bare bolt; how many levels there are; and whether the win is one colour per bolt, which is a reading of the board rather than something the game told me. I stayed on level one.</p>\n<p>The look is warm and unhurried. Painted wood, soft window light, glossy plastic nuts with a highlight along one edge, and a palette of strong primaries against all that brown. Nothing flashes, nothing times you and no counter runs down in the corner, so the pace is entirely yours.</p>\n<p>It is a tap game on a wide screen, with the bolts in the middle and the controls at the bottom, and it worked the same in a browser window on a computer as it would on a phone held sideways. I played with the audio off, so I cannot tell you how it sounds. Everything above comes from one short session, played until a colour group had been moved from one bolt to another.</p>",
+  "fr": "<p>Bolts and Nuts Sorting s'ouvre sur un etabli en bois, peint plutot que photographie : un grain epais sur le plateau, un tiroir en dessous, une fenetre a la lumiere douce a gauche et une caisse a outils rouge a droite. Des ecrous traînent sur l'etabli, bleus, jaunes, rouges et verts, et un grand bouton vert Play se tient au milieu d'eux. Une pression et vous etes sur le plateau.</p>\n<p>Le plateau garde le meme atelier en fond et ajoute une fine barre en haut : Level: 1 au centre, un bouton rond avec une maison a gauche, une icone de haut-parleur a droite. Devant, quatre boulons blancs se dressent sur l'etabli, chacun un filetage propre sur une large base. Les deux de gauche portent des piles d'ecrous colores. Les deux de droite sont nus.</p>\n<figure><img src=\"/assets/content/bolts-and-nuts-sorting/6fff117-1.webp\" alt=\"Le debut du niveau un : quatre boulons sur un etabli, deux charges d'ecrous colores et deux nus, avec Level: 1 au-dessus\" loading=\"lazy\"></figure>\n<p>Au niveau un, les piles se lisent facilement. Le boulon le plus a gauche porte jaune, rouge, jaune, rouge de haut en bas, quatre ecrous en couleurs alternees. Celui d'a cote porte jaune, jaune, rouge, rouge, deja trie. Des ecrous libres, bleus, jaunes, rouges et verts, traînent derriere eux sur l'etabli, sur aucun boulon.</p>\n<p>En bas de l'ecran, trois boutons ronds : un avec un boulon et un petit badge rouge, un avec un ecrou et un 3 rouge, et une fleche circulaire bleue. Je n'en ai presse aucun pendant ma session, donc je peux seulement vous dire qu'ils sont la et de quoi ils ont l'air.</p>\n<p>Le toucher est tout le controle, et il agit sur les boulons plutot que sur les ecrous un par un. Touchez un boulon et le groupe d'ecrous de meme couleur du dessus se detache du filetage et flotte au-dessus, ce qui montre ce que vous avez pris. Touchez un second boulon et ce groupe glisse dessus. Il n'y a rien a glisser, rien a viser et rien a tenir.</p>\n<figure><img src=\"/assets/content/bolts-and-nuts-sorting/6fff117-2.webp\" alt=\"Apres avoir touche le deuxieme boulon : ses deux ecrous jaunes se sont detaches du filetage et flottent au-dessus\" loading=\"lazy\"></figure>\n<p>J'ai fait exactement cela. J'ai touche le deuxieme boulon, ses deux ecrous jaunes sont montes hors du filetage, puis j'ai touche le troisieme boulon et la paire jaune s'y est posee. Les ecrous rouges sont restes sur le deuxieme boulon : ce qui bouge est le groupe de couleur du dessus, pas la pile entiere. Plus tard dans la meme session, le plateau montrait du jaune sur le troisieme boulon et du rouge reparti sur les deux premiers, ce qui est le jeu qui fonctionne comme il en a l'air.</p>\n<p>Une chose a savoir avant de commencer : un toucher qui manque un boulon ne fait rien du tout. Lors d'un essai precedent, deux touchers ont atterri sur l'etabli vide entre les boulons et l'ecran n'a pas change d'un pixel. Les boulons eux-memes sont de larges cibles, donc ce n'est pas delicat, mais le jeu ne repond pas a un toucher perdu.</p>\n<figure><img src=\"/assets/content/bolts-and-nuts-sorting/6fff117-3.webp\" alt=\"Apres le deplacement : la paire jaune s'est posee sur le troisieme boulon et les rouges restent repartis sur les deux premiers\" loading=\"lazy\"></figure>\n<p>Ce que je n'ai pas pu confirmer, et que je ne pretendrai pas : ce que font les trois boutons du bas, puisque je n'en ai presse aucun ; si le 3 rouge compte des indices, comme il en a l'air ; si un groupe d'ecrous peut se poser sur un boulon d'une autre couleur, car je n'ai jamais deplace que vers un boulon nu ; combien il y a de niveaux ; et si la victoire consiste en une couleur par boulon, ce qui est une lecture du plateau et non une chose annoncee par le jeu. Je suis reste au niveau un.</p>\n<p>Le style est chaleureux et sans hate. Bois peint, lumiere douce de fenetre, ecrous en plastique brillant avec un reflet sur un bord, et une palette de primaires fortes sur tout ce brun. Rien ne clignote, aucun chronometre ne tourne et aucun compteur ne defile dans un coin, donc le rythme est entierement le votre.</p>\n<p>C'est un jeu de toucher sur un ecran large, avec les boulons au milieu et les commandes en bas, et il s'est comporte dans une fenetre de navigateur sur ordinateur comme il le ferait sur un telephone tenu a l'horizontale. J'ai joue sans audio, donc je ne peux pas vous dire comment il sonne. Tout ce qui precede vient d'une courte session, jouee jusqu'a ce qu'un groupe de couleur passe d'un boulon a un autre.</p>"
+ },
+ "faq": {
+  "ar": [
+   {
+    "q": "ما نوع Bolts and Nuts Sorting؟",
+    "a": "لغز ترتيب. أربعة قوالب تحمل أبراجًا من الصواميل الملوّنة، والمطلوب ترتيبها بضغطات تنقل مجموعة اللون العليا من أنبوب إلى آخر."
+   },
+   {
+    "q": "ما التحكم؟",
+    "a": "اضغط على أنبوب فتخرج مجموعة اللون العليا وتبقى معلّقة، ثم اضغط على أنبوب آخر فتنزل عليه."
+   },
+   {
+    "q": "ماذا يحدث إن ضغطت بعيدًا عن الأنبوب؟",
+    "a": "لا شيء. الضغط على الطاولة الفارغة لا يغيّر الشاشة، والأنابيب نفسها أهداف عريضة."
+   },
+   {
+    "q": "هل تعمل على الهاتف؟",
+    "a": "نعم. كل نقلة ضغطة واحدة على أنبوب، والأنابيب كبيرة بما يكفي للإصبع."
+   }
+  ],
+  "en": [
+   {
+    "q": "What kind of game is Bolts and Nuts Sorting?",
+    "a": "A colour sorting puzzle. Coloured nuts sit in stacks on bolts and you move a colour group from one bolt to another until the stacks are sorted."
+   },
+   {
+    "q": "What are the controls?",
+    "a": "Two taps per move: one on the bolt you take from, one on the bolt you put on. Nothing is dragged."
+   },
+   {
+    "q": "Does tapping the empty bench do anything?",
+    "a": "No. In my session two taps landed on the bench between the bolts and the screen did not change at all. The bolts themselves are wide targets."
+   },
+   {
+    "q": "How many levels are there?",
+    "a": "I only played level one, which the top bar showed as Level: 1. I cannot say how many follow."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Quel genre de jeu est Bolts and Nuts Sorting ?",
+    "a": "Un puzzle de tri de couleurs. Des ecrous colores sont empiles sur des boulons et vous deplacez un groupe de couleur d'un boulon a un autre jusqu'a ce que les piles soient triees."
+   },
+   {
+    "q": "Quelles sont les commandes ?",
+    "a": "Deux touchers par coup : un sur le boulon d'ou vous prenez, un sur celui ou vous posez. Rien ne se glisse."
+   },
+   {
+    "q": "Toucher l'etabli vide fait-il quelque chose ?",
+    "a": "Non. Dans ma session deux touchers ont atterri sur l'etabli entre les boulons et l'ecran n'a pas change du tout. Les boulons eux-memes sont de larges cibles."
+   },
+   {
+    "q": "Combien y a-t-il de niveaux ?",
+    "a": "J'ai seulement joue le niveau un, que la barre du haut affichait Level: 1. Je ne peux pas dire combien suivent."
+   }
+  ]
+ },
+ "controls": {
+  "ar": "اضغط على أنبوب فتخرج منه مجموعة الصواميل العليا من اللون نفسه، ثم اضغط على أنبوب آخر فتنزل عليه. ولا شيء يُسحب ولا شيء يُصوَّب.",
+  "en": "Tap a bolt to lift its top group of same-coloured nuts, then tap another bolt to drop that group onto it. Taps that miss a bolt do nothing.",
+  "fr": "Touchez un boulon pour soulever son groupe d'ecrous de meme couleur, puis un autre boulon pour poser ce groupe dessus. Un toucher qui manque un boulon ne fait rien."
+ },
+ "embed": "https://playgama.com/export/game/bolts-and-nuts-sorting?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "w": 1280,
+ "h": 720,
+ "icon": "/assets/icons/added/bolts-and-nuts-sorting-6fff117.webp",
+ "cover": "/assets/content/bolts-and-nuts-sorting/cover-6fff117.webp",
+ "slug": "bolts-and-nuts-sorting",
+ "at": "2026-12-24T19:14:07.705Z",
+ "added": true
+}
