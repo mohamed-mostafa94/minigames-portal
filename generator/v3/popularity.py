@@ -113,7 +113,7 @@ def playgama_pages(mine):
                     print('   ', k, '::', t[max(0, m.start() - 80):m.end() + 120].replace('\n', ' '))
         rv = re.search(r'"ratingValue"\s*:\s*"?([0-9.]+)', t)
         rc = re.search(r'"(?:ratingCount|reviewCount)"\s*:\s*"?([0-9]+)', t)
-        pl = re.search(r'"(?:plays|playsCount|plays_count|gamesPlayed)"\s*:\s*"?([0-9]+)', t)
+        pl = re.search(r'counters:\{gameplays:([0-9]+)', t) or re.search(r'"?gameplays"?\s*:\s*"?([0-9]+)', t)   # Playgama's own play count
         if pl:
             scores[slug] = float(pl.group(1))
         elif rv:
@@ -147,7 +147,7 @@ def playgama(mine):
         page += 1
     if not rows:
         scores = playgama_pages(mine)
-        return {'metric': 'Playgama game page rating / plays', 'scores': scores, 'ranked': sorted(scores, key=lambda s: -scores[s])}
+        return {'metric': 'Playgama gameplays (else rating)', 'scores': scores, 'ranked': sorted(scores, key=lambda s: -scores[s])}
     field = next((f for f in PG_FIELDS if rows and any(isinstance(r.get(f), (int, float)) for r in rows)), None)
     scores = {}
     for i, r in enumerate(rows):

@@ -1591,13 +1591,22 @@ def main():
     def score(g):
         v = [pop[k][g['slug']] / size[k] for k in size if g['slug'] in pop.get(k, {})]
         return min(v) if v else 2
-    order = sorted(order, key=lambda g: (score(g), untag(g['lang']['en']['H1']).lower()))
+    # 24 Dec 2026 (Mohamed): our own games first, then the best 100 of Playgama (its own play counts),
+    # then the best 100 of GameMonetize («most played»), then the best 100 of GamePix (quality score), then the
+    # rest as before. data/v3/popularity.json is refreshed every week by .github/workflows/popularity.yml.
+    OWN = ['stronghold-saladin-online', 'arrowmiz', 'alnaji', 'box-games-jawahir', 'box-games-sudoku', 'snake-2026']
+    tier = {s_: i for i, s_ in enumerate(OWN)}
+    tf = SRC / 'data/v3/popularity.json'
+    plats = json.load(open(tf, encoding='utf-8')).get('platforms', {}) if tf.exists() else {}
+    for k in ('playgama', 'gamemonetize', 'gamepix'):
+        for s_ in [x for x in (plats.get(k) or {}).get('ranked', []) if x in games and x not in NOINDEX][:100]:
+            tier.setdefault(s_, len(tier))
+    order = sorted(order, key=lambda g: (tier.get(g['slug'], 10 ** 6), score(g), untag(g['lang']['en']['H1']).lower()))
     PC.update(pc_games())
     listed = [g for g in order if g['slug'] not in NOINDEX]
     by_cat = {c: [g for g in listed if c in g.get('cats', [g['cat']])] for c in CATS}
     curated = json.load(open(HERE / 'featured.json'))['slugs'] if (HERE / 'featured.json').exists() else []
     # top picks: the site's own games first, then a steady mix from every category
-    OWN = ['stronghold-saladin-online', 'arrowmiz', 'alnaji', 'box-games-jawahir', 'box-games-sudoku', 'snake-2026']
     own = [games[x] for x in OWN if x in games and x not in NOINDEX]
     spread = listed   # then the most played games, best first
     featured = [games[s] for s in curated if s in games] or list({g['slug']: g for g in own + spread}.values())[:18]
