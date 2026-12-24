@@ -1,0 +1,104 @@
+{
+ "cat": "puzzle",
+ "tags": [
+  "puzzle",
+  "merge",
+  "flowers",
+  "casual",
+  "greenhouse"
+ ],
+ "name": {
+  "ar": "Bloom Merge",
+  "en": "Bloom Merge",
+  "fr": "Bloom Merge"
+ },
+ "title": {
+  "ar": "Bloom Merge - أنزل الأزهار في البرطمان وادمج المتشابه",
+  "en": "Bloom Merge - Drop Flowers Into a Jar and Merge Them",
+  "fr": "Bloom Merge - Lachez des fleurs dans un bocal et fusionnez-les"
+ },
+ "desc": {
+  "ar": "العب Bloom Merge مجانًا: اضغط لتنزل زهرة في برطمان الصوبة، والمتشابه يلتصق فيصير زهرة أكبر. لغز دمج هادئ داخل المتصفح.",
+  "en": "Play Bloom Merge online for free: tap to drop a flower into the greenhouse jar and let matching ones merge into bigger blooms. A calm merge puzzle in the browser.",
+  "fr": "Jouez a Bloom Merge gratuitement : touchez pour lacher une fleur dans le bocal de la serre et laissez les identiques fusionner en plus grosses fleurs. Un puzzle de fusion calme dans le navigateur."
+ },
+ "h1": {
+  "ar": "Bloom Merge: برطمان في صوبة، ضغطة، وأزهار تكبر",
+  "en": "Bloom Merge: a greenhouse jar, a tap, and flowers that grow",
+  "fr": "Bloom Merge : un bocal dans une serre, un toucher, et des fleurs qui poussent"
+ },
+ "body": {
+  "ar": "<p>تفتح اللعبة داخل صوبة زجاجية. سقف زجاجي مقوّس في الأعلى، ورفوف خشبية على الجانبين مليئة بأزهار من كل لون في اللعبة، وفي وسط الغرفة طاولة خشبية عليها برطمان زجاجي طويل. ولا قائمة ولا زر بداية ولا شخصية تتعرّف عليها. البرطمان هو اللوح.</p>\n<p>وحوله ثلاث لوحات. في أعلى اليسار واحدة عنوانها Grow Flowers وفيها صف من أنواع الأزهار كأيقونات دائرية، وبعضها بجانبه رقم. وفي الوسط في الأعلى أيقونة برطمان عليها رقم وداخلها زهرة. وفي أعلى اليمين لوحة Score فيها ثلاثة سطور: Current Score وBest Score وسطر ثالث لم أستطع قراءته بوضوح، وفي ركنها ترس صغير.</p>\n<figure><img src=\"/assets/content/bloom-merge/5fb6cc4-1.webp\" alt=\"بداية Bloom Merge: برطمان زجاج على طربيزة في صوبة زجاج، ورفوف أزهار على الجنبين، والشريط الأخضر بيقول Tap the next flower\" loading=\"lazy\"></figure>\n<p>وفي الأسفل شريط أخضر فيه التعليمات الوحيدة على الشاشة: Tap the next flower to create bigger ones. هذه الجملة هي الشرح كله، وهي دقيقة فعلًا.</p>\n<p>ضغطة واحدة هي التحكم كله. تنزل زهرة في البرطمان، وترتد قليلًا على الزجاج، وتستقر على الكومة التي تحتها. وتضغط مرة أخرى، فتنزل التالية. لا شيء يُسحب ولا شيء يُصوَّب ولا وقت يجري، واللعبة لا تستعجلك: الزهرة التي فوق البرطمان تنتظر ضغطتك مهما طال انتظارك.</p>\n<p>واللوحات الثلاث حول البرطمان شكلها أهم من وظيفتها في اللعب: أنت لا تقرأ فيها شيئًا قبل أن تضغط، ولا تحتاج أن تعرف رقمًا معيّنًا لتلعب. أي أن الصوبة كلها إطار، واللعب الفعلي كله في البرطمان الذي في الوسط.</p>\n<p>والإحساس بالدمج بسيط: ترى زهرتين اقتربتا من بعضهما، فتضغط، فتصيران بعد لحظة واحدة أكبر وتقل مساحة الكومة. ولا صوت انفجار ولا شاشة احتفال في جلستي، لكن الشكل يتغير أمامك وهذا كافٍ لتفهم أنك فعلت شيئًا صحيحًا.</p>\n<p>والدمج هو غرض اللعبة. زهرتان من النوع نفسه حين تتلامسان تتحولان إلى زهرة أكبر بالدرجة التالية، فالكومة تصغر كلما كبرت الأزهار. في جلستي أنزلت زهرة صغيرة بيضاء، ثم زهرة وردية، ثم عدة أزهار، وفي لحظة التصقت اثنتان فصارتا زهرة واحدة أكبر استقرت على الزجاج. ولم أصنع سلسلة دمج، فدمجة واحدة هي كل ما أستطيع حكايته بصدق.</p>\n<figure><img src=\"/assets/content/bloom-merge/5fb6cc4-2.webp\" alt=\"بعد كام دوسة: زهرة بيضا وزهرة وردية قعدوا على قاع البرطمان\" loading=\"lazy\"></figure>\n<p>ولوحة النتيجة لم تتحرك عندي. بقي Current Score وBest Score على صفر طول الجلسة، حتى بعد الدمج، وقائمة الأزهار في أعلى اليسار لم تزد هي أيضًا. فلا أستطيع أن أقول كيف تحسب اللعبة الدمج، ولا ماذا تتابع أيقونة البرطمان في الأعلى. والذي أستطيع قوله إن شيئًا على الشاشة لم يشرح ذلك، وشيئًا لم يعاتبني عليه.</p>\n<p>والصوبة هي السبب في أن اللعبة تبدو أحسن مما يلزم، وهذا ليس تفصيلة صغيرة: الخلفية الهادئة هي التي تجعل الضغطة المتكررة غير مملة. الرفوف مزدحمة بالأصص والرسم دافئ، والضوء ينزل من السقف الزجاجي، فأنت تنظر إلى مشهد لا إلى لوحة أرقام. وهذا فرق حقيقي بين لعبة تبقى مفتوحة على الشاشة ولعبة تُغلق بعد دقيقة.</p>\n<p>وفي تفصيلة صغيرة تخدم اللعب: البرطمان في وسط الشاشة ولا شيء يغطيه. اللوحات الثلاث في الأعلى والشريط الأخضر في الأسفل، وما بينهما مساحة كاملة للزهرة المعلّقة وللكومة. فأنت ترى أين ستهبط الزهرة قبل أن تضغط، وترى الكومة كلها دون أن تحرّك الشاشة أو تزوّم بإصبعين.</p>\n<p>والإيقاع الذي تفرضه اللعبة على نفسها هادئ بحكم التصميم: لا مؤقّت، ولا عدّاد حركات ينفد، ولا طريقة تخسر بها لأنك تأخرت. أسوأ ما يحدث أن تستقر زهرة في موضع لا تحبه، فتضغط مرة أخرى وتستمر. وهذا ما يجعلها لعبة تُترك مفتوحة على الشاشة لا لعبة تُلعب في دقيقة ثم تُغلق.</p>\n<p>والذي لم أستطع حسمه في جلسة واحدة: ماذا تعدّ لوحة النتيجة، وهل تتحرك بعد عدد معين من الدمجات، وماذا تعني الأرقام بجانب أيقونات الأزهار في لوحة Grow Flowers، وهل يمتلئ البرطمان يومًا فتنتهي الجلسة، وكم حجمًا للزهرة يوجد بعد الأحمر والأبيض. أنزلت بضع زهرات وصنعت دمجة واحدة، فلا شيء من ذلك أجاب نفسه.</p>",
+  "en": "<p>The game opens inside a greenhouse. Glass panes arch overhead, wooden shelves run down both sides loaded with potted flowers in every colour the game has, and in the middle of the room a wooden table holds one tall glass jar. There is no menu, no start button and no character to meet. The jar is the board.</p>\n<p>Three panels sit around it. Top left is headed Grow Flowers and shows a row of flower types as small round icons, some of them with a number beside them. Top centre is a jar icon with a number on it and a flower pictured inside. Top right is a Score panel with three lines: Current Score, Best Score and a third one I could not read clearly, with a small gear in its corner.</p>\n<figure><img src=\"/assets/content/bloom-merge/5fb6cc4-1.webp\" alt=\"The start of Bloom Merge: a glass jar on a wooden table inside a greenhouse, flower shelves on both sides, and the green strip reading Tap the next flower\" loading=\"lazy\"></figure>\n<p>Along the bottom runs a green strip with the only instruction on the screen: Tap the next flower to create bigger ones. That sentence is the whole tutorial, and it is accurate.</p>\n<p>One tap is the whole control. A flower falls into the jar, bounces a little on the glass, and settles on the pile at the bottom. Tap again and the next one comes down. Nothing is dragged, nothing is aimed, nothing is timed, and the game never rushes you: the flower above the jar waits for your tap as long as you like.</p>\n<p>Merging is what the game is for. Two flowers of the same kind that touch combine into one larger bloom of the next step up, so the pile shrinks as the flowers grow. In my session I dropped a small daisy, then a pink bloom, then a couple more, and at one point two of them joined into a single bigger flower sitting on the glass. I did not manage a chain of merges, so one join is all I can describe honestly.</p>\n<figure><img src=\"/assets/content/bloom-merge/5fb6cc4-2.webp\" alt=\"After a few taps: a small white daisy and a pink flower have settled on the glass floor of the jar\" loading=\"lazy\"></figure>\n<p>The score panel did not move for me. Current Score and Best Score both stayed at zero through the whole session, including after the merge, and the flower list in the top left did not tick up either. So I cannot tell you how the game counts a merge, or what the jar icon at the top is tracking. What I can say is that nothing on the screen explained it, and nothing scolded me for it.</p>\n<p>The greenhouse is the reason the game looks better than it needs to. The shelves are crowded with pots and the painting is warm, with light coming down through the glass roof and a metal watering can sitting on the floor at the edge of the table. The jar is drawn as clean glass with a highlight down one side, and the flowers are the brightest thing in the picture, which is exactly what makes them easy to follow as they fall.</p>\n<figure><img src=\"/assets/content/bloom-merge/5fb6cc4-3.webp\" alt=\"After a merge: a larger flower sits on the glass and the counters in the top left are still at zero\" loading=\"lazy\"></figure>\n<p>Phone or computer: it is a tap game in a landscape frame, so a mouse works and a thumb works. The jar sits in the middle of the screen with the panels at the corners, so nothing is under your finger while you play, and there is nothing to hold or drag.</p>\n<p>What this page does not claim: what happens when the jar fills, because I never got close; what the numbers in the Score panel and the flower list count; what the jar icon at the top tracks; whether the flower types unlock in an order; or whether there are levels. I also cannot describe the sound, because I play with the audio off. Everything above comes from one short session in the browser, played until a handful of flowers were in the jar.</p>",
+  "fr": "<p>Le jeu s'ouvre dans une serre. Des vitres s'arrondissent au-dessus, des etageres en bois descendent de chaque cote, chargees de fleurs en pot dans toutes les couleurs du jeu, et au milieu de la piece une table en bois porte un grand bocal en verre. Pas de menu, pas de bouton de depart, pas de personnage a rencontrer. Le bocal est le plateau.</p>\n<p>Trois panneaux l'entourent. En haut a gauche, un panneau intitule Grow Flowers montre une rangee de types de fleurs en petites icones rondes, certaines avec un nombre a cote. En haut au centre, une icone de bocal avec un nombre et une fleur dessinee dedans. En haut a droite, un panneau Score avec trois lignes : Current Score, Best Score et une troisieme que je n'ai pas pu lire clairement, avec un petit engrenage dans son coin.</p>\n<figure><img src=\"/assets/content/bloom-merge/5fb6cc4-1.webp\" alt=\"Le debut de Bloom Merge : un bocal en verre sur une table en bois dans une serre, des etageres de fleurs de chaque cote, et la bande verte Tap the next flower\" loading=\"lazy\"></figure>\n<p>En bas, une bande verte porte la seule instruction de l'ecran : Tap the next flower to create bigger ones. Cette phrase est tout le tutoriel, et elle est exacte.</p>\n<p>Un seul toucher suffit. Une fleur tombe dans le bocal, rebondit un peu sur le verre et se pose sur la pile du fond. Touchez encore et la suivante descend. Rien ne se glisse, rien ne se vise, rien n'est chronometre, et le jeu ne vous presse jamais : la fleur au-dessus du bocal attend votre toucher aussi longtemps que vous voulez.</p>\n<p>La fusion est le but du jeu. Deux fleurs de la meme sorte qui se touchent se combinent en une fleur plus grosse d'un cran, donc la pile diminue a mesure que les fleurs grandissent. Dans ma session j'ai lache une petite marguerite, puis une fleur rose, puis quelques autres, et a un moment deux d'entre elles se sont rejointes en une seule fleur plus grosse posee sur le verre. Je n'ai pas reussi d'enchainement, donc une seule fusion est tout ce que je peux decrire honnetement.</p>\n<figure><img src=\"/assets/content/bloom-merge/5fb6cc4-2.webp\" alt=\"Apres quelques touchers : une petite marguerite blanche et une fleur rose se sont posees sur le fond du bocal\" loading=\"lazy\"></figure>\n<p>Le panneau de score n'a pas bouge chez moi. Current Score et Best Score sont restes a zero pendant toute la session, y compris apres la fusion, et la liste de fleurs en haut a gauche n'a pas progresse non plus. Je ne peux donc pas dire comment le jeu compte une fusion, ni ce que suit l'icone de bocal en haut. Ce que je peux dire, c'est que rien a l'ecran ne l'expliquait, et rien ne m'a reproche quoi que ce soit.</p>\n<p>La serre est la raison pour laquelle le jeu est plus beau qu'il n'en a besoin. Les etageres sont chargees de pots et la peinture est chaude, avec la lumiere qui descend par le toit de verre et un arrosoir en metal pose au sol au bord de la table. Le bocal est dessine en verre propre avec un reflet sur un cote, et les fleurs sont l'element le plus lumineux de l'image, ce qui les rend faciles a suivre pendant la chute.</p>\n<figure><img src=\"/assets/content/bloom-merge/5fb6cc4-3.webp\" alt=\"Apres une fusion : une fleur plus grosse repose sur le verre et les compteurs en haut a gauche sont toujours a zero\" loading=\"lazy\"></figure>\n<p>Telephone ou ordinateur : c'est un jeu de toucher dans un cadre paysage, donc la souris fonctionne et le pouce fonctionne. Le bocal est au milieu de l'ecran avec les panneaux dans les coins, donc rien ne se trouve sous votre doigt pendant que vous jouez, et il n'y a rien a tenir ni a glisser.</p>\n<p>Ce que cette page n'affirme pas : ce qui se passe quand le bocal se remplit, car je n'en suis jamais approche ; ce que comptent les nombres du panneau Score et de la liste de fleurs ; ce que suit l'icone de bocal en haut ; si les types de fleurs se debloquent dans un ordre ; ni s'il existe des niveaux. Je ne peux pas non plus decrire le son, parce que je joue sans audio. Tout ce qui precede vient d'une courte session dans le navigateur, jouee jusqu'a quelques fleurs dans le bocal.</p>"
+ },
+ "faq": {
+  "ar": [
+   {
+    "q": "ما نوع Bloom Merge؟",
+    "a": "لغز دمج. الأزهار تنزل في برطمان زجاجي، وزهرتان من النوع نفسه حين تتلامسان تتحولان إلى الحجم التالي."
+   },
+   {
+    "q": "ما التحكم؟",
+    "a": "ضغطة واحدة. تضغط فينزل الزهرة التالية في البرطمان وتستقر على الكومة. ولا شيء يُسحب ولا شيء يُصوَّب."
+   },
+   {
+    "q": "هل هناك وقت أو مؤقّت؟",
+    "a": "لا. الزهرة التي فوق البرطمان تنتظر ضغطتك مهما طال انتظارك، ولا مؤقّت على الشاشة."
+   },
+   {
+    "q": "هل تشرح اللعبة لوحة النتيجة؟",
+    "a": "لا. بقيت Current Score وBest Score على صفر في جلستي حتى بعد الدمج، ولا شيء على الشاشة يشرح كيف تُحسب."
+   }
+  ],
+  "en": [
+   {
+    "q": "What kind of game is Bloom Merge?",
+    "a": "A merge puzzle. Flowers drop into a glass jar in a greenhouse and two of the same kind that touch combine into the next size up."
+   },
+   {
+    "q": "What are the controls?",
+    "a": "One tap. The flower waits above the jar until you tap, then falls and settles on the pile. Nothing is dragged, aimed or timed."
+   },
+   {
+    "q": "Does the game explain its score?",
+    "a": "No. Current Score and Best Score both stayed at zero in my session, even after a merge, and the flower list in the top left did not move either. Nothing on screen says how it counts."
+   },
+   {
+    "q": "Does it work on a phone?",
+    "a": "Yes. It is a tap game in a landscape frame, and the jar sits in the middle with the panels in the corners, so your finger covers nothing while you play."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Quel genre de jeu est Bloom Merge ?",
+    "a": "Un puzzle de fusion. Les fleurs tombent dans un bocal en verre dans une serre et deux de la meme sorte qui se touchent se combinent en taille superieure."
+   },
+   {
+    "q": "Quelles sont les commandes ?",
+    "a": "Un seul toucher. La fleur attend au-dessus du bocal jusqu'a votre toucher, puis tombe et se pose sur la pile. Rien a glisser, a viser ni a chronometrer."
+   },
+   {
+    "q": "Le jeu explique-t-il son score ?",
+    "a": "Non. Current Score et Best Score sont restes a zero pendant ma session, meme apres une fusion, et la liste de fleurs en haut a gauche n'a pas bouge non plus. Rien a l'ecran ne dit comment il compte."
+   },
+   {
+    "q": "Fonctionne-t-il sur telephone ?",
+    "a": "Oui. C'est un jeu de toucher dans un cadre paysage, et le bocal est au milieu avec les panneaux dans les coins, donc votre doigt ne couvre rien pendant la partie."
+   }
+  ]
+ },
+ "controls": {
+  "ar": "اضغط أو المس، والزهرة التالية تنزل في البرطمان. وزهرتان من النوع نفسه حين تتلامسان تتحولان إلى واحدة أكبر. ولا شيء تسحبه ولا وقت يجري.",
+  "en": "Tap or click and the next flower falls into the jar. Two flowers of the same kind that touch merge into a bigger one. Nothing to drag, and nothing is timed.",
+  "fr": "Touchez ou cliquez et la fleur suivante tombe dans le bocal. Deux fleurs de la meme sorte qui se touchent fusionnent en une plus grosse. Rien a glisser, rien de chronometre."
+ },
+ "embed": "https://playgama.com/export/game/bloom-merge?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "w": 1280,
+ "h": 720,
+ "icon": "/assets/icons/added/bloom-merge-5fb6cc4.webp",
+ "cover": "/assets/content/bloom-merge/cover-5fb6cc4.webp",
+ "slug": "bloom-merge",
+ "at": "2026-12-24T14:29:34.361Z",
+ "added": true
+}
