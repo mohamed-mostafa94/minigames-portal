@@ -99,6 +99,31 @@ def gamemonetize(mine):
 PG_FIELDS = ('popularity', 'plays', 'playsCount', 'plays_count', 'rating', 'score', 'likes', 'votes', 'gamesPlayed', 'sessions')
 
 
+def playgama_pages(mine):
+    """the game's own Playgama page: its rating (aggregateRating in the page data) and number of votes / plays"""
+    scores, shown = {}, 0
+    for pg_slug, slug in sorted(mine.items()):
+        t = get(f'https://playgama.com/game/{pg_slug}', tries=2)
+        if not t:
+            continue
+        if shown < 2:   # what the page carries, once, in the log
+            shown += 1
+            for k in ('aggregateRating', 'ratingValue', 'ratingCount', 'rating', 'plays', 'votes', 'likes', 'popularity'):
+                for m in list(re.finditer(k, t))[:2]:
+                    print('   ', k, '::', t[max(0, m.start() - 80):m.end() + 120].replace('\n', ' '))
+        rv = re.search(r'"ratingValue"\s*:\s*"?([0-9.]+)', t)
+        rc = re.search(r'"(?:ratingCount|reviewCount)"\s*:\s*"?([0-9]+)', t)
+        pl = re.search(r'"(?:plays|playsCount|plays_count|gamesPlayed)"\s*:\s*"?([0-9]+)', t)
+        if pl:
+            scores[slug] = float(pl.group(1))
+        elif rv:
+            # a rating with many votes beats the same rating with few
+            scores[slug] = float(rv.group(1)) * (1 - 1 / (2 + int(rc.group(1)) if rc else 2) ** .5)
+        time.sleep(.4)
+    print(f'  playgama pages: {len(scores)} of our {len(mine)} games have a rating or plays')
+    return scores
+
+
 def playgama(mine):
     rows, page = [], 1
     while page <= 100:
@@ -120,6 +145,9 @@ def playgama(mine):
         if len(hits) < 100:
             break
         page += 1
+    if not rows:
+        scores = playgama_pages(mine)
+        return {'metric': 'Playgama game page rating / plays', 'scores': scores, 'ranked': sorted(scores, key=lambda s: -scores[s])}
     field = next((f for f in PG_FIELDS if rows and any(isinstance(r.get(f), (int, float)) for r in rows)), None)
     scores = {}
     for i, r in enumerate(rows):
