@@ -1,0 +1,104 @@
+{
+ "cat": "puzzle",
+ "tags": [
+  "puzzle",
+  "shooter",
+  "aim",
+  "casual",
+  "jungle"
+ ],
+ "name": {
+  "ar": "Goo Volley",
+  "en": "Goo Volley",
+  "fr": "Goo Volley"
+ },
+ "title": {
+  "ar": "Goo Volley - صوّب واضرب وفرقع كور الجو في الغابة",
+  "en": "Goo Volley - Aim, Fire and Pop the Goo in the Jungle",
+  "fr": "Goo Volley - Visez, tirez et faites eclater le goo dans la jungle"
+ },
+ "desc": {
+  "ar": "العب Goo Volley مجانًا: اضغط على الموضع الذي تريد أن تذهب إليه الرمية، وفرقع صفوف كور الجو الملوّنة، واختر بوستًا بعد كل موجة. لغز ملوّن داخل المتصفح.",
+  "en": "Play Goo Volley online for free: tap where you want the volley to go, pop rows of numbered goo blobs and pick a boost after every wave. A bright jungle puzzle in the browser.",
+  "fr": "Jouez a Goo Volley gratuitement : touchez l'endroit ou envoyer la salve, faites eclater les rangees de gouttes numerotees et choisissez un bonus apres chaque vague. Un puzzle colore dans la jungle, dans le navigateur."
+ },
+ "h1": {
+  "ar": "Goo Volley: غابة كور جو وقاذف واحد وضغطة تطلق",
+  "en": "Goo Volley: a jungle of goo blobs, one launcher and a tap to fire",
+  "fr": "Goo Volley : une jungle de gouttes de goo, un lanceur et un toucher pour tirer"
+ },
+ "body": {
+  "ar": "<p>تفتح Goo Volley على غابة مرسومة بالأسلوب الغني الذي في كل ورقة منه لمعة: ورق كحلي داكن، وفطرتان برتقاليتان كبيرتان بنقط بيضاء واقفتان على الجانبين، وجذوع شجر سميكة، وذرّات صغيرة مضيئة ترفّ في الهواء. واللوحة في وسط كل ذلك، والشعار، Goo Volley بحروف خضراء سميكة، معلّق في الركن الأيسر الأعلى.</p>\n<p>وفي الأعلى شريط حالة: علم وبجانبه WAVE 1، وSCORE 0، وتاج وبجانبه BEST 0. وزرّان دائريان على اليمين في الأعلى، واحد للصوت وواحد للإيقاف. وتحتهما ساحة اللعب مستطيل بحواف مدوّرة من الداخل غامق، وداخله ترصّ اللعبة صفوفًا من كور الجو.</p>\n<p>وهذه الكور هي كل الشخصيات. كل واحدة كائن دائري سميك وله وجه، بنفسجي أو أخضر أو أزرق أو أحمر، وكل واحدة تحمل رقمًا، ٢ أو ٣ أو ٤، ويُقرأ هذا الرقم على أنه مقدار تحمّلها إلى أن تفرقع. وهي واقفة في صفوف متبادلة بينها فراغات، وبينها شيئان خاصان رأيتهما ولم أستطع تفسيرهما: حلقة ذهبية داخلها صاعقة، ومربع فاتح مكتوب عليه ١ وعليه رسمة ثلج.</p>\n<figure><img src=\"/assets/content/goo-volley/7887ae8-1.webp\" alt=\"الموجة الأولى في Goo Volley: صفوف كور جو ملوّنة بأرقام، وخط تصويب منقّط من القاذف، وفوق WAVE 1 و SCORE 210\" loading=\"lazy\"></figure>\n<p>وفي الأسفل تمامًا القاذف، كورة جو بيضاء صغيرة لها وجه، واقفة على حلقة وبجانبها عدّاد الذخيرة، ٨ حين بدأت. وعلى اليسار عدّاد عملات وزر Skins، وعلى اليمين في الأسفل علامة استفهام دائرية. والتعليمات الوحيدة التي تعطيها اللعبة فوق القاذف في سطرين: Drag to aim، وRelease to shoot.</p>\n<p>في جلستي لم أسحب. ضغطت على الموضع الذي أريد أن تذهب إليه الرمية، فأطلقت اللعبة على أي حال: خط منقّط خرج من القاذف إلى النقطة التي لمستها، وظهرت كلمة Fire volley فوق القاذف، وخرجت طلقة كور. والخط المنقّط بقي ظاهرًا على الشاشة وأنا أصوّب، وهذا ما يمنعك من أن ترمي وأنت لا ترى إلى أين.</p>\n<p>والنقاط مشت من ٠ إلى ٢١٠ في الموجة الأولى، ونزل عدّاد الذخيرة. وحين أنهيت الموجة ظهرت لحظة الاختيار الوحيدة في الجلسة. لوحة نزلت على اللوحة مكتوب عليها Wave 1 clear، Choose a boost for this run، وثلاث بطاقات: Gold rush الذي يكسب عملتين زائدتين مع كل فرقعة؛ وBigger splash الذي يجعل كل فرقعة تحدث ضررًا أكثر بـ١ لجيرانها؛ وExtra ammo الذي يضيف كرتين لكل طلقة. والعملات عندي مشت من ٦ إلى ٢٠ خلال الموجة، أي أن العدّاد يفعل شيئًا حقيقيًا.</p>\n<figure><img src=\"/assets/content/goo-volley/7887ae8-2.webp\" alt=\"بعد خلاص الموجة: لوحة Wave 1 clear وفيها تلات بوستات — Gold rush و Bigger splash و Extra ammo\" loading=\"lazy\"></figure>\n<p>وبعدها نزلت الموجة الثانية بصفوف جديدة، وصار عدّاد الموجات ٢، وبقيت النقاط ٨٦٦ مكانها وأخذها BEST معها. وشيء أريد أن أكون دقيقًا فيه: كانت الذخيرة ٨ قبل لوحة البوست وصارت ٩ بعدها، لكن ضغطتي التي تلتها وقعت في ساحة اللعب لا على واحدة من البطاقات الثلاث، فلا أستطيع أن أقول أي بوست طبّقت اللعبة ولا هل اختارت واحدة بدلًا عني.</p>\n<figure><img src=\"/assets/content/goo-volley/7887ae8-3.webp\" alt=\"الموجة التانية: صفوف جديدة نزلت، و WAVE بقى ٢ و SCORE 866\" loading=\"lazy\"></figure>\n<p>وفي تفصيلة تخدم اللعب: عدّاد الذخيرة بجانب القاذف وعدّاد الموجة في الأعلى، فتعرف في أي لحظة كم طلقة بقي لك وفي أي موجة أنت، دون أن تفتح قائمة أو تخرج من الساحة. والخط المنقّط يبقى ظاهرًا ما دمت تصوّب، فالقرار كله في اللحظة نفسها: أين تضع الطلقة قبل أن تفلت.</p>\n<p>والذي لن أدّعي أنني أعرفه: ماذا تفعل حلقة الصاعقة ومربع الثلج، لأنني لم أضربهما عن قصد؛ وهل الرمية الضائعة تكلّف ذخيرة؛ وكم موجة في الجلسة؛ وماذا يفتح Skins؛ وهل الرقم الذي على الكورة هو بالضبط عدد الضربات، وهذه قراءتي أنا لا شيء قالته اللعبة. لعبت جلسة واحدة عبرت موجتين وتوقفت، ولم أحاول أن أنهي الموجة الثانية.</p>\n<p>والشكل هو نصف اللعبة هنا. الغابة مرسومة بتفاصيل كثيرة، والكور نفسها لها وجوه، فالفرقعة تبدو كأنك تفرقع كائنات لا أهدافًا هندسية. وهذا يخفف من طابع اللغز الحسابي: أنت تحسب الأرقام، لكن ما تنظر إليه طوال الوقت مبهج لا بارد. والواجهة كلها في الأعلى والأسفل، والساحة في الوسط، فلا شيء يغطي الكور التي تصوّب عليها.</p>",
+  "en": "<p>Goo Volley opens on a jungle, drawn in that rich painted style where every leaf has a highlight: dark teal foliage, two huge orange mushrooms with white spots standing either side, thick tree trunks, and small glowing spores drifting in the air. The board sits in the middle, and the logo, Goo Volley in fat green letters, hangs in the top left.</p>\n<p>Across the top runs the status: a flag with WAVE 1, SCORE 0 and a crown beside BEST 0. Two round buttons sit at the top right, one for sound and one to pause. Under them the play area is a rounded rectangle with a dark interior, and inside it the game sets out rows of goo blobs.</p>\n<p>The blobs are the whole cast. Each one is a fat round creature with a face, purple or green or blue or red, and each carries a number, 2, 3 or 4, which reads as how much it can take before it pops. They hang in staggered rows with gaps between them, and among them sit two specials I could see but not explain: a gold ring holding a lightning bolt, and a pale tile marked 1 with a snowflake on it.</p>\n<figure><img src=\"/assets/content/goo-volley/7887ae8-1.webp\" alt=\"Wave one in Goo Volley: rows of numbered goo blobs, a dotted aiming line from the launcher, and WAVE 1 with SCORE 210 across the top\" loading=\"lazy\"></figure>\n<p>Down at the bottom is the launcher, a small white goo ball with a face of its own, sitting on a ring with an ammo count beside it, 8 when I started. To the left are a coin counter and a Skins button, and at the bottom right a round question mark. The only instruction the game gives sits right above the launcher in two lines: Drag to aim, Release to shoot.</p>\n<p>In my session I did not drag. I tapped where I wanted the volley to go, and the game fired anyway: a dotted line ran from the launcher up to the point I touched, the words Fire volley appeared over the launcher, and a burst of balls went out. The score moved from 0 to 210 on that first wave, and the ammo count came down.</p>\n<p>Clearing the wave brought the one moment of choice in the run. A panel dropped over the board reading Wave 1 clear, Choose a boost for this run, with three cards: Gold rush, which earns 2 extra coins per pop; Bigger splash, where each pop does 1 more damage to its neighbours; and Extra ammo, which adds 2 balls to every volley. My coins went from 6 to 20 across the wave, so the counter is doing something real.</p>\n<figure><img src=\"/assets/content/goo-volley/7887ae8-2.webp\" alt=\"After clearing the wave: the Wave 1 clear panel with three boosts, Gold rush, Bigger splash and Extra ammo\" loading=\"lazy\"></figure>\n<p>Then wave 2 loaded with fresh rows of blobs, the wave counter moved to 2, the score of 866 stayed in place and BEST picked it up as well. One detail I want to be careful about: the ammo read 8 before the boost panel and 9 afterwards, but my next tap landed in the play area rather than on one of the three cards, so I cannot tell you which boost the game applied or whether it picked one for me.</p>\n<figure><img src=\"/assets/content/goo-volley/7887ae8-3.webp\" alt=\"Wave two: fresh rows of blobs have loaded, the wave counter reads 2 and the score holds at 866\" loading=\"lazy\"></figure>\n<p>What I am not going to pretend to know: what the lightning tile or the snowflake tile do, since I never hit either on purpose; whether a miss costs ammo; how many waves a run has; what Skins unlocks; or whether the number on a blob is exactly a hit count, which is my reading of it rather than something the game said. I played one run through two waves and stopped there.</p>\n<p>The look is the reason to open it. Hand-drawn jungle with warm mushrooms against cold teal, blobs that are genuinely cute rather than generic, and a board frame with little leaf corners that ties the whole thing together. The only thing that moves is the aiming line and the volleys themselves, so the screen stays calm while you pick your shot.</p>\n<p>It plays the same in a browser window on a computer as it would on a phone, since the whole control is one touch, and the layout is wide. I played with the audio off, so I cannot tell you how it sounds. Everything above comes from one session: two waves, one cleared, one boost panel seen.</p>",
+  "fr": "<p>Goo Volley s'ouvre sur une jungle, dessinee dans un style peint ou chaque feuille a un reflet : feuillage bleu nuit, deux enormes champignons orange a pois blancs de chaque cote, des troncs epais. Le plateau se tient au milieu de tout cela, et le logo, Goo Volley en grosses lettres vertes, pend dans le coin superieur gauche.</p>\n<p>En haut court le statut : un drapeau avec WAVE 1, SCORE 0 et une couronne a cote de BEST 0. Deux boutons ronds occupent le coin superieur droit, son et pause. En dessous, l'aire de jeu est un rectangle aux coins arrondis a l'interieur sombre, ou le jeu dispose des rangees de gouttes de goo.</p>\n<p>Ces gouttes sont tout le casting. Chacune est une grosse creature ronde avec un visage, violette, verte, bleue ou rouge, et chacune porte un nombre, 2, 3 ou 4, qui se lit comme ce qu'elle peut encaisser avant d'eclater. Elles pendent en rangees decalees, et parmi elles deux cases speciales que j'ai vues sans pouvoir les expliquer : un anneau dore avec un eclair, et une tuile pale marquee 1 avec un flocon.</p>\n<figure><img src=\"/assets/content/goo-volley/7887ae8-1.webp\" alt=\"La premiere vague de Goo Volley : des rangees de gouttes numerotees, une ligne de visee pointillee depuis le lanceur, et WAVE 1 avec SCORE 210 en haut\" loading=\"lazy\"></figure>\n<p>Tout en bas se tient le lanceur, une petite goutte blanche avec son propre visage, posee sur un anneau avec un compteur de munitions a cote, 8 au depart. A gauche, un compteur de pieces et un bouton Skins, et en bas a droite un point d'interrogation rond. La seule consigne du jeu est au-dessus du lanceur : Drag to aim, Release to shoot.</p>\n<p>Dans ma session je n'ai pas glisse. J'ai touche l'endroit ou je voulais envoyer la salve, et le jeu a tire quand meme : une ligne pointillee est montee du lanceur jusqu'au point touche, les mots Fire volley sont apparus au-dessus du lanceur, et une salve de balles est partie. Le score est passe de 0 a 210 sur cette premiere vague, et le compteur de munitions a baisse.</p>\n<p>La vague terminee a amene le seul moment de choix de la partie. Un panneau est tombe sur le plateau avec Wave 1 clear, Choose a boost for this run, et trois cartes : Gold rush, qui rapporte 2 pieces de plus par eclatement ; Bigger splash, ou chaque eclatement fait 1 degat de plus a ses voisins ; et Extra ammo, qui ajoute 2 balles a chaque salve. Mes pieces sont passees de 6 a 20 pendant la vague, donc le compteur fait quelque chose de reel.</p>\n<figure><img src=\"/assets/content/goo-volley/7887ae8-2.webp\" alt=\"Apres la vague : le panneau Wave 1 clear avec trois bonus, Gold rush, Bigger splash et Extra ammo\" loading=\"lazy\"></figure>\n<p>Puis la vague 2 s'est chargee avec de nouvelles rangees, le compteur de vagues est passe a 2, le score de 866 est reste en place et BEST l'a repris aussi. Un detail sur lequel je veux etre precis : les munitions affichaient 8 avant le panneau de bonus et 9 apres, mais mon toucher suivant a atterri dans l'aire de jeu et non sur l'une des trois cartes, donc je ne peux pas dire quel bonus a ete applique.</p>\n<figure><img src=\"/assets/content/goo-volley/7887ae8-3.webp\" alt=\"La deuxieme vague : de nouvelles rangees sont chargees, le compteur affiche 2 et le score reste a 866\" loading=\"lazy\"></figure>\n<p>Ce que je ne vais pas pretendre savoir : ce que font la case eclair et la case flocon, puisque je n'ai touche ni l'une ni l'autre volontairement ; si un tir manque coute des munitions ; combien de vagues compte une partie ; ce que Skins debloque ; ni si le nombre sur une goutte est exactement un nombre de coups, ce qui est ma lecture et non une chose dite par le jeu. J'ai joue une partie sur deux vagues et je me suis arrete la.</p>\n<p>Le style est la raison de l'ouvrir. Jungle dessinee a la main, champignons chauds contre un bleu nuit froid, gouttes vraiment mignonnes, et un cadre de plateau avec de petits coins en feuilles. La seule chose qui bouge est la ligne de visee et les salves elles-memes, donc l'ecran reste calme pendant que vous choisissez votre tir.</p>\n<p>Il se joue de la meme facon dans une fenetre de navigateur sur ordinateur que sur telephone, puisque tout le controle tient en un toucher, et la mise en page est large. J'ai joue sans audio, donc je ne peux pas vous dire comment il sonne. Tout ce qui precede vient d'une session : deux vagues, une terminee, un panneau de bonus vu.</p>"
+ },
+ "faq": {
+  "ar": [
+   {
+    "q": "ما نوع Goo Volley؟",
+    "a": "لغز تصويب. صفوف من كور الجو تحمل أرقامًا، وكل طلقة تفرقع ما تصيبه، وبعد كل موجة تختار بوستًا."
+   },
+   {
+    "q": "ما التحكم؟",
+    "a": "اضغط على الموضع الذي تريد أن تذهب إليه الرمية، أو اسحب للتصويب وأفلت للإطلاق. والخط المنقّط يريك المسار قبل الإطلاق."
+   },
+   {
+    "q": "ما معنى الأرقام على الكور؟",
+    "a": "هي مقدار تحمّلها إلى أن تفرقع، وهذا ما يبدو عليه الرقم في اللعبة لا نص صريح منها."
+   },
+   {
+    "q": "هل تعمل على الهاتف؟",
+    "a": "نعم. التحكم ضغطة أو سحب، والساحة في وسط الشاشة والواجهة في الأعلى والأسفل."
+   }
+  ],
+  "en": [
+   {
+    "q": "What kind of game is Goo Volley?",
+    "a": "A bubble-shooter style puzzle. Rows of goo blobs with numbers sit at the top and you fire volleys from a launcher at the bottom to clear them."
+   },
+   {
+    "q": "How do you aim?",
+    "a": "The game says Drag to aim, Release to shoot. In my session a plain tap on the board fired the volley at that point as well."
+   },
+   {
+    "q": "What are the boosts?",
+    "a": "After each cleared wave a panel offers Gold rush (2 extra coins per pop), Bigger splash (1 more damage to neighbours) and Extra ammo (2 more balls per volley)."
+   },
+   {
+    "q": "What do the numbers on the blobs mean?",
+    "a": "I read them as how many hits a blob takes before it pops, but the game never said so. I did not test a single blob to confirm it."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Quel genre de jeu est Goo Volley ?",
+    "a": "Un puzzle de type lanceur de bulles. Des rangees de gouttes numerotees occupent le haut et vous tirez des salves depuis un lanceur en bas pour les degager."
+   },
+   {
+    "q": "Comment viser ?",
+    "a": "Le jeu indique Drag to aim, Release to shoot. Dans ma session un simple toucher sur le plateau a aussi envoye la salve a cet endroit."
+   },
+   {
+    "q": "Quels sont les bonus ?",
+    "a": "Apres chaque vague terminee, un panneau propose Gold rush (2 pieces de plus par eclatement), Bigger splash (1 degat de plus aux voisins) et Extra ammo (2 balles de plus par salve)."
+   },
+   {
+    "q": "Que signifient les nombres sur les gouttes ?",
+    "a": "Je les lis comme le nombre de coups avant l'eclatement, mais le jeu ne le dit pas. Je n'ai pas teste sur une seule goutte pour confirmer."
+   }
+  ]
+ },
+ "controls": {
+  "ar": "اضغط على الموضع الذي تريد أن تذهب إليه الرمية، أو اسحب للتصويب وأفلت للإطلاق. وخط منقّط يريك المسار قبل أن تطلق.",
+  "en": "Tap a point on the board to fire the volley there, or drag to aim and release to shoot. Every wave you clear offers three boosts.",
+  "fr": "Touchez un point du plateau pour y envoyer la salve, ou glissez pour viser et relachez pour tirer. Chaque vague terminee propose trois bonus."
+ },
+ "embed": "https://play.gamepix.com/goo-volley/embed?sid=99N79&w=1280&h=720&l=en&nr=1",
+ "w": 1280,
+ "h": 720,
+ "icon": "/assets/icons/added/goo-volley-7887ae8.webp",
+ "cover": "/assets/content/goo-volley/cover-7887ae8.webp",
+ "slug": "goo-volley",
+ "at": "2026-12-24T21:43:16.103Z",
+ "added": true
+}
