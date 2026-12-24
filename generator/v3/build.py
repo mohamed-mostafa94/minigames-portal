@@ -933,6 +933,54 @@ def page_home(l, games, by_cat, featured):
     return h + f'<body class="pg-home">' + body + footer(l)
 
 
+# 24 Dec 2026 (Mohamed): a list of more than 100 games shows 100 per page. Every page has its own address
+# (category/x/page/2/ ...) linked from the one before it, so Google reaches every game through plain links
+# and no page grows heavy as games are added. On the site the next 100 come in by themselves as the visitor
+# scrolls (twice), then a «show more» button; a «back to top» button and a count show where he is (bx.js).
+PER_PAGE = 100
+PAGED = []   # (path, html) of the pages after the first; the build loop writes them
+PAGER = {
+    'ar': {'more': 'عرض المزيد', 'of': 'عرض {a} من {b} لعبة', 'page': 'صفحة {n}', 'top': 'العودة للأعلى', 'first': 'الصفحة الأولى', 'loading': 'جارٍ التحميل…'},
+    'en': {'more': 'Show more', 'of': 'Showing {a} of {b} games', 'page': 'Page {n}', 'top': 'Back to top', 'first': 'First page', 'loading': 'Loading…'},
+    'fr': {'more': 'Afficher plus', 'of': '{a} jeux affichés sur {b}', 'page': 'Page {n}', 'top': 'Retour en haut', 'first': 'Première page', 'loading': 'Chargement…'},
+}
+
+
+def pager(l, base, page, total):
+    """the bar under a page's grid: the count, and the link to the next page (the button)"""
+    P = PAGER.get(l) or PAGER['en']
+    shown = min(total, page * PER_PAGE)
+    nxt = f'/{PRE[l]}{base}page/{page + 1}/' if shown < total else ''
+    return (f'<nav class="pgr" data-total="{total}" data-loading="{esc(P["loading"])}" data-of="{esc(P["of"])}" aria-label="pages">'
+            f'<span class="pgr-n">{esc(P["of"].format(a=shown, b=total))}</span>'
+            + (f'<a class="pgr-more" href="{nxt}" rel="next">{esc(P["more"])}</a>' if nxt else '') + '</nav>'
+            f'<button type="button" class="totop" hidden aria-label="{esc(P["top"])}" title="{esc(P["top"])}">↑</button>')
+
+
+def paged(l, base, cards, *, name, title, desc, body_class, active=''):
+    """cards beyond the first 100: pages 2, 3 ... of the list at base; returns the first page's grid and bar"""
+    total = len(cards)
+    if total <= PER_PAGE:
+        return f'<div class="grid">{"".join(cards)}</div>'
+    P = PAGER.get(l) or PAGER['en']
+    pages = (total + PER_PAGE - 1) // PER_PAGE
+    for n in range(2, pages + 1):
+        part = cards[(n - 1) * PER_PAGE:n * PER_PAGE]
+        path = f'{base}page/{n}/'
+        pg = P['page'].format(n=n)
+        crumbs = (f'<nav class="crumbs" aria-label="breadcrumb"><a href="{href(l)}">{esc(t(l, "home"))}</a><span>›</span>'
+                  f'<a href="/{PRE[l]}{base}">{esc(name)}</a><span>›</span><span>{esc(pg)}</span></nav>')
+        body = header(l, base, active) + (
+            f'<main class="mn">{crumbs}<section class="hero"><h1>{esc(name)} - {esc(pg)}</h1>'
+            f'<small>{esc(t(l, "n_games", total))}</small></section>'
+            f'<div class="grid">{"".join(part)}</div>{pager(l, base, n, total)}{ad("list", "ad-2")}'
+            f'<p class="pgr-first"><a href="/{PRE[l]}{base}">{esc(P["first"])}</a></p></main>')
+        t2 = re.sub(r'( [|] [^|]+)$', lambda m: f' - {pg}' + m.group(1), title) if ' | ' in title else f'{title} - {pg}'
+        h = head(l, title=t2, desc=f'{desc} - {pg}'[:300], canonical_path=PRE[l] + path, alt_paths='')
+        PAGED.append((path, h + f'<body class="{body_class}">' + body + footer(l)))
+    return f'<div class="grid">{"".join(cards[:PER_PAGE])}</div>{pager(l, base, 1, total)}'
+
+
 def page_cat(l, c, gs):
     d = CATDATA[c][l]
     path = f'category/{c}/'
@@ -944,7 +992,7 @@ def page_cat(l, c, gs):
     if subs:
         body += '<nav class="subs" aria-label="sub">' + ''.join(
             f'<a class="pill" href="{href(l, "tag/" + x["slug"] + "/")}">{esc(x["label"].get(l) or x["label"]["en"])}</a>' for x in subs) + '</nav>'
-    body += '<div class="grid">' + ''.join(card(l, g, i > 11) for i, g in enumerate(gs)) + '</div>'
+    body += paged(l, path, [card(l, g, i % PER_PAGE > 11) for i, g in enumerate(gs)], name=d['name'], title=d['title'], desc=d['desc'], body_class='pg-cat', active=c)
     body += ad('list', 'ad-2')
     body += f'<section class="txt bx-fold">{d["body"]}<button type="button" class="bx-more" data-more="{esc(t(l, "read_more"))}" data-less="{esc(t(l, "read_less"))}">{esc(t(l, "read_more"))}</button></section></main>'
     items = [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/{PRE[l]}game/{g['slug']}/", "name": untag(g['lang'][l]['H1'])} for i, g in enumerate(gs[:60])]
@@ -1271,12 +1319,14 @@ def page_listing(l, rel, games):
         order = added + order + sorted(games)
     for slug in order:
         if slug in games and slug not in seen and slug not in NOINDEX:
-            seen.add(slug); cards.append(card(l, games[slug], len(cards) > 11))
+            seen.add(slug); cards.append(card(l, games[slug], len(cards) % PER_PAGE > 11))
     body_txt = fix_html(block(main, 'b2-body'))
     body_txt = re.sub(r'<style[^>]*>.*?</style>', '', body_txt, flags=re.S)
     out = (f'<main class="mn">{crumbs_for(l, title)}<section class="hero"><h1>{esc(title)}</h1>'
            f'<div class="lead">{fix_html(lead)}</div><small>{esc(t(l, "n_games", len(cards)))}</small></section>'
-           f'<div class="grid">{"".join(cards)}</div>{ad("list", "ad-2")}')
+           + paged(l, rel + '/', cards, name=title, title=untag((re.search(r'<title>(.*?)</title>', keep, re.S) or [None, title])[1]),
+                   desc=html.unescape((re.search(r'<meta name="description" content="([^"]*)"', keep) or [None, ''])[1]),
+                   body_class='pg-list', active=rel if rel in ('games', 'computer-games') else '') + ad("list", "ad-2"))
     if untag(body_txt):
         out += (f'<section class="txt bx-fold">{body_txt}<button type="button" class="bx-more" data-more="{esc(t(l, "read_more"))}" '
                 f'data-less="{esc(t(l, "read_less"))}">{esc(t(l, "read_more"))}</button></section>')
@@ -1584,6 +1634,9 @@ def main():
             pg = page_own(l, rel)
             if pg:
                 put(f'{rel}/', pg)
+        for p_, h_ in PAGED:   # pages 2, 3 ... of the long lists
+            put(p_, h_)
+        PAGED.clear()
         put('search/', page_search(l, 'search', featured))
         (OUT / PRE[l] / '404.html').write_text(page_404(l, featured), encoding='utf-8')
         for g in order:

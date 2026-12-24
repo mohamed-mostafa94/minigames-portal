@@ -392,3 +392,13 @@ html[dir=rtl] .stage[data-portrait="1"] .st-frame iframe{transform:translateX(-5
 /* 21 Dec 2026: the side ads beside the game (300x250 over 300x600) need about 1,020px of height; between 900 and
    1,020 the tall one was cut off at the bottom - there the square makes room for it */
 
+
+/* long lists: the count, the «show more» button, back to top (24 Dec 2026) */
+.pgr{display:flex;flex-direction:column;align-items:center;gap:12px;margin:26px 0 10px}
+.pgr-n{font-size:.9rem;opacity:.75}
+.pgr-more{display:inline-block;padding:12px 34px;border-radius:999px;background:#ff7a45;color:#fff;font-weight:700;text-decoration:none}
+.pgr-more:hover{filter:brightness(1.08)}
+.pgr-more.busy{opacity:.7;pointer-events:none}
+.pgr-first{text-align:center;margin:8px 0 0}
+.totop{position:fixed;bottom:22px;inset-inline-end:18px;z-index:60;width:48px;height:48px;border-radius:50%;border:0;background:#ff7a45;color:#fff;font-size:1.5rem;font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.35);cursor:pointer}
+.totop[hidden]{display:none}
