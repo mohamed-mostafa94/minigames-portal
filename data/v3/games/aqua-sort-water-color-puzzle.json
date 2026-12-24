@@ -1,0 +1,112 @@
+{
+ "cat": "puzzle",
+ "tags": [
+  "puzzle",
+  "sort",
+  "colors",
+  "water",
+  "logic"
+ ],
+ "name": {
+  "ar": "Aqua Sort: Water Color Puzzle",
+  "en": "Aqua Sort: Water Color Puzzle",
+  "fr": "Aqua Sort: Water Color Puzzle"
+ },
+ "title": {
+  "ar": "Aqua Sort: Water Color Puzzle - اسكب الماء ورتّب الألوان",
+  "en": "Aqua Sort: Water Color Puzzle - Pour and Sort the Colours",
+  "fr": "Aqua Sort: Water Color Puzzle - Versez et triez les couleurs"
+ },
+ "desc": {
+  "ar": "العب Aqua Sort مجانًا: اضغط على أنبوب ثم على أنبوب آخر واسكب الماء الملوّن حتى يحمل كل أنبوب لونًا واحدًا. نمط كلاسيكي ونمط بوقت.",
+  "en": "Play Aqua Sort online for free: tap a tube, tap another, and pour the coloured water until every tube holds a single colour. Classic Puzzle and a timed mode, in the browser.",
+  "fr": "Jouez a Aqua Sort gratuitement : touchez un tube, puis un autre, et versez l'eau coloree jusqu'a ce que chaque tube n'ait qu'une couleur. Classic Puzzle et un mode chronometre, dans le navigateur."
+ },
+ "h1": {
+  "ar": "Aqua Sort: سبعة أنابيب ماء ملوّن وطريقتان لإنهاء المستوى",
+  "en": "Aqua Sort: seven tubes of coloured water, two ways to spend a level",
+  "fr": "Aqua Sort : sept tubes d'eau coloree et deux facons de depenser un niveau"
+ },
+ "body": {
+  "ar": "<p>تفتح Aqua Sort على قائمة لا على لوحة. في الأعلى مكتوب Aqua Sort وبجانبه أربع أيقونات صغيرة على اليمين: Help وTrophies وThemes وSettings. وتحتها لوحة اسمها Main Journey فيها زر واحد كبير دائري اسمه Classic Puzzle ومكتوب عليه Level 1. وبجانبه صف بطاقات عنوانه Challenge Modes: Time Trial وLimited Moves وMystery وSequence وFusion Classic، وكلها Level 1 أيضًا. هذه هي الشاشة الأولى كلها، وهي تقول لك إن هناك أكثر من نمط هنا.</p>\n<figure><img src=\"/assets/content/aqua-sort-water-color-puzzle/67df6b6-1.webp\" alt=\"قائمة Aqua Sort: Classic Puzzle Level 1 على الشمال و Challenge Modes (Time Trial · Limited Moves · Mystery · Sequence · Fusion Classic) على اليمين\" loading=\"lazy\"></figure>\n<p>دخلت من اللوحة الكلاسيكية أول مرة. سبعة أنابيب زجاج واقفة في وسط لوحة كحلية داكنة: أربعة في الصف الأعلى وثلاثة في الأسفل، وكل أنبوب فيه طبقات ملوّنة متراكبة، أحمر وأزرق وأصفر وأخضر وبنفسجي وبرتقالي. وعلى اليسار بطاقة مكتوب عليها Moves Left وفيها شريط بنفسجي والرقم ٢٠ تحته، وتحتها بطاقة ثانية فيها أيقونة دورق وثلاث كلمات: Sort the colors. وعلى اليمين لوحة Tools فيها Undo Move وبجانبها 5 remaining، وAdd Flask وبجانبها 2 remaining، وRestart Level، وتحتها Settings.</p>\n<p>وفي محاولة ثانية أدخلتني اللعبة نمطًا مختلفًا، والشيء الوحيد الذي تغيّر على اللوحة كان البطاقة التي على اليسار. فبدل Moves Left صار مكتوبًا Time Left، بشريط أزرق وساعة تنزل بالثواني: ٠١:٠٤، ثم ٠١:٠٣، ثم ٠١:٠١. الأنابيب السبعة نفسها، واللوحتان على الجانبين نفسهما، وقائمة الأدوات نفسها. أي أن النمط هو الذي يحدد إن كنت تصرف حركات أم تصرف ثواني، واللوحة نفسها لا تتغير.</p>\n<p>والأنابيب هي الصورة كلها. كل واحد مرسوم زجاجًا نقيًا بقاع مدوّر ولمعة على جانب واحد، والماء داخله طبقات مسطحة بألوان قوية بلا تدرّج ولا لمعة زائدة. ولأن الطبقات متراكبة، فالأنبوب الواحد قد يحمل ثلاثة أو أربعة ألوان معًا، ولا يبدأ أنبوبان بالترتيب نفسه.</p>\n<figure><img src=\"/assets/content/aqua-sort-water-color-puzzle/67df6b6-2.webp\" alt=\"لوحة Time Trial: سبع أنابيب ملوّنة، وعلى الشمال Time Left ٠١:٠٤، وعلى اليمين Tools فيها Undo Move و Add Flask و Restart Level\" loading=\"lazy\"></figure>\n<p>والضغط هو التحكم كله. تضغط على أنبوب فيرتفع قليلًا عن الصف، وهذا ما يريك أنه اختير. وتضغط على أنبوب آخر فينسكب الماء عليه، وهو يتحرك طبقات لا سائلًا واحدًا: الذي يخرج من الأنبوب الأول هو اللون الذي في الأعلى، ويقع على الموجود أصلًا في الأنبوب الذي اخترته.</p>\n<p>في جلستي نقلت لونًا بين الأنابيب عدة مرات، واللوح تغيّر في كل مرة. أنبوب في الصف الأسفل كان فيه لونان، فانتهى وفيه طبقة بنفسجية واحدة والزجاج فوقها فارغ. وأنابيب في الصف الأعلى تبادلت ألوانًا بينها. والأنبوب المختار كان يقف أعلى من الذي بجانبه بشكل واضح. ولا شيء درامي في ذلك، وهذا هو المقصود: الشيء الوحيد الذي يتحرك على الشاشة هو ماء ينتقل من أنبوب إلى أنبوب.</p>\n<figure><img src=\"/assets/content/aqua-sort-water-color-puzzle/67df6b6-3.webp\" alt=\"بعد كام سكبة: أنبوب بقى فيه لون واحد والزجاج فوقه فاضي، والأنبوب المختار واقف أعلى من اللي جنبه\" loading=\"lazy\"></figure>\n<p>والذي لم أستطع التأكد منه، ولن أجمّله: على اللوحة الكلاسيكية كان عدّاد Moves Left لا يزال ٢٠ حين توقفت، والشريط البنفسجي على شكله الأول، مع أن الأنابيب تغيّرت بشكل واضح. أي إما أن النقلات لم تُحسب حركات، أو أن الرقم ليس ما يبدو عليه. ولم أستخدم Undo Move ولا Add Flask، فأستطيع أن أقول أسماءهما والأرقام التي بجانبهما فقط، ولا أعرف ما تفعلانه. ولم أفتح Mystery ولا Sequence ولا Fusion Classic، فلا أعرف ماذا تضيف إلى اللوحة. ولم أنهِ مستوى، فشرط الفوز عندي قراءة لا شيء رأيته بعيني: كلمة Sort the colors ولوحة أنابيب مخلوطة يشيران إلى أن كل أنبوب في النهاية يجب أن يحمل لونًا واحدًا.</p>\n<p>والشكل هادئ عن قصد. كحلي داكن، ونقشة خفيفة لموجات ناعمة على اللوحة، وخطوط رفيعة، واللون مستخدم فقط في المكان الذي له معنى. ولا شيء ينبض، ولا شيء يعدّ في وجهك غير المؤقّت في النمط الذي فيه وقت، ولا حركة تشدّ عينك بعيدًا عن الأنابيب. فيسهل أن تجلس معها بضع دقائق وتفكر في النقلة التالية.</p>\n<p>وهي لعبة ضغط وتخطيط عريض، الأنابيب في الوسط واللوحات على الجانبين. والأنابيب كبيرة بما يكفي للإصبع، ولا شيء تسحبه أو تمسكه أو تصوّبه، فضغطة واحدة لكل نقلة هي كل الدقة المطلوبة. ولعبت بلا صوت، فلا أستطيع أن أقول كيف يبدو صوتها. وكل ما سبق من جلستين قصيرتين في المتصفح: واحدة على اللوحة الكلاسيكية وواحدة في النمط الذي فيه وقت.</p>",
+  "en": "<p>Aqua Sort opens on a menu, not on a board. The header reads Aqua Sort with four small icons across the top right, Help, Trophies, Themes and Settings. Under it a panel called Main Journey holds one big round button, Classic Puzzle, marked Level 1. Beside it, a row of cards headed Challenge Modes: Time Trial, Limited Moves, Mystery, Sequence and Fusion Classic, every one of them at Level 1 as well. That is the whole front screen.</p>\n<figure><img src=\"/assets/content/aqua-sort-water-color-puzzle/67df6b6-1.webp\" alt=\"The Aqua Sort menu: Classic Puzzle Level 1 on the left and Challenge Modes (Time Trial, Limited Moves, Mystery, Sequence, Fusion Classic) on the right\" loading=\"lazy\"></figure>\n<p>I went in through the classic board first. Seven glass test tubes stand in the middle of a dark navy panel: four along the top row, three below, each filled with stacked bands of coloured water, red and blue and yellow and green and purple and orange. On the left, a card reads Moves Left with a purple bar and the number 20 under it, and below that a card with a flask icon and three words, Sort the colors. On the right a Tools panel lists Undo Move with 5 remaining, Add Flask with 2 remaining, Restart Level, and Settings underneath.</p>\n<p>On a second run the game dropped me into a different mode, and the only thing that changed on the board was the left card. Instead of Moves Left it read Time Left, with a blue bar and a clock counting down in seconds: 01:04, then 01:03, then 01:01.  So the mode decides whether you are spending moves or spending seconds, and the board itself stays the same.</p>\n<p>The tubes are the whole picture. Each is drawn as clean glass with a rounded bottom and a highlight down one side, and the water sits inside in flat bands of strong colour, no gradient and no shine. Because the bands stack, one tube can hold three or four colours at once.</p>\n<figure><img src=\"/assets/content/aqua-sort-water-color-puzzle/67df6b6-2.webp\" alt=\"The timed board: seven coloured tubes, Time Left 01:04 on the left, and a Tools panel with Undo Move, Add Flask and Restart Level\" loading=\"lazy\"></figure>\n<p>Tapping is the whole control. Tap a tube and it lifts clear of the row, which is how you know it is picked up. Tap a second tube and the water pours across, and it moves in bands rather than as one liquid: what leaves the first tube is its top colour, and it lands on top of whatever is already in the tube you chose.</p>\n<p>In my session I moved colour between tubes several times and the board changed each time. A bottom-row tube that started with two colours ended up holding a single purple band with empty glass above it, and tubes in the top row swapped colours between each other. None of this is dramatic, and that is the point: the only thing that ever moves is water going from one tube to another.</p>\n<figure><img src=\"/assets/content/aqua-sort-water-color-puzzle/67df6b6-3.webp\" alt=\"After a few pours: one tube down to a single colour with empty glass above, and the picked-up tube sitting higher than its neighbours\" loading=\"lazy\"></figure>\n<p>What I could not confirm, and will not dress up: on the classic board the Moves Left counter still read 20 when I stopped, even though the tubes had clearly been rearranged. Either my pours were not counted as moves or that number is not what it appears to be. I did not use Undo Move or Add Flask, so I can give you their labels and remaining counts and nothing about what they do. I did not open Mystery, Sequence or Fusion Classic, so I do not know what they add. And I did not finish a level, so the win condition is a reading rather than something I watched: Sort the colors, and a board of mixed tubes, point at one colour per tube.</p>\n<p>The look is deliberately quiet. Dark navy, a faint pattern of soft waves across the panel, thin outlines, and colour used only where it means something. Nothing pulses except the timer in the timed mode, and no animation pulls your eye off the tubes, so it is easy to sit with and think about the next pour.</p>\n<p>Phone or computer, it is a tap game and the layout is wide. The tubes are large enough for a thumb and there is nothing to drag, hold or aim, so one tap per move is all the precision it asks for. I played with the audio off, so I cannot tell you how it sounds. Everything above comes from two short sessions in the browser.</p>",
+  "fr": "<p>Aqua Sort s'ouvre sur un menu, pas sur un plateau. L'en-tete affiche Aqua Sort avec quatre petites icones a droite, Help, Trophies, Themes et Settings. En dessous, un panneau appele Main Journey contient un grand bouton rond, Classic Puzzle, marque Level 1. A cote, une rangee de cartes intitulee Challenge Modes : Time Trial, Limited Moves, Mystery, Sequence et Fusion Classic, toutes au Level 1 elles aussi. C'est tout l'ecran d'accueil.</p>\n<figure><img src=\"/assets/content/aqua-sort-water-color-puzzle/67df6b6-1.webp\" alt=\"Le menu d'Aqua Sort : Classic Puzzle Level 1 a gauche et les Challenge Modes (Time Trial, Limited Moves, Mystery, Sequence, Fusion Classic) a droite\" loading=\"lazy\"></figure>\n<p>Je suis entre par le plateau classique la premiere fois. Sept tubes a essai en verre se tiennent au milieu d'un panneau bleu nuit : quatre sur la rangee du haut, trois en dessous, chacun rempli de bandes superposees d'eau coloree, rouge, bleu, jaune, vert, violet et orange. A gauche, une carte affiche Moves Left avec une barre violette et le nombre 20 en dessous, et plus bas une carte avec une icone de fiole et trois mots, Sort the colors. A droite, un panneau Tools liste Undo Move avec 5 remaining, Add Flask avec 2 remaining, Restart Level, et Settings en dessous.</p>\n<p>Sur un second essai, le jeu m'a place dans un autre mode, et la seule chose qui changeait sur le plateau etait la carte de gauche. Au lieu de Moves Left elle affichait Time Left, avec une barre bleue et une horloge qui descend en secondes : 01:04, puis 01:03, puis 01:01. C'est donc le mode qui decide si vous depensez des coups ou des secondes, et le plateau ne bouge pas.</p>\n<p>Les tubes sont toute l'image. Chacun est dessine en verre propre avec un fond arrondi et un reflet sur un cote, et l'eau s'y tient en bandes plates de couleurs fortes, sans degrade ni brillance. Comme les bandes s'empilent, un seul tube peut porter trois ou quatre couleurs a la fois.</p>\n<figure><img src=\"/assets/content/aqua-sort-water-color-puzzle/67df6b6-2.webp\" alt=\"Le plateau chronometre : sept tubes colores, Time Left 01:04 a gauche, et un panneau Tools avec Undo Move, Add Flask et Restart Level\" loading=\"lazy\"></figure>\n<p>Le toucher est tout le controle. Touchez un tube et il se souleve au-dessus de la rangee, ce qui montre qu'il est pris. Touchez-en un second et l'eau se verse, et elle se deplace par bandes plutot que comme un seul liquide : ce qui sort du premier tube est sa couleur du dessus, et elle se pose sur ce qui est deja dans le tube choisi.</p>\n<p>Dans ma session j'ai deplace de la couleur plusieurs fois et le plateau a change a chaque fois. Un tube de la rangee du bas qui portait deux couleurs s'est retrouve avec une seule bande violette et du verre vide au-dessus, et des tubes du haut ont echange des couleurs entre eux. Rien de tout cela n'est spectaculaire, et c'est le but : la seule chose qui bouge, c'est de l'eau qui passe d'un tube a un autre.</p>\n<figure><img src=\"/assets/content/aqua-sort-water-color-puzzle/67df6b6-3.webp\" alt=\"Apres quelques versements : un tube reduit a une seule couleur avec du verre vide au-dessus, et le tube pris plus haut que ses voisins\" loading=\"lazy\"></figure>\n<p>Ce que je n'ai pas pu confirmer, et que je n'embellirai pas : sur le plateau classique, le compteur Moves Left affichait encore 20 quand je me suis arrete, alors que les tubes avaient clairement ete rearranges. Soit mes versements n'ont pas compte comme des coups, soit ce nombre n'est pas ce qu'il parait. Je n'ai pas utilise Undo Move ni Add Flask, donc je peux citer leurs libelles et leurs compteurs restants et rien de ce qu'ils font. Je n'ai pas ouvert Mystery, Sequence ni Fusion Classic, donc j'ignore ce qu'ils ajoutent. Et je n'ai pas termine un niveau : la condition de victoire est une lecture, pas une chose que j'ai vue. Les mots Sort the colors et un plateau melange pointent vers un tube par couleur.</p>\n<p>Le style est volontairement discret. Bleu nuit, un motif de vagues douces sur le panneau, des contours fins, et la couleur employee seulement la ou elle veut dire quelque chose. Rien ne pulse sauf le chronometre du mode minute, et aucune animation ne detourne le regard des tubes, donc on peut y rester a reflechir au versement suivant.</p>\n<p>Telephone ou ordinateur, c'est un jeu de toucher et la mise en page est large. Les tubes sont assez grands pour un pouce et il n'y a rien a glisser, tenir ou viser, donc un seul toucher par coup suffit. J'ai joue sans audio, donc je ne peux pas vous dire comment il sonne. Tout ce qui precede vient de deux courtes sessions dans le navigateur.</p>"
+ },
+ "faq": {
+  "ar": [
+   {
+    "q": "ما نوع Aqua Sort؟",
+    "a": "لغز ترتيب ألوان. سبعة أنابيب فيها طبقات ماء ملوّنة، والمطلوب أن يحمل كل أنبوب لونًا واحدًا في النهاية."
+   },
+   {
+    "q": "ما التحكم؟",
+    "a": "اضغط على أنبوب يرتفع قليلًا، ثم اضغط على أنبوب آخر فينسكب الماء عليه. لا شيء يُسحب ولا شيء يُصوَّب."
+   },
+   {
+    "q": "هل هناك وقت؟",
+    "a": "يعتمد على النمط. في اللوحة الكلاسيكية عدّاد Moves Left، وفي نمط آخر يظهر Time Left بساعة تنزل بالثواني، واللوحة نفسها لا تتغير."
+   },
+   {
+    "q": "هل تعمل على الهاتف؟",
+    "a": "نعم. الأنابيب كبيرة بما يكفي للإصبع، والتخطيط عريض، وكل نقلة ضغطة واحدة."
+   }
+  ],
+  "en": [
+   {
+    "q": "What modes does Aqua Sort have?",
+    "a": "The menu lists Classic Puzzle plus Challenge Modes: Time Trial, Limited Moves, Mystery, Sequence and Fusion Classic, each at Level 1 when I played."
+   },
+   {
+    "q": "What is the difference between Classic and Time Trial?",
+    "a": "The left card. Classic shows Moves Left with a count of 20, and the timed board shows Time Left counting down in seconds from about a minute. The tubes and the Tools panel are the same."
+   },
+   {
+    "q": "What are the controls?",
+    "a": "Two taps per move: one on the tube you lift, one on the tube you pour into. There is nothing to drag."
+   },
+   {
+    "q": "Did the move counter work?",
+    "a": "I could not confirm it. Moves Left still read 20 when I stopped, even though the tubes had clearly been rearranged, so either my pours did not count or the number is not what it looks like."
+   },
+   {
+    "q": "Does it work on a phone?",
+    "a": "Yes. The layout is wide, with the tubes in the middle and the panels at the sides, and the tubes are large enough for a thumb."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Quels modes propose Aqua Sort ?",
+    "a": "Le menu liste Classic Puzzle et des Challenge Modes : Time Trial, Limited Moves, Mystery, Sequence et Fusion Classic, tous au Level 1 quand j'ai joue."
+   },
+   {
+    "q": "Quelle difference entre Classic et Time Trial ?",
+    "a": "La carte de gauche. Classic affiche Moves Left avec un compte de 20, et le plateau minute affiche Time Left qui descend en secondes depuis environ une minute. Les tubes et le panneau Tools sont identiques."
+   },
+   {
+    "q": "Quelles sont les commandes ?",
+    "a": "Deux touchers par coup : un sur le tube souleve, un sur le tube ou verser. Il n'y a rien a glisser."
+   },
+   {
+    "q": "Le compteur de coups fonctionnait-il ?",
+    "a": "Je n'ai pas pu le confirmer. Moves Left affichait encore 20 quand je me suis arrete, alors que les tubes avaient clairement ete rearranges, donc soit mes versements n'ont pas compte, soit le nombre n'est pas ce qu'il parait."
+   },
+   {
+    "q": "Fonctionne-t-il sur telephone ?",
+    "a": "Oui. La mise en page est large, avec les tubes au milieu et les panneaux sur les cotes, et les tubes sont assez grands pour un pouce."
+   }
+  ]
+ },
+ "controls": {
+  "ar": "اضغط على أنبوب لترفعه، ثم على أنبوب آخر لينسكب الماء عليه. والماء يتحرك طبقات: اللون الذي في الأعلى هو الذي يخرج أولًا.",
+  "en": "Tap a tube to lift it, then tap another to pour. Water moves in bands, top colour first, and lands on whatever is already in the tube you chose.",
+  "fr": "Touchez un tube pour le soulever, puis un autre pour verser. L'eau se deplace par bandes, la couleur du dessus d'abord, et se pose sur ce qui est deja dans le tube choisi."
+ },
+ "embed": "https://playgama.com/export/game/aqua-sort-water-color-puzzle?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "w": 1280,
+ "h": 720,
+ "icon": "/assets/icons/added/aqua-sort-water-color-puzzle-67df6b6.webp",
+ "cover": "/assets/content/aqua-sort-water-color-puzzle/cover-67df6b6.webp",
+ "slug": "aqua-sort-water-color-puzzle",
+ "at": "2026-12-24T16:52:08.862Z",
+ "added": true
+}
