@@ -110,6 +110,43 @@
     } else lazy.forEach(put);
   }
 
+  // ---- long lists (24 Dec 2026): the next 100 games come in by themselves as the visitor nears the end
+  // (twice), then the «show more» button does it; every page also has its own address for Google
+  var pgr = doc.querySelector('.pgr');
+  if (pgr) {
+    var grid = pgr.previousElementSibling, auto = 2, busy = false, total = +pgr.dataset.total;
+    var more = pgr.querySelector('.pgr-more'), cnt = pgr.querySelector('.pgr-n');
+    var next = function () {
+      if (busy || !more) return;
+      busy = true; var label = more.textContent; more.textContent = pgr.dataset.loading; more.classList.add('busy');
+      fetch(more.href, { credentials: 'same-origin' }).then(function (r) { if (!r.ok) throw 0; return r.text(); }).then(function (t) {
+        var d = new DOMParser().parseFromString(t, 'text/html');
+        var g2 = d.querySelector('.pgr') && d.querySelector('.pgr').previousElementSibling;
+        if (!g2) throw 0;
+        Array.prototype.slice.call(g2.children).forEach(function (c) { grid.appendChild(doc.importNode(c, true)); });
+        var m2 = d.querySelector('.pgr-more');
+        cnt.textContent = pgr.dataset.of.replace('{a}', grid.children.length).replace('{b}', total);
+        if (m2) { more.href = m2.getAttribute('href'); more.textContent = label; more.classList.remove('busy'); }
+        else { more.remove(); more = null; }
+        busy = false;
+      }).catch(function () { busy = false; if (more) { more.classList.remove('busy'); more.textContent = label; } });
+    };
+    if (more) more.addEventListener('click', function (e) { if (e.metaKey || e.ctrlKey) return; e.preventDefault(); next(); });
+    if ('IntersectionObserver' in window) {
+      var po = new IntersectionObserver(function (es) {
+        if (es[0].isIntersecting && auto > 0 && more && !busy) { auto--; next(); }
+        if (auto <= 0 || !more) po.disconnect();
+      }, { rootMargin: '600px 0px' });
+      po.observe(pgr);
+    }
+    var top = doc.querySelector('.totop');
+    if (top) {
+      var showTop = function () { top.hidden = window.scrollY < 1200; };
+      window.addEventListener('scroll', showTop, { passive: true }); showTop();
+      top.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+    }
+  }
+
   // ---- the search page: results as cards, as you type
   var q2 = $('q2');
   if (q2) {
