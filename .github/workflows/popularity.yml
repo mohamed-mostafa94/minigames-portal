@@ -1,0 +1,31 @@
+# Weekly: which of our games are the most popular on Playgama, GameMonetize and GamePix (generator/v3/popularity.py).
+# The list decides the order of games on the home page and the category pages; then the site is rebuilt.
+name: popularity
+on:
+  schedule:
+    - cron: '17 3 * * 1'   # Mondays 03:17 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: popularity
+  cancel-in-progress: false
+jobs:
+  rank:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - name: Read the platforms
+        run: python3 generator/v3/popularity.py
+      - name: Save and rebuild the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- data/v3/popularity.json && git ls-files --error-unmatch data/v3/popularity.json >/dev/null 2>&1; then echo "no change"; exit 0; fi
+          git config user.name "boxgames-bot"; git config user.email "bot@boxgames.online"
+          git add data/v3/popularity.json
+          git commit -m "popularity: platforms' most played games"
+          git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin HEAD:"${GITHUB_REF_NAME}"
+          gh workflow run site-build.yml --ref "${GITHUB_REF_NAME}"
