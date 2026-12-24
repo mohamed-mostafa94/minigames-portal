@@ -1,0 +1,104 @@
+{
+ "cat": "puzzle",
+ "tags": [
+  "puzzle",
+  "numbers",
+  "merge",
+  "minimal",
+  "logic"
+ ],
+ "name": {
+  "ar": "Heap",
+  "en": "Heap",
+  "fr": "Heap"
+ },
+ "title": {
+  "ar": "Heap - قلّب اللوحة يمين أو شمال وادمج الأرقام",
+  "en": "Heap - Tip the Board Left or Right and Merge the Numbers",
+  "fr": "Heap - Basculez le plateau a gauche ou a droite et fusionnez les nombres"
+ },
+ "desc": {
+  "ar": "العب Heap مجانًا: دوس Left أو Right فاللوحة كلها تتقلّب، والأرقام اللي زي بعض بتندمج في رقم أكبر. لغز أرقام هادي وغامق وهدفه ٣٢ جوّه المتصفح.",
+  "en": "Play Heap online for free: press Left or Right and the whole board tips, same numbers merging into bigger ones. A quiet, dark number puzzle with a target of 32 in the browser.",
+  "fr": "Jouez a Heap gratuitement : pressez Left ou Right et tout le plateau bascule, les nombres identiques fusionnant en un plus grand. Un puzzle de nombres sombre et calme, dans le navigateur."
+ },
+ "h1": {
+  "ar": "Heap: دوسة واحدة تقلّب اللوحة كلها، والأرقام تعمل الباقي",
+  "en": "Heap: one press tips the whole board, and the numbers do the rest",
+  "fr": "Heap : une pression bascule tout le plateau, les nombres font le reste"
+ },
+ "body": {
+  "ar": "<p>Heap أهدى لعبة فتحتها من فترة. الشاشة سودا تقريبًا، واللوحة شبكة أربعة في أربعة من مربّعات غامقة بحواف مدوّرة، واللون الوحيد اللي في الشاشة كلها هو الأرقام نفسها، وبتتدرّج من تركواز بارد للأزرق لحد بنفسجي غامق كل ما الرقم يكبر. مفيش موسيقى، ومفيش مؤقّت، ومفيش حاجة بتتحرك غير اللي إنت حرّكته.</p>\n<p>شاشة البداية بتقول اللعبة إيه في سطر واحد: One press tips the whole board into a corner. وتحت السطر ده LEVEL 1، و MAKE 32، وجملة إن مفيش رقم قياسي لسه. واللوحة اللي ورا زرار Play بتبيّن الفكرة أصلًا، مربّعات ١ و٢ و٣ و٤ و٥ مبعترة في الشبكة، والسهمين في أركان الشاشة تحت بيلمّحوا إنك هتحرّكهم إزاي.</p>\n<figure><img src=\"/assets/content/heap/2f3bb2b-1.webp\" alt=\"أول المستوى الأول في Heap: لوحة أربعة في أربعة بمربّعات ١ و٢، وفوق LVL 1، وتحت زرارين LEFT و RIGHT\" loading=\"lazy\"></figure>\n<p>أول ما تدوس Play الهيدر بيتغيّر: Heap، و LVL 1، وسطر صغير مكتوب فيه Best 24 وجنبه ready to beat، ونقاطك على اليمين. وفوق اللوحة تلات شيبس صغيرة: Lvl up و XP و Gold، وتحت اللوحة التحكمين الوحيدين في اللعبة، زرار Left عليه سهم مدوّر وزرار Right عليه نفس السهم بالعكس. وبينهم شيب صغير مكتوب عليه Next وجوّاه رقم.</p>\n<p>وبعدها تدوس على واحد فيهم فاللوحة كلها تتحرك مرة واحدة. كل مربّع بينزلق ناحية الجهة اللي اخترتها، وأول ما يتقابل مربّعين بنفس الرقم بيبقوا مربّع واحد أكبر. في جلستي لوحة مليانة ١ و٢ طلعت من أول دوسة وفيها ٨ واحدة، يعني السلسلة ١ و١ بتبقى ٢، و٢ و٢ بتبقى ٤، و٤ و٤ بتبقى ٨، هي القراية اللي تمشي مع اللي شفته.</p>\n<p>والنقاط حكت نفس الحكاية. كانت ٠ على اللوحة الجديدة، و٢٠ بعد أول دوسة، و٣٢ بعد دودتين كمان. وأنا دوست Right مرتين و Left مرة واحدة، واللوحة كانت بتتغيّر بشكل واضح كل دوسة، والفرق بين الدوسة والدوسة بيتشاف في ثانية. ولاحظت إن المربّع كل ما رقمه يكبر لونه يبقى أغمق وأدفأ، وده بيسهّل عليك تلاقي أكبر رقم في اللوحة بنظرة. وظهر ×٥ كبير فوق اللوحة في لحظة، وده عندي عدّاد كومبو للدمجات اللي بتحصل ورا بعض في الدوسة الواحدة، وسطر صغير فوق المربّعات مكتوب فيه Feed up و 2 in the feed now، وشيب Lvl up كان مولّع.</p>\n<figure><img src=\"/assets/content/heap/2f3bb2b-2.webp\" alt=\"وسط اللعب: كومبو ×٥ فوق اللوحة، وسطر Feed up · 2 in the feed now، والنقاط ٢٠\" loading=\"lazy\"></figure>\n<p>والـ٣٢ ده هو الرقم اللي شاشة البداية طلبته، وأول ما النقاط وصلته الهيدر بقى Best 32 ولسه جنبه ready to beat. يعني المستوى له هدف، والهدف بيتوصل في كام دوسة، واللعبة بتحفظلك أحسن نتيجة.</p>\n<p>واللي مش هقدر أقوله، ومش هخترعه: الـfeed ده إيه بالظبط، غير إن السطر ده ظهر ومكتوب فيه ٢؛ و XP و Gold بيعملوا إيه، لأني ما شفتهمش بيتغيّروا؛ وهل اللوحة بتتقلّب فوق وتحت كمان، لأن التحكمين الوحيدين اللي شفتهم كانوا Left و Right؛ وإزاي النقاط بتتحسب، هل قيمة المربّعات المدموجة ولا حاجة تانية؛ وبيحصل إيه لما الشبكة تتملى؛ وكام مستوى. أنا لعبت جولة قصيرة واحدة في المستوى الأول ووقفت لما عملت ٣٢، وما جربتش أكمّل لحد ما الشبكة تتملى عشان أشوف لو فيه نهاية.</p>\n<figure><img src=\"/assets/content/heap/2f3bb2b-3.webp\" alt=\"بعد كام دوسة: النقاط وصلت ٣٢ والهيدر بقى Best 32 · ready to beat\" loading=\"lazy\"></figure>\n<p>والشكل يستاهل فقرة لوحده. لوحة غامقة على خلفية غامقة، والخلفية السودا بتخلي المربّعات هي كل حاجة ومفيش عنصر تاني بينافسها على عينك، مربّعات بحواف ناعمة، أرقام بخط نضيف وملوّنة حسب الحجم، ولمعة بسيطة حوالي أكبر مربّع تخليك حاسس إنك استحقّيته. ده نوع الشاشات اللي تسيبها مفتوحة على شاشة تانية من غير ما تزعّق فيك.</p>\n<p>وهي سريعة في اللعب كمان. زرارين، دوسة واحدة كل مرة، مفيش سحب ولا تصويب، فبتشتغل بماوس أو تراكباد أو صباع، والتخطيط بيفضل في النص ومقروء في حجم نافذة المتصفح العادي. أنا لعبت من غير صوت، فمش هقدر أقولك صوتها عامل إزاي. وكل اللي فوق من جلسة واحدة بس، حوالي دقيقة كاملة في المستوى الأول.</p>",
+  "en": "<p>Heap is the quietest game I have opened in a while. The screen is almost black, the board is a four by four grid of dark rounded squares, and the only colour anywhere is the numbers themselves, which climb from a cool teal through blue to a deep purple as they get bigger. There is no music to speak of, no timer and nothing moving that you did not move yourself.</p>\n<p>The title screen says what the game is in one line: One press tips the whole board into a corner. Under that, LEVEL 1, MAKE 32, and a note that there is no record yet. The preview board behind the Play button already shows the idea, tiles of 1, 2, 3, 4 and 5 scattered in the grid, and the two arrows at the bottom corners hint at how you will move them.</p>\n<figure><img src=\"/assets/content/heap/2f3bb2b-1.webp\" alt=\"The start of level one in Heap: a four by four board of 1 and 2 tiles, LVL 1 above, and the Left and Right buttons below\" loading=\"lazy\"></figure>\n<p>Once you press Play the header changes: Heap, LVL 1, a small line reading Best 24 with ready to beat beside it, and your score on the right. Above the board sit three little chips for Lvl up, XP and Gold, and under the board are the only two controls in the game, a Left button with a circular arrow and a Right button with the same arrow mirrored. Between them sits a small chip marked Next, holding a number.</p>\n<p>Then you press one of them and the whole board moves at once. Every tile slides toward the side you chose, and where two tiles of the same number meet they become one bigger tile. In my session a board scattered with 1s and 2s came out of the first press holding a single 8, so the chain 1 and 1 into 2, 2 and 2 into 4, 4 and 4 into 8 is the reading that fits what I saw.</p>\n<p>The score told the same story. It read 0 on the fresh board, 20 after my first press, and 32 after two more. A large x5 appeared over the board at one point, which I take to be a combo counter for merges that chain inside one press, and a small line above the tiles read Feed up, 2 in the feed now, with the Lvl up chip lit.</p>\n<figure><img src=\"/assets/content/heap/2f3bb2b-2.webp\" alt=\"Mid-run: an x5 combo over the board, the line Feed up, 2 in the feed now, and the score at 20\" loading=\"lazy\"></figure>\n<p>That 32 is the number the title screen asked for, and when the score reached it the header changed to Best 32 with ready to beat still beside it. So the level has a target, the target is reachable in a few presses, and the game is keeping a best score for you.</p>\n<p>What I cannot tell you, and will not invent: what the feed is exactly, beyond that line of text appearing with a count of 2; what XP and Gold do, since I never saw them change; whether the board also tips up and down, because the only controls I could see were Left and Right; how the score is calculated, whether it is the value of the merged tiles or something else; what happens when the grid fills up; or how many levels there are. I played one short run on level one and stopped when I had made 32.</p>\n<figure><img src=\"/assets/content/heap/2f3bb2b-3.webp\" alt=\"After a few more presses: the score has reached 32 and the header reads Best 32, ready to beat\" loading=\"lazy\"></figure>\n<p>The look deserves a paragraph of its own. Dark board on a dark background, tiles with soft rounded corners, numbers set in a clean typeface and coloured by size, and just enough glow around the biggest tile to make it feel earned. It is the kind of screen you can leave open on a second monitor without it shouting at you.</p>\n<p>It is also quick to play. Two buttons, one press at a time, no dragging and no aiming, so it works with a mouse, a trackpad or a thumb, and the layout stays centred and readable at a browser window's normal size. I played with the audio off, so I cannot tell you what it sounds like. Everything above comes from one session of about a minute on level one.</p>",
+  "fr": "<p>Heap est le jeu le plus silencieux que j'ai ouvert depuis longtemps. L'ecran est presque noir, le plateau est une grille de quatre sur quatre cases sombres aux coins arrondis, et la seule couleur est celle des nombres eux-memes, qui montent d'un turquoise froid au bleu puis a un violet profond a mesure qu'ils grandissent. Pas de musique, pas de chronometre, et rien ne bouge que vous n'ayez bouge.</p>\n<p>L'ecran titre dit ce qu'est le jeu en une ligne : One press tips the whole board into a corner. En dessous, LEVEL 1, MAKE 32, et la mention qu'il n'y a pas encore de record. Le plateau d'apercu derriere le bouton Play montre deja l'idee, des cases 1, 2, 3, 4 et 5 dispersees dans la grille, et les deux fleches aux coins du bas indiquent comment vous les ferez bouger.</p>\n<figure><img src=\"/assets/content/heap/2f3bb2b-1.webp\" alt=\"Le debut du niveau un dans Heap : un plateau quatre sur quatre de cases 1 et 2, LVL 1 au-dessus et les boutons Left et Right en dessous\" loading=\"lazy\"></figure>\n<p>Une fois Play presse, l'en-tete change : Heap, LVL 1, une petite ligne Best 24 avec ready to beat a cote, et votre score a droite. Au-dessus du plateau, trois petites pastilles Lvl up, XP et Gold, et sous le plateau les deux seules commandes du jeu, un bouton Left avec une fleche circulaire et un bouton Right avec la meme fleche en miroir. Entre les deux, une pastille Next avec un nombre.</p>\n<p>Puis vous en pressez un et tout le plateau bouge d'un coup. Chaque case glisse vers le cote choisi, et quand deux cases du meme nombre se rencontrent elles n'en forment qu'une plus grande. Dans ma session un plateau parseme de 1 et de 2 est ressorti de la premiere pression avec un seul 8, donc la chaine 1 et 1 en 2, 2 et 2 en 4, 4 et 4 en 8 est la lecture qui colle a ce que j'ai vu.</p>\n<p>Le score a raconte la meme chose. Il affichait 0 sur le plateau neuf, 20 apres ma premiere pression, et 32 apres deux autres. Un grand x5 est apparu au-dessus du plateau a un moment, que je prends pour un compteur de combo des fusions enchainees dans une meme pression, et une petite ligne au-dessus des cases indiquait Feed up, 2 in the feed now, avec la pastille Lvl up allumee.</p>\n<figure><img src=\"/assets/content/heap/2f3bb2b-2.webp\" alt=\"En cours de partie : un combo x5 au-dessus du plateau, la ligne Feed up, 2 in the feed now, et le score a 20\" loading=\"lazy\"></figure>\n<p>Ce 32 est le nombre que demandait l'ecran titre, et quand le score l'a atteint l'en-tete est passe a Best 32 avec ready to beat toujours a cote. Le niveau a donc un objectif, l'objectif se rejoint en quelques pressions, et le jeu garde un meilleur score pour vous.</p>\n<p>Ce que je ne peux pas dire, et que je n'inventerai pas : ce qu'est exactement le feed, au-dela de cette ligne de texte apparue avec un compte de 2 ; ce que font XP et Gold, puisque je ne les ai jamais vus changer ; si le plateau bascule aussi vers le haut et le bas, car les seules commandes visibles etaient Left et Right ; comment le score est calcule, si c'est la valeur des cases fusionnees ou autre chose ; ce qui arrive quand la grille se remplit ; ni combien il y a de niveaux. J'ai joue une courte partie au niveau un et je me suis arrete a 32.</p>\n<figure><img src=\"/assets/content/heap/2f3bb2b-3.webp\" alt=\"Apres quelques pressions de plus : le score atteint 32 et l'en-tete affiche Best 32, ready to beat\" loading=\"lazy\"></figure>\n<p>Le style merite son paragraphe. Plateau sombre sur fond sombre, cases aux coins doucement arrondis, nombres dans une typographie propre et colores selon leur taille, et juste assez de lueur autour de la plus grande case pour qu'elle se merite. C'est le genre d'ecran qu'on laisse ouvert sur un second moniteur sans qu'il vous crie dessus.</p>\n<p>Il est aussi rapide a jouer. Deux boutons, une pression a la fois, rien a glisser ni a viser, donc cela marche a la souris, au trackpad ou au pouce, et la mise en page reste centree et lisible a la taille normale d'une fenetre de navigateur. J'ai joue sans audio, donc je ne peux pas vous dire a quoi il ressemble. Tout ce qui precede vient d'une session d'environ une minute au niveau un.</p>"
+ },
+ "faq": {
+  "ar": [
+   {
+    "q": "Heap نوعها إيه؟",
+    "a": "لغز أرقام على شبكة أربعة في أربعة. كل دوسة بتقلّب اللوحة كلها ناحية واحدة، والمربّعات اللي بنفس الرقم بتندمج في مربّع أكبر."
+   },
+   {
+    "q": "بتتلعب إزاي؟",
+    "a": "دوس على زرار Left أو Right اللي تحت اللوحة. مفيش تحكم تاني، ولا سحب ولا تصويب."
+   },
+   {
+    "q": "الهدف إيه؟",
+    "a": "المستوى الأول بيطلب منك تعمل ٣٢. نقاطي مشيت ٠، بعدها ٢٠، بعدها ٣٢ في تلات دوسات، والهيدر بقى Best 32 لما وصلتها."
+   },
+   {
+    "q": "ينفع تقلّب اللوحة فوق وتحت؟",
+    "a": "ما لقيتش طريقة. التحكمين الوحيدين على الشاشة كانوا Left و Right."
+   }
+  ],
+  "en": [
+   {
+    "q": "What kind of game is Heap?",
+    "a": "A number puzzle on a four by four grid. Each press tips the whole board to one side and tiles of the same number merge into a bigger one."
+   },
+   {
+    "q": "How do you play it?",
+    "a": "Press the Left or Right button under the board. There are no other controls, no dragging and no aiming."
+   },
+   {
+    "q": "What is the target?",
+    "a": "Level one asks you to make 32. My score went 0, then 20, then 32 in three presses, and the header changed to Best 32 when I got there."
+   },
+   {
+    "q": "Can you tip the board up and down?",
+    "a": "I could not find a way. The only controls on the screen were Left and Right."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Quel genre de jeu est Heap ?",
+    "a": "Un puzzle de nombres sur une grille quatre sur quatre. Chaque pression bascule tout le plateau d'un cote et les cases du meme nombre fusionnent en une plus grande."
+   },
+   {
+    "q": "Comment y jouer ?",
+    "a": "Pressez le bouton Left ou Right sous le plateau. Il n'y a aucune autre commande, rien a glisser ni a viser."
+   },
+   {
+    "q": "Quel est l'objectif ?",
+    "a": "Le niveau un demande de faire 32. Mon score est passe de 0 a 20 puis a 32 en trois pressions, et l'en-tete a affiche Best 32 quand j'y suis arrive."
+   },
+   {
+    "q": "Peut-on basculer le plateau vers le haut et le bas ?",
+    "a": "Je n'ai trouve aucun moyen. Les seules commandes a l'ecran etaient Left et Right."
+   }
+  ]
+ },
+ "controls": {
+  "ar": "زرارين، Left و Right. الدوسة الواحدة بتزحلق كل المربّعات ناحية الجهة دي، والأرقام المتساوية بتندمج. مفيش حاجة بتتسحب.",
+  "en": "Two buttons, Left and Right. One press tips every tile toward that side and equal numbers merge. There is nothing to drag.",
+  "fr": "Deux boutons, Left et Right. Une pression fait glisser toutes les cases de ce cote et les nombres egaux fusionnent. Rien a glisser."
+ },
+ "embed": "https://play.gamepix.com/heap/embed?sid=99N79&w=1280&h=720&l=en&nr=1",
+ "w": 1280,
+ "h": 720,
+ "icon": "/assets/icons/added/heap-2f3bb2b.webp",
+ "cover": "/assets/content/heap/cover-2f3bb2b.webp",
+ "slug": "heap",
+ "at": "2026-12-24T00:22:18.112Z",
+ "added": true
+}
