@@ -20,8 +20,9 @@ PV = r'https://static\.playgama\.com/p-img/pg/preview/([a-f0-9]+)(?![a-f0-9])'
 
 
 def _purple(im, box):
-    c = im.crop(box).resize((60, 4)); px = list(c.get_flattened_data() if hasattr(c, 'get_flattened_data') else c.getdata())
-    return sum(1 for r, g, b in px if b >= 38 and b > r * 1.5 and b > g * 2.5 and r < 110 and g < 60) / len(px)
+    px = _px(im.crop(box).resize((60, 4)))
+    # Playgama's own frame colour, about (63, 25, 113); plain purple and blue backgrounds of real game pictures differ
+    return sum(1 for r, g, b in px if abs(r - 63) < 16 and abs(g - 25) < 14 and abs(b - 113) < 18) / len(px)
 
 
 def framed(im):
@@ -34,6 +35,49 @@ def framed_file(p):
     f = REPO / p.lstrip('/')
     try:
         return f.is_file() and framed(Image.open(f))
+    except Exception:
+        return False
+
+
+def _stats(px):
+    n = len(px); m = [sum(c[i] for c in px) / n for i in range(3)]
+    sd = sum((sum((c[i] - m[i]) ** 2 for c in px) / n) ** .5 for i in range(3)) / 3
+    return m, sd
+
+
+def _px(im):
+    return list(im.get_flattened_data() if hasattr(im, 'get_flattened_data') else im.getdata())
+
+
+def boxed(im, logo=None):
+    """a picture that is only the logo (or a small picture) on plain bars, which Playgama gives some games
+    in place of a wide picture: plain, same-colour bars at the left and right, and either the logo itself in
+    the middle or plain colour all round"""
+    im = im.convert('RGB').resize((96, 72)); w, h = im.size; b = 8
+    (ml, sl), (mr, sr) = _stats(_px(im.crop((0, 0, b, h)))), _stats(_px(im.crop((w - b, 0, w, h))))
+    if not (sl < 12 and sr < 12 and sum(abs(ml[i] - mr[i]) for i in range(3)) / 3 < 20):
+        return False
+    (mt, st), (mb, sb) = _stats(_px(im.crop((0, 0, w, 6)))), _stats(_px(im.crop((0, h - 6, w, h))))
+    if st < 6 and sb < 6:
+        return True   # plain colour all round
+    if logo is None:
+        return False
+    # the middle of the picture is the logo itself
+    lg = logo.convert('RGB'); L0 = min(lg.size)
+    best = 999
+    for fr in (1.0, .9, .85, .8):          # the logo may sit a little inside the bars
+        s_ = int(h * fr); inner = _px(im.crop(((w - s_) // 2, (h - s_) // 2, (w + s_) // 2, (h + s_) // 2)).resize((24, 24)))
+        for lf in (1.0, .95, .9):
+            L = int(L0 * lf); l2 = _px(lg.crop(((lg.width - L) // 2, (lg.height - L) // 2, (lg.width + L) // 2, (lg.height + L) // 2)).resize((24, 24)))
+            best = min(best, sum(abs(x - y) for p_, q_ in zip(inner, l2) for x, y in zip(p_, q_)) / (24 * 24 * 3))
+    return best < 25
+
+
+def boxed_file(p, logo=None):
+    f = REPO / p.lstrip('/')
+    try:
+        lg = Image.open(REPO / logo.lstrip('/')) if logo and (REPO / logo.lstrip('/')).is_file() else None
+        return f.is_file() and boxed(Image.open(f), lg)
     except Exception:
         return False
 

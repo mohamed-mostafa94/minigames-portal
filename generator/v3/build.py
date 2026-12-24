@@ -339,6 +339,19 @@ ADDED = set()     # games written from the admin panel: they are not in tools/ge
 CHANGED = set()   # games whose admin-page record is newer than the sitemap (their lastmod becomes today)
 EDITS = {}        # data/v3/edits/<slug>.json: changes made from the admin page to a game that came from the old site
 TAGADD = {}       # tag slug -> games the admin page put in that tag
+_PGM = None
+
+
+def _pgmod():
+    """generator/v3/fix_pg_frames.py: the Playgama-frame and plain-bars checks"""
+    global _PGM
+    if _PGM is None:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location('fix_pg_frames', HERE / 'fix_pg_frames.py')
+        _PGM = importlib.util.module_from_spec(spec); spec.loader.exec_module(_PGM)
+    return _PGM
+
+
 AHASH = {}        # slug -> the short hash of the logo picked on the admin page (its cards: assets/thumbs/a/<slug>-<hash>*.webp)
 
 CLEAN_OK = {'h2', 'h3', 'h4', 'p', 'ul', 'ol', 'li', 'strong', 'b', 'em', 'i', 'a', 'figure', 'img', 'figcaption', 'blockquote', 'br', 'table', 'thead', 'tbody', 'tr', 'th', 'td'}
@@ -464,7 +477,9 @@ def load_games():
             for tg in ov.get('tags') or []:
                 TAGADD.setdefault(tg, []).append(gj['slug'])
             if ov.get('icon') and (gj.get('added') or ov.get('icon_set')):
-                AHASH[gj['slug']] = hashlib.md5(ov['icon'].encode()).hexdigest()[:8]
+                _cv = ov.get('cover') or ''
+                _nobox = '|nobox' if _cv and _pgmod().boxed_file(_cv, ov['icon']) else ''   # same rule as thumbs_added.py
+                AHASH[gj['slug']] = hashlib.md5((ov['icon'] + _nobox).encode()).hexdigest()[:8]
             if ov.get('at'):
                 CHANGED.add(gj['slug']) if ov['at'][:10] >= _prev_lastmod(gj['slug']) else None
             if not gj.get('added') and gj.get('slug') in EDITS:
@@ -1449,7 +1464,8 @@ def share_card(g):
         spec = importlib.util.spec_from_file_location('fix_pg_frames', HERE / 'fix_pg_frames.py')
         _SHARE.pg = importlib.util.module_from_spec(spec); spec.loader.exec_module(_SHARE.pg)
     name = gname('en', g)
-    for src in (g.get('cover') or '', _thumb_base(g), g.get('icon') or ''):
+    boxed_cover = bool(g.get('cover')) and _pgmod().boxed_file(g['cover'], g.get('icon'))   # a logo on plain bars: the logo itself
+    for src in ((g.get('icon') or '') if boxed_cover else (g.get('cover') or ''), _thumb_base(g), g.get('icon') or ''):
         if not src.startswith('/assets/') or not (SRC / src.lstrip('/')).is_file() or _SHARE.pg.framed_file(src):
             continue
         out = f'/assets/og/v2/{g["slug"]}-{hashlib.md5((src + name + SHARE_VER).encode()).hexdigest()[:8]}.jpg'

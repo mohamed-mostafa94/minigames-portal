@@ -10,10 +10,12 @@ the logo whole on the left, on a blurred copy of itself, with the game's name on
 
     python3 generator/v3/thumbs_added.py
 """
-import hashlib, json, pathlib
+import hashlib, importlib.util, json, pathlib
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageEnhance
 
 HERE = pathlib.Path(__file__).resolve().parent
+_spec = importlib.util.spec_from_file_location('fix_pg_frames', HERE / 'fix_pg_frames.py')
+_pg = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(_pg)
 REPO = HERE.parent.parent
 OUT = REPO / 'assets/thumbs/a'
 W, H = 480, 360
@@ -107,7 +109,12 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     made = 0
     for slug, name, icon, cover in records():
-        h = hashlib.md5(icon.encode()).hexdigest()[:8]
+        # a cover that is only the logo on plain bars makes a picture inside a frame: the logo itself is used instead
+        if cover and _pg.boxed_file(cover, icon):
+            cover = ''
+            h = hashlib.md5((icon + '|nobox').encode()).hexdigest()[:8]
+        else:
+            h = hashlib.md5(icon.encode()).hexdigest()[:8]
         stem = OUT / f'{slug}-{h}'
         if (OUT / f'{slug}-{h}.webp').exists():
             continue
