@@ -1,0 +1,103 @@
+{
+ "cat": "puzzle",
+ "tags": [
+  "puzzle",
+  "2048",
+  "merge",
+  "numbers",
+  "physics"
+ ],
+ "name": {
+  "ar": "2048 Drop",
+  "en": "2048 Drop",
+  "fr": "2048 Drop"
+ },
+ "title": {
+  "ar": "2048 Drop - أنزل كرات بأرقام وادمج المتشابه في السلة",
+  "en": "2048 Drop - Drop Numbered Balls and Merge Them in a Basket",
+  "fr": "2048 Drop - Lachez des balles numerotees et fusionnez-les"
+ },
+ "desc": {
+  "ar": "العب 2048 Drop مجانًا: اضغط على عمود، أنزل كرة برقم، وادمج المتشابه في الرقم التالي. لغز ٢٠٤٨ هادئ داخل المتصفح.",
+  "en": "Play 2048 Drop online for free: click a column, drop a numbered ball and merge matching pairs into the next number. A calm 2048 puzzle in the browser.",
+  "fr": "Jouez a 2048 Drop gratuitement : cliquez une colonne, lachez une balle numerotee et fusionnez les paires identiques en nombre superieur. Un puzzle 2048 calme dans le navigateur."
+ },
+ "h1": {
+  "ar": "2048 Drop: ضغطة واحدة، كرة واحدة، وشبكة تمتلئ",
+  "en": "2048 Drop: one click, one ball, and a grid that fills up",
+  "fr": "2048 Drop : un clic, une balle, et une grille qui se remplit"
+ },
+ "body": {
+  "ar": "<p>لا قائمة. بعد شاشة البداية الخاصة بالمنصة، تضعك اللعبة على اللوح مباشرة: شبكة طويلة داخل إطار مدوّر، وفوقها تلال خضراء وسماء فاتحة، وفي الركن الأيمن السفلي أرنب كرتوني يحمل بطاقة مكتوبًا عليها Goal 32. هذه هي المقدمة كلها.</p>\n<p>والشريط الأعلى فيه ثلاثة أشياء. على اليسار زر إيقاف أحمر. وفي الوسط سلطانية فيها ٠ وكأس تحتها ٠. وعلى اليمين كلمة Next وسهم، وبجانبهما قيمة الكرة التي ستنزل، وكانت ٢ معظم الجلسة.</p>\n<figure><img src=\"/assets/content/2048-drop/4f0a7dd-1.webp\" alt=\"لوح 2048 Drop فارغ: شبكة طويلة، وفوقها زر إيقاف وسلطانية ٠ وكأس ٠ وكلمة Next بجانبها ٢، وتحتها أرنب يحمل بطاقة Goal 32\" loading=\"lazy\"></figure>\n<p>واللوح نفسه نحو ثمانية أعمدة عرضًا، وطوله نحو دستة صفوف، مرسوم شبكة فاتحة وعلى جانبيه قضيبان برتقاليان. وفي وسطه خط متقطّع، وهذا ليس زينة: هو الذي يريك العمود الذي ستنزل فيه الكرة التالية.</p>\n<p>ضغطة واحدة هي التحكم كله. أي موضع تضغط عليه، تنزل الكرة فورًا في ذلك العمود وتستقر على ما تحتها. ولا شيء تسحبه، ولا شيء تصوّبه، ولا وقت ملزم. وعلى الهاتف تعمل الضغطة نفسها، وبما أن اللعبة مرسومة بالطول فهي مريحة في اليد.</p>\n<p>ونزول الكرة أسرع من أن تلحق التفكير فيه: تضغط فتنزل الكرة في لحظة وتستقر على الكومة، والعدّاد في الوسط يتغير إلى الرقم التالي فورًا. فالإيقاع كله بيدك: ضغطة، نزلة، ضغطة أخرى. وهذا ما يجعل اللعبة هادئة أكثر من كونها صعبة، لأنه لا وقت تضيّعه ولا حركة تعيدها.</p>\n<p>والبطاقة التي يحملها الأرنب مكتوب عليها Goal 32، أي أن الهدف في هذا المستوى أن تصل إلى الرقم ٣٢، وهذا ما يعطي الجلسة شكل مهمة صغيرة لا مباراة مفتوحة. والأرنب نفسه يقف في الركن ولا يتدخل في اللعب، ويحمل جزرة، ويغمز بين حين وآخر.</p>\n<p>والدمج هو اللعبة. كرتان بالقيمة نفسها حين تتلامسان تتحولان إلى الرقم التالي. أنا أنزلت ثلاث كرات ٢ في جلستي، فصارت اثنتان منهما ٤ واحدة، واستقرت بجانب الاثنتين الباقيتين. ولم أصنع سلسلة دمج، فلا أستطيع أن أحكي إلا عن الدمجة الواحدة التي رأيتها بعيني.</p>\n<figure><img src=\"/assets/content/2048-drop/4f0a7dd-2.webp\" alt=\"بعد أول كرة: كرة ٢ نزلت في وسط اللوح على الخط المتقطّع\" loading=\"lazy\"></figure>\n<p>وفي الأعلى عدّادان لم يتحرك أي منهما. بقيت السلطانية ٠ وبقي الكأس ٠ طول الجلسة، حتى بعد الدمج، ولا شيء على الشاشة يشرح ماذا يعدّان. وفي الشريط السفلي ثلاث أدوات: واحدة مكتوب عليها Change وبجانبها سعر بالفضة، والثالثة قنبلة زرقاء مكتوب عليها Bombs. لم أضغط على أي منها، فلا أستطيع أن أقول ماذا تفعل ولا كم تكلّف غير السعر الواحد الظاهر.</p>\n<figure><img src=\"/assets/content/2048-drop/4f0a7dd-3.webp\" alt=\"بعد ثلاث كرات: اثنتان ٢ التصقتا فصارتا ٤ زرقاء، وبقيت كرتان ٢ على اللوح\" loading=\"lazy\"></figure>\n<p>والشكل مشرق وهادئ: سماء باستيل، وكرات بأرقام كبيرة وألوان قوية، وأرنب يغمز ويحمل جزرة. تُقرأ كلعبة خمس دقائق هادئة لا كتحدٍّ، والضغط الوحيد فيها أن الكومة تعلو وأنت تبحث عن كرتين تصلحان للدمج. والدوائر في الشريط السفلي صغيرة لكن ألوانها واضحة، وأصعب ما فيها أن تختار أين تنزل الكرة بدل أن تنزلها في أول عمود يخطر لك.</p>\n<p>وعلى شاشة عريضة يحافظ اللوح على شكله الطولي ويترك هوامش فاتحة على الجانبين، فالهاتف هو المكان الطبيعي للعبها. وعلى الحاسوب تكون الضغطة أدق، والخط المتقطّع يصوّب بدلًا عنك.</p>\n<p>وفي تفصيلة تخدم اللعب: الخط المتقطّع في وسط اللوح يبقى ظاهرًا قبل أن تنزل الكرة، فتستطيع أن ترى العمود الذي ستنزل فيه قبل أن تضغط. ومع شبكة ضيقة وكرات مستديرة، هذا الخط هو كل ما لديك لتتجنب أن تستقر كرة في غير موضعها، ولهذا لا تحتاج اللعبة إلى شبكة مرسومة بالكامل: المسار يعطيك ما تعطيه الشبكة عادة.</p>\n<p>والذي لا تدّعيه هذه الصفحة: ماذا يحدث حين تصل الكومة إلى الأعلى، لأنني لم أقترب؛ ولا ماذا تعدّ السلطانية والكأس؛ ولا ماذا تفعل الأدوات الثلاث ولا كم تكلّف؛ ولا هل الفصوص عملة أم لا؛ ولا كم هدفًا بعد الـ٣٢ الذي على بطاقة الأرنب؛ ولا هل هناك موسيقى، لأنني ألعب بلا صوت. وكل ما سبق من جلسة قصيرة واحدة في المتصفح، لعبتها إلى أن بقي على اللوح عدد قليل من الكرات، ولا شيء فيه من وصف المطوّر ولا من كلام أحد آخر.</p>",
+  "en": "<p>There is no menu. After the platform's own start screen the game drops you straight onto the board: a tall grid inside a rounded frame, green hills and a pale sky painted above it, and a cartoon rabbit sitting at the bottom right holding a card that reads Goal 32. That is the whole introduction.</p>\n<p>The top bar is three things. On the left a red pause button. In the middle a bowl with a 0 in it and a trophy with a 0 under it. On the right the words Next and an arrow, with the value of the ball you are about to drop beside them, which was 2 for most of my session.</p>\n<figure><img src=\"/assets/content/2048-drop/4f0a7dd-1.webp\" alt=\"The empty 2048 Drop board: a tall grid with a pause button, a bowl at 0, a trophy at 0 and Next showing 2 above it, and a rabbit holding a Goal 32 card below\" loading=\"lazy\"></figure>\n<p>The board itself is about eight columns wide and a dozen rows tall, drawn as a pale grid with orange rails down both sides. A dashed line runs down the middle of it, and it is not decoration: it shows the column the next ball will fall into.</p>\n<p>One click is the whole control. Wherever you click, the ball drops straight down that column and settles on whatever is already there. There is nothing to drag, nothing to aim and nothing to time. On a phone the same tap works, and because the game is drawn in a portrait shape it sits comfortably in a hand.</p>\n<p>Merging is where the game happens. Two balls of the same value that touch combine into the next number up. I dropped three 2s in my session and a pair of them became a single 4, which then sat beside the two 2s that were left. I did not manage a chain reaction, so I can only describe the one merge I watched happen.</p>\n<figure><img src=\"/assets/content/2048-drop/4f0a7dd-2.webp\" alt=\"After the first ball: a single 2 has dropped down the middle along the dashed guide line\" loading=\"lazy\"></figure>\n<p>Two counters sit at the top and neither moved. The bowl stayed at 0 and the trophy stayed at 0 for the whole session, including after the merge, and nothing on the screen explains what either of them is counting. The strip of coloured circles along the bottom of the board is more useful: it runs through the values in order, 2, 4, 8, 16 and up through the hundreds to 1024, with a few blue diamonds at the end of the line. That strip is the ladder the game wants you to climb, and it is the only place on the screen that tells you what is coming.</p>\n<p>Under the board are three tools. The first is a hammer marked Shake, the second a pair of arrows marked Change with a diamond price on it, and the third a blue bomb marked Bombs. I did not press any of them, so I cannot tell you what they do or what they cost beyond that one visible price.</p>\n<figure><img src=\"/assets/content/2048-drop/4f0a7dd-3.webp\" alt=\"After three balls: two 2s have merged into a blue 4, with two 2s still on the board\" loading=\"lazy\"></figure>\n<p>The look is bright and soft: pastel sky, chunky numbered balls in strong colours, a rabbit that blinks and holds a carrot. It reads as a game for a quiet five minutes rather than a challenge, and the only pressure in it is the stack growing upward while you look for a pair to join.</p>\n<p>On a wide screen the board keeps its portrait shape and leaves pale margins on both sides, so a phone is the natural place to play it. On a computer the click is just as precise, and the dashed guide line does the aiming for you.</p>\n<p>What this page does not claim: what happens when the stack reaches the top, because I never got close; what the bowl and the trophy count; what the three tools do or cost; whether the diamonds are a currency; or how many goals there are beyond the 32 on the rabbit's card. Everything above comes from one short session in the browser, played until a handful of balls were on the board.</p>",
+  "fr": "<p>Il n'y a pas de menu. Apres l'ecran de depart de la plateforme, le jeu vous pose directement sur le plateau : une grille haute dans un cadre arrondi, des collines vertes et un ciel pale peints au-dessus, et un lapin de dessin anime assis en bas a droite tenant une carte qui affiche Goal 32. C'est toute l'introduction.</p>\n<p>La barre du haut contient trois choses. A gauche un bouton pause rouge. Au milieu un bol avec un 0 et un trophee avec un 0 en dessous. A droite les mots Next et une fleche, avec la valeur de la balle qui va tomber a cote, et c'etait 2 pendant la plus grande partie de ma session.</p>\n<figure><img src=\"/assets/content/2048-drop/4f0a7dd-1.webp\" alt=\"Le plateau 2048 Drop vide : une grille haute avec un bouton pause, un bol a 0, un trophee a 0 et Next affichant 2 au-dessus, et un lapin tenant une carte Goal 32 en dessous\" loading=\"lazy\"></figure>\n<p>Le plateau fait environ huit colonnes de large et une douzaine de rangees de haut, dessine en grille pale avec deux rails orange sur les cotes. Une ligne pointillee descend en son milieu, et ce n'est pas de la decoration : elle montre la colonne ou la prochaine balle va tomber.</p>\n<p>Un clic suffit. Ou que vous cliquiez, la balle tombe tout droit dans cette colonne et se pose sur ce qui s'y trouve deja. Il n'y a rien a glisser, rien a viser et rien a chronometrer. Sur telephone le meme toucher fonctionne, et comme le jeu est dessine en format portrait il tient bien dans la main.</p>\n<p>La fusion est le coeur du jeu. Deux balles de meme valeur qui se touchent se combinent en nombre superieur. J'ai lache trois 2 dans ma session et deux d'entre eux sont devenus un seul 4, qui s'est pose a cote des deux 2 restants. Je n'ai pas reussi de reaction en chaine, donc je ne peux decrire que la fusion que j'ai vue.</p>\n<figure><img src=\"/assets/content/2048-drop/4f0a7dd-2.webp\" alt=\"Apres la premiere balle : un seul 2 est tombe au milieu le long de la ligne pointillee\" loading=\"lazy\"></figure>\n<p>Deux compteurs sont en haut et aucun n'a bouge. Le bol est reste a 0 et le trophee est reste a 0 pendant toute la session, y compris apres la fusion, et rien a l'ecran n'explique ce qu'ils comptent. La bande de cercles colores sous le plateau est plus utile : elle parcourt les valeurs dans l'ordre, 2, 4, 8, 16 et jusqu'aux centaines puis 1024, avec quelques losanges bleus en bout de ligne. Cette bande est l'echelle que le jeu veut vous faire grimper, et c'est le seul endroit de l'ecran qui annonce la suite.</p>\n<p>Sous le plateau il y a trois outils. D'abord un marteau marque Shake, puis deux fleches marquees Change avec un prix en losanges, et enfin une bombe bleue marquee Bombs. Je n'en ai appuye aucun, donc je ne peux pas dire ce qu'ils font ni ce qu'ils coutent au-dela de ce prix visible.</p>\n<figure><img src=\"/assets/content/2048-drop/4f0a7dd-3.webp\" alt=\"Apres trois balles : deux 2 ont fusionne en un 4 bleu, avec encore deux 2 sur le plateau\" loading=\"lazy\"></figure>\n<p>Le style est clair et doux : ciel pastel, balles aux gros numeros dans des couleurs franches, un lapin qui cligne des yeux et tient une carotte. Cela se lit comme un jeu pour cinq minutes tranquilles plutot qu'un defi, et la seule pression vient de la pile qui monte pendant que vous cherchez une paire a reunir.</p>\n<p>Sur un ecran large, le plateau garde sa forme portrait et laisse des marges pales de chaque cote, donc le telephone est l'endroit naturel pour y jouer. Sur ordinateur le clic est tout aussi precis, et la ligne pointillee vise a votre place.</p>\n<p>Ce que cette page n'affirme pas : ce qui se passe quand la pile atteint le haut, car je n'en suis jamais approche ; ce que comptent le bol et le trophee ; ce que font ou coutent les trois outils ; si les losanges sont une monnaie ; ni combien il y a d'objectifs au-dela du 32 de la carte du lapin. Tout ce qui precede vient d'une courte session dans le navigateur, jouee jusqu'a quelques balles posees.</p>"
+ },
+ "faq": {
+  "ar": [
+   {
+    "q": "ما نوع لعبة 2048 Drop؟",
+    "a": "لغز أرقام. تنزل كرة برقم في أحد الأعمدة، وكرتان بالرقم نفسه حين تتلامسان تتحولان إلى الرقم التالي، والمطلوب في المستوى الوصول إلى ٣٢."
+   },
+   {
+    "q": "ما التحكم فيها؟",
+    "a": "ضغطة واحدة. تضغط على أي عمود فتنزل الكرة التالية فيه فورًا وتستقر على ما تحتها. ولا شيء يُسحب ولا شيء يُصوَّب."
+   },
+   {
+    "q": "هل تشرح اللعبة العدّادات؟",
+    "a": "لا. السلطانية والكأس بقيا على صفر طول الجلسة حتى بعد الدمج، ولا شيء على الشاشة يقول ماذا يعدّان."
+   },
+   {
+    "q": "هل تعمل على الهاتف؟",
+    "a": "نعم، وهي مصممة له. اللعبة مرسومة بالطول، وعلى الشاشة العريضة يحافظ اللوح على شكله الطولي ويترك هوامش على الجانبين."
+   }
+  ],
+  "en": [
+   {
+    "q": "What kind of game is 2048 Drop?",
+    "a": "A number merge puzzle. Balls drop into a tall grid and two matching values that touch combine into the next number up."
+   },
+   {
+    "q": "What are the controls?",
+    "a": "A single click or tap. The ball falls down the column you picked, and a dashed line down the middle of the board shows where it will land."
+   },
+   {
+    "q": "Does the game explain its counters?",
+    "a": "No. There is a bowl and a trophy at the top, both at 0, and neither moved in my session even after a merge. Nothing on screen says what they count."
+   },
+   {
+    "q": "Does it work on a phone?",
+    "a": "Yes, and it suits one. The board is drawn in a portrait shape, so on a wide screen it leaves pale margins on both sides."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Quel genre de jeu est 2048 Drop ?",
+    "a": "Un puzzle de fusion de nombres. Les balles tombent dans une grille haute et deux valeurs identiques qui se touchent se combinent en nombre superieur."
+   },
+   {
+    "q": "Quelles sont les commandes ?",
+    "a": "Un seul clic ou toucher. La balle tombe dans la colonne choisie, et une ligne pointillee au milieu du plateau montre ou elle va atterrir."
+   },
+   {
+    "q": "Le jeu explique-t-il ses compteurs ?",
+    "a": "Non. Il y a un bol et un trophee en haut, tous deux a 0, et aucun n'a bouge pendant ma session, meme apres une fusion. Rien a l'ecran ne dit ce qu'ils comptent."
+   },
+   {
+    "q": "Fonctionne-t-il sur telephone ?",
+    "a": "Oui, et il s'y prete. Le plateau est dessine en format portrait, donc sur un ecran large il laisse des marges pales de chaque cote."
+   }
+  ]
+ },
+ "controls": {
+  "ar": "اضغط أو المس عمودًا فتنزل الكرة التالية عليه فورًا. وكرتان بالرقم نفسه تتلامسان فتتحولان إلى الرقم التالي. ولا شيء تسحبه ولا تصوّبه.",
+  "en": "Click or tap a column and the next ball drops straight down it. Two balls with the same number merge into the next value. Nothing to drag or aim.",
+  "fr": "Cliquez ou touchez une colonne et la balle suivante tombe tout droit dedans. Deux balles de meme valeur fusionnent en nombre superieur. Rien a glisser ni a viser."
+ },
+ "embed": "https://playgama.com/export/game/2048-drop?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "w": 1280,
+ "h": 720,
+ "icon": "/assets/icons/added/2048-drop-4f0a7dd.webp",
+ "cover": "/assets/content/2048-drop/cover-4f0a7dd.webp",
+ "slug": "2048-drop",
+ "at": "2026-12-24T12:18:04.435Z"
+}
