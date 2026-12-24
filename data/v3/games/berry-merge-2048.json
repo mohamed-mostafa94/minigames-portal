@@ -1,0 +1,112 @@
+{
+ "cat": "puzzle",
+ "tags": [
+  "puzzle",
+  "merge",
+  "2048",
+  "berries",
+  "casual"
+ ],
+ "name": {
+  "ar": "Berry Merge 2048",
+  "en": "Berry Merge 2048",
+  "fr": "Berry Merge 2048"
+ },
+ "title": {
+  "ar": "Berry Merge 2048 - أنزل التوت في البرطمان وادمج المتشابه",
+  "en": "Berry Merge 2048 - Drop Berries Into a Jar and Merge Them",
+  "fr": "Berry Merge 2048 - Lachez des baies dans un bocal et fusionnez-les"
+ },
+ "desc": {
+  "ar": "العب Berry Merge 2048 مجانًا: اضغط لتنزل حبة توت في البرطمان، والمتشابه يلتصق فيصير فاكهة أكبر. لغز دمج هادئ داخل المتصفح.",
+  "en": "Play Berry Merge 2048 online for free: tap to drop a berry into the jar and let matching ones merge into bigger fruit. A calm merge puzzle in the browser.",
+  "fr": "Jouez a Berry Merge 2048 gratuitement : touchez pour lacher une baie dans le bocal et laissez les identiques fusionner en fruit plus gros. Un puzzle de fusion calme dans le navigateur."
+ },
+ "h1": {
+  "ar": "Berry Merge 2048: اضغط، أنزل، واترك التوت يلتصق",
+  "en": "Berry Merge 2048: tap, drop, and let the berries join up",
+  "fr": "Berry Merge 2048 : touchez, lachez, et laissez les baies se rejoindre"
+ },
+ "body": {
+  "ar": "<p>تفتح اللعبة في غابة. أشجار عالية، وضوء أخضر، وممر من الحجارة على الأرض، وفي وسط كل ذلك برطمان زجاجي طويل واقف على العشب. ولا شيء آخر على الشاشة يطلب منك شيئًا: لا قائمة، ولا زر بداية، ولا تعليمات إلا كلمتين رماديتين داخل البرطمان، Tap to drop، وبجانبهما يد صغيرة تشير.</p>\n<p>وفوق البرطمان توتة واحدة معلّقة في الهواء، حمراء ومستديرة، وخط رفيع ينزل منها إلى فوهة البرطمان. هذا الخط هو مسار النزول. وأي موضع تضغط عليه، تنزل التوتة في ذلك العمود، ويتحرك الخط معها.</p>\n<figure><img src=\"/assets/content/berry-merge-2048/5756864-1.webp\" alt=\"بداية Berry Merge 2048: برطمان زجاج في غابة، وحبة توت معلّقة فوقه، وكلمة Tap to drop جوّه البرطمان\" loading=\"lazy\"></figure>\n<p>ضغطة واحدة هي التحكم كله. تنزل التوتة، وترتد قليلًا على قاع الزجاج، ثم تستقر. وتضغط مرة أخرى، فتنزل توتة ثانية. لا شيء تسحبه، ولا شيء تصوّبه، ولا وقت ملزم، ولا طريقة تخسر بها لأنك تأخرت، وهذا ما يجعلها لعبة هادئة تجلس معها.</p>\n<p>وما يميّزها عن غيرها أنه لا شبكة ولا أعمدة مرسومة على الشاشة: البرطمان نفسه هو اللوح، والتوتات ترتّب نفسها على قاعه بالجاذبية لا بمربعات. أي أنك لا تختار خانة، بل تختار موضعًا، والتوتة تسقط وتستقر على ما تحتها، وهذا يمنحها إحساس لعبة أكثر منه إحساس لغز ورقي.</p>\n<p>وحين تدخل، تبقى التوتة المعلّقة منتظرة في الأعلى ولا تنزل من تلقاء نفسها، فلا وقت يجري عليك ولا مؤقّت. تستطيع أن تترك الشاشة دقيقة وتعود فتجد كل شيء كما هو، وهذا ما يجعل الجلسة هادئة تمامًا. ولا تعليم ولا شرح في البداية، الشاشة تقول Tap to drop فقط، والباقي تعرفه من التجربة: توتة تنزل، ثم أخرى، ثم ترى اثنتين التصقتا فصارتا واحدة أكبر.</p>\n<p>والدمج هو المقصود. توتتان من النوع نفسه حين تتلامسان تتحولان إلى توتة أكبر بالدرجة التالية، والكومة تصغر كلما كبرت التوتات. في جلستي أنزلت توتة حمراء، ثم توتة حمراء ثانية، فتحولتا إلى توتة حمراء أكبر استقرت على الزجاج، ثم ظهرت توتة بنفسجية بجانبها. ولم أصنع سلسلة دمج، فهذه الدمجة الواحدة هي كل ما أستطيع حكايته.</p>\n<figure><img src=\"/assets/content/berry-merge-2048/5756864-2.webp\" alt=\"بعد كام دوسة: حبتين توت قعدوا على قاع البرطمان\" loading=\"lazy\"></figure>\n<p>والعدادات في الأعلى لم تتحرك عندي. هناك عملة عليها ٠، ونجمة عليها ٠، ثم ثلاث أيقونات دائرية تشبه علبة هدية وتقويمًا وكأسًا، وزر زائد صغير في آخر الصف. كلها بقيت على صفر طول الجلسة، ولا شيء على الشاشة يشرح ما يفعله أي منها.</p>\n<p>وفي أسفل الشاشة أربعة أزرار دائرية: واحد عليه علامة موسيقى، وواحد يشبه زر إيقاف أو تحديث، وواحد عليه فصّة، والأخير عربة تسوّق. لم أضغط على أي منها، فلا أستطيع أن أقول إلا شكل الأيقونات، لا ما تفعله.</p>\n<figure><img src=\"/assets/content/berry-merge-2048/5756864-3.webp\" alt=\"بعد الدمج: حبة أكبر قعدت على الزجاج وجنبها حبة بنفسجي، والعدّادات فوق لسه على صفر\" loading=\"lazy\"></figure>\n<p>والأشياء غير المشروحة في اللعبة أكثر من المشروحة: العدادات في الأعلى، والأزرار الأربعة في الأسفل، والنجمة والعملة، ولا كلمة على الشاشة غير Tap to drop. وليس في هذا عيب بالضرورة، لأن اللعبة تطلب منك فعلًا واحدًا وتترك الباقي للتجربة، لكنه يعني أن أي زائر يريد أن يعرف ما يفعله الزر الرابع لن يجده مكتوبًا.</p>\n<p>وفي تفصيلة صغيرة تفرق في اللعب: الخط الرفيع الذي يبيّن مسار النزول يتحرك مع مؤشرك قبل أن تنزل الحبة، فتستطيع أن ترى أين ستهبط قبل أن تضغط. ومع برطمان ضيق وحبات مستديرة، هذا الخط هو كل ما لديك لتتجنب أن تستقر حبة فوق أخرى في غير موضعها، ولهذا السبب لا تحتاج اللعبة إلى شبكة مرسومة: المسار يعطيك ما تعطيه الشبكة عادة، بلا خطوط.</p>\n<p>وهناك ما يستحق أن يُقال عن الهدوء نفسه: اللعبة لا تعاقبك على شيء. لا حبة تنزل في موضع خاطئ فتنتهي الجلسة، ولا عدّاد حركات ينفد، ولا شريط وقت. أسوأ ما يحدث أن تستقر حبة في مكان لا تحبه، فتضغط مرة أخرى وتستمر. وهذا هو الفرق بينها وبين ألعاب الدمج التي تُبنى على الضغط: هنا الضغط يأتي منك، لا منها.</p>\n<p>والذي لم أستطع حسمه في جلسة واحدة: ماذا تعدّ العملة والنجمة، وماذا تفعل الأيقونات الثلاثة وزر الزائد، وماذا تفعل الأزرار الأربعة في الأسفل، وكم حجمًا للتوت يوجد، وهل يمتلئ البرطمان يومًا فتنتهي الجلسة، وهل تضاعف السلسلة النقاط. أنزلت توتتين وصنعت دمجة واحدة، فلا شيء من ذلك أجاب نفسه.</p>",
+  "en": "<p>The game opens in a forest. Tall trees, green light, a path of stones along the bottom, and in the middle of it all a tall glass jar standing on the grass. Nothing else in the frame asks for anything: no menu, no start button, no instructions except two grey words floating inside the jar, Tap to drop, with a small pointing hand beside them.</p>\n<p>Above the jar a single berry hangs in the air, red and round, with a thin line drawn down to the mouth of the jar. That line is the drop path. Wherever you tap, the berry falls down that column, and the line moves with it.</p>\n<figure><img src=\"/assets/content/berry-merge-2048/5756864-1.webp\" alt=\"The start of Berry Merge 2048: a glass jar in a forest, one berry hanging above it, and the words Tap to drop inside the jar\" loading=\"lazy\"></figure>\n<p>One tap is the whole control. The berry drops, bounces a little on the glass floor, and settles. Tap again and a second one comes down. There is nothing to drag, nothing to aim, nothing to time, and no way to lose by hesitating, which makes it a very quiet game to sit with.</p>\n<p>Merging is the point of it. Two berries of the same kind that touch combine into one larger berry of the next step up, and the pile gets smaller as the berries get bigger. In my session I dropped a red one, then another red one, and they became a single bigger red berry sitting on the glass; later a purple one appeared beside it. I did not manage a chain of merges, so one join is all I can describe.</p>\n<figure><img src=\"/assets/content/berry-merge-2048/5756864-2.webp\" alt=\"After a few taps: two berries have settled on the glass floor of the jar\" loading=\"lazy\"></figure>\n<p>The counters at the top did not move for me. There is a coin with a 0, a star with a 0, then three round icons that look like a gift box, a calendar and a trophy, and a small plus button at the end of the row. All of them stayed at zero through the whole session, and nothing on the screen explains what any of them are for.</p>\n<p>The bottom of the screen has four round buttons. One shows a music note, one looks like a pause or refresh symbol, one has a diamond on it, and the last is a shopping cart. I did not press any of them, so I can only tell you what the icons look like, not what they do.</p>\n<figure><img src=\"/assets/content/berry-merge-2048/5756864-3.webp\" alt=\"After a merge: one larger berry sits on the glass with a purple one beside it, and the counters above are still at zero\" loading=\"lazy\"></figure>\n<p>What I can describe properly is the look. The forest is painted softly, with layered trees going back into a haze and light coming through the leaves, and the jar is drawn as clean glass with a highlight down one side. The berries are the only saturated colour in the picture, which is exactly what makes them easy to read at a glance as they fall. It is a calm, pretty frame for a small puzzle, and the sound of it I cannot describe because I play with the audio off.</p>\n<p>Phone or computer: it is a tap game and it is drawn in a portrait shape, so a phone in one hand is the natural way to play. On a wide screen the jar keeps its tall shape and the forest fills the space around it, and the tap is just as precise with a mouse.</p>\n<p>What this page does not claim: what happens when the jar fills up, because I never got close; what the coin, the star or the three icons count; what the four round buttons do; whether there is a level or a goal beyond the berries getting bigger; or how the score is worked out. Everything above comes from one short session in the browser, played until a few berries were in the jar.</p>",
+  "fr": "<p>Le jeu s'ouvre dans une foret. De grands arbres, une lumiere verte, un chemin de pierres au sol, et au milieu de tout cela un grand bocal en verre pose sur l'herbe. Rien d'autre a l'ecran ne demande quoi que ce soit : pas de menu, pas de bouton de depart, pas d'instructions sauf deux mots gris qui flottent dans le bocal, Tap to drop, avec une petite main qui pointe a cote.</p>\n<p>Au-dessus du bocal, une seule baie reste en suspension, rouge et ronde, avec une fine ligne tracee jusqu'a l'ouverture du bocal. Cette ligne est la trajectoire de chute. Ou que vous touchiez, la baie tombe dans cette colonne, et la ligne se deplace avec elle.</p>\n<figure><img src=\"/assets/content/berry-merge-2048/5756864-1.webp\" alt=\"Le debut de Berry Merge 2048 : un bocal en verre dans une foret, une baie suspendue au-dessus, et les mots Tap to drop dans le bocal\" loading=\"lazy\"></figure>\n<p>Un seul toucher suffit. La baie tombe, rebondit un peu sur le verre et se pose. Touchez encore et une deuxieme descend. Il n'y a rien a glisser, rien a viser, rien a chronometrer, et aucune facon de perdre en hesitant, ce qui en fait un jeu tres tranquille.</p>\n<p>La fusion est le but. Deux baies de la meme sorte qui se touchent se combinent en une baie plus grosse d'un cran superieur, et la pile diminue a mesure que les baies grossissent. Dans ma session j'ai lache une rouge, puis une autre rouge, et elles sont devenues une seule baie rouge plus grosse posee sur le verre ; ensuite une violette est apparue a cote. Je n'ai pas reussi d'enchainement, donc une seule fusion est tout ce que je peux decrire.</p>\n<figure><img src=\"/assets/content/berry-merge-2048/5756864-2.webp\" alt=\"Apres quelques touchers : deux baies se sont posees sur le fond du bocal\" loading=\"lazy\"></figure>\n<p>Les compteurs du haut n'ont pas bouge chez moi. Il y a une piece avec un 0, une etoile avec un 0, puis trois icones rondes qui ressemblent a une boite cadeau, un calendrier et un trophee, et un petit bouton plus en fin de rangee. Tous sont restes a zero pendant toute la session, et rien a l'ecran n'explique a quoi ils servent.</p>\n<p>Le bas de l'ecran a quatre boutons ronds. Un montre une note de musique, un ressemble a un symbole de pause ou d'actualisation, un porte un losange, et le dernier est un chariot de magasin. Je n'en ai appuye aucun, donc je ne peux dire que l'allure des icones, pas leur effet.</p>\n<figure><img src=\"/assets/content/berry-merge-2048/5756864-3.webp\" alt=\"Apres une fusion : une baie plus grosse repose sur le verre avec une violette a cote, et les compteurs du haut sont toujours a zero\" loading=\"lazy\"></figure>\n<p>Ce que je peux decrire correctement, c'est l'allure. La foret est peinte en douceur, avec des arbres en couches qui s'enfoncent dans une brume legere et de la lumiere qui passe entre les feuilles, et le bocal est dessine en verre propre avec un reflet sur un cote. Les baies sont la seule couleur saturee de l'image, et c'est exactement ce qui les rend lisibles d'un coup d'oeil pendant la chute. C'est un cadre calme et joli pour un petit puzzle, et je ne peux pas decrire le son parce que je joue sans audio.</p>\n<p>Telephone ou ordinateur : c'est un jeu de toucher dessine en format portrait, donc un telephone dans une main est la facon naturelle d'y jouer. Sur un ecran large le bocal garde sa forme haute et la foret remplit l'espace autour, et le toucher reste aussi precis a la souris.</p>\n<p>Ce que cette page n'affirme pas : ce qui se passe quand le bocal se remplit, car je n'en suis jamais approche ; ce que comptent la piece, l'etoile et les trois icones ; ce que font les quatre boutons ronds ; s'il existe un niveau ou un objectif au-dela des baies qui grossissent ; ni comment le score est calcule. Tout ce qui precede vient d'une courte session dans le navigateur, jouee jusqu'a quelques baies dans le bocal.</p>"
+ },
+ "faq": {
+  "ar": [
+   {
+    "q": "ما نوع Berry Merge 2048؟",
+    "a": "لغز دمج. التوت ينزل في برطمان زجاجي، وتوتتان من النوع نفسه حين تتلامسان تتحولان إلى الحجم التالي."
+   },
+   {
+    "q": "ما التحكم؟",
+    "a": "ضغطة واحدة. هناك خط رفيع فوق البرطمان يبيّن أين ستنزل الحبة المعلّقة، ويتحرك إلى أي موضع تضغط عليه."
+   },
+   {
+    "q": "هل تشرح اللعبة العدادات؟",
+    "a": "لا. هناك عملة ونجمة وثلاث أيقونات دائرية في الأعلى، كلها على صفر، ولم يتحرك أي منها في جلستي. ولا شيء على الشاشة يقول ماذا تعدّ."
+   },
+   {
+    "q": "هل تعمل على الهاتف؟",
+    "a": "نعم، وهي مصممة له. اللعبة مرسومة بالطول، فعلى الشاشة العريضة يحافظ البرطمان على شكله الطولي وتملأ الغابة ما حوله."
+   },
+   {
+    "q": "هل هناك وقت أو مؤقّت؟",
+    "a": "لا. الحبة المعلّقة تنتظر في الأعلى ولا تنزل من تلقاء نفسها، ولا مؤقّت على الشاشة، فتستطيع أن تتركها وتعود."
+   },
+   {
+    "q": "كم حجمًا للتوت؟",
+    "a": "رأيت أحمر ثم أكبر منه، ولم أصنع سلسلة دمج في جلسة واحدة، فلا أستطيع أن أقول كم حجمًا يوجد بعد ذلك."
+   }
+  ],
+  "en": [
+   {
+    "q": "What kind of game is Berry Merge 2048?",
+    "a": "A merge puzzle. Berries drop into a glass jar and two of the same kind that touch combine into the next size up."
+   },
+   {
+    "q": "What are the controls?",
+    "a": "One tap. A thin line above the jar shows where the hanging berry will fall, and it moves to wherever you tap."
+   },
+   {
+    "q": "Does the game explain its counters?",
+    "a": "No. A coin, a star and three round icons sit at the top, all at zero, and none of them moved in my session. Nothing on screen says what they count."
+   },
+   {
+    "q": "Does it work on a phone?",
+    "a": "Yes, and it is built for one. The game is drawn in a portrait shape, so on a wide screen the jar keeps its tall shape with the forest filling the space around it."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Quel genre de jeu est Berry Merge 2048 ?",
+    "a": "Un puzzle de fusion. Les baies tombent dans un bocal en verre et deux de la meme sorte qui se touchent se combinent en taille superieure."
+   },
+   {
+    "q": "Quelles sont les commandes ?",
+    "a": "Un seul toucher. Une fine ligne au-dessus du bocal montre ou la baie suspendue va tomber, et elle suit l'endroit que vous touchez."
+   },
+   {
+    "q": "Le jeu explique-t-il ses compteurs ?",
+    "a": "Non. Une piece, une etoile et trois icones rondes sont en haut, toutes a zero, et aucune n'a bouge pendant ma session. Rien a l'ecran ne dit ce qu'elles comptent."
+   },
+   {
+    "q": "Fonctionne-t-il sur telephone ?",
+    "a": "Oui, et il est fait pour cela. Le jeu est dessine en format portrait, donc sur un ecran large le bocal garde sa forme haute avec la foret tout autour."
+   }
+  ]
+ },
+ "controls": {
+  "ar": "اضغط أو المس أي موضع، والحبة التالية تنزل على ذلك الخط في البرطمان. وتوتتان من النوع نفسه حين تتلامسان تتحولان إلى واحدة أكبر. ولا شيء تسحبه.",
+  "en": "Tap or click anywhere and the next berry falls down that line into the jar. Two berries of the same kind that touch merge into a bigger one. Nothing to drag.",
+  "fr": "Touchez ou cliquez n'importe ou et la baie suivante tombe le long de cette ligne dans le bocal. Deux baies de la meme sorte qui se touchent fusionnent en une plus grosse. Rien a glisser."
+ },
+ "embed": "https://playgama.com/export/game/berry-merge-2048?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "w": 1280,
+ "h": 720,
+ "icon": "/assets/icons/added/berry-merge-2048-5756864.webp",
+ "cover": "/assets/content/berry-merge-2048/cover-5756864.webp",
+ "slug": "berry-merge-2048",
+ "at": "2026-12-24T12:03:11.105Z",
+ "added": true
+}
