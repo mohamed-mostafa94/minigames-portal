@@ -386,8 +386,13 @@ def _prev_lastmod(slug):
     """the lastmod the repo's English sitemap gives a game ('' when it has none)"""
     global _PREV
     if _PREV is None:
-        f = SRC / 'sitemap-en.xml'
-        _PREV = dict(re.findall(r'<loc>[^<]*/game/([^/<]+)/</loc><lastmod>([^<]+)</lastmod>', f.read_text(encoding='utf-8'))) if f.exists() else {}
+        # 25 Dec 2026: game URLs moved to sitemap-games.xml; reading only sitemap-en.xml found none, so every game
+        # ever edited on the admin page counted as "changed" on every build (110 games stamped with today daily)
+        _PREV = {}
+        for name in ('sitemap-en.xml', 'sitemap-games.xml'):
+            f = SRC / name
+            if f.exists():
+                _PREV.update(re.findall(r'<loc>https://boxgames\.online/game/([^/<]+)/</loc><lastmod>([^<]+)</lastmod>', f.read_text(encoding='utf-8')))
     return _PREV.get(slug, '')
 
 
@@ -991,7 +996,8 @@ def paged(l, base, cards, *, name, title, desc, body_class, active=''):
             f'<div class="grid">{"".join(part)}</div>{pager(l, base, n, total)}{ad("list", "ad-2")}'
             f'<p class="pgr-first"><a href="/{PRE[l]}{base}">{esc(P["first"])}</a></p></main>')
         t2 = re.sub(r'( [|] [^|]+)$', lambda m: f' - {pg}' + m.group(1), title) if ' | ' in title else f'{title} - {pg}'
-        h = head(l, title=t2, desc=f'{desc} - {pg}'[:300], canonical_path=PRE[l] + path, alt_paths='')
+        # 25 Dec 2026: alt_paths='' made every page 2, 3 ... name the HOME pages as its English, Arabic and French versions
+        h = head(l, title=t2, desc=f'{desc} - {pg}'[:300], canonical_path=PRE[l] + path, alt_paths=path)
         PAGED.append((path, h + f'<body class="{body_class}">' + body + footer(l)))
     return f'<div class="grid">{"".join(cards[:PER_PAGE])}</div>{pager(l, base, 1, total)}'
 
@@ -1298,7 +1304,9 @@ def keep_head(l, keep, robots_from_page=True):
     keep = re.sub(r'<meta name="robots"[^>]*>', '', keep)
     h = head(l, title='', desc='', canonical_path='', alt_paths='', raw={'TITLE': keep})
     if own and 'noindex' in own.group(1) and not PREVIEW:   # the page's own decision: a noindex page stays noindex
-        h = h.replace('content="index,follow,max-image-preview:large"', 'content="noindex,follow"', 1)
+        # 25 Dec 2026: this replaced a robots string the head no longer writes (max-snippet was added on 22 Dec), so
+        # it matched nothing and the search pages went live as index,follow. Any index robots line is replaced now.
+        h = re.sub(r'<meta name="robots" content="index,follow[^"]*">', '<meta name="robots" content="noindex,follow">', h, count=1)
     return h
 
 
@@ -1374,6 +1382,13 @@ def page_own(l, rel):
                     break
             if len(txt) >= 50:
                 keep = keep.replace(md.group(0), f'<meta name="description" content="{esc(clean_desc(txt))}"', 1)
+    # 25 Dec 2026: the old heads of these pages named /games/ as their other-language versions. Each page now names
+    # its own twin in every language where that twin exists.
+    keep = re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">', '', keep)
+    have = [x for x in LANGS if (LEG / PRE[x] / rel / 'index.html').exists()]
+    if len(have) > 1:
+        keep += ''.join(f'<link rel="alternate" hreflang="{x}" href="{SITE}/{PRE[x]}{rel}/">' for x in have) + \
+            f'<link rel="alternate" hreflang="x-default" href="{SITE}/{PRE["en" if "en" in have else have[0]]}{rel}/">'
     return keep_head(l, keep) + '<body class="pg-own">' + header(l, rel + '/') + \
         f'<main class="mn">{crumbs_for(l, title)}<div class="own">{inner}</div></main>' + footer(l)
 
@@ -1532,6 +1547,72 @@ def header_ads():
             f.write_text(t, encoding='utf-8')
             n += 1
     return n
+
+
+# 25 Dec 2026: the language links and the stylesheet of every page, checked on the finished site.
+# Measured on the live site: hand-made pages kept from the repo (the Arrow Maze pages) still named the stylesheet
+# and script of an older build, which the build deletes, so they lost their style; and some pages named language
+# versions that do not exist (/games-like/snake/) or that do not name them back (two French pages both claimed to
+# be the French version of /games-without-download/). Google ignores or distrusts such hreflang clusters.
+NOT_PAGES = ('data/', 'generator/', ADMIN_PATH + '/', '.git/', 'play/', 'play-ext/', 'arena/', 'proto/', 'shared/', 'tmpcopy/')
+HANDS_OFF = re.compile(r'^((ar|fr)/)?(privacy/apps|privacy/twin-space|towam-privacy)/')   # the apps' privacy pages stay exactly as they are
+
+
+def site_hygiene():
+    import subprocess
+    def url_of(rel):            # 'ar/games/index.html' -> '/ar/games/'
+        return '/' + rel[:-len('index.html')]
+    pages = {}                  # url -> (source file, is generated)
+    for f in OUT.rglob('index.html'):
+        rel = f.relative_to(OUT).as_posix()
+        if not rel.startswith(NOT_PAGES):
+            pages[url_of(rel)] = (f, True)
+    try:
+        listed = subprocess.run(['git', '-C', str(SRC), 'ls-files', '*index.html'], capture_output=True, text=True, check=True).stdout.split()
+    except Exception:
+        listed = [p.relative_to(SRC).as_posix() for p in SRC.rglob('index.html')]
+    for rel in listed:
+        if rel.startswith(NOT_PAGES) or url_of(rel) in pages or not (SRC / rel).exists():
+            continue
+        pages[url_of(rel)] = (SRC / rel, False)
+    alt_re = re.compile(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">')
+    alts = {}
+    for u, (f, _) in pages.items():
+        head_ = f.read_text(encoding='utf-8', errors='ignore').split('</head>')[0]
+        alts[u] = [(m.group(0), m.group(1), m.group(2).replace(SITE, '') or '/') for m in alt_re.finditer(head_)]
+    fixed_alt = fixed_css = 0
+    css_re = re.compile(r'/assets/bx\.[0-9a-f]{8}\.css')
+    js_re = re.compile(r'/assets/bx\.[0-9a-f]{8}\.js')
+    for u, (f, generated) in pages.items():
+        if HANDS_OFF.match(u.lstrip('/')):
+            continue
+        drop = []
+        for tag, lang, target in alts[u]:
+            if target == u:
+                continue
+            back = alts.get(target)
+            if back is None or not any(t == u for _, _, t in back):
+                drop.append(tag)
+        x = f.read_text(encoding='utf-8', errors='ignore')
+        y = x
+        if drop:
+            for tag in drop:
+                y = y.replace(tag, '', 1)
+            left = [t for t in alts[u] if t[0] not in drop]
+            if len(left) <= 1 or all(t[2] == u for t in left):   # a page alone in its language names no versions
+                for tag, _, _ in left:
+                    y = y.replace(tag, '', 1)
+            fixed_alt += 1
+        if '/assets/bx.' in y:
+            y = css_re.sub(f'/assets/bx.{ASSET_HASH["css"]}.css', y)
+            y = js_re.sub(f'/assets/bx.{ASSET_HASH["js"]}.js', y)
+            if y != x and not drop:
+                fixed_css += 1
+        if y != x:
+            out = OUT / f.relative_to(OUT if generated else SRC)
+            out.parent.mkdir(parents=True, exist_ok=True)
+            out.write_text(y, encoding='utf-8')
+    print(f'hygiene: language links fixed on {fixed_alt} pages, old stylesheet/script names fixed on {fixed_css} hand-made pages')
 
 
 def gate():
@@ -1728,6 +1809,12 @@ def main():
         _f = SRC / f'sitemap-{_l}.xml'
         if _f.exists():
             _prevlm[_l] = dict(re.findall(r'<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>', _f.read_text(encoding='utf-8')))
+    # 25 Dec 2026: the language sitemaps no longer hold game URLs, so every game got today's date on every build:
+    # 2,109 URLs "changed" daily, a signal Google learns to ignore. A game keeps the date the games sitemap already
+    # gave it; only a game changed on the admin page, or a new one, gets today.
+    _prevgm = {}
+    if (SRC / 'sitemap-games.xml').exists():
+        _prevgm = dict(re.findall(r'<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>', (SRC / 'sitemap-games.xml').read_text(encoding='utf-8')))
     _gm_urls = []
     _gm_pages = 0
     for _slug in sorted(_p.parent.name for _p in (OUT / 'game').glob('*/index.html')):
@@ -1748,7 +1835,8 @@ def main():
                             for _x in LANGS)
             _alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE}/game/{_slug}/"/>'
             _loc = f'{SITE}/{PRE[_l]}game/{_slug}/'
-            _gm_urls.append(f'<url><loc>{_loc}</loc><lastmod>{_prevlm.get(_l, {}).get(_loc, _today)}</lastmod>{_alts}'
+            _lm = _today if _slug in CHANGED else (_prevgm.get(_loc) or _prevlm.get(_l, {}).get(_loc) or _today)
+            _gm_urls.append(f'<url><loc>{_loc}</loc><lastmod>{_lm}</lastmod>{_alts}'
                             + (f'<image:image><image:loc>{_img}</image:loc></image:image>' if _img else '')
                             + '</url>')
     (OUT / 'sitemap-games.xml').write_text(
@@ -1767,8 +1855,8 @@ def main():
     (OUT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
                                      + ''.join(f'<sitemap><loc>{SITE}/sitemap-{l}.xml</loc></sitemap>' for l in LANGS)
                                      + (f'<sitemap><loc>{SITE}/sitemap-games.xml</loc></sitemap>' if games_map else '')
-                                     + f'<sitemap><loc>{SITE}/sitemap-pages.xml</loc></sitemap>'
-                                     + f'<sitemap><loc>{SITE}/sitemap-categories.xml</loc></sitemap>'
+                                     # 25 Dec 2026: sitemap-pages.xml and sitemap-categories.xml listed only URLs the
+                                     # language sitemaps already carry (142 listed twice); they are no longer in the index
                                      + '</sitemapindex>', encoding='utf-8')
     (OUT / 'robots.txt').write_text('User-agent: *\nDisallow: /\n' if PREVIEW else f'User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: {SITE}/sitemap.xml\n', encoding='utf-8')
     had = header_ads()
@@ -1779,6 +1867,7 @@ def main():
     print(f'built {n} pages ({len(games)} games x {len(LANGS)} languages, {len(CATS)} categories){" [PREVIEW: noindex]" if PREVIEW else ""}')
     for c in CATS:
         print(f'  {c:11s} {len(by_cat[c])}')
+    site_hygiene()
     gate()
 
 
