@@ -25,10 +25,34 @@ def _purple(im, box):
     return sum(1 for r, g, b in px if abs(r - 63) < 16 and abs(g - 25) < 14 and abs(b - 113) < 18) / len(px)
 
 
+def _dark_purple(c):
+    r, g, b = c
+    return b > r > g and b - g >= 30 and r - g >= 12 and b < 170
+
+
+def _share(im, box, test):
+    px = _px(im.crop(box).resize((80, 6)))
+    return sum(1 for c in px if test(c)) / len(px)
+
+
+def _badge(im):
+    """Playgama's name badge in the bottom right corner: a white 'playgama' box over purple 'play free now'"""
+    w, h = im.size
+    px = _px(im.crop((int(w * .66), int(h * .62), int(w * .995), int(h * .88))).resize((60, 30)))
+    light = sum(1 for c in px if min(c) > 195) / len(px)
+    purple = sum(1 for c in px if _dark_purple(c) or (c[2] > c[0] > c[1] and c[2] - c[1] > 40)) / len(px)
+    return light >= .18 and purple >= .25
+
+
 def framed(im):
     """Playgama's purple frame along both the top and the bottom edge"""
     im = im.convert('RGB'); w, h = im.size; s = max(3, h // 30)
-    return _purple(im, (0, 0, w, s)) > .8 and _purple(im, (0, h - s, w, h)) > .8
+    if _purple(im, (0, 0, w, s)) > .8 and _purple(im, (0, h - s, w, h)) > .8:
+        return True
+    # 26 Dec 2026: a newer version of the same picture darkens the frame towards the corners (about 28, 6, 57),
+    # so fewer than 80% of the edge matched the frame colour and cartoon-mahjong went live with "playgama" on its
+    # cover, card and share picture. Dark purple along both edges plus Playgama's name badge in the corner.
+    return _share(im, (0, 0, w, s), _dark_purple) >= .85 and _share(im, (0, h - s, w, h), _dark_purple) >= .85 and _badge(im)
 
 
 def framed_file(p):
@@ -160,6 +184,14 @@ def main(check=False):
                 break
         if im is None:
             im, src = clean_local(slug)
+        if im is None and all(s_[3] == 'cover' for s_ in spots) and isinstance(d.get('icon'), str) and not framed_file(d['icon']):
+            # 26 Dec 2026: no clean wide picture anywhere, but the logo is clean: it stands in for the cover (the card
+            # then shows the logo, as for a game with no cover) rather than leaving Playgama's name on the site
+            try:
+                im, src = Image.open(REPO / d['icon'].lstrip('/')).convert('RGB'), d['icon']
+                print('  no clean cover found: the clean logo stands in for it')
+            except Exception:
+                im = None
         if im is None:
             print('  no clean picture found for', slug, '- left as is'); continue
         h = hashlib.md5(src.encode()).hexdigest()[:8]

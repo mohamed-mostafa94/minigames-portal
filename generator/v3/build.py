@@ -484,7 +484,8 @@ def load_games():
             if ov.get('icon') and (gj.get('added') or ov.get('icon_set')):
                 _cv = ov.get('cover') or ''
                 _nobox = '|nobox' if _cv and _pgmod().boxed_file(_cv, ov['icon']) else ''   # same rule as thumbs_added.py
-                AHASH[gj['slug']] = hashlib.md5((ov['icon'] + _nobox).encode()).hexdigest()[:8]
+                _pgc = ('|' + _cv) if (not _nobox and '/cover-pg' in _cv) else ''   # same rule as thumbs_added.py (26 Dec)
+                AHASH[gj['slug']] = hashlib.md5((ov['icon'] + _nobox + _pgc).encode()).hexdigest()[:8]
             if ov.get('at'):
                 CHANGED.add(gj['slug']) if ov['at'][:10] >= _prev_lastmod(gj['slug']) else None
             if not gj.get('added') and gj.get('slug') in EDITS:

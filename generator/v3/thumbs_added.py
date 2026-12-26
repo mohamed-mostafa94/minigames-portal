@@ -114,7 +114,9 @@ def main():
             cover = ''
             h = hashlib.md5((icon + '|nobox').encode()).hexdigest()[:8]
         else:
-            h = hashlib.md5(icon.encode()).hexdigest()[:8]
+            # 26 Dec 2026: a cover put in by fix_pg_frames.py (cover-pg...) is part of the name, or the card made from
+            # Playgama's framed cover stayed under the same name and was never made again (cartoon-mahjong)
+            h = hashlib.md5((icon + ('|' + cover if '/cover-pg' in cover else '')).encode()).hexdigest()[:8]
         stem = OUT / f'{slug}-{h}'
         if (OUT / f'{slug}-{h}.webp').exists():
             continue
