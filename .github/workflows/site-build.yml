@@ -24,6 +24,10 @@ on:
     paths:
       - 'data/v3/**'
       - 'generator/v3/**'
+      # 26 Dec 2026: tools/gen/noindex_hold.json is the only thing that actually holds a page out of the
+      # index and the sitemap, and it was missing here: a commit that only changed the hold list started
+      # no build, so the decision never reached the page (fail-run-online stayed index,follow).
+      - 'tools/gen/**'
       - 'assets/icons/added/**'
       - 'assets/content/**'
       # 24 Dec 2026: a preview build's output is exactly these four files plus the pages. Without them in the
