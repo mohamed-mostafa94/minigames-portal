@@ -1,0 +1,122 @@
+{
+ "cat": "strategy",
+ "tags": [
+  "strategy",
+  "management",
+  "farm",
+  "city",
+  "3d",
+  "simulation"
+ ],
+ "name": {
+  "ar": "Modern Farm: From Farm to City",
+  "en": "Modern Farm: From Farm to City",
+  "fr": "Modern Farm: From Farm to City"
+ },
+ "title": {
+  "ar": "Modern Farm: From Farm to City - مزرعة ثلاثية الأبعاد تكبر حتى تصير مدينة",
+  "en": "Modern Farm: From Farm to City - A 3D Farm You Grow Into a City",
+  "fr": "Modern Farm: From Farm to City - Une ferme 3D qui devient une ville"
+ },
+ "desc": {
+  "ar": "العب Modern Farm: From Farm to City، لعبة مزرعة ثلاثية الأبعاد من بوكس جيمز في المتصفّح: احصد القمح واخبز الخبز واشترِ الأرض وكبّر القرية نحو مدينة. مجانية، بلا تثبيت، بالعربية والإنجليزية والفرنسية.",
+  "en": "Play Modern Farm: From Farm to City, a Box Games 3D farm game in the browser: harvest wheat, bake bread, buy land and grow the village toward a city. Free, no install, in Arabic, English and French.",
+  "fr": "Jouez à Modern Farm: From Farm to City, un jeu de ferme 3D de Box Games dans le navigateur : récoltez le blé, faites le pain, achetez des terres et faites grandir le village vers la ville. Gratuit, sans installation, en arabe, anglais et français."
+ },
+ "h1": {
+  "ar": "Modern Farm: من حقل قمح واحد إلى مدينة كاملة",
+  "en": "Modern Farm: from one wheat field to a whole city",
+  "fr": "Modern Farm : d'un champ de blé à une ville entière"
+ },
+ "body": {
+  "ar": "<p>Modern Farm: From Farm to City لعبة إدارة مزرعة ثلاثية الأبعاد تعمل في المتصفّح، وهي من ألعاب بوكس جيمز نفسها لا من مزوّد خارجي. الإصدار في هذه الحزمة 4.5.1. وكل شيء مرسوم حيًّا في المتصفّح بمكتبة three.js: بلا تحميل، وبلا تثبيت، وبلا حساب.</p>\n<p>تفتح على مزرعة مرسومة: مخزن أحمر مفتوح البابين، وطاحونة هواء خلفه، وبيت بشرعة أمامية، وبالات قش، وبقرة وخراف ودجاج في الفناء، وأفق مدينة في الخلفية عند الغروب. والعنوان يمتدّ في الوسط بحروف صفراء كبيرة، وفوقه شعار اللعبة المربّع، وتحته سطر يقول ابدأ بقطعة أرض صغيرة وكبّرها حتى تصير مدينة، وزرّ أحمر واحد مكتوب عليه Let's go.</p>\n<figure><img src=\"/assets/content/modern-farm/11ca18fd-1.webp\" alt=\"شاشة البداية في Modern Farm: مخزن أحمر وطاحونة هواء وأفق مدينة عند الغروب، مع شعار اللعبة والعنوان وزرّ أحمر Let's go\" loading=\"lazy\"></figure>\n<p>وبالضغط عليه تهبط في اللعبة نفسها بزاوية عالية. في الأعلى على اليسار عدّاد عملات على 0، وتحته بطاقة مهمة: Place 1 of 60، Wheat Field & Bakery، Level 1، ومعها شريط تقدّم وسطر إرشاد واحد: اسحب لتمشي، ثم ادخل القمح. وفي وسط الحقل قطعة قمح بلافتة خشبية مكتوب عليها Wheat Field، ومزارع بقبعة قش وكلب بجانبه، وزرّ سهم أخضر على الأرض. وواجهة Village Bakery تملأ أسفل الشاشة: مظلّة مخطّطة، ومطحنة، وفرن، وطاولات تنتظر المحصول. وفي شريط أسفل الشاشة أسهم حركة وتبويب Wheat Field، وفي الركن الأيمن السفلي زرّ Map، وفي الركن الأيمن العلوي تحكّم سرعة على x1 وزرّ صوت وزرّ إيقاف مؤقّت.</p>\n<p>والحركة تعمل كما تقول البطاقة. ضغطت سهم الأعلى فمشى المزارع داخل القمح، وبقي الحقل في مكانه وتحرّكت الكاميرا خلفه. والتعليم بالسحب يعمل بالطريقة نفسها على شاشة اللمس، فاللعبة تُلعب بإصبع واحد.</p>\n<figure><img src=\"/assets/content/modern-farm/11ca18fd-2.webp\" alt=\"الحقل الأول: قطعة قمح بلافتة Wheat Field، ومزارع بقبعة قش وكلب، وواجهة Village Bakery أسفل الشاشة، وبطاقة المهمة أعلى اليسار\" loading=\"lazy\"></figure>\n<p>وزرّ Map يفتح لوحة عنوانها Your land. تسمّي المنطقة Village، وتعرض Population: 0، وترتّب ستّين قطعة مرقّمة في شبكة، أكثرهنّ ما زلن مقفولات بالبنفسجي والأزرق والمفتوح منهنّ بالأخضر والبرتقالي في الأعلى. وتحت الشبكة بطاقة تصف القطعة التي تقف عليها: Land 1: Wheat Field & Bakery، ومعها سطر احصد القمح واعجنه واخبز الخبز. وتحتها زرّان: Go there وStar: price +50% for 880، وزرّ أحمر Keep working يغلق اللوحة. وفي هذه اللوحة يتّضح شكل اللعبة أكثر من أي مكان: ستّون قطعة، واحدة منها لك، وطريق طويل أمامك.</p>\n<figure><img src=\"/assets/content/modern-farm/11ca18fd-3.webp\" alt=\"خريطة Your land: ستّون قطعة مرقّمة في شبكة أكثرهنّ مقفولات، وبطاقة القطعة الأولى Wheat Field & Bakery مع زرّي Go there وKeep working\" loading=\"lazy\"></figure>\n<p>ووصف صاحب اللعبة للحلقة هو أنك تبدأ بحقل قمح ومخبز بلدي، وتجمع المحصول وتصنّعه وتبيعه، ثم تعيد المال إلى الترقيات والأرض، وتتوسّع من القرية نحو إنتاج البلدة والمدينة. واللغات الثلاث والخريطة والإيقاف المؤقّت كلها في نسخة الويب، ويمكن تغيير اللغة من داخل اللعبة نفسها.</p>\n<p>والذي لا تحسمه جلسة قصيرة: كم يستغرق فتح القطعة التالية، وماذا تفعل زيادة السعر بالنجمة في إنتاج القطعة، وكيف يحوّل المخبز القمح إلى خبز خطوة بخطوة، وإلى أي مدى تصل مرحلة المدينة، وكيف تكون اللعبة بعد ساعة من اللعب. ولعبت بلا صوت، فليس عندي ما أقوله عن الصوت.</p>\n<p>وأما الحفظ فصاحب اللعبة صريح فيه: التقدّم يُخزَّن في هذا المتصفّح ولا ينتقل إلى جهاز آخر ولا إلى تطبيق الهاتف. وهذا يستحق أن تعرفه قبل أن تضع فيه أمسية كاملة.</p>\n<p>تناسب من يحبّ لعبة إدارة بطيئة أمامها ما يُنظر إليه، وهي لطيفة بما يكفي لتكون أول لعبة مزرعة. ولا تناسب من يريد نتيجة في تسعين ثانية.</p>\n<p><b>المصادر والكريدت.</b> كل ما سبق مقروء من اللعبة وهي تعمل في متصفّح بمقاس 1280x720 في ٢٦ ديسمبر ٢٠٢٦، ومن ملاحظات الإصدار نفسه. الشخصيات مصنوعة من بيانات MakeHuman (رخصة CC0)؛ وحركة المشي والجري من قاعدة CMU Graphics Lab Motion Capture؛ والمحرّر three.js r128 (رخصة MIT)؛ والخطوط Lalezar وBaloo Bhaijaan 2 (رخصة SIL Open Font 1.1)؛ والمباني والحيوانات والمحاصيل والصخور من حزم Quaternius (رخصة CC0)؛ والغلاف والشعار ملكان لصاحب اللعبة؛ وبقية المجسمات والخامات والعربيات والأصوات مرسومة بالكود لهذه اللعبة.</p>\n<p><b>المراجعة.</b> جرّبتها وراجعتها في ٢٦ ديسمبر ٢٠٢٦: شاشة البداية، والحقل الأول، والمشي، وبطاقة المهمة، وخريطة الأرض — كلها فُتحت وقُرئت في المتصفّح قبل كتابة هذه الصفحة.</p>",
+  "en": "<p>Modern Farm: From Farm to City is a three-dimensional farm management game that runs in the browser, and it is one of Box Games' own titles rather than a game from an outside provider. The build in this package is 4.5.1, drawn live with three.js: no download, no install, no account.</p>\n<p>It opens on a painted farm: a red barn with its doors open, a windmill behind it, and a city skyline on the horizon at sunset. The title sits across the middle in big yellow letters with the game's square logo above it, a line underneath says Start with one small plot and grow it into a giant city, and one red button reads Let's go.</p>\n<figure><img src=\"/assets/content/modern-farm/11ca18fd-1.webp\" alt=\"The Modern Farm start screen: a red barn, a windmill and a city skyline at sunset, with the game logo, the title and a red Let's go button\" loading=\"lazy\"></figure>\n<p>Press it and you land in the game itself, seen from a high angle. Top left is a coin counter reading 0, and under it a quest card: Place 1 of 60, Wheat Field & Bakery, Level 1, with a progress bar and one line of instruction, Drag to walk, then go into the wheat. In the middle of the field stands a wheat plot with a wooden sign reading Wheat Field, a farmer in a straw hat with a dog beside him, and a green arrow button on the ground. The Village Bakery fills the bottom of the screen: a striped awning, a mill, an oven and counters waiting for produce. A bar along the bottom carries movement arrows and a Wheat Field tab, a Map button sits in the bottom right corner, and the top right corner holds a speed control set to x1, a sound button and a pause button.</p>\n<p>The movement works the way the card says. I pressed the up arrow and the farmer walked into the wheat; the field stayed where it was and the camera followed him. The instruction to drag does the same on a touch screen, so the game is playable with one finger.</p>\n<figure><img src=\"/assets/content/modern-farm/11ca18fd-2.webp\" alt=\"The first field: a wheat plot with a Wheat Field sign, a farmer in a straw hat and a dog, the Village Bakery facade below and the quest card in the top left\" loading=\"lazy\"></figure>\n<p>The Map button opens a panel titled Your land. It names the area Village, shows Population: 0, and lays out sixty numbered plots in a grid, most of them still locked in purple and blue with the open ones in green and orange at the top. Under the grid a card describes the plot you are standing on: Land 1: Wheat Field & Bakery, with the line Harvest wheat, knead it and bake bread. Two buttons sit under it, Go there and Star: price +50% for 880, and a red Keep working button closes the panel. That panel is where the shape of the game is clearest: sixty plots, one of them yours, and a long way to go.</p>\n<figure><img src=\"/assets/content/modern-farm/11ca18fd-3.webp\" alt=\"The Your land map: sixty numbered plots in a grid, most still locked, and the card for Land 1, Wheat Field & Bakery, with Go there and Keep working\" loading=\"lazy\"></figure>\n<p>The maker's own description of the loop is that you begin with a wheat field and a village bakery, gather, process and sell goods, put the money back into upgrades and land, and work outward from the village toward town and city production. The three languages, the map and pause are all in the web build, and the language can be changed inside the game itself.</p>\n<p>What one short session cannot settle: how long it takes to open the next plot, what the star price does to a plot's output, how the bakery turns wheat into bread step by step, how far the city stage goes, and how the game feels after an hour. I played with the sound off, so I have nothing to say about the audio. On saving, the maker is explicit: progress is stored in this browser and does not travel to another device or to the phone app.</p>\n<p><b>Sources and credit.</b> Everything above was read from the game as it played in a browser at 1280x720 on 26 December 2026, and from the build's own notes. Characters come from MakeHuman data (CC0), the walk and run motion from the CMU Motion Capture Database, the renderer is three.js r128 (MIT), the fonts are Lalezar and Baloo Bhaijaan 2 (SIL OFL 1.1), buildings and animals come from Quaternius packs (CC0), the cover and logo belong to the game's owner, and the remaining models, textures, vehicles and sounds were drawn in code.</p>",
+  "fr": "<p>Modern Farm: From Farm to City est un jeu de gestion de ferme en trois dimensions qui tourne dans le navigateur, et c'est l'un des titres de Box Games eux-mêmes, pas un jeu d'un fournisseur extérieur. La version de ce paquet est la 4.5.1, dessinée en direct avec three.js : sans téléchargement, sans installation, sans compte.</p>\n<p>Il s'ouvre sur une ferme peinte : une grange rouge aux portes ouvertes, un moulin à vent derrière elle et une ligne d'immeubles à l'horizon au coucher du soleil. Le titre s'étend au milieu en grosses lettres jaunes avec le logo carré du jeu au-dessus, une ligne en dessous annonce Start with one small plot and grow it into a giant city, et un bouton rouge affiche Let's go.</p>\n<figure><img src=\"/assets/content/modern-farm/11ca18fd-1.webp\" alt=\"L'écran de départ de Modern Farm : une grange rouge, un moulin à vent et une ligne d'immeubles au coucher du soleil, avec le logo, le titre et un bouton rouge Let's go\" loading=\"lazy\"></figure>\n<p>Appuyez et vous arrivez dans le jeu, vu de haut. En haut à gauche, un compteur de pièces à 0, et dessous une carte de quête : Place 1 of 60, Wheat Field & Bakery, Level 1, avec une barre de progression et une seule ligne d'instruction, Drag to walk, then go into the wheat. Au milieu du champ se trouve une parcelle de blé avec un panneau de bois Wheat Field, un fermier au chapeau de paille avec un chien à côté de lui, et un bouton fléché vert sur le sol. La façade de la Village Bakery occupe le bas de l'écran : un auvent rayé, un moulin, un four et des comptoirs qui attendent la récolte. Une barre en bas porte des flèches de déplacement et un onglet Wheat Field, un bouton Map se trouve dans le coin inférieur droit, et le coin supérieur droit réunit une commande de vitesse sur x1, un bouton son et un bouton pause.</p>\n<p>Le déplacement suit la carte. J'ai appuyé sur la flèche du haut et le fermier est entré dans le blé ; le champ est resté en place et la caméra l'a suivi. L'instruction de glisser fait la même chose sur un écran tactile, donc le jeu se joue avec un doigt.</p>\n<figure><img src=\"/assets/content/modern-farm/11ca18fd-2.webp\" alt=\"Le premier champ : une parcelle de blé avec un panneau Wheat Field, un fermier au chapeau de paille et un chien, la façade de la Village Bakery en bas et la carte de quête en haut à gauche\" loading=\"lazy\"></figure>\n<p>Le bouton Map ouvre un panneau intitulé Your land. Il nomme la zone Village, affiche Population: 0, et dispose soixante parcelles numérotées en grille, la plupart encore verrouillées en violet et en bleu, les ouvertes en vert et en orange en haut. Sous la grille, une carte décrit la parcelle où vous vous tenez : Land 1: Wheat Field & Bakery, avec la ligne Harvest wheat, knead it and bake bread. Deux boutons se trouvent dessous, Go there et Star: price +50% for 880, et un bouton rouge Keep working ferme le panneau. Soixante parcelles, une seule à vous, et du chemin à faire.</p>\n<figure><img src=\"/assets/content/modern-farm/11ca18fd-3.webp\" alt=\"La carte Your land : soixante parcelles numérotées en grille, la plupart encore verrouillées, et la carte de Land 1, Wheat Field & Bakery, avec Go there et Keep working\" loading=\"lazy\"></figure>\n<p>La description de la boucle par l'auteur est celle-ci : on commence avec un champ de blé et une boulangerie de village, on récolte, on transforme et on vend, on remet l'argent dans les améliorations et dans la terre, et on s'étend du village vers la production de bourgade puis de ville. Les trois langues, la carte et la pause sont dans la version web, et la langue se change à l'intérieur du jeu.</p>\n<p>Ce qu'une courte session ne tranche pas : le temps qu'il faut pour ouvrir la parcelle suivante, l'effet du prix étoilé sur le rendement, la façon dont la boulangerie transforme le blé en pain, jusqu'où va le stade de la ville, et ce que le jeu donne après une heure. J'ai joué sans le son, donc je n'ai rien à dire de l'audio. Sur la sauvegarde, l'auteur est explicite : la progression reste dans ce navigateur et ne passe ni sur un autre appareil ni dans l'application mobile.</p>\n<p><b>Sources et crédits.</b> Tout ce qui précède a été lu dans le jeu en 1280x720 le 26 décembre 2026 et dans les notes de la version. Les personnages viennent de données MakeHuman (CC0), la marche et la course de la CMU Motion Capture Database, le moteur de rendu est three.js r128 (MIT), les polices sont Lalezar et Baloo Bhaijaan 2 (SIL OFL 1.1), les bâtiments et animaux viennent des paquets Quaternius (CC0), la couverture et le logo appartiennent au propriétaire du jeu, et le reste des modèles, textures, véhicules et sons a été dessiné en code.</p>"
+ },
+ "faq": {
+  "ar": [
+   {
+    "q": "هل Modern Farm مجانية؟",
+    "a": "نعم. تعمل في المتصفّح بلا تحميل ولا تثبيت ولا حساب."
+   },
+   {
+    "q": "من صنعها؟",
+    "a": "هي من ألعاب بوكس جيمز نفسها، لا من مزوّد خارجي. وهذا الإصدار 4.5.1."
+   },
+   {
+    "q": "كيف أتحرّك؟",
+    "a": "اسحب على الحقل، أو استخدم أسهم لوحة المفاتيح أو WASD. وبطاقة المهمة تقول لك ادخل القمح لتبدأ."
+   },
+   {
+    "q": "ما أول شيء أفعله؟",
+    "a": "القطعة الأولى هي Wheat Field & Bakery: احصد القمح واعجنه واخبز الخبز. وبطاقة المهمة تحسب أول توطين لك من ستّين."
+   },
+   {
+    "q": "هل يُحفظ تقدّمي؟",
+    "a": "يقول صاحب اللعبة إن التقدّم يُخزَّن في هذا المتصفّح ولا ينتقل إلى جهاز آخر ولا إلى تطبيق الهاتف."
+   }
+  ],
+  "en": [
+   {
+    "q": "Is Modern Farm free to play?",
+    "a": "Yes. It runs in the browser with no download, no install and no account."
+   },
+   {
+    "q": "Who made it?",
+    "a": "It is one of Box Games' own games, not a title from an outside provider. This build is 4.5.1."
+   },
+   {
+    "q": "How do I move?",
+    "a": "Drag on the field, or use the arrow keys or WASD on a keyboard. The quest card tells you to walk into the wheat to start."
+   },
+   {
+    "q": "What do I do first?",
+    "a": "Land 1 is the Wheat Field & Bakery: harvest wheat, knead it and bake bread. The quest card counts your first placement out of sixty."
+   },
+   {
+    "q": "Does my progress save?",
+    "a": "The maker says progress is stored in this browser and does not travel to another device or to the phone app."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Modern Farm est-il gratuit ?",
+    "a": "Oui. Il tourne dans le navigateur, sans téléchargement, sans installation et sans compte."
+   },
+   {
+    "q": "Qui l'a fait ?",
+    "a": "C'est l'un des jeux de Box Games eux-mêmes, pas un titre d'un fournisseur extérieur. Cette version est la 4.5.1."
+   },
+   {
+    "q": "Comment se déplacer ?",
+    "a": "Glissez sur le champ, ou utilisez les flèches ou WASD au clavier. La carte de quête demande d'entrer dans le blé pour commencer."
+   },
+   {
+    "q": "Que faire en premier ?",
+    "a": "La parcelle 1 est la Wheat Field & Bakery : récolter le blé, le pétrir et cuire le pain. La carte de quête compte votre première installation sur soixante."
+   },
+   {
+    "q": "La progression est-elle sauvegardée ?",
+    "a": "L'auteur indique que la progression reste dans ce navigateur et ne passe ni sur un autre appareil ni dans l'application mobile."
+   }
+  ]
+ },
+ "controls": {
+  "ar": "اسحب على الحقل أو استخدم أسهم لوحة المفاتيح وWASD للمشي، وافتح Map لترى الستّين قطعة. والإيقاف المؤقّت والصوت والسرعة واللغة في أركان الشاشة.",
+  "en": "Drag on the field or use the arrow keys and WASD to walk, and open the Map to see all sixty plots. Pause, sound, speed and the language sit in the corners of the screen.",
+  "fr": "Glissez sur le champ ou utilisez les flèches et WASD pour marcher, et ouvrez la Map pour voir les soixante parcelles. Pause, son, vitesse et langue sont dans les coins de l'écran."
+ },
+ "embed": "https://boxgames.online/from-box-games/modern-farm/build/",
+ "w": 1280,
+ "h": 720,
+ "icon": "/assets/icons/added/modern-farm-11ca18fd.webp",
+ "cover": "/assets/content/modern-farm/cover-11ca18fd.webp",
+ "credit": {
+  "ar": "المصادر: ملاحظات الإصدار وملف CREDITS داخل الحزمة، وجلسة لعب في المتصفّح في ٢٦ ديسمبر ٢٠٢٦. الشخصيات: MakeHuman (CC0). الحركة: قاعدة CMU Motion Capture. المحرّك: three.js r128 (MIT). الخطوط: Lalezar وBaloo Bhaijaan 2 (SIL OFL 1.1). المباني والحيوانات: Quaternius (CC0). الغلاف والشعار: صاحب اللعبة. المراجعة: جرّبتها وراجعتها في المتصفّح قبل النشر.",
+  "en": "Sources: the game's own build notes and its CREDITS file, plus a play session in the browser on 26 December 2026. Characters: MakeHuman (CC0). Motion: CMU Motion Capture Database. Renderer: three.js r128 (MIT). Fonts: Lalezar and Baloo Bhaijaan 2 (SIL OFL 1.1). Buildings and animals: Quaternius (CC0). Cover and logo: the game's owner. Review: played and checked in the browser before publishing.",
+  "fr": "Sources : les notes de version et le fichier CREDITS du paquet, plus une session de jeu dans le navigateur le 26 décembre 2026. Personnages : MakeHuman (CC0). Mouvement : CMU Motion Capture Database. Moteur : three.js r128 (MIT). Polices : Lalezar et Baloo Bhaijaan 2 (SIL OFL 1.1). Bâtiments et animaux : Quaternius (CC0). Couverture et logo : le propriétaire du jeu. Relecture : testé et vérifié dans le navigateur avant publication."
+ },
+ "slug": "modern-farm",
+ "at": "2026-12-26T21:31:07.846Z",
+ "added": true
+}
