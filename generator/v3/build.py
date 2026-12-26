@@ -1346,6 +1346,10 @@ def page_listing(l, rel, games):
             seen.add(slug); cards.append(card(l, games[slug], len(cards) % PER_PAGE > 11))
     body_txt = fix_html(block(main, 'b2-body'))
     body_txt = re.sub(r'<style[^>]*>.*?</style>', '', body_txt, flags=re.S)
+    if rel == 'computer-games' and len(untag(body_txt).split()) < 300:
+        # 26 Dec 2026: the page had only its short lead; it now carries a long text like the categories (pc_text.py)
+        from pc_text import PC
+        body_txt = PC.get(l, body_txt)
     out = (f'<main class="mn">{crumbs_for(l, title)}<section class="hero"><h1>{esc(title)}</h1>'
            f'<div class="lead">{fix_html(lead)}</div><small>{esc(t(l, "n_games", len(cards)))}</small></section>'
            + paged(l, rel + '/', cards, name=title, title=untag((re.search(r'<title>(.*?)</title>', keep, re.S) or [None, title])[1]),
