@@ -751,8 +751,15 @@ def header(l, alt_path, active=''):
             f'<a class="pill pill-x{" on" if active == "computer-games" else ""}" href="{href(l, "computer-games/")}">{ico("pc")}<span>{esc(t(l, "pc_games"))}</span></a>{pills}</nav></header>')
 
 
+OWN_HUB = {'en': 'From Box Games', 'ar': 'أعمالنا', 'fr': 'Par Box Games'}   # 26 Dec 2026: the hub had no link anywhere
+# 26 Dec 2026: our own games that are out on Google Play; their game pages show a Google Play button on Android phones
+STORE = {'arrowmiz': 'com.techtopapp.arrowmaze', 'alnaji': 'app.alnaji.survivor'}
+GP_TXT = {'en': 'Get the app', 'ar': 'حمّل التطبيق', 'fr': "Télécharger l'app"}
+
+
 def footer(l):
-    links = ''.join(f'<a href="{href(l, p + "/")}">{esc(T["static"][p][l])}</a>' for p in STATIC)
+    links = f'<a href="{href(l, "from-box-games/")}">{esc(OWN_HUB[l])}</a>' + \
+        ''.join(f'<a href="{href(l, p + "/")}">{esc(T["static"][p][l])}</a>' for p in STATIC)
     cats = ''.join(f'<a href="{href(l, f"category/{c}/")}">{esc(CATDATA[c][l]["name"])}</a>' for c in CATS) + \
         f'<a href="{href(l, "computer-games/")}">{esc(t(l, "pc_games"))}</a><a href="{href(l, "games/")}">{esc(t(l, "all_games"))}</a>'
     return (f'<footer class="ft"><div class="ft-in"><div class="ft-b"><a class="brand" href="{href(l)}"><img src="/assets/mark.v3.svg" width="28" height="28" alt=""><b>Box <span>Games</span></b></a>'
@@ -1141,7 +1148,9 @@ def page_game(l, g, by_cat, games):
              f'<div class="st-act"><span class="rt" id="rt" data-g="{g["slug"]}">'
              f'<button class="abtn rt-b" data-v="1" type="button" aria-label="{esc(t(l, "like"))}"><svg viewBox="0 0 24 24"><path d="M7 10v10H4V10zm3 10h7.2a2 2 0 0 0 2-1.6l1.2-6A2 2 0 0 0 18.4 10H14l.8-4a1.8 1.8 0 0 0-3.3-1.3L10 9z"/></svg><b class="rt-n"></b></button>'
              f'<button class="abtn rt-b" data-v="-1" type="button" aria-label="{esc(t(l, "dislike"))}"><svg viewBox="0 0 24 24" style="transform:rotate(180deg)"><path d="M7 10v10H4V10zm3 10h7.2a2 2 0 0 0 2-1.6l1.2-6A2 2 0 0 0 18.4 10H14l.8-4a1.8 1.8 0 0 0-3.3-1.3L10 9z"/></svg></button></span>'
-             f'<button class="abtn abtn-dl" id="dl" type="button" title="{esc(t(l, "install"))}"><svg viewBox="0 0 24 24"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg><span>{esc(t(l, "install"))}</span></button>'
+             + (f'<a class="abtn abtn-gp" data-gp hidden href="https://play.google.com/store/apps/details?id={STORE[g["slug"]]}" target="_blank" rel="noopener" title="Google Play">'
+                f'<svg viewBox="0 0 24 24"><path d="M5 3.5v17l9-8.5z"/><path d="M5 3.5 17 10l-3 2.5M5 20.5 17 14l-3-1.5"/></svg><span>{esc(GP_TXT[l])}</span></a>' if g['slug'] in STORE else '')
+             + f'<button class="abtn abtn-dl" id="dl" type="button" title="{esc(t(l, "install"))}"><svg viewBox="0 0 24 24"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg><span>{esc(t(l, "install"))}</span></button>'
              f'<button class="abtn fs-only" id="hb" type="button" title="{esc(t(l, "hide_bar"))}"><svg viewBox="0 0 24 24"><path d="M3 3l18 18M10.6 6.1A9.8 9.8 0 0 1 12 6c5 0 9 6 9 6a17 17 0 0 1-3 3.6M6.6 6.6C4.2 8.2 3 12 3 12s4 6 9 6a8.6 8.6 0 0 0 4.4-1.2"/></svg><span>{esc(t(l, "hide_bar"))}</span></button>'
              f'<button class="abtn qr-b" id="qrb" type="button" title="{esc(t(l, "on_phone"))}"><svg viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 18h2v2h-2zM14 18h2M18 14h2"/></svg><span>{esc(t(l, "on_phone"))}</span></button>'
              f'<button class="abtn" id="shr" type="button"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>{esc(t(l, "share"))}</span></button>'

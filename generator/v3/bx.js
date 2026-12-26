@@ -371,3 +371,11 @@
     else if (navigator.clipboard) navigator.clipboard.writeText(u).then(function () { toast(TXT.copied); });
   });
 })();
+
+// 26 Dec 2026: our own games that are on Google Play: the store button shows on Android phones only
+(function () {
+  try {
+    if (!/Android/i.test(navigator.userAgent)) return;
+    document.querySelectorAll('[data-gp]').forEach(function (a) { a.hidden = false; });
+  } catch (e) {}
+})();
