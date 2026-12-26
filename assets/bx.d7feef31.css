@@ -408,3 +408,6 @@ html[dir=rtl] .stage[data-portrait="1"] .st-frame iframe{transform:translateX(-5
 .abtn-gp[hidden]{display:none}
 .ow-shot.ow-wide{aspect-ratio:4/3}
 .abtn-soon{cursor:default;opacity:.85;font-size:13px}
+a.ow-shot{display:block}
+.ow-nm a{color:inherit}
+.ow-nm a:hover{color:var(--acc)}
