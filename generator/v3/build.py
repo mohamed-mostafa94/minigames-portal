@@ -761,7 +761,7 @@ SOON_TXT = {'en': 'Coming soon to Google Play', 'ar': 'قريباً على جو�
 GPL_TXT = {'en': 'Get it on Google Play', 'ar': 'حمّلها من جوجل بلاي', 'fr': 'Disponible sur Google Play'}
 OWN_KIND = {'en': 'Web game', 'ar': 'لعبة متصفح', 'fr': 'Jeu web'}
 OWN_PLAY = {'en': 'Play online', 'ar': 'العب الآن', 'fr': 'Jouer en ligne'}
-HUB_GAMES = ['arrowmiz', 'alnaji', 'stronghold-saladin-online', 'box-games-jawahir', 'box-games-sudoku', 'snake-2026', '2048']
+HUB_GAMES = ['arrowmiz', 'alnaji', 'modern-farm', 'stronghold-saladin-online', 'box-games-jawahir', 'box-games-sudoku', 'snake-2026', '2048']
 ALL_GAMES = {}   # filled in main(): the hub page reads its game cards from the games themselves
 
 
@@ -1746,7 +1746,12 @@ def main():
     # 24 Dec 2026 (Mohamed): our own games first, then the best 100 of Playgama (its own play counts),
     # then the best 100 of GameMonetize («most played»), then the best 100 of GamePix (quality score), then the
     # rest as before. data/v3/popularity.json is refreshed every week by .github/workflows/popularity.yml.
-    OWN = ['stronghold-saladin-online', 'arrowmiz', 'alnaji', 'box-games-jawahir', 'box-games-sudoku', 'snake-2026']
+    # 27 Dec 2026 (Mohamed): Modern Farm, our newest game, goes first and also shows in Arcade, not only Strategy
+    OWN = ['modern-farm', 'stronghold-saladin-online', 'arrowmiz', 'alnaji', 'box-games-jawahir', 'box-games-sudoku', 'snake-2026']
+    for s_, cs in {'modern-farm': ['strategy', 'arcade']}.items():
+        if s_ in games:
+            have_ = games[s_].get('cats') or [games[s_]['cat']]
+            games[s_]['cats'] = have_ + [c for c in cs if c not in have_]
     tier = {s_: i for i, s_ in enumerate(OWN)}
     tf = SRC / 'data/v3/popularity.json'
     plats = json.load(open(tf, encoding='utf-8')).get('platforms', {}) if tf.exists() else {}
