@@ -217,6 +217,12 @@
    "reason": "Held back from the opening round: the owner asked for a new share (OG) picture made from a screenshot inside the game, and every change now goes to him before it goes live. The page opens once the picture is approved.",
    "evidence": "Main, 23 Dec 2026 17:02, relaying Mohamed.",
    "recheck": ""
+  },
+  "fail-run-online": {
+   "date": "2026-12-26",
+   "reason": "The game never reaches play: its own loading screen stays with the progress bar empty. The registry row is status=available with a 15 Dec 'hidden' reason, but the build only drops rejected/removed/suspended/redirect, so the page was serving index,follow and sitting in sitemap-games.xml. Held here so the decision actually reaches the page and the sitemap.",
+   "evidence": "Verified 26 Dec 2026 in three separate sessions on a GPU browser (WebGL 2.0, ANGLE NVIDIA L40S-2Q, so the no-GPU caveat in CONTENT_POLICY.md does not apply): (1) boxgames.online/game/fail-run-online/ via the site player, (2) play.gamepix.com/fail-run-online/embed?sid=99N79 in a different tab, (3) games.builds.gamepix.com/1GLJJ0/2vGdcwPMz6prVw9BhiuHjjnfhiQ/index.html opened standalone. All three stall at the same title card with an empty bar after 55-80s. Inside the frame: 39 resources, all 16 scripts 200 (YYGGames.js 1.2 MB, platform.js, index.js, all Laya libs incl. physics3D 1.7 MB, js/bundle.js), Laya and Laya3D defined, canvas 457x813 created, loading overlay opacity 0, and no request made after the loading-screen images. No 404 anywhere: the game hangs in its own boot before asking for its assets. The page's meta robots read index,follow and the slug was present in sitemap-games.xml on 26 Dec.",
+   "recheck": "RE-CHECK LIST: play it again (site player and the GamePix embed). When a round actually starts, delete this entry and the page returns to the index and the sitemap on the next build."
   }
  },
  "content_holds": {},
