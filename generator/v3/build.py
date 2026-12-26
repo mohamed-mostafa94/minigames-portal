@@ -755,6 +755,41 @@ OWN_HUB = {'en': 'From Box Games', 'ar': 'أعمالنا', 'fr': 'Par Box Games'
 # 26 Dec 2026: our own games that are out on Google Play; their game pages show a Google Play button on Android phones
 STORE = {'arrowmiz': 'com.techtopapp.arrowmaze', 'alnaji': 'app.alnaji.survivor'}
 GP_TXT = {'en': 'Get the app', 'ar': 'حمّل التطبيق', 'fr': "Télécharger l'app"}
+# 26 Dec 2026: our own games still in Google Play testing; their pages and their hub cards say «coming soon»
+STORE_SOON = {'stronghold-saladin-online', 'box-games-jawahir'}
+SOON_TXT = {'en': 'Coming soon to Google Play', 'ar': 'قريباً على جوجل بلاي', 'fr': 'Bientôt sur Google Play'}
+GPL_TXT = {'en': 'Get it on Google Play', 'ar': 'حمّلها من جوجل بلاي', 'fr': 'Disponible sur Google Play'}
+OWN_KIND = {'en': 'Web game', 'ar': 'لعبة متصفح', 'fr': 'Jeu web'}
+OWN_PLAY = {'en': 'Play online', 'ar': 'العب الآن', 'fr': 'Jouer en ligne'}
+HUB_GAMES = ['arrowmiz', 'alnaji', 'stronghold-saladin-online', 'box-games-jawahir', 'box-games-sudoku', 'snake-2026', '2048']
+ALL_GAMES = {}   # filled in main(): the hub page reads its game cards from the games themselves
+
+
+def own_games_grid(l):
+    """26 Dec 2026: the games on the hub page come from the games' own data, so the picture, the name and the text
+    are the ones the site shows everywhere else; Play goes to the game's page on the site, which carries the store link"""
+    out = []
+    for slug in HUB_GAMES:
+        g = ALL_GAMES.get(slug)
+        if not g or slug in NOINDEX:
+            continue
+        name = gname(l, g)
+        d = re.search(r'content="([^"]*)"', g['lang'][l].get('DESC', '')) if g['lang'].get(l) else None
+        desc = html.unescape(d.group(1)) if d else ''
+        img = A(thumb(g))
+        if slug in STORE:
+            store = (f'<a class="ow-btn ow-gp" href="https://play.google.com/store/apps/details?id={STORE[slug]}" '
+                     f'target="_blank" rel="noopener">{esc(GPL_TXT[l])}</a>')
+        elif slug in STORE_SOON:
+            store = f'<span class="ow-soon">{esc(SOON_TXT[l])}</span>'
+        else:
+            store = ''
+        out.append(f'<article class="ow-card"><div class="ow-shot ow-wide"><img src="{img}" alt="{esc(name)}" loading="lazy"></div>'
+                   f'<div class="ow-body"><div class="ow-top"><img class="ow-icon" src="{img}" alt="" style="object-fit:cover">'
+                   f'<span class="ow-kind">{esc(OWN_KIND[l])}</span></div><p class="ow-nm" dir="auto">{esc(name)}</p>'
+                   f'<p class="ow-desc">{esc(desc)}</p><div class="ow-cta"><a class="ow-btn" href="{href(l, "game/" + slug + "/")}">'
+                   f'{esc(OWN_PLAY[l])}</a>{store}</div></div></article>')
+    return '<div class="ow-grid">' + ''.join(out) + '</div>' if out else ''
 
 
 def footer(l):
@@ -1149,7 +1184,8 @@ def page_game(l, g, by_cat, games):
              f'<button class="abtn rt-b" data-v="1" type="button" aria-label="{esc(t(l, "like"))}"><svg viewBox="0 0 24 24"><path d="M7 10v10H4V10zm3 10h7.2a2 2 0 0 0 2-1.6l1.2-6A2 2 0 0 0 18.4 10H14l.8-4a1.8 1.8 0 0 0-3.3-1.3L10 9z"/></svg><b class="rt-n"></b></button>'
              f'<button class="abtn rt-b" data-v="-1" type="button" aria-label="{esc(t(l, "dislike"))}"><svg viewBox="0 0 24 24" style="transform:rotate(180deg)"><path d="M7 10v10H4V10zm3 10h7.2a2 2 0 0 0 2-1.6l1.2-6A2 2 0 0 0 18.4 10H14l.8-4a1.8 1.8 0 0 0-3.3-1.3L10 9z"/></svg></button></span>'
              + (f'<a class="abtn abtn-gp" data-gp hidden href="https://play.google.com/store/apps/details?id={STORE[g["slug"]]}" target="_blank" rel="noopener" title="Google Play">'
-                f'<svg viewBox="0 0 24 24"><path d="M5 3.5v17l9-8.5z"/><path d="M5 3.5 17 10l-3 2.5M5 20.5 17 14l-3-1.5"/></svg><span>{esc(GP_TXT[l])}</span></a>' if g['slug'] in STORE else '')
+                f'<svg viewBox="0 0 24 24"><path d="M5 3.5v17l9-8.5z"/><path d="M5 3.5 17 10l-3 2.5M5 20.5 17 14l-3-1.5"/></svg><span>{esc(GP_TXT[l])}</span></a>' if g['slug'] in STORE
+                else f'<span class="abtn abtn-soon" title="Google Play">{esc(SOON_TXT[l])}</span>' if g['slug'] in STORE_SOON else '')
              + f'<button class="abtn abtn-dl" id="dl" type="button" title="{esc(t(l, "install"))}"><svg viewBox="0 0 24 24"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg><span>{esc(t(l, "install"))}</span></button>'
              f'<button class="abtn fs-only" id="hb" type="button" title="{esc(t(l, "hide_bar"))}"><svg viewBox="0 0 24 24"><path d="M3 3l18 18M10.6 6.1A9.8 9.8 0 0 1 12 6c5 0 9 6 9 6a17 17 0 0 1-3 3.6M6.6 6.6C4.2 8.2 3 12 3 12s4 6 9 6a8.6 8.6 0 0 0 4.4-1.2"/></svg><span>{esc(t(l, "hide_bar"))}</span></button>'
              f'<button class="abtn qr-b" id="qrb" type="button" title="{esc(t(l, "on_phone"))}"><svg viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 18h2v2h-2zM14 18h2M18 14h2"/></svg><span>{esc(t(l, "on_phone"))}</span></button>'
@@ -1403,6 +1439,10 @@ def page_own(l, rel):
     if len(have) > 1:
         keep += ''.join(f'<link rel="alternate" hreflang="{x}" href="{SITE}/{PRE[x]}{rel}/">' for x in have) + \
             f'<link rel="alternate" hreflang="x-default" href="{SITE}/{PRE["en" if "en" in have else have[0]]}{rel}/">'
+    if rel == 'from-box-games' and ALL_GAMES:
+        grid = own_games_grid(l)
+        if grid:   # the first grid on the hub is its games; the apps grid after it stays as written
+            inner = re.sub(r'<div class="ow-grid">.*?</article></div>', lambda m: grid, inner, count=1, flags=re.S)
     return keep_head(l, keep) + '<body class="pg-own">' + header(l, rel + '/') + \
         f'<main class="mn">{crumbs_for(l, title)}<div class="own">{inner}</div></main>' + footer(l)
 
@@ -1750,6 +1790,7 @@ def main():
             pg = page_listing(l, rel, games)
             if pg:
                 put(f'{rel}/', pg)
+        ALL_GAMES.update(games)
         for rel in own_paths(l):
             pg = page_own(l, rel)
             if pg:

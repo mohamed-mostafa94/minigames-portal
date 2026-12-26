@@ -406,3 +406,5 @@ html[dir=rtl] .stage[data-portrait="1"] .st-frame iframe{transform:translateX(-5
 .ow-gp{background:#01875f}
 .abtn-gp{background:#01875f;color:#fff;border-color:#01875f}
 .abtn-gp[hidden]{display:none}
+.ow-shot.ow-wide{aspect-ratio:4/3}
+.abtn-soon{cursor:default;opacity:.85;font-size:13px}
