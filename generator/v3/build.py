@@ -784,9 +784,10 @@ def own_games_grid(l):
             store = f'<span class="ow-soon">{esc(SOON_TXT[l])}</span>'
         else:
             store = ''
-        out.append(f'<article class="ow-card"><div class="ow-shot ow-wide"><img src="{img}" alt="{esc(name)}" loading="lazy"></div>'
+        gl = href(l, "game/" + slug + "/")   # 26 Dec 2026: the picture and the name open the game page too
+        out.append(f'<article class="ow-card"><a class="ow-shot ow-wide" href="{gl}"><img src="{img}" alt="{esc(name)}" loading="lazy"></a>'
                    f'<div class="ow-body"><div class="ow-top"><img class="ow-icon" src="{img}" alt="" style="object-fit:cover">'
-                   f'<span class="ow-kind">{esc(OWN_KIND[l])}</span></div><p class="ow-nm" dir="auto">{esc(name)}</p>'
+                   f'<span class="ow-kind">{esc(OWN_KIND[l])}</span></div><p class="ow-nm" dir="auto"><a href="{gl}">{esc(name)}</a></p>'
                    f'<p class="ow-desc">{esc(desc)}</p><div class="ow-cta"><a class="ow-btn" href="{href(l, "game/" + slug + "/")}">'
                    f'{esc(OWN_PLAY[l])}</a>{store}</div></div></article>')
     return '<div class="ow-grid">' + ''.join(out) + '</div>' if out else ''
