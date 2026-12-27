@@ -1,6 +1,17 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
-<head><meta name="robots" content="noindex,follow">
+<head><script>/* lang-param: honour ?lang=<code> (alias ?l=) before the engine reads the browser locale.
+   Seeds the first run only: a language saved in the game's own settings still wins on return visits.
+   A malformed or unknown code is ignored, so the browser language applies as before.
+   The build itself ships Arabic and English only, so fr falls through to English. */
+(function(){try{
+ var q=new URLSearchParams(location.search);
+ var v=((q.get('lang')||q.get('l')||'')+'').trim().toLowerCase();
+ if(!/^[a-z]{2,3}(-[a-z0-9]{1,8})*$/.test(v))return;
+ var tag=v==='ar'?'ar-EG':(v==='en'?'en-US':v);
+ try{Object.defineProperty(navigator,'language',{get:function(){return tag;},configurable:true});}catch(e){}
+ try{Object.defineProperty(navigator,'languages',{get:function(){return [tag];},configurable:true});}catch(e){}
+}catch(e){}})()</script><meta name="robots" content="noindex,follow">
 <meta charset="utf-8">
 <title>Rocket Car Champion</title>
 <link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
