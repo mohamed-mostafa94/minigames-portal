@@ -1,0 +1,117 @@
+{
+ "cat": "puzzle",
+ "tags": [
+  "puzzle",
+  "logic",
+  "animals",
+  "grid",
+  "brain",
+  "relaxing"
+ ],
+ "name": {
+  "ar": "Logic Storm: Animals Puzzle",
+  "en": "Logic Storm: Animals Puzzle",
+  "fr": "Logic Storm: Animals Puzzle"
+ },
+ "title": {
+  "ar": "Logic Storm: Animals Puzzle - حيوان واحد في كل صفّ ومنطقة لون",
+  "en": "Logic Storm: Animals Puzzle - One Animal per Row and Colour Region",
+  "fr": "Logic Storm: Animals Puzzle - Un animal par rangée et par région de couleur"
+ },
+ "desc": {
+  "ar": "العب Logic Storm: Animals Puzzle مجانًا: شبكة منطقية ناعمة أربعة في أربعة، حيوان واحد في كل صفّ وكل منطقة لون، اضغط لتشطب الخلايا المستبعَدة، والعبها في Relax Mode بلا مؤقّت.",
+  "en": "Play Logic Storm: Animals Puzzle online for free: a pastel four by four logic grid where every row and every colour region holds one animal, tap to mark the cells you rule out, and play it in Relax Mode with no timer.",
+  "fr": "Jouez à Logic Storm: Animals Puzzle gratuitement : une grille logique pastel de quatre sur quatre où chaque rangée et chaque région de couleur accueille un animal, touchez pour barrer les cases écartées, en Relax Mode sans chronomètre."
+ },
+ "h1": {
+  "ar": "Logic Storm: شبكة منطقية ناعمة، حيوان واحد لكل صفّ ومنطقة لون",
+  "en": "Logic Storm: a pastel logic grid where every row and colour region gets one animal",
+  "fr": "Logic Storm : une grille logique pastel où chaque rangée et chaque région de couleur reçoit un animal"
+ },
+ "body": {
+  "ar": "<p>تفتح Logic Storm على خلفية كريمية، وتبدو أقرب إلى تطبيق تدوين من لعبة: وجه دبّ مستدير داخل مربّع أبيض ذي حواف مدوّرة، واسم Logic Storm بخطّ رفيع مائل، وتحته ANIMALS PUZZLE بحروف صغيرة متباعدة، وزرّ أخضر عريض واحد مكتوب عليه START GAME وعلى يساره مثلث تشغيل. وتحته زرّان صغيران مستديران، أحدهما ترسّ.</p>\n<p>وبالضغط على الزرّ تهبط بطاقة بيضاء على الشاشة: Select Game Mode. وتعرض بطاقتين. Relax Mode، باللون الأخضر ومعها دماغ صغير، تقول: بلا حدّ للأرواح وبلا ضغط وقت، استرخِ وحلّ الألغاز. وChallenge Mode، بالبرتقالي ومعها صاروخ، تقول: أرواح محدودة ووقت محدود، ادفع حدودك. اخترت Relax Mode، وهي الطريقة الوحيدة التي أستطيع وصفها.</p>\n<p>ثم اللوحة. أربعة أعمدة وأربعة صفوف من البلاطات المدوّرة، مصبوغة بأربع درجات ناعمة: أزرق باهت، ووردي، وأخضر، وبنفسجي فاتح، مجموعة في كتل من اللون نفسه. ولكل بلاطة ظلّ تحتها وفراغ حولها، فتبدو الشبكة صينية مربّعات ناعمة لا جدول بيانات. واللوحة كلها في وسط الشاشة وهواء على جانبيها.</p>\n<p>وستّ عشرة خلية في اللوحة، موزّعة على أربع مناطق لونية، والدبّ الموضوع فيها واحد من أربعة، أي أن ثلاثة حيوانات أخرى تنتظر مكانها.</p>\n<figure><img src=\"/assets/content/logic-storm-animals-puzzle/13d3ab84-1.webp\" alt=\"شاشة البداية في Logic Storm: خلفية كريمية، وجه دبّ في مربّع أبيض، اسم اللعبة بخطّ مائل، وزرّ أخضر كبير مكتوب عليه START GAME\" loading=\"lazy\"></figure>\n<p>وفي أعلى اللوحة من اليسار زرّ للرئيسية وسهم للتراجع. وفي أعلى اليمين ثلاثة أزرار مستديرة صغيرة لم أضغط عليها. وفوق اللوحة وجه دبّ وبجانبه عدّاد 1 / 4، وشريط مكتوب عليه LVL 1. وفي الصفّ الأخير كانت اللعبة قد وضعت دبًّا على بلاطة خضراء، وكانت يد بيضاء تشير إلى بلاطة بنفسجية تنبيهًا للبداية.</p>\n<p>وتصل القاعدة في بطاقة أسفل الشاشة مكتوب عليها TUTORIAL: كل صفّ يحمل حيوانًا واحدًا فقط، اضغط لشطب الخلايا الأخرى في هذا الصفّ. وتحتها رابط SKIP TUTORIAL. هذا هو الشرح كلّه، وهو كافٍ للبدء، لأن اللوحة صغيرة والقيد سهل الحمل في الرأس.</p>\n<p>ضغطت على خليتين فارغتين في الصفّ الأول فوضعت عليهما علامة × بيضاء، مرسومة صليبًا بسيطًا بحواف ناعمة. ولم يتحرّك العدّاد الذي بجانب الدبّ أثناء ذلك، فقرأته على أنه عدد الحيوانات الموضوعة من أصل الصفوف الأربعة، مع أن اللعبة لم تقل ذلك بالكلام.</p>\n<figure><img src=\"/assets/content/logic-storm-animals-puzzle/13d3ab84-2.webp\" alt=\"لوحة المستوى الأول: شبكة أربعة في أربعة ببلاطات ناعمة بأزرق ووردي وأخضر وبنفسجي، علامة × بيضاء على خلية، دبّ موضوع على بلاطة خضراء، وبطاقة شرح أسفل الشاشة\" loading=\"lazy\"></figure>\n<p>وإغلاق الشرح يكشف ما كان مخفيًّا تحته: ثلاثة أزرار عريضة مكتوب عليها FIND وCLEAR وHINT، ولكل واحد شارة حمراء صغيرة في زاويته، وشريط بحروف صغيرة عنوانه RULES OF LOGIC. وفي هذا الشريط تشرح اللعبة نفسها أخيرًا: حيوان واحد في كل منطقة لون، وحيوان واحد في كل صفّ وعمود، ولا حيوانات متجاورة، ولا تلامس قطري بين الحيوانات. وتحته بحروف متباعدة: TAP TO MARK × · DOUBLE TAP TO PLACE ANIMAL.</p>\n<p>ومناطق اللون ليست متساوية في الحجم: الأزرق هو الأكبر ويمتدّ على أكثر من صفّ، والوردي شريط عريض على الجانب الأيمن، والأخضر كتلة صغيرة في الوسط الأسفل، والبنفسجي الفاتح شريط ضيّق على اليسار. وأربع مناطق، كل واحدة بحيوان واحد، تعني أربعة حيوانات في اللوحة، وهو الرقم نفسه الذي يظهر في العدّاد 1 / 4 فوق اللوحة.</p>\n<p>وهذا يجعل المستوى الأول أصغر مما يبدو: الدبّ الموضوع على البلاطة الخضراء يمنع أي حيوان آخر في صفّه وعموده ومنطقته الخضراء، فتبقى ثلاث مناطق وثلاثة صفوف لتوزيع ثلاثة حيوانات.</p>\n<figure><img src=\"/assets/content/logic-storm-animals-puzzle/13d3ab84-3.webp\" alt=\"بعد إغلاق الشرح: أزرار FIND وCLEAR وHINT أسفل اللوحة، وتحتها شريط قواعد اللعبة (حيوان واحد لكل منطقة لون، ولكل صفّ وعمود)\" loading=\"lazy\"></figure>\n<p>وهذا الشريط يغيّر قراءة المستوى الأول. الكتل الناعمة ليست زينة، بل مناطق تخضع للقاعدة نفسها: واحد لكل منطقة، مثل الصفوف. والدبّ الموضوع مسبقًا على البلاطة الخضراء يستبعد جيرانه، ويستبعد بقية صفّه وعموده. وبأربعة صفوف وأربع مناطق على شبكة أربعة في أربعة، المستوى الأول صغير بما يكفي لحلّه باليد.</p>\n<p>وما لا أستطيع قوله: ماذا تفعل الأزرار الثلاثة في أعلى اليمين لأنني لم أضغط عليها؛ وهل الشارات الحمراء على FIND وCLEAR وHINT عدد للاستخدامات المجانية؛ وكم عدد المستويات؛ وماذا يعدّ العدّاد الذي بجانب الدبّ بعد الحيوان الواحد الموضوع أصلًا. ولعبت أيضًا من دون صوت، فليس عندي ما أقوله عن الصوت، ولم أفتح Challenge Mode.</p>\n<p>والإحساس هو سبب فتحها. ورق كريمي وخطّ رفيع وبلاطات ناعمة ووجوه حيوانات مرسومة ببساطة وودّ لا بصراخ كرتوني. لا شيء ينبض، ولا شيء يعدّ تنازليًا في Relax Mode، والشيء الوحيد الذي يتحرّك عند الضغط هو البلاطة التي ضغطت عليها. وهذا مقدار الضجيج الصحيح للغز منطقي.</p>\n<p>وتعمل في المتصفّح بلا تعقيد: اللوحة مربّع ثابت في وسط شاشة عريضة، وكل إدخال ضغطة واحدة، وبطاقة الشرح أسفل اللوحة لا فوقها. وإن كنت تحبّ ألغاز الشبكات المنطقية على طريقة star battle أو queens، فهذا هو الشكل نفسه بثوب أهدأ، ولوحة أربعة في أربعة بداية لطيفة للتعلّم.</p>",
+  "en": "<p>Logic Storm opens on cream, and it looks more like a note-taking app than a game: a round bear face inside a white rounded square, the name Logic Storm set in a thin italic serif, ANIMALS PUZZLE under it in small spaced capitals, and one wide green button reading START GAME with a play triangle on its left. Two small round buttons sit underneath, one of them a gear.</p>\n<p>Press that button and a white card drops over the screen: Select Game Mode. It offers two cards. Relax Mode, in green with a small brain, says No lives limit, no time pressure, relax and solve puzzles. Challenge Mode, in orange with a rocket, says Limited lives, time limit, push your limits. I took Relax Mode, and that is the only mode I can describe.</p>\n<p>Then the board. Four columns and four rows of rounded tiles, painted in four soft shades, pale blue, pink, green and lavender, gathered into blocks of the same colour. Every tile has a shadow under it and a gap around it, so the grid reads as a tray of pastel squares rather than a spreadsheet. The whole thing sits in the middle of the screen with air on both sides.</p>\n<figure><img src=\"/assets/content/logic-storm-animals-puzzle/13d3ab84-1.webp\" alt=\"The Logic Storm title screen: a cream background, a bear face in a white rounded square, the game name in italic serif, and one wide green START GAME button\" loading=\"lazy\"></figure>\n<p>Along the top left of the board there is a home button and an undo arrow. Top right, three small round buttons I did not press. Above the board, a bear face with the counter 1 / 4 beside it, and a pill that says LVL 1. In the bottom row the game had already placed a bear on a green tile, and a white pointing hand sat on a lavender tile as a nudge.</p>\n<p>The rule arrives in a card at the bottom of the screen, marked TUTORIAL: Each row can only have one animal. Tap to cross out other cells in this row. A link under it says SKIP TUTORIAL. That is the whole explanation, and it is enough to start, because the board is small and the constraint is easy to hold in your head.</p>\n<p>I tapped two empty tiles in the top row and both took a white X, drawn as a simple cross with soft edges. The counter beside the bear did not move while I did this, so I read it as animals placed out of the four rows, though the game never said so in words.</p>\n<figure><img src=\"/assets/content/logic-storm-animals-puzzle/13d3ab84-2.webp\" alt=\"The level one board: a four by four grid of soft blue, pink, green and lavender tiles, a white X on one cell, a bear placed on a green tile, and the tutorial card along the bottom\" loading=\"lazy\"></figure>\n<p>Skipping the tutorial closes the card and shows what was hidden under it: three wide buttons reading FIND, CLEAR and HINT, each with a small red badge in its corner, and a strip of small print headed RULES OF LOGIC. That strip is where the game finally explains itself. One animal per colour region. One animal per row and column. No adjacent animals. No diagonal contact animals. Under it, in letterspaced capitals, TAP TO MARK × · DOUBLE TAP TO PLACE ANIMAL.</p>\n<p>The colour regions are not the same size: blue is the largest and runs across more than one row, pink is a wide band down the right side, green a small cluster in the lower middle, and pale lavender a narrow strip on the left. Four regions with one animal each means four animals on the board, which is the number the counter shows as 1 / 4 above it.</p>\n<p>That makes level one smaller than it looks: the bear already on the green tile rules out any other animal in its row, its column and its green region, so three regions and three rows are left for three animals.</p>\n<figure><img src=\"/assets/content/logic-storm-animals-puzzle/13d3ab84-3.webp\" alt=\"After closing the tutorial: the FIND, CLEAR and HINT buttons under the board, and the RULES OF LOGIC strip below them (one animal per colour region, per row and column)\" loading=\"lazy\"></figure>\n<p>That panel changes how the first board reads. The pastel blocks are not decoration, they are regions under the same one-per rule as the rows, and the pre-placed bear on the green tile rules out its neighbours as well as the rest of its row and column. With four rows and four regions on a four by four grid, the opening level is small enough to finish by hand.</p>\n<p>What I cannot tell you: what the three round buttons in the top right do, since I did not press them; whether the red badges on FIND, CLEAR and HINT are a count of free uses; how many levels there are; or what the counter beside the bear counts beyond the single animal already on the board. I also played with the audio off, so I have nothing to say about the sound, and I never opened Challenge Mode.</p>\n<p>The feel is the reason to open it. Cream paper, thin type, pastel tiles and animal faces drawn flat and friendly rather than cartoon-loud. Nothing pulses, nothing counted down in Relax Mode, and the only thing that moves when you tap is the tile you tapped. For a logic puzzle that is the right amount of noise.</p>\n<p>It fits a browser without fuss: the board is a fixed square in the middle of a wide screen, every input is one tap, and the tutorial card sits below the board rather than over it. If you like star battle or queens style logic grids, this is the same shape of problem in a gentler coat, and a four by four opening board is a soft place to learn it.</p>",
+  "fr": "<p>Logic Storm s'ouvre sur un fond crème, et ressemble plus à une application de prise de notes qu'à un jeu : une tête d'ours ronde dans un carré blanc aux coins arrondis, le nom Logic Storm en fine italique, ANIMALS PUZZLE en dessous en petites capitales espacées, et un large bouton vert portant START GAME avec un triangle de lecture à sa gauche. Deux petits boutons ronds se trouvent en dessous, dont une roue dentée.</p>\n<p>Appuyez sur ce bouton et une carte blanche tombe sur l'écran : Select Game Mode. Elle propose deux cartes. Relax Mode, en vert avec un petit cerveau, annonce : aucune limite de vies, aucune pression de temps, détendez-vous et résolvez les énigmes. Challenge Mode, en orange avec une fusée, annonce : vies limitées, temps limité, repoussez vos limites. J'ai pris Relax Mode, et c'est le seul mode que je peux décrire.</p>\n<p>Puis le plateau. Quatre colonnes et quatre rangées de tuiles arrondies, peintes en quatre teintes douces, bleu pâle, rose, vert et lavande, rassemblées en blocs de la même couleur. Chaque tuile a une ombre dessous et un espace autour, si bien que la grille ressemble à un plateau de carrés pastel plutôt qu'à un tableur. L'ensemble occupe le milieu de l'écran, avec de l'air sur les deux côtés.</p>\n<figure><img src=\"/assets/content/logic-storm-animals-puzzle/13d3ab84-1.webp\" alt=\"L'écran titre de Logic Storm : fond crème, tête d'ours dans un carré blanc arrondi, le nom du jeu en italique, et un large bouton vert START GAME\" loading=\"lazy\"></figure>\n<p>En haut à gauche du plateau, un bouton d'accueil et une flèche d'annulation. En haut à droite, trois petits boutons ronds que je n'ai pas pressés. Au-dessus du plateau, une tête d'ours avec le compteur 1 / 4 à côté, et une pastille portant LVL 1. Dans la rangée du bas, le jeu avait déjà posé un ours sur une tuile verte, et une main blanche pointait une tuile lavande pour indiquer le premier geste.</p>\n<p>La règle arrive dans une carte en bas de l'écran, marquée TUTORIAL : chaque rangée ne peut contenir qu'un seul animal, touchez pour barrer les autres cases de cette rangée. Un lien en dessous dit SKIP TUTORIAL. C'est toute l'explication, et elle suffit pour commencer, parce que le plateau est petit et la contrainte facile à garder en tête.</p>\n<p>J'ai touché deux cases vides de la première rangée et toutes deux ont reçu une croix blanche, dessinée comme une croix simple aux bords doux. Le compteur à côté de l'ours n'a pas bougé pendant ce geste, je le lis donc comme le nombre d'animaux placés sur les quatre rangées, même si le jeu ne le dit pas avec des mots.</p>\n<figure><img src=\"/assets/content/logic-storm-animals-puzzle/13d3ab84-2.webp\" alt=\"Le plateau du niveau un : une grille de quatre sur quatre aux tuiles bleu pâle, rose, vertes et lavande, une croix blanche sur une case, un ours posé sur une tuile verte, et la carte du tutoriel en bas\" loading=\"lazy\"></figure>\n<p>Fermer le tutoriel révèle ce qui se cachait dessous : trois grands boutons portant FIND, CLEAR et HINT, chacun avec une petite pastille rouge dans un coin, et une bande de petits caractères intitulée RULES OF LOGIC. C'est là que le jeu s'explique enfin : un animal par région de couleur, un animal par rangée et par colonne, aucun animal adjacent, aucun contact en diagonale. En dessous, en capitales espacées : TAP TO MARK × · DOUBLE TAP TO PLACE ANIMAL.</p>\n<p>Les régions de couleur ne font pas la même taille : le bleu est la plus grande et court sur plus d'une rangée, le rose forme une large bande le long du bord droit, le vert un petit groupe au centre bas, et le lavande pâle une bande étroite à gauche. Quatre régions à un animal chacune font quatre animaux sur le plateau, le nombre que le compteur affiche en 1 / 4 au-dessus.</p>\n<p>Le niveau un est donc plus petit qu'il n'y paraît : l'ours déjà posé sur la tuile verte écarte tout autre animal de sa rangée, de sa colonne et de sa région verte, ce qui laisse trois régions et trois rangées pour trois animaux.</p>\n<figure><img src=\"/assets/content/logic-storm-animals-puzzle/13d3ab84-3.webp\" alt=\"Après la fermeture du tutoriel : les boutons FIND, CLEAR et HINT sous le plateau, et la bande RULES OF LOGIC en dessous (un animal par région de couleur, par rangée et par colonne)\" loading=\"lazy\"></figure>\n<p>Ce panneau change la lecture du premier plateau. Les blocs pastel ne sont pas décoratifs, ce sont des régions soumises à la même règle d'un seul animal, comme les rangées ; et l'ours déjà posé sur la tuile verte écarte ses voisins ainsi que le reste de sa rangée et de sa colonne. Avec quatre rangées et quatre régions sur une grille de quatre sur quatre, le niveau d'ouverture est assez petit pour être fini à la main.</p>\n<p>Ce que je ne peux pas vous dire : ce que font les trois boutons ronds en haut à droite, puisque je ne les ai pas pressés ; si les pastilles rouges de FIND, CLEAR et HINT comptent des utilisations gratuites ; combien il y a de niveaux ; ni ce que compte le compteur à côté de l'ours au-delà du seul animal déjà posé. J'ai aussi joué sans le son, donc je n'ai rien à dire de l'audio, et je n'ai jamais ouvert Challenge Mode.</p>\n<p>Le toucher est la raison de l'ouvrir. Papier crème, typographie fine, tuiles pastel et têtes d'animaux dessinées à plat, amicales plutôt que bruyantes. Rien ne pulse, rien ne décompte en Relax Mode, et la seule chose qui bouge quand vous touchez est la tuile touchée. Pour une énigme de logique, c'est la bonne quantité de bruit.</p>\n<p>Il tient dans un navigateur sans histoires : le plateau est un carré fixe au milieu d'un écran large, chaque entrée est un toucher, et la carte du tutoriel se place sous le plateau plutôt que par-dessus. Si vous aimez les grilles logiques du genre star battle ou queens, c'est la même forme de problème dans un habit plus doux, et un plateau de quatre sur quatre est un endroit tranquille pour l'apprendre.</p>"
+ },
+ "faq": {
+  "ar": [
+   {
+    "q": "ما نوع لعبة Logic Storm: Animals Puzzle؟",
+    "a": "لغز شبكة منطقية. لوحة أربعة في أربعة من البلاطات الناعمة يجب أن تنتهي بحيوان واحد في كل صفّ، وواحد في كل عمود، وواحد في كل منطقة لون، وأنت تشطب الخلايا المستبعَدة."
+   },
+   {
+    "q": "كيف تُلعب؟",
+    "a": "اضغط على بلاطة لوضع علامة × بيضاء، واضغط مرة أخرى لإزالتها. وشريط القواعد يقول إن الضغط يضع × والضغطتين تضعان حيوانًا. ويبدأ الشرح بالصفوف: كل صفّ يحمل حيوانًا واحدًا فقط."
+   },
+   {
+    "q": "ما الفرق بين Relax Mode وChallenge Mode؟",
+    "a": "بطاقة الأنماط تقول إن Relax Mode بلا حدّ للأرواح وبلا ضغط وقت، وإن Challenge Mode بأرواح محدودة ووقت محدود. وأنا لعبت Relax Mode فقط."
+   },
+   {
+    "q": "هل هناك مؤقّت؟",
+    "a": "ليس في Relax Mode بحسب ما رأيت. لم يكن فوق اللوحة سوى وجه دبّ وعدّاد 1 / 4 وشريط مكتوب عليه LVL 1."
+   },
+   {
+    "q": "هل للألوان معنى؟",
+    "a": "نعم. شريط RULES OF LOGIC يذكر: حيوان واحد في كل منطقة لون، وحيوان واحد في كل صفّ وعمود، ولا حيوانات متجاورة، ولا تلامس قطري."
+   }
+  ],
+  "en": [
+   {
+    "q": "What kind of game is Logic Storm: Animals Puzzle?",
+    "a": "A logic grid puzzle. A four by four board of pastel tiles has to end up with one animal in each row, one in each column and one in each colour region, and you mark the cells you rule out."
+   },
+   {
+    "q": "How do you play it?",
+    "a": "Tap a tile to put a white X on it, and tap it again to remove the X. The rules strip says tap to mark an X and double tap to place an animal. The tutorial starts you on rows: each row can only have one animal."
+   },
+   {
+    "q": "What is the difference between Relax Mode and Challenge Mode?",
+    "a": "The mode card says Relax Mode has no lives limit and no time pressure, while Challenge Mode has limited lives and a time limit. I played Relax Mode only."
+   },
+   {
+    "q": "Is there a timer?",
+    "a": "Not in Relax Mode that I could see. The only things above the board were a bear with a 1 / 4 counter and a pill reading LVL 1."
+   },
+   {
+    "q": "Do the colours mean anything?",
+    "a": "Yes. The RULES OF LOGIC strip lists one animal per colour region, one animal per row and column, no adjacent animals and no diagonal contact animals."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Quel genre de jeu est Logic Storm: Animals Puzzle ?",
+    "a": "Une énigme de grille logique. Un plateau de quatre sur quatre doit finir avec un animal par rangée, un par colonne et un par région de couleur, et vous barrez les cases écartées."
+   },
+   {
+    "q": "Comment y jouer ?",
+    "a": "Touchez une tuile pour y poser une croix blanche, touchez-la encore pour la retirer. La bande de règles indique : toucher pour marquer une croix, double toucher pour placer un animal. Le tutoriel commence par les rangées : une seule par rangée."
+   },
+   {
+    "q": "Quelle différence entre Relax Mode et Challenge Mode ?",
+    "a": "La carte des modes annonce Relax Mode sans limite de vies ni pression de temps, et Challenge Mode avec vies et temps limités. Je n'ai joué que Relax Mode."
+   },
+   {
+    "q": "Y a-t-il un chronomètre ?",
+    "a": "Pas en Relax Mode d'après ce que j'ai vu. Au-dessus du plateau il n'y avait qu'une tête d'ours avec un compteur 1 / 4 et une pastille LVL 1."
+   },
+   {
+    "q": "Les couleurs ont-elles un sens ?",
+    "a": "Oui. La bande RULES OF LOGIC indique : un animal par région de couleur, un animal par rangée et par colonne, aucun animal adjacent, aucun contact en diagonale."
+   }
+  ]
+ },
+ "controls": {
+  "ar": "اضغط على بلاطة لتضع عليها علامة × بيضاء، واضغط عليها مرة أخرى لتزيل العلامة. وشريط القواعد أسفل اللوحة يقول: اضغط لوضع ×، واضغط ضغطتين لوضع حيوان. وأزرار FIND وCLEAR وHINT في صفّ أسفل اللوحة، وزرّ الرئيسية يخرج من المستوى والسهم الذي بجانبه يتراجع عن نقلة.",
+  "en": "Tap a tile to mark it with a white X and tap it again to take the mark off. The rules strip under the board says tap to mark an X and double tap to place an animal. FIND, CLEAR and HINT sit in a row under the board, the home button leaves the level and the arrow beside it undoes a move.",
+  "fr": "Touchez une tuile pour y poser une croix blanche, et touchez-la de nouveau pour l'enlever. La bande de règles sous le plateau indique : toucher pour marquer une croix, double toucher pour placer un animal. FIND, CLEAR et HINT sont alignés sous le plateau, le bouton d'accueil quitte le niveau et la flèche à côté annule un coup."
+ },
+ "embed": "https://playgama.com/export/game/logic-storm-animals-puzzle?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "w": 1280,
+ "h": 720,
+ "icon": "/assets/icons/added/logic-storm-animals-puzzle-13d3ab84.webp",
+ "cover": "/assets/content/logic-storm-animals-puzzle/cover-13d3ab84.webp",
+ "slug": "logic-storm-animals-puzzle",
+ "at": "2026-12-27T07:00:49.208Z",
+ "added": true
+}
