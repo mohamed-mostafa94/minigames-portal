@@ -561,6 +561,7 @@ const T = {
     trMoved: ["قلعتك اتنقلت للعبة الحقيقية، والعدو هيبدأ من دلوقتي", "Your castle moved to the real game; the enemy starts now", "Ton château est passé dans la vraie partie ; l’ennemi commence", "城堡已进入正式游戏，敌人开始行动", "城は本番へ。敵が動き出す", "Benteng dipindah; musuh mulai sekarang"],
     trNew: ["ابدأ تدريب جديد", "New training", "Nouvel entraînement", "重新训练", "練習をやり直す", "Latihan baru"],
     introTitle: ["حملة تحرير الأقصى", "The campaign to free al-Aqsa", "La campagne pour libérer al-Aqsa", "解放阿克萨之战", "アクサー解放の戦い", "Kampanye pembebasan al-Aqsa"],
+    pNeedFar: ["مفيش مكان مناسب قريب. أقرب مصدر للمواد دي على بعد {0} متر من القلعة.", "No suitable spot near here. The nearest source of this material is {0} m from your castle.", "Aucun emplacement ici. La source la plus proche de ce matériau est à {0} m de ton château.", "这附近没有合适的位置。最近的这种资源距离你的城堡 {0} 米。", "この近くに適した場所がありません。この資源の最も近い場所は城から{0}メートルです。", "Tidak ada tempat yang cocok di sini. Sumber bahan ini terdekat {0} m dari kastelmu."],
     trNewLessons: ["الدروس الجديدة", "New lessons", "Nouvelles leçons", "新课程", "新しいレッスン", "Pelajaran baru"],
     trNewQ: ["قلعة التدريب الحالية هتتمسح. موافق؟", "The current training castle will be erased. OK?", "Le château d’entraînement sera effacé. OK ?", "当前训练城堡将被清除。确定？", "練習の城を消します。よろしい？", "Benteng latihan akan dihapus. Oke?"],
     cShow: ["👆 وريني فين", "👆 Show me", "👆 Montre-moi", "👆 指给我看", "👆 場所を見せて", "👆 Tunjukkan"],

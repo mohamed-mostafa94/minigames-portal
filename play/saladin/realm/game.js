@@ -6326,8 +6326,16 @@ function suggest(kind) {
     suggestCell = [ci, cj, pathVer, kind].join('/'); suggestAge = 0; suggestClock = 0.22;
     placing.localSpots = founded.sort((a, b) => Number(b.recent) - Number(a.recent) || a.d - b.d || a.j - b.j || a.i - b.i);
     const empty=$('place-local-empty');
-    const key=placing.guideMiss?'pGuideNoSite':'pLocalEmpty';
-    if (empty.dataset.i18n!==key) { empty.dataset.i18n=key; empty.textContent=L(key); }
+    let key=placing.guideMiss?'pGuideNoSite':'pLocalEmpty', txt=null;
+    // Test 226: a building that needs a resource flag (an iron mine, say) can have no valid cell anywhere near
+    // the keep. Saying "no place here" leaves the player hunting; name the distance to the nearest source instead.
+    if(!founded.length&&!fast&&!e&&def.need){
+        const kp=S.sides[0]?.keep;
+        const flag=def.need==='iron'?W.F_IRON:def.need==='clay'?W.F_CLAY:def.need==='shore'?W.F_SHORE:0;
+        const src=flag&&kp?nearestFlag(kp.x,kp.z,flag):null;
+        if(src){ key='pNeedFar'; txt=L(key,Math.round(Math.hypot(src[0]-kp.x,src[1]-kp.z))); }
+    }
+    if (empty.dataset.i18n!==key) { empty.dataset.i18n=key; empty.textContent=txt||L(key); }
     if(placing.localSpots.length) { placing.guideMiss=false; empty.hidden=true; }
     else empty.hidden=false;
 }
@@ -10728,7 +10736,8 @@ function wireLessonVoice(){
     addEventListener('blur',lessonVoiceStop);
 }
 function speakLesson(key){
-    if(!PRIVATE_TEST_APP||!classicTraining()||!coachOn||!key){lessonVoiceStop();return;}
+    // Test 226: the lesson clips carried the same app-only gate as the coach, so they never played on the website.
+    if(!classicTraining()||!coachOn||!key){lessonVoiceStop();return;}
     wireLessonVoice();
     if(lessonVoice.key===key)return;
     try{if(localStorage.getItem('saladin-advisor-mute')==='1')return;}catch{}
