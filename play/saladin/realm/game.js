@@ -79,7 +79,7 @@ function sideName(sd) { if(S.raid?.testGuest&&!S.raid.localDefense&&sd?.matchNam
 const bn = k => k === 'worship' ? L(S.sides[0] && S.sides[0].style === 'cr' ? 'b_church' : 'b_mosque') : L('b_' + k), rn = r => L('r_' + r), tn = t => L(STORY&&t==='lord'?'hattinLeader':STORY&&t==='assassin'?'hattinScout':'tr_'+t), lordOf = st => L('l_' + st);
 const infoOf = k => { const v = L('i_' + k); return v === 'i_' + k ? '' : v; };
 
-const BUILD = 'b227-online-production';
+const BUILD = 'b228-city-parity';
 
 window.__BUILD = BUILD;
 const $ = (id) => document.getElementById(id);
@@ -651,7 +651,9 @@ const STREET_EXEMPT=new Set(['wall','moat','gate','bridge','campfire']);
 const STREET_MOUNT=new Set(['tower','mangtower','volleytower','mangonel','ballista']);
 const PERIMETER_TOWERS=new Set(['tower','mangtower','volleytower']);
 const STREET_ANCHORS=new Set(['keep','campfire','shipyard','dock','fisher','claypit','mine']);
-function cityStreetRules(){return PRIVATE_TEST_APP&&!STORY&&!S.qb&&!S.raid&&(!ONCASTLE||TEST_HOME&&!TEST_DEFENSE)&&!ADVISOR_TEST&&!RESERVE_ONLY;}
+// Test 228: this was gated on the app-only flag, so the website fell back to the old building art and the old
+// castle tiers while the phone showed the new city layout. Both now use the same rules and the same art.
+function cityStreetRules(){return !STORY&&!S.qb&&!S.raid&&(!ONCASTLE||TEST_HOME&&!TEST_DEFENSE)&&!ADVISOR_TEST&&!RESERVE_ONLY;}
 function cityGapKind(kind){return !!DEF[kind]&&!STREET_EXEMPT.has(kind);}
 function cityMountAt(kind,i,j){
     if(!STREET_MOUNT.has(kind))return false;const d=DEF[kind];
