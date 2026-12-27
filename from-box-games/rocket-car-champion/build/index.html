@@ -157,7 +157,7 @@ try {
      ? (ar ? 'بنجهّز الملعب… آخر خطوة، أول تحميل بياخد وقت أطول'+dots(now) : 'Preparing the pitch… final step, the first load takes longer'+dots(now))
      : (ar ? 'بنجهّز الملعب… '+pct+'%' : 'Preparing the pitch… '+pct+'%');
   } else {
-   s.textContent = (ar ? 'بنحمّل اللعبة'+dots(now) : 'Loading the game'+dots(now));
+   return; /* the loader keeps its own MB counter during download */
   }
  },300);
 })()</script>
