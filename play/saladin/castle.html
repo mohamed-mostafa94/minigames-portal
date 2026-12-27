@@ -436,6 +436,12 @@ if (new URLSearchParams(location.search).get('mode') === 'reserves') {
       .test-entry-form:has(#test-register[hidden]) #test-google-signin { grid-column:1 / -1; }
     }
   }
+  /* Test 227: «تسجيل من غير جوجل» was built with a class that had no styling at all, so it rendered
+     as white text on a white pill. Give the small link-style buttons a real, readable secondary look. */
+  #online .note-link { display:inline-block; margin:6px 0; padding:9px 14px; border-radius:9px;
+    border:1px solid var(--gold); background:#2a2015; color:#f3e2b8; font:inherit; cursor:pointer;
+    text-decoration:none; }
+  #online .note-link:hover { background:#3a2c1a; }
   #online input { width: 100%; box-sizing: border-box; padding: 10px; border-radius: 9px; border: 1px solid var(--line); background: #2a2015; color: var(--paper); font: inherit; margin: 6px 0; }
   .onrow { display: grid; grid-template-columns: auto 1fr auto; grid-template-rows: auto auto; column-gap: 8px; align-items: center; padding: 7px 8px; margin: 4px 0; border-radius: 9px; background: #3a2d1c; border: 1px solid var(--line); }
   .onrow b { grid-column: 2; } .onrow small { grid-column: 2; opacity: .75; font-size: 11px; } .onrow button { grid-column: 3; grid-row: 1 / span 2; padding: 7px 12px; border-radius: 8px; background: #8a2a1e; color: #fff; border: 0; font: inherit; font-weight: 700; }
@@ -1115,7 +1121,7 @@ addEventListener('error', function (e) { var l = document.querySelector('#loadin
 </script>
 <dialog id="delete-account" dir="auto" style="max-width:min(28rem,85vw);max-height:85vh;overflow:auto;background:#251c12;color:#f6e5ca;padding:1rem;border:1px solid #b48d5c;border-radius:.8rem"><h2></h2><p class="delete-description"></p><div class="langs"><button type="button" class="delete-yes"></button><button type="button" class="delete-web"></button><button type="button" class="delete-recovery"></button><button type="button" class="delete-cancel"></button></div><p class="delete-output" role="status"></p><input class="delete-code" aria-label="One-time deletion code" readonly hidden style="width:95%"><button type="button" class="delete-page" style="background:#3b2a18;color:#f6e5ca;border:1px solid #b48d5c;border-radius:.6rem;padding:.45rem .65rem" hidden></button></dialog>
 <dialog id="game-exit-confirm" aria-labelledby="game-exit-title" aria-describedby="game-exit-hint"><h2 id="game-exit-title"></h2><p id="game-exit-hint"></p><div class="history-actions"><button id="game-exit-cancel" type="button" autofocus></button><button id="game-exit-yes" type="button"></button></div></dialog>
-<script type="module" src="./realm/game.js?v=b226"></script>
+<script type="module" src="./realm/game.js?v=b227"></script>
 
 </body>
 </html>

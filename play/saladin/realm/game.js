@@ -79,7 +79,7 @@ function sideName(sd) { if(S.raid?.testGuest&&!S.raid.localDefense&&sd?.matchNam
 const bn = k => k === 'worship' ? L(S.sides[0] && S.sides[0].style === 'cr' ? 'b_church' : 'b_mosque') : L('b_' + k), rn = r => L('r_' + r), tn = t => L(STORY&&t==='lord'?'hattinLeader':STORY&&t==='assassin'?'hattinScout':'tr_'+t), lordOf = st => L('l_' + st);
 const infoOf = k => { const v = L('i_' + k); return v === 'i_' + k ? '' : v; };
 
-const BUILD = 'b226-web-coach';
+const BUILD = 'b227-online-production';
 
 window.__BUILD = BUILD;
 const $ = (id) => document.getElementById(id);
@@ -90,9 +90,11 @@ const entryPage=parseEntryPage(location.origin,q,location.hash);
 const isolatedEntry=!!entryPage.practice||entryPage.landing;
 const practiceKey=entrySaveKey(entryPage.practice);
 const onboardingKey=key=>practiceKey?`${practiceKey}:${key}`:key;
-const testLive=PRIVATE_TEST_APP?makeTestLive({storage:{getItem:k=>localStorage.getItem(k),setItem:(k,v)=>localStorage.setItem(k,v)}}):null;
-const testGoogle=PRIVATE_TEST_APP?makeTestGoogle():null;
-const liveDuel=PRIVATE_TEST_APP?makeLiveDuel():null;
+// Test 227: the online system (account, castle publication, rooms, live duels) was built only inside the
+// private Test app, so the website and any other build had no online play and no rooms at all.
+const testLive=makeTestLive({storage:{getItem:k=>localStorage.getItem(k),setItem:(k,v)=>localStorage.setItem(k,v)}});
+const testGoogle=makeTestGoogle();
+const liveDuel=makeLiveDuel();
 const googleMode=()=>testGoogle?.available()&&sessionStorage.getItem('saladin-test-lane')==='google';
 const testService=()=>googleMode()?testGoogle:testLive;
 // Retire the former Online shortcut without opening or writing the saved simulator castle.
@@ -5295,7 +5297,7 @@ function goTestCastle(d,defense=false,firstMap=null){
 }
 function paintTestCastle(){
     const action=$('test-castle-actions');action.hidden=false;
-    action.textContent=testCastlePlaced?guestText('العب في التست','Play in Test'):guestText('ابنِ أول مبنى','Place your first building');
+    action.textContent=testCastlePlaced?guestText('العب أونلاين','Play online'):guestText('ابنِ أول مبنى','Place your first building');
     action.setAttribute('aria-disabled',String(!testCastlePlaced));
     action.classList.toggle('castle-docked',testCastlePlaced);
     (testCastlePlaced?$('mapwrap'):$('labels').parentElement).append(action);
@@ -5346,7 +5348,7 @@ function testContinueOnline(box){
 function testAccountEntry(box){
     stopGuestRead();box.dataset.mode='test-entry';
     const active=()=>box.dataset.mode==='test-entry'&&$('online').classList.contains('on');
-    const node=onlineNode, eyebrow=node('p',guestText('معسكر القادة · أونلاين التست','Commanders’ camp · Test Online'),'test-entry-kicker');
+    const node=onlineNode, eyebrow=node('p',guestText('أونلاين','Online'),'test-entry-kicker');
     const title=node('h3',guestText('اختار اسم قائدك','Choose your commander name'));
     const note=node('p',guestText('ده الاسم اللي هيظهر للاعبين في المعارك. حساب صلاح الدين على Google Play منفصل.','This is the name other players will see in battles. Your Saladin account on Google Play stays separate.'),'note');
     const status=node('p','','note');status.setAttribute('role','status');
@@ -5354,13 +5356,13 @@ function testAccountEntry(box){
     const label=node('label',guestText('اسم القائد في المعارك','Commander name in battles'));label.htmlFor='test-public-name';
     const input=document.createElement('input');input.id='test-public-name';input.maxLength=24;input.required=true;input.autocomplete='off';input.dir='auto';
     input.placeholder=guestText('مثال: قائد حطين','e.g. Commander of Hattin');
-    const create=node('button',guestText('أنشئ حساب التست','Create Test profile'),'go');create.id='test-register';create.type='submit';
+    const create=node('button',guestText('أنشئ حسابك','Create your profile'),'go');create.id='test-register';create.type='submit';
     const detail=node('p',guestText('الحساب ده على الجهاز ده. قلعتك مش هتتنشر إلا لما تختار تنشرها بنفسك.','This profile stays on this device. Your castle is not published until you choose to publish it.'),'note');
     const pending=()=>{status.textContent=guestText('إنشاء الحساب السابق ما اتأكدش. تواصل مع الدعم قبل ما تعمل حساب تاني.','The previous registration could not be confirmed. Contact support before creating another profile.');input.disabled=create.disabled=true;};
     form.append(label,input,create);box.replaceChildren(eyebrow,title,note,form,detail,status);
     if(testGoogle?.available()){
-        const g=onlineNode('button',guestText('سجّل بجوجل للتست','Sign in with Google for Test'),'go');g.id='test-google-signin';g.type='button';
-        const tip=onlineNode('p',guestText('جوجل يفتح نفس حساب التست على جهاز تاني، من غير ربط بحساب Play أو حساب الجهاز. اكتب اسم لو أول مرة.','Use the same Test profile on another device, without linking Play or the device profile. Enter a name the first time.'),'note');
+        const g=onlineNode('button',guestText('سجّل بحساب جوجل','Sign in with Google'),'go');g.id='test-google-signin';g.type='button';
+        const tip=onlineNode('p',guestText('جوجل يفتح نفس حسابك على جهاز تاني، من غير ربط بحساب Play أو حساب الجهاز. اكتب اسم لو أول مرة.','Use the same Test profile on another device, without linking Play or the device profile. Enter a name the first time.'),'note');
         form.append(g,tip);
         // 24 Dec 2026: Google is the way in for online play (he asked for it); the name-only device profile is
         // still there behind a small link for a phone without Google
@@ -5370,7 +5372,7 @@ function testAccountEntry(box){
         g.onclick=async()=>{
             g.disabled=input.disabled=create.disabled=true;status.textContent=guestText('اختار حسابك في نافذة جوجل…','Choose an account in the Google picker…');
             try{await testGoogle.signIn(input.value);sessionStorage.setItem('saladin-test-lane','google');if(active())testContinueOnline(box);}
-            catch{if(active()){g.disabled=input.disabled=false;create.disabled=testLive.pending();status.textContent=guestText('تسجيل جوجل ما تمّش. اختار إيميل التست المسموح، واكتب اسم لو أول مرة.','Google sign-in did not finish. Choose the permitted test email and enter a name if this is your first time.');}}
+            catch{if(active()){g.disabled=input.disabled=false;create.disabled=testLive.pending();status.textContent=guestText('تسجيل جوجل ما تمّش. اختار إيميلك المسموح، واكتب اسم لو أول مرة.','Google sign-in did not finish. Choose the permitted test email and enter a name if this is your first time.');}}
         };
         if(googleMode()){
             const alt=onlineNode('button',guestText('ارجع لحساب الجهاز','Use the device profile instead'),'go');alt.type='button';alt.onclick=()=>{sessionStorage.removeItem('saladin-test-lane');if(testLive.profile())testContinueOnline(box);else testAccountEntry(box);};form.append(alt);
@@ -5386,7 +5388,7 @@ function testAccountEntry(box){
 }
 function testAccountPanel(box){
     stopGuestRead();const active=()=>box.dataset.mode==='test-account'&&$('online').classList.contains('on');box.dataset.mode='test-account';
-    const node=onlineNode, title=node('p',guestText('حساب الأونلاين للتست','Test Online profile'),'onstate');
+    const node=onlineNode, title=node('p',guestText('حسابك في الأونلاين','Your online profile'),'onstate');
     const note=node('p',guestText('ده حساب مستقل على الجهاز ده. حساب وقلعة نسخة Google Play مش هيتغيّروا.','A separate profile for this installation. Your Google Play account and castle stay separate.'),'note');
     const status=node('p','','note');status.setAttribute('role','status');
     const list=node('div','');
@@ -5401,22 +5403,22 @@ function testAccountPanel(box){
     const refresh=button('test-refresh-public','حدّث حالة النشر','Refresh publication status',()=>testAccountPanel(box));
     const controls=node('div','');list.append(controls,refresh);
     if(usingGoogle){
-        list.append(button('test-google-signout','سجّل خروج من التست','Sign out of Google Test',async()=>{try{await testGoogle.signOut();}catch{}if(active())testAccountEntry(box); }));
+        list.append(button('test-google-signout','سجّل خروج من جوجل','Sign out of Google',async()=>{try{await testGoogle.signOut();}catch{}if(active())testAccountEntry(box); }));
     }else if(testGoogle?.available()){
         list.append(button('test-use-google','استخدم حساب جوجل منفصل','Use separate Google Test profile',()=>testAccountEntry(box)));
     }
     const paint=m=>{
         if(!active())return;
-        status.textContent=m.ready?guestText('قلعة التست منشورة. لاعبين حقيقيين يقدروا يهاجموها.','The Test castle is published. Real players can raid it.'):guestText('قلعة التست مش ظاهرة للاعبين.','The Test castle is not visible to other players.');
-        const publish=button('test-publish',m.ready?'انشر آخر تعديلات القلعة':'انشر قلعة التست',m.ready?'Publish latest castle changes':'Publish Test castle',async()=>{
-            if(!confirm(guestText('هتنشر نسخة من قلعة التست باسم حسابك، واللاعبين الحقيقيين هيقدروا يهاجموها. مش هنغيّر قلعة Google Play. تنشر؟','Publish a copy of this Test castle under your Test name so real players can raid it? Your Play castle will not change.')))return;
+        status.textContent=m.ready?guestText('قلعتك منشورة. لاعبين حقيقيين يقدروا يهاجموها.','The Test castle is published. Real players can raid it.'):guestText('قلعتك مش ظاهرة للاعبين.','Your castle is not visible to other players.');
+        const publish=button('test-publish',m.ready?'انشر آخر تعديلات القلعة':'انشر قلعتك',m.ready?'Publish latest castle changes':'Publish your castle',async()=>{
+            if(!confirm(guestText('هتنشر نسخة من قلعتك باسم حسابك، واللاعبين الحقيقيين هيقدروا يهاجموها. مش هنغيّر قلعة Google Play. تنشر؟','Publish a copy of this Test castle under your Test name so real players can raid it? Your Play castle will not change.')))return;
             for(const b of list.querySelectorAll('button'))b.disabled=true;
             try{await service.publish(testHomeData());if(active())testAccountPanel(box);}catch{fail();refresh.disabled=false;}
         });
         controls.replaceChildren(publish);
         if(m.ready){
             const hide=button('test-unpublish','ارجع للبناء واخفي القلعة','Hide castle and return to building',async()=>{
-                if(!confirm(guestText('تخفي قلعة التست من قائمة الغارات؟','Hide the Test castle from the raid roster?')))return;
+                if(!confirm(guestText('تخفي قلعتك من قائمة الغارات؟','Hide your castle from the raid roster?')))return;
                 for(const b of list.querySelectorAll('button'))b.disabled=true;
                 try{await service.unpublish();if(active())testAccountPanel(box);}catch{fail();refresh.disabled=false;}
             });controls.append(hide);
@@ -5431,7 +5433,7 @@ function testAccountPanel(box){
         if(!m.attacks.length)reports.append(node('p',guestText('مفيش هجمات مسجّلة لسه.','No recorded attacks yet.'),'note'));
         for(const a of m.attacks){const detail=a.won?guestText('المهاجم كسب','Attacker won'):guestText('قلعتك صمدت','Castle held');reports.append(node('p',`${a.name} · ${detail}`,'note'));}
         controls.append(reports);
-        const remove=button('test-delete-code','اطلب كود حذف حساب التست','Get a Test profile deletion code',async()=>{
+        const remove=button('test-delete-code','اطلب كود حذف حسابك','Get a profile deletion code',async()=>{
             if(!confirm(guestText('تعرض كود حذف الحساب؟ الحساب مش هيتمسح غير لما تدخل الكود في صفحة الحذف وتأكد.','Show a deletion code? Nothing is deleted until you enter the code on the deletion page and confirm.')))return;
             remove.disabled=true;
             try{const code=await testLive.deletionCode();if(!active())return;
@@ -5600,8 +5602,8 @@ function guestLobby(box,track='hub'){
     const node=(tag,copy,cls)=>{const e=document.createElement(tag);e.textContent=copy;if(cls)e.className=cls;return e;};
     const own=testHomeData();
     if(!own?.testCastlePlaced){goTestCastle(own);return;}
-    const heading=node('p',guestText('العب في التست','Play in Test'),'onstate');
-    const note=node('p',guestText('الغارات على نسخ من القلاع، مش لعب مباشر. انشر قلعتك من حساب التست عشان تدخل الغارات المصنّفة.','Raids use snapshots, not live head-to-head. Publish through your Test profile to enter ranked raids.'),'note');
+    const heading=node('p',guestText('العب أونلاين','Play online'),'onstate');
+    const note=node('p',guestText('الغارات على نسخ من القلاع، مش لعب مباشر. انشر قلعتك من حسابك عشان تدخل الغارات المصنّفة.','Raids use snapshots, not live head-to-head. Publish through your Test profile to enter ranked raids.'),'note');
     if(track==='hub')note.textContent=own.map===ARENA?guestText('قلعتك تفضل على نفس مكانها في الساحة. لما المنافس يبني على نفس الساحة هتشوف القلعتين كاملتين.','Your plot stays where you built it. When your rival uses this field as well, both full castles appear.'):guestText('قلعتك القديمة محفوظة زي ما هي. الساحة المتوازنة ليها قلعة منفصلة.','Your original Online castle is unchanged. The balanced field has a separate castle slot.');
     else if(usingGoogle)note.textContent=guestText('دي غارات على نسخ قلاع. الكمبيوتر بيدافع، ومش مواجهة مباشرة ولا مصنّفة.','These raids use castle snapshots defended by the computer. They are not live or ranked.');
     const list=node('div','',track==='practice'?'test-practice-options':null);const status=node('p',guestText('بنشوف القلاع المتاحة…','Checking for available castles…'),'note');
@@ -5617,7 +5619,7 @@ function guestLobby(box,track='hub'){
     const practice=node('button',guestText('تمرّن ضد الكمبيوتر','Practice against the computer'),'go');practice.id='test-practice';practice.type='button';practice.onclick=()=>guestLobby(box,'practice');
     const snapshots=node('button',guestText('غارات على نُسخ القلاع','Raid saved castles'),'go');snapshots.id='test-snapshots';snapshots.type='button';snapshots.onclick=()=>guestLobby(box,'snapshots');
     const back=node('button',guestText('رجوع لاختيار اللعب','Back to play options'),'go');back.id='test-play-back';back.type='button';back.onclick=()=>guestLobby(box);
-    if(track==='hub'){const play=node('button',guestText('العب أونلاين','Play Online'),'go');play.id='test-match-start';play.type='button';play.onclick=()=>testMatchSetup(box);actions.append(play,edit,practice,defend,snapshots);box.replaceChildren(heading,note,actions);return;}
+    if(track==='hub'){const play=node('button',guestText('العب مع صاحبك أو دوّر على خصم','Play a friend or find an opponent'),'go');play.id='test-match-start';play.type='button';play.onclick=()=>testMatchSetup(box);actions.append(play,edit,practice,defend,snapshots);box.replaceChildren(heading,note,actions);return;}
     if(track==='practice')note.textContent=guestText('تمرين من غير ترتيب. خصمك الكمبيوتر، مش لاعب أونلاين.','Unranked practice. Your opponent is the computer, not an online player.');
     box.replaceChildren(heading,note,status,list,...(track==='snapshots'?[retry]:[]),back);
     const fail=()=>{status.classList.remove('raid-no-army');status.textContent=guestText('ما قدرناش نتحقق من القلاع المتاحة. جرّب تاني.','Could not check which castles are available. Try again.');};
@@ -5665,7 +5667,9 @@ async function openOnline() {
     $('start').classList.remove('on');
     $('online').classList.add('on');
     const box = $('on-body');
-    if(PRIVATE_TEST_APP){if(!testService().profile())testAccountEntry(box);else testContinueOnline(box);return;}
+    // Test 227: this used to be `if(PRIVATE_TEST_APP)`, so the site fell through to the older sign-in screen and
+    // never showed the rooms. The online system is now the same everywhere.
+    if(!testService().profile())testAccountEntry(box);else testContinueOnline(box);return;
     const p=ON.profile(),sv=onlineSave();
     const myLeader = (sv && sv.sides && sv.sides[0].leader) || (sv && sv.sides && sv.sides[0].style === 'cr' ? 'richard' : 'saladin');
     const myStyle = (sv && sv.sides && sv.sides[0].style) || 'ay';
@@ -7115,7 +7119,8 @@ function refreshGhost(revalidate = false) {
         footMat.color.set(prob ? '#ff6a50' : '#7fe07f');
         const afford = placing.moving ? true : canBuild(def.cost, 1);
         $('place-ok').disabled = !!prob || !afford;
-        $('place-why').textContent = !afford ? L('pNoRes') : (prob || '');
+        // Test 227: prob can be a translation key (pGuideNoSite); L() passes plain text through unchanged.
+        $('place-why').textContent = !afford ? L('pNoRes') : (prob ? L(prob) : '');
         return;
     }
     let spots = [];
@@ -7141,7 +7146,7 @@ function refreshGhost(revalidate = false) {
     foot.scale.set(0.001, 0.001, 1);
     const afford = canBuild(def.cost, Math.max(1, n));
     $('place-ok').disabled = !(n > 0 && afford) || (def.line && !placing.wallStart) || (placing.resumeTail&&!okAll);
-    $('place-why').textContent = !afford ? L('pNoRes') : (okAll ? (def.line && placing.wallStart ? L('pPieces', n) : '') : why);
+    $('place-why').textContent = !afford ? L('pNoRes') : (okAll ? (def.line && placing.wallStart ? L('pPieces', n) : '') : (why ? L(why) : ''));
 }
 function lineCells(a, b) {
     const out = [];
@@ -8309,7 +8314,7 @@ function paintTestPlaySettings(){
     sec.hidden=!(PRIVATE_TEST_APP&&TEST_HOME&&!TEST_DEFENSE&&!S.qb&&!S.raid);
     if(sec.hidden)return;
     $('test-play-title').textContent=guestText('إعدادات قلعة الأونلاين','Online castle settings');
-    account.textContent=guestText('حساب التست والنشر','Test profile and publication');
+    account.textContent=guestText('حسابك والنشر','Your profile and publication');
     account.onclick=()=>{testAccountFromSettings=true;$('settings').classList.remove('on');$('online').classList.add('on');testAccountPanel($('on-body'));};
     const profile=testService().profile();form.hidden=!profile;status.textContent='';
     if(!profile)return;
@@ -12896,7 +12901,22 @@ $('p-move').onclick = () => {
     toast(L('trMoved'));
     const u = new URL(location.href); u.search = ''; u.hash = ''; setTimeout(() => location.replace(u.href), 700);
 };
-$('p-moveon').onclick = () => toast(guardText('conflict'),true); // no unreviewed overwrite by importing training
+$('p-moveon').onclick = () => {
+    // Test 227: this was a dead button that only showed a conflict toast. It now takes this castle into the
+    // online game the same way «انقل القلعة للعبة» does, then opens the online screen so it can be published.
+    if (practiceKey||classicTraining()&&tut.status!=='completed')return;
+    if (!saveGame()) return;
+    let real = null; try { real = localStorage.getItem('saladin-save-1'); } catch (e) { /* storage off */ }
+    if (real && !confirm(L('trMoveQ'))) return;
+    try {
+        const d = JSON.parse(localStorage.getItem('saladin-train-1'));
+        delete d.classicCheckpoint;
+        d.sides[1].waveT = 0; d.sides[1].waves = 0;
+        localStorage.setItem('saladin-save-1', JSON.stringify(d));
+    } catch (e) { toast(guardText('conflict'),true); return; }
+    toast(L('trMoved'));
+    setTimeout(() => { try { openOnline(); } catch (e) { /* the online screen can fail to open; the save is already moved */ } }, 600);
+};
 // Test 225: an updating player can jump straight to the lessons a new build changed, instead of
 // replaying the whole chain (or never seeing them because the first training already ran).
 $('p-trlessons').onclick = () => {
