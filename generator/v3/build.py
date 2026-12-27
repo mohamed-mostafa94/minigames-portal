@@ -807,7 +807,18 @@ GP_TXT = {'en': 'Get the app', 'ar': 'حمّل التطبيق', 'fr': "Télécha
 STORE_SOON = {'stronghold-saladin-online', 'box-games-jawahir', 'rocket-car-champion'}
 # 27 Dec 2026 (Mohamed): own games that also come for computers. Each platform: a link once it is out, None = «coming soon».
 # Android goes through STORE (Google Play id) / STORE_SOON above. To publish a build, put its link here.
-PLATFORMS = {'rocket-car-champion': {'windows': None, 'mac': None}}
+# An 'android' link here is a direct APK, used until the game has a Google Play id. 'mb' is shown next to the word download.
+PLATFORMS = {'rocket-car-champion': {'android': '/api/get/RocketCarChampion.apk', 'windows': '/api/get/RocketCarChampion-windows.zip', 'mac': '/api/get/RocketCarChampion-mac.zip',
+                                     'ver': '0.9.5', 'mb': {'android': 64, 'windows': 72, 'mac': 97}}}
+PL_MB = {'en': 'Download · %d MB', 'ar': 'تحميل · %d ميجا', 'fr': 'Télécharger · %d Mo'}
+PL_HOW = {
+    'en': ('How to install', ['Android: open the APK file, and if the phone asks, allow installing from this source.', 'Windows: unzip the file and open RocketCarChampion.exe. If a blue window appears, choose More info, then Run anyway.',
+                              'Mac: unzip the file and open the game. If the Mac blocks it, go to System Settings, Privacy & Security, then Open Anyway.'], 'Version'),
+    'ar': ('طريقة التثبيت', ['أندرويد: افتح ملف APK، ولو طلب الموبايل السماح بالتثبيت من هذا المصدر فاضغط سماح.', 'ويندوز: فك الضغط عن الملف وافتح RocketCarChampion.exe. لو ظهرت نافذة زرقاء فاختر «مزيد من المعلومات» ثم «تشغيل على أي حال».',
+                              'ماك: فك الضغط وافتح اللعبة. لو منعها الجهاز فادخل على إعدادات النظام، ثم الخصوصية والأمان، ثم «فتح على أي حال».'], 'الإصدار'),
+    'fr': ("Comment l'installer", ["Android : ouvrez le fichier APK et, si le téléphone le demande, autorisez l'installation depuis cette source.", 'Windows : décompressez le fichier et ouvrez RocketCarChampion.exe. Si une fenêtre bleue apparaît, choisissez Informations complémentaires, puis Exécuter quand même.',
+                                   'Mac : décompressez le fichier et ouvrez le jeu. Si le Mac le bloque, allez dans Réglages Système, Confidentialité et sécurité, puis Ouvrir quand même.'], 'Version'),
+}
 OWN_LOGO = {'rocket-car-champion'}
 OWN_ARTICLE = {'rocket-car-champion'}   # 27 Dec 2026: a full article about the game on the hub
 READ_TXT = {'en': 'Everything about the game ›', 'ar': 'كل شيء عن اللعبة ›', 'fr': 'Tout sur le jeu ›'}   # the bar and the hub card show the game's own logo, not the card picture
@@ -837,7 +848,7 @@ def platforms_block(l, g, web_href=None):
     if plat is None:
         return ''
     def tile(key, inner, href_=None, soon=False):
-        tag = f'<a class="pl-t" href="{href_}" target="_blank" rel="noopener"' if href_ else '<div class="pl-t' + (' pl-soon' if soon else '') + '"'
+        tag = f'<a class="pl-t" href="{href_}"' + (' download' if href_.startswith('/') else ' target="_blank" rel="noopener"') if href_ else '<div class="pl-t' + (' pl-soon' if soon else '') + '"'
         if href_:
             tag += ''
         close = '</a>' if href_ else '</div>'
@@ -847,14 +858,21 @@ def platforms_block(l, g, web_href=None):
            f'<i class="pl-you">{esc(PL_TXT["you"][l])}</i></a>') if web_href else \
           (f'<button type="button" class="pl-t pl-go" data-pl="web" onclick="var p=document.getElementById(\'play\');if(p){{p.scrollIntoView({{block:\'center\'}});p.click()}}">'
            f'{PL_ICON["web"]}<b>{esc(PL_TXT["web"][l])}</b><span>{esc(PL_TXT["play"][l])}</span><i class="pl-you">{esc(PL_TXT["you"][l])}</i></button>')
+    def own(k):
+        mb = (plat.get('mb') or {}).get(k)
+        return tile(k, PL_MB[l] % mb if mb else PL_TXT['get'][l], plat[k]) if plat.get(k) else tile(k, PL_TXT['soon'][l], soon=True)
     gp = STORE.get(g['slug'])
-    andr = tile('android', PL_TXT['gp'][l], f'https://play.google.com/store/apps/details?id={gp}') if gp else tile('android', PL_TXT['soon'][l], soon=True)
-    pcs = ''.join(tile(k, PL_TXT['get'][l], plat[k]) if plat.get(k) else tile(k, PL_TXT['soon'][l], soon=True) for k in ('windows', 'mac'))
+    andr = tile('android', PL_TXT['gp'][l], f'https://play.google.com/store/apps/details?id={gp}') if gp else own('android')
+    pcs = ''.join(own(k) for k in ('windows', 'mac'))
+    how = ''
+    if any(str(plat.get(k) or '').startswith('/') for k in ('android', 'windows', 'mac')):
+        ht, hl, hv = PL_HOW[l]
+        how = '<style>.pl-how{margin-top:12px;font-size:14px}.pl-how summary{cursor:pointer;font-weight:700;padding:6px 0}.pl-how summary span{font-weight:400;color:var(--dim)}.pl-how ul{margin:6px 0 0;padding-inline-start:20px;line-height:1.8}</style>' + f'<details class="pl-how"><summary>{esc(ht)} <span>({esc(hv)} <bdi>{esc(plat["ver"])}</bdi>)</span></summary><ul>' + ''.join(f'<li>{esc(x)}</li>' for x in hl) + '</ul></details>'
     js = ("<script>(function(){var u=navigator.userAgent,k=/Android/i.test(u)?'android':/iPhone|iPad|iPod/i.test(u)?'web':"
           "/Mac/i.test(u)?'mac':/Win/i.test(u)?'windows':'web',e=document.querySelector('.pl-grid [data-pl="'+k+'"]');if(e)e.classList.add('is-you')})()</script>")
     more = (f'<p class="ow-read"><a href="{href(l, "from-box-games/" + g["slug"] + "/")}">{esc(READ_TXT[l])}</a></p>'
             if g['slug'] in OWN_ARTICLE and not web_href else '')
-    return f'<section class="pl-box" aria-label="{esc(PL_TXT["head"][l])}"><h2>{esc(PL_TXT["head"][l])}</h2><div class="pl-grid">{web}{andr}{pcs}</div>{more}</section>{js}'
+    return f'<section class="pl-box" aria-label="{esc(PL_TXT["head"][l])}"><h2>{esc(PL_TXT["head"][l])}</h2><div class="pl-grid">{web}{andr}{pcs}</div>{how}{more}</section>{js}'
 
 SOON_TXT = {'en': 'Coming soon to Google Play', 'ar': 'قريباً على جوجل بلاي', 'fr': 'Bientôt sur Google Play'}
 GPL_TXT = {'en': 'Get it on Google Play', 'ar': 'حمّلها من جوجل بلاي', 'fr': 'Disponible sur Google Play'}
