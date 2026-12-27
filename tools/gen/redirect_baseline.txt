@@ -4,6 +4,7 @@
 # build for any game-redirect line that is neither in registry.json nor in this list, so a hand edit
 # to _redirects cannot slip through unnoticed. Removing a line from here is safe once its slug gets a
 # proper registry row.
+# العدد ٢٦ في ٢٧ ديسمبر ٢٠٢٦ · أي زيادة = تحقيق
 /game/8ball* /games/ 301
 /game/ran-and-jump-jumbo-runner* /game/ran-and-jump-jambo-runner/ 301
 /:lang/game/ran-and-jump-jumbo-runner* /:lang/game/ran-and-jump-jambo-runner/ 301
