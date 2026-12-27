@@ -425,3 +425,6 @@ a.pl-t:hover,.pl-go:hover{border-color:var(--acc,#f39c12)}
 .pl-you{display:none;position:absolute;top:-9px;inset-inline-end:8px;padding:1px 8px;border-radius:9px;font-size:11px;font-style:normal;background:#2ecc71;color:#fff}
 .pl-t.is-you .pl-you{display:block}.pl-t.is-you{box-shadow:0 0 0 2px #2ecc71 inset}
 @media (max-width:600px){.pl-grid{grid-template-columns:repeat(2,1fr)}}
+.ow-fig{margin:14px 0}.ow-fig img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);display:block}
+.pl-in{margin:8px 0 6px}.pl-in h2{display:none}
+.ow-read{margin:10px 0 0}.ow-read a{color:var(--acc);font-weight:600;text-decoration:none}

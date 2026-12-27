@@ -808,7 +808,9 @@ STORE_SOON = {'stronghold-saladin-online', 'box-games-jawahir', 'rocket-car-cham
 # 27 Dec 2026 (Mohamed): own games that also come for computers. Each platform: a link once it is out, None = «coming soon».
 # Android goes through STORE (Google Play id) / STORE_SOON above. To publish a build, put its link here.
 PLATFORMS = {'rocket-car-champion': {'windows': None, 'mac': None}}
-OWN_LOGO = {'rocket-car-champion'}   # the bar and the hub card show the game's own logo, not the card picture
+OWN_LOGO = {'rocket-car-champion'}
+OWN_ARTICLE = {'rocket-car-champion'}   # 27 Dec 2026: a full article about the game on the hub
+READ_TXT = {'en': 'Everything about the game ›', 'ar': 'كل شيء عن اللعبة ›', 'fr': 'Tout sur le jeu ›'}   # the bar and the hub card show the game's own logo, not the card picture
 PL_TXT = {
     'head': {'en': 'Download the game', 'ar': 'حمّل اللعبة', 'fr': 'Télécharger le jeu'},
     'web': {'en': 'Browser', 'ar': 'المتصفح', 'fr': 'Navigateur'},
@@ -829,7 +831,7 @@ PL_ICON = {
 }
 
 
-def platforms_block(l, g):
+def platforms_block(l, g, web_href=None):
     """27 Dec 2026: a download tile for each platform of our own multi-platform games; the visitor's own device is marked"""
     plat = PLATFORMS.get(g['slug'])
     if plat is None:
@@ -841,14 +843,18 @@ def platforms_block(l, g):
         close = '</a>' if href_ else '</div>'
         return (f'{tag} data-pl="{key}">{PL_ICON[key]}<b>{esc(PL_TXT[key][l])}</b><span>{esc(inner)}</span>'
                 f'<i class="pl-you">{esc(PL_TXT["you"][l])}</i>{close}')
-    web = (f'<button type="button" class="pl-t pl-go" data-pl="web" onclick="var p=document.getElementById(\'play\');if(p){{p.scrollIntoView({{block:\'center\'}});p.click()}}">'
+    web = (f'<a class="pl-t pl-go" data-pl="web" href="{web_href}">{PL_ICON["web"]}<b>{esc(PL_TXT["web"][l])}</b><span>{esc(PL_TXT["play"][l])}</span>'
+           f'<i class="pl-you">{esc(PL_TXT["you"][l])}</i></a>') if web_href else \
+          (f'<button type="button" class="pl-t pl-go" data-pl="web" onclick="var p=document.getElementById(\'play\');if(p){{p.scrollIntoView({{block:\'center\'}});p.click()}}">'
            f'{PL_ICON["web"]}<b>{esc(PL_TXT["web"][l])}</b><span>{esc(PL_TXT["play"][l])}</span><i class="pl-you">{esc(PL_TXT["you"][l])}</i></button>')
     gp = STORE.get(g['slug'])
     andr = tile('android', PL_TXT['gp'][l], f'https://play.google.com/store/apps/details?id={gp}') if gp else tile('android', PL_TXT['soon'][l], soon=True)
     pcs = ''.join(tile(k, PL_TXT['get'][l], plat[k]) if plat.get(k) else tile(k, PL_TXT['soon'][l], soon=True) for k in ('windows', 'mac'))
     js = ("<script>(function(){var u=navigator.userAgent,k=/Android/i.test(u)?'android':/iPhone|iPad|iPod/i.test(u)?'web':"
           "/Mac/i.test(u)?'mac':/Win/i.test(u)?'windows':'web',e=document.querySelector('.pl-grid [data-pl="'+k+'"]');if(e)e.classList.add('is-you')})()</script>")
-    return f'<section class="pl-box" aria-label="{esc(PL_TXT["head"][l])}"><h2>{esc(PL_TXT["head"][l])}</h2><div class="pl-grid">{web}{andr}{pcs}</div></section>{js}'
+    more = (f'<p class="ow-read"><a href="{href(l, "from-box-games/" + g["slug"] + "/")}">{esc(READ_TXT[l])}</a></p>'
+            if g['slug'] in OWN_ARTICLE and not web_href else '')
+    return f'<section class="pl-box" aria-label="{esc(PL_TXT["head"][l])}"><h2>{esc(PL_TXT["head"][l])}</h2><div class="pl-grid">{web}{andr}{pcs}</div>{more}</section>{js}'
 
 SOON_TXT = {'en': 'Coming soon to Google Play', 'ar': 'قريباً على جوجل بلاي', 'fr': 'Bientôt sur Google Play'}
 GPL_TXT = {'en': 'Get it on Google Play', 'ar': 'حمّلها من جوجل بلاي', 'fr': 'Disponible sur Google Play'}
@@ -882,7 +888,9 @@ def own_games_grid(l):
                    f'<div class="ow-body"><div class="ow-top"><img class="ow-icon" src="{A(logo(g)) if slug in OWN_LOGO else img}" alt="" style="object-fit:cover">'
                    f'<span class="ow-kind">{esc(OWN_KIND[l]) if slug not in PLATFORMS else esc(" · ".join(PL_TXT[k][l] for k in ("web", "android", "windows", "mac")))}</span></div><p class="ow-nm" dir="auto"><a href="{gl}">{esc(name)}</a></p>'
                    f'<p class="ow-desc">{esc(desc)}</p><div class="ow-cta"><a class="ow-btn" href="{href(l, "game/" + slug + "/")}">'
-                   f'{esc(OWN_PLAY[l])}</a>{store}</div></div></article>')
+                   f'{esc(OWN_PLAY[l])}</a>{store}</div>'
+                   + (f'<p class="ow-read"><a href="{href(l, "from-box-games/" + slug + "/")}">{esc(READ_TXT[l])}</a></p>' if slug in OWN_ARTICLE else '')
+                   + '</div></article>')
     return '<div class="ow-grid">' + ''.join(out) + '</div>' if out else ''
 
 
@@ -1533,6 +1541,9 @@ def page_own(l, rel):
     if len(have) > 1:
         keep += ''.join(f'<link rel="alternate" hreflang="{x}" href="{SITE}/{PRE[x]}{rel}/">' for x in have) + \
             f'<link rel="alternate" hreflang="x-default" href="{SITE}/{PRE["en" if "en" in have else have[0]]}{rel}/">'
+    # 27 Dec 2026: an article about one of our games carries the same download tiles as the game's page
+    inner = re.sub(r'<div class="pl-slot" data-slug="([a-z0-9-]+)"></div>',
+                   lambda m: platforms_block(l, {'slug': m.group(1)}, web_href=href(l, f'game/{m.group(1)}/')).replace('<section class="pl-box"', '<section class="pl-box pl-in"'), inner)
     if rel == 'from-box-games' and ALL_GAMES:
         grid = own_games_grid(l)
         if grid:   # the first grid on the hub is its games; the apps grid after it stays as written
