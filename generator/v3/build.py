@@ -809,7 +809,7 @@ STORE_SOON = {'stronghold-saladin-online', 'box-games-jawahir', 'rocket-car-cham
 # Android goes through STORE (Google Play id) / STORE_SOON above. To publish a build, put its link here.
 # An 'android' link here is a direct APK, used until the game has a Google Play id. 'mb' is shown next to the word download.
 PLATFORMS = {'rocket-car-champion': {'android': '/api/get/RocketCarChampion.apk', 'windows': '/api/get/RocketCarChampion-windows.zip', 'mac': '/api/get/RocketCarChampion-mac.zip',
-                                     'ver': '0.9.6', 'mb': {'android': 64, 'windows': 72, 'mac': 97}}}
+                                     'ver': '0.9.7', 'mb': {'android': 64, 'windows': 72, 'mac': 97}}}
 PL_MB = {'en': 'Download · %d MB', 'ar': 'تحميل · %d ميجا', 'fr': 'Télécharger · %d Mo'}
 PL_HOW = {
     'en': ('How to install', ['Android: open the APK file, and if the phone asks, allow installing from this source.', 'Windows: unzip the file and open RocketCarChampion.exe. If a blue window appears, choose More info, then Run anyway.',
