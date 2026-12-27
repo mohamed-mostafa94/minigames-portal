@@ -1,3 +1,9 @@
+# 27 Dec 2026: the web Saladin moved its online game into the castle build. The old battle page shipped inside
+# the b227 zip as a leftover (b11dec-a) and was the old build a player could still open. Both it and the old
+# index go to the current build; placed at the top so they never fall off the ~100-rule cap.
+/play/saladin/battle.html /play/saladin/castle 301
+/play/saladin/battle /play/saladin/castle 301
+/play/saladin/index.html /play/saladin/castle 301
 # slug rename 2026-12-27: both pages showed games whose embed never got past its own loader.
 # The replacement is play-tested and live; the old URL goes straight to it. Placed at the top of the
 # file on purpose, with the grass rename below, so these never fall off the ~100-rule cap.
