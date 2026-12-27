@@ -250,6 +250,12 @@
   }
   doc.addEventListener('visibilitychange', awake);
   ['click', 'touchstart'].forEach(function (ev) { stage.addEventListener(ev, awake, { passive: true }); });
+  // 28 Dec 2026 (Mohamed): leaving full screen always brings the bar back (it stayed hidden after «hide the bar»),
+  // and on a phone the page stops where the bar is in view
+  function unhide() {
+    stage.classList.remove('nobar');
+    if (small) setTimeout(function () { stage.scrollIntoView({ block: stage.offsetHeight > innerHeight * 0.7 ? 'end' : 'center' }); }, 250);
+  }
   function full(on) {
     if (on) {
       var el = stage, req = el.requestFullscreen || el.webkitRequestFullscreen;
@@ -266,7 +272,7 @@
       if (doc.fullscreenElement || doc.webkitFullscreenElement) (doc.exitFullscreen || doc.webkitExitFullscreen).call(doc);
       try { if (screen.orientation && screen.orientation.unlock) screen.orientation.unlock(); } catch (e) {}
       stage.classList.remove('full'); root.classList.remove('lock');
-      if (small) setTimeout(function () { stage.scrollIntoView({ block: 'start' }); }, 250);   // the game stays in view, ready to play
+      unhide();   // the game stays in view, ready to play
     }
   }
   play.addEventListener('click', function () {
@@ -287,7 +293,7 @@
   $('fs').addEventListener('click', peek);
   doc.addEventListener('keydown', function (e) { if (e.key === 'Escape' && stage.classList.contains('full')) full(false); });
   ['fullscreenchange', 'webkitfullscreenchange'].forEach(function (ev) {
-    doc.addEventListener(ev, function () { if (!(doc.fullscreenElement || doc.webkitFullscreenElement)) { stage.classList.remove('full'); root.classList.remove('lock'); try { screen.orientation.unlock(); } catch (e) {} if (small) setTimeout(function () { stage.scrollIntoView({ block: 'start' }); }, 250); } label(); });
+    doc.addEventListener(ev, function () { if (!(doc.fullscreenElement || doc.webkitFullscreenElement)) { stage.classList.remove('full'); root.classList.remove('lock'); try { screen.orientation.unlock(); } catch (e) {} unhide(); } label(); });
   });
   // ---- like / dislike: stored by /api/sig (one vote per visitor per game); the visitor's own pick shows at once
   var rt = $('rt');
