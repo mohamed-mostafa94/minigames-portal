@@ -68,7 +68,7 @@ window.__snd=()=>{for(const c of L)if(c.state==='suspended')c.resume()};for(cons
 <script src="index.js"></script>
 <script type="module">
 import init, { decompress } from './unpack.js';
-const $ = i => document.getElementById(i), bar = document.querySelector('#bar i'), M = {"core": {"id": "fc74679e3b97", "raw": 39514754, "size": 6902599, "n": 9}, "game": {"id": "e0351c8e9ca1", "raw": 32785272, "size": 30874888, "n": 40}};
+const $ = i => document.getElementById(i), bar = document.querySelector('#bar i'), M = {"core": {"id": "fc74679e3b97", "raw": 39514754, "size": 6902599, "n": 9}, "game": {"id": "57beec295955", "raw": 32785352, "size": 30876502, "n": 40}};
 const total = M.core.size + M.game.size, mb = n => (n / 1048576).toFixed(1);
 let got = 0, stage = 'load';
 const show = () => { bar.style.width = Math.min(92, got / total * 92) + '%'; window.__bx(got / total * .8); if (stage === 'load') $('bxt').textContent = $('say').textContent = T(`بنحمّل اللعبة: ${mb(got)} من ${mb(total)} ميجا`,`Loading: ${mb(got)} of ${mb(total)} MB`); };
@@ -139,7 +139,27 @@ try {
   if (e !== 'old') { $('go').textContent = T('جرّب تاني','Try again'); $('go').hidden = false; $('go').onclick = () => location.reload(); }
 }
 </script>
-<script>/* شريط تحميل حقيقي: نسبة التجهيز جوه اللعبة نفسها */
-setInterval(function(){var p=window.__rccProg; if(!p||window.__ready) return; var b=document.querySelector('#bar i'); if(b) b.style.width=(92+Math.min(8,p*8))+'%'; var s=document.getElementById('say'); if(!s) return; var ar=/^ar/i.test(navigator.language||'ar'); s.textContent=(ar?'بنجهّز الملعب… ':'Preparing the pitch… ')+Math.round(p*100)+'%';},250)</script>
+
+<script>/* شريط تحميل حقيقي + حالة صادقة في آخر خطوة */
+(function(){
+ var lastP=-1, lastChange=Date.now(), ar=/^ar/i.test(navigator.language||'ar');
+ function dots(now){var n=1+Math.floor((now/450)%4);return new Array(n).join('·');}
+ setInterval(function(){
+  var s=document.getElementById('say'); if(!s) return;
+  var now=Date.now(); var p=window.__rccProg;
+  if(window.__ready){ return; }
+  if(typeof p==='number' && p>0){
+   if(Math.abs(p-lastP)>=0.005){ lastP=p; lastChange=now; }
+   var pct=Math.round(p*100); var b=document.querySelector('#bar i');
+   if(b) b.style.width=(92+Math.min(8,p*8))+'%';
+   var stalled=(now-lastChange)>2600;
+   s.textContent = stalled
+     ? (ar ? 'بنجهّز الملعب… آخر خطوة، أول تحميل بياخد وقت أطول'+dots(now) : 'Preparing the pitch… final step, the first load takes longer'+dots(now))
+     : (ar ? 'بنجهّز الملعب… '+pct+'%' : 'Preparing the pitch… '+pct+'%');
+  } else {
+   s.textContent = (ar ? 'بنحمّل اللعبة'+dots(now) : 'Loading the game'+dots(now));
+  }
+ },300);
+})()</script>
 </body>
 </html>
