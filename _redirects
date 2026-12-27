@@ -1,3 +1,10 @@
+# slug rename 2026-12-27: both pages showed games whose embed never got past its own loader.
+# The replacement is play-tested and live; the old URL goes straight to it. Placed at the top of the
+# file on purpose, with the grass rename below, so these never fall off the ~100-rule cap.
+/game/fail-run-online* /game/parkour-obby-jump-to-victory/ 301
+/:lang/game/fail-run-online* /:lang/game/parkour-obby-jump-to-victory/ 301
+/game/nuts-and-bolts-screw-puzzle* /game/nuts-bolts-wood-puzzle/ 301
+/:lang/game/nuts-and-bolts-screw-puzzle* /:lang/game/nuts-bolts-wood-puzzle/ 301
 # slug rename 2026-12-15: the grass page showed a game the provider no longer serves under
 # that slug. The page files stay (nothing deleted) and answer noindex; the URL goes straight to the
 # page that shows a working game. First in the file on purpose: it must never fall off the cap.

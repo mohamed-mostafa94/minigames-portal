@@ -266,20 +266,22 @@
    "category": "arcade",
    "assigned_at": 1797285600,
    "backfilled": null,
-   "status": "available",
+   "status": "redirect",
    "assigned_to": null,
    "tested_at": null,
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": {
-    "date": "2026-12-15",
-    "reason": "The loader never finished: the game's own title screen (name, character, progress bar) stayed with the bar empty for more than two minutes, on both the site embed and the publisher's own frame opened directly (games.builds.gamepix.com/1GLJJ0/...), and a click on the screen changed nothing. No round was ever reached (15 Dec 2026, real Chrome, config-h). Hidden, not deleted: the page stays, it just does not go into the index or the sitemap. RE-CHECK LIST: retest the embed; when a round starts, remove this entry and the page returns to the index and the sitemap on the next build.",
-    "evidence": "",
-    "recheck": "RE-CHECK LIST: retest the embed; when a round starts, remove this entry and the page returns to the index and the sitemap on the next build."
+    "date": "2026-12-27",
+    "reason": "Replaced 27 Dec 2026 by a game that was play-tested in the site player and reached gameplay. The old page is retired with a 301 to the replacement: its own embed never got past the loader (measured again 27 Dec 2026 in the site player, config-a: 0% after 72s for fail-run-online; 1% per 40s for nuts-and-bolts-screw-puzzle).",
+    "evidence": "Play test 27 Dec 2026 in https://boxgames.online/play-ext/ with the cloud browser (config-a): fail-run-online stalled at the loader; the replacement reached gameplay and its page was published with a three-language article.",
+    "recheck": ""
    },
    "note": null,
-   "source": "gamepix"
+   "source": "gamepix",
+   "redirect_to": "parkour-obby-jump-to-victory",
+   "redirected_at": "2026-12-27"
   },
   {
    "slug": "flying-robot-transform-car-games",
@@ -465,20 +467,22 @@
    "category": "puzzle",
    "assigned_at": 1797285600,
    "backfilled": true,
-   "status": "available",
+   "status": "redirect",
    "assigned_to": null,
    "tested_at": null,
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": {
-    "date": "2026-12-15",
-    "reason": "Read at https://boxgames.online/game/nuts-and-bolts-screw-puzzle/ in the site player, config-a, 13:40-13:48 EET. Load 1: the game's own NUTS AND BOLTS SCREW PUZZLE loader counted 1% then 2% over about 3.5 minutes and never advanced; clicks changed nothing. Load 2 (reload): after about 60 seconds its own title screen appeared with a Play now button and the puzzle board behind it; pressing Play restarted the same loader at 1% and it stayed at 1% for more than four minutes with a second click. The puzzle never started. Hidden temporarily, not deleted: the page stays and the hold lifts on a retest that reaches the puzzle.",
-    "evidence": "Read at https://boxgames.online/game/nuts-and-bolts-screw-puzzle/ in the site player, config-a, 13:40-13:48 EET. Load 1: the game's own NUTS AND BOLTS SCREW PUZZLE loader counted 1% then 2% over about 3.5 minutes and never advanced; clicks changed nothing. Load 2 (reload): after about 60 seconds its own title screen appeared with a Play now button and the puzzle board behind it; pressing Play restarted the same loader at 1% and it stayed at 1% for more than four minutes with a second click. The puzzle never started. Hidden temporarily, not deleted: the page stays and the hold lifts on a retest that reaches the puzzle.",
+    "date": "2026-12-27",
+    "reason": "Replaced 27 Dec 2026 by a game that was play-tested in the site player and reached gameplay. The old page is retired with a 301 to the replacement: its own embed never got past the loader (measured again 27 Dec 2026 in the site player, config-a: 0% after 72s for fail-run-online; 1% per 40s for nuts-and-bolts-screw-puzzle).",
+    "evidence": "Play test 27 Dec 2026 in https://boxgames.online/play-ext/ with the cloud browser (config-a): nuts-and-bolts-screw-puzzle stalled at the loader; the replacement reached gameplay and its page was published with a three-language article.",
     "recheck": ""
    },
    "note": null,
-   "source": "gamemonetize"
+   "source": "gamemonetize",
+   "redirect_to": "nuts-bolts-wood-puzzle",
+   "redirected_at": "2026-12-27"
   },
   {
    "slug": "obby-drive-your-car-as-far-as-possible",
