@@ -6,7 +6,10 @@ import * as THREE from '../three.module.js?v=b11dec-a';
 import { GLTFLoader } from '../lib/GLTFLoader.js';
 import { clone as skClone } from '../lib/SkeletonUtils.js';
 
-const FILES = { ay: '../models/ayyubid-review.glb', cr: '../models/crusader-review.glb', wk: '../models/worker-crowd-lod.glb' };
+// Test 226: these were plain strings, so the loader resolved them against the page URL. On the site the page
+// sits at /play/saladin/castle, so '../models/...' went to /play/models/... and 404'd. Resolve against this module.
+const FILES = Object.fromEntries(Object.entries({ ay: 'ayyubid-review.glb', cr: 'crusader-review.glb', wk: 'worker-crowd-lod.glb' })
+    .map(([k, f]) => [k, new URL('../models/' + f, import.meta.url).href]));
 const WORKERS = new Set(['peasant', 'woodcutter', 'digger', 'farmer', 'hunter', 'fisher', 'craftsman', 'baker']);
 const POOL = 5, RANGE = 20;
 const B = n => 'mixamorig' + n;

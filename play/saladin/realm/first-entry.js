@@ -8,7 +8,11 @@ export const entryLabel = mode => isMode(mode) ? MODE_LABELS[mode] : null;
 export const entrySaveKey = mode => isMode(mode) ? `${PREFIX}:practice:${mode}` : null;
 const handledKey = mode => `${PREFIX}:handled:${mode}`;
 // Test 222: the first training is shown once for the whole game, whichever mode he tapped first
+// Test 225: once per LESSONS_VERSION, not once forever. An updating player never saw the lessons a new
+// build changed, because the old key survived the update and the training never ran again.
 const ONCE_KEY = PREFIX + ':once';
+export const LESSONS_VERSION = '225';
+const seenVersion = storage => { try { const v = storage.getItem(ONCE_KEY); return v === '1' ? 1 : (parseInt(v, 10) || 0); } catch (_) { return 0; } };
 
 export function parseEntryPage(origin, params, hash='') {
     const empty = {practice:null, landing:false, next:null};
@@ -42,11 +46,13 @@ export function entryURL(href, lang, {practice=null, map=null, next=null}={}) {
 }
 
 export function entryHandled(storage, mode) {
-    return isMode(mode) && (storage.getItem(ONCE_KEY) === '1' || storage.getItem(handledKey(mode)) === '1' ||
+    // A build that changed the lessons re-opens the training once, so the player can see the change.
+    const current = seenVersion(storage) >= parseInt(LESSONS_VERSION, 10);
+    return isMode(mode) && current && (storage.getItem(ONCE_KEY) !== null || storage.getItem(handledKey(mode)) === '1' ||
         Object.keys(MODE_LABELS).some(m => storage.getItem(handledKey(m)) === '1'));
 }
 export function markEntrySeen(storage) {
-    try { storage.setItem(ONCE_KEY, '1'); } catch (_) {}
+    try { storage.setItem(ONCE_KEY, LESSONS_VERSION); } catch (_) {}
 }
 
 export function stageEntry(session, mode) {
@@ -59,6 +65,6 @@ export function takeEntry(session, local, mode) {
     if (!isMode(mode) || session.getItem(RECEIPT_KEY) !== mode) return false;
     session.removeItem(RECEIPT_KEY);
     // A full/disabled local store should not trap the player in training.
-    try { local.setItem(handledKey(mode), '1'); local.setItem(ONCE_KEY, '1'); } catch (_) {}
+    try { local.setItem(handledKey(mode), '1'); local.setItem(ONCE_KEY, LESSONS_VERSION); } catch (_) {}
     return true;
 }

@@ -2,7 +2,7 @@ import {makeVictoryAudio} from './victory-audio.js';
 import {chapterVideo,preludeVideo,quietFilm,troopVoice} from './story-media.js';
 import {makeTorchTextures,nearestTorchIndices} from './stage-fire-art.js';
 import {makeAdvisor} from './advisor.js';
-import {LESSON_LANGS,LESSON_COPY,LESSON_UI} from './classic-lesson-copy.js?v=b224';
+import {LESSON_LANGS,LESSON_COPY,LESSON_UI} from './classic-lesson-copy.js?v=b225';
 import {enginePreview,fullTowerMix} from './engine-preview.js';
 import {sealedInterior} from './draft.js';
 import {auditGroundedDraft} from './grounded-audit.js';
@@ -53,7 +53,7 @@ import { DEF, RES, FOODS, WEAPONS, STORE_OF, CATS, TROOPS, SIDES, TAX } from './
 import * as SND from './sound.js?v=b36';
 import { createHeroes } from './hero.js?v=b106b';
 import * as PR from './progress.js?v=b195-entry';
-import {parseEntryPage, entryLabel, entrySaveKey, entryURL, entryHandled, stageEntry, takeEntry, markEntrySeen} from './first-entry.js?v=b224';
+import {parseEntryPage, entryLabel, entrySaveKey, entryURL, entryHandled, stageEntry, takeEntry, markEntrySeen} from './first-entry.js?v=b225';
 import * as ON from './online.js?v=b72';
 import { guard as makeCastleGuard } from './castle-guard.js?v=b138-guard-local1';
 import { createFish, createFlocks, graze, boatModel, shipModel, createWeather, cityModel, createDust, createBeasts } from './life.js?v=b91';
@@ -79,7 +79,7 @@ function sideName(sd) { if(S.raid?.testGuest&&!S.raid.localDefense&&sd?.matchNam
 const bn = k => k === 'worship' ? L(S.sides[0] && S.sides[0].style === 'cr' ? 'b_church' : 'b_mosque') : L('b_' + k), rn = r => L('r_' + r), tn = t => L(STORY&&t==='lord'?'hattinLeader':STORY&&t==='assassin'?'hattinScout':'tr_'+t), lordOf = st => L('l_' + st);
 const infoOf = k => { const v = L('i_' + k); return v === 'i_' + k ? '' : v; };
 
-const BUILD = 'b224-tutorial-fixes';
+const BUILD = 'b226-web-coach';
 
 window.__BUILD = BUILD;
 const $ = (id) => document.getElementById(id);
@@ -8155,7 +8155,7 @@ $('place-ok').onclick = commitPlace;
 $('place-top-x').onclick = cancelPlace;
 $('place-no').onclick = () => { if (coachOn && !classicTraining() && placing && !placing.moving && GOALS[goalI]?.key!=='g9') { coachSkip.add(placing.kind); setTimeout(tickGoal, 30); } cancelPlace(); };
 $('speed').onclick = () => { S.speed = S.speed === 1 ? 2 : S.speed === 2 ? 4 : 1; $('speed').textContent = L('speed', S.speed); };
-$('mute').onclick = () => { muted = !muted; SND.setMuted(muted); if(muted){victoryAudio.stop();unitVoice.stop();if(typeof classicVoice!=='undefined')classicVoice.media?.pause();} setPref('muted', muted ? '1' : ''); $('mute').textContent = muted ? '🔇' : '🔊'; };
+$('mute').onclick = () => { muted = !muted; SND.setMuted(muted); if(muted){victoryAudio.stop();unitVoice.stop();if(typeof classicVoice!=='undefined')classicVoice.media?.pause();if(typeof lessonVoiceStop==='function')lessonVoiceStop();} setPref('muted', muted ? '1' : ''); $('mute').textContent = muted ? '🔇' : '🔊'; };
 $('end-menu').onclick = () => { if(entryPage.practice){leaveEntryPractice(false);return;} try { sessionStorage.setItem('introSeen', '1'); } catch (e) { /* storage off */ } const u = new URL(location.href); u.search = ''; u.hash = ''; location.href = u.href; };
 $('again').onclick = () => { try { sessionStorage.setItem('introSeen', '1'); } catch (e) { /* storage off */ } location.reload(); };
 
@@ -8289,7 +8289,7 @@ function fillSettings() {
         if (S.sides[0] && !S.over) { saveGame(); try { sessionStorage.setItem('resume', '1'); } catch (e) { /* storage may be off */ } }
         const u = new URL(location.href); u.searchParams.delete('lang'); location.replace(u.href);
     });
-    opt('set-sound', [['on', L('on')], ['off', L('off')]], muted ? 'off' : 'on', v => { muted = v === 'off'; SND.setMuted(muted); if(muted){victoryAudio.stop();unitVoice.stop();if(typeof classicVoice!=='undefined')classicVoice.media?.pause();} $('mute').textContent = muted ? '🔇' : '🔊'; setPref('muted', v === 'off' ? '1' : ''); });
+    opt('set-sound', [['on', L('on')], ['off', L('off')]], muted ? 'off' : 'on', v => { muted = v === 'off'; SND.setMuted(muted); if(muted){victoryAudio.stop();unitVoice.stop();if(typeof classicVoice!=='undefined')classicVoice.media?.pause();if(typeof lessonVoiceStop==='function')lessonVoiceStop();} $('mute').textContent = muted ? '🔇' : '🔊'; setPref('muted', v === 'off' ? '1' : ''); });
     opt('set-q', [['high', L('qHigh')], ['low', L('qLow')]], pref('quality', 'high'), v => { setPref('quality', v); applyQuality(); });
     opt('set-ui', [['auto', L('uiAuto')], ['tiny', L('uiTiny')], ['small', L('uiSmall')], ['large', L('uiLarge')]], pref('ui', 'auto'), v => { setPref('ui', v); applyUi(); });
     opt('set-orient', [['landscape', L('orLand')], ['portrait', L('orPort')], ['auto', L('orAuto')]], pref('orient', 'landscape'), v => { setPref('orient', v); applyOrient(); });
@@ -10401,7 +10401,9 @@ $('qbend-menu').onclick = () => { if (STORY) {storyToMenu();return;} const u = n
 // one line under the buttons that walks him through the castle the first time, then steps aside
 const tut = { deferred:[], def: 0, men: [], t: 0, walled: false, sent: false, tr: {}, tabs: 0, status: 'active', defenseTour: 0 };
 const CASTLE_TABS = [...CATS.flatMap(c => c.id==='army'?[c.id,'siege']:[c.id]),'up'];
-const classicTraining = () => PRIVATE_TEST_APP&&TRAIN&&!ADVISOR_TEST;
+// Test 226: the classic coach was app-only (PRIVATE_TEST_APP is true only inside the Android WebView), so the
+// website's Training mode ran the old generic coach with no greeting, no coach lines and no lesson clips.
+const classicTraining = () => TRAIN&&!ADVISOR_TEST;
 const copyFor=(table,key)=>table[key]?.[Math.max(0,LESSON_LANGS.indexOf(LANG))]||table[key]?.[1]||'';
 const trainCopy=key=>copyFor(LESSON_UI,key);
 const lessonCopy=key=>copyFor(LESSON_COPY,key);
@@ -10544,6 +10546,10 @@ $('goal').onclick = () => { const go = GOALS[goalI]; if (!go) return; tab = goTa
 let coachOn = false;
 const classicVoice = {media:null,welcome:false,used:false,timer:0,lesson:'',arrow:'',arrowAt:0,entryGreeting:false,pendingGreeting:null};
 const classicSpeaking=()=>!!classicVoice.media&&!classicVoice.media.paused&&!classicVoice.media.ended;
+// Test 225: nothing stopped the coach's own line either when the app was hidden or left.
+const hushCoach=()=>{try{classicVoice.media?.pause();}catch{}if(typeof lessonVoiceStop==='function')lessonVoiceStop();};
+document.addEventListener('visibilitychange',()=>{if(document.hidden)hushCoach();});
+addEventListener('pagehide',hushCoach);
 function syncClassicVoiceControl(){ $('coach-voice-skip').hidden=!(trainLock()&&(classicVoice.welcome||classicSpeaking())); }
 const extraClassicVoice=new Set(['wall-auto-open','wall-manual-next','wait-wood','wait-bricks','wait-iron','wait-clay','resource-ready','defense-types','gate-bridge','catapult-placement','shipyard-lesson']); // Recorded additions enabled only after exact media QA.
 const classicGreeting='مرحبا أيها القائد، أنا المستشار الخاص بيك، وهكون معاك خطوة بخطوة.';
@@ -10712,9 +10718,18 @@ function wallLessonBuilt() {
     if (count('wall')>=12) tut.wallLessonBuilt=true;
     return !!tut.wallLessonBuilt;
 }
-const lessonVoice={key:'',el:null};
+const lessonVoice={key:'',el:null,wired:false};
+// Test 225: the lesson clip had no owner, so it kept playing after the app was backgrounded or left.
+function lessonVoiceStop(){try{lessonVoice.el?.pause();}catch{}}
+function wireLessonVoice(){
+    if(lessonVoice.wired)return;lessonVoice.wired=true;
+    document.addEventListener('visibilitychange',()=>{if(document.hidden)lessonVoiceStop();});
+    addEventListener('pagehide',lessonVoiceStop);
+    addEventListener('blur',lessonVoiceStop);
+}
 function speakLesson(key){
-    if(!PRIVATE_TEST_APP||!classicTraining()||!coachOn||!key)return;
+    if(!PRIVATE_TEST_APP||!classicTraining()||!coachOn||!key){lessonVoiceStop();return;}
+    wireLessonVoice();
     if(lessonVoice.key===key)return;
     try{if(localStorage.getItem('saladin-advisor-mute')==='1')return;}catch{}
     lessonVoice.key=key;
@@ -12873,6 +12888,14 @@ $('p-move').onclick = () => {
     const u = new URL(location.href); u.search = ''; u.hash = ''; setTimeout(() => location.replace(u.href), 700);
 };
 $('p-moveon').onclick = () => toast(guardText('conflict'),true); // no unreviewed overwrite by importing training
+// Test 225: an updating player can jump straight to the lessons a new build changed, instead of
+// replaying the whole chain (or never seeing them because the first training already ran).
+$('p-trlessons').onclick = () => {
+    if(!classicTraining())return;
+    const i=GOALS.findIndex(g=>g.key==='g27');
+    if(i<0)return;
+    goalI=i;coachOn=true;tut.status='active';pause(false);tickGoal();coachTick();saveGame(true,false);
+};
 $('p-trnew').onclick = () => { if (!confirm(L('trNewQ'))) return; wiping = true; try { localStorage.removeItem(practiceKey||'saladin-train-1'); sessionStorage.setItem('introSeen', '1'); } catch (e) { /* storage off */ } location.reload(); };
 $('p-exit').onclick = () => { if(entryPage.practice){leaveEntryPractice(false);return;} if(TEST_DEFENSE){goTestCastle(testHomeData());return;} if(S.raid?.arenaMatch||S.raid?.computerMatch){const lv=S.raid.live;if(lv&&!lv.done)liveDuel.state(lv.ticket,lv.match,{prog:liveProg(),out:true,men:liveMen()}).catch(()=>{});goTestCastle(testHomeData(S.raid.homeMap||W.MAP),false,S.raid.homeMap||W.MAP);return;} if (STORY) { const m=historicFight;if(m?.routeArgs?.onBack){$('pause').classList.remove('on');clearFightPhase(m);historicFight=null;S.qb=null;m.routeArgs.onBack();}else storyToMenu();return; } if (!S.qb&&!S.raid&&!S.over&&S.sides[0]&&!saveGame(true,false)){toast(bookText('ما قدرناش نحفظ التقدّم. ما خرجناش من القلعة.','Progress could not be saved. You are still in the castle.'),true);return;} try { sessionStorage.setItem('introSeen', '1'); } catch (e) { /* storage off */ } const u = new URL(location.href); u.search = ''; u.hash = ''; location.href = u.href; };
 // The crown/how-to cards teach Castle, not Story. A Story victory can advance
@@ -13800,6 +13823,8 @@ function introWanted() {
 }
 function startIntro() {
     const root = $('intro'), movie = $('intro-opening-film'), portraitTitle=$('intro-portrait-title');
+    // Test 226: the intro title was hardcoded Arabic in every language.
+    if(portraitTitle){portraitTitle.textContent=L('introTitle');portraitTitle.removeAttribute('dir');portraitTitle.removeAttribute('lang');}
     if (!root || !movie || intro || root.classList.contains('done')) return;
     const state = {timer: 0};
     intro = state;

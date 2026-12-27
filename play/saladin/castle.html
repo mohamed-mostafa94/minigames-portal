@@ -11,6 +11,28 @@ if (new URLSearchParams(location.search).get('mode') === 'reserves') {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>صلاح الدين: ابنِ قلعتك</title>
+<script>
+/* Test 226: the page title and the loading overlay were Arabic in every language until the game module
+   ran (and the overlay was never localized on the website at all). Set them before anything else loads. */
+(function(){try{
+ var q=new URLSearchParams(location.search);
+ var l=(q.get('lang')||localStorage.getItem('lang')||'ar').slice(0,2);
+ var T={
+  ar:['صلاح الدين','صلاح الدين: ابنِ قلعتك','بيجهّز الأرض…'],
+  en:['Saladin','Saladin: Build your castle','Preparing the land…'],
+  fr:['Saladin','Saladin : Bâtis ton château','Préparation du terrain…'],
+  zh:['萨拉丁','萨拉丁: 建造你的城堡','正在生成大地…'],
+  ja:['サラディン','サラディン: 城を築け','大地を準備中…'],
+  id:['Salahuddin','Salahuddin: Bangun bentengmu','Menyiapkan daratan…']
+ }[l]; if(!T)return;
+ document.documentElement.lang=l; document.documentElement.dir=l==='ar'?'rtl':'ltr';
+ document.title=T[1];
+ var set=function(){var g=document.getElementById('loading');if(!g)return;
+  var a=g.querySelector('.ld-title'),b=g.querySelector('.ld-txt');
+  if(a)a.textContent=T[0]; if(b)b.textContent=T[2];};
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',set,{once:true});else set();
+}catch(e){}})();
+</script>
 <style>
   :root { --ink: #2a2115; --paper: #f3ead6; --panel: rgba(38, 30, 19, .9); --gold: #d8b46a; --line: #8d7650; }
   html, body { margin: 0; height: 100%; overflow: hidden; background: #14100a; color: var(--paper);
@@ -974,7 +996,7 @@ body.classic-advisor:has(#place.on:not(.compact-wall)) #coach #coach-voice-row {
 <div id="bar"></div>
 <div id="tools"><button id="mute">🔊</button><button id="speed">×1</button><button id="help">?</button><button id="setbtn">⚙</button><button id="medalbtn">🏅</button><button id="pausebtn">⏸</button><button id="gift">🎁</button><button id="cinebtn" style="display:none">🎥</button></div>
 <div id="render-recovery" hidden><div class="recovery-card"><p id="render-recovery-status" role="status"></p><button class="go" id="render-recovery-resume" data-i18n="resume" hidden>كمّل</button><button class="go" id="render-recovery-menu" data-i18n="mainMenu">القايمة الرئيسية</button></div></div>
-<div id="pause"><div class="card"><div class="overlay-topline"><h2 data-i18n="paused">اللعبة واقفة</h2><button type="button" id="pause-top-x" class="game-top-x" data-i18n-aria="close" aria-label="إغلاق">×</button></div><button class="go" id="p-resume" data-i18n="resume">كمّل</button><button class="go alt" type="button" id="p-mode-entry" hidden></button><div class="prow"><button id="p-move" class="trainonly" data-i18n="trMove">🏰 انقل القلعة للعبة</button><button id="p-moveon" class="trainonly" data-i18n="trMoveOn">🌍 انقل للأونلاين</button><button id="p-trnew" class="trainonly" data-i18n="trNew">ابدأ تدريب جديد</button><button id="p-save" data-i18n="saveGame">احفظ اللعبة</button><button id="p-help" data-i18n="help">إزاي ألعب؟</button><button id="p-exit" data-i18n="mainMenu">🏠 القايمة الرئيسية</button></div><p class="note" data-i18n="autoSave"></p></div></div>
+<div id="pause"><div class="card"><div class="overlay-topline"><h2 data-i18n="paused">اللعبة واقفة</h2><button type="button" id="pause-top-x" class="game-top-x" data-i18n-aria="close" aria-label="إغلاق">×</button></div><button class="go" id="p-resume" data-i18n="resume">كمّل</button><button class="go alt" type="button" id="p-mode-entry" hidden></button><div class="prow"><button id="p-move" class="trainonly" data-i18n="trMove">🏰 انقل القلعة للعبة</button><button id="p-moveon" class="trainonly" data-i18n="trMoveOn">🌍 انقل للأونلاين</button><button id="p-trnew" class="trainonly" data-i18n="trNew">ابدأ تدريب جديد</button><button id="p-trlessons" class="trainonly" data-i18n="trNewLessons">الدروس الجديدة</button><button id="p-save" data-i18n="saveGame">احفظ اللعبة</button><button id="p-help" data-i18n="help">إزاي ألعب؟</button><button id="p-exit" data-i18n="mainMenu">🏠 القايمة الرئيسية</button></div><p class="note" data-i18n="autoSave"></p></div></div>
 
 <dialog id="civil-guard" aria-labelledby="guard-title" aria-describedby="guard-hint">
   <div class="overlay-topline"><h2 id="guard-title" data-i18n="civilGuard">حماية القلعة</h2><button type="button" id="guard-top-x" class="game-top-x" data-i18n-aria="close" aria-label="إغلاق">×</button></div><p id="guard-lesson-note" hidden></p><p id="guard-roster"></p><p id="guard-hint"></p>
@@ -1014,7 +1036,7 @@ body.classic-advisor:has(#place.on:not(.compact-wall)) #coach #coach-voice-row {
 <div id="settings"><div class="card"><div class="overlay-topline"><h2 data-i18n="settings">الإعدادات</h2><button type="button" id="settings-top-x" class="game-top-x" data-i18n-aria="close" aria-label="إغلاق">×</button></div><section id="test-play-settings" hidden><h4 id="test-play-title"></h4><button type="button" id="test-account-manage"></button><form id="test-army-form" hidden><label for="test-army-name" id="test-army-label"></label><input type="text" id="test-army-name" maxlength="24" required dir="auto" autocomplete="off"><button type="submit" id="test-army-submit"></button><p class="note" id="test-army-status" role="status"></p></form></section><button type="button" id="perimeter-scan-open" hidden></button><p class="note" id="set-difficulty" hidden></p><h4 data-i18n="language">اللغة</h4><div class="langs" id="langs"></div><h4 data-i18n="sound">الصوت</h4><div class="langs" id="set-sound"></div><h4 data-i18n="quality">جودة الرسوم</h4><div class="langs" id="set-q"></div><h4 data-i18n="uiSize">حجم الأزرار</h4><div class="langs" id="set-ui"></div><h4 data-i18n="orient">وضع الشاشة</h4><div class="langs" id="set-orient"></div><h4 data-i18n="smooth">السلاسة والبطارية</h4><div class="langs" id="set-fps"></div><section id="district-settings" hidden><h4 id="district-title"></h4><button id="district-preview" type="button"></button><p id="district-status" class="note" role="status"></p></section><section id="story-settings" hidden><h4 data-i18n="storySetting">تذكير القصة يوميًا</h4><output id="story-choice-state" role="status"></output><p class="note" id="story-status" role="status"></p><div class="langs"><button type="button" id="story-toggle"></button><button type="button" id="story-test" data-i18n="storyTest">جرّب إشعار</button><button type="button" id="story-permission" data-i18n="storyAndroid" hidden>إعدادات إشعارات أندرويد</button></div><div class="langs"><button type="button" id="story-background-check" hidden data-i18n="storyScheduleCheck">جرّب إشعار في الخلفية</button></div><p id="story-schedule-next" class="note" hidden></p><p id="story-schedule-history" class="note" hidden></p><p id="story-schedule-check" class="note" role="status" hidden></p><p id="story-schedule-check-attempt" class="note" hidden></p><p class="note" id="story-test-status" role="status" hidden></p></section><div class="langs"><button type="button" id="policy-link"></button></div><button class="go" id="set-close" data-i18n="close">قفل</button></div></div>
 <div id="intro">
 <video id="intro-opening-film" preload="none" playsinline></video>
-<h1 id="intro-portrait-title" dir="rtl" lang="ar" hidden>حملة تحرير الأقصى</h1>
+<h1 id="intro-portrait-title" data-i18n="introTitle" hidden>حملة تحرير الأقصى</h1>
 <div id="intro-tap"><img class="logo-img" id="intro-logo" src="img/logo-ar.jpg" alt="صلاح الدين"><span data-i18n="tapStart">اضغط للبدء</span></div>
 <button id="intro-skip" data-i18n="skip">تخطي ⏭</button></div>
 <div id="qbhud"></div>
@@ -1093,7 +1115,7 @@ addEventListener('error', function (e) { var l = document.querySelector('#loadin
 </script>
 <dialog id="delete-account" dir="auto" style="max-width:min(28rem,85vw);max-height:85vh;overflow:auto;background:#251c12;color:#f6e5ca;padding:1rem;border:1px solid #b48d5c;border-radius:.8rem"><h2></h2><p class="delete-description"></p><div class="langs"><button type="button" class="delete-yes"></button><button type="button" class="delete-web"></button><button type="button" class="delete-recovery"></button><button type="button" class="delete-cancel"></button></div><p class="delete-output" role="status"></p><input class="delete-code" aria-label="One-time deletion code" readonly hidden style="width:95%"><button type="button" class="delete-page" style="background:#3b2a18;color:#f6e5ca;border:1px solid #b48d5c;border-radius:.6rem;padding:.45rem .65rem" hidden></button></dialog>
 <dialog id="game-exit-confirm" aria-labelledby="game-exit-title" aria-describedby="game-exit-hint"><h2 id="game-exit-title"></h2><p id="game-exit-hint"></p><div class="history-actions"><button id="game-exit-cancel" type="button" autofocus></button><button id="game-exit-yes" type="button"></button></div></dialog>
-<script type="module" src="./realm/game.js?v=b224"></script>
+<script type="module" src="./realm/game.js?v=b225"></script>
 
 </body>
 </html>

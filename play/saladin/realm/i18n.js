@@ -560,6 +560,8 @@ const T = {
     trMoveQ: ["عندك لعبة قلعة محفوظة. قلعة التدريب هتاخد مكانها. موافق؟", "You already have a saved castle game. The training castle will replace it. OK?", "Tu as déjà une partie sauvegardée. Le château d’entraînement la remplacera. OK ?", "你已有存档，训练城堡将替换它。确定？", "保存済みの城は練習の城に置き換わります。よろしい？", "Simpanan lama akan diganti benteng latihan. Oke?"],
     trMoved: ["قلعتك اتنقلت للعبة الحقيقية، والعدو هيبدأ من دلوقتي", "Your castle moved to the real game; the enemy starts now", "Ton château est passé dans la vraie partie ; l’ennemi commence", "城堡已进入正式游戏，敌人开始行动", "城は本番へ。敵が動き出す", "Benteng dipindah; musuh mulai sekarang"],
     trNew: ["ابدأ تدريب جديد", "New training", "Nouvel entraînement", "重新训练", "練習をやり直す", "Latihan baru"],
+    introTitle: ["حملة تحرير الأقصى", "The campaign to free al-Aqsa", "La campagne pour libérer al-Aqsa", "解放阿克萨之战", "アクサー解放の戦い", "Kampanye pembebasan al-Aqsa"],
+    trNewLessons: ["الدروس الجديدة", "New lessons", "Nouvelles leçons", "新课程", "新しいレッスン", "Pelajaran baru"],
     trNewQ: ["قلعة التدريب الحالية هتتمسح. موافق؟", "The current training castle will be erased. OK?", "Le château d’entraînement sera effacé. OK ?", "当前训练城堡将被清除。确定？", "練習の城を消します。よろしい？", "Benteng latihan akan dihapus. Oke?"],
     cShow: ["👆 وريني فين", "👆 Show me", "👆 Montre-moi", "👆 指给我看", "👆 場所を見せて", "👆 Tunjukkan"],
     cSkip: ["تخطي التدريب", "Skip tutorial", "Passer le tutoriel", "跳过教程", "チュートリアルを飛ばす", "Lewati tutorial"],
