@@ -80,7 +80,7 @@ function sideName(sd) { if(S.raid?.testGuest&&!S.raid.localDefense&&sd?.matchNam
 const bn = k => k === 'worship' ? L(S.sides[0] && S.sides[0].style === 'cr' ? 'b_church' : 'b_mosque') : L('b_' + k), rn = r => L('r_' + r), tn = t => L(STORY&&t==='lord'?'hattinLeader':STORY&&t==='assassin'?'hattinScout':'tr_'+t), lordOf = st => L('l_' + st);
 const infoOf = k => { const v = L('i_' + k); return v === 'i_' + k ? '' : v; };
 
-const BUILD = 'b229-online-art-sites';
+const BUILD = 'b230-signin-clay';
 
 window.__BUILD = BUILD;
 const $ = (id) => document.getElementById(id);
@@ -94,9 +94,11 @@ const onboardingKey=key=>practiceKey?`${practiceKey}:${key}`:key;
 // Test 227: the online system (account, castle publication, rooms, live duels) was built only inside the
 // private Test app, so the website and any other build had no online play and no rooms at all.
 const testLive=makeTestLive({storage:{getItem:k=>localStorage.getItem(k),setItem:(k,v)=>localStorage.setItem(k,v)}});
-const testGoogle=makeTestGoogle();
+// Test 229: the Google session and the chosen account lane lived in sessionStorage, which the app loses every time
+// it is closed, so the player had to sign in again on every launch. Both are kept on the device now.
+const testGoogle=makeTestGoogle({storage:localStorage});
 const liveDuel=makeLiveDuel();
-const googleMode=()=>testGoogle?.available()&&sessionStorage.getItem('saladin-test-lane')==='google';
+const googleMode=()=>testGoogle?.available()&&localStorage.getItem('saladin-test-lane')==='google';
 const testService=()=>googleMode()?testGoogle:testLive;
 // Retire the former Online shortcut without opening or writing the saved simulator castle.
 const legacyPracticeLink=PRIVATE_TEST_APP&&q.getAll('mode').includes('ai-practice');
@@ -5368,18 +5370,18 @@ function testAccountEntry(box){
         if(!googleMode()){const dev=onlineNode('button',guestText('تسجيل من غير جوجل','Continue without Google'),'note-link');dev.type='button';dev.onclick=()=>{create.hidden=false;dev.hidden=true;};form.append(dev);}
         g.onclick=async()=>{
             g.disabled=input.disabled=create.disabled=true;status.textContent=guestText('اختار حسابك في نافذة جوجل…','Choose an account in the Google picker…');
-            try{await testGoogle.signIn(input.value);sessionStorage.setItem('saladin-test-lane','google');if(active())testContinueOnline(box);}
+            try{await testGoogle.signIn(input.value);localStorage.setItem('saladin-test-lane','google');if(active())testContinueOnline(box);}
             catch{if(active()){g.disabled=input.disabled=false;create.disabled=testLive.pending();status.textContent=guestText('تسجيل جوجل ما تمّش. اختار إيميلك المسموح، واكتب اسم لو أول مرة.','Google sign-in did not finish. Choose the permitted test email and enter a name if this is your first time.');}}
         };
         if(googleMode()){
-            const alt=onlineNode('button',guestText('ارجع لحساب الجهاز','Use the device profile instead'),'go');alt.type='button';alt.onclick=()=>{sessionStorage.removeItem('saladin-test-lane');if(testLive.profile())testContinueOnline(box);else testAccountEntry(box);};form.append(alt);
+            const alt=onlineNode('button',guestText('ارجع لحساب الجهاز','Use the device profile instead'),'go');alt.type='button';alt.onclick=()=>{localStorage.removeItem('saladin-test-lane');if(testLive.profile())testContinueOnline(box);else testAccountEntry(box);};form.append(alt);
         }
     }
     if(testLive.pending()&&!googleMode()){create.disabled=true;if(!testGoogle?.available()){pending();return;}}
     form.onsubmit=async e=>{
         e.preventDefault();if(!input.value.trim()||create.disabled){input.focus();return;}
         create.disabled=input.disabled=true;status.textContent=guestText('بنسجّل اسم قائدك…','Registering your commander…');
-        try{await testLive.register(input.value,testHomeData());sessionStorage.removeItem('saladin-test-lane');if(active())testContinueOnline(box);}
+        try{await testLive.register(input.value,testHomeData());localStorage.removeItem('saladin-test-lane');if(active())testContinueOnline(box);}
         catch{if(!active())return;if(testLive.pending()){pending();return;}create.disabled=input.disabled=false;status.textContent=guestText('ما قدرناش نسجّل الاسم. جرّب تاني.','Could not register that name. Try again.');}
     };
 }
@@ -6621,7 +6623,8 @@ function startPlace(kind, fromBuildCard=false, afterBuild=false) {
     if(cine)cineOff();
     [placing.i0, placing.j0] = viewAnchor(def);
     $('place-legend').hidden = !!def.bridge;
-    placing.guided=fromBuildCard&&(RESOURCE_SITE_GUIDE.has(kind)||CASTLE_GUIDE_PLAN.includes(kind)&&autoMode())&&!S.qb&&(!S.raid||ONCASTLE);
+    // Test 229: inside an online match (mode=raid) the guide was off, so a clay pit landed wherever the camera was
+    placing.guided=fromBuildCard&&(RESOURCE_SITE_GUIDE.has(kind)||CASTLE_GUIDE_PLAN.includes(kind)&&autoMode())&&!S.qb&&(!S.raid||ONCASTLE||S.raid?.testGuest===true);
     const guidedTraining=fromBuildCard&&trainLock()&&!def.line&&!def.bridge;
     placing.earlyTrainingSite=earlyTrainingSite(kind,fromBuildCard);
     const found=placing.guided||guidedTraining?previewSuggestedSite(kind,placing.earlyTrainingSite):null;
@@ -13989,6 +13992,7 @@ try { if (!isolatedEntry && !STORY && sessionStorage.getItem('openOnline') && !Q
 
 // a test hook: lets a script look at the state and step the clock
 window.__game = {storyFight:(id,phase=0)=>{if(historicFight)return null;gameFightIn(id,()=>{});if(phase&&historicFight&&HISTORIC_FIGHTS[id][phase]){historicFight.phase=phase;loadFightPhase(historicFight);}return !!historicFight;},get historicCount(){const m=historicFight;return m?{own:m.own.filter(p=>!p.dead).length,foe:m.foes.filter(p=>!p.dead).length,props:m.props.length,citadels:m.props.filter(p=>p.userData?.storyCitadel).length,status:m.status,kind:m.def?.kind,phase:m.phase,t:Math.round(m.t||0)}:null;},get aim(){return aimEl;},get fight(){return historicFight?{id:historicFight.id,phase:historicFight.phase,scale:historicFight.scaleTrial,larger:historicFight.largerTrial,opening:historicFight.opening,why:historicFight.scaleWhy,perf:PERF.lv,rec:recoveryGraphics}:null;},get goal(){return {i:goalI,n:GOALS.length,key:GOALS[goalI]?.key,coach:coachOn,tut:JSON.parse(JSON.stringify({wallAutoSeen:tut.wallAutoSeen,wallAutoExplained:tut.wallAutoExplained,def:tut.def,defRound:tut.defRound}))};},get placing(){return placing?{kind:placing.kind}:null;},get troopArt(){return {state:troopArtState,foot:troopFoot?.information(),mount:troopMounts?.information(),mountRunning:troopMounts?.running?.(),near:troopFoot?.nearInfo?.()};}, saveGame, passFor, animate, camera, startFerry, loadShip, sailShip, unloadShip, cineOn, get rally() { return rally; }, get cine() { return cine; }, filmT: () => (FILM ? FILM.t : -1), filmSkip: (s) => { if (FILM) FILM.t += s; }, continueWar, renderer, scene, troopPortrait, TROOPS, reserveQA: (location.hostname === '127.0.0.1' && q.has('qa')) ? { qbRaise, reserveTick, kill, hurt, step: (dt) => { pathFrame = true; simulate(dt); }, occupied: reservePoint, bridgePlan, defenseCoach: { go: () => { startCoach(true); goalI=GOALS.findIndex(x=>x.key==='g9'); tickGoal(); }, preview: () => placing && ({kind:placing.kind,spots:placing.spots?.map(x=>x.slice()),chain:!!placing.chain}), hint:coachDefenseSpot }, grove: { step: tickGrove, eligible: groveEligible, closed: groveClosed, fell(t) { t.alive = false; forest.userData.fell(t); W.flags[t.k] &= ~W.F_TREE; } }, removeBuilding } : null, upgrade, castleFalls, S, cam, begin, simulate, stepSim:(dt=1/30)=>{pathFrame=true;simulate(dt);rallyTick(dt);}, order, train, addSoldier, addMachine, useAbility, startPlace, commitPlace, placeProblem, addBuilding, findSpot, W, frameOnce: (dt=0.016, draw=true) => { animate(dt); placeCamera(); if(draw)renderer.render(scene, camera); } };
+window.__game.placeProbe=()=>{if(!placing)return null;const d=DEF[placing.kind];const cells=footprintCells(placing.i0,placing.j0,d.w,d.d);return {kind:placing.kind,guided:!!placing.guided,pinned:!!placing.pinned,miss:!!placing.guideMiss,clay:cells.filter(([i,j])=>W.flags[W.idx(i,j)]&W.F_CLAY).length,cells:cells.length,problem:playerPlaceProblem(placing.kind,placing.i0,placing.j0)||'ok'};};
 window.__game.siteProbe=k=>{try{const r=guidedResourceSite(k);const kp=S.sides[0]?.keep;const d=DEF[k];const f=d?.need==='clay'?W.F_CLAY:d?.need==='iron'?W.F_IRON:0;const n=f&&kp?nearestFlag(kp.x,kp.z,f):null;const why=n?(()=>{const [i,j]=W.cellOf(...n);const c={};for(let dj=-3;dj<=3;dj++)for(let di=-3;di<=3;di++){const w=playerPlaceProblem(k,i+di,j+dj)||'ok';c[w]=(c[w]||0)+1;}return c;})():null;return {why,site:r?r.slice(0,2):null,near:n?Math.round(Math.hypot(n[0]-kp.x,n[1]-kp.z)):null,need:d?.need||null};}catch(e){return String(e);}};
 
 // ---- news from the online world when the game opens, and the phone's reminders
