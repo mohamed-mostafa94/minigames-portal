@@ -1,7 +1,7 @@
 // Own-art unit models: figures built from parametric geometry in code.
 // Proportions follow a real human (~1.8 m) and a real horse (~2.4 m long, 1.6 m at the withers).
-import * as THREE from './three.module.js?v=b140-box-recovery3';
-import { sword, saif, kiteShield, roundShield, nasalHelm, greatHelm, kettleHat, spangenHelm, turban, linkPalette } from './soldiers.js?v=b140-box-recovery3';
+import * as THREE from './three.module.js?v=b11dec-a';
+import { sword, saif, kiteShield, roundShield, nasalHelm, greatHelm, kettleHat, spangenHelm, turban, linkPalette } from './soldiers.js?v=b11dec-a';
 export { sword, saif, kiteShield, roundShield };
 
 // ---------------------------------------------------------------- materials

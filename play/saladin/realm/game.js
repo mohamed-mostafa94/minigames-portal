@@ -1,43 +1,139 @@
-import { campaignWaveDue, campaignWaveSize } from './wave-balance.js?v=b140-box-recovery3';
-import { makeReserve, enlist, deployNext, elimination } from './reserve.js?v=b140-box-recovery3';
+import {makeVictoryAudio} from './victory-audio.js';
+import {chapterVideo,preludeVideo,quietFilm,troopVoice} from './story-media.js';
+import {makeTorchTextures,nearestTorchIndices} from './stage-fire-art.js';
+import {makeAdvisor} from './advisor.js';
+import {LESSON_LANGS,LESSON_COPY,LESSON_UI} from './classic-lesson-copy.js?v=b224';
+import {enginePreview,fullTowerMix} from './engine-preview.js';
+import {sealedInterior} from './draft.js';
+import {auditGroundedDraft} from './grounded-audit.js';
+import {confirmLocalDraft,checkpointLocalPiece,stopLocalDraft} from './local-checkpoint.js';
+import {openAutoPerimeter} from './auto-perimeter-ui.js';
+import { makeBanners } from './battle-banners.js?v=b208';
+import { BRIEFING_AR } from './battle-briefings.js?v=b209';
+import { readPerimeterGrid, showPerimeterGrid } from './perimeter-local.js';
+import {storyOpening} from './story-openings.js';
+import {coastalOpening} from './story-coastal-opening.js';
+import {createEgyptHarborIntro,alexandriaProfile} from './egypt-harbor-intro.js';
+import {arabicStoryTracks,playArabicStory} from './story-arabic-narration.js';
+import {makeSyriaFort,stageSyriaMarch} from './story-syria-march.js';
+import {storyCampTents} from './story-camp-tents.js';
+import {guestOffers,guestSnapshot,practiceOffers} from './test-online.js';
+import {ARENA,mirrorArenaSnapshot,closestPublished} from './arena-layout.js';
+import {commanderIds,commanderPortrait,readPortrait,setPortrait,portraitSource,importPortrait} from './commander-portrait.js';
+import {makeWaterStage,stepWaterStage,WATER_FEATURE} from './hattin-water-stage.js';
+import {makeTestLive,publicCastle} from './test-live-online.js';
+import {makeLiveDuel,liveSearch} from './live-duel.js?v=b221';
+import {makeTestGoogle} from './test-google.js';
+import {storyFormation} from './story-formation.js';
+import {legacyCapturePlan,commitLegacyCapture} from './legacy-capture.js';
+import {storyOpeningTrial,storyArmy} from './story-scale-profiles.js?v=b212';
+import { UTILITY_TRACK, utilityTier } from './district-utility.js';
+import { FORTIFICATIONS, fortificationTier } from './district-fortifications.js';
+import {DISTRICT_KINDS,districtRoadNetwork} from './district-layout.js';
+import {streetEnvelope,snappedPlot,auditWholeDistrict,planWholeDistrict,keepsLocalExit,applyStreetRows} from './street-layout.js?v=whole1';
+import {makeReviewBuilding} from './building-choice.js';
+import {makeGranary} from './district-granary.js';
+import { WORKSHOPS,workshopWing } from './district-workshops.js';
+import {fieldShares} from './field-mix.js';
+import { campaignWaveDue, campaignWaveSize } from './wave-balance.js?v=b207-waves';
+
+import { makeReserve, enlist, deployNext, elimination } from './reserve.js';
 // صلاح الدين: ابنِ قلعتك. The castle game: a keep, peasants round the fire, workshops whose men
 // walk every load from the work to the store, walls of fired brick, and a computer lord across
 // the river who builds the same way and comes for you.
-import * as THREE from '../three.module.js?v=b140-box-recovery3';
-import { mergeGeometries } from '../lib/BufferGeometryUtils.js?v=b140-box-recovery3';
-import * as W from './world.js?v=b140-box-recovery3';
-import { createCrowd, createHerds } from './crowd.js?v=b140-box-recovery3';
-import { makeBuilding, materials, setStock, releaseBuildingAssets } from './models.js?v=b140-box-recovery3';
+import * as THREE from '../three.module.js?v=b11dec-a';
+import { mergeGeometries } from '../lib/BufferGeometryUtils.js';
+import * as W from './world.js?v=vegetation-review2';
+import { createCrowd, createHerds } from './crowd.js?v=b101';
+import { makeBuilding, makeGranaryStock, materials, setStock, releaseBuildingAssets } from './models.js?v=b103';
 const SIEGE = ['mangonel', 'springald', 'ballista'];
 const BREACH = ['ram', 'ladder', 'siegetower'];
 const NEWT = ['cav', 'slinger', 'naft', 'assassin'];
-import { DEF, RES, FOODS, WEAPONS, STORE_OF, CATS, TROOPS, SIDES, TAX } from './defs.js?v=b140-box-recovery3';
-import * as SND from './sound.js?v=b140-box-recovery3';
-import { createHeroes } from './hero.js?v=b140-box-recovery3';
-import * as PR from './progress.js?v=b140-box-recovery3';
-import * as ON from './online.js?v=b140-box-recovery3';
-import { guard as makeCastleGuard } from './castle-guard.js?v=b140-box-recovery3';
-import { draftKey, fromPublished, recoveryMap, isDraft } from './castle-recovery.js?v=b140-box-recovery3';
-import { createFish, createFlocks, graze, boatModel, shipModel, createWeather, cityModel, createDust, createBeasts } from './life.js?v=b140-box-recovery3';
-import { L, LANG, LANGS, setLang, paint, dir as textDir } from './i18n.js?v=b140-box-recovery3';
+import { DEF, RES, FOODS, WEAPONS, STORE_OF, CATS, TROOPS, SIDES, TAX } from './defs.js?v=b91';
+import * as SND from './sound.js?v=b36';
+import { createHeroes } from './hero.js?v=b106b';
+import * as PR from './progress.js?v=b195-entry';
+import {parseEntryPage, entryLabel, entrySaveKey, entryURL, entryHandled, stageEntry, takeEntry, markEntrySeen} from './first-entry.js?v=b224';
+import * as ON from './online.js?v=b72';
+import { guard as makeCastleGuard } from './castle-guard.js?v=b138-guard-local1';
+import { createFish, createFlocks, graze, boatModel, shipModel, createWeather, cityModel, createDust, createBeasts } from './life.js?v=b91';
+import { makeHattinScene, TRACKS } from './story-hattin.js?v=hattin-preview3';
+import { makeHattinEnding } from './story-ending.js?v=2';
+import { campaignProgress,routeCopy,CHAPTERS,MAIN,BONUS } from './history-route.js';
+import { BOOK_SVG,bookCopy,voiceTrack,splitCaptions } from './campaign-book.js';
+import { HISTORIC_FIGHTS, fightLine } from './history-fights.js';
+import { ROAD_TO_HATTIN,EPISODES_1179 } from './road-to-hattin.js';
+import { fordStonework } from './jacobs-ford-scene.js';
+import {JERUSALEM_PILOT as JP, selectedJerusalemUnits as jSelected, eligibleJerusalemUnit as jLive} from './jerusalem-field-pilot.js';
+import {formationMembers} from './jerusalem-formation-members.js';
+import { makeJerusalem1187 } from './jerusalem-1187.js';
+import { makeProloguePlaces } from './prologue-places.js';
+import { CAMPAIGN_AUDIO,CAMPAIGN_EXTRA_AUDIO } from './campaign-audio.js';
+import { chapterCopy } from './later-chapters.js';
+import { HATTIN_PROFILES, hattinAi, storyGrade, storyCounts, buildStoryFort, deployStory } from './story-army.js?v=roster-review';
+import { L, LANG, LANGS, setLang, paint, dir as textDir } from './i18n.js?v=reminder-handset-review';
+import {MORE_COPY} from './extra-copy.js';
+function AE(ar,en){return LANG==='ar'?ar:LANG==='en'?en:(MORE_COPY[en]?.[LANG]||en);}
 
-function sideName(sd) { return sd && sd.leader ? L('ld_' + sd.leader) : L('l_' + (sd ? sd.style : 'cr')); }
-const bn = k => k === 'worship' ? L(S.sides[0] && S.sides[0].style === 'cr' ? 'b_church' : 'b_mosque') : L('b_' + k), rn = r => L('r_' + r), tn = t => L(SIEGE.includes(t) ? 'tr_' + t : 'tr_' + t), lordOf = st => L('l_' + st);
+function sideName(sd) { if(S.raid?.testGuest&&!S.raid.localDefense&&sd?.matchName)return sd.matchName; return sd && sd.leader ? L('ld_' + sd.leader) : L('l_' + (sd ? sd.style : 'cr')); }
+const bn = k => k === 'worship' ? L(S.sides[0] && S.sides[0].style === 'cr' ? 'b_church' : 'b_mosque') : L('b_' + k), rn = r => L('r_' + r), tn = t => L(STORY&&t==='lord'?'hattinLeader':STORY&&t==='assassin'?'hattinScout':'tr_'+t), lordOf = st => L('l_' + st);
 const infoOf = k => { const v = L('i_' + k); return v === 'i_' + k ? '' : v; };
 
-const BUILD = 'b140-box-recovery3';
+const BUILD = 'b224-tutorial-fixes';
+
 window.__BUILD = BUILD;
 const $ = (id) => document.getElementById(id);
 const q = new URLSearchParams(location.search);
-const ISOLATED_LARGE = q.has('large-battle');
-const RECOVERY_VIEW = !ISOLATED_LARGE && q.has('oncastle') && q.has('recovery-draft');
-const RESERVE_ONLY = !ISOLATED_LARGE && q.get('mode') === 'reserves';
-const DEVICE_REVIEW = !RESERVE_ONLY && (ISOLATED_LARGE || q.get('mode') !== 'raid');
+let appBackgrounded=false;
+const PRIVATE_TEST_APP=location.origin==='https://appassets.androidplatform.net';
+const entryPage=parseEntryPage(location.origin,q,location.hash);
+const isolatedEntry=!!entryPage.practice||entryPage.landing;
+const practiceKey=entrySaveKey(entryPage.practice);
+const onboardingKey=key=>practiceKey?`${practiceKey}:${key}`:key;
+const testLive=PRIVATE_TEST_APP?makeTestLive({storage:{getItem:k=>localStorage.getItem(k),setItem:(k,v)=>localStorage.setItem(k,v)}}):null;
+const testGoogle=PRIVATE_TEST_APP?makeTestGoogle():null;
+const liveDuel=PRIVATE_TEST_APP?makeLiveDuel():null;
+const googleMode=()=>testGoogle?.available()&&sessionStorage.getItem('saladin-test-lane')==='google';
+const testService=()=>googleMode()?testGoogle:testLive;
+// Retire the former Online shortcut without opening or writing the saved simulator castle.
+const legacyPracticeLink=PRIVATE_TEST_APP&&q.getAll('mode').includes('ai-practice');
+if(legacyPracticeLink){
+    for(const k of [...q.keys()])if(k!=='lang')q.delete(k);
+    q.set('nointro','1');try{sessionStorage.setItem('introSeen','1');history.replaceState(null,'',location.pathname+'?'+q);}catch{}
+}
+const STORY_CHAPTER=PRIVATE_TEST_APP?q.get('story'):null;
+const JERUSALEM=STORY_CHAPTER==='jerusalem';
+const PROLOGUE=STORY_CHAPTER==='prologue';
+const LATER_STORY = CHAPTERS.includes(STORY_CHAPTER)&&!['prologue','hattin','jerusalem'].includes(STORY_CHAPTER);
+const STORY=CHAPTERS.includes(STORY_CHAPTER);
+const historyProgress=campaignProgress(()=>['localStorage','sessionStorage'].flatMap(k=>{try{return [window[k]];}catch{return [];}}));
+const route=key=>routeCopy(LANG,key);
+if(JERUSALEM||LATER_STORY)document.body.classList.add('history-jerusalem');
+const STORY_STANDALONE=STORY&&q.has('standalone');
+const STORY_HANDOFF=STORY;
+if(STORY)document.body.classList.add('hattin-mode');
+const RESERVE_ONLY = !STORY&&q.get('mode') === 'reserves';
+const TEST_HOME=PRIVATE_TEST_APP&&!STORY&&!RESERVE_ONLY&&q.has('oncastle')&&!q.has('mode');
+const TEST_DEFENSE=TEST_HOME&&q.has('defense');
+const ADVISOR_TEST=PRIVATE_TEST_APP&&!STORY&&!q.has('mode')&&!q.has('oncastle')&&q.has('train')&&q.has('advisor')&&LANG==='ar';
+const ADVISOR_SAVE='saladin-advisor-rehearsal-1';
+let advisorUI=null;
+const TEST_HOME_SAVE='saladin-test-online-castle-1',TEST_ARENA_SAVE='saladin-test-online-arena-1';
+const testSlotKey=map=>map===ARENA?TEST_ARENA_SAVE:TEST_HOME_SAVE;
+const CORE_BUILD_REACH=70, GREEN_TEST_BUILD_REACH=112;
+let testCastlePlaced=false;
+const TEST_FIELD_MIX=PRIVATE_TEST_APP&&!STORY&&!RESERVE_ONLY&&!q.has('online')&&(!q.has('oncastle')||TEST_HOME)&&!q.has('raid')&&q.get('mode')!=='raid';
+const TEST_SECTIONS=PRIVATE_TEST_APP&&!STORY&&!q.has('online')&&!q.has('oncastle')&&!q.has('raid')&&q.get('mode')!=='raid';
+const LEGACY_TEST_TROOP_ART=PRIVATE_TEST_APP&&!q.has('online')&&!q.has('oncastle')&&!q.has('raid');
+// The same troop art can be selected for the private home castle. Raid and production remain out of scope.
+const HOME_TEST_TROOP_ART=TEST_HOME&&!TEST_DEFENSE&&!q.has('online')&&!q.has('raid');
+const TEST_TROOP_ART=LEGACY_TEST_TROOP_ART||HOME_TEST_TROOP_ART;
+let troopMounts=null,troopFoot=null,troopArtState='off',homeArtFallback=false;
 if (RESERVE_ONLY) document.body.classList.add('reserve-only');
-const reserveText = (ar, en) => LANG === 'ar' ? ar : en;
+const reserveText = (ar, en) => AE(ar,en);
 // every figure on the field stands for a company of men: the counts the player reads are men
 const MEN = RESERVE_ONLY ? 1 : 50;
-const menN = n => (Math.max(0, Math.round(n)) * (DEVICE_REVIEW && S.qb?.large ? 1 : MEN)).toLocaleString('en-US');
+const menN = n => (Math.max(0, Math.round(n)) * MEN).toLocaleString('en-US');
 let fpsCap = 30;
 
 // ---------------------------------------------------------------- renderer and scene
@@ -64,16 +160,15 @@ THREE.ShaderChunk.tonemapping_pars_fragment = THREE.ShaderChunk.tonemapping_pars
     `vec3 CustomToneMapping( vec3 color ) {
         vec3 c = ACESFilmicToneMapping( color );
         float l = dot( c, vec3( 0.2126, 0.7152, 0.0722 ) );
-        c = max( vec3( 0.0 ), mix( vec3( l ), c, 1.24 ) );
+        c = max( vec3( 0.0 ), mix( vec3( l ), c, 1.16 ) );
         c = pow( c, vec3( 1.06 ) );
         return clamp( c, 0.0, 1.0 );
     }`);
 renderer.toneMapping = THREE.CustomToneMapping; renderer.toneMappingExposure = 1.24;
 renderer.outputColorSpace = THREE.SRGBColorSpace;
-const reviewSoftwareRenderer=DEVICE_REVIEW&&(()=>{try{const gl=renderer.getContext(),dbg=gl.getExtension('WEBGL_debug_renderer_info');return !!dbg&&/swiftshader|llvmpipe|software/i.test(gl.getParameter(dbg.UNMASKED_RENDERER_WEBGL));}catch(_){return false;}})();
 document.body.prepend(renderer.domElement);
 let loadSaveFence = false, loadPrepared = false;
-let recovery = 0, recoveryAttempts = 0;
+let recovery = 0, recoveryAttempts = 0, recoveryLostAt = null;
 // Lower the GPU budget only after genuine context loss. This is a session flag, not a saved-game preference.
 let recoveryGraphics = false;
 try { recoveryGraphics = sessionStorage.getItem('saladin-graphics-safe-v1') === '1'; } catch (_) {}
@@ -94,16 +189,18 @@ function recoveryScreen(next, key) {
     $('render-recovery').hidden = false;
     $(next === 3 ? 'render-recovery-resume' : 'render-recovery-menu').focus();
 }
-renderer.domElement.addEventListener('webglcontextlost', (event) => {
-    event.preventDefault();
-    renderProbe('LOST', [performance.now()]);
+function noteBattlefieldLoss(now){
+    if(recoveryLostAt!==null)return;
+    recoveryLostAt=now;
+    renderProbe('LOST',[now]);
     rememberRecoveryGraphics();
-    if (recovery !== 4) recoveryScreen(1, 'graphicsLost');
-});
+    recoveryScreen(1,'graphicsLost');
+}
+renderer.domElement.addEventListener('webglcontextlost',event=>{event.preventDefault();noteBattlefieldLoss(performance.now());});
 renderer.domElement.addEventListener('webglcontextrestored', () => {
     renderProbe('RESTORE', [performance.now()]);
-    if (recovery === 1) {
-        recovery = 2; recoveryAttempts = 0;
+    if (recoveryLostAt!==null) {
+        recoveryLostAt=null;recovery = 2; recoveryAttempts = 0;
         try { applyRecoveryGraphics(); } catch (_) {}
     }
 });
@@ -111,6 +208,7 @@ $('render-recovery-resume').onclick = () => {
     if (recovery === 3) { recovery = 0; $('render-recovery').hidden = true; }
 };
 $('render-recovery-menu').onclick = () => {
+    if(entryPage.practice){leaveEntryPractice(false);return;}
     // Keep the save fence up during pagehide. Remove automatic jumps back into the failed view.
     try { for (const key of ['loadsave','resume','castlego','raid','qbgo']) sessionStorage.removeItem(key); sessionStorage.setItem('introSeen','1'); } catch (_) {}
     const u = new URL(location.href); u.search = ''; u.hash = ''; location.replace(u.href);
@@ -123,21 +221,21 @@ scene.background = FOG;
 // of a battle: renders of 5–7 s, the memory past 700 MB, and Android closed the game)
 const PHONE_VIEW = matchMedia('(pointer: coarse)').matches;
 const MAX_DIST = PHONE_VIEW ? 118 : 200;
-let inputProfile=PHONE_VIEW?'touch':'pc', pcGraphics='quality';
-const reviewKeys=new Map();let reviewOrder=null;
-const isReviewPC=()=>DEVICE_REVIEW&&inputProfile==='pc';
 const camera = new THREE.PerspectiveCamera(42, innerWidth / innerHeight, 0.5, PHONE_VIEW ? 340 : 700);
 
 // light: a warm afternoon sun from the west, a cool sky, warm bounce off the ground
 const SUN_DIR = new THREE.Vector3(-0.62, 0.62, 0.32).normalize();
 scene.add(new THREE.HemisphereLight('#d4e2ee', '#8a7a58', 0.62));
-const sun = new THREE.DirectionalLight('#ffe0b0', 2.9);
+const sun = new THREE.DirectionalLight('#ffe7c8', 2.9);
 sun.castShadow = true;
 sun.shadow.mapSize.set(2048, 2048);
 sun.shadow.bias = -0.0006; sun.shadow.normalBias = 0.04;
 const sc = sun.shadow.camera; sc.left = -45; sc.right = 45; sc.top = 45; sc.bottom = -45; sc.near = 1; sc.far = 220;
 scene.add(sun, sun.target);
 const fill = new THREE.DirectionalLight('#b8c8d8', 0.25); fill.position.set(40, 30, -30); scene.add(fill);
+const fieldBanners = makeBanners(scene);
+const BANNER_HUE = { ay: '#3f8a4d', cr: '#b8352a' };
+function bannerColor(side) { const st = S.sides[side]?.style || (side ? 'cr' : 'ay'), mine = S.sides[0]?.style; return side !== 0 && st === mine ? (st === 'ay' ? BANNER_HUE.cr : BANNER_HUE.ay) : (BANNER_HUE[st] || '#8a7a5a'); }
 
 function skyDome() {
     const c = document.createElement('canvas'); c.width = 16; c.height = 256;
@@ -154,14 +252,14 @@ const sky = skyDome();
 scene.add(sky);
 
 // ---------------------------------------------------------------- the land
-const terrain = W.buildTerrain();
+const terrain = await W.buildTerrain();
 scene.add(terrain);
 await W.loadStep(0.76);
-const water = W.buildWater();
+const water = W.buildWater({clearShallows:!STORY});
 scene.add(water);
 W.plantTrees();
 await W.loadStep(0.8);
-const forest = W.buildForest(W.trees);
+const forest = await W.buildForest(W.trees);
 scene.add(forest);
 scene.add(W.buildScatter());
 await W.loadStep(0.84);
@@ -170,7 +268,8 @@ const harbour = [];
 let cityObj = null;
 if (W.CFG.cityAt) {
     const c = W.CFG.cityAt;
-    const city = cityObj = cityModel(W.CFG.city, c.w, c.d, (x, z) => W.groundHeight(c.x + x, c.z + z));
+    const siteGround=(x,z)=>W.groundHeight(c.x+x,c.z+z);
+    const city = cityObj = JERUSALEM ? makeJerusalem1187(c.w,c.d,siteGround) : cityModel(W.CFG.city,c.w,c.d,siteGround,STORY,W.CFG.cityHolder||null);
     city.position.set(c.x, 0, c.z); scene.add(city);
 }
 if (W.CFG.sea !== undefined) for (const [x, z, r] of [[-126, -30, 0.4], [-134, 20, 2.2], [-122, 70, 1.2], [-140, -90, 2.8]]) {
@@ -179,6 +278,12 @@ if (W.CFG.sea !== undefined) for (const [x, z, r] of [[-126, -30, 0.4], [-134, 2
 await W.loadStep(0.87);
 const crowd = createCrowd(scene, (type, args) => renderProbe(type, [performance.now(), ...args]));
 const heroes = createHeroes(scene);
+function startTroopArt(){
+ if(!TEST_TROOP_ART||troopArtState!=='off'||homeArtFallback||recoveryGraphics||pref('quality','high')==='low'||!renderer.capabilities.isWebGL2)return;
+ troopArtState='loading';
+ (async()=>{const foot=await import('./soldier-field-atlas.js');troopFoot=await foot.makeFieldLooks(scene,renderer,true,true,true,93,true);
+ const mounts=await import('./cavalry-atlas.js');troopMounts=await mounts.makeLiveMounts(scene,renderer,true,true,true);troopArtState='ready';})().catch(e=>{troopArtState='fallback';console.warn('Test troop art fallback',String(e));});
+}
 { const iv = setInterval(() => { if (heroes.ready) { clearInterval(iv); heroes.warm(renderer, camera); } }, 1000); }
 const fishes = createFish(scene, W);
 const beasts = createBeasts(scene);
@@ -211,8 +316,7 @@ let seasonI = -1, nightK = 0;
 // every building gets a torch on a post by its door and the keep and towers a brazier; after dusk the
 // flames burn, the nearest ones throw real light, and each casts a warm pool on the ground
 const TORCH_MAX = 700;
-const flameTex = (() => { const c = document.createElement('canvas'); c.width = c.height = 64; const x = c.getContext('2d'); const g = x.createRadialGradient(32, 36, 2, 32, 36, 30); g.addColorStop(0, 'rgba(255,240,190,1)'); g.addColorStop(0.3, 'rgba(255,170,60,0.9)'); g.addColorStop(1, 'rgba(255,90,10,0)'); x.fillStyle = g; x.fillRect(0, 0, 64, 64); return new THREE.CanvasTexture(c); })();
-const torchGlowTex = (() => { const c = document.createElement('canvas'); c.width = c.height = 64; const x = c.getContext('2d'); const g = x.createRadialGradient(32, 32, 1, 32, 32, 31); g.addColorStop(0, 'rgba(255,190,110,0.55)'); g.addColorStop(1, 'rgba(255,150,60,0)'); x.fillStyle = g; x.fillRect(0, 0, 64, 64); return new THREE.CanvasTexture(c); })();
+const [flameTex, torchGlowTex] = makeTorchTextures(THREE);
 const torchPoleGeo = new THREE.CylinderGeometry(0.06, 0.08, 2.4, 5); torchPoleGeo.translate(0, 1.2, 0);
 const torchPoles = new THREE.InstancedMesh(torchPoleGeo, new THREE.MeshStandardMaterial({ color: '#4a3422', roughness: 1 }), TORCH_MAX);
 torchPoles.count = 0; torchPoles.frustumCulled = false; scene.add(torchPoles);
@@ -225,7 +329,9 @@ glows.count = 0; glows.frustumCulled = false; glows.renderOrder = 2; scene.add(g
 const torchLights = [];
 // three real lights at most, and none on the low picture setting, so the phone does not pay for them by day
 if ((() => { try { return localStorage.getItem('quality') !== 'low'; } catch (e) { return true; } })()) for (let i = 0; i < 3; i++) { const l = new THREE.PointLight('#ffb060', 0, 22, 1.6); scene.add(l); torchLights.push(l); }
-let torchDirty = true, torchList = [], torchT = 0;
+const nearestTorches = new Int32Array(torchLights.length);
+const torchDistances = new Float64Array(torchLights.length);
+let torchDirty = true, torchList = [], torchT = 0, lastTorchX = NaN, lastTorchZ = NaN;
 function torchSpots() {
     const out = [];
     for (const b of S.buildings) {
@@ -244,6 +350,7 @@ function torchesTick(dt) {
     torchT -= dt;
     if (torchT <= 0 || torchDirty) {
         torchT = 2; torchDirty = false; torchList = torchSpots();
+        lastTorchX = lastTorchZ = NaN;
         torchList.forEach((t, i) => {
             _tm.makeTranslation(t.x, t.y, t.z); torchPoles.setMatrixAt(i, _tm);
             flamePos[i * 3] = t.x; flamePos[i * 3 + 1] = t.y + t.top + 0.15; flamePos[i * 3 + 2] = t.z;
@@ -254,38 +361,51 @@ function torchesTick(dt) {
     }
     const on = Math.max(0, Math.min(1, (nightK - 0.1) / 0.4));
     flames.material.opacity = on * (0.85 + Math.sin(clock * 13) * 0.08);
-    flames.material.size = 1.4 + Math.sin(clock * 9.3) * 0.12;
-    glows.material.opacity = on * 0.75;
+    flames.material.size = 1.65 + Math.sin(clock * 9.3) * 0.17;
+    glows.material.opacity = on * (0.8 + Math.sin(clock * 11.8) * 0.08);
     flames.visible = glows.visible = on > 0.01;
     // the torches nearest the middle of the view throw real light
-    if (on > 0.01) {
-        const near = torchList.map(t => [Math.abs(t.x - cam.tx) + Math.abs(t.z - cam.tz), t]).sort((a, b) => a[0] - b[0]);
-        torchLights.forEach((l, i) => { const t = near[i] && near[i][1]; if (!t) { l.intensity = 0; return; } l.position.set(t.x, t.y + t.top + 0.6, t.z); l.intensity = on * (14 + Math.sin(clock * 11 + i) * 2.5); });
+    if (on > 0.01 && torchLights.length) {
+        if (cam.tx !== lastTorchX || cam.tz !== lastTorchZ) {
+            nearestTorchIndices(torchList, torchLights.length, nearestTorches, torchDistances, cam.tx, cam.tz);
+            lastTorchX = cam.tx; lastTorchZ = cam.tz;
+        }
+        for (let i = 0; i < torchLights.length; i++) {
+            const l = torchLights[i], t = torchList[nearestTorches[i]];
+            if (!t) { l.intensity = 0; continue; }
+            const phase = t.x * .71 + t.z * 1.29;
+            l.position.set(t.x, t.y + t.top + .6, t.z);
+            l.intensity = on * (14 + Math.sin(clock * 11 + phase) * 1.9 + Math.sin(clock * 17 + phase) * .6);
+        }
     } else for (const l of torchLights) l.intensity = 0;
 }
 const hemiLight = scene.children.find(o => o.isHemisphereLight);
-const SUN_DAY = new THREE.Color('#ffe0b0'), SUN_DUSK = new THREE.Color('#ff9a5a'), SUN_NIGHT = new THREE.Color('#8aa0d8');
+let battleGlow = 0; const SUN_GOLD = new THREE.Color('#ffbe73');
+const SUN_DAY = new THREE.Color('#ffe7c8'), SUN_DUSK = new THREE.Color('#ff9a5a'), SUN_NIGHT = new THREE.Color('#8aa0d8');
 const FOG_DAY = new THREE.Color(FOG), FOG_NIGHT = new THREE.Color('#5a6478');
 function seasonTick(dt) {
     if (!S.sides[0]) return;
     // a long day and a short night: four fifths of the turn the sun is up, the night only gives the feeling
-    const day = ((S.t + 80) / 480) % 1;   // every game opens in the bright morning, not at a dim dawn
+    const day = STORY ? .42 : ((S.t + 80) / 480) % 1;   // every game opens in the bright morning, not at a dim dawn
     const h = day < 0.82 ? Math.sin(day / 0.82 * Math.PI) : -Math.sin((day - 0.82) / 0.18 * Math.PI) * 0.75;
     nightK = Math.max(0, Math.min(1, (0.18 - h) / 0.4));
     const lightK = 0.74 + 0.26 * Math.max(0, h);       // the night is dim, never dark
     sun.intensity = 2.9 * (0.5 + 0.5 * Math.max(0, h)) + 0.25;
     sun.color.copy(SUN_DAY).lerp(h < 0.25 ? (h < 0 ? SUN_NIGHT : SUN_DUSK) : SUN_DAY, h < 0.25 ? Math.min(1, (0.25 - h) * 3) : 0);
+    // a battle is fought in a warmer, golden light (eases in and out, never at night)
+    battleGlow += ((S.battle && !S.battle.pending ? 1 : 0) - battleGlow) * Math.min(1, dt * 0.5);
+    if (battleGlow > 0.01 && h > 0) sun.color.lerp(SUN_GOLD, 0.38 * battleGlow);
     if (hemiLight) hemiLight.intensity = 0.62 * lightK + 0.1;
     scene.fog.color.copy(FOG_DAY).lerp(FOG_NIGHT, Math.max(0, -h) * 0.55);
     torchesTick(dt);
     scene.background = scene.fog.color;
     // the season: the foliage colour of the trees
-    const si = Math.floor(S.t / 300) % 4;
+    const si = STORY ? 1 : Math.floor(S.t / 300) % 4;
     if (si !== seasonI) {
         seasonI = si;
         const [a] = SEASON_TINT[si];
         for (const m of forest.userData.foliage || []) if (m.material && m.material.color) m.material.color.set(a);
-        if (S.t > 5) toast(L('season' + si));
+        if (!STORY && S.t > 5) toast(L('season' + si));
     }
 }
 
@@ -311,11 +431,11 @@ function diffRow(id) {
     return `<div class="langs diffrow" id="${id}">${['easy', 'normal', 'hard'].map(d => `<button data-diff="${d}" class="${diffPick === d ? 'on' : ''}">${L('df_' + d)}</button>`).join('')}</div><p class="note">${L('dfi_' + diffPick)}</p>`;
 }
 function wireDiff(box, redraw) { box.querySelectorAll('[data-diff]').forEach(b => b.onclick = () => { diffPick = b.dataset.diff; try { localStorage.setItem('diff', diffPick); } catch (e) { /* storage off */ } redraw(); }); }
-function lvOf(side, key) { return side === 0 && !S.qb ? (S.lv[lvKey(key)] || 1) : side === 0 ? 1 : Math.min(MAXLV, 1 + Math.floor(S.battleN / 2)); }
+function lvOf(side, key) { if(side===1&&S.raid?.visualLevels)return S.raid.visualLevels[lvKey(key)]||1; return side === 0 && !S.qb ? (S.lv[lvKey(key)] || 1) : side === 0 ? 1 : Math.min(MAXLV, 1 + Math.floor(S.battleN / 2)); }
 function armorMul(side) { return 1 - 0.07 * (lvOf(side, 'armor') - 1); }
 function drillMul(side) { return 1 + 0.05 * (lvOf(side, 'drill') - 1); }
 function hpMul(side, key, per) { return 1 + per * (lvOf(side, key) - 1); }
-function buildingMul(side, kind) { return kind === 'keep' ? hpMul(side, 'keep', 0.25) : /wall|gate|tower/.test(kind) ? hpMul(side, 'walls', 0.25) : 1; }
+function buildingMul(side, kind) { return kind === 'keep' ? hpMul(side, 'keep', 0.25) : /wall|gate|tower/.test(kind) ? hpMul(side, 'walls', 0.25) : kind==='shipyard'&&(side===0&&cityStreetRules()||side===1&&S.raid?.visualLevels) ? hpMul(side,'harborStrength',.15) : 1; }
 function troopKey(p) { return p.role === 'lord' ? 'lord' : p.troop; }
 // ---------------------------------------------------------------- the leaders' powers
 // each leader has one power, used now and then: for a while his men strike harder, stand firmer, or
@@ -345,10 +465,11 @@ function buffArmor(p) {
 }
 function abilityLeft(side) { const sd = S.sides[side]; return Math.max(0, (sd.abilReady || 0) - S.t); }
 function useAbility(side) {
+    if(STORY&&(S.qb?.storyPending||S.qb?.historyFight))return false;
     const sd = S.sides[side], id = leaderOf(side), a = ABIL[id];
     if (!sd || !a || abilityLeft(side) > 0) return false;
     sd.abilReady = S.t + a.cd;
-    if (side === 0) PR.event('ability');
+    if (side === 0 && !STORY&&!capturePractice&&!ADVISOR_TEST) PR.event('ability');
     const men = soldiersOf(side);
     if (id === 'baldwin') {
         const [rx, rz] = sd.rally || [sd.keep.x, sd.keep.z];
@@ -373,6 +494,43 @@ function abilityAI(dt) {
 }
 // how far a bowman sees and shoots: less at night, in the rain and in a sandstorm (engines are not affected)
 function viewK() { return Math.max(0.55, 1 - 0.22 * nightK - 0.12 * wetNow - 0.2 * stormK); }
+// ---------------------------------------------------------------- the rules of the field (Test 208)
+// each arm has the one it beats: the spear the horse, the horse the bow, the sword the spear, the arrow the
+// unarmoured spearman. A blow from the side or the back hurts more; arrows from the hill fly further and
+// harder; swordsmen and spearmen standing in ranks lock their shields against arrows; men fighting near their
+// own leader fight harder. Nothing here changes who can hit whom, only how hard.
+const COUNTER = { spear: { cav: 1.7 }, cav: { archer: 1.5, slinger: 1.5, naft: 1.5 }, sword: { spear: 1.3 }, archer: { spear: 1.25 }, slinger: { spear: 1.25 } };
+const SHIELDED = { sword: 1, spear: 1, lord: 1 };
+function hillGain(p, t) { return W.groundHeight(p.x, p.z) - W.groundHeight(t.x, t.z) > 1.2; }
+function nearLeader(p) { const l = S.sides[p.side]?.lord; return !!(l && l !== p && !l.dead && !l.down && Math.abs(l.x - p.x) < 16 && Math.abs(l.z - p.z) < 16 && Math.hypot(l.x - p.x, l.z - p.z) < 16); }
+function combatMul(p, t, ranged) {
+    if (!t || t.kind || p.role === 'peasant') return { k: 1 };
+    let k = COUNTER[p.troop]?.[t.troop] || 1, tag = k > 1 ? 'counter' : '';
+    if (nearLeader(p)) k *= 1.15;
+    if (ranged) {
+        if (hillGain(p, t)) { k *= 1.25; tag = tag || 'hill'; }
+        // the shield wall: a sword or spear man who stands (not walking) in ranks takes the arrow on his shield
+        if (SHIELDED[t.troop] && !t.fig?.walk && (t.side !== 0 || formation === 'line')) { k *= 0.6; tag = 'shield'; }
+        return { k, tag };
+    }
+    // where does the blow come from, seen from the man who takes it?
+    const from = Math.atan2(p.x - t.x, p.z - t.z), off = Math.abs(Math.atan2(Math.sin(from - (t.rot || 0)), Math.cos(from - (t.rot || 0))));
+    if (off > 2.2) { k *= 1.5; tag = 'rear'; } else if (off > 1.2) { k *= 1.25; tag = tag || 'flank'; }
+    // the horse's charge: the first blow after a run lands with the weight of the horse, unless he rides
+    // onto the points of spearmen who face him
+    if (TROOPS[p.troop].mounted && (p.runUp || 0) > 1.2) { k *= (t.troop === 'spear' && off < 1.0) ? 0.9 : 1.9; tag = 'charge'; }
+    return { k, tag };
+}
+const COMBAT_ICON = { counter: '⚔', rear: '⤵', flank: '↪', charge: '⚡', hill: '⛰', shield: '🛡' };
+// 24 Dec 2026: he did not want the little sword/shield icons over the men; the rules stay, the icons are gone
+function combatMark() {}
+// at the start of a battle, one line on what beats the arm the enemy has most of
+function counterHint(foes) {
+    const n = {}; for (const p of foes) if (!p.dead && TROOPS[p.troop] && !TROOPS[p.troop].siege) n[p.troop] = (n[p.troop] || 0) + 1;
+    const top = Object.entries(n).sort((a, b) => b[1] - a[1])[0]?.[0];
+    const key = { cav: 'cntCav', archer: 'cntArcher', slinger: 'cntArcher', spear: 'cntSpear', sword: 'cntSword', naft: 'cntArcher' }[top];
+    if (key) toast(L(key));
+}
 function dmgOf(p) { const tr = TROOPS[p.troop]; return tr.dmg * hpMul(p.side, troopKey(p), p.role === 'lord' ? 0.2 : 0.15) * (tr.ranged && stormK > 0.5 ? 0.6 : 1) * buffDmg(p) * (isFoe(p.side) ? D().dmg : 1); }
 // more buildings of one kind work together: each one also works faster (+15% for every other one, up to +75%)
 const crewN = {}; let crewT = -1;
@@ -424,11 +582,13 @@ function centreOf(i0, j0, w, d) {
 }
 // why a building cannot stand here, or null when it can
 // what can be set into a standing wall, replacing the pieces under it
-const INWALL = new Set(['gate', 'tower', 'mangtower', 'mangonel', 'ballista']);
+const INWALL = new Set(['gate', 'tower', 'mangtower', 'volleytower', 'mangonel', 'ballista']);
 const ON_WALL = new Set(['mangonel', 'ballista']);   // engines set on the wall stand on a stone bastion at the wall's height
 function placeProblem(side, kind, i0, j0) {
     const def = DEF[kind];
     if (i0 < 1 || j0 < 1 || i0 + def.w > W.N - 1 || j0 + def.d > W.N - 1) return L('pOut');
+    if(W.MAP===ARENA&&footprintCells(i0,j0,def.w,def.d).some(([i,j])=>!W.inGrid(i,j)||(side===0?1:-1)*W.cellCenter(i,j)[1]<16))return L('pFar');
+    if(kind==='shipyard'){if(footprintCells(i0,j0,def.w,def.d).some(p=>W.occ[W.idx(...p)]>=0))return L('pBuilding');return harborPlot(side,i0,j0)?null:L('pBigWater');}
     let clay = 0, iron = 0, shore = 0;
     const cells = footprintCells(i0, j0, def.w, def.d);
     for (const [i, j] of cells) {
@@ -454,24 +614,92 @@ function placeProblem(side, kind, i0, j0) {
     if (def.max) { const cap = maxOf(kind); if (S.buildings.filter(b => b.side === side && b.kind === kind && b.alive).length >= cap) return L('pMax', cap); }
     if (def.need === 'clay' && clay < cells.length / 2) return L('pClay');
     if (def.need === 'iron' && iron < cells.length / 2) return L('pIron');
-    if (def.need === 'shore' && !shore) return L('pShore');
-    if (kind === 'shipyard' && !cells.some(([i, j]) => [[1, 0], [-1, 0], [0, 1], [0, -1], [2, 0], [-2, 0], [0, 2], [0, -2]].some(([a, b]) => bigWater()[W.idx(Math.max(0, Math.min(W.N - 1, i + a)), Math.max(0, Math.min(W.N - 1, j + b)))]))) return L('pBigWater');
+    const [x,z]=centreOf(i0,j0,def.w,def.d);
+    if(def.need==='shore'&&!shore)return L('pShore');
     // own land: within reach of the keep
-    const [x, z] = centreOf(i0, j0, def.w, def.d);
     const k = S.sides[side].keep;
-    if (k && !def.bridge && Math.hypot(x - k.x, z - k.z) > 70) return L('pFar');
+    if(k&&!def.bridge&&!withinCastleLand(side,k,x,z))return L('pFar');
     // the ground must not be too steep
     let lo = 99, hi = -99;
     for (const [i, j] of cells) { const [cx, cz] = W.cellCenter(i, j); const h = W.groundHeight(cx, cz); lo = Math.min(lo, h); hi = Math.max(hi, h); }
     if (hi - lo > (kind === 'mine' ? 6 : 2.4)) return L('pSteep');
     return null;
 }
+const districtPreviewKey='saladin-district-preview-v1';
+let districtPreviewAtOpen=(()=>{try{return localStorage.getItem(districtPreviewKey)==='on';}catch{return false;}})();
+function districtMode(){return PRIVATE_TEST_APP&&(q.has('district')||districtPreviewAtOpen)&&!STORY&&!S.qb&&!S.raid&&!ONCASTLE&&!TRAIN;}
+function paintDistrictSetting(){
+    const box=$('district-settings'),button=$('district-preview'),hint=$('district-status'),ar=LANG==='ar';
+    if(!box||!button||!hint)return;
+    box.hidden=!PRIVATE_TEST_APP||STORY||QB||RAID||ONCASTLE||TRAIN;if(box.hidden)return;
+    let want=districtPreviewAtOpen;try{want=localStorage.getItem(districtPreviewKey)==='on';}catch{}
+    $('district-title').textContent=AE('معاينة المباني والممرات','Preview of buildings and paths');
+    button.textContent=ar?(want?'المعاينة: شغّالة':'المعاينة: مقفولة'):(want?'Preview: on':'Preview: off');
+    button.setAttribute('aria-pressed',String(want));
+    hint.textContent=AE('الاختيار يتطبق لما تفتح قلعتك العادية المرة الجاية. المباني الموجودة مش هتتنقل.','Applies the next time you open your ordinary castle. Existing buildings are not moved.');
+    button.onclick=()=>{
+        try{localStorage.setItem(districtPreviewKey,want?'off':'on');if(!S.sides[0])districtPreviewAtOpen=!want;paintDistrictSetting();}
+        catch{hint.textContent=AE('الاختيار ما اتحفظش.','The preference could not be saved.');}
+    };
+}
+let streetLayoutRev=0,streetContext=null,streetApplied=null,streetLoadPermit=false;
+const streetScope=TEST_HOME?'test-online':'local';
+const STREET_REV=3,STREET_BACKUP=`saladin-${streetScope}-street-backup-v3`,STREET_STAGE=`saladin-${streetScope}-street-stage-v3`,STREET_ATTEMPT=`saladin-${streetScope}-street-attempt-v3`;
+const STREET_EXEMPT=new Set(['wall','moat','gate','bridge','campfire']);
+const STREET_MOUNT=new Set(['tower','mangtower','volleytower','mangonel','ballista']);
+const PERIMETER_TOWERS=new Set(['tower','mangtower','volleytower']);
+const STREET_ANCHORS=new Set(['keep','campfire','shipyard','dock','fisher','claypit','mine']);
+function cityStreetRules(){return PRIVATE_TEST_APP&&!STORY&&!S.qb&&!S.raid&&(!ONCASTLE||TEST_HOME&&!TEST_DEFENSE)&&!ADVISOR_TEST&&!RESERVE_ONLY;}
+function cityGapKind(kind){return !!DEF[kind]&&!STREET_EXEMPT.has(kind);}
+function cityMountAt(kind,i,j){
+    if(!STREET_MOUNT.has(kind))return false;const d=DEF[kind];
+    return footprintCells(i,j,d.w,d.d).some(([x,z])=>{const b=W.inGrid(x,z)&&byId.get(W.occ[W.idx(x,z)]);return b?.side===0&&b.alive&&b.kind==='wall';});
+}
+function streetTouch(a,b){return a.i<=b.i+b.w&&a.i+a.w>=b.i&&a.j<=b.j+b.d&&a.j+a.d>=b.j;}
+function streetStructures(){return S.buildings.filter(b=>b.side===0&&b.alive&&['wall','gate'].includes(b.kind)).map(b=>({i:b.i0,j:b.j0,w:b.def.w,d:b.def.d}));}
+function streetWallAttached(b,struct){return STREET_MOUNT.has(b.kind)&&(b.wallUp||struct.some(r=>streetTouch({i:b.i0,j:b.j0,w:b.def.w,d:b.def.d},r)));}
+function districtSpacing(side,kind,i,j,except=null,perimeterTower=false){
+    if(!cityStreetRules()||side!==0||!cityGapKind(kind)||cityMountAt(kind,i,j))return null;
+    const {w,d}=DEF[kind],struct=streetStructures();const desired={i,j,w,d,needsGap:true};
+    for(const b of S.buildings){if(!b.alive||b.side!==side||b===except||b.kind==='campfire'||b.kind==='bridge'||b.kind==='moat')continue;
+        // An audited perimeter tower is meant to meet the wall. Ordinary buildings still need their gap.
+        if(perimeterTower&&PERIMETER_TOWERS.has(kind)&&(b.kind==='wall'||b.kind==='gate'||PERIMETER_TOWERS.has(b.kind)))continue;
+        const current={i:b.i0,j:b.j0,w:b.def.w,d:b.def.d,needsGap:cityGapKind(b.kind)&&!streetWallAttached(b,struct)};
+        if(streetEnvelope(desired,current))return AE('سيب ممرّ واضح بين المباني.','Leave a clear passage between buildings.');
+    }
+    return null;
+}
+function playerPlaceProblem(kind,i,j,except=null){return placeProblem(0,kind,i,j)||districtSpacing(0,kind,i,j,except,PERIMETER_TOWERS.has(kind));}
+function snapCityPlacement(kind,i,j,moving=null){
+    if(!cityStreetRules()||!cityGapKind(kind)||!districtSpacing(0,kind,i,j,moving))return [i,j];
+    const {w,d}=DEF[kind],k=S.sides[0]?.keep,home=k&&riverBank(k.x,k.z);
+    const same=(a,b)=>!home||riverBank(...centreOf(a,b,w,d))===riverBank(...centreOf(i,j,w,d));
+    return snappedPlot(i,j,(a,b)=>same(a,b)&&!playerPlaceProblem(kind,a,b,moving),7)||[i,j];
+}
+function keepNearbyTroopLanes(kind,i,j){
+    if(!cityStreetRules()||!cityGapKind(kind)||kind==='farm'||cityMountAt(kind,i,j))return true;
+    const {w,d}=DEF[kind],span=15,units=[];
+    for(const p of S.people){
+        if(p.side!==0||p.dead||p.boarded||p.onWall||p.climb||p.docked||p.role!=='soldier'&&p.role!=='lord')continue;
+        const [x,z]=W.cellOf(p.x,p.z);if(x>=i-span&&x<i+w+span&&z>=j-span&&z<j+d+span)units.push(W.idx(x,z));
+    }
+    if(!units.length)return true;
+    const pass=passFor({side:0,role:'soldier',order:'move'});
+    return keepsLocalExit({N:W.N,pass:k=>pass(k)>=0,plot:{i,j,w,d},units,span});
+}
 function canAfford(side, cost, times = 1) {
     const r = S.sides[side].res;
     for (const [k, v] of Object.entries(cost)) if (r[k] < v * times) return false;
     return true;
 }
-function pay(side, cost, times = 1) { const r = S.sides[side].res; for (const [k, v] of Object.entries(cost)) r[k] -= v * times; }
+function pay(side, cost, times = 1) {
+    if(side===0&&resourceCoach?.ready&&Object.keys(cost).some(k=>cost[k]>0&&resourceCoach.cost[k]>0))resourceCoach=null;
+    const r = S.sides[side].res; for (const [k, v] of Object.entries(cost)) r[k] -= v * times;
+}
+function practiceBuildFree(){return classicTraining()&&tut.resourceLessonDone===true;}
+function canBuild(cost,times=1){return practiceBuildFree()||canAfford(0,cost,times);}
+function payBuild(cost){if(!practiceBuildFree())pay(0,cost);}
+function buildCostText(cost){return practiceBuildFree()?L('free'):costText(cost);}
 function maxOf(kind) { return DEF[kind].max + 2 * Math.max(0, ((S.lv && S.lv.work) || 1) - 1); }
 function costText(cost) {
     const parts = Object.entries(cost).filter(([, v]) => v > 0).map(([k, v]) => `${v} ${rn(k)}`);
@@ -499,7 +727,7 @@ function warmAll() {
     // the whole world, a little each frame after loading (b107 drew it all in one go behind the loading
     // screen: 5,000 models in one frame, and the phone's graphics crashed before the game appeared)
     warmQ.length = 0;
-    if (PHONE_VIEW || DEVICE_REVIEW) return; // do not force offscreen geometry into the phone render passes
+    if (PHONE_VIEW) return; // do not force offscreen geometry into the phone render passes
     for (let i = scene.children.length - 1; i >= 0; i--) warmQ.push(scene.children[i]);
 }
 // An original tree cell once occupied by a structure stays closed to regrowth.
@@ -618,7 +846,7 @@ function setBridgePart(b, meta) {
 function bridgeTick(dt) {
     for (const [key, w] of bridgeWorks) {
         if (!w.parts.size) { bridgeWorks.delete(key); continue; }
-        if (w.ready || w.parts.size !== w.count) continue;
+        if (w.frozen || w.ready || w.parts.size !== w.count) continue;
         w.time += dt;
         let complete = true;
         for (const [index, b] of w.parts) {
@@ -630,7 +858,158 @@ function bridgeTick(dt) {
         if (complete) { w.ready = true; pathVer++; bridgeRevision++; }
     }
 }
-function addBuilding(side, kind, i0, j0, instant = false) {
+// Place automatic perimeter pieces without changing terrain or moving existing buildings.
+const AUTO_DRY_TYPES=new Set(['wall','gate','tower','mangtower','volleytower','ballista','mangonel']);
+let autoPerimeterJournal=null;
+function autoPerimeterPlaceProblem(kind,i,j){return placeProblem(0,kind,i,j)||districtSpacing(0,kind,i,j,null,PERIMETER_TOWERS.has(kind));}
+function autoDryPreview(side,kind,i0,j0,loading=false){
+    if (!PRIVATE_TEST_APP || !(cityStreetRules()||ADVISOR_TEST) || TEST_DEFENSE || side!==0 || !AUTO_DRY_TYPES.has(kind))return false;
+    if (!loading&&autoPerimeterPlaceProblem(kind,i0,j0))return false;
+    const d=DEF[kind],cells=footprintCells(i0,j0,d.w,d.d);
+    let lo=Infinity,hi=-Infinity;
+    for(const [i,j] of cells){
+        if(!W.inGrid(i,j))return false;
+        const k=W.idx(i,j),flag=W.flags[k];
+        if(W.occ[k]>=0||flag&(W.F_WATER|W.F_FORD|W.F_EDGE|W.F_TREE|W.F_CLAY|W.F_IRON))return false;
+        const h=W.groundHeight(...W.cellCenter(i,j));lo=Math.min(lo,h);hi=Math.max(hi,h);
+    }
+    // Reject uneven ground rather than flatten, bury, or float a structure.
+    return hi-lo<=.45;
+}
+const trainingAutoWall=()=>trainLock()&&GOALS[goalI]?.key==='g9'&&(!wallLessonDone()||autoPerimeterJournal?.status==='active');
+const manualAutoWall=()=>placing?.kind==='wall'&&!placing.moving;
+const autoMode=()=>PRIVATE_TEST_APP&&(cityStreetRules()||ADVISOR_TEST)&&!TEST_DEFENSE&&!S.over&&!!S.sides[0]?.keep?.alive;
+const autoCopy=(ar,en)=>AE(ar,en);
+let autoNext=0,autoStatus='',autoRetryBlocked=false;
+// pieces the ring cannot place right now (a plot or a path in the way); they are skipped, not fatal
+const autoBlockedPieces=new Set();
+function autoGround(){
+    drawDistrictRoad(.5);
+    const keep=S.sides[0].keep,root=W.cellOf(...doorOf(keep)),pass=passFor({side:0,role:'soldier',order:'move'});
+    const structures=S.buildings.filter(b=>b.side===0&&b.alive&&!b.def.line&&!b.harbor&&!['gate','tower','mangtower','volleytower','ballista','mangonel','campfire'].includes(b.kind));
+    const exits=structures.filter(b=>b!==keep).map(b=>({kind:b.kind,p:W.cellOf(...doorOf(b))}));
+    const valid=({p})=>W.inGrid(...p)&&pass(W.idx(...p))>=0&&W.findPath(...W.cellCenter(...root),...W.cellCenter(...p),pass).reached;
+    const units=S.people.filter(p=>p.side===0&&!p.dead&&!p.onWall&&!p.boarded).map(p=>W.cellOf(p.x,p.z));
+    return {W,defs:DEF,structures,root,entrances:[root,...exits.filter(valid).map(b=>b.p)],missingDoors:exits.filter(b=>!valid(b)).map(b=>b.kind),existingTowers:S.buildings.filter(b=>b.side===0&&b.alive&&b.rise>=1&&['tower','mangtower','volleytower'].includes(b.kind)),check:autoPerimeterPlaceProblem,pass,read:k=>{const b=byId.get(W.occ[k]);return b?.alive?b:null;},roadCells:Array.from(districtRoad?.userData.cells||[]),units};
+}
+function autoStop(){
+    const fail=autoCopy('ما قدرناش نحفظ وقف البناء.','Could not save the stop request.');
+    if(!autoMode()||!saveGame(true,false))return fail;
+    const result=stopLocalDraft({storage:localStorage,key:SAVE_KEY,expected:localStorage.getItem(SAVE_KEY)});
+    if(result.status!=='saved')return fail;
+    autoPerimeterJournal=JSON.parse(result.raw).autoPerimeter;autoStatus='';autoRetryBlocked=false;
+    toast(autoCopy('اتوقف البناء. الأجزاء اللي اتبنت فضلت مكانها.','Construction stopped. Completed pieces were kept.'));
+    return true;
+}
+let autoWallDeferred=false;
+function openAutoWall(fromEditor=false){
+    if(!autoMode()||loadSaveFence||recovery)return;
+    if(trainLock()&&!trainingAutoWall())return;
+    const draftFrom=fromEditor&&manualAutoWall()?placing:null;
+    if(placing&&!draftFrom){toast(autoCopy('اقفل معاينة البناء الحالية الأول.','Close the current building preview first.'),true);return;}
+    const arabic=LANG==='ar';
+    if(autoPerimeterJournal?.status==='active'){
+        const {cursor,ops}=autoPerimeterJournal;
+        const n=autoCopy(`تم وضع ${cursor} من ${ops.length} قطعة.`,`${cursor} of ${ops.length} pieces placed.`);
+        const guided=classicTraining();
+        openAutoPerimeter({lang:LANG,arabic,progress:n+(autoStatus?' '+autoStatus:''),practice:guided,
+            guide:guided?trainCopy('perimeterActive'):'',stop:guided?null:autoStop});return;
+    }
+    // Test 224: the full-wall plan is worked out on the next tick so the button answers at once
+    // instead of freezing for about three seconds before the panel appears.
+    if(!autoWallDeferred){autoWallDeferred=true;toast(autoCopy('بنجهّز مكان السور…','Working out the wall…'));
+        setTimeout(()=>{autoWallDeferred=false;try{openAutoWall(fromEditor);}catch(_){}},0);return;}
+    const model=autoGuideModel();
+    const training=trainingAutoWall();
+    const dialog=openAutoPerimeter({lang:LANG,arabic,model,onAdvice:training?showDefenseAdvice:null,available:()=>S.sides[0].res,practice:training,guide:training?trainCopy('perimeterLive'):'',confirm:(draft)=>{
+        const stale=autoCopy('الأرض اتغيرت. افتح معاينة جديدة من غير ما يتخصم منك حاجة.','The ground changed. Open a new preview; nothing was charged.');
+        if(!autoMode()||(placing&&placing!==draftFrom)||(training&&!trainingAutoWall())||!draft?.ok||draft.gates?.length!==2||!fullTowerMix(draft.towers)||autoPerimeterJournal?.status==='active')return stale;
+        const world=autoGround();world.transientUnits=true;if(world.missingDoors.length||!auditGroundedDraft(world,draft).ok||!draft.ops.every(o=>autoDryPreview(0,o.kind,...o.base))||draft.protectedPlots?.some(p=>playerPlaceProblem(p.kind,...p.base)||!keepNearbyTroopLanes(p.kind,...p.base)))return stale;
+        if(!saveGame(true,false))return autoCopy('ما قدرناش نحفظ خطة السور.','Could not save the perimeter plan.');
+        const ops=draft.ops.map(o=>({kind:o.kind,base:o.base,...(o.kind==='gate'?{axis:o.link.axis==='north-south'?1:2}:{})}));
+        const gates=draft.gates.map(x=>({base:x.base,cells:x.cells,link:{axis:x.link.axis,near:x.link.near,far:x.link.far}}));
+        const result=confirmLocalDraft({storage:localStorage,key:SAVE_KEY,expected:localStorage.getItem(SAVE_KEY),plan:ops,defs:DEF,gates,edge:draft.edge,suggested:(draft.protectedPlots||[]).map(p=>[p.kind,...p.base]),verifyPlan:checked=>JSON.stringify(checked)===JSON.stringify(ops)});
+        if(result.status!=='saved')return autoCopy('ما قدرناش نحفظ خطة السور.','Could not save the perimeter plan.');
+        autoPerimeterJournal=JSON.parse(result.raw).autoPerimeter;autoNext=S.t;autoStatus='';autoRetryBlocked=false;autoBlockedPieces.clear();
+        if(draftFrom)cancelPlace();
+        if(training){
+            tut.wallAutoSeen=true;saveGame(true,false);coachAim(null);const b=draft.bounds,[x,z]=W.cellCenter(Math.round((b.left+b.right)/2),Math.round((b.top+b.bottom)/2));
+            cam.goal=[x,z,Math.max(78,Math.min(118,Math.max(b.right-b.left,b.bottom-b.top)*W.CELL*1.35))];
+        }
+        if($('settings').classList.contains('on'))$('set-close').click();
+        toast(training?autoCopy('بدأ بناء السور. استنى لحد ما يلف حوالين القلعة.','Construction started. Wait for the walls to close around the castle.'):autoCopy('بدأ بناء السور. تقدر توقفه من نفس الزر.','Perimeter started. You can stop it from the same button.'));
+        return true;
+    }});
+    if(training){
+        if(!model?.initial?.ok)tut.wallAutoSeen=true;
+        dialog.addEventListener('close',()=>{if(coachOn){coachTick();saveGame(true,false);}}, {once:true});
+    }
+}
+function autoOccupied(op){
+    const d=DEF[op.kind];if(!d)return true;
+    return S.people.some(p=>{if(p.dead||p.boarded||p.onWall)return false;const [i,j]=W.cellOf(p.x,p.z);return i>=op.base[0]&&i<op.base[0]+d.w&&j>=op.base[1]&&j<op.base[1]+d.d;});
+}
+function paintTrainingPerimeterProgress(){
+    const out=document.querySelector('#auto-perimeter-dialog[data-wall-progress] #ap-status'),j=autoPerimeterJournal;
+    if(!out||!j)return;
+    const msg=autoCopy(`تم وضع ${j.cursor} من ${j.ops.length} قطعة.`,`${j.cursor} of ${j.ops.length} pieces placed.`)+(autoStatus?' '+autoStatus:'');
+    if(out.textContent!==msg)out.textContent=msg;
+}
+function autoWarn(ar,en){const text=autoCopy(ar,en);if(text===autoStatus)return;autoStatus=text;paintTrainingPerimeterProgress();toast(text,true);}
+// Test 221: the ring went down one piece every 0.65 s (0.18 s in training): a 171-piece ring kept the player
+// waiting for one to two minutes. Now 2 pieces per step, every 0.1 s in training and every 0.3 s otherwise
+// (more pieces in one frame made the frame itself stutter).
+function autoWallTick(){
+    const many=2;
+    for(let k=0;k<many;k++)if(!autoWallStep(k>0))break;
+}
+function autoWallStep(more){
+    const j=autoPerimeterJournal;if(!autoMode()||!j||j.status!=='active'||autoRetryBlocked||placing||loadSaveFence||recovery||(!more&&S.t<autoNext))return false;
+    const practice=trainLock()&&GOALS[goalI]?.key==='g9',free=practiceBuildFree();
+    autoNext=S.t+((ADVISOR_TEST||practice)?.1:.3);const next=j.ops[j.cursor];
+    if(!next?.base||!DEF[next.kind]||!Array.isArray(j.gates)||!j.gates.length){autoRetryBlocked=true;autoWarn('خطة السور محتاجة مراجعة.','Perimeter plan needs review.');return false;}
+    // Training provides the exact missing materials for the next piece, as in the manual lesson.
+    if(practice&&!free)for(const [key,qty] of Object.entries(DEF[next.kind].cost))S.sides[0].res[key]=Math.max(S.sides[0].res[key]||0,qty);
+    const affordable=j.ops.findIndex((o,i)=>i>=j.cursor&&DEF[o.kind]&&(free||canAfford(0,DEF[o.kind].cost)));
+    if(affordable<0){autoWarn('البناء مستني الموارد. هيكمّل لما تتوفر.','Waiting for materials. Construction will continue when they are available.');return false;}
+    const world=autoGround();world.transientUnits=true;
+    const gateList=j.gates.map(g=>({...g,kept:world.read(W.idx(...g.base))?.kind==='gate'}));
+    if(gateList.some(g=>g.kept&&world.read(W.idx(...g.base)).rise<1))return false;
+    const ops=j.ops.slice(j.cursor).map(o=>({...o,cells:DEF[o.kind]?footprintCells(...o.base,DEF[o.kind].w,DEF[o.kind].d):[]}));
+    // A single blocked plot must not stop the whole ring: skip it and keep building the rest,
+    // so a wall that ran out of bricks earlier still continues once they arrive.
+    let index=-1, piece=null, tried=0;
+    for(let i=affordable;i<j.ops.length&&tried<8;i++){
+        const o=j.ops[i];
+        if(!DEF[o.kind]||autoBlockedPieces.has(i)||autoOccupied(o))continue;
+        if(!(free||canAfford(0,DEF[o.kind].cost)))break;
+        tried++;
+        if(!autoDryPreview(0,o.kind,...o.base)||!auditGroundedDraft(world,{ok:true,ops,gates:gateList,edge:j.edge}).ok){autoBlockedPieces.add(i);continue;}
+        index=i;piece=o;break;
+    }
+    if(index<0){autoWarn('السور مستني: في مكان أو طريق مسدود في اللفة.','The ring is waiting: a plot or path is blocked.');return false;}
+    if(world.missingDoors.length){autoWarn('السور وقف مؤقتًا: الطريق أو مكان البناء اتغيّر.','Perimeter paused: the route or building plot changed.');return false;}
+    if(!saveGame(true,false)){autoWarn('البناء مستني لحد ما الحفظ يشتغل.','Construction is waiting until the game can save.');return false;}
+    const result=checkpointLocalPiece({storage:localStorage,key:SAVE_KEY,expected:localStorage.getItem(SAVE_KEY),defs:DEF,index,practiceFree:free,verifyStep:o=>autoDryPreview(0,o.kind,...o.base)&&!autoOccupied(o),hitPoints:k=>Math.round(DEF[k].hp*buildingMul(0,k))});
+    if(result.status!=='saved'){autoWarn('ما قدرناش نحفظ القطعة.','Could not save the next piece.');return false;}
+    // A durable checkpoint is authoritative. Fence all other save writers until the scene matches it.
+    loadSaveFence=true;
+    try{
+        const saved=JSON.parse(result.raw),b=addBuilding(0,piece.kind,...piece.base,false,{dry:true});
+        if(!b)throw new Error('Perimeter piece requires saved recovery');
+        if(piece.kind==='gate'){b.chainGateAxis=piece.axis;b.mesh.rotation.y=piece.axis===1?0:Math.PI/2;b.gateMode='open';}
+        Object.assign(S.sides[0].res,saved.sides[0].res);autoPerimeterJournal=saved.autoPerimeter;
+        loadSaveFence=false;autoStatus='';autoBlockedPieces.clear();refreshBar();paintTrainingPerimeterProgress();
+        if(autoPerimeterJournal.status==='finished'){toast(autoCopy('اتحطّت آخر قطعة في السور.','The last perimeter piece was placed.'));if(practice){tut.wallLessonBuilt=true;document.querySelector('#auto-perimeter-dialog[data-wall-progress][open]')?.close();tickGoal();coachTick();saveGame(true,false);}}
+        return autoPerimeterJournal.status==='active';
+    }catch{autoRetryBlocked=true;autoWarn('القطعة محفوظة. اقفل وافتح من جديد عشان تكمل بأمان.','The piece is saved. Reopen the castle to continue safely.');}
+    return false;
+}
+function addBuilding(side, kind, i0, j0, instant = false, placement = null) {
+    const storyWall=STORY&&side===1&&kind==='wall'&&placement?.storyWall===true;
+    const harbor=kind==='shipyard'?(placement?.harbor||harborPlot(side,i0,j0,null,instant)):null;
+    const noLevel=storyWall||placement?.dry===true||placement?.arenaDry===true;
+    if(noLevel&&!storyWall&&!placement?.arenaDry&&!autoDryPreview(side,kind,i0,j0,placement.load===true))return null;
     const def = DEF[kind];
     const [x, z] = centreOf(i0, j0, def.w, def.d);
     const cells = footprintCells(i0, j0, def.w, def.d);
@@ -638,12 +1017,15 @@ function addBuilding(side, kind, i0, j0, instant = false) {
     let sum = 0;
     for (const [i, j] of cells) { const [cx, cz] = W.cellCenter(i, j); sum += W.groundHeight(cx, cz); }
     // a bridge leaves the water as it is and stands on posts at the level of the banks
-    const y = def.bridge ? Math.max(W.WATER_Y + 0.12, W.groundHeight(x, z)) : kind === 'mine' ? W.groundHeight(x, z) : Math.max(W.WATER_Y + 0.15, sum / cells.length);
+    const y = harbor ? W.WATER_Y+.24 : def.bridge ? Math.max(W.WATER_Y + 0.12, W.groundHeight(x, z)) : kind === 'mine' ? W.groundHeight(x, z) : Math.max(W.WATER_Y + 0.15, sum / cells.length);
     const x0 = x - def.w, x1 = x + def.w, z0 = z - def.d, z1 = z + def.d;
-    if (kind !== 'mine' && !def.bridge) { W.levelGround(x0, z0, x1, z1, y); W.refreshTerrain(terrain, x0, z0, x1, z1); }
-    const mesh = makeBuilding(kind, S.sides[side].style);
+    const oldWetYard=instant&&kind==='shipyard'&&cells.some(([i,j])=>W.flags[W.idx(i,j)]&(W.F_WATER|W.F_FORD));
+    if (!noLevel && !harbor && !oldWetYard && kind !== 'mine' && !def.bridge) { W.levelGround(x0, z0, x1, z1, y); W.refreshTerrain(terrain, x0, z0, x1, z1); }
+    const mesh = districtModel(side,kind,lvOf(side,'keep')) || makeBuilding(kind,S.sides[side].style,districtMode(),lvOf(side,'keep'),side===1&&!!S.raid?.visualLevels);
     try { mergeStatic(mesh); } catch (e) { /* the building stays in its parts */ }
+    if(mesh.userData.keepCitadelTier!==undefined)mesh.userData.citadelArt=mesh.children.slice();
     mesh.position.set(x, y, z);
+    if(harbor){prepareHarbor(x,z,harbor);fitHarborPier(mesh,x,z,harbor);}
     // walls turn to run along their neighbours; a gate turns so its passage goes through the wall
     if (kind === 'wall') mesh.rotation.y = wallTurn(i0, j0);
     if (kind === 'gate') mesh.rotation.y = gateTurn(i0, j0, def.w, def.d);
@@ -655,31 +1037,36 @@ function addBuilding(side, kind, i0, j0, instant = false) {
         for (let a = 0; a < 24; a++) for (const r of [4, 6, 8, 10]) { const px = x + Math.cos(a / 24 * 6.283) * r, pz = z + Math.sin(a / 24 * 6.283) * r; if (W.groundHeight(px, pz) < W.WATER_Y - 0.5 && r < bd) { bd = r; best = [px, pz]; } }
         if (best) mesh.rotation.y = Math.atan2(best[0] - x, best[1] - z) + Math.PI;
     }
-    let wallUp = false;
-    if (INWALL.has(kind) || def.bridge) {
+    let wallUp = false, overWall = false;
+    if (!noLevel && (INWALL.has(kind) || def.bridge)) {
         // a gate or a tower planned over wall pieces takes their place, anywhere along the wall; a bridge, a moat's
         const replaced = new Set();
         for (const [i, j] of cells) { const o = W.occ[W.idx(i, j)]; if (o >= 0) { const ob = byId.get(o); if (ob && ob.side === side && ob.alive && (def.bridge ? ob.def.moat : ob.kind === 'wall')) replaced.add(ob); } }
         for (const ob of replaced) removeBuilding(ob);
         if (ON_WALL.has(kind) && replaced.size) wallUp = true;
+        if (replaced.size && !def.bridge) overWall = true;
     }
     scene.add(mesh); warmLater(mesh);
     const hp0 = Math.round(def.hp * buildingMul(side, kind));
     const b = { id: S.nextId++, side, kind, def, i0, j0, x, z, y, mesh, hp: hp0, maxHp: hp0, rise: instant ? 1 : 0, worker: null, alive: true,
-        note: '', t: 0, grow: 0, busy: 0, cells };
+        note: '', t: 0, grow: 0, busy: 0, cells, ...(noLevel&&!storyWall?{autoDry:true}:{}) };
     for (const [i, j] of cells) W.occ[W.idx(i, j)] = b.id;
     noteGroveFootprint(cells);
     if (wallUp) raiseOnWall(b);
+    if (overWall) b.overWall = true;
     S.buildings.push(b); byId.set(b.id, b); torchDirty = true; pathVer++; if (def.bridge) bridgeRevision++;
     // a wall piece laid beside a gate: the gate turns to meet it
-    if (kind === 'wall') for (const o of S.buildings) if (o.kind === 'gate' && !o.chainGateAxis && o.side === side && Math.abs(o.i0 - i0) <= 3 && Math.abs(o.j0 - j0) <= 3) o.mesh.rotation.y = gateTurn(o.i0, o.j0, o.def.w, o.def.d);
+    if (!noLevel && kind === 'wall') for (const o of S.buildings) if (o.kind === 'gate' && !o.chainGateAxis && o.side === side && Math.abs(o.i0 - i0) <= 3 && Math.abs(o.j0 - j0) <= 3) o.mesh.rotation.y = gateTurn(o.i0, o.j0, o.def.w, o.def.d);
     if (def.moat) for (const o of S.buildings) if (o.def.moat && o.alive && Math.abs(o.i0 - i0) + Math.abs(o.j0 - j0) <= 1) o.mesh.rotation.y = moatTurn(o.i0, o.j0);
     if (def.bridge) for (const o of S.buildings) if (o.def.bridge && o.alive && !o.bridgeWork && Math.abs(o.i0 - i0) + Math.abs(o.j0 - j0) <= 1) o.mesh.rotation.y = bridgeTurn(o.i0, o.j0);
     dressBuilding(b);
     if (kind === 'dock') { const bm = boatModel(); scene.add(bm); b.boat = { mesh: bm, state: 'home', t: 0, x, z, home: null, catch: 0 }; placeBoatHome(b); }
-    if (kind === 'shipyard') { const sm = shipModel(S.sides[side] && S.sides[side].style === 'cr' ? '#8e2a20' : '#2f5a3a'); sm.scale.setScalar(1.35); scene.add(sm); b.ship = { mesh: sm, state: 'dock', x, z, home: null, aboard: [] }; placeShipHome(b); }
+    if (kind === 'shipyard') { const sm = shipModel(S.sides[side] && S.sides[side].style === 'cr' ? '#8e2a20' : '#2f5a3a'); sm.scale.setScalar(1.95); scene.add(sm); b.ship = { mesh: sm, state: 'dock', x, z, home: harbor?.mooring.slice()||null, aboard: [] }; if(harbor)b.harbor=harbor;placeShipHome(b); }
     if (kind === 'sheepfold') for (let n = 0; n < 7; n++) sheep.push({ fold: b, hx: x, hz: z, x: x + (Math.random() - 0.5) * 5, z: z + (Math.random() - 0.5) * 5, y: y, rot: Math.random() * 6, tx: x, tz: z, t: Math.random() * 4, walk: 0, phase: 0, range: 2.6, speed: 0.6, size: 0.9 + Math.random() * 0.2 });
-    if (!instant) mesh.scale.y = 0.02;
+    if (!instant) {
+        b.mesh.scale.y = 0.02;
+        if(TEST_HOME&&!TEST_DEFENSE&&side===0&&guardOwnerReady&&!testCastlePlaced){testCastlePlaced=true;paintTestCastle();savePlayerIntentSoon();}
+    }
     // fix the figures already standing where the ground moved
     for (const p of S.people) if (Math.abs(p.x - x) < def.w + 2 && Math.abs(p.z - z) < def.d + 2) p.y = W.groundHeight(p.x, p.z);
     return b;
@@ -736,6 +1123,8 @@ function retireBuildingVisual(b) {
 function removeBuilding(b, ruined = false) {
     if (!b.alive) return;
     if (S.battle && (b.kind === 'gate' || b.kind === 'keep' || b.kind === 'tower') && Math.hypot(b.x - cam.tx, b.z - cam.tz) < 60) { slowMo(1.1); shake(0.5); }
+    if(b.mobileCrew)groundGateMobile(b,true);
+    if(b.roofAsset)lowerFixedWeapon(b,true);
     b.alive = false; pathVer++; if (b.def.bridge) bridgeRevision++;
     if (b.bridgeWork) b.bridgeWork.parts.delete(b.bridgeIndex);
     byId.delete(b.id); battleDecor.delete(b);
@@ -855,7 +1244,11 @@ function troopPortrait(troop) {
         if (m && R) { R.sc.remove(m); releaseBuildingAssets(m); }
     }
 }
-function troopPic(t) { const u = troopPortrait(t); return u ? `<img class="pt" src="${u}" alt="">` : `<i>${SICON[t] || (TROOPS[t].weapon ? RES[TROOPS[t].weapon].icon : '⚔️')}</i>`; }
+const TEST_RECRUIT_ART=new Set(['spear','archer','sword','slinger','naft','cav']);
+function troopPic(t) {
+    const style=S.sides[0]?.style;
+    if(TEST_TROOP_ART&&!S.raid&&TEST_RECRUIT_ART.has(t)&&(style==='ay'||style==='cr'))return `<img class="pt troop-cutout" src="img/troop-review/${style}-${t}.png" alt="">`;
+    const u = troopPortrait(t); return u ? `<img class="pt" src="${u}" alt="">` : `<i>${SICON[t] || (TROOPS[t].weapon ? RES[TROOPS[t].weapon].icon : '⚔️')}</i>`; }
 function figFor(side, troop) {
     const base = TROOPS[troop].fig[S.sides[side].style];
     if (!/^(ay|cr)-/.test(base) || /lord/.test(base)) return base;
@@ -919,12 +1312,94 @@ function dropOwnedDecor(b) {
     for (const geom of geoms) geom.dispose();
     for (const mat of mats) mat.dispose();
 }
+function tieredCastle(side){return side===0&&(cityStreetRules()||TEST_HOME||S.raid?.computerMatch)||side===1&&!!S.raid?.visualLevels;}
+function districtModel(side,kind,lv){
+    if(!(districtMode()&&side===0||tieredCastle(side))||S.sides[side]?.style!=='ay'||!['house','granary','barracks'].includes(kind))return null;
+    const rank=Math.min(5,Math.max(1,Math.floor(lv)||1));
+    const g=kind==='granary'?makeGranaryStock():makeReviewBuilding(kind,rank);
+    if(kind==='granary')fitGranary(g,rank);
+    g.userData.districtRank=rank;
+    if(kind==='house')g.userData.smoke=[new THREE.Vector3(-.6,rank>=3?4.1:3.7,-.54)];
+    return g;
+}
+function fitGranary(root,rank){
+    const old=root.userData.districtStructure;
+    if(old){root.remove(old);releaseBuildingAssets(old);}
+    const art=makeGranary(rank);root.add(art);root.userData.districtStructure=art;
+    const high=rank>=3,bays={bread:[-.97,.45,1.35,.19,.21,3,.11],meat:[-2.06,.54,1.61,.14,.24,5,.10],veg:[.05,.33,1.23,.17,.16,4,.12],fish:[.60,.38,1.61,.16,.17,3,.10]};
+    for(const [kind,entries] of Object.entries(root.userData.stock||{})){
+        const [x,y,z,dx,dz,cols,dy]=bays[kind];entries.forEach((o,i)=>{
+            o.position.set(x+(i%cols)*dx+(high?-.30:0),y+Math.floor(i/(cols*2))*dy,z+(Math.floor(i/cols)%2)*dz);o.scale.setScalar(.44);
+        });
+    }
+    root.userData.districtRank=rank;
+}
+function dressWorkshop(b){
+    if(!(districtMode()||tieredCastle(b.side))||b.kind==='keep'&&b.mesh.userData.keepCitadelTier!==undefined||!WORKSHOPS.has(b.kind)||b.mesh.userData.districtRank!==undefined)return false;
+    const rank=lvOf(b.side,'keep'),u=b.mesh.userData;
+    if(u.districtWorkshopRank===rank)return b.kind!=='keep';
+    if(u.districtWorkshop){const old=u.districtWorkshop;b.mesh.remove(old);releaseBuildingAssets(old);}
+    if(u.deco&&b.kind!=='keep')dropOwnedDecor(b);
+    u.districtWorkshopRank=rank;u.districtWorkshop=workshopWing(b.kind,rank,materials(),S.sides[b.side].style);
+    if(u.districtWorkshop){b.mesh.add(u.districtWorkshop);warmLater(u.districtWorkshop);}
+    return b.kind!=='keep';
+}
+function dressDistrict(b,lv){
+    const old=b.mesh;
+    if(old.userData.districtRank===undefined)return false;
+    if(old.userData.districtRank===lv)return true;
+    if(b.kind==='granary'){fitGranary(old,lv);warmLater(old);return true;}
+    const newModel=districtModel(b.side,b.kind,lv);if(!newModel)return false;
+    newModel.position.copy(old.position);newModel.rotation.copy(old.rotation);newModel.scale.copy(old.scale);
+    try{mergeStatic(newModel);}catch{}
+    scene.add(newModel); scene.remove(old); releaseBuildingAssets(old); b.mesh=newModel; warmLater(newModel);
+    return true;
+}
+function dressFortification(b){
+    if(!(districtMode()||tieredCastle(b.side))||!FORTIFICATIONS.has(b.kind))return false;
+    const rank=lvOf(b.side,'walls'),u=b.mesh.userData;
+    if(u.districtFortRank===rank)return true;
+    if(u.districtFort){b.mesh.remove(u.districtFort);releaseBuildingAssets(u.districtFort);}
+    if(u.deco)dropOwnedDecor(b);
+    u.districtFortRank=rank;u.districtFort=fortificationTier(b.kind,rank,S.sides[b.side].style,materials());
+    if(u.districtFort){b.mesh.add(u.districtFort);warmLater(u.districtFort);}
+    return true;
+}
+function dressUtility(b){
+    const harbor=b.kind==='shipyard'&&tieredCastle(b.side);
+    if((!districtMode()&&!harbor&&!tieredCastle(b.side))||!Object.hasOwn(UTILITY_TRACK,b.kind))return false;
+    const rank=lvOf(b.side,harbor?'harbor':UTILITY_TRACK[b.kind]),u=b.mesh.userData;
+    if(u.districtUtilityRank===rank)return true;
+    if(u.districtUtility){b.mesh.remove(u.districtUtility);releaseBuildingAssets(u.districtUtility);}
+    if(u.deco)dropOwnedDecor(b);
+    u.districtUtilityRank=rank;u.districtUtility=utilityTier(b.kind,rank,S.sides[b.side].style,materials());
+    if(u.districtUtility){b.mesh.add(u.districtUtility);warmLater(u.districtUtility);}
+    return true;
+}
+function dressCitadel(b){
+    const root=b.mesh,u=root.userData;
+    if(u.keepCitadelTier===undefined)return false;
+    const tier=lvOf(b.side,'keep');if(u.keepCitadelTier===tier)return true;
+    const next=makeBuilding('keep',S.sides[b.side].style,districtMode(),tier,b.side===1&&!!S.raid?.visualLevels);
+    try{mergeStatic(next);}catch{}
+    // Swap only model children. The building, its transform, tile IDs, HP and orders do not move.
+    const newArt=next.children.slice(),oldArt=u.citadelArt||[];
+    for(const art of oldArt){root.remove(art);releaseBuildingAssets(art);}
+    for(const art of newArt)root.add(art);
+    u.citadelArt=newArt;u.flags=next.userData.flags;u.keepCitadelTier=tier;u.heightHint=next.userData.heightHint;warmLater(root);return true;
+}
 function dressBuilding(b) {
     if (!b.mesh || !b.alive) return;
+    if(dressCitadel(b)||dressFortification(b)||dressUtility(b))return;
+    if(dressWorkshop(b))return;
+    const districtTrim=districtMode();
+    const mainKeep=b.kind==='keep';
     const town = !/keep|wall|gate|tower|farm|garden|moat|campfire|stockpile|sheepfold/.test(b.kind) && !b.def.line;
     const key = b.kind === 'keep' || town ? 'keep' : /wall|gate|tower/.test(b.kind) ? 'walls' : null;
     if (!key) return;
-    const lv = lvOf(b.side, key), u = b.mesh.userData;
+    const lv = lvOf(b.side,key);
+    if(dressDistrict(b,lv))return;
+    const u=b.mesh.userData;
     if (u.decoLv === lv) return;
     u.decoLv = lv;
     if (u.deco) dropOwnedDecor(b);
@@ -951,14 +1426,19 @@ function dressBuilding(b) {
     const cloth = new THREE.MeshStandardMaterial({ color: col, roughness: 0.85, side: THREE.DoubleSide });
     const gold = new THREE.MeshStandardMaterial({ color: '#e0b04a', metalness: 0.75, roughness: 0.3 });
     const wood = new THREE.MeshStandardMaterial({ color: '#4a3422', roughness: 1 });
-    const flag = (x, z, h, w) => {
-        const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, h, 5), wood); pole.position.set(x, top + h / 2, z); g.add(pole);
+    const flag = (x, z, h, w, base = top) => {
+        const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, h, 5), wood); pole.position.set(x, base + h / 2, z); g.add(pole);
         const f = new THREE.Mesh(new THREE.PlaneGeometry(w, w * 0.6, 4, 1), cloth);
         const pp = f.geometry.attributes.position; for (let i = 0; i < pp.count; i++) pp.setZ(i, Math.sin(pp.getX(i) * 3) * 0.12);
-        f.position.set(x + w / 2, top + h - w * 0.32, z); g.add(f);
-        if (lv >= 3) { const ball = new THREE.Mesh(new THREE.SphereGeometry(0.12, 8, 6), gold); ball.position.set(x, top + h + 0.08, z); g.add(ball); }
+        f.position.set(x + w / 2, base + h - w * 0.32, z); g.add(f);
+        if (lv >= 3 && (!districtTrim || mainKeep)) { const ball = new THREE.Mesh(new THREE.SphereGeometry(0.12, 8, 6), gold); ball.position.set(x, base + h + 0.08, z); g.add(ball); }
     };
-    if (key === 'keep') {
+    if (key === 'keep' && u.reviewArt === 'keep') {
+        // Keep ranks earn their usual buffs; this skin already has turrets and a dome.
+        // Add pennants to real parapets, without stacking a second floating dome.
+        const anchors=[[-1.83,4.62,4.39],[1.83,4.62,4.39],[-4.18,-1.98,3.31],[4.18,-1.98,3.31]];
+        for (const [x,z,y] of anchors.slice(0,Math.min(4,lv-1))) flag(x,z,1.27,0.87,y);
+    } else if (key === 'keep' && (!districtTrim || mainKeep)) {
         const n = Math.min(4, lv - 1);
         [[-1, -1], [1, 1], [1, -1], [-1, 1]].slice(0, n).forEach(([sx, sz]) => flag(cx + sx * (hx - 0.6), cz + sz * (hz - 0.6), 3.2, 1.6));
         if (lv >= 3 && lv < 5) { const fin = new THREE.Mesh(new THREE.ConeGeometry(0.35, 1.4, 8), gold); fin.position.set(cx, roof + 0.7, cz); g.add(fin); }
@@ -992,7 +1472,7 @@ function dressBuilding(b) {
             if(right>left&&far>near){const base=new THREE.Mesh(new THREE.BoxGeometry(right-left,.35,far-near),new THREE.MeshStandardMaterial({color:'#b9ab90',roughness:.95}));base.position.set((left+right)/2,.12,(near+far)/2);base.receiveShadow=true;g.add(base);}
         }
         if (lv >= 4) flag(cx + hx * 0.6, cz + hz * 0.6, 1.4, 0.7);
-        if (lv >= 5) { const fin = new THREE.Mesh(new THREE.ConeGeometry(0.16, 0.6, 6), gold); fin.position.set(cx, roof + 0.3, cz); g.add(fin); }
+        if (lv >= 5 && !districtTrim) { const fin = new THREE.Mesh(new THREE.ConeGeometry(0.16, 0.6, 6), gold); fin.position.set(cx, roof + 0.3, cz); g.add(fin); }
     } else if (b.kind === 'tower' && lv >= 2) flag(cx, cz, 2.4, 1.1);
     else if (b.kind === 'gate' && lv >= 2) {
         for (const s of [-1, 1]) { const band = new THREE.Mesh(new THREE.BoxGeometry(hx * 1.6, 0.14, 0.06), new THREE.MeshStandardMaterial({ color: '#3a3a3a', metalness: 0.6, roughness: 0.5 })); band.position.set(cx, top * (0.35 + s * 0.12), cz + hz + 0.05); g.add(band); }
@@ -1014,12 +1494,45 @@ function addSoldier(side, troop, x, z) {
 // how many foot soldiers a side keeps on the field: a phone that runs smoothly shows a fuller battle, one that
 // struggles fewer (the rest wait in the reserve); a computer shows many more
 let FIELD_CAP = PHONE_VIEW ? 170 : 320;
-function fieldCapNow() { return PHONE_VIEW ? (PERF.lv >= 4 ? 110 : PERF.lv >= 3 ? 135 : PERF.lv >= 2 ? 155 : 180) : 320; }
+function fieldCapNow(side=0) { return PHONE_VIEW ? (PERF.lv >= 4 ? 110 : PERF.lv >= 3 ? 135 : PERF.lv >= 2 ? 155 : playerFieldMix(side) ? 185 : 180) : 320; }
+const mixType = t => t !== 'lord' && !!TROOPS[t] && !TROOPS[t].siege;
+const MIX_TYPES=Object.keys(TROOPS).filter(mixType);
+const playerFieldMix = side => TEST_FIELD_MIX && side===0 && !S.qb && !S.raid && (!ONCASTLE || TEST_HOME);
+function mixField(side, entering=null) {
+    const men=S.people.filter(p=>p.side===side&&p.role==='soldier'&&!p.dead&&mixType(p.troop));
+    const active=Object.create(null), demand=Object.create(null), waiting=reserveOf(side);
+    for(const p of men)active[p.troop]=(active[p.troop]||0)+1;
+    for(const t of MIX_TYPES)demand[t]=(active[t]||0)+(Math.max(0,Math.floor(Number(waiting[t])||0)));
+    if(entering)demand[entering]++;
+    const shares=fieldShares(fieldCapNow(side),demand,MIX_TYPES);
+    return {men,active,waiting,shares};
+}
+function mixDonor(plan, taking, sd) {
+    const k=sd.keep;
+    if(!k?.alive || S.battle || rally?.men?.length)return null;
+    const enemies=S.people.filter(o=>!o.dead&&!sameTeam(o.side,sd.id)&&(o.role==='lord'||o.role==='soldier'));
+    return plan.men.find(p=>p.troop!==taking&&(plan.active[p.troop]||0)>(plan.shares[p.troop]||0)&&!p.dead&&!p.boarded&&!p.ferry&&!p.boarding&&!p.escort&&!p.civilGuard&&!p.pinned&&!p.commandMove&&!p.manualPost&&!p.held&&!p.docked&&!p.goalB&&!p.target&&!p.targetB&&!p.onWall&&!p.reserved&&!p.down&&p.hp>=p.maxHp&&Math.hypot(p.x-k.x,p.z-k.z)<43&&(!p.order||p.order==='move'&&p.post&&!p.march)&&!enemies.some(e=>Math.hypot(p.x-e.x,p.z-e.z)<15))||null;
+}
+function parkMixed(p, waiting) {
+    waiting[p.troop]=(waiting[p.troop]||0)+1;
+    pathQ.delete(p); if(boxSel)boxSel.delete(p.id);
+    p.dead=true; p.remove=true; p.fig.visible=false;
+}
+function recruitHasMixSpot(side, troop, sd) {
+    const plan=mixField(side,troop);
+    if((plan.active[troop]||0)>=(plan.shares[troop]||0))return false;
+    const cap=fieldCapNow(side);
+    if(plan.men.length<cap)return true;
+    if(plan.men.length>cap)return false;
+    const other=mixDonor(plan,troop,sd);
+    if(!other)return false;
+    parkMixed(other,plan.waiting);return true;
+}
 function fieldFoot(side) { let n = 0; for (const p of S.people) if (p.side === side && p.role === 'soldier' && !p.dead && !TROOPS[p.troop].siege) n++; return n; }
 function reserveOf(side) { const sd = S.sides[side]; return sd.reserve || (sd.reserve = {}); }
 // Mobile siege gets a separate field budget. No production limit, and no change to ordinary Quick Battle or Online.
 const SIEGE_FIELD_CAP=12;
-function castleSiegeRules() { return !PEACE && !S.qb && !S.raid; }
+function castleSiegeRules() { return (!PEACE||TEST_HOME||classicTraining()) && !S.qb && !S.raid; }
 function fieldSiege(side) { return soldiersOf(side).reduce((n,p)=>n+(TROOPS[p.troop].siege?1:0),0); }
 function waitingSiege(side) { return S.sides[side]?.siegeReserve?.length || 0; }
 function siegeQueue(sd) { return sd.siegeReserve || (sd.siegeReserve=[]); }
@@ -1043,6 +1556,31 @@ function castleSiegeSpawn(sd, t) {
         return W.inGrid(i,j) && pass(W.idx(i,j))>=0 && !crowdHere.some(p=>Math.hypot(p.x-xx,p.z-zz)<(p.machine?2.5:1.4));
     });
 }
+const SIEGE_MIX_TYPES=Object.keys(TROOPS).filter(t=>TROOPS[t].siege);
+function siegeMixField(sd, entering=null) {
+    const men=soldiersOf(sd.id).filter(p=>TROOPS[p.troop].siege), active=Object.create(null), demand=Object.create(null);
+    for(const p of men)active[p.troop]=(active[p.troop]||0)+1;
+    for(const t of SIEGE_MIX_TYPES)demand[t]=active[t]||0;
+    for(const [t] of sd.siegeReserve||[])if(TROOPS[t]?.siege)demand[t]++;
+    if(entering)demand[entering]++;
+    return {men,active,shares:fieldShares(SIEGE_FIELD_CAP,demand,SIEGE_MIX_TYPES)};
+}
+function parkMixedSiege(p, sd) {
+    siegeQueue(sd).push([p.troop,p.hp,false]);
+    // The engine goes to reserve. Already-trained field escorts stay as infantry.
+    for(const q of S.people)if(q.escort===p){q.escort=null;if(q.order==='escort')q.order=null;}
+    pathQ.delete(p); if(boxSel)boxSel.delete(p.id);
+    p.dead=true;p.remove=true;p.fig.visible=false;if(p.machine)p.machine.visible=false;
+}
+function recruitHasSiegeSpot(t, sd) {
+    const plan=siegeMixField(sd,t);
+    if((plan.active[t]||0)>=(plan.shares[t]||0))return false;
+    if(plan.men.length<SIEGE_FIELD_CAP)return true;
+    if(plan.men.length>SIEGE_FIELD_CAP)return false;
+    const other=mixDonor(plan,t,sd);
+    if(!other || S.people.some(q=>q.escort===other&&(q.boarded||q.order==='ferry')))return false;
+    parkMixedSiege(other,sd);return true;
+}
 let siegeReserveT=0;
 function siegeReserveTick(dt) {
     if (!castleSiegeRules() || S.over || !S.sides.some(sd=>sd?.siegeReserve?.length)) return;
@@ -1050,14 +1588,25 @@ function siegeReserveTick(dt) {
     if (siegeReserveT>0) return;
     siegeReserveT=.35;
     for (const sd of S.sides) {
-        const item=sd.siegeReserve?.[0];
-        if (!item || sd.lost || fieldSiege(sd.id)>=SIEGE_FIELD_CAP) continue;
-        const [t,hp,crew]=item, pos=castleSiegeSpawn(sd,t);
+        const queue=sd.siegeReserve;
+        if (!queue?.length || sd.lost) continue;
+        const mixed=playerFieldMix(sd.id);
+        let index=0,donor=null;
+        if(mixed){
+            const plan=siegeMixField(sd);
+            if(plan.men.length>SIEGE_FIELD_CAP)continue;
+            let miss=0;index=-1;
+            for(let i=0;i<queue.length;i++){const t=queue[i][0],gap=(plan.shares[t]||0)-(plan.active[t]||0);if(gap>miss){miss=gap;index=i;}}
+            if(index<0)continue;
+            if(plan.men.length===SIEGE_FIELD_CAP){donor=mixDonor(plan,queue[index][0],sd);if(!donor||S.people.some(q=>q.escort===donor&&(q.boarded||q.order==='ferry')))continue;}
+        } else if(fieldSiege(sd.id)>=SIEGE_FIELD_CAP) continue;
+        const [t,hp,crew]=queue[index], pos=castleSiegeSpawn(sd,t);
         if (!pos) continue;
+        if(donor)parkMixedSiege(donor,sd);
         const p=addSoldier(sd.id,t,...pos);
         if (hp!==null) p.hp=hp; // Keep exact saved condition for old equipment, even after upgrades.
         addMachine(p);
-        sd.siegeReserve.shift();
+        queue.splice(index,1);
         if (crew) attachSiegeEscort(p);
         const battle=S.battle;
         if (battle?.att===sd.id && !(rally && sd.id===0)) {
@@ -1081,8 +1630,9 @@ function reserveTickWar(dt) {
         const sd = S.sides[side], footReserve=sd?.reserve;
         if (!sd || sd.lost || !footReserve || !Object.values(footReserve).some(n=>n>0)) continue;
         const waiting=Object.values(footReserve).reduce((n,k)=>n+k,0);
-        let room = FIELD_CAP - fieldFoot(side);
-        if (room <= 0) {
+        let room = fieldCapNow(side) - fieldFoot(side);
+        const mixed = playerFieldMix(side);
+        if (room <= 0 && (!mixed || room < 0)) {
             if (side === 0 && S.battle && rosterNoticeBattle !== S.battle && !document.hidden) {
                 rosterNoticeBattle = S.battle;
                 floatText(cam.tx, W.groundHeight(cam.tx, cam.tz) + 2.6, cam.tz,
@@ -1102,9 +1652,15 @@ function reserveTickWar(dt) {
         if (sp) { dx = sp[0]; dz = sp[1]; near = true; }
         const r = reserveOf(side);
         let arrived = 0;
-        for (let n = 0; n < Math.min(room, 3); n++) {
-            // the troop with the most men waiting comes first, so the field keeps the army's mix
-            let t = null; for (const k in r) if (r[k] > 0 && (!t || r[k] > r[t])) t = k;
+        for (let n = 0; n < (mixed ? 3 : Math.min(room, 3)); n++) {
+            let t = null;
+            if(mixed){
+                const plan=mixField(side);
+                let miss=0;
+                for(const k of MIX_TYPES){const gap=(plan.shares[k]||0)-(plan.active[k]||0);if(r[k]>0&&gap>miss){t=k;miss=gap;}}
+                if(!t || plan.men.length>FIELD_CAP) break;
+                if(plan.men.length===FIELD_CAP){const other=mixDonor(plan,t,sd);if(!other)break;parkMixed(other,r);}
+            } else for (const k in r) if (r[k] > 0 && (!t || r[k] > r[t])) t = k;
             if (!t) break;
             r[t]--; if (!r[t]) delete r[t];
             const p = addSoldier(side, t, dx + (n - 1) * 1.2, dz + (near ? 0 : 1));
@@ -1145,6 +1701,13 @@ function armyRear(side, men, homeX, homeZ) {
 
 // Keep a dry Move on its intended riverbank unless a unit starts across it.
 function riverBank(x, z) { return W.CFG.river ? (z < W.riverZ(x) ? -1 : 1) : 0; }
+function withinCastleLand(side,k,x,z){
+    const d=(x-k.x)**2+(z-k.z)**2;
+    if(d<=CORE_BUILD_REACH**2)return true;
+    if(side!==0||!(TEST_HOME||ADVISOR_TEST)||TEST_DEFENSE||W.MAP!=='green'||d>GREEN_TEST_BUILD_REACH**2||riverBank(x,z)!==riverBank(k.x,k.z))return false;
+    const foe=S.sides[1]?.keep;
+    return !foe||(x-foe.x)**2+(z-foe.z)**2>=100**2;
+}
 const riverBanks = W.CFG.river ? new Int8Array(W.N * W.N) : null;
 if (riverBanks) for (let i = 0; i < W.N; i++) {
     const river = W.riverZ(W.cellCenter(i, 0)[0]);
@@ -1156,6 +1719,8 @@ function passFor(p) {
     return (k) => {
         const bank = p.order === 'move' && p.commandMove?.bank;
         const span = p.order === 'move' && p.commandMove?.span;
+        const ford = p.order === 'move' && p.commandMove?.ford;
+        if (ford && (W.flags[k] & (W.F_WATER | W.F_FORD)) && waterLane(k)!==ford) return -1;
         if (span && (W.flags[k] & (W.F_WATER | W.F_FORD)) && crossingSpanAt.get(k)?.key !== span) return -1;
         if (bank && riverBanks[k] !== bank) return -1;
         const f = W.flags[k];
@@ -1173,7 +1738,7 @@ function passFor(p) {
             if (breach && b.side !== side && p.order === 'attack') return /wall|gate/.test(b.kind) ? 14 : 30;
             return -1;
         }
-        return ((f & W.F_TREE) ? 0.4 : (f & W.F_FORD ? 1.5 : 0)) + (bank && (f & W.F_SHORE) ? 0.65 : 0);
+        return ((f & W.F_TREE) ? 0.4 : (f & W.F_FORD ? 1 : 0)) + (bank && (f & W.F_SHORE) ? 0.65 : 0);   // a ford is open ground for the march (24 Dec 2026)
     };
 }
 // Paths are shared out: each step of the game may look at so many cells, and a man whose turn has not come
@@ -1213,17 +1778,31 @@ const pathQ = new Set(), pathCache = new Map();
 function pathKey(p, x, z) {
     const [si, sj] = W.cellOf(p.x, p.z), [ti, tj] = W.cellOf(x, z);
     const sh = Math.abs(ti - si) + Math.abs(tj - sj) > 40 ? 3 : 1;   // far off: men from the same quarter share a route
-    return (p.commandMove?.wide?'w|':'')+p.side + '|' + (p.commandMove?.bank || 0) + '|' + (p.commandMove?.span || '') + '|' + (p.order === 'attack' ? 'a' : p.role === 'soldier' || p.role === 'lord' ? 's' : 'w') + '|' + (si >> sh) + ',' + (sj >> sh) + '|' + ti + ',' + tj;
+    return (p.commandMove?.wide?'w|':'')+p.side + '|' + (p.commandMove?.bank || 0) + '|' + (p.commandMove?.span || p.commandMove?.ford || '') + '|' + (p.order === 'attack' ? 'a' : p.role === 'soldier' || p.role === 'lord' ? 's' : 'w') + '|' + (si >> sh) + ',' + (sj >> sh) + '|' + ti + ',' + tj;
+}
+function castleDryCommand(p,x,z){
+    return TEST_FIELD_MIX&&!S.qb&&!S.raid&&p.order==='move'&&!!p.commandMove&&
+        !p.commandMove.span&&(!W.CFG.river||riverBank(x,z)===riverBank(p.x,p.z));
 }
 function setPath(p, r, x, z) {
-    p.path = r.pts.slice(); p.pi = 0; p.pathCells = r.cells;
+    p.path = r.pts.slice(); p.pi = 0; p.pathCells = r.cells; p.dryCentering=false;
     if (!p.path.length) p.path = p.commandMove && p.order === 'move' && !r.reached ? [] : [[x, z]];
+    const roadCost=p.commandMove?.g.fordSearch?Infinity:1;
+    if(p.path.length&&(castleDryCommand(p,x,z)||p.commandMove?.g.fordSearch)&&!moveGridClear(p,p.x,p.z,...p.path[0],roadCost)){
+        // A road solved from the centre of a tile can clip the wall corner
+        // when the soldier was nudged to the very edge of that tile.
+        const cell=W.cellOf(p.x,p.z),at=W.cellCenter(...cell),first=p.path[0];
+        if(moveGridClear(p,...at,...first,roadCost)&&Math.hypot(at[0]-p.x,at[1]-p.z)>.08){
+            p.path.unshift(at);p.pathCells=[W.idx(...cell),...r.cells];
+            p.dryCentering=true;p.smoothT=.5;
+        }
+    }
 }
 // a road already found by one of his comrades to the same place: he walks straight to the nearest point of it
 // he can reach, and follows it from there. A whole army ordered at once used to search one road per man, so
 // most of them stood waiting their turn (orders seemed to need two or three taps, half the army stayed)
 const routes = new Map();
-function routeKey(p, x, z, di = 0, dj = 0) { const [ti, tj] = W.cellOf(x, z); return (p.commandMove?.wide?'w|':'')+p.side + '|' + (p.commandMove?.bank || 0) + '|' + (p.commandMove?.span || '') + '|' + (p.order === 'attack' ? 'a' : p.role === 'soldier' || p.role === 'lord' ? 's' : 'w') + '|' + ((ti >> 2) + di) + ',' + ((tj >> 2) + dj); }   // goals within a few metres share
+function routeKey(p, x, z, di = 0, dj = 0) { const [ti, tj] = W.cellOf(x, z); return (p.commandMove?.wide?'w|':'')+p.side + '|' + (p.commandMove?.bank || 0) + '|' + (p.commandMove?.span || p.commandMove?.ford || '') + '|' + (p.order === 'attack' ? 'a' : p.role === 'soldier' || p.role === 'lord' ? 's' : 'w') + '|' + ((ti >> 2) + di) + ',' + ((tj >> 2) + dj); }   // goals within a few metres share
 function borrowRoute(p, x, z) {
     const list = [];
     for (let di = -1; di <= 1; di++) for (let dj = -1; dj <= 1; dj++) { const l = routes.get(routeKey(p, x, z, di, dj)); if (l) list.push(...l); }
@@ -1231,7 +1810,7 @@ function borrowRoute(p, x, z) {
         if (R.ver !== pathVer || S.t - R.t > 6 || !R.r.pts.length) continue;
         const pts = R.r.pts; let bk = -1, bd = 900;
         for (let k = 0; k < pts.length; k++) { const dx = pts[k][0] - p.x, dz = pts[k][1] - p.z, d = dx * dx + dz * dz; if (d < bd) { bd = d; bk = k; } }
-        if (bk < 0 || !lineClear(p, pts[bk][0], pts[bk][1])) continue;
+        if (bk < 0 || !(castleDryCommand(p,x,z)?moveGridClear(p,p.x,p.z,...pts[bk],1):lineClear(p, pts[bk][0], pts[bk][1]))) continue;
         const out = { pts: pts.slice(bk), cells: R.r.cells.slice(bk), reached: R.r.reached };
         // the road ends near his own place in the ranks: the last steps go to it
         const e = out.pts[out.pts.length - 1];
@@ -1260,9 +1839,14 @@ function fieldRoad(p, F, pass, x, z) {
     return r;
 }
 function walkTo(p, x, z, force = false) {
+    // After a rejected road near a wet corner, a path reused from a neighboring
+    // cell can replay the very corner that failed. Let the bounded retry start
+    // with this unit's real cell instead of handing it the same borrowed road.
+    const freshFord=force&&p.order==='move'&&!p.target&&p.commandMove?.g.fordSearch&&!p.commandMove.span&&p.commandMove.attempts>=2;
     const key = pathKey(p, x, z), hit = pathCache.get(key);
-    if (hit && hit.ver === pathVer && S.t - hit.t < 4 && (hit.r.reached || !p.commandMove || p.commandMove.attempts < 2)) { setPath(p, hit.r, x, z); p.pathWait = null; pathQ.delete(p); return hit.r.reached; }
-    if (p.role === 'soldier' || p.role === 'lord') { const br = borrowRoute(p, x, z); if (br && (br.reached || !p.commandMove)) { setPath(p, br, x, z); p.pathWait = null; pathQ.delete(p); return br.reached; } }
+    if (!freshFord && hit && hit.ver === pathVer && S.t - hit.t < 4 && (hit.r.reached || !p.commandMove || p.commandMove.attempts < 2) &&
+        (!castleDryCommand(p,x,z)||!hit.r.pts.length||moveGridClear(p,...W.cellCenter(...W.cellOf(p.x,p.z)),...hit.r.pts[0],1))) { setPath(p, hit.r, x, z); p.pathWait = null; pathQ.delete(p); return hit.r.reached; }
+    if (!freshFord && (p.role === 'soldier' || p.role === 'lord')) { const br = borrowRoute(p, x, z); if (br && (br.reached || !p.commandMove)) { setPath(p, br, x, z); p.pathWait = null; pathQ.delete(p); return br.reached; } }
     if (!force && pathBudget <= 0 && p.role === 'soldier') {
         // no effort left this step: he stands and his path comes in a later step
         p.path = [[p.x, p.z]]; p.pi = 0; p.pathCells = null; p.pathWait = [x, z]; pathQ.add(p);
@@ -1271,8 +1855,20 @@ function walkTo(p, x, z, force = false) {
     // soldiers search greedier (a near-best road found with far less effort): an army of them otherwise
     // searched the whole map each time it was ordered against a walled castle
     const sol = p.role === 'soldier' || p.role === 'lord';
-    const r = W.findPath(p.x, p.z, x, z, moveRoadPass(p), sol ? 14000 : 42000, sol ? 2.2 : 1.05);
-    pathBudget -= W.pathNodes;
+    const pass=moveRoadPass(p);
+    let r;
+    if(freshFord&&p.commandMove.attempts>=3){
+        // A shore pocket can exhaust a forward search aimed over water. On the final
+        // attempt search backward from the exact dry slot, without loosening the route.
+        const F=W.distField(x,z,pass,44000,true);
+        r=W.fieldRoad(F,p.x,p.z,pass);
+        pathBudget-=F.seen;
+        if(r?.reached&&r.pts.length)r.pts[r.pts.length-1]=[x,z];
+    }else{
+        r=W.findPath(p.x,p.z,x,z,pass,freshFord?22000:sol?14000:42000,freshFord?1.45:sol?2.2:1.05);
+        pathBudget-=W.pathNodes;
+    }
+    if(!r||(!r.reached&&p.commandMove?.g.fordSearch))r={pts:[],cells:[],reached:false};
     pathCache.set(key, { r, t: S.t, ver: pathVer });
     if (sol) keepRoute(p, x, z, r);
     if (pathCache.size > 600) { const old = pathCache.keys().next().value; pathCache.delete(old); }
@@ -1397,11 +1993,14 @@ function solidFor(p, x, z) {
 }
 function moveAlong(p, dt) {
     if (!p.path || p.pi >= p.path.length) return true;
+    const boarding = p.order === 'ferry' && localFerry();
     // skip the next corner when the one after it can be reached in a straight line
-    if (p.pi + 1 < p.path.length && !(p.commandMove && p._lane >= 0) && (p.smoothT = (p.smoothT || 0) - dt) <= 0) {
+    if (!p.dryCentering && p.pi + 1 < p.path.length && !(p._lane >= 0 && (p.commandMove || castleAssaultQueue(p,p._waterKey))) && (p.smoothT = (p.smoothT || 0) - dt) <= 0) {
         p.smoothT = 0.25;
         const [nx, nz] = p.path[p.pi + 1];
-        if (Math.hypot(nx - p.x, nz - p.z) < 14 && clearWay(p, p.x, p.z, nx, nz)) p.pi++;
+        if (Math.hypot(nx - p.x, nz - p.z) < 14 && (boarding
+            ? moveGridClear(p,p.x,p.z,nx,nz,Infinity,true) && moveGridClear(p,p.x,p.z,nx,nz,1)
+            : clearWay(p,p.x,p.z,nx,nz))) p.pi++;
     }
     const [tx, tz] = p.path[p.pi];
     const dx = tx - p.x, dz = tz - p.z, d = Math.hypot(dx, dz);
@@ -1416,7 +2015,7 @@ function moveAlong(p, dt) {
         p.fig.walk = 0; p.fig.pose = 'stand'; return false;
     }
     if (p.crossingWait && approach) step=Math.min(step,Math.max(0,stageGap));
-    if (p.laneBrake && p.march?.g.mode === 'move') step *= 0.38;
+    if (p.laneBrake && (p.march?.g.mode === 'move'||castleAssaultQueue(p,p._waterKey))) step *= 0.38;
     const nx = d <= step ? tx : p.x + dx / d * step, nz = d <= step ? tz : p.z + dz / d * step;
     if (p.side === 0 && !p.commandMove?.bank && !p.target && (p.order === 'move' || p.order === 'attack')) {
         const nextK = W.idx(...W.cellOf(nx,nz));
@@ -1456,8 +2055,9 @@ function moveAlong(p, dt) {
         if (!cellOnPath) { if ((p.repath || 0) <= 0) { const last = p.commandMove && !p.target && p.order === 'move' ? p.commandMove.to : p.path[p.path.length - 1]; walkTo(p, last[0], last[1]); p.repath = 1; } p.fig.walk = 0; return false; }
         p.fig.walk = 0; return false;   // the wall on the path: he stands and breaks it (soldierTick does the striking)
     }
+    const oldX=p.x,oldZ=p.z;
     const lastStep = p.pi === p.path.length - 1;
-    if (d <= step || (lastStep && d < 0.9 && (p.role === 'soldier' || p.role === 'lord'))) { if (d <= step) { p.x = tx; p.z = tz; } p.pi++; }
+    if (d <= step || (!boarding && lastStep && d < 0.9 && (p.role === 'soldier' || p.role === 'lord'))) { if (d <= step) { p.x = tx; p.z = tz; } p.pi++;p.dryCentering=false; }
     else { p.x = nx; p.z = nz; }
     p.y = W.groundHeight(p.x, p.z);
     if (p.y < W.WATER_Y) p.y = W.WATER_Y - 0.35;   // wading the ford
@@ -1467,7 +2067,12 @@ function moveAlong(p, dt) {
     { const [ci, cj] = W.cellOf(p.x, p.z), ob = W.inGrid(ci, cj) ? byId.get(W.occ[W.idx(ci, cj)]) : null; if (ob && ob.climb && ob.climb[p.side] && WALL_TOP[ob.kind]) p.y = ob.y + WALL_TOP[ob.kind]; }
     faceTo(p, tx, tz, dt);
     p.fig.walk = 1;
-    p.fig.phase += step / 0.95 * Math.PI;
+    if(p.troop==='cav'){
+        const travelled=Math.hypot(p.x-oldX,p.z-oldZ),speed=dt>0?travelled/dt:0;
+        const confined=!!(W.flags[ck]&(W.F_WATER|W.F_FORD)) || !!(cb?.def.bridge||cb?.def.gate||cb?.def.moat) || boarding || p.crossingWait;
+        p.fig.mountRun=!confined&&speed>(p.fig.mountRun?3.50:3.95);
+        p.fig.phase+=travelled/0.95*Math.PI;
+    }else p.fig.phase += step / 0.95 * Math.PI;
     if (p.fig.pose !== 'stand') p.fig.pose = 'stand';
     return p.pi >= p.path.length;
 }
@@ -1520,7 +2125,7 @@ function fetchTrip(p, inp) {
     p.queue.push(A.until(() => { store = nearestStore(side, sk, p.x, p.z); return !!store; }, L('nNoStore', bn(sk))));
     p.queue.push(A.call(() => { if (!store || !store.alive) store = nearestStore(side, sk, p.x, p.z); if (!store) return false; const [dx, dz] = doorOf(store); p.queue.unshift(A.walk(dx, dz)); }));
     p.queue.push(A.until(() => {
-        if (S.sides[side].res[res] >= n) { S.sides[side].res[res] -= n; p.carry = res === 'wheat' ? 'wheat' : res; return true; }
+        if (S.sides[side].res[res] - lessonReserved(side,res) >= n) { S.sides[side].res[res] -= n; p.carry = res === 'wheat' ? 'wheat' : res; return true; }
         return false;
     }, L('nWaitFor', rn(res))));
 }
@@ -1598,7 +2203,7 @@ function planJob(p) {
         return;
     }
     if (k === 'fisher') {
-        const spot = b.fishSpot || (b.fishSpot = shoreSpot(b));
+        const spot=b.fishSpot||(b.fishSpot=TRAIN&&!ADVISOR_TEST?fisherCastleShore(b,autoPerimeterJournal?.edge?sealedInterior(autoPerimeterJournal.edge,W.N):null)||shoreSpot(b):shoreSpot(b));
         if (!spot) { b.note = L('nNoWater'); return; }
         p.queue.push(A.walk(spot[0], spot[1]), A.work(11, 'fish', spot[2], spot[3]), A.call(() => { p.carry = 'fish'; }));
         storeTrip(p, 'fish', 3);
@@ -1634,24 +2239,35 @@ function nearestDeer(x, z, r) {
     }
     return best;
 }
-function shoreSpot(b) {
+function shoreSpot(b,allow=()=>true,waterOK=()=>true) {
     let best = null, bd = 1e9;
     const [ci, cj] = W.cellOf(b.x, b.z);
     for (let j = cj - 8; j <= cj + 8; j++) for (let i = ci - 8; i <= ci + 8; i++) {
         if (!W.inGrid(i, j)) continue;
         const k = W.idx(i, j);
-        if (!(W.flags[k] & W.F_SHORE) || W.occ[k] >= 0) continue;
+        if (!(W.flags[k] & W.F_SHORE) || W.occ[k] >= 0 || !allow(i,j)) continue;
         const [x, z] = W.cellCenter(i, j);
         const d = Math.hypot(x - b.x, z - b.z);
         if (d < bd) {
             // face the open water next to it
-            for (const [a, c] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) if (W.inGrid(i + a, j + c) && (W.flags[W.idx(i + a, j + c)] & W.F_WATER)) {
+            for (const [a, c] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) if (W.inGrid(i + a, j + c) && (W.flags[W.idx(i + a, j + c)] & W.F_WATER) && waterOK(i+a,j+c)) {
                 const [wx, wz] = W.cellCenter(i + a, j + c);
                 best = [x, z, wx, wz]; bd = d;
             }
         }
     }
     return best;
+}
+
+// Fishing spots are on the castle's own pond, not the navigable river intended for transport.
+function fisherCastleShore(b,inside=null,canStand=()=>true){
+    if(inside&&!inside.size)return null;
+    const pond=W.PONDS.filter(p=>{const ij=W.cellOf(p.x,p.z);return (!inside||inside.has(W.idx(...ij)))&&!onBigWater(p.x,p.z)&&W.isWater(p.x,p.z);});
+    if(!pond.length)return null;
+    const wet=new Set(),queue=[],add=(i,j)=>{if(!W.inGrid(i,j))return;const k=W.idx(i,j);if(wet.has(k)||inside&&!inside.has(k)||!(W.flags[k]&W.F_WATER)||bigWater()[k])return;wet.add(k);queue.push([i,j]);};
+    for(const p of pond)add(...W.cellOf(p.x,p.z));
+    for(let n=0;n<queue.length;n++){const [i,j]=queue[n];add(i-1,j);add(i+1,j);add(i,j-1);add(i,j+1);}
+    return shoreSpot(b,(i,j)=>(!inside||inside.has(W.idx(i,j)))&&canStand(i,j),(i,j)=>wet.has(W.idx(i,j)));
 }
 
 // ---------------------------------------------------------------- deer
@@ -1665,11 +2281,123 @@ function placeBoatHome(b) {
 // ---- the transport ship: the men chosen board at the shipyard, it sails a way through the water, they land on the far shore
 // the ship's berth is on the big water (the river or the sea), never in a pond that happens to be nearer
 function onBigWater(x, z) { const [i, j] = W.cellOf(x, z); return W.inGrid(i, j) && !!bigWater()[W.idx(i, j)]; }
+// A shipyard is a floating slipway, not a dry building with a boat spawned elsewhere.
+// The complete 3x3 footprint is open water. A dry bank within walk-up distance,
+// a berth clear of the footprint, and a straight launch channel are mandatory.
+const HARBOR_REACH=100;
+const harborDirs=[[1,0],[-1,0],[0,1],[0,-1]];
+let harborTick=-1,harborCache=new Map(),harborLand=new Map(),yardSuggestion=null;
+function harborWet(i,j,depth=.45){
+    if(!W.inGrid(i,j))return false;
+    const f=W.flags[W.idx(i,j)];
+    return !!(f&W.F_WATER)&&!(f&(W.F_EDGE|W.F_FORD))&&W.groundHeight(...W.cellCenter(i,j))<=W.WATER_Y-depth;
+}
+function harborClear(a,b,side,ignore=null,width=.78){
+    const dx=b[0]-a[0],dz=b[1]-a[1],n=Math.max(1,Math.ceil(Math.hypot(dx,dz)*2)),len=Math.hypot(dx,dz)||1;
+    for(let k=0;k<=n;k++)for(const r of [0,-width,width]){
+        const x=a[0]+dx*k/n-dz*r/len,z=a[1]+dz*k/n+dx*r/len;
+        const [i,j]=W.cellOf(x,z),occ=W.occ[W.idx(i,j)];
+        if(!harborWet(i,j,.29)||W.groundHeight(x,z)>W.WATER_Y-.28||occ>=0&&occ!==ignore)return false;
+    }
+    return true;
+}
+function harborWalkingGrid(side,keep,pass){
+    if(harborLand.has(side))return harborLand.get(side);
+    const n=W.N,seen=new Uint8Array(n*n),queue=new Int32Array(n*n),[si,sj]=W.cellOf(...doorOf(keep));
+    let from=0,to=0;const add=(i,j)=>{if(!W.inGrid(i,j)||Math.abs(i-si)>69||Math.abs(j-sj)>69)return;const k=W.idx(i,j);if(seen[k]||pass(k)<0)return;seen[k]=1;queue[to++]=k;};
+    add(si,sj);
+    while(from<to){const k=queue[from++],i=k%n,j=(k/n)|0;add(i-1,j);add(i+1,j);add(i,j-1);add(i,j+1);}
+    harborLand.set(side,seen);return seen;
+}
+function harborPlot(side,i,j,ignore=null,onlyGeometry=false){
+    if(harborTick!==pathVer){harborTick=pathVer;harborCache.clear();harborLand.clear();yardSuggestion=null;}
+    const key=`${side}/${i}/${j}/${ignore??''}/${+onlyGeometry}`;
+    if(harborCache.has(key))return harborCache.get(key);
+    const get=()=>{
+        const d=DEF.shipyard,here=footprintCells(i,j,d.w,d.d),center=centreOf(i,j,d.w,d.d);
+        if(here.some(([a,b])=>!harborWet(a,b)||W.occ[W.idx(a,b)]>=0&&W.occ[W.idx(a,b)]!==ignore))return null;
+        if(!bigWater()[W.idx(i+1,j+1)])return null;
+        const keep=S.sides[side]?.keep,kb=keep?riverBank(keep.x,keep.z):0,pass=passFor({side,role:'soldier',order:'move'});
+        const target=(a,b)=>W.inGrid(a,b)&&!((W.flags[W.idx(a,b)])&(W.F_EDGE|W.F_TREE|W.F_FORD|W.F_WATER))&&W.occ[W.idx(a,b)]<0&&(onlyGeometry||pass(W.idx(a,b))>=0);
+        const banks=[];
+        for(const [dx,dz] of harborDirs)for(let off=-1;off<=1;off++)for(let t=2;t<=4;t++){
+            const a=i+1+dx*t+dz*off,b=j+1+dz*t-dx*off;
+            if(!target(a,b))continue;
+            const shore=W.cellCenter(a,b);
+            if(!onlyGeometry&&keep&&(kb&&riverBank(...shore)!==kb||Math.hypot(shore[0]-keep.x,shore[1]-keep.z)>HARBOR_REACH))continue;
+            if(!onlyGeometry&&S.sides.some(sd=>sd.id!==side&&sd.keep?.alive&&!sameTeam(side,sd.id)&&Math.hypot(shore[0]-sd.keep.x,shore[1]-sd.keep.z)<42))continue;
+            // The access pier must reach this bank directly, not bridge another island or wall.
+            let clear=true;for(let e=2;e<t;e++){const u=i+1+dx*e+dz*off,v=j+1+dz*e-dx*off;if(!harborWet(u,v,.1)||W.occ[W.idx(u,v)]>=0){clear=false;break;}}
+            if(clear)banks.push({a,b,shore,dx,dz,t});break;
+        }
+        if(!banks.length)return null;
+        const lanes=[];
+        for(const [dx,dz] of harborDirs){
+            const mooring=[center[0]+dx*5,center[1]+dz*5],exit=[center[0]+dx*11,center[1]+dz*11];
+            if(harborClear(center,exit,side,ignore))lanes.push({mooring,exit,dx,dz});
+        }
+        for(const bank of banks.sort((a,b)=>a.t-b.t)){
+            if(!onlyGeometry&&keep&&!harborWalkingGrid(side,keep,pass)[W.idx(bank.a,bank.b)])continue;
+            const lane=lanes.find(l=>bank.dx*l.dx+bank.dz*l.dz<=0);
+            if(lane)return {shore:[bank.a,bank.b],water:W.cellOf(...lane.mooring),mooring:lane.mooring,exit:lane.exit};
+        }
+        return null;
+    };
+    const value=get();harborCache.set(key,value);return value;
+}
+function findHarborPlot(){
+    const keep=S.sides[0]?.keep;if(!keep?.alive)return null;
+    if(harborTick!==pathVer){harborTick=pathVer;harborCache.clear();harborLand.clear();yardSuggestion=null;}
+    if(yardSuggestion?.keep===keep)return yardSuggestion.point;
+    const [i0,j0]=W.cellOf(keep.x,keep.z),r=Math.ceil(HARBOR_REACH/W.CELL)+5,options=[];
+    for(let j=Math.max(1,j0-r);j<=Math.min(W.N-4,j0+r);j++)for(let i=Math.max(1,i0-r);i<=Math.min(W.N-4,i0+r);i++)if(harborWet(i+1,j+1))options.push([i,j,(i-i0)**2+(j-j0)**2]);
+    options.sort((a,b)=>a[2]-b[2]);
+    let point=null;
+    for(const [i,j] of options){
+        const access=harborPlot(0,i,j);
+        if(!access||playerPlaceProblem('shipyard',i,j)||!keepNearbyTroopLanes('shipyard',i,j))continue;
+        point=[i,j,...centreOf(i,j,DEF.shipyard.w,DEF.shipyard.d),access];break;
+    }
+    yardSuggestion={keep,point};return point;
+}
+function prepareHarbor(x,z,access){
+    const bounds=W.gradeHarborBed([x,z],access.exit);
+    W.refreshTerrain(terrain,...bounds);
+    water.userData.refreshDepth(...bounds);
+}
+function fitHarborPier(mesh,x,z,access){
+    mesh.children.find(c=>c.name==='walk-up-pier')?.removeFromParent();
+    const [a,b]=W.cellCenter(...access.shore),dx=a-x,dz=b-z,len=Math.hypot(dx,dz),pier=new THREE.Group();
+    pier.name='walk-up-pier';pier.rotation.y=Math.atan2(dx,dz);
+    const plank=new THREE.MeshStandardMaterial({color:'#8a623d',roughness:.94});
+    for(let d=2.7;d<len;d+=.42){
+        const p=new THREE.Mesh(new THREE.BoxGeometry(1.7,.14,.43),plank);
+        p.position.set(0,Math.max(0,(d-3)/Math.max(1,len-3))*.28,d);p.receiveShadow=true;pier.add(p);
+    }
+    mesh.add(pier);
+}
+function berthHeading(x,z,ignore){
+    for(const [dx,dz] of harborDirs){
+        const a=[x-dx*4,z-dz*4],b=[x+dx*4,z+dz*4],end=[x+dx*10,z+dz*10];
+        if(onBigWater(x,z)&&harborClear(a,b,0,ignore,1.5)&&harborClear(b,end,0,ignore,1.15))return Math.atan2(dx,dz);
+    }
+    return null;
+}
 function placeShipHome(b) {
-    for (let r = 3; r < 22 && !b.ship.home; r += 0.75) for (let k = 0; k < 16; k++) { const a = k / 16 * Math.PI * 2, px = b.x + Math.sin(a) * r, pz = b.z + Math.cos(a) * r; if (W.groundHeight(px, pz) < W.WATER_Y - 0.2 && onBigWater(px, pz)) { b.ship.home = [px, pz]; break; } }
-    if (!b.ship.home) for (let r = 3; r < 22 && !b.ship.home; r += 0.75) for (let k = 0; k < 16; k++) { const a = k / 16 * Math.PI * 2, px = b.x + Math.sin(a) * r, pz = b.z + Math.cos(a) * r; if (W.groundHeight(px, pz) < W.WATER_Y - 0.2) { b.ship.home = [px, pz]; break; } }
-    if (!b.ship.home) b.ship.home = [b.x, b.z];
-    b.ship.x = b.ship.home[0]; b.ship.z = b.ship.home[1];
+    const sh=b.ship;
+    if(b.harbor){
+        const [x,z]=b.harbor.mooring,[a,c]=b.harbor.exit;
+        sh.home=b.harbor.mooring.slice();sh.mesh.rotation.y=Math.atan2(a-x,c-z);
+    }else{
+        let heading=null;
+        const point=ringFind(b.x,b.z,26,(x,z)=>{heading=berthHeading(x,z,b.id);return heading!==null;});
+        sh.home=point||[b.x,b.z];
+        sh.noBerth=!point;
+        if(point)sh.mesh.rotation.y=heading;
+    }
+    if(b.harbor)sh.noBerth=false;
+    sh.recoveredAfloat=false;sh.mesh.visible=!sh.noBerth;
+    [sh.x,sh.z]=sh.home;
 }
 const deep = (x, z) => W.groundHeight(x, z) < W.WATER_Y - 0.12;   // any real water floats the boat; rivers here are shallow
 function ringFind(x, z, rMax, test) { for (let r = 0.5; r <= rMax; r += 0.75) for (let k = 0; k < 20; k++) { const a = k / 20 * Math.PI * 2, px = x + Math.sin(a) * r, pz = z + Math.cos(a) * r; if (test(px, pz)) return [px, pz]; } return null; }
@@ -1677,9 +2405,10 @@ function ringFind(x, z, rMax, test) { for (let r = 0.5; r <= rMax; r += 0.75) fo
 // (the same that makes it "big water") is a way through, however narrow or shallow; when the goal cannot be
 // reached it goes as near to it as this water allows
 const wetCell = (i, j) => W.inGrid(i, j) && !!(W.flags[W.idx(i, j)] & (W.F_WATER | W.F_FORD));
-function waterPath(x0, z0, x1, z1) {
+function waterPath(x0, z0, x1, z1, navigable=false) {
+    const wet=(i,j)=>wetCell(i,j)&&(!navigable||W.groundHeight(...W.cellCenter(i,j))<W.WATER_Y-.12);
     const N = W.N, prev = new Int32Array(N * N).fill(-2), q = new Int32Array(N * N);
-    const near = (x, z) => { const [ci, cj] = W.cellOf(x, z); if (wetCell(ci, cj)) return [ci, cj]; for (let r = 1; r < 6; r++) for (let a = -r; a <= r; a++) for (const [i, j] of [[ci + a, cj - r], [ci + a, cj + r], [ci - r, cj + a], [ci + r, cj + a]]) if (wetCell(i, j)) return [i, j]; return null; };
+    const near = (x, z) => { const [ci, cj] = W.cellOf(x, z); if (wet(ci, cj)) return [ci, cj]; for (let r = 1; r < 6; r++) for (let a = -r; a <= r; a++) for (const [i, j] of [[ci + a, cj - r], [ci + a, cj + r], [ci - r, cj + a], [ci + r, cj + a]]) if (wet(i, j)) return [i, j]; return null; };
     const s0 = near(x0, z0); if (!s0) return null;
     const [gi, gj] = W.cellOf(x1, z1);
     let h = 0, t = 0; const sk = W.idx(s0[0], s0[1]); q[t++] = sk; prev[sk] = -1;
@@ -1691,7 +2420,7 @@ function waterPath(x0, z0, x1, z1) {
         if (d <= 1) { hit = c; break; }
         for (let dj = -1; dj <= 1; dj++) for (let di = -1; di <= 1; di++) {
             if (!di && !dj) continue; const ni = i + di, nj = j + dj;
-            if (!wetCell(ni, nj) || (di && dj && !(wetCell(i + di, j) && wetCell(i, j + dj)))) continue;
+            if (!wet(ni, nj) || (di && dj && !(wet(i + di, j) && wet(i, j + dj)))) continue;
             const k = W.idx(ni, nj); if (prev[k] !== -2) continue;
             prev[k] = c; q[t++] = k;
         }
@@ -1702,7 +2431,7 @@ function waterPath(x0, z0, x1, z1) {
     pts.reverse(); pts.unshift([x0, z0]);
     if (hit >= 0 && W.isWater(x1, z1)) pts.push([x1, z1]);
     // straighten: from each point, on to the farthest one in a clear line over water
-    const clear = (a, b2) => { const n = Math.ceil(Math.hypot(b2[0] - a[0], b2[1] - a[1])); for (let s2 = 1; s2 < n; s2++) { const [ci, cj] = W.cellOf(a[0] + (b2[0] - a[0]) * s2 / n, a[1] + (b2[1] - a[1]) * s2 / n); if (!wetCell(ci, cj)) return false; } return true; };
+    const clear = (a, b2) => { const n = Math.ceil(Math.hypot(b2[0] - a[0], b2[1] - a[1])); for (let s2 = 1; s2 < n; s2++) { const [ci, cj] = W.cellOf(a[0] + (b2[0] - a[0]) * s2 / n, a[1] + (b2[1] - a[1]) * s2 / n); if (!wet(ci,cj)||navigable&&W.groundHeight(a[0]+(b2[0]-a[0])*s2/n,a[1]+(b2[1]-a[1])*s2/n)>=W.WATER_Y-.12)return false; } return true; };
     const out = [pts[0]]; let a2 = 0;
     while (a2 < pts.length - 1) { let b2 = Math.min(pts.length - 1, a2 + 60); while (b2 > a2 + 1 && !clear(pts[a2], pts[b2])) b2--; out.push(pts[b2]); a2 = b2; }
     if (out.length < 2) return null;
@@ -1710,11 +2439,14 @@ function waterPath(x0, z0, x1, z1) {
     return out;
 }
 let ferryPick = false, shipSteer = null;
-const localFerry = () => !S.raid && !S.qb && !RESERVE_ONLY;
+const localFerry = () => (!S.raid||S.raid.fullHome) && !S.qb && !RESERVE_ONLY;
 // ---- the troop ship: it loads at its yard, then he sends it anywhere on the water
 // (a tap on water: it sails there and waits; a tap on land: it sails to the nearest beach and lands them),
 // he can land one kind of soldier at a time, and send it home. A tap on the ship or the yard opens its panel.
 function shipOf(yard) { return yard && yard.ship; }
+// A troop is cargo only while its live unit points back to this specific ship.
+function liveShipCargo(sh){return [...new Set((sh?.aboard||[]).filter(p=>p&&!p.dead&&p.boarded===sh))];}
+
 function boardPoint(sh) {
     const free = (a, b) => { if (W.isWater(a, b)) return false; const [i, j] = W.cellOf(a, b); return W.occ[W.idx(i, j)] < 0; };
     return ringFind(sh.x, sh.z, 18, free);
@@ -1731,6 +2463,49 @@ function ferryTile(x,z,bank=0) {
 function ferryDryNear(x,z,r,bank=0) {
     if (ferryTile(x,z,bank)) return [x,z];
     return ringFind(x,z,r,(a,b)=>ferryTile(a,b,bank));
+}
+// A point next to the hull can be dry but walled off. Find the useful dry
+// component first, then choose a clear staging tile rather than that isolated point.
+function ferryBoardingShore(yard,men,avoid=null){
+    const sh=yard.ship,bank=riverBank(...(yard.harbor?W.cellCenter(...yard.harbor.shore):[yard.x,yard.z])),[oi,oj]=W.cellOf(sh.x,sh.z);
+    const span=Math.ceil(34/W.CELL), loI=Math.max(1,oi-span),loJ=Math.max(1,oj-span),hiI=Math.min(W.N-2,oi+span),hiJ=Math.min(W.N-2,oj+span);
+    const width=hiI-loI+1, depth=hiJ-loJ+1;
+    if(width<1||depth<1)return null;
+    const size=width*depth, allowed=new Uint8Array(size), ids=new Int16Array(size), queue=new Int32Array(size), points=[];
+    const tile=(i,j)=>(j-loJ)*width+i-loI, inside=(i,j)=>i>=loI&&i<=hiI&&j>=loJ&&j<=hiJ;
+    const walk=passFor({side:yard.side,role:'soldier',order:'ferry'});
+    for(let j=loJ;j<=hiJ;j++)for(let i=loI;i<=hiI;i++){
+        const k=W.idx(i,j),[x,z]=W.cellCenter(i,j),local=tile(i,j),dist=Math.hypot(x-sh.x,z-sh.z);
+        if((bank&&riverBank(x,z)!==bank)||W.isWater(x,z)||W.flags[k]&(W.F_EDGE|W.F_WATER|W.F_FORD)||walk(k)>1||walk(k)<0)continue;
+        allowed[local]=1;
+        if(dist<=18&&W.occ[k]<0&&!(W.flags[k]&W.F_TREE)&&(!avoid||Math.hypot(x-avoid[0],z-avoid[1])>=W.CELL*.6))points.push([local,x,z,dist]);
+    }
+    if(!points.length)return null;
+    const neighbors=k=>[k%width>0?k-1:-1,k%width+1<width?k+1:-1,k>=width?k-width:-1,k+width<size?k+width:-1];
+    const comps=[null];
+    for(const [start] of points){
+        if(ids[start])continue;
+        const id=comps.length, comp={n:0,edge:false,crew:0};comps.push(comp);
+        let head=0,tail=1;queue[0]=start;ids[start]=id;
+        while(head<tail){
+            const k=queue[head++],x=k%width,y=(k/width)|0;
+            if(!x||!y||x===width-1||y===depth-1)comp.edge=true;
+            for(const n of neighbors(k))if(n>=0&&allowed[n]&&!ids[n]){ids[n]=id;queue[tail++]=n;}
+        }
+        comp.n=tail;
+    }
+    for(const p of men){
+        if(p.dead||p.boarded)continue;const [i,j]=W.cellOf(p.x,p.z);
+        if(inside(i,j)){const id=ids[tile(i,j)];if(id)comps[id].crew++;}
+    }
+    let result=null,best=-Infinity;
+    for(const [k,x,z,dist] of points){
+        const c=comps[ids[k]], vents=neighbors(k).filter(n=>n>=0&&allowed[n]).length;
+        if(c.n<3||vents===0)continue;
+        const score=Math.min(c.crew,24)*3+Math.min(c.n,70)*.6+(c.edge?8:0)+vents*1.65-dist*.9-Math.hypot(x-yard.x,z-yard.z)*.12;
+        if(score>best){best=score;result=[x,z];}
+    }
+    return result;
 }
 function ferryClearUnit(p) {
     p.commandMove=null; p.manualPost=false; p.march=null; p.crossingMark=null; p.crossingWait=false;
@@ -1758,17 +2533,18 @@ function ferrySetAshore(p,x,z) {
 }
 function loadShip(yard, men) {
     const sh = shipOf(yard); if (!sh) return;
+    if(sh.noBerth){toast(L('ferryNoShore'),true);return;}
     if (sh.state === 'sail') { toast(L('ferryBusy'), true); return; }
     const safe=localFerry();
-    const raw=boardPoint(sh), bp=safe && raw ? ferryDryNear(raw[0],raw[1],9,riverBank(yard.x,yard.z)) : raw;
-    const all = [...new Set(men)].filter(p => !p.civilGuard && (safe || !TROOPS[p.troop].siege) && p.role === 'soldier' && !p.dead && !p.boarded && (!safe || p.side===yard.side));
+    const all = [...new Set(men)].filter(p => !p.civilGuard && !p.gateMount && (safe || !TROOPS[p.troop].siege) && p.role === 'soldier' && !p.dead && !p.boarded && (!safe || p.side===yard.side));
+    const bp=safe?ferryBoardingShore(yard,all):boardPoint(sh);
     if (!bp || !all.length) { toast(L(all.length ? 'ferryNoShore' : 'aNone'), true); return; }
     sh.aboard = sh.aboard || [];
     if (safe && sh.loading) for (const p of sh.loading.men) if (!p.boarded && p.order==='ferry' && !all.includes(p)) {
         ferryClearUnit(p); p.order=null; p.held=true;
     }
     if (safe) sh.safeShore=bp.slice();
-    sh.loading = { men: all, bp, t: 0 };
+    sh.landingReport=null;sh.loading = { men: all, bp, t: 0 };
     sh.state = 'load';
     for (const p of all) if (safe) ferryApproach(p,bp);
     else { leaveWall(p); p.order = 'ferry'; p.held = true; p.march = null; walkTo(p, bp[0], bp[1]); }
@@ -1778,6 +2554,7 @@ function sailShip(yard, x, z, unload, then, silent=false) {
     const sh = shipOf(yard); if (!sh) return false;
     let wx = x, wz = z, land = null;
     const safe=localFerry(), show=(k,bad=false)=>{if(!silent)toast(L(k),bad);};
+    if(sh.noBerth&&(!sh.recoveredAfloat||then==='home')){show('ferryNoWay',true);return false;}
     if (!W.isWater(x, z)) {
         // to land: the nearest water next to that shore, and the beach where they step off
         const wl = ringFind(x,z,30,(a,b)=>deep(a,b)&&(!safe||onBigWater(a,b)));
@@ -1786,7 +2563,7 @@ function sailShip(yard, x, z, unload, then, silent=false) {
         land=safe ? ferryDryNear(wx,wz,16,riverBank(x,z)) : shoreNear(wx,wz,8)||[x,z];
         if (safe && unload && !land) { show('shipNoBeach',true); return false; }
     } else if (!deep(x, z)) { const wl = ringFind(x, z, 8, deep); if (wl) { wx = wl[0]; wz = wl[1]; } }
-    const path = waterPath(sh.x, sh.z, wx, wz);
+    const path = waterPath(sh.x, sh.z, wx, wz,!!yard.harbor||sh.noBerth||!!yard.ship?.home&&localFerry());
     if (!path) { show('ferryNoWay',true); return false; }
     if (safe && unload && land && Math.hypot(path.at(-1)[0]-land[0],path.at(-1)[1]-land[1])>19) { show('shipNoBeach',true); return false; }
     sh.way = path; sh.wi = 1; sh.state = 'sail';
@@ -1819,7 +2596,7 @@ function landFerryCargo(yard,troop,goto,anyway) {
     if (!land) { toast(L('shipNoBeach'),true); return 0; }
     if (sh.state==='load') stopLoading(yard);
     sh.state='dock'; sh.dest=null;
-    const off=sh.aboard.filter(p=>!p.dead&&(!troop||p.troop===troop));
+    const off=liveShipCargo(sh).filter(p=>!troop||p.troop===troop);
     const used=new Set(), placed=[], heavySlots=[];
     const coast=S.people.filter(p=>!p.dead&&!p.boarded&&Math.hypot(p.x-land[0],p.z-land[1])<20);
     const occ=new Set(coast.map(p=>W.idx(...W.cellOf(p.x,p.z))));
@@ -1836,7 +2613,7 @@ function landFerryCargo(yard,troop,goto,anyway) {
         return null;
     };
     for (const p of off) { const pos=slide(!!p.machine); if (!pos) break; ferrySetAshore(p,...pos); placed.push(p); }
-    sh.aboard=sh.aboard.filter(p=>!p.dead&&p.boarded===sh);
+    sh.aboard=liveShipCargo(sh);
     if (placed.length) {
         sh.safeShore=land.slice();
         if (requested) order(0,'move',...requested,null,placed);
@@ -1846,23 +2623,33 @@ function landFerryCargo(yard,troop,goto,anyway) {
     return placed.length;
 }
 function unloadShip(yard, troop, goto, anyway = false) {
-    const sh = shipOf(yard); if (!sh || !sh.aboard || !sh.aboard.length) return 0;
-    if (localFerry()) return landFerryCargo(yard,troop,goto,anyway);
+    const sh=shipOf(yard);if(!sh)return 0;
+    sh.aboard=liveShipCargo(sh);
+    if(!sh.aboard.length){if(openInfo===yard)refreshShipPanel(yard);return 0;}
+    if(localFerry()){
+        const before=sh.aboard.filter(p=>!troop||p.troop===troop).length;
+        const landed=landFerryCargo(yard,troop,goto,anyway);
+        sh.landingReport={landed,blocked:landed<before,at:performance.now()};
+        if(openInfo===yard)refreshShipPanel(yard);
+        return landed;
+    }
     if (sh.state === 'load') stopLoading(yard);
     if (sh.state === 'sail') { sh.state = 'dock'; sh.dest = null; }
     let land = (sh.dest && sh.dest.land && Math.hypot(sh.dest.land[0] - sh.x, sh.dest.land[1] - sh.z) < 25 ? sh.dest.land : null) || shoreNear(sh.x, sh.z, 16);
     if (!land && Math.hypot(sh.x - sh.home[0], sh.z - sh.home[1]) < 15) land = boardPoint(sh) || shoreNear(yard.x, yard.z, 20);
     if (!land && anyway) land = shoreNear(yard.x, yard.z, 24) || [yard.x, yard.z + 4];   // an order for them: they come back by the yard
     if (!land) { toast(L('shipNoBeach'), true); return 0; }
-    const off = sh.aboard.filter(p => !p.dead && (!troop || p.troop === troop));
+    const off=liveShipCargo(sh).filter(p=>!troop||p.troop===troop);
     off.forEach((p, i) => { const a = i * 2.4, r = 1 + Math.sqrt(i) * 0.9; p.x = land[0] + Math.cos(a) * r; p.z = land[1] + Math.sin(a) * r; p.y = W.groundHeight(p.x, p.z); p.boarded = null; p.fig.visible = true; p.order = null; p.path = null; });
-    sh.aboard = sh.aboard.filter(p => !off.includes(p) && !p.dead);
+    sh.aboard=liveShipCargo(sh);
+    sh.landingReport={landed:off.length,blocked:false,at:performance.now()};
+    if(openInfo===yard)refreshShipPanel(yard);
     if (off.length) { if (goto) order(0, 'move', goto[0], goto[1], null, off); toast(L('ferryLand', menN(off.length))); }
     return off.length;
 }
 function startFerry(men, x, z) {
     // the army's ⛵ order in one go: load at the nearest yard, sail, land them where he tapped, come home
-    const yard = S.buildings.filter(b => b.side === 0 && b.alive && b.ship && b.rise >= 1).sort((a, b) => Math.hypot(a.x - x, a.z - z) - Math.hypot(b.x - x, b.z - z))[0];
+    const yard = S.buildings.filter(b => b.side === 0 && b.alive && b.ship && !b.ship.noBerth && b.rise >= 1).sort((a, b) => Math.hypot(a.x - x, a.z - z) - Math.hypot(b.x - x, b.z - z))[0];
     if (!yard) { toast(L('ferryNoYard'), true); return; }
     if (W.isWater(x, z)) { toast(L('ferryPickLand'), true); return; }
     const sh = yard.ship;
@@ -1873,16 +2660,41 @@ function startFerry(men, x, z) {
 function ferryTick(dt) {
     for (const b of S.buildings) {
         const sh = b.ship; if (!sh) continue;
-        const m = sh.mesh;
-        sh.aboard = (sh.aboard || []).filter(p => !p.dead);
+        sh.mesh.visible=!sh.noBerth||sh.recoveredAfloat;
+        if(!sh.mesh.visible)continue;
+        const m = sh.mesh, oldCount = sh.aboard?.length || 0, oldState = sh.state;
+        sh.aboard=liveShipCargo(sh);
         if (sh.state === 'load' && sh.loading) {
             const ld = sh.loading; ld.t += dt;
             ld.men = ld.men.filter(p => !p.dead && p.order === 'ferry');
             if (localFerry()) {
-                for (const p of ld.men) if (!p.boarded && !W.isWater(p.x,p.z) && riverBank(p.x,p.z)===riverBank(...ld.bp) &&
-                    Math.hypot(p.x-ld.bp[0],p.z-ld.bp[1])<3.2 && moveGridClear(p,p.x,p.z,...ld.bp,Infinity,true)) ferryCarry(p,sh);
+                const [bx,bz]=ld.bp, bank=riverBank(bx,bz);
+                if (ferryTile(bx,bz,bank)) for (const p of ld.men) {
+                    if (p.boarded || riverBank(p.x,p.z)!==bank || Math.hypot(p.x-bx,p.z-bz)>=6 ||
+                        !moveGridClear(p,p.x,p.z,bx,bz,Infinity,true) || !moveGridClear(p,p.x,p.z,bx,bz,1)) continue;
+                    if (!W.isWater(p.x,p.z)) ferryCarry(p,sh);
+                    else if (dt>0 && !p.pathWait && (!p.path || p.pi>=p.path.length)) {
+                        // A loaded old checkpoint can have a unit stopped on the damp edge of a dry cell.
+                        // Walk the final clear steps, never board from water or move through an obstacle.
+                        p.path=[[bx,bz]];p.pathCells=[W.idx(...W.cellOf(bx,bz))];p.pi=0;
+                    }
+                }
             } else for (const p of ld.men) if (!p.boarded && (Math.hypot(p.x - ld.bp[0], p.z - ld.bp[1]) < 10 || (!(p.path && p.pi < p.path.length) && Math.hypot(p.x - ld.bp[0], p.z - ld.bp[1]) < 18))) { p.boarded = sh; p.fig.visible = false; sh.aboard.push(p); }
             const waiting = ld.men.filter(p => !p.boarded);
+            if(localFerry()&&dt>0&&waiting.length){
+                if(sh.aboard.length!==oldCount)ld.lastProgress=ld.t;
+                const bank=riverBank(b.x,b.z), valid=ferryTile(...ld.bp,bank);
+                if((!valid||ld.t-(ld.lastProgress||0)>9)&&ld.t>=(ld.retryAt||0)&&(ld.reroutes||0)<2){
+                    ld.retryAt=ld.t+9;
+                    const stopped=waiting.filter(p=>!p.pathWait&&(!p.path||p.pi>=p.path.length));
+                    const near=waiting.filter(p=>Math.hypot(p.x-ld.bp[0],p.z-ld.bp[1])<14);
+                    if(!valid||Math.max(stopped.length,near.length)>=Math.min(waiting.length,Math.max(3,Math.ceil(waiting.length*.5)))){
+                        const next=ferryBoardingShore(b,waiting,ld.bp);
+                        if(next){ld.reroutes=(ld.reroutes||0)+1;ld.bp=next;sh.safeShore=next.slice();
+                            for(const p of waiting)ferryApproach(p,next);}
+                    }
+                }
+            }
             if (!waiting.length || ld.t > 45) {
                 for (const p of waiting) { if (localFerry()) ferryClearUnit(p); p.order=null; p.held=localFerry(); }
                 sh.loading = null;
@@ -1907,6 +2719,8 @@ function ferryTick(dt) {
         if (m.userData.setSail) { m.userData.setSail(sh.sailK); m.userData.row(S.t, going); }
         m.position.set(sh.x, W.WATER_Y - 0.15 + Math.sin(S.t * 0.9 + b.id) * 0.08, sh.z);
         m.rotation.z = Math.sin(S.t * 0.7 + b.id) * (going ? 0.05 : 0.025);
+        m.rotation.x=Math.sin(S.t*.55+b.id*.3)*(going?.022:.013);m.userData.wake?.(dt,going,S.t);
+        if (openInfo===b && (oldCount!==sh.aboard.length || oldState!==sh.state)) refreshShipPanel(b);
     }
 }
 function waterLine(x0, z0, x1, z1) {
@@ -1948,6 +2762,7 @@ function boatsTick(dt) {
         m.position.set(bt.x, W.WATER_Y - 0.12 + Math.sin(clock * 1.6 + b.id) * 0.05, bt.z);
         m.rotation.z = Math.sin(clock * 1.3 + b.id) * 0.04;
         if (m.userData.sail) m.userData.sail.visible = bt.state === 'out' || bt.state === 'back';
+        m.userData.wake?.(dt,bt.state==='out'||bt.state==='back',clock);
     }
 }
 // flocks and caravans of camels in the dry country, and by the Ayyubid keep
@@ -2088,20 +2903,20 @@ boltMesh.count = 0; boltMesh.frustumCulled = false; scene.add(boltMesh);
 function fireLands(a) {
     for (let i = 0; i < 6; i++) puff(a.tx + (Math.random() - 0.5) * 2, (a.ty || 0) + 0.4, a.tz + (Math.random() - 0.5) * 2, 1.4, 2.5, 1.4, 1);
     if (actx) SND.crackle(a.tx, a.tz, 10);
-    if (a.targetB && a.targetB.alive) hurt(a.targetB, a.dmg * 1.5, a.side);
-    for (const o of S.people) if (!o.dead && o.side !== a.side && !o.down && Math.hypot(o.x - a.tx, o.z - a.tz) < 2.4) { hurt(o, a.dmg * 0.6, a.side); o.burn = 4; o.burnBy = a.side; }
+    if (a.targetB && a.targetB.alive) hurt(a.targetB, a.dmg * 1.5, a.side, a.from);
+    for (const o of S.people) if (!o.dead && o.side !== a.side && !o.down && Math.hypot(o.x - a.tx, o.z - a.tz) < 2.4) { hurt(o, a.dmg * 0.6, a.side, a.from); o.burn = 4; o.burnBy = a.side; }
 }
 function stoneLands(a) {
-    if (a.targetB && a.targetB.alive) hurt(a.targetB, a.dmg, a.side);
+    if (a.targetB && a.targetB.alive) hurt(a.targetB, a.dmg, a.side, a.from);
     dust(a.tx, (a.ty || 0) + 0.3, a.tz, 16, 3);
     if (actx) fx('crash', a.tx, a.tz, 0.9, () => SND.crash(a.tx, a.tz));
     if (Math.hypot(a.tx - cam.tx, a.tz - cam.tz) < 30) shake(0.35);
-    for (const o of S.people) if (!o.dead && o.side !== a.side && !o.down && Math.hypot(o.x - a.tx, o.z - a.tz) < 3.2) hurt(o, a.dmg * (1 - Math.hypot(o.x - a.tx, o.z - a.tz) / 4.5), a.side);
+    for (const o of S.people) if (!o.dead && o.side !== a.side && !o.down && Math.hypot(o.x - a.tx, o.z - a.tz) < 3.2) hurt(o, a.dmg * (1 - Math.hypot(o.x - a.tx, o.z - a.tz) / 4.5), a.side, a.from);
 }
 function shoot(from, target, deer = null, fromY = 1.5, dmg = null) {
     const tx = deer ? deer.x : target.x, tz = deer ? deer.z : target.z;
     const d = Math.hypot(tx - from.x, tz - from.z);
-    S.arrows.push({ x0: from.x, y0: (from.y || 0) + fromY, z0: from.z, target, deer, tx, tz, ty: (deer ? deer.y + 0.9 : (target.y || 0) + 1.1),
+    S.arrows.push({ from, x0: from.x, y0: (from.y || 0) + fromY, z0: from.z, target, deer, tx, tz, ty: (deer ? deer.y + 0.9 : (target.y || 0) + 1.1),
         t: 0, dur: Math.max(0.35, d / 26), arc: d * 0.12, side: from.side, dmg: dmg ?? (from.troop ? TROOPS[from.troop].dmg : 8) });
     snd('arrow', from.x, from.z);
 }
@@ -2126,7 +2941,7 @@ function tickArrows(dt) {
             if (a.heavy === 'stone') { stoneLands(a); return false; }
             if (a.heavy === 'fire') { fireLands(a); return false; }
             if (a.deer) { a.deer.dead = true; }
-            else if (a.target && !a.target.dead && a.target.hp !== undefined) hurt(a.target, a.dmg, a.side);
+            else if (a.target && !a.target.dead && a.target.hp !== undefined) hurt(a.target, a.dmg, a.side, a.from);
             return false;
         }
         return true;
@@ -2228,12 +3043,20 @@ function audio() {
         for (let i = 1; i <= 6; i++) load('step', `step_${i}.ogg`);
         for (let i = 1; i <= 2; i++) load('whoosh', `whoosh_${i}.ogg`);
         load('ratchet', 'ratchet_1.ogg');
-        load('takbir_film', 'takbir_film.ogg?v=b140-box-recovery3'); load('takbir_short', 'takbir_short.ogg?v=b140-box-recovery3'); load('fall_roar', 'fall_roar.ogg?v=b140-box-recovery3');   // the owner's own recording of the army's takbir
         SND.start(actx);
     } catch (e) { actx = null; }
     return actx;
 }
 let muted = false;
+const victoryAudio = makeVictoryAudio({muted:()=>muted||appBackgrounded});
+const unitVoice=troopVoice({muted:()=>muted,permitted:()=>PRIVATE_TEST_APP&&LANG==='ar'&&!appBackgrounded&&!S.paused&&!cine&&!campaignIntro&&!S.qb?.storyPending&&!adHold});
+function acknowledgeTroop(n){if(n>0)unitVoice.say();}
+// A faction is not inferred from “player” or “enemy”: some modes let players choose sides.
+function playFactionVictory(winner){
+    const style=typeof winner==='string'?winner:S.sides[winner]?.style;
+    if(style==='ay')victoryAudio.play();
+    // Crusader recordings are staged separately once the user returns the selected Flow clip.
+}
 // each kind of sound waits a little before it plays again, so a battle is a rhythm and not a rattle
 const SND_GAP = { clash: 0.45, sword: 0.5, arrow: 0.3, anvil: 1.4, chop: 0.5, step: 0.18, crash: 0.25, creak: 1.5, draw: 0.6, whoosh: 0.4, ratchet: 0.8 };
 const sndLast = {};
@@ -2251,16 +3074,6 @@ function snd(name, x, z, gain = 0.5) {
     // far away: dull and soft, as a sound across a field really is
     const lp = actx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 5200 - Math.min(1, (d + cam.dist * 0.4) / 70) * 4300;
     src.connect(lp).connect(g).connect(SND.bus || actx.destination); src.start();
-}
-// a sound heard over the whole field (the army's takbir in a victory), not from one spot
-let takbirAt = -99;
-function voiceOver(name, gain = 0.9) {
-    if (muted || !actx || !sfxBuf[name]) return false;
-    const src = actx.createBufferSource(); src.buffer = sfxBuf[name][0];
-    const g = actx.createGain(); g.gain.value = gain;
-    src.connect(g).connect(SND.bus || actx.destination); src.start();
-    if (/takbir/.test(name)) takbirAt = actx.currentTime + src.buffer.duration;
-    return true;
 }
 // a recorded sound when there is one, the made-up one when not
 function fx(name, x, z, gain, made) { if (sfxBuf[name]) snd(name, x, z, gain); else if (made) made(); }
@@ -2318,11 +3131,14 @@ function soundTick(dt) {
 function thud(x, z) { snd('clash', x, z, 0.0); }
 
 // ---------------------------------------------------------------- combat
-function hurt(target, dmg, bySide) {
+function hurt(target, dmg, bySide, from = null) {
     if (target.dead || !target.alive && target.kind) return;
     // man against man the fight lasts longer (blows land at two thirds), so he has time to see it and join it
     const pace = !target.kind && (target.role === 'soldier' || target.role === 'lord') ? 0.65 : 1;
-    if (S.battle && !probeContactBattles.has(S.battle) && dmg > 0 && (bySide === 0 || bySide === 1) && bySide !== target.side && (target.kind || target.role === 'soldier' || target.role === 'lord')) {
+    const draft=S.battle?.pending?S.battle:null;
+    const assaultContact=!draft||(bySide===draft.att?draft.men.includes(from):draft.men.includes(target));
+    if (assaultContact && S.battle && !probeContactBattles.has(S.battle) && dmg > 0 && (bySide === 0 || bySide === 1) && bySide !== target.side && (target.kind || target.role === 'soldier' || target.role === 'lord')) {
+        if(S.battle.pending)announceBattle(S.battle);
         probeContactBattles.add(S.battle);
         contactWall=performance.now();
         renderProbe('CONTACT', [performance.now(), S.t, S.battle.n, S.battle.att, bySide, target.kind ? 1 : 0, target.x, target.z, cam.tx, cam.tz, cam.dist]);
@@ -2334,14 +3150,17 @@ function hurt(target, dmg, bySide) {
         if (Math.random() < 0.3) dust(target.x, target.y + 2, target.z, 2, 1.5);
         if (target.side === 0 && S.t - (S.lastAttackNote || -99) > 20) { S.lastAttackNote = S.t; toast(L('tUnderAttack'), true); }
         if (target.hp <= 0) {
-            if (target.kind === 'keep' && !S.qb) { castleFalls(target.side); return; }
+            if (target.kind === 'keep' && !S.qb && S.sides[target.side]?.keep===target) {
+                if(target.side===1&&groundCastleAssault()){target.hp=1;return;}
+                castleFalls(target.side);return;
+            }
             if (/wall|gate|tower/.test(target.kind)) removeBuilding(target, true);
             else target.hp = 1;   // sacked and burning, but standing: it mends after the battle
         }
         return;
     }
     if (target.hp <= 0 && target.role === 'lord') { lordDown(target); return; }
-    if (target.hp <= 0) kill(target);
+    if (target.hp <= 0) kill(target,LEGACY_TEST_TROOP_ART&&!S.raid&&dmg>0&&target.role==='soldier'&&!target.boarded&&bySide!==target.side&&(bySide===0||bySide===1));
     else if (target.role === 'peasant' || target.role === 'worker') { /* he runs for the fire */ }
     void bySide;
 }
@@ -2353,15 +3172,18 @@ function lordDown(p) {
     walkTo(p, k.x + 2, k.z + 8 * (p.side === 0 ? 1 : -1));
     if (p.side === 0) toast(L('lordDown'), true);
 }
-function kill(p) {
+function kill(p, visualCombatDeath = false) {
     if (p.dead) return;
+    if(p.gateMount?.gate){p.gateMount.gate.mobileCrew=null;p.gateMount=null;p.onWall=null;}
+    if(visualCombatDeath)p.visualCombatDeath=true;
     if (S.battle && p.side === 1 && (p.role === 'soldier')) {
         S.battle.kills++;
         const k = S.battle.kills;
         if (k === 1 || k === 5 || k === 10 || k % 10 === 0) floatBig(L('killN', menN(k)));
     }
     p.dead = true; p.deadT = 0; p.queue.length = 0; p.act = null; p.carry = null;
-    if (p.machine && (castleSiegeRules() || S.qb?.reserve)) {
+    if ((p.role === 'soldier' || p.role === 'lord') && Math.abs(p.x - cam.tx) < 60 && Math.abs(p.z - cam.tz) < 60) dust(p.x, (p.y || 0) + 0.2, p.z, 2, 0.5);
+    if (p.machine && (STORY || castleSiegeRules() || S.qb?.reserve)) {
         // The replaced wreck must not keep consuming rendering slots. Keep the usual fallen figure.
         scene.remove(p.machine); releaseBuildingAssets(p.machine); p.machine=null;
     }
@@ -2402,25 +3224,27 @@ function breachTick(p, dt, tr, foes) {
     }
     let b = p.siegeB;
     if (!b || !b.alive || b.hp <= 1 || (tr.breach !== 'ram' && b.climb && b.climb[p.side])) b = null;
-    if (!b && (p.thinkT = (p.thinkT || 0) - dt) <= 0) { p.thinkT = 1.2; b = p.siegeB = breachTarget(p, tr); if (b) { walkTo(p, b.x, b.z); p.repath = 5; } }
+    // A siege tower without walls to climb still needs the normal infantry/archer target scan.
+    if (!b && (p.breachScanT = (p.breachScanT || 0) - dt) <= 0) { p.breachScanT = 1.2; b = p.siegeB = breachTarget(p, tr); if (b) { walkTo(p, b.x, b.z); p.repath = 5; } }
     if (!b) {
         if (tr.breach === 'tower') return false;     // nothing to climb: the tower fights as an archer platform
         if (p.path && p.pi < p.path.length) moveAlong(p, dt); else { p.fig.walk = 0; p.fig.pose = 'stand'; }
         return true;
     }
     const reach = Math.max(b.def.w, b.def.d) * W.CELL / 2 + 2.8, d = Math.hypot(b.x - p.x, b.z - p.z);
-    if (d <= reach) {
+    if (d <= reach && !assaultNeedsDryExit(p,b)) {
         faceTo(p, b.x, b.z, dt); p.fig.walk = 0;
         if (tr.breach === 'ram') {
             p.fig.pose = 'work'; p.fig.workT += dt;
             if (p.cool <= 0) {
                 p.cool = tr.cd; p.ramT = 1;
-                hurt(b, tr.bdmg * hpMul(p.side, p.troop, 0.15) * buffDmg(p), p.side);
+                hurt(b, tr.bdmg * hpMul(p.side, p.troop, 0.15) * buffDmg(p), p.side, p);
                 dust(b.x, b.y + 1, b.z, 3, 1.5);
                 fx('crash', b.x, b.z, 0.3, () => SND.crash(b.x, b.z));
             }
         } else {
             b.climb = b.climb || {}; b.climb[p.side] = true; p.docked = b;
+            if (STORY) pathVer++;
             // everyone on this side who is attacking looks for the new way over
             for (const o of S.people) if (o.side === p.side && !o.dead && o.order === 'attack') o.repath = 0;
             if (b.side === 0) toast(L(tr.breach === 'tower' ? 'tTowerOn' : 'tLadderOn'), true);
@@ -2433,18 +3257,48 @@ function breachTick(p, dt, tr, foes) {
     return true;
 }
 // a blow starts the swing the figure plays: a thrust for spear and lance, a cut for sword and dagger
-function swing(p) { p.fig.swingT = 0; p.fig.thrust = p.troop === 'spear' || p.troop === 'cav'; }
-function soldierTick(p, dt, foes) {
+function swing(p) { if((LEGACY_TEST_TROOP_ART||HOME_TEST_TROOP_ART&&!homeArtFallback&&troopArtState==='ready')&&p.troop==='cav'&&!S.raid)p.visualLanceStrikeAt=S.t; p.fig.swingT = 0; p.fig.thrust = p.troop === 'spear' || p.troop === 'cav'; }
+const CONTACT_CELL=4;
+function buildMeleeContacts(people){
+    const byCell=new Map();
+    for(const p of people){
+        if(p.dead||p.down||p.boarded||p.onWall||p.climb||p.docked||p.reserved||(p.role!=='soldier'&&p.role!=='lord'))continue;
+        const k=Math.floor(p.x/CONTACT_CELL)*4096+Math.floor(p.z/CONTACT_CELL),list=byCell.get(k);
+        if(list)list.push(p);else byCell.set(k,[p]);
+    }
+    return byCell;
+}
+function movingMeleeContact(p,tr,dt,grid){
+    if(!grid||tr.ranged||tr.siege||tr.breach||p.onWall||p.climb||p.docked||p.civilGuard||p.crossingWait||p._waterNow||
+       (p.order!=='move'&&p.order!=='attack')||!p.path||p.pi>=p.path.length)return null;
+    const radius=Math.min(3.9,tr.range+.6+Math.min(.14,dt)*p.speed);
+    let best=null,bd=radius*radius;
+    const x=Math.floor(p.x/CONTACT_CELL),z=Math.floor(p.z/CONTACT_CELL),bank=p.commandMove?.bank;
+    for(let i=-1;i<=1;i++)for(let j=-1;j<=1;j++)for(const o of grid.get((x+i)*4096+z+j)||[]){
+        if(sameTeam(o.side,p.side)||o.dead||o.down||o.boarded||o.onWall||o.climb||o.docked||o.reserved)continue;
+        if(bank&&riverBank(o.x,o.z)!==bank)continue;
+        const d=(o.x-p.x)**2+(o.z-p.z)**2;
+        if(d>=bd||solidFor(p,o.x,o.z)||!moveGridClear(p,p.x,p.z,o.x,o.z,Infinity,true))continue;
+        best=o;bd=d;
+    }
+    return best;
+}
+function soldierTick(p, dt, foes, contacts=null) {
+    if(p.gateMount){gateMobileFire(p,dt,foes);return;}
     const tr = TROOPS[p.troop];
+    const courtMarch=p.side===0&&p.order==='attack'&&S.battle?.att===0&&S.battle.claim?.active;
+    const courtTarget=o=>!courtMarch||o?.role==='soldier'||o?.role==='lord';
+    if(p.target&&!courtTarget(p.target)){p.target=null;p.thinkT=0;}
     const guardHome = p.civilGuard ? S.sides[p.side].keep : null;
     const guardLocal = guardHome && Math.hypot(p.x-guardHome.x,p.z-guardHome.z) <= CIVIL_GUARD_RADIUS+4;
     if (guardHome && p.target && !civilGuardFoe(p.target,guardHome,guardLocal)) {
         p.target=null; p.thinkT=0; clearGuardRoad(p);
     }
     if (p.boarded) { p.fig.walk = 0; return; }                         // aboard the ship: carried, not fighting
-    if (p.order === 'ferry') { if (p.path && p.pi < p.path.length) moveAlong(p, dt); else { p.fig.walk = 0; p.fig.pose = 'stand'; } return; }
+    if (p.order === 'ferry') { p.repath-=dt; if (p.path && p.pi < p.path.length) moveAlong(p, dt); else { p.fig.walk = 0; p.fig.pose = 'stand'; } return; }
     if (p.down) { if (p.path && p.pi < p.path.length) moveAlong(p, dt); else { p.fig.walk = 0; p.fig.pose = 'stand'; } return; }
     if (p.cheerT > 0) { p.cheerT -= dt; p.fig.walk = 0; p.fig.pose = 'cheer'; return; }   // the joy of the victory
+    if (p.castleGuard && tr.ranged && guardTowerTick(p,dt,foes)) return;
     if (wallTick(p, dt)) return;
     if (tr.breach) {
         if ((p.order === 'attack' || p.docked) && breachTick(p, dt, tr, foes)) return;
@@ -2454,16 +3308,27 @@ function soldierTick(p, dt, foes) {
             return;
         }
     }
+    if (p.routT > 0) {   // routed: he runs for home and turns on no one until he is there
+        p.routT -= dt; p.target = null;
+        if (p.path && p.pi < p.path.length) { moveAlong(p, dt * 1.15); p.fig.pose = 'stand'; return; }
+        p.routT = 0;
+    }
     const dm = dmgOf(p);
     p.cool -= dt; p.thinkT -= dt; p.repath -= dt;
-    // pick the nearest foe within reach of sight; soldiers before peasants
-    if (p.thinkT <= 0) {
+    // A marching melee unit can't wait a full broad scan interval or use the remote
+    // destination as a guard's post when a reachable opposing fighter is already in its path.
+    const contact=movingMeleeContact(p,tr,dt,contacts);
+    if(contact){
+        if(p.order==='move'&&!p.commandMove&&!p.contactMoveResume&&Array.isArray(p.post))p.contactMoveResume=p.post.slice();
+        p.target=contact;p.targetB=null;
+    } else if (p.thinkT <= 0) {
         p.thinkT = 0.5 + Math.random() * 0.3;
         const sight = (p.onWall ? (tr.ranged ? 26 : 3) : tr.siege ? tr.range : p.order === 'attack' ? 22 : (tr.ranged ? 20 : 14)) * (tr.ranged && !tr.siege ? viewK() : 1);
         let best = null, bd = sight;
         const px=p.x, pz=p.z;
         for (let i=0;i<foes.length;i++) {
             const o=foes[i], dx=o.x-px;
+            if(!courtTarget(o))continue;
             if (p.commandMove?.bank && riverBank(o.x, o.z) !== p.commandMove.bank) continue;
             if(dx>bd || dx< -bd || (guardHome && !civilGuardFoe(o,guardHome,guardLocal))) continue;
             const dz=o.z-pz;
@@ -2509,7 +3374,7 @@ function soldierTick(p, dt, foes) {
         // a little slack on the reach, so two men who meet strike instead of shuffling round each other
         // each weapon fights at its own length: the spearman holds the foe at the point of his spear, the
         // swordsman closes in to blade's reach, the rider strikes from the saddle
-        const reach = (p.onWall ? (tr.ranged ? tr.range + 8 : 2.8) : tr.range + (tr.ranged ? 0 : 0.25)) * (tr.ranged && !tr.siege ? viewK() : 1);
+        const reach = (p.onWall ? (tr.ranged ? tr.range + 8 : 2.8) : tr.range + (tr.ranged ? (!tr.siege && hillGain(p, t) ? 3 : 0) : 0.25)) * (tr.ranged && !tr.siege ? viewK() : 1);
         if (p.onWall && d > reach) { p.fig.walk = 0; p.fig.pose = 'guard'; faceTo(p, t.x, t.z, dt); return; }
         // getting no nearer (others in the way)? take another foe, or hold and wait for a gap
         if (d > reach && !tr.ranged) {
@@ -2518,7 +3383,7 @@ function soldierTick(p, dt, foes) {
                 if (p.chaseD !== undefined && p.chaseD - d < 0.35 && d < 9) {
                     let alt = null, ad = 9;
                     for (const o of foes) {
-                        if (o === t || o.down || o.dead || (guardHome && !civilGuardFoe(o,guardHome,guardLocal)) || (p.commandMove?.bank && riverBank(o.x, o.z) !== p.commandMove.bank)) continue;
+                        if (o === t || o.down || o.dead || !courtTarget(o) || (guardHome && !civilGuardFoe(o,guardHome,guardLocal)) || (p.commandMove?.bank && riverBank(o.x, o.z) !== p.commandMove.bank)) continue;
                         const dx = o.x - p.x, dz = o.z - p.z;
                         if (Math.abs(dx) > ad || Math.abs(dz) > ad) continue;
                         const od = Math.hypot(dx, dz);
@@ -2539,7 +3404,9 @@ function soldierTick(p, dt, foes) {
             }
             moveAlong(p, dt);
             p.fig.pose = 'stand';
+            if (tr.mounted) p.runUp = (p.runUp || 0) + dt;
         } else {
+            if (tr.mounted && (p.runUp || 0) > 0 && p.cool > 0.3) p.runUp = Math.max(0, p.runUp - dt * 2);
             p.fig.walk = 0; faceTo(p, t.x, t.z, dt);
             p.fig.pose = tr.ranged ? 'aim' : 'strike'; p.fig.workT += dt;
             // the blow lands only when he faces the man he strikes at; a melee man too close steps back to his reach
@@ -2551,17 +3418,31 @@ function soldierTick(p, dt, foes) {
             if (p.cool <= 0 && off < 0.45) {
                 p.cool = tr.cd * (0.85 + Math.random() * 0.3);
                 if (tr.heavy) { if (d >= (tr.minR || 0)) { p.fireT = 1; p.aimRot = Math.atan2(t.x - p.x, t.z - p.z); fireHeavy(p, t, tr.heavy, dm); } }
-                else if (tr.shot === 'pebble') { shoot(p, t, null, 1.5, dm); S.arrows[S.arrows.length - 1].heavy = 'pebble'; }
-                else if (tr.ranged) shoot(p, t, null, 1.5, dm);
-                else { swing(p); hurt(t, dm * (0.8 + Math.random() * 0.4), p.side); snd(Math.random() < 0.5 ? 'clash' : 'sword', p.x, p.z, 0.35); }
+                else if (tr.shot === 'pebble') { const c = combatMul(p, t, true); shoot(p, t, null, 1.5, dm * c.k); S.arrows[S.arrows.length - 1].heavy = 'pebble'; combatMark(p, t, c.tag); }
+                else if (tr.ranged) { const c = combatMul(p, t, true); shoot(p, t, null, 1.5, dm * c.k); combatMark(p, t, c.tag); }
+                else {
+                    const c = combatMul(p, t, false);
+                    swing(p); hurt(t, dm * c.k * (0.8 + Math.random() * 0.4), p.side, p); snd(Math.random() < 0.5 ? 'clash' : 'sword', p.x, p.z, 0.35);
+                    if (c.tag === 'charge' && !t.dead) {   // the horse throws him back
+                        const a = Math.atan2(t.x - p.x, t.z - p.z), x = t.x + Math.sin(a) * 1.4, z = t.z + Math.cos(a) * 1.4;
+                        if (dryPush(t, x, z)) { t.x = x; t.z = z; }
+                        if (t.fig) t.fig.hitT = 0.6;
+                    }
+                    combatMark(p, t, c.tag); p.runUp = 0;
+                }
             }
         }
         return;
     }
     if (guardHome) {
+        if (p.onWall) { p.fig.walk=0; p.fig.pose='guard'; return; }
         if (p.path && p.pi < p.path.length) { moveAlong(p,dt*(guardLocal ? .68 : 1)); p.fig.pose='stand'; return; }
         if(!p.pathWait && S.t >= (p.guardNext||0)) civilGuardNext(p);
         p.fig.walk=0; p.fig.pose='guard'; return;
+    }
+    // Resume the original ground move after a local engagement, rather than chasing the last foe's route.
+    if(p.contactMoveResume){const at=p.contactMoveResume;p.contactMoveResume=null;
+        if(p.order==='move'&&!p.commandMove){p.target=null;walkTo(p,at[0],at[1]);}
     }
     // no man to fight: march, or break what is in the way, or stand
     if (p.order === 'patrol') {
@@ -2576,7 +3457,7 @@ function soldierTick(p, dt, foes) {
             const k = p.pathCells[p.pi];
             const bid = k !== undefined ? W.occ[k] : -1;
             const b = bid >= 0 ? byId.get(bid) : null;
-            if (b && b.alive && !b.def.moat && !b.def.bridge && b.side !== p.side && !(b.def.gate && b.side === p.side)) {
+            if (b && b.alive && !b.def.moat && !b.def.bridge && b.side !== p.side && !(b.def.gate && b.side === p.side) && !(STORY && !tr.siege && b.climb?.[p.side] && WALL_TOP[b.kind])) {
                 const [cx, cz] = W.cellCenter(k % W.N, (k / W.N) | 0);
                 const d = Math.hypot(cx - p.x, cz - p.z);
                 if (d < 3.3) {
@@ -2589,9 +3470,9 @@ function soldierTick(p, dt, foes) {
         if (p.targetB && p.targetB.alive && p.targetB.hp > 1) {
             const b = p.targetB;
             const hw = b.def.w * W.CELL / 2 + (tr.ranged ? tr.range - 2 : 1.2), hd = b.def.d * W.CELL / 2 + (tr.ranged ? tr.range - 2 : 1.2);
-            if (Math.abs(p.x - b.x) <= hw && Math.abs(p.z - b.z) <= hd) {
+            if (Math.abs(p.x - b.x) <= hw && Math.abs(p.z - b.z) <= hd && !assaultNeedsDryExit(p,b)) {
                 p.fig.walk = 0; faceTo(p, b.x, b.z, dt); p.fig.pose = tr.ranged ? 'aim' : 'strike'; p.fig.workT += dt;
-                if (p.cool <= 0) { p.cool = tr.cd; if (tr.heavy) { p.fireT = 1; p.aimRot = Math.atan2(b.x - p.x, b.z - p.z); fireHeavy(p, b, tr.heavy, dm * 2.5, true); } else if (tr.ranged) shoot(p, b, null, 1.5, dm * 0.5); else { swing(p); hurt(b, dm, p.side); } }
+                if (p.cool <= 0) { p.cool = tr.cd; if (tr.heavy) { p.fireT = 1; p.aimRot = Math.atan2(b.x - p.x, b.z - p.z); fireHeavy(p, b, tr.heavy, dm * 2.5, true); } else if (tr.ranged) shoot(p, b, null, 1.5, dm * 0.5); else { swing(p); hurt(b, dm, p.side, p); } }
                 return;
             }
             if (!p.path || p.pi >= p.path.length || p.repath <= 0) { walkTo(p, b.x, b.z); p.repath = 4; }
@@ -2604,6 +3485,7 @@ function soldierTick(p, dt, foes) {
             settleGroundMove(p);
         }
         else if (p.order === 'attack' && !(p.targetB && p.targetB.alive && p.targetB.hp > 1)) {
+            if(S.battle?.claim?.slots.has(p)){p.fig.walk=0;p.fig.pose='guard';return;}
             const nb = nextTargetB(p);
             if (nb) { p.goalB = nb; p.targetB = nb; walkTo(p, nb.x, nb.z); }
             else p.order = null;
@@ -2616,7 +3498,7 @@ function settleGroundMove(p) {
     const cmd = p.commandMove;
     if (cmd && Math.hypot(p.x - cmd.to[0], p.z - cmd.to[1]) > 1.1) {
         if (cmd.attempts < 3) { if (S.t >= cmd.after) queueCommandPath(p); return; }
-        if (!cmd.g.failureSaid) { cmd.g.failureSaid = true; toast(L(ONCASTLE||S.raid?'armyMoveBlocked':'armyMoveRouteFailed'),true); }
+        if (!cmd.g.failureSaid && !cmd.g.marchLeg) { cmd.g.failureSaid = true; toast(L(ONCASTLE||S.raid?'armyMoveBlocked':'armyMoveRouteFailed'),true); }   // a man short of his slot on a march leg simply joins the next leg
     }
     p.commandMove = null; p.march = null; p.laneBrake = false; p.crossingWait = false;
     p.order = null; p.post = [p.x, p.z]; p.idleT = 0;
@@ -2672,7 +3554,7 @@ function patrolTick(dt) {
     if (!idle.length) return;
     // archers up onto the walls, where they walk the wall-walk
     const walls = S.buildings.some(b => b.side === 0 && b.alive && b.kind === 'wall');
-    const archers = walls ? idle.filter(p => TROOPS[p.troop].ranged) : [];
+    const archers = walls && !castleGuardMode() ? idle.filter(p => TROOPS[p.troop].ranged) : [];
     if (archers.length) { manWalls(archers); for (const p of archers) p.idleT = 0; }
     // the rest in columns of four, each column on its own stretch of the round, every other one the other way
     const foot = idle.filter(p => !archers.includes(p) && !p.climb && !p.onWall);
@@ -2719,6 +3601,7 @@ function nextTargetB(p) {
     return best;
 }
 function towerTick(b, dt, foesBySide) {
+    if(b.kind==='keep'&&b.side===1&&b.hp<=1&&groundCastleAssault())return;
     b.cool = (b.cool || 0) - dt;
     if (b.cool > 0 || b.rise < 1) return;
     let best = null, bd = b.def.range;
@@ -2743,11 +3626,96 @@ function gateTick(b, dt, foesBySide) {
     if (b.mesh.userData.doors) b.mesh.userData.doors.visible = b.gateK < 0.6;
 }
 const GATE_ENGINES = ['mangonel', 'ballista', 'springald'].filter(k => DEF[k] && DEF[k].heavy);
+// Private gameplay prototype: the original mobile siege unit and mesh, never a bought gate mount.
+const GATE_MOBILE_TYPES=new Set(['mangonel','springald','ballista']);
+const gateTransferMode=()=>PRIVATE_TEST_APP&&cityStreetRules()&&!TEST_DEFENSE;
+function gateTransferLive(b){return gateTransferMode()&&['gate','wall'].includes(b?.kind)&&b.side===0&&b.alive&&b.rise>=1&&byId.get(b.id)===b;}
+function gateTransferUnit(p){return p?.side===0&&p.role==='soldier'&&GATE_MOBILE_TYPES.has(p.troop)&&p.machine&&!p.dead&&!p.down&&!p.gateMount&&!p.onWall&&!p.climb&&!p.boarded&&!p.boarding&&!p.docked&&!p.escort&&!p.reserved&&!p.pinned&&!p.civilGuard&&!p.commandMove&&!p.march&&!p.target&&!p.targetB&&!p.goalB&&(!p.order||p.order==='move'&&p.held)&&!p.pathWait&&!(p.path&&p.pi<p.path.length);}
+function gateShoulders(b,p,allow=(x,z)=>true){
+    const keep=S.sides[0]?.keep;if(!keep?.alive)return [];
+    const normalX=Math.abs(Math.sin(b.mesh.rotation.y))>.7,sameBank=riverBank(b.x,b.z),out=[],station=b.kind==='wall';
+    // The gate tunnel follows local z. These lateral ground cells are never the tunnel's approach tiles.
+    for(const side of [-1,1]) for(let dist=1;dist<=4;dist++) for(let f=0;f<(station?1:2);f++){
+        const i=normalX?b.i0+f:side<0?b.i0-dist:b.i0+b.def.w-1+dist;
+        const j=normalX?(side<0?b.j0-dist:b.j0+b.def.d-1+dist):b.j0+f;
+        if(!W.inGrid(i,j))continue;
+        const k=W.idx(i,j),[x,z]=W.cellCenter(i,j);
+        if(W.occ[k]>=0||W.flags[k]&(W.F_WATER|W.F_FORD|W.F_EDGE|W.F_TREE)||W.CFG.river&&riverBank(x,z)!==sameBank||!allow(x,z))continue;
+        if(S.people.some(o=>o!==p&&!o.dead&&!o.boarded&&!o.onWall&&Math.hypot(x-o.x,z-o.z)<(o.machine?2.7:1.2)))continue;
+        // A free square in an enclosed pocket is not a valid way out.
+        const start=W.idx(...W.cellOf(x,z)),to=doorOf(keep),base=passFor({side:0,role:'soldier',order:'move'});
+        if(base(start)<0||base(W.idx(...W.cellOf(...to)))<0||!W.findPath(x,z,...to,base).reached)continue;
+        out.push([x,z]);
+    }
+    const x=p?.gateMount?.ground[0]??p?.x??b.x,z=p?.gateMount?.ground[1]??p?.z??b.z;
+    return out.sort((a,c)=>Math.hypot(a[0]-x,a[1]-z)-Math.hypot(c[0]-x,c[1]-z));
+}
+function gateMobileAvailable(b,p=null){
+    if(!gateTransferLive(b)||b.engine||b.mobileCrew||S.people.some(o=>!o.dead&&(o.onWall===b||o.climb===b||o.guardFooting?.b===b||o.guardRoofMove?.b===b)))return null;
+    const units=p?[p]:S.people;
+    for(const o of units.filter(gateTransferUnit).sort((a,c)=>Math.hypot(a.x-b.x,a.z-b.z)-Math.hypot(c.x-b.x,c.z-b.z))){
+        if(Math.hypot(o.x-b.x,o.z-b.z)>7.5)continue;
+        const place=gateShoulders(b,o,(x,z)=>Math.hypot(x-o.x,z-o.z)<=1.5)[0];
+        if(place)return {p:o,place};
+    }
+    return null;
+}
+const mountedDeck=b=>b.y+(b.kind==='wall'?4.5:6.45);
+function positionGateMobile(p){
+    const b=p.gateMount?.gate;if(!b||!p.machine)return;
+    const s=Math.sin(b.mesh.rotation.y),c=Math.cos(b.mesh.rotation.y);
+    const wall=b.kind==='wall',space=wall?.65:1;
+    p.x=b.x+(-1.24*c+.85*s)*space;p.z=b.z+(1.24*s+.85*c)*space;p.y=mountedDeck(b);
+    p.fig.walk=0;p.fig.pose='stand';p.machine.scale.setScalar(wall?.48:.71);p.machine.position.set(b.x+.32*c*space,p.y,b.z-.32*s*space);
+    p.machine.rotation.y=(p.aimRot??b.mesh.rotation.y)+(TROOPS[p.troop].heavy==='stone'?Math.PI:0);
+}
+function putGateMobile(b,p,ground){
+    clearGuardRoad(p);p.order=null;p.target=p.targetB=p.goalB=null;p.fig.walk=0;
+    p.gateMount={gate:b,ground,previousScale:p.machine.scale.x};p.onWall=b;b.mobileCrew=p;positionGateMobile(p);
+}
+function loadGateMobile(b,p=null){const match=gateMobileAvailable(b,p);if(!match)return false;putGateMobile(b,match.p,match.place);return true;}
+function groundGateMobile(b,emergency=false){
+    const p=b.mobileCrew;if(!p||p.gateMount?.gate!==b)return false;
+    const safe=gateShoulders(b,p)[0];
+    if(!safe&&!emergency)return false;
+    b.mobileCrew=null;const scale=p.gateMount.previousScale;p.gateMount=null;p.onWall=null;
+    if(!safe){kill(p,true);return false;}
+    [p.x,p.z]=safe;p.y=W.groundHeight(...safe);p.post=safe.slice();p.held=true;p.order=null;
+    p.machine.scale.setScalar(scale);p.machine.position.set(p.x,p.y,p.z);clearGuardRoad(p);
+    return true;
+}
+function gateMobileFire(p,dt,foes){
+    const b=p.gateMount.gate,tr=TROOPS[p.troop];p.cool-=dt;positionGateMobile(p);
+    if(p.cool>0||!b.alive||p.dead)return;
+    let nearest=null,dist=tr.range;
+    for(const e of foes){const r=Math.hypot(e.x-b.x,e.z-b.z);if(!e.dead&&!e.down&&r>=tr.minR&&r<dist){dist=r;nearest=e;}}
+    if(nearest){p.cool=tr.cd;p.fireT=1;p.aimRot=Math.atan2(nearest.x-b.x,nearest.z-b.z);fireHeavy({x:b.x,y:mountedDeck(b),z:b.z,side:p.side},nearest,tr.heavy,dmgOf(p));}
+}
+const FIXED_ROOF_TYPES=new Set(['ballista','mangonel']);
+function fixedRoofCandidates(host){
+ if(!gateTransferLive(host)||host.engine||host.mobileCrew||S.people.some(p=>!p.dead&&(p.onWall===host||p.climb===host||p.guardRoofMove?.b===host)))return [];
+ const pass=passFor({side:0,role:'soldier',order:'move'});
+ return S.buildings.filter(b=>b.side===host.side&&b.alive&&b.rise>=1&&FIXED_ROOF_TYPES.has(b.kind)&&!b.wallUp&&!b.roofAsset&&!b.worker&&Math.hypot(b.x-host.x,b.z-host.z)<=15&&(!W.CFG.river||riverBank(b.x,b.z)===riverBank(host.x,host.z))&&gateShoulders(host,null).some(p=>{
+  const from=doorOf(b);return pass(W.idx(...W.cellOf(...from)))>=0&&W.findPath(...from,...p,pass).reached;
+ })).sort((a,b)=>Math.hypot(a.x-host.x,a.z-host.z)-Math.hypot(b.x-host.x,b.z-host.z));
+}
+function raiseFixedWeapon(host,source){
+ if(!source||!fixedRoofCandidates(host).includes(source))return false;
+ host.roofAsset={kind:source.kind,base:[source.i0,source.j0],hp:source.hp};
+ mountEngine(host,source.kind);removeBuilding(source);savePlayerIntentSoon();return true;
+}
+function lowerFixedWeapon(host,fall=false){
+ const item=host.roofAsset;if(!item)return false;
+ const safe=autoDryPreview(0,item.kind,...item.base)&&!autoOccupied({kind:item.kind,base:item.base});
+ if(!safe){if(fall){host.roofAsset=null;mountEngine(host,null);}return false;}
+ const grounded=addBuilding(0,item.kind,...item.base,true,{dry:true});if(!grounded)return false;
+ grounded.hp=Math.min(grounded.maxHp,item.hp);host.roofAsset=null;mountEngine(host,null);savePlayerIntentSoon();return true;
+}
 function mountEngine(b, kind) {
     if (b.engineMesh) { b.mesh.remove(b.engineMesh); releaseBuildingAssets(b.engineMesh); b.engineMesh = null; }
     b.engine = kind || null;
     if (!kind) return;
-    const m = makeBuilding(kind, S.sides[b.side].style); m.position.set(0, 6.45, 0); m.scale.setScalar(0.85);
+    const m = makeBuilding(kind, S.sides[b.side].style); m.position.set(0, mountedDeck(b)-b.y, 0); m.scale.setScalar(b.kind==='wall'?.49:.85);
     b.mesh.add(m); b.engineMesh = m;
 }
 function heavyTick(b, dt, foesBySide) {
@@ -2762,7 +3730,7 @@ function heavyTick(b, dt, foesBySide) {
         if (d > R || d < minR) continue;
         // a stone is worth most where men stand thick
         let s = 1;
-        if (ED.heavy === 'stone') for (const o2 of foesBySide[b.side]) if (Math.abs(o2.x - o.x) < 3 && Math.abs(o2.z - o.z) < 3) s++;
+        if (ED.heavy === 'stone') { for (const o2 of foesBySide[b.side]) if (Math.abs(o2.x-o.x)<3 && Math.abs(o2.z-o.z)<3) s++; }
         else s = 100 - d;
         if (s > bs) { bs = s; best = o; }
     }
@@ -2770,7 +3738,7 @@ function heavyTick(b, dt, foesBySide) {
     b.cool = ED.cd;
     b.fireT = 1;
     b.aimRot = Math.atan2(best.x - b.x, best.z - b.z);
-    fireHeavy({ x: b.x, y: b.y + (b.engine ? 6.6 : (b.def.lift || b.lift || 0)), z: b.z, side: b.side }, best, ED.heavy, ED.dmg * hpMul(b.side, 'walls', 0.2));
+    fireHeavy({ x: b.x, y: b.engine ? mountedDeck(b)+.15 : b.y+(b.def.lift||b.lift||0), z: b.z, side: b.side }, best, ED.heavy, ED.dmg * hpMul(b.side, 'walls', 0.2));
 }
 
 // ---------------------------------------------------------------- siege engines in the field
@@ -2782,9 +3750,21 @@ function addMachine(p) {
     scene.add(m);
     p.machine = m;
 }
+function markStoryMangonelHero(p){
+    if(p?.troop!=='mangonel'||p.side!==0||!p.machine||p.storyMangonelHero)return;
+    // A visual distinction on the existing artillery. No new abilities, stat buffs or saving.
+    const mark=new THREE.Group();mark.name='story-mangonel-hero';mark.position.set(.88,1.37,.37);
+    const green=new THREE.MeshStandardMaterial({color:0x286b43,side:THREE.DoubleSide,roughness:.93});
+    const brass=new THREE.MeshStandardMaterial({color:0xdcb15e,roughness:.5});
+    const pole=new THREE.Mesh(new THREE.CylinderGeometry(.027,.035,1.57,7),brass);pole.position.y=.79;
+    const flag=new THREE.Mesh(new THREE.PlaneGeometry(.72,.41),green);flag.position.set(.37,1.27,0);
+    const inset=new THREE.Mesh(new THREE.PlaneGeometry(.14,.14),brass);inset.position.set(.30,1.27,.009);inset.rotation.z=Math.PI/4;
+    mark.add(pole,flag,inset);p.machine.add(mark);p.storyMangonelHero=true;
+}
 function syncMachines(dt) {
     for (const p of S.people) {
         const m = p.machine; if (!m || (p.boarded && localFerry())) continue;
+        if(p.gateMount){positionGateMobile(p);continue;}
         const fx = Math.sin(p.rot), fz = Math.cos(p.rot);
         let x=p.x+fx*1.9,z=p.z+fz*1.9;
         if(p.ferryLanding) {
@@ -2809,20 +3789,20 @@ function syncMachines(dt) {
 function fireHeavy(from, target, kind, dmg, isB = false) {
     const tx = target.x, tz = target.z, d = Math.hypot(tx - from.x, tz - from.z);
     if (kind === 'stone') {
-        S.arrows.push({ x0: from.x, y0: (from.y || 0) + 3.2, z0: from.z, target: null, targetB: isB ? target : null, tx: tx + (isB ? 0 : (Math.random() - 0.5) * 2), tz: tz + (isB ? 0 : (Math.random() - 0.5) * 2), ty: target.y || 0,
+        S.arrows.push({ from, x0: from.x, y0: (from.y || 0) + 3.2, z0: from.z, target: null, targetB: isB ? target : null, tx: tx + (isB ? 0 : (Math.random() - 0.5) * 2), tz: tz + (isB ? 0 : (Math.random() - 0.5) * 2), ty: target.y || 0,
             t: -0.45, dur: Math.max(1.2, d / 17), arc: d * 0.4 + 4, side: from.side, dmg, heavy: 'stone' });
         if (actx) { fx('ratchet', from.x, from.z, 0.5, () => SND.launch(from.x, from.z)); setTimeout(() => fx('whoosh', from.x, from.z, 0.6), 420); }
     } else if (kind === 'bolt') {
-        S.arrows.push({ x0: from.x, y0: (from.y || 0) + 1.5, z0: from.z, target, tx, tz, ty: (target.y || 0) + 1.1, t: 0, dur: Math.max(0.25, d / 42), arc: d * 0.03, side: from.side, dmg: isB ? dmg * 0.6 : dmg, heavy: 'bolt' });
+        S.arrows.push({ from, x0: from.x, y0: (from.y || 0) + 1.5, z0: from.z, target, tx, tz, ty: (target.y || 0) + 1.1, t: 0, dur: Math.max(0.25, d / 42), arc: d * 0.03, side: from.side, dmg: isB ? dmg * 0.6 : dmg, heavy: 'bolt' });
     } else if (kind === 'fire') {   // a pot of burning naphtha, thrown in an arc
-        S.arrows.push({ x0: from.x, y0: (from.y || 0) + 1.7, z0: from.z, target: null, targetB: isB ? target : null, tx: tx + (Math.random() - 0.5) * 1.2, tz: tz + (Math.random() - 0.5) * 1.2, ty: target.y || 0,
+        S.arrows.push({ from, x0: from.x, y0: (from.y || 0) + 1.7, z0: from.z, target: null, targetB: isB ? target : null, tx: tx + (Math.random() - 0.5) * 1.2, tz: tz + (Math.random() - 0.5) * 1.2, ty: target.y || 0,
             t: 0, dur: Math.max(0.7, d / 14), arc: d * 0.35 + 1.5, side: from.side, dmg, heavy: 'fire' });
         if (actx) fx('whoosh', from.x, from.z, 0.35);
     } else {   // a volley: a dozen arrows on the spot and round it
         for (let i = 0; i < 12; i++) {
             const ox = (Math.random() - 0.5) * 6, oz = (Math.random() - 0.5) * 6;
             const near = isB ? null : S.people.find(o => !o.dead && o.side !== from.side && Math.hypot(o.x - tx - ox, o.z - tz - oz) < 1.2);
-            S.arrows.push({ x0: from.x + (Math.random() - 0.5) * 0.8, y0: (from.y || 0) + 1.6, z0: from.z, target: near || (i === 0 ? target : null), tx: tx + ox, tz: tz + oz, ty: (target.y || 0) + 0.4,
+            S.arrows.push({ from, x0: from.x + (Math.random() - 0.5) * 0.8, y0: (from.y || 0) + 1.6, z0: from.z, target: near || (i === 0 ? target : null), tx: tx + ox, tz: tz + oz, ty: (target.y || 0) + 0.4,
                 t: -Math.random() * 0.15, dur: Math.max(0.5, d / 24), arc: d * 0.18, side: from.side, dmg: isB ? dmg * 0.4 : dmg });
         }
         if (actx) snd('arrow', from.x, from.z, 0.4);
@@ -2835,9 +3815,10 @@ function fireHeavy(from, target, kind, dmg, isB = false) {
 const WALL_TOP = { wall: 4.6, gate: 5.2, tower: 8.1 };
 function manWalls(only) {
     const sd = S.sides[0], k = sd.keep;
-    const spots = S.buildings.filter(b => b.side === 0 && b.alive && WALL_TOP[b.kind] && b.rise >= 1 && Math.hypot(b.x - k.x, b.z - k.z) < 75);
+    const spots = S.buildings.filter(b => b.side === 0 && b.alive && WALL_TOP[b.kind] && b.rise >= 1 && Math.hypot(b.x - k.x, b.z - k.z) < 75 && (!(ADVISOR_TEST&&advisorUI?.step()===2)||b.kind==='tower'));
     // room on each piece: one man on a wall stretch, two on a gate, four on a tower, minus those already there
     const room = new Map(spots.map(b => [b, b.kind === 'tower' ? 4 : b.kind === 'gate' ? 2 : 1]));
+    for(const b of spots)if(b.roofAsset)room.set(b,0);
     for (const p of S.people) { const b = p.onWall || p.climb; if (b && room.has(b)) room.set(b, room.get(b) - 1); }
     // only men who shoot go up onto the walls: archers, slingers, fire throwers; horsemen and blades stay below
     const men = (only || soldiersOf(0)).filter(p => !p.civilGuard && TROOPS[p.troop].ranged && !TROOPS[p.troop].siege && !p.onWall && !p.climb && !p.dead);
@@ -2896,13 +3877,13 @@ function soldiersOf(side) { return S.people.filter(p => p.side === side && !p.de
 let rally = null;
 // Move groups own reachable, separated final spots. Do not mistake a shared path to
 // the center of a formation for reaching the individual's slot.
-function validMoveSlots(men, x, z, shape = formation, local = false) {
+function validMoveSlots(men, x, z, shape = formation, local = false, zone = null) {
     const bank = riverBank(x, z);
     const probe = { side: 0, role: 'soldier', order: 'move' }, pass = passFor(probe);
     const bankProbe={...probe,commandMove:{bank}};let bankPass=bank?passFor(bankProbe):pass;
     const ground = (x, z) => {
         const [i, j] = W.cellOf(x, z);
-        return W.inGrid(i, j) && (!bank || (riverBank(x, z) === bank && riverBanks[W.idx(i, j)] === bank)) && !W.isWater(x, z) && pass(W.idx(i, j)) >= 0 && !solidFor(probe, x, z);
+        return W.inGrid(i, j) && (!zone || zone(x,z)) && (!bank || (riverBank(x, z) === bank && riverBanks[W.idx(i, j)] === bank)) && !W.isWater(x, z) && pass(W.idx(i, j)) >= 0 && !solidFor(probe, x, z);
     };
     const anchor = ground(x, z) ? [x, z] : ringFind(x, z, 14, ground);
     if (!anchor) return null;
@@ -2912,7 +3893,32 @@ function validMoveSlots(men, x, z, shape = formation, local = false) {
     let sameF=men.length>8&&needSame?W.distField(cx,cz,bankPass,44000):null;
     const preferred = needCross && !local ? preferredCrossing(men, cx, cz, bank) : null;
     let crossPass=preferred?spanPass(pass,preferred.key):pass;
-    let F=(men.length>8||!!preferred)&&needCross?W.distField(cx,cz,crossPass,44000):null;
+    const fordSearch=TEST_FIELD_MIX&&!S.qb&&!S.raid&&!TRAIN&&!!bank&&!preferred&&needCross;
+    let F=(men.length>8||!!preferred)&&needCross?W.distField(cx,cz,crossPass,44000,fordSearch):null;
+    let ford='';
+    if(fordSearch&&F&&men.length>1){
+        const starts=men.filter(p=>riverBank(p.x,p.z)!==bank);
+        const votes=new Map();let clean=0;
+        for(const p of starts){
+            const here=waterLane(W.idx(...W.cellOf(p.x,p.z)));
+            const r=W.fieldRoad(F,p.x,p.z,pass);
+            if(!r?.reached)continue;
+            const used=new Set([here,...r.cells.map(waterLane)].filter(Boolean));
+            const lane=[...used][0];if(!lane?.startsWith('ford:'))continue;
+            votes.set(lane,(votes.get(lane)||0)+1);if(used.size===1)clean++;
+        }
+        const best=[...votes].sort((a,b)=>b[1]-a[1])[0];
+        if(best){
+            const single=k=>(W.flags[k]&(W.F_WATER|W.F_FORD))&&waterLane(k)!==best[0]?-1:pass(k);
+            const full=best[1]===starts.length&&clean===starts.length;
+            const shared=full?F:W.distField(cx,cz,single,44000,true);
+            // Use the common passage only if this actual formation can reach it.
+            // A unit already in another passage is not forced into illegal water.
+            if(full||starts.every(p=>{const k=W.idx(...W.cellOf(p.x,p.z));return single(k)>=0&&W.fieldRoad(shared,p.x,p.z,single)?.reached;})){
+                ford=best[0];crossPass=single;F=shared;
+            }
+        }
+    }
     const wantsWide=!local&&!S.qb&&!S.raid&&men.length>8&&(!W.CFG.river||!needCross);
     const broad=wantsWide?broadCastleRoad(bank?sameF:F,bank?bankPass:crossPass,men,cx,cz):null;
     if(broad){if(bank){sameF=broad.alt;bankPass=broad.dry;}else{F=broad.alt;crossPass=broad.dry;}}
@@ -2957,22 +3963,22 @@ function validMoveSlots(men, x, z, shape = formation, local = false) {
             jobs.set(p, q); break;
         }
     }
-    return { anchor, jobs, pass:crossPass, preferred,F,sameF,bank,bankPass,wide:!!broad };
+    return { anchor, jobs, pass:crossPass, preferred,F,sameF,bank,bankPass,wide:!!broad,fordSearch,ford };
 }
-function groupMove(men, x, z, shape = formation, allRequired = false) {
+function groupMove(men, x, z, shape = formation, allRequired = false, zone = null) {
     if (!men.length) return 0;
-    const plan = validMoveSlots(men, x, z, shape, allRequired);
+    const plan = validMoveSlots(men, x, z, shape, allRequired, zone);
     if (!plan || !plan.jobs.size || (allRequired && plan.jobs.size !== men.length)) return 0;
     const [cx, cz] = plan.anchor;
     const walkers = men.filter(p => plan.jobs.has(p) && !TROOPS[p.troop].siege);
-    const g = { men: walkers, avg: 0, t: -1, x: cx, z: cz, mode: 'move', failureSaid: false, partialDest:plan.jobs.size<men.length };
+    const g = { men: walkers, avg: 0, t: -1, x: cx, z: cz, mode: 'move', failureSaid: false, partialDest:plan.jobs.size<men.length,fordSearch:plan.fordSearch };
     const v = walkers.length ? Math.min(...walkers.map(p => p.speed)) : 0;
     for (const [p, [gx, gz]] of plan.jobs) {
         p.order = 'move'; p.goalB = null; p.targetB = null; p.target = null; p.thinkT = 0;
         p.held = !S.battle; p.manualPost = true; p.post = [gx, gz];
         const bank = riverBank(p.x, p.z) === plan.bank ? plan.bank : 0;
         const F = bank ? plan.sameF : plan.F, pass = bank ? plan.bankPass : plan.pass;
-        p.commandMove = { to: p.post, attempts: 0, after: 0, interrupted: false, bank, wide:plan.wide, span: !bank && plan.preferred ? plan.preferred.key : '', g };
+        p.commandMove = { to: p.post, attempts: 0, after: 0, interrupted: false, bank, wide:plan.wide, span: !bank && plan.preferred ? plan.preferred.key : '', ford:bank?'':plan.ford, g };
         p.crossingMark = null; p.crossingWait = false; p._entryK=-1;
         p.march = !TROOPS[p.troop].siege && walkers.length > 1 ? { g, v } : null;
         const direct = (!F || Math.hypot(p.x - gx, p.z - gz) < 14) && clearWay(p, p.x, p.z, gx, gz);
@@ -3021,39 +4027,85 @@ function changeSelectedFormation() {
     toast(L(n ? 'formApplied' : 'formNextMove', L('form_' + formation)));
     fillSelBar();
 }
-function gatherFirst(men, targetB) {
+// 24 Dec 2026: an assault marches in ranks. The army forms its line (foot in front, archers behind, horse on the
+// wings, engines at the back) and advances leg by leg along the road to the enemy, re-forming as it goes, then
+// charges together from about 40 m. One leg is a plain formation move, so fords and bridges are crossed by the
+// same move rules as any order; nobody runs ahead and nobody turns back to wait.
+const MARCH_LEG = 30, CHARGE_FROM = 42;
+function marchCentre(men) { let cx = 0, cz = 0; for (const p of men) { cx += p.x; cz += p.z; } return [cx / men.length, cz / men.length]; }
+function nextLegPoint(men, targetB) {
+    const [cx, cz] = marchCentre(men), left = Math.hypot(targetB.x - cx, targetB.z - cz);
+    if (left <= CHARGE_FROM) return null;
+    const pass = passFor({ side: men[0].side, role: 'soldier', order: 'move' });
+    let tx=targetB.x,tz=targetB.z;
+    if(S.raid?.fullHome){
+        // A move field seeded in the middle of an intact enemy keep has no exit.
+        // Route the march to dry ground on the near side; only the charge may breach.
+        const ux=(cx-tx)/left,uz=(cz-tz)/left;
+        const point=ringFind(tx+ux*34,tz+uz*34,12,(a,b)=>{const q=W.cellOf(a,b);return W.inGrid(...q)&&pass(W.idx(...q))>=0&&!W.isWater(a,b);});
+        if(!point)return null;[tx,tz]=point;
+    }
+    const F = W.distField(tx, tz, pass, 44000, !!S.raid?.fullHome), road = W.fieldRoad(F, cx, cz, pass);
+    const dryAt = (x, z) => { const [i, j] = W.cellOf(x, z), k = W.idx(i, j); return W.inGrid(i, j) && !(W.flags[k] & (W.F_WATER | W.F_FORD)) && !W.isWater(x, z) && pass(k) >= 0 && pass(k) <= 1; };
+    let pts = road?.reached && road.pts.length ? road.pts : null;
+    if (!pts&&S.raid?.fullHome)return null;
+    if (!pts) { const dl = left || 1; pts = []; for (let d = 4; d < left; d += 4) pts.push([cx + (targetB.x - cx) * d / dl, cz + (targetB.z - cz) * d / dl]); }
+    let px = cx, pz = cz, run = 0, pick = null;
+    for (const [x, z] of pts) {
+        run += Math.hypot(x - px, z - pz); px = x; pz = z;
+        if (Math.hypot(targetB.x - x, targetB.z - z) <= CHARGE_FROM - 4) break;   // never form up closer than the charge line
+        if (run >= MARCH_LEG && dryAt(x, z)) { pick = [x, z]; break; }           // a leg that ends in a ford runs on to the far bank
+    }
+    if (!pick) {   // the last leg: the dry ground about 40 m before the enemy
+        for (const [x, z] of pts) if (Math.hypot(targetB.x - x, targetB.z - z) <= CHARGE_FROM && dryAt(x, z)) { pick = [x, z]; break; }
+    }
+    if (!pick || Math.hypot(pick[0] - cx, pick[1] - cz) < 8) return null;
+    return ringFind(pick[0], pick[1], 10, dryAt) || pick;
+}
+function formLeg(men, x, z) {
     const foot = men.filter(p => !TROOPS[p.troop].siege);
-    if (foot.length < 4) return false;
-    let cx = 0, cz = 0; for (const p of foot) { cx += p.x; cz += p.z; } cx /= foot.length; cz /= foot.length;
-    const far = foot.filter(p => Math.hypot(p.x - cx, p.z - cz) > 14).length;
-    if (far < foot.length * 0.2) return false;
-    const dx = targetB.x - cx, dz = targetB.z - cz, dl = Math.hypot(dx, dz) || 1, k = Math.min(15, dl * 0.3);
-    const spot = ringFind(cx + dx / dl * k, cz + dz / dl * k, 20, (a, b) => !W.isWater(a, b) && !solidAt(a, b));
-    if (!spot) return false;
-    if (S.qb || S.raid) {
-        const was = formation; formation = 'line';
-        const spots = formationSpots(men, spot[0], spot[1]);
-        formation = was;
+    const v = foot.length ? Math.min(...foot.map(p => p.speed)) : 0;
+    if (S.qb || S.raid&&!S.raid.fullHome) {
+        const spots = formationSpots(men, x, z, 'line');
+        const side = men[0].side, gpass = passFor({ side, role: 'soldier', order: 'move' }), gF = W.distField(x, z, gpass, 44000);
+        const [cx, cz] = marchCentre(men);
+        const g = { men: foot, avg: 0, t: -1, x, z };
         let lead = 0;
-        // one road map to the gathering place serves the whole army (as for any big order)
-        const gpass = passFor({ side: 0, role: 'soldier', order: 'move' }), gF = W.distField(spot[0], spot[1], gpass, 44000);
         for (const p of men.slice().sort((a, b) => Math.hypot(a.x - cx, a.z - cz) - Math.hypot(b.x - cx, b.z - cz))) {
-            const [gx, gz] = spots.get(p); p.order = 'move'; p.goalB = null; p.targetB = null; p.target = null; p.held = true; p.march = null; p.post = [gx, gz];
+            let [gx, gz] = spots.get(p);
+            if (gpass(W.idx(...W.cellOf(gx, gz))) < 0) { const q = ringFind(gx, gz, 6, (a, b) => gpass(W.idx(...W.cellOf(a, b))) >= 0 && !W.isWater(a, b)); if (q) [gx, gz] = q; }
+            p.order = 'move'; p.goalB = null; p.targetB = null; p.target = null; p.held = true; p.post = [gx, gz];
+            p.march = !TROOPS[p.troop].siege && foot.length > 1 ? { g, v } : null;
             const road = fieldRoad(p, gF, gpass, gx, gz);
             if (road) { setPath(p, road, gx, gz); p.pathWait = null; pathQ.delete(p); continue; }
             let f = false; if (lead < 10 && !borrowRoute(p, gx, gz)) { f = true; lead++; } walkTo(p, gx, gz, f);
         }
-    } else {
-        if (groupMove(men, spot[0], spot[1], 'line', true) !== men.length) return false;
-        for (const p of men) p.held = true;
+        return true;
     }
-    rally = { men: men.slice(), targetB, x: spot[0], z: spot[1], t: 0 };
+    let n = groupMove(men, x, z, 'line', true);
+    if (S.raid?.fullHome&&n!==men.length)return false;
+    if (n !== men.length) n = groupMove(men, x, z, 'line', false);   // a crowded or wooded spot: most of the line, the rest follow
+    if (n < men.length * 0.6) return false;
+    for (const p of men) {
+        p.held = true;
+        if (p.commandMove?.g) p.commandMove.g.marchLeg = true;
+        else if (!TROOPS[p.troop].siege) { p.order = 'move'; p.post = [x, z]; walkTo(p, x, z); }
+    }
+    return true;
+}
+function gatherFirst(men, targetB) {
+    const foot = men.filter(p => !TROOPS[p.troop].siege);
+    if (S.raid?.fullHome?!men.length:foot.length<4) return false;
+    const spot = nextLegPoint(men, targetB);
+    if (!spot || !formLeg(men, spot[0], spot[1])) return false;
+    rally = { men: men.slice(), targetB, x: spot[0], z: spot[1], t: 0, legs: 1, slots:S.raid?.fullHome?new Map(men.map(p=>[p,p.commandMove?.to])):null };
     toast(L('aGather'));
     return true;
 }
 // Home-castle protection. The roster is independent of battle orders and does not add units.
 const CIVIL_GUARD_RADIUS=42, CIVIL_GUARD_MAX=110; // never above the lowest existing field-foot budget
 function civilGuardMode(){return !S.qb&&!S.raid&&!RESERVE_ONLY;}
+function castleGuardMode(){return TEST_FIELD_MIX&&!ADVISOR_TEST&&civilGuardMode();}
 function civilGuardFoe(o,home,local){
     return local&&(o.role==='soldier'||o.role==='lord')&&!o.boarded&&!o.dead&&!o.down&&
         Math.hypot(o.x-home.x,o.z-home.z)<=CIVIL_GUARD_RADIUS&&(!W.CFG.river||riverBank(o.x,o.z)===riverBank(home.x,home.z));
@@ -3067,27 +4119,142 @@ function clearGuardRoad(p){
     pathQ.delete(p); p.path=null; p.pathCells=null; p.pathWait=null; p.pi=0;
     p.crossingMark=null;p.crossingWait=false;p._entryK=-1;p.laneBrake=false;
 }
-function setCivilGuard(p,on){
+function castleGuardEligible(p){
+    const tr=TROOPS[p.troop];
+    if(p.side!==0||p.role!=='soldier'||p.dead||p.down||p.civilGuard||!tr||tr.siege||tr.breach||p.boarded||p.boarding||p.reserved||p.escort||p.pinned||p.commandMove||p.march||p.target||p.targetB||p.goalB) return false;
+    return !p.order||p.order==='patrol'||p.order==='move'&&p.held;
+}
+function setCivilGuard(p,on,modern=false){
+    if(!on&&p.castleGuard){p.guardRoofMove=null;p.guardFooting=null;p.climb=null;}
+    if(on&&modern){p.climb=null;p.paceTo=null;p.guardRoofMove=null;p.guardFooting=null;}
     if(on){
         for(const g of new Set([p.commandMove?.g,p.march?.g,rally,S.battle?.att===0?S.battle:null])) if(g?.men)g.men=g.men.filter(o=>o!==p);
     }
     clearGuardRoad(p);
-    p.civilGuard=on; p.target=p.targetB=p.goalB=null;p.held=!on;p.manualPost=!on;
+    p.civilGuard=on;p.castleGuard=on&&modern; p.target=p.targetB=p.goalB=null;p.held=!on;p.manualPost=!on;
     p.commandMove=p.march=p.patrol=null;p.post=on?null:[p.x,p.z];p.order=on?'civilGuard':null;
     p.thinkT=0;p.repath=0;p.idleT=0;p.guardNext=0;p.guardStep=p.id%12;p.fig.scale=1;
 }
 function civilGuardNext(p){
     const k=S.sides[p.side].keep;if(!k?.alive)return;
-    const base=p.guardStep||0, ring=Math.min(30,patrolRing(p.side)), bank=riverBank(k.x,k.z), pass=passFor(p);
+    const top=p.castleGuard?guardWalls():null;
+    const base=p.guardStep||0, ring=top?Math.min(38,top.ring):Math.min(30,patrolRing(p.side)), bank=riverBank(k.x,k.z), pass=passFor(p);
     p.guardNext=S.t+1.15;
     for(let i=0;i<12;i++){
         const n=(base+(p.id%2?i+1:11-i))%12,a=n*Math.PI/6;
-        for(const r of [ring,Math.max(9,ring-7)]){
+        for(const r of top?[ring,ring+4,Math.max(9,ring-6)]:[ring,Math.max(9,ring-7)]){
             const x=k.x+r*Math.cos(a),z=k.z+r*Math.sin(a),[ci,cj]=W.cellOf(x,z);
             if(!W.inGrid(ci,cj)||pass(W.idx(ci,cj))<0||W.isWater(x,z)||(W.CFG.river&&riverBank(x,z)!==bank))continue;
             p.guardStep=n; walkTo(p,x,z); return;
         }
     }
+}
+// Castle guards share one roof graph. Only touching wall, gate and tower footprints link.
+let guardWallMemo=null;
+const roofH=b=>b.y+WALL_TOP[b.kind], roofCap=b=>b.kind==='tower'?4:b.kind==='gate'?2:1;
+const liveRoof=b=>b?.alive&&b.side===0&&WALL_TOP[b.kind]&&b.rise>=1;
+function guardWalls(){
+    const keep=S.sides[0]?.keep;
+    if(guardWallMemo?.keep===keep&&guardWallMemo.ver===pathVer&&S.t<guardWallMemo.next)return guardWallMemo;
+    const roofs=keep?S.buildings.filter(b=>liveRoof(b)&&Math.hypot(b.x-keep.x,b.z-keep.z)<=68):[];
+    const byRoof=new Map(roofs.map(b=>[b,[]])), spots=new Map(), cell=(i,j)=>j*W.N+i;
+    let far=0;
+    for(const b of roofs){
+        far=Math.max(far,Math.hypot(b.x-keep.x,b.z-keep.z));
+        for(let j=b.j0;j<b.j0+b.def.d;j++)for(let i=b.i0;i<b.i0+b.def.w;i++)spots.set(cell(i,j),b);
+    }
+    for(const b of roofs){
+        const out=new Set(), add=(i,j)=>{if(!W.inGrid(i,j))return;const n=spots.get(cell(i,j));if(n&&n!==b)out.add(n);};
+        for(let i=b.i0;i<b.i0+b.def.w;i++){add(i,b.j0-1);add(i,b.j0+b.def.d);}
+        for(let j=b.j0;j<b.j0+b.def.d;j++){add(b.i0-1,j);add(b.i0+b.def.w,j);}
+        byRoof.set(b,[...out]);
+    }
+    return guardWallMemo={keep,ver:pathVer,next:S.t+1.7,roofs,byRoof,ring:far?Math.max(12,far+3):18,frontAt:-1,front:null};
+}
+function guardFront(m,foes){
+    if(S.t<m.frontAt)return m.front;
+    let x=0,z=0,weight=0;
+    for(const f of foes){
+        if(f.dead||f.down||f.boarded||!['soldier','lord'].includes(f.role))continue;
+        const dx=f.x-m.keep.x,dz=f.z-m.keep.z,d=Math.hypot(dx,dz);
+        if(d<1||d>78)continue;
+        const w=1+2*(1-d/78)+(f.order==='attack'?2:0);x+=w*dx/d;z+=w*dz/d;weight+=w;
+    }
+    const d=Math.hypot(x,z);m.frontAt=S.t+.85;
+    return m.front=d>weight*.2&&d>0?[x/d,z/d]:null;
+}
+function roofSpace(b,p){
+    if(b.mobileCrew||b.roofAsset)return false;
+    let count=0;for(const o of S.people)if(o!==p&&!o.dead&&(o.guardRoofMove?.b===b||o.guardFooting?.b===b||o.onWall===b||o.climb===b))if(++count>=roofCap(b))return false;
+    return true;
+}
+function roofFootings(b,p){
+    const out=[],pass=passFor(p),bank=riverBank(S.sides[0].keep.x,S.sides[0].keep.z);
+    const offer=(i,j)=>{
+        if(!W.inGrid(i,j))return;
+        const k=W.idx(i,j),[x,z]=W.cellCenter(i,j);
+        if(W.occ[k]>=0||(W.flags[k]&(W.F_WATER|W.F_EDGE|W.F_FORD|W.F_TREE))||pass(k)<0||(W.CFG.river&&riverBank(x,z)!==bank))return;
+        out.push({b,k,x,z});
+    };
+    for(let i=b.i0;i<b.i0+b.def.w;i++){offer(i,b.j0-1);offer(i,b.j0+b.def.d);}
+    for(let j=b.j0;j<b.j0+b.def.d;j++){offer(b.i0-1,j);offer(b.i0+b.def.w,j);}
+    return out.sort((a,c)=>((a.x-p.x)**2+(a.z-p.z)**2)-((c.x-p.x)**2+(c.z-p.z)**2));
+}
+function guardRoofStart(p,b,x,z,climbing=false){
+    p.guardRoofMove={b,x,z,fromX:p.x,fromZ:p.z,fromY:p.y,t:0,d:Math.max(.75,Math.hypot(x-p.x,z-p.z,roofH(b)-p.y)/2.6),climbing};
+}
+function guardTowerTick(p,dt,foes){
+    const move=p.guardRoofMove;
+    if(move){
+        if(!liveRoof(move.b)||(p.onWall&&!liveRoof(p.onWall))){p.guardRoofMove=null;p.guardFooting=null;if(!p.onWall)p.y=W.groundHeight(p.x,p.z);return false;}
+        move.t=Math.min(1,move.t+dt/move.d);
+        const t=move.t;p.x=move.fromX+(move.x-move.fromX)*t;p.z=move.fromZ+(move.z-move.fromZ)*t;
+        p.y=move.fromY+(roofH(move.b)-move.fromY)*t;
+        faceTo(p,move.x,move.z,dt);p.fig.walk=.6;p.fig.phase+=dt*7;p.fig.pose='stand';
+        if(t===1){p.guardRoofMove=null;p.onWall=move.b;p.post=[p.x,p.z];p.guardRoofAt=S.t+1.2+(p.id%5)*.22;}
+        return true;
+    }
+    if(p.onWall&&!liveRoof(p.onWall))return false;
+    const m=guardWalls();if(!m.keep)return false;
+    const front=guardFront(m,foes), lean=front&&p.id%4!==0;
+    const rank=b=>lean?((b.x-m.keep.x)*front[0]+(b.z-m.keep.z)*front[1]):0;
+    if(p.onWall){
+        if(S.t<(p.guardRoofAt||0))return false;
+        const tr=TROOPS[p.troop];
+        if(p.target&&!p.target.dead&&!p.target.down&&Math.hypot(p.target.x-p.x,p.target.z-p.z)<=tr.range+7){p.guardRoofAt=S.t+.55;return false;}
+        const here=p.onWall,nbs=(m.byRoof.get(here)||[]).filter(b=>liveRoof(b)&&roofSpace(b,p));
+        const go=nbs.sort((a,b)=>lean?rank(b)-rank(a):Number(a===p.guardPrev)-Number(b===p.guardPrev))[0];
+        if(go&&(!lean||rank(go)>=rank(here)-.15)){
+            p.guardPrev=here;
+            guardRoofStart(p,go,go.x,go.z);return true;
+        }
+        p.guardRoofAt=S.t+2.3+(p.id%5)*.28;
+        const a=(p.id%4)*Math.PI/2+(p.guardTurn?Math.PI/3:0.25),r=here.kind==='tower'?1.0:.4;
+        p.guardTurn=!p.guardTurn;
+        guardRoofStart(p,here,here.x+Math.cos(a)*r,here.z+Math.sin(a)*r);return true;
+    }
+    const footing=p.guardFooting;
+    if(footing){
+        if(!liveRoof(footing.b)||W.occ[footing.k]>=0||(W.flags[footing.k]&(W.F_WATER|W.F_EDGE|W.F_FORD|W.F_TREE))){p.guardFooting=null;clearGuardRoad(p);return false;}
+        if(p.pathWait){p.fig.walk=0;return true;}
+        if(Math.hypot(p.x-footing.x,p.z-footing.z)<.75){
+            clearGuardRoad(p);p.guardFooting=null;
+            const a=p.id*Math.PI/2,r=footing.b.kind==='tower'?.85:0;
+            guardRoofStart(p,footing.b,footing.b.x+Math.cos(a)*r,footing.b.z+Math.sin(a)*r,true);return true;
+        }
+        if(p.path&&p.pi<p.path.length){moveAlong(p,dt);p.fig.pose='stand';return true;}
+        p.guardFailed=footing.k;p.guardFooting=null;
+    }
+    if(S.t<(p.guardTry||0))return false;
+    p.guardTry=S.t+2.3+(p.id%5)*.4;
+    const scores=b=>Math.hypot(b.x-p.x,b.z-p.z)-rank(b)*1.55-(b.kind==='tower'?3:0);
+    const roofs=m.roofs.filter(b=>liveRoof(b)&&roofSpace(b,p)).sort((a,b)=>scores(a)-scores(b));
+    const likely=roofs.slice(0,7).flatMap(b=>roofFootings(b,p).slice(0,3));
+    const way=likely.find(f=>f.k!==p.guardFailed&&lineClear(p,f.x,f.z))||likely.find(f=>f.k!==p.guardFailed);
+    if(!way){p.guardFailed=null;return false;}
+    clearGuardRoad(p);p.target=null;p.guardFooting=way;
+    if(!walkTo(p,way.x,way.z)){p.guardFailed=way.k;p.guardFooting=null;clearGuardRoad(p);return false;}
+    return true;
 }
 function rallyTick(dt) {
     if (!rally) return;
@@ -3096,10 +4263,25 @@ function rallyTick(dt) {
     R.t += dt;
     const live = R.men.filter(p => !p.dead && !p.boarded && !p.civilGuard);
     if (!live.length || !R.targetB.alive) { rally = null; return; }
-    const there = live.filter(p => Math.hypot(p.x - R.x, p.z - R.z) < 9 || (!p.pathWait && !p.commandMove && !(p.path && p.pi < p.path.length))).length;
-    if (there >= live.length * 0.85 || R.t > 16) { rally = null; order(0, 'attack', R.targetB.x, R.targetB.z, R.targetB, live, true); toast(L('aCharge')); }
+    // a man is in his place when he stands at his slot in the line, or has stopped walking
+    const placed = p => S.raid?.fullHome ? (!p.commandMove&&!p.pathWait&&R.slots?.has(p)&&R.slots.get(p)&&Math.hypot(p.x-R.slots.get(p)[0],p.z-R.slots.get(p)[1])<2.4) : (p.post && Math.hypot(p.x - p.post[0], p.z - p.post[1]) < 3.5) || (!p.pathWait && !(p.path && p.pi < p.path.length));
+    const there = live.filter(placed).length;
+    const foot = live.filter(p => !TROOPS[p.troop].siege), slow = foot.length ? Math.min(...foot.map(p => p.speed)) : 2;
+    const legTime = Math.max(14, Math.hypot(R.x - marchCentre(live)[0], R.z - marchCentre(live)[1]) / Math.max(.5, slow) * 1.6 + 10);
+    // the line is formed (or enough time has passed): march on to the next leg, or charge once within reach
+    if(S.raid?.fullHome&&there<live.length&&R.t>Math.max(62,legTime*2.2)){rally=null;toast(L('armyMoveBlocked'),true);return;}
+    if (there >= live.length * (S.raid?.fullHome?1:.75) || !S.raid?.fullHome&&R.t>legTime) {
+        const next = R.legs < 14 ? nextLegPoint(live, R.targetB) : null;
+        if (next && formLeg(live, next[0], next[1])) { R.x = next[0]; R.z = next[1]; R.t = 0; R.legs++;if(S.raid?.fullHome)R.slots=new Map(live.map(p=>[p,p.commandMove?.to])); return; }
+        rally = null;
+        if(S.raid?.fullHome&&Math.hypot(marchCentre(live)[0]-R.targetB.x,marchCentre(live)[1]-R.targetB.z)>CHARGE_FROM+6){toast(L('armyMoveBlocked'),true);return;}
+        order(0, 'attack', R.targetB.x, R.targetB.z, R.targetB, live, true); toast(L('aCharge'));
+        if (!cine && !touches.size && !placing && !coachOn && !trainLock()) cineOn();   // the charge is watched from close behind the front rank
+    }
 }
 function order(side, kind, x, z, targetB = null, list = null, gathered = false) {
+    if(ADVISOR_TEST&&side===0&&kind==='attack'&&targetB?.kind==='keep')return 0;
+    if(STORY_HANDOFF&&S.qb?.storyPending)return 0;
     const timed=kind==='attack' && targetB && targetB.side!==side, t0=timed?performance.now():0;
     const result=issueOrder(side, kind, x, z, targetB, list, gathered);
     if (timed) renderProbe('ATTACK', [t0, S.t, S.battle?.n || 0, side, performance.now()-t0, result ?? -1]);
@@ -3113,18 +4295,44 @@ function issueOrder(side, kind, x, z, targetB, list, gathered) {
     // (they used to stay hidden on board, and only part of the army answered)
     if (side === 0) for (const b of S.buildings) if (b.ship && b.ship.aboard && b.ship.aboard.length && b.ship.state !== 'sail' && b.ship.aboard.some(p => men.includes(p))) unloadShip(b, null, null, true);
     men = men.filter(p => !p.boarded);
-    for (const p of men) { p.commandMove = null; p.crossingWait = false; p.crossingMark = null; p._entryK=-1; if (side===0) p.manualPost=false; leaveWall(p); }
-    if (kind === 'attack' && targetB && targetB.side !== side && men.length) startBattle(side, men);
-    if (side === 0 && kind === 'attack' && targetB && !gathered && gatherFirst(men, targetB)) return men.length;
-    if (side === 0 && kind !== 'attack') rally = null;
-    if (side === 0 && kind === 'move' && !S.qb && !S.raid) {
+    for (const p of men) { p.commandMove = null; p.contactMoveResume=null; p.crossingWait = false; p.crossingMark = null; p._entryK=-1; if (side===0) p.manualPost=false; leaveWall(p); }
+    if(kind==='attack'&&targetB&&targetB.side!==side&&men.length&&!S.raid?.fullHome){
+        const pending=side===0&&supportsAssaultCancellation();
+        if(pending&&S.battle?.pending)S.battle.men=[...new Set([...S.battle.men.filter(p=>!p.dead&&!p.boarded),...men])];
+        else startBattle(side,men,pending);
+    }
+    if(side===0&&kind==='attack'&&S.battle?.pending&&rally){
+        const reassigned=new Set(men);
+        rally.men=rally.men.filter(p=>!reassigned.has(p));
+        if(!rally.men.length)rally=null;
+    }
+    if (side===0&&kind==='attack'&&targetB&&!gathered&&!(S.battle?.pending&&rally)) {
+        if(gatherFirst(men,targetB))return men.length;
+        if(S.raid?.fullHome&&men.length){
+            const [mx,mz]=marchCentre(men);
+            if(Math.hypot(mx-targetB.x,mz-targetB.z)>CHARGE_FROM){toast(L('armyMoveBlocked'),true);return 0;}
+        }
+    }
+    if(side===0&&kind!=='attack'){
+        const draft=S.battle?.pending&&S.battle.att===0?S.battle:null;
+        if(draft){
+            const reassigned=new Set(men);
+            draft.men=draft.men.filter(p=>!p.dead&&!p.boarded&&!reassigned.has(p));
+            if(rally){rally.men=rally.men.filter(p=>!p.dead&&!p.boarded&&!reassigned.has(p));if(!rally.men.length)rally=null;}
+            if(!draft.men.length)cancelPendingAssault(draft);
+        }else rally=null;
+    }
+    if (side === 0 && kind === 'move' && !S.qb && (!S.raid||S.raid.fullHome)) {
         // Even a unit that cannot get a new slot must stop obeying the old order.
         for (const p of men) {
             p.order = null; p.goalB = null; p.targetB = null; p.target = null;
             p.path = null; p.pathCells = null; p.pi = 0; p.pathWait = null; pathQ.delete(p);
             p.post = [p.x, p.z]; p.held = true; p.march = null; p.crossingWait = false;
         }
-        const n = groupMove(men, x, z);
+        const recall=S.raid?.fullHome&&S.sides[0].rally[0]===x&&S.sides[0].rally[1]===z;
+        const home=recall?roundHomeZone(S.sides[0]):null;
+        if(recall&&!home){toast(L('armyMoveBlocked'),true);return 0;}
+        const n = home?groupMove(men,...home.at,'line',false,home.zone):groupMove(men,x,z);
         if (n < men.length) toast(ONCASTLE||S.raid?L('armyMoveBlocked'):L('armyMoveNoSlots',menN(men.length-n)),true);
         return n;
     }
@@ -3170,6 +4378,8 @@ function issueOrder(side, kind, x, z, targetB, list, gathered) {
 function marchStep(p, step, dt) {
     const m = p.march;
     if (!m || p.target) return step;
+    // Do not slow the cleared assault head to the pace of the queue behind it.
+    if(castleAssaultQueue(p,p._waterKey)&&p.crossingMark?.pass)return step;
     const g = m.g;
     if (g.mode === 'move') {
         const distance = (o) => { const d = o.commandMove?.to; return d ? Math.hypot(o.x - d[0], o.z - d[1]) : 0; };
@@ -3192,7 +4402,7 @@ function marchStep(p, step, dt) {
     return Math.min(step, v * dt);
 }
 // ---- formations: the chosen men take their places when they move (the spread is the old crowd)
-let formation = 'spread';
+let formation = 'line';   // 24 Dec 2026: the army moves in ranks by default (the button still switches to the open crowd or the ring)
 const FORMS = ['spread', 'line', 'ring'], FORM_IC = { spread: '✳️', line: '▤', ring: '⭕' };
 function formationSpots(men, x, z, shape = formation) {
     const out = new Map(), n = men.length;
@@ -3222,6 +4432,11 @@ function formationSpots(men, x, z, shape = formation) {
 function attachSiegeEscort(p) {
     let amount=0;
     for (let k=0;k<2;k++) {
+        if(playerFieldMix(p.side)){
+            const plan=mixField(p.side,'spear');
+            const actual=plan.men.length, shares=plan.shares.spear||0, count=plan.active.spear||0;
+            if(actual>=fieldCapNow(p.side)||count>=shares)break;
+        }
         const q=S.people.find(o=>o.side===p.side && o.role==='peasant' && !o.dead && !o.reserved);
         if (!q) break;
         q.queue.length=0; q.act=null; q.role='soldier'; q.troop='spear';
@@ -3281,13 +4496,13 @@ function queuePaidRecruit(p,troop,bar,at,walk=true,left=2) {
 }
 function finishPaidRecruit(p,troop,sd) {
     const tr=TROOPS[troop], side=p.side;
-    if (tr.siege && castleSiegeRules() && fieldSiege(side)>=SIEGE_FIELD_CAP) {
+    if (tr.siege && castleSiegeRules() && (playerFieldMix(side) ? !recruitHasSiegeSpot(troop,sd) : fieldSiege(side)>=SIEGE_FIELD_CAP)) {
         siegeQueue(sd).push([troop,null,true]);
         p.dead=true; p.remove=true;
         if (side===0) armyRecruited(1);
         return;
     }
-    if (!ONCASTLE && !tr.siege && fieldFoot(side) >= FIELD_CAP) {
+    if ((!ONCASTLE||TEST_HOME) && !tr.siege && (playerFieldMix(side) ? !recruitHasMixSpot(side,troop,sd) : fieldFoot(side) >= fieldCapNow(side))) {
         const r = reserveOf(side); r[troop] = (r[troop] || 0) + 1;
         p.dead = true; p.remove = true;
         if (side === 0) armyRecruited(1);
@@ -3451,14 +4666,14 @@ function aiTick(side, dt) {
     // Campaign waves only. Keep the serialized active battle intact; wait if one is still going.
     if (side === 1 && (PEACE || coachOn || S.raid || S.qb || S.over)) return;
     sd.waveT += dt;
-    const due = campaignWaveDue(sd.waves, q.has('fast'));
+    const due = campaignWaveDue(sd.waves,q.has('fast'),D());
     if (S.battle || sd.waveT <= due - 45) return;
     const men = soldiersOf(side);
     const fresh = men.filter(p => p.order !== 'attack');
     const defenders = soldiersOf(0).length + reserveN(0);
-    const ready = campaignWaveSize(sd.waves, defenders, men.length, men.length - fresh.length, FIELD_CAP, D().size);
+    const ready = campaignWaveSize(sd.waves, defenders, men.length, men.length - fresh.length, fieldCapNow(1), D().size);
     if (!ready) return;
-    if (side === 1 && !sd.warned && sd.waveT > due - 45) { sd.warned = true; toast(L('tGather', sideName(sd)), true); }
+    if (side === 1 && !sd.warned && sd.waveT > due - 45) { sd.warned = true;toast(L('tGather', sideName(sd)),true); }
     if (sd.waveT > due) {
         const foe = S.sides[1 - side].keep;
         const allowed = ready;
@@ -3468,9 +4683,13 @@ function aiTick(side, dt) {
         sd.waveT = 0; sd.waves = (sd.waves || 0) + 1; sd.warned = false;
         if (side === 1) { S.speed = 1; $('speed').textContent = L('speed', 1); }
         for (const p of go) { p.order = 'attack'; p.goalB = foe; p.targetB = foe; walkTo(p, foe.x, foe.z); }
+        // 24 Dec 2026: the computer's wave marches as one body too: at the pace of its slowest foot, the front
+        // waiting for the rest, so it arrives as an army and not as a trickle of single men
+        const walkers = go.filter(p => !TROOPS[p.troop].siege);
+        if (walkers.length > 1) { const g = { men: walkers, avg: 0, t: -1, x: foe.x, z: foe.z }, v = Math.min(...walkers.map(p => p.speed)); for (const p of walkers) p.march = { g, v }; }
         startBattle(side, go);
         renderProbe('ATTACK',[dispatchT0, S.t, S.battle?.n || 0, side, performance.now()-dispatchT0, go.length]);
-        if (side === 1) { toast(L('tWave', sideName(sd), menN(go.length)), true); }
+        if(side===1){toast(L('tWave',sideName(sd),menN(go.length)),true);}
     }
 }
 function aiWalls(side) {
@@ -3523,18 +4742,50 @@ function setupSide(side, style, ai) {
     if (q.has('rich')) Object.assign(sd.res, { gold: 3000, wood: 600, bricks: 400, clay: 50, iron: 30, bow: 10, spear: 10, sword: 6 });
 }
 // the keep is down: the victors pour in and pull down everything inside, then the war is over
-function castleFalls(side) {
+function castleFalls(side, occupied=false) {
+    if(trainLock()){
+        // Resolve this lesson as a battle result, not a campaign reset or a deletion of the training castle.
+        if(S.battle&&!S.battle.pending){if(S.battle.att===1&&(!classicTraining()||!tut.defRound))tut.def=2;endBattle(side===0?1:0);}
+        return;
+    }
+    if(ADVISOR_TEST){if(side===0&&!S.over){S.over=true;S.paused=true;advisorUI?.finish(false);}return;}
     if (S.fallen !== undefined || S.over) return;
+    if(S.raid?.arenaMatch){
+        if(S.fallen!==undefined)return;
+        S.fallen=side;
+        const k=S.sides[side]?.keep;if(k?.alive)removeBuilding(k,true);
+        if(side===1){playFactionVictory(0);cheer(0,6);if(k)cam.goal=[k.x,k.z,70];}
+        setTimeout(()=>{
+            if(!S.raid?.arenaMatch||S.over)return;
+            if(side===0||!S.raid.live){defeat(side);return;}
+            S.raid.live.next=0;liveTick();
+        },2200);
+        return;
+    }
+    if(S.raid?.computerMatch){defeat(side);return;}
+    if(TEST_DEFENSE&&side===0&&S.raid?.localDefense){defeat(0);return;}
     S.fallen = side;
     if (S.sides[side]) S.sides[side].reserve = null;   // a fallen castle's reserve scatters with it
     const k = S.sides[side].keep;
     banner(side === 0 ? L('fallH0') : L('fallH1'), side === 0 ? L('fallP0', sideName(S.sides[1])) : L('fallP1', sideName(S.sides[1])));
     if (side === 1) {
-        if (voiceOver('fall_roar', 0.95)) setTimeout(() => cheer(0, 9), 3600);   // the roar first, the takbir as it dies
-        else cheer(0, 9);
+        playFactionVictory(0);
+        cheer(0, 9);
         for (const p of S.people) if (p.side === 0 && !p.dead && (p.role === 'soldier' || p.role === 'lord')) { p.cheerT = 13; p.path = null; }
     }
     cam.goal = [k.x, k.z, 70];
+    if(side===1&&captureSupported()){
+        captureReady=true;S.paused=true;S.battle=null;rally=null;captureNewPending=false;
+        if(!S.raid&&!capturePractice){
+            try{const prev=localStorage.getItem(SAVE_KEY);if(prev&&!localStorage.getItem(SAVE_KEY+'-before-capture'))localStorage.setItem(SAVE_KEY+'-before-capture',prev);}catch{}
+            saveGame(true,false);
+        }
+        if(occupied){
+            if(liberates())cityObj.userData.setOwner?.(S.sides[0].col||'#2f7a3a');
+            defeat(1);
+        }else setTimeout(liberates()?liberate:victoryFilm,850);
+        return;
+    }
     const list = S.buildings.filter(b => b.side === side && b.alive).sort((a, b) => Math.hypot(a.x - k.x, a.z - k.z) - Math.hypot(b.x - k.x, b.z - k.z));
     // the defenders who are left throw down their arms and run
     for (const p of S.people) if (p.side === side && !p.dead && p.role !== 'lord') { if (Math.random() < 0.6) kill(p); else { p.order = 'move'; walkTo(p, p.x + (Math.random() - 0.5) * 80, p.z + (Math.random() - 0.5) * 80); } }
@@ -3558,64 +4809,223 @@ function castleFalls(side) {
 function cheer(side, secs) {
     const men = S.people.filter(p => p.side === side && !p.dead && !p.down && (p.role === 'soldier' || p.role === 'lord'));
     for (const p of men) { p.cheerT = secs * (0.8 + Math.random() * 0.4); p.path = null; }
-    if (!actx || !men.length) return;
-    if (side === 0 && actx.currentTime > takbirAt - 0.5 && voiceOver('takbir_short', 0.85)) { /* the recorded cry leads; the made-up ones fill in softly */ }
-    if (sfxBuf.takbir_short && side === 0) secs = Math.min(secs, 4);
-    const waves = Math.round(secs / 1.6);
-    for (let w = 0; w < waves; w++) for (let n = 0; n < 5; n++) setTimeout(() => {
-        const p = men[Math.random() * men.length | 0]; if (!p.dead) SND.shout(p.x, p.z);
-    }, w * 1600 + n * 110 + Math.random() * 300);
+
 }
 // Jerusalem taken by the Ayyubids is the liberation of al-Aqsa: its own scene, its own victory
 function liberates() { return W.MAP === 'jerusalem' && S.sides[0] && S.sides[0].style === 'ay' && !!cityObj; }
 let endPic = '';
+let captureReady=false,capturePractice=false,captureNewPending=false,captureTransfer=false;
+const NEXT_CASTLE_KEY='saladin-castle-next-1';
+const NEXT_CASTLE=PRIVATE_TEST_APP&&q.get('camp')==='next';
+function captureSupported(){return PRIVATE_TEST_APP&&!STORY&&!S.qb&&!TRAIN&&!TEST_DEFENSE&&(capturePractice||S.raid?.testGuest===true||!ONCASTLE);}
+function showCaptureActions({practice=false}={}){
+    const el=$('end');el.classList.add('capture-end');
+    $('capture-choice').hidden=false;$('capture-choice').textContent=L(practice?'captureLocalChoice':'captureChoice');
+    $('war-on').textContent=L(practice?'onBack':'captureContinue');$('war-on').style.display='';
+    $('end-new').textContent=L('captureNew');$('end-new').style.display='';
+    if(practice){$('again').style.display='none';$('end-new').style.display='none';}
+}
+function openCaptureNew(){
+    if(!captureReady)return;
+    captureNewPending=true;$('end').classList.remove('on');showMenu('new');
+    $('new-warn').style.display='';$('new-warn').textContent=L('captureNewSafe');
+}
+function transferCapturedCastle(){
+    if(!captureReady||captureTransfer||!S.over||S.fallen!==1)return;
+    if(S.raid){$('again').click();return;}
+    const old=S.sides[1],me=S.sides[0],home=me?.keep;
+    if(!old?.keep||!home?.alive)return;
+    const seat=newSeat(old.keep,true);if(!seat){$('capture-choice').textContent=L('captureNoSeat');return;}
+    const pool=LEADERS.filter(l=>l.style!==me.style&&l.id!==old.leader),foe=pool[(S.warN||1)%pool.length]||LEADERS.find(l=>l.style!==me.style);
+    const pass=passFor({side:0,role:'soldier',order:'move'}),[cx,cz]=W.cellOf(...me.rally),hb=riverBank(home.x,home.z),slots=[];
+    for(let r=0;r<32;r++)for(let dz=-r;dz<=r;dz++)for(let dx=-r;dx<=r;dx++){
+        if(Math.max(Math.abs(dx),Math.abs(dz))!==r)continue;
+        const i=cx+dx,j=cz+dz;if(!W.inGrid(i,j))continue;
+        const id=W.idx(i,j),[x,z]=W.cellCenter(i,j);
+        if(W.occ[id]<0&&!(W.flags[id]&(W.F_WATER|W.F_FORD|W.F_EDGE|W.F_TREE))&&pass(id)>=0&&riverBank(x,z)===hb&&Math.hypot(x-home.x,z-home.z)<=60)slots.push([x,z]);
+    }
+    if(!slots.length){$('capture-choice').textContent=L('captureNoSeat');return;}
+    captureTransfer=true;
+    const busy=new Set();for(const p of S.people)if(!p.dead&&p.side===0&&(p.civilGuard||p.pinned||p.boarded||p.gateMount))busy.add(W.idx(...W.cellOf(p.x,p.z)));
+    const rallySlots=slots.filter(([x,z])=>!busy.has(W.idx(...W.cellOf(x,z))));
+    const available=rallySlots.length?rallySlots:slots;
+    const returning=S.people.filter(p=>p.side===0&&!p.dead&&(p.role==='soldier'||p.role==='lord')&&!p.civilGuard&&!p.pinned&&!p.boarded&&!p.boarding&&!p.gateMount);
+    S.battle=null;rally=null;
+    for(const p of S.people)if(p.side===1){p.dead=true;p.remove=true;p.fig.visible=false;pathQ.delete(p);}
+    for(const b of S.buildings.slice())if(b.side===1)removeBuilding(b);
+    for(const b of [...ruins])if(b.side===1){ruins.delete(b);retireBuildingVisual(b);}
+    // Keep the original seat, resources and saved guard assignments. Return the field army once,
+    // before another battle starts. No enemy keep turns into a second home.
+    returning.forEach((p,i)=>{
+        leaveWall(p);clearGuardRoad(p);pathQ.delete(p);delete p.pathWait;
+        const [x,z]=available[i%available.length];p.x=x;p.z=z;p.y=W.groundHeight(x,z);
+        p.order=p.goalB=p.targetB=p.target=p.path=p.pathCells=p.march=p.commandMove=p.patrol=null;
+        p.pi=0;p.cheerT=0;p.held=true;p.post=[x,z];
+        if(p.role==='lord'){p.down=false;p.hp=Math.max(p.hp,p.maxHp*.5);}
+    });
+    me.lost=false;
+    prepareWarSeat(seat);W.SEATS[1].x=seat.x;W.SEATS[1].z=seat.z;setupSide(1,foe.style,true);
+    Object.assign(S.sides[1],{leader:foe.id,col:foe.col,armyT:0});
+    S.warN=(S.warN||1)+1;S.fallen=undefined;S.over=false;S.paused=false;
+    captureReady=false;captureTransfer=false;endPic='';pathVer++;bridgeRevision++;
+    $('end').classList.remove('on','capture-end');$('capture-choice').hidden=true;
+    fillTabs();fillMenu();refreshBar();cam.goal=[home.x,home.z,68];banner(L('warNew',S.warN),L('captureOngoing',sideName(S.sides[1])));
+    if(!saveGame(true,false))toast(L('captureSaveFailed'),true);
+}
+
 // ---------------------------------------------------------------- the online raid
 // The other player's castle (his saved side, uploaded to the server) stands where his castle stood; the
 // computer runs it and its garrison. Our army, taken from our own saved game, comes in from the far seat.
 // Taking the castle (as in a war) wins; losing every man, or eight minutes, loses. Our save is never touched.
+function restoreRaidBuildings(side,d,testGuest,fullHome=false){
+    const shift = (W.N - (d.n || W.N)) / 2;
+    if (!shift && d.felled && d.treeV === W.TREE_LAYOUT) for (const id of d.felled) { const t = W.trees[id]; if (t && t.alive) { t.alive = false; forest.userData.fell(t); W.flags[t.k] &= ~W.F_TREE; } }
+    const loaded=[], chain=new Map(d.chainGates||[]),dryRows=new Set(fullHome&&W.MAP===ARENA&&Array.isArray(d.autoDryParts)?d.autoDryParts:[]),harbors=new Map(fullHome&&Array.isArray(d.preparedHarbors)?d.preparedHarbors.filter(r=>Array.isArray(r)&&r.length===7&&r.every(Number.isFinite)).map(r=>[r[0],r.slice(1)]):[]);
+    for (const [index,row] of (d.buildings||[]).entries()) {
+        if(!Array.isArray(row)||row[0]!==0)continue;
+        const [,kind,i,j,hp,rise,grow,engine,mode,raised,meta]=row,def=DEF[kind];
+        const i0=i+shift,j0=j+shift;
+        if(!def||!Number.isInteger(i0)||!Number.isInteger(j0)||!W.inGrid(i0,j0)||!W.inGrid(i0+def.w-1,j0+def.d-1)||placeProblem(side,kind,i0,j0)===L('pBuilding'))continue;
+        const h=kind==='shipyard'?harbors.get(index):null;
+        const harbor=h&&W.inGrid(h[0],h[1])&&h.slice(2).every(v=>Math.abs(v)<W.HALF)&&Math.hypot(h[4]-h[2],h[5]-h[3])<=14&&harborClear(centreOf(i0,j0,def.w,def.d),h.slice(4,6),side)?{shore:h.slice(0,2),mooring:h.slice(2,4),exit:h.slice(4,6)}:null;
+        const b=loaded[index]=addBuilding(side,kind,i0,j0,true,harbor?{harbor}:dryRows.has(index)&&AUTO_DRY_TYPES.has(kind)?{arenaDry:true}:null);
+        b.hp=Number.isFinite(hp)&&hp>0?hp:b.maxHp;
+        if(Number.isFinite(grow))b.grow=Math.max(0,Math.min(1,grow));
+        b.rise=Number.isFinite(rise)?Math.min(1,Math.max(0,rise)):1;
+        if(testGuest){
+            if(def.gate){
+                b.gateMode=mode==='open'||mode==='shut'?mode:null;
+                if(GATE_ENGINES.includes(engine))mountEngine(b,engine);
+                if(b.gateMode==='open'&&b.mesh.userData.port){b.gateK=1;b.mesh.userData.port.position.y=3.4;if(b.mesh.userData.doors)b.mesh.userData.doors.visible=false;}
+                const axis=chain.get(index);if(axis===1||axis===2)b.chainGateAxis=axis;
+            }
+            if(raised===1&&ON_WALL.has(kind)&&!b.wallUp)raiseOnWall(b);
+            if(def.bridge&&Array.isArray(meta)){setBridgePart(b,meta);if(b.bridgeWork)b.bridgeWork.frozen=true;}
+        }
+        b.mesh.scale.y=.02+b.rise*.98;
+        if(kind==='keep')S.sides[side].keep=b;
+        if(kind==='campfire')S.sides[side].fire=b;
+    }
+    for(const w of bridgeWorks.values())if(w.frozen&&w.parts.size!==w.count)w.ready=false;
+    if(testGuest){pathVer++;bridgeRevision++;}
+    for(const b of S.buildings)if(b.side!==side)continue;else if(b.kind==='wall')b.mesh.rotation.y=wallTurn(b.i0,b.j0);else if(b.kind==='gate')b.mesh.rotation.y=b.chainGateAxis?(b.chainGateAxis===1?0:Math.PI/2):gateTurn(b.i0,b.j0,b.def.w,b.def.d);
+    return loaded;
+}
+// Recall slots must be on the keep's side of its gates, not merely near it.
+function roundHomeZone(sd){
+    const k=sd.keep,pass=passFor({side:0,role:'soldier',order:'move'}),reach=(cell)=>{
+        if(pass(cell)<0)return -1;
+        const b=byId.get(W.occ[cell]),[x,z]=W.cellCenter(cell%W.N,cell/W.N|0);
+        return b?.def.gate||Math.hypot(x-k.x,z-k.z)>44?-1:pass(cell);
+    };
+    const dry=(x,z)=>{const q=W.cellOf(x,z);return W.inGrid(...q)&&reach(W.idx(...q))>=0&&!W.isWater(x,z);};
+    const near=ringFind(k.x,k.z,18,dry);if(!near)return null;
+    const f=W.distField(...near,reach,2100,true),zone=(x,z)=>dry(x,z)&&Number.isFinite(f.D[W.idx(...W.cellOf(x,z))]);
+    const [x,z]=sd.rally,at=zone(x,z)?[x,z]:ringFind(x,z,18,zone)||near;
+    return {at,zone};
+}
+function restoreRaidPeople(side,d,loaded,testGuest,savedDefender,fieldLimit=Infinity,fullHome=false){
+    const rows=Array.isArray(d.people)?d.people:[], protect=ON.castleGuardRows(d,TROOPS,CIVIL_GUARD_MAX), roofs=new Map(d.castleGuardRoofs||[]), roofCount=new Map();
+    let troops=0;
+    for (let i=0;i<rows.length;i++) {
+        const row=rows[i];if(!Array.isArray(row))continue;
+        const [,role,troop,x,z,hp,post]=row;
+        if(fullHome&&['peasant','worker','trader'].includes(role)){addPerson(side,'peasant',x,z);continue;}
+        if (role === 'soldier' && Object.hasOwn(TROOPS,troop)) { if(!protect.has(i)&&troops++>=fieldLimit)continue;const p = addSoldier(side, troop, x, z); p.hp = Math.min(p.maxHp, hp || p.maxHp); p.post = post || [x, z]; if (TROOPS[troop].siege) addMachine(p); if(protect.has(i)){
+            if(civilGuardEligible(p,side)||testGuest&&roofs.has(i)&&!TROOPS[troop].siege&&!TROOPS[troop].breach)setCivilGuard(p,true,side===0&&roofs.has(i));
+            const b=testGuest&&loaded[roofs.get(i)];
+            if(b?.alive&&WALL_TOP[b.kind]&&b.rise>=1&&TROOPS[troop].ranged&&!TROOPS[troop].siege&&(roofCount.get(b)||0)<roofCap(b)){
+                setCivilGuard(p,true,side===0);p.x=b.x;p.z=b.z;p.y=roofH(b);p.onWall=b;p.pinned=true;p.post=[b.x,b.z];roofCount.set(b,(roofCount.get(b)||0)+1);
+            }
+        } }
+        else if (role === 'lord') {
+            const p=addPerson(side,'lord',x,z,TROOPS.lord.fig[S.sides[side].style]);p.troop='lord';
+            // A saved Test defender follows the same lord max-HP rule as the owning castle.
+            p.maxHp=savedDefender?Math.round(TROOPS.lord.hp*hpMul(side,'lord',0.2)):TROOPS.lord.hp;
+            p.hp=savedDefender&&Number.isFinite(hp)&&hp>0?Math.min(hp,p.maxHp):p.maxHp;
+            p.speed=TROOPS.lord.speed;p.post=savedDefender&&post?post:[x,z];S.sides[side].lord=p;
+        }
+    }
+}
+function arenaCopyFits(s,side){
+    if(s?.n!==W.N||!Array.isArray(s.buildings)||!s.buildings.some(r=>r[0]===0&&r[1]==='keep'))return false;
+    for(const r of s.buildings){
+        if(r[0]!==0)continue;
+        const def=DEF[r[1]],i=r[2],j=r[3];if(!def||!Number.isInteger(i)||!Number.isInteger(j))return false;
+        for(const [a,b] of footprintCells(i,j,def.w,def.d)){
+            if(!W.inGrid(a,b))return false;
+            const [x,z]=W.cellCenter(a,b),f=W.flags[W.idx(a,b)];
+            if((side===0?1:-1)*z<16||f&W.F_EDGE)return false;
+            if((f&(W.F_WATER|W.F_FORD))&&!def.bridge&&r[1]!=='shipyard')return false;
+        }
+    }
+    return true;
+}
 function raidBegin(r) {
-    const d = typeof r.data === 'string' ? JSON.parse(r.data) : r.data;
-    const myStyle = r.style === 'cr' ? 'cr' : 'ay', foeStyle = (d.side && d.side.style) || (r.def.style === 'cr' ? 'cr' : 'ay');
-    S.raid = { def: r.def, t0: S.t, sent: false };
+    const raw=typeof r.data==='string'?JSON.parse(r.data):r.data;
+    const arenaMatch=PRIVATE_TEST_APP&&r.testGuest===true&&r.arena===true&&W.MAP===ARENA&&!r.def.ai;
+    const d=arenaMatch?mirrorArenaSnapshot(raw,DEF,W.mirroredArenaTree):raw;
+    const myStyle = r.style === 'cr' ? 'cr' : 'ay', foeStyle = (d?.side && d.side.style) || (r.def.style === 'cr' ? 'cr' : 'ay');
+    const testGuest=PRIVATE_TEST_APP&&r.testGuest===true;
+    const own=arenaMatch?testHomeData(ARENA):testGuest&&r.computerMatch===true&&r.def.ai===true?testHomeData():null;
+    const home=own?.n===W.N&&own.map===W.MAP?own:null;
+    if(arenaMatch&&(!arenaCopyFits(home,0)||!arenaCopyFits(d,1))){
+        if(r.live)liveDuel.state(r.live.ticket,r.live.match,{prog:0,out:true}).catch(()=>{});
+        toast(guestText('واحدة من القلعتين برّه مكانها في الساحة. حفظ القلعتين زي ما هو.','A castle did not fit its assigned plot. Both saved castles are unchanged.'),true);
+        $('start').classList.remove('on');showMenu('main');return;
+    }
+    if(testGuest&&r.computerMatch===true&&!home){goTestCastle(own);return;}
+    const computerMatch=!!home&&!arenaMatch;
+    S.raid = { def: r.def, t0: S.t, sent: testGuest&&!r.rankedAccount, testGuest,rankedAccount:testGuest?r.rankedAccount:null,computerMatch,arenaMatch,homeMap:r.homeMap,fullHome:!!home,visualLevels:computerMatch?{keep:Math.min(5,Math.max(2,Number(home.lv?.keep)||1)),walls:Math.min(5,Math.max(2,Number(home.lv?.walls)||1))}:testGuest&&!r.def.ai?(d.lv||{}):null };
+    if(testGuest&&liveDuel&&!computerMatch&&r.live&&/^[0-9a-f]{64}$/.test(r.live.ticket||'')&&/^[0-9a-f]{24}$/.test(r.live.match||''))S.raid.live={ticket:r.live.ticket,match:r.live.match,name:cleanTestMatchName(r.live.name)||cleanTestMatchName(r.def.name)||guestText('خصمك','Your rival'),next:0,busy:false,status:'live',opp:{prog:0,keep:false,fresh:true},total:1,fails:0,done:false};
     S.diff = 'normal';
     S.sides[0] = newSide(0, myStyle, false); S.sides[1] = newSide(1, foeStyle, true);
     S.sides[0].leader = r.leader || (myStyle === 'cr' ? 'richard' : 'saladin'); S.sides[0].col = LDR[S.sides[0].leader] ? LDR[S.sides[0].leader].col : null;
     const fl = LDR[r.def.leader] ? r.def.leader : (foeStyle === 'cr' ? 'richard' : 'saladin');
     S.sides[1].leader = fl; S.sides[1].col = LDR[fl].col;
+    if(testGuest){
+        S.sides[0].matchName=cleanTestMatchName(r.armyName)||cleanTestMatchName(r.playerName)||guestText('جيشك','Your army');
+        S.sides[1].matchName=(computerMatch?r.def.name:cleanTestMatchName(r.def.name))||guestText(r.def.ai?'خصم التدريب':'الخصم',r.def.ai?'Practice opponent':'Opponent');
+    }
     if (d.side && d.side.res) Object.assign(S.sides[1].res, d.side.res);
     S.sides[1].waveT = -1e9;   // it defends; it sends no waves of its own
-    const shift = (W.N - (d.n || W.N)) / 2;
-    if (!shift && d.felled && d.treeV === W.TREE_LAYOUT) for (const id of d.felled) { const t = W.trees[id]; if (t && t.alive) { t.alive = false; forest.userData.fell(t); W.flags[t.k] &= ~W.F_TREE; } }
-    for (let [, kind, i0, j0, hp, rise] of d.buildings || []) {
-        i0 += shift; j0 += shift;
-        if (!DEF[kind] || placeProblem(1, kind, i0, j0) === L('pBuilding')) continue;
-        const b = addBuilding(1, kind, i0, j0, true);
-        b.hp = Math.max(1, hp || b.maxHp); b.rise = rise === undefined ? 1 : rise; if (b.rise < 1) b.mesh.scale.y = 0.02 + b.rise * 0.98;
-        if (kind === 'keep') S.sides[1].keep = b;
-        if (kind === 'campfire') S.sides[1].fire = b;
+    if(home){
+        Object.assign(S.lv,home.lv);S.glory=Number(home.glory)||0;
+        const h=home.sides[0],sd=S.sides[0];
+        for(const key of Object.keys(sd.res))if(Number.isFinite(h.res?.[key]))sd.res[key]=Math.max(0,h.res[key]);
+        if(Number.isFinite(h.popularity))sd.popularity=Math.max(0,Math.min(100,h.popularity));
+        if(Number.isInteger(h.tax)&&TAX[h.tax])sd.tax=h.tax;
+        if(h.reserve&&typeof h.reserve==='object')sd.reserve={...h.reserve};
+        const local=restoreRaidBuildings(0,home,true,true);
+        if(!sd.keep){goTestCastle(own);return;}
+        const localRows={...home,people:home.people.map(p=>p?.[0]===0?p:null)};
+        restoreRaidPeople(0,localRows,local,true,true,Infinity,true);
+        if(Array.isArray(h.rally)&&h.rally.length===2&&h.rally.every(Number.isFinite))sd.rally=[...h.rally];
     }
-    for (const b of S.buildings) if (b.kind === 'wall') b.mesh.rotation.y = wallTurn(b.i0, b.j0); else if (b.kind === 'gate') b.mesh.rotation.y = gateTurn(b.i0, b.j0, b.def.w, b.def.d);
-    if (!S.sides[1].keep) { const s = W.SEATS[0]; const [ci, cj] = W.cellOf(s.x, s.z); S.sides[1].keep = addBuilding(1, 'keep', ci - 3, cj - 3, true); }
+    const loaded=restoreRaidBuildings(1,d,testGuest,arenaMatch);
+    if(!S.sides[1].keep){
+        const h=S.sides[0].keep;
+        const seat=computerMatch?W.SEATS.reduce((best,v)=>Math.hypot(v.x-h.x,v.z-h.z)>Math.hypot(best.x-h.x,best.z-h.z)?v:best):W.SEATS[0];
+        const [ci,cj]=W.cellOf(seat.x,seat.z),tile=(computerMatch?findSpot(1,'keep',seat.x,seat.z,24):null)||[ci-3,cj-3];
+        S.sides[1].keep=addBuilding(1,'keep',...tile,true);
+    }
     const k1 = S.sides[1].keep;
-    if (r.def.ai) aiCastle(r.def.lvl || 1, k1);
-    else ON.raidStart(r.def.id).catch(() => { /* an older server: the defender just learns of it afterwards */ });
-    S.sides[1].rally = [k1.x, k1.z + 10];
-    const rows=Array.isArray(d.people)?d.people:[], protect=ON.castleGuardRows(d,TROOPS,CIVIL_GUARD_MAX);
-    for (let i=0;i<rows.length;i++) {
-        const row=rows[i];if(!Array.isArray(row))continue;
-        const [,role,troop,x,z,hp,post]=row;
-        if (role === 'soldier' && Object.hasOwn(TROOPS,troop)) { const p = addSoldier(1, troop, x, z); p.hp = Math.min(p.maxHp, hp || p.maxHp); p.post = post || [x, z]; if (TROOPS[troop].siege) addMachine(p); if(protect.has(i)&&civilGuardEligible(p,1))setCivilGuard(p,true); }
-        else if (role === 'lord') { const p = addPerson(1, 'lord', x, z, TROOPS.lord.fig[foeStyle]); p.troop = 'lord'; p.maxHp = TROOPS.lord.hp; p.hp = p.maxHp; p.speed = TROOPS.lord.speed; p.post = [x, z]; S.sides[1].lord = p; }
+    if (r.def.ai) {
+        const strength=computerMatch?standInStrength(home):null;
+        aiCastle(strength?.level||r.def.lvl||1,k1,strength?.garrison||0);
     }
+    else if(!PRIVATE_TEST_APP) ON.raidStart(r.def.id).catch(() => { /* an older server: the defender just learns of it afterwards */ });
+    S.sides[1].rally = [k1.x, k1.z + 10];
+    restoreRaidPeople(1,d,loaded,testGuest,testGuest&&!r.def.ai);
     if (!S.sides[1].lord) { const p = addPerson(1, 'lord', k1.x, k1.z + 7, TROOPS.lord.fig[foeStyle]); p.troop = 'lord'; p.maxHp = p.hp = TROOPS.lord.hp; p.speed = TROOPS.lord.speed; p.post = [p.x, p.z]; S.sides[1].lord = p; }
     for (let i = 0; i < 8; i++) addPerson(1, 'peasant', k1.x + (Math.random() - 0.5) * 10, k1.z + 8 + Math.random() * 6);
     // our camp: a stand-in keep (nothing to defend) at the far seat, the army in ranks before it
-    const s0 = W.SEATS[1];
-    S.sides[0].keep = { x: s0.x, z: s0.z, y: W.groundHeight(s0.x, s0.z), alive: false, side: 0, kind: 'keep', def: DEF.keep, hp: 1, maxHp: 1 };
+    const s0 = home?S.sides[0].keep:W.SEATS[1];
+    if(!home)S.sides[0].keep = { x: s0.x, z: s0.z, y: W.groundHeight(s0.x, s0.z), alive: false, side: 0, kind: 'keep', def: DEF.keep, hp: 1, maxHp: 1 };
     const dx = k1.x - s0.x, dz = k1.z - s0.z, dl = Math.hypot(dx, dz) || 1, ux = dx / dl, uz = dz / dl;
-    S.sides[0].rally = [s0.x + ux * 12, s0.z + uz * 12];
+    S.sides[0].rally ||= home ? [s0.x+9,s0.z+6] : [s0.x + ux * 12, s0.z + uz * 12];
     const army = (r.army && r.army.length ? r.army : ['spear', 'spear', 'spear', 'spear', 'sword', 'sword', 'sword', 'archer', 'archer', 'archer', 'archer', 'cav', 'cav', 'slinger', 'spear', 'sword', 'archer', 'cav', 'spear', 'archer']).slice(0, 60);
-    army.forEach((t, n) => {
+    if(!home)army.forEach((t, n) => {
         if (!TROOPS[t]) return;
         const row = Math.floor(n / 10), col = n % 10 - 4.5;
         let x = S.sides[0].rally[0] - uz * col * 1.6 - ux * row * 1.6, z = S.sides[0].rally[1] + ux * col * 1.6 - uz * row * 1.6;
@@ -3623,19 +5033,89 @@ function raidBegin(r) {
         const p = addSoldier(0, t, x, z); p.rot = Math.atan2(ux, uz);
         if (TROOPS[t].siege) addMachine(p);
     });
+    if(computerMatch){S.raid.reinf=true;S.raid.botAt=S.t+36;S.raid.botWaves=0;}
+    if(home){tab='castle';document.body.classList.add('test-computer-match');$('p-save').hidden=true;}
+    if(arenaMatch)document.body.classList.add('test-balanced-match');
     spawnDeer();
     $('start').classList.remove('on');
     S.paused = false;
     fillTabs(); fillMenu(); refreshBar();
     $('mapwrap').classList.add('on');
     cam.tx = S.sides[0].rally[0] + ux * 10; cam.tz = S.sides[0].rally[1] + uz * 10; cam.dist = 70;
-    banner(L('raidH', r.def.name || '?'), L('raidP'));
+    if(arenaMatch)banner(guestText('الساحة المتوازنة','Balanced Online field'),guestText('قلعتك في مكانها. ابني ودرّب للجولة، وبعدها هاجم. حفظك الأصلي مش هيتغيّر.','Your castle is where you built it. Build and train for this round, then attack. Your original save stays unchanged.'));
+    else if(S.raid.live)banner(guestText('معركة مباشرة ضد ','Live duel vs ')+S.raid.live.name,guestText('هو بيهاجم قلعتك دلوقتي. وقّع قلعته الأول.','He is attacking your castle right now. Bring his keep down first.'));
+    else if(!computerMatch)banner(L('raidH', r.def.name || '?'), L('raidP'));
+    if(computerMatch){
+        Object.assign(cam,{tx:s0.x+ux*5,tz:s0.z+uz*5,dist:PHONE_VIEW?82:67,pitch:.78,ty:undefined});
+        banner(S.sides[1].matchName,guestText('ابني ودرّب وهاجم في الجولة. حفظ قلعتك الأصلية مش هيتغيّر.','Build, train and attack in this round. Your saved castle stays unchanged.'));
+        const p=$('match-computer-tag');p.hidden=false;
+        p.replaceChildren(portraitImage(portraitSource(r.portrait||{commander:S.sides[0].leader})),onlineNode('span',S.sides[0].matchName),onlineNode('span',guestText('ضد','vs')),portraitImage(commanderPortrait(fl)),onlineNode('span',S.sides[1].matchName));
+    }
     document.body.classList.add('raidmode');
+    if(S.raid.live){S.raid.live.total=S.buildings.filter(b=>b.side===1&&b.alive).reduce((n,b)=>n+Math.max(0,b.maxHp||0),0)||1;liveHud();}
+}
+// ---- the live duel (25 Dec 2026): his progress on my castle and mine on his, every 2.5 s; the first keep down wins
+function liveProg(){const lv=S.raid?.live;if(!lv)return 0;if(S.sides[1].keep&&!S.sides[1].keep.alive)return 100;let left=0;for(const b of S.buildings)if(b.side===1&&b.alive)left+=Math.max(0,b.hp||0);return Math.max(0,Math.min(99,Math.round(100*(1-left/lv.total))));}
+function liveMen(){return S.people.filter(p=>p.side===0&&!p.dead&&p.role==='soldier').length;}
+function liveHud(){
+    const lv=S.raid?.live;if(!lv)return;
+    let el=$('live-duel');if(!el){el=document.createElement('div');el.id='live-duel';el.setAttribute('aria-live','polite');document.body.appendChild(el);}
+    const me=liveProg(),op=Math.max(0,Math.min(100,lv.opp?.prog|0));
+    const note=lv.fails>2?guestText('الاتصال ضعيف…','Weak connection…'):lv.opp&&lv.opp.fresh===false?guestText('خصمك مش بيرد…','Your rival is not responding…'):'';
+    el.innerHTML=`<b>⚔️ ${esc(guestText('معركة مباشرة','Live duel'))}</b><span>${esc(guestText('إنت','You'))} ${me}%</span><i style="--p:${me}%"></i><span>${esc(lv.name)} ${op}%</span><i class="op" style="--p:${op}%"></i>${note?`<small>${esc(note)}</small>`:''}`;
+}
+function liveTick(){
+    const lv=S.raid.live,now=performance.now(),keep=!!S.sides[1].keep&&!S.sides[1].keep.alive;
+    if(lv.busy||lv.done||(now<lv.next&&!(keep&&!lv.keepSent)))return;
+    lv.busy=true;lv.next=now+2500;if(keep)lv.keepSent=true;
+    liveDuel.state(lv.ticket,lv.match,{prog:liveProg(),keep,men:liveMen()}).then(j=>{
+        lv.fails=0;if(j.opp)lv.opp=j.opp;lv.status=j.status;lv.reason=j.reason;liveHud();
+        if(!S.raid||S.over||lv.done)return;
+        if(S.raid.arenaMatch&&['won','lost','draw'].includes(j.status)){lv.final=j;if(j.status==='won'&&S.fallen===1&&!lv.celebrated){lv.celebrated=true;setTimeout(()=>{if(S.raid?.live===lv&&!S.over)defeat(1);},2200);return;}if(!lv.celebrated)defeat(j.status==='won'?1:0);return;}
+        if(j.status==='lost'){floatBig(guestText('خصمك سبقك!','Your rival got there first!'));defeat(0);}
+        else if(j.status==='won'&&j.reason==='left'){floatBig(guestText('خصمك انسحب!','Your rival left!'));defeat(1);}
+    }).catch(()=>{lv.fails++;if(keep)lv.keepSent=false;liveHud();}).finally(()=>{lv.busy=false;});
+}
+function liveFinish(won,line,title){
+    const lv=S.raid.live;if(!lv||lv.done)return;lv.done=true;
+    $('live-duel')?.remove();
+    const keep=!!S.sides[1].keep&&!S.sides[1].keep.alive,h=$('end').querySelector('h2');
+    line.textContent=title+' · '+guestText('بنستنى نتيجة خصمك…','Waiting for your rival…');
+    let tries=0;
+    const show=j=>{
+        const who=lv.name;
+        if(j.status==='won'){h.textContent=L('won');line.textContent=guestText(j.reason==='left'?`فزت في المعركة المباشرة: ${who} انسحب.`:j.reason==='damage'?`فزت في المعركة المباشرة: كسّرت ${j.me?.prog|0}% من قلعة ${who}، وهو كسّر ${j.opp?.prog|0}% من قلعتك.`:`فزت في المعركة المباشرة: وقّعت قلعة ${who} الأول.`,j.reason==='left'?`You won the live duel: ${who} left.`:j.reason==='damage'?`You won the live duel: ${j.me?.prog|0}% of ${who}'s castle against ${j.opp?.prog|0}% of yours.`:`You won the live duel: ${who}'s keep fell first.`);if(!won)playFactionVictory(0);}
+        else if(j.status==='lost'){h.textContent=L('lost');line.textContent=guestText(j.reason==='keep'?`${who} وقّع قلعتك الأول.`:`${who} كسّر ${j.opp?.prog|0}% من قلعتك، وإنت كسّرت ${j.me?.prog|0}% من قلعته.`,j.reason==='keep'?`${who} brought your keep down first.`:`${who} broke ${j.opp?.prog|0}% of your castle; you broke ${j.me?.prog|0}% of his.`);}
+        else line.textContent=guestText('المعركة المباشرة انتهت بالتعادل.','The live duel ended in a draw.');
+    };
+    const step=()=>liveDuel.state(lv.ticket,lv.match,{prog:liveProg(),keep,men:liveMen(),out:!keep}).then(j=>{
+        if(j.status!=='live'){show(j);return;}
+        line.textContent=title+' · '+guestText(`خصمك لسه بيحارب (${j.opp?.prog|0}% من قلعتك)…`,`Your rival is still fighting (${j.opp?.prog|0}% of your castle)…`);
+        if(++tries<200)setTimeout(step,3000);
+    }).catch(()=>{if(++tries<200)setTimeout(step,4000);else line.textContent=title+' · '+guestText('ما قدرناش نوصل لنتيجة المعركة المباشرة.','Could not reach the live duel result.');});
+    if(lv.final)show(lv.final);else step();
 }
 function raidTick() {
+    if(S.raid?.live&&!S.raid.arenaMatch&&!S.over&&!S.raid.live.done)liveTick();
     if (!S.raid || S.over || S.fallen !== undefined) return;
+    if(S.raid.localDefense){
+        if(!S.sides[0].keep.alive){defeat(0);return;}
+        if(!S.raid.attackers.some(p=>!p.dead)||S.t-S.raid.t0>=180)defeat(1);
+        return;
+    }
+    if(S.raid.computerMatch){
+        const home=S.sides[0].keep;
+        if(!home.alive){defeat(0);return;}
+        if(!S.sides[1].keep.alive){defeat(1);return;}
+        if(S.raid.botWaves<2&&S.t>=S.raid.botAt){
+            const bot=S.sides[1],field=soldiersOf(1).filter(p=>!p.dead&&!p.down&&!p.onWall&&!p.climb&&!p.civilGuard);
+            const wall=S.buildings.filter(b=>b.side===0&&b.alive&&b.rise>=.7&&/wall|gate|tower/.test(b.kind)&&Math.hypot(b.x-home.x,b.z-home.z)<14).sort((a,b)=>Math.hypot(a.x-bot.keep.x,a.z-bot.keep.z)-Math.hypot(b.x-bot.keep.x,b.z-bot.keep.z))[0];
+            const target=wall||home,men=field.slice(0,Math.max(4,Math.floor(field.length*.57)));S.raid.botWaves++;S.raid.botAt=S.t+64;
+            if(men.length)order(1,'attack',target.x,target.z,target,men,true);
+        }
+    }
     const alive = S.people.some(p => p.side === 0 && !p.dead && p.role === 'soldier');
-    if (!alive || S.t - S.raid.t0 > 480) defeat(0);
+    if(!S.raid.arenaMatch||!S.raid.live){if((!alive&&!S.raid.fullHome)||S.t-S.raid.t0>480)defeat(0);}
 }
 // ---- commanders played by the computer: the same names all day, stronger as his trophies grow
 const AI_NAMES = {
@@ -3652,7 +5132,13 @@ function aiRivals(trophies, myStyle) {
     });
 }
 // his castle: a ring of walls with towers and a gate, a catapult tower at the higher levels, and a garrison
-function aiCastle(lvl, k1) {
+function standInStrength(home){
+    const troops=home.people.filter(p=>p?.[0]===0&&p[1]==='soldier'&&TROOPS[p[2]]);
+    const power=troops.reduce((s,p)=>s+(TROOPS[p[2]].siege?2:TROOPS[p[2]].ranged?1.15:1),0);
+    const forts=home.buildings.filter(b=>b?.[0]===0&&['tower','mangtower','wall','gate'].includes(b[1])).length;
+    return {level:Math.max(2,Math.min(5,2+Math.floor((power+forts*.42)/33))),garrison:Math.max(16,Math.min(88,Math.round(power*.88+forts*.12)))};
+}
+function aiCastle(lvl, k1, garrison=0) {
     const [ci, cj] = W.cellOf(k1.x, k1.z), R = 6 + lvl;
     const put = (kind, i, j) => { if (!DEF[kind] || placeProblem(1, kind, i, j)) return null; const b = addBuilding(1, kind, i, j, true); b.rise = 1; b.mesh.scale.y = 1; return b; };
     for (let a = -R; a <= R; a++) for (const [i, j] of [[ci + a, cj - R], [ci + a, cj + R], [ci - R, cj + a], [ci + R, cj + a]]) {
@@ -3666,7 +5152,8 @@ function aiCastle(lvl, k1) {
     if (lvl >= 3) { put('ballista', ci + R - 4, cj); put('mangonel', ci - R + 2, cj); }
     for (const b of S.buildings) if (b.side === 1 && b.kind === 'wall') b.mesh.rotation.y = wallTurn(b.i0, b.j0); else if (b.side === 1 && b.kind === 'gate') b.mesh.rotation.y = gateTurn(b.i0, b.j0, b.def.w, b.def.d);
     const men = ['spear', 'spear', 'sword', 'archer', 'archer', 'archer', 'spear', 'sword', 'cav', 'archer'];
-    for (let n = 0; n < 8 + lvl * 8; n++) { const t = men[n % men.length], a = n / (8 + lvl * 8) * Math.PI * 2, rr = 4 + (n % 3) * 1.5; const p = addSoldier(1, t, k1.x + Math.cos(a) * rr, k1.z + 6 + Math.sin(a) * rr); p.post = [p.x, p.z]; }
+    const defenders=garrison||8+lvl*8;
+    for (let n = 0; n < defenders; n++) { const t = men[n % men.length], a = n / defenders * Math.PI * 2, rr = 4 + (n % 3) * 1.5; const p = addSoldier(1, t, k1.x + Math.cos(a) * rr, k1.z + 6 + Math.sin(a) * rr); p.post = [p.x, p.z]; }
     if (lvl >= 2) manWallsFor(1);
 }
 function manWallsFor(side) {
@@ -3674,23 +5161,48 @@ function manWallsFor(side) {
     let i = 0; for (const p of soldiersOf(side)) { if (!TROOPS[p.troop].ranged || TROOPS[p.troop].siege || !spots.length) continue; const b = spots[i++ % spots.length]; p.climb = b; walkTo(p, b.x, b.z); }
 }
 function raidEnd(won) {
+    if(won&&S.fallen===undefined)playFactionVictory(0);
     const el = $('end');
-    if (won && !S.raid.counted) { S.raid.counted = true; PR.event('raidWin'); }
+    if(S.raid.localDefense){
+        el.querySelector('h2').textContent=won?guestText('القلعة صمدت','Castle held'):guestText('القلعة سقطت في التمرين','Castle fell in rehearsal');
+        el.querySelector('p').textContent=guestText('ده تمرين دفاع محلي ضد الكمبيوتر. قلعتك المحفوظة زي ما هي.','This was a local defense rehearsal against the computer. Your saved castle is unchanged.');
+        for(const id of ['end-pic','war-on','end-new'])$(id).style.display='none';
+        $('again').style.display='';$('again').textContent=guestText('ارجع لقلعتك','Back to your castle');$('again').onclick=()=>goTestCastle(testHomeData());
+        el.classList.add('on');return;
+    }
+    if (won && !PRIVATE_TEST_APP && !S.raid.counted) { S.raid.counted = true; PR.event('raidWin'); }
     // a word to the defender: four quick lines under the result (real players only)
     const qw = $('end-words'); if (qw) qw.remove();
-    if (!S.raid.def.ai) {
+    if (!PRIVATE_TEST_APP && !S.raid.def.ai) {
         const w = document.createElement('div'); w.id = 'end-words'; w.className = 'langs';
         w.innerHTML = (won ? [13, 2, 3, 8] : [1, 2, 4, 14]).map(i => `<button data-ln="${i}">${L('ln' + i)}</button>`).join('');
         w.onclick = async e => { const b = e.target.closest('button'); if (!b) return; w.remove(); try { await ON.sendLine(S.raid.def.id, +b.dataset.ln); toast(L('lineSent')); } catch (er) { toast(L('onOffline'), true); } };
         el.querySelector('p').after(w);
     }
     el.querySelector('h2').textContent = won ? L('won') : L('lost');
-    el.querySelector('p').textContent = won ? L('raidWon', S.raid.def.name || '') : L('raidLost', S.raid.def.name || '');
+    const report=()=>{
+        const foe=sideName(S.sides[1]), army=sideName(S.sides[0]);
+        if(!S.raid.testGuest)return won?L('raidWon',S.raid.def.name||''):L('raidLost',S.raid.def.name||'');
+        return guestText(won?`انتصر ${army} على ${foe}.`:`خسر ${army} قدام ${foe}.`,won?`${army} defeated ${foe}.`:`${army} lost to ${foe}.`);
+    };
+    el.querySelector('p').textContent=report();
     $('war-on').style.display = 'none'; $('end-new').style.display = 'none';
     $('again').style.display = ''; $('again').textContent = L('onBack');
-    $('again').onclick = () => { try { sessionStorage.setItem('introSeen', '1'); sessionStorage.setItem('openOnline', '1'); } catch (e) { /* storage off */ } const u = new URL(location.href); u.search = ''; u.hash = ''; location.href = u.href; };
+    if(won&&captureReady&&S.raid.testGuest)showCaptureActions({practice:true});
+    $('again').onclick = () => { if(S.raid.fullHome||S.raid.homeMap){const map=S.raid.homeMap||W.MAP;goTestCastle(testHomeData(map),false,map);return;}try { sessionStorage.setItem('introSeen', '1'); sessionStorage.setItem('openOnline', '1'); } catch (e) { /* storage off */ } const u = new URL(location.href); u.search = ''; u.hash = ''; location.href = u.href; };
     const pic = $('end-pic'); pic.style.display = won && endPic ? '' : 'none'; if (won && endPic) pic.src = endPic;
     el.classList.add('on');
+    if(PRIVATE_TEST_APP){
+        const result=el.querySelector('p');
+        if(S.raid.live){liveFinish(won,result,report());return;}
+        if(S.raid.rankedAccount&&!S.raid.def.ai){
+            if(S.raid.sent)return;
+            S.raid.sent=true;result.textContent+=' · '+guestText('بنسجّل النتيجة…','Recording the result…');
+            const title=report();
+            testLive.finishRanked(S.raid.def.id,won,S.raid.rankedAccount).then(r=>{if(won&&!r.wait)PR.event('raidWin');result.textContent=title+' · '+(r.wait?L('raidWait'):L('raidTrophies',(r.delta>0?'+':'')+r.delta,r.trophies));},()=>{result.textContent=title+' · '+guestText('ما قدرناش نأكد تسجيل النتيجة.','Could not confirm that the result was recorded.');});
+        }else result.textContent+=' · '+guestText('من غير ترتيب أو نقاط. حفظك ما اتغيّرش.','Unranked. Your save was not changed.');
+        return;
+    }
     setTimeout(() => adSpot('raid_end'), 1500);
     if (!S.raid.sent && S.raid.def.ai) {
         // a computer commander: no trophies on the server, glory at home instead
@@ -3763,18 +5275,403 @@ function openDeletePanel(backupOnly = false) {
     dialog.showModal();
     cancel.focus();
 }
+let guestRequest=null;
+function guestText(ar,en){return AE(ar,en);}
+function stopGuestRead(){guestRequest?.abort();guestRequest=null;}
+function testHomeData(map){try{
+    const want=map||(W.MAP===ARENA?ARENA:W.MAP);
+    const key=map||W.MAP===ARENA||TEST_HOME||RAID?testSlotKey(want):localStorage.getItem(TEST_HOME_SAVE)!==null?TEST_HOME_SAVE:TEST_ARENA_SAVE;
+    const d=JSON.parse(localStorage.getItem(key)||'null');
+    return d?.v===1&&W.MAP_LIST.includes(d.map)&&Array.isArray(d.sides)&&d.sides.length===2&&Array.isArray(d.people)&&Array.isArray(d.buildings)&&d.buildings.some(b=>b[0]===0&&b[1]==='keep')?d:null;
+}catch(_){return null;}}
+function goTestCastle(d,defense=false,firstMap=null){
+    if(defense&&!d?.testCastlePlaced)return;
+    if(!d&&localStorage.getItem(testSlotKey(firstMap||W.MAP))!==null){toast(guestText('حفظ القلعة موجود بس ما قدرناش نقرأه. ما اتغيّرش.','The saved castle exists but could not be read. It has not been overwritten.'),true);return;}
+    sessionStorage.setItem('introSeen','1');sessionStorage.removeItem('openOnline');sessionStorage.removeItem('resume');sessionStorage.removeItem('loadsave');sessionStorage.removeItem('castlego');
+    const u=new URL(location.href);u.search='';u.hash='';u.searchParams.set('oncastle','1');u.searchParams.set('map',d?.map||(W.MAP_LIST.includes(firstMap)?firstMap:'green'));u.searchParams.set('lang',LANG);
+    if(defense)u.searchParams.set('defense','1');
+    else if(d)sessionStorage.setItem('test-online-street-continue','1');
+    showLoading();location.replace(u.href);
+}
+function paintTestCastle(){
+    const action=$('test-castle-actions');action.hidden=false;
+    action.textContent=testCastlePlaced?guestText('العب في التست','Play in Test'):guestText('ابنِ أول مبنى','Place your first building');
+    action.setAttribute('aria-disabled',String(!testCastlePlaced));
+    action.classList.toggle('castle-docked',testCastlePlaced);
+    (testCastlePlaced?$('mapwrap'):$('labels').parentElement).append(action);
+    $('trainbadge').textContent=guestText('قلعتك للتست، محفوظة على الجهاز فقط','Your Test castle, saved on this device only');
+}
+function startLocalDefense(){
+    const k=S.sides[0].keep;
+    const pass=passFor({side:1,role:'soldier',order:'move'});
+    const open=(x,z)=>{const [i,j]=W.cellOf(x,z);return W.inGrid(i,j)&&pass(W.idx(i,j))>=0&&!W.isWater(x,z);};
+    const positions=[];
+    for(const r of [26,29,32,35,38])for(let a=0;a<32;a++){
+        const t=a*Math.PI/16,x=k.x+Math.cos(t)*r,z=k.z+Math.sin(t)*r;
+        if(open(x,z))positions.push([x,z]);
+    }
+    const fighters=['spear','spear','sword','spear','archer','spear','sword','archer','spear','sword','archer','spear'];
+    if(positions.length<fighters.length){goTestCastle(testHomeData());return;}
+    const enemy=S.sides[1];enemy.lost=true;
+    for(const p of S.people)if(p.side===1)p.dead=true;
+    const attackers=fighters.map((t,i)=>{
+        const spot=positions[Math.floor(i*positions.length/fighters.length)];
+        const p=addSoldier(1,t,...spot);p.order='attack';p.goalB=k;p.targetB=k;walkTo(p,k.x,k.z);return p;
+    });
+    S.raid={localDefense:true,testGuest:true,t0:S.t,attackers,sent:true,def:{ai:true}};
+    $('trainbadge').textContent=guestText('تمرين دفاع محلي · صدّ الهجوم أو اصمد ٣ دقايق','Local defense rehearsal · Repel the attack or hold for 3 minutes');
+    banner(guestText('القلعة تحت الهجوم','The castle is under attack'),guestText('واجه الكمبيوتر على نسخة من قلعتك','Face the computer on a copy of your castle'));
+}
+function testCastleHub(box){
+    if(!testCastlePlaced||!saveGame(true,false)){toast(guestText('ابنِ مبنى في قلعتك واحفظه الأول','Place and save a building in your castle first'),true);return;}
+    pause(false);S.paused=true;$('online').classList.add('on');guestLobby(box);
+}
+function onlineNode(tag,copy,cls){const e=document.createElement(tag);e.textContent=copy;if(cls)e.className=cls;return e;}
+function testChooseLand(box){
+    stopGuestRead();box.dataset.mode='test-land';
+    const title=onlineNode('h3',guestText('اختار أرض قلعة الأونلاين','Choose your Online castle terrain'));
+    const note=onlineNode('p',guestText('الساحة المتوازنة بتثبّت مكان قلعتك من أول بناء. الحفظ منفصل عن المود العادي وعن قلعتك القديمة.','Build on the balanced field to keep your plot in every match. This slot is separate from your regular and older castles.'),'note');
+    const list=onlineNode('div','','langs');
+    for(const map of [ARENA,...W.MAP_LIST.filter(m=>m!==ARENA)]){const label=L('mp_'+map)+(map==='green'?guestText(' · مساحة بناء أوسع',' · More building space'):'');const b=onlineNode('button',label,'go');b.dataset.testLand=map;b.onclick=()=>goTestCastle(testHomeData(map),false,map);list.append(b);}
+    box.replaceChildren(title,note,list);
+}
+let testAccountFromSettings=false;
+function cleanTestMatchName(v){return typeof v==='string'?v.replace(/[\u0000-\u001f\u007f\u061c\u200e\u200f\u202a-\u202e\u2066-\u2069]/g,'').trim().slice(0,24):'';}
+function testArmyKey(profile){return profile?`saladin-test-army-name-v1:${profile.id}`:'';}
+function testArmyName(profile){try {return cleanTestMatchName(localStorage.getItem(testArmyKey(profile)))||cleanTestMatchName(profile?.name);}catch{return cleanTestMatchName(profile?.name);}}
+function testContinueOnline(box){
+    if(testAccountFromSettings){testAccountPanel(box);return;}
+    const d=testHomeData();if(!d){testChooseLand(box);return;}if(!d.testCastlePlaced){goTestCastle(d);return;}guestLobby(box);
+}
+function testAccountEntry(box){
+    stopGuestRead();box.dataset.mode='test-entry';
+    const active=()=>box.dataset.mode==='test-entry'&&$('online').classList.contains('on');
+    const node=onlineNode, eyebrow=node('p',guestText('معسكر القادة · أونلاين التست','Commanders’ camp · Test Online'),'test-entry-kicker');
+    const title=node('h3',guestText('اختار اسم قائدك','Choose your commander name'));
+    const note=node('p',guestText('ده الاسم اللي هيظهر للاعبين في المعارك. حساب صلاح الدين على Google Play منفصل.','This is the name other players will see in battles. Your Saladin account on Google Play stays separate.'),'note');
+    const status=node('p','','note');status.setAttribute('role','status');
+    const form=node('form','','test-entry-form');
+    const label=node('label',guestText('اسم القائد في المعارك','Commander name in battles'));label.htmlFor='test-public-name';
+    const input=document.createElement('input');input.id='test-public-name';input.maxLength=24;input.required=true;input.autocomplete='off';input.dir='auto';
+    input.placeholder=guestText('مثال: قائد حطين','e.g. Commander of Hattin');
+    const create=node('button',guestText('أنشئ حساب التست','Create Test profile'),'go');create.id='test-register';create.type='submit';
+    const detail=node('p',guestText('الحساب ده على الجهاز ده. قلعتك مش هتتنشر إلا لما تختار تنشرها بنفسك.','This profile stays on this device. Your castle is not published until you choose to publish it.'),'note');
+    const pending=()=>{status.textContent=guestText('إنشاء الحساب السابق ما اتأكدش. تواصل مع الدعم قبل ما تعمل حساب تاني.','The previous registration could not be confirmed. Contact support before creating another profile.');input.disabled=create.disabled=true;};
+    form.append(label,input,create);box.replaceChildren(eyebrow,title,note,form,detail,status);
+    if(testGoogle?.available()){
+        const g=onlineNode('button',guestText('سجّل بجوجل للتست','Sign in with Google for Test'),'go');g.id='test-google-signin';g.type='button';
+        const tip=onlineNode('p',guestText('جوجل يفتح نفس حساب التست على جهاز تاني، من غير ربط بحساب Play أو حساب الجهاز. اكتب اسم لو أول مرة.','Use the same Test profile on another device, without linking Play or the device profile. Enter a name the first time.'),'note');
+        form.append(g,tip);
+        // 24 Dec 2026: Google is the way in for online play (he asked for it); the name-only device profile is
+        // still there behind a small link for a phone without Google
+        create.hidden=true;title.textContent=guestText('سجّل دخولك بحساب جوجل','Sign in with your Google account');
+        note.textContent=guestText('بحساب جوجل قلعتك وتقدّمك محفوظين وتقدر تلعب أونلاين من أي موبايل. اكتب الاسم اللي هيظهر للاعبين.','With your Google account your castle and progress are kept and you can play online from any phone. Enter the name other players will see.');
+        if(!googleMode()){const dev=onlineNode('button',guestText('تسجيل من غير جوجل','Continue without Google'),'note-link');dev.type='button';dev.onclick=()=>{create.hidden=false;dev.hidden=true;};form.append(dev);}
+        g.onclick=async()=>{
+            g.disabled=input.disabled=create.disabled=true;status.textContent=guestText('اختار حسابك في نافذة جوجل…','Choose an account in the Google picker…');
+            try{await testGoogle.signIn(input.value);sessionStorage.setItem('saladin-test-lane','google');if(active())testContinueOnline(box);}
+            catch{if(active()){g.disabled=input.disabled=false;create.disabled=testLive.pending();status.textContent=guestText('تسجيل جوجل ما تمّش. اختار إيميل التست المسموح، واكتب اسم لو أول مرة.','Google sign-in did not finish. Choose the permitted test email and enter a name if this is your first time.');}}
+        };
+        if(googleMode()){
+            const alt=onlineNode('button',guestText('ارجع لحساب الجهاز','Use the device profile instead'),'go');alt.type='button';alt.onclick=()=>{sessionStorage.removeItem('saladin-test-lane');if(testLive.profile())testContinueOnline(box);else testAccountEntry(box);};form.append(alt);
+        }
+    }
+    if(testLive.pending()&&!googleMode()){create.disabled=true;if(!testGoogle?.available()){pending();return;}}
+    form.onsubmit=async e=>{
+        e.preventDefault();if(!input.value.trim()||create.disabled){input.focus();return;}
+        create.disabled=input.disabled=true;status.textContent=guestText('بنسجّل اسم قائدك…','Registering your commander…');
+        try{await testLive.register(input.value,testHomeData());sessionStorage.removeItem('saladin-test-lane');if(active())testContinueOnline(box);}
+        catch{if(!active())return;if(testLive.pending()){pending();return;}create.disabled=input.disabled=false;status.textContent=guestText('ما قدرناش نسجّل الاسم. جرّب تاني.','Could not register that name. Try again.');}
+    };
+}
+function testAccountPanel(box){
+    stopGuestRead();const active=()=>box.dataset.mode==='test-account'&&$('online').classList.contains('on');box.dataset.mode='test-account';
+    const node=onlineNode, title=node('p',guestText('حساب الأونلاين للتست','Test Online profile'),'onstate');
+    const note=node('p',guestText('ده حساب مستقل على الجهاز ده. حساب وقلعة نسخة Google Play مش هيتغيّروا.','A separate profile for this installation. Your Google Play account and castle stay separate.'),'note');
+    const status=node('p','','note');status.setAttribute('role','status');
+    const list=node('div','');
+    box.replaceChildren(title,note,status,list);
+    const button=(id,ar,en,fn)=>{const b=node('button',guestText(ar,en),'go');b.id=id;b.type='button';b.onclick=fn;return b;};
+    const fail=()=>{if(active())status.textContent=guestText('ما قدرناش نأكد العملية. حدّث الحالة قبل ما تكررها.','Could not confirm the action. Refresh the status before repeating it.');};
+    const service=testService(), usingGoogle=service===testGoogle,p=service.profile();
+    if(!p){testAccountEntry(box);return;}
+    if(usingGoogle)note.textContent=guestText('ده حساب جوجل منفصل للتست. القلعة اللي بتبنيها محفوظة على جهازك.','This is a separate Google Test profile. Your editable castle is saved on this device.');
+    title.textContent+=` · ${p.name}`;
+    status.textContent=guestText('بنتحقق من حالة النشر…','Checking publication status…');
+    const refresh=button('test-refresh-public','حدّث حالة النشر','Refresh publication status',()=>testAccountPanel(box));
+    const controls=node('div','');list.append(controls,refresh);
+    if(usingGoogle){
+        list.append(button('test-google-signout','سجّل خروج من التست','Sign out of Google Test',async()=>{try{await testGoogle.signOut();}catch{}if(active())testAccountEntry(box); }));
+    }else if(testGoogle?.available()){
+        list.append(button('test-use-google','استخدم حساب جوجل منفصل','Use separate Google Test profile',()=>testAccountEntry(box)));
+    }
+    const paint=m=>{
+        if(!active())return;
+        status.textContent=m.ready?guestText('قلعة التست منشورة. لاعبين حقيقيين يقدروا يهاجموها.','The Test castle is published. Real players can raid it.'):guestText('قلعة التست مش ظاهرة للاعبين.','The Test castle is not visible to other players.');
+        const publish=button('test-publish',m.ready?'انشر آخر تعديلات القلعة':'انشر قلعة التست',m.ready?'Publish latest castle changes':'Publish Test castle',async()=>{
+            if(!confirm(guestText('هتنشر نسخة من قلعة التست باسم حسابك، واللاعبين الحقيقيين هيقدروا يهاجموها. مش هنغيّر قلعة Google Play. تنشر؟','Publish a copy of this Test castle under your Test name so real players can raid it? Your Play castle will not change.')))return;
+            for(const b of list.querySelectorAll('button'))b.disabled=true;
+            try{await service.publish(testHomeData());if(active())testAccountPanel(box);}catch{fail();refresh.disabled=false;}
+        });
+        controls.replaceChildren(publish);
+        if(m.ready){
+            const hide=button('test-unpublish','ارجع للبناء واخفي القلعة','Hide castle and return to building',async()=>{
+                if(!confirm(guestText('تخفي قلعة التست من قائمة الغارات؟','Hide the Test castle from the raid roster?')))return;
+                for(const b of list.querySelectorAll('button'))b.disabled=true;
+                try{await service.unpublish();if(active())testAccountPanel(box);}catch{fail();refresh.disabled=false;}
+            });controls.append(hide);
+        }
+        if(usingGoogle){
+            controls.append(button('test-google-delete','احذف حساب جوجل للتست','Delete Google Test profile',async()=>{
+                if(!confirm(guestText('تحذف حساب جوجل للتست والنسخة المنشورة؟ حفظ الجهاز وحساب Play مش هيتغيروا.','Delete the Google Test profile and its published snapshot? Your local save and Play account stay unchanged.')))return;
+                try{await testGoogle.remove();if(active())testAccountEntry(box);}catch{fail();}
+            }));return;
+        }
+        const reports=node('section','','test-raid-reports');reports.append(node('p',guestText('آخر الهجمات على قلعتك','Recent attacks on your castle')));
+        if(!m.attacks.length)reports.append(node('p',guestText('مفيش هجمات مسجّلة لسه.','No recorded attacks yet.'),'note'));
+        for(const a of m.attacks){const detail=a.won?guestText('المهاجم كسب','Attacker won'):guestText('قلعتك صمدت','Castle held');reports.append(node('p',`${a.name} · ${detail}`,'note'));}
+        controls.append(reports);
+        const remove=button('test-delete-code','اطلب كود حذف حساب التست','Get a Test profile deletion code',async()=>{
+            if(!confirm(guestText('تعرض كود حذف الحساب؟ الحساب مش هيتمسح غير لما تدخل الكود في صفحة الحذف وتأكد.','Show a deletion code? Nothing is deleted until you enter the code on the deletion page and confirm.')))return;
+            remove.disabled=true;
+            try{const code=await testLive.deletionCode();if(!active())return;
+                const field=document.createElement('input');field.value=code;field.readOnly=true;field.setAttribute('aria-label',guestText('كود الحذف','Deletion code'));
+                const go=button('test-delete-page','افتح صفحة الحذف','Open deletion page',()=>{window.AndroidApp?.openPrivacyResource?.('delete');});
+                controls.append(field,go);field.focus();field.select();
+            }catch{fail();remove.disabled=false;}
+        });controls.append(remove);
+    };
+    service.status().then(paint,()=>{if(active()&&usingGoogle&&!service.profile())testAccountEntry(box);else fail();});
+}
+function portraitImage(src,alt=''){
+    const img=new Image();img.src=src;img.alt=alt;img.className='match-portrait';return img;
+}
+function testMatchSetup(box){
+    stopGuestRead();const ctl=new AbortController();guestRequest=ctl;
+    const own=testHomeData(),profile=testService().profile(),id=profile?.id;
+    if(!own?.testCastlePlaced){goTestCastle(own);return;}
+    const active=()=>guestRequest===ctl&&!ctl.signal.aborted&&$('online').classList.contains('on');
+    box.dataset.mode='test-match';const node=onlineNode;
+    const p=own.sides[0],myStyle=p.style==='cr'?'cr':'ay',initial=p.leader||(myStyle==='cr'?'richard':'saladin');
+    const foes=LEADERS.filter(l=>l.style!==myStyle),foe=foes[Math.floor(Math.random()*foes.length)];
+    let choice=readPortrait(localStorage,id,initial);
+    const title=node('h3',guestText('اختار صورة قائدك','Pick your commander portrait'));
+    const hero=node('div','','match-portrait-hero'),label=node('strong',cleanTestMatchName(profile?.name)||ldrName(initial));
+    const current=portraitImage(portraitSource(choice),guestText('صورتك الحالية','Your current portrait'));hero.append(current,label);
+    const strip=node('div','','match-portrait-options');strip.setAttribute('aria-label',guestText('صور القادة','Commander portraits'));
+    const status=node('p','','note');status.setAttribute('role','status');
+    const photo=document.createElement('input');photo.type='file';photo.accept='image/jpeg,image/png,image/webp';photo.id='test-match-photo';photo.className='match-file';photo.setAttribute('aria-label',guestText('اختار صورة من جهازك','Choose a photo from this device'));
+    const browse=node('label',guestText('اختار صورة من جهازك','Choose a photo from this device'),'go match-file-button');browse.htmlFor=photo.id;
+    const privacy=node('p',guestText('صورتك محفوظة على الجهاز ده بس. مش بتترفع.','Your photo stays on this device. It is not uploaded.'),'note');
+    const notice=node('p',guestText('اضغط «دوّر على خصم»: بندوّر على لاعب أونلاين، ولو مفيش بنجيبلك خصم من القادة.','Tap Find an opponent: we look for a player online, and if nobody is there you get a commander to fight.'),'note');
+    const next=node('button',guestText('⚔️ دوّر على خصم','⚔️ Find an opponent'),'go');next.type='button';next.id='test-match-computer';
+    const choices=commanderIds.map(commander=>{const b=node('button','','match-portrait-choice');b.type='button';b.dataset.commander=commander;b.title=ldrName(commander);b.append(portraitImage(commanderPortrait(commander)),node('span',ldrName(commander)));b.onclick=()=>remember({commander});return b;});
+    strip.append(...choices);const show=()=>{current.src=portraitSource(choice);for(const b of choices)b.setAttribute('aria-pressed',String(b.dataset.commander===choice.commander));};
+    function remember(nextChoice){choice=nextChoice;show();status.textContent=setPortrait(localStorage,id,choice)?'':guestText('الصورة للجولة دي بس؛ تعذّر حفظها.','This portrait will only be used for this round; it could not be saved.');}
+    photo.onchange=async()=>{const file=photo.files?.[0];photo.value='';if(!file)return;photo.disabled=next.disabled=true;try{const selected=await importPortrait(file);if(active())remember(selected);}catch{if(active())status.textContent=guestText('اختار صورة JPG أو PNG أو WebP لحد ٨ ميجا.','Choose a JPG, PNG or WebP photo up to 8 MB.');}finally{photo.disabled=next.disabled=false;}};
+    const opponent=node('div','','match-portrait-hero match-opponent');opponent.append(next);
+    // Test 221: play a friend. «Open a room» shows a 6-letter code to send him; «Join with a code» enters his.
+    const friends=node('div','','match-room-row');
+    const hostBtn=node('button',guestText('👥 اعمل غرفة لصاحبك','👥 Open a room for a friend'),'go alt');hostBtn.type='button';hostBtn.id='test-room-host';
+    const codeIn=document.createElement('input');codeIn.id='test-room-code';codeIn.maxLength=6;codeIn.autocomplete='off';codeIn.spellcheck=false;codeIn.dir='ltr';codeIn.placeholder=guestText('كود الغرفة','Room code');codeIn.setAttribute('aria-label',guestText('كود غرفة صاحبك','Your friend\'s room code'));
+    codeIn.oninput=()=>{codeIn.value=codeIn.value.toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,6);};
+    const joinBtn=node('button',guestText('ادخل الغرفة','Join room'),'go alt');joinBtn.type='button';joinBtn.id='test-room-join';
+    friends.append(hostBtn,codeIn,joinBtn);
+    const roomGo=room=>{
+        if(!active())return;
+        const latest=testHomeData(),army=ON.raidArmy(latest,ON.castleGuardRows(latest,TROOPS,CIVIL_GUARD_MAX),TROOPS);
+        if(!latest?.testCastlePlaced||!army.length){status.textContent=guestText('مفيش جنود جاهزين للمعركة.','No troops are ready to fight.');return;}
+        if(!testService().liveAuth?.()){status.textContent=guestText('سجّل دخولك الأول عشان تلعب مع صاحبك.','Sign in first to play a friend.');return;}
+        testMatchmaking(box,{choice,profile,latest,army,myStyle,initial,room});
+    };
+    hostBtn.onclick=()=>roomGo('new');
+    joinBtn.onclick=()=>{if(!/^[A-Z2-9]{6}$/.test(codeIn.value)){status.textContent=guestText('الكود 6 حروف وأرقام، زي ما صاحبك شايفه عنده.','The code is 6 letters and digits, as your friend sees it.');codeIn.focus();return;}roomGo(codeIn.value);};
+    const back=node('button',guestText('رجوع لاختيار اللعب','Back to play options'),'go');back.id='test-match-cancel';back.type='button';back.onclick=()=>guestLobby(box);
+    next.onclick=()=>{
+        if(!active())return;
+        const latest=testHomeData(),army=ON.raidArmy(latest,ON.castleGuardRows(latest,TROOPS,CIVIL_GUARD_MAX),TROOPS);
+        if(!latest?.testCastlePlaced||!army.length){status.textContent=guestText('مفيش جنود جاهزين للمعركة. الحرس والجنود على السفن يفضلوا مكانهم.','No troops are ready to fight. Castle guards and embarked troops stay behind.');return;}
+        testMatchmaking(box,{choice,profile,latest,army,myStyle,initial});
+    };
+    show();box.replaceChildren(title,hero,strip,photo,browse,privacy,notice,opponent,friends,status,back);
+}
+// 24 Dec 2026: the search screen he asked for. Two circles: his portrait, and the opponent's circle turning
+// through the commanders while the game looks for a player who is online. A player online is taken first, then a
+// registered player whose castle is published (even when he is away: his castle is there to attack). When nobody
+// turns up, a commander with a name and a castle of his own takes the place, played by the computer.
+const STAND_IN_NAMES={ar:['أحمد الشامي','يوسف المصري','خالد بن سعيد','عمر الحلبي','كريم عادل','محمود الدمشقي','طارق','سيف الدين','حمزة','مصطفى القاهري','إبراهيم الأيوبي','ياسين','زياد','عبدالله الغزاوي','بلال','أنس الطرابلسي','مراد','هشام','فارس الصعيدي','علي الكركي'],
+    en:['Omar_77','KarimZ','Saif.Ad','Hamza_K','Yusuf99','TariqX','Khalid.B','Ziad','Bilal_7','AnasT','Murad','Faris_eg','Hisham.M','Ibrahim_A','Ali.K','Mostafa_C','Yassin22','Zaki','Nabil','Rami_S']};
+function humanStandIn(myStyle,lvl){
+    const pool=STAND_IN_NAMES[LANG==='ar'?'ar':'en'],other=STAND_IN_NAMES[LANG==='ar'?'en':'ar'];
+    const name=Math.random()<.75?pool[Math.floor(Math.random()*pool.length)]:other[Math.floor(Math.random()*other.length)];
+    const foes=LEADERS.filter(l=>l.style!==myStyle),foe=foes[Math.floor(Math.random()*foes.length)];
+    return {name,leader:foe.id,style:foe.style,lvl:lvl||2+Math.floor(Math.random()*2),trophies:800+Math.floor(Math.random()*700)};
+}
+function testMatchmaking(box,{choice,profile,latest,army,myStyle,initial,room=null}){
+    stopGuestRead();const ctl=new AbortController();guestRequest=ctl;box.dataset.mode='test-search';
+    const node=onlineNode,active=()=>guestRequest===ctl&&!ctl.signal.aborted&&$('online').classList.contains('on');
+    const title=node('h3',room?guestText('غرفة مع صاحبك','A room with a friend'):guestText('بندوّر على خصم أونلاين…','Finding an online opponent…'));
+    const vs=node('div','','mm-vs'),me=node('div','','mm-side mm-me'),foe=node('div','','mm-side mm-foe searching');
+    const meImg=portraitImage(portraitSource(choice)),foeImg=portraitImage(commanderPortrait(commanderIds[0])),foeName=node('strong','…'),foeSub=node('small','');
+    me.append(meImg,node('strong',cleanTestMatchName(profile?.name)||ldrName(initial)));foe.append(foeImg,foeName,foeSub);
+    vs.append(me,node('b','VS','mm-vs-word'),foe);
+    const status=node('p','','note mm-status');status.setAttribute('role','status');
+    const cancel=node('button',guestText('إلغاء البحث','Cancel search'),'go');cancel.type='button';
+    const roomBox=node('div','','match-room-code');roomBox.hidden=true;
+    const roomCodeEl=node('b','','match-room-big');roomCodeEl.dir='ltr';
+    const share=node('button',guestText('📤 ابعت الكود','📤 Send the code'),'go alt');share.type='button';
+    roomBox.append(node('small',guestText('ابعت الكود ده لصاحبك، وهو يكتبه في «ادخل الغرفة»:','Send this code to your friend; he types it in «Join room»:')),roomCodeEl,share);
+    let roomCode=room&&room!=='new'?room:'';
+    share.onclick=async()=>{const text=guestText(`تعالى نلعب صلاح الدين أونلاين! كود الغرفة: ${roomCode}`,`Let's play Saladin online! Room code: ${roomCode}`);try{if(navigator.share){await navigator.share({text});return;}}catch{}try{await navigator.clipboard.writeText(roomCode);toast(guestText('الكود اتنسخ.','Code copied.'));}catch{toast(roomCode);}};
+    box.replaceChildren(title,vs,roomBox,status,cancel);
+    let k=0;const t0=performance.now();
+    const spin=setInterval(()=>{
+        if(!active()){clearInterval(spin);return;}
+        k=(k+1)%commanderIds.length;foeImg.src=commanderPortrait(commanderIds[k]);
+        const sec=Math.floor((performance.now()-t0)/1000);
+        status.textContent=room?(room==='new'?guestText(`مستني صاحبك يدخل… ${sec} ث`,`Waiting for your friend… ${sec}s`):guestText(`بندخل غرفة صاحبك… ${sec} ث`,`Joining your friend's room… ${sec}s`)):guestText(`بندوّر على لاعب أونلاين… ${sec} ث`,`Searching for a player online… ${sec}s`);
+    },320);
+    cancel.onclick=()=>{clearInterval(spin);ctl.abort();testMatchSetup(box);};
+    const svc=testService(),usingGoogle=svc===testGoogle;
+    const find=room?Promise.resolve([]):(async()=>{try{if(!svc.profile())return [];const o=await guestOffers(W.MAP_LIST,LANG,ctl.signal,Date.now(),svc.opponents);return o.kind==='published'?o.items:[];}catch{return [];}})();
+    // 25 Dec 2026: the live duel. Beside the old search, the game asks the saladin-live server for another player
+    // searching right now (up to ~16 s). Found: both attack each other's castle at the same time. Not found or the
+    // server unreachable: the old order (a published castle, then a stand-in commander).
+    let liveCastle=null;try{liveCastle=publicCastle(latest);}catch{}
+    // a room waits 3 minutes for the friend (joining one: 40 s); the open search ~16 s
+    const liveWho=svc.liveAuth?.(),minEnd=room?0:Date.now()+5500+Math.random()*5500,liveEnd=Date.now()+(room==='new'?180000:room?40000:14000+Math.random()*3000);
+    let roomErr=null;
+    const live=liveWho&&liveCastle?liveSearch(liveDuel,{who:liveWho,castle:liveCastle,name:cleanTestMatchName(profile?.name)||ldrName(initial),signal:ctl.signal,until:()=>liveEnd,room,
+        onRoom:code=>{if(room!=='new'||!active())return;roomCode=code;roomCodeEl.textContent=code;roomBox.hidden=false;},onError:e=>{roomErr=e;}}):Promise.resolve(null);
+    async function openLiveDuel(m){
+        const o=m.opponent,oppLeader=commanderIds.includes(o.leader)?o.leader:(o.style==='cr'?'richard':'saladin'),map=W.MAP_LIST.includes(o.map)?o.map:latest.map;
+        let c=null;
+        try{const id='00000000-0000-4000-8000-'+m.match.slice(0,12);c=await guestSnapshot({id},W.MAP_LIST,DEF,TROOPS,ctl.signal,async()=>({id,map,name:String(o.name||'').slice(0,64)||'Player',style:o.style,leader:o.leader,data:o.data}));}catch{liveDuel.state(m.ticket,m.match,{prog:0,out:true}).catch(()=>{});return false;}
+        if(!active())return true;
+        foe.classList.remove('searching');foe.classList.add('found');title.textContent=guestText('لقينا لاعب حقيقي!','A real player found!');cancel.hidden=true;
+        foeImg.src=commanderPortrait(oppLeader);foeName.textContent=c.name;foeSub.textContent=guestText('🟢 لاعب حقيقي · معركة مباشرة','🟢 Real player · live duel');
+        status.textContent=latest.map===ARENA&&map===ARENA?guestText('القلعتين على نفس الساحة، وكل واحد بيهاجم نسخة من قلعة التاني.','Both castles share the map. Each player attacks a snapshot of the other castle.'):guestText('ده خصم على خريطة مختلفة. هتلعبوا مباراة الغارة القديمة من المعسكر.','Your rival uses a different map. This is a legacy duel from an attack camp.');
+        sessionStorage.setItem('raid',JSON.stringify({def:{id:'live-'+m.match,name:c.name,leader:oppLeader,style:o.style==='cr'?'cr':'ay',ai:false},data:c.data,arena:latest.map===ARENA&&map===ARENA,homeMap:latest.map,leader:latest.sides[0].leader,style:latest.sides[0].style,testGuest:true,army,playerName:cleanTestMatchName(profile?.name),armyName:testArmyName(profile),portrait:choice,live:{ticket:m.ticket,match:m.match,side:m.side,name:c.name}}));
+        setTimeout(()=>{if(!active())return;stopGuestRead();showLoading();const u=new URL(location.href);u.search='';u.hash='';u.searchParams.set('mode','raid');u.searchParams.set('lang',LANG);u.searchParams.set('map',map);location.href=u.href;},2600);
+        return true;
+    }
+    const decided=live.then(m=>m||new Promise(r=>setTimeout(()=>r(null),Math.max(0,minEnd-Date.now()))));
+    Promise.all([find,decided]).then(async([items,liveMatch])=>{
+        if(!active())return;clearInterval(spin);
+        if(liveMatch&&await openLiveDuel(liveMatch))return;
+        if(room){
+            // no computer stand-in in a room: he came to play his friend
+            roomBox.hidden=true;foe.classList.remove('searching');
+            title.textContent=room==='new'?guestText('صاحبك ما دخلش','Your friend did not join'):guestText('ما قدرناش ندخل الغرفة','Could not join the room');
+            status.textContent=roomErr?.status===404?guestText('الكود غلط، أو الغرفة اتقفلت. اطلب من صاحبك كود جديد.','Wrong code, or the room closed. Ask your friend for a new code.'):room==='new'?guestText('الغرفة اتقفلت بعد 3 دقايق. اعمل غرفة جديدة وابعت الكود تاني.','The room closed after 3 minutes. Open a new one and send the code again.'):guestText('السيرفر مش بيرد دلوقتي. جرّب تاني كمان شوية.','The server is not answering. Try again in a little while.');
+            cancel.textContent=guestText('رجوع','Back');cancel.hidden=false;return;
+        }
+        const candidates=latest.map===ARENA?items.filter(x=>x.map===ARENA):items.filter(x=>x.map!==ARENA);
+        const pick=closestPublished(candidates,liveCastle?.power);
+        foe.classList.remove('searching');foe.classList.add('found');title.textContent=guestText('لقينا خصم!','Opponent found!');cancel.hidden=true;
+        const go=()=>{stopGuestRead();showLoading();const u=new URL(location.href);u.search='';u.hash='';u.searchParams.set('mode','raid');u.searchParams.set('lang',LANG);return u;};
+        if(pick){
+            foeImg.src=commanderPortrait(commanderIds.includes(pick.leader)?pick.leader:(pick.style==='ay'?'saladin':'richard'));foeName.textContent=pick.name;
+            foeSub.textContent=pick.online?guestText('🟢 أونلاين دلوقتي','🟢 Online now'):guestText('قلعته منشورة · هتهاجمها','His castle is published · you attack it');
+            status.textContent=guestText('المعركة بتبدأ…','The battle is starting…');
+            try{
+                const c=await guestSnapshot(pick,W.MAP_LIST,DEF,TROOPS,ctl.signal,usingGoogle?svc.snapshot:null);if(!active())return;
+                sessionStorage.setItem('raid',JSON.stringify({def:{id:c.id,name:c.name,leader:c.leader,style:c.style,ai:false,lvl:c.lvl},data:c.data||{},arena:latest.map===ARENA&&c.map===ARENA,homeMap:latest.map,leader:latest.sides[0].leader,style:latest.sides[0].style,testGuest:true,army,playerName:cleanTestMatchName(profile?.name),armyName:testArmyName(profile),portrait:choice}));
+                setTimeout(()=>{if(!active())return;const u=go();u.searchParams.set('map',c.map);location.href=u.href;},1800);return;
+            }catch{/* his castle could not be read: a commander takes the place */}
+        }
+        const bot=humanStandIn(myStyle);
+        foeImg.src=commanderPortrait(bot.leader);foeName.textContent=bot.name;foeSub.textContent='🏆 '+bot.trophies;
+        status.textContent=guestText('المعركة بتبدأ…','The battle is starting…');
+        try{
+            sessionStorage.setItem('raid',JSON.stringify({def:{id:'test-computer',name:bot.name,leader:bot.leader,style:bot.style,ai:true,lvl:bot.lvl},data:{},style:myStyle,leader:initial,testGuest:true,computerMatch:true,standIn:true,portrait:choice,playerName:profile?.name,armyName:testArmyName(profile)}));
+        }catch{status.textContent=guestText('تعذّر فتح المعركة.','Could not open the battle.');cancel.hidden=false;return;}
+        setTimeout(()=>{if(!active())return;const u=go();u.searchParams.set('map',latest.map);location.href=u.href;},2200);
+    });
+}
+function guestLobby(box,track='hub'){
+    stopGuestRead();
+    const ctl=new AbortController();guestRequest=ctl;box.dataset.mode='test-raids';box.dataset.practice=track==='practice'?'yes':'no';
+    const service=testService(), usingGoogle=service===testGoogle, profile=service.profile();let canRank=false;
+    if(track==='snapshots'&&!profile){testAccountEntry(box);return;}
+    const listFetch=profile?service.opponents:null;
+    const readList=()=>guestOffers(W.MAP_LIST,LANG,ctl.signal,Date.now(),listFetch);
+    const open=()=>guestRequest===ctl&&!ctl.signal.aborted&&$('online').classList.contains('on');
+    const node=(tag,copy,cls)=>{const e=document.createElement(tag);e.textContent=copy;if(cls)e.className=cls;return e;};
+    const own=testHomeData();
+    if(!own?.testCastlePlaced){goTestCastle(own);return;}
+    const heading=node('p',guestText('العب في التست','Play in Test'),'onstate');
+    const note=node('p',guestText('الغارات على نسخ من القلاع، مش لعب مباشر. انشر قلعتك من حساب التست عشان تدخل الغارات المصنّفة.','Raids use snapshots, not live head-to-head. Publish through your Test profile to enter ranked raids.'),'note');
+    if(track==='hub')note.textContent=own.map===ARENA?guestText('قلعتك تفضل على نفس مكانها في الساحة. لما المنافس يبني على نفس الساحة هتشوف القلعتين كاملتين.','Your plot stays where you built it. When your rival uses this field as well, both full castles appear.'):guestText('قلعتك القديمة محفوظة زي ما هي. الساحة المتوازنة ليها قلعة منفصلة.','Your original Online castle is unchanged. The balanced field has a separate castle slot.');
+    else if(usingGoogle)note.textContent=guestText('دي غارات على نسخ قلاع. الكمبيوتر بيدافع، ومش مواجهة مباشرة ولا مصنّفة.','These raids use castle snapshots defended by the computer. They are not live or ranked.');
+    const list=node('div','',track==='practice'?'test-practice-options':null);const status=node('p',guestText('بنشوف القلاع المتاحة…','Checking for available castles…'),'note');
+    status.setAttribute('role','status');
+    const retry=node('button',guestText('حدّث القائمة','Refresh list'),'go');retry.type='button';retry.onclick=()=>guestLobby(box,track);
+    const actions=node('div','','test-castle-hub-actions');
+    const edit=node('button',guestText('قلعتي','My castle'),'go'),defend=node('button',guestText('تمرّن على الدفاع','Rehearse defense'),'go');
+    edit.type=defend.type='button';edit.id='test-edit-castle';defend.id='test-defense';
+    edit.onclick=()=>{stopGuestRead();goTestCastle(testHomeData());};
+    const other=own.map===ARENA?testHomeData('green'):testHomeData(ARENA);
+    if(own.map!==ARENA||other){const arenaChoice=node('button',own.map===ARENA?guestText('ارجع لقلعتي القديمة','Open my original castle'):other?guestText('افتح قلعة الساحة المتوازنة','Open balanced-field castle'):guestText('ابدأ قلعة الساحة المتوازنة','Start a balanced-field castle'),'go');arenaChoice.type='button';arenaChoice.id='test-balanced-castle';arenaChoice.onclick=()=>{stopGuestRead();goTestCastle(other,false,own.map===ARENA?'green':ARENA);};actions.append(arenaChoice);}
+    defend.onclick=()=>{stopGuestRead();goTestCastle(testHomeData(),true);};
+    const practice=node('button',guestText('تمرّن ضد الكمبيوتر','Practice against the computer'),'go');practice.id='test-practice';practice.type='button';practice.onclick=()=>guestLobby(box,'practice');
+    const snapshots=node('button',guestText('غارات على نُسخ القلاع','Raid saved castles'),'go');snapshots.id='test-snapshots';snapshots.type='button';snapshots.onclick=()=>guestLobby(box,'snapshots');
+    const back=node('button',guestText('رجوع لاختيار اللعب','Back to play options'),'go');back.id='test-play-back';back.type='button';back.onclick=()=>guestLobby(box);
+    if(track==='hub'){const play=node('button',guestText('العب أونلاين','Play Online'),'go');play.id='test-match-start';play.type='button';play.onclick=()=>testMatchSetup(box);actions.append(play,edit,practice,defend,snapshots);box.replaceChildren(heading,note,actions);return;}
+    if(track==='practice')note.textContent=guestText('تمرين من غير ترتيب. خصمك الكمبيوتر، مش لاعب أونلاين.','Unranked practice. Your opponent is the computer, not an online player.');
+    box.replaceChildren(heading,note,status,list,...(track==='snapshots'?[retry]:[]),back);
+    const fail=()=>{status.classList.remove('raid-no-army');status.textContent=guestText('ما قدرناش نتحقق من القلاع المتاحة. جرّب تاني.','Could not check which castles are available. Try again.');};
+    const showOffers=kind=>{
+        status.classList.remove('raid-no-army');
+        status.textContent=kind==='practice'?guestText('اختار مستوى التمرين','Choose a practice level'):kind==='opening'?guestText('مفيش قلاع منشورة متاحة للغارة دلوقتي.','No published castles are available to raid right now.'):guestText('قلاع منشورة متاحة للغارة','Published castles available to raid');
+    };
+    const render=offer=>{
+        if(!open())return;
+        showOffers(offer.kind);
+        list.replaceChildren(...(offer.kind==='opening'?[]:offer.items).map(item=>{
+            const row=node('div','','onrow'),title=node('b',item.name),map=node('small',L('mp_'+item.map)),play=node('button',item.practice?guestText('ابدأ','Start'):L('onAttack'));
+            play.type='button';row.append(title,map,play);
+            play.onclick=async()=>{
+                if(!open()||retry.disabled)return;
+                const latest=testHomeData();
+                const army=ON.raidArmy(latest,ON.castleGuardRows(latest,TROOPS,CIVIL_GUARD_MAX),TROOPS);
+                if(!latest?.testCastlePlaced||!army.length){
+                    status.textContent=guestText('مفيش جنود جاهزين للغارة. الحرس والجنود على السفن يفضلوا مكانهم.','No troops are ready to raid. Castle guards and embarked troops stay behind.');
+                    status.classList.add('raid-no-army');status.scrollIntoView({block:'nearest'});return;
+                }
+                showOffers(offer.kind);
+                retry.disabled=true;play.disabled=true;
+                try{
+                    let c=item;
+                    if(!item.practice){c=await guestSnapshot(item,W.MAP_LIST,DEF,TROOPS,ctl.signal,usingGoogle?service.snapshot:null);if(!open())return;}
+                    const p={def:{id:c.id,name:c.name,leader:c.leader,style:c.style,ai:!!c.ai,lvl:c.lvl},data:c.data||{},leader:latest.sides[0].leader,style:latest.sides[0].style,testGuest:true,army,playerName:cleanTestMatchName(profile?.name),armyName:testArmyName(profile)};
+                    if(!c.ai&&canRank){
+                        if(!confirm(guestText('ابدأ غارة مصنّفة؟ النتيجة هتتسجل للطرفين.','Start a ranked raid? Both players will see the result.')))return;
+                        p.rankedAccount=await testLive.beginRanked(c.id);if(!open())return;
+                    }
+                    sessionStorage.setItem('raid',JSON.stringify(p));
+                    const u=new URL(location.href);u.search='';u.hash='';u.searchParams.set('mode','raid');u.searchParams.set('map',c.map);u.searchParams.set('lang',LANG);
+                    showLoading();location.href=u.href;
+                }catch(_){if(open()){list.replaceChildren();fail();}}
+                finally{if(open()){retry.disabled=false;play.disabled=false;}}
+            };
+            return row;
+        }));
+    };
+    if(track==='practice'){render(practiceOffers(W.MAP_LIST,LANG));return;}
+    (profile?service.status().then(m=>{canRank=!usingGoogle&&m.ready;},()=>{canRank=false;}):Promise.resolve()).then(()=>open()?readList():null).then(o=>{if(o)render(o);},()=>{if(open())fail();});
+}
 async function openOnline() {
     $('start').classList.remove('on');
     $('online').classList.add('on');
-    const box = $('on-body'), p = ON.profile(), sv = onlineSave(p);
-    let guardBanner='';try{guardBanner=sessionStorage.getItem('castle-guard-notice')||'';}catch{}
-    const signedOutNotice=()=>{if(!guardBanner.startsWith('recovery-')&&guardBanner!=='reenter')return;const n=document.createElement('p');n.id='guard-notice';n.setAttribute('role','status');n.textContent=guardBanner==='reenter'?L('recoverReenter'):L('recoverSignIn');box.prepend(n);appendRecoveryLocale(box);};
+    const box = $('on-body');
+    if(PRIVATE_TEST_APP){if(!testService().profile())testAccountEntry(box);else testContinueOnline(box);return;}
+    const p=ON.profile(),sv=onlineSave();
     const myLeader = (sv && sv.sides && sv.sides[0].leader) || (sv && sv.sides && sv.sides[0].style === 'cr' ? 'richard' : 'saladin');
     const myStyle = (sv && sv.sides && sv.sides[0].style) || 'ay';
     if (!p && ON.googleReady()) {
         // sign in with his Google account: the same player on any phone; then the name the others will see
         box.innerHTML = `<p>${L('onGoogleHello')}</p><button class="go gbtn" id="on-google">${L('onGoogle')}</button><p class="note" id="on-msg"></p>`;
-        signedOutNotice();
         $('on-google').onclick = async () => {
             $('on-msg').textContent = L('onWait');
             try {
@@ -3789,7 +5686,6 @@ async function openOnline() {
     }
     if (!p) {
         box.innerHTML = `<p>${L('onHello')}</p><input id="on-name" maxlength="24" placeholder="${L('onNameHint')}"><button class="go" id="on-join">${L('onJoin')}</button><p class="note" id="on-msg"></p>`;
-        signedOutNotice();
         $('on-join').onclick = async () => {
             const name = ($('on-name').value || '').trim(); if (!name) { $('on-msg').textContent = L('onNameHint'); return; }
             $('on-msg').textContent = L('onWait');
@@ -3802,23 +5698,20 @@ async function openOnline() {
         <button class="go" id="on-up">${sv && sv.sides ? L('onMyCastle') : L('onBuildCastle')}</button>
         <button class="go2" id="on-ready" style="display:none"></button>
         <p class="note" id="on-ready-why"></p>
-        <p class="note">${LANG==='ar'?'قلعة الأونلاين منفصلة عن الحملة. عشان تنشر تغييراتك دوس حفظ ونشر.':'Your Online castle is separate from the campaign. Use Save and publish when you want changes to go online.'}</p>
+        <p class="note">${L('onAutoNote')}</p>
         <button type="button" id="on-delete">${privacyCopy().remove}</button>
         <div class="langs"><button data-ot="foes" class="${onTab === 'foes' ? 'on' : ''}">${L('onFoes')}</button><button data-ot="top" class="${onTab === 'top' ? 'on' : ''}">${L('onTop')}</button><button data-ot="att" class="${onTab === 'att' ? 'on' : ''}">${L('onAtt')}</button><button data-ot="msgs" class="${onTab === 'msgs' ? 'on' : ''}">${L('onMsgs')}${unreadN ? ` <i class="unread">${unreadN}</i>` : ''}</button><button data-ot="ally" class="${onTab === 'ally' ? 'on' : ''}">${L('onAlly')}</button></div>
         <div id="on-list"><p class="note">${L('onWait')}</p></div>`;
     $('on-delete').hidden = !!p.google;
     $('on-delete').onclick = () => openDeletePanel();
     box.querySelectorAll('[data-ot]').forEach(b => b.onclick = () => { onTab = b.dataset.ot; openOnline(); });
-    // A remote mismatch is resolved through the recovery panel, never a repeating redirect.
-    const recoveryNeeded=guardBanner.startsWith('conflict') || guardBanner.startsWith('recovery-');
-    if (recoveryNeeded) {
-        $('on-up').textContent=LANG==='ar'?'خيارات استرداد القلعة':'Castle recovery options';
-        $('on-up').onclick=()=>{const pane=$('castle-recovery');if(pane)pane.scrollIntoView({block:'nearest'});};
-        showCastleRecovery(box,p,guardBanner);
-    } else {
-        if(guardBanner){try{sessionStorage.removeItem('castle-guard-notice');}catch{}const n=document.createElement('p');n.id='guard-notice';n.setAttribute('role','status');n.textContent=guardText(guardBanner);box.prepend(n);if(guardBanner==='reenter')appendRecoveryLocale(box);}
-        $('on-up').onclick=enterOnlineCastle;
-    }
+    // his castle in the online world is his own castle game: he goes in, builds and defends it; it is sent to the server by itself
+    const guardBanner = sessionStorage.getItem('castle-guard-notice');
+    if (guardBanner) { sessionStorage.removeItem('castle-guard-notice');const n=document.createElement('p');n.id='guard-notice';n.textContent=guardText(guardBanner);box.prepend(n); }
+    $('on-up').onclick = () => {
+        try { sessionStorage.setItem('introSeen', '1');sessionStorage.setItem('castle-guard-user-open','1'); } catch (e) { /* storage off */ }
+        const u = new URL(location.href); u.search = ''; u.hash = ''; u.searchParams.set('oncastle', '1'); showLoading(); location.href = u.href;
+    };
     try {
         const m = await ON.me();
         // build mode (protected) or in battles; an older server has no such switch
@@ -3827,10 +5720,8 @@ async function openOnline() {
             $('on-state').innerHTML = `<p class="onstate ${ready ? 'war' : 'build'}">${ready ? L('onStateWar') : L('onStateBuild')}</p>${shield ? `<p class="note">${L('onShield', new Date(shield).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }))}</p>` : ''}`;
             const rb = $('on-ready'); rb.style.display = ''; rb.textContent = ready ? L('onBackBuild') : L('onGoWar');
             rb.classList.toggle('war', ready);
-            if(recoveryNeeded&&!ready)rb.disabled=true;
             $('on-ready-why').textContent = ready ? L('onReadyWhyWar') : L('onReadyWhyBuild');
             rb.onclick = async () => {
-                if(recoveryNeeded&&!ready)return;
                 if (!ready && !(sv && sv.sides)) { toast(L('onBuildFirst'), true); return; }
                 if (!ready && !confirm(L('onGoWarQ'))) return;
                 rb.disabled = true;
@@ -3894,8 +5785,10 @@ async function openOnline() {
         if ($('on-list')) $('on-list').innerHTML = `<p class="note">${L('onOffline')}</p>`;
     }
 }
-$('mm-online').onclick = () => { if(ISOLATED_LARGE)return;audio();openOnline(); };
-$('on-back').onclick = () => { $('online').classList.remove('on'); showMenu('main'); };
+const openOnlineFromMenu = () => { audio(); openOnline(); };
+$('mm-online').onclick = () => enterFromMenu('online',openOnlineFromMenu);
+$('online-top-x').onclick = () => $('on-back').click();
+$('on-back').onclick = () => { stopGuestRead(); $('online').classList.remove('on'); if(testAccountFromSettings){testAccountFromSettings=false;paintTestPlaySettings();$('settings').classList.add('on');return;} if(TEST_HOME){pause(false);return;}showMenu('main'); };
 
 // ---------------------------------------------------------------- the victory film
 // Like the opening: the screen goes wide, the camera flies over the fallen castle, swoops down to the army
@@ -3903,9 +5796,8 @@ $('on-back').onclick = () => { $('online').classList.remove('on'); showMenu('mai
 // The camera keys are times in seconds with a place, a distance, a height angle and a turn.
 let FILM = null;
 const smooth = t => t * t * (3 - 2 * t);
-function playFilm(keys, lines, onEnd) {
-    FILM = { t: 0, keys, lines, onEnd, shown: -1, shot: false };
-    voiceOver('takbir_film', 0.95);   // the army's takbir runs under the whole film
+function playFilm(keys, lines, onEnd, advance=null) {
+    FILM = { t: 0, keys, lines, onEnd, advance, shown: -1, shot: false };
     cam.goal = null;
     document.body.classList.add('libmode');
     $('lib-date').textContent = ''; $('lib-h').textContent = ''; $('lib-p').textContent = '';
@@ -3918,6 +5810,7 @@ function filmTick(dt) {
     const a = K[i], b = K[i + 1], u = smooth(Math.max(0, Math.min(1, (F.t - a.at) / (b.at - a.at))));
     cam.tx = a.x + (b.x - a.x) * u; cam.tz = a.z + (b.z - a.z) * u; cam.dist = a.d + (b.d - a.d) * u;
     cam.pitch = a.p + (b.p - a.p) * u; cam.yaw = a.y + (b.y - a.y) * u;
+    F.advance?.(F.t);
     // the words come up on their cue; a cue can also call something (the banners change hands, a new cry)
     for (let n = F.shown + 1; n < F.lines.length && F.t >= F.lines[n].at; n++) {
         const ln = F.lines[n]; F.shown = n;
@@ -3955,7 +5848,7 @@ function victoryFilm() {
         { at: 11.5, x: (A.x + K.x) / 2, z: (A.z + K.z) / 2, d: 95, p: 0.95, y: y0 + 2.6 }
     ], [
         { at: 0.3, date: '', h: L('filmFell', foe), p: '' },
-        { at: 3.4, date: '', h: L('filmWin'), p: L('filmWinP', me), call: () => cheer(0, 9) },
+        { at: 3.4, date: '', h: L('filmWin'), p: L(S.raid?.testGuest ? 'filmNamedWinP' : 'filmWinP', me), call: () => cheer(0, 9) },
         { at: 7.6, p: L('filmEnd', me) }
     ], () => defeat(1, true));
 }
@@ -3964,7 +5857,7 @@ function liberate() {
     const c = W.CFG.cityAt, col = S.sides[0].col || '#2f7a3a', fk = S.sides[1].keep, A = fk ? { x: fk.x, z: fk.z } : armyMid(0), y0 = 0.35;
     for (const p of S.people) if (p.side === 0 && !p.dead) p.rot = Math.atan2(c.x - p.x, c.z - p.z);
     setTimeout(() => cheer(0, 16), 0);
-    PR.event('castleWin');
+    if(!captureReady&&!capturePractice)PR.event('castleWin');
     playFilm([
         { at: 0, x: A.x, z: A.z, d: 50, p: 0.55, y: y0 - 0.6 },
         { at: 3.5, x: c.x, z: c.z + 30, d: 85, p: 0.7, y: y0 },
@@ -3972,7 +5865,7 @@ function liberate() {
         { at: 12.5, x: c.x, z: c.z + 10, d: 110, p: 0.95, y: y0 + 2.0 }
     ], [
         { at: 0.3, date: L('libDate'), h: '', p: '' },
-        { at: 3.4, h: L('libH'), p: L('libP', sideName(S.sides[0])), call: () => { if (cityObj.userData.setOwner) cityObj.userData.setOwner(col); cheer(0, 10); } },
+        { at: 3.4, h: L('libH'), p: L(S.raid?.testGuest ? 'libNamedP' : 'libP', sideName(S.sides[0])), call: () => { if (cityObj.userData.setOwner) cityObj.userData.setOwner(col); cheer(0, 10); } },
         { at: 8.2, p: L('libEndP') }
     ], () => defeat(1, true));
     FILM.shotAt = 7.2;
@@ -3982,26 +5875,29 @@ function defeat(side) {
     S.sides[side].lost = true;
     S.over = true;
     if (S.raid) { raidEnd(side === 1); return; }
-    try { localStorage.removeItem(SAVE_KEY); } catch (e) { /* storage may be off */ }
+    if(TEST_HOME)return;
+    if(!captureReady&&!capturePractice)try { localStorage.removeItem(SAVE_KEY); } catch (e) { /* storage may be off */ }
     const won = side === 1;
+    if(won&&S.fallen===undefined)playFactionVictory(0);
     const el = $('end');
     el.querySelector('h2').textContent = won ? L('won') : L('lost');
     el.querySelector('p').textContent = S.fallen !== undefined ? (won ? L('fallWon', sideName(S.sides[1])) : L('fallLost', sideName(S.sides[1]))) : won ? L('wonText2', sideName(S.sides[1])) : L('lostText2', sideName(S.sides[1]));
     const lib = won && liberates();
     if (lib) { el.querySelector('h2').textContent = L('libEndH'); el.querySelector('p').textContent = L('libEndP'); }
     const pic = $('end-pic'); pic.style.display = won && endPic ? '' : 'none'; if (won && endPic) pic.src = endPic;
-    if (won) PR.event('castleWin');
-    setTimeout(() => adSpot('war_end'), 1500);
+    if (won&&!capturePractice) PR.event('castleWin');
+    if(!capturePractice)setTimeout(() => adSpot('war_end'), 1500);
     // won: carry the war on against a new lord with the same castle and army, or start again; lost: play again
     $('war-on').style.display = won && !S.qb ? '' : 'none';
     $('end-new').style.display = won && !S.qb ? '' : 'none';
     $('again').style.display = won && !S.qb ? 'none' : '';
+    if(won&&captureReady){el.querySelector('p').textContent=L('captureWon',sideName(S.sides[1]));showCaptureActions({practice:capturePractice});}
     el.classList.add('on');
 }
 // a new enemy where the fallen castle stood: his own castle, army and stores are kept, the new lord starts a
 // castle of his own on the ruins, a little stronger with every war won
 // somewhere new for the next lord's castle: open dry ground far from his castle and from the ruins
-function newSeat(oldKeep) {
+function newSeat(oldKeep, dry=false) {
     const home = S.sides[0].keep || W.SEATS[0], lim = W.HALF - 40;
     let best = null, bs = -1e9;
     for (let x = -lim; x <= lim; x += 12) for (let z = -lim; z <= lim; z += 12) {
@@ -4016,12 +5912,17 @@ function newSeat(oldKeep) {
             const h = W.groundHeight(px, pz); hmin = Math.min(hmin, h); hmax = Math.max(hmax, h);
         }
         if (bad || hmax - hmin > 3.5) continue;
+        if(dry){
+            const [ci,cj]=W.cellOf(x,z),foot=[['keep',ci-3,cj-3],['campfire',ci-9,cj-3],['stockpile',ci+5,cj-7],['granary',ci-2,cj-9]];
+            if(foot.some(([kind,i,j])=>footprintCells(i,j,DEF[kind].w,DEF[kind].d).some(([u,v])=>!W.inGrid(u,v)||W.occ[W.idx(u,v)]>=0||(W.flags[W.idx(u,v)]&(W.F_WATER|W.F_EDGE|W.F_FORD|W.F_CLAY|W.F_IRON)))))continue;
+        }
         const s = -trees * 2 - (hmax - hmin) * 6 - Math.abs(dh - 190) * 0.15 + Math.min(dold, 150) * 0.1;
         if (s > bs) { bs = s; best = { x, z }; }
     }
-    if (best) for (const t of W.trees) if (t.alive && Math.hypot(t.x - best.x, t.z - best.z) < 26) { forest.userData.clear(t); W.flags[t.k] &= ~W.F_TREE; }
+    if(best&&!dry)prepareWarSeat(best);
     return best;
 }
+function prepareWarSeat(seat){for(const t of W.trees)if(t.alive&&Math.hypot(t.x-seat.x,t.z-seat.z)<26){forest.userData.clear(t);W.flags[t.k]&=~W.F_TREE;}}
 function continueWar() {
     const old = S.sides[1];
     S.warN = (S.warN || 1) + 1;
@@ -4059,8 +5960,8 @@ function continueWar() {
     banner(L('warNew', S.warN), L('warNewP', sideName(S.sides[1])));
     saveGame();
 }
-$('war-on').onclick = () => continueWar();
-$('end-new').onclick = () => { $('end').classList.remove('on'); showMenu('new'); };
+$('war-on').onclick = () => captureReady?transferCapturedCastle():continueWar();
+$('end-new').onclick = () => { if(captureReady){openCaptureNew();return;} $('end').classList.remove('on'); showMenu('new'); };
 
 // ---------------------------------------------------------------- the camera
 function seatOf(side) { const k = S.sides[side] && S.sides[side].keep; return k ? { x: k.x, z: k.z } : W.SEATS[side]; }
@@ -4068,7 +5969,7 @@ const cam = { tx: W.SEATS[0].x + 6, tz: W.SEATS[0].z + 6, dist: 52, yaw: 0.55, p
 let camMoving = 0, FOG_FAR = 1;
 function placeCamera() {
     const CB = W.HALF - 8; cam.tx = Math.max(-CB, Math.min(CB, cam.tx)); cam.tz = Math.max(-CB, Math.min(CB, cam.tz));
-    cam.dist = Math.max(14, Math.min(DEVICE_REVIEW?(inputProfile==='pc'?230:118):MAX_DIST, cam.dist));
+    cam.dist = Math.max(14, Math.min(MAX_DIST, cam.dist));
     scene.fog.near = (cam.dist + 70) * FOG_FAR * (1 - 0.85 * stormK); scene.fog.far = (cam.dist + 320) * FOG_FAR * (1 - 0.7 * stormK); if (PHONE_VIEW) { scene.fog.far = Math.min(scene.fog.far, camera.far * 0.97); scene.fog.near = Math.min(scene.fog.near, scene.fog.far * 0.55); }
     // the height the camera looks at glides over hills and banks instead of jumping with every bump
     const ty0 = Math.max(0, W.groundHeight(cam.tx, cam.tz));
@@ -4091,11 +5992,59 @@ function placeCamera() {
 
 // ---------------------------------------------------------------- input
 const ray = new THREE.Raycaster(), ndc = new THREE.Vector2(), bridgeClickPlane = new THREE.Plane(new THREE.Vector3(0, 1, 0), -W.WATER_Y);
-function groundAt(cx, cy) {
+function castleInspectScope() {
+    return PRIVATE_TEST_APP&&!STORY&&!QB&&!RAID&&!S.qb&&!S.raid&&!S.over&&!placing&&!armySel&&!ferryPick&&!shipSteer&&!cine&&!!S.sides[0];
+}
+const inspectBox=new THREE.Box3(), inspectPoint=new THREE.Vector3(), inspectUnitSphere=new THREE.Sphere();
+function visibleCastleAt(p) {
+    const max=p?ray.ray.origin.distanceTo(p)+.05:camera.far;
+    let found=null,limit=max;
+    for(const b of S.buildings) {
+        if(!b.alive||!b.mesh.visible||byId.get(b.id)!==b)continue;
+        // Cheap broad phase; only the visible rendered surfaces can win the hit.
+        const hx=b.def.w*W.CELL*.5+4,hz=b.def.d*W.CELL*.5+4,y=b.mesh.position.y;
+        inspectBox.min.set(b.x-hx,y-3,b.z-hz);inspectBox.max.set(b.x+hx,y+40,b.z+hz);
+        const broad=ray.ray.intersectBox(inspectBox,inspectPoint);
+        if(!broad||(!inspectBox.containsPoint(ray.ray.origin)&&ray.ray.origin.distanceTo(broad)>limit))continue;
+        b.mesh.updateWorldMatrix(true,true);
+        const hits=ray.intersectObject(b.mesh,true);
+        for(const h of hits){
+            if(h.distance>=limit)break;
+            let visible=true;
+            for(let node=h.object;node;node=node.parent){if(!node.visible){visible=false;break;}if(node===b.mesh)break;}
+            const mat=Array.isArray(h.object.material)?h.object.material[h.face?.materialIndex??0]:h.object.material;
+            if(!visible||mat?.visible===false||mat?.opacity===0)continue;
+            found=b;limit=h.distance;break;
+        }
+    }
+    return found?{b:found,depth:limit}:null;
+}
+function castleGroundOccupant(p){
+    if(!p)return null;
+    const [i,j]=W.cellOf(p.x,p.z);
+    if(!W.inGrid(i,j))return null;
+    const id=W.occ[W.idx(i,j)],b=id>=0?byId.get(id):null;
+    return b?.alive?b:null;
+}
+function inspectTapCastle(b){
+    setCastleInspectionFocus(b);
+    showInfo(b);
+}
+function holdCastleInspect(cx,cy){
+    if(!castleInspectScope())return false;
+    const p=groundAt(cx,cy,true), b=visibleCastleAt(p)?.b||castleGroundOccupant(p);
+    if(!b)return false;
+    inspectTapCastle(b);return true;
+}
+function groundAt(cx, cy, freshCamera = false) {
+    if(freshCamera||placing){
+        // Pick against the last positioned view, even before the renderer has refreshed its matrix.
+        camera.updateMatrixWorld(true);terrain.updateWorldMatrix(true,false);
+    }
     ndc.set(cx / innerWidth * 2 - 1, -(cy / innerHeight) * 2 + 1);
     ray.setFromCamera(ndc, camera);
     const hit = ray.intersectObject(terrain, false)[0];
-    if (placing?.kind === 'bridge' && hit && hit.point.y < W.WATER_Y + 0.06) {
+    if (['bridge','shipyard'].includes(placing?.kind) && hit && hit.point.y < W.WATER_Y + 0.06) {
         const p = ray.ray.intersectPlane(bridgeClickPlane, new THREE.Vector3());
         if (p && (W.flags[W.idx(...W.cellOf(p.x, p.z))] & (W.F_WATER | W.F_FORD))) return p;
     }
@@ -4104,25 +6053,36 @@ function groundAt(cx, cy) {
 const touches = new Map();
 const PLACE_TAP_SLOP = 9; // CSS pixels from contact, not accumulated tremor
 const BOX_HOLD_SLOP = 10;
+const BOX_HOLD_MS = 450;
+function touchDuration(e,t){
+    return Number.isFinite(e.timeStamp)&&e.timeStamp>=t.stamp0 ? e.timeStamp-t.stamp0 : performance.now()-t.t0;
+}
 const coarsePlacement = () => matchMedia('(pointer: coarse)').matches;
 let gesture = null;
 const cv = renderer.domElement;
 cv.addEventListener('contextmenu', e => e.preventDefault());
 let lastMouse = false;
 cv.addEventListener('pointerdown', (e) => {
-    audio(); lastMouse = e.pointerType === 'mouse';
+    cancelAlexandriaView();cancelHattinView();audio(); lastMouse = e.pointerType === 'mouse';
     try { cv.setPointerCapture(e.pointerId); } catch (er) { /* a synthetic or lost pointer */ }
     $('selbox').style.display = 'none';
     cam.goal = null;
-    if (cine) { cine = false; $('cinebar').classList.remove('on'); }
-    touches.set(e.pointerId, { x: e.clientX, y: e.clientY, x0: e.clientX, y0: e.clientY, t0: performance.now(), btn: e.button, touch: e.pointerType !== 'mouse' });
-    if (touches.size === 1 && placing && e.pointerType !== 'mouse' && e.button === 0) {
+    touches.set(e.pointerId, { x: e.clientX, y: e.clientY, x0: e.clientX, y0: e.clientY, t0: performance.now(), stamp0:e.timeStamp, btn: e.button, touch: e.pointerType !== 'mouse', viewX:cam.tx, viewZ:cam.tz });
+    if(!cine&&touches.size===1&&e.button===0&&trainingBuildPan()&&(!placing||!DEF[placing.kind].line&&!DEF[placing.kind].bridge)){
+        gesture={multi:false,moved:0,trainingPan:true,preview:placing};
+        cam.vx=cam.vz=0;
+        return;
+    }
+    if (!cine && touches.size === 1 && placing && e.pointerType !== 'mouse' && e.button === 0) {
         const g = gesture = { multi:false, moved:0, placeTouch:placing };
-        if (placing.kind === 'bridge' || placing.chain) return;
+        if (placing.chain) return;
+        const first=groundAt(e.clientX,e.clientY);
+        if (placing.kind === 'bridge') { if(first)aimAt(first);g.followBridge=true;return; }
         const def = DEF[placing.kind];
         if (def.line && !placing.wallStart) { g.canDrawWall=true; return; }
+        if(!def.line){if(first)aimAt(first);g.pickup=[0,0];return;}
         if (!placing.ghosts.length) return;
-        // Proximity only makes the preview eligible for a drag. A stationary tap must still aim at the ground.
+        // Keep a continued wall anchored. Drag its near preview or start a fresh line deliberately.
         const v = ghostAim.clone().project(camera);
         const sx = (v.x + 1) / 2 * innerWidth, sy = (1 - v.y) / 2 * innerHeight;
         const reach = 70 + def.w * 8 * 36 / Math.max(20, cam.dist);
@@ -4134,20 +6094,19 @@ cv.addEventListener('pointerdown', (e) => {
         if(gesture?.lp)clearTimeout(gesture.lp);
         if(touches.size>2 && gesture?.multi)return;
         const [a, b] = [...touches.values()];
-        gesture = { d: Math.hypot(a.x - b.x, a.y - b.y), ang: Math.atan2(b.y - a.y, b.x - a.x), dist: cam.dist, yaw: cam.yaw, multi: true };
+        gesture = { d: Math.hypot(a.x - b.x, a.y - b.y), ang: Math.atan2(b.y - a.y, b.x - a.x), dist: cam.dist, yaw: cam.yaw, multi: true, pan:cine||trainingBuildPan(), mx:(a.x+b.x)/2, my:(a.y+b.y)/2 };
     } else {
         gesture = { multi: false, moved: 0 };
-        if (touches.size === 1 && !placing && S.sides[0] && e.button === 0) {
+        if (!cine && touches.size === 1 && !placing && S.sides[0] && e.button === 0) {
             const g0=gesture,x0=e.clientX,y0=e.clientY;
             g0.boxPointer=e.pointerId;g0.holdTouch=e.pointerType!=='mouse';
-            if(isReviewPC()&&e.pointerType==='mouse'){g0.pcBox={x0,y0,x1:x0,y1:y0,add:e.shiftKey};return;}
             g0.lp=setTimeout(()=>{
                 if(gesture!==g0||g0.moved>BOX_HOLD_SLOP||touches.size!==1||placing)return;
                 g0.lp=null;
                 g0.box={x0,y0,x1:x0,y1:y0};
                 const bx = $('selbox'); bx.style.display = 'block'; drawBox(g0.box);
                 try { navigator.vibrate && navigator.vibrate(25); } catch (er) { /* no vibration */ }
-            }, 450);
+            }, BOX_HOLD_MS);
         }
     }
     if (touches.size > 1 && gesture && gesture.lp) clearTimeout(gesture.lp);
@@ -4162,15 +6121,15 @@ function finishBox(b) {
     if (r - l < 12 || bt - t < 12) return;
     const v = new THREE.Vector3(), ids = new Set();
     for (const p of soldiersOf(0)) {
-        if(p.civilGuard||p.pinned||p.boarded)continue;
+        if(!fieldSelectable(p))continue;
         v.set(p.x, p.y + 1, p.z).project(camera);
-        if (v.z > 1) continue;
+        if (!Number.isFinite(v.z) || v.z < -1 || v.z > 1) continue;
         const sx = (v.x + 1) / 2 * innerWidth, sy = (1 - v.y) / 2 * innerHeight;
         if (sx >= l && sx <= r && sy >= t && sy <= bt) ids.add(p.id);
     }
     if (!ids.size) { toast(L('selNone'), true); return; }
-    if(b.add&&isReviewPC()&&armySel)for(const p of chosenMen())if(!p.boarded)ids.add(p.id);
-    selectArmy(false); selTypes.clear(); boxSel = ids; selectArmy(true, true);
+    if(historicFight?.command){historicFight.command.ids=ids;paintJerusalemOrders(historicFight);return;}
+    selectArmy(false); selTypes.clear(); boxSel = ids; selectArmy(true, true);acknowledgeTroop(ids.size);
     toast(L('selBoxed', menN(ids.size)));
 }
 let dragAt = null;
@@ -4178,7 +6137,7 @@ cv.addEventListener('pointermove', (e) => {
     const t = touches.get(e.pointerId);
     if (!t) {
         // a mouse with no button down carries the building along
-        if (placing && e.pointerType === 'mouse' && (placing.kind === 'bridge' || (!placing.pinned && (!DEF[placing.kind].line || placing.wallStart)))) { const p = groundAt(e.clientX, e.clientY); if (p) aimAt(p); }
+        if (placing && (!trainingBuildPan()||DEF[placing.kind].line||DEF[placing.kind].bridge) && e.pointerType === 'mouse' && (placing.kind === 'bridge' || (!placing.pinned && (!DEF[placing.kind].line || placing.wallStart)))) { const p = groundAt(e.clientX, e.clientY); if (p) aimAt(p); }
         return;
     }
     let dx = e.clientX - t.x, dy = e.clientY - t.y;
@@ -4186,13 +6145,21 @@ cv.addEventListener('pointermove', (e) => {
     if (touches.size >= 2 && gesture && gesture.multi) {
         const [a, b] = [...touches.values()];
         const d = Math.hypot(a.x - b.x, a.y - b.y), ang = Math.atan2(b.y - a.y, b.x - a.x);
+        takeBattleCamera();
         cam.dist = gesture.dist * gesture.d / Math.max(10, d);
         cam.yaw = gesture.yaw - (ang - gesture.ang);
+        if(gesture.pan){const mx=(a.x+b.x)/2,my=(a.y+b.y)/2;panGround(mx-gesture.mx,my-gesture.my);gesture.mx=mx;gesture.my=my;}
         return;
     }
     if (!gesture || gesture.multi) return;
+    if(gesture.trainingPan&&!gesture.active){
+        dx=e.clientX-t.x0;dy=e.clientY-t.y0;
+        if(Math.hypot(dx,dy)<=PLACE_TAP_SLOP)return;
+        gesture.active=true;
+    }
     if (gesture.placeTouch) {
         if (gesture.placeTouch !== placing) return;
+        if(gesture.followBridge){const p=groundAt(e.clientX,e.clientY);if(p)aimAt(p);gesture.active=true;return;}
         if (!gesture.active && Math.hypot(e.clientX - t.x0, e.clientY - t.y0) <= PLACE_TAP_SLOP) return;
         if (!gesture.active) {
             gesture.active = true;
@@ -4208,7 +6175,12 @@ cv.addEventListener('pointermove', (e) => {
             gesture.moved = PLACE_TAP_SLOP;
         }
     }
-    if(gesture.pcBox&&!gesture.box&&Math.hypot(e.clientX-t.x0,e.clientY-t.y0)>5){gesture.box=gesture.pcBox;$('selbox').style.display='block';}
+    if(gesture.box&&gesture.boxPointer===e.pointerId&&t.touch&&touchDuration(e,t)<BOX_HOLD_MS){
+        // The hold timer may have run while an earlier native move was waiting to be dispatched.
+        const x=e.clientX-t.x0,y=e.clientY-t.y0;
+        if(Math.hypot(x,y)<=BOX_HOLD_SLOP)return;
+        $('selbox').style.display='none';gesture.box=null;dx=x;dy=y;
+    }
     if (gesture.box) { gesture.box.x1 = e.clientX; gesture.box.y1 = e.clientY; drawBox(gesture.box); return; }
     if(gesture.lp&&gesture.holdTouch){
         // Minor trembling should not pan the view, and a deliberate drag must never turn into a rectangle.
@@ -4220,31 +6192,35 @@ cv.addEventListener('pointermove', (e) => {
     gesture.moved += Math.hypot(dx, dy);
     if (gesture.drag && placing) {
         // the building keeps the same place under the finger, a little above it on a phone so it is not hidden
-        const lift = t.touch ? 34 : 0;
+        const lift = t.touch && DEF[placing.kind].line ? 34 : 0;
         const p = groundAt(e.clientX + gesture.dx * 0.6, e.clientY + gesture.dy * 0.6 - lift);
-        if (p) aimAt(p);
+        if (p) { placing.wallFace=null; placing.wallExactStart=null; aimAt(p); }
         placing.pinned = true;
         dragAt = [e.clientX, e.clientY];
         return;
     }
-    if (t.btn === 2) { cam.yaw -= dx * 0.008; cam.pitch = Math.max(0.5, Math.min(1.35, cam.pitch + dy * 0.005)); return; }
-    if (gesture.moved > 6) {
-        // drag the ground under the finger
-        const k = cam.dist * 0.0021 * (900 / Math.max(500, innerHeight));
-        const sy = Math.sin(cam.yaw), cy = Math.cos(cam.yaw);
-        const mx=-(dx * cy + dy * sy) * k * 1.0, mz=-(-dx * sy + dy * cy) * k * 1.25;
-        cam.tx += mx;
-        cam.tz += mz;
-        probePan(performance.now(), mx, mz);
-    }
+    if (t.btn === 2) { takeBattleCamera();cam.yaw -= dx * 0.008; cam.pitch = Math.max(0.5, Math.min(1.35, cam.pitch + dy * 0.005)); return; }
+    if(gesture.moved>6){takeBattleCamera();panGround(dx,dy);}
 });
+function panGround(dx,dy){
+    const k=cam.dist*.0021*(900/Math.max(500,innerHeight)),sy=Math.sin(cam.yaw),cy=Math.cos(cam.yaw);
+    const mx=-(dx*cy+dy*sy)*k,mz=-(-dx*sy+dy*cy)*k*1.25;
+    cam.tx+=mx;cam.tz+=mz;probePan(performance.now(),mx,mz);
+}
 function endPointer(e) {
     const t = touches.get(e.pointerId);
     touches.delete(e.pointerId);
     if (!t) return;
     if (gesture && gesture.lp) clearTimeout(gesture.lp);
+    const inputDuration=t.touch?touchDuration(e,t):performance.now()-t.t0;
+    const stationary=Math.hypot(e.clientX-t.x0,e.clientY-t.y0)<=BOX_HOLD_SLOP;
+    if (gesture?.box&&gesture.boxPointer===e.pointerId&&t.touch&&stationary&&inputDuration<BOX_HOLD_MS) { $('selbox').style.display='none';gesture.box=null; }
     if (gesture?.box && gesture.boxPointer===e.pointerId) {
-        gesture.box.x1=e.clientX;gesture.box.y1=e.clientY;finishBox(gesture.box);gesture=null;return;
+        gesture.box.x1=e.clientX;gesture.box.y1=e.clientY;
+        const small=t.touch&&Math.hypot(e.clientX-t.x0,e.clientY-t.y0)<=BOX_HOLD_SLOP;
+        if(small&&holdCastleInspect(t.x0,t.y0))$('selbox').style.display='none';
+        else finishBox(gesture.box);
+        gesture=null;return;
     }
     if (gesture && gesture.drag) { dragAt = null; if (touches.size === 0) gesture = null; return; }
     if (gesture && gesture.wallDraw) {
@@ -4252,10 +6228,24 @@ function endPointer(e) {
         if (touches.size === 0) gesture = null;
         return;
     }
-    if (gesture?.placeTouch && !gesture.multi) {
+    if (gesture && !gesture.multi && gesture.moved > PLACE_TAP_SLOP && t.btn !== 2 &&
+        Math.hypot(cam.tx-t.viewX,cam.tz-t.viewZ)>=W.CELL*2) wallViewChanged(cam.tx,cam.tz);
+    if(gesture?.trainingPan&&!gesture.multi){
+        // A stationary touch is a preview even if WebView delivers release late.
+        // Movement, multiple pointers and cancellation still rule it out; only Build commits.
+        if(gesture.preview&&gesture.preview===placing&&!gesture.active&&(t.touch||performance.now()-t.t0<650)&&Math.hypot(e.clientX-t.x0,e.clientY-t.y0)<=PLACE_TAP_SLOP)tap(t.touch?t.x0:e.clientX,t.touch?t.y0:e.clientY,false);
+    }
+    else if (gesture?.placeTouch && !gesture.multi) {
         if (gesture.placeTouch === placing && !gesture.active && Math.hypot(e.clientX - t.x0, e.clientY - t.y0) <= PLACE_TAP_SLOP) tap(e.clientX, e.clientY);
     }
-    else if (gesture && !gesture.multi && gesture.moved < 8 && performance.now() - t.t0 < 600 && t.btn !== 2) tap(e.clientX, e.clientY, !t.touch);
+    else if (gesture && !gesture.multi && gesture.moved < 8 && (!t.touch||stationary) && inputDuration < (t.touch?BOX_HOLD_MS:600) && t.btn !== 2) {
+        const original=t.touch&&castleInspectScope();
+        tap(original?t.x0:e.clientX,original?t.y0:e.clientY,!t.touch);
+    }
+    // A slow frame may delay a stationary touch release past the tap timer
+    // before the hold callback runs. It can inspect a building, never issue an order.
+    else if (t.touch&&t.btn===0&&gesture&&!gesture.multi&&gesture.moved<8&&
+        Math.hypot(e.clientX-t.x0,e.clientY-t.y0)<=BOX_HOLD_SLOP) holdCastleInspect(t.x0,t.y0);
     // on a computer: left-click gives the order, right-click lets the men go
     else if (gesture && !gesture.multi && gesture.moved < 8 && t.btn === 2 && armySel) { selectArmy(false); toast(L('selCleared')); }
     if (touches.size === 0) gesture = null;
@@ -4270,24 +6260,16 @@ function cancelPointer(e) {
 cv.addEventListener('pointercancel', cancelPointer);
 cv.addEventListener('lostpointercapture', cancelPointer);
 // Pointer capture normally returns release to the canvas. If it ends on another element, finish only that same pointer.
-addEventListener('pointerup',e=>{if(gesture?.box&&e.target!==cv&&gesture.boxPointer===e.pointerId)endPointer(e);},true);
+addEventListener('pointerup',e=>{if(e.target!==cv&&touches.has(e.pointerId)){if(gesture?.box&&gesture.boxPointer===e.pointerId)endPointer(e);else cancelPointer(e);}},true);
 addEventListener('pointercancel',e=>{if(e.target!==cv&&touches.has(e.pointerId))cancelPointer(e);},true);
-cv.addEventListener('wheel', (e) => { cam.dist *= Math.exp(e.deltaY * 0.0012); e.preventDefault(); }, { passive: false });
+cv.addEventListener('wheel', (e) => { cancelAlexandriaView();cancelHattinView();takeBattleCamera();cam.dist *= Math.exp(e.deltaY * 0.0012); e.preventDefault(); }, { passive: false });
 addEventListener('keydown', (e) => {
-    if(DEVICE_REVIEW&&e.target?.closest?.('input,textarea,select,[contenteditable=true],dialog[open]'))return;
     const k = e.key.toLowerCase(), s = 4;
-    if(isReviewPC()&&!e.altKey&&!e.metaKey&&/^[1-9]$/.test(k)&&S.sides[0]&&!$('start').classList.contains('on')){
-        e.preventDefault();if(e.repeat)return;
-        if(e.ctrlKey){const ids=armySel?chosenMen().filter(p=>!p.boarded).map(p=>p.id):[];if(ids.length){reviewKeys.set(k,new Set(ids));toast(L('rvGroupSaved',k,ids.length));}return;}
-        const stored=reviewKeys.get(k);if(!stored)return;
-        const ids=new Set(freeMen().filter(p=>!p.boarded&&stored.has(p.id)).map(p=>p.id));if(!ids.size){reviewKeys.delete(k);return;}
-        cancelPlace();selectArmy(false);boxSel=ids;selectArmy(true,true);toast(L('rvGroupSelected',k,ids.size));return;
-    }
-    if(DEVICE_REVIEW&&e.ctrlKey)return;
+    if(['w','s','a','d','q','e','arrowup','arrowdown','arrowleft','arrowright'].includes(k))takeBattleCamera();
     if (k === 'w' || k === 'arrowup') cam.tz -= s; if (k === 's' || k === 'arrowdown') cam.tz += s;
     if (k === 'a' || k === 'arrowleft') cam.tx -= s; if (k === 'd' || k === 'arrowright') cam.tx += s;
     if (k === 'q') cam.yaw += 0.1; if (k === 'e') cam.yaw -= 0.1;
-    if (k === 'escape') { if(DEVICE_REVIEW&&document.fullscreenElement)return; if(placing)cancelPlace();else if(reviewOrder){reviewOrder=null;}else if(DEVICE_REVIEW&&armySel)selectArmy(false); }
+    if (k === 'escape') cancelPlace();
     if (k === 'p' || k === ' ') { e.preventDefault(); pause(!S.paused); }
 });
 
@@ -4302,7 +6284,7 @@ const zone = new THREE.InstancedMesh(zoneGeo, new THREE.MeshBasicMaterial({ colo
 zone.name = 'placement-validity'; zone.count = 0; zone.visible = false; zone.frustumCulled = false; zone.renderOrder = 3; scene.add(zone);
 const zoneMatrix = new THREE.Matrix4(), goodLand = new THREE.Color('#69e48a'), badLand = new THREE.Color('#f05046');
 zone.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
-let lastPlaced = null, lastWallTail=null, suggestClock = 0, suggestAge = 0, suggestCell = '';
+let lastPlaced = null, lastWallTail=null, wallViewPick=null, suggestClock = 0, suggestAge = 0, suggestCell = '';
 function viewAnchor(def, tx=cam.tx, tz=cam.tz) {
     // Nearest tile anchor for this footprint's centre, whether its width is odd or even.
     return [Math.round((tx + W.HALF) / W.CELL - def.w / 2), Math.round((tz + W.HALF) / W.CELL - def.d / 2)];
@@ -4319,12 +6301,20 @@ function adjacentRecent(i, j, def) {
 function placementFocus() { return placing?.guideCam && placing.guideCam===cam.goal ? cam.goal : [cam.tx,cam.tz]; }
 function suggest(kind) {
     const def=DEF[kind], [tx,tz]=placementFocus(), [ci,cj]=viewAnchor(def,tx,tz), founded=[];
+    // Early Training uses only the live first-plot suggestion. The wall's full plan is
+    // evaluated when the player opens Automatic Perimeter, not on a building tap.
+    const fast=placing.earlyTrainingSite;
+    const e=kind!=='shipyard'&&!fast&&!def.line&&!def.bridge&&!PERIMETER_TOWERS.has(kind)&&(placing.guided||trainLock())?guideEnclosure():null;
+    const inside=fast?fast.area:e?.inside;
+    const fish=kind==='fisher'?(fast?.point||e?.plots.find(p=>p.kind==='fisher')?.base||null):null;
     zone.count = 0;
     for (let j = cj - ZONE_RADIUS; j <= cj + ZONE_RADIUS; j++) for (let i = ci - ZONE_RADIUS; i <= ci + ZONE_RADIUS; i++) {
         if (!W.inGrid(i, j)) continue;
         const [x, z] = centreOf(i, j, def.w, def.d);
         if (Math.abs(x) >= W.HALF || Math.abs(z) >= W.HALF) continue;
-        const prob = placeProblem(0, kind, i, j);
+        if(inside&&footprintCells(i,j,def.w,def.d).some(p=>!W.inGrid(...p)||!inside.has(W.idx(...p))))continue;
+        if((fast||e)&&kind==='fisher'&&(!fish||fish[0]!==i||fish[1]!==j))continue;
+        const prob = playerPlaceProblem(kind,i,j,placing.moving);
         if (!prob) founded.push({ i, j, d: Math.hypot(x - tx, z - tz), recent: adjacentRecent(i, j, def) });
         const y = Math.max(W.groundHeight(x, z), W.isWater(x, z) ? W.WATER_Y : -Infinity);
         zoneMatrix.makeTranslation(x, y + 0.23, z);
@@ -4371,62 +6361,268 @@ function ghostOf(kind) {
     g.traverse(o => { if (o.isMesh) { o.material = ghostMat; o.castShadow = false; } });
     return g;
 }
-// Limit automatic site seeking to the four explicitly requested build cards.
-const RESOURCE_SITE_GUIDE = new Set(['claypit','kiln','mine','fisher']);
-function resourceSite(kind){
+// A recommendation is a ghost, not a building. Work with the same footprint and lane rules as Build.
+const RESOURCE_SITE_GUIDE = new Set(['shipyard','woodcutter','hunter','fisher','house','worship','stable','claypit','kiln','mine']);
+const CITY_SITE_GROUPS=[['house','worship'],['barracks','armory','spearmaker','bowyer','smith','stable','potter'],['farm','mill','bakery','granary'],['stockpile','kiln']];
+function resourceSite(kind,inside=null,reserved=null,proposed=[],preferred=null){
+    if(kind==='shipyard')return findHarborPlot();
     const keep=S.sides[0]?.keep;if(!keep?.alive)return null;
-    const def=DEF[kind], [ci,cj]=W.cellOf(keep.x,keep.z), reach=Math.ceil(70/W.CELL)+1;
+    const def=DEF[kind], [ci,cj]=W.cellOf(keep.x,keep.z);
+    const radius=(TEST_HOME||ADVISOR_TEST)&&W.MAP==='green'?GREEN_TEST_BUILD_REACH:CORE_BUILD_REACH;
+    const reach=Math.ceil(radius/W.CELL)+1, loI=Math.max(1,ci-reach),hiI=Math.min(W.N-2,ci+reach),loJ=Math.max(1,cj-reach),hiJ=Math.min(W.N-2,cj+reach);
     const kb=riverBank(keep.x,keep.z), pass=passFor({side:0,role:'peasant'});
-    let best=null, bestRank=4, bestD=Infinity;
-    for(let j=Math.max(1,cj-reach);j<=Math.min(W.N-def.d-1,cj+reach);j++)for(let i=Math.max(1,ci-reach);i<=Math.min(W.N-def.w-1,ci+reach);i++){
-        const [x,z]=centreOf(i,j,def.w,def.d);
-        if((x-keep.x)**2+(z-keep.z)**2>70**2)continue;
-        const bank=(kb&&riverBank(x,z)!==kb)?1:0;
-        const d=(x-cam.tx)**2+(z-cam.tz)**2;
-        // Prefer the castle bank, then a clear work entrance. Fall back only to actual legal footprints.
-        const [ei,ej]=W.cellOf(x,Math.min(W.HALF-4,z+def.d*W.CELL/2+.9));
-        const rank=bank*2+Number(!W.inGrid(ei,ej)||pass(W.idx(ei,ej))<0);
-        if(rank>bestRank||(rank===bestRank&&d>=bestD)||placeProblem(0,kind,i,j))continue;
-        best=[i,j,x,z];bestRank=rank;bestD=d;
+    // Mark a connected work area on the home bank using what a worker can actually cross.
+    const seen=new Set(),queue=[];
+    const open=(i,j)=>i>=loI&&i<=hiI&&j>=loJ&&j<=hiJ&&(!kb||riverBanks[W.idx(i,j)]===kb)&&pass(W.idx(i,j))>=0;
+    const add=(i,j)=>{const k=W.idx(i,j);if(!seen.has(k)&&open(i,j)){seen.add(k);queue.push(k);}};
+    const [ki,kj]=W.cellOf(...doorOf(keep));
+    for(let step=0;step<=4&&!queue.length;step++)for(let j=kj-step;j<=kj+step;j++)for(let i=ki-step;i<=ki+step;i++)add(i,j);
+    for(let n=0;n<queue.length;n++){
+        const k=queue[n],i=k%W.N,j=(k/W.N)|0;
+        add(i-1,j);add(i+1,j);add(i,j-1);add(i,j+1);
     }
-    return best;
+    const connected=(x,z)=>{const [i,j]=W.cellOf(x,z),k=W.idx(i,j);return W.inGrid(i,j)&&seen.has(k)&&!reserved?.has(k);};
+    const homes=S.buildings.filter(b=>b.side===0&&b.alive);
+    const near=(x,z,reach)=>Math.abs(x-keep.x)<=reach&&Math.abs(z-keep.z)<=reach;
+    let targets=[], limited=false;
+    if(kind==='woodcutter'||kind==='hunter'){
+        const wood=kind==='woodcutter',dist=wood?48:70;
+        targets=(wood?W.trees:S.deer).filter(t=>(wood?t.alive&&!t.claimed:!t.dead&&!t.hunted)&&near(t.x,t.z,radius+dist)&&connected(t.x,t.z));limited=true;
+    }else if(kind==='stable'){
+        targets=homes.filter(b=>b.kind==='stable'||b.def.out==='horse');
+        if(!targets.length)targets=homes.filter(b=>b.kind==='barracks'||b.kind==='armory');
+    }else if(kind==='kiln')targets=homes.filter(b=>b.kind==='claypit'||b.kind==='stockpile');
+    else if(kind==='house'||kind==='worship')targets=[keep];
+    const group=CITY_SITE_GROUPS.find(row=>row.includes(kind))||[];
+    const district=homes.filter(b=>group.includes(b.kind));
+    const civil=homes.filter(b=>b.kind!=='campfire'&&!b.def.line&&!PERIMETER_TOWERS.has(b.kind)&&!STREET_MOUNT.has(b.kind));
+    const bounds=civil.reduce((r,b)=>[Math.min(r[0],b.i0),Math.min(r[1],b.j0),Math.max(r[2],b.i0+b.def.w-1),Math.max(r[3],b.j0+b.def.d-1)],[ci,cj,ci,cj]);
+    const candidates=[];
+    for(let j=loJ;j<=hiJ-def.d+1;j++)for(let i=loI;i<=hiI-def.w+1;i++){
+        const cells=footprintCells(i,j,def.w,def.d);
+        if((inside||reserved)&&cells.some(p=>!W.inGrid(...p)||inside&&!inside.has(W.idx(...p))||reserved?.has(W.idx(...p))))continue;
+        if(cityStreetRules()&&cityGapKind(kind)&&proposed.some(o=>streetEnvelope({i,j,w:def.w,d:def.d,needsGap:true},{i:o.base[0],j:o.base[1],w:DEF[o.kind].w,d:DEF[o.kind].d,needsGap:cityGapKind(o.kind)})))continue;
+        const [x,z]=centreOf(i,j,def.w,def.d);
+        if(!withinCastleLand(0,keep,x,z)||!connected(...doorOf({x,z,def,kind})))continue;
+        const castleD=Math.hypot(x-keep.x,z-keep.z), viewD=Math.hypot(x-cam.tx,z-cam.tz);
+        let d=Infinity;
+        for(const t of targets)d=Math.min(d,(x-t.x)**2+(z-t.z)**2);
+        if(limited&&d>=(kind==='woodcutter'?48:70)**2)continue;
+        const grow=Math.max(0,bounds[0]-i,i+def.w-1-bounds[2])+Math.max(0,bounds[1]-j,j+def.d-1-bounds[3]);
+        const row=[...district,keep].reduce((rank,b)=>Math.min(rank,Math.abs(i-b.i0),Math.abs(j-b.j0),Math.abs(i+def.w-b.i0-b.def.w),Math.abs(j+def.d-b.j0-b.def.d)),7);
+        const together=district.length?Math.min(...district.map(b=>Math.hypot(b.x-x,b.z-z))):castleD;
+        const targetScore=targets.length?Math.sqrt(d)*(limited?1.05:.72):0;
+        const shoreline=kind==='shipyard'||kind==='fisher'||kind==='mine'||kind==='claypit';
+        const rank=(preferred?.[0]===i&&preferred?.[1]===j?-100000:0)+targetScore+castleD*(shoreline?.31:.52)+together*.32+grow*2.6+row*2.9+viewD*.004;
+        candidates.push([i,j,x,z,rank]);
+    }
+    candidates.sort((a,b)=>a[4]-b[4]||a[1]-b[1]||a[0]-b[0]);
+    for(const [i,j,x,z] of candidates){
+        if(playerPlaceProblem(kind,i,j)||!keepNearbyTroopLanes(kind,i,j))continue;
+        let boatAccess=null;
+        if(kind==='fisher'){
+            const spot=fisherCastleShore({x,z},inside,(a,b)=>(a<i||a>=i+def.w||b<j||b>=j+def.d)&&seen.has(W.idx(a,b))&&!reserved?.has(W.idx(a,b)));
+            if(!spot)continue;
+            boatAccess={shore:W.cellOf(...spot.slice(0,2)),water:W.cellOf(...spot.slice(2,4))};
+        }
+        return [i,j,x,z,boatAccess];
+    }
+    return null;
 }
+// Compute one jointly non-overlapping set, not independent markers competing for one tile.
+const CASTLE_GUIDE_PLAN=['fisher','claypit','mine','woodcutter','hunter','farm','barracks','armory','spearmaker','bowyer','smith','stable','potter','kiln','mill','bakery','worship','house','house'];
+let guideModelMemo=null;
+const GREEN_TRAINING_PERIMETER=Object.freeze({left:45,right:81,top:127,bottom:164});
+let earlyTrainingAreaCache=null;
+function earlyTrainingSite(kind,fromBuildCard){
+    const d=DEF[kind],j=autoPerimeterJournal;
+    if(!fromBuildCard||!trainLock()||goalI>=FIRST_WALL_GOAL||d.line||d.bridge||d.cat==='castle'&&kind!=='house'||!autoMode()||j&&['active','finished'].includes(j.status)||S.buildings.some(v=>v.side===0&&v.alive&&(v.kind==='wall'||v.kind==='gate')))return null;
+    const keep=S.sides[0].keep,b=GREEN_TRAINING_PERIMETER;
+    // The stock map has an intended training district. Do not reuse its coordinates
+    // for a different saved castle. A committed perimeter always uses its real rim.
+    const inCore=([i,k])=>i>b.left+1&&i<b.right-1&&k>b.top+1&&k<b.bottom-1;
+    if(W.MAP!=='green'||!keep?.alive||!keep.cells.every(inCore)||!inCore(W.cellOf(...doorOf(keep))))return null;
+    if(!earlyTrainingAreaCache){
+        earlyTrainingAreaCache=new Set();
+        for(let z=b.top+2;z<b.bottom-1;z++)for(let i=b.left+2;i<b.right-1;i++)earlyTrainingAreaCache.add(W.idx(i,z));
+    }
+    return {area:earlyTrainingAreaCache,point:null};
+}
+function previewSuggestedSite(kind,fast){
+    if(!fast)return guidedResourceSite(kind);
+    // Uses the same footprint, resource, connected-door and troop-lane checks as
+    // the full planner, but finds one site rather than planning all future buildings.
+    return fast.point=resourceSite(kind,fast.area);
+}
+function plannedBuildingSites(inside=null,blocked=[],preference=[]){
+    const reserve=new Set(blocked.map(p=>W.idx(...p))), needs=new Map(), out=[];
+    for(const kind of CASTLE_GUIDE_PLAN)needs.set(kind,(needs.get(kind)||0)+1);
+    for(const kind of CASTLE_GUIDE_PLAN){
+        const total=needs.get(kind)||0;if(!total||count(kind)+out.filter(p=>p.kind===kind).length>=total)continue;
+        const preferred=preference.filter(p=>p[0]===kind)[out.filter(p=>p.kind===kind).length];
+        const p=resourceSite(kind,inside,reserve,out,preferred?.slice(1));if(!p)continue;
+        const d=DEF[kind],cells=footprintCells(p[0],p[1],d.w,d.d);
+        const door=W.cellOf(...doorOf({x:p[2],z:p[3],def:d,kind}));
+        cells.forEach(q=>reserve.add(W.idx(...q)));reserve.add(W.idx(...door));
+        if(p[4])reserve.add(W.idx(...p[4].shore));
+        out.push({kind,base:p.slice(0,2),cells,door,shore:p[4]?.shore,water:p[4]?.water,point:p});
+    }
+    return out;
+}
+function autoGuideModel(){
+    const world=autoGround();world.transientUnits=true;
+    if(classicTraining()&&W.MAP==='green')world.referenceBounds=GREEN_TRAINING_PERIMETER;
+    if(!classicTraining()&&!TEST_HOME&&!ONCASTLE){
+        const full=enginePreview({...world,full:true});
+        if(full.initial?.ok)return full;
+        // A castle with no verified pair of gates must still get a wall instead of a dead end.
+        const plain=enginePreview({...world,full:false});
+        if(plain.initial?.ok)return {...plain,reduced:true};
+        return full;
+    }
+    const broad=plannedBuildingSites();
+    const envelope=enginePreview({...world,full:true});
+    if(!envelope.initial.ok)return envelope;
+    const blockedFor=p=>[...p.gates.flatMap(g=>[...g.cells,g.link.near,g.link.far]),...p.towers.flatMap(t=>t.cells)];
+    const decorate=plan=>{
+        if(!plan.ok)return plan;
+        const inside=sealedInterior(plan.edge,W.N);
+        if(!inside)return {ok:false,reason:'invalid-seal',bounds:plan.bounds};
+        const blocked=blockedFor(plan), fit=plannedBuildingSites(inside,blocked), accepted=[];
+        for(const p of fit){if(auditGroundedDraft(world,{...plan,protectedPlots:[...accepted,p]}).ok)accepted.push(p);}
+        return {...plan,protectedPlots:accepted,navalPlot:accepted.some(p=>p.kind==='shipyard'),missingShore:!count('shipyard')&&!accepted.some(p=>p.kind==='shipyard')};
+    };
+    const base=decorate(envelope.initial), missing=broad.filter(p=>!base.protectedPlots.some(o=>o.kind===p.kind));
+    const candidates=[{plan:base,engine:envelope}];
+    // Nearby constrained sites must not push the whole plan out of build range. Try the few
+    // irreplaceable locations separately, then validate the complete inside set on that outline.
+    for(const desired of missing.filter(o=>o.kind==='shipyard'||o.kind==='mine'||o.kind==='claypit').slice(0,2)){
+        const engine=enginePreview({...world,protectedPlots:[desired],full:true});
+        if(engine.initial.ok){const plan=decorate(engine.initial);if(plan.ok)candidates.push({plan,engine});}
+    }
+    const rank=p=>p.protectedPlots.length;
+    const {plan,engine}=candidates.sort((a,b)=>Number(b.plan.navalPlot)-Number(a.plan.navalPlot)||rank(b.plan)-rank(a.plan)||b.plan.usable-a.plan.usable)[0];
+    return {...engine,initial:plan,replan:(...args)=>decorate(engine.replan(...args))};
+}
+
+function guideEnclosure(){
+    if(!autoMode()||!classicTraining()&&!TEST_HOME&&!ONCASTLE)return null;
+    const j=autoPerimeterJournal, fixed=j&&['active','finished'].includes(j.status)&&j.edge;
+    const stamp=[pathVer,S.buildings.length,fixed?j.edge.length:0,fixed?j.status:'preview'].join(':');
+    if(guideModelMemo?.stamp===stamp&&guideModelMemo.journal===j)return guideModelMemo;
+    let inside,plots;
+    if(fixed){
+        inside=sealedInterior(j.edge,W.N);
+        const blocked=[...(j.ops||[]).filter(o=>o.kind==='gate'||PERIMETER_TOWERS.has(o.kind)).flatMap(o=>footprintCells(...o.base,DEF[o.kind].w,DEF[o.kind].d)),...(j.gates||[]).flatMap(g=>[g.link.near,g.link.far])];
+        if(inside){
+            const preferred=Array.isArray(j.suggested)?j.suggested.slice(0,CASTLE_GUIDE_PLAN.length).filter(p=>Array.isArray(p)&&p.length===3&&CASTLE_GUIDE_PLAN.includes(p[0])&&p.slice(1).every(Number.isInteger)&&W.inGrid(p[1],p[2])):[];
+            const raw=plannedBuildingSites(inside,blocked,preferred);
+            if(j.status==='active'){plots=raw;}
+            else{
+                const world=autoGround();plots=[];
+                for(const p of raw){
+                    const all=[...plots,p], solid=new Set(all.flatMap(o=>o.cells).map(q=>W.idx(...q))),start=W.idx(...world.root), seen=new Set([start]), todo=[world.root];
+                    for(let n=0;n<todo.length;n++)for(const [di,dj] of [[1,0],[-1,0],[0,1],[0,-1]]){
+                        const [i,jj]=todo[n],next=[i+di,jj+dj],k=W.idx(...next);
+                        if(W.inGrid(...next)&&!seen.has(k)&&!solid.has(k)&&world.pass(k)>=0){seen.add(k);todo.push(next);}
+                    }
+                    if([...world.entrances,...all.flatMap(o=>[o.door,...(o.shore?[o.shore]:[])])].every(q=>seen.has(W.idx(...q))))plots.push(p);
+                }
+            }
+        }
+    }else{
+        const plan=autoGuideModel().initial;
+        if(plan?.ok){inside=sealedInterior(plan.edge,W.N);plots=plan.protectedPlots;}
+    }
+    return guideModelMemo={stamp,journal:j,inside:inside||new Set(),plots:plots||[]};
+}
+function guidedResourceSite(kind){
+    if(kind==='shipyard')return findHarborPlot();
+    const e=guideEnclosure();if(!e)return resourceSite(kind);
+    return e.plots.find(p=>p.kind===kind)?.point||null;
+}
+function useSuggestedSite(found){
+    const [i,j,x,z]=found;
+    placing.pinned=true;placing.i0=i;placing.j0=j;placing.snapAim=null;placing.specialAdvice=found[4]||null;
+    placing.guideCam=cam.goal=[x,z,Math.min(55,cam.dist)];
+}
+$('suggested-site').onclick=()=>{
+    if(!placing?.guided||placing.moving)return;
+    const found=previewSuggestedSite(placing.kind,placing.earlyTrainingSite);
+    if(!found){$('suggested-site').hidden=true;toast(L('pGuideNoSite'),true);return;}
+    useSuggestedSite(found);suggest(placing.kind);refreshGhost();snapGhostPreview();
+};
 function startPlace(kind, fromBuildCard=false, afterBuild=false) {
     cancelPlace();
     const def = DEF[kind];
-    placing = { kind, ghosts: [], cells: [], useWallTail:fromBuildCard||afterBuild };
+    const view=cam.goal||[cam.tx,cam.tz], moved=kind==='wall'&&fromBuildCard&&wallViewPick&&
+        Math.hypot(view[0]-wallViewPick[0],view[1]-wallViewPick[1])<=W.CELL;
+    placing = { kind, ghosts: [], cells: [], useWallTail:fromBuildCard||afterBuild,
+        wallView:moved?wallViewPick:null };
+    wallViewPick=null;
     cam.goal = null;
-    if (cine) { cine = false; cineFollow = null; $('cinebar').classList.remove('on'); }
+    if(cine)cineOff();
     [placing.i0, placing.j0] = viewAnchor(def);
     $('place-legend').hidden = !!def.bridge;
-    placing.guided=fromBuildCard&&RESOURCE_SITE_GUIDE.has(kind)&&!S.qb&&!S.raid;
-    const found=placing.guided?resourceSite(kind):null;
-    if(found){
-        const [i,j,x,z]=found;placing.i0=i;placing.j0=j;
-        placing.guideCam=cam.goal=[x,z,Math.min(55,cam.dist)];
-        placing.pinned=true;
-    } else if(placing.guided)placing.guideMiss=true;
+    placing.guided=fromBuildCard&&(RESOURCE_SITE_GUIDE.has(kind)||CASTLE_GUIDE_PLAN.includes(kind)&&autoMode())&&!S.qb&&(!S.raid||ONCASTLE);
+    const guidedTraining=fromBuildCard&&trainLock()&&!def.line&&!def.bridge;
+    placing.earlyTrainingSite=earlyTrainingSite(kind,fromBuildCard);
+    const found=placing.guided||guidedTraining?previewSuggestedSite(kind,placing.earlyTrainingSite):null;
+    $('suggested-site').hidden=!found||!placing.guided;
+    if(found)useSuggestedSite(found);
+    else if(placing.guided||guidedTraining)placing.guideMiss=true;
+    // Test 222: the defence lessons put the piece where the lesson means it: on the wall, or over the nearest water
+    const lessonGoal=trainLock()&&GOALS[goalI]&&DEFENCE_LESSONS.has(GOALS[goalI].key)?GOALS[goalI]:null;
+    if(lessonGoal&&fromBuildCard&&kind!=='bridge'&&goKind(lessonGoal)===kind){const spot=lessonWallSpot(kind);if(spot){useSuggestedSite(spot);placing.guideMiss=false;}}
     if (!def.bridge) suggest(kind); else $('place-local-empty').hidden = true;
+    if(lessonGoal&&kind==='bridge'){const t=lessonBridgeTile();if(t){placing.bridgeTile=t;placing.pinned=true;const [x,z]=W.cellCenter(...t);placing.guideCam=cam.goal=[x,z,Math.min(55,cam.dist)];refreshBridge();}}
     const near = placing.localSpots?.[0];
     if (!found && near) { placing.i0 = near.i; placing.j0 = near.j; }
     $('place').classList.add('on');
+    $('place').classList.toggle('compact-wall',kind==='wall');
+    $('wall-detail').hidden=true;
+    $('wall-detail').open=false;
+    $('wall-long-help').textContent=kind==='wall'?infoOf(kind):'';
+    $('place-scroll').scrollTop=0;
     $('place-name').textContent = bn(kind);
-    $('place-cost').textContent = costText(def.cost) + (def.line ? L('perPiece') : '');
+    $('place-cost').textContent = buildCostText(def.cost) + (def.line ? L('perPiece') : '');
     $('place-info').textContent = infoOf(kind);
-    $('place-hint').textContent = def.line ? L('pWallStart') : L(placing.guided||coarsePlacement() ? 'pTouchChoose' : 'pDrag');
+    $('place-hint').textContent = def.line ? L('pWallStart') : L(guidedTraining?'pCoachPan':placing.guided||coarsePlacement() ? 'pTouchChoose' : 'pDrag');
     arrow.visible = true; foot.visible = true;
     if (def.line) placing.wallStart = null;
     $('wallpad').style.display = def.line && !def.bridge ? '' : 'none';
     $('wall-chain-open').hidden = kind !== 'wall' || !matchMedia('(any-pointer: coarse)').matches;
     $('wall-chain').hidden = true;
     if (def.line && !def.bridge) wallDefault();
-    if (coachOn && GOALS[goalI]?.key==='g9' && fromBuildCard && ['wall','tower'].includes(kind) && !(kind==='wall' && placing.resumeTail)) coachDefenseSpot(false);
+    if(trainLock()&&GOALS[goalI]?.key==='g9'&&fromBuildCard&&kind==='wall')placing.trainingManualWall=true;
+    if (coachOn && GOALS[goalI]?.key==='g9' && fromBuildCard && (kind==='wall'||PERIMETER_TOWERS.has(kind)) && !(kind==='wall' && placing.resumeTail)) coachDefenseSpot(false);
     if (def.bridge) {
         $('place-hint').textContent = L(matchMedia('(pointer: coarse)').matches ? 'pBridgeHint' : 'pBridgeHintPC'); arrow.visible = false; foot.visible = false;
     }
     hidePanels();
     refreshGhost();
+    if(kind==='wall')frameWallDraft();
+    else snapGhostPreview();
     paintDefenseGuide();
+}
+function snapGhostPreview(){
+    if(!placing||DEF[placing.kind].line||DEF[placing.kind].bridge||!placing.ghosts[0])return;
+    const v=placing.ghosts[0].position.copy(ghostAim);
+    arrow.position.set(v.x,v.y+ghostTop+1.4,v.z);foot.position.set(v.x,v.y+.12,v.z);
+}
+function frameWallDraft(){
+    const pts=placing?.spots;if(placing?.kind!=='wall'||pts?.length===0||!pts)return;
+    const a=W.cellCenter(...pts[0]),b=W.cellCenter(...pts.at(-1));
+    const dx=b[0]-a[0],dz=b[1]-a[1],s=Math.sin(cam.yaw),c=Math.cos(cam.yaw);
+    const width=Math.abs(dx*c-dz*s)+W.CELL*3;
+    const scale=2*Math.tan(Math.PI*camera.fov/360)*Math.max(.3,camera.aspect);
+    const panel=$('place').getBoundingClientRect(),mobile=matchMedia('(any-pointer: coarse)').matches;
+    const left=mobile&&panel.width?Math.min(innerWidth*.78,panel.right+12):innerWidth*.16;
+    const right=innerWidth-(mobile?44:16),area=Math.max(.20,(right-left)/innerWidth);
+    const need=width/(scale*area)+Math.abs(dx*s+dz*c)*.38;
+    const distance=Math.min(MAX_DIST,Math.max(cam.dist,need));
+    const shift=mobile&&panel.width?((left+right)/(2*innerWidth)-.5)*scale*distance:0;
+    placing.guideCam=cam.goal=[(a[0]+b[0])/2-shift*c,(a[1]+b[1])/2+shift*s,distance];
 }
 // a wall is laid out at once: it carries on from the last piece he built (or starts where he is looking),
 // six pieces long, and the arrows shift it, stretch it, shorten it or turn it until it sits right
@@ -4448,20 +6644,112 @@ function readWallTail(){
     const end=[dx>0?b.i0+b.def.w-1:dx<0?b.i0:prev?.i??b.i0,dz>0?b.j0+b.def.d-1:dz<0?b.j0:prev?.j??b.j0];
     storeWallTail(b,dir,end);return lastWallTail;
 }
+// Only deliberate camera movement or an explicit nearby tap may replace the stale tail.
+// Use occupied cells on our own wall/gate, and begin on an adjacent legal cell facing the pick.
+function wallFaceNear(x,z,radius) {
+    const [i,j]=viewAnchor(DEF.wall,x,z), step=Math.ceil(radius), d=W.CELL;
+    const right=screenDir('right'),down=screenDir('down');
+    const dirs=[right,down,[-right[0],-right[1]],[-down[0],-down[1]]];
+    let best=null;
+    for(let b=j-step;b<=j+step;b++)for(let a=i-step;a<=i+step;a++){
+        if(!W.inGrid(a,b))continue;
+        const q=byId.get(W.occ[W.idx(a,b)]);
+        if(!ownWallTail(q))continue;
+        const [ax,az]=W.cellCenter(a,b), anchorD=((ax-x)**2+(az-z)**2)/d**2;
+        if(anchorD>radius**2)continue;
+        for(const dir of dirs){
+            const [di,dj]=dir,start=[a+di,b+dj];
+            if(!W.inGrid(...start)||placeProblem(0,'wall',...start))continue;
+            const [sx,sz]=W.cellCenter(...start), startD=((sx-x)**2+(sz-z)**2)/d**2;
+            // The occupied face and the adjacent free start both matter, especially at corners.
+            const score=startD+.36*anchorD;
+            if(!best||score<best.score-1e-6)best={b:q,end:[a,b],start,dir,score};
+        }
+    }
+    return best;
+}
+function wallRun([i,j],[di,dj],limit) {
+    let n=0;
+    while(n<limit&&W.inGrid(i+di*n,j+dj*n)&&!placeProblem(0,'wall',i+di*n,j+dj*n))n++;
+    return n;
+}
+function previewWallFace(face,len) {
+    const {start,dir}=face;
+    placing.wallStart=start.slice();
+    placing.i0=start[0]+dir[0]*(len-1);placing.j0=start[1]+dir[1]*(len-1);
+    placing.pinned=true;placing.resumeTail=true;placing.wallFace=face;
+    $('place-hint').textContent=L('pWallPicked');
+}
+// A ground tap is a specific tile choice, not a request to score nearby legal tiles.
+function selectWallStart(x,z){
+    const [i,j]=W.cellOf(x,z);
+    if(!W.inGrid(i,j))return null;
+    const tile=byId.get(W.occ[W.idx(i,j)]);
+    if(ownWallTail(tile))return null; // tapping the built wall still uses its adjacent face
+    const [cx,cz]=W.cellCenter(i,j),radius=3.25;
+    for(let b=j-3;b<=j+3;b++)for(let a=i-3;a<=i+3;a++){
+        if(!W.inGrid(a,b)||(a-i)**2+(b-j)**2>radius**2)continue;
+        if(ownWallTail(byId.get(W.occ[W.idx(a,b)])))return [i,j,cx,cz];
+    }
+    return null;
+}
+function retargetWall(x,z,radius,tapped=false) {
+    if(placing?.kind!=='wall'||placing.moving||placing.chain?.gateOn)return false;
+    const c=placing.chain, first=placing.spots?.[0];
+    if(!tapped&&(c?.exactStart||placing.wallExactStart))return false;
+    const tile=tapped&&selectWallStart(x,z);
+    if(tile){
+        const [i,j,cx,cz]=tile,face=wallFaceNear(cx,cz,2.65);
+        const matches=face?.start[0]===i&&face.start[1]===j;
+        const keepsHeading=c?.exactStart||placing.wallExactStart;
+        const dir=keepsHeading?(c?.dir||placing.wallExactStart.dir):matches?face.dir:c?.dir||placing.wallFace?.dir||screenDir('right');
+        if(c){
+            Object.assign(c,{last:null,anchor:null,seed:[[i,j]],dir,turn:'straight',exactStart:true,wallEdited:true,retargeted:true});
+            refreshWallChain();
+        }else{
+            const len=Math.max(1,placing.spots?.length||1);
+            placing.wallExactStart={dir};placing.wallFace=null;placing.wallStart=[i,j];placing.pinned=true;placing.resumeTail=true;placing.guideCam=null;
+            placing.i0=i+dir[0]*(len-1);placing.j0=j+dir[1]*(len-1);
+            $('place-hint').textContent=L('pWallExact');refreshGhost();paintDefenseGuide();
+        }
+        return true;
+    }
+    const face=wallFaceNear(x,z,radius);
+    if(!face)return false;
+    if(tapped){if(c)c.exactStart=false;placing.wallExactStart=null;}
+    if(!tapped&&first?.[0]===face.start[0]&&first[1]===face.start[1])return true;
+    if(c){
+        // Keep the number of unbuilt pieces; nothing moves or spends until Build is pressed.
+        c.last=face.b;c.anchor=face.end;c.dir=face.dir;c.turn='straight';c.seed=[];
+        c.wallEdited=true;c.retargeted=true;
+        refreshWallChain();
+    }else{
+        previewWallFace(face,Math.max(1,placing.spots?.length||1));
+        placing.guideCam=null;refreshGhost();paintDefenseGuide();
+    }
+    return true;
+}
+function wallViewChanged(x,z){
+    wallViewPick=[x,z];
+    if(placing?.kind==='wall'){
+        retargetWall(x,z,3.75);
+        wallViewPick=null;
+    }
+}
 function wallDefault() {
     const kind = placing.kind, lw = S.lastLine && S.lastLine[kind], here = viewAnchor(DEF[kind]);
-    const free = (i, j) => W.inGrid(i, j) && !placeProblem(0, kind, i, j);
-    const long = ([i, j], [dx, dz]) => {
-        let n = 0;
-        while (n < 6 && free(i + dx * n, j + dz * n)) n++;
-        return n;
-    };
+    const long = (a,dir) => wallRun(a,dir,6);
+    if(kind==='wall'&&placing.wallView){
+        const face=wallFaceNear(...placing.wallView,3.75);
+        if(face){previewWallFace(face,long(face.start,face.dir));return;}
+    }
     if(kind==='wall'&&placing.useWallTail){
         const tail=readWallTail();
         if(tail){
             const [dx,dz]=tail.dir,[ei,ej]=tail.end,a=[ei+dx,ej+dz];
             const n=Math.max(0,long(a,tail.dir)-1);
             placing.wallStart=a;placing.i0=a[0]+dx*n;placing.j0=a[1]+dz*n;placing.pinned=true;placing.resumeTail=true;
+            placing.wallFace={...tail,start:a.slice()};
             const [x,z]=W.cellCenter(a[0],a[1]);
             if(Math.hypot(x-cam.tx,z-cam.tz)>cam.dist*.38){placing.guideCam=cam.goal=[x,z,Math.min(cam.dist,70)];suggest(kind);}
             $('place-hint').textContent=L('pWallTail');return;
@@ -4498,21 +6786,24 @@ function wallNudge(cmd) {
     if (!placing || !DEF[placing.kind].line) return;
     if (!placing.wallStart) wallDefault();
     const a = placing.wallStart, b = [placing.i0, placing.j0];
+    if(['left','right','up','down','turn'].includes(cmd))placing.wallFace=null;
+    if(['left','right','up','down'].includes(cmd))placing.wallExactStart=null;
     if(['left','right','up','down'].includes(cmd))placing.resumeTail=false;
     const len = Math.max(Math.abs(b[0] - a[0]), Math.abs(b[1] - a[1]));
-    const dir = len ? [Math.sign(b[0] - a[0]), Math.sign(b[1] - a[1])] : screenDir('right');
+    const dir = len ? [Math.sign(b[0] - a[0]), Math.sign(b[1] - a[1])] : placing.wallExactStart?.dir||screenDir('right');
     if (['up', 'down', 'left', 'right'].includes(cmd)) {
         const [di, dj] = screenDir(cmd);
         a[0] += di; a[1] += dj; placing.i0 += di; placing.j0 += dj;
     } else if (cmd === 'longer' && len < 40) { placing.i0 += dir[0]; placing.j0 += dir[1]; }
     else if (cmd === 'shorter' && len > 0) { placing.i0 -= dir[0]; placing.j0 -= dir[1]; }
-    else if (cmd === 'turn') { const nd = [-dir[1], dir[0]]; placing.i0 = a[0] + nd[0] * len; placing.j0 = a[1] + nd[1] * len; }
+    else if (cmd === 'turn') { const nd = [-dir[1], dir[0]]; if(placing.wallExactStart)placing.wallExactStart.dir=nd; placing.i0 = a[0] + nd[0] * len; placing.j0 = a[1] + nd[1] * len; }
     placing.pinned = true;
     refreshGhost();
 }
 document.querySelectorAll('#wallpad [data-wn]').forEach(b => b.onclick = () => wallNudge(b.dataset.wn));
 function cancelPlace() {
     if (!placing) return;
+    if(placing.trainingManualWall)tut.wallManualSeen=true;
     if (placing.moving && !placing.moved) for (const [i, j] of placing.moving.cells) W.occ[W.idx(i, j)] = placing.moving.id;
     for (const g of placing.ghosts) killGhost(g);
     if(placing.guideCam && cam.goal===placing.guideCam)cam.goal=null;
@@ -4525,10 +6816,12 @@ function cancelPlace() {
     $('place-why').classList.remove('bridge-valid');
     $('wall-chain').hidden = true;
     $('wall-chain-open').hidden = true;
-    $('defense-spot').hidden = true;
+    $('defense-spot').hidden = true;$('defense-preview-auto').hidden=true;$('suggested-site').hidden=true;
     $('place-no').dataset.i18n = 'cancel'; $('place-no').textContent = L('cancel');
     $('place-legend').hidden = false;
-    $('place').classList.remove('on','wall-chain-mode','defense-coach');
+    $('place').classList.remove('on','wall-chain-mode','defense-coach','compact-wall');
+    $('wall-detail').hidden=true;$('wall-detail').open=false;
+    $('place-scroll').scrollTop=0;
 }
 // the golden arrow and the footprint that follow the building being placed
 const arrow = new THREE.Group();
@@ -4600,7 +6893,7 @@ function refreshBridge(revalidate = false) {
     }
     placing.spots = plan?.spots || [];
     const total = placing.spots.length;
-    const afford = total && canAfford(0, DEF.bridge.cost, total);
+    const afford = total && canBuild(DEF.bridge.cost, total);
     $('place-cost').textContent = total ? costText(Object.fromEntries(Object.entries(DEF.bridge.cost).map(([k,v]) => [k,v*total]))) : costText(DEF.bridge.cost) + L('perPiece');
     $('place-ok').disabled = !afford;
     $('place-why').classList.toggle('bridge-valid', !!afford);
@@ -4609,15 +6902,15 @@ function refreshBridge(revalidate = false) {
 function buildBridge() {
     if (!placing.bridgeTile) return;
     const plan = bridgePlan(...placing.bridgeTile), n = plan.spots?.length || 0;
-    if (!n || !canAfford(0, DEF.bridge.cost, n)) { refreshBridge(); return; }
+    if (!n || !canBuild(DEF.bridge.cost, n)) { refreshBridge(); return; }
     const key = 'bridge/' + plan.axis + '/' + plan.spots[0].join('/') + '/' + n + '/' + S.nextId + '/' + Math.round(S.t*1000);
     for (const [index,[i,j]] of plan.spots.entries()) {
-        pay(0, DEF.bridge.cost);
+        payBuild(DEF.bridge.cost);
         const b = addBuilding(0, 'bridge', i, j);
         setBridgePart(b, [key,index,n,plan.axis,0,0]);
         b.mesh.scale.y = 0.02;
     }
-    PR.event('built'); cancelPlace(); refreshBar(); fillMenu();
+    if(!capturePractice&&!ADVISOR_TEST&&!classicTraining())PR.event('built'); cancelPlace(); refreshBar(); fillMenu();
 }
 // Keep the original draft. A new section, once built, anchors to its actual last wall tile.
 let wallChainVisual=null;
@@ -4637,8 +6930,12 @@ function startWallChain() {
     if (!placing || placing.kind !== 'wall' || placing.moving || placing.chain) return;
     const seed=(placing.spots?.length ? placing.spots : [[placing.i0,placing.j0]]).map(a=>a.slice());
     const last=seed.at(-1), prev=seed.at(-2);
-    const dir=prev ? [last[0]-prev[0],last[1]-prev[1]] : (placing.resumeTail?readWallTail()?.dir:null)||screenDir('right');
+    const f=placing.wallFace;
+    const dir=prev ? [last[0]-prev[0],last[1]-prev[1]] : f?.dir||(placing.resumeTail?readWallTail()?.dir:null)||screenDir('right');
     placing.chain={seed,last:null,dir,turn:'straight',len:seed.length};
+    if(placing.wallExactStart)Object.assign(placing.chain,{seed:[seed[0]],dir:placing.wallExactStart.dir,exactStart:true,wallEdited:true,retargeted:true});
+    else if(f&&ownWallTail(f.b)&&seed[0][0]===f.start[0]&&seed[0][1]===f.start[1]&&dir[0]===f.dir[0]&&dir[1]===f.dir[1])
+        Object.assign(placing.chain,{seed:[],last:f.b,anchor:f.end,wallEdited:true,retargeted:true});
     for (const g of placing.ghosts) killGhost(g);
     placing.ghosts=[];clearSuggest();arrow.visible=false;foot.visible=false;
     $('place-legend').hidden=true; $('place-local-empty').hidden=true;
@@ -4689,7 +6986,7 @@ function refreshWallChain() {
     const c=placing?.chain;if(!c)return;
     const plan=wallChainPlan(c), len=plan.spots.length, gate=gateChainPlan(c,plan);
     const show=gate&&!gate.pending?[]:plan.spots;
-    const affordable=len&&canAfford(0,DEF.wall.cost,len), gateAfford=gate&&canAfford(0,DEF.gate.cost);
+    const affordable=len&&canBuild(DEF.wall.cost,len), gateAfford=gate&&canBuild(DEF.gate.cost);
     const mark=JSON.stringify([show,plan.probs,pathVer,gate?.i,gate?.j,gate?.dir]);
     if(mark!==c.mark){
         const mesh=chainVisual();let n=0;
@@ -4719,11 +7016,19 @@ function refreshWallChain() {
     build.disabled=!ok;build.dataset.i18n=key;build.textContent=L(key);
     $('place-name').textContent=bn(gate?'gate':'wall');
     $('place-cost').textContent=gate&&!gate.pending?costText(DEF.gate.cost):len?costText({bricks:DEF.wall.cost.bricks*len}):'';
-    $('place-hint').textContent=L(gate?(gate.pending?'pChainGateAfterDraft':'pChainGateReady'):c.last?(c.last.kind==='gate'?'pChainPastGate':'pChainNext'):'pChainFirst');
+    $('place-hint').textContent=L(gate?(gate.pending?'pChainGateAfterDraft':'pChainGateReady'):c.exactStart?'pWallExact':'pChainScreenHint');
     $('place-why').classList.toggle('bridge-valid',!!ok);
     $('place-why').textContent=plan.lost?L('pChainLost'):gate?.why?L('pChainBlockedGate',gate.why):gate&&!gate.pending?(!gateAfford?L('pNoRes'):''):plan.why?L('pChainBlocked',plan.why):len&&!affordable?L('pNoRes'):plan.stop&&!gate?L('pChainStop',plan.stop):L('pChainQuoted',len);
     $('wall-chain-count').textContent=show.length;
-    $('place-no').dataset.i18n=c.last?'pChainDone':'cancel';$('place-no').textContent=L($('place-no').dataset.i18n);
+    $('place-no').dataset.i18n=c.didBuild?'pChainDone':'cancel';$('place-no').textContent=L($('place-no').dataset.i18n);
+    const dirRow=$('wall-chain-screen-dirs');
+    dirRow.hidden=c.gateOn;dirRow.setAttribute('aria-label',L('pChainHeading'));
+    $('wall-chain-gate-dirs').hidden=!c.gateOn;
+    for(const b of dirRow.querySelectorAll('[data-chain-dir]')){
+        const key=b.dataset.chainDir,[x,z]=screenDir(key),dir=plan.dir;
+        b.setAttribute('aria-label',L('pChainScreen'+key[0].toUpperCase()+key.slice(1)));
+        b.setAttribute('aria-pressed',String(dir?.[0]===x&&dir[1]===z));b.disabled=!!plan.lost;
+    }
     document.querySelectorAll('#wall-chain [data-chain]').forEach(button=>{
         const key=button.dataset.chain;
         button.disabled=!len||(key==='less'&&(c.gateOn||c.len<=1))||(key==='more'&&(c.gateOn||!!(plan.stop||plan.why)));
@@ -4734,29 +7039,37 @@ function refreshWallChain() {
 
 function buildWallChain() {
     const c=placing.chain,plan=wallChainPlan(c),n=plan.spots.length,gate=gateChainPlan(c,plan);
-    if(gate?.why){refreshWallChain();return;}
+    if(plan.lost||gate?.why){refreshWallChain();return;}
     if(gate&&!gate.pending){
-        if(!canAfford(0,DEF.gate.cost)){refreshWallChain();return;}
-        pay(0,DEF.gate.cost);const b=addBuilding(0,'gate',gate.i,gate.j);
+        if(!canBuild(DEF.gate.cost)){refreshWallChain();return;}
+        payBuild(DEF.gate.cost);const b=addBuilding(0,'gate',gate.i,gate.j);
         b.chainGateAxis=gate.dir[0]?1:2;b.mesh.rotation.y=b.chainGateAxis===1?0:Math.PI/2;
-        c.last=b;c.anchor=gate.far;c.dir=gate.dir;c.gateOn=false;c.gateHeading=null;c.seed=[];c.len=1;c.wallEdited=false;c.turn='straight';
+        c.didBuild=true;c.retargeted=false;c.exactStart=false;placing.wallExactStart=null;c.last=b;c.anchor=gate.far;c.dir=gate.dir;c.gateOn=false;c.gateHeading=null;c.seed=[];c.len=1;c.wallEdited=false;c.turn='straight';
         lastPlaced={i:b.i0,j:b.j0,w:b.def.w,d:b.def.d};
         (S.lastLine=S.lastLine||{}).wall={end:c.anchor.slice(),dir:c.dir.slice()};storeWallTail(b,c.dir,c.anchor);
-        PR.event('built');refreshWallChain();refreshBar();fillMenu();savePlayerIntentSoon();return;
+        if(!capturePractice&&!ADVISOR_TEST&&!classicTraining())PR.event('built');if(!finishStarterWall())refreshWallChain();refreshBar();fillMenu();savePlayerIntentSoon();return;
     }
-    if(!n||plan.why||!canAfford(0,DEF.wall.cost,n)){refreshWallChain();return;}
+    if(!n||plan.why||!canBuild(DEF.wall.cost,n)){refreshWallChain();return;}
     let last;
-    for(const [i,j] of plan.spots){pay(0,DEF.wall.cost);last=addBuilding(0,'wall',i,j);}
-    PR.event('built');
+    for(const [i,j] of plan.spots){payBuild(DEF.wall.cost);last=addBuilding(0,'wall',i,j);}
+    if(!capturePractice&&!ADVISOR_TEST&&!classicTraining())PR.event('built');
     const prev=plan.spots.at(-2)||(c.last?plan.base:null);
     c.dir=prev?[last.i0-prev[0],last.j0-prev[1]]:plan.dir;
-    c.last=last;c.anchor=[last.i0,last.j0];c.seed=[];c.len=1;c.wallEdited=false;c.turn='straight';
+    c.didBuild=true;c.retargeted=false;c.exactStart=false;placing.wallExactStart=null;c.last=last;c.anchor=[last.i0,last.j0];c.seed=[];c.len=1;c.wallEdited=false;c.turn='straight';
     if(gate){c.gateHeading=gate.dir;c.gateTurn='straight';}
     lastPlaced={i:last.i0,j:last.j0,w:1,d:1};
     (S.lastLine=S.lastLine||{}).wall={end:[last.i0,last.j0],dir:c.dir.slice()};storeWallTail(last,c.dir,c.anchor);
-    refreshWallChain();refreshBar();fillMenu();savePlayerIntentSoon();
+    if(!finishStarterWall())refreshWallChain();refreshBar();fillMenu();savePlayerIntentSoon();
 }
 $('wall-chain-open').onclick=startWallChain;
+// Absolute screen directions include a true reverse. Until Build the whole draft can pivot
+// around its selected wall/gate; a free draft keeps its starting tile instead.
+document.querySelectorAll('#wall-chain [data-chain-dir]').forEach(b=>b.onclick=()=>{
+    const c=placing?.chain;if(!c||c.gateOn||b.disabled)return;
+    c.dir=screenDir(b.dataset.chainDir);c.turn='straight';
+    if(!c.last&&c.seed.length>1)c.seed=[c.seed[0]];
+    refreshWallChain();
+});
 document.querySelectorAll('#wall-chain [data-chain]').forEach(button=>button.onclick=()=>{
     const c=placing?.chain;if(!c||button.disabled)return;
     const key=button.dataset.chain;
@@ -4775,7 +7088,8 @@ function refreshGhost(revalidate = false) {
     const def = DEF[placing.kind];
     if (!def.line) {
         // one building: keep the same ghost and let it glide to the new cell
-        const prob = placeProblem(0, placing.kind, placing.i0, placing.j0);
+        const prob = !placing.pinned&&placing.guideMiss?'pGuideNoSite':playerPlaceProblem(placing.kind,placing.i0,placing.j0,placing.moving);
+        const elevated=placing.trainingCatapult&&ON_WALL.has(placing.kind)&&footprintCells(placing.i0,placing.j0,def.w,def.d).some(([i,j])=>ownWallTail(byId.get(W.occ[W.idx(i,j)]))&&byId.get(W.occ[W.idx(i,j)]).kind==='wall');
         if (!placing.ghosts.length) {
             const g = ghostOf(placing.kind);
             const [x, z] = centreOf(placing.i0, placing.j0, def.w, def.d);
@@ -4784,14 +7098,14 @@ function refreshGhost(revalidate = false) {
             const box = new THREE.Box3().setFromObject(g); ghostTop = Math.max(2.5, box.max.y - box.min.y);
         }
         const g = placing.ghosts[0];
-        g.traverse(o => { if (o.isMesh) o.material = prob ? badMat : ghostMat; });
+        g.traverse(o => { if(o.isMesh){o.material=prob?badMat:ghostMat;if(placing.kind==='shipyard')o.renderOrder=3;} });
         if (placing.kind === 'gate') g.rotation.y = gateTurn(placing.i0, placing.j0, def.w, def.d);
         const [x, z] = centreOf(placing.i0, placing.j0, def.w, def.d);
-        ghostAim.set(x, W.groundHeight(x, z) + 0.05, z);
+        ghostAim.set(x, (placing.kind==='shipyard'&&!prob?W.WATER_Y+.25:W.groundHeight(x,z)+.05)+(elevated?WALL_TOP.wall:0), z);
         placing.spots = [[placing.i0, placing.j0]];
         foot.scale.set(def.w * W.CELL, def.d * W.CELL, 1);
         footMat.color.set(prob ? '#ff6a50' : '#7fe07f');
-        const afford = placing.moving ? true : canAfford(0, def.cost, 1);
+        const afford = placing.moving ? true : canBuild(def.cost, 1);
         $('place-ok').disabled = !!prob || !afford;
         $('place-why').textContent = !afford ? L('pNoRes') : (prob || '');
         return;
@@ -4817,13 +7131,14 @@ function refreshGhost(revalidate = false) {
     const last = placing.ghosts[placing.ghosts.length - 1];
     if (last) { ghostAim.copy(last.position); ghostTop = 4.5; }
     foot.scale.set(0.001, 0.001, 1);
-    const afford = canAfford(0, def.cost, Math.max(1, n));
+    const afford = canBuild(def.cost, Math.max(1, n));
     $('place-ok').disabled = !(n > 0 && afford) || (def.line && !placing.wallStart) || (placing.resumeTail&&!okAll);
     $('place-why').textContent = !afford ? L('pNoRes') : (okAll ? (def.line && placing.wallStart ? L('pPieces', n) : '') : why);
 }
 function lineCells(a, b) {
     const out = [];
     const [i0, j0] = a, [i1, j1] = b;
+    if(i0===i1&&j0===j1)return [[i0,j0]];
     // walls run straight: along the longer axis, then the short leg
     const di = Math.sign(i1 - i0), dj = Math.sign(j1 - j0);
     if (Math.abs(i1 - i0) >= Math.abs(j1 - j0)) { for (let i = i0; i !== i1 + di; i += di || 1) { out.push([i, j0]); if (!di) break; } for (let j = j0 + dj; dj && j !== j1 + dj; j += dj) out.push([i1, j]); }
@@ -4832,7 +7147,10 @@ function lineCells(a, b) {
 }
 // moving a building of his to another spot, free of charge
 function startMove(b) {
+    if(b.mobileCrew||b.roofAsset){toast(L('gearUnloadFirst'),true);return;}
+    if(b.kind==='shipyard'&&(b.ship.state!=='dock'||liveShipCargo(b.ship).length)){toast(L('ferryBusy'),true);return;}
     hidePanels();
+    if(b.kind==='shipyard')pathVer++;
     for (const [i, j] of b.cells) W.occ[W.idx(i, j)] = -1;   // its own ground is free while it is being moved
     startPlace(b.kind);
     placing.moving = b;
@@ -4848,11 +7166,13 @@ function relocate(b, i0, j0) {
     const cells = footprintCells(i0, j0, def.w, def.d);
     let sum = 0;
     for (const [i, j] of cells) { const [cx, cz] = W.cellCenter(i, j); sum += W.groundHeight(cx, cz); }
-    const y = b.kind === 'mine' ? W.groundHeight(x, z) : Math.max(W.WATER_Y + 0.15, sum / cells.length);
-    if (b.kind !== 'mine') { W.levelGround(x - def.w, z - def.d, x + def.w, z + def.d, y); W.refreshTerrain(terrain, x - def.w, z - def.d, x + def.w, z + def.d); }
+    const harbor=b.kind==='shipyard'?harborPlot(b.side,i0,j0):null;
+    const y = harbor?W.WATER_Y+.24:b.kind === 'mine' ? W.groundHeight(x, z) : Math.max(W.WATER_Y + 0.15, sum / cells.length);
+    if (b.kind !== 'mine'&&!harbor) { W.levelGround(x - def.w, z - def.d, x + def.w, z + def.d, y); W.refreshTerrain(terrain, x - def.w, z - def.d, x + def.w, z + def.d); }
     dust(b.x, b.y + 1, b.z, 8, 2);
     Object.assign(b, { i0, j0, x, z, y, cells });
     b.mesh.position.set(x, y, z);
+    if(harbor){b.harbor=harbor;prepareHarbor(x,z,harbor);fitHarborPier(b.mesh,x,z,harbor);b.ship.home=harbor.mooring.slice();placeShipHome(b);}
     for (const [i, j] of cells) W.occ[W.idx(i, j)] = b.id;
     noteGroveFootprint(cells);
     b.fishSpot = null;
@@ -4862,14 +7182,26 @@ function relocate(b, i0, j0) {
     dust(x, y + 1, z, 8, 2);
 }
 function commitPlace() {
-    if (!placing) return;
+    if (!placing || (trainLock()&&autoPerimeterJournal?.status==='active')) return;
     if (placing.chain) { buildWallChain(); return; }
     if (placing.kind === 'bridge' && !placing.moving) { buildBridge(); return; }
     const def = DEF[placing.kind];
+    if(!def.line&&cityStreetRules()&&placing.spots?.length===1){
+        const [i,j]=placing.spots[0],kind=placing.kind,old=placing.moving,to=snapCityPlacement(kind,i,j,old);
+        let final=to;
+        if(!playerPlaceProblem(kind,...to,old)&&!keepNearbyTroopLanes(kind,...to)){
+            // On a crowded map, find a nearby legal spot without cutting off the people already there.
+            const bank=riverBank(...centreOf(...to,def.w,def.d));
+            final=snappedPlot(to[0],to[1],(x,y)=>riverBank(...centreOf(x,y,def.w,def.d))===bank&&!playerPlaceProblem(kind,x,y,old)&&keepNearbyTroopLanes(kind,x,y),4);
+            if(!final){toast(AE('المكان ده هيقفل ممرّ الجنود. اختار مكان قريب.','This plot would close a troop passage. Pick a nearby spot.'),true);return;}
+        }
+        if(final[0]!==i||final[1]!==j){[placing.i0,placing.j0]=final;placing.spots=[final];}
+    }
     if (placing.moving) {
         const b = placing.moving, [i0, j0] = placing.spots[0];
-        if (placeProblem(0, b.kind, i0, j0)) return;
+        if (playerPlaceProblem(b.kind,i0,j0,b)) return;
         relocate(b, i0, j0);
+        if(districtMode()||cityStreetRules())pathVer++;
         lastPlaced = { i: i0, j: j0, w: def.w, d: def.d };
         placing.moved = true;
         cancelPlace();
@@ -4879,10 +7211,12 @@ function commitPlace() {
     if(placing.resumeTail&&placing.spots.some(([i,j])=>placeProblem(0,placing.kind,i,j)))return;
     let built = 0, lastBuilt=null; const placed = [];
     for (const [i, j] of placing.spots) {
-        if (placeProblem(0, placing.kind, i, j)) continue;
-        if (!canAfford(0, def.cost)) { toast(L('pRanOut'), true); break; }
-        pay(0, def.cost);
-        lastBuilt=addBuilding(0, placing.kind, i, j); PR.event('built');
+        if (playerPlaceProblem(placing.kind,i,j,placing.moving)) continue;
+        if (!canBuild(def.cost)) { toast(L('pRanOut'), true); break; }
+        payBuild(def.cost);
+        lastBuilt=addBuilding(0, placing.kind, i, j);
+        if(lastBuilt?.overWall&&PERIMETER_TOWERS.has(placing.kind)&&trainLock())tut.wallTower=true;
+        if(lastBuilt&&(placing.kind==='mangtower'||placing.kind==='volleytower')&&trainLock())(tut.eng||(tut.eng={}))[placing.kind]=true; if(lastBuilt&&placing.kind==='fisher'&&placing.specialAdvice?.water&&i===placing.i0&&j===placing.j0){const z=placing.specialAdvice;lastBuilt.fishSpot=[...W.cellCenter(...z.shore),...W.cellCenter(...z.water)];} if(!S.raid?.fullHome&&!capturePractice&&!ADVISOR_TEST&&!classicTraining())PR.event('built');
         lastPlaced = { i, j, w: def.w, d: def.d };
         placed.push([i, j]); built++;
     }
@@ -4892,15 +7226,17 @@ function commitPlace() {
         const e = placed[placed.length - 1], last = placing.spots.findIndex(([i,j]) => i === e[0] && j === e[1]);
         const p2 = placing.spots[last - 1] || placing.wallStart || e;
         const d = [Math.sign(e[0] - p2[0]), Math.sign(e[1] - p2[1])];
-        (S.lastLine = S.lastLine || {})[kind] = { end:e.slice(),dir:d[0]||d[1]?d:screenDir('right') };
+        (S.lastLine = S.lastLine || {})[kind] = { end:e.slice(),dir:d[0]||d[1]?d:placing.wallFace?.dir||screenDir('right') };
         if(kind==='wall')storeWallTail(lastBuilt,S.lastLine.wall.dir,e);
     } else if(kind==='gate' && lastBuilt){
         lastWallTail=null;readWallTail();
     }
     cancelPlace();
-    if (def.line) startPlace(kind,false,built>0);   // keep drawing walls until he says stop
+    if(lastBuilt?.harbor)cam.goal=[lastBuilt.x,lastBuilt.z,Math.min(cam.dist,44)];
+    if (def.line && !(kind==='wall'&&finishStarterWall())) startPlace(kind,false,built>0);   // keep drawing walls until he says stop
     refreshBar();
     fillMenu();   // the count on its button goes up at once (1, 2, 3…), not only after another tab is opened
+    if(trainLock()&&built){if(kind==='woodcutter'&&trainTabs())tut.tabs=CASTLE_TABS.length;tickGoal();coachTick();savePlayerIntentSoon();}
 }
 function aimAt(p) {
     if (!placing || placing.chain) return;
@@ -4910,37 +7246,47 @@ function aimAt(p) {
         if (placing.bridgeTile?.[0] !== i || placing.bridgeTile?.[1] !== j) { placing.bridgeTile = [i,j]; refreshBridge(); }
         return;
     }
-    const i0 = def.line ? i : i - Math.floor(def.w / 2) + (def.w % 2 ? 0 : (p.x - W.cellCenter(i, j)[0] > 0 ? 1 : 0));
-    const j0 = def.line ? j : j - Math.floor(def.d / 2) + (def.d % 2 ? 0 : (p.z - W.cellCenter(i, j)[1] > 0 ? 1 : 0));
+    let i0 = def.line ? i : i - Math.floor(def.w / 2) + (def.w % 2 ? 0 : (p.x - W.cellCenter(i, j)[0] > 0 ? 1 : 0));
+    let j0 = def.line ? j : j - Math.floor(def.d / 2) + (def.d % 2 ? 0 : (p.z - W.cellCenter(i, j)[1] > 0 ? 1 : 0));
+    if(!def.line){
+        const sig=`${i0}/${j0}/${pathVer}`;if(placing.snapAim?.sig===sig)[i0,j0]=placing.snapAim.value;
+        else{const value=snapCityPlacement(placing.kind,i0,j0,placing.moving);placing.snapAim={sig,value};[i0,j0]=value;}
+    }
     if (i0 === placing.i0 && j0 === placing.j0) return;
-    placing.i0 = i0; placing.j0 = j0;
+    placing.i0 = i0; placing.j0 = j0;placing.specialAdvice=null;
     if (!def.line || placing.wallStart) refreshGhost();
 }
 let orderClick = false;
 function tap(cx, cy, mouse = false) {
-    const p = groundAt(cx, cy);
-    if (!p) return;
+    if(trainLock()&&!placing)return;
+    const inspect=!mouse&&castleInspectScope();
+    const p=groundAt(cx,cy,inspect);
+    if(!p){const hit=inspect&&visibleCastleAt(null);if(hit)inspectTapCastle(hit.b);return;}
+    if(historicFight?.command){touchJerusalemOrder(historicFight,p);return;}
     // in the battle view a tap on any fighter follows him
     if (cine && !placing && !ferryPick) {
         const f = S.people.find(o => !o.dead && (o.role === 'soldier' || o.role === 'lord') && Math.hypot(o.x - p.x, o.z - p.z) < 2.6);
-        if (f) { cineFollow = f; toast(L('cineFollow', f.side === 0 ? tn(f.troop) : L('cineFoe'))); return; }
+        if (f) { cineManual=false;cineFollow=f;toast(L('cineFollow',f.side===0?tn(f.troop):L('cineFoe'))); }
+        return; // blank ground while watching cannot move the army
     }
     if (placing) {
-        if(DEVICE_REVIEW)mouse=false;
         const def = DEF[placing.kind];
         const [i, j] = W.cellOf(p.x, p.z);
         const build = () => { if (!$('place-ok').disabled) commitPlace(); else toast($('place-why').textContent || L('pNoRes'), true); };
-        if (placing.chain) return; // terrain taps never discard a wall draft
+        if (placing.kind==='wall'&&!placing.moving&&retargetWall(p.x,p.z,2.65,true)) return;
+        if (placing.chain) return; // unrelated taps never discard a wall draft
         if (def.bridge && !placing.moving) {
             placing.bridgeTile = [i,j]; refreshBridge();
             if (mouse && !$('place-ok').disabled) build();
             return;
         }
         if (def.line) {
+            if(placing.wallFace)placing.wallFace=null;
+            if(placing.wallExactStart)placing.wallExactStart=null;
             if (!placing.wallStart) { placing.wallStart = [i, j]; placing.i0 = i; placing.j0 = j; placing.pinned = false; $('place-hint').textContent = L('pWallEnd'); refreshGhost(); return; }
             if(placing.kind==='wall'&&placing.resumeTail&&!placing.spots.some(([a,b])=>a===i&&b===j)){
                 const [a,b]=placing.wallStart;
-                placing.wallStart=[i,j];placing.i0+=i-a;placing.j0+=j-b;placing.resumeTail=false;
+                placing.wallStart=[i,j];placing.i0+=i-a;placing.j0+=j-b;placing.resumeTail=false;placing.wallFace=null;
                 $('place-hint').textContent=L('pWallOk');refreshGhost();return;
             }
             // a tap on the far side of the castle (the wall would cut through the keep or other buildings to get
@@ -4962,37 +7308,47 @@ function tap(cx, cy, mouse = false) {
         }
         // Mouse keeps the existing two-click shortcut; a touch always previews and never commits.
         const onIt = placing.pinned && i >= placing.i0 && i < placing.i0 + def.w && j >= placing.j0 && j < placing.j0 + def.d;
-        if (mouse && onIt && !placing.guided) { build(); return; }
+        if (mouse && onIt && !placing.guided && !trainLock()) { build(); return; }
         aimAt(p);
         placing.pinned = true;
-        $('place-hint').textContent = L(mouse && !placing.guided ? 'pPinned' : placing.moving ? 'pTouchMove' : 'pTouchChoose');
-        if (!mouse || placing.guided) placing.ghosts[0]?.position.copy(ghostAim); // draw at the tapped tile on the next frame
+        $('place-hint').textContent = L(trainingBuildPan()?'pCoachPan':mouse && !placing.guided ? 'pPinned' : placing.moving ? 'pTouchMove' : 'pTouchChoose');
+        if (!mouse || placing.guided) snapGhostPreview(); // silhouette and footprint share the first tap
         return;
     }
     if (ferryPick) { ferryPick = false; startFerry(chosenMen(), p.x, p.z); return; }
     if (shipSteer && shipSteer.ship && shipSteer.ship.state === 'dock') { const y = shipSteer; shipSteer = null; steerShip(y, p.x, p.z); return; }
     // a tap on a ship opens its yard's panel
-    { const sy = S.buildings.find(o => o.side === 0 && o.alive && o.ship && Math.hypot(o.ship.x - p.x, o.ship.z - p.z) < 8); if (sy && !armySel) { showInfo(sy); return; } }
-    // a soldier of ours under the finger: select the army
+    if(!armySel) {
+        const depth=ray.ray.origin.distanceTo(p);
+        const sy=S.buildings.find(o=>o.side===0&&o.alive&&o.ship&&
+            (Math.hypot(o.ship.x-p.x,o.ship.z-p.z)<8 || ray.intersectObject(o.ship.mesh,true).some(h=>h.distance<depth)));
+        if(sy){showInfo(sy);return;}
+    }
+    // An actual soldier silhouette in front of the building still selects the army.
     const near = S.people.find(o => o.side === 0 && !o.dead && (o.role === 'soldier') && !o.civilGuard && Math.hypot(o.x - p.x, o.z - p.z) < 1.8);
-    if (near) { selectArmy(true); return; }
-    const [i, j] = W.cellOf(p.x, p.z);
-    const bid = W.occ[W.idx(i, j)];
-    const b = bid >= 0 ? byId.get(bid) : null;
+    const surface=inspect&&visibleCastleAt(p);
+    if(surface){
+        if(near){
+            inspectUnitSphere.center.set(near.x,near.y+1.1,near.z);inspectUnitSphere.radius=.9;
+            const front=ray.ray.intersectSphere(inspectUnitSphere,inspectPoint);
+            if(front&&ray.ray.origin.distanceTo(front)<surface.depth){selectArmy(true);acknowledgeTroop(1);return;}
+        }
+        inspectTapCastle(surface.b);return;
+    }
+    if (near) { selectArmy(true); acknowledgeTroop(1); return; }
+    const b=castleGroundOccupant(p);
     orderClick = false;
     if (armySel) {
         const men = chosenMen();
-        if(DEVICE_REVIEW&&reviewOrder==='move'){reviewOrder=null;order(0,'move',p.x,p.z,null,men);marker(p.x,p.z,'#f2d27a');return;}
-        if(DEVICE_REVIEW&&reviewOrder==='attack'){const foe=b&&!sameTeam(b.side,0)?b:nextTargetB({x:p.x,z:p.z,side:0});if(foe?.alive){reviewOrder=null;order(0,'attack',foe.x,foe.z,foe,men);marker(foe.x,foe.z,'#e05a40');}else toast(L('rvAttackTip'),true);return;}
-        if (b && !sameTeam(b.side, 0)) { order(0, 'attack', b.x, b.z, b, men); toast(L('aGoing')); marker(b.x, b.z, '#e05a40'); }
+        if (b && !sameTeam(b.side, 0)) { acknowledgeTroop(order(0, 'attack', b.x, b.z, b, men)); toast(L('aGoing')); marker(b.x, b.z, '#e05a40'); }
         else {
             const foe = S.people.find(o => !sameTeam(o.side, 0) && !o.dead && Math.hypot(o.x - p.x, o.z - p.z) < 2.5);
-            if (foe) { order(0, 'attack', foe.x, foe.z, nextTargetB({ x: foe.x, z: foe.z, side: 0 }), men); marker(foe.x, foe.z, '#e05a40'); }
-            else { order(0, 'move', p.x, p.z, null, men); marker(p.x, p.z, '#f2d27a'); }
+            if (foe) { acknowledgeTroop(order(0, 'attack', foe.x, foe.z, nextTargetB({ x: foe.x, z: foe.z, side: 0 }), men)); marker(foe.x, foe.z, '#e05a40'); }
+            else { acknowledgeTroop(order(0, 'move', p.x, p.z, null, men)); marker(p.x, p.z, '#f2d27a'); }
         }
         return;
     }
-    if (b) { showInfo(b); return; }
+    if (b) { if(inspect)inspectTapCastle(b);else showInfo(b);return; }
     const tr = treeNear(p.x, p.z);
     if (tr) { showTree(tr); return; }
     hidePanels();
@@ -5004,7 +7360,7 @@ function treeNear(x, z) {
 }
 // a tree he taps: cut this one, or clear the patch round it (to make room for a wall, say)
 function showTree(t) {
-    openInfo = null;
+    openInfo = null;setCastleInspectionFocus(null);
     const el = $('info'); el.classList.add('on');
     const around = W.trees.filter(o => o.alive && Math.hypot(o.x - t.x, o.z - t.z) < 7).length;
     el.innerHTML = `<h4>🌳 ${L('treeTitle')}</h4><p>${L(t.mark ? 'treeMarked' : 'treeInfo')}</p>
@@ -5046,7 +7402,8 @@ const bar = $('bar'), tabs = $('tabs'), menu = $('menu');
 let tab = 'castle', armySel = false;
 // which of the army is chosen: by kind (spears, swords, horse…) and/or by a box drawn on the ground
 let selTypes = new Set(), boxSel = null;
-function freeMen() { return soldiersOf(0).filter(p => !p.pinned && !p.civilGuard); }
+function fieldSelectable(p){return !p.dead&&!p.down&&!p.pinned&&!p.civilGuard&&!p.gateMount&&!p.boarded&&!p.boarding&&p.order!=='ferry';}
+function freeMen(){return soldiersOf(0).filter(fieldSelectable);}
 function chosenMen() {
     let m = freeMen();
     if (selTypes.size) m = m.filter(p => selTypes.has(p.troop));
@@ -5054,13 +7411,15 @@ function chosenMen() {
     return m;
 }
 // Waiting equipment is counted as owned, not selectable. A map-box selection remains field-only.
-function paintSelectionTotal(el, n) {
+function paintSelectionTotal(el, field, carried, showSplit) {
     const all = el.querySelector('[data-st="*"]');
     if (!all) return;
-    const waiting=boxSel||S.qb||S.raid ? 0 : reserveN(0), siege=waiting ? waitingSiege(0) : 0;
-    all.querySelector('b').textContent=menN(n+waiting);
-    const foot=all.querySelector('.sel-reserve-foot'), engines=all.querySelector('.sel-reserve-machines');
-    foot.hidden=waiting===siege; engines.hidden=!siege;
+    const waiting=showSplit?reserveN(0):0, siege=showSplit?waitingSiege(0):0;
+    all.querySelector('b').textContent=menN(field+carried+waiting);
+    const aboard=all.querySelector('.sel-aboard'), active=all.querySelector('.sel-field-total'), foot=all.querySelector('.sel-reserve-foot'), engines=all.querySelector('.sel-reserve-machines');
+    aboard.hidden=!carried;if(carried)aboard.textContent=L('selAboardShort',menN(carried));
+    active.hidden=!showSplit; foot.hidden=waiting===siege; engines.hidden=!siege;
+    if(showSplit)active.textContent=L('selFieldShort',menN(field));
     if(waiting>siege)foot.textContent=L('selFootReserveShort',menN(waiting-siege));
     if(siege)engines.textContent=L('selSiegeReserveShort',siege);
     all.querySelector('b').classList.toggle('sel-recruited',!boxSel&&performance.now()<recruitUntil);
@@ -5073,38 +7432,45 @@ function fillSelBar() {
         if(el.querySelector('.sel-types'))el.querySelector('.sel-types').scrollTop=0;
         return;
     }
-    const all=boxSel ? freeMen().filter(p=>boxSel.has(p.id)) : freeMen(), by=Object.create(null);
-    for (const p of all) by[p.troop]=(by[p.troop]||0)+1;
+    const all=boxSel ? freeMen().filter(p=>boxSel.has(p.id)) : freeMen(), by=Object.create(null), water=Object.create(null), posted=Object.create(null), canPick=Object.create(null);
     const scope=!boxSel&&!S.qb&&!S.raid;
+    const active=scope?soldiersOf(0).filter(p=>!p.civilGuard):all;
+    let carried=0;
+    for(const p of active){
+        const store=p.boarded?water:by;store[p.troop]=(store[p.troop]||0)+1;
+        if(p.boarded)carried++;
+        else if(p.pinned&&(p.onWall||p.climb))posted[p.troop]=(posted[p.troop]||0)+1;
+    }
+    for (const p of all) canPick[p.troop]=(canPick[p.troop]||0)+1;
     const inReserve=scope ? rosterWaitingByType(0) : Object.create(null);
-    const allTypes=[...new Set([...Object.keys(by),...Object.keys(inReserve)])];
+    const allTypes=[...new Set([...Object.keys(by),...Object.keys(water),...Object.keys(inReserve)])];
     if (tab==='siege') allTypes.sort((a,b)=>Number(!!TROOPS[b].siege)-Number(!!TROOPS[a].siege));
     const icon=t=>SICON[t]||(TROOPS[t].weapon?RES[TROOPS[t].weapon].icon:'⚔️');
     const chips=allTypes.map(t=>{
-        const on=by[t]||0, wait=inReserve[t]||0, heavy=!!TROOPS[t].siege;
-        const split=scope&&(heavy||wait>0), count=n=>heavy?n:menN(n);
-        const title=split?L('selSiegeTypeFull',tn(t),count(on+wait),count(on),count(wait)):tn(t);
+        const on=by[t]||0, afloat=water[t]||0, pin=posted[t]||0, able=canPick[t]||0, wait=inReserve[t]||0, heavy=!!TROOPS[t].siege;
+        const count=n=>heavy?n:menN(n);
+        const title=scope?L('selSiegeTypeFull',tn(t),count(on+afloat+wait),count(on),count(wait))+(afloat?' · '+L('selAboardShort',count(afloat)):'')+(pin?' · '+L('selWallPinnedShort',count(pin)):''):tn(t);
         const portrait=troopPortrait(t);
-        return `<button type="button" data-st="${t}" title="${esc(title)}" aria-label="${esc(title)}" ${on?'':'disabled'} class="${on&&selTypes.has(t)?'on':''} ${split?'sel-siege':''}">
+        return `<button type="button" data-st="${t}" title="${esc(title)}" aria-label="${esc(title)}" ${able?'':'disabled'} class="${able&&selTypes.has(t)?'on':''} ${scope?'sel-siege':''}">
             ${portrait?`<img class="pt" src="${portrait}" alt="">`:`<span class="sel-icon" aria-hidden="true">${icon(t)}</span>`}
-            <b>${count(on+wait)}</b>${split?`<span class="sel-split"><span>${L('selFieldShort',count(on))}</span><span>${L('selTypeReserveShort',count(wait))}</span></span>`:''}</button>`;
+            <b>${count(on+afloat+wait)}</b>${scope?`<span class="sel-split"><span>${L('selFieldShort',count(on))}</span><span>${L('selTypeReserveShort',count(wait))}</span>${afloat?`<span class="sel-pinned">${L('selAboardShort',count(afloat))}</span>`:''}${pin?`<span class="sel-pinned">${L('selWallPinnedShort',count(pin))}</span>`:''}</span>`:''}</button>`;
     }).join('');
-    const html=`<button type="button" data-st="*" class="sel-all ${selTypes.size?'':'on'}"><span>${L('selAll')} <b></b></span><span class="sel-reserve-foot" hidden></span><span class="sel-reserve-machines" hidden></span></button>
+    const html=`<button type="button" data-st="*" class="sel-all ${selTypes.size?'':'on'}"><span>${L('selAll')} <b></b></span><span class="sel-field-total" hidden></span><span class="sel-aboard" hidden></span><span class="sel-reserve-foot" hidden></span><span class="sel-reserve-machines" hidden></span></button>
         <div class="sel-types" aria-label="${esc(L('aSelect'))}">${chips}</div>
         <button type="button" data-st="form" class="form" title="${esc(L('aForm'))}">${FORM_IC[formation]} <span class="formation-label">${L('aForm')}</span></button>
         <button type="button" data-st="x" class="x" aria-label="${esc(L('close'))}">✖</button>`;
-    if(el.dataset.sig===html){paintSelectionTotal(el,all.length);return;}
+    if(el.dataset.sig===html){paintSelectionTotal(el,active.length-carried,carried,scope);return;}
     const scroll=el.querySelector('.sel-types')?.scrollTop||0, focus=el.contains(document.activeElement)?document.activeElement.dataset.st:null;
     el.dataset.sig=html;el.innerHTML=html;el.classList.add('on');
     el.querySelector('.sel-types').scrollTop=scroll;
-    paintSelectionTotal(el,all.length);
+    paintSelectionTotal(el,active.length-carried,carried,scope);
     if(focus){const b=[...el.querySelectorAll('[data-st]')].find(b=>b.dataset.st===focus);if(b&&!b.disabled)b.focus({preventScroll:true});}
     el.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>{
         const t=b.dataset.st;
         if(t==='x'){selectArmy(false);return;}
         if(t==='form'){changeSelectedFormation();return;}
         if(t==='*')selTypes.clear();else if(selTypes.has(t))selTypes.delete(t);else selTypes.add(t);
-        fillSelBar();fillMenu();
+        fillSelBar();fillMenu();if(t==='*'||selTypes.has(t))acknowledgeTroop(chosenMen().length);
     });
 }
 let barPrev = null;
@@ -5112,9 +7478,9 @@ let armyHudSide = null, recruitUntil = 0, recruitPulse = 0;
 function resetArmyPulse() {
     if (armyHudSide !== S.sides[0]) { armyHudSide = S.sides[0]; recruitUntil = 0; recruitPulse = 0; }
 }
-function armyTotal(side = 0) {
+function armyTotal(side = 0, includeGuards = true) {
     let n = reserveN(side);
-    for (const p of S.people) if (p.side === side && p.role === 'soldier' && !p.dead) n++;
+    for (const p of S.people) if (p.side === side && p.role === 'soldier' && !p.dead && (includeGuards || !p.civilGuard)) n++;
     return n;
 }
 // Count accepted orders, not the display multiplier or combat-ready people.
@@ -5142,7 +7508,7 @@ function armyRecruited(n) {
     recruitUntil = now + 2200;
     const hud = bar.querySelector('[data-r="army"]');
     if (!hud) return;  // the next normal HUD fill still contains the accurate total
-    const total = armyTotal();
+    const total = armyTotal(0,false);
     hud.classList.add('up');
     hud.querySelector('b').textContent = menN(total);
     hud.querySelector('i').textContent = '+' + menN(recruitPulse);
@@ -5162,9 +7528,9 @@ function refreshBar() {
     // every count with its name under it, and a green flash when it goes up
     const items = [
         ['wood', '🪵', rn('wood'), r.wood], ['clay', '🟫', rn('clay'), r.clay], ['bricks', '🧱', rn('bricks'), r.bricks], ['iron', '⛓️', rn('iron'), r.iron],
-        ['army', added ? '+' + menN(added) : '🛡️', L('armyTotal'), armyTotal()], ['food', '🍞', L('c_food'), food], ['arms', '⚔️', L('c_arms'), arms], ['idle', '👷', L('idleShort'), idleN],
+        ['army', added ? '+' + menN(added) : '🛡️', L('armyTotal'), armyTotal(0,false)], ['food', '🍞', L('c_food'), food], ['arms', '⚔️', L('c_arms'), arms], ['idle', '👷', L('idleShort'), idleN],
         ['pop', '👥', L('popShort'), `${sd.pop || 0}/${sd.cap || 0}`], ['mood', sd.popularity >= 60 ? '😊' : sd.popularity >= 45 ? '😐' : '😠', L('moodShort'), Math.round(sd.popularity)],
-        ['glory', '⭐', rankOf(), S.glory]];
+        ['glory', '⭐', L('rankLabel', rankOf()), S.glory]];   // «⭐ 0 جندي» read like «0 soldiers»: the rank now says it is a rank
     barPrev = barPrev || {};
     bar.innerHTML = items.map(([k, ic, name, v]) => {
         const n = typeof v === 'number' ? Math.floor(v) : v;
@@ -5174,7 +7540,8 @@ function refreshBar() {
         return `<span data-r="${k}" class="${up ? 'up' : ''} ${low ? 'low' : ''}"><i>${ic}</i><b>${k === 'army' ? menN(n) : n}</b><small>${esc(name)}</small>${k === 'army' ? `<em class="army-training" data-recruit-pending${training ? '' : ' hidden'}>${training ? esc(recruitTrainingCopy(training)) : ''}</em>` : ''}</span>`;
     }).join('');
     if ($('stock').classList.contains('on')) fillStock();
-    if (openInfo) showInfo(openInfo, true);
+    if (openInfo?.ship && openInfo.side===0 && openInfo.rise>=1) refreshShipPanel(openInfo);
+    else if (openInfo) showInfo(openInfo, true);
     if ($('civil-guard').open) refreshCivilGuard();
     if ((tab === 'army' || tab === 'siege') && menu.dataset.tab === tab) fillMenu();
     fillSelBar();
@@ -5188,9 +7555,18 @@ bar.addEventListener('click', () => { $('stock').classList.toggle('on'); fillSto
 $('stock').addEventListener('click', () => $('stock').classList.remove('on'));
 function fillTabs() {
     const min = $('dock').classList.contains('min');
-    tabs.innerHTML = [...CATS.flatMap(c => c.id === 'army' ? [c, { id: 'siege' }] : [c]), { id: 'up' }].map(c => `<button data-c="${c.id}" class="${c.id === tab && !min ? 'on' : ''}">${L('c_' + c.id)}</button>`).join('') + `<button class="fold" data-fold>${min ? '▲' : '▼'}</button>`;
-    tabs.querySelectorAll('[data-c]').forEach(b => b.onclick = () => { tab = b.dataset.c; $('dock').classList.remove('min'); fillTabs(); fillMenu(); if (armySel) fillSelBar(); });
-    tabs.querySelector('[data-fold]').onclick = () => { $('dock').classList.toggle('min'); fillTabs(); };
+    if(!tabs.querySelector('[data-c]')){
+        tabs.innerHTML=CASTLE_TABS.map(c=>`<button data-c="${c}"></button>`).join('')+'<button class="fold" data-fold></button>';
+        tabs.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{
+            tab=b.dataset.c;
+            if(trainTabs()&&tab===CASTLE_TABS[tut.tabs]){tut.tabs++;savePlayerIntentSoon();}
+            $('dock').classList.remove('min');fillTabs();fillMenu();if(armySel)fillSelBar();
+            if(trainLock()){tickGoal();coachTick();}
+        });
+        tabs.querySelector('[data-fold]').onclick=()=>{$('dock').classList.toggle('min');fillTabs();};
+    }
+    for(const b of tabs.querySelectorAll('[data-c]')){b.classList.toggle('on',!min&&b.dataset.c===tab);b.textContent=L('c_'+b.dataset.c);}
+    tabs.querySelector('[data-fold]').textContent=min?'▲':'▼';
 }
 // the row of buttons scrolls sideways with the mouse wheel and by dragging it
 {
@@ -5220,7 +7596,8 @@ function fillMenu() {
     if (tab !== 'army' && tab !== 'siege') menu.dataset.sig = '';
     menu.dataset.tab = tab;
     if (tab === 'up') {
-        menu.innerHTML = UPS.map(([k, ic, ex, req]) => {
+        const ups=cityStreetRules()?[...UPS,['harbor','⚓','ux_harbor']]:UPS;
+        menu.innerHTML = ups.map(([k, ic, ex, req]) => {
             const lv = S.lv[k] || 1, c = upCost(lv), max = lv >= MAXLV;
             if (req && (S.lv[req] || 1) < 2) return `<button class="item up poor locked" data-up="${k}"><i>${ic}</i><span>${L('u_' + k)}</span><small>🔒 ${L('upReq', L('u_' + req))}</small><small class="ex">${L(ex)}</small></button>`;
             const can = !max && S.glory >= c.glory && canAfford(0, c.res);
@@ -5232,28 +7609,35 @@ function fillMenu() {
     }
     if (tab === 'army' || tab === 'siege') {
         const sd = S.sides[0], heavyTab = tab === 'siege', isHeavy = t => SIEGE.includes(t) || BREACH.includes(t);
+        const quickSiege=!!S.qb&&TEST_SECTIONS&&!STORY&&!RESERVE_ONLY&&!S.qb.reserve;
         const men = soldiersOf(0);
         const count = (t) => men.filter(p => p.troop === t).length;
         const guards = civilGuardMode() ? men.filter(p=>p.civilGuard).length : 0;
         // the orders come first: the leader's power, pick the army, to the walls, home, attack
-        const cmds = `${(() => { const id = leaderOf(0), a = ABIL[id], left = Math.ceil(abilityLeft(0)); return a ? `<button class="item cmd ${left ? 'poor' : 'gold'}" data-cmd="ability"><i>${a.ic}</i><span>${L('ab_' + id)}</span><small>${left ? '⏳ ' + left : L('abReady')}</small></button>` : ''; })()}
-            <button class="item cmd tr ${armySel ? 'on' : ''}" data-cmd="sel"><i>🎯</i><span>${armySel ? L('aSelected') : L('aSelect')}</span><small>${armySel ? menN(chosenMen().length) : L('aCount', menN(men.length-guards))}</small></button>
+        const siegeShortcut=quickSiege&&!heavyTab?`<button class="item cmd gold" data-cmd="qb-siege"><i aria-hidden="true">⚙</i><span>${reserveText('منجنيق وحصار','Catapults & siege')}</span></button>`:'';
+        const cmds = `${siegeShortcut}${(() => { const id = leaderOf(0), a = ABIL[id], left = Math.ceil(abilityLeft(0)); return a ? `<button class="item cmd ${left ? 'poor' : 'gold'}" data-cmd="ability"><i>${STORY?'✦':a.ic}</i><span>${L('ab_' + id)}</span><small>${left ? '⏳ ' + left : L('abReady')}</small></button>` : ''; })()}
+            <button class="item cmd tr ${armySel ? 'on' : ''}" data-cmd="sel"><i>${STORY?'◎':'🎯'}</i><span>${armySel ? L('aSelected') : L('aSelect')}</span><small>${armySel ? menN(chosenMen().length) : L('aCount', menN(men.length-guards))}</small></button>
             ${civilGuardMode()&&!heavyTab ? `<button class="item cmd ${guards?'on':''}" data-cmd="guard"><i>🛡️</i><span>${L('civilGuard')}</span><small>${L('civilGuardCount',menN(guards))}</small></button>` : ''}
             ${S.qb ? `<button class="item cmd danger" data-cmd="charge"><i>⚔️</i><span>${L('qbCharge')}</span><small>${L('qbChargeSub')}</small></button>
             <button class="item cmd ${S.qb.hold ? 'on' : ''}" data-cmd="hold"><i>🛡️</i><span>${L('qbHold')}</span><small>${L('qbHoldSub')}</small></button>
             <button class="item cmd ${qbMany > 1 ? 'on' : ''}" data-cmd="many"><i>✖️</i><span>${L('qbMany')}</span><small>×${qbMany}</small></button>
-            ${S.qb.reserve || S.qb.reinf ? '' : `<button class="item cmd gold" data-cmd="reinf"><i>📺</i><span>${L('qbReinf')}</span><small>${L('qbReinfSub')}</small></button>`}` : `<button class="item cmd danger" data-cmd="attack"><i>⚔️</i><span>${L('aAttack')}</span><small>${L('aAttackSub', sideName(S.sides[1]))}</small></button>
+            ${STORY || S.qb.reserve || S.qb.reinf ? '' : `<button class="item cmd gold" data-cmd="reinf"><i>📺</i><span>${L('qbReinf')}</span><small>${L('qbReinfSub')}</small></button>`}` : `${ADVISOR_TEST?'':`<button class="item cmd danger" data-cmd="attack"><i>⚔️</i><span>${L('aAttack')}</span><small>${L('aAttackSub', sideName(S.sides[1]))}</small></button>`}
             <button class="item cmd" data-cmd="home"><i>🏰</i><span>${L('aHome')}</span><small>${L('aHomeSub')}</small></button>
-            <button class="item cmd" data-cmd="walls"><i>🧱</i><span>${L('aWalls')}</span><small>${L('aWallsSub')}</small></button>
+            ${(!castleGuardMode()||coachOn)?`<button class="item cmd" data-cmd="walls"><i>🧱</i><span>${L('aWalls')}</span><small>${L('aWallsSub')}</small></button>`:''}
             ${(() => { const pinned = soldiersOf(0).filter(p => p.pinned).length, up = soldiersOf(0).filter(p => (p.onWall || p.climb) && !p.pinned).length;
-                return (up ? `<button class="item cmd" data-cmd="pin"><i>📌</i><span>${L('aPin')}</span><small>${L('aPinSub', menN(up))}</small></button>` : '') +
+                return (up && (!castleGuardMode()||coachOn) ? `<button class="item cmd" data-cmd="pin"><i>📌</i><span>${L('aPin')}</span><small>${L('aPinSub', menN(up))}</small></button>` : '') +
                     (pinned ? `<button class="item cmd on" data-cmd="unpin"><i>🔓</i><span>${L('aUnpin')}</span><small>${L('aUnpinSub', menN(pinned))}</small></button>` : ''); })()}
-            ${S.buildings.some(b => b.side === 0 && b.alive && b.ship && b.rise >= 1) ? `<button class="item cmd" data-cmd="ferry"><i>⛵</i><span>${L('aFerry')}</span><small>${L('aFerrySub')}</small></button>` : ''}
+            ${S.buildings.some(b => b.side === 0 && b.alive && b.ship && !b.ship.noBerth && b.rise >= 1) ? `<button class="item cmd" data-cmd="ferry"><i>⛵</i><span>${L('aFerry')}</span><small>${L('aFerrySub')}</small></button>` : ''}
             ${S.raid && !S.raid.reinf ? `<button class="item cmd gold" data-cmd="rreinf"><i>📺</i><span>${L('qbReinf')}</span><small>${L('qbReinfSub')}</small></button>` : ''}`}`;
         const sep = '<span class="msep"></span>';
-        const qbBtns = S.qb ? Object.keys(QB_COST).filter(t => isHeavy(t) === heavyTab).map(t => {
-            const c = QB_COST[t] * qbMany, canRecruit = !S.qb.reserve || qbCamp(0).length > 0, can = canRecruit && S.qb.sup[0] >= QB_COST[t], n = canRecruit ? Math.floor(S.qb.sup[0] / QB_COST[t]) : 0;
-            return `<button class="item tr ${can ? '' : 'poor'}" data-raise="${t}" ${S.qb.reserve && !can ? 'disabled' : ''}>${troopPic(t)}<span>${tn(t)}</span><small>📦 ${c}</small><em class="can ${n ? '' : 'zero'}">${n}</em></button>`;
+        const storyField=STORY?storyCounts(S,TROOPS,0):null,costs=STORY?HATTIN_COST:QB_COST;
+        const qbBtns=S.qb?Object.keys(costs).filter(t=>isHeavy(t)===heavyTab).map(t=>{
+            const cost=costs[t],c=cost*qbMany,space=STORY?storySlotCount(0,t,storyField):Infinity;
+            const canRecruit=(!(S.qb.reserve||quickSiege)||qbCamp(0).length>0)&&space>0,n=canRecruit?Math.min(space,Math.floor(S.qb.sup[0]/cost)):0,can=n>0;
+            const label=quickSiege&&t==='mangonel'?reserveText('منجنيق الحجارة','Stone catapult'):tn(t);
+            const info=tag=>`<span class="qb-siege-help">${tag}</span>`;
+            const count=quickSiege&&heavyTab?info(reserveText('على الأرض','On field')+' '+men.filter(p=>p.troop===t).length):'';
+            return `<button class="item tr ${can?'':'poor'}" data-raise="${t}" ${(S.qb.reserve||STORY||quickSiege)&&!can?'disabled':''} title="${esc2(label)}">${troopPic(t)}<span>${label}</span><small>📦 ${c}${count}</small><em class="can ${n?'':'zero'}">${n}</em></button>`;
         }).join('') : '';
         // every troop says plainly what it needs and what is missing, and where that comes from
         const idleN = S.people.filter(p => p.side === 0 && p.role === 'peasant' && !p.dead && !p.reserved).length;
@@ -5267,7 +7651,7 @@ function fillMenu() {
         };
         const canN = need => !hasBar ? 0 : Math.max(0, Math.min(idleN, ...Object.entries(need).map(([k, v]) => Math.floor((sd.res[k] || 0) / v))));
         const owned = !S.qb&&!S.raid ? rosterWaitingByType(0) : null;
-        if(owned)for(const p of soldiersOf(0))owned[p.troop]=(owned[p.troop]||0)+1;
+        if(owned)for(const p of soldiersOf(0))if(!p.civilGuard)owned[p.troop]=(owned[p.troop]||0)+1;
         const troops = S.qb ? [] : ['spear', 'archer', 'sword', ...NEWT, ...SIEGE, ...BREACH].filter(t => isHeavy(t) === heavyTab).map(t => {
             const tr = TROOPS[t], need = tr.cost || { [tr.weapon]: 1 };
             const ok = hasBar && idleN > 0 && canAfford(0, need);
@@ -5276,61 +7660,157 @@ function fillMenu() {
             const count = !owned ? '' : `<small class="army-owned">${L('armyTypeOwned',tr.siege?(owned[t]||0):menN(owned[t]||0))}</small>`;
             return `<button class="item tr ${ok ? '' : 'poor'}" data-train="${t}">${troopPic(t)}<span>${tn(t)}</span>${count}<small>${costText(need)}</small>${why(need)}<em class="can ${n ? '' : 'zero'}">${n}</em></button>`;
         }).join('');
-        const html = cmds + sep + qbBtns + troops;
+        const html = quickSiege&&heavyTab?qbBtns+sep+cmds:cmds+sep+qbBtns+troops;
         // the same buttons are left alone, so a finger on one is not lost when the bar refreshes
         if (menu.dataset.sig === html) return;
         menu.dataset.sig = html;
         menu.innerHTML = html;
         peekMenu();
         menu.querySelectorAll('[data-raise]').forEach(b => b.onclick = () => {
-            let n = 0; for (let i = 0; i < qbMany; i++) if (qbRaise(0, b.dataset.raise)) n++;
-            if (!n) toast(L('qbNoSup'), true); else SND.knock && 0;
+            const t=b.dataset.raise,before=S.qb?.mix?.queues?.[0]?.length||0;
+            let n=0;for(let i=0;i<qbMany;i++)if(qbRaise(0,t))n++;
+            if(!n)toast(quickSiege&&!qbCamp(0).length?reserveText('لازم تكون عندك ثكنة شغّالة.','You need an active barracks.'):L(STORY&&storySlotCount(0,t)<=0?'hattinFieldFull':'qbNoSup'),true);
+            else if(quickSiege&&TROOPS[t].siege)toast((S.qb?.mix?.queues?.[0]?.length||0)>before?reserveText('المعدة اتسجّلت في الاحتياطي لحد ما يفضى مكان.','Siege engine is queued until a field slot opens.'):reserveText('خرج من الثكنة: ','Deployed from barracks: ')+tn(t));
+            if(STORY)storyHud();
             menu.dataset.sig = ''; fillMenu();
         });
         menu.querySelectorAll('[data-train]').forEach(b => b.onclick = () => { const why = train(0, b.dataset.train); if (why) { toast(why, true); if (!coachOn) setTimeout(() => guideFor(b.dataset.train), 900); } else if (coachOn) { tut.trained = (tut.trained || 0) + 1; tut.tr[b.dataset.train] = (tut.tr[b.dataset.train] || 0) + 1; setTimeout(tickGoal, 30); } refreshBar(); fillMenu(); });
         menu.querySelectorAll('[data-cmd]').forEach(b => b.onclick = () => {
+            if(STORY&&S.qb?.storyPending)return;
             const c = b.dataset.cmd, sd0 = S.sides[0];
-            if (c === 'sel') selectArmy(!armySel);
+            const finalRecall=trainLock()&&GOALS[goalI]?.key==='g10b';
+            if(c==='qb-siege'&&quickSiege){tab='siege';fillTabs();fillMenu();menu.scrollLeft=0;return;}
+            if (c === 'sel') {selectArmy(!armySel);if(armySel)acknowledgeTroop(chosenMen().length);}
             if (c === 'ability') { if (!useAbility(0)) toast(L('abWait', Math.ceil(abilityLeft(0))), true); }
-            if (c === 'charge') { if(S.qb.large){if(S.qb.large.phase==='ready'){S.qb.large.phase='combat';$('review-charge').hidden=true;S.qb.hold=false;S.qb.large.send=S.people.filter(p=>p.role==='soldier'&&!p.dead);fillMenu();}return;} if (S.qb.reserve && S.qb.reserve.phase === 'forming') { startReserveCombat(); return; } S.qb.hold = false; const m = armySel ? chosenMen() : soldiersOf(0); m.forEach(qbSend); toast(L('aSent', menN(m.length))); }
-            if(S.qb?.large && ['hold','many','reinf'].includes(c))return;
+            if (c === 'charge') { if(S.qb.storyPending){if(STORY_HANDOFF)return;storyEngage();}if (S.qb.reserve && S.qb.reserve.phase === 'forming') { startReserveCombat(); return; } S.qb.hold = false; const m = armySel ? chosenMen() : soldiersOf(0); m.forEach(qbSend); acknowledgeTroop(m.length); if(STORY)focusStoryAttack(m,S.sides[1]?.rally); toast(L('aSent', menN(m.length))); }
             if (c === 'many') qbMany = qbMany === 1 ? 5 : 1;
             // a rewarded ad, once per battle: eight more men at the rally point
             // the same offer in an online raid: eight more men, once per raid
             if (c === 'rreinf' && S.raid && !S.raid.reinf) showAd('raid', () => { S.raid.reinf = true; const r = S.sides[0].rally; const k = S.sides[1].keep; ['spear', 'spear', 'sword', 'sword', 'archer', 'archer', 'cav', 'cav'].forEach((t, n) => { const p = addSoldier(0, t, r[0] + (n % 4) * 1.5 - 2, r[1] + Math.floor(n / 4) * 1.5); if (k) { p.order = 'attack'; p.goalB = p.targetB = k; walkTo(p, k.x, k.z); } }); toast(L('adOk')); fillMenu(); });
-            if (c === 'reinf' && !S.qb.reserve && !S.qb.reinf) showAd('qb', () => { S.qb.reinf = true; const r = S.sides[0].rally || [S.sides[0].keep.x, S.sides[0].keep.z]; ['spear', 'spear', 'sword', 'sword', 'archer', 'archer', 'cav', 'cav'].forEach((t, n) => { const p = addSoldier(0, t, r[0] + (n % 4) * 1.5 - 2, r[1] + Math.floor(n / 4) * 1.5); if (!S.qb.hold) qbSend(p); }); toast(L('adOk')); fillMenu(); });
+            if (c === 'reinf' && !STORY && !S.qb.reserve && !S.qb.reinf) showAd('qb', () => { S.qb.reinf = true; const r = S.sides[0].rally || [S.sides[0].keep.x, S.sides[0].keep.z]; ['spear', 'spear', 'sword', 'sword', 'archer', 'archer', 'cav', 'cav'].forEach((t, n) => { const p = addSoldier(0, t, r[0] + (n % 4) * 1.5 - 2, r[1] + Math.floor(n / 4) * 1.5); if (!S.qb.hold) qbSend(p); }); toast(L('adOk')); fillMenu(); });
             if (c === 'hold') { if (S.qb.reserve && S.qb.reserve.phase === 'forming') return; S.qb.hold = !S.qb.hold; if (S.qb.hold) { const [rx, rz] = S.sides[0].rally; (armySel ? chosenMen() : soldiersOf(0)).forEach((p, i) => { p.order = 'move'; p.goalB = p.targetB = null; walkTo(p, rx + 14 + (i % 4) * 1.5, rz - 10 + (i * 1.3) % 20); }); } else soldiersOf(0).forEach(qbSend); }
             if (c === 'ferry') { if (!armySel) selectArmy(true); ferryPick = true; toast(L('ferryPick')); }
-            if (c === 'pin') { let n = 0; for (const p of soldiersOf(0)) if ((p.onWall || p.climb) && !p.pinned) { p.pinned = true; n++; } if (n) savePlayerIntentSoon(); toast(L('pinOk', menN(n))); if (coachOn && n) { tut.pinned = true; setTimeout(tickGoal, 50); } }
+            if (c === 'pin' && (!castleGuardMode()||coachOn)) { let n = 0; for (const p of soldiersOf(0)) if ((p.onWall || p.climb) && !p.pinned) { p.pinned = true; n++; } if (n) savePlayerIntentSoon(); if(!ADVISOR_TEST||!n)toast(L('pinOk', menN(n))); if (coachOn && n) { tut.pinned = true; setTimeout(tickGoal, 50); } }
             if (c === 'unpin') { let n = 0; for (const p of soldiersOf(0)) if (p.pinned) { p.pinned = false; n++; } if (n) savePlayerIntentSoon(); toast(L('unpinOk', menN(n))); if (coachOn && n) { tut.unpinned = true; setTimeout(tickGoal, 50); } }
             if (c === 'form') { formation = FORMS[(FORMS.indexOf(formation) + 1) % FORMS.length]; toast(L('formOk', L('form_' + formation))); }
             if (c === 'guard') openCivilGuard();
-            if (c === 'walls') { const n = manWalls(armySel ? chosenMen() : null); if (n) savePlayerIntentSoon(); selectArmy(false); toast(n ? L('aWallsOk', menN(n)) : L('aWallsNone'), !n); if (coachOn) { if (tut.def) tut.walled = true; else tut.climbed = true; setTimeout(tickGoal, 50); } }
-            if (c === 'home') { const hm = armySel ? chosenMen() : null; order(0, 'move', sd0.rally[0], sd0.rally[1], null, hm); for (const p of hm || freeMen()) { p.held = false; p.manualPost=false; } selectArmy(false); toast(L('aGoingHome')); }
-            if (c === 'attack') { const n = order(0, 'attack', S.sides[1].keep.x, S.sides[1].keep.z, S.sides[1].keep, armySel ? chosenMen() : null); selectArmy(false); toast(n ? L('aSent', menN(n)) : L('aNone'), !n); if (n && coachOn) { tut.sent = true; setTimeout(tickGoal, 50); } if (n) setTimeout(cineOn, 600); }
+            if (c === 'walls') { const n = manWalls(armySel ? chosenMen() : null); if (n) savePlayerIntentSoon(); selectArmy(false); if(!ADVISOR_TEST||!n)toast(n ? L('aWallsOk', menN(n)) : L('aWallsNone'), !n); if (coachOn && (n||soldiersOf(0).some(p=>p.onWall||p.climb))) { if (tut.def) tut.walled = true; else tut.climbed = true; setTimeout(tickGoal, 50); } }
+            if(c==='home'){
+                const hm=!finalRecall&&armySel?chosenMen():null,before=S.battle;
+                acknowledgeTroop(order(0,'move',sd0.rally[0],sd0.rally[1],null,hm));
+                for(const p of hm||freeMen()){p.held=false;p.manualPost=false;}
+                selectArmy(false);toast(L(before?.canceled?'aAttackCanceled':'aGoingHome'));
+                if(finalRecall){tut.returned=true;tickGoal();savePlayerIntentSoon();}
+            }
+            if(c==='attack'&&finalRecall){toast(trainCopy('attackOptional'));return;}
+            if (c === 'attack'&&!ADVISOR_TEST&&!finalRecall) { const n = order(0, 'attack', S.sides[1].keep.x, S.sides[1].keep.z, S.sides[1].keep, armySel ? chosenMen() : null); acknowledgeTroop(n);selectArmy(false); toast(n ? L('aSent', menN(n)) : L('aNone'), !n); if (n && coachOn) { tut.sent = true; setTimeout(tickGoal, 50); } if (n && !trainLock()) setTimeout(cineOn, 600); }
             fillMenu();
         });
         return;
     }
-    menu.innerHTML = Object.entries(DEF).filter(([, d]) => d.cat === tab).map(([k, d]) =>
-        `<button class="item ${canAfford(0, d.cost) ? '' : 'poor'}" data-k="${k}"><i>${ICON[k] || '🏠'}</i><span>${bn(k)}</span><small>${costText(d.cost)}</small>${count(k) && !d.line ? `<em>${count(k)}</em>` : ''}</button>`).join('');
+    const showTowerChoice=PRIVATE_TEST_APP&&tab==='castle';
+    const towerKinds=['tower','mangtower','volleytower'];
+    const items=Object.entries(DEF).filter(([k,d])=>d.cat===tab&&k!=='volleytower'&&(!showTowerChoice||!towerKinds.includes(k)));
+    const shown=items.map(([k,d])=>`<button class="item ${canBuild(d.cost)?'':'poor'}" data-k="${k}"><i>${ICON[k]||'🏠'}</i><span>${bn(k)}</span><small>${buildCostText(d.cost)}</small>${count(k)&&!d.line?`<em>${count(k)}</em>`:''}</button>`);
+    if(showTowerChoice){const i=items.findIndex(([k])=>k==='wall');if(autoMode())shown.splice(i+1,0,`<button type="button" class="item" data-auto-wall><i>🧱</i><span>${autoCopy('السور التلقائي','Automatic perimeter')}</span></button>`);shown.splice(i+1,0,`<button type="button" class="item" data-tower-chooser><i>🗼</i><span>${L('defenseTowerChoice')}</span></button>`);}
+    menu.innerHTML=shown.join('');
+    const auto=menu.querySelector('[data-auto-wall]');if(auto)auto.onclick=()=>openAutoWall();
+    const show=menu.querySelector('[data-tower-chooser]');
+    if(show)show.onclick=()=>{const dialog=$('defensive-tower-chooser'), options=$('defensive-tower-options');
+        const text=['towerBasicArrow','towerStone','b_volleytower'];
+        options.innerHTML=towerKinds.map((k,i)=>`<li><button type="button" data-tower="${k}"><b>${L(text[i])}</b><small>${buildCostText(DEF[k].cost)}</small></button></li>`).join('');
+        options.querySelectorAll('[data-tower]').forEach(b=>{b.onclick=()=>{dialog.close();startPlace(b.dataset.tower,true);};});
+        $('defensive-tower-x').onclick=()=>dialog.close();if(!dialog.open)dialog.showModal();};
     peekMenu();
-    menu.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
-        const k = b.dataset.k;
-        if (ONE_IS_ENOUGH.includes(k) && count(k) >= 1) toast(L('dupWarn', bn(k), count(k)), true);
-        if(k==='gate'&&placing?.kind==='wall'&&!placing.moving&&coarsePlacement()){
-            if(!placing.chain)startWallChain();
-            if(placing.chain){if(!placing.chain.gateOn)toggleChainGate();return;}
-        }
-        startPlace(k,true);
-    });
+    menu.querySelectorAll('[data-k]').forEach(b => b.onclick = () => openBuildingCard(b.dataset.k));
+}
+function openBuildingCard(k){
+    if (ONE_IS_ENOUGH.includes(k) && count(k) >= 1) toast(L('dupWarn', bn(k), count(k)), true);
+    if(k==='gate'&&placing?.kind==='wall'&&!placing.moving&&coarsePlacement()){
+        if(!placing.chain)startWallChain();
+        if(placing.chain){if(!placing.chain.gateOn)toggleChainGate();return;}
+    }
+    startPlace(k,true);
+}
+// Ordinary Training previews open on a settled release, never on contact down and never by building.
+// In the first lessons use the matching trusted Android TouchEvent as a fallback when WebView omits pointerup.
+{
+    const controlOf=el=>el?.closest?.('#menu button[data-k]');
+    const early=()=>trainLock()&&goalI<FIRST_WALL_GOAL;
+    const control=b=>{
+        if(!trainLock()||!b||!allowedTrainingAction(b))return null;
+        const k=b.dataset.k,d=DEF[k];
+        if(d&&!d.line&&!d.bridge&&!['gate','tower','mangtower','volleytower'].includes(k))return ['card',k,menu];
+        return null;
+    };
+    const active=new Set();let pointer=null,touch=null,handled=null;
+    const distance=(g,e)=>Math.hypot(e.clientX-g.x,e.clientY-g.y);
+    const tagged=(b,id,e,t)=>{
+        const c=control(b);return c&&{id,type:c[0],key:c[1],row:c[2],tab,step:goalI,x:e.clientX,y:e.clientY,t,scroll:c[2].scrollLeft};
+    };
+    const short=(g,e,t)=>g&&distance(g,e)<=9&&t>=g.t&&t-g.t<450;
+    const release=(g,e,t,id)=>{
+        if(!short(g,e,t)||g.tab!==tab||g.step!==goalI||Math.abs(g.row.scrollLeft-g.scroll)>1)return;
+        if(handled&&distance(handled,e)<=10&&Math.abs(t-handled.t)<=500)return;
+        const b=controlOf(document.elementFromPoint(e.clientX,e.clientY)),c=control(b);
+        if(!c||c[0]!==g.type||c[1]!==g.key||c[2]!==g.row)return;
+        handled={id,x:e.clientX,y:e.clientY,t};
+        openBuildingCard(g.key);
+    };
+    addEventListener('pointerdown',e=>{
+        if(!e.isTrusted||e.pointerType!=='touch')return;
+        if(e.isPrimary)active.clear(); // The prior contact may have ended without a PointerEvent.
+        active.add(e.pointerId);pointer=null;handled=null;
+        if(active.size===1&&e.isPrimary)pointer=tagged(controlOf(e.target),e.pointerId,e,e.timeStamp);
+    },true);
+    addEventListener('pointermove',e=>{
+        if(pointer?.id===e.pointerId&&distance(pointer,e)>9)pointer=null;
+    },{capture:true,passive:true});
+    addEventListener('pointerup',e=>{
+        if(!e.isTrusted||e.pointerType!=='touch')return;
+        const one=active.size===1&&active.has(e.pointerId);active.delete(e.pointerId);
+        const g=pointer;pointer=null;
+        if(one&&g?.id===e.pointerId)release(g,e,e.timeStamp,e.pointerId);
+    },true);
+    const passive={capture:true,passive:true};
+    addEventListener('touchstart',e=>{
+        if(!e.isTrusted)return;
+        touch=null;
+        if(!early()||e.touches.length!==1||e.changedTouches.length!==1)return;
+        const f=e.changedTouches[0];handled=null;
+        touch=tagged(controlOf(f.target),f.identifier,f,e.timeStamp);
+    },passive);
+    addEventListener('touchmove',e=>{
+        if(!e.isTrusted||!touch)return;
+        if(e.touches.length!==1||e.touches[0].identifier!==touch.id||distance(touch,e.touches[0])>9)touch=null;
+    },passive);
+    addEventListener('touchend',e=>{
+        if(!e.isTrusted||!touch)return;
+        const g=touch;touch=null;
+        if(e.touches.length||e.changedTouches.length!==1)return;
+        const f=e.changedTouches[0];
+        if(f.identifier===g.id)release(g,f,e.timeStamp,null);
+    },passive);
+    addEventListener('touchcancel',e=>{if(e.isTrusted){touch=null;pointer=null;}},passive);
+    addEventListener('click',e=>{
+        if(!handled||!e.isTrusted||distance(handled,e)>10||e.timeStamp-handled.t<0||e.timeStamp-handled.t>500)return;
+        if(e.pointerType==='touch'){if(handled.id!==null&&e.pointerId>=0&&e.pointerId!==handled.id)return;}
+        else if(!e.sourceCapabilities?.firesTouchEvents)return;
+        handled=null;e.preventDefault();e.stopImmediatePropagation();
+    },true);
+    const clearPointer=e=>{if(active.delete(e.pointerId))pointer=null;};
+    addEventListener('pointercancel',clearPointer,true);
+    addEventListener('lostpointercapture',clearPointer,true);
+    const clear=()=>{active.clear();pointer=touch=handled=null;};
+    addEventListener('blur',clear);
+    document.addEventListener('visibilitychange',()=>{if(document.hidden)clear();});
 }
 // the build and upgrade cards light up (or grey out) by themselves when wood, bricks… come back or run out,
 // without leaving the tab: only the 'poor' look changes, so a finger on a card is never lost
 setInterval(() => {
     try {
         if (!menu || !S || !S.sides || !S.sides[0] || tab === 'army' || tab === 'siege') return;
-        menu.querySelectorAll('[data-k]').forEach(b => { const d = DEF[b.dataset.k]; if (d) b.classList.toggle('poor', !canAfford(0, d.cost)); });
+        menu.querySelectorAll('[data-k]').forEach(b => { const d = DEF[b.dataset.k]; if (d) b.classList.toggle('poor', !canBuild(d.cost)); });
         menu.querySelectorAll('[data-up]:not(.locked)').forEach(b => {
             const lv = S.lv[b.dataset.up] || 1, c = upCost(lv);
             b.classList.toggle('poor', !(lv < MAXLV && S.glory >= c.glory && canAfford(0, c.res)));
@@ -5354,12 +7834,17 @@ function openMedals() {
     draw();
     $('medals').classList.add('on');
 }
+$('medals-top-x').onclick = () => $('md-close').click();
 $('md-close').onclick = () => $('medals').classList.remove('on');
 // a red dot on the medal buttons while a finished mission waits
 function medalDot() { const on = PR.ready(); for (const id of ['medalbtn', 'start-medals', 'mm-medals']) { const b = $(id); if (b) b.classList.toggle('dot', on); } }
 setInterval(medalDot, 3000); setTimeout(medalDot, 1500);
 // the daily check-in, once a day when the game opens
-setTimeout(() => { const ci = PR.checkIn(); if (ci) { floatBig('📅'); toast(L('streakGot', ci.day, ci.gift)); medalDot(); } }, 3500);
+function dailyRewardCopy(day,glory){
+    const num=n=>LANG==='ar'?String(n).replace(/[0-9]/g,d=>'٠١٢٣٤٥٦٧٨٩'[Number(d)]):n;
+    return L('streakGot',num(day),num(glory));
+}
+if (!STORY&&!ADVISOR_TEST&&!TEST_DEFENSE&&!(PRIVATE_TEST_APP&&q.get('mode')==='raid')) setTimeout(() => { const ci=PR.checkIn(); if(ci){floatBig('📅');toast(dailyRewardCopy(ci.day,ci.gift));medalDot();} },3500);
 $('start-medals').onclick = openMedals;
 $('medalbtn').onclick = openMedals;
 const ONE_IS_ENOUGH = ['stockpile', 'granary', 'armory', 'barracks', 'khan'];
@@ -5370,51 +7855,162 @@ const ICON = { bridge: '🌉', shipyard: '⚓', mangtower: '🏯', khan: '🐪',
     farm: '🌾', mill: '🌬️', bakery: '🍞', hunter: '🦌', fisher: '🎣', bowyer: '🏹', spearmaker: '🔱', smith: '⚒️', barracks: '⚔️' };
 function selectArmy(on, quiet = false) {
     armySel = on;
+    if(on&&castleInspectionBuilding)hidePanels();
     if (!on) { selTypes.clear(); boxSel = null; }
-    for (const p of soldiersOf(0)) p.fig.scale = on && !p.civilGuard ? 1.08 : 1;
+    for (const p of soldiersOf(0)) p.fig.scale = on && fieldSelectable(p) && (!boxSel||boxSel.has(p.id)) ? 1.08 : 1;
     if (on) { tab = 'army'; fillTabs(); fillMenu(); if (!quiet) toast(L(lastMouse ? 'aSelHintPC' : 'aSelHint')); }
     else if (tab === 'army' || tab === 'siege') fillMenu();
     $('selbar').dataset.sig = ''; fillSelBar();
 }
-function civilGuardChoices(){
-    const guards=soldiersOf(0).filter(p=>p.civilGuard);
-    const eligible=armySel?chosenMen().filter(p=>civilGuardEligible(p)):[];
-    return {guards,eligible,add:eligible.slice(0,Math.max(0,CIVIL_GUARD_MAX-guards.length))};
+const guardAmount=$('guard-amount');
+function civilGuardChoices(amount=Infinity){
+    const modern=castleGuardMode(), guards=soldiersOf(0).filter(p=>p.civilGuard);
+    const eligible=modern?(armySel?chosenMen():freeMen()).filter(castleGuardEligible):armySel?chosenMen().filter(p=>civilGuardEligible(p)):[];
+    const byType=new Map(), assigned=new Map(), fresh=new Map(), add=[];
+    for(const p of guards)assigned.set(p.troop,(assigned.get(p.troop)||0)+1);
+    for(const p of eligible){if(!byType.has(p.troop))byType.set(p.troop,[]);byType.get(p.troop).push(p);}
+    while(add.length<amount && guards.length+add.length<CIVIL_GUARD_MAX && byType.size){
+        let choice=null;
+        for(const t of byType.keys())if(choice===null||(modern&&(fresh.get(t)||0)!==(fresh.get(choice)||0)?(fresh.get(t)||0)<(fresh.get(choice)||0):(assigned.get(t)||0)<(assigned.get(choice)||0)))choice=t;
+        const queue=byType.get(choice);
+        add.push(queue.shift());assigned.set(choice,(assigned.get(choice)||0)+1);fresh.set(choice,(fresh.get(choice)||0)+1);
+        if(!queue.length)byType.delete(choice);
+    }
+    return {guards,eligible,add,max:Math.max(0,Math.min(CIVIL_GUARD_MAX-guards.length,eligible.length))};
+}
+function guardMix(men){
+    const by=new Map();for(const p of men)by.set(p.troop,(by.get(p.troop)||0)+1);
+    return [...by].map(([t,n])=>tn(t)+' '+menN(n)).join(' · ');
+}
+function guardRequested(){
+    const text=guardAmount.value.trim().replace(/[٠-٩۰-۹]/g,m=>String(m.charCodeAt(0)&15)).replace(/[٬,]/g,'');
+    const n=/^\d{1,6}$/.test(text)?Number(text):0;
+    return n>0&&n%MEN===0?n/MEN:0;
 }
 function refreshCivilGuard(){
-    const {guards,eligible,add}=civilGuardChoices();
-    const by=new Map();for(const p of guards)by.set(p.troop,(by.get(p.troop)||0)+1);
-    $('guard-roster').textContent=guards.length?L('civilGuardCount',menN(guards.length))+': '+[...by].map(([t,n])=>tn(t)+' '+menN(n)).join(' · '):L('civilGuardZero');
-    $('guard-hint').textContent=eligible.length>add.length?L('civilGuardLimit',menN(CIVIL_GUARD_MAX)):armySel&&!eligible.length?L('civilGuardNone'):L('civilGuardInfo');
-    const assign=$('guard-assign');assign.textContent=armySel?L('civilGuardAssign',menN(add.length)):L('civilGuardPick');assign.disabled=armySel&&!add.length;
+    const modern=castleGuardMode(), requested=modern?guardRequested():Infinity;
+    const {guards,eligible,add,max}=civilGuardChoices(requested);
+    $('guard-roster').textContent=guards.length?L('civilGuardCount',menN(guards.length))+': '+guardMix(guards):L('civilGuardZero');
+    $('guard-sizing').hidden=!modern;
+    const legacy=modern?guards.filter(p=>!p.castleGuard).length:0;
+    const activate=$('guard-convert');activate.hidden=!legacy;
+    activate.textContent=legacy?L('castleGuardConvert',menN(legacy)):'';
+    const hint=$('guard-hint'), assign=$('guard-assign');
+    if(modern){
+        hint.textContent=!eligible.length?L('castleGuardNone'):!max?L('civilGuardLimit',menN(CIVIL_GUARD_MAX)):L('castleGuardInfo');
+        const valid=requested>0&&requested<=max&&add.length===requested;
+        $('guard-range').textContent=max?L('castleGuardRange',menN(1),menN(max)):'';
+        const offers=[1,3,6,12];if(max>0&&!offers.includes(max))offers.push(max);
+        const presets=$('guard-presets'), options=offers.filter(n=>n<=max), sig=options.join(',');
+        if(presets.dataset.options!==sig){
+            presets.dataset.options=sig;presets.replaceChildren(...options.map(n=>{
+                const b=document.createElement('button');b.type='button';b.textContent=menN(n);b.dataset.amount=n;
+                b.onclick=()=>{guardAmount.value=String(n*MEN);refreshCivilGuard();};return b;
+            }));
+        }
+        for(const b of presets.children)b.setAttribute('aria-pressed',String(Number(b.dataset.amount)===requested));
+        $('guard-preview').textContent=valid?L('castleGuardMix',guardMix(add)):guardAmount.value.trim()&&max?L('castleGuardInvalid',menN(1),menN(max)):'';
+        assign.textContent=valid?L('castleGuardAssign',menN(requested)):L('castleGuardAction');assign.disabled=!valid;
+    }else{
+        hint.textContent=eligible.length>add.length?L('civilGuardLimit',menN(CIVIL_GUARD_MAX)):armySel&&!eligible.length?L('civilGuardNone'):L('civilGuardInfo');
+        assign.textContent=armySel?L('civilGuardAssign',menN(add.length)):L('civilGuardPick');assign.disabled=armySel&&!add.length;
+    }
     const release=$('guard-release');release.hidden=!guards.length;release.textContent=L('civilGuardRelease',menN(guards.length));
 }
 function openCivilGuard(){
     if(!civilGuardMode())return;
-    cancelPlace();hidePanels();refreshCivilGuard();
+    cancelPlace();hidePanels();guardAmount.value='';refreshCivilGuard();
+    const teaching=trainLock()&&GOALS[goalI]?.key==='g22', note=$('guard-lesson-note');
+    note.hidden=!teaching;note.textContent=teaching?lessonCopy('guard-lesson'):'';
     if(!$('civil-guard').open)$('civil-guard').showModal();
 }
+$('civil-guard').addEventListener('close',()=>{
+    if(trainLock()&&GOALS[goalI]?.key==='g22'){
+        tut.guardSeen=true;tickGoal();coachTick();savePlayerIntentSoon();
+    }
+});
+guardAmount.oninput=refreshCivilGuard;
+$('guard-top-x').onclick=()=>$('guard-close').click();
 $('guard-close').onclick=()=>$('civil-guard').close();
 $('guard-assign').onclick=()=>{
     if(!civilGuardMode())return;
-    if(!armySel){$('civil-guard').close();selectArmy(true);return;}
-    const {add}=civilGuardChoices();if(!add.length)return;
-    for(const p of add)setCivilGuard(p,true);
+    const modern=castleGuardMode();
+    if(!modern&&!armySel){$('civil-guard').close();selectArmy(true);return;}
+    const wanted=modern?guardRequested():Infinity,{add,max}=civilGuardChoices(wanted);
+    if(!add.length||modern&&(wanted>max||add.length!==wanted))return;
+    for(const p of add)setCivilGuard(p,true,modern);
     $('civil-guard').close();selectArmy(false);refreshBar();savePlayerIntentSoon();
     toast(L('civilGuardAssigned',menN(add.length)));
 };
+$('guard-convert').onclick=()=>{
+    if(!castleGuardMode())return;
+    const {guards}=civilGuardChoices(0), legacy=guards.filter(p=>!p.castleGuard);
+    if(!legacy.length)return;
+    for(const p of legacy)setCivilGuard(p,true,true);
+    refreshCivilGuard();savePlayerIntentSoon();
+    toast(L('castleGuardConverted',menN(legacy.length)));
+};
 $('guard-release').onclick=()=>{
-    const {guards}=civilGuardChoices();if(!guards.length)return;
-    for(const p of guards)setCivilGuard(p,false);
+    const {guards}=civilGuardChoices(0);if(!guards.length)return;
+    for(const p of guards){
+        // Keep a released archer on his current resolved roof; regular army orders can bring him down.
+        if(p.castleGuard&&p.guardRoofMove){
+            const b=p.onWall;
+            p.x=p.guardRoofMove.fromX;p.z=p.guardRoofMove.fromZ;
+            p.y=liveRoof(b)?roofH(b):W.groundHeight(p.x,p.z);
+        }
+        setCivilGuard(p,false);
+    }
     $('civil-guard').close();refreshBar();savePlayerIntentSoon();
     toast(L('civilGuardReleased',menN(guards.length)));
 };
-let openInfo = null;
+let openInfo = null, castleInspectionBuilding=null;
+const inspectOutlineGeo=new THREE.BufferGeometry();
+inspectOutlineGeo.setAttribute('position',new THREE.BufferAttribute(new Float32Array(48),3));
+const inspectOutline=new THREE.LineSegments(inspectOutlineGeo,new THREE.LineBasicMaterial({color:'#ffe079',depthTest:false,depthWrite:false,transparent:true,opacity:.92}));
+inspectOutline.name='castle-inspection-focus';inspectOutline.visible=false;inspectOutline.frustumCulled=false;inspectOutline.renderOrder=5;scene.add(inspectOutline);
+function setCastleInspectionFocus(b){
+    castleInspectionBuilding=b?.alive&&b.side===0?b:null;
+    inspectOutline.visible=!!castleInspectionBuilding;if(!inspectOutline.visible)return;
+    const hw=b.def.w*W.CELL*.5+.12,hd=b.def.d*W.CELL*.5+.12,f=(b.kind==='wall'?4.6:.1)*(b.mesh.scale.y||1);
+    const a=inspectOutlineGeo.attributes.position;let k=0;
+    for(const x of [-1,1])for(const z of [-1,1]){
+        const u=b.x+x*hw,v=b.z+z*hd,h=Math.max(W.groundHeight(u,v),b.mesh.position.y)+f+.1,len=Math.min(.62,hw*.62,hd*.62);
+        a.setXYZ(k++,u,h,v);a.setXYZ(k++,u-x*len,h,v);a.setXYZ(k++,u,h,v);a.setXYZ(k++,u,h,v-z*len);
+    }
+    a.needsUpdate=true;
+}
+function shipStatus(state){return state==='load'?L('shipBoardingStage'):state==='sail'?L('shipAway'):L('shipStanding');}
+function shipRoster(sh){const cargo=liveShipCargo(sh),types=new Map();for(const p of cargo)types.set(p.troop,(types.get(p.troop)||0)+1);return {n:cargo.length,types};}
+function landingText(sh){
+    const r=sh.landingReport;if(!r||performance.now()-r.at>16000)return '';
+    return r.blocked?(r.landed?L('shipLandedPartial',menN(r.landed)):L('shipLandedNone')):L('shipLandedNow',menN(r.landed));
+}
+function refreshShipPanel(yard){
+    const sh=yard.ship,root=$('info'),status=root.querySelector('[data-ship-status]');
+    if(!sh||!yard.alive||yard!==openInfo||!root.classList.contains('on'))return;
+    const {n,types}=shipRoster(sh),controls=[...root.querySelectorAll('[data-ship-type]')];
+    if(status?.dataset.shipStatus!==sh.state||types.size!==controls.length||controls.some(e=>!types.has(e.dataset.shipType))){
+        // In-place updates elsewhere invalidate the old HTML signature; rebuild if the row structure changes.
+        delete root.dataset.sig;showInfo(yard,true);return;
+    }
+    const tally=root.querySelector('[data-ship-aboard]'),result=root.querySelector('[data-ship-result]');
+    const text=L('shipAboardOnly',menN(n)),landed=landingText(sh);
+    let changed=false;
+    if(tally&&tally.textContent!==text){tally.textContent=text;tally.dataset.shipAboard=n;changed=true;}
+    if(result&&result.textContent!==landed){result.textContent=landed;result.hidden=!landed;changed=true;}
+    for(const e of controls){const count=menN(types.get(e.dataset.shipType));if(e.textContent!==count){e.textContent=count;changed=true;}}
+    if(changed)delete root.dataset.sig;
+}
+
 function showInfo(b, quiet = false) {
+    if(castleInspectionBuilding&&b!==castleInspectionBuilding)setCastleInspectionFocus(null);
     openInfo = b;
     const el = $('info');
     el.classList.add('on');
     const sd = S.sides[b.side];
+    el.classList.toggle('ship-info',b.kind==='shipyard'&&b.side===0&&!!b.ship&&b.rise>=1);
+    el.classList.toggle('mobile-gate-info',!!b.mobileCrew);
     let body = '';
     if (b.side !== 0) body = `<p>${L('iEnemy')}</p>`;
     else if (b.kind === 'keep') {
@@ -5434,28 +8030,40 @@ function showInfo(b, quiet = false) {
     if (b.kind === 'granary' && b.side === 0) body += marketHtml();
     if (b.kind === 'gate' && b.side === 0 && b.rise >= 1) {
         const md = b.gateMode || 'auto';
+        if(b.mobileCrew)body=`<p>${L('gearNow', tn(b.mobileCrew.troop))}</p>`;
         body += `<div class="row">${['auto', 'open', 'shut'].map(m => `<button data-gmode="${m}" class="${md === m ? 'on' : ''}">${L('gate_' + m)}</button>`).join('')}</div>`;
-        body += b.engine ? `<p>${L('gateHas', bn(b.engine))}</p><div class="row"><button data-geng="">✖ ${L('gateDrop')}</button></div>`
+        body += b.roofAsset ? '' : b.mobileCrew ? `<div class="row"><button data-mobile-unload>${L('gearUnload')}</button></div>` : b.engine ? `<p>${L('gateHas', bn(b.engine))}</p><div class="row"><button data-geng="">✖ ${L('gateDrop')}</button></div>`
             : `<p class="dim">${L('gateTopHint')}</p><div class="row">${GATE_ENGINES.map(k => `<button data-geng="${k}" class="${canAfford(0, DEF[k].cost) ? '' : 'poor'}">${bn(k)} · ${costText(DEF[k].cost)}</button>`).join('')}</div>`;
+        if(gateTransferMode()&&!b.mobileCrew&&!b.engine){const match=gateMobileAvailable(b);body+=match?`<div class="row"><button data-mobile-load="${match.p.id}">${L('gearLoad',tn(match.p.troop))}</button></div>`:`<p class="dim">${L('gearBring')}</p>`;}
+    }
+    if(b.kind==='wall'&&gateTransferLive(b)){
+        const m=gateMobileAvailable(b);
+        if(b.mobileCrew)body+=`<p>${L('gearNow',tn(b.mobileCrew.troop))}</p><div class="row"><button data-mobile-unload>${L('gearUnload')}</button></div>`;
+        else if(m)body+=`<div class="row"><button data-mobile-load="${m.p.id}">${L('gearLoad',tn(m.p.troop))}</button></div>`;
+    }
+    if(gateTransferLive(b)){
+        if(b.roofAsset)body+=`<p>${L('gearFixedTop',bn(b.roofAsset.kind))}</p><button data-fixed-unload>${L('gearUnload')}</button>`;
+        else {const src=fixedRoofCandidates(b)[0];if(src)body+=`<div class="row"><button data-fixed-load="${src.id}">${L('gearFixedRaise',bn(src.kind))}</button></div>`;}
     }
     if (b.kind === 'shipyard' && b.side === 0 && b.ship && b.rise >= 1) {
-        const sh = b.ship, st = sh.state, ab = (sh.aboard || []).filter(p => !p.dead);
-        const atHome = Math.hypot(sh.x - sh.home[0], sh.z - sh.home[1]) < 15;
-        const by = {}; for (const p of ab) by[p.troop] = (by[p.troop] || 0) + 1;
-        body += `<p>${st === 'load' ? L('shipBoarding', menN(ab.length)) : st === 'sail' ? L('shipAway') : ab.length ? L('shipReadyN', menN(ab.length)) : L('shipHome')}</p>`;
-        if (st === 'load') body += `<div class="row"><button data-shipstop>⛔ ${L('shipStopLoad')}</button></div>`;
-        if (ab.length) body += `<div class="row">${Object.entries(by).map(([t, n]) => `<button data-unl="${t}">⬇️ ${tn(t)} ${menN(n)}</button>`).join('')}<button data-unl="*">⬇️ ${L('shipUnloadAll')}</button></div>`;
-        if (st === 'dock' || st === 'load') {
+        const sh=b.ship,st=sh.state,{n,types}=shipRoster(sh),note=landingText(sh);
+        if(cityStreetRules())body+=`<p class="dim">${L('harborTier',lvOf(0,'harbor'),MAXLV)}</p>`;
+        const atHome = !sh.noBerth&&Math.hypot(sh.x - sh.home[0], sh.z - sh.home[1]) < 15;
+        if(sh.noBerth)body+=`<p class="dim">${guestText('مفيش مرسى صالح عند الترسانة دي. انقلها لمكان مناسب على المية.','This old shipyard has no safe berth. Move it to a marked shipyard site.')}</p>`;
+        body+=`<p data-ship-status="${st}">${shipStatus(st)}</p><p class="ship-tally" data-ship-aboard="${n}" role="status">${L('shipAboardOnly',menN(n))}</p><p class="ship-report" data-ship-result${note?'':' hidden'}>${note}</p>`;
+        if(st==='load')body+=`<div class="row"><button data-shipstop>⛔ ${L('shipStopLoad')}</button></div>`;
+        if(n)body+=`<div class="row">${[...types].map(([t,count])=>`<button data-unl="${t}">⬇️ ${tn(t)} <span data-ship-type="${t}">${menN(count)}</span></button>`).join('')}<button data-unl="*">⬇️ ${L('shipUnloadAll')}</button></div>`;
+        if ((!sh.noBerth||sh.recoveredAfloat)&&(st === 'dock' || st === 'load')) {
             let row = '';
             if (atHome) row += `<button data-shipload>⛵ ${L('shipLoad')}</button>`;
             if (st === 'dock') row += `<button data-shipgo>🧭 ${L('shipSteer')}</button>`;
-            if (st === 'dock' && !atHome) row += `<button data-shiphome>🏠 ${L('shipBack')}</button>`;
+            if (st === 'dock' && !atHome&&!sh.noBerth) row += `<button data-shiphome>🏠 ${L('shipBack')}</button>`;
             body += `<div class="row">${row}</div>`;
             if (atHome) body += `<p class="dim">${L(armySel ? 'shipLoadSel' : 'shipLoadAll')}</p>`;
         }
     }
     const hp = b.maxHp ? `<div class="hp"><i style="width:${Math.max(0, b.hp / b.maxHp * 100)}%"></i></div>` : '';
-    const html = `<h3>${bn(b.kind)}</h3>${hp}${body}<div class="row end">${b.side === 0 && !/keep|wall/.test(b.kind) && !b.bridgeWork && b.rise >= 1 ? `<button data-move>↔ ${L('move')}</button>` : ''}${b.side === 0 && !/keep|campfire/.test(b.kind) ? `<button class="danger" data-del>${L('demolish')}</button>` : ''}<button data-close>${L('close')}</button></div>`;
+    const html = `<div class="overlay-topline"><h3>${bn(b.kind)}</h3><button type="button" class="game-top-x" data-info-top-x aria-label="${esc(L('close'))}">×</button></div>${hp}${body}<div class="row end">${b.side === 0 && !/keep|wall/.test(b.kind) && !b.bridgeWork && !b.mobileCrew && !b.roofAsset && b.rise >= 1 ? `<button data-move>↔ ${L('move')}</button>` : ''}${b.side === 0 && !b.mobileCrew && !b.roofAsset && !/keep|campfire/.test(b.kind) ? `<button class="danger" data-del>${L('demolish')}</button>` : ''}<button data-close>${L('close')}</button></div>`;
     if (quiet && el.dataset.sig === html) return;
     el.dataset.sig = html;
     el.innerHTML = html;
@@ -5463,14 +8071,23 @@ function showInfo(b, quiet = false) {
     el.querySelectorAll('[data-gmode]').forEach(x => x.onclick = () => { b.gateMode = x.dataset.gmode === 'auto' ? null : x.dataset.gmode; pathVer++; toast(L('gate_' + x.dataset.gmode + 'T')); showInfo(b); });
     el.querySelectorAll('[data-geng]').forEach(x => x.onclick = () => {
         const k = x.dataset.geng;
+        if (b.mobileCrew||b.roofAsset) return;
         if (k && !canAfford(0, DEF[k].cost)) { toast(L('pNoRes'), true); return; }
         if (k) { pay(0, DEF[k].cost); refreshBar(); }
         mountEngine(b, k || null); toast(k ? L('gateMounted', bn(k)) : L('gateDropped')); showInfo(b);
     });
+    const fixedLoad=el.querySelector('[data-fixed-load]'),fixedUnload=el.querySelector('[data-fixed-unload]');
+    if(fixedLoad)fixedLoad.onclick=()=>{if(!raiseFixedWeapon(b,byId.get(+fixedLoad.dataset.fixedLoad)))toast(L('gearBring'),true);showInfo(b);};
+    if(fixedUnload)fixedUnload.onclick=()=>{if(!lowerFixedWeapon(b))toast(L('gearNoLanding'),true);showInfo(b);};
+    const gload=el.querySelector('[data-mobile-load]'),gunload=el.querySelector('[data-mobile-unload]');
+    if(gload)gload.onclick=()=>{if(!loadGateMobile(b,S.people.find(p=>p.id===+gload.dataset.mobileLoad)))toast(L('gearBring'),true);else savePlayerIntentSoon();showInfo(b);};
+    if(gunload)gunload.onclick=()=>{if(!groundGateMobile(b))toast(L('gearNoLanding'),true);else savePlayerIntentSoon();showInfo(b);};
     const sl = el.querySelector('[data-shipload]'); if (sl) sl.onclick = () => { loadShip(b, armySel ? chosenMen() : freeMen()); selectArmy(false); showInfo(b); };
     const sg = el.querySelector('[data-shipgo]'); if (sg) sg.onclick = () => { shipSteer = b; hidePanels(); toast(L('shipWhere'), true); cam.goal = [b.ship.x, b.ship.z, 70]; };
     const shb = el.querySelector('[data-shiphome]'); if (shb) shb.onclick = () => { sailShip(b, b.ship.home[0], b.ship.home[1], false); hidePanels(); };
-    el.querySelectorAll('[data-unl]').forEach(x => x.onclick = () => { unloadShip(b, x.dataset.unl === '*' ? null : x.dataset.unl); showInfo(b); });
+    el.querySelectorAll('[data-unl]').forEach(button=>button.onclick=()=>{
+        const kind=button.dataset.unl;unloadShip(b,kind==='*'?null:kind);refreshShipPanel(b);
+    });
     const sst = el.querySelector('[data-shipstop]'); if (sst) sst.onclick = () => { stopLoading(b); showInfo(b); };
     el.querySelectorAll('[data-buy]').forEach(x => x.onclick = () => { trade(x.dataset.buy, x.dataset.pay); showInfo(b, true); });
     el.querySelectorAll('[data-pay]').forEach(x => { if (!x.dataset.buy) x.onclick = () => { marketPay = x.dataset.pay; showInfo(b, true); }; });
@@ -5478,9 +8095,10 @@ function showInfo(b, quiet = false) {
     el.querySelectorAll('[data-train]').forEach(x => x.onclick = () => { const why = train(0, x.dataset.train); if (why) toast(why, true); showInfo(b); });
     // touch: act on pointerdown - the synthetic click comes ~300ms late and the panel may have re-rendered by then
     const press = (elm, fn) => { if (!elm) return; elm.onpointerdown = (e) => { e.preventDefault(); fn(); }; };
-    press(el.querySelector('[data-move]'), () => startMove(b));
-    press(el.querySelector('[data-del]'), () => { removeBuilding(b); hidePanels(); });
+    press(el.querySelector('[data-move]'),()=>{if(openInfo===b&&b.alive&&byId.get(b.id)===b)startMove(b);});
+    press(el.querySelector('[data-del]'),()=>{if(openInfo!==b||!b.alive||byId.get(b.id)!==b)return;if(b.mobileCrew||b.roofAsset){toast(L('gearUnloadFirst'),true);return;}removeBuilding(b);hidePanels();});
     press(el.querySelector('[data-close]'), hidePanels);
+    el.querySelector('[data-info-top-x]').onclick=hidePanels;
     if (!quiet) cancelPlace();
 }
 // ---------------------------------------------------------------- the people's mood: why, and how to mend it
@@ -5525,7 +8143,7 @@ function trade(buy, pay) {
     toast(L('traded', LOT, rn(buy), c, rn(pay)));
     refreshBar();
 }
-function hidePanels() { openInfo = null; $('info').classList.remove('on'); }
+function hidePanels(){openInfo=null;setCastleInspectionFocus(null);$('info').classList.remove('on','ship-info');}
 let toastT = 0;
 function toast(text, bad = false) {
     const el = $('toast');
@@ -5533,10 +8151,12 @@ function toast(text, bad = false) {
     toastT = 3.2;
 }
 $('place-ok').onclick = commitPlace;
-$('place-no').onclick = () => { if (coachOn && placing && !placing.moving && GOALS[goalI]?.key!=='g9') { coachSkip.add(placing.kind); setTimeout(tickGoal, 30); } cancelPlace(); };
+// X always discards the uncommitted preview. Unlike a lesson Skip, it cannot advance coaching.
+$('place-top-x').onclick = cancelPlace;
+$('place-no').onclick = () => { if (coachOn && !classicTraining() && placing && !placing.moving && GOALS[goalI]?.key!=='g9') { coachSkip.add(placing.kind); setTimeout(tickGoal, 30); } cancelPlace(); };
 $('speed').onclick = () => { S.speed = S.speed === 1 ? 2 : S.speed === 2 ? 4 : 1; $('speed').textContent = L('speed', S.speed); };
-$('mute').onclick = () => { muted = !muted; SND.setMuted(muted); setPref('muted', muted ? '1' : ''); $('mute').textContent = muted ? '🔇' : '🔊'; };
-$('end-menu').onclick = () => { try { sessionStorage.setItem('introSeen', '1'); } catch (e) { /* storage off */ } const u = new URL(location.href); u.search = ''; u.hash = ''; location.href = u.href; };
+$('mute').onclick = () => { muted = !muted; SND.setMuted(muted); if(muted){victoryAudio.stop();unitVoice.stop();if(typeof classicVoice!=='undefined')classicVoice.media?.pause();} setPref('muted', muted ? '1' : ''); $('mute').textContent = muted ? '🔇' : '🔊'; };
+$('end-menu').onclick = () => { if(entryPage.practice){leaveEntryPractice(false);return;} try { sessionStorage.setItem('introSeen', '1'); } catch (e) { /* storage off */ } const u = new URL(location.href); u.search = ''; u.hash = ''; location.href = u.href; };
 $('again').onclick = () => { try { sessionStorage.setItem('introSeen', '1'); } catch (e) { /* storage off */ } location.reload(); };
 
 // the start screen: language, then side
@@ -5561,9 +8181,11 @@ function applyLogo() {
 }
 // the resource bar starts where the buttons end, however many buttons there are
 function fitBar() {
-    const t = $('tools'); if (!t) return;
+    const t = $('tools'),bar=$('bar'); if (!t||!bar) return;
+    // Keep the landscape toolbar measurement out of the portrait HUD layout.
+    if(innerHeight>innerWidth){bar.style.removeProperty('left');return;}
     const r = t.getBoundingClientRect();
-    $('bar').style.left = Math.round(r.right + 8) + 'px';
+    bar.style.left = Math.round(r.right + 8) + 'px';
 }
 addEventListener('resize', () => setTimeout(fitBar, 60));
 function applyUi() {
@@ -5572,7 +8194,6 @@ function applyUi() {
     document.body.classList.toggle('compact', ui === 'small' || ui === 'tiny' || (ui === 'auto' && Math.min(innerWidth, innerHeight) < 560));
     document.body.classList.toggle('tiny', ui === 'tiny');
     document.body.classList.toggle('portrait', innerHeight > innerWidth);
-    if(DEVICE_REVIEW)applyDeviceReview();
 }
 addEventListener('resize', () => applyUi());
 // how the phone is held: landscape, portrait, or turn with the phone
@@ -5583,6 +8204,31 @@ function applyOrient() {
 }
 applyOrient();
 function savedDifficulty(value) { return Object.prototype.hasOwnProperty.call(DIFF, value) ? value : 'normal'; }
+function paintStorySchedule(api,enabled){
+    const next=$('story-schedule-next'),hist=$('story-schedule-history'),check=$('story-schedule-check'),btn=$('story-background-check'),attempt=$('story-schedule-check-attempt');
+    if(!api?.storyScheduleDetails||!api?.scheduleStoryCheck){next.hidden=hist.hidden=check.hidden=btn.hidden=attempt.hidden=true;return;}
+    const d=JSON.parse(api.storyScheduleDetails()),dt=new Intl.DateTimeFormat(LANG,{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
+    const when=n=>Number.isFinite(n)&&n>0?dt.format(n):L('storyNone');
+    const reason={retry:'storyRetry',queue_failed:'storyQueueFailed',pending:'storyQueuePending',uncertain:'storyUncertain',blocked:'storyBlocked'};
+    const more=(code)=>reason[code]?` ${L(reason[code])}`:'';
+    btn.hidden=false;btn.disabled=!!d.checkDue&&d.checkState!=='queue_failed';
+    btn.onclick=()=>{$('story-test-status').hidden=true;api.scheduleStoryCheck(L('storyCheckTitle'),L('storyCheckBody'));};
+    next.hidden=!enabled;hist.hidden=false;check.hidden=false;attempt.hidden=!d.checkAttempt;
+    next.textContent=(d.due?L('storyDueAt',when(d.due)):L('storyNoDue'))+more(d.state);
+    hist.textContent=L('storyHistory',when(d.attempt),when(d.posted))+(d.lastOutcome==='uncertain'?more(d.lastOutcome):'');
+    const overdue=d.checkDue>0&&Date.now()>d.checkDue+60e3&&!d.checkAttempt&&['queued','pending'].includes(d.checkState);
+    const restriction=d.restricted?` ${L('storyBackgroundRestricted')}`:'';
+    const accessKey={permission:'storyCheckNoPermission',channel:'storyCheckChannelOff',blocked:'storyCheckAppOff'}[d.accessDetail];
+    const access=accessKey?` ${L(accessKey)}`:'';
+    const checkReason=d.checkState==='blocked'&&accessKey?'':more(d.checkState);
+    check.textContent=(d.checkDue?L('storyCheckDue',when(d.checkDue))+checkReason+(overdue?` ${L('storyCheckOverdue')}`:''):d.checkState==='uncertain'?L('storyUncertain'):d.checkPosted?L('storyCheckPosted',when(d.checkPosted)):L('storyCheckNotQueued'))+access+restriction;
+    attempt.textContent=L('storyCheckAttempt',when(d.checkAttempt));
+}
+let storyPendingChoice=null,storyChoiceTimeout=0;
+function storyChoiceFailed(){
+    clearTimeout(storyChoiceTimeout);storyPendingChoice=null;updateStorySettings();
+    const el=$('story-test-status');el.textContent=L('storySaveFailed');el.hidden=false;
+}
 function updateStorySettings() {
     const api = window.AndroidNotify, section = $('story-settings');
     if (RESERVE_ONLY || !section || !api?.testStoryNotification) return;
@@ -5591,11 +8237,24 @@ function updateStorySettings() {
         const enabled = api.storyOptedIn(), blocked = api.storyAccess() !== 'allowed';
         section.hidden = false;
         const toggle = $('story-toggle'), permission = $('story-permission');
-        toggle.textContent = L(enabled ? 'storyDisable' : 'storyEnable');
+        if(storyPendingChoice===enabled){storyPendingChoice=null;clearTimeout(storyChoiceTimeout);}
+        const state=$('story-choice-state');state.dataset.on=String(enabled);state.textContent=L(enabled?'storyChoiceOn':'storyChoiceOff');
+        toggle.disabled=storyPendingChoice!==null;
+        toggle.textContent = toggle.disabled ? L('storySaving') : enabled ? L('storyDisable') : AE('ارجّع التذكير','Restore reminder');
         toggle.setAttribute('aria-pressed', String(enabled));
         $('story-status').textContent = L(enabled ? (blocked ? 'storyBlocked' : 'storyOn') : 'storyOff');
         permission.hidden = !blocked;
-        toggle.onclick = () => api.setStoryEnabled(!enabled);
+        paintStorySchedule(api,enabled);
+        toggle.onclick = () => {
+            if(storyPendingChoice!==null)return;
+            try{
+                const next=!api.storyOptedIn();
+                storyPendingChoice=next;toggle.disabled=true;toggle.textContent=L('storySaving');
+                $('story-test-status').hidden=true;
+                storyChoiceTimeout=setTimeout(()=>{if(storyPendingChoice===null)return;updateStorySettings();if(storyPendingChoice!==null)storyChoiceFailed();},3200);
+                api.setStoryEnabled(next);
+            }catch(_){storyChoiceFailed();}
+        };
         permission.onclick = () => api.openNotificationSettings();
         $('story-test').onclick = () => {
             $('story-test-status').hidden = true;
@@ -5604,13 +8263,15 @@ function updateStorySettings() {
     } catch (_) { section.hidden = true; }
 }
 window.refreshStorySettings = result => {
+    if(result==='failed'&&storyPendingChoice!==null){storyChoiceFailed();return;}
     if (!$('settings')?.classList.contains('on')) return;
     updateStorySettings();
     const status = $('story-test-status');
     if (!result || !status) return;
-    status.textContent = L(result === 'sent' ? 'storyTestSent' : result === 'blocked' ? 'storyBlocked' : 'storyTestFailed');
+    status.textContent = L(result === 'check_pending' ? 'storyScheduleStarted' : result === 'sent' ? 'storyTestSent' : result === 'blocked' ? 'storyBlocked' : 'storyTestFailed');
     status.hidden = false;
 };
+setInterval(()=>{const api=window.AndroidNotify;if($('settings')?.classList.contains('on')&&!document.hidden&&api?.storyScheduleDetails){try{paintStorySchedule(api,api.storyOptedIn());}catch{}}},6000);
 function fillSettings() {
     updateStorySettings();
     const stored = savedGame(), playDiff = S.sides[0] ? S.diff : stored?.sides ? stored.diff : null;
@@ -5628,20 +8289,54 @@ function fillSettings() {
         if (S.sides[0] && !S.over) { saveGame(); try { sessionStorage.setItem('resume', '1'); } catch (e) { /* storage may be off */ } }
         const u = new URL(location.href); u.searchParams.delete('lang'); location.replace(u.href);
     });
-    opt('set-sound', [['on', L('on')], ['off', L('off')]], muted ? 'off' : 'on', v => { muted = v === 'off'; SND.setMuted(muted); $('mute').textContent = muted ? '🔇' : '🔊'; setPref('muted', v === 'off' ? '1' : ''); });
+    opt('set-sound', [['on', L('on')], ['off', L('off')]], muted ? 'off' : 'on', v => { muted = v === 'off'; SND.setMuted(muted); if(muted){victoryAudio.stop();unitVoice.stop();if(typeof classicVoice!=='undefined')classicVoice.media?.pause();} $('mute').textContent = muted ? '🔇' : '🔊'; setPref('muted', v === 'off' ? '1' : ''); });
     opt('set-q', [['high', L('qHigh')], ['low', L('qLow')]], pref('quality', 'high'), v => { setPref('quality', v); applyQuality(); });
     opt('set-ui', [['auto', L('uiAuto')], ['tiny', L('uiTiny')], ['small', L('uiSmall')], ['large', L('uiLarge')]], pref('ui', 'auto'), v => { setPref('ui', v); applyUi(); });
     opt('set-orient', [['landscape', L('orLand')], ['portrait', L('orPort')], ['auto', L('orAuto')]], pref('orient', 'landscape'), v => { setPref('orient', v); applyOrient(); });
     opt('set-fps', [['30', L('fps30')], ['60', L('fps60')]], String(fpsCap), v => { fpsCap = +v; setPref('fps', v); });
 }
 let setWasPaused = false;
+function paintTestPlaySettings(){
+    const sec=$('test-play-settings'), account=$('test-account-manage'), form=$('test-army-form'), name=$('test-army-name'), status=$('test-army-status');
+    sec.hidden=!(PRIVATE_TEST_APP&&TEST_HOME&&!TEST_DEFENSE&&!S.qb&&!S.raid);
+    if(sec.hidden)return;
+    $('test-play-title').textContent=guestText('إعدادات قلعة الأونلاين','Online castle settings');
+    account.textContent=guestText('حساب التست والنشر','Test profile and publication');
+    account.onclick=()=>{testAccountFromSettings=true;$('settings').classList.remove('on');$('online').classList.add('on');testAccountPanel($('on-body'));};
+    const profile=testService().profile();form.hidden=!profile;status.textContent='';
+    if(!profile)return;
+    name.value=testArmyName(profile);$('test-army-label').textContent=guestText('اسم جيشك في المعركة','Your army name in battle');
+    $('test-army-submit').textContent=guestText('احفظ الاسم','Save name');
+    form.onsubmit=e=>{
+        e.preventDefault();const current=testService().profile();if(current?.id!==profile.id)return;
+        const v=cleanTestMatchName(name.value);
+        if(!v){status.textContent=guestText('اكتب اسم جيشك.','Enter your army name.');return;}
+        try{localStorage.setItem(testArmyKey(current),v);name.value=v;status.textContent=guestText('الاسم اتحفظ على الجهاز ده.','Name saved on this device.');}
+        catch{status.textContent=guestText('ما قدرناش نحفظ الاسم.','Could not save the name.');}
+    };
+}
 function openSettings() {
+    if(STORY&&(campaignIntro||document.body.classList.contains('hattin-film')||FILM))return;
+    paintDistrictSetting();paintTestPlaySettings();
     const policy = $('policy-link');
     policy.textContent = privacyCopy().policy;
     policy.onclick = () => window.AndroidApp?.openPrivacyResource ? window.AndroidApp.openPrivacyResource('policy') : window.open('https://mohamed-mostafa94.github.io/saladin/privacy/','_blank','noopener,noreferrer');
+    const scan=$('perimeter-scan-open');
+    const scanAllowed=()=>PRIVATE_TEST_APP&&TEST_HOME&&!TEST_DEFENSE&&!S.qb&&!S.raid&&!S.over&&!!S.sides[0]?.keep?.alive;
+    scan.hidden=!scanAllowed();
+    scan.textContent=AE('فحص السور (تجربة)','Perimeter check (Test)');
+    scan.onclick=()=>{
+        if(!scanAllowed())return;
+        const grid=readPerimeterGrid({W,S,byId,roads:districtRoad?.userData.cells,check:(kind,i,j)=>{
+            const issue=playerPlaceProblem(kind,i,j); if(!issue)return null;
+            return ['pFar','pOut','pWater','pTrees','pBuilding','pSteep'].find(key=>L(key)===issue)||'pOtherLocal';
+        }});
+        showPerimeterGrid(grid,LANG==='ar',key=>key==='pOtherLocal'?(AE('مش متاحة','Unavailable')):L(key));
+    };
     fillSettings(); setWasPaused = S.paused; S.paused = true; $('settings').classList.add('on'); }
 $('setbtn').onclick = openSettings;
 $('start-set').onclick = openSettings;
+$('settings-top-x').onclick = () => $('set-close').click();
 $('set-close').onclick = () => { $('settings').classList.remove('on'); S.paused = setWasPaused; };
 if (pref('muted', '') === '1') { muted = true; $('mute').textContent = '🔇'; }
 if (pref('quality', 'high') === 'low') applyQuality();
@@ -5656,55 +8351,6 @@ else if (pref('quality', 'high') !== 'low') {
     scene.traverse(o => { const m = o.material; if (m && m.map) { m.map.anisotropy = renderer.capabilities.getMaxAnisotropy(); m.map.needsUpdate = true; } });
     FOG_FAR = 1.35;
 }
-function applyDeviceReview(force=false){
-    if(!DEVICE_REVIEW)return;
-    const mode=window.__reviewMode||pref('rv-input','auto'),fine=matchMedia('(any-pointer: fine)').matches||!matchMedia('(pointer: coarse)').matches;
-    const want=mode==='auto'?(fine&&innerWidth>=760?'pc':'touch'):mode;
-    const picture=window.__reviewPicture||pref('rv-picture','quality');
-    const changed=want!==inputProfile||picture!==pcGraphics;
-    inputProfile=want;pcGraphics=picture;
-    document.body.classList.toggle('review-pc',want==='pc');document.body.classList.toggle('review-touch',want==='touch');
-    for(const b of document.querySelectorAll('[data-rv-mode]'))b.setAttribute('aria-pressed',String(b.dataset.rvMode===mode));
-    for(const b of document.querySelectorAll('[data-rv-picture]'))b.setAttribute('aria-pressed',String(b.dataset.rvPicture===picture));
-    if(!changed&&!force)return;
-    if(recoveryGraphics){applyRecoveryGraphics();return;}
-    const dpr=devicePixelRatio||1;
-    renderer.setPixelRatio(Math.min(want==='pc'&&picture==='quality'?2:want==='pc'?1.25:1.15,dpr));
-    renderer.setSize(innerWidth,innerHeight);
-    camera.far=want==='pc'?(picture==='quality'?820:660):340;camera.updateProjectionMatrix();
-    const lowRiskLab=(reviewSoftwareRenderer||window.__SALADIN_HOSTED)&&document.body.classList.contains('review-large')&&picture==='balanced';
-    renderer.shadowMap.enabled=!lowRiskLab;
-    if(lowRiskLab){renderer.setPixelRatio(Math.min(dpr, .9));renderer.setSize(innerWidth,innerHeight);}
-    const n=want==='pc'&&picture==='quality'?4096:want==='pc'?2048:1024;
-    if(sun.shadow.mapSize.x!==n){sun.shadow.mapSize.set(n,n);if(sun.shadow.map){sun.shadow.map.dispose();sun.shadow.map=null;}}
-    FOG_FAR=want==='pc'&&picture==='quality'?1.5:want==='pc'?1.3:1;
-    renderer.shadowMap.needsUpdate=true;fpsCap=want==='pc'&&!lowRiskLab?60:30;
-    PERFResetLater();
-}
-function PERFResetLater(){queueMicrotask(()=>{PERF.lv=0;PERF.ema=0;PERF.slowT=0;PERF.fastT=0;PERF.every=2;PERF.lazyShadow=false;PERF.ratio0=renderer.getPixelRatio();PERF.shadow0=sun.shadow.mapSize.x;});}
-if(DEVICE_REVIEW){
-    document.body.classList.add('device-review');
-    if(ISOLATED_LARGE){$('p-save').hidden=true;for(const id of ['cont','mm-new','mm-online','mm-train','mm-qb','mm-reserves','mm-intro','mm-medals','start-medals','medalbtn','gift'])$(id).hidden=true;}
-    const settings=$('review-settings');settings.hidden=true;
-    $('review-tools').hidden=false;$('mm-large').hidden=false;
-    for(const b of document.querySelectorAll('[data-rv-mode]'))b.onclick=()=>{setPref('rv-input',b.dataset.rvMode);window.__reviewMode=b.dataset.rvMode;applyDeviceReview(true);};
-    for(const b of document.querySelectorAll('[data-rv-picture]'))b.onclick=()=>{setPref('rv-picture',b.dataset.rvPicture);window.__reviewPicture=b.dataset.rvPicture;applyDeviceReview(true);};
-    $('review-fold').onclick=()=>{document.body.classList.toggle('review-fold');$('review-fold').setAttribute('aria-expanded',String(!document.body.classList.contains('review-fold')));};
-    $('review-full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen();}catch{showReviewTip('rvFullLimited');}};
-    const zoomTo=()=>{const people=armySel?chosenMen():[];if(people.length){cam.goal=[people.reduce((x,p)=>x+p.x,0)/people.length,people.reduce((z,p)=>z+p.z,0)/people.length,50];}else $('see-home').click();};
-    $('review-army-map').onclick=zoomTo;
-    $('review-move').onclick=()=>{cancelPlace();document.body.classList.remove('review-panel-open');if(!armySel)selectArmy(true,true);reviewOrder='move';toast(L('rvMoveTip'));};
-    $('review-attack').onclick=()=>{cancelPlace();document.body.classList.remove('review-panel-open');if(!armySel)selectArmy(true,true);reviewOrder='attack';toast(L('rvAttackTip'));};
-    $('review-defend').onclick=()=>{reviewOrder=null;cancelPlace();const keep=S.sides[0]?.keep;if(!keep?.alive){toast(L('rvDefendOwnOnly'));return;}document.body.classList.remove('review-panel-open');if(attackers.length)$('alert-def').click();else{const [x,z]=S.sides[0].rally;const n=order(0,'move',x,z,null,armySel?chosenMen():null);if(n)toast(L('rvDefendRally'));}};
-    $('review-build').onclick=()=>{reviewOrder=null;document.body.classList.toggle('review-panel-open');$('dock').classList.remove('min');};
-    $('review-start-settings').hidden=false;$('review-start-settings').onclick=()=>{settings.hidden=!settings.hidden;};
-    $('review-guide').onclick=()=>{settings.hidden=!settings.hidden;};
-    $('review-settings-close').onclick=()=>settings.hidden=true;
-    $('review-charge').onclick=()=>{const b=menu.querySelector('[data-cmd=charge]');if(b)b.click();$('review-charge').hidden=true;};
-    window.__reviewMode=pref('rv-input','auto');window.__reviewPicture=pref('rv-picture','quality');
-    applyDeviceReview(true);
-}
-function showReviewTip(key){const e=$('review-tip');if(e){e.textContent=L(key);e.hidden=false;clearTimeout(e.hide);e.hide=setTimeout(()=>e.hidden=true,4000);}}
 applyUi();
 addEventListener('resize', applyUi);
 let chosen = 'ay';
@@ -5715,6 +8361,12 @@ document.querySelectorAll('#start [data-side]').forEach(b => b.onclick = () => {
 $('go').onclick = () => {
     audio();
     if (QB) { openArmyPick(); return; }
+    if(captureNewPending){
+        let have=false;try{have=!!localStorage.getItem(NEXT_CASTLE_KEY);}catch{}
+        if(have&&!confirm(L('captureNewReplace')))return;
+        try{sessionStorage.setItem('castlego',JSON.stringify({me:castleMe,foe:castleFoe}));sessionStorage.setItem('introSeen','1');}catch{toast(L('captureSaveFailed'),true);return;}
+        captureNewPending=false;const u=new URL(location.pathname,location.origin);u.searchParams.set('camp','next');u.searchParams.set('lang',LANG);u.searchParams.set('map',castleMap);showLoading();location.replace(u.href);return;
+    }
     if (castleMap !== W.MAP || S.sides[0] || S.buildings.length) {
         try { sessionStorage.setItem('castlego', JSON.stringify({ me: castleMe, foe: castleFoe })); sessionStorage.setItem('introSeen', '1'); sessionStorage.setItem('mapgo', castleMap); } catch (e) { /* storage off */ }
         const u = new URL(location.href); u.hash = ''; u.searchParams.delete('mode');
@@ -5726,7 +8378,7 @@ $('go').onclick = () => {
 };
 let castleMe = null, castleFoe = null, castleMap = W.MAP;
 function begin(style, me, foe) {
-    lastWallTail=null;bridgeWorks.clear(); groveClosed.clear(); groveArmy.clear(); groveZoneT = 0;
+    wallViewPick=null;lastWallTail=null;bridgeWorks.clear(); groveClosed.clear(); groveArmy.clear(); groveZoneT = 0;
     S.diff = diffPick;
     me = me || castleMe || (style === 'cr' ? 'richard' : 'saladin');
     foe = foe || castleFoe || (LDR[me].style === 'ay' ? 'richard' : 'saladin');
@@ -5740,17 +8392,19 @@ function begin(style, me, foe) {
     fillTabs(); fillMenu(); refreshBar();
     toast(L('beginHint', sideName(S.sides[1])));
     $('mapwrap').classList.add('on');
-    let seen = false; try { seen = !!localStorage.getItem('lesson1'); } catch (e) { /* storage may be off */ }
-    if (ISOLATED_LARGE) return;
-    if (!q.has('auto')) startCoach(TRAIN);
+    let seen = false; try { seen = !!localStorage.getItem(onboardingKey('lesson1')); } catch (e) { /* storage may be off */ }
+    if(TEST_HOME||ADVISOR_TEST)return;
+    // The selected normal Castle mode follows its own pre-entry lesson/skip, not a second coach.
+    if(PRIVATE_TEST_APP&&!TRAIN&&!ONCASTLE&&!NEXT_CASTLE&&wasEntryHandled('castle'))return;
+    if (!q.has('auto')) startCoach(TRAIN,!!practiceKey);
     else if (!seen) openLesson();
 }
 
 // ---------------------------------------------------------------- the quick battle
 // Two armies on open ground, no castle and no economy: he picks his men with a budget of points,
 // the computer gets the same budget, and the fight is to the last man.
-const QB = !ISOLATED_LARGE && (RESERVE_ONLY || q.get('mode') === 'battle' || location.hash === '#battle');
-const RAID = !ISOLATED_LARGE && q.get('mode') === 'raid';   // an online attack on another player's castle
+const QB = STORY || RESERVE_ONLY || q.get('mode') === 'battle' || location.hash === '#battle';
+const RAID = !STORY && q.get('mode') === 'raid';   // an online attack on another player's castle
 // ---------------------------------------------------------------- the main menu
 // carry on the saved game, start a new castle, or set up a quick battle; missions, settings, the opening
 function drawNewDiff() { $('diff-new').innerHTML = diffRow('dr-new'); wireDiff($('diff-new'), drawNewDiff); }
@@ -5759,7 +8413,7 @@ function drawNewPick() {
     const chip = (id, attr, on) => `<button class="ldr ${on ? 'on' : ''}" ${attr} style="--c:${LDR[id].col}"><i></i>${ldrName(id)}<small>${L(LDR[id].style === 'ay' ? 'sideAy' : 'sideCr')}</small></button>`;
     $('newpick').innerHTML = `<h4>${L('qbYou')}</h4><div class="ldrs">${LEADERS.map(l => chip(l.id, `data-nme="${l.id}"`, l.id === castleMe)).join('')}</div>
         <h4>${L('cFoe')}</h4><div class="ldrs">${LEADERS.filter(l => l.style !== LDR[castleMe].style).map(l => chip(l.id, `data-nfoe="${l.id}"`, l.id === castleFoe)).join('')}</div>
-        <h4>${L('cLand')}</h4><div class="langs">${W.MAP_LIST.map(m => `<button data-nmap="${m}" class="${castleMap === m ? 'on' : ''}">${L('mp_' + m)}</button>`).join('')}</div><p class="note">${L('mpi_' + castleMap)}</p>`;
+        <h4>${L('cLand')}</h4><div class="langs">${W.MAP_LIST.filter(m=>m!==ARENA).map(m => `<button data-nmap="${m}" class="${castleMap === m ? 'on' : ''}">${L('mp_' + m)}</button>`).join('')}</div><p class="note">${L('mpi_' + castleMap)}</p>`;
     $('newpick').querySelectorAll('[data-nme]').forEach(b => b.onclick = () => { castleMe = b.dataset.nme; if (castleFoe === castleMe || LDR[castleFoe].style === LDR[castleMe].style) castleFoe = LEADERS.find(l => l.style !== LDR[castleMe].style).id; drawNewPick(); });
     $('newpick').querySelectorAll('[data-nfoe]').forEach(b => b.onclick = () => { castleFoe = b.dataset.nfoe; drawNewPick(); });
     $('newpick').querySelectorAll('[data-nmap]').forEach(b => b.onclick = () => { castleMap = b.dataset.nmap; drawNewPick(); });
@@ -5767,8 +8421,7 @@ function drawNewPick() {
 // the very first time the game is opened, it goes straight into the training lesson (once only); after that
 // the main menu opens as always, and the lesson stays in «وضع التدريب»
 function firstTimeTraining() {
-    if(ISOLATED_LARGE)return false;
-    if (TRAIN || ONCASTLE || QB || RAID) return false;
+    if (PRIVATE_TEST_APP || TRAIN || ONCASTLE || QB || RAID || q.has('camp') || q.has('story')) return false;
     let first = false;
     try { first = !localStorage.getItem('saladin-tut-done') && !localStorage.getItem('saladin-save-1') && !localStorage.getItem('saladin-train-1') && !localStorage.getItem('saladin-first-train'); } catch (e) { return false; }
     if (!first) return false;
@@ -5777,28 +8430,47 @@ function firstTimeTraining() {
     showLoading(); location.replace(u.href);
     return true;
 }
+function paintNextCastle(){try{$('mm-next-castle').hidden=!(PRIVATE_TEST_APP&&!NEXT_CASTLE&&localStorage.getItem(NEXT_CASTLE_KEY));}catch{$('mm-next-castle').hidden=true;}}
 function showMenu(view) {
     if (view === 'main' && firstTimeTraining()) return;
     { const sv = savedGame(); $('cont').style.display = sv && sv.sides ? '' : 'none'; }
     if (view === 'new') { drawNewDiff(); drawNewPick(); }
+    paintNextCastle();
+    if(!captureNewPending)$('new-warn').textContent=L('newWarn');
     $('mm').style.display = view === 'new' ? 'none' : '';
     $('newgame').style.display = view === 'new' ? '' : 'none';
     $('new-warn').style.display = view === 'new' && savedGame() ? '' : 'none';
     $('start').classList.add('on');
+    if(view==='main')menuReturnSpot();
 }
-$('mm-new').onclick = () => { audio(); showMenu('new'); };
-$('new-back').onclick = () => showMenu('main');
-$('mm-qb').onclick = () => { audio(); openArmyPick(); };
+const openCastleFromMenu = () => { audio(); showMenu('new'); };
+$('mm-new').onclick = () => enterFromMenu('castle',openCastleFromMenu);
+$('new-back').onclick = () => {if(captureNewPending){captureNewPending=false;$('start').classList.remove('on');$('end').classList.add('on');return;}showMenu('main');};
+$('mm-next-castle').onclick=()=>{let v;try{v=JSON.parse(localStorage.getItem(NEXT_CASTLE_KEY)||'null');}catch{}if(!v?.sides)return;sessionStorage.setItem('loadsave','1');sessionStorage.setItem('introSeen','1');const u=new URL(location.pathname,location.origin);u.searchParams.set('camp','next');u.searchParams.set('lang',LANG);u.searchParams.set('map',W.MAP_LIST.includes(v.map)?v.map:'green');showLoading();location.replace(u.href);};
+const openBattleFromMenu = () => { audio(); openArmyPick(); };
+$('mm-qb').onclick = () => enterFromMenu('battle',openBattleFromMenu);
 const reserveMenu = () => { const u = new URL(location.href); u.search = ''; u.hash = ''; location.replace(u.href); };
-$('mm-reserves').onclick = () => {
+const openReservesFromMenu = () => {
     const u = new URL(location.href); u.search = ''; u.hash = ''; u.searchParams.set('mode', 'reserves'); u.searchParams.set('lang', LANG);
     location.href = u.href;
 };
-$('qb-back').onclick = () => { if (RESERVE_ONLY) { reserveMenu(); return; } $('qb').classList.remove('on'); showMenu('main'); };
+$('mm-reserves').onclick = () => enterFromMenu('reserves',openReservesFromMenu);
+$('qb-back').onclick = () => { if (QB) { reserveMenu(); return; } $('qb').classList.remove('on'); showMenu('main'); };
 $('mm-medals').onclick = () => openMedals();
 $('mm-set').onclick = () => openSettings();
 $('mm-intro').onclick = () => { try { sessionStorage.removeItem('introSeen'); } catch (e) { /* storage off */ } const u = new URL(location.href); u.search = ''; u.hash = ''; location.replace(u.href); };
 const QB_COST = { spear: 4, archer: 6, sword: 9, slinger: 4, cav: 14, naft: 8, assassin: 10, mangonel: 24, springald: 20, ballista: 20, ram: 18, siegetower: 30 };
+const HATTIN_COST={...QB_COST,ladder:12};
+function storySlotCount(side,t,counts=storyCounts(S,TROOPS,side)){
+    const k=TROOPS[t]?.siege?1:0;return Math.max(0,S.qb.storyCap[k]-counts[k]);
+}
+function storyHud(){
+    const Q=S.qb;if(!STORY||!Q||Q.over)return;
+    const counts=[storyCounts(S,TROOPS,0),storyCounts(S,TROOPS,1)],c=[qbCamp(0).length,qbCamp(1).length];
+    const left=Math.max(0,QB_TIME-Q.t),clock=`${Math.floor(left/60)}:${String(Math.floor(left%60)).padStart(2,'0')}`;
+    $('qbhud').innerHTML=`<span class="sup">${L('hattinSupply',Math.floor(Q.sup[0]))}</span><span class="hattin-own">${L('hattinOwn',`<bdi dir="ltr">${counts[0][0]+counts[0][1]} / ${Q.storyCap[0]+Q.storyCap[1]}</bdi>`)}</span><span class="hattin-foe">${L('hattinFoe',counts[1][0]+counts[1][1])}</span><span>${L('hattinCampMap',`<bdi dir="ltr">${c[0]} : ${c[1]}</bdi>`)}</span>${Q.mangonelHero&&!Q.mangonelHero.dead?`<span class="hattin-engine" title="${bookText('المنجنيق المميّز بعلم أخضر','The marked mangonel flies a green pennant')}">${bookText('منجنيق مميّز','Marked mangonel')}</span>`:''}<span dir="ltr">${clock}</span>`;
+}
+
 const QB_BUDGET = 300;
 const qbPick = { spear: 10, archer: 10, sword: 6, slinger: 6, cav: 4, naft: 3, assassin: 2, mangonel: 0, springald: 1, ballista: 0 };
 function qbSpent() { return Object.entries(qbPick).reduce((s, [k, n]) => s + n * QB_COST[k], 0); }
@@ -5814,24 +8486,12 @@ const LEADERS = [
     { id: 'baldwin', style: 'cr', col: '#e0832a', plan: ['spear', 'archer', 'sword', 'slinger', 'cav', 'naft', 'assassin', 'springald'] }
 ];
 const LDR = Object.fromEntries(LEADERS.map(l => [l.id, l]));
+LDR['hattin-franks']={...LDR.richard,id:'hattin-franks'};
 const ldrName = id => L('ld_' + id);
-let qbMe = null, qbFoes = [], qbMap = W.MAP, qbAlly = 'ffa', reserveCap = 100, largeChoice=0;
-const largeSizes=[160,320,480,640];
-$('mm-large').onclick=()=>{
-    if(!DEVICE_REVIEW||S.sides[0])return;
-    if(!ISOLATED_LARGE){const u=new URL(location.href);u.search='';u.hash='';u.searchParams.set('large-battle','1');u.searchParams.set('map','green');u.searchParams.set('lang',LANG);location.href=u.href;return;}
-    $('start').classList.remove('on');$('review-lab').hidden=false;
-};
-$('review-lab-back').onclick=()=>{const u=new URL(location.href);u.search='';u.hash='';location.href=u.href;};
-for(const b of document.querySelectorAll('[data-rv-size]'))b.onclick=()=>{
-    const n=+b.dataset.rvSize;if(!ISOLATED_LARGE||!largeSizes.includes(n)||S.sides[0])return;
-    if(inputProfile!=='pc'&&n!==160){showReviewTip('rvPcOnly');return;}
-    if(inputProfile==='pc')window.__reviewPicture='balanced';
-    largeChoice=n;qbMe='saladin';qbFoes=['richard'];qbAlly='ffa';$('review-lab').hidden=true;showLoading();
-    withLoading(beginQuick);
-};
+let qbMe = null, qbFoes = [], qbMap = W.MAP, qbAlly = 'ffa', reserveCap = TEST_SECTIONS ? 110 : 100;
 function openArmyPick() {
     $('start').classList.remove('on');
+    if(PRIVATE_TEST_APP&&!STORY&&!TRAIN)$('qb').dataset.modeBackdrop=RESERVE_ONLY?'reserves':'quick';
     if (!qbMe) {
         qbMe = chosen === 'cr' ? 'richard' : 'saladin';
         qbFoes = [chosen === 'cr' ? 'saladin' : 'richard'];
@@ -5842,7 +8502,7 @@ function openArmyPick() {
             $('reserve-heading').textContent = reserveText('احتياطي صلاح الدين', 'Saladin Reserves');
             $('qb-left').textContent = reserveText('معركة اختيارية • صلاح الدين ضد ريتشارد • حفظ قلعتك منفصل', 'Optional battle • Saladin vs Richard • Your castle save stays separate');
             $('qb-list').innerHTML = `<p>${reserveText('لكل طرف 180 وحدة جاهزة. العدد اللي على الأرض محدود، والباقي احتياطي. تقدر تجنّد وحدات إضافية من الإمداد المتاح. الإمداد في التجربة دي محدود.', 'Each side starts with 180 units. The field limit does not cap reserves. You can recruit more with your remaining supplies, which are finite in this test.')}</p>
-                <h4>${reserveText('الحد على الأرض لكل طرف', 'Field limit per side')}</h4><div class="langs">${[100, 150].map(n => `<button data-limit="${n}" class="${n === reserveCap ? 'on' : ''}">${n}</button>`).join('')}</div>
+                <h4>${reserveText('الحد على الأرض لكل طرف', 'Field limit per side')}</h4><div class="langs">${(TEST_SECTIONS?[110,160]:[100,150]).map(n => `<button data-limit="${n}" class="${n === reserveCap ? 'on' : ''}">${n}</button>`).join('')}</div>
                 <p>${reserveText('استنى تجهيز الجيشين وبعدين اضغط هجوم. آخر ثكنة بتوقف التجنيد الجديد بس؛ الاحتياطي الجاهز ينزل من نقطة بديلة.', 'Wait for both armies to form, then Charge. Losing the last barracks stops new recruitment only. Existing reserves use a fallback entry.')}</p>`;
             $('qb-list').querySelectorAll('[data-limit]').forEach(b => b.onclick = () => { reserveCap = +b.dataset.limit; drawReserve(); });
         };
@@ -5852,7 +8512,7 @@ function openArmyPick() {
         const chip = (id, attr, on) => `<button class="ldr ${on ? 'on' : ''}" ${attr}="${id}" style="--c:${LDR[id].col}"><i></i>${ldrName(id)}<small>${L(LDR[id].style === 'ay' ? 'sideAy' : 'sideCr')}</small></button>`;
         $('qb-left').textContent = L('qbSetup');
         $('qb-list').innerHTML = `<h4>${L('qbYou')}</h4><div class="ldrs">${LEADERS.map(l => chip(l.id, 'data-me', l.id === qbMe)).join('')}</div>
-            <h4>${L('qbField')}</h4><div class="langs">${W.MAP_LIST.map(m => `<button data-map="${m}" class="${qbMap === m ? 'on' : ''}">${L('mp_' + m)}</button>`).join('')}</div><p class="note">${L('mpi_' + qbMap)}</p>
+            <h4>${L('qbField')}</h4><div class="langs">${W.MAP_LIST.filter(m=>m!==ARENA).map(m => `<button data-map="${m}" class="${qbMap === m ? 'on' : ''}">${L('mp_' + m)}</button>`).join('')}</div><p class="note">${L('mpi_' + qbMap)}</p>
             <h4>${L('dfTitle')}</h4>${diffRow('dr-qb')}
             <h4>${L('qbHowMany')}</h4><div class="langs">${[1, 2, 3].map(n => `<button data-n="${n}" class="${qbFoes.length === n ? 'on' : ''}">${n}</button>`).join('')}</div>
             <h4>${L('qbFoes')}</h4><div class="ldrs">${LEADERS.filter(l => l.id !== qbMe).map(l => chip(l.id, 'data-foe', qbFoes.includes(l.id))).join('')}</div>
@@ -5905,6 +8565,1442 @@ const QB_PLAN = ['spear', 'archer', 'spear', 'sword', 'slinger', 'cav', 'archer'
 let qbMany = 1;
 const QB_SPOTS = W.CFG.spots;
 const QB_MID = W.CFG.mid;
+let hattinScene=null,hattinEnding=null,campaignIntro=null,prologueMarks=null,storyScreen='opening',storyPanelBack=null;
+const STORY_TRAIL=(q.get('trail')||'').slice(0,280).split(',').map(x=>x.split(':')).filter(([id,screen])=>CHAPTERS.includes(id)&&['opening','syria','result','record'].includes(screen)).slice(-8);
+function openRequestedBook(){
+    if(!PRIVATE_TEST_APP||STORY||!q.has('storybook'))return;
+    const u=new URL(location.href);u.searchParams.delete('storybook');history.replaceState(history.state,'',u);
+    if(!arriving&&!loadSaveFence&&!S.sides[0])showStoryBook();
+}
+const bookText=(ar,en)=>AE(ar,en);
+// Only the campaign selector sets this. The older storyscale=trial URL remains a QA switch,
+// not the player setting and not an entry point to the experimental Jerusalem field pilot.
+const storyLargerOpening=PRIVATE_TEST_APP&&STORY&&q.get('storyarmy')!=='standard';
+// Experimental rosters are opt-in for private profiling, not a handset-safe default.
+const storyScaleReview=storyLargerOpening&&q.get('storyscale')==='review';
+let storyBookArmy=q.get('storyarmy')==='standard'?'standard':'larger';
+function wireStoryArmy(){
+ const controls=$('campaign-army-size'),label=$('campaign-army-title');
+ label.textContent=bookText('حجم الجيش في القصة','Story army size');
+ $('campaign-army-help').textContent=bookText('الخيار ده للقصة بس. لو لاحظت تقطيع، اختار عادي.','Story only. If play stutters, switch to Standard.');
+ const picks=controls.querySelectorAll('button');
+ const sync=()=>picks.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.storyArmy===storyBookArmy)));
+ for(const b of picks){b.textContent=b.dataset.storyArmy==='larger'?bookText('أكبر','Larger'):bookText('عادي','Standard');b.onclick=()=>{storyBookArmy=b.dataset.storyArmy;sync();};}
+ sync();
+}
+
+function showStoryBook(){
+ const book=$('campaign-book'),state=historyProgress.read();book.querySelector('header span').innerHTML=BOOK_SVG;
+ $('campaign-book-title').textContent=bookText('كتاب التاريخ','History Book');
+ $('campaign-book-intro').textContent=bookText('ابدأ من مصر والشام أو ادخل حطّين مباشرة. القدس والأقصى نهاية الحملة الرئيسية، وبعدها فصول الحملة الصليبية الثالثة.','Begin in Egypt and Syria or go straight to Hattin. Jerusalem and Al-Aqsa close the main campaign; the Third Crusade follows in separate chapters.');
+ wireStoryArmy();
+ $('campaign-book-main').textContent=bookText('الحملة الرئيسية','Main campaign');
+ $('campaign-book-bonus').textContent=bookText('بعد النهاية: الحملة الصليبية الثالثة','After the finale: The Third Crusade');
+ for(const [dest,list] of [[$('campaign-main'),MAIN],[$('campaign-bonus'),BONUS]])dest.replaceChildren(...list.map(id=>{
+    const c=bookCopy(id,LANG),b=document.createElement('button'),title=document.createElement('strong'),info=document.createElement('small'),mark=document.createElement('span');
+    b.type='button';b.dataset.chapter=id;b.disabled=!state.unlocked.includes(id);
+    title.textContent=c.title;info.textContent=c.date;
+    if(id==='prologue')mark.textContent=state.done.includes(id)?bookText('مكتمل · تقدر تعيده','Completed · replay any time'):bookText('ابدأ من البداية','Start from the beginning');
+    else if(id==='jerusalem')mark.textContent=bookText('النهاية الرئيسية','Main finale');
+    else mark.textContent=state.done.includes(id)?bookText('مكتمل','Completed'):b.disabled?bookText('مغلق','Locked'):bookText('متاح','Open');
+    b.append(title,info,mark);b.onclick=()=>openStoryChapter(id);return b;
+ }));
+ $('campaign-book-close').textContent=L('back');$('campaign-book-close').onclick=()=>{book.close();$('mm-story').focus();};
+ if(!book.open)book.showModal();
+}
+function chapterMission(id){
+ const c=bookCopy(id,LANG),old=chapterCopy(id,LANG);
+ if(c?.mission){const [play,objective,move,settle,result]=c.mission;return {...old,chapter:c.title,date:c.date,intro:c.voice,play,objective,move,settle,result};}
+ if(!old)return null;
+ return {...old,chapter:c.title,date:c.date,intro:c.voice};
+}
+function showChapterNotes(id,details=$('chapter-sources')){
+ const c=bookCopy(id,LANG);details.hidden=!c; if(!c)return;
+ details.open=false;details.replaceChildren();const summary=document.createElement('summary');
+ summary.textContent=bookText('ما تقوله المصادر','What the sources say');details.append(summary);
+ if(c.losses){const p=document.createElement('p');p.textContent=c.losses;details.append(p);}
+ const list=document.createElement('ul'); for(const [label,url] of c.sources){
+    const li=document.createElement('li'),a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noreferrer noopener';a.textContent=label;li.append(a);list.append(li);
+ }details.append(list);
+}
+const CAMPAIGN_SHOTS={egypt:{cast:22,dist:63,yaw:.38,pitch:.73,layout:'column'},syria:{cast:30,dist:75,yaw:-.74,pitch:.78,layout:'ranks'},hattin:{cast:28,dist:68,yaw:.12,pitch:.72,layout:'ranks'},tiberias:{cast:32,dist:65,yaw:.55,pitch:.68,layout:'column'},ascalon:{cast:46,dist:74,yaw:-.68,pitch:.74,layout:'ranks'},jerusalem:{cast:56,dist:88,yaw:-.42,pitch:.82,layout:'gate'},acre:{cast:48,dist:68,yaw:.9,pitch:.58,layout:'ranks'},arsuf:{cast:58,dist:79,yaw:-.88,pitch:.57,layout:'column'},jaffa:{cast:36,dist:81,yaw:1.13,pitch:.75,layout:'gate'}};
+function showJerusalemMovie(onEnd,onBack){
+ const panel=$('campaign-film'),video=$('jerusalem-chapter-movie'),voice=$('campaign-narration'),subtitle=$('campaign-caption'),skip=$('campaign-film-skip');
+ const track=voiceTrack('jerusalem',LANG,Object.keys(CAMPAIGN_AUDIO.jerusalem),false),cues=splitCaptions(track.text),c=bookCopy('jerusalem',LANG);
+ const oldPaused=S.paused;S.paused=true;let finished=false,started=false;
+ function destroy(){
+  if(finished)return;finished=true;clearTimeout(timer);video.onended=video.onerror=voice.onended=null;video.pause();voice.pause();video.removeAttribute('src');voice.removeAttribute('src');video.load();voice.load();video.hidden=true;panel.hidden=true;document.body.classList.remove('campaign-film-on');campaignIntro=null;S.paused=oldPaused;
+ }
+ const ready=()=>{if(!finished){destroy();onEnd();}};
+ const back=()=>{if(finished)return;destroy();if(onBack){onBack();return;}$('history-panel').hidden=false;$('history-primary').focus();};
+ const fallback=()=>{if(finished)return;destroy();beginChapterIntro('jerusalem',onEnd,false,onBack,true);};
+ panel.hidden=false;panel.dataset.establish='yes';video.disableRemotePlayback=true;video.hidden=false;document.body.classList.add('campaign-film-on');$('history-panel').hidden=true;
+ $('campaign-film-title').textContent=c.title;$('campaign-film-date').textContent=c.date;$('campaign-status').textContent='';
+ subtitle.lang=track.subtitle;subtitle.dir=track.subtitle==='ar'?'rtl':'ltr';subtitle.textContent=cues[0]?.line||'';skip.textContent=bookText('تخطّي المقدمة','Skip intro');skip.onclick=ready;skip.focus();
+ const timer=setTimeout(()=>{if(!started)fallback();},4500);
+ campaignIntro={destroy,finish:ready,back,suspend:()=>{video.pause();voice.pause();},resume:()=>{if(!finished){video.play().catch(fallback);voice.play().catch(()=>{});}},tick:()=>{
+    if(finished||!started||document.hidden)return;
+    const k=Number.isFinite(video.duration)?video.currentTime/video.duration:0;panel.dataset.establish=k<.145?'yes':'no';
+    let line='';for(const cue of cues){if(cue.start>k)break;line=cue.line;}if(line&&subtitle.textContent!==line)subtitle.textContent=line;
+ }};
+ video.onended=ready;video.onerror=fallback;video.src='img/jerusalem-chapter-film.mp4';voice.src=track.file;
+ video.play().then(()=>{if(!finished){started=true;clearTimeout(timer);if(Number.isFinite(video.duration))video.playbackRate=video.duration/CAMPAIGN_AUDIO.jerusalem[track.spoken];}}).catch(fallback);
+ voice.play().catch(()=>{if(!finished)$('campaign-status').textContent=bookText('التعليق الصوتي غير متاح.','Narration is unavailable.');});
+}
+// A brief visual prologue before the existing narrated scenes. Never advances campaign progress.
+function showStoryPrelude(id,proceed){
+ const src=PRIVATE_TEST_APP&&preludeVideo[id];if(!src){proceed();return;}
+ if(campaignIntro)return;
+ const panel=$('campaign-film'),screen=$('jerusalem-chapter-movie'),skip=$('campaign-film-skip'),before=S.paused;let done=false,waitAt=performance.now();
+ S.paused=true;panel.hidden=false;panel.dataset.establish='yes';$('history-panel').hidden=true;
+ document.body.classList.add('campaign-film-on');
+ $('campaign-film-title').textContent=bookCopy(id,LANG).title;$('campaign-film-date').textContent='';
+ $('campaign-caption').textContent=$('campaign-status').textContent='';skip.textContent=bookText('تخطّي المشهد','Skip scene');
+ const movie=quietFilm(screen,src,null,()=>finish(false));
+ function finish(back){
+   if(done)return;done=true;movie.close();panel.hidden=true;document.body.classList.remove('campaign-film-on');campaignIntro=null;S.paused=before;
+   if(back){$('history-panel').hidden=false;$('history-primary').focus();}else proceed();
+ }
+ // Keep the original scene reachable even if media stalls. Don't continue while the app is hidden.
+ campaignIntro={destroy:()=>finish(true),finish:()=>finish(false),back:()=>finish(true),suspend:()=>movie.pause(),resume:()=>{waitAt=performance.now();movie.play();},tick:()=>{if(!document.hidden&&(screen.currentTime>0?performance.now()-waitAt>16000:performance.now()-waitAt>4500))finish(false);}};
+ skip.onclick=()=>finish(false);skip.focus();
+}
+function beginChapterIntro(id,onEnd,extra=false,onBack=null,liveFallback=false){
+ if(campaignIntro)return;
+ const modern=PRIVATE_TEST_APP&&LANG==='ar'?arabicStoryTracks[(extra?'interlude-':'opening-')+id]:null;
+ if(!modern&&PRIVATE_TEST_APP&&q.get('storyscale')==='trial'&&id==='jerusalem'&&!extra&&!liveFallback){showJerusalemMovie(onEnd,onBack);return;}
+const c=bookCopy(id,LANG),shot=CAMPAIGN_SHOTS[id],center=prologueMarks?.[id]||W.CFG.cityAt||{x:-16,z:11,d:20};
+ if($('settings').classList.contains('on'))$('set-close').click();
+ const wasPaused=S.paused,wasPanel=!$('history-panel').hidden,oldCam=[cam.tx,cam.tz,cam.dist,cam.pitch,cam.yaw];S.paused=true;
+ if(extra){$('history-hud').hidden=true;if(id==='hattin')$('hattin-history').hidden=true;}
+ const panel=$('campaign-film'),clip=$('campaign-narration'),subtitle=$('campaign-caption'),status=$('campaign-status'),skip=$('campaign-film-skip');
+ const bank=extra?CAMPAIGN_EXTRA_AUDIO:CAMPAIGN_AUDIO,entry=bank[id]||{},langs=Array.isArray(entry)?entry:Object.keys(entry);
+ const tr=voiceTrack(id,LANG,langs,extra),cues=splitCaptions(tr.text),actors=[];
+ const duration=Math.max(22,Math.min(51,tr.text.split(/\s+/).length/2.4));
+ const movie=PRIVATE_TEST_APP&&!extra&&!liveFallback?quietFilm($('jerusalem-chapter-movie'),chapterVideo[id],id==='jerusalem'?(modern?.duration||Number(entry[tr.spoken])||duration):null):null;
+ const landing=PRIVATE_TEST_APP&&id==='jaffa'&&!extra?coastalOpening({THREE,W,scene,crowd,shipModel,cam}):null;
+ const march=PRIVATE_TEST_APP&&id==='syria'&&!extra&&center.parts?stageSyriaMarch({W,crowd,cam},center,{larger:storyScaleReview,reduced:PERF.lv>=2||recoveryGraphics}):null;
+ const open=new Set();
+ for(let i=0;!landing&&!march&&i<shot.cast;i++){
+   const fr=PROLOGUE||i%2===0,cols=shot.layout==='column'?4:8,slot=PROLOGUE?i:Math.floor(i/2),lane=slot%cols,row=Math.floor(slot/cols);
+   const a=PROLOGUE?(lane-2)*2.14:(fr?-1:1)*(10+lane*2.1),front=(center.d||18)/2+6;
+   try{const [x,z]=safeStoryGround(center.x+a,center.z+front+row*2.55,open);const arm=fr?'ay':'cr';
+     const k=i%9===0?'cav':i%5===0?'sword':i%3===0?'archer':'spear';
+     const f=crowd.add(arm+'-'+k,x,W.groundHeight(x,z),z);f.rot=fr?2.85:.14;f.pose='guard';f.phase=(i%7)*.41;actors.push(f);
+   }catch{break;}
+ }
+ panel.hidden=false;panel.dataset.establish='yes';$('campaign-film-title').textContent=extra?bookText('وقائع الفصل','The chapter in history'):c.title;$('campaign-film-date').textContent=c.date;
+ subtitle.lang=modern?'ar':tr.subtitle;subtitle.dir=subtitle.lang==='ar'?'rtl':'ltr';subtitle.textContent=modern?.cues[0]?.text||cues[0]?.line||'';
+ skip.textContent=bookText('تخطّي المقدمة','Skip intro');status.textContent='';
+ $('history-panel').hidden=true;document.body.classList.add('campaign-film-on');
+ let t=0,usingAudio=false,pending=!!tr.file,done=false,clock=performance.now(),speech=null;
+ const destroy=()=>{
+   if(done)return;done=true;if(speech)speech.close();else{clip.onended=clip.onerror=null;clip.pause();clip.removeAttribute('src');clip.load();}
+   movie?.close();for(const f of actors)crowd.remove(f);landing?.destroy();march?.destroy();panel.hidden=true;document.body.classList.remove('campaign-film-on');campaignIntro=null;S.paused=wasPaused;
+ };
+ const finish=()=>{if(done)return;destroy();onEnd();};
+ const fallback=()=>{if(done)return;pending=false;usingAudio=false;clock=performance.now();status.textContent=bookText('التعليق الصوتي غير متاح. النص ظاهر على الشاشة.','Narration unavailable. Captions are shown.');};
+ skip.onclick=finish;
+ if(modern){speech=playArabicStory(clip,modern,{onEnd:finish,onCaption:msg=>{if(subtitle.textContent!==msg)subtitle.textContent=msg;},onUnavailable:fallback});}
+ else{clip.onended=finish;clip.onerror=fallback;if(tr.file){clip.src=tr.file;clip.play().then(()=>{if(!done){usingAudio=true;pending=false;}}).catch(fallback);}else fallback();}
+ const back=()=>{
+    destroy();Object.assign(cam,{tx:oldCam[0],tz:oldCam[1],dist:oldCam[2],pitch:oldCam[3],yaw:oldCam[4],goal:null});
+    if(onBack)onBack();else if(wasPanel){$('history-panel').hidden=false;$('history-primary').focus();}else if(id==='hattin')hattinEnding?.rewind();else backStoryPage();
+ };
+ campaignIntro={destroy,finish,back,landing,march,arabicSpeech:!!modern,suspend:()=>{movie?.pause();if(speech)speech.suspend();else if(usingAudio)clip.pause();},resume:()=>{if(document.hidden)return;movie?.play();clock=performance.now();if(speech)speech.resume();else if(usingAudio)clip.play().catch(fallback);},tick:()=>{
+    if(done||document.hidden)return;const now=performance.now(),step=Math.min(.16,(now-clock)/1000);clock=now;
+    if(speech){t=speech.time();if(done||!speech.active())return;}
+    else{if(pending){t+=step;if(t<3)return;fallback();t=0;}if(usingAudio)t=clip.currentTime;else t+=step;}
+    const span=modern?.duration||(usingAudio?(Number(entry[tr.spoken])||(Number.isFinite(clip.duration)?clip.duration:duration)):duration),k=Math.min(1,t/span);
+    const front=(center.d||18)/2, site=cityObj?.userData.landmarkAnchors;
+    if(landing){landing.tick(k);}
+    else if(march){march.tick(k);}
+    else if(id==='jerusalem'&&site){
+      const shots=[[0,center.x+8,center.z+6,89,.72,-.44],[.23,center.x+site.aqsa[0],center.z+site.aqsa[1]-2,44,.56,-2.84],[.56,center.x+site.dome[0],center.z+site.dome[1],48,.63,-1.42],[.82,center.x+9,center.z+8,64,.82,.46],[1,center.x,center.z+1,92,.86,.81]];
+      let i=0;while(i<shots.length-2&&k>shots[i+1][0])i++;
+      const a=shots[i],b=shots[i+1],w=smooth((k-a[0])/(b[0]-a[0]));const qn=a.map((v,i)=>v+(b[i]-v)*w);
+      Object.assign(cam,{tx:qn[1],tz:qn[2],dist:qn[3],pitch:qn[4],yaw:qn[5],goal:null,ty:undefined});
+    }else Object.assign(cam,{tx:center.x+9*(1-k),tz:center.z+front*(1-k),dist:shot.dist-21*Math.sin(k*Math.PI*.8),yaw:shot.yaw+(extra?-1.5:.0)+1.15*k,pitch:shot.pitch-.27*Math.sin(k*Math.PI*.85),goal:null,ty:undefined});
+    panel.dataset.establish=k<.15?'yes':'no';
+    if(!speech){let msg='';for(const cue of cues){if(cue.start>k)break;msg=cue.line;}if(msg&&subtitle.textContent!==msg)subtitle.textContent=msg;if(!usingAudio&&k===1)finish();}
+ }};
+ skip.focus();
+}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)campaignIntro?.suspend();else campaignIntro?.resume();});
+function beginAlexandriaIntro(onMissionComplete,onBack){
+ if(campaignIntro||historicFight||S.qb)return;
+ const panel=$('campaign-film'),card=$('history-panel'),hud=$('history-hud'),clip=$('campaign-narration'),caption=$('campaign-caption'),status=$('campaign-status'),skip=$('campaign-film-skip');
+ const mark=prologueMarks.egypt.group,markVisible=mark.visible,land={id:'egypt',def:{kind:'hold'},props:[]};
+ const [x,z]=HISTORIC_FIGHTS.egypt[0].base,prior={sides:S.sides.slice(),t:S.t,paused:S.paused,qb:S.qb,battle:S.battle,rally};
+ S.paused=true;dressStoryBackdrop(land,x,z);mark.visible=false;
+ const alexandria=alexandriaProfile(recoveryGraphics||PERF.lv>=2);
+ const viz=createEgyptHarborIntro({THREE,W,scene,crowd,shipModel,cam,port:[x,z],harborDecor:harbour,deckCount:alexandria.deck});
+ const data=arabicStoryTracks['flashback-alexandria'],c=bookCopy('egypt',LANG);
+ const landingMovie=$('jerusalem-chapter-movie'),movieAt=44.7;
+ let movieRequested=false,moviePending=false,movieFailed=false,movieShown=false;
+ const movieActive=()=>movieShown&&!movieFailed&&!landingMovie.hidden;
+ const clearLandingMovie=()=>{
+   if(!movieRequested)return;
+   landingMovie.onplaying=landingMovie.onerror=null;landingMovie.pause();landingMovie.hidden=true;
+   landingMovie.removeAttribute('src');landingMovie.load();landingMovie.preload='none';
+   delete panel.dataset.alexandriaMovie;
+ };
+ const movieUnavailable=()=>{moviePending=false;movieFailed=true;movieShown=false;clearLandingMovie();};
+ const updateLandingMovie=seconds=>{
+   if(!PHONE_VIEW||movieFailed||seconds<38)return;
+   if(!movieRequested){
+     movieRequested=true;landingMovie.preload='auto';landingMovie.hidden=true;landingMovie.muted=true;
+     landingMovie.loop=false;landingMovie.disableRemotePlayback=true;landingMovie.onerror=movieUnavailable;
+     landingMovie.onplaying=()=>{if(done||suspended||movieFailed)return;movieShown=true;landingMovie.hidden=false;panel.dataset.alexandriaMovie='yes';};
+     const layout=innerHeight>innerWidth?'portrait':'wide';
+     landingMovie.src=new URL('../img/story/alexandria-landing-'+layout+'.mp4',import.meta.url).href;
+   }
+   if(seconds<movieAt||suspended||landingMovie.readyState<2||landingMovie.ended)return;
+   const videoTime=Math.min(Math.max(0,landingMovie.duration-.04),Math.max(0,seconds-movieAt));
+   if(!Number.isFinite(videoTime))return;
+   if(Math.abs(landingMovie.currentTime-videoTime)>.4)landingMovie.currentTime=videoTime;
+   if(!moviePending&&landingMovie.paused){
+     moviePending=true;landingMovie.playbackRate=state==='audio'?clip.playbackRate:1;
+     landingMovie.play().then(()=>{moviePending=false;if(done||suspended)landingMovie.pause();}).catch(err=>{moviePending=false;if(!suspended&&!done&&err.name!=='AbortError')movieUnavailable();});
+   }
+ };
+ let state='loading',done=false,suspended=document.hidden,m=null,t=0,clock=performance.now(),lastAdvance=clock;
+ // Keep the HTML captions sharp, and give the live harbor a smaller 3D buffer
+ // on touch devices. The normal map setting comes back when leaving this scene.
+ const harborRatio=renderer.getPixelRatio(),filmRatio=PHONE_VIEW?Math.min(harborRatio,.80):harborRatio;
+ if(filmRatio!==harborRatio)renderer.setPixelRatio(filmRatio);
+ const keepCamera=()=>[cam.tx,cam.tz,cam.dist,cam.pitch,cam.yaw];
+ const captionAt=seconds=>{
+   const line=data.cues.find(q=>seconds>=q.start&&seconds<q.end)?.text||'';
+   if(caption.textContent!==line)caption.textContent=line;
+ };
+ const followAudio=()=>{if(!done&&!suspended&&state!=='silent'&&!clip.ended)captionAt(clip.currentTime);};
+ const background=[];let revealed=0;
+ const prepare=()=>{
+   if(done||m)return;
+   const before=keepCamera(),cameraHeight=cam.ty,arrival=viz.takeProps();
+   m=gameFightIn('egypt',onMissionComplete,{alexandria,props:[...land.props,...arrival.props],onExit:()=>{arrival.onExit();mark.visible=markVisible;}});
+   hud.hidden=true;
+   for(const q of m.opener?.points||[])q.marker.visible=false;
+   viz.bindRoster(m.own,keepCamera());
+   const backgroundGroups=[m.own.filter(u=>u.fig.visible),m.foes];
+   for(let i=0;i<Math.max(...backgroundGroups.map(g=>g.length));i++){
+     for(const group of backgroundGroups){const u=group[i];if(u){u.fig.visible=false;background.push(u);}}
+   }
+   Object.assign(cam,{tx:before[0],tz:before[1],dist:before[2],pitch:before[3],yaw:before[4],ty:cameraHeight});
+ };
+ const showAt=seconds=>{
+   const span=Number.isFinite(clip.duration)&&clip.duration>0?clip.duration:data.duration;
+   const k=Math.max(0,Math.min(1,seconds/span));
+   // Bring the posts into view ahead of the crew, a few at a time as the
+   // camera turns toward land. Don't wake both full lines on a single frame.
+   const target=k>=1?background.length:Math.ceil(background.length*Math.max(0,Math.min(1,(k-.757)/.148)));
+   const budget=k>=1?target:Math.min(target,revealed+4);
+   while(revealed<budget)background[revealed++].fig.visible=true;
+   updateLandingMovie(seconds);
+   viz.tick(k);
+   if(state==='silent'||seconds===0)captionAt(seconds);
+   panel.dataset.establish=k<.15?'yes':'no';
+ };
+ const stop=()=>{clip.onended=clip.onerror=clip.ontimeupdate=null;clip.pause();clip.removeAttribute('src');clip.load();};
+ const close=(carry=false)=>{
+   if(done)return false;done=true;stop();clearLandingMovie();viz.destroy({restoreCamera:!carry});
+   if(filmRatio!==harborRatio&&!recoveryGraphics&&renderer.getPixelRatio()===filmRatio)renderer.setPixelRatio(harborRatio);
+   if(!carry){
+     if(m){clearFightPhase(m);historicFight=null;S.sides=prior.sides;S.t=prior.t;S.qb=prior.qb;S.battle=prior.battle;rally=prior.rally;}
+     else{for(const p of land.props){scene.remove(p);releaseBuildingAssets(p);}mark.visible=markVisible;}
+     S.paused=prior.paused;hud.hidden=true;document.body.classList.remove('history-fight-on','qbmode');
+   }
+   panel.hidden=true;delete panel.dataset.alexandriaSilent;caption.textContent='';status.textContent='';skip.onclick=null;
+   document.body.classList.remove('campaign-film-on');campaignIntro=null;return true;
+ };
+ const finish=()=>{
+   if(done)return;
+   prepare();showAt(Math.max(data.duration,Number.isFinite(clip.duration)?clip.duration:0));
+   if(!close(true))return;
+   hud.hidden=false;const guard=m.opener?.points[0];if(guard)guard.marker.visible=true;
+   $('history-order').focus({preventScroll:true});
+ };
+ const fallback=()=>{
+   if(done||state==='silent')return;
+   t=Math.max(t,clip.currentTime||0);state='silent';clock=performance.now();stop();
+   panel.dataset.alexandriaSilent='yes';
+   status.textContent=bookText('الصوت مش متاح. تقدر تكمّل مع النص.','Narration unavailable. You can continue with captions.');
+ };
+ const play=()=>{
+   if(done||suspended||!m||state==='silent')return;
+   clip.play().then(()=>{if(done||state==='silent')return;if(suspended){clip.pause();return;}state='audio';lastAdvance=performance.now();}).catch(err=>{if(!suspended&&err.name!=='AbortError')fallback();});
+ };
+ $('campaign-film-title').textContent=c.title;$('campaign-film-date').textContent=c.date;
+ caption.lang='ar';caption.dir=data.direction;status.textContent=bookText('بنجهّز المينا…','Preparing the harbor…');skip.textContent=bookText('تخطّي المقدمة','Skip intro');
+ panel.hidden=false;card.hidden=true;document.body.classList.add('campaign-film-on');
+ clip.onended=()=>{if(!suspended)finish();};clip.onerror=fallback;clip.ontimeupdate=followAudio;skip.onclick=finish;
+ campaignIntro={alexandria:true,movieActive,destroy:()=>close(),finish,back:()=>{if(close())onBack();},
+   suspend:()=>{if(done||suspended)return;suspended=true;landingMovie.pause();if(state!=='silent')clip.pause();},
+   resume:()=>{if(done||!suspended||document.hidden)return;suspended=false;clock=lastAdvance=performance.now();if(state!=='silent'&&clip.ended)finish();else play();},
+   tick:()=>{
+     if(done||suspended||document.hidden||!m)return;
+     const now=performance.now(),step=Math.max(0,Math.min(.16,(now-clock)/1000));clock=now;
+     if(state==='audio'&&clip.currentTime>t+.001){t=clip.currentTime;lastAdvance=now;}
+     else if(state!=='silent'&&now-lastAdvance>5000)fallback();
+     if(state==='silent')t+=step;
+     showAt(t);
+     if(state==='silent'&&t>=data.duration)finish();
+   }};
+ showAt(0);clip.src=new URL('../sfx/'+data.audio,import.meta.url).href;
+ // Build live posts before speech starts, not synchronously during the last ramps.
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{if(done)return;prepare();clock=lastAdvance=performance.now();if(state!=='silent'){status.textContent='';play();}}));
+ skip.focus({preventScroll:true});
+}
+
+const HATTIN_PREVIEW_SIDES=[{style:'ay'},{style:'cr'}];
+function storyUrl(id,trail,screen='opening'){
+    const u=new URL(location.href);u.search='';u.hash='';u.searchParams.set('story',id);u.searchParams.set('lang',LANG);
+    u.searchParams.set('storyarmy',storyBookArmy);
+    if(trail.length)u.searchParams.set('trail',trail.slice(-8).map(a=>a.join(':')).join(','));
+    if(screen!=='opening')u.searchParams.set('storypage',screen);
+    if(STORY_STANDALONE)u.searchParams.set('standalone','1');
+    if(q.has('qa')&&location.hostname==='127.0.0.1')u.searchParams.set('qa','1');
+    try{sessionStorage.setItem('introSeen','1');}catch{}
+    return u.href;
+}
+function openStoryChapter(id){
+    if(!historyProgress.canOpen(id))return;
+    hattinScene?.remove();campaignIntro?.destroy();
+    const trail=STORY&&id!==STORY_CHAPTER?[...STORY_TRAIL,[STORY_CHAPTER,storyScreen]]:STORY_TRAIL;
+    location.href=storyUrl(id,trail);
+}
+function backStoryPage(){
+    if(STORY_TRAIL.length){const [id,page]=STORY_TRAIL.at(-1);location.replace(storyUrl(id,STORY_TRAIL.slice(0,-1),page));}
+    else if(STORY_STANDALONE){const u=new URL(location.href);u.search='';u.searchParams.set('storybook','1');u.searchParams.set('lang',LANG);u.searchParams.set('storyarmy',storyBookArmy);location.replace(u.href);}
+    else storyToMenu();
+}
+function backStoryScreen(){
+    if(campaignIntro){campaignIntro.back();return true;}
+    if(!$('history-skip').hidden&&FILM&&cancelJerusalemFilm){cancelJerusalemFilm();return true;}
+    if(hattinEnding?.checkBack())return true;
+    if(hattinScene?.active()){
+        hattinScene.remove();$('hattin-card').dataset.phase='briefing';$('hattin-caption').hidden=true;document.body.classList.remove('hattin-film');$('hattin-play').focus();return true;
+    }
+    if(!$('history-panel').hidden){const details=$('history-panel').querySelector('details[open]');if(details){details.open=false;details.querySelector('summary')?.focus();return true;}if(storyPanelBack)storyPanelBack();else backStoryPage();return true;}
+    if(!$('hattin-card').hidden){const d=$('hattin-sources');if(d.open){d.open=false;d.querySelector('summary')?.focus();}else backStoryPage();return true;}
+    if(historicFight){if(['fight','entry'].includes(historicFight.status)){pause(true);return true;}const m=historicFight;
+        if(m.status==='entry-ready'||m.status==='entry-secured'){if(m.status==='entry-secured')closeJerusalemEntry(m);else offerJerusalemTerms(m);return true;}
+        if(m.routeArgs?.onBack){clearFightPhase(m);historicFight=null;S.qb=null;m.routeArgs.onBack();return true;}
+        if(m.phase>0){resumeFightCheckpoint(m);return true;}
+        clearFightPhase(m);historicFight=null;S.qb=null;$('history-hud').hidden=true;document.body.classList.remove('history-fight-on','qbmode');$('history-panel').hidden=false;$('history-primary').focus();return true;}
+    if($('qbend').classList.contains('on')){backStoryPage();return true;}
+    if(S.qb&&!S.qb.over){pause(true);return true;}
+    backStoryPage();return true;
+}
+function historyPanel(title,date,text,primary,fire,secondary,onBack=backStoryPage){
+    storyPanelBack=onBack;
+    const root=$('history-panel');root.hidden=false;root.classList.remove('timeline-mode');$('history-scroll').scrollTop=0;
+    $('history-title').textContent=title;$('history-date').textContent=date;$('history-body').textContent=text;$('history-feedback').textContent='';$('chapter-sources').hidden=true;$('prologue-timeline').hidden=true;
+    const a=$('history-primary'),b=$('history-secondary');a.textContent=primary;a.onclick=fire;
+    b.hidden=!secondary;b.textContent=secondary||'';b.onclick=onBack;a.focus();
+}
+function prologueTimeline(stage,onBattle,remember={}){
+ const list=$('prologue-timeline'),ar=LANG==='ar',i=ar?0:1;
+ list.replaceChildren(...ROAD_TO_HATTIN.map(({id,date,title,note,battle})=>{
+    const row=document.createElement('li'),item=document.createElement('details'),sum=document.createElement('summary'),year=document.createElement('strong'),text=document.createElement('span'),desc=document.createElement('div'),p=document.createElement('p');
+    row.dataset.event=id;year.textContent=date[i];text.textContent=title[i];p.textContent=note[i];
+    row.dataset.seen=String(stage>=2||stage===1&&['alexandria','vizier','fatimid'].includes(id));
+    desc.className='timeline-expanded';desc.append(p);
+    if(battle&&onBattle){const button=document.createElement('button');button.type='button';button.className='timeline-battle';button.textContent=bookText('ابدأ المعركة','Start battle');button.onclick=()=>onBattle(battle,{event:id,top:$('history-scroll').scrollTop});desc.append(button);}
+    sum.append(year,text);item.append(sum,desc);row.append(item);
+    if(remember.event===id)item.open=true;
+    item.addEventListener('toggle',()=>{if(item.open)for(const other of list.querySelectorAll('details[open]'))if(other!==item)other.open=false;});return row;
+ }));list.hidden=false;$('history-panel').classList.add('timeline-mode');
+ if(remember.event){$('history-scroll').scrollTop=remember.top||0;list.querySelector(`[data-event="${remember.event}"] .timeline-battle`)?.focus({preventScroll:true});}
+}
+function setupPrologue(){
+ $('start').classList.remove('on');$('p-save').hidden=true;
+ prologueMarks=makeProloguePlaces(W,scene);
+ if(PRIVATE_TEST_APP){
+    const mark=prologueMarks.syria,fort=makeSyriaFort({W,scene,makeBuilding,mergeStatic},mark);
+    if(fort){
+       mark.group.visible=false;prologueMarks.syria=fort;
+       const tents=[];for(const [dx,dz] of [[-10,39],[-16,42],[-12,46],[-21,46],[-16,50],[13,46]])try {
+          const p=safeStoryGround(fort.x+dx,fort.gateZ+dz);if(Math.hypot(p[0]-fort.x-dx,p[1]-fort.gateZ-dz)<3)tents.push(p);
+       }catch{}
+       storyCampTents({THREE,W,scene},tents);
+    }
+ }
+ const look=id=>{const a=prologueMarks[id];Object.assign(cam,{tx:a.x,tz:a.z+2,dist:62,pitch:.74,yaw:.21,goal:null});};
+ const p=bookCopy('prologue',LANG),play=bookText('شاهد المشهد','Watch the scene'),go=bookText('ادخل فصل حطّين','Go to Hattin'),back=bookText('رجوع','Back'),begin=bookText('ابدأ المعركة','Start battle');
+ const jump=()=>openStoryChapter('hattin');
+ const language=LANG==='ar'?0:1;
+ function tactical(id,onFinish,onBack){
+    const previous={sides:S.sides.slice(),time:S.t,paused:S.paused,qb:S.qb,battle:S.battle,rally,c:[cam.tx,cam.tz,cam.dist,cam.pitch,cam.yaw,cam.ty]};
+    const restore=()=>{
+      S.sides=previous.sides;S.t=previous.time;S.paused=previous.paused;S.qb=previous.qb;S.battle=previous.battle;rally=previous.rally;
+      [cam.tx,cam.tz,cam.dist,cam.pitch,cam.yaw,cam.ty]=previous.c;cam.goal=null;
+      $('history-hud').hidden=true;frontBtns().hidden=true;document.body.classList.remove('history-fight-on','qbmode');
+    };
+    const m=gameFightIn(id,()=>{restore();onFinish();},null,{replay:true,alexandria:id==='egypt'&&PRIVATE_TEST_APP?alexandriaProfile(recoveryGraphics||PERF.lv>=2):null,onBack:()=>{restore();onBack();}});
+    return m;
+ }
+ function attachTimeline(stage,view,memo){
+    prologueTimeline(stage,(id,restore)=>{
+      const returnRow=()=>view(restore);
+      const c=EPISODES_1179[id];
+      tactical(id,()=>{if(c)afterEpisode(id,returnRow,false);else returnRow();},returnRow);
+    },memo);showChapterNotes('prologue');
+ }
+ function finish(fromRecord=false,memo){
+    storyScreen='result';const retained=fromRecord||historyProgress.complete('prologue');
+    historyPanel(bookText('من البداية إلى حطّين','From the beginning to Hattin'),p.date,bookText('مصر والشام بقوا قاعدة الحملة. تقدر تعيد أي معركة هنا أو تدخل حطّين.','Egypt and Syria were the base of the campaign. Replay a battle here or continue to Hattin.'),go,jump,back,egypt);
+    if(!retained)$('history-feedback').textContent=route('saveError');attachTimeline(2,m=>finish(true,m),memo);
+ }
+ function afterEpisode(id,returnRow,chronological){
+    const c=EPISODES_1179[id],title=bookCopy(id,LANG);
+    if(!chronological){historyPanel(title.title,title.date,c.result[language],bookText('العودة للخط الزمني','Back to timeline'),returnRow);showChapterNotes(id);return;}
+    const action=c.next?bookCopy(c.next,LANG).title:bookText('شوف الخط الزمني','View the timeline');
+    historyPanel(title.title,title.date,c.result[language],action,()=>c.next?briefEpisode(c.next):finish(),go,jump);showChapterNotes(id);
+ }
+ function briefEpisode(id){
+    const c=EPISODES_1179[id],title=bookCopy(id,LANG);if(!c)return;
+    historyPanel(title.title,title.date,c.brief[language],begin,()=>tactical(id,()=>afterEpisode(id,()=>briefEpisode(id),true),()=>briefEpisode(id)),go,jump);showChapterNotes(id);
+ }
+ const afterHama=()=>{if(!PRIVATE_TEST_APP){finish();return;}const saved=historyProgress.complete('prologue');briefEpisode('marj-ayyun');if(!saved)$('history-feedback').textContent=route('saveError');};
+ function syria(memo){
+    storyScreen='syria';look('syria');const c=bookCopy('syria',LANG);
+    historyPanel(c.title,c.date,bookText('بعد القاهرة، تابع كيف اتسع حكم صلاح الدين في الشام قبل حطّين.','After Cairo, see how Saladin built his rule in Syria before Hattin.'),play,()=>beginChapterIntro('syria',()=>gameFightIn('syria',afterHama)),go,egypt);
+    $('history-secondary').onclick=jump;attachTimeline(1,syria,memo);
+ }
+ function egypt(memo){
+    storyScreen='opening';look('egypt');
+    const intro=()=>{
+       if(PRIVATE_TEST_APP&&LANG==='ar')beginAlexandriaIntro(syria,()=>egypt(memo));
+       else beginChapterIntro('egypt',()=>gameFightIn('egypt',syria),false,()=>egypt(memo));
+    };
+    // Starting the story always opens the film. Its end and its Skip both open the
+    // next scene, not the battle. The Alexandria intro still leads to manual staging.
+    historyPanel(p.title,p.date,bookText('ابدأ بالإسكندرية، وبعدها الشام ومعارك ١١٧٩. المقدمة اختيارية، وتقدر تدخل حطّين من غير ما تغيّر تقدّمك.','Begin at Alexandria, then continue through Syria and the battles of 1179. This prologue is optional; enter Hattin directly without changing your progress.'),bookText('ابدأ القصة','Start story'),()=>showStoryPrelude('prologue',intro),go);
+    $('history-secondary').onclick=jump;attachTimeline(0,egypt,memo);
+ }
+ const view=q.get('storypage');if(view==='syria')syria();else if(view==='result'&&historyProgress.read().done.includes('prologue')){look('syria');finish(true);}else egypt();
+}
+function setupJerusalem(){
+    $('start').classList.remove('on');$('p-save').hidden=true;
+    const layout=W.CFG.cityAt;Object.assign(cam,{tx:layout.x,tz:layout.z+7,dist:72,pitch:.74,yaw:.20});
+    if(!historyProgress.canOpen('jerusalem')){historyPanel(route('ch2'),route('prepDate'),route('locked'),L('back'),()=>openStoryChapter('hattin'));return;}
+    if(q.get('storypage')==='result'&&historyProgress.read().done.includes('jerusalem')){showJerusalemSummary();return;}
+    const c=bookCopy('jerusalem',LANG);historyPanel(c.title,c.date,route('intro'),bookText('شاهد المقدمة','Watch intro'),()=>beginChapterIntro('jerusalem',()=>gameFightIn('jerusalem')),L('back'));
+}
+function safeStoryGround(x,z,occupied=new Set()){
+    const [i,j]=W.cellOf(x,z);
+    for(let r=0;r<=10;r++)for(let dj=-r;dj<=r;dj++)for(let di=-r;di<=r;di++){
+        if(Math.max(Math.abs(di),Math.abs(dj))!==r||!W.inGrid(i+di,j+dj))continue;
+        const k=W.idx(i+di,j+dj);if(occupied.has(k)||W.occ[k]>=0||W.flags[k]&(W.F_EDGE|W.F_WATER|W.F_TREE|W.F_FORD))continue;
+        occupied.add(k);return W.cellCenter(i+di,j+dj);
+    }
+    throw Error('No usable ground for the story route');
+}
+function setupLaterStory(){
+    $('start').classList.remove('on');$('p-save').hidden=true;
+    const copy=chapterMission(STORY_CHAPTER),c=W.CFG.cityAt||{x:-18,z:25};
+    Object.assign(cam,{tx:c.x+5,tz:c.z+10,dist:74,pitch:.75,yaw:.45});
+    if(!historyProgress.canOpen(STORY_CHAPTER)){
+        const next=historyProgress.next();
+        const prompt=AE('كمّل الفصل اللي قبله الأول.','Complete the preceding chapter first.');
+        historyPanel(copy.chapter,copy.date,prompt,L('back'),()=>openStoryChapter(next));return;
+    }
+    if(q.get('storypage')==='result'&&historyProgress.read().done.includes(STORY_CHAPTER)){showChapterResult(STORY_CHAPTER,copy,true);return;}
+    historyPanel(copy.chapter,copy.date,bookText('بعد المقدمة تقود الاشتباكات بنفسك.','After the intro, you command the engagements.'),bookText('شاهد المقدمة','Watch intro'),()=>{const play=()=>beginChapterIntro(STORY_CHAPTER,()=>gameFightIn(STORY_CHAPTER));if(STORY_CHAPTER==='jaffa')showStoryPrelude('jaffa',play);else play();},L('back'));
+}
+function completeLaterVisit(mode){
+    if(mode.finished||mode.step!==mode.waypoints.length)return;
+    mode.finished=true;S.qb.over=true;
+    for(const m of mode.markers)scene.remove(m);
+    if(mode.chapter==='jaffa'){showJaffaTerms(0,mode.later);return;}
+    showChapterResult(mode.chapter,mode.later);
+}
+function showChapterResult(id,copy,fromRecord=false){
+    storyScreen='result';
+    if(id==='jaffa'){showJaffaTerms(2,copy,fromRecord);return;}
+    const next=CHAPTERS[CHAPTERS.indexOf(id)+1],retained=fromRecord||historyProgress.complete(id);
+    historyPanel(copy.chapter,copy.date,copy.result,bookCopy(next,LANG).title,()=>openStoryChapter(next),L('back'));showChapterNotes(id);
+    if(!retained)$('history-feedback').textContent=route('saveError');
+}
+function showJaffaTerms(step,copy,fromRecord=false){
+    if(step===0)historyPanel(copy.chapter,copy.date,copy.term1,copy.next,()=>showJaffaTerms(1,copy),L('back'));
+    else if(step===1)historyPanel(copy.chapter,copy.date,copy.term2,copy.settle,()=>showJaffaTerms(2,copy),L('back'),()=>showJaffaTerms(0,copy));
+    else{
+        storyScreen='result';const retained=fromRecord||historyProgress.complete('jaffa');
+        historyPanel(copy.chapter,copy.date,copy.result,route('finish'),storyToMenu,L('back'),()=>showJaffaTerms(1,copy));showChapterNotes('jaffa');
+        if(!retained)$('history-feedback').textContent=route('saveError');
+    }
+}
+
+// An explicit Story attack gets one closer framing. It does not follow or move troops,
+// and the existing camera controls cancel the same goal as other camera navigation.
+function focusStoryAttack(men, aim=null) {
+    if (!STORY || S.paused || S.over || S.qb?.over || S.qb?.storyPending || cine || !Array.isArray(men)) return;
+    const eligible=men.filter(p=>p?.side===0&&!p.dead&&!p.down&&!p.boarded&&!p.civilGuard&&Number.isFinite(p.x)&&Number.isFinite(p.z));
+    const force=eligible.filter(p=>!TROOPS[p.troop]?.siege);
+    const troops=force.length?force:eligible;
+    if (!troops.length) return;
+    const median=key=>{const a=troops.map(p=>p[key]).sort((x,y)=>x-y);const mid=a.length>>1;return a.length%2?a[mid]:(a[mid-1]+a[mid])/2;};
+    let x=median('x'),z=median('z');
+    if (aim?.length===2&&aim.every(Number.isFinite)) {
+        const dx=aim[0]-x,dz=aim[1]-z,d=Math.hypot(dx,dz);
+        if(d>0){const lead=Math.min(6,d*.18)/d;x+=dx*lead;z+=dz*lead;}
+    }
+    const [i,j]=W.cellOf(x,z);if(!W.inGrid(i,j))return;
+    const dist=Math.min(cam.dist,innerHeight>innerWidth?44:38);
+    cam.goal=[x,z,dist];
+}
+
+// Story-local missions share the established soldier simulation, but never write Castle progress.
+let historicFight=null;
+const fightWords=pair=>fightLine(pair,LANG);
+const frontBtns=()=>$('history-field-actions');
+function fightButton(id,label,fn,show=true){const b=$(id);b.hidden=!show;b.disabled=false;b.textContent=label;b.onclick=fn;}
+function gameFightIn(id,onFinish=null,sceneHandoff=null,routeArgs=null){
+ if(historicFight||S.qb||!HISTORIC_FIGHTS[id])return;
+ $('history-panel').hidden=true;document.body.classList.add('qbmode','history-fight-on');
+ const m=historicFight={id,phase:0,onFinish,sceneHandoff,routeArgs,alexandria:sceneHandoff?.alexandria||routeArgs?.alexandria,ready:false,actors:[],props:[],walls:[],uiClock:0};
+ S.qb={t:0,over:false,hold:false,storyPending:false,sup:[0,0],raised:[0,0],ally:'ffa',storyCap:[0,0],historyFight:m};
+ S.t=540;S.battle=null;loadFightPhase(m);return m;
+}
+function clearFightPhase(m){
+ m.exitHarborScene?.();m.exitHarborScene=null;
+ if(m.replayTrees){forest.userData.restoreStoryClear(m.replayTrees);for(const t of m.replayTrees)W.flags[t.tree.k]=t.flags;m.replayTrees=null;}
+ if(m.entry?.edgeFlags?.length){for(const [k,f] of m.entry.edgeFlags)W.flags[k]=f;m.entry.edgeFlags=[];pathVer++;}
+ const gone=new Set(m.actors);
+ for(const p of gone){pathQ.delete(p);if(S.people.includes(p)){crowd.remove(p.fig);if(p.machine){scene.remove(p.machine);releaseBuildingAssets(p.machine);}}}
+ S.people=S.people.filter(p=>!gone.has(p));
+ for(const b of m.walls)if(b.alive)removeBuilding(b);
+ if(m.id==='jacobs-ford'&&m.walls.length){const built=new Set(m.walls);S.buildings=S.buildings.filter(b=>!built.has(b));}
+ for(const p of m.props){scene.remove(p);releaseBuildingAssets(p);}
+ if(m.camp){m.camp.tent.traverse(n=>{n.geometry?.dispose();n.material?.dispose();});m.camp=null;}
+ m.alexView=null;m.actors=[];m.props=[];m.walls=[];m.own=[];m.foes=[];m.sea=null;m.wall=null;m.reserves=null;S.battle=null;rally=null;selectArmy(false);
+ m.command?.members?.dispose();m.command=null;m.opener=null;$('jerusalem-order-panel').hidden=true;
+}
+function fightSites(base){
+ const [x,z]=base; return [[x,z+8],[x,z-10]];
+}
+// The citadel is behind the lines. It is scenery, with no change to the saved world or the objective wall.
+function storyCitadel(props,base,style,dir=1,axis='x'){
+ const [x,z]=base,claimed=new Set(),facing=axis==='x'?(dir>0?-.3:.3):0;
+ const offsets=[[0,0],[-5,6],[5,6]];
+ for(const [slot,pair] of offsets.entries()){
+  const size=slot?2.4:5.2,kind=slot?'tower':'keep';
+  let xy=null;
+  for(const [di,dj] of [[0,0],[0,4],[4,0],[-4,0],[0,-4],[6,4],[-6,4],[4,-6],[-4,-6]]){
+   const a=x+pair[0]+di,b=z+pair[1]+dj,h=W.groundHeight(a,b);
+   if(!Number.isFinite(h)||[...claimed].some(([u,v,r])=>Math.hypot(u-a,v-b)<size+r))continue;
+   let clear=true;
+   for(const dx of [-size,0,size])for(const dz of [-size,0,size]){
+    const [i,j]=W.cellOf(a+dx,b+dz);
+    if(!W.inGrid(i,j)){clear=false;continue;}
+    const k=W.idx(i,j);
+    if(W.occ[k]>=0||W.flags[k]&(W.F_EDGE|W.F_WATER|W.F_TREE|W.F_FORD)||Math.abs(W.groundHeight(a+dx,b+dz)-h)>2)clear=false;
+   }
+   if(clear){xy=[a,b,h];break;}
+  }
+  if(!xy){if(slot===0)return false;continue;}
+  const [a,b,h]=xy;claimed.add([a,b,size]);
+  const art=makeBuilding(kind,style,true,4,true);art.position.set(a,h,b);art.rotation.y=facing;art.scale.setScalar(slot?1.13:1.22);
+  try{mergeStatic(art);}catch{}
+  art.userData.storyCitadel=kind;scene.add(art);props.push(art);warmLater(art);
+ }
+ return true;
+}
+// A small backdrop, not a new city simulation. These set pieces stay outside the combat lanes.
+const historyAssault=(id,kind)=>['tiberias','ascalon','jerusalem','jaffa','jacobs-ford'].includes(id)&&['push','breach'].includes(kind);
+function dressFord(m,x,z){
+ const center=m.wall?[m.wall.x,m.wall.z]:[x,z-14];
+ const dry=(a,b,r)=>{const height=W.groundHeight(a,b);if(!Number.isFinite(height)||m.actors.some(p=>Math.hypot(p.x-a,p.z-b)<r+.8))return false;
+    for(const dx of [-r,0,r])for(const dz of [-r,0,r]){const [i,j]=W.cellOf(a+dx,b+dz);if(!W.inGrid(i,j))return false;const k=W.idx(i,j);if(W.occ[k]>=0||W.flags[k]&(W.F_EDGE|W.F_WATER|W.F_TREE|W.F_FORD)||Math.abs(W.groundHeight(a+dx,b+dz)-height)>1.08)return false;}return true;};
+ const fort=fordStonework(THREE,(a,b)=>W.groundHeight(a,b),dry,center);
+ if(fort){fort.userData.jacobsFordStonework=true;scene.add(fort);m.props.push(fort);warmLater(fort);}
+}
+function dressStoryBackdrop(m,x,z){
+ const coastal=m.id==='egypt'||m.id==='acre'||m.id==='jaffa', siege=m.def.kind==='breach';
+ // 25 Dec 2026: one city per battle (the chapter's own walled city), never a second castle beside it. Open battles
+ // get only the army's camp behind its own line; no stray crusader tower among Saladin's houses.
+ const city=W.CFG.cityAt,nearCity=!!city&&Math.hypot(city.x-x,city.z-z)<Math.max(city.w,city.d)*.5+70;
+ const sets=m.fieldGate||nearCity?[]:coastal?[['granary',-22,17,'ay'],['stockpile',-28,12,'ay']]:
+    siege?[['barracks',25,22,'ay'],['stockpile',-25,18,'ay']]:
+    [['barracks',-25,22,'ay'],['stockpile',-25,15,'ay']];
+ const expedition=historyAssault(m.id,m.def.kind);
+ if(expedition){
+    const camp=[],used=new Set(),options=[[-14,16],[-20,20],[-15,24],[-24,14],[17,25],[-19,26],[-11,28],[15,15],[22,19],[13,30],[-12,36],[0,30],[8,34],[-22,36],[21,37]];
+    for(const [dx,dz] of options)try{
+       const p=safeStoryGround(x+dx,z+dz,used),h=W.groundHeight(...p);
+       if(Math.hypot(p[0]-x-dx,p[1]-z-dz)<7&&camp.every(([a,b])=>Math.hypot(p[0]-a,p[1]-b)>5.2)&&[-2,2].every(a=>[-2,2].every(b=>!W.isWater(p[0]+a,p[1]+b)&&Math.abs(W.groundHeight(p[0]+a,p[1]+b)-h)<2)))camp.push(p);
+       if(camp.length===5)break;
+    }catch{}
+    m.props.push(...storyCampTents({THREE,W,scene},camp));
+ }
+ if(m.id==='jacobs-ford')dressFord(m,x,z);
+ const occupied=new Set();
+ for(const [kind,dx,dz,style] of sets){
+  let xy;try{xy=safeStoryGround(x+dx,z+dz,occupied);}catch{continue;}
+  const [a,b]=xy;if(Math.abs(a-x)<17||Math.hypot(a-x-dx,b-z-dz)>7)continue;
+  const h=W.groundHeight(a,b);if(!Number.isFinite(h))continue;
+  // Avoid thin shore strips, woods and cliffs wider than the prop's actual base.
+  let safe=true;
+  for(const u of [-2,0,2])for(const v of [-2,0,2]){
+   const [i,j]=W.cellOf(a+u,b+v),k=W.idx(i,j);
+   if(!W.inGrid(i,j)||W.occ[k]>=0||W.flags[k]&(W.F_EDGE|W.F_WATER|W.F_TREE|W.F_FORD)||Math.abs(W.groundHeight(a+u,b+v)-h)>1.35)safe=false;
+  }
+  if(!safe)continue;
+  const art=makeBuilding(kind,style,true,1);art.position.set(a,h,b);art.rotation.y=dx>0?-.27:.30;
+  try{mergeStatic(art);}catch{}
+  art.userData.storyBackdrop=true;scene.add(art);m.props.push(art);warmLater(art);
+ }
+}
+function loadFightPhase(m){
+ clearFightPhase(m);m.def=HISTORIC_FIGHTS[m.id][m.phase];m.ready=false;m.t=0;m.uiClock=0;m.withdraw=false;m.status='ready';
+ S.paused=true;$('history-panel').hidden=true;$('history-hud').hidden=false;frontBtns().hidden=false;
+ toastT=0;$('toast').className='';
+ if(PRIVATE_TEST_APP&&q.get('storyscale')==='trial'&&m.id==='jerusalem'&&m.phase===0){loadJerusalemFieldPilot(m);return;}
+ $('history-fight-title').hidden=false;$('history-fight-title').textContent=fightWords(m.def.name);
+ const p=m.def;
+ if(p.kind==='sea'){loadAcreSea(m);return;}
+ const fieldGate=PRIVATE_TEST_APP&&storyLargerOpening&&m.id==='jerusalem'&&p.kind==='breach'&&Number.isFinite(cityObj?.userData.southEntry);
+ const [x,z]=fieldGate?[W.CFG.cityAt.x+(cityObj.userData.southEntryX||0),W.CFG.cityAt.z+cityObj.userData.southEntry+29]:p.base;
+ m.fieldGate=fieldGate;
+ const handoff=m.id==='egypt'?m.sceneHandoff:null,treeSnapshots=handoff||m.routeArgs?.replay?[]:null;
+ if(!handoff&&treeSnapshots)m.replayTrees=treeSnapshots;
+ for(const t of W.trees){if(t.alive&&Math.abs(t.x-x)<19&&Math.abs(t.z-z)<22){
+    if(treeSnapshots)treeSnapshots.push({tree:t,wasGrowing:forest.userData.growing.has(t),flags:W.flags[t.k],state:{alive:t.alive,fallT:t.fallT,grow:t.grow,downT:t.downT,qbCleared:t.qbCleared}});
+    forest.userData.clear(t);W.flags[t.k]&=~W.F_TREE;t.qbCleared=true;
+ }}
+ const ps=fightSites([x,z]),where=ps.map(a=>safeStoryGround(...a));
+ for(let side=0;side<2;side++){
+   const sd=newSide(side,side===0?'ay':'cr',false),[hx,hz]=where[side];
+   sd.keep={x:hx,z:hz,y:W.groundHeight(hx,hz),hp:1e9,maxHp:1e9,alive:false,side,kind:'keep',def:DEF.keep};
+   sd.team=side;sd.rally=[hx,hz];sd.leader=side===0?'saladin':'hattin-franks';S.sides[side]=sd;
+ }
+ if(p.kind==='breach'){
+   const [sx,sz]=safeStoryGround(x+(m.fieldGate?6:0),z-14);const [i,j]=W.cellOf(sx,sz);
+   const cells=footprintCells(i,j,DEF.wall.w,DEF.wall.d);
+   if(cells.every(([a,b])=>W.inGrid(a,b)&&!(W.flags[W.idx(a,b)]&(W.F_TREE|W.F_EDGE|W.F_WATER))&&W.occ[W.idx(a,b)]<0)){
+      m.wall=addBuilding(1,'wall',i,j,true,m.id==='jacobs-ford'?{storyWall:true}:null);m.walls.push(m.wall);m.wall.hp=m.wall.maxHp=150;
+   }
+ }
+ const assault=PRIVATE_TEST_APP&&historyAssault(m.id,p.kind);
+ const occ=new Set(),review=storyLargerOpening?storyOpeningTrial(m.id,m.phase,p.kind):null;
+ const territoryCap=HATTIN_PROFILES[storyGrade(q,PHONE_VIEW)].reduce((a,b)=>a+b,0);
+ // Still a trial: adapt the opening, not the roster during play. No fabricated handset-safe maximum.
+ // 24 Dec 2026: every land battle of the story is fought at Hattin's size (he asked for it): about 84 against 66
+ // groups on a phone and 112 against 90 on a computer, inside Hattin's own budget; weak phones keep the smaller roster
+ const scaleTrial=storyLargerOpening&&p.kind!=='sea'&&!recoveryGraphics&&PERF.lv<2?(storyArmy(m.id,m.phase,!PHONE_VIEW)||(PHONE_VIEW?[84,66]:[112,90])).map(n=>Math.min(territoryCap-8,n)):null;
+ // Assaults get enough friendly pressure and a siege detachment even on Standard. Do not change the opponent or defensive phases.
+ const assaultOwn=assault?(p.kind==='breach'?42:38):0;
+ let wider=null;m.scaleTrial=false;
+ // a cramped field (a harbour, a narrow valley) tries a little smaller before it falls back to the old roster
+ m.scaleWhy=[!!storyLargerOpening,p.kind,!!recoveryGraphics,PERF.lv,territoryCap];
+ const tries=scaleTrial?[scaleTrial,scaleTrial.map(n=>Math.round(n*.82)),scaleTrial.map(n=>Math.round(n*.66))]:[];
+ for(const groups of [...tries,review].filter(Boolean)){
+  // Reserve dry spaces for both formations before spawning either side.
+  try{
+   const big=tries.includes(groups),draft=new Set(),cols=big?12:10,sx=big?2.3:2.2;
+   wider=groups.map((n,side)=>Array.from({length:n},(_,i)=>{
+     const tx=where[side][0]+(i%cols-(cols-1)*.5)*sx,tz=where[side][1]+Math.floor(i/cols)*(side?-2.15:2.15);
+     const at=safeStoryGround(tx,tz,draft);
+     if(big&&Math.hypot(at[0]-tx,at[1]-tz)>10)throw Error('mustering ground too restricted');
+     return at;
+   }));
+   for(const k of draft)occ.add(k);
+   m.scaleTrial=big;
+   break;
+  }catch(e){wider=null;m.scaleWhy.push(String(e.message||e).slice(0,40));}
+ }
+ m.musterCap=m.scaleTrial?territoryCap:null;
+ m.own=spawnHistoryForce(m,0,where[0],wider?wider[0].length:assaultOwn||m.alexandria?.own||(p.kind==='withdraw'?25:30),occ,wider?.[0]);m.foes=spawnHistoryForce(m,1,where[1],wider?wider[1].length:m.alexandria?.foes||p.foes,occ,wider?.[1]);
+ m.largerTrial=!!wider;m.holdSeconds=m.largerTrial?30:20;m.opening=[m.own.length,m.foes.length];
+ m.reserves={home:where,left:[2,2],sent:[0,0],cool:[0,0]};
+ m.exit=safeStoryGround(x,z+22,occ);m.front=safeStoryGround(x,z,occ);
+ if(p.kind==='withdraw')makeFightFlag(m,m.exit);
+ if(handoff){
+    m.sceneHandoff=null;m.props.push(...handoff.props);
+    m.exitHarborScene=()=>{handoff.onExit();forest.userData.restoreStoryClear(treeSnapshots);for(const t of treeSnapshots)W.flags[t.tree.k]=t.flags;};
+ }else{
+    if(m.id==='egypt'||m.id==='jaffa')showCoastalSetting(m,z);
+    if(STORY&&PRIVATE_TEST_APP)dressStoryBackdrop(m,x,z);
+ }
+ if(PRIVATE_TEST_APP&&m.id==='jaffa')makeJaffaCamp(m,where[0],occ);
+ Object.assign(cam,{tx:x,tz:z+(m.camp?9:1),dist:m.scaleTrial?(innerWidth>=innerHeight?82:96):wider||m.camp?71:m.id==='egypt'?61:55,pitch:m.scaleTrial?.74:.65,yaw:m.scaleTrial?.30:.15,ty:undefined,goal:null});
+ $('history-objective').textContent=historyRosterCaption(m,true)+' · '+fightWords(p.guide)+(m.own.some(u=>u.storyMangonelHero)?bookText(' · المنجنيق المميّز بعلم أخضر',' · Your marked mangonel flies a green pennant'):'');
+ fightButton('history-order',m.camp?bookText('اطلع بقواتك من المعسكر','March out from camp'):bookText('ابدأ الاشتباك','Engage'),()=>startFightLand(m));
+ fightButton('history-support','',null,false);fightButton('history-retreat','',null,false);
+ if(PRIVATE_TEST_APP)setupChapterOpening(m,where[0],occ);
+ $('history-order').focus();
+ fightBriefing(m);
+}
+// 24 Dec 2026: every battle opens with a short look over the field before the order is given: the camera passes
+// over his army, then the enemy, then the ground between, while the panel says who is where, what the enemy is
+// made of and what beats it. A tap on the screen or the order button ends it at once.
+function fightBriefing(m){
+ if(m.briefed===m.phase)return;
+ // 25 Dec 2026: never over a film or a narrated intro (in Alexandria the narration and the briefing spoke at the
+ // same moment): wait until the intro has closed, then brief
+ if(campaignIntro||document.body.classList.contains('campaign-film-on')){
+   if(!m.briefWait)m.briefWait=setInterval(()=>{
+     if(m!==historicFight){clearInterval(m.briefWait);m.briefWait=0;return;}
+     if(campaignIntro||document.body.classList.contains('campaign-film-on'))return;
+     clearInterval(m.briefWait);m.briefWait=0;setTimeout(()=>{if(m===historicFight)fightBriefing(m);},600);
+   },400);
+   return;
+ }
+ m.briefed=m.phase;
+ const live=a=>!a.dead&&!a.down,mid=list=>{const l=list.filter(live);if(!l.length)return null;let x=0,z=0;for(const p of l){x+=p.x;z+=p.z;}return [x/l.length,z/l.length,l.length];};
+ const own=mid(m.own),foe=mid(m.foes);if(!own||!foe)return;
+ const back=[cam.tx,cam.tz,cam.dist],cap=$('history-objective'),plain=cap.textContent,phase=m.phase;
+ const kinds={};for(const p of m.foes)if(live(p)&&TROOPS[p.troop]&&!TROOPS[p.troop].siege)kinds[p.troop]=(kinds[p.troop]||0)+1;
+ const top=Object.entries(kinds).sort((a,b)=>b[1]-a[1])[0]?.[0],tip={cav:'cntCav',archer:'cntArcher',slinger:'cntArcher',spear:'cntSpear',sword:'cntSword'}[top];
+ const lines=[
+   [own[0],own[1],34,bookText(`جيشك هنا: ${menN(own[2])} مقاتل، مستعدّين لأمرك.`,`Your army: ${menN(own[2])} men, waiting for your order.`)],
+   [foe[0],foe[1],36,bookText(`العدو قدّامك: ${menN(foe[2])} مقاتل.`,`The enemy ahead: ${menN(foe[2])} men.`)+(tip?' '+L(tip):'')],
+   [(own[0]+foe[0])/2,(own[1]+foe[1])/2,back[2],fightWords(m.def.guide)]
+ ];
+ let i=0,timer=0,voice=null;
+ const still=()=>m===historicFight&&m.phase===phase&&m.status==='ready'&&!m.ready;
+ // 25 Dec 2026: a tap or the start of the fight only ends the camera tour. The narrator goes on to the end of his
+ // briefing over the battle; only «تخطّي الشرح», leaving this fight or muting stops him.
+ const stopVoice=()=>{if(voice){voice.onended=null;voice.pause();voice=null;}$('brief-skip')?.remove();clearInterval(watch);};
+ const watch=setInterval(()=>{if(!voice){clearInterval(watch);return;}if(m!==historicFight||m.phase!==phase||muted||appBackgrounded)stopVoice();},500);
+ const end=()=>{clearTimeout(timer);cv.removeEventListener('pointerdown',end);if(!still())return;cam.goal=[back[0],back[1],back[2]];cap.textContent=plain;};
+ // 25 Dec 2026: in Arabic the narrator of the story speaks a short briefing from the recorded history while the
+ // camera goes over the field; the text is on the panel as he speaks, then the numbers and the advice follow
+ const said=LANG==='ar'&&BRIEFING_AR[`${m.id}-${m.phase}`];
+ // 25 Dec 2026: a battle at a city opens on the city itself: its walls, and whose banner flies over it
+ const city=W.CFG.cityAt,CITY_AR={alexandria:'الإسكندرية',tiberias:'طبرية',ascalon:'عسقلان',jerusalem:'القدس',acre:'عكّا',jaffa:'يافا'},CITY_EN={alexandria:'Alexandria',tiberias:'Tiberias',ascalon:'Ascalon',jerusalem:'Jerusalem',acre:'Acre',jaffa:'Jaffa'};
+ const cityKind=JERUSALEM?'jerusalem':W.CFG.city,nearCity=city&&CITY_AR[cityKind]&&Math.hypot(city.x-own[0],city.z-own[1])<100;
+ if(nearCity){
+   const holder=W.CFG.cityHolder||(cityKind==='jerusalem'?'cr':null);
+   lines.unshift([city.x,city.z+city.d*.5+4,Math.max(64,city.w*1.35),bookText(`${CITY_AR[cityKind]}${holder==='ay'?' — تحت راية صلاح الدين.':holder==='cr'?' — في إيد الصليبيين.':'.'}`,`${CITY_EN[cityKind]}${holder==='ay'?' — under Saladin\'s banner.':holder==='cr'?' — held by the crusaders.':'.'}`)]);
+ }
+ let gap=nearCity?[3600,3800,3800,5200]:[3800,3800,5200];
+ if(said&&!muted&&!appBackgrounded){
+   try{
+     voice=new Audio(new URL(`../sfx/briefing/${m.id}-${m.phase}-ar.ogg`,import.meta.url).href);voice.volume=1;
+     voice.onloadedmetadata=()=>{const d=Number.isFinite(voice?.duration)?voice.duration*1000:0;if(d>4000)gap=nearCity?[d*.26,d*.25,d*.25,Math.max(5200,d*.24+1500)]:[d*.34,d*.33,Math.max(5200,d*.33+1500)];};
+     voice.onended=stopVoice;
+     voice.play().then(()=>{
+       if(!voice)return;
+       const b=document.createElement('button');b.id='brief-skip';b.type='button';b.textContent='⏭ '+bookText('تخطّي الشرح','Skip briefing');
+       b.onclick=e=>{e.stopPropagation();stopVoice();end();};$('brief-skip')?.remove();document.body.appendChild(b);
+     }).catch(()=>{voice=null;});
+   }catch{voice=null;}
+   const o=nearCity?1:0,counts=lines[o+1][3];
+   if(nearCity)lines[0][3]=lines[0][3]+' '+said;
+   lines[o][3]=said;lines[o+1][3]=said;lines[o+2][3]=counts+' · '+fightWords(m.def.guide);
+ }
+ const step=()=>{
+   if(!still()){cv.removeEventListener('pointerdown',end);return;}
+   if(i>=lines.length){end();return;}
+   const [x,z,d,t]=lines[i++];cam.goal=[x,z,d];cap.textContent=t;timer=setTimeout(step,gap[i-1]);
+ };
+ cv.addEventListener('pointerdown',end,{once:true});
+ timer=setTimeout(step,700);
+}
+function setupChapterOpening(m,home,occupied){
+ const spec=storyOpening(m.id,m.phase);if(!spec)return;
+ const live=p=>!p.dead&&!p.down&&p.role==='soldier'&&!TROOPS[p.troop]?.siege;
+ const roster=m.own.filter(live),men=[];
+ for(const k of spec.crew){const unit=roster.find(p=>p.troop===k&&!men.includes(p));if(unit)men.push(unit);}
+ for(const p of roster)if(men.length<4&&!men.includes(p))men.push(p);
+ if(men.length!==4)return;
+ const occ=new Set(occupied),pass=passFor({side:0,role:'soldier',order:'move'}),points=[];
+ // Do not ask the player to march into water, a wall, or an unreachable pocket.
+ function reachable(at,from,minDistance){
+   for(const d of [[0,0],[0,4],[4,3],[-4,3],[0,8],[7,5],[-7,5]])try{
+     const xy=safeStoryGround(at[0]+d[0],at[1]+d[1],occ);
+     if(Math.hypot(xy[0]-from[0][0],xy[1]-from[0][1])>=minDistance&&from.every(p=>W.findPath(...p,...xy,pass,2600).reached))return xy;
+   }catch{}
+   return null;
+ }
+ for(const [dx,dz] of spec.points){
+   const prev=points.at(-1),from=prev?[prev.xy]:men.map(p=>[p.x,p.z]);
+   const xy=reachable([home[0]+dx,home[1]+dz],from,prev?4.5:2.6);
+   if(!xy)return;
+   const slots=[];
+   for(const [i,p] of men.entries()){
+      const a=i*Math.PI/2,r=1.7,target=[xy[0]+r*Math.cos(a),xy[1]+r*Math.sin(a)];
+      try{let slot=safeStoryGround(...target,occ);if(Math.hypot(slot[0]-xy[0],slot[1]-xy[1])>4.2||!W.findPath(...(prev?prev.slots[i]:[p.x,p.z]),...slot,pass,2600).reached)slot=xy;slots.push(slot);}catch{slots.push(xy);}
+   }
+   points.push({xy,slots});
+ }
+ const colors={route:'#e8c571',hold:'#8ed8c0',rally:'#92c9fa'};
+ for(const [i,point] of points.entries()){
+   point.marker=makeFightFlag(m,point.xy);point.marker.userData.openingMarker=true;point.marker.visible=i===0;
+   const [pole,ring]=point.marker.children;
+   ring.scale.setScalar(1.6);ring.position.y=.26;pole.scale.y=1.45;pole.position.y=1.9;
+   const markerCloth=new THREE.Mesh(new THREE.PlaneGeometry(2.45,1.22),new THREE.MeshBasicMaterial({color:colors[spec.kind],side:THREE.DoubleSide}));
+   markerCloth.position.set(1.2,3.1,0);markerCloth.rotation.y=-.28;point.marker.add(markerCloth);
+   pole.material.color.set(colors[spec.kind]);pole.material.emissive.set(colors[spec.kind]);pole.material.emissiveIntensity=.72;
+ }
+ m.opener={spec,points,men,j:0,clock:0,settled:0,stage:'ready'};
+ $('history-objective').textContent=fightWords(spec.title)+' · '+historyRosterCaption(m,true)+' · '+fightWords(m.def.guide);
+ fightButton('history-order',fightWords(spec.action),()=>beginChapterOpening(m));
+ fightButton('history-support',bookText('ابدأ من غير التمهيد','Engage without staging'),()=>closeChapterOpening(m,false,true));
+}
+function openingClearPaths(o){
+ for(const p of o.men){pathQ.delete(p);p.path=null;p.pathCells=null;p.pi=0;p.pathWait=null;p.march=null;p.order=null;p.target=null;p.targetB=null;p.post=[p.x,p.z];p.held=false;p.fig.walk=0;p.fig.pose='guard';}
+}
+function closeChapterOpening(m,done,engage=false){
+ if(m!==historicFight||!m.opener||!['ready','opening'].includes(m.status))return;
+ const o=m.opener;openingClearPaths(o);o.stage=done?'complete':'skipped';m.status='ready';S.paused=true;
+ for(const q of o.points)q.marker.visible=false;
+ $('history-objective').textContent=(done?bookText('التمهيد اكتمل. الفرقة في موقعها ومستنية أمرك.','Staging complete. The detachment is in position and awaiting your order.'):
+ bookText('الاشتباك جاهز.','Ready to engage.'))+' · '+fightWords(m.def.guide);
+ fightButton('history-order',bookText('ابدأ الاشتباك','Engage'),()=>startFightLand(m));
+ fightButton('history-support','',null,false);fightButton('history-retreat','',null,false);
+ if(engage)startFightLand(m);else $('history-order').focus();
+}
+function beginChapterOpening(m){
+ if(m!==historicFight||m.ready||m.status!=='ready'||m.opener?.stage!=='ready')return;
+ const o=m.opener;o.stage='moving';m.status='opening';S.paused=false;
+ fightButton('history-order',bookText('ابدأ الاشتباك دلوقتي','Engage now'),()=>closeChapterOpening(m,false,true));
+ fightButton('history-support','',null,false);
+ marchOpeningPoint(m);
+}
+function marchOpeningPoint(m){
+ const o=m.opener,q=o.points[o.j];o.clock=0;o.settled=0;o.uiClock=0;
+ for(const point of o.points)point.marker.visible=point===q;
+ for(const [i,p] of o.men.entries()){
+    p.order='move';p.target=null;p.march=null;p.held=false;walkTo(p,...q.slots[i],true);
+ }
+ cam.goal=[q.xy[0],q.xy[1]+3,Math.min(cam.dist,62)];paintChapterOpening(o,0);
+}
+function paintChapterOpening(o,near){
+ const prefix=fightWords(o.spec.title);
+ const details=o.spec.kind==='route'?bookText(`علامة ${o.j+1} من ${o.points.length}`,`Marker ${o.j+1} of ${o.points.length}`):
+   o.spec.kind==='hold'?bookText(`ثبّت الحرس ${Math.min(3,Math.floor(o.settled))} / 3 ث`, `Hold the post ${Math.min(3,Math.floor(o.settled))} / 3s`):bookText('تجميع الفرقة عند الراية','Rally the detachment at the flag');
+ $('history-objective').textContent=prefix+' · '+details+' · '+bookText(`وصل ${near} من ${o.men.length}`,`${near} of ${o.men.length} in position`);
+}
+function tickChapterOpening(m,dt){
+ const o=m.opener;if(!o||o.stage!=='moving')return;
+ const q=o.points[o.j],need=o.spec.kind==='rally'?4:3;
+ o.clock+=dt;o.uiClock+=dt;
+ for(const p of o.men)if(p.path&&p.pi<p.path.length)moveAlong(p,dt);
+ const near=o.men.filter(p=>Math.hypot(p.x-q.xy[0],p.z-q.xy[1])<4.7).length;
+ o.settled=near>=need?o.settled+dt:0;
+ if(o.settled>=(o.spec.kind==='hold'?3:.65)){
+   if(o.j+1<o.points.length){o.j++;marchOpeningPoint(m);}else closeChapterOpening(m,true);
+ }else if(o.clock>=24)closeChapterOpening(m,false);
+ else if(o.uiClock>=.24){o.uiClock=0;paintChapterOpening(o,near);}
+}
+function spawnHistoryForce(m,side,at,n,occ,plots=null){
+ const out=[],roster=storyFormation(n,side,m.wall?.alive?'breach':m.def.kind==='breach'?'push':m.def.kind,m.id);
+ for(const [i,type] of roster.entries()){
+  const [x,z]=plots?.[i]||safeStoryGround(at[0]+(i%7-3)*2.15,at[1]+Math.floor(i/7)*(side===0?1.9:-1.9),occ);
+  const p=addSoldier(side,type,x,z);if(TROOPS[type].siege)addMachine(p);
+  if(type==='lord'){p.storyCommander=true;p.fig.size=1.12;p.fig.tint=side===0?1:0;}
+  if(side===0&&type==='mangonel'&&!out.some(u=>u.storyMangonelHero))markStoryMangonelHero(p);
+  p.held=false;p.rot=side===0?Math.PI:0;out.push(p);m.actors.push(p);
+ }
+ return out;
+}
+function loadJerusalemFieldPilot(m){
+ const cfg=JP,p=m.def={...m.def,base:JP.base},[x,z]=p.base,occ=new Set();
+ for(const t of W.trees)if(t.alive&&Math.abs(t.x-x)<33&&Math.abs(t.z-z)<45){forest.userData.clear(t);W.flags[t.k]&=~W.F_TREE;t.qbCleared=true;}
+ for(let side=0;side<2;side++){
+  const sd=newSide(side,side?'cr':'ay',false),[bx,bz]=safeStoryGround(x,z+(side?-24:24),occ);
+  sd.keep={x:bx,z:bz,y:W.groundHeight(bx,bz),hp:1e9,maxHp:1e9,alive:false,side,kind:'keep',def:DEF.keep};
+  sd.team=side;sd.rally=[bx,bz];sd.leader=side?'hattin-franks':'saladin';S.sides[side]=sd;
+ }
+ m.command={ids:new Set(),mode:'move',oc:occ,points:cfg.goals.map((v,i)=>({xy:safeStoryGround(...v,occ),side:i,secured:0})),wave:0,tallied:0};
+ for(const data of m.command.points)data.marker=makeFightFlag(m,data.xy);
+ spawnJerusalemWings(m,0,cfg.army[0],19);spawnJerusalemWings(m,1,cfg.army[1],-18);
+ m.command.members=formationMembers(scene,W);
+ Object.assign(cam,{tx:x,tz:z+23,dist:112,pitch:.79,yaw:.08,ty:undefined,goal:null});
+ $('history-fight-title').hidden=false;$('history-fight-title').textContent=bookText('القدس · المدخل الغربي','Jerusalem · The western approach');
+ fightButton('history-order','',null,false);fightButton('history-support','',null,false);fightButton('history-retreat','',null,false);
+ const panel=$('jerusalem-order-panel');panel.hidden=false;
+ const meter=$('jerusalem-scale-toggle');m.command.measure=q.has('scalebench');meter.textContent=bookText('قياس الأداء','Measure performance');meter.setAttribute('aria-pressed',String(m.command.measure));
+ meter.onclick=()=>{m.command.measure=!m.command.measure;trialFrames=null;$('jerusalem-scale-sample').hidden=true;meter.setAttribute('aria-pressed',String(m.command.measure));if(m.command.measure)toast(bookText('القياس يبدأ مع القتال على سرعة ١×. سيب اللعبة مفتوحة حوالي ٢٥ ثانية.','The sample runs during combat at 1× speed. Keep the game open for about 25 seconds.'));};
+ panel.querySelector('[data-cmd-mode="move"]').textContent=bookText('تحرّك','Move');panel.querySelector('[data-cmd-mode="attack"]').textContent=bookText('هاجم','Attack');panel.querySelector('[data-cmd-mode="hold"]').textContent=bookText('اثبت','Hold');
+ const types=panel.querySelector('[data-cmd-types]');types.replaceChildren();
+ for(const k of ['*',...cfg.corps]){if(k!=='*'&&!m.own.some(p=>p.troop===k))continue;const b=document.createElement('button');b.type='button';b.dataset.cmdType=k;b.textContent=k==='*'?bookText('الكل','All'):tn(k);b.onclick=()=>{m.command.ids=new Set(m.own.filter(p=>jLive(p)&&(k==='*'||p.troop===k)).map(p=>p.id));paintJerusalemOrders(m);};types.append(b);}
+ panel.querySelectorAll('[data-cmd-mode]').forEach(b=>b.onclick=()=>{
+   const mode=b.dataset.cmdMode;if(mode==='hold'){const troops=jSelected(m);if(!troops.length)return;startJerusalemPilot(m);for(const p of troops)resetJerusalemPost(p);}
+   else m.command.mode=mode;paintJerusalemOrders(m);
+ });
+ paintJerusalemOrders(m);
+}
+function resetJerusalemPost(p){
+ pathQ.delete(p);Object.assign(p,{order:null,goalB:null,targetB:null,target:null,path:null,pathCells:null,pathWait:null,pi:0,post:[p.x,p.z],held:true,march:null,commandMove:null,thinkT:.38});
+}
+function spawnJerusalemWings(m,side,n,gap){
+ const x=m.def.base[0],z=m.def.base[1],mix=['spear','sword','archer','spear','cav','slinger','archer','spear','sword','cav'];
+ for(let i=0;i<n;i++){
+  const wing=i%2,a=Math.floor(i/2),[px,pz]=safeStoryGround(x+(wing?14:-14)+(a%11-5)*2.12,z+gap+Math.floor(a/11)*(side?-2.24:2.24),m.command.oc);
+  const type=side===0&&!m.own.length?'lord':side===0&&i===13?'ram':mix[i%mix.length];const p=addSoldier(side,type,px,pz);if(TROOPS[type].siege)addMachine(p);
+  p.frontWing=wing;p.rot=side?0:Math.PI;resetJerusalemPost(p);(side?m.foes:m.own).push(p);m.actors.push(p);
+ }
+}
+function startJerusalemPilot(m){
+ if(m.status==='fight')return;
+ m.ready=true;m.status='fight';S.paused=false;
+ for(const {side,xy} of m.command.points){const wing=m.foes.filter(p=>p.frontWing===side);order(1,'move',...xy,null,wing);for(const p of wing){p.held=false;p.order='attack';}}
+}
+function touchJerusalemOrder(m,pos){
+ const cmd=m.command;
+ if(!cmd||!['ready','fight'].includes(m.status))return;
+ const near=m.own.filter(jLive).map(p=>[p,Math.hypot(pos.x-p.x,pos.z-p.z)]).filter(([,d])=>d<2.05).sort((a,b)=>a[1]-b[1])[0]?.[0];
+ if(near){cmd.ids=new Set([near.id]);paintJerusalemOrders(m);acknowledgeTroop(1);return;}
+ const foe=m.foes.find(p=>jLive(p)&&Math.hypot(p.x-pos.x,p.z-pos.z)<2.7);
+ commandJerusalem(m,jSelected(m),pos,cmd.mode==='attack'||foe?'attack':'move',foe);
+}
+function commandJerusalem(m,troops,pos,kind,foe=null){
+ if(!troops.length||W.isWater(pos.x,pos.z))return false;
+ const [i,j]=W.cellOf(pos.x,pos.z);if(!W.inGrid(i,j)||passFor(troops[0])(W.idx(i,j))<0)return false;
+ startJerusalemPilot(m);
+ for(const p of troops)p.held=false;
+ if(kind==='attack'){
+  order(0,'attack',foe?.x??pos.x,foe?.z??pos.z,null,troops,true);
+  focusStoryAttack(troops,[foe?.x??pos.x,foe?.z??pos.z]);
+  if(foe)for(const p of troops)if(Math.hypot(p.x-foe.x,p.z-foe.z)<12)p.target=foe;
+ }else { order(0,'move',pos.x,pos.z,null,troops);for(const p of troops)p.held=true; }
+ marker(pos.x,pos.z,kind==='attack'?'#e05a40':'#f2d27a');paintJerusalemOrders(m);acknowledgeTroop(troops.length);return true;
+}
+function paintJerusalemOrders(m){
+ const cmd=m.command;if(!cmd)return;
+ const selected=jSelected(m),panel=$('jerusalem-order-panel');
+ const selectLabel=bookText('المحدّد: ','Selected: ')+menN(selected.length);
+ const status=panel.querySelector('[data-cmd-status]');if(status.textContent!==selectLabel)status.textContent=selectLabel;
+ panel.querySelectorAll('[data-cmd-mode]').forEach(b=>{b.disabled=!selected.length;b.setAttribute('aria-pressed',String(b.dataset.cmdMode===cmd.mode));});
+ for(const p of m.own)p.fig.scale=cmd.ids.has(p.id)&&jLive(p)?1.17:1;
+ for(const b of panel.querySelectorAll('[data-cmd-type]')){const kind=b.dataset.cmdType,active=m.own.filter(p=>jLive(p)&&(kind==='*'||p.troop===kind));b.disabled=!active.length;b.setAttribute('aria-pressed',String(!!active.length&&active.length===selected.length&&active.every(p=>cmd.ids.has(p.id))));}
+ const read=m.status==='ready'?bookText('اختار جنود بلمسة أو بالضغط المطوّل والسحب، وبعدها وجّههم عشان تبدأ.','Tap to select or hold and drag to box-select, then give your first order.'):
+ bookText('سيطر على الجبهتين ','Secure both fronts ')+cmd.tallied+' / 2 · '+bookText('قواتك ','Your force ')+menN(m.own.filter(jLive).length)+' · '+bookText('الخصم ','Opposition ')+menN(m.foes.filter(jLive).length)+' · '+bookText('الموجة ','Wave ')+(cmd.wave+1)+' / '+(JP.waves.length+1);
+ if($('history-objective').textContent!==read)$('history-objective').textContent=read;
+}
+function tickJerusalemPilot(m,dt){
+ const c=m.command;if(!m.own.some(jLive)||m.t>=JP.limit){c.ids.clear();$('jerusalem-order-panel').hidden=true;failFight(m);return;}
+ const wave=JP.waves[c.wave];
+ if(wave&&m.t>=wave.at){
+   c.wave++;const n=m.foes.length;spawnJerusalemWings(m,1,wave.n,-37);const fresh=m.foes.slice(n);
+   for(const point of c.points){const {side,xy}=point,wing=fresh.filter(p=>p.frontWing===side);point.secured=0;order(1,'move',...xy,null,wing);for(const p of wing){p.order='attack';p.held=false;}}
+   toast(c.wave===JP.waves.length?bookText('آخر مدد للخصم وصل. ثبّت الجبهتين.','The last enemy wave is here. Hold both fronts.'):bookText('وصل مدد للخصم','Enemy reinforcements arrived'),true);
+ }
+
+ c.tallied=0;
+ for(const point of c.points){const [x,z]=point.xy,near=p=>jLive(p)&&Math.hypot(p.x-x,p.z-z)<JP.radius;
+   const own=m.own.filter(near).length,foe=m.foes.filter(near).length;
+   point.secured=own>=3&&own>foe?Math.min(JP.minHold,point.secured+dt):Math.max(0,point.secured-dt*1.5);
+   if(point.secured>=JP.minHold)c.tallied++;
+   if(point.marker){const mat=point.marker.children[1]?.material,hex=point.secured>=JP.minHold?0x76d397:own>0&&foe>=own?0xf69175:0xebc677;mat?.color.setHex(hex);mat?.emissive.setHex(hex);}
+ }
+ if(c.wave===JP.waves.length&&c.tallied===2){finishFightPhase(m);return;}
+ if(m.uiClock>=.38){m.uiClock=0;paintJerusalemOrders(m);}
+}
+function makeFightFlag(m,[x,z]){
+ const mat=new THREE.MeshStandardMaterial({color:'#ebc677',emissive:'#695018',emissiveIntensity:.5});
+ const pole=new THREE.Mesh(new THREE.CylinderGeometry(.14,.22,2.7,7),mat),ring=new THREE.Mesh(new THREE.TorusGeometry(2,.115,5,21),mat);
+ const g=new THREE.Group();g.position.set(x,W.groundHeight(x,z)+.15,z);pole.position.y=1.35;ring.rotation.x=-Math.PI/2;g.add(pole,ring);scene.add(g);m.props.push(g);return g;
+}
+function makeJaffaCamp(m,[x,z],occ){
+ const [a,b]=safeStoryGround(x+3,z+11,occ),y=W.groundHeight(a,b),tent=new THREE.Group();
+ const tarp=new THREE.Mesh(new THREE.ConeGeometry(3.05,3.25,4),new THREE.MeshStandardMaterial({color:'#b99865',roughness:.88}));tarp.position.y=1.65;tarp.rotation.y=Math.PI/4;
+ const mat=new THREE.MeshStandardMaterial({color:'#46331f',roughness:.94});
+ const pole=new THREE.Mesh(new THREE.CylinderGeometry(.09,.12,4.6,6),mat);pole.position.set(-2.8,2.3,0);
+ const banner=new THREE.Mesh(new THREE.PlaneGeometry(1.55,.80),new THREE.MeshStandardMaterial({color:'#39794d',side:THREE.DoubleSide}));banner.position.set(-1.95,3.8,.03);
+ tent.add(tarp,pole,banner);tent.position.set(a,y,b);scene.add(tent);m.props.push(tent);
+ m.camp={xy:[a,b],tent,occ:new Set(occ),waves:0,left:2,cool:0,units:[]};
+}
+function sendJaffaCamp(m){
+ const c=m.camp;if(m!==historicFight||m.status!=='fight'||!c?.left||c.cool>0||m.withdraw)return;
+ const occ=new Set(c.occ),[x,z]=c.xy,people=m.own.filter(p=>!p.dead&&!p.down);for(const p of people){const [i,j]=W.cellOf(p.x,p.z);if(W.inGrid(i,j))occ.add(W.idx(i,j));}
+ let plots;try{plots=Array.from({length:4},(_,i)=>safeStoryGround(x-3+i*2,z-2,occ));}catch{return;}
+ const pass=passFor({role:'soldier',side:0,order:'move'});const rallyAt=safeStoryGround(m.front[0]+4,m.front[1]+6);
+ if(plots.some(pos=>!W.findPath(...pos,...rallyAt,pass,2500)))return;
+ c.left--;c.waves++;c.cool=8;
+ for(const [i,type] of ['spear','spear','archer','sword'].entries()){
+  const p=addSoldier(0,type,...plots[i]);m.own.push(p);m.actors.push(p);c.units.push(p);p.held=false;p.rot=Math.PI;
+  order(0,'move',...rallyAt,null,[p]);
+ }
+ paintFightLand(m);
+}
+function showCoastalSetting(m,z){
+ if(W.CFG.sea===undefined)return;
+ for(let i=0;i<3;i++){
+  const tz=z+5+i*10,x=W.seaX(tz)-9-i*3;
+  if(!deep(x,tz))continue;
+  const s=shipModel('#843729');s.scale.setScalar(1.63);s.position.set(x,W.WATER_Y-.14,tz);s.rotation.y=1.5;scene.add(s);m.props.push(s);
+ }
+}
+function driveHistoryForce(m,side,at,aggressive,leavePosted=null){
+ const force=(side?m.foes:m.own).filter(p=>!p.dead&&!p.down&&!leavePosted?.includes(p));
+ if(!force.length)return;
+ const base=side?m.own:m.foes;
+ if(side===0&&aggressive&&m.wall?.alive){
+   order(side,'attack',m.wall.x,m.wall.z,m.wall,force,true);
+ }else{
+   order(side,'move',...at,null,force); // the normal pathfinder does all the actual maneuvering
+   for(const p of force){
+      if(aggressive){p.order='attack';p.held=false;p.thinkT=0;}
+      else{p.target=null;p.thinkT=.48;}
+   }
+ }
+ if(side&&aggressive){for(const p of force){const q=base.find(a=>!a.dead&&!a.down&&Math.hypot(a.x-p.x,a.z-p.z)<18);if(q)p.target=q;}}
+}
+// Only a real Engage opens the brief ground-level camera view. Orders, clock and save state are independent.
+function cancelAlexandriaView(){if(historicFight?.alexView)historicFight.alexView=null;}
+function startAlexandriaView(m){
+ if(!m.alexandria||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ const near=m.own.filter(p=>!p.dead&&!p.down&&!TROOPS[p.troop]?.siege).sort((a,b)=>Math.hypot(a.x-m.front[0],a.z-m.front[1])-Math.hypot(b.x-m.front[0],b.z-m.front[1])).slice(0,7);
+ if(!near.length)return;
+ const x=near.reduce((v,p)=>v+p.x,0)/near.length,z=near.reduce((v,p)=>v+p.z,0)/near.length;
+ m.alexView={t:0,from:[cam.tx,cam.tz,cam.dist,cam.pitch,cam.yaw],near:[x,z,innerWidth<innerHeight?28:23,.29,.62]};
+}
+function tickAlexandriaView(dt){
+ const m=historicFight,a=m?.alexView;if(!a||m.status!=='fight'||S.paused)return;
+ a.t+=dt;const ramp=v=>{v=Math.max(0,Math.min(1,v));return v*v*(3-2*v);},k=ramp(a.t/.78)*(1-ramp((a.t-1.95)/1.08));
+ const [tx,tz,dist,pitch,yaw]=a.from.map((v,i)=>v+(a.near[i]-v)*k);
+ Object.assign(cam,{tx,tz,dist,pitch,yaw,vx:0,vz:0,goal:null});if(a.t>=3.03)m.alexView=null;
+}
+function startFightLand(m){
+ if(m!==historicFight||m.ready)return;m.ready=true;m.status='fight';S.paused=false;
+ const p=m.def;driveHistoryForce(m,1,m.front,true);startAlexandriaView(m);
+ const opener=m.opener,posted=opener?.stage==='complete'&&opener.spec.kind==='hold'?opener.men:null;
+ if(posted)for(const man of posted){man.held=true;man.post=[man.x,man.z];}
+ if(p.kind==='breach'||p.kind==='push'){driveHistoryForce(m,0,m.front,true,posted);focusStoryAttack(m.own.filter(p=>!posted?.includes(p)),m.front);}
+ const advance=()=>{cancelAlexandriaView();m.withdraw=false;driveHistoryForce(m,0,m.front,true);focusStoryAttack(m.own,m.front);acknowledgeTroop(m.own.filter(p=>!p.dead&&!p.down).length);};
+ const rallyAt=()=>{m.withdraw=false;driveHistoryForce(m,0,[m.front[0],m.front[1]+8],false);};
+ const withdraw=()=>{m.withdraw=true;driveHistoryForce(m,0,m.exit,false);cam.goal=[m.exit[0],m.exit[1]-4,52];};
+ fightButton('history-order',p.kind==='withdraw'?bookText('انسحب للعلامة','Withdraw to marker'):bookText('تقدّم بالقوة','Advance force'),p.kind==='withdraw'?withdraw:advance);
+ fightButton('history-support',p.kind==='withdraw'?bookText('غطّي الانسحاب','Cover retreat'):bookText('لمّ الصفوف','Regroup'),p.kind==='withdraw'?()=>{if(!m.withdraw){driveHistoryForce(m,0,m.front,true);}}:rallyAt);
+ fightButton('history-retreat',bookText('اطلب مدد','Call reinforcements'),()=>{if(m.camp)sendJaffaCamp(m);else if(!sendStoryReserve(m,0))toast(bookText('المدد ما لقاش طريق للقوات.','Reinforcements could not reach the army.'));},!!m.reserves);paintFightLand(m);
+}
+function sendStoryReserve(m,side){
+ const reserve=m.reserves;if(m!==historicFight||m.status!=='fight'||!reserve?.left[side]||reserve.cool[side]>0||!side&&m.withdraw)return false;
+ const force=side?m.foes:m.own,occ=new Set(),[x,z]=reserve.home[side],face=side?-1:1;
+ if(m.musterCap&&force.filter(u=>!u.dead&&!u.down).length+(side?3:4)>m.musterCap)return false;
+ for(const a of [...m.own,...m.foes])if(!a.dead&&!a.down){const [i,j]=W.cellOf(a.x,a.z);if(W.inGrid(i,j))occ.add(W.idx(i,j));}
+ const pass=passFor({role:'soldier',side,order:'move'}),types=side?['spear','sword','archer']:['spear','archer','sword','spear'];
+ let plots=null,point=null;
+ for(const [lx,lz] of [[0,8],[-6,6],[6,6],[0,0]]){
+  try{
+   const local=new Set(occ),candidate=Array.from({length:types.length},(_,i)=>safeStoryGround(x+lx+(i-1.5)*2.2,z+(lz+i%2*2)*face,local));
+   const aim=safeStoryGround(m.front[0]+side*3,m.front[1]+face*4);
+   if(candidate.every(p=>W.findPath(...p,...aim,pass,2600).reached)){plots=candidate;point=aim;break;}
+  }catch{}
+ }
+ if(!plots){reserve.cool[side]=2;return false;}
+ for(const [i,t] of types.entries()){
+  const p=addSoldier(side,t,...plots[i]);p.rot=side?0:Math.PI;force.push(p);m.actors.push(p);
+  order(side,'move',...point,null,[p]);if(side){p.order='attack';p.held=false;p.thinkT=0;}
+ }
+ reserve.left[side]--;reserve.sent[side]++;reserve.cool[side]=13;
+ if(side)toast(bookText('وصل مدد للخصم','Enemy reinforcements arrived'),true);
+ paintFightLand(m);return true;
+}
+function historyRosterCaption(m,opening,own=m.opening[0],foe=m.opening[1]){
+ const clean=n=>String(n), live=(n,all)=>`\u2066${clean(n)}/${clean(all)}\u2069`;
+ const size=m.largerTrial?bookText('أكبر','Larger'):bookText('عادي','Standard');
+ return opening?bookText(`الجيش ${size} · بداية المعركة: قواتك ${own} · الخصم ${foe}`,`${size} army · At the start: yours ${own} · Opponent ${foe}`):bookText(`القوات في الميدان: قواتك ${live(own,m.opening[0]+4*(m.reserves?.sent[0]||0))} · الخصم ${live(foe,m.opening[1]+3*(m.reserves?.sent[1]||0))}`,`Forces in the field: yours ${live(own,m.opening[0]+4*(m.reserves?.sent[0]||0))} · Opponent ${live(foe,m.opening[1]+3*(m.reserves?.sent[1]||0))}`);
+}
+function paintFightLand(m){
+ const c=m.camp,own=m.own.filter(p=>!p.dead&&!p.down&&!c?.units.includes(p)).length,foe=m.foes.filter(p=>!p.dead&&!p.down).length,p=m.def;
+ const objective=p.kind==='hold'?bookText('اثبت '+Math.max(0,Math.ceil(m.holdSeconds-m.t))+' ث','Hold '+Math.max(0,Math.ceil(m.holdSeconds-m.t))+'s'):p.kind==='withdraw'?bookText('ارجع للعلامة','Reach the retreat marker'):p.kind==='breach'&&m.wall?.alive?bookText('السور '+Math.ceil(100*m.wall.hp/m.wall.maxHp)+'٪','Wall '+Math.ceil(100*m.wall.hp/m.wall.maxHp)+'%'):bookText('صدّ القوة المقابلة','Drive back the opposing force');
+ $('history-objective').textContent=objective+' · '+historyRosterCaption(m,false,own,foe)+(m.reserves?' · '+bookText('فرق المدد المتاحة: ','Reserve squads available: ')+(c?.left??m.reserves.left[0]):'');
+ if(m.reserves)$('history-retreat').disabled=!(c?.left??m.reserves.left[0])||(c?.cool??m.reserves.cool[0])>0||!!m.withdraw;
+}
+function tickHistoryFight(m,dt){
+ if(m!==historicFight)return;
+ if(m.status==='entry'){tickJerusalemEntry(m,dt);return;}
+ if(m.status!=='fight')return;
+ if(m.sea){tickAcreSea(m,dt);return;}
+ m.t+=dt;m.uiClock+=dt;if(m.camp)m.camp.cool=Math.max(0,m.camp.cool-dt);
+ if(m.command){tickJerusalemPilot(m,dt);return;}
+ const p=m.def,own=m.own.filter(a=>!a.dead&&!a.down);let foe=m.foes.filter(a=>!a.dead&&!a.down);
+ const reserves=m.reserves;if(reserves){
+  reserves.cool=reserves.cool.map(c=>Math.max(0,c-dt));
+  if(foe.length&&m.t>=(reserves.sent[1]?25:9)&&foe.length<=Math.ceil(m.opening[1]*.78)&&sendStoryReserve(m,1))foe=m.foes.filter(a=>!a.dead&&!a.down);
+ }
+ if(!own.length){failFight(m);return;}
+ if(m.t>=(m.scaleTrial?480:300)){if(own.length>=foe.length&&p.kind!=='withdraw'){finishFightPhase(m);return;}failFight(m);return;}
+ if(p.kind==='withdraw'&&m.withdraw){
+    // Retreat is a real movement objective. Troops continue toward the marked exit.
+    const arrived=own.filter(a=>Math.hypot(a.x-m.exit[0],a.z-m.exit[1])<8).length;
+    if(arrived>=Math.ceil(own.length*.57)){finishFightPhase(m);return;}
+    if((m.reRoute=(m.reRoute||0)-dt)<=0){m.reRoute=2.8;forceFightRetreat(m,own);}
+ }
+ if(p.kind==='hold'&&m.t>=m.holdSeconds||p.kind==='push'&&foe.length<=2||p.kind==='breach'&&(!m.wall?.alive)&&foe.length<=(m.fieldGate?0:3)){finishFightPhase(m);return;}
+ if(m.uiClock>=.35){m.uiClock=0;paintFightLand(m);}
+}
+function forceFightRetreat(m,own){
+ for(const p of own){if(Math.hypot(p.x-m.exit[0],p.z-m.exit[1])<7)continue;p.target=null;p.thinkT=1.3;p.order='move';if(!p.path||p.pi>=p.path.length)walkTo(p,...m.exit);}
+}
+function failFight(m){
+ m.status='failed';S.paused=true;
+ $('history-objective').textContent=bookText('المرحلة ما اكتملتش. جرّب تاني، تقدّمك السابق محفوظ.','Phase not cleared. Retry without losing previous chapter progress.');
+ fightButton('history-order',bookText('أعد المحاولة','Retry phase'),()=>loadFightPhase(m));fightButton('history-support',bookText('كتاب التاريخ','History Book'),storyToMenu);fightButton('history-retreat','',null,false);
+}
+function finishFightPhase(m){
+ if(m.status!=='fight')return;
+ if(m.def?.kind!=='withdraw'&&m.celebrated!==m.phase){
+   // the victors cheer and the takbir is heard for a few seconds, then the story goes on
+   m.celebrated=m.phase;m.status='celebrate';$('history-hud').hidden=true;
+   playFactionVictory('ay');
+   for(const p of m.own)if(!p.dead&&!p.down){p.cheerT=6+Math.random()*2;p.path=null;p.target=null;}
+   floatBig(L('filmWin'));
+   setTimeout(()=>{if(m!==historicFight||m.status!=='celebrate')return;m.status='fight';finishFightPhase(m);},4200);
+   return;
+ }m.status='cleared';S.paused=true;$('history-hud').hidden=true;$('jerusalem-order-panel').hidden=true;
+ if(m.fieldGate&&m.phase===HISTORIC_FIGHTS[m.id].length-1){
+   if(prepareJerusalemEntry(m))offerJerusalemTerms(m);
+   else {
+     failFight(m);$('history-hud').hidden=false;frontBtns().hidden=false;
+     $('history-objective').textContent=bookText('الطريق للبوابة مش آمن للقوات الباقية. أعد المرحلة وحافظ على قوة تقدر تدخل.','The surviving troops could not reach the gate. Retry the phase and keep a force able to enter.');
+   }
+   return;
+ }
+ m.phase++;
+ if(m.phase<HISTORIC_FIGHTS[m.id].length){
+   if(m.phase===1&&m.id!=='syria'&&m.id!=='egypt'&&!EPISODES_1179[m.id]){beginChapterIntro(m.id,()=>loadFightPhase(m),true,()=>resumeFightCheckpoint(m));}
+   else loadFightPhase(m);
+   return;
+ }
+ clearFightPhase(m);historicFight=null;S.qb=null;S.paused=true;document.body.classList.remove('history-fight-on');frontBtns().hidden=true;$('history-fight-title').hidden=true;
+ if(m.onFinish){m.onFinish();return;}
+ S.qb={over:false,t:0,sup:[0,0],raised:[0,0]};
+ const old={finished:false,step:0,waypoints:[],markers:[],chapter:m.id,later:chapterMission(m.id)};
+ if(m.id!=='jerusalem')playFactionVictory('ay');
+ if(m.id==='jerusalem')historyPanel(route('meet'),route('prepDate'),route('terms'),route('accept'),()=>jerusalemCelebrate(old),L('back'));
+ else completeLaterVisit(old);
+}
+// The negotiated result is preserved. The larger Jerusalem route then gives the player a real gate order.
+function prepareJerusalemEntry(m){
+ const c=W.CFG.cityAt,x=c.x+(cityObj.userData.southEntryX||0),front=c.z+cityObj.userData.southEntry,pass=passFor({side:0,role:'soldier',order:'move'});
+ const line=[front+7,front+2.7,front-4.2,front-7.4];
+ // Story's city is scenery and normally F_EDGE-blocked. Open just the real south-gate lane after
+ // surrounding defenders have been beaten. Restore its original dry collision flags on cleanup.
+ const edgeFlags=[],keys=new Set();
+ for(let z=front+1.6;z>=front-10;z-=.42)for(const dx of [-.62,0,.62]){
+    const [i,j]=W.cellOf(x+dx,z);if(!W.inGrid(i,j))continue;
+    const k=W.idx(i,j),f=W.flags[k];if(keys.has(k)||!(f&W.F_EDGE)||f&W.F_WATER||W.isWater(...W.cellCenter(i,j))||W.occ[k]>=0)continue;
+    keys.add(k);edgeFlags.push([k,f]);W.flags[k]=f&~W.F_EDGE;
+ }
+ pathVer++;
+ const restore=()=>{for(const [k,f] of edgeFlags)W.flags[k]=f;pathVer++;return false;};
+ const dry=(x,z)=>{const [i,j]=W.cellOf(x,z);return W.inGrid(i,j)&&pass(W.idx(i,j))>=0&&!W.isWater(x,z);};
+ if(![-.58,0,.58].every(d=>line.every(z=>dry(x+d,z))))return restore();
+ const survivors=m.own.filter(p=>!p.dead&&!p.down&&!TROOPS[p.troop]?.siege).sort((a,b)=>Math.hypot(a.x-x,a.z-front)-Math.hypot(b.x-x,b.z-front));
+ const squad=survivors.filter(p=>W.findPath(p.x,p.z,x,front+7,pass,3200).reached).slice(0,18);
+ if(squad.length<1)return restore();
+ m.entry={edgeFlags,x,front,line,squad:squad.map((p,i)=>({p,lane:(i%3-1)*.58,row:Math.floor(i/3),next:0,crossed:false})),arrived:0,goal:Math.min(6,squad.length),t:0,refresh:0};
+ for(const p of m.own){p.path=null;p.pi=0;p.pathCells=null;p.pathWait=null;p.target=null;p.targetB=null;p.commandMove=null;p.crossingWait=false;p.crossingStage=null;p.march=null;p.order=null;p.post=[p.x,p.z];p.held=true;pathQ.delete(p);}
+ return true;
+}
+function offerJerusalemTerms(m){
+ if(historicFight!==m||!m.entry)return;
+ m.status='terms';S.paused=true;$('history-hud').hidden=true;cityObj.userData.setEntryOpen(0);
+ toastT=0;$('toast').className='';
+ historyPanel(route('meet'),route('prepDate'),route('terms'),route('accept'),()=>readyJerusalemEntry(m),L('back'),storyToMenu);
+}
+function readyJerusalemEntry(m){
+ if(historicFight!==m||m.status!=='terms')return;
+ const e=m.entry;m.status='entry-ready';S.paused=true;$('history-panel').hidden=true;$('history-hud').hidden=false;frontBtns().hidden=false;
+ cityObj.userData.setEntryOpen(1);
+ $('history-fight-title').textContent=bookText('تسليم القدس · الدخول من البوابة','Jerusalem surrenders · Enter the gate');
+ $('history-objective').textContent=bookText('المدافعون اتغلبوا والاتفاق تم. ادخل من البوابة بالقوات اللي معاك.','The defenders are defeated and the terms agreed. Lead your surviving troops through the gate.');
+ Object.assign(cam,{tx:e.x,tz:e.front+5,dist:49,pitch:.61,yaw:.18,goal:null,ty:undefined});
+ fightButton('history-order',bookText('ادخل من البوابة','Enter the gate'),()=>startJerusalemEntry(m));
+ fightButton('history-support','',null,false);fightButton('history-retreat','',null,false);$('history-order').focus();
+}
+function startJerusalemEntry(m){
+ if(historicFight!==m||m.status!=='entry-ready')return;
+ const e=m.entry;e.t=0;m.status='entry';S.paused=false;
+ fightButton('history-order',bookText('تابع دخول الجيش','Army entering'),null);$('history-order').disabled=true;
+}
+function tickJerusalemEntry(m,dt){
+ const e=m.entry;if(!e)return;e.t+=dt;e.refresh+=dt;
+ for(const row of e.squad){
+   const p=row.p;if(p.dead||p.down||row.next>=e.line.length||e.t<row.row*.48)continue;
+   const x=e.x+row.lane,z=e.line[row.next]-(row.next===3?row.row*.36:0);
+   if(Math.hypot(p.x-x,p.z-z)<.91){
+      if(row.next===2&&p.z<e.front-3.2)row.crossed=true;
+      row.next++;p.path=null;p.pi=0;p.pathWait=null;pathQ.delete(p);continue;
+   }
+   if(!p.pathWait&&(!p.path||p.pi>=p.path.length)){
+      p.target=null;p.targetB=null;p.held=false;p.order='move';p.thinkT=12;
+      // After reaching the outside muster line, only use the verified straight corridor through the gate.
+      if(row.next>0&&clearWay(p,p.x,p.z,x,z)){p.path=[[x,z]];p.pi=0;p.pathCells=null;}
+      else walkTo(p,x,z);
+   }
+   if(p.path&&p.pi<p.path.length)moveAlong(p,dt);else p.fig.walk=0;
+ }
+ e.arrived=e.squad.filter(row=>row.crossed&&!row.p.dead&&!row.p.down).length;
+ if(e.refresh>.25){e.refresh=0;$('history-objective').textContent=bookText(`عبر البوابة ${e.arrived} / ${e.goal} من الطليعة.`,`Vanguard through the gate: ${e.arrived} / ${e.goal}.`);}
+ if(e.arrived>=e.goal){
+   m.status='entry-secured';S.paused=true;cityObj.userData.setOwner(S.sides[0].col||'#3f9a4e');
+   toastT=0;$('toast').className='';
+   e.retained=historyProgress.complete('jerusalem');
+   $('history-fight-title').textContent=bookText('القدس تحت سيطرتك','Jerusalem is now under your control');
+   $('history-objective').textContent=bookText('الطليعة عبرت البوابة ورايتك اترفعت على القلعة.','The vanguard crossed the gate and your banner is over the citadel.');
+   Object.assign(cam,{tx:e.x-14,tz:e.front-7,dist:57,pitch:.87,yaw:-.54,goal:null,ty:undefined});
+   playFactionVictory('ay');fightButton('history-order',bookText('كمّل','Continue'),()=>closeJerusalemEntry(m));$('history-order').focus();
+ }else if(e.t>=55){
+   // Keep the legitimate surrender and attempt a fresh in-scene order, not a forced takeover.
+   for(const row of e.squad){row.p.path=null;row.p.pi=0;row.p.pathWait=null;pathQ.delete(row.p);}
+   m.status='entry-ready';S.paused=true;
+   $('history-objective').textContent=bookText('بعض الجنود ما وصلوش للبوابة. ادّي أمر التقدّم تاني.','Some troops did not reach the gate. Order the advance again.');
+   fightButton('history-order',bookText('ادخل من البوابة','Enter the gate'),()=>startJerusalemEntry(m));
+ }
+}
+function closeJerusalemEntry(m){
+ if(historicFight!==m||m.status!=='entry-secured')return;
+ clearFightPhase(m);historicFight=null;S.qb=null;S.paused=true;
+ document.body.classList.remove('history-fight-on');frontBtns().hidden=true;$('history-hud').hidden=true;$('history-fight-title').hidden=true;
+ showJerusalemSummary();if(!m.entry.retained)$('history-feedback').textContent=route('saveError');
+}
+function resumeFightCheckpoint(m){
+   if(m!==historicFight)return;
+   m.status='cleared';S.paused=true;$('history-hud').hidden=true;
+   const c=bookCopy(m.id,LANG);
+   historyPanel(c.title,c.date,bookText('المرحلة اللي فاتت خلصت. كمّل من المرحلة دي.','The previous phase is clear. Continue from this checkpoint.'),bookText('كمّل','Continue'),()=>{if(m.phase===1&&m.id!=='syria')beginChapterIntro(m.id,()=>loadFightPhase(m),true,()=>resumeFightCheckpoint(m));else loadFightPhase(m);},L('back'));
+}
+function loadAcreSea(m){
+ const z=-30,lanes=[-126,-142,-159],ships=[];
+ function vessel(x,z,color,size){const o=shipModel(color);o.scale.setScalar(size);o.position.set(x,W.WATER_Y-.22,z);o.rotation.y=Math.PI;o.userData.setSail(.44);scene.add(o);m.props.push(o);return o;}
+ const player=vessel(lanes[1],z,'#427755',2.15),cargo=vessel(lanes[1],z+6,'#8f6c3e',1.40);
+ for(const [i,s] of [[0,[-142,-45,-1]],[1,[-159,-63,1]],[2,[-127,-85,-1]]])ships.push({o:vessel(s[0],s[1],'#92372a',1.66),lane:i,z:s[1],dir:s[2],hp:2,t:0});
+ const harborZ=-93,harborX=W.seaX(harborZ)-6;
+ m.sea={player,cargo,ships,lanes,lane:1,z,health:100,cool:0,hit:0,arrows:[],harborX,harborZ,landfall:false};
+ makeAcrePier(m,harborX,harborZ);
+ Object.assign(cam,{tx:-143,tz:-49,dist:61,pitch:.69,yaw:-.22,ty:undefined,goal:null});
+ $('history-objective').textContent=fightWords(m.def.guide);
+ fightButton('history-order',bookText('أبحر','Set sail'),()=>{if(m.status!=='ready')return;m.status='fight';S.paused=false;
+   const boat=m.sea;fightButton('history-support',bookText('ناحية الساحل','Toward shore'),()=>boat.lane=Math.max(0,boat.lane-1));
+   fightButton('history-retreat',bookText('للبحر المفتوح','Out to sea'),()=>boat.lane=Math.min(2,boat.lane+1));
+   fightButton('history-order',bookText('صدّ السفينة','Repel ship'),()=>seaVolley(m));paintAcreSea(m);
+ });fightButton('history-support','',null,false);fightButton('history-retreat','',null,false);
+}
+function makeAcrePier(m,x,z){
+ const dock=new THREE.Group(),wood=new THREE.MeshStandardMaterial({color:'#80604a'}),beams=new THREE.MeshStandardMaterial({color:'#4e402e'});
+ const y=W.WATER_Y+.32;let shore=x+5;
+ while(shore<x+29&&W.groundHeight(shore,z)<y+.2)shore+=.5;shore+=1.15;
+ const w=shore-x,deck=new THREE.Mesh(new THREE.BoxGeometry(w,.28,3.3),wood);deck.position.set(x+w/2,y,z);dock.add(deck);
+ for(let ax=x+.35;ax<shore;ax+=2.2)for(const zz of [z-1.4,z+1.4]){const floor=Math.min(y-.2,W.groundHeight(ax,zz)-.2);const post=new THREE.Mesh(new THREE.BoxGeometry(.23,y-floor,.23),beams);post.position.set(ax,(y+floor)*.5,zz);dock.add(post);}
+ scene.add(dock);m.props.push(dock);
+}
+function seaPulse(sea,from,to,player){
+ const o=new THREE.Mesh(new THREE.SphereGeometry(.19,6,6),new THREE.MeshBasicMaterial({color:player?'#f5d591':'#de784f'}));
+ scene.add(o);sea.arrows.push({o,a:from.position.clone(),b:to.position.clone(),t:0});sea.owner.props.push(o);
+}
+function seaVolley(m){
+ const s=m.sea;if(s.cool>0||s.landfall)return;
+ const target=s.ships.filter(e=>e.hp>0).sort((a,b)=>a.o.position.distanceTo(s.player.position)-b.o.position.distanceTo(s.player.position))[0];
+ if(!target||target.o.position.distanceTo(s.player.position)>17){s.hit=.8;return;}
+ s.cool=1.65;s.owner=m;seaPulse(s,s.player,target.o,true);target.hp--;if(!target.hp){target.o.rotation.z=.21;target.dir=0;}
+}
+function paintAcreSea(m){const s=m.sea;$('history-objective').textContent=bookText('سلامة سفينة الإمداد ','Supply ship ')+Math.max(0,Math.ceil(s.health))+'% · '+bookText('المسافة للمينا ','To harbor ')+Math.ceil(s.landfall?Math.max(0,s.harborX-s.player.position.x):Math.max(0,s.z-s.harborZ));$('history-order').disabled=s.cool>0||s.landfall;$('history-support').disabled=s.landfall;$('history-retreat').disabled=s.landfall;}
+function tickAcreSea(m,dt){
+ const s=m.sea;s.owner=m;m.t+=dt;m.uiClock+=dt;
+ s.z=Math.max(s.harborZ,s.z-2.8*dt);s.landfall=s.z===s.harborZ;s.cool=Math.max(0,s.cool-dt);s.hit=Math.max(0,s.hit-dt);
+ const x=s.landfall?Math.min(s.harborX,s.player.position.x+dt*7):s.player.position.x+(s.lanes[s.lane]-s.player.position.x)*Math.min(1,dt*2.65);
+ if(s.landfall){s.player.rotation.y=Math.PI/2;s.cargo.rotation.y=Math.PI/2;}
+ s.player.position.set(x,W.WATER_Y-.20+Math.sin(3.2*m.t)*.13,s.z);
+ s.cargo.position.set(s.cargo.position.x+(x-(s.landfall?5:0)-s.cargo.position.x)*Math.min(1,dt*2.1),W.WATER_Y-.2+Math.sin(3.2*m.t-.8)*.14,s.z+(s.landfall?2.5:6));
+ s.player.userData.row(m.t,true);s.cargo.userData.row(m.t-.3,true);
+ for(const o of s.ships){
+   if(o.hp<=0){o.o.position.x+=dt*1.5;continue;}
+   o.o.position.x+=o.dir*dt*.68;o.o.position.y=W.WATER_Y-.22+Math.sin(m.t*2.8+o.z)*.10;o.o.userData.row(m.t+o.z,true);
+   o.t-=dt;
+   if(o.t<=0&&o.o.position.distanceTo(s.cargo.position)<12.5){o.t=1.9;s.health-=10;seaPulse(s,o.o,s.cargo,false);}
+ }
+ for(let i=s.arrows.length-1;i>=0;i--){const a=s.arrows[i];a.t+=dt*3.8;a.o.position.lerpVectors(a.a,a.b,Math.min(1,a.t));a.o.position.y+=2.2+Math.sin(Math.min(1,a.t)*Math.PI)*1.2;
+  if(a.t>=1){scene.remove(a.o);a.o.geometry.dispose();a.o.material.dispose();s.arrows.splice(i,1);m.props=m.props.filter(o=>o!==a.o);}}
+ cam.tx=x*(s.landfall?.8:.43)-143*(s.landfall?.2:.57);cam.tz=s.z-(s.landfall?3:12);
+ if(s.health<=0){failFight(m);return;}
+ if(s.landfall&&x>=s.harborX&&s.cargo.position.x>=s.harborX-6){finishFightPhase(m);return;}
+ if(m.uiClock>.2){m.uiClock=0;paintAcreSea(m);}
+}
+
+let cancelJerusalemFilm=null;
+function showJerusalemSummary(onBack=backStoryPage){
+    storyScreen='result';historyPanel(bookText('القدس والأقصى · نهاية الحملة الرئيسية','Jerusalem and Al-Aqsa · Main campaign complete'),route('date'),route('after'),route('finish'),storyToMenu,L('back'),onBack);showChapterNotes('jerusalem');
+}
+function jerusalemCelebrate(mode){
+    if(mode.finished||mode.step!==mode.waypoints.length)return;
+    mode.finished=true;S.qb.over=true;S.paused=true;$('history-panel').hidden=true;
+    for(const m of mode.markers)scene.remove(m);
+    const c=W.CFG.cityAt,gateX=c.x+(cityObj?.userData.southEntryX||0),front=c.z+(cityObj?.userData.southEntry??c.d/2),extras=[],owner=S.sides[0].col||'#3f9a4e';
+    for(let i=0;i<27;i++){
+        const kind=i===0?'lord':i%4===0?'archer':i%3===0?'sword':'spear';
+        const f=crowd.add('ay-'+kind,gateX,W.groundHeight(gateX,front+12),front+12);
+        f.rot=Math.PI;extras.push(f);
+    }
+    const bound=u=>Math.max(0,Math.min(1,u));
+    const cityEntry=t=>{
+        cityObj?.userData.setEntryOpen?.(smooth(bound((t-.25)/1.85)));
+        for(const [i,f] of extras.entries()){
+            const row=Math.floor(i/3),lane=i%3-1,start=front+9+row*1.31,end=front-11+row*.54;
+            const u=bound((t-1.8-row*.32)/7.5),q=smooth(u);
+            f.x=gateX+lane*(.65+2.8*Math.max(0,1-q*3)+1.7*Math.max(0,q*3-2));
+            f.z=start+(end-start)*q;f.y=W.groundHeight(f.x,f.z);f.phase=t*9+i*.62;
+            f.walk=u>0&&u<1?.93:0;f.pose=u===1?'cheer':f.walk?'stand':'guard';
+        }
+    };
+    cityEntry(0);
+    const skip=$('history-skip');skip.hidden=false;skip.dir=LANG==='ar'?'rtl':'ltr';skip.textContent=route('skip');
+    let done=false;
+    const finish=()=>{
+        if(done)return;done=true;FILM=null;cancelJerusalemFilm=null;$('lib').classList.remove('on');document.body.classList.remove('libmode');skip.hidden=true;
+        for(const f of extras)crowd.remove(f);cityObj?.userData.setEntryOpen?.(1);cityObj?.userData.setOwner?.(owner);
+        const retained=historyProgress.complete('jerusalem');
+        showJerusalemSummary(()=>historyPanel(route('meet'),route('prepDate'),route('terms'),route('accept'),()=>jerusalemCelebrate(mode),L('back')));
+        if(!retained)$('history-feedback').textContent=route('saveError');
+    };
+    cancelJerusalemFilm=()=>{if(done)return;done=true;mode.finished=false;FILM=null;cancelJerusalemFilm=null;skip.hidden=true;$('lib').classList.remove('on');document.body.classList.remove('libmode');for(const f of extras)crowd.remove(f);cityObj?.userData.setEntryOpen?.(0);cityObj?.userData.setOwner?.('#923a31');historyPanel(route('meet'),route('prepDate'),route('terms'),route('accept'),()=>jerusalemCelebrate(mode),L('back'));};
+    skip.onclick=finish;
+    playFactionVictory('ay');
+    playFilm([{at:0,x:gateX,z:front+9,d:45,p:.53,y:.15},{at:4,x:gateX,z:front+3,d:44,p:.48,y:.17},{at:8,x:gateX-3,z:front-2,d:46,p:.65,y:-.16},{at:11,x:c.x-14,z:front-8,d:47,p:.89,y:-.62},{at:16,x:c.x-4,z:c.z+5,d:92,p:.82,y:.40}],
+        [{at:.1,date:route('date'),h:''},{at:9.6,call:()=>cityObj?.userData.setOwner?.(owner)},{at:12,h:route('celebrate'),p:route('after')}],finish,cityEntry);
+    skip.focus();
+}
+
+function storyToMenu(){
+    hattinScene?.remove();campaignIntro?.destroy(); const u=new URL(location.href);u.search='';u.hash='';u.searchParams.set('storybook','1');u.searchParams.set('lang',LANG);u.searchParams.set('storyarmy',storyBookArmy);
+    if(STORY_STANDALONE){u.searchParams.set('story','hattin');u.searchParams.set('standalone','1');if(q.has('lang'))u.searchParams.set('lang',q.get('lang'));}
+    try{sessionStorage.setItem('introSeen','1');}catch{}
+    location.href=u.href;
+}
+$('mm-story').hidden=!PRIVATE_TEST_APP;$('mm-story').querySelector('i').innerHTML=BOOK_SVG;$('mm-story').querySelector('small').removeAttribute('data-i18n');$('mm-story').querySelector('small').textContent=bookText('كتاب التاريخ: من مصر والشام إلى القدس','History Book: From Egypt and Syria to Jerusalem');$('mm-story').onclick=()=>enterFromMenu('story',showStoryBook);
+if(PRIVATE_TEST_APP&&!STORY&&q.has('storybook'))queueMicrotask(openRequestedBook);
+function dockHattinWater(on){
+    const panel=$('hattin-hud');panel.classList.toggle('water-docked',on);
+    document.body.classList.toggle('hattin-water-docked',on);
+    if(on)$('mapwrap').after(panel);else $('qbhud').after(panel);
+}
+function cancelHattinView(){if(S.qb?.engageView)S.qb.engageView=null;}
+function startHattinView(Q){
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    const own=soldiersOf(0).filter(p=>!p.dead&&!p.down&&!TROOPS[p.troop]?.siege&&p.troop!=='lord');
+    const mark=Q.waterStage.control[0],goal=mark?[mark.x,mark.z]:[24,-21];
+    own.sort((a,b)=>Math.hypot(a.x-goal[0],a.z-goal[1])-Math.hypot(b.x-goal[0],b.z-goal[1]));
+    const front=own.slice(0,9);if(!front.length)return;
+    const [x,z]=front.reduce(([x,z],p)=>[x+p.x/front.length,z+p.z/front.length],[0,0]);
+    Q.engageView={t:0,from:[cam.tx,cam.tz,cam.dist,cam.pitch,cam.yaw],near:[x+2,z,innerWidth<innerHeight?30:25,.29,-.65]};
+}
+function tickHattinView(dt){
+    const Q=S.qb,a=Q?.engageView;if(!a||!STORY||S.paused)return;
+    a.t+=dt;const smooth=v=>{v=Math.max(0,Math.min(1,v));return v*v*(3-2*v);};
+    const k=smooth(a.t/.48)*(1-smooth((a.t-1.54)/.80));
+    const [tx,tz,dist,pitch,yaw]=a.from.map((v,i)=>v+(a.near[i]-v)*k);
+    Object.assign(cam,{tx,tz,dist,pitch,yaw,vx:0,vz:0,goal:null});
+    if(a.t>=2.34)cancelHattinView();
+}
+function startHattinWater(){
+    const Q=S.qb;
+    // On the actual level these are dry approaches toward the low pools, not wells moved to a claimed historical site.
+    const points=[[24,-21],[23,22]];
+    Q.waterStage=makeWaterStage(points);Q.waterSent=new Set();
+    const men=soldiersOf(1), screen=men.filter(p=>!TROOPS[p.troop].siege).slice(0,Math.floor(men.length*.28));
+    Q.waterReserve=men.filter(p=>!screen.includes(p));
+    for(const [i,p] of screen.entries()){
+        const a=points[i%2],x=a[0]+9+(i%3)*1.2,z=a[1]+(Math.floor(i/2)%7-3)*2.8;
+        p.order='move';p.held=true;p.post=[x,z];walkTo(p,x,z);
+    }
+    const container=$('hattin-water');container.hidden=false;dockHattinWater(true);
+    for(const [i,[x,z]] of points.entries()){
+        const mesh=new THREE.Mesh(new THREE.RingGeometry(10.5,12,26),new THREE.MeshBasicMaterial({color:0xe3bc72,transparent:true,opacity:.88,side:THREE.DoubleSide,depthWrite:false}));
+        mesh.rotation.x=-Math.PI/2;mesh.position.set(x,W.groundHeight(x,z)+.22,z);scene.add(mesh);
+        const buf=mesh.geometry.attributes.position;
+        for(let j=0;j<buf.count;j++){const a=buf.getX(j),b=buf.getY(j);buf.setZ(j,W.groundHeight(x+a,z-b)-mesh.position.y+.22);}
+        buf.needsUpdate=true;
+        Q.waterStage.control[i].marker=mesh;
+        const button=container.querySelector(`[data-water="${i}"]`);
+        button.textContent=i===0?bookText('ابعت فرقة للشمال','Send squad north'):bookText('ابعت فرقة للجنوب','Send squad south');
+        button.onclick=()=>{
+            if(Q.waterStage?.stage!=='approach')return;
+            const usable=p=>!p.dead&&!p.down&&!TROOPS[p.troop].siege&&p.troop!=='lord';
+            let team=(armySel?chosenMen():[]).filter(usable);
+            if(!team.length)team=soldiersOf(0).filter(p=>usable(p)&&!Q.waterSent.has(p.id)).sort((a,b)=>Math.hypot(a.x-x,a.z-z)-Math.hypot(b.x-x,b.z-z)).slice(0,14);
+            if(!team.length){toast(bookText('اختار مجموعة تانية على الأرض.','Select another squad on the field.'),true);return;}
+            const count=order(0,'move',x,z,null,team);if(!count)return;acknowledgeTroop(count);
+            for(const p of team)Q.waterSent.add(p.id);
+            if(Q.engageView){[, , ,cam.pitch,cam.yaw]=Q.engageView.from;cancelHattinView();}
+            Object.assign(cam,{tx:x-18,tz:z,dist:82,goal:null});
+        };
+    }
+    $('hattin-objective').textContent=bookText('اقطع طريق الميه','Cut the route to water');
+    const text=hattinWaterCopy(0,WATER_FEATURE.window);$('hattin-water-status').textContent=bookText(text.ar,text.en);
+}
+function hattinWaterCopy(h,t){
+    const n=v=>String(v).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+    return {ar:`ثبّت ٦ مجموعات عند علامة\nالثبات ${n(h)} من ٧ ث\nوصول الصفّ: ${n(t)} ث`,en:`Hold one marker with 6 groups\nHeld ${h} of 7s\nMain line in ${t}s`};
+}
+function tickHattinWater(Q,dt){
+    const w=Q.waterStage;if(!w)return;
+    if(w.stage!=='approach'&&w.haze>0){
+        w.haze-=dt;w.hazeAt=(w.hazeAt||0)-dt;
+        if(w.hazeAt<=0){w.hazeAt=.55;for(const [x,z] of [[44,-24],[48,8],[57,26]]){
+            if(Math.abs(x-cam.tx)>66||Math.abs(z-cam.tz)>61)continue;
+            const y=W.groundHeight(x,z);puff(x,y+.6,z,3.7,4.5,1.2,1,.8,.18);
+        }}
+    }
+    if(w.stage==='approach'){
+        const groups=S.people.filter(p=>!p.dead&&!p.down&&p.role==='soldier'&&!TROOPS[p.troop].siege&&p.troop!=='lord');
+        if(stepWaterStage(w,dt,groups)){
+            for(const p of Q.waterReserve||[])if(!p.dead)qbSend(p);
+            Q.waterReserve=null;w.haze=15;
+            if(w.stage==='cut')Q.sup[1]=Math.max(0,Q.sup[1]-24);
+            banner(w.stage==='cut'?bookText('اتقطع طريق الميه','The road to water is cut'):bookText('وصل الصفّ الرئيسي','The main line has arrived'),
+                w.stage==='cut'?bookText('تعزيزات العدو أبطأ دلوقتي. كمّل الضغط على المعسكر.','Enemy reinforcements slow down. Press the camp.'):bookText('الطريق فضل مفتوح. دلوقتي اضغط على المعسكر.','The road stayed open. Press the camp now.'));
+            for(const a of w.control)if(a.marker){scene.remove(a.marker);a.marker.geometry.dispose();a.marker.material.dispose();a.marker=null;}
+            $('hattin-water').hidden=true;dockHattinWater(false);
+            $('hattin-objective').textContent=L('hattinObjectiveLive',qbCamp(1).length,qbCamp(0).length);
+        }else if((w.paint=(w.paint||0)-dt)<=0){
+            w.paint=.33;for(const a of w.control) a.marker?.material.color.setHex(a.held>0?0x9fdd94:a.own>0&&a.foe>=a.own?0xf5a28a:0xe3bc72);
+            const t=Math.max(0,Math.ceil(WATER_FEATURE.window-w.elapsed)),h=Math.floor(Math.max(...w.control.map(a=>a.held)));
+            const text=hattinWaterCopy(h,t);$('hattin-water-status').textContent=bookText(text.ar,text.en);
+        }
+    }
+}
+function storyEngage(){
+    if(!S.qb?.storyPending)return;
+    S.qb.storyPending=false;
+    document.body.classList.remove('historical-waiting-player');
+    if(STORY_HANDOFF){S.battle={n:1,att:1,men:soldiersOf(1),t:S.t,kills:0};$('hattin-card').dataset.phase='playing';}
+    startHattinWater();startHattinView(S.qb);
+    $('hattin-engage').hidden=true;
+}
+function storyBattle(){
+    if(S.qb)return;
+    $('hattin-card').hidden=true;$('hattin-caption').hidden=true;document.body.classList.remove('hattin-film');
+    qbMe='saladin';qbFoes=['hattin-franks'];qbAlly='ffa';diffPick='normal';
+    beginQuick();$('hattin-hud').hidden=false;$('hattin-objective').textContent=L(STORY_HANDOFF?'hattinPlayerControl':'hattinObjectiveReady');
+    if(STORY_HANDOFF){$('hattin-card').dataset.phase='awaiting-player';document.body.classList.add('historical-waiting-player');selectArmy(false);}
+    $('hattin-engage').hidden=false;$('hattin-engage').focus();
+}
+function setupHattin(){
+    $('start').classList.remove('on');$('p-save').hidden=true;
+    const sv=(path)=>`<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="${path}"/></svg>`;
+    const icons=[[$('treebtn'),'M12 3 5 12h3l-4 5h16l-4-5h3L12 3Zm0 14v4',L('treeBtn')],[document.querySelector('#camctl [data-cam=reset]'),'M3 12h18M12 3v18M6 6h12v12H6z',L('hattinView')],[$('cinebtn'),'M3 6h12v12H3zM15 10l6-4v12l-6-4',L('hattinFilmView')]];
+    for(const [el,path,label] of icons)if(el){el.innerHTML=sv(path);el.setAttribute('aria-label',label);el.title=label;}
+    const root=$('hattin-card'),caption=$('hattin-caption'),narration=$('hattin-narration');
+    const onward=$('hattin-jerusalem'),cont=historyProgress.next('tiberias');
+    onward.hidden=cont==='hattin';onward.textContent=bookCopy(cont,LANG).title;onward.onclick=()=>openStoryChapter(cont);
+    showChapterNotes('hattin',$('hattin-sources'));
+    const select=$('hattin-lang');
+    for(const l of LANGS)if(TRACKS[l.id]){const o=document.createElement('option');o.value=l.id;o.textContent=l.name;o.lang=l.id;select.append(o);}
+    select.value=LANG;select.onchange=()=>{const u=new URL(location.href);u.searchParams.set('lang',select.value);location.replace(u.href);};
+    if(STORY_STANDALONE)$('hattin-back').hidden=true;
+    hattinScene=makeHattinScene({W,cam,crowd,root,narration,caption,filmFade:$('hattin-film-fade'),filmTitle:$('hattin-film-title'),onReady:storyBattle,locale:()=>LANG,arabicTrack:PRIVATE_TEST_APP?arabicStoryTracks['opening-hattin']:null});
+    hattinEnding=makeHattinEnding({W,cam,crowd,S,root:$('hattin-victory'),title:$('hattin-victory-title'),skip:$('hattin-victory-skip'),hist:$('hattin-history'),histTitle:$('hattin-history-title'),histNote:$('hattin-history-note'),histBody:$('hattin-history-body'),histNext:$('hattin-history-next'),onResult:()=>{$('qbend').classList.add('on');$('qbend-again').focus();},copy:L,call:()=>playFactionVictory('ay'),hasNext:()=>historyProgress.canOpen('tiberias'),openNext:()=>{storyScreen='record';openStoryChapter(historyProgress.next('tiberias'));},nextLabel:bookText('الفصل التالي','Next chapter'),interlude:done=>beginChapterIntro('hattin',done,true)});
+    $('hattin-history-open').onclick=()=>{$('qbend').classList.remove('on');storyScreen='record';hattinEnding.history();};
+    $('hattin-back').onclick=storyToMenu;
+    $('hattin-skip').onclick=()=>hattinScene.finish();
+    $('hattin-engage').onclick=storyEngage;
+    startTroopArt();
+    $('hattin-play').onclick=()=>{if($('settings').classList.contains('on'))$('set-close').click();document.body.classList.add('hattin-film');caption.hidden=false;hattinScene.start();$('hattin-skip').focus();};
+    window.addEventListener('pagehide',()=>hattinScene?.remove());
+    document.addEventListener('visibilitychange',()=>{if(document.hidden)hattinScene?.suspend();else hattinScene?.resume();});
+    root.hidden=false;$('hattin-play').focus();
+    if(q.get('storypage')==='record'&&historyProgress.read().done.includes('hattin')){root.hidden=true;storyScreen='record';hattinEnding.history(1);}
+}
+
 function beginQuick() {
     const ids = [qbMe, ...qbFoes];
     ids.forEach((id, side) => {
@@ -5921,8 +10017,9 @@ function beginQuick() {
     S.diff = diffPick;
     S.qb = { t: 0, over: false, sup: ids.map(() => 90), raised: ids.map(() => 0), ally: ids.length > 2 ? qbAlly : 'ffa' };
     if (RESERVE_ONLY) { S.qb.reserve = makeReserve(reserveCap); S.qb.hold = true; }
-    const lab=ISOLATED_LARGE&&largeChoice?{size:largeChoice,spawn:[0,0],released:0,phase:'prepare',t:0}:null;
-    if(lab){S.qb.large=lab;S.qb.hold=true;document.body.classList.add('review-large');applyDeviceReview(true);}
+    else if(TEST_SECTIONS)S.qb.mix={queues:ids.map(()=>[]),tick:0};
+    if (STORY) { S.qb.storyPending=true; S.qb.hold=true; S.qb.sup[0]=135; S.qb.storyCap=HATTIN_PROFILES[storyGrade(q,PHONE_VIEW)]; S.qb.storyLargerTrial=storyLargerOpening; }
+    const openingTiles=new Set();
     // the alliances: every man for himself, all of them against you, or the first of them at your side
     if (S.qb.ally === 'vsyou') for (let s = 1; s < ids.length; s++) S.sides[s].team = 1;
     if (S.qb.ally === 'ally') { S.sides[0].team = 0; S.sides[1].team = 0; for (let s = 2; s < ids.length; s++) S.sides[s].team = 1; S.qb.betrayT = 150 + Math.random() * 120; }
@@ -5936,24 +10033,40 @@ function beginQuick() {
             const b = addBuilding(side, 'barracks', sp[0], sp[1], true);
             if (b) { b.maxHp = b.hp = 1600; plantFlag(b, S.sides[side].col); }
         }
-        if(lab) continue;
         if (S.qb.reserve) {
             // Identical starting mix on both sides, with a few real engines. Free pre-enlistment is scenario setup only.
             const types = ['spear','archer','spear','sword','slinger','spear','archer','cav','sword','spear','archer','slinger'];
             for (let i = 0; i < 180; i++) qbRaise(side, i % 60 === 30 ? 'springald' : types[i % types.length], true);
-        } else for (let i = 0; i < 4; i++) qbRaise(side, i < 3 ? 'spear' : 'archer', true);
+        } else if(STORY) {
+            buildStoryFort({W,S,side,addBuilding,placeProblem});
+            deployStory({W,S,side,q,TROOPS,addSoldier,addMachine,markMangonelHero:markStoryMangonelHero});
+        } else if(TEST_SECTIONS){
+            // One ordinary Quick Battle roster: midpoint of Test 159's six and Test 161's optional 144 total.
+            const count=Math.round((6+Math.floor(144/ids.length))/2), types=['spear','spear','archer','sword','slinger','cav'];
+            const camps=qbCamp(side), queue=S.qb.mix.queues[side];
+            for(let i=0;i<count;i++){
+                const k=types[i%types.length], spot=camps.length?reservePoint(side,camps,openingTiles):null;
+                S.qb.raised[side]++;
+                if(!spot){queue.push(k);continue;}
+                openingTiles.add(spot.k);const p=addSoldier(side,k,...spot.pos);
+                p.rot=Math.atan2(QB_MID[0]-p.x,QB_MID[1]-p.z);
+            }
+        }
+        else for(let i=0;i<4;i++)qbRaise(side,i<3?'spear':'archer',true);
     }
+    if(TEST_SECTIONS&&!STORY&&!RESERVE_ONLY)for(const p of S.people)if(!p.dead&&p.role==='soldier')qbSend(p);
     S.paused = false;
     document.body.classList.add('qbmode');
     tab = 'army'; fillTabs(); fillMenu(); refreshBar();
     $('mapwrap').classList.add('on');
-    cam.tx = ids.length > 2 ? QB_MID[0] : (QB_SPOTS[0][0] + QB_SPOTS[1][0]) / 2; cam.tz = ids.length > 2 ? QB_MID[1] : (QB_SPOTS[0][1] + QB_SPOTS[1][1]) / 2; cam.dist = lab&&inputProfile==='pc' ? 150 : ids.length > 2 ? 110 : 90; cam.yaw = 0;if(lab&&inputProfile==='pc')cam.pitch=1.04;
-    banner(L('mp_' + W.MAP), L('qbStart2'));
-    if (W.CFG.wells) setTimeout(() => toast(L('thirstHint')), 6000);
+    cam.tx = ids.length > 2 ? QB_MID[0] : (QB_SPOTS[0][0] + QB_SPOTS[1][0]) / 2; cam.tz = ids.length > 2 ? QB_MID[1] : (QB_SPOTS[0][1] + QB_SPOTS[1][1]) / 2; cam.dist = ids.length > 2 ? 110 : 90; cam.yaw = 0;
+    // 25 Dec 2026: an open battle (Hattin): no castle at either camp
+    if(STORY){cam.tx=QB_SPOTS[0][0]+15;cam.tz=QB_SPOTS[0][1]+1;cam.dist=53;cam.yaw=.58;cam.pitch=.86;cam.ty=undefined;}
+    if(!STORY){banner(L('mp_' + W.MAP), L('qbStart2'));if(W.CFG.wells)setTimeout(()=>toast(L('thirstHint')),6000);}
     S.t = 528;   // a battle on the field starts on a summer morning
-    S.battle = { n: 1, att: 1, men: soldiersOf(1), t: S.t, kills: 0 };
-    $('qbhud').classList.add('on');
-    try { sessionStorage.removeItem('qbgo'); } catch (e) { /* storage off */ }
+    S.battle = STORY_HANDOFF ? null : { n: 1, att: 1, men: soldiersOf(1), t: S.t, kills: 0 };
+    $('qbhud').classList.add('on');if(STORY)storyHud();
+    if(!STORY)try { sessionStorage.removeItem('qbgo'); } catch (e) { /* storage off */ }
 }
 // a banner in the leader's colour over each barracks, so the camps are told apart from far off
 function plantFlag(b, col) {
@@ -5971,7 +10084,7 @@ const ringMesh = new THREE.InstancedMesh((() => { const r = new THREE.RingGeomet
 ringMesh.count = 0; ringMesh.frustumCulled = false; ringMesh.renderOrder = 3; scene.add(ringMesh);
 const ringCol = new THREE.Color(), ringM = new THREE.Matrix4();
 function teamRingsTick() {
-    if (!S.qb) return;
+    if (!S.qb||campaignIntro?.alexandria) {ringMesh.count=0;return;}
     let n = 0;
     for (const p of S.people) {
         if (p.dead || p.role !== 'soldier' || n >= RING_N) continue;
@@ -5985,25 +10098,41 @@ function teamRingsTick() {
 function qbCamp(side) { return S.buildings.filter(b => b.side === side && b.kind === 'barracks' && b.alive && b.hp > 1); }
 // one company comes out of a barracks and makes for the enemy camp
 function qbRaise(side, k, free = false) {
+    if(STORY_HANDOFF&&S.qb?.storyPending)return false;
     if (!S.qb || S.qb.over) return false;
-    const cost = QB_COST[k];
+    const cost = (STORY?HATTIN_COST:QB_COST)[k];
+    if(!Number.isFinite(cost)||STORY&&storySlotCount(side,k)<=0)return false;
     if (!free && S.qb.sup[side] < cost) return false;
     const camp = qbCamp(side); if (!camp.length) return false;
-    if(S.qb.large)return false;
     if (S.qb.reserve) {
         if (!free) S.qb.sup[side] -= cost;
         enlist(S.qb.reserve, side, k); S.qb.raised[side]++;
         return true;
     }
+    if(S.qb.mix){
+        const active=soldiersOf(side), queue=S.qb.mix.queues[side];
+        const plan=quickMixPlan(active,queue,quickFieldCap(),k);
+        if(!canQuickJoin(plan,k,active.length,quickFieldCap())){
+            // Keep the paid recruit counted once. He enters only at a safe barracks exit.
+            if(!free)S.qb.sup[side]-=cost;
+            queue.push(k);S.qb.raised[side]++;
+            if(side===0&&!free&&!STORY)PR.event('raised');
+            return true;
+        }
+    }
+    if(!free)S.qb.sup[side]-=cost;
+    S.qb.raised[side]++;
+    if(side===0&&!free&&!STORY)PR.event('raised');
+    quickSpawn(side,k,camp);
+    return true;
+}
+function quickSpawn(side,k,camp){
     const b = camp[Math.random() * camp.length | 0], face = side === 0 ? 1 : -1;
     let x = b.x + face * 4 + (Math.random() - 0.5) * 2, z = b.z + (Math.random() - 0.5) * 4;
     for (let t = 0; t < 10 && W.isWater(x, z); t++) x -= face;
-    if (!free) S.qb.sup[side] -= cost;
     const p = addSoldier(side, k, x, z);
     p.rot = face > 0 ? Math.PI / 2 : -Math.PI / 2;
     if (TROOPS[k].siege) addMachine(p);
-    S.qb.raised[side]++;
-    if (side === 0 && !free) PR.event('raised');
     if (!S.qb.hold || side > 0) qbSend(p);
     else { p.order = 'move'; walkTo(p, S.sides[0].rally[0] + 14, S.sides[0].rally[1] + (Math.random() - 0.5) * 16); }
     return true;
@@ -6048,6 +10177,53 @@ function startReserveCombat() {
     for (const p of S.people) if (!p.dead && p.role === 'soldier') qbSend(p);
     fillMenu();
 }
+function quickFieldCap() {
+    const cfg=PHONE_VIEW?(PERF.lv>=4?110:PERF.lv>=3?135:PERF.lv>=2?155:190):320;
+    return Math.floor((cfg*2)/Math.max(2,S.sides.length));
+}
+function quickMixPlan(active,waiting,cap,entering=null){
+    const on=Object.create(null), demand=Object.create(null);
+    for(const p of active)on[p.troop]=(on[p.troop]||0)+1;
+    for(const t of [...active.map(p=>p.troop),...waiting,...(entering?[entering]:[])])demand[t]=(demand[t]||0)+1;
+    const siege=active.reduce((n,p)=>n+Number(!!TROOPS[p.troop].siege),0);
+    const availableSiege=Math.min(SIEGE_FIELD_CAP,SIEGE_MIX_TYPES.reduce((n,t)=>n+(demand[t]||0),0));
+    const shares={...fieldShares(Math.max(0,cap-availableSiege),demand,MIX_TYPES),...fieldShares(availableSiege,demand,SIEGE_MIX_TYPES)};
+    return {on,shares,siege};
+}
+function canQuickJoin(plan,k,active,cap){
+    return active<cap && (!TROOPS[k].siege||plan.siege<SIEGE_FIELD_CAP) && (plan.on[k]||0)<(plan.shares[k]||0);
+}
+function quickAdmission(active,plan,type,cap,side,forming,simulationQueue){
+    if(canQuickJoin(plan,type,active.length,cap))return {donor:null};
+    if(active.length>cap||(plan.on[type]||0)>=(plan.shares[type]||0))return null;
+    const siege=!!TROOPS[type].siege;
+    if(!forming||!simulationQueue||!qbCamp(side).length)return null;
+    const [x,z]=S.sides[side].rally;
+    const foes=S.people.filter(p=>!p.dead&&p.role==='soldier'&&!sameTeam(p.side,side));
+    const donor=active.find(p=>p.troop!==type&&(plan.on[p.troop]||0)>(plan.shares[p.troop]||0)&&
+        (!(siege&&plan.siege>=SIEGE_FIELD_CAP)||TROOPS[p.troop].siege)&&!p.dead&&!p.pinned&&!p.held&&!p.commandMove&&!p.manualPost&&!p.boarded&&
+        !p.goalB&&!p.targetB&&!p.target&&!p.onWall&&!p.reserved&&p.hp>=p.maxHp&&Math.hypot(p.x-x,p.z-z)<58&&
+        (!p.order||p.order==='move')&&!foes.some(e=>Math.hypot(e.x-p.x,e.z-p.z)<15));
+    return donor?{donor}:null;
+}
+function quickPark(p,queue){
+    pathQ.delete(p);if(boxSel)boxSel.delete(p.id);
+    queue.push(p.troop);p.dead=true;p.remove=true;p.fig.visible=false;if(p.machine)p.machine.visible=false;
+}
+function quickWaitingTick(dt){
+    const Q=S.qb,M=Q.mix;if(!M||(M.tick-=dt)>0)return;M.tick=.20;
+    const cap=quickFieldCap();
+    for(let side=0;side<S.sides.length;side++){
+        const queue=M.queues[side];if(!queue.length)continue;
+        const camps=qbCamp(side);if(!camps.length)continue;
+        for(let i=0;i<3&&queue.length;i++){
+            const active=soldiersOf(side), plan=quickMixPlan(active,queue,cap);
+            let entry=null;const k=queue.findIndex(t=>!!(entry=quickAdmission(active,plan,t,cap,side,side===0&&Q.hold,queue)));
+            if(k<0)break;
+            const [t]=queue.splice(k,1);if(entry.donor)quickPark(entry.donor,queue);quickSpawn(side,t,camps);
+        }
+    }
+}
 function reserveTick(dt) {
     const Q = S.qb, R = Q.reserve;
     const camps = [qbCamp(0), qbCamp(1)];
@@ -6059,11 +10235,21 @@ function reserveTick(dt) {
         R.deployIn = .12;
         const occupied = new Set(S.people.filter(p => !p.dead).map(p => W.idx(...W.cellOf(p.x,p.z))));
         for (let side=0; side<2; side++) for (let i=0; i<4; i++) {
+            const roster=active[side], queue=R.queues[side];
+            const plan=TEST_SECTIONS?quickMixPlan(roster,queue,R.cap):null;
+            // Reserve formation may replace a safe, idle surplus unit without exceeding either cap.
+            let slot=null, next=null, spot=null;
+            if(plan){
+                const at=queue.findIndex(k=>!!(slot=quickAdmission(roster,plan,k,R.cap,side,R.phase==='forming'||(side===0&&Q.hold),queue)));
+                if(at<0)break;
+                next=queue[at];spot=reservePoint(side,camps[side],occupied);if(!spot)break;
+                if(slot.donor){if(TROOPS[slot.donor.troop].siege)siege[side]--;quickPark(slot.donor,queue);roster.splice(roster.indexOf(slot.donor),1);men[side]--;}
+            }
             if (!deployNext(R, side, men[side], k => {
-                const spot = reservePoint(side, camps[side], occupied);
-                if (!spot) return false;
-                occupied.add(spot.k);
-                const p = addSoldier(side, k, ...spot.pos);
+                const where = spot || reservePoint(side, camps[side], occupied);
+                if (!where) return false;
+                occupied.add(where.k);
+                const p = addSoldier(side, k, ...where.pos);roster.push(p);
                 if (TROOPS[k].siege) { addMachine(p); siege[side]++; } // Reserve Battle has no additional escort entities.
                 if (R.phase === 'forming' || (side === 0 && Q.hold)) {
                     const [rx,rz] = S.sides[side].rally, n = R.deployed[side] % 150;
@@ -6072,7 +10258,7 @@ function reserveTick(dt) {
                     walkTo(p, rx + dir*(12 + Math.floor(n/19)*2.5), rz + ((n%19)-9)*2.3);
                 } else qbSend(p);
                 return true;
-            }, k=>!TROOPS[k].siege || siege[side]<SIEGE_FIELD_CAP)) break;
+            }, k=>plan?k===next:!TROOPS[k].siege || siege[side]<SIEGE_FIELD_CAP)) break;
             men[side]++;
         }
     }
@@ -6113,45 +10299,21 @@ function reserveTick(dt) {
     }
     if (!end) return;
     Q.over = true; R.phase = 'finished'; S.paused = true; S.battle = null;
+    if(end==='win')playFactionVictory(0);
+    else if(end==='loss')playFactionVictory(1);
     $('qbend-h').textContent = end === 'draw' ? reserveText('تعادل', 'Draw') : end === 'win' ? L('qbWonH') : L('qbLostH');
     $('qbend-p').textContent = reserveText('انتهت المعركة بنفاد الوحدات على الأرض وفي الاحتياطي.', 'The battle ended when an army ran out of both field units and reserves.');
     $('qbend').classList.add('on');
 }
 
-function largeBattleTick(Q,dt){
-    const R=Q.large;
-    const live=()=>S.sides.map((_,side)=>soldiersOf(side).length);
-    if(R.phase==='prepare'){
-        if(!R.points)R.points=S.sides.map(sd=>{
-            const [x,z]=sd.rally,[i,j]=W.cellOf(x,z),sign=x<QB_MID[0]?1:-1,pass=passFor({side:sd.id,role:'soldier',order:'move'}),list=[];
-            for(let d=4;d<44&&list.length<R.size;d++)for(let c=0;c<51&&list.length<R.size;c++){
-                const kx=i+sign*d,kz=j+(c%2?1:-1)*Math.ceil(c/2);if(!W.inGrid(kx,kz)||pass(W.idx(kx,kz))!==0)continue;
-                const pos=W.cellCenter(kx,kz);if(W.isWater(...pos))continue;list.push(pos);
-            }
-            return list;
-        });
-        if(R.points.some(a=>a.length<R.size)){R.phase='blocked';toast(L('rvDryArea'),true);}
-        const types=['spear','archer','spear','sword','slinger','cav','spear','archer','sword','spear','archer','cav'];
-        if(R.phase==='prepare')for(let side=0;side<2;side++)for(let n=0;n<16&&R.spawn[side]<R.size;n++){
-            const ix=R.spawn[side]++,t=ix%80===39?'springald':types[ix%types.length];
-            const p=addSoldier(side,t,...R.points[side][ix]);if(TROOPS[t].siege)addMachine(p);p.rot=side===0?Math.PI/2:-Math.PI/2;p.held=true;
-        }
-        if(R.spawn.every(n=>n===R.size)){R.phase='ready';Q.hud=0;$('review-charge').hidden=false;toast(L('rvReady'));}
-    }
-    if(R.phase==='combat'&&R.send){for(let n=0;n<24&&R.released<R.send.length;n++){const p=R.send[R.released++];if(!p.dead){p.held=false;qbSend(p);}}if(R.released>=R.send.length)R.send=null;}
-    if(R.phase==='combat'&&(R.t-=dt)<=0){
-        R.t=.3;const n=live();for(let side=0;side<2;side++)if(!qbCamp(1-side).length){const own=soldiersOf(side),foe=soldiersOf(1-side),targets=foe[0];if(targets)for(const p of own.slice(R.retarget||0,(R.retarget||0)+20))if(!p.target&&!p.pathWait&&(!p.path||p.pi>=p.path.length))reservePursue(p,targets);}
-        R.retarget=((R.retarget||0)+20)%Math.max(20,R.size);
-        if(n.some(a=>!a)){R.phase='finished';Q.over=true;S.paused=true;S.battle=null;$('qbend-h').textContent=n[0]?L('qbWonH'):L('qbLostH');$('qbend-p').textContent=L('rvBattleDone',n[0],n[1]);$('qbend').classList.add('on');}
-    }
-    if((Q.hud=(Q.hud||0)-dt)<=0){Q.hud=.2;const n=live();$('qbhud').textContent=L('rvLabCount',n[0],n[1],Math.max(0,R.size-R.spawn[0]),Math.max(0,R.size-R.spawn[1]));}
-}
 function qbTick(dt) {
-    if (!S.qb || S.qb.over) return;
+    if (!S.qb || S.qb.over || S.qb.storyPending) return;
     const Q = S.qb, n = S.sides.length;
     Q.t += dt;
-    if(Q.large){largeBattleTick(Q,dt);return;}
+    if(Q.historyFight){tickHistoryFight(Q.historyFight,dt);return;}
     if (Q.reserve) { reserveTick(dt); return; }
+    quickWaitingTick(dt);
+    if(STORY)tickHattinWater(Q,dt);
     if (W.CFG.wells && (Q.thirst = (Q.thirst || 0) - dt) <= 0) {
         Q.thirst = 1;
         for (const p of S.people) {
@@ -6160,7 +10322,7 @@ function qbTick(dt) {
             if (d > 45) { hurt(p, 0.9, -1); p.thirsty = true; } else p.thirsty = false;
         }
     }
-    for (let s = 0; s < n; s++) Q.sup[s] = Math.min(QB_CAP, Q.sup[s] + QB_RATE * dt * (isFoe(s) ? D().qb : 1));
+    for (let s = 0; s < n; s++) Q.sup[s] = Math.min(QB_CAP, Q.sup[s] + QB_RATE * dt * (STORY ? (s===0?1.4:Q.waterStage?.stage==='cut'?.39:.64) : (isFoe(s)?D().qb:1)));
     // an ally may turn on you when it suits him
     if (Q.ally === 'ally' && Q.betrayT !== undefined && (Q.betrayT -= dt) <= 0) {
         Q.betrayT = undefined;
@@ -6174,40 +10336,44 @@ function qbTick(dt) {
     // every computer leader raises men as fast as his supplies allow, in his own manner
     for (let s = 1; s < n; s++) {
         const sd = S.sides[s];
+        if (STORY&&Q.waterStage?.stage==='approach')continue;
         if ((sd.aiT -= dt) > 0 || !qbCamp(s).length) continue;
-        sd.aiT = 0.7 + Math.random() * 0.6;
-        const plan = LDR[sd.leader].plan, k = plan[sd.plan % plan.length];
-        if (qbRaise(s, k)) sd.plan++;
-        else if (Q.sup[s] >= QB_COST[k] + 30) sd.plan++;
+        sd.aiT = (STORY?2.2:.7) + Math.random() * (STORY?1.2:.6);
+        if(STORY&&Q.waterStage?.stage==='cut')sd.aiT*=1.35;
+        const plan=STORY?hattinAi:LDR[sd.leader].plan,k=plan[sd.plan%plan.length];
+        if(qbRaise(s,k))sd.plan++;
+        else if(STORY?storySlotCount(s,k)<=0||Q.sup[s]>=HATTIN_COST[k]+14:Q.sup[s]>=QB_COST[k]+30)sd.plan++;
     }
     const men = S.sides.map((_, s) => soldiersOf(s).length), camps = S.sides.map((_, s) => qbCamp(s).length);
     const left = Math.max(0, QB_TIME - Q.t);
+    if(STORY&&Q.waterStage?.stage!=='approach') {const label=L('hattinObjectiveLive',camps[1],camps[0]);if($('hattin-objective').textContent!==label)$('hattin-objective').textContent=label;}
     if ((Q.hud = (Q.hud || 0) - dt) <= 0) {
         Q.hud = 0.25;
-        $('qbhud').innerHTML = `<span class="sup">📦 ${Math.floor(Q.sup[0])}</span>` + S.sides.map((sd, s) =>
-            `<span style="color:${sd.col}" class="${camps[s] ? '' : 'out'}">${s > 0 && sameTeam(s, 0) ? '🤝' : '●'} ${menN(men[s])}·🏚️${camps[s]}</span>`).join('') + `<span>⏱ ${Math.floor(left / 60)}:${String(Math.floor(left % 60)).padStart(2, '0')}</span>`;
+        if(STORY)storyHud();else $('qbhud').innerHTML = `<span class="sup">📦 ${Math.floor(Q.sup[0])}</span>` + S.sides.map((sd, s) =>
+            `<span style="color:${sd.col}" class="${camps[s] ? '' : 'out'}">${s > 0 && sameTeam(s, 0) ? '🤝' : '●'} ${menN(men[s])}·🏚️${camps[s]}${Q.mix?.queues[s]?.length?` · ${reserveText('احتياط','Reserve')} ${menN(Q.mix.queues[s].length)}`:''}</span>`).join('') + `<span>⏱ ${Math.floor(left / 60)}:${String(Math.floor(left % 60)).padStart(2, '0')}</span>`;
         fillMenu();
     }
     // every enemy barracks burnt counts toward the missions and medals
     const burnt = camps.slice(1).reduce((a, c) => a + c, 0);
-    if (Q.lastBurnt !== undefined && burnt < Q.lastBurnt && camps[0]) PR.event('burnt', Q.lastBurnt - burnt);
+    if (!STORY && Q.lastBurnt !== undefined && burnt < Q.lastBurnt && camps[0]) PR.event('burnt', Q.lastBurnt - burnt);
     Q.lastBurnt = burnt;
     // a leader whose barracks are all down is out of the fight
     for (let s = 1; s < n; s++) if (!camps[s] && !S.sides[s].out) { S.sides[s].out = true; toast(L('qbOut', ldrName(S.sides[s].leader))); }
     let won = null;
     const foeSides = S.sides.map((_, s) => s).filter(s => !sameTeam(s, 0));
     if (foeSides.every(s => !camps[s])) won = true; else if (!camps[0]) won = false;
-    else if (left <= 0) won = men[0] >= Math.max(...foeSides.map(s => men[s]));
+    else if (left <= 0) won = STORY ? false : men[0] >= Math.max(...foeSides.map(s => men[s]));
     if (won !== null) {
         Q.over = true; S.battle = null;
+        if(STORY){S.paused=true;$('qbhud').classList.remove('on');$('toast').className='';$('hattin-hud').hidden=true;$('hattin-water').hidden=true;dockHattinWater(false);cancelHattinView();$('qbend-h').textContent=L(won?'hattinWin':'hattinLoss');$('qbend-p').textContent=L(won?'hattinWonBody':'hattinLostBody');$('qbend-again').textContent=L('hattinRetry');$('hattin-history-open').hidden=false;if(won){historyProgress.complete('hattin');hattinEnding.begin();}else hattinEnding.result();return;}
         if (won) { const nf = foeSides.length; PR.event('qbWin'); PR.event('map', 1, W.MAP); if (nf > 1) PR.event('qbWinMulti'); if (nf > 2) PR.event('qbWin3'); }
         const best = foeSides.reduce((a, s) => men[s] > men[a] ? s : a, foeSides[0]);
         $('qbend-h').textContent = won ? L('qbWonH') : L('qbLostH');
         $('qbend-p').textContent = (won ? L('qbWon3', menN(men[0])) : L('qbLost3', ldrName(S.sides[best].leader), menN(men[best]))) + ' ' + L('qbRaised', menN(Q.raised[0]), menN(Q.raised.slice(1).reduce((a, b) => a + b, 0)));
         setTimeout(() => $('qbend').classList.add('on'), 1500);
         setTimeout(() => adSpot('qb_end'), 3200);
-        // the joy of the victory here too: the roar with swords on shields, then the takbir
-        if (won) { if (voiceOver('fall_roar', 0.95)) setTimeout(() => cheer(0, 8), 3600); else cheer(0, 8); for (const p of S.people) if (p.side === 0 && !p.dead && p.role === 'soldier') p.cheerT = 12; floatBig(L('filmWin')); }
+        // Pick one of the two victory recordings, alternating across wins.
+        if (won) { playFactionVictory(0); cheer(0, 8); for (const p of S.people) if (p.side === 0 && !p.dead && p.role === 'soldier') p.cheerT = 12; floatBig(L('filmWin')); }
     }
 }
 // an army advances: the men who fight close go all the way, the archers and engines stop at their range
@@ -6220,12 +10386,28 @@ function advance(men, cx, cz) {
         walkTo(p, p.x + (cx - p.x) * (1 - stop / d), p.z + (cz - p.z) * (1 - stop / d));
     }
 }
-$('qbend-again').onclick = () => location.reload();
-$('qbend-menu').onclick = () => { const u = new URL(location.href); u.search = ''; u.hash = ''; location.href = u.href; };
+$('qbend-again').onclick = () => {
+    if (STORY || RESERVE_ONLY) { location.reload(); return; }
+    // Same-map Quick Battles can start without a battle URL. Use it on replay so
+    // 'Another battle' always opens the setup rather than falling back to the main menu.
+    const u = new URL(location.href); u.hash=''; u.searchParams.set('mode','battle');
+    u.searchParams.set('lang',LANG); if(W.MAP==='green')u.searchParams.delete('map'); else u.searchParams.set('map',W.MAP);
+    try { sessionStorage.removeItem('qbgo'); sessionStorage.setItem('introSeen','1'); } catch(e) { /* storage off */ }
+    location.replace(u.href);
+};
+$('qbend-menu').onclick = () => { if (STORY) {storyToMenu();return;} const u = new URL(location.href); u.search = ''; u.hash = ''; location.href = u.href; };
 
 // ---------------------------------------------------------------- what to do next
 // one line under the buttons that walks him through the castle the first time, then steps aside
-const tut = { def: 0, men: [], t: 0, walled: false, sent: false, tr: {} };
+const tut = { deferred:[], def: 0, men: [], t: 0, walled: false, sent: false, tr: {}, tabs: 0, status: 'active', defenseTour: 0 };
+const CASTLE_TABS = [...CATS.flatMap(c => c.id==='army'?[c.id,'siege']:[c.id]),'up'];
+const classicTraining = () => PRIVATE_TEST_APP&&TRAIN&&!ADVISOR_TEST;
+const copyFor=(table,key)=>table[key]?.[Math.max(0,LESSON_LANGS.indexOf(LANG))]||table[key]?.[1]||'';
+const trainCopy=key=>copyFor(LESSON_UI,key);
+const lessonCopy=key=>copyFor(LESSON_COPY,key);
+const trainTabs=()=>classicTraining()&&coachOn&&tut.tabs<CASTLE_TABS.length;
+const trainLock=()=>classicTraining()&&coachOn;
+const forcedTarget=(el)=>{coachOk=el;coachAim(el,el?.querySelector('span')?.textContent.trim()||el?.textContent.trim());};
 const TUT_TROOPS = ['archer', 'sword', 'slinger', 'cav', 'naft', 'assassin'], TUT_SIEGE = ['mangonel', 'ram'];   // the coach's own battle
 const GOALS = [
     { key: 'g1', tab: 'res', kind: 'woodcutter', done: () => has('woodcutter') },
@@ -6236,8 +10418,14 @@ const GOALS = [
     // soldiers early: the spear workshop, the armoury and the barracks right after the houses
     { key: 'g7', tab: 'arms', kinds: () => [!(has('spearmaker') || has('bowyer')) && 'spearmaker', !has('armory') && 'armory'], done: () => (has('spearmaker') || has('bowyer')) && has('armory') },
     { key: 'g8', tab: () => has('barracks') ? 'army' : 'arms', kind: 'barracks', troops: () => ['spear'].filter(t => (tut.tr[t] || 0) < 2), done: () => has('barracks') && (coachOn ? (tut.tr.spear || 0) >= 2 : soldiersOf(0).length >= 3) },
-    { key: 'g6', tab: 'food', kinds: () => [!has('mill') && 'mill', !has('bakery') && 'bakery'], done: () => has('bakery') },
-    { key: 'g9', tab: 'castle', kinds: () => [!wallLessonBuilt() && 'wall', !has('tower') && 'tower'], done: () => wallLessonBuilt() && has('tower') },
+    { key: 'g6', tab: 'food', kinds: () => [!has('mill') && 'mill', !has('bakery') && 'bakery'], done: () => has('mill')&&has('bakery') },
+    { key: 'g9', tab: 'castle', kinds: () => [!wallLessonDone() && 'wall', !towerLessonDone() && 'tower'], done: () => !placing?.trainingCatapult && (trainLock()?autoPerimeterJournal?.status!=='active'&&(wallLessonBuilt()?tut.wallAutoExplained===true&&tut.wallManualSeen===true:wallLessonDone()&&towerLessonDone()):wallLessonDone()&&towerLessonDone()) },
+    // Test 222: hands-on defence after the wall: a tower on the wall, the two engine towers, the catapult, the arrow engine, the bridge
+    { key: 'g27', tab: 'castle', kind: 'tower', done: () => !classicTraining() || !!tut.wallTower },
+    { key: 'g26', tab: 'castle', kinds: () => ['mangtower', 'volleytower'].filter(k => !tut.eng?.[k]).slice(0, 1), done: () => !classicTraining() || !!(tut.eng?.mangtower || tut.eng?.volleytower) },   // built by his own hand: the automatic wall's towers don't count
+    { key: 'g24', tab: 'castle', kind: 'mangonel', done: () => !classicTraining() || has('mangonel') },
+    { key: 'g25', tab: 'castle', kind: 'ballista', done: () => !classicTraining() || has('ballista') },
+    { key: 'g28', tab: 'castle', kind: 'bridge', done: () => !classicTraining() || has('bridge') || !lessonBridgeTile() },
     // every weapon workshop, the mosque, then every kind of soldier and the siege engines
     { key: 'g17', tab: 'arms', kinds: () => ['bowyer', 'smith', 'stable', 'potter'].filter(k => !has(k)), done: () => !coachOn || ['bowyer', 'smith', 'stable', 'potter'].every(k => has(k) || coachSkip.has(k)) },
     { key: 'g18', tab: 'castle', kind: 'worship', done: () => !coachOn || has('worship') },
@@ -6249,15 +10437,55 @@ const GOALS = [
     { key: 'g15', tab: 'army', cmd: 'pin', done: () => !coachOn || tut.pinned },
     { key: 'g16', tab: 'army', cmd: 'unpin', done: () => !coachOn || tut.unpinned },
     // the coach's real battle: a small attack he defends with his men on the walls (only while the coach is on)
+    { key: 'g23', tab: 'castle', kind: 'shipyard', done:()=>!classicTraining()||has('shipyard') },
     { key: 'g11', tab: 'army', cmd: 'walls', done: () => !coachOn || tut.walled || tut.def >= 2 },
     { key: 'g12', tab: 'army', wait: true, done: () => !coachOn || tut.def >= 2 },
     { key: 'g13', tab: 'up', up: true, done: () => !coachOn || tut.upgraded },
-    { key: 'g10b', tab: 'army', cmd: 'attack', done: () => S.record.attackWins > 0 || tut.sent }
+    { key:'g22', tab:'army', cmd:'guard', done:()=>!classicTraining()||tut.guardSeen },
+    { key: 'g10b', tab: 'army', cmd: () => classicTraining()?'home':'attack', done: () => classicTraining()?tut.returned:S.record.attackWins > 0 || tut.sent }
 ];
+const FIRST_WALL_GOAL=GOALS.findIndex(g=>g.key==='g9');
+const DEFENCE_LESSONS=new Set(['g27','g26','g24','g25','g28']);   // Test 222: text-only lessons (no recorded voice yet)
+// a spot over the player's own wall for a tower or an engine in the defence lessons
+function lessonWallSpot(kind){
+    const def=DEF[kind];if(!def||!S.sides[0])return null;
+    const keep=S.sides[0].keep;let best=null,bd=1e9;
+    for(const w of S.buildings){
+        if(!w.alive||w.side!==0||w.kind!=='wall')continue;
+        for(let dj=-def.d+1;dj<=0;dj++)for(let di=-def.w+1;di<=0;di++){
+            const i=w.i0+di,j=w.j0+dj;if(i<1||j<1||i+def.w>=W.N||j+def.d>=W.N)continue;
+            const cells=footprintCells(i,j,def.w,def.d);
+            if(cells.filter(([a,b])=>byId.get(W.occ[W.idx(a,b)])?.kind==='wall').length<2)continue;
+            if(playerPlaceProblem(kind,i,j))continue;
+            const [x,z]=centreOf(i,j,def.w,def.d);const d=Math.hypot(x-keep.x,z-keep.z);
+            if(d<bd){bd=d;best=[i,j,x,z];}
+        }
+    }
+    return best;
+}
+// the nearest water a bridge can span, for the bridge lesson
+let lessonBridgeMemo=null;
+function lessonBridgeTile(){
+    if(!S.sides[0]?.keep)return null;
+    const stamp=pathVer+':'+S.buildings.length;if(lessonBridgeMemo?.stamp===stamp)return lessonBridgeMemo.tile;
+    const keep=S.sides[0].keep,[ki,kj]=W.cellOf(keep.x,keep.z);let tile=null;
+    outer:for(let r=2;r<46;r++)for(let a=-r;a<=r;a++)for(const [i,j] of [[ki+a,kj-r],[ki+a,kj+r],[ki-r,kj+a],[ki+r,kj+a]]){
+        if(!W.inGrid(i,j)||!(W.flags[W.idx(i,j)]&W.F_WATER))continue;
+        const plan=bridgePlan(i,j);if(plan?.spots?.length&&plan.spots.length<=12){tile=[i,j];break outer;}
+    }
+    lessonBridgeMemo={stamp,tile};return tile;
+}
 const coachSkip = new Set();   // what he cancelled in the lesson is not asked again
 const goTab = go => typeof go.tab === 'function' ? go.tab() : go.tab;
+const goCmd = go => typeof go.cmd === 'function' ? go.cmd() : go.cmd;
+const trainingCue = go => go.key==='g23'?'shipyard-lesson':go.key==='g22'?'guard-lesson':go.key==='g10b'?'return-advice':go.key==='g1'&&placing?.kind==='woodcutter'?'placement-guide':go.key;
+function trainingBuildPan(){
+    const go=GOALS[goalI];
+    return trainLock()&&!trainTabs()&&!!go&&(placing||!!goKind(go)&&!(go.troops&&has('barracks')));
+}
 // a step with several things to build points at one he can already pay for first; the others wait their turn
 const goKind = go => {
+    if(go.key==='g9'&&trainLock()&&wallLessonBuilt())return null;
     if (go.kinds) { const left = go.kinds().filter(k => k && !coachSkip.has(k)); return left.find(k => S.sides[0] && canAfford(0, DEF[k].cost)) || left[0]; }
     return typeof go.kind === 'function' ? go.kind() : go.kind;
 };
@@ -6288,55 +10516,221 @@ function count(k) { return S.buildings.filter(b => b.side === 0 && b.kind === k 
 let goalI = 0;
 function tickGoal() {
     const el = $('goal');
-    if (ONCASTLE) { el.style.display = 'none'; return; } // first-launch lessons stay in Training
+    if (ONCASTLE || S.raid?.computerMatch) { el.style.display = 'none'; return; } // first-launch lessons stay in Training
     const before = goalI;
-    while (goalI < GOALS.length && (GOALS[goalI].done() || (coachOn && coachSkipped(GOALS[goalI])))) goalI++;
+    if(trainTabs()){el.style.display='';el.textContent=trainCopy('tabsTitle');return;}
+    if(classicTraining()&&tut.status!=='active'){el.style.display='none';return;}
+    if(trainLock()&&$('result').classList.contains('on'))return;
+    while (goalI < GOALS.length && !(trainLock()&&GOALS[goalI].key==='g9'&&autoPerimeterJournal?.status==='active') && (GOALS[goalI].done() || (trainLock()&&tut.deferred.includes(GOALS[goalI].key)) || (coachOn && !classicTraining() && coachSkipped(GOALS[goalI])))) goalI++;
+    if(trainLock())syncDeferredControls();
     if (coachOn && goalI > before && goalI < GOALS.length) { toast(L('cGood', goalI, GOALS.length)); floatBig('✅'); }
-    if (goalI >= GOALS.length) { el.style.display = 'none'; if (coachOn) coachDone(); return; }
-    if (coachOn && GOALS[goalI].key === 'g11' && !tut.def) tutWave();
+    if (goalI >= GOALS.length) { el.style.display = 'none'; if (coachOn) coachDone(); return; }   // Test 222: skipped tasks don't hold the training open
+    if(coachOn&&GOALS[goalI].key==='g11'&&!tut.def&&(!classicTraining()||practiceDefenseReady()))tutWave();
     if (coachOn && !$('coach-why').textContent) $('coach-why').textContent = L(GOALS[goalI].key.replace(/^g/, 'gw'));
     el.style.display = '';
-    el.innerHTML = `<b>${goalI + 1}/${GOALS.length}</b> ${L(GOALS[goalI].key)}`;
+    const recap=trainLock()&&GOALS[goalI].key==='g9'&&wallLessonBuilt();
+    el.innerHTML = `<b>${goalI + 1}/${GOALS.length}</b> ${esc(recap?trainCopy('wallAutoWrap').split(/(?<=[.!。！？？]) +/u)[0]:classicTraining()?lessonCopy(trainingCue(GOALS[goalI])).split(/(?<=[.!。！？？]) +/u)[0]||L(GOALS[goalI].key):L(GOALS[goalI].key))}`;
+    // Test 223: every hands-on lesson also speaks. The clip is optional: with no file the
+    // lesson simply stays silent, so the training never depends on the audio being there.
+    speakLesson(recap?'wallAutoWrap':trainingCue(GOALS[goalI]));
     // the tab and the button for the next step glow
     const go = GOALS[goalI], gt = goTab(go), gk = goKind(go);
     tabs.querySelectorAll('[data-c]').forEach(b => b.classList.toggle('hint', b.dataset.c === gt && tab !== gt));
     menu.querySelectorAll('[data-k]').forEach(b => b.classList.toggle('hint', b.dataset.k === gk));
-    if (go.cmd) menu.querySelectorAll(`[data-cmd=${go.cmd}]`).forEach(b => b.classList.add('hint'));
+    if (go.cmd) menu.querySelectorAll(`[data-cmd=${goCmd(go)}]`).forEach(b => b.classList.add('hint'));
 }
 $('goal').onclick = () => { const go = GOALS[goalI]; if (!go) return; tab = goTab(go); $('dock').classList.remove('min'); fillTabs(); fillMenu(); tickGoal(); };
 // ---- the coach: the first castle step by step, with why each step matters; it closes itself at the end
 let coachOn = false;
-function tutDone() { try { return !!localStorage.getItem('saladin-tut-done'); } catch (e) { return true; } }
-function startCoach(force) {
-    if (ONCASTLE || S.qb || S.raid || (!force && tutDone())) return;
+const classicVoice = {media:null,welcome:false,used:false,timer:0,lesson:'',arrow:'',arrowAt:0,entryGreeting:false,pendingGreeting:null};
+const classicSpeaking=()=>!!classicVoice.media&&!classicVoice.media.paused&&!classicVoice.media.ended;
+function syncClassicVoiceControl(){ $('coach-voice-skip').hidden=!(trainLock()&&(classicVoice.welcome||classicSpeaking())); }
+const extraClassicVoice=new Set(['wall-auto-open','wall-manual-next','wait-wood','wait-bricks','wait-iron','wait-clay','resource-ready','defense-types','gate-bridge','catapult-placement','shipyard-lesson']); // Recorded additions enabled only after exact media QA.
+const classicGreeting='مرحبا أيها القائد، أنا المستشار الخاص بيك، وهكون معاك خطوة بخطوة.';
+function finishClassicGreeting(){
+    if(!classicVoice.welcome)return;
+    classicVoice.welcome=false;classicVoice.entryGreeting=false;classicVoice.pendingGreeting=null;clearTimeout(classicVoice.timer);
+    const media=classicVoice.media;
+    if(media){media.onended=media.onerror=null;media.pause();}
+    $('coach-why').textContent='';
+    $('coach-show').textContent=L('cShow');
+    const queued=classicVoice.afterGreeting;classicVoice.afterGreeting=null;
+    if(coachOn){tickGoal();coachTick();if(queued?.goal===goalI&&queued.tab===tab){
+        if(!queued.key.startsWith('wait-')||resourceCoach&&!resourceCoach.ready)classicExtra(queued.key);
+    }}
+}
+function playClassicLine(clip,done,blocked){
+    if(appBackgrounded)return;
+    if(muted||document.hidden){done?.();return;}
+    const media=classicVoice.media||(classicVoice.media=new Audio());
+    if(!media.dataset.coachControls){media.dataset.coachControls='1';for(const key of ['playing','pause','ended','error'])media.addEventListener(key,syncClassicVoiceControl);}
+    media.pause();media.onended=media.onerror=done||null;
+    media.src=`sfx/advisor/${clip}.ogg`;
+    media.play().catch(err=>{if(err?.name==='NotAllowedError'&&blocked)blocked();else if(!clip.endsWith('welcome')||err?.name!=='NotAllowedError')done?.();});
+}
+function startClassicGreeting(firstMode=false){
+    classicVoice.welcome=true;classicVoice.used=true;classicVoice.entryGreeting=firstMode;
+    $('coach-why').textContent=lessonCopy('welcome')||classicGreeting;
+    $('coach-show').textContent=trainCopy('begin');$('coach-defer').hidden=$('coach-deferred').hidden=true;
+    // Greeting audio and its skip/listen control do not block the live lesson.
+    tickGoal();coachTick();
+    function speak(clip,done,max){
+        if(!classicVoice.welcome||!coachOn)return;
+        clearTimeout(classicVoice.timer);classicVoice.pendingGreeting=null;
+        $('coach-show').textContent=trainCopy('begin');
+        classicVoice.timer=setTimeout(done,max);
+        playClassicLine(clip,done,firstMode?()=>{
+            clearTimeout(classicVoice.timer);
+            classicVoice.timer=setTimeout(finishClassicGreeting,max);
+            classicVoice.pendingGreeting=()=>speak(clip,done,max);
+            $('coach-show').textContent=trainCopy('defenseListen');
+            $('coach-why').textContent=lessonCopy('entry-training-first');
+        }:null);
+    }
+    const explainMode=()=>{
+        if(!classicVoice.welcome||!coachOn)return;
+        $('coach-why').textContent=lessonCopy('entry-training-first');
+        // Test 222: the recorded line spoke of a Skip button that is gone; the new text is read, not spoken
+        classicVoice.timer=setTimeout(finishClassicGreeting,7000);
+    };
+    const ready=()=>{
+        if(!classicVoice.welcome||!coachOn)return;
+        if($('loading').style.display!=='none'){classicVoice.timer=setTimeout(ready,120);return;}
+        speak(LANG==='ar'?'welcome':`classic/${LANG}/welcome`,firstMode?explainMode:finishClassicGreeting,8200);
+    };
+    ready();
+}
+addEventListener('pagehide',()=>classicVoice.media?.pause());
+document.addEventListener('visibilitychange',()=>{if(document.hidden)classicVoice.media?.pause();});
+function tutDone() { try { return !!localStorage.getItem(onboardingKey('saladin-tut-done')); } catch (e) { return true; } }
+function startCoach(force,firstMode=false) {
+    if (ONCASTLE || S.qb || S.raid || (!force && tutDone()) || classicTraining()&&tut.status!=='active') return;
     coachOn = true; document.body.classList.add('coach');
-    try { localStorage.setItem('lesson1', '1'); } catch (e) { /* storage off */ }
+    try { localStorage.setItem(onboardingKey('lesson1'), '1'); } catch (e) { /* storage off */ }
     $('coach-show').textContent = L('cShow'); $('coach-skip').textContent = L('cSkip');
-    tickGoal();
-    setTimeout(() => toast(L(TRAIN ? 'cHelloT' : 'cHello')), 900);
+    // Test 222: the training has no "skip everything": only the one task can be skipped (the button beside it)
+    $('coach-skip').hidden = classicTraining();
+    $('coach-voice-skip').textContent=({ar:'تخطّي الصوت',en:'Skip audio',fr:'Passer l’audio',zh:'跳过语音',ja:'音声をスキップ',id:'Lewati audio'})[LANG]||'Skip audio';syncClassicVoiceControl();
+    $('coach-defense-types').textContent=trainCopy('defenseExtra');$('coach-gate-bridge').textContent=trainCopy('defenseGate');$('coach-catapult-place').textContent=trainCopy('defenseCatapult');
+    if(classicTraining())syncDeferredControls();
+    if(classicTraining()){
+        $('coach-portrait').src='img/advisor-portrait.jpg';document.body.classList.add('classic-advisor');
+        fillMenu();
+        if(!classicVoice.used&&goalI===0&&tut.tabs===0)startClassicGreeting(firstMode);else {tickGoal();coachTick();}
+    }
+    else {tickGoal();setTimeout(() => toast(L(TRAIN ? 'cHelloT' : 'cHello')), 900);}
 }
 function stopCoach() {
-    coachOn = false; document.body.classList.remove('coach'); coachAim(null);
-    try { localStorage.setItem('saladin-tut-done', '1'); } catch (e) { /* storage off */ }
+    coachOn = false;bar.classList.remove('coach-resources');menu.classList.remove('coach-swipe');$('coach-show').hidden=false;finishClassicGreeting(); classicVoice.media?.pause(); document.body.classList.remove('coach'); coachAim(null);
+    try { localStorage.setItem(onboardingKey('saladin-tut-done'), '1'); } catch (e) { /* storage off */ }
     if (!TRAIN && S.sides[1]) S.sides[1].waveT = 0;   // the enemy's clock starts now, not before
 }
 function coachDone() {
-    stopCoach(); floatBig('🏆'); toast(L(TRAIN ? 'cDoneT' : 'cDone'));
+    if(classicTraining())tut.status='completed';
+    stopCoach();if(classicTraining()){fillMenu();saveGame(true,false);}
+    if(practiceKey){finishEntryIntoTraining();return;}
+    floatBig('🏆');toast(L(TRAIN?'cDoneT':'cDone'));
+}
+// Test 222: the first training ends in the normal training, with the same castle; Online is his choice later
+let entryLeaving=false;
+function finishEntryIntoTraining(){
+    if(entryLeaving)return;entryLeaving=true;
+    floatBig('🏆');toast(trainCopy('entryToTraining'));
+    let map=null;
+    try{
+        const raw=localStorage.getItem(practiceKey);
+        if(raw){
+            const old=localStorage.getItem('saladin-train-1');
+            if(old!==null&&old!==raw)localStorage.setItem('saladin-train-1-before-entry',old);
+            localStorage.setItem('saladin-train-1',raw);map=JSON.parse(raw)?.map||null;
+        }
+        markEntrySeen(localStorage);
+    }catch{}
+    setTimeout(()=>{
+        const u=new URL(location.pathname,location.origin);u.searchParams.set('train','1');u.searchParams.set('lang',LANG);u.searchParams.set('nointro','1');
+        if(map)u.searchParams.set('map',map);
+        try{sessionStorage.setItem('introSeen','1');}catch{}
+        showLoading();location.replace(u.href);
+    },3800);
 }
 $('coach-show').onclick = () => {
+    if(classicVoice.welcome){if(classicVoice.pendingGreeting)classicVoice.pendingGreeting();else finishClassicGreeting();return;}
+    if(classicTraining()){coachTick(true);const a=aimEl;a?.closest('#tabs,#menu')&&a.scrollIntoView({block:'nearest',inline:'center',behavior:'instant'});return;}
     $('goal').click();
     setTimeout(() => { const b = menu.querySelector('.item.hint'); if (b) b.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' }); }, 60);
 };
-$('coach-skip').onclick = () => { stopCoach(); tickGoal(); toast(L('cSkipped')); };
+$('coach-voice-skip').onclick=()=>{
+    resourceBarCueEnd=0;
+    if(!trainLock())return;
+    if(classicVoice.welcome)finishClassicGreeting();else classicVoice.media?.pause();
+    syncClassicVoiceControl();
+};
+function deferredGoal(key){return key.startsWith('g9-')?'g9':key;}
+function deferredName(key){return key==='g9-wall'?bn('wall'):key==='g9-tower'?L('defenseTowerChoice'):lessonCopy(trainingCue(GOALS.find(g=>g.key===key))).split(/(?<=[.!。！？؟]) +/u)[0];}
+const isDeferred=(key)=>trainLock()&&tut.deferred.includes(key);
+function wallLessonDone(){return wallLessonBuilt()||isDeferred('g9-wall');}
+function towerLessonDone(){return (classicTraining()?[...PERIMETER_TOWERS].some(has):has('tower'))||isDeferred('g9-tower');}
+function pendingDeferred(){return tut.deferred.filter(key=>key==='g9-wall'?!wallLessonBuilt():key==='g9-tower'?![...PERIMETER_TOWERS].some(has):!GOALS.find(g=>g.key===key)?.done());}
+function syncDeferredControls(){
+    tut.deferred=pendingDeferred();
+    const goal=GOALS[goalI];
+    $('coach-defer').hidden=!goal||trainTabs()||classicVoice.welcome||goal.key==='g9'&&autoPerimeterJournal?.status==='active';
+    const recap=wallRecapPending(),tour=defenseTourActive();
+    $('coach-defer').toggleAttribute('data-wall-next',(recap||tour)&&!placing);
+    $('coach-defer').textContent=trainCopy(tour?(tut.defenseTour<DEFENSE_TOUR.length?'defenseNext':'defenseDone'):recap?'wallNextLesson':goal?.key==='g9'&&!wallLessonDone()?'deferWall':'deferLesson');
+    $('coach-deferred').hidden=!tut.deferred.length||classicVoice.welcome;
+    $('coach-deferred').textContent=trainCopy('deferList')+' ('+tut.deferred.length+')';
+    $('coach-show').hidden=!goal;
+}
+$('coach-defer').onclick=()=>{
+    if(wallRecapPending()){defenseTourNext();return;}
+    const g=GOALS[goalI];if(!trainLock()||!g||trainTabs()||classicVoice.welcome)return;
+    if(g.key==='g9'&&(autoPerimeterJournal?.status==='active'||wallLessonBuilt()&&!tut.wallAutoExplained)){toast(trainCopy('deferBuilding'),true);return;}
+    const key=g.key==='g9'?(wallLessonDone()?'g9-tower':'g9-wall'):g.key;
+    if(!tut.deferred.includes(key))tut.deferred.push(key);
+    if(placing)cancelPlace();coachAim(null);tickGoal();coachTick();saveGame(true,false);
+};
+$('coach-deferred').onclick=()=>{
+    if(!trainLock()||!tut.deferred.length)return;
+    if(S.battle||autoPerimeterJournal?.status==='active'){toast(trainCopy('deferBuilding'),true);return;}
+    const d=$('training-deferred');$('training-deferred-title').textContent=trainCopy('deferList');
+    const list=$('training-deferred-list');list.replaceChildren();
+    for(const key of tut.deferred){const b=document.createElement('button');b.type='button';b.dataset.deferred=key;b.textContent=deferredName(key);b.onclick=()=>{
+        const i=GOALS.findIndex(g=>g.key===deferredGoal(key));if(i<0)return;
+        tut.deferred=tut.deferred.filter(k=>k!==key);d.close();if(placing)cancelPlace();goalI=i;classicVoice.lesson='';
+        tickGoal();coachTick();saveGame(true,false);
+    };list.append(b);}
+    d.showModal();coachAim(null);
+};
+$('training-deferred-close').onclick=()=>$('training-deferred').close();
+$('coach-skip').onclick = () => { if(classicTraining()){$('coach-defer').click();return;} stopCoach(); tickGoal(); if(classicTraining()){fillMenu();saveGame(true,false);} toast(L('cSkipped')); };
 
 // The defense coach suggests positions; the regular editor and its validation still own every build.
 function wallLessonBuilt() {
+    if(trainLock()&&autoPerimeterJournal?.status==='active')return false;
     if (!coachOn) return count('wall')>=12;
     if (count('wall')>=12) tut.wallLessonBuilt=true;
     return !!tut.wallLessonBuilt;
 }
+const lessonVoice={key:'',el:null};
+function speakLesson(key){
+    if(!PRIVATE_TEST_APP||!classicTraining()||!coachOn||!key)return;
+    if(lessonVoice.key===key)return;
+    try{if(localStorage.getItem('saladin-advisor-mute')==='1')return;}catch{}
+    lessonVoice.key=key;
+    try{
+        if(!lessonVoice.el){lessonVoice.el=new Audio();lessonVoice.el.preload='none';}
+        // Test 224: the coach's own line was still speaking under the lesson clip, so two voices played
+        // at once. One voice at a time: the lesson clip takes over.
+        try{classicVoice.media?.pause();}catch{}
+        const a=lessonVoice.el;
+        a.pause();
+        a.src=new URL(`../sfx/lessons/${key}.${LANG}.ogg`,import.meta.url).href;
+        a.play().catch(()=>{});
+    }catch{}
+}
 function coachDefenseSpot(moveCamera=true) {
-    if (!placing || placing.chain || placing.moving || !['wall','tower'].includes(placing.kind)) return false;
+    if (!placing || placing.chain || placing.moving || !(placing.kind==='wall'||PERIMETER_TOWERS.has(placing.kind))) return false;
     const k = S.sides[0]?.keep;
     if (!k) return false;
     const [ci,cj]=W.cellOf(k.x,k.z);
@@ -6359,12 +10753,14 @@ function coachDefenseSpot(moveCamera=true) {
     } else {
         const walls=S.buildings.filter(b=>b.side===0&&b.alive&&b.kind==='wall');
         const towers=S.buildings.filter(b=>b.side===0&&b.alive&&b.kind==='tower');
+        const gates=S.buildings.filter(b=>b.side===0&&b.alive&&b.kind==='gate')
+            .concat((autoPerimeterJournal?.gates||[]).map(q=>({i0:q.base[0],j0:q.base[1],kind:'gate'})));
         const occupied=new Set(walls.map(w=>w.i0+':'+w.j0));
         let seen=new Set();
         for (const w of walls) for(let j=w.j0-2;j<=w.j0+1;j++) for(let i=w.i0-2;i<=w.i0+1;i++) {
             const key=i+':'+j; if (seen.has(key)) continue;seen.add(key);
-            const cells=footprintCells(i,j,2,2);
-            if (cells.some(([a,b])=>occupied.has(a+':'+b))||placeProblem(0,'tower',i,j)) continue;
+            const kind=placing.kind,{w:wide,d:deep}=DEF[kind],cells=footprintCells(i,j,wide,deep);
+            if (cells.some(([a,b])=>occupied.has(a+':'+b))||playerPlaceProblem(kind,i,j)||classicTraining()&&!keepNearbyTroopLanes(kind,i,j)) continue;
             const ax=i+.5, az=j+.5, far=Math.hypot(ax-ci,az-cj);
             if(far<6)continue;
             const near=walls.filter(w=>cells.some(([a,b])=>Math.abs(a-w.i0)+Math.abs(b-w.j0)===1));
@@ -6372,7 +10768,11 @@ function coachDefenseSpot(moveCamera=true) {
             const isEnd=near.some(w=>[[1,0],[-1,0],[0,1],[0,-1]].filter(([x,z])=>occupied.has((w.i0+x)+':'+(w.j0+z))).length<=1);
             const inside=(ax-ci)*(w.i0-ci)+(az-cj)*(w.j0-cj)<(w.i0-ci)**2+(w.j0-cj)**2;
             const crowded=towers.some(q=>Math.hypot(q.i0-i,q.j0-j)<5);
-            const score=(isEnd?0:35)+(inside?0:7)+(crowded?28:0)+Math.abs(far-12);
+            // A tower belongs in a corner of the wall, not in front of a gate: the gate is where
+            // his own men walk out and where the enemy pushes in, so keep the suggestion clear of it.
+            const gateGap=Math.min(...gates.flatMap(q=>footprintCells(q.i0,q.j0,DEF[q.kind].w,DEF[q.kind].d)).map(([a,b])=>Math.hypot(a-i,b-j)),99);
+            const gatePenalty=gateGap<6?(6-gateGap)*22:0;
+            const score=(isEnd?0:60)+(inside?0:7)+(crowded?28:0)+Math.abs(far-12)+gatePenalty;
             if (!best || score<best.score) best={score,center:[i,j]};
         }
     }
@@ -6384,14 +10784,63 @@ function coachDefenseSpot(moveCamera=true) {
     if (moveCamera || !placing.resumeTail) {
         const [x,z]=W.cellCenter(i,j); placing.guideCam=cam.goal=[x,z,Math.min(60,cam.dist)];
     }
-    if (moveCamera) { refreshGhost(); paintDefenseGuide(); }
+    if (moveCamera) { refreshGhost(); if(placing.kind==='wall')frameWallDraft();else snapGhostPreview(); paintDefenseGuide(); }
     return true;
 }
+function finishStarterWall(){
+    if(!trainLock()||GOALS[goalI]?.key!=='g9'||!wallLessonBuilt()||placing?.chain?.gateOn)return false;
+    cancelPlace();fillMenu();coachTick();savePlayerIntentSoon();return true;
+}
+function defensePlacement(kind){
+    const j=autoPerimeterJournal,edge=j?.status==='finished'&&j.edge;
+    const inside=edge&&sealedInterior(edge,W.N);if(!inside)return null;
+    const def=DEF.mangonel,span=(j.gates||[]).flatMap(g=>[...g.cells,g.link.near,g.link.far]);
+    const avoid=new Set(span.map(q=>W.idx(...q))),rim=new Set(edge.map(q=>W.idx(...q)));
+    const keep=S.sides[0].keep, candidates=new Map();
+    for(const [a,b] of edge)for(let j=b-3;j<=b+3;j++)for(let i=a-3;i<=a+3;i++){
+        const k=W.idx(i,j);if(candidates.has(k)||i<1||j<1||i+def.w>=W.N||j+def.d>=W.N)continue;
+        const pts=footprintCells(i,j,def.w,def.d),keys=pts.map(p=>W.idx(...p)),walls=keys.filter(x=>rim.has(x)&&byId.get(W.occ[x])?.kind==='wall');
+        if(keys.some(x=>avoid.has(x)))continue;
+        if(kind==='wall'?walls.length!==2:keys.some(x=>inside.has(x)||rim.has(x)))continue;
+        if(playerPlaceProblem('mangonel',i,j)||!keepNearbyTroopLanes('mangonel',i,j))continue;
+        const [x,z]=centreOf(i,j,def.w,def.d);if(riverBank(keep.x,keep.z)!==riverBank(x,z))continue;
+        candidates.set(k,{pt:[i,j,x,z],score:Math.hypot(x-keep.x,z-keep.z)});
+    }
+    return [...candidates.values()].sort((a,b)=>a.score-b.score)[0]?.pt||null;
+}
+let defenseAdviceKey='defense-types';
+function showDefenseAdvice(key){
+    if(!classicTraining()||!['defense-types','gate-bridge','catapult-placement'].includes(key))return;
+    defenseAdviceKey=key;const dlg=$('training-defense-detail');
+    $('training-defense-title').textContent=trainCopy('defenseExtra');
+    $('training-defense-copy').textContent=lessonCopy(key);
+    $('training-defense-close').textContent=L('close');
+    $('training-defense-play').textContent=trainCopy('defenseListen');
+    for(const b of dlg.querySelectorAll('[data-def-placement]')){b.textContent=trainCopy(b.dataset.defPlacement==='wall'?'defenseWallTry':'defenseOutsideTry');b.hidden=key!=='catapult-placement'||!defensePlacement(b.dataset.defPlacement);}
+    if(!dlg.open)dlg.showModal();coachAim(null);classicExtra(key);
+}
+$('training-defense-play').onclick=()=>classicExtra(defenseAdviceKey);
+$('training-defense-close').onclick=()=>$('training-defense-detail').close();
+$('training-defense-detail').addEventListener('close',()=>{if(coachOn)coachTick();});
+document.querySelectorAll('[data-def-placement]').forEach(b=>b.onclick=()=>{
+    const found=defensePlacement(b.dataset.defPlacement);if(!found)return;
+    $('training-defense-detail').close();startPlace('mangonel');placing.trainingCatapult=b.dataset.defPlacement;useSuggestedSite(found);
+    $('place-info').textContent=lessonCopy('catapult-placement');refreshGhost();snapGhostPreview();paintDefenseGuide();coachTick();
+});
+$('coach-defense-types').onclick=()=>showDefenseAdvice('defense-types');
+$('coach-gate-bridge').onclick=()=>showDefenseAdvice('gate-bridge');
+$('coach-catapult-place').onclick=()=>showDefenseAdvice('catapult-placement');
 function paintDefenseGuide() {
-    const active=coachOn && GOALS[goalI]?.key==='g9' && placing && !placing.moving;
+    const active=coachOn && GOALS[goalI]?.key==='g9' && placing && !placing.moving&&!placing.trainingCatapult;
     $('place').classList.toggle('defense-coach',!!active);
-    const spot=$('defense-spot'); spot.hidden=!active||!!placing.chain||!['wall','tower'].includes(placing.kind);
+    const spot=$('defense-spot'); spot.hidden=!active||!!placing.chain||!(placing.kind==='wall'||PERIMETER_TOWERS.has(placing.kind));
+    const auto=$('defense-preview-auto');auto.hidden=!manualAutoWall()||!autoMode()||trainLock()&&!trainingAutoWall();auto.textContent=trainCopy('perimeterButton');
     if(!active)return;
+    if(classicTraining()){
+        const mode=PERIMETER_TOWERS.has(placing.kind)?'wall-tower':placing.chain?(placing.chain.gateOn?'wall-gate':'wall-chain'):'wall-editor';
+        const guide=lessonCopy(mode);
+        if(guide){$('place-info').textContent=guide;$('place-legend').hidden=true;classicCue(mode,true);return;}
+    }
     if(placing.kind==='wall' && !placing.chain) {
         $('place-info').textContent=L('cDefenseWall');
         $('place-hint').textContent=L($('wall-chain-open').hidden?'cDefenseDesktop':'cDefenseNext');
@@ -6400,42 +10849,155 @@ function paintDefenseGuide() {
     if(placing.kind==='tower')$('place-info').textContent=L('cDefenseTower');
 }
 $('defense-spot').onclick=()=>{if(!coachDefenseSpot())toast(L('cDefenseNoSpot'),true);};
+$('defense-preview-auto').onclick=()=>openAutoWall(true);
 // the coach's battle: a handful of spearmen walk out of the enemy keep towards his castle
+const PRACTICE_DEFENSE_WAVES=3;
+function alignTrainingWaveStatus(){
+    const bottom=Math.round($('bar').getBoundingClientRect().bottom);
+    if(bottom<1)return;
+    document.body.style.setProperty('--classic-strip-top',`${bottom+5}px`);
+    document.body.style.setProperty('--classic-strip-bottom',`${bottom+25}px`);
+}
+
+function paintTrainingWaveStatus(){
+    if(!classicTraining())return;
+    const neutral=entryPage.practice?L('entryTrainingFor',L(entryLabel(entryPage.practice))):L('trBadge');
+    const text=tut.defRound&&tut.def===2?trainCopy('waveBadgeEnd'):tut.defNext?trainCopy('waveBadgeRest'):
+        S.battle?.att===1&&tut.defRound?trainCopy('waveBadge').replace('$1',tut.defRound).replace('$2',PRACTICE_DEFENSE_WAVES):
+        ['g11','g12'].includes(GOALS[goalI]?.key)?trainCopy('waveBadgeReady'):neutral;
+    const el=$('trainbadge');if(el.textContent!==text)el.textContent=text;
+}
+function practiceDefensePrepared(){
+    return !!(S.sides[0]?.keep?.alive&&storesOf(0,'barracks').length&&storesOf(0,'wall').length>=12&&[...PERIMETER_TOWERS].some(k=>storesOf(0,k).length)&&soldiersOf(0).filter(p=>!p.down&&!p.civilGuard&&!p.boarded).length>=2&&Object.values(tut.tr).reduce((a,b)=>a+b,0)>=2);
+}
+function practiceDefenseReady(){
+    return !S.over&&!S.paused&&!placing&&!S.battle&&!document.querySelector('dialog[open]')&&practiceDefensePrepared();
+}
 function tutWave() {
-    const k1 = S.sides[1] && S.sides[1].keep, k0 = S.sides[0].keep;
-    if (!k1 || !k0) { tut.def = 2; return; }
-    tut.def = 1; tut.t = S.t; tut.men = [];
-    const dx = k0.x - k1.x, dz = k0.z - k1.z, d = Math.hypot(dx, dz) || 1;
-    let off = Math.min(d - 14, 46);
-    while (off < d - 14 && W.isWater(k0.x - dx / d * off, k0.z - dz / d * off)) off += 4;   // never out of the water
-    const sx = k0.x - dx / d * off, sz = k0.z - dz / d * off;
-    for (let n = 0; n < 5; n++) {
-        const p = addSoldier(1, n < 4 ? 'spear' : 'archer', sx + (n % 3) * 1.6 - 1.6, sz + Math.floor(n / 3) * 1.6);
-        p.order = 'attack'; p.goalB = p.targetB = k0; walkTo(p, k0.x, k0.z); tut.men.push(p);
+    const classic=classicTraining(), k1=S.sides[1]?.keep,k0=S.sides[0]?.keep;
+    if(classic&&(!practiceDefenseReady()||tut.defRound>=PRACTICE_DEFENSE_WAVES))return;
+    if(!k1||!k0){tut.def=2;return;}
+    const nWave=classic?(tut.defRound||0)+1:1;
+    const dx=k0.x-k1.x,dz=k0.z-k1.z,d=Math.hypot(dx,dz)||1;
+    let off=Math.min(d-14,46);
+    while(off<d-14&&W.isWater(k0.x-dx/d*off,k0.z-dz/d*off))off+=4;
+    const sx=k0.x-dx/d*off,sz=k0.z-dz/d*off;
+    const edge=classic&&autoPerimeterJournal?.status==='finished'?autoPerimeterJournal.edge:null;
+    const sealed=edge&&sealedInterior(edge,W.N),rim=edge&&new Set(edge.map(p=>W.idx(...p))),used=new Set();
+    const site=(x,z)=>{const [i,j]=W.cellOf(x,z),k=W.idx(i,j);return W.inGrid(i,j)&&!(W.flags[k]&W.F_EDGE)&&!W.isWater(x,z)&&!solidAt(x,z)&&(!classic||(!sealed?.has(k)&&!rim?.has(k)&&!used.has(k)&&riverBank(x,z)===riverBank(k0.x,k0.z)));};
+    const origins=[];
+    for(let n=0;n<3+nWave*2;n++){
+        const px=sx+(n%3)*1.6,pz=sz+Math.floor(n/3)*1.6;
+        const p=ringFind(px,pz,classic?64:8,site)||(!classic?[sx,sz]:null);
+        if(!p)return;origins.push(p);used.add(W.idx(...W.cellOf(...p)));
     }
-    startBattle(1, tut.men.slice());
-    setTimeout(cineOn, 400);
-    S.speed = 1; $('speed').textContent = L('speed', 1);
-    toast(L('tutFoe'), true);
+    tut.def=1;tut.defRound=nWave;tut.defNext=0;tut.t=S.t;tut.men=[];if(classic)tut.allDef=false;
+    for(let n=0;n<origins.length;n++){
+        const [x,z]=origins[n];
+        const p=addSoldier(1,n%5===4?'archer':'spear',x,z);
+        p.order='attack';p.goalB=p.targetB=k0;walkTo(p,k0.x,k0.z);tut.men.push(p);
+    }
+    startBattle(1,tut.men.slice());
+    if(!classic)setTimeout(cineOn,400);else paintTrainingWaveStatus();
+    S.speed=1;$('speed').textContent=L('speed',1);
+    toast(classic?trainCopy('waveNow').replace('$1',nWave).replace('$2',PRACTICE_DEFENSE_WAVES):L('tutFoe'),true);
 }
 function tutCheck() {
-    if (tut.def !== 1) return;
-    const left = tut.men.filter(p => !p.dead && p.hp > 0);
-    // they are beaten, or it has gone on long enough: the lesson is learnt
-    if (!left.length || S.t - tut.t > 240) {
-        for (const p of left) { p.hp = 0; p.dead = true; if (p.fig) p.fig.visible = false; }
-        tut.def = 2; toast(L('tutWon')); floatBig('🛡️'); tickGoal();
+    if(tut.def!==1||S.paused||$('result').classList.contains('on'))return;
+    if(classicTraining()){
+        if(tut.defNext){
+            if(S.t>=tut.defNext&&practiceDefenseReady())tutWave();
+            return;
+        }
+        if(S.battle?.att===1&&S.t-tut.t>150)endBattle(0,true);
+        return;
     }
+    const left=tut.men.filter(p=>!p.dead&&p.hp>0);
+    if(!left.length||S.t-tut.t>240){for(const p of left){p.hp=0;p.dead=true;if(p.fig)p.fig.visible=false;}tut.def=2;toast(L('tutWon'));floatBig('🛡️');tickGoal();}
 }
+function finishPracticeWave(B,winner,withdrawal=false){
+    S.battle=null;tut.men=[];cineOff();
+    for(const id of ['banner','bigfloat','toast','alert'])$(id).classList.remove('on');
+    attackers=[];alertT=0;alignTrainingWaveStatus();
+    for(const p of B.men)if(!p.dead)kill(p);
+    const home=S.sides[0], defeated=winner!==0;
+    // 24 Dec 2026: a wave beaten in the lesson is celebrated like any victory: the cry and the men cheering
+    if(!defeated){playFactionVictory(0);cheer(0,6);floatBig(L('filmWin'));}
+    if(defeated||tut.defRound>=PRACTICE_DEFENSE_WAVES){
+        tut.def=2;tut.defNext=0;
+        if(home.keep?.alive)home.keep.hp=Math.max(home.keep.hp,home.keep.maxHp*.5);
+        if(home.lord){home.lord.down=false;home.lord.hp=Math.max(home.lord.hp,home.lord.maxHp*.5);}
+        classicVoice.media?.pause();coachAim(null);$('coach-why').textContent='';
+        const card=()=>{showResult(B,!defeated,false,{}, {},0);$('result').classList.add('practice-wave-result');
+        $('res-h').textContent=trainCopy(defeated?'waveStopped':'waveFinished');
+        $('res-p').textContent=trainCopy(defeated?'waveStoppedDetail':'waveFinishedDetail');
+        $('res-lines').textContent='';$('res-taunt').textContent='';$('res-ads').textContent='';};
+        if(defeated)card();else setTimeout(card,2600);   // the cheer is seen before the card covers it
+    }else{
+        tut.defNext=S.t+12;
+        toast(trainCopy(withdrawal?'waveWithdrew':'waveRest'),true);
+    }
+    paintTrainingWaveStatus();
+    saveGame(true,false);
+}
+
 
 // the big pointing hand: it finds the one thing to press next, says so, and nothing else works till then
 const finger = document.createElement('div');
 finger.id = 'cfinger'; finger.innerHTML = '<i></i><b></b>';
 document.body.appendChild(finger);
 let aimEl = null, coachOk = null;
+let armyDemoToken=0,armyDemoRunning=false;
+function demoArmyRow(){
+    if(armyDemoRunning)return;
+    const token=++armyDemoToken,rtl=getComputedStyle(menu).direction==='rtl',end=(rtl?-1:1)*Math.max(0,menu.scrollWidth-menu.clientWidth);
+    let start=0,prior=menu.scrollLeft;armyDemoRunning=true;
+    const passes=(t)=>{
+        if(token!==armyDemoToken||!trainLock()||GOALS[goalI]?.key!=='g19'||tab!=='army'||document.hidden||$('pause').classList.contains('on')){armyDemoRunning=false;return;}
+        if(!start)start=t;
+        const elapsed=t-start,ease=x=>(1-Math.cos(Math.PI*Math.max(0,Math.min(1,x))))/2;
+        let p=elapsed<260?prior*(1-ease(elapsed/260)):elapsed<1160?end*ease((elapsed-260)/900):elapsed<1460?end:end*(1-ease((elapsed-1460)/950));
+        menu.scrollTo({left:p,behavior:'instant'});
+        if(elapsed<2440){requestAnimationFrame(passes);return;}
+        armyDemoRunning=false;tut.scrolled=true;menu.classList.remove('coach-swipe');tickGoal();saveGame(true,false);
+    };
+    menu.classList.add('coach-swipe');requestAnimationFrame(passes);
+}
+
+// Reveal each new early guide target once. Do not fight manual swipes on the same lesson.
+let coachRowEntry='';
+const coachRowContacts=new Set();
+addEventListener('pointerdown',e=>{if(e.target.closest?.('#tabs,#menu'))coachRowContacts.add(e.pointerId);},true);
+for(const k of ['pointerup','pointercancel','lostpointercapture'])addEventListener(k,e=>coachRowContacts.delete(e.pointerId),true);
+addEventListener('blur',()=>coachRowContacts.clear());
 function coachAim(el, text) {
     aimEl = el || null;
+    if(resourceBarCueActive()&&el){el=bar.querySelector('[data-r=wood]')||bar;text=trainCopy('resourceBarPoint');}
     if (!el) { finger.style.display = 'none'; return; }
+    let clipped=null;
+    if (el.matches('#tabs button,#menu button')) {
+        const row=el.parentElement,box=row.getBoundingClientRect();
+        const earlyTab=el.matches('#tabs [data-c]')&&trainTabs();
+        // 24 Dec 2026: the training's Automatic wall card sat off the end of the row and the hand vanished; the
+        // row now slides once to show it, as it does for the early cards
+        const earlyCard=(el.matches('#menu [data-k]')&&trainLock()&&!trainTabs()&&goalI<FIRST_WALL_GOAL)||(el.matches('#menu [data-auto-wall]')&&classicTraining());
+        let r0=el.getBoundingClientRect();
+        if((earlyTab||earlyCard)&&r0.width&&box.width){
+            const key=earlyTab?`tour:${tut.tabs}:${box.width}`:`card:${goalI}:${tab}:${el.dataset.k||'auto-wall'}:${box.width}`;
+            if(coachRowEntry!==key&&!coachRowContacts.size){
+                coachRowEntry=key;
+                const delta=r0.left<box.left-.5?r0.left-box.left:r0.right>box.right+.5?r0.right-box.right:0;
+                if(delta){row.scrollBy({left:delta,behavior:'instant'});r0=el.getBoundingClientRect();}
+            }
+        }
+        if(r0.left<box.left-.5||r0.right>box.right+.5){
+            if(classicTraining()){
+                const left=Math.max(r0.left,box.left),right=Math.min(r0.right,box.right);
+                if(!(earlyTab||earlyCard)||right-left<2){finger.style.display='none';return;}
+                clipped=[left,right];
+            }else el.scrollIntoView({block:'nearest',inline:'center',behavior:'instant'});
+        }
+    }
     const r = el.getBoundingClientRect();
     if (!r.width) { finger.style.display = 'none'; return; }
     const low = r.top + r.height / 2 > innerHeight / 2;   // things low on the screen get the hand from above
@@ -6444,41 +11006,279 @@ function coachAim(el, text) {
     finger.querySelector('i').textContent = low ? '👇' : '👆';
     finger.querySelector('b').textContent = text || L('cTap');
     // the hand sits exactly over the thing (never pushed onto its neighbour); only the words slide in from the edge
-    const cx = Math.round(r.left + r.width / 2);
+    const cx = Math.round(clipped?(clipped[0]+clipped[1])/2:r.left+r.width/2);
     finger.style.left = cx + 'px';
     const bub = finger.querySelector('b'), bw = bub.offsetWidth;
     bub.style.transform = `translateX(${Math.round(Math.min(0, innerWidth - 6 - (cx + bw / 2)) + Math.max(0, 6 - (cx - bw / 2)))}px)`;
     finger.style.top = Math.round(low ? r.top - 4 : r.bottom + 4) + 'px';
+    if(PRIVATE_TEST_APP&&TRAIN&&!ADVISOR_TEST&&LANG==='ar'&&!classicVoice.welcome&&el.matches('button,[role=button],.item[data-k],.item[data-cmd],.item[data-train],.item[data-up]')&&!el.disabled&&
+       (!text||text===L('cTap')||text===L('cPlace'))&&!(Number(el.dataset.coachReady)>performance.now())&&$('loading').style.display==='none'){
+        const key=[goalI,el.id,el.dataset.c,el.dataset.k,el.dataset.cmd,el.dataset.fold,el.textContent.trim()].join('|');
+        if(key!==classicVoice.arrow&&!muted&&!document.hidden&&(classicVoice.media?.paused??true)&&performance.now()-classicVoice.arrowAt>750){
+            classicVoice.arrow=key;classicVoice.arrowAt=performance.now();playClassicLine('arrow');
+        }
+    }
 }
-function coachTick() {
-    if (!coachOn || goalI >= GOALS.length) { coachAim(null); return; }
+function classicCue(key,detail=false,replay=false){
+    if(!classicTraining()||!key||DEFENCE_LESSONS.has(key)||classicVoice.welcome||muted||document.hidden||$('loading').style.display!=='none')return;
+    const channel=detail?'arrow':'lesson', signature=LANG+':'+key;
+    if(!replay&&(classicVoice[channel]===signature||classicSpeaking()))return;
+    if(detail&&!replay&&!classicVoice.media?.paused&&classicVoice.media?.src.includes('/classic/')&&!/\/(troop-|wall-)/.test(classicVoice.media.src))return;
+    classicVoice[channel]=signature;if(!detail)classicVoice.arrow='';
+    const clip=LANG==='ar'&&!detail&&GOALS.some(g=>g.key===key)?`classic/${key}`:`classic/${LANG}/${key}`;
+    playClassicLine(clip);
+}
+// Use the real price. Assistance remains strictly inside the isolated Classic lesson.
+let resourceCoach=null,resourceBarCueEnd=0;
+function resourceBarCueActive(){
+    return resourceBarCueEnd>performance.now()&&coachOn&&!classicVoice.welcome&&GOALS[goalI]?.key==='g1';
+}
+function showResourceBarCue(){
+    if(!trainLock()||GOALS[goalI]?.key!=='g1'||tut.resourceBarExplained||classicVoice.welcome||$('loading').style.display!=='none')return;
+    tut.resourceBarExplained=true;resourceBarCueEnd=performance.now()+(LANG==='ar'&&!muted?12400:5800);
+    if(LANG==='ar'&&!muted)playClassicLine('classic/ar/resource-bar-once',()=>{resourceBarCueEnd=0;});
+    saveGame(true,false);
+}
+
+const lessonTargetId=t=>[goalI,t.id,t.dataset.k,t.dataset.train,t.dataset.up,t.id==='place-ok'?placing?.kind:''].join('|');
+function lessonReserved(side,key){
+    const c=resourceCoach;
+    // Workshops must not take materials already promised to the current Training action.
+    return side===0&&c?.ready&&trainLock()&&c.goal===goalI&&(c.placement===placing||!c.placement&&c.kind===placing?.kind)&&c.tab===tab?(c.cost[key]||0):0;
+}
+const coachWallet=k=>k==='glory'?S.glory||0:S.sides[0].res[k]||0;
+function classicExtra(key){if(LANG==='ar'&&extraClassicVoice.has(key)&&!muted&&!document.hidden){
+    if(classicVoice.welcome){classicVoice.afterGreeting={key,goal:goalI,tab};return;}
+    playClassicLine(`classic/ar/${key}`);
+}}
+function waitForLessonCost(target,cost,why,replay=false,rerender=null){
+    if(!trainLock()||!target||!cost)return false;
+    const short=Object.entries(cost).filter(([k,n])=>coachWallet(k)<n);
+    const building=target.matches('[data-k],#place-ok');
+    if(tut.resourceLessonDone){
+        if(!building&&short.length){for(const [k,n] of short){if(k==='glory')S.glory=n;else S.sides[0].res[k]=n;}refreshBar();rerender?.();return true;}
+        return false;
+    }
+    const id=lessonTargetId(target);
+    const current=resourceCoach;
+    if(current?.goal===goalI&&current.tab===tab&&!current.placement&&target.id==='place-ok'&&current.kind===placing?.kind){current.placement=placing;current.id=id;}
+    if(current?.id===id&&current.placement===placing&&current.tab===tab){current.cost={...cost};if(!short.length){current.ready=true;tut.resourceLessonDone=true;saveGame(true,false);}}
+    if(!short.length)return false;
+    coachOk=null;
+    const now=performance.now(),key=short.map(([k])=>k).join(',');
+    if(resourceCoach?.id!==id||resourceCoach.placement!==placing||resourceCoach.tab!==tab)resourceCoach={id,key,goal:goalI,tab,placement:placing,kind:target.dataset.k||placing?.kind,cost:{...cost},first:now,last:now,voiceUntil:0,spoken:new Set()};
+    const state=resourceCoach;state.key=key;
+    const canSpeak=LANG==='ar'&&!muted&&!document.hidden;
+    const heard=k=>state.spoken.has(k)||state.announced===true;
+    const naming=short.filter(([k])=>canSpeak&&extraClassicVoice.has(`wait-${k}`));
+    const next=state.spoken.size?null:naming.find(([k])=>!heard(k));
+    const [k,n]=next||naming[0]||short[0];
+    const missing=short.map(([r,v])=>`${r==='glory'?(AE('المجد','Glory')):rn(r)}: ${Math.max(0,Math.ceil(v-coachWallet(r)))}`).join(' · ');
+    const previewHint={ar:'تقدر تعاين المبنى دلوقتي. للبناء ناقص: $1.',en:'You can preview now. To build, you still need: $1.',fr:'Vous pouvez voir le bâtiment. Pour construire, il manque : $1.',zh:'现在可以预览。建造还需要：$1。',ja:'今すぐプレビューできます。建設に必要：$1。',id:'Pratinjau bisa dibuka sekarang. Untuk membangun, masih perlu: $1.'};
+    why.textContent=(building?(previewHint[LANG]||previewHint.en):trainCopy('resourceWait')).replace('$1',missing);
+    if(next)state.spoken.add(k); // The concept was taught at Woodcutter. Keep only live shortage text here.
+    const counter=bar.querySelector(`[data-r="${k}"]`)||(TROOPS[target.dataset.train]?.weapon?bar.querySelector('[data-r="arms"]'):null);
+    coachAim(counter||null,L('cWaitRes',n));
+    // The first building shortage has a visual resource hint, but its help no longer waits for speech.
+    // Keep the legacy pacing for non-building lessons and preserve real costs until help arrives.
+    if(now>=Math.max(state.first+720,!building&&canSpeak?state.voiceUntil:0)&&now-state.last>=240){
+        state.last=now;
+        for(const [r,v] of short){if(r==='glory')S.glory=v;else S.sides[0].res[r]=v;}
+        state.ready=true;tut.resourceLessonDone=true;
+        refreshBar();rerender?.();if(building)menu.querySelectorAll('[data-k]').forEach(b=>{const d=DEF[b.dataset.k];if(d)b.classList.toggle('poor',!canBuild(d.cost));});else fillMenu();saveGame(true,false);
+    }
+    return true;
+}
+function lessonTargetReady(target,why,explain){
+    if(!target||target.disabled||target.classList.contains('poor')){coachOk=null;coachAim(null);return false;}
+    if(resourceCoach?.id===lessonTargetId(target)&&resourceCoach.placement===placing&&resourceCoach.tab===tab&&!resourceCoach.announced){
+        const name=target.querySelector('span')?.textContent.trim()||target.textContent.trim();
+        resourceCoach.announced=true;resourceCoach.ready=true;const label=trainCopy('resourceReady').replace('$1',name);
+        why.textContent=label;target.dataset.coachReadyText=label;target.dataset.coachReady=String(performance.now()+3300);
+        coachOk=target;coachAim(target,trainCopy('tapName').replace('{0}',name));return true;
+    }
+    if(Number(target.dataset.coachReady)>performance.now()){why.textContent=target.dataset.coachReadyText;coachOk=target;coachAim(target,trainCopy('tapName').replace('{0}',target.querySelector('span')?.textContent.trim()||target.textContent.trim()));return true;}
+    if(resourceCoach?.id!==lessonTargetId(target)||resourceCoach?.placement!==placing||resourceCoach?.tab!==tab)resourceCoach=null;
+    why.textContent=explain;return false;
+}
+// Once a real wall is present, this is just a recap, not a second building task.
+let wallReviewClock=null;
+function manualWallLesson(why){
+    if(manualWallBase===null)manualWallBase=count('wall');
+    { const r=S.sides[0].res; for(const [k,v] of Object.entries(DEF.wall.cost||{}))if((r[k]||0)<v*8)r[k]=v*8; }   // enough for a few pieces
+    if(count('wall')>manualWallBase){tut.wallManualSeen=true;manualWallBase=null;why.textContent='';tickGoal();saveGame(true,false);return;}
+    $('coach-defense-extras').hidden=true;
+    const skip=$('coach-defer');skip.hidden=false;skip.toggleAttribute('data-wall-next',!placing);skip.textContent=trainCopy('wallNextLesson');
+    if(placing?.kind==='wall'){
+        // the lesson's first manual piece starts somewhere it can be built: when the spot after the last wall is
+        // blocked (rocks, trees, a building), it turns and slides the short piece until Build here is allowed
+        if(!placing.lessonFreed){placing.lessonFreed=true;lessonFreeWall();}
+        const t=trainCopy('wallManualPlace');if(why.textContent!==t)why.textContent=t;coachAim($('place-ok'),L('buildHere'));return;
+    }
+    const t=trainCopy('wallManualIntro');if(why.textContent!==t)why.textContent=t;
+    if(tab!=='castle'){coachAim(tabs.querySelector('[data-c="castle"]'),bookText('القلعة','Castle'));return;}
+    const card=menu.querySelector('[data-k="wall"]');if(card)coachAim(card,card.querySelector('span')?.textContent||'');
+}
+let manualWallBase=null;
+function lessonFreeWall(){
+    const ok=()=>!$('place-ok').disabled;
+    refreshGhost();if(ok())return true;
+    for(let n=0;n<6&&!ok();n++)wallNudge('shorter');
+    for(let t=0;t<4&&!ok();t++)wallNudge('turn');
+    const back={up:'down',down:'up',left:'right',right:'left'};
+    for(let r=1;r<=8&&!ok();r++)for(const m of ['up','down','left','right']){
+        for(let k=0;k<r;k++)wallNudge(m);
+        if(ok())return true;
+        for(let k=0;k<r;k++)wallNudge(back[m]);
+    }
+    return ok();
+}
+const wallRecapPending=()=>trainLock()&&GOALS[goalI]?.key==='g9'&&wallLessonBuilt()&&!tut.wallManualSeen;
+// after the automatic wall: gate, tower on the wall, then the mangonel (normal and the heavy tower)
+const DEFENSE_TOUR=['defenseTourGate','defenseTourTower','defenseTourMangonel','defenseTourSiegeTowers','defenseTourBridge'];
+const defenseTourActive=()=>wallRecapPending()&&tut.defenseTour>0&&tut.defenseTour<=DEFENSE_TOUR.length;
+function paintDefenseTour(){
+    const step=Math.max(1,Math.min(DEFENSE_TOUR.length,tut.defenseTour||1));
+    const why=$('coach-why');const text=trainCopy(DEFENSE_TOUR[step-1]);
+    if(why.textContent!==text)why.textContent=text;
+    const next=$('coach-defer');next.hidden=false;next.setAttribute('data-wall-next','');
+    next.textContent=trainCopy(step<DEFENSE_TOUR.length?'defenseNext':'defenseDone');
+    $('coach-show').hidden=true;$('coach-defense-extras').hidden=true;coachOk=null;coachAim(null);
+}
+function defenseTourNext(){
+    if(!wallRecapPending())return;
+    const step=tut.defenseTour||0;
+    if(step<DEFENSE_TOUR.length){tut.defenseTour=step+1;paintDefenseTour();saveGame(true,false);return;}
+    tut.wallAutoExplained=true;tut.wallManualSeen=true;manualWallBase=null;wallReviewClock=null;classicVoice.lesson='';
+    if(placing?.kind==='wall')cancelPlace();
+    $('coach-defer').removeAttribute('data-wall-next');$('coach-why').textContent='';
+    tickGoal();coachTick();saveGame(true,false);
+}
+function reviewCompletedWall(why){
+    const now=performance.now(), r=wallReviewClock||(wallReviewClock={last:now,shown:0,spoken:false});
+    r.shown+=Math.min(350,Math.max(0,now-r.last));r.last=now;
+    const recap=trainCopy('wallAutoWrap');
+    if(why.textContent!==recap)why.textContent=recap;
+    if(!r.spoken){
+        r.spoken=true;
+        if(LANG==='ar')playClassicLine('classic/ar/wall-autowrap-short');   // only «the wall is built»: the manual wall comes next now
+    }
+    $('coach-show').hidden=$('coach-defense-extras').hidden=true;
+    const next=$('coach-defer');next.hidden=false;next.setAttribute('data-wall-next','');next.textContent=trainCopy('wallNextLesson');coachOk=null;coachAim(null);
+    tut.wallAutoExplained=true;wallReviewClock=null;classicVoice.lesson='';why.textContent='';
+    tickGoal();saveGame(true,false);
+}
+function coachTick(replay=false) {
+    paintTrainingWaveStatus();syncClassicVoiceControl();
+    if (appBackgrounded || !coachOn || goalI >= GOALS.length||$('training-deferred').open) { coachAim(null); return; }
+    if(!S.sides[0])return;
     tutCheck();
     // the lesson castle never starves while he is learning
     { const r = S.sides[0].res; if (FOODS.reduce((t, f) => t + (r[f] || 0), 0) < 8) r.bread = (r.bread || 0) + 12; }
     const hidden = ['pause', 'result'].some(id => { const e = $(id); return e && e.classList.contains('on'); });
-    if (hidden || S.raid || S.qb) { coachAim(null); return; }
-    const go = GOALS[goalI], gt = goTab(go), gk = goKind(go);
+    if (hidden || S.raid || S.qb || (document.getElementById('auto-perimeter-dialog')?.open||$('training-defense-detail').open)) { coachAim(null); return; }
+    const go = GOALS[goalI];if(!go){coachAim(null);return;}
+    if(defenseTourActive()){paintDefenseTour();return;}
+    if(trainLock()&&go.key==='g9'&&wallLessonBuilt()&&!tut.wallAutoExplained&&!placing?.trainingCatapult){reviewCompletedWall($('coach-why'));return;}
+    if(trainLock()&&go.key==='g9'&&wallLessonBuilt()&&tut.wallAutoExplained&&!tut.wallManualSeen&&!placing?.trainingCatapult){manualWallLesson($('coach-why'));return;}
+    wallReviewClock=null;
+    $('coach-defense-extras').hidden=!(classicTraining()&&go.key==='g9'&&tut.wallAutoSeen);
+    if($('training-defense-detail').open){coachAim(null);return;}
+    const needsBarracks=classicTraining()&&go.troops&&!has('barracks')&&go.key!=='g8';
+    const gt = needsBarracks?'arms':goTab(go), gk = needsBarracks?'barracks':goKind(go);
     coachOk = null;
     const why = $('coach-why');
+    if(trainTabs()){
+        const tour=CASTLE_TABS[tut.tabs];
+        why.textContent=(trainCopy('tab-'+tour)||lessonCopy('tabs'))+(tour==='res'?' '+trainCopy('resourceBar'):'');
+        bar.classList.toggle('coach-resources',tour==='res');classicCue('tabs',false,replay);
+        const target=tabs.querySelector(`[data-c="${CASTLE_TABS[tut.tabs]}"]`);
+        forcedTarget(target);return;
+    }
+    showResourceBarCue();
+    bar.classList.toggle('coach-resources',resourceBarCueActive());
+    const cue=classicTraining()?trainingCue(go):go.key;
+    if(resourceCoach&&!resourceCoach.id.startsWith(`${goalI}|`))resourceCoach=null;
+    if(!replay&&!(classicTraining()&&['g11','g12'].includes(go.key)&&!S.battle)&&go.key!=='g10b'&&go.key!=='g9'&&go.key!=='g23'&&!resourceCoach)classicCue(cue);
+    const explain=()=>resourceBarCueActive()?trainCopy('resourceBarOnce'):classicTraining()?(go.key==='g9'&&!tut.wallAutoSeen?trainCopy(performance.now()<wallWaysUntil?'wallTwoWays':'autoFirst'):lessonCopy(cue)):L(go.key.replace(/^g/,'gw'));
+    const towerChoice=$('defensive-tower-chooser');
+    if(classicTraining()&&go.key==='g23'&&!placing&&tab==='castle'){
+        if(!guidedResourceSite('shipyard')){why.textContent=trainCopy('shipyardUnavailable');coachAim(null);return;}
+        if(!resourceCoach&&(replay||classicVoice.lesson!=='shipyard-lesson')){classicVoice.lesson='shipyard-lesson';classicExtra('shipyard-lesson');}
+    }
+    if(go.key==='g22'&&$('civil-guard').open){why.textContent=explain();coachAim(null);return;}
+    if(towerChoice.open){const opt=PERIMETER_TOWERS.has(gk)&&trainLock()?towerChoice.querySelector(`[data-tower="${gk}"]`):null;if(opt){why.textContent=explain();forcedTarget(opt);}else coachAim(null);return;}
+    if(classicTraining()&&go.key==='g9'&&autoPerimeterJournal?.status==='active'){
+        const {cursor,ops}=autoPerimeterJournal;
+        why.textContent=`${trainCopy('perimeterActive')} (${cursor}/${ops.length})${autoStatus?' '+autoStatus:''}`;
+        if(placing){placing.waitingForAutoWall=true;$('place-ok').disabled=true;}
+        $('coach-defense-extras').hidden=true;coachOk=menu.querySelector('[data-auto-wall]');coachAim(null);return;
+    }
+    if(placing?.waitingForAutoWall){delete placing.waitingForAutoWall;refreshGhost();}
+    if(classicTraining()&&go.key==='g9'&&!placing&&tab==='castle'){
+        if(!tut.wallAutoSeen&&trainingAutoWall()){
+            why.textContent=trainCopy(performance.now()<wallWaysUntil?'wallTwoWays':'autoFirst');forcedTarget(menu.querySelector('[data-auto-wall]'));
+            if(replay||classicVoice.lesson!=='wall-auto-open'){classicVoice.lesson='wall-auto-open';classicExtra('wall-auto-open');}return;
+        }
+        if(tut.wallAutoSeen&&gk==='wall'){
+            why.textContent=trainCopy('manualAfterAuto');const wall=menu.querySelector('[data-k="wall"]');
+            if(replay||classicVoice.lesson!=='wall-manual-next'){classicVoice.lesson='wall-manual-next';classicExtra('wall-manual-next');}
+            if(!waitForLessonCost(wall,DEF.wall.cost,why,replay)&&!lessonTargetReady(wall,why,trainCopy('manualAfterAuto'))&&wall&&!wall.disabled&&!wall.classList.contains('poor'))forcedTarget(wall);return;
+        }
+    }
+    if(replay&&!resourceBarCueActive()&&(!placing||cue==='placement-guide')&&!go.troops&&!resourceCoach&&go.key!=='g9'&&go.key!=='g23')classicCue(cue,false,true);
     // 1. he is placing a building: move it, then "build here"
     // enough walls: the endless wall drawing stops and the lesson moves on (to the tower)
-    if (placing?.chain) { if(go.key==='g9')why.textContent=L('cDefenseChain');coachAim(null);return; }
-    if (go.key!=='g9' && placing && !placing.moving && gk && placing.kind !== gk && (DEF[placing.kind].line || !placing.pinned)) { cancelPlace(); return; }
+    if (placing?.chain && !classicTraining()) { if(go.key==='g9')why.textContent=L('cDefenseChain');coachAim(null);return; }
+    if (!classicTraining() && go.key!=='g9' && placing && !placing.moving && gk && placing.kind !== gk && (DEF[placing.kind].line || !placing.pinned)) { cancelPlace(); return; }
     if (placing) {
         const line = DEF[placing.kind] && DEF[placing.kind].line;
-        if (go.key==='g9') { why.textContent=L('gw9'); coachAim(null); paintDefenseGuide(); return; }
+        if(placing.trainingCatapult){
+            const btn=$('place-ok'),guide=lessonCopy('catapult-placement');why.textContent=guide;
+            if(replay)classicExtra('catapult-placement');
+            if(!waitForLessonCost(btn,DEF.mangonel.cost,why,replay,refreshGhost)&&!lessonTargetReady(btn,why,guide)&&!btn.disabled)forcedTarget(btn);
+            return;
+        }
+        // An out-of-order preview belongs to the player. Do not fund it, cancel it, or push the hand away.
+        if(classicTraining()&&!placing.moving&&placing.kind!==gk&&!(go.key==='g9'&&PERIMETER_TOWERS.has(placing.kind))){
+            const b=$('place-ok');coachAim(b.disabled?null:b,L('cPlace'));return;
+        }
+        if (go.key==='g9'&&!classicTraining()) { why.textContent=L('gw9'); coachAim(null); paintDefenseGuide(); return; }
+        if(go.key==='g9'){
+            const detail=PERIMETER_TOWERS.has(placing.kind)?'wall-tower':placing.chain?(placing.chain.gateOn?'wall-gate':'wall-chain'):'wall-editor';
+            const guide=placing.kind==='wall'?lessonCopy(detail):explain();
+            if(why.textContent!==guide)why.textContent=guide;
+            paintDefenseGuide();
+            const btn=$('place-ok'),size=placing.spots?.length||1;
+            const c=placing.chain,gate=c&&gateChainPlan(c,wallChainPlan(c));
+            const def=gate&&!gate.pending?DEF.gate:DEF[placing.kind],factor=gate&&!gate.pending?1:size;
+            if(waitForLessonCost(btn,Object.fromEntries(Object.entries(def.cost).map(([k,n])=>[k,n*factor])),why,replay,()=>c?refreshWallChain():refreshGhost()))return;
+            const hint=!btn.disabled?btn:!$('defense-spot').hidden?$('defense-spot'):null;
+            if(!lessonTargetReady(btn,why,guide))forcedTarget(hint);
+            if(replay)classicCue(PERIMETER_TOWERS.has(placing.kind)?'wall-tower':c?(c.gateOn?'wall-gate':'wall-chain'):'wall-editor',true,true);
+            return;
+        }
         if (line && !placing.pinned) { coachAim($('place-hint'), L(placing.wallStart ? 'cWallEnd' : 'cWallStart')); return; }
-        // the price of what he is placing comes up quickly too
-        if ($('place-ok').disabled && (placing.cells || []).length !== -1) {
+        // Placement may be blocked for location or resources; never point to a disabled Build button.
+        if(trainLock()){
+            const btn=$('place-ok'),n=Math.max(1,(placing.ghosts||[]).length),cost=Object.fromEntries(Object.entries(DEF[placing.kind].cost).map(([k,v])=>[k,v*n]));
+            if(waitForLessonCost(btn,cost,why,replay,()=>refreshGhost()))return;
+            if(lessonTargetReady(btn,why,explain()))return;
+            if(btn.disabled){why.textContent=explain();coachAim(null);return;}
+        }
+        let shortage=false;
+        if (!practiceBuildFree()&&$('place-ok').disabled && (placing.cells || []).length !== -1) {
             const r = S.sides[0].res, n = Math.max(1, (placing.ghosts || []).length), c = DEF[placing.kind].cost;
             let short = false;
             for (const [k, v] of Object.entries(c)) if ((r[k] || 0) < v * n) { r[k] = Math.min(v * n, (r[k] || 0) + Math.max(1, Math.ceil(v * n / 12))); short = true; }
-            if (short) { refreshBar(); refreshGhost(); }
+            if (short) { shortage=true;refreshBar(); refreshGhost(); }
         }
+        why.textContent=explain()+(shortage?' '+trainCopy('resourceBar'):'');
         coachAim($('place-ok'), L(line ? 'cTap' : 'cPlace')); return;
     }
+    if(classicTraining()&&['g11','g12'].includes(go.key)&&!S.battle){why.textContent=tut.defNext&&practiceDefensePrepared()?trainCopy('waveRest'):trainCopy('waveNeeds');coachAim(null);return;}
     if (go.wait) {
-        why.textContent = L('gw12');
+        why.textContent = classicTraining()&&tut.defNext?trainCopy('waveRest'):explain();
         const ad = $('alert-def');
         if (ad && ad.offsetParent && !tut.allDef) { coachOk = ad; coachAim(ad, L('cDefAll')); return; }
         coachAim(null); return;
@@ -6487,44 +11287,64 @@ function coachTick() {
     if (tab !== gt || $('dock').classList.contains('min')) {
         const b = tabs.querySelector(`[data-c="${gt}"]`);
         if ($('dock').classList.contains('min')) { coachAim(tabs.querySelector('[data-fold]'), L('cTap')); return; }
-        why.textContent = L(go.key.replace(/^g/, 'gw'));
-        coachAim(b, L('cTap')); return;
+        why.textContent = explain();
+        forcedTarget(b); return;
     }
     // 3. the card: an order, a troop to train, or a building
     let card = null, need = null;
-    if (go.cmd) card = menu.querySelector(`[data-cmd="${go.cmd}"]`);
+    if(classicTraining()&&go.key==='g10b'){
+        if(tut.finalPointAt===undefined||replay){
+            // Switch at the start of the return sentence in each recording, after the optional attack cue.
+            tut.finalPointAt=performance.now()+(muted?2700:({ar:6150,en:6500,fr:6900,zh:6000,ja:7450,id:6700}[LANG]||6500));
+            classicCue('return-advice',false,true);
+        }
+        if(performance.now()<tut.finalPointAt){
+            const attack=menu.querySelector('[data-cmd="attack"]');why.textContent=trainCopy('attackOptional');forcedTarget(attack);return;
+        }
+        why.textContent=explain();forcedTarget(menu.querySelector('[data-cmd="home"]'));return;
+    }
+    if (go.cmd) card = menu.querySelector(`[data-cmd="${goCmd(go)}"]`);
     else if (go.up) {
         // the first upgrade he can learn; glory and materials come up quickly in the lesson
         card = menu.querySelector('[data-up]:not(.locked)');
         const key = card && card.dataset.up, c = key && upCost(S.lv[key] || 1);
+        if (c&&trainLock()&&waitForLessonCost(card,{glory:c.glory,...c.res},why,replay,()=>{menu.dataset.sig='';fillMenu();}))return;
         if (c && (S.glory < c.glory || !canAfford(0, c.res))) {
             S.glory = Math.min(c.glory, S.glory + Math.max(1, Math.ceil(c.glory / 8)));
             const r = S.sides[0].res; for (const [k, v] of Object.entries(c.res)) if ((r[k] || 0) < v) r[k] = Math.min(v, (r[k] || 0) + Math.max(1, Math.ceil(v / 8)));
             refreshBar(); menu.dataset.sig = ''; fillMenu(); card = menu.querySelector(`[data-up="${key}"]`);
-            why.textContent = L('gw13'); coachOk = card;
+            why.textContent = explain(); coachOk = card;
             const g = bar.querySelector('[data-r="glory"]'); coachAim(g || card, L('cGlory')); return;
         }
     }
     else if (go.swipe) {
-        // the row of soldiers is longer than the screen: show him it slides
+        // Demonstrate both directions, then advance without requiring the player to copy the gesture.
+        if(classicTraining()){why.textContent=trainCopy('swipeDemo');coachAim(menu,trainCopy('swipeDemo'));demoArmyRow();return;}
         if (!tut.swipeT) tut.swipeT = S.t;
-        if (S.t - tut.swipeT > 12) { tut.scrolled = true; setTimeout(tickGoal, 30); }
-        why.textContent = L('gw19'); coachAim(menu, L('cSwipe')); return;
+        if (!classicTraining()&&S.t - tut.swipeT > 12) { tut.scrolled = true; setTimeout(tickGoal, 30); }
+        why.textContent = explain(); coachAim(menu, L('cSwipe')); return;
     }
     else if (go.troops && has('barracks') && go.troops().length) {
         const t = go.troops()[0], tr = TROOPS[t];
+        if(trainLock())fillMenu();  // construction can finish without a stock change; re-evaluate the actual troop card
         card = menu.querySelector(`[data-train="${t}"]`);
-        if (card && aimEl !== card) card.scrollIntoView({ block: 'nearest', inline: 'center' });
-        need = card && card.classList.contains('poor') ? (tr.weapon ? { [tr.weapon]: 1 } : { ...(tr.cost || {}) }) : null;
-        tut.troopWhy = L('cTroop', tn(t), L('ti_' + t), (tut.tr[t] || 0) + 1, t === 'spear' || TUT_TROOPS.includes(t) ? 2 : 1);
+        if(classicTraining()&&replay)classicCue(`troop-${t}`,true,true);
+        need=card?(tr.cost||{[tr.weapon]:1}):null;
+        const progress=`${(tut.tr[t]||0)+1}/${t==='spear'||TUT_TROOPS.includes(t)?2:1}`;
+        tut.troopWhy = classicTraining()?`${lessonCopy('troop-'+t)} (${progress})`:L('cTroop', tn(t), L('ti_' + t), (tut.tr[t] || 0) + 1, t === 'spear' || TUT_TROOPS.includes(t) ? 2 : 1);
         const sd0 = S.sides[0], fire = sd0.fire || sd0.keep;
-        if (!S.people.some(p => p.side === 0 && p.role === 'peasant' && !p.dead && !p.reserved && !p.leaving) && S.t - (tut.lastMan || -9) > 3) { tut.lastMan = S.t; addPerson(0, 'peasant', fire.x + 1, fire.z + 1); }
+        if (!S.people.some(p => p.side === 0 && p.role === 'peasant' && !p.dead && !p.reserved && !p.leaving) && S.t - (tut.lastMan || -9) > 3) { tut.lastMan = S.t; addPerson(0, 'peasant', fire.x + 1, fire.z + 1); fillMenu();card=menu.querySelector(`[data-train="${t}"]`); }
     }
-    else if (gk) { card = menu.querySelector(`[data-k="${gk}"]`); if (card && card.classList.contains('poor')) need = DEF[gk].cost; }
+    else if (gk) { card = menu.querySelector(PERIMETER_TOWERS.has(gk)?`[data-k="${gk}"],[data-tower-chooser]`:`[data-k="${gk}"]`); if(card&&card.dataset.k)need=DEF[gk].cost; }
     coachOk = card;
     if (!card && go.cmd === 'pin') { why.textContent = L('cClimbing'); coachAim($('coach-why'), L('cWaitClimb')); return; }
     if (!card) { coachAim(null); return; }
-    if (need) {
+    if(trainLock()){
+        if(waitForLessonCost(card,need,why,replay,()=>{peekMenu();if(card.dataset.train)fillMenu();}))return;
+        if(lessonTargetReady(card,why,card.dataset.train&&tut.troopWhy?tut.troopWhy:explain()))return;
+        if(card.disabled||card.classList.contains('poor')){why.textContent=card.querySelector('.miss')?.textContent||explain();return;}
+    }
+    if (need && !(practiceBuildFree()&&card.dataset.k)) {
         // not enough yet: show him the number up top that has to grow, and tell him to wait for it
         const r = S.sides[0].res;
         const miss = Object.entries(need).find(([k, v]) => (r[k] || 0) < v);
@@ -6535,21 +11355,22 @@ function coachTick() {
             // watches it, and the coach says where it comes from: the workshop he built for it
             r[k] = Math.min(v, (r[k] || 0) + Math.max(1, Math.ceil(v / 12)));
             const from = OUT_OF[k] || Object.keys(DEF).find(d => DEF[d].out === k);
-            why.textContent = L('cNoRes', name, v, Math.floor(r[k] || 0)) + (from && has(from) ? ' ' + L('cFrom', name, bn(from)) : '');
+            why.textContent = (classicTraining()?trainCopy('resourceBar')+' ':'')+L('cNoRes', name, v, Math.floor(r[k] || 0)) + (from && has(from) ? ' ' + L('cFrom', name, bn(from)) : '');
             refreshBar();
             const span = bar.querySelector(`[data-r="${k}"]`) || bar.querySelector('[data-r="arms"]');
             coachAim(span || card, L('cWaitRes', v)); return;
         }
     }
-    why.textContent = go.troops && tut.troopWhy && has('barracks') ? tut.troopWhy : L(go.key.replace(/^g/, 'gw'));
-    if (aimEl !== card) card.scrollIntoView({ block: 'nearest', inline: 'center' });
-    coachAim(card, L('cTap'));
+    const troop=card.dataset.train;
+    why.textContent = troop&&tut.troopWhy ? tut.troopWhy : explain();
+    if(troop&&classicTraining())classicCue(`troop-${troop}`,true,replay);
+    coachAim(card,classicTraining()?(troop?trainCopy('tapName').replace('{0}',tn(troop)):card.querySelector('span')?.textContent||card.textContent.trim()):L('cTap'));
 }
 setInterval(coachTick, 250);
 // while the coach teaches, the bottom bar and the top buttons only answer the one thing the hand points at
 const COACH_LOCK = '#tabs, #menu, #tools, #goal, #lcol .row, #selbar';
 function coachGate(e) {
-    if (!coachOn || S.raid || S.qb || GOALS[goalI]?.key==='g9') return;
+    if (!coachOn || classicTraining() || S.raid || S.qb || GOALS[goalI]?.key==='g9') return;
     const t = e.target.closest && e.target.closest('button, .item');
     if (!t || !t.closest(COACH_LOCK)) return;
     if (aimEl && (t === aimEl || t.contains(aimEl) || aimEl.contains(t))) return;
@@ -6559,25 +11380,93 @@ function coachGate(e) {
     e.stopPropagation(); e.preventDefault();
     if (e.type === 'click') { toast(L('cFollow'), true); finger.classList.remove('shake'); void finger.offsetWidth; finger.classList.add('shake'); }
 }
+function allowedTrainingAction(t){
+    if(!t)return false;
+    if(t.matches('#coach-show,#coach-skip,#coach-voice-skip,#coach-defer,#coach-deferred,#training-deferred-close,#training-deferred [data-deferred],#mute,#pausebtn,#p-resume,#pause-top-x,#p-exit,#p-mode-entry,#entry-skip,#res-go'))return true;
+    const id=el=>el?.matches?.('button')?[el.id,el.dataset.c,el.dataset.k,el.dataset.cmd,el.dataset.train,el.dataset.up,el.dataset.tower,el.hasAttribute('data-tower-chooser'),el.hasAttribute('data-fold')].join('~'):null;
+    if(t.matches('#defensive-tower-x'))return true;
+    if(t.closest('#training-defense-detail[open]')||t.closest('#coach-defense-extras:not([hidden])'))return GOALS[goalI]?.key==='g9';
+    if(t.disabled)return false;
+    // The current lesson is a suggestion when browsing. A poor card can still open a preview;
+    // the existing Build control remains subject to real stock, valid tiles, and wall rules.
+    if(t.matches('#tabs [data-c],#tabs [data-fold]'))return true;
+    if(t.matches('#menu [data-auto-wall]'))return trainingAutoWall();
+    const defense=t.matches('#menu [data-k=wall],#menu [data-k=gate],#menu [data-tower-chooser]')||t.closest('#defensive-tower-chooser[open]');
+    if(defense&&trainingAutoWall()&&(!tut.wallAutoSeen||autoPerimeterJournal?.status==='active'))return false;
+    if(t.matches('#menu [data-k],#menu [data-tower-chooser]'))return true;
+    if(t.closest('#defensive-tower-chooser[open]'))return PERIMETER_TOWERS.has(t.dataset.tower);
+    if(t.classList.contains('poor'))return false;
+    if(['g11','g12'].includes(GOALS[goalI]?.key)&&!S.battle&&!practiceDefensePrepared()){
+        if(t.matches('#menu [data-train]'))return true;
+    }
+    if(t.closest('#civil-guard')&&GOALS[goalI]?.key==='g22')return t.matches('#guard-close,#guard-top-x,#guard-assign,[data-amount]');
+    if(t.closest('#auto-perimeter-dialog[open]'))return GOALS[goalI]?.key==='g9'&&t.matches('#ap-close,[data-ap]');
+    if(placing&&t.closest('#place')){
+        if(t.id==='place-ok'&&autoPerimeterJournal?.status==='active')return false;
+        return t.matches('#place-ok,#place-no,#place-top-x,#suggested-site,#defense-spot,#defense-preview-auto,#wall-chain-open,[data-wn],[data-chain],[data-chain-dir],#wall-turn');
+    }
+    const tk=id(t);return !!tk&&(t===aimEl||t===coachOk||tk!=='~~~~~~~false~false'&&(tk===id(aimEl)||tk===id(coachOk)));
+}
+addEventListener('click',e=>{
+    if(!trainLock()||e.target.closest('#intro,#loading'))return;
+    if(allowedTrainingAction(e.target.closest('button'))||e.target===guardAmount&&GOALS[goalI]?.key==='g22'||e.target===cv||e.target.closest('#auto-perimeter-dialog #ap-tower-type'))return;
+    e.stopImmediatePropagation();e.preventDefault();
+    const blocked=e.target.closest('button');
+    if(blocked?.matches('#menu [data-k=wall],#menu [data-k=gate],#menu [data-tower-chooser]')&&trainingAutoWall()){explainWallWays();return;}
+    if(blocked)toast(L('cFollow'),true);
+},true);
+// 24 Dec 2026: a tap on Wall before the automatic perimeter explains the two ways to build a wall (it stays on the
+// card, it is not a toast that flashes away) and slides the Automatic card into view under the hand
+let wallWaysUntil=0;
+function explainWallWays(){
+    wallWaysUntil=performance.now()+12000;
+    $('coach-why').textContent=trainCopy('wallTwoWays');
+    const auto=menu.querySelector('[data-auto-wall]');
+    if(auto){auto.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});auto.classList.add('flash');setTimeout(()=>auto.classList.remove('flash'),1600);coachAim(auto,trainCopy('perimeterButton'));}
+}
+addEventListener('pointerdown',e=>{
+    if(!trainLock()||e.target.closest('#intro,#loading')||e.target.closest('#menu,#tabs,#place'))return;
+    if(e.target===cv&&(placing||trainingBuildPan()))return;
+    // 24 Dec 2026: in a training battle the screen was locked (no pan, no zoom) while the camera moved in; now the
+    // map answers his fingers whenever there is fighting or the lesson is about the army, not about a building card
+    if(e.target===cv&&(S.battle||cine||['g11','g12','g13','g14','g15','g16','g22','g10b'].includes(GOALS[goalI]?.key)||goalI>=GOALS.length))return;
+    const t=e.target.closest('button');
+    if(allowedTrainingAction(t))return;
+    if(e.target===cv||t||e.target.closest('#mini,#bar')){e.stopImmediatePropagation();e.preventDefault();}
+},true);
 addEventListener('click', coachGate, true);
-menu.addEventListener('scroll', () => { if (coachOn && GOALS[goalI] && GOALS[goalI].swipe && tut.swipeT && S.t - tut.swipeT > 0.5) { tut.scrolled = true; setTimeout(tickGoal, 30); } }, { passive: true });
+menu.addEventListener('scroll', () => { if (coachOn && !classicTraining() && GOALS[goalI]?.swipe && tut.swipeT!==undefined && S.t - tut.swipeT > 0.5) { tut.scrolled = true; setTimeout(tickGoal, 30); } }, { passive: true });
 window.__coach = { aim: () => aimEl, step: () => GOALS[goalI] && GOALS[goalI].key, on: () => coachOn, tut };
 
 
 // ---------------------------------------------------------------- battles
 // Every wave, and every assault he sends, is a battle with a result. Nobody's game ends: the side
 // that loses is looted, its keep left burning, and it rebuilds. Wins bring glory for upgrades.
-function startBattle(side, men) {
-    if (S.battle) return;
-    S.battle = { n: ++S.battleN, att: side, men: men.slice(), t: S.t, kills: 0 };
+// An order to march is not combat. Until hostile damage lands, a recall cancels the draft.
+function supportsAssaultCancellation(){return PRIVATE_TEST_APP&&!STORY&&!S.qb&&!S.raid&&!PEACE&&!RESERVE_ONLY;}
+function cancelPendingAssault(b){
+    if(S.battle!==b||!b.pending)return false;
+    b.canceled=true;S.battle=null;rally=null;cineOff();
+    toast(L('aAttackCanceled'));savePlayerIntentSoon();return true;
+}
+function startBattle(side,men,pending=false) {
+    if(S.battle)return;
+    const b=S.battle={n:S.battleN+1,att:side,men:men.slice(),t:S.t,kills:0,pending};
+    if(groundCastleAssault()&&S.sides[1]?.keep)b.claim=castleCourt(S.sides[1].keep,1);
+    if(!pending&&!ADVISOR_TEST)announceBattle(b);
+}
+function announceBattle(b){
+    const side=b.att,men=b.men, wasPending=b.pending;
+    b.pending=false;b.t=S.t;S.battleN=b.n;
     battleStartWall=performance.now();
     renderProbe('START',[performance.now(), S.t, S.battle.n, side, men.length, cam.tx, cam.tz, cam.dist]);
     setTimeout(() => { try { saveGame(); } catch (e) { /* the save never stops a battle */ } }, 0);   // a save as each battle starts
-    for (const sd of S.sides) { const l = sd && sd.lord; if (l && l.down) { l.down = false; l.hp = Math.max(l.hp, l.maxHp * 0.5); } }   // a new battle: both lords on their feet
+    if(!wasPending)for (const sd of S.sides) { const l = sd && sd.lord; if (l && l.down) { l.down = false; l.hp = Math.max(l.hp, l.maxHp * 0.5); } }   // a new battle: both lords on their feet
     for (const b of S.buildings) if (b.side !== 0) battleDecor.add(b);
     // the cry as they set out
     if (actx) for (let i = 0; i < 4; i++) { const p = men[i % men.length]; setTimeout(() => snd('draw', p.x, p.z, 0.6), i * 140); }
     banner(L('bStart', S.battleN), side === 0 ? L('bStartA', sideName(S.sides[1])) : L('bStartD', sideName(S.sides[1])));
+    if (!coachOn) setTimeout(() => counterHint(side === 0 ? S.people.filter(p => p.side !== 0 && !p.dead && p.role === 'soldier') : men), 3200);
     // when the castle is attacked, men from the villages around come in to be armed: more peasants to raise
     if (side !== 0 && S.sides[0] && !S.qb && !coachOn) {
         const n = Math.min(14, 5 + S.battleN * 2), fire = S.sides[0].fire || S.sides[0].keep;
@@ -6589,41 +11478,147 @@ function startBattle(side, men) {
         setTimeout(() => toast(L('levy', n)), 2500);
     }
 }
+// A Castle assault is won on the ground, not by ranged fire next to the keep.
+// Story objectives and Quick/Reserve do not use this Castle fight state.
+function groundCastleAssault(){return S.battle?.att===0&&(captureSupported()||trainLock());}
+function castleCourt(k,def){
+    const r={west:16,east:16,north:16,south:16};
+    // Bound the courtyard on each side using its inner fortifications when present.
+    for(const b of S.buildings){
+        if(b.side!==def||!b.alive||!(/wall|gate|tower/.test(b.kind)))continue;
+        const x=b.x-k.x,z=b.z-k.z,ax=Math.abs(x),az=Math.abs(z);
+        if(ax>=8&&az<ax*.73){const side=x<0?'west':'east';r[side]=Math.min(r[side],ax-2);}
+        if(az>=8&&ax<az*.73){const side=z<0?'north':'south';r[side]=Math.min(r[side],az-2);}
+    }
+    const inner=(x,z)=>x>=k.x-r.west&&x<=k.x+r.east&&z>=k.z-r.north&&z<=k.z+r.south;
+    const situ=(p)=>Math.hypot(p.x-k.x,p.z-k.z)<=26||inner(p.x,p.z);
+    const works=S.buildings.filter(b=>b.side===def&&b.alive&&(/wall|gate|tower/.test(b.kind))&&Math.hypot(b.x-k.x,b.z-k.z)<30);
+    return {inner,situ,works,slots:new Map(),retry:0,active:false,heldAt:null};
+}
+function groundCapture(B,k,def){
+    if(!k?.alive||S.over)return false;
+    const stage=B.claim||=(castleCourt(k,def));
+    const squad=B.men.filter(p=>p.role==='soldier'&&!p.dead&&!p.down&&!p.boarded&&!p.boarding&&!p.onWall&&!p.climb&&!p.civilGuard&&!TROOPS[p.troop]?.siege&&p.order==='attack');
+    const pass=passFor({side:0,role:'soldier',order:'move'});
+    const ground=p=>{const [i,j]=W.cellOf(p.x,p.z);return W.inGrid(i,j)&&W.occ[W.idx(i,j)]<0&&pass(W.idx(i,j))>=0;};
+    const inside=squad.filter(p=>stage.inner(p.x,p.z)&&ground(p));
+    if(!stage.active){if(k.hp>1&&!squad.some(p=>stage.situ(p)))return false;stage.active=true;}
+    let spread=false;
+    for(let i=0;i<inside.length&&!spread;i++)for(let j=0;j<i;j++)if(Math.hypot(inside[i].x-inside[j].x,inside[i].z-inside[j].z)>=7){spread=true;break;}
+    const required=Math.min(3,squad.length);
+    const guards=S.people.some(p=>p.side===def&&!p.dead&&!p.down&&!p.boarded&&(p.role==='soldier'||p.role==='lord')&&stage.situ(p));
+    // Occupation alone is not sufficient. Hold the courtyard once the defenders are out.
+    // An army that broke an outer strongpoint secures it faster; an open or undefended
+    // place can still be taken, without needlessly destroying civilian buildings or the keep.
+    const breach=stage.works.some(b=>!b.alive||b.kind==='gate'&&b.gateMode==='open'||b.hp<=b.maxHp*.4);
+    if(required&&inside.length>=required&&(required===1||spread)&&!guards){
+        if(stage.heldAt===null)stage.heldAt=S.t;
+        const duration=trainLock()?5:breach?8:stage.works.length?16:10;
+        if(S.t-stage.heldAt>=duration){
+            if(B.pending)announceBattle(B);
+            if(!trainLock())S.battle=null;
+            castleFalls(def,true);return true;
+        }
+    }else stage.heldAt=null;
+    if(S.t<stage.retry)return false;
+    stage.retry=S.t+1.2;
+    const [ci,cj]=W.cellOf(k.x,k.z),available=[];
+    for(let j=cj-9;j<=cj+9;j++)for(let i=ci-9;i<=ci+9;i++){
+        if(!W.inGrid(i,j))continue;
+        const id=W.idx(i,j),flags=W.flags[id],[x,z]=W.cellCenter(i,j);
+        if(W.occ[id]<0&&!(flags&(W.F_EDGE|W.F_WATER|W.F_FORD|W.F_TREE))&&stage.inner(x,z))available.push({id,x,z});
+    }
+    const current=new Set(squad);
+    for(const [p,s] of stage.slots)if(!current.has(p)||!available.some(v=>v.id===s.id))stage.slots.delete(p);
+    const used=Array.from(stage.slots.values()),reserved=new Set(used.map(v=>v.id));
+    let budget=8;
+    for(const p of squad){
+        if(budget<=0)break;
+        if(!stage.situ(p)||p.target&&!p.target.dead&&!p.target.down)continue;
+        if(!stage.inner(p.x,p.z)&&p.targetB?.alive&&p.targetB!==k&&(/wall|gate|tower/.test(p.targetB.kind)))continue;
+        let dest=stage.slots.get(p);
+        if(!dest){
+            let best=-Infinity;
+            for(const cell of available){
+                if(reserved.has(cell.id))continue;
+                const apart=used.reduce((min,v)=>Math.min(min,Math.hypot(cell.x-v.x,cell.z-v.z)),10);
+                const score=apart*3-Math.hypot(p.x-cell.x,p.z-cell.z)*.14;
+                if(score>best){best=score;dest=cell;}
+            }
+            if(!dest)continue;
+            // Pick a ground route before overriding siege orders. The approach must actually be open.
+            budget--;
+            const road=W.findPath(p.x,p.z,dest.x,dest.z,pass,2200);
+            if(!road?.reached)continue;
+            used.push(dest);reserved.add(dest.id);stage.slots.set(p,dest);
+            p.goalB=p.targetB=null;p.march=null;p.pathWait=null;pathQ.delete(p);
+            p.post=[dest.x,dest.z];setPath(p,road,dest.x,dest.z);
+        }else if(!p.pathWait&&Math.hypot(p.x-dest.x,p.z-dest.z)>1.2&&(!p.path||p.pi>=p.path.length)){
+            walkTo(p,dest.x,dest.z);budget--;
+        }
+    }
+    return false;
+}
 let battleT = 0;
 function battleTick(dt) {
     battleT -= dt;
     // a lord struck down outside a battle (a stray arrow, a tower) is back on his feet after a while
-    if (!S.battle) for (const sd of S.sides) { const l = sd && sd.lord; if (l && l.down && S.t - (l.downAt || 0) > 25) { l.down = false; l.hp = Math.max(l.hp, l.maxHp * 0.5); } }
+    if (!S.battle || S.battle.pending) for (const sd of S.sides) { const l = sd && sd.lord; if (l && l.down && S.t - (l.downAt || 0) > 25) { l.down = false; l.hp = Math.max(l.hp, l.maxHp * 0.5); } }
     const B = S.battle;
+    if(ADVISOR_TEST){if(B?.men.every(p=>p.dead||p.hp<=0))S.battle=null;return;}
     if (!B || battleT > 0) return;
     battleT = 0.5;
+    if(B.pending){
+        const rallyMen=new Set(rally?.men||[]);
+        const moving=B.men.filter(p=>!p.dead&&!p.boarded&&(p.order==='attack'||rallyMen.has(p)));
+        if(!moving.length){cancelPendingAssault(B);return;}
+        if(S.t-B.t>420){
+            cancelPendingAssault(B);
+            const home=S.sides[0].rally;if(home)order(0,'move',...home,null,moving);
+            return;
+        }
+    }
     const def = 1 - B.att;
     const att = B.men.filter(p => !p.dead);
     const dk = S.sides[def].keep, dl = S.sides[def].lord, al = S.sides[B.att].lord;
     // his own assault: beating the castle (its keep broken, its lord down, or his men holding the keep with no
     // defender left near it) takes it, and the war is won
-    if (B.att === 0 && att.length && !S.qb) {
-        const near = (p) => dk && Math.hypot(p.x - dk.x, p.z - dk.z) < 26;
+    const court=groundCastleAssault();
+    if(court&&groundCapture(B,dk,def))return;
+    if (!court && B.att === 0 && att.length && !S.qb) {
+        const near = (p) => (!B.pending||p.side===def||p.order==='attack') && dk && Math.hypot(p.x - dk.x, p.z - dk.z) < 26;
         const holding = att.filter(near).length, defenders = S.people.filter(p => p.side === def && !p.dead && !p.down && p.role === 'soldier' && near(p)).length;
         B.holdT = holding >= 4 && defenders === 0 ? (B.holdT || 0) + 0.5 : 0;
         // the keep must really be broken, or its lord struck down in THIS assault, by men who are at the castle
         const atCastle = att.some(near);
         const lordFell = dl && dl.down && (dl.downAt || 0) >= B.t;
-        if (atCastle && ((dk && dk.hp <= 1) || lordFell || B.holdT >= 8)) { S.battle = null; castleFalls(def); return; }
+        if (atCastle && ((!B.pending&&((dk&&dk.hp<=1)||lordFell))||B.holdT>=8)) { if(B.pending)announceBattle(B); if(!trainLock())S.battle = null; castleFalls(def); return; }
+    }
+    if(B.pending)return;
+    // morale: an attacking enemy wave that has lost seven men in ten breaks and runs (24 Dec 2026)
+    if (B.att === 1 && !B.routed && !S.qb && !S.raid && !classicTraining() && B.men.length >= 6 && att.length && att.length <= B.men.length * 0.3 && S.t - B.t > 20) {
+        B.routed = true;
+        toast(L('enemyRout')); floatBig(L('enemyRout'));
+        endBattle(def);
+        for (const p of att) if (!p.dead && !TROOPS[p.troop].siege) { p.routT = 45; p.target = null; p.march = null; }
+        return;
     }
     if (!att.length) endBattle(def);
-    else if ((dk && dk.hp <= 1) || (dl && dl.down && (dl.downAt || 0) >= B.t)) endBattle(B.att);
+    else if (!court&&((dk && dk.hp <= 1) || (dl && dl.down && (dl.downAt || 0) >= B.t))) endBattle(B.att);
     else if (al && al.down) endBattle(def);
     else if (S.t - B.t > 420 || (!(rally && B.att === 0) && att.every(p => p.order !== 'attack' && Math.hypot(p.x - seatOf(B.att).x, p.z - seatOf(B.att).z) < 40))) endBattle(def);
 }
 const LOOT_KEYS = ['gold', 'wood', 'bricks', 'clay', 'iron', 'wheat', 'flour', 'bread', 'meat', 'fish', 'bow', 'spear', 'sword'];
 function lootList(obj) { return Object.entries(obj).filter(([, v]) => v >= 1).map(([k, v]) => `${RES[k].icon} ${Math.floor(v)}`).join('  '); }
-function endBattle(winner) {
+function endBattle(winner,practiceWithdrawal=false) {
     const B = S.battle; if (!B) return;
+    if(classicTraining()&&B.att===1&&tut.defRound&&tut.def===1){finishPracticeWave(B,winner,practiceWithdrawal);return;}
+    if(B.pending){cancelPendingAssault(B);return;}
     S.battle = null;
-    cine = false; $('cinebar').classList.remove('on');
+    cineOff();
     const loser = 1 - winner, won = winner === 0, attacking = B.att === 0;
-    if (won) PR.event('castleWin');
+    if (won&&!capturePractice&&!trainLock()) PR.event('castleWin');
+    if(trainLock()&&!attacking)tut.def=2;
     const W0 = S.sides[winner], L0 = S.sides[loser];
     // the winner of an assault carries off a third of the loser's stores
     const taken = {};
@@ -6638,7 +11633,7 @@ function endBattle(winner) {
     const reward = {};
     let gl = 0;
     if (won) {
-        if (attacking && voiceOver('fall_roar', 0.9)) setTimeout(() => cheer(0, 7), 3600); else cheer(0, 7);
+        playFactionVictory(0); cheer(0, 7);
         S.record.won++; S.record.streak++;
         if (attacking) S.record.attackWins++;
         gl = (attacking ? 2 : 1) + Math.floor(B.n / 4) + (S.record.streak >= 3 ? 1 : 0);
@@ -6646,14 +11641,17 @@ function endBattle(winner) {
         S.sides[0].res.iron += reward.iron; S.sides[0].res.wood += reward.wood;
         S.glory += gl;
     } else { S.record.lost++; S.record.streak = 0; }
-    showResult(B, won, attacking, taken, reward, gl);
+    // 24 Dec 2026: the victory is seen first: the men cheer and the takbir rises for a few seconds; the result card
+    // (which pauses the game) comes after, instead of covering the celebration at once
+    if (won) { floatBig(L('filmWin')); const men = (attacking ? B.men : soldiersOf(0)).filter(p => !p.dead && p.side === 0); if (men.length && !cine) { let x = 0, z = 0; for (const p of men) { x += p.x; z += p.z; } cam.goal = [x / men.length, z / men.length, Math.min(cam.dist, 48)]; } setTimeout(() => showResult(B, won, attacking, taken, reward, gl), 3400); }
+    else showResult(B, won, attacking, taken, reward, gl);
     saveGame();
 }
 // the card with the result
 const pick = a => a[Math.floor(Math.random() * a.length)];
 let resultAd = null;
 function showResult(B, won, attacking, taken, reward, gl) {
-    setTimeout(() => adSpot('castle_battle_end'), 1200);
+    if(!capturePractice&&!trainLock())setTimeout(() => adSpot('castle_battle_end'), 1200);
     const foe = sideName(S.sides[1]);
     $('res-h').textContent = won ? L('bWon', B.n) : L('bLost', B.n);
     $('res-card').className = 'card ' + (won ? 'win' : 'loss');
@@ -6673,7 +11671,8 @@ function showResult(B, won, attacking, taken, reward, gl) {
     const ads = $('res-ads');
     ads.innerHTML = '';
     const offer = (label, fn) => { const b = document.createElement('button'); b.className = 'ad'; b.textContent = label; b.onclick = () => showAd('battle', () => { fn(); b.remove(); toast(L('adOk')); refreshBar(); }); ads.appendChild(b); };
-    if (won) offer(L('adDouble'), () => { const sd = S.sides[0]; sd.res.iron += reward.iron || 0; sd.res.wood += reward.wood || 0; S.glory += gl; if (attacking) for (const [k, v] of Object.entries(taken)) sd.res[k] += v; });
+    if(capturePractice){ /* no account rewards for a disposable captured castle */ }
+    else if (won) offer(L('adDouble'), () => { const sd = S.sides[0]; sd.res.iron += reward.iron || 0; sd.res.wood += reward.wood || 0; S.glory += gl; if (attacking) for (const [k, v] of Object.entries(taken)) sd.res[k] += v; });
     else {
         if (!attacking && Object.keys(taken).length) offer(L('adBack'), () => { for (const [k, v] of Object.entries(taken)) { const h = Math.floor(v / 2); S.sides[0].res[k] += h; S.sides[1].res[k] = Math.max(0, S.sides[1].res[k] - h); } });
         offer(L('adArmy'), () => { const r = S.sides[0].rally; for (let n = 0; n < 5; n++) addSoldier(0, n < 3 ? 'spear' : 'archer', r[0] + (n % 3) * 1.4 - 1.4, r[1] + Math.floor(n / 3) * 1.4); });
@@ -6682,7 +11681,7 @@ function showResult(B, won, attacking, taken, reward, gl) {
     $('result').classList.add('on');
 }
 let resultWasPaused = false;
-$('res-go').onclick = () => { $('result').classList.remove('on'); S.paused = resultWasPaused; fillMenu(); refreshBar(); };
+$('res-go').onclick = () => { $('result').classList.remove('on','practice-wave-result'); S.paused = resultWasPaused; fillMenu(); refreshBar(); if(trainLock()){tickGoal();coachTick();} };
 function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
 
 // ---------------------------------------------------------------- rewarded ads
@@ -6691,11 +11690,17 @@ function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<'
 const pendingAds = {};
 // ---- ad spots: the game names the moment, the app decides (caps, which ad unit). See android/ADS-PLAN.md.
 //   interstitial breaks: castle_battle_end, war_end, qb_end, raid_end
-function adSpot(name) { if (RESERVE_ONLY||ISOLATED_LARGE) return; try { if (window.AndroidAds && typeof window.AndroidAds.spot === 'function') window.AndroidAds.spot(name); } catch (e) { /* no ads in this build */ } }
+// Test 221: a natural break when he comes back to the main menu after playing a while (a played-minute mark is set
+// in the game loop); the app paces every full-screen ad (none in the first minutes, a gap between two).
+function markPlayed(){try{if(!capturePractice&&!STORY&&sessionStorage.getItem('saladin-played')!=='1')sessionStorage.setItem('saladin-played','1');}catch{}}
+function menuReturnSpot(){try{if(sessionStorage.getItem('saladin-played')==='1'){sessionStorage.removeItem('saladin-played');setTimeout(()=>{if(onAppHome())adSpot('menu_return');},900);}}catch{}}
+function adSpot(name) { if (STORY || RESERVE_ONLY || capturePractice) return; try { if (window.AndroidAds && typeof window.AndroidAds.spot === 'function') window.AndroidAds.spot(name); } catch (e) { /* no ads in this build */ } }
 function showAd(tag, onReward) {
+    if(STORY||capturePractice)return;
     if (window.AndroidAds && typeof window.AndroidAds.showRewarded === 'function') {
         if (Object.keys(pendingAds).length) return;
         pendingAds[tag] = onReward;
+        toast(AE('جاري فتح الإعلان…','Opening the ad…'));   // Test 221: the app may wait a few seconds for the ad to load
         try { window.AndroidAds.showRewarded(tag); } catch (e) { delete pendingAds[tag]; toast(L('adFail'), true); }
         return;
     }
@@ -6718,14 +11723,57 @@ $('gift').title = L('adGiftText');
 // the camera rides along with the fighting, low and close, slowly circling
 const BH = { keep: 16, tower: 11, mangtower: 11, gate: 10, wall: 7, worship: 12, barracks: 7, armory: 7 };
 let cineLift = 0, cineCountT = 0;
-let cine = false, cineShot = 0, cineShotT = 0, cineFollow = null, slowT = 0;
-function slowMo(sec) { slowT = Math.max(slowT, sec); }
-function cineOn() { if (!S.battle) return; cine = true; cam.goal = null; cineShot = 0; cineShotT = 0; cineCountT = 0; cineFollow = null; $('cinebar').classList.add('on'); }
+let cine = false, cineManual = false, cineShot = 0, cineShotT = 0, cineFollow = null, slowT = 0;
+function slowMo(sec) { if (trainLock()) return; slowT = Math.max(slowT, sec); }
+// the strength of the two armies, on a bar at the top of the screen for as long as a battle lasts
+let armyBarT = 0, armyBarEl = null;
+function armyBarTick(dt) {
+    if ((armyBarT -= dt) > 0) return;
+    armyBarT = 0.5;
+    const B = S.battle, show = !!(B && !B.pending && !STORY_HANDOFF);
+    if (!armyBarEl) { armyBarEl = document.createElement('div'); armyBarEl.id = 'armybar'; armyBarEl.innerHTML = '<b class="ab-us"></b><i><s></s></i><b class="ab-them"></b>'; document.body.append(armyBarEl); }
+    armyBarEl.hidden = !show; if (!show) return;
+    let us, them;
+    if (S.qb || S.raid) { us = armyTotal(); them = soldiersOf(1).length + reserveN(1); }
+    else { us = armyTotal(0); them = armyTotal(1); }
+    const k = us + them ? us / (us + them) : 0.5;
+    armyBarEl.querySelector('.ab-us').textContent = '🛡️ ' + menN(us);
+    armyBarEl.querySelector('.ab-them').textContent = menN(them) + ' ⚔️';
+    armyBarEl.querySelector('s').style.width = (k * 100).toFixed(1) + '%';
+    armyBarEl.style.setProperty('--us', bannerColor(0)); armyBarEl.style.setProperty('--them', bannerColor(1));
+}
+function takeBattleCamera(){if(cine){cineManual=true;cineFollow=null;}}
+function clearBattleCameraInput(){
+    if(gesture?.lp)clearTimeout(gesture.lp);
+    const ids=[...touches.keys()];touches.clear();gesture=null;dragAt=null;
+    $('selbox').style.display='none';
+    for(const id of ids)if(cv.hasPointerCapture(id))try{cv.releasePointerCapture(id);}catch{}
+    delete mini.dataset.down;
+}
+function cineOn(){
+    if(!S.battle||placing)return;
+    clearBattleCameraInput();cine=true;cineManual=false;cam.goal=null;
+    cineShot=0;cineShotT=0;cineCountT=0;cineFollow=null;cineLift=0;
+    $('cinebar').classList.add('on');
+}
+function cineOff(){
+    if(!cine)return;
+    cine=false;cineManual=false;cineFollow=null;cam.goal=null;camMoving=3;
+    clearBattleCameraInput();$('cinebar').classList.remove('on');
+}
+function paintCineTotals(B,x,z,dt){
+    if((cineCountT-=dt)>0)return;
+    cineCountT=.4;
+    if(S.qb||S.raid){const live=new Set(B.men),theirs=soldiersOf(1).filter(p=>live.has(p)||Math.hypot(p.x-x,p.z-z)<40).length;
+        $('cine-n').textContent=L('bVs',menN(armyTotal()),menN(theirs+reserveN(1)));
+    }else $('cine-n').textContent=L('armyVsTotal',menN(armyTotal(0)),menN(armyTotal(1)));
+}
 function cineTick(dt) {
     $('cinebtn').style.display = S.battle ? '' : 'none';
     if (!cine) return;
     const B = S.battle;
-    if (!B) { cine = false; $('cinebar').classList.remove('on'); return; }
+    if(!B){cineOff();return;}
+    if(cineManual||touches.size){paintCineTotals(B,cam.tx,cam.tz,dt);return;}
     // one camera for the whole battle: low behind his own men, looking the way they go (at the enemy, or
     // where they march), gliding after them; a man he taps is followed close until he falls
     const att = B.men.filter(p => !p.dead && !p.boarded);
@@ -6765,22 +11813,16 @@ function cineTick(dt) {
             const x = cam.tx + (cp.x - cam.tx) * t, z = cam.tz + (cp.z - cam.tz) * t, h = W.groundHeight(cam.tx, cam.tz) + (cp.y - W.groundHeight(cam.tx, cam.tz)) * t;
             const [i, j] = W.cellOf(x, z); if (!W.inGrid(i, j)) continue;
             const o = W.occ[W.idx(i, j)], ob = o >= 0 ? byId.get(o) : null;
-            if (ob && ob.alive && !ob.def.moat && !ob.def.bridge && ob.kind !== 'farm' && ob.kind !== 'garden' && h < ob.y + (BH[ob.kind] || 5)) hid = true;
+            if (ob && ob.alive && !ob.def.moat && !ob.def.bridge && ob.kind !== 'farm' && ob.kind !== 'garden' && h < ob.y + (ob.mesh?.userData.heightHint || BH[ob.kind] || 5)) hid = true;
         }
         cineLift = Math.max(0, Math.min(1, cineLift + (hid ? dt * 1.5 : -dt * 0.4)));
         wantP += cineLift * 0.5; wantD += cineLift * 8;
     }
     cam.dist += (wantD - cam.dist) * k; cam.pitch += (wantP - cam.pitch) * k;
-    if ((cineCountT -= dt) <= 0) {
-        cineCountT = 0.3;
-        if (S.qb || S.raid) {
-            const theirs = soldiersOf(1).filter(p => B.men.includes(p) || Math.hypot(p.x - mx, p.z - mz) < 40).length;
-            $('cine-n').textContent = L('bVs', menN(armyTotal()), menN(theirs + reserveN(1)));
-        } else $('cine-n').textContent = L('armyVsTotal', menN(armyTotal(0)), menN(armyTotal(1)));
-    }
+    paintCineTotals(B,mx,mz,dt);
 }
 $('cinebtn').onclick = cineOn;
-$('cine-x').onclick = () => { cine = false; cineFollow = null; $('cinebar').classList.remove('on'); };
+$('cine-x').onclick = cineOff;
 $('alert-cine').onclick = cineOn;
 
 // ---------------------------------------------------------------- upgrades
@@ -6790,6 +11832,7 @@ const UPS = [['keep', '🏰', 'ux_keep'], ['walls', '🧱', 'ux_walls'], ['spear
 const UP_REQ = Object.fromEntries(UPS.filter(u => u[3]).map(u => [u[0], u[3]]));
 const upCost = lv => ({ glory: lv, res: { iron: 3 * lv, bricks: 10 * lv } });
 function upgrade(key) {
+    if(key==='harbor'&&(!cityStreetRules()||!S.buildings.some(b=>b.side===0&&b.alive&&b.kind==='shipyard'))){toast(L('ferryNoYard'),true);return;}
     const lv = S.lv[key] || 1;
     if (UP_REQ[key] && (S.lv[UP_REQ[key]] || 1) < 2) { toast(L('upReq', L('u_' + UP_REQ[key])), true); return; }
     if (lv >= MAXLV) return;
@@ -6801,6 +11844,12 @@ function upgrade(key) {
     const before = (k) => hpMul(0, k, k === 'lord' ? 0.2 : k === 'keep' || k === 'walls' ? 0.25 : 0.15);
     const m0 = before(key);
     S.lv[key] = lv + 1;
+    if(key==='harbor'){
+        S.lv.harborStrength=(S.lv.harborStrength||1)+1;
+        for(const b of S.buildings)if(b.side===0&&b.alive&&b.kind==='shipyard'){
+            const max=Math.round(b.def.hp*buildingMul(0,b.kind));b.hp=Math.min(max,b.hp+Math.max(0,max-b.maxHp));b.maxHp=max;
+        }
+    }
     const m1 = before(key), f = m1 / m0;
     // what stands and who lives now gets stronger too
     for (const b of S.buildings) if (b.side === 0 && b.alive && ((key === 'keep' && b.kind === 'keep') || (key === 'walls' && /wall|gate|tower/.test(b.kind)))) { b.maxHp = Math.round(b.maxHp * f); b.hp = Math.round(b.hp * f); }
@@ -6844,14 +11893,18 @@ const chevs = new THREE.InstancedMesh(chevGeo, new THREE.MeshBasicMaterial({ col
 chevs.count = 0; chevs.frustumCulled = false; scene.add(chevs);
 function ringsTick() {
     let n = 0;
-    if (armySel) {
+    const pilot=historicFight?.command?historicFight:null;
+    if (armySel||pilot) {
         const pulse = 1 + Math.sin(clock * 6) * 0.08;
-        for (const p of chosenMen()) {
+        for (const p of (pilot?jSelected(pilot):chosenMen())) {
             if (n >= RINGS) break;
             if (p.boarded) continue;
             const big = TROOPS[p.troop].siege ? 2.4 : 1;   // an engine gets a ring round the whole machine
-            _m.compose(_v.set(p.x, p.y + 0.06, p.z), _q.identity(), _s.set(pulse * big, 1, pulse * big)); rings.setMatrixAt(n, _m);
-            _m.compose(_v.set(p.x, p.y + 2.25 + Math.sin(clock * 4 + p.id) * 0.08, p.z), _q.identity(), _s.set(1, 1, 1)); chevs.setMatrixAt(n, _m);
+            const ford=TEST_FIELD_MIX&&!S.qb&&!S.raid&&!TRAIN&&!!(W.flags[W.idx(...W.cellOf(p.x,p.z))]&W.F_FORD);
+            const level=ford?Math.max(p.y+.06,W.WATER_Y+.11):p.y+.06;
+            const above=ford?(TROOPS[p.troop].siege?3.85:p.troop==='cav'?3.10:2.25):2.25;
+            _m.compose(_v.set(p.x, level, p.z), _q.identity(), _s.set(pulse * big, 1, pulse * big)); rings.setMatrixAt(n, _m);
+            _m.compose(_v.set(p.x, p.y + above + Math.sin(clock * 4 + p.id) * 0.08, p.z), _q.identity(), _s.set(1, 1, 1)); chevs.setMatrixAt(n, _m);
             n++;
         }
         _s.set(1, 1, 1);
@@ -6873,6 +11926,7 @@ miniGround.width = miniGround.height = W.N;
         const f = W.flags[W.idx(i, j)], [x, z] = W.cellCenter(i, j), h = W.groundHeight(x, z);
         let col;
         if (f & W.F_WATER) col = [62, 104, 112];
+        else if (f & W.F_FORD) col = [92, 138, 140];   // a ford is shallow water, drawn as water
         else if (f & W.F_TREE) col = [52, 78, 40];
         else if (f & W.F_IRON) col = [118, 112, 100];
         else if (f & W.F_CLAY) col = [160, 96, 62];
@@ -6933,11 +11987,12 @@ function miniGo(e) {
     const x = (e.clientX - r.left) / r.width * W.HALF * 2 - W.HALF, z = (e.clientY - r.top) / r.height * W.HALF * 2 - W.HALF;
     cam.goal = [x, z];
 }
-mini.addEventListener('pointerdown', e => { e.stopPropagation(); mini.setPointerCapture(e.pointerId); miniGo(e); mini.dataset.down = '1'; });
+mini.addEventListener('pointerdown', e => { cancelAlexandriaView();cancelHattinView();takeBattleCamera();e.stopPropagation(); mini.setPointerCapture(e.pointerId); miniGo(e); mini.dataset.down = '1'; });
 mini.addEventListener('pointermove', e => { if (mini.dataset.down) { cam.goal = null; const r = mini.getBoundingClientRect(); cam.tx = (e.clientX - r.left) / r.width * W.HALF * 2 - W.HALF; cam.tz = (e.clientY - r.top) / r.height * W.HALF * 2 - W.HALF; } });
-mini.addEventListener('pointerup', () => { delete mini.dataset.down; });
-$('see-home').onclick = () => { const k = S.sides[0].keep; cam.goal = [k.x + 4, k.z + 4, 52]; };
-$('see-foe').onclick = () => { const k = S.sides[1].keep; cam.goal = [k.x, k.z, 60]; toast(L('tWatch', sideName(S.sides[1]))); };
+mini.addEventListener('pointerup', () => { if(mini.dataset.down)wallViewChanged(...(cam.goal||[cam.tx,cam.tz])); delete mini.dataset.down; });
+mini.addEventListener('pointercancel', () => { delete mini.dataset.down; });
+$('see-home').onclick = () => { cancelHattinView();const k = S.sides[0].keep; cam.goal = [k.x + 4, k.z + 4, 52]; };
+$('see-foe').onclick = () => { cancelHattinView();const k = S.sides[1].keep; cam.goal = [k.x, k.z, 60]; toast(L('tWatch', sideName(S.sides[1]))); };
 
 // ---------------------------------------------------------------- the alarm
 // while enemy soldiers are near the castle a red bar says how many, with a way to look and to answer
@@ -6946,13 +12001,16 @@ function alertTick(dt) {
     alertT -= dt;
     if (alertT > 0 || !S.sides[1]) return;
     alertT = 0.5;
-    const home = seatOf(0);
-    attackers = S.people.filter(p => p.side === 1 && !p.dead && p.role === 'soldier' && (Math.hypot(p.x - home.x, p.z - home.z) < 55 || p.order === 'attack'));
+    const home = S.raid?.computerMatch?S.sides[0].keep:seatOf(0);
+    const practice=classicTraining();
+    const candidates=practice?(S.battle?.att===1&&tut.def===1?S.battle.men:[]):S.people;
+    attackers = candidates.filter(p => p.side === 1 && !p.dead && p.role === 'soldier' && (Math.hypot(p.x - home.x, p.z - home.z) < 55 || p.order === 'attack'));
     if (attackers.length) {
         attackC = [attackers.reduce((a, p) => a + p.x, 0) / attackers.length, attackers.reduce((a, p) => a + p.z, 0) / attackers.length];
         $('alert-text').textContent = L('alertTitle', menN(attackers.length));
     }
-    $('alert').classList.toggle('on', attackers.length > 0 && !S.over);
+    const alert=$('alert'),was=alert.classList.contains('on'),show=attackers.length>0&&!S.over;
+    alert.classList.toggle('on',show);if(practice&&show!==was)alignTrainingWaveStatus();
 }
 $('alert-see').onclick = () => { if (attackers.length) cam.goal = [attackC[0], attackC[1], 46]; };
 $('alert-def').onclick = () => {
@@ -6968,92 +12026,22 @@ $('alert-def').onclick = () => {
 // The game is written to the browser's storage: every minute, when he pauses, and when the app
 // goes to the background. Men at work come back as peasants and find their jobs again.
 // training mode: its own save, no enemy waves, and a way to carry the castle into the real game
-const TRAIN = !ISOLATED_LARGE && q.has('train');
+const TRAIN = !STORY && q.has('train');
 // the online castle: built in peace (no waves), it is the castle the other players see and attack
-const ONCASTLE = !ISOLATED_LARGE && q.has('oncastle');
+const ONCASTLE = !STORY && q.has('oncastle');
 const ONLINE_SAVE = 'saladin-oncastle-1';
 let guardOwnerReady=false,guardLegacyMode=false;
-const castleGuard=makeCastleGuard({sourceKey:ONLINE_SAVE,transport:async (op,payload,body)=>{
-    if(RECOVERY_VIEW)throw Error('Recovery draft cannot reach the castle server');
+const castleGuard=makeCastleGuard({transport:async (op,payload,body)=>{
     const r=await fetch(ON.API+'/castle-owner/'+op,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:payload.id,secret:payload.secret,...body})});
     if(!r.ok)throw Object.assign(Error('Castle check failed'),{status:r.status});
     return r.json();
 }});
-function guardText(kind){
-    if(kind==='reenter')return L('recoverReenter');
-    const ar=LANG==='ar';
-    if(kind==='conflict')return ar?'اتحفظت تغييرات الجهاز، لكن النسخة المنشورة اتغيّرت. ما نشرناش تغييراتك. ارجع للأونلاين وشوف خيارات الاسترداد.':'Your changes were saved on this device, but the published copy changed. Your changes were not published. Return to Online for recovery options.';
-    return ar?'تعذّر فتح حفظ القلعة. جرّب تاني من هنا.':'Could not open the castle save. Try again from here.';
-}
-function appendRecoveryLocale(parent){
-    if(LANG==='ar'||LANG==='en')return;
-    const n=document.createElement('p');n.className='note recovery-language';n.textContent=L('recoverLocale');parent.prepend(n);
-}
-function guardReturn(kind){try{sessionStorage.setItem('castle-guard-notice',kind);sessionStorage.setItem('openOnline','1');}catch{}const u=new URL(location.href);u.search='';u.hash='';location.replace(u.href);}
-function enterOnlineCastle(map){
-    try{sessionStorage.setItem('introSeen','1');sessionStorage.setItem('castle-guard-user-open','1');sessionStorage.removeItem('castle-guard-notice');}catch{}
-    const u=new URL(location.href);u.search='';u.hash='';u.searchParams.set('oncastle','1');u.searchParams.set('map',recoveryMap(typeof map==='string'?map:onlineSave()?.map));showLoading();location.href=u.href;
-}
-function readRecoveryDraft(id,kind){const key=draftKey(id,kind);if(!key)return null;try{const data=JSON.parse(localStorage.getItem(key)||'null');return isDraft(data)?data:null;}catch{return null;}}
-function readPublishedForRecovery(snapshot){return fromPublished(snapshot,{defaults:(side,style)=>newSide(side,style,false),buildings:DEF,units:TROOPS,levels:S.lv,leaders:LDR,resources:RES,lang:LANG});}
-function stageRecoveryDraft(p,kind,source){
-    if(p.id!==ON.profile()?.id)return false;
-    const key=draftKey(p.id,kind);if(!key)return false;
-    let saved=readRecoveryDraft(p.id,kind);
-    if(!saved){
-        const data=kind==='published'?readPublishedForRecovery(source):source;
-        if(!isDraft(data))return false;
-        try{if(localStorage.getItem(key)!==null)return false;localStorage.setItem(key,JSON.stringify(data));saved=data;}catch{return false;}
-    }
-    try{sessionStorage.setItem('introSeen','1');}catch{}
-    const u=new URL(location.href);u.search='';u.hash='';u.searchParams.set('oncastle','1');u.searchParams.set('recovery-draft',kind);u.searchParams.set('map',recoveryMap(saved.map));showLoading();location.href=u.href;return true;
-}
-function saveRecoveryDownload(data,label){
-    const href=URL.createObjectURL(new Blob([JSON.stringify(data)],{type:'application/json'}));const a=document.createElement('a');a.href=href;a.download='saladin-'+label+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(href),60000);
-}
-async function showCastleRecovery(box,p,reason){
-    const ar=LANG==='ar', say=(a,b)=>ar?a:b, pane=document.createElement('section');pane.id='castle-recovery';pane.setAttribute('aria-labelledby','castle-recovery-title');
-    const head=document.createElement('h3');head.id='castle-recovery-title';head.textContent=say('استرداد القلعة','Castle recovery');pane.append(head);
-    const status=document.createElement('p');status.setAttribute('role','status');status.textContent=reason==='conflict-missing-local'?say('فيه قلعة منشورة، لكن مفيش حفظ لها على الجهاز ده.','A published castle exists, but this device has no copy.'):
-        reason==='recovery-invalid-route'?L('recoverInvalidRoute'):reason==='recovery-draft-unavailable'?L('recoverDraftUnavailable'):
-        reason==='conflict-other-owner'?L('recoverForeign'):reason==='recovery-return'?say('مسودات الاسترداد منفصلة عن النشر.','Recovery drafts are separate from publishing.'):
-        say('حفظ الجهاز والقلعة المنشورة مش متطابقين. ما استبدلناش أي نسخة.','This device save and the published castle do not match. Neither copy was replaced.');
-    pane.append(status);appendRecoveryLocale(pane);const note=document.createElement('p');note.textContent=say('تقدر تفتح مسودة منفصلة على الجهاز من أي نسخة متاحة. المسودة مش هتنشر أونلاين. نسخة النشر مش حفظ كامل، ومش فيها الأوامر أو الأعمال اللي كانت لسه شغّالة.','Open a separate local draft from either available copy. A recovery draft cannot publish online. The published copy is not a full save: it does not include orders or work in progress.');pane.append(note);
-    const buttons=document.createElement('div');buttons.className='castle-recovery-actions';pane.append(buttons);box.prepend(pane);
-    const add=(id,label,go)=>{const b=document.createElement('button');b.type='button';b.id=id;b.textContent=label;b.onclick=go;buttons.append(b);};
-    add('recovery-recheck',say('جرّب فتح قلعة الأونلاين تاني','Try opening Online Castle again'),enterOnlineCastle);
-    const result=await castleGuard.inspectRecovery(p);if(!box.contains(pane)||ON.profile()?.id!==p.id)return;
-    if(result.otherOwner&&!['recovery-invalid-route','recovery-draft-unavailable','conflict-other-owner'].includes(reason))status.textContent=L('recoverForeign');
-    if(result.otherOwner&&['recovery-invalid-route','recovery-draft-unavailable'].includes(reason)){const n=document.createElement('p');n.textContent=L('recoverForeign');pane.append(n);}
-    const open=(kind,source,a,b)=>{const exists=!!readRecoveryDraft(p.id,kind);if(!exists&&!source)return;add('recovery-open-'+kind,say(a,b),()=>{
-        if(!stageRecoveryDraft(p,kind,source))status.textContent=say('ما قدرناش نفتح المسودة. تقدر تنزّل النسخة المتاحة من غير ما تغيّرها.','The draft could not be opened. You can still download the available copy without changing it.');
-    });};
-    open('device',result.local,'افتح مسودة من حفظ الجهاز','Open device recovery draft');
-    open('published',result.published,'افتح مسودة من القلعة المنشورة','Open published recovery draft');
-    if(result.local)add('recovery-download-device',say('نزّل حفظ الجهاز','Download device save'),()=>{if(ON.profile()?.id===p.id)saveRecoveryDownload(result.local,'device-save');});
-    if(result.published)add('recovery-download-published',say('نزّل القلعة المنشورة','Download published snapshot'),()=>{if(ON.profile()?.id===p.id)saveRecoveryDownload(result.published,'published-snapshot');});
-    if(result.legacy&&result.published&&!result.otherOwner&&(result.local||readPublishedForRecovery(result.published))){
-        const hasLocal=!!result.local;
-        add('recovery-continue-online',hasLocal?say('كمّل أونلاين من حفظ الجهاز','Continue Online from device save'):say('ابدأ حفظ أونلاين من القلعة المنشورة','Start an Online save from the published copy'),async e=>{
-            if(ON.profile()?.id!==p.id)return;
-            const decision=hasLocal?say('هنحتفظ بحفظ الجهاز زي ما هو وبنسخة من القلعة المنشورة. القلعة المنشورة مش هتتغير دلوقتي. لو دوست حفظ ونشر بعدين، تغييرات الجهاز ممكن تحل محلها. تكمل؟','We will keep this device save and a backup of the published snapshot. Nothing changes online now. If you use Save and publish later, this device copy can replace what is published. Continue?'):
-                say('هننشئ حفظ على الجهاز من القلعة المنشورة من غير نشر أي تغيير. النسخة مش حفظ كامل، ومش فيها الأوامر أو الأعمال اللي لسه شغّالة. تكمل؟','Create a device save from the published castle without publishing a change. This is not a full backup and cannot restore orders or work in progress. Continue?');
-            if(!confirm(decision))return;
-            e.currentTarget.disabled=true;
-            const r=await castleGuard.prepareOnlineRecovery(p,result,hasLocal?null:readPublishedForRecovery(result.published)).catch(()=>({kind:'storage'}));
-            if(ON.profile()?.id!==p.id||!box.contains(pane))return;
-            if(r.kind==='ready')enterOnlineCastle(hasLocal?result.local?.map:result.published?.map);
-            else {const b=$('recovery-continue-online');if(b)b.disabled=false;status.textContent=r.kind==='changed'?say('النسخ اتغيّرت وإنت بتراجعها. أعد التحقق قبل ما تختار.','The copies changed while you were reviewing them. Recheck before choosing.'):
-                say('ما قدرناش نبدأ من النسخة دي. ما نشرناش أي تغيير.','We could not start from this copy. Nothing was published.');}
-        });
-    }
-    if(result.kind==='offline'){const warning=document.createElement('p');warning.textContent=say('تعذّر التحقق من النسخة المنشورة دلوقتي. أي نسخة على الجهاز لسه متاحة.','The published copy could not be checked right now. Any device copy is still available.');pane.append(warning);}
-}
+function guardText(kind){const ar=LANG==='ar';return kind==='conflict'?(AE('حفظ هذا الجهاز مختلف عن القلعة المنشورة. حفظنا النسختين من غير استبدال. افتح من الجهاز اللي عليه آخر حفظ.','This device save differs from the published castle. Neither copy was replaced. Open the device with your latest save.')):(AE('تعذّر التحقق من حفظ القلعة. لم نغيّر أي نسخة. جرّب مرة ثانية.','Could not verify the castle save. Neither copy was changed. Try again.'));}
+function guardReturn(kind){sessionStorage.setItem('castle-guard-notice',kind);sessionStorage.setItem('openOnline','1');const u=new URL(location.href);u.search='';u.hash='';location.replace(u.href);}
 
-
-let SAVE_KEY = ISOLATED_LARGE?'saladin-isolated-large-unused':TRAIN?'saladin-train-1':ONCASTLE?ONLINE_SAVE:'saladin-save-1';
+const SAVE_KEY = ADVISOR_TEST ? ADVISOR_SAVE : TEST_HOME ? testSlotKey(W.MAP) : TRAIN ? (practiceKey||'saladin-train-1') : ONCASTLE ? ONLINE_SAVE : NEXT_CASTLE ? NEXT_CASTLE_KEY : 'saladin-save-1';
 const PEACE = TRAIN || ONCASTLE;
-function onlineSave(p=ON.profile()) { return castleGuard.deviceFor(p).local; }
+function onlineSave() { try { return JSON.parse(localStorage.getItem(ONLINE_SAVE) || 'null'); } catch (e) { return null; } }
 let lastSync = 0;
 let wiping = false;   // a fresh training castle: nothing may save the old one on the way out
 // Persist intent, not live paths or model IDs. Array positions refer only to this checkpoint's own rows.
@@ -7074,7 +12062,7 @@ function savePlayerOrders(living, standing) {
         return keys.get(g);
     };
     for (const [i,p] of living.entries()) {
-        if (p.side!==0 || p.role!=='soldier' || p.civilGuard || p.boarded || p.escort || p.order==='ferry') continue;
+        if (p.side!==0 || p.role!=='soldier' || p.civilGuard || p.gateMount || p.boarded || p.escort || p.order==='ferry') continue;
         const to = p.order==='move' ? p.commandMove?.to || p.post || p.path?.at(-1) : null;
         const type = p.order==='move' ? 1 : p.order==='attack' ? 2 : 0;
         const wall = p.onWall || p.climb, bits = (p.held?1:0) | (p.pinned?2:0) | (p.climb?4:0) | (p.manualPost?8:0) | (wall?16:0);
@@ -7083,7 +12071,7 @@ function savePlayerOrders(living, standing) {
     }
     const refs = members => members.flatMap(p => pi.has(p) && !p.civilGuard ? [pi.get(p)] : []);
     const R = rally ? [refs(rally.men),bi.get(rally.targetB)??-1,rally.x,rally.z,rally.t] : null;
-    const B = S.battle?.att===0 ? [refs(S.battle.men),S.battle.n,S.battle.t,S.battle.kills] : null;
+    const B = S.battle?.att===0 ? [refs(S.battle.men),S.battle.n,S.battle.t,S.battle.kills,...(S.battle.pending?[1]:[])] : null;
     return { rows, groups, rally:R, battle:B };
 }
 function restorePlayerOrders(data, people, standing, shift) {
@@ -7154,9 +12142,10 @@ function restorePlayerOrders(data, people, standing, shift) {
     }
     for (const p of staged) if (p.commandMove) queueCommandPath(p);
     if (!S.battle && Array.isArray(data.battle)) {
-        const [list,n,t,kills]=data.battle, men=refs(list).filter(p=>p.order==='attack'||p.order==='move');
+        const [list,n,t,kills,phase]=data.battle, men=refs(list).filter(p=>p.order==='attack'||p.order==='move');
         if (men.length && Number.isFinite(n) && Number.isFinite(t) && t<=S.t) {
-            S.battle={att:0,men,n,t,kills:Number.isFinite(kills)?kills:0}; battleT=0;
+            const pending=phase===1&&supportsAssaultCancellation();
+            S.battle={att:0,men,n:pending?S.battleN+1:n,t,kills:Number.isFinite(kills)?kills:0,pending}; battleT=0;
         }
     }
     return missing;
@@ -7199,26 +12188,28 @@ function restoreFerries(rows,people,standing,shift) {
         const passengers=refs(cargo), waiting=refs(loading?.[1]).filter(p=>!passengers.includes(p));
         for(const p of [...passengers,...waiting])seen.add(p);
         const keep=S.sides[0]?.keep, safe=savedXY(lastShore)&&!shift?lastShore:null;
-        const wet=!shift&&savedXY(position)&&wetCell(...W.cellOf(...position));
+        const wet=!shift&&savedXY(position)&&wetCell(...W.cellOf(...position))&&deep(...position);
         const canRecover=!!(yard?.alive&&yard.side===0&&sh&&wet&&!usedYards.has(yard));
         if(!canRecover) { fallback(passengers,waiting,safe,keep); continue; }
         usedYards.add(yard);
         [sh.x,sh.z]=position;
+        sh.recoveredAfloat=sh.noBerth;
         sh.safeShore=safe;
         if(Number.isFinite(heading))sh.mesh.rotation.y=heading;
-        if (Array.isArray(loading) && savedXY(loading[0]) && Number.isFinite(loading[2]) && ferryTile(...loading[0],riverBank(yard.x,yard.z)) &&
-            Math.hypot(loading[0][0]-sh.x,loading[0][1]-sh.z)<=20) {
+        const bp=Array.isArray(loading)&&Number.isFinite(loading[2])&&waiting.length?ferryBoardingShore(yard,waiting):null;
+        if (bp) {
             sh.state='load';
-            sh.loading={men:[...passengers,...waiting],bp:loading[0],t:Math.max(0,Math.min(45,loading[2]))};
+            sh.safeShore=bp.slice();
+            sh.loading={men:[...passengers,...waiting],bp,t:Math.max(0,Math.min(36,loading[2]))};
             if(savedXY(loading[3]))sh.loading.auto={x:loading[3][0],z:loading[3][1]};
             for(const p of waiting)ferryApproach(p,sh.loading.bp);
         } else if (sail!==null && (!Array.isArray(sail)||!savedXY(sail.slice(0,2))||!sailShip(yard,sail[0],sail[1],sail[2]===true,sail[3]===true?'home':null,true))) {
             fallback(passengers,waiting,safe,keep);
-            [sh.x,sh.z]=sh.home; sh.state='dock'; sh.dest=null;
+            [sh.x,sh.z]=sh.home;sh.recoveredAfloat=false; sh.state='dock'; sh.dest=null;
             continue;
         } else if (loading!==null) {
             fallback(passengers,waiting,safe,keep);
-            [sh.x,sh.z]=sh.home; sh.state='dock'; sh.dest=null;
+            [sh.x,sh.z]=sh.home;sh.recoveredAfloat=false; sh.state='dock'; sh.dest=null;
             continue;
         }
         for(const p of passengers)ferryCarry(p,sh);
@@ -7267,31 +12258,97 @@ function restorePaidSiegeJobs(rows,people,standing,shift,peopleRows) {
     }
 }
 let restoredOrderWarning=0, restoredFerryWarning=0;
+function trainingCheckpoint(living,standing){
+    const b=S.battle, active=b&&{att:b.att,t:b.t,n:b.n,kills:b.kills||0,pending:!!b.pending,men:b.men.map(p=>living.indexOf(p)).filter(i=>i>=0)};
+    return {v:1,status:tut.status,step:GOALS[goalI]?.key||'',defenseTour:tut.defenseTour||0,resourceLessonDone:tut.resourceLessonDone===true,...(tut.resourceBarExplained?{resourceBarExplained:true}:{}),deferred:tut.deferred.slice(),tabs:tut.tabs,tr:tut.tr,def:tut.def,defRound:tut.defRound||0,defNext:tut.defNext||0,t:tut.t,climbed:!!tut.climbed,pinned:!!tut.pinned,unpinned:!!tut.unpinned,walled:!!tut.walled,scrolled:!!tut.scrolled,upgraded:!!tut.upgraded,guardSeen:!!tut.guardSeen,wallAutoSeen:!!tut.wallAutoSeen,wallAutoExplained:!!tut.wallAutoExplained,wallManualSeen:!!tut.wallManualSeen,sent:!!tut.sent,returned:!!tut.returned,wallTower:!!tut.wallTower,eng:{mangtower:!!tut.eng?.mangtower,volleytower:!!tut.eng?.volleytower},wall:!!tut.wallLessonBuilt,
+        men:tut.men.map(p=>living.indexOf(p)).filter(i=>i>=0),active,positions:living.flatMap((p,i)=>{const at=standing.indexOf(p.onWall||p.climb);return at>=0||p.pinned?[[i,at,!!p.pinned]]:[];}),tab};
+}
+function restoreTrainingCheckpoint(c,people,buildings){
+    if(c?.v!==1){
+        if(goalI>=GOALS.length)tut.status='completed';
+        else {tut.tabs=goalI>0?CASTLE_TABS.length:0;if(goalI>=GOALS.findIndex(g=>g.key==='g11')){tut.climbed=tut.pinned=tut.unpinned=true;tut.def=goalI>GOALS.findIndex(g=>g.key==='g12')?2:0;}}
+        return;
+    }
+    tut.status=['completed','skipped'].includes(c.status)?c.status:'active';
+    tut.deferred=Array.isArray(c.deferred)?[...new Set(c.deferred.filter(k=>typeof k==='string'&&(k==='g9-wall'||k==='g9-tower'||k!=='g9'&&GOALS.some(g=>g.key===k))))]:[];
+    if(tut.status==='active'&&!c.step&&tut.deferred.length)goalI=GOALS.length;
+    const resumeStep=c.step==='g10b'&&!c.guardSeen&&tut.status==='active'?'g22':c.step;
+    const index=GOALS.findIndex(g=>g.key===resumeStep);if(index>=0)goalI=index;
+    tut.defenseTour=Number.isInteger(c.defenseTour)?Math.max(0,Math.min(DEFENSE_TOUR.length,c.defenseTour)):0;
+    tut.resourceBarExplained=c.resourceBarExplained===true;
+    tut.resourceLessonDone=c.resourceLessonDone===true||(c.resourceLessonDone===undefined&&(tut.status!=='active'||goalI>=GOALS.findIndex(g=>g.key==='g9')));
+    tut.tabs=Number.isInteger(c.tabs)?Math.max(0,Math.min(CASTLE_TABS.length,c.tabs)):0;
+    for(const t of ['spear',...TUT_TROOPS,...TUT_SIEGE])if(Number.isInteger(c.tr?.[t]))tut.tr[t]=Math.min(2,Math.max(0,c.tr[t]));
+    for(const f of ['climbed','pinned','unpinned','walled','scrolled','upgraded','guardSeen','wallAutoSeen','wallAutoExplained','wallManualSeen','sent','returned','wallTower'])tut[f]=c[f]===true;
+    tut.eng={mangtower:c.eng?.mangtower===true,volleytower:c.eng?.volleytower===true};
+    tut.wallLessonBuilt=c.wall===true&&count('wall')>=12;
+    const members=(a,side)=>Array.isArray(a)?a.filter(Number.isInteger).map(i=>people[i]).filter(p=>p?.side===side&&!p.dead&&p.role==='soldier'):[];
+    tut.def=[0,1,2].includes(c.def)?c.def:0;tut.men=members(c.men,1);tut.t=Number.isFinite(c.t)?Math.min(c.t,S.t):S.t;
+    tut.defRound=Number.isInteger(c.defRound)?Math.max(0,Math.min(PRACTICE_DEFENSE_WAVES,c.defRound)):0;
+    tut.defNext=Number.isFinite(c.defNext)&&tut.defRound<PRACTICE_DEFENSE_WAVES?Math.min(S.t+12,c.defNext):0;
+    if(tut.def===1&&!tut.men.length&&!tut.defNext)tut.def=2;
+    if(CASTLE_TABS.includes(c.tab))tab=c.tab;
+    if(Array.isArray(c.positions))for(const row of c.positions){
+        if(!Array.isArray(row)||!row.slice(0,2).every(Number.isInteger))continue;
+        const [i,j,pinned]=row,p=people[i],b=buildings[j];if(p?.side!==0||p.role!=='soldier'||p.civilGuard)continue;
+        if(b?.side===0&&liveRoof(b)&&roofSpace(b,p)) {p.onWall=b;p.x=b.x;p.z=b.z;p.y=roofH(b);p.post=[b.x,b.z];p.pinned=pinned===true;}
+    }
+    const a=c.active;
+    if(tut.status==='active'&&a?.att===0){
+        // Older Training versions could have saved an active practice assault. Do not resume an attack in the recall lesson.
+        tut.sent=false;
+        for(const p of members(a.men,0)){p.order=null;p.goalB=p.targetB=null;p.post=[p.x,p.z];}
+    }
+    if(tut.status==='active'&&a?.att===1){
+        const men=members(a.men,a.att),k=S.sides[1-a.att]?.keep;
+        if(k&&men.length){
+            S.battle={att:a.att,t:Number.isFinite(a.t)?Math.min(a.t,S.t):S.t,n:Number.isInteger(a.n)&&a.n>0?a.n:S.battleN+1,kills:Number.isInteger(a.kills)?a.kills:0,pending:a.pending===true,men};
+            for(const p of men)if(!p.onWall){p.order='attack';p.goalB=p.targetB=k;walkTo(p,k.x,k.z);}
+        } else if(a.att===0)tut.sent=false;
+    }
+}
 function saveGame(quiet = true, syncOnline = true, baselineOnly = false) {
-    if(ISOLATED_LARGE)return false;
-    if (ONCASTLE && !guardOwnerReady) return false;
+    if(STORY)return false;
+    if (TEST_DEFENSE || (ONCASTLE && !guardOwnerReady)) return false;
     if (wiping || RESERVE_ONLY || loadSaveFence || recovery || renderer.getContext().isContextLost()) return false;
-    if (!S.sides[0] || S.over || S.qb || S.raid) return false;
+    if (!S.sides[0] || S.over || S.qb || S.raid || capturePractice) return false;
     const pendingAllowed=paidSiegeCheckpointMode();
     const living = S.people.filter(p=>!p.dead&&(!p.reserved||(pendingAllowed&&p.paidSiege))&&p.role!=='trader');
     const standing = S.buildings.filter(b => b.alive);
     const ferries=saveFerries(living,standing), paidSiegeJobs=savePaidSiegeJobs(living,standing);
     const civilGuards=civilGuardMode()?living.flatMap((p,i)=>p.civilGuard?[i]:[]):[];
+    const guardRoofs=castleGuardMode()?living.flatMap((p,i)=>p.civilGuard&&p.castleGuard?[[i,standing.indexOf(p.onWall)]]:[]):[];
+    const mobileGateMounts=gateTransferMode()?living.flatMap((p,i)=>p.gateMount&&p.gateMount.gate.mobileCrew===p&&standing.includes(p.gateMount.gate)?[[i,standing.indexOf(p.gateMount.gate)]]:[]):[];
+    const autoDryParts=standing.flatMap((b,i)=>b.autoDry&&b.side===0&&AUTO_DRY_TYPES.has(b.kind)?[i]:[]);
+    const fixedRoofMounts=gateTransferMode()?standing.flatMap((b,i)=>b.roofAsset?[[i,b.roofAsset.kind,...b.roofAsset.base,Math.round(b.roofAsset.hp)]]:[]):[];
+    const preparedHarbors=standing.flatMap((b,i)=>b.harbor?[[i,...b.harbor.shore,...b.harbor.mooring,...b.harbor.exit]]:[]);
     const chainGates=standing.flatMap((b,i)=>b.kind==='gate'&&b.side===0&&b.chainGateAxis?[[i,b.chainGateAxis]]:[]);
     const data = {
-        v: 1, n: W.N, map: W.MAP, warN: S.warN || 1, t: S.t, diff: S.diff, goalI, lang: LANG, glory: S.glory, record: S.record, lv: S.lv, battleN: S.battleN, giftT: S.giftT,
+        ...(preparedHarbors.length?{preparedHarbors}:{}),
+        ...(TEST_HOME ? {testCastlePlaced} : {}),
+        ...(classicTraining()?{classicCheckpoint:trainingCheckpoint(living,standing)}:{}),
+        ...(captureReady&&S.fallen===1?{pendingCastleCapture:true}:{}),
+        ...(PRIVATE_TEST_APP&&S.warN>1&&S.sides[0]?.keep?{activeKeep:[S.sides[0].keep.i0,S.sides[0].keep.j0]}:{}),
+        v: 1, n: W.N, map: W.MAP, waterV: W.DRY_LAND_RIVER ? 2 : 1, warN: S.warN || 1, t: S.t, diff: S.diff, goalI, lang: LANG, glory: S.glory, record: S.record, lv: S.lv, battleN: S.battleN, giftT: S.giftT,
         sides: S.sides.map(sd => ({ leader: sd.leader, col: sd.col, style: sd.style, ai: sd.ai, res: sd.res, popularity: sd.popularity, tax: sd.tax, foodT: sd.foodT, armyT: sd.armyT, waveT: sd.waveT,
             plan: sd.plan, buildT: sd.buildT, waves: sd.waves || 0, towerN: sd.towerN || 0, rally: sd.rally, ring: sd.ring || null, lost: sd.lost, reserve: sd.reserve || null,
             ...(castleSiegeRules() && sd.siegeReserve?.length ? { siegeReserve: sd.siegeReserve } : {}) })),
         buildings: standing.map(b => [b.side, b.kind, b.i0, b.j0, Math.round(b.hp), +b.rise.toFixed(3), +(b.grow || 0).toFixed(3), b.engine || 0, b.gateMode || 0, b.wallUp ? 1 : 0, ...(b.bridgeWork ? [[b.bridgeWork.key, b.bridgeIndex, b.bridgeWork.count, b.bridgeWork.axis, +b.bridgeWork.time.toFixed(3), b.bridgeWork.ready ? 1 : 0]] : [])]),
         people: living.map(p => {
-            const [x,z]=ferries.fallback.get(p)||[p.x,p.z];
+            const moving=p.castleGuard&&p.guardRoofMove;
+            const [x,z]=p.gateMount?.ground||ferries.fallback.get(p)||(moving?[moving.fromX,moving.fromZ]:[p.x,p.z]);
             return [p.side,p.role==='worker'?'peasant':p.role,p.troop,+x.toFixed(2),+z.toFixed(2),Math.round(p.hp),p.post?p.post.map(v=>+v.toFixed(1)):null];
         }),
         ...(ferries.states.length?{ferryTrips:ferries.states}:{}),
         ...(paidSiegeJobs.length?{paidSiegeJobs}:{}),
         ...(civilGuards.length?{civilGuards}:{}),
+        ...(guardRoofs.length?{castleGuardRoofs:guardRoofs}:{}),
         ...(chainGates.length?{chainGates}:{}),
+        ...(mobileGateMounts.length?{mobileGateMounts}:{}),
+        ...(fixedRoofMounts.length?{fixedRoofMounts}:{}),
+        ...(autoDryParts.length?{autoDryParts}:{}),
+        ...(autoPerimeterJournal?{autoPerimeter:autoPerimeterJournal}:{}),
+        ...(cityStreetRules()&&streetLayoutRev?{streetLayoutRev}:{}),
         felled: W.trees.filter(t => !t.alive || t.grow !== undefined).map(t => t.id), treeV: W.TREE_LAYOUT,
         groveClosed: [...groveClosed].sort((a,b) => a-b),
         playerOrders: savePlayerOrders(living,standing),
@@ -7308,25 +12365,194 @@ function saveGame(quiet = true, syncOnline = true, baselineOnly = false) {
         const rows = living.flatMap((p, i) => p.side === 1 && p.role === 'soldier' && members.has(p) ? [[i, p.order === 'attack']] : []);
         if (rows.length) data.enemyWave = { rows, n: wave.n, t: wave.t, kills: wave.kills };
     }
-    if (baselineOnly) { if(ONCASTLE)castleGuard.baseline(data); return true; }
+    if (baselineOnly) { if(ONCASTLE&&!PRIVATE_TEST_APP)castleGuard.baseline(data); return true; }
     try { localStorage.setItem(SAVE_KEY, JSON.stringify(data)); } catch (e) { return false; }
-    if (!quiet) toast(guardLegacyMode?(LANG==='ar'?'اتحفظت على الجهاز. جاري التحقق من النشر…':'Saved on this device. Checking publication…'):L('saved'));
+    if (!quiet) toast(guardLegacyMode?(AE('اتحفظت على الجهاز. جاري التحقق من النشر…','Saved on this device. Checking publication…')):L('saved'));
     // signed in to the online game: the world sees his castle as it is now (at most every 3 minutes, or at once on a hand save)
-    if (syncOnline && ONCASTLE && !RECOVERY_VIEW && ON.profile() && S.sides[0] && (!quiet || guardLegacyMode || Date.now() - lastSync > 180e3)) {
+    if (syncOnline && ONCASTLE && !PRIVATE_TEST_APP && ON.profile() && S.sides[0] && (!quiet || guardLegacyMode || Date.now() - lastSync > 180e3)) {
         lastSync=Date.now();
-        castleGuard.write(ON.profile(),data,{quiet,leader:S.sides[0].leader,style:S.sides[0].style}).then(o=>{if(o.kind==='conflict'){toast(guardText('conflict'),true);sessionStorage.setItem('castle-guard-notice','conflict');}else if(o.kind==='offline'||o.kind==='storage'){lastSync=0;if(!quiet)toast(LANG==='ar'?'اتحفظت القلعة على الجهاز، لكن ما قدرناش نأكد المزامنة. جرّب تاني.':'Castle saved on this device. Sync could not be confirmed. Try again.',true);}else if(!quiet&&guardLegacyMode){const ar=LANG==='ar';if(o.kind==='synced')toast(ar?'القلعة اتنشرت أونلاين.':'Castle published online.');else if(o.kind==='unchanged')toast(ar?'اتحفظت على الجهاز. مفيش تغيير جديد يتنشر.':'Saved on this device. Nothing new to publish.');else toast(ar?'اتحفظت على الجهاز بس. جرّب النشر تاني.':'Saved on this device only. Try publishing again.',true);}});
+        castleGuard.write(ON.profile(),data,{quiet,leader:S.sides[0].leader,style:S.sides[0].style}).then(o=>{if(o.kind==='conflict'){toast(guardText('conflict'),true);sessionStorage.setItem('castle-guard-notice','conflict');}else if(o.kind==='offline'||o.kind==='storage'){lastSync=0;if(!quiet)toast(AE('اتحفظت القلعة على الجهاز، لكن ما قدرناش نأكد المزامنة. جرّب تاني.','Castle saved on this device. Sync could not be confirmed. Try again.'),true);}else if(!quiet&&guardLegacyMode){const ar=LANG==='ar';if(o.kind==='synced')toast(AE('القلعة اتنشرت أونلاين.','Castle published online.'));else if(o.kind==='unchanged')toast(AE('اتحفظت على الجهاز. مفيش تغيير جديد يتنشر.','Saved on this device. Nothing new to publish.'));else toast(AE('اتحفظت على الجهاز بس. جرّب النشر تاني.','Saved on this device only. Try publishing again.'),true);}});
     }
     return true;
 }
-function savedGame() { if(ISOLATED_LARGE||(ONCASTLE&&!guardOwnerReady))return null;try { const s = localStorage.getItem(SAVE_KEY); return s ? JSON.parse(s) : null; } catch (e) { return null; } }
-function loadGame(data) {
-    lastWallTail=null;
+function streetCastleUrl(map){
+    const u=new URL(location.href);u.search='';u.hash='';u.searchParams.set('map',W.MAP_LIST.includes(map)?map:W.MAP);u.searchParams.set('lang',LANG);if(TEST_HOME)u.searchParams.set('oncastle','1');return u.href;
+}
+function continueStreetCastle(map){
+    if(!TEST_HOME)sessionStorage.setItem('loadsave','1');
+    sessionStorage.setItem('introSeen','1');sessionStorage.removeItem('openOnline');
+    loadSaveFence=true;showLoading();location.replace(streetCastleUrl(map));
+}
+function readStagedStreet(data){
+    if(!cityStreetRules())return data;
+    try{
+        sessionStorage.removeItem('saladin-local-street-stage-v1');sessionStorage.removeItem('saladin-local-street-stage-v2');
+        const raw=sessionStorage.getItem(STREET_STAGE);sessionStorage.removeItem(STREET_STAGE);if(!raw)return data;
+        const draft=JSON.parse(raw),old=localStorage.getItem(SAVE_KEY);
+        if(old!==draft.original||old!==JSON.stringify(data)||!localStorage.getItem(STREET_BACKUP))return data;
+        const buildings=applyStreetRows(data.buildings,draft.moves);if(!buildings)return data;
+        const candidate={...data,buildings,streetLayoutRev:draft.remaining===0?STREET_REV:Math.min(1,Number(data.streetLayoutRev)||0)};
+        streetApplied={old,candidate,valid:false};return candidate;
+    }catch{return data;}
+}
+function finishStagedStreet(){
+    const check=streetApplied;
+    try{
+        if(!check.valid||localStorage.getItem(SAVE_KEY)!==check.old||!localStorage.getItem(STREET_BACKUP))throw Error('street apply preflight');
+        localStorage.setItem(SAVE_KEY,JSON.stringify(check.candidate));streetApplied=null;
+        if(streetLayoutRev<STREET_REV)streetContext={data:check.candidate,loadedBuildings:S.buildings.filter(b=>b.alive)};
+        return true;
+    }catch{
+        streetApplied=null;continueStreetCastle(check.candidate.map);return false;
+    }
+}
+function computeOldStreets(){
+    if(!streetContext||S.battle||S.raid||S.over)return null;
+    const {data,loadedBuildings}=streetContext;
+    const keep=S.sides[0].keep;if(!keep?.alive)return null;
+    const raw=localStorage.getItem(SAVE_KEY);
+    if(!raw||raw!==JSON.stringify(data)||data.buildings.length!==loadedBuildings.filter(Boolean).length)return null;
+    const reserved=new Set(),ref=new Set();
+    const reserve=at=>{if(!Array.isArray(at)||!at.slice(0,2).every(Number.isFinite))return;const [i,j]=W.cellOf(at[0],at[1]);if(W.inGrid(i,j))reserved.add(W.idx(i,j));};
+    for(const row of data.people){reserve(row.slice(3,5));reserve(row[6]);}
+    for(const row of data.playerOrders?.rows||[]){if(row[3]>=0)ref.add(row[3]);if(row[4]>=0)ref.add(row[4]);reserve(row[5]);}
+    for(const row of data.ferryTrips||[]){ref.add(row[0]);reserve(row[1]);reserve(row[3]?.[0]);reserve(row[5]);}
+    for(const row of data.paidSiegeJobs||[]){ref.add(row[2]);reserve(row[3]);}
+    for(const row of data.enemyRaidOrders||[])if(row[1]>=0)ref.add(row[1]);
+    for(const at of data.sides.map(x=>x.rally))reserve(at);
+    const struct=streetStructures(),rowDefs=data.buildings;
+    const rows=loadedBuildings.map((b,index)=>{
+        const attached=streetWallAttached(b,struct),own=b.side===0,kind=b.kind,structural=attached||['wall','gate','moat','bridge','campfire'].includes(kind);
+        const openGate=b.def.gate&&own&&b.gateMode!=='shut';
+        return {index,i:b.i0,j:b.j0,w:b.def.w,d:b.def.d,owned:own,needsGap:own&&cityGapKind(kind)&&!attached,kind,
+            skipGap:!own||['moat','bridge','campfire'].includes(kind),
+            blocks:!(kind==='farm'||kind==='campfire'||b.def.moat||openGate||b.def.bridge&&bridgeOpen(b)),passWater:!!(b.def.bridge&&bridgeOpen(b)),
+            movable:own&&!structural&&b.rise>=1&&!b.engine&&!b.ship&&!b.boat&&!b.def.need&&!STREET_ANCHORS.has(kind)&&!ref.has(index)&&!rowDefs[index][9]};
+    });
+    const k0=keep.x,k1=keep.z,bank=riverBank(k0,k1),N=W.N;
+    const terrain=k=>!(W.flags[k]&(W.F_WATER|W.F_EDGE|W.F_TREE));
+    const groundRoute=c=>{if(!W.inGrid(...c))return -1;return W.idx(...c);};
+    const roofs=new Set((data.castleGuardRoofs||[]).map(x=>x[0]));
+    const aboard=new Set((data.ferryTrips||[]).flatMap(x=>x[2]||[]));
+    const troops=[...new Set(data.people.flatMap((p,i)=>p[0]===0&&(p[1]==='soldier'||p[1]==='lord')&&!roofs.has(i)&&!aboard.has(i)&&riverBank(p[3],p[4])===bank?[groundRoute(W.cellOf(p[3],p[4]))]:[]))];
+    const staticRoute=auditWholeDistrict(rows.filter(b=>!b.movable),{N,terrain,bounds:[1,N-2,1,N-2]});
+    const legal=(old,p)=>{
+        if(p.i===old.i&&p.j===old.j)return true; // existing legal save land remains a candidate
+        const [x,z]=centreOf(p.i,p.j,p.w,p.d);if(Math.hypot(x-k0,z-k1)>69||riverBank(x,z)!==bank)return false;
+        let lo=1e6,hi=-1e6;
+        for(let j=p.j;j<p.j+p.d;j++)for(let i=p.i;i<p.i+p.w;i++){
+            const k=W.idx(i,j);if(reserved.has(k)||!terrain(k)||(W.flags[k]&W.F_FORD))return false;
+            if(!staticRoute.canReach(k))return false;
+            const y=W.groundHeight(...W.cellCenter(i,j));lo=Math.min(lo,y);hi=Math.max(hi,y);
+        }
+        return hi-lo<2.1;
+    };
+    const params={N,terrain,units:troops,reference:staticRoute.canReach,legal};
+    const before=auditWholeDistrict(rows,params),plan=planWholeDistrict(rows,params);
+    return {...plan,initial:before.pairs.length,remaining:plan.audit.pairs.length,missingDoor:plan.audit.access.length,blockedSide:plan.audit.blockedSides.length,unreachable:plan.audit.pockets.length,rows,raw};
+}
+function maybeAutoStreets(){
+    if(!streetLoadPermit||!loadSaveFence||!streetContext||streetLayoutRev>=STREET_REV||!cityStreetRules()||S.battle||restoredFerryWarning||restoredOrderWarning||placing||document.hidden||adHold)return false;
+    streetLoadPermit=false;
+    try{
+        const plan=computeOldStreets();if(!plan?.complete)return false;
+        // A blocked layout can retry after a real change, not every frame or every reload.
+        const signature=JSON.stringify([W.MAP,plan.rows.map(b=>[b.i,b.j,b.kind,b.movable]),plan.moves.map(m=>m.to)]);
+        if(sessionStorage.getItem(STREET_ATTEMPT)===signature)return false;
+        sessionStorage.setItem(STREET_ATTEMPT,signature);
+        if(!plan.moves.length){
+            if(plan.remaining===0&&localStorage.getItem(SAVE_KEY)===plan.raw){
+                const data={...streetContext.data,streetLayoutRev:STREET_REV};localStorage.setItem(SAVE_KEY,JSON.stringify(data));streetLayoutRev=STREET_REV;streetContext=null;
+            }
+            return false;
+        }
+        if(localStorage.getItem(SAVE_KEY)!==plan.raw)return false;
+        // Retain the first pre-migration save. The live key stays unchanged until the candidate renders and validates.
+        if(!localStorage.getItem(STREET_BACKUP))localStorage.setItem(STREET_BACKUP,plan.raw);
+        if(!localStorage.getItem(STREET_BACKUP))return false;
+        sessionStorage.setItem(STREET_STAGE,JSON.stringify({original:plan.raw,moves:plan.moves,remaining:plan.remaining}));
+        continueStreetCastle(streetContext.data.map||W.MAP);return true;
+    }catch{try{sessionStorage.removeItem(STREET_STAGE);}catch{}return false;}
+}
+function savedGame() { if(STORY)return null;try { const s = localStorage.getItem(SAVE_KEY); return s ? JSON.parse(s) : null; } catch (e) { return null; } }
+// Only ordinary offline Castle save slots may enter this local legacy recovery.
+const LEGACY_CAPTURE_BACKUP='-before-legacy-capture-recovery-v1';
+const LEGACY_CAPTURE_BYPASS='saladin-legacy-capture-recovery-bypass';
+let legacyCaptureStage=null;
+function stageLegacyCastleCapture(data){
+    if(!PRIVATE_TEST_APP||STORY||TRAIN||QB||RAID||ONCASTLE||isolatedEntry||RESERVE_ONLY||ADVISOR_TEST||TEST_DEFENSE||
+       S.qb||S.raid||!['saladin-save-1',NEXT_CASTLE_KEY].includes(SAVE_KEY))return data;
+    try{
+        if(sessionStorage.getItem(LEGACY_CAPTURE_BYPASS)===SAVE_KEY){sessionStorage.removeItem(LEGACY_CAPTURE_BYPASS);return data;}
+        if(!Array.isArray(data.activeKeep))return data;
+        const expected=localStorage.getItem(SAVE_KEY),historical=localStorage.getItem(SAVE_KEY+'-before-capture');
+        if(expected!==JSON.stringify(data)||!historical)return data;
+        const repairBackup=localStorage.getItem(SAVE_KEY+LEGACY_CAPTURE_BACKUP);
+        if(repairBackup!==null&&repairBackup!==expected)return data;
+        const loc=b=>centreOf(b[2],b[3],DEF.keep.w,DEF.keep.d);
+        const plan=legacyCapturePlan(data,JSON.parse(historical),{
+            map:W.MAP,n:W.N,
+            sameHomeRally:(b,r)=>savedXY(r)&&Math.hypot(r[0]-loc(b)[0],r[1]-loc(b)[1])<55&&riverBank(...r)===riverBank(...loc(b)),
+            inFormerDistrict:(b,x,z)=>Math.hypot(x-loc(b)[0],z-loc(b)[1])<=60,
+            homeSlots:(home,rally,buildings,people,returning)=>{
+                const solid=new Set(),keptUnits=new Set();
+                for(const [,kind,i,j] of buildings){const def=DEF[kind];if(!def)return [];for(const [a,b] of footprintCells(i,j,def.w,def.d))solid.add(W.idx(a,b));}
+                for(const [i,row] of people.entries())if(!returning.has(i)&&Array.isArray(row)&&savedXY(row.slice(3,5))){const c=W.cellOf(row[3],row[4]);if(W.inGrid(...c))keptUnits.add(W.idx(...c));}
+                const [ci,cj]=W.cellOf(...rally),[hx,hz]=loc(home),bank=riverBank(hx,hz),spots=[];
+                for(let r=0;r<=28&&spots.length<Math.max(1,returning.size);r++)for(let dz=-r;dz<=r;dz++)for(let dx=-r;dx<=r;dx++){
+                    if(Math.max(Math.abs(dx),Math.abs(dz))!==r)continue;
+                    const i=ci+dx,j=cj+dz;if(!W.inGrid(i,j)||i<2||j<2||i>=W.N-2||j>=W.N-2)continue;
+                    const k=W.idx(i,j),xy=W.cellCenter(i,j),[x,z]=xy;
+                    if(solid.has(k)||keptUnits.has(k)||W.occ[k]>=0||W.flags[k]&(W.F_EDGE|W.F_WATER|W.F_FORD|W.F_TREE)||W.isWater(x,z)||
+                       Math.hypot(x-hx,z-hz)>56||riverBank(x,z)!==bank)continue;
+                    spots.push(xy);
+                }
+                return spots;
+            }
+        });
+        if(!plan)return data;
+        legacyCaptureStage={...plan,expected,historical,oldMap:data.map,valid:false};
+        return plan.data;
+    }catch{return data;}
+}
+function abortLegacyCastleCapture(){
+    const stage=legacyCaptureStage;
+    if(!stage)return false;
+    legacyCaptureStage=null;
+    try{
+        sessionStorage.setItem(LEGACY_CAPTURE_BYPASS,SAVE_KEY);sessionStorage.setItem('loadsave','1');sessionStorage.setItem('introSeen','1');
+        const u=new URL(streetCastleUrl(stage.oldMap));if(NEXT_CASTLE)u.searchParams.set('camp','next');
+        showLoading();location.replace(u.href);
+    }catch{recoveryScreen(4,'graphicsFailed');}
+    return true;
+}
+function finishLegacyCastleCapture(){
+    const stage=legacyCaptureStage;
+    if(!stage)return 0;
+    try{
+        if(stage.valid&&localStorage.getItem(SAVE_KEY+'-before-capture')===stage.historical&&
+           commitLegacyCapture(localStorage,SAVE_KEY,SAVE_KEY+LEGACY_CAPTURE_BACKUP,stage.expected,JSON.stringify(stage.data))){
+            legacyCaptureStage=null;return 1;
+        }
+    }catch{}
+    abortLegacyCastleCapture();return -1;
+}
+function loadGame(data,fromContinue=false) {
+    streetLoadPermit=fromContinue&&!TRAIN&&cityStreetRules();streetContext=null;
+    legacyCaptureStage=null;
+    data=readStagedStreet(data);
+    if(!streetApplied)data=stageLegacyCastleCapture(data);
+    if(streetApplied||legacyCaptureStage)streetLoadPermit=false;
+    const dryJournal=data.autoPerimeter;
+    autoPerimeterJournal=PRIVATE_TEST_APP&&cityStreetRules()&&!TEST_DEFENSE&&dryJournal?.v===1&&dryJournal.n===W.N&&dryJournal.map===W.MAP&&Array.isArray(dryJournal.ops)&&dryJournal.ops.length<=800&&['active','finished','stopped'].includes(dryJournal.status)?dryJournal:null;
+    wallViewPick=null;lastWallTail=null;
     loadSaveFence = true; loadPrepared = false; showLoading();
     renderProbe('LOAD', [performance.now(), 1, data.people?.length || 0, data.buildings?.length || 0]);
-    S.t = data.t;
+    streetLayoutRev=Number.isInteger(data.streetLayoutRev)?data.streetLayoutRev:0;S.t = data.t;
     S.diff = data.diff || 'normal';
     S.warN = data.warN || 1;
-    if (data.lv) { S.glory = data.glory; S.record = data.record; S.lv = data.lv; S.battleN = data.battleN; S.giftT = data.giftT || 0; }
+    if (data.lv) { S.glory = data.glory; S.record = data.record; S.lv = {...data.lv}; S.battleN = data.battleN; S.giftT = data.giftT || 0; }
+    if(cityStreetRules()&&S.lv.harbor===undefined&&data.buildings?.some(b=>b[0]===0&&b[1]==='shipyard'))S.lv.harbor=Math.max(1,Math.min(5,Number(S.lv.keep)||1));
     data.sides.forEach((o, side) => {
         const sd = newSide(side, o.style, o.ai);
         for (const k of Object.keys(RES)) if (typeof o.res[k] !== 'number' || !isFinite(o.res[k])) o.res[k] = 0;
@@ -7346,10 +12572,17 @@ function loadGame(data) {
     if (!shift && data.felled && data.treeV === W.TREE_LAYOUT) for (const id of data.felled) { const t = W.trees[id]; if (t && t.alive) { t.alive = false; forest.userData.fell(t); W.flags[t.k] &= ~W.F_TREE; } }
     bridgeWorks.clear();
     const loadedBuildings = [];
+    const noLevelRows=PRIVATE_TEST_APP&&cityStreetRules()&&!TEST_DEFENSE&&Array.isArray(data.autoDryParts)?new Set(data.autoDryParts.filter(i=>Number.isInteger(i)&&i>=0&&i<data.buildings.length)):null;
+    const harborRows=new Map(!shift&&Array.isArray(data.preparedHarbors)?data.preparedHarbors.filter(a=>Array.isArray(a)&&a.length===7&&a.every(Number.isFinite)).map(a=>[a[0],a.slice(1)]):[]);
     for (let [bi, [side, kind, i0, j0, hp, rise, grow, engine, gmode, wup, bridgeMeta]] of data.buildings.entries()) {
         i0 += shift; j0 += shift;
-        if (placeProblem(side, kind, i0, j0) === L('pBuilding')) continue;
-        const b = addBuilding(side, kind, i0, j0, true);
+        const dry=noLevelRows?.has(bi);
+        if (placeProblem(side, kind, i0, j0) === L('pBuilding')) { if(dry)throw new Error('Cannot restore a dry perimeter piece; local save is fenced'); continue; }
+        // Do not show a partial castle or allow autosave when a committed dry piece cannot be restored.
+        const h=kind==='shipyard'?harborRows.get(bi):null;
+        const harbor=h&&W.inGrid(h[0],h[1])&&h.slice(2).every(v=>Math.abs(v)<W.HALF)&&Math.hypot(h[4]-h[2],h[5]-h[3])<=14?{shore:h.slice(0,2),mooring:h.slice(2,4),exit:h.slice(4,6)}:null;
+        const b = addBuilding(side, kind, i0, j0, true,dry?{dry:true,load:true}:harbor?{harbor}:null);
+        if(!b)throw new Error('Cannot restore a dry perimeter piece; local save is fenced');
         loadedBuildings[bi] = b;
         b.hp = hp; b.rise = rise; b.grow = grow;
         if (b.def.bridge && Array.isArray(bridgeMeta)) setBridgePart(b, bridgeMeta);
@@ -7364,7 +12597,13 @@ function loadGame(data) {
         if(!Array.isArray(row)||!Number.isInteger(row[0])||!([1,2].includes(row[1])))continue;
         const b=loadedBuildings[row[0]];if(b?.kind==='gate'&&b.side===0)b.chainGateAxis=row[1];
     }
+    if(!shift&&gateTransferMode()&&Array.isArray(data.fixedRoofMounts))for(const r of data.fixedRoofMounts){
+        if(!Array.isArray(r)||r.length!==5)continue;const [id,kind,i,j,hp]=r,b=loadedBuildings[id],d=DEF[kind];
+        if(!gateTransferLive(b)||b?.engine!==kind||!FIXED_ROOF_TYPES.has(kind)||!Number.isInteger(i)||!Number.isInteger(j)||!W.inGrid(i,j)||!W.inGrid(i+d.w-1,j+d.d-1)||!Number.isFinite(hp)||hp<=0)continue;
+        b.roofAsset={kind,base:[i,j],hp};
+    }
     for (const b of S.buildings) if (b.kind === 'wall') b.mesh.rotation.y = wallTurn(b.i0, b.j0); else if (b.kind === 'gate') b.mesh.rotation.y = b.chainGateAxis?(b.chainGateAxis===1?0:Math.PI/2):gateTurn(b.i0, b.j0, b.def.w, b.def.d);
+    if(Array.isArray(data.activeKeep)&&data.activeKeep.length===2){const [x,z]=data.activeKeep,k=S.buildings.find(b=>b.side===0&&b.kind==='keep'&&b.i0===x+shift&&b.j0===z+shift);if(k)S.sides[0].keep=k;}
     for (const sd of S.sides) if (!sd.keep) {   // the keep had fallen: a stand-in so the AI and the camera still have a centre
         const [x, z] = [W.SEATS[sd.id].x, W.SEATS[sd.id].z]; sd.keep = { x, z, y: 0, alive: false, side: sd.id, kind: 'keep', def: DEF.keep };
     }
@@ -7377,6 +12616,8 @@ function loadGame(data) {
     const waveMen = [], raidOrders = [], loadedPeople = [];
     const savedActive=new Set(Array.isArray(data.playerOrders?.rows) ? data.playerOrders.rows.flatMap(r=>Array.isArray(r)&&Number.isInteger(r[0])?[r[0]]:[]) : []);
     const keepIdleOrder = new Set(), parkedSiege=new Set();
+    const modernGuardRows=new Set(castleGuardMode()&&Array.isArray(data.castleGuardRoofs)?data.castleGuardRoofs.filter(row=>Array.isArray(row)&&Number.isInteger(row[0])).map(row=>row[0]):[]);
+    const loadGuardEligible=(p,i)=>modernGuardRows.has(i)?castleGuardEligible(p):civilGuardEligible(p);
     const guardRows=new Set(civilGuardMode()&&Array.isArray(data.civilGuards)?data.civilGuards.filter(i=>Number.isInteger(i)&&i>=0):[]);
     const passengers=new Set(Array.isArray(data.ferryTrips)?data.ferryTrips.flatMap(r=>Array.isArray(r?.[2])?r[2]:[]):[]);
     if (castleSiegeRules()) {
@@ -7395,7 +12636,7 @@ function loadGame(data) {
         const sd = S.sides[side];
         if (role === 'soldier') {
             const p = addSoldier(side, troop, x, z); p.hp = hp; if (post) p.post = post; if (TROOPS[troop].siege) addMachine(p);
-            loadedPeople[i]=p; if (side===0 && (savedActive.has(i) || (guardRows.has(i)&&civilGuardEligible(p)))) keepIdleOrder.add(p);
+            loadedPeople[i]=p; if (side===0 && (savedActive.has(i) || (guardRows.has(i)&&loadGuardEligible(p,i)))) keepIdleOrder.add(p);
             if (side === 1 && resumeRows?.has(i)) waveMen.push(p);
             if (side === 1 && (raidRows?.has(i) || (!raidRows && resumeRows?.get(i) === true))) {
                 raidOrders.push([p, loadedBuildings[raidRows?.get(i)]]);
@@ -7422,25 +12663,44 @@ function loadGame(data) {
     // army keeps its full number and the field its limit
     if (!ONCASTLE && !S.qb && !S.raid) for (let side = 0; side < S.sides.length; side++) {
         if (!S.sides[side]) continue;
+        const ferryPeople=playerFieldMix(side)?new Set([...passengers].map(i=>loadedPeople[i]).filter(Boolean)):null;
         const foot = S.people.filter(p => p.side === side && p.role === 'soldier' && !p.dead && !TROOPS[p.troop].siege && !p.escort);
-        let extra = foot.length - fieldCapNow();
+        // Preserve 178's restore budget. Lowering the enlistment/arrival cap is not a save migration.
+        const restoreCap = PHONE_VIEW&&PERF.lv<2&&playerFieldMix(side)?190:fieldCapNow(side);
+        let extra = foot.length - restoreCap;
         if (extra <= 0) continue;
         const k = S.sides[side].keep;
         const busy = new Set([...(S.battle ? S.battle.men : []), ...keepIdleOrder]);
-        const protectedGuards=new Set([...guardRows].map(i=>loadedPeople[i]).filter(p=>p&&civilGuardEligible(p)).slice(0,CIVIL_GUARD_MAX));
+        const protectedGuards=new Set([...guardRows].flatMap(i=>{const p=loadedPeople[i];return p&&loadGuardEligible(p,i)?[p]:[];}).slice(0,CIVIL_GUARD_MAX));
         const savePriority=p=>protectedGuards.has(p)?2:busy.has(p)?1:0;
         foot.sort((a, b) => savePriority(a)-savePriority(b) || (k ? Math.hypot(a.x - k.x, a.z - k.z) - Math.hypot(b.x - k.x, b.z - k.z) : 0));
         const r = reserveOf(side);
-        for (const p of foot) { if (extra-- <= 0) break; r[p.troop] = (r[p.troop] || 0) + 1; p.dead = true; p.remove = true; p.fig.visible = false; }
+        for (const p of foot) { if(ferryPeople?.has(p))continue; if (extra-- <= 0) break; r[p.troop] = (r[p.troop] || 0) + 1; p.dead = true; p.remove = true; p.fig.visible = false; }
     }
     rally=null;
     restoredOrderWarning=restorePlayerOrders(data.playerOrders,loadedPeople,loadedBuildings,shift);
     restoredFerryWarning=restoreFerries(data.ferryTrips,loadedPeople,loadedBuildings,shift);
     restorePaidSiegeJobs(data.paidSiegeJobs,loadedPeople,loadedBuildings,shift,data.people);
+    if(!shift&&gateTransferMode()&&Array.isArray(data.mobileGateMounts)){for(const row of data.mobileGateMounts){
+      if(!Array.isArray(row)||row.length!==2||!row.every(Number.isInteger))continue;
+      const [a,c]=row,p=loadedPeople[a],b=loadedBuildings[c];if(p&&b&&!p.gateMount&&!loadGateMobile(b,p)){p.order=null;p.held=true;p.post=[p.x,p.z];}
+    }}
     let restoredGuards=0;
-    for(const i of guardRows){const p=loadedPeople[i];if(p&&civilGuardEligible(p)&&restoredGuards<CIVIL_GUARD_MAX){setCivilGuard(p,true);restoredGuards++;}}
+    const guardRoofs=new Map(castleGuardMode()&&Array.isArray(data.castleGuardRoofs)?data.castleGuardRoofs.filter(row=>Array.isArray(row)&&row.length===2&&Number.isInteger(row[0])&&Number.isInteger(row[1])):[]);
+    const roofCounts=new Map();
+    for(const i of guardRows){
+        const p=loadedPeople[i],modern=guardRoofs.has(i);
+        if(!p||restoredGuards>=CIVIL_GUARD_MAX||!(modern?castleGuardEligible(p):civilGuardEligible(p)))continue;
+        setCivilGuard(p,true,modern);restoredGuards++;
+        const b=loadedBuildings[guardRoofs.get(i)];
+        if(modern&&TROOPS[p.troop].ranged&&liveRoof(b)&&roofSpace(b,p)&&(roofCounts.get(b)||0)<roofCap(b)){
+            if(Math.hypot(p.x-b.x,p.z-b.z)>1.3){p.x=b.x;p.z=b.z;}
+            p.onWall=b;p.y=roofH(b);p.post=[p.x,p.z];roofCounts.set(b,(roofCounts.get(b)||0)+1);
+        }
+    }
     spawnDeer();
-    goalI = data.goalI || 0;
+    goalI = Number.isInteger(data.goalI)?Math.max(0,Math.min(GOALS.length,data.goalI)):0;
+    if(classicTraining())restoreTrainingCheckpoint(data.classicCheckpoint,loadedPeople,loadedBuildings);
     $('start').classList.remove('on');
     S.paused = false;
     fillTabs(); fillMenu(); refreshBar();
@@ -7450,71 +12710,123 @@ function loadGame(data) {
     if (!shift && Array.isArray(view) && view.length===5 && view.every(Number.isFinite) && savedXY(view.slice(0,2))) {
         [cam.tx,cam.tz]=view; cam.dist=Math.max(18,Math.min(260,view[2])); cam.pitch=Math.max(.5,Math.min(1.35,view[3])); cam.yaw=view[4];
     }
+    if(legacyCaptureStage){
+        const plan=legacyCaptureStage,k=S.sides[0]?.keep;
+        plan.valid=!shift&&!restoredOrderWarning&&!restoredFerryWarning&&k?.alive&&k.i0===plan.home[0]&&k.j0===plan.home[1]&&
+            data.buildings.length===loadedBuildings.filter(Boolean).length&&loadedBuildings.every((b,i)=>b&&b.side===data.buildings[i][0]&&b.kind===data.buildings[i][1]&&
+                b.i0===data.buildings[i][2]&&b.j0===data.buildings[i][3]&&b.hp===data.buildings[i][4]);
+    }
+    if(cityStreetRules()&&!shift&&!legacyCaptureStage){
+       if(streetApplied){const ok=data.buildings.length===loadedBuildings.filter(Boolean).length&&loadedBuildings.every((b,i)=>b&&b.i0===data.buildings[i][2]&&b.j0===data.buildings[i][3]&&b.hp===data.buildings[i][4]);
+          streetApplied.valid=ok&&!restoredFerryWarning&&!restoredOrderWarning;
+       }else if(streetLayoutRev<STREET_REV)streetContext={data,loadedBuildings};
+    }
     loadPrepared = true;
+    if(data.pendingCastleCapture===true&&captureSupported()&&S.sides[1]?.keep?.alive){
+        streetLoadPermit=false;streetContext=null;captureReady=true;S.fallen=1;S.over=true;S.paused=true;S.sides[1].lost=true;
+        const el=$('end');el.querySelector('h2').textContent=L('won');el.querySelector('p').textContent=L('captureWon',sideName(S.sides[1]));$('end-pic').style.display='none';$('again').style.display='none';showCaptureActions();el.classList.add('on');
+    }
     renderProbe('LOAD', [performance.now(), 2, S.people.length, S.buildings.length]);
 }
 let autoT = 60;
 // leaving the game (home button, another app, screen off) silences it and stops it; coming back carries on.
 // A game that was running is paused, so nothing happens while he is away.
-let awayPaused = false;
-function goAway() {
-    try { if (actx && actx.state === 'running') actx.suspend(); } catch (e) { /* no sound */ }
+let awayPaused = false, awayClassicGreeting=false, awayOpeningVideo=null;
+function goAway(save=true) {
+    if(appBackgrounded)return;
+    appBackgrounded=true;
+    // Backgrounding can lose a touch release. Never leave a phantom finger behind.
+    if(placing?.kind==='wall'||PRIVATE_TEST_APP&&touches.size){if(gesture?.lp)clearTimeout(gesture.lp);touches.clear();gesture=null;dragAt=null;$('selbox').style.display='none';}
+    if(classicVoice.welcome){awayClassicGreeting=true;clearTimeout(classicVoice.timer);}
+    classicVoice.media?.pause();unitVoice.stop();victoryAudio.stop();advisorUI?.stop();
+    campaignIntro?.suspend();hattinScene?.suspend();
+    const movie=$('intro-opening-film');
+    awayOpeningVideo=movie&&!movie.paused?movie:null;
+    for(const el of document.querySelectorAll('audio,video'))if(!el.muted)el.pause();
+    try { if (actx && actx.state === 'running') actx.suspend().catch(()=>{}); } catch (e) { /* no sound */ }
     if (S.sides[0] && !S.over && !S.paused) { awayPaused = true; S.paused = true; }
-    saveGame();
+    if(save)saveGame();
 }
 function comeBack() {
-    try { if (actx && actx.state !== 'running' && !document.hidden) actx.resume(); } catch (e) { /* no sound */ }
-    if (awayPaused) { awayPaused = false; pause(true); }   // he finds the pause card and carries on when he likes
+    if(document.hidden||!appBackgrounded)return;
+    appBackgrounded=false;
+    try { if (actx && actx.state !== 'running') actx.resume().catch(()=>{}); } catch (e) { /* no sound */ }
+    if (awayPaused) { awayPaused = false; pause(true); } // explicit resume for gameplay
+    campaignIntro?.resume();hattinScene?.resume();
+    if(awayOpeningVideo){const movie=awayOpeningVideo;awayOpeningVideo=null;if(movie.isConnected&&!movie.ended&&$('intro').classList.contains('playing'))movie.play().catch(()=>{});}
 }
 addEventListener('visibilitychange', () => { if (document.hidden) goAway(); else comeBack(); });
 addEventListener('blur', () => { if (document.hidden) goAway(); });
-window.__appPause = goAway; window.__appResume = comeBack;
-// the phone's back button: close what is open, pause a running game, or step back to the main menu;
-// false means there is nothing left to close and the app goes to the background
+window.__appPause=goAway;
+window.__appResume=comeBack;
+// The only exit affordance lives on the main menu. Back always consumes the hardware event.
+const exitDialog=$('game-exit-confirm');let exitApprovedUntil=0;
+function onAppHome(){
+    const shown=id=>$(id)?.classList.contains('on');
+    return !STORY&&!QB&&!RAID&&!TRAIN&&!ONCASTLE&&!loadSaveFence&&!loadingHeld&&!recovery&&!adHold&&!intro&&!FILM
+       &&$('loading').style.display==='none'&&shown('start')&&$('mm').style.display!=='none'&&$('newgame').style.display==='none'
+       &&!document.querySelector('dialog[open]')&&!['settings','medals','tut','online','qbend','qb','result','end','pause','info','intro'].some(shown);
+}
+function showExitConfirm(){
+    if(!onAppHome()||!window.AndroidApp?.requestConfirmedExit)return;
+    exitApprovedUntil=0;exitDialog.dir=LANG==='ar'?'rtl':'ltr';
+    $('game-exit-title').textContent=bookText('عايز تخرج من اللعبة تمامًا؟','Do you want to exit the game completely?');
+    $('game-exit-hint').textContent=bookText('تقدر ترجع تفتح اللعبة وتكمّل من آخر حفظ.','You can reopen the game and continue from your last save.');
+    $('game-exit-cancel').textContent=bookText('كمّل اللعب','Keep playing');$('game-exit-yes').textContent=bookText('اخرج من اللعبة','Exit game');
+    exitDialog.showModal();$('game-exit-cancel').focus();
+}
+$('game-exit-cancel').onclick=()=>{exitApprovedUntil=0;exitDialog.close();};
+$('game-exit-yes').onclick=e=>{
+    if(!e.isTrusted||!exitDialog.open)return;
+    exitDialog.close();if(!onAppHome())return;
+    exitApprovedUntil=performance.now()+2000;try{window.AndroidApp.requestConfirmedExit();}catch{exitApprovedUntil=0;}
+};
+window.__consumeConfirmedExit=()=>{
+    const approved=exitApprovedUntil>0&&performance.now()<exitApprovedUntil&&onAppHome();exitApprovedUntil=0;return approved;
+};
 window.__appBack = () => {
-    if (loadSaveFence || recovery) return true;
     const open = id => $(id)?.classList.contains('on');
     const use = id => { const el = $(id); if (el && !el.disabled) el.click(); return true; };
-    // Most recent inner sheet first. Reuse its close action so it can restore the pause state.
-    const deletion = $('delete-account');
-    if (deletion?.open) { const cancel = deletion.querySelector('.delete-cancel'); if (cancel && !cancel.disabled) cancel.click(); return true; }
-    const line = document.querySelector('.linepick');
-    if (line) { line.querySelector('.x')?.click(); return true; }
-    if (adHold || FILM) return true;
-    if ($('civil-guard')?.open) { $('civil-guard').close(); return true; }
-    if (open('settings')) return use('set-close');
-    if (open('medals')) return use('md-close');
-    if (open('tut')) return use('tut-skip');
-    if (open('online')) return use('on-back');
-    if (open('qbend')) return use('qbend-menu');
-    if (open('qb')) return use('qb-back');
-    if (open('intro')) return use('intro-skip');
-    if (open('result')) return use('res-go');
-    if (open('end')) return use('end-menu');
-    if (open('start') && $('newgame').style.display !== 'none') return use('new-back');
-    if (placing) { cancelPlace(); return true; }
-    if (open('info')) { hidePanels(); return true; }
-    if (cine) return use('cine-x');
-    if (S.sides[0] && !S.over) {
-        if (open('pause') && (TRAIN || ONCASTLE)) return use('p-exit');
-        pause(!open('pause')); return true;
-    }
-    // A negative response is deliberately reserved for the actual root menu, never a loading state.
-    return !(open('start') && $('mm').style.display !== 'none');
+    if(exitDialog.open)return use('game-exit-cancel');
+    // Close the top layer first. A sheet above Home is never Home.
+    const dialogs=[...document.querySelectorAll('dialog[open]')];
+    const d=dialogs.at(-1);
+    if(d){if(d.id==='delete-account'){const cancel=d.querySelector('.delete-cancel');if(cancel&&!cancel.disabled)cancel.click();}
+          else{d.close();if(d.id==='campaign-book')$('mm-story').focus();}return true;}
+    if(loadSaveFence||loadingHeld||recovery||adHold)return true;
+    const line=document.querySelector('.linepick');if(line){line.querySelector('.x')?.click();return true;}
+    if(open('settings'))return use('set-close');
+    if(open('medals'))return use('md-close');
+    if(open('tut')){if(lessonI>0){showLesson(lessonI-1);return true;}return use('tut-skip');}
+    if(open('online'))return use('on-back');
+    if(open('pause'))return use('p-exit');
+    if(STORY&&backStoryScreen())return true;
+    if(FILM)return true;
+    if(open('qbend'))return use('qbend-menu');
+    if(open('qb'))return use('qb-back');
+    if(open('intro'))return use('intro-skip');
+    if(open('result'))return use('res-go');
+    if(open('end'))return use('end-menu');
+    if(open('start')&&$('newgame').style.display!=='none')return use('new-back');
+    if(placing&&!trainLock()){cancelPlace();return true;}
+    if(open('info')){hidePanels();return true;}
+    if(cine)return use('cine-x');
+    if(S.sides[0]&&!S.over&&!open('start')){pause(true);return true;}
+    showExitConfirm();return true;
 };
-addEventListener('pagehide', () => saveGame());
+addEventListener('pagehide', () => { goAway(false); saveGame(); });
 // the pause card
 // the dark «preparing the land» card: shown over a heavy step so the screen never goes blank or white
 let arriving = false;
-try { arriving = !ISOLATED_LARGE&&(!!(sessionStorage.getItem('castlego') || sessionStorage.getItem('loadsave')) || RAID); } catch (e) { /* storage off */ }
-function showLoading() { const el = $('loading'); if (el) el.style.display = ''; }
-function hideLoading() { if (loadSaveFence) return; try { warmAll(); } catch (e) { /* the world is drawn bit by bit instead */ } const el = $('loading'); if (el) el.style.display = 'none'; }
+try { arriving = RAID||(!isolatedEntry&&!QB&&!!(sessionStorage.getItem('castlego')||sessionStorage.getItem('loadsave'))); } catch (e) { /* storage off */ }
+function showLoading() { const el = $('loading'); if (el) el.style.display = ''; window.__saladinLoadCover?.show(); }
+function hideLoading() { if (loadSaveFence) return; try { warmAll(); } catch (e) { /* the world is drawn bit by bit instead */ } const el = $('loading'); window.__saladinLoadCover?.done(); if (el) el.style.display = 'none'; }
 let loadingHeld = false;   // a castle is opening behind the card: it lifts the card itself
 function withLoading(fn) {
     loadingHeld = true;
     showLoading();
     requestAnimationFrame(() => requestAnimationFrame(() => {   // let the card paint first
-        try { fn(); } catch (e) { softErr(e); recoveryScreen(4, 'graphicsFailed'); }
+        try { fn(); } catch (e) { softErr(e); if(!abortLegacyCastleCapture())recoveryScreen(4, 'graphicsFailed'); }
         finally { requestAnimationFrame(() => requestAnimationFrame(hideLoading)); }
     }));
 }
@@ -7522,26 +12834,37 @@ function pause(on) {
     if (!S.sides[0] || S.over) return;
     S.paused = on;
     $('pause').classList.toggle('on', on);
-    if (on) saveGame();
+    if(classicTraining())for(const id of ['p-move','p-moveon'])$(id).hidden=!!practiceKey||tut.status!=='completed';
+    if(practiceKey)paintEntryPractice();
+    if(STORY)$('p-exit').textContent=historicFight?.routeArgs?.onBack?bookText('ارجع لصفحة المعركة','Back to the battle page'):L('mainMenu');
+    if (on){classicVoice.media?.pause();saveGame();}
+    else if(awayClassicGreeting){awayClassicGreeting=false;if(classicVoice.welcome)startClassicGreeting(classicVoice.entryGreeting);}
+    else if(classicVoice.welcome&&classicVoice.entryGreeting&&!classicVoice.pendingGreeting){classicVoice.media?.play().catch(()=>{});}
+    else if(trainLock()) {classicVoice.lesson='';classicVoice.arrow='';coachTick();}
 }
-$('pausebtn').onclick = () => pause(!S.paused);
+$('pausebtn').onclick = () => { const opening=!$('pause').classList.contains('on'); pause(opening);
+    // Test 221: opening ⏸ by hand is a natural stop; the app paces it (not in the first minutes, a gap between two), never in a live duel or a lesson
+    if(opening&&!trainLock()&&!entryPage.practice&&!S.raid?.live&&!S.battle)setTimeout(()=>{if($('pause').classList.contains('on'))adSpot('pause_open');},400); };
 // a stopped game must always show why: if it is paused with no card, menu, lesson or ad on the screen
 // (a card closed over another one, the lesson opened from the pause card…), it carries on by itself
 setInterval(() => {
-    if (!S.paused || !S.sides[0] || S.over || document.hidden) return;
-    const shown = ['pause', 'result', 'settings', 'tut', 'adfake'].some(id => { const e = $(id); return e && (e.classList.contains('on') || (id === 'adfake' && e.style.display && e.style.display !== 'none')); });
-    if (shown || Object.keys(pendingAds).length) return;
+    if (!S.paused || !S.sides[0] || S.over || captureReady || S.qb?.over || appBackgrounded || document.hidden) return;
+    const shown = ['pause', 'result', 'settings', 'tut', 'online', 'adfake'].some(id => { const e = $(id); return e && (e.classList.contains('on') || (id === 'adfake' && e.style.display && e.style.display !== 'none')); });
+    if(shown||campaignIntro||STORY&&(!$('history-panel').hidden||historicFight?.status&&historicFight.status!=='fight')||Object.keys(pendingAds).length)return;
     if (awayPaused) { awayPaused = false; pause(true); return; }
     S.paused = false;
 }, 700);
+$('pause-top-x').onclick = () => $('p-resume').click();
 $('p-resume').onclick = () => pause(false);
 $('p-save').onclick = () => { saveGame(false); };
 $('p-move').onclick = () => {
+    if (practiceKey||classicTraining()&&tut.status!=='completed')return;
     if (!saveGame()) return;
     let real = null; try { real = localStorage.getItem('saladin-save-1'); } catch (e) { /* storage off */ }
     if (real && !confirm(L('trMoveQ'))) return;
     try {
         const d = JSON.parse(localStorage.getItem('saladin-train-1'));
+        delete d.classicCheckpoint;
         d.sides[1].waveT = 0; d.sides[1].waves = 0;
         localStorage.setItem('saladin-save-1', JSON.stringify(d));
         sessionStorage.setItem('loadsave', '1'); sessionStorage.setItem('introSeen', '1');
@@ -7549,9 +12872,13 @@ $('p-move').onclick = () => {
     toast(L('trMoved'));
     const u = new URL(location.href); u.search = ''; u.hash = ''; setTimeout(() => location.replace(u.href), 700);
 };
-$('p-trnew').onclick = () => { if (!confirm(L('trNewQ'))) return; wiping = true; try { localStorage.removeItem('saladin-train-1'); sessionStorage.setItem('introSeen', '1'); } catch (e) { /* storage off */ } location.reload(); };
-$('p-exit').onclick = () => { if (!S.qb && !S.over) saveGame(); try { sessionStorage.setItem('introSeen', '1');if(RECOVERY_VIEW){sessionStorage.setItem('openOnline','1');sessionStorage.setItem('castle-guard-notice','recovery-return');} } catch (e) { /* storage off */ } const u = new URL(location.href); u.search = ''; u.hash = ''; location.href = u.href; };
-$('p-help').onclick = () => { $('pause').classList.remove('on'); openLesson(); lessonWasPaused = false; };
+$('p-moveon').onclick = () => toast(guardText('conflict'),true); // no unreviewed overwrite by importing training
+$('p-trnew').onclick = () => { if (!confirm(L('trNewQ'))) return; wiping = true; try { localStorage.removeItem(practiceKey||'saladin-train-1'); sessionStorage.setItem('introSeen', '1'); } catch (e) { /* storage off */ } location.reload(); };
+$('p-exit').onclick = () => { if(entryPage.practice){leaveEntryPractice(false);return;} if(TEST_DEFENSE){goTestCastle(testHomeData());return;} if(S.raid?.arenaMatch||S.raid?.computerMatch){const lv=S.raid.live;if(lv&&!lv.done)liveDuel.state(lv.ticket,lv.match,{prog:liveProg(),out:true,men:liveMen()}).catch(()=>{});goTestCastle(testHomeData(S.raid.homeMap||W.MAP),false,S.raid.homeMap||W.MAP);return;} if (STORY) { const m=historicFight;if(m?.routeArgs?.onBack){$('pause').classList.remove('on');clearFightPhase(m);historicFight=null;S.qb=null;m.routeArgs.onBack();}else storyToMenu();return; } if (!S.qb&&!S.raid&&!S.over&&S.sides[0]&&!saveGame(true,false)){toast(bookText('ما قدرناش نحفظ التقدّم. ما خرجناش من القلعة.','Progress could not be saved. You are still in the castle.'),true);return;} try { sessionStorage.setItem('introSeen', '1'); } catch (e) { /* storage off */ } const u = new URL(location.href); u.search = ''; u.hash = ''; location.href = u.href; };
+// The crown/how-to cards teach Castle, not Story. A Story victory can advance
+// on a timer, so the Castle sheet must never open over a Story battle or film.
+if(STORY){$('p-help').hidden=true;$('help').hidden=true;}
+$('p-help').onclick = () => { if(STORY)return; $('pause').classList.remove('on'); openLesson(); lessonWasPaused = false; };
 {
     const sv = savedGame();
     if (sv && sv.sides) {
@@ -7564,15 +12891,15 @@ $('p-help').onclick = () => { $('pause').classList.remove('on'); openLesson(); l
             if (!sv || !sv.sides) { $('cont').style.display = 'none'; return; }
             const m = sv.map || 'green';
             if (m !== W.MAP || S.sides[0] || S.buildings.length) {   // another land, or a game already on this page: a clean page first, then the save
-                try { sessionStorage.setItem('loadsave', '1'); sessionStorage.setItem('introSeen', '1'); sessionStorage.setItem('mapgo', m); } catch (e) { /* storage off */ }
+                try { sessionStorage.setItem('loadsave', '1'); sessionStorage.setItem('introSeen', '1'); sessionStorage.setItem('mapgo', m);sessionStorage.setItem('continue-street-once','1'); } catch (e) { /* storage off */ }
                 const u = new URL(location.href); u.hash = ''; u.searchParams.delete('mode');
                 u.searchParams.set('map', m);
                 showLoading(); location.replace(u.href); return;
             }
             $('start').classList.remove('on');
-            withLoading(() => loadGame(sv));
+            withLoading(() => loadGame(sv,true));
         };
-        try { if (sessionStorage.getItem('loadsave')) { sessionStorage.removeItem('loadsave'); if ((sv.map || 'green') === W.MAP) { arriving = true; $('start').classList.remove('on'); withLoading(() => loadGame(sv)); } } } catch (e) { /* storage off */ }
+        try { if(!isolatedEntry&&!QB&&!RAID&&!legacyPracticeLink&&!TEST_HOME&&sessionStorage.getItem('loadsave')){sessionStorage.removeItem('loadsave');const fromContinue=sessionStorage.getItem('continue-street-once')==='1';sessionStorage.removeItem('continue-street-once');if((sv.map||'green')===W.MAP){arriving=true;$('start').classList.remove('on');withLoading(()=>loadGame(sv,fromContinue));}}  } catch (e) { /* storage off */ }
     }
 }
 
@@ -7590,8 +12917,8 @@ function showLesson(i) {
     $('tut-skip').textContent = L('skip');
     $('tut').classList.add('on');
 }
-function openLesson() { lessonWasPaused = S.paused; S.paused = true; showLesson(0); }
-function closeLesson() { $('tut').classList.remove('on'); S.paused = lessonWasPaused; try { localStorage.setItem('lesson1', '1'); } catch (e) { /* storage may be off */ } }
+function openLesson() { if(STORY)return; lessonWasPaused = S.paused; S.paused = true; showLesson(0); }
+function closeLesson() { $('tut').classList.remove('on'); S.paused = lessonWasPaused; try { localStorage.setItem(onboardingKey('lesson1'), '1'); } catch (e) { /* storage may be off */ } }
 $('tut-next').onclick = () => lessonI < LESSON.length - 1 ? showLesson(lessonI + 1) : closeLesson();
 $('tut-skip').onclick = closeLesson;
 $('help').onclick = openLesson;
@@ -7599,9 +12926,9 @@ $('help').onclick = openLesson;
 // ---------------------------------------------------------------- camera buttons
 // for when fingers and the wheel will not do: closer, farther, turn, and back to a steady view
 function camStep(k) {
-    cam.goal = null;
+    cancelAlexandriaView();cancelHattinView();takeBattleCamera();cam.goal = null;
     if (k === 'in') cam.dist = Math.max(14, cam.dist * 0.8);
-    if (k === 'out') cam.dist = Math.min(DEVICE_REVIEW?(inputProfile==='pc'?230:118):MAX_DIST, cam.dist * 1.25);
+    if (k === 'out') cam.dist = Math.min(MAX_DIST, cam.dist * 1.25);
     if (k === 'left') cam.yaw += 0.35;
     if (k === 'right') cam.yaw -= 0.35;
     if (k === 'reset') { const kp = S.sides[0] && S.sides[0].keep; cam.yaw = 0.55; cam.pitch = 0.92; cam.goal = kp ? [kp.x + 6, kp.z + 6, 52] : [cam.tx, cam.tz, 52]; }
@@ -7653,8 +12980,9 @@ function perfTick(dtMs) {
     if (camMoving > 0) camMoving--;
     // the battle view moves the camera every frame: on a phone that redrew every shadow every frame, so there
     // the shadows keep their own pace while it follows the battle
-    if (S.qb?.large?.size>=480){if(renderer.shadowMap.enabled && PERF.n % (pcGraphics==='quality'?4:8)===0)renderer.shadowMap.needsUpdate=true;}
-    else if (renderer.shadowMap.enabled && ((camMoving > 0 && !PERF.lazyShadow && !(cam.dist >= 145 && S.people.length > 140) && !(cine && PHONE_VIEW)) || PERF.n % PERF.every === 0)) renderer.shadowMap.needsUpdate = true;
+    const harborFilm=!!campaignIntro?.alexandria;
+    const shadowEvery=harborFilm&&PHONE_VIEW?Math.max(8,PERF.every):PERF.every;
+    if (renderer.shadowMap.enabled && ((camMoving > 0 && !PERF.lazyShadow && !(cam.dist >= 145 && S.people.length > 140) && !((cine||harborFilm) && PHONE_VIEW)) || PERF.n % shadowEvery === 0)) renderer.shadowMap.needsUpdate = true;
     // a very slow frame counts too (it was skipped as a hiccup over 400 ms, so a phone at 1–2 frames a second
     // never stepped its quality down); only a gap of seconds (the app in the background) is left out
     if (loadSaveFence || !S.sides[0] || S.paused || document.hidden || dtMs > 4000) return;
@@ -7707,10 +13035,51 @@ function drawBattlefield() {
         for (const o of warmed) o.frustumCulled = true;
     }
 }
+// Opt-in, local-only rehearsal measurement. No network, file creation or saved settings.
+let trialFrames=null;
+function collectJerusalemTrial(gap,sim,prep,gpu){
+    const mode=historicFight;
+    if(!mode?.command?.measure)return;
+    if(mode?.id!=='jerusalem'||mode.status!=='fight'||!mode.command?.members||document.hidden||S.paused||S.speed!==1||adHold){if(trialFrames&&!trialFrames.done)trialFrames=null;return;}
+    if(!trialFrames||trialFrames.mode!==mode){trialFrames={mode,activeMs:0,values:[],done:false};return;}
+    const b=trialFrames;if(b.done||gap<0||!Number.isFinite(gap))return;
+    b.activeMs+=gap;b.values.push([gap,sim,prep,gpu]);
+    if(b.activeMs<25000)return;
+    b.done=true;
+    const qn=(i,f)=>{const a=b.values.map(v=>v[i]).sort((x,y)=>x-y);return a[Math.floor((a.length-1)*f)].toFixed(1);};
+    const e=$('jerusalem-scale-sample');e.hidden=false;
+    e.textContent=`25s · FPS ${(b.values.length*1000/b.values.reduce((a,v)=>a+v[0],0)).toFixed(1)} · p50 ${qn(0,.5)}ms · p95 ${qn(0,.95)}ms · ${mode.own.length}+${mode.foes.length} · cap ${fpsCap}`;
+}
+// a small Test-only readout so the frame rate can be read on a real phone: tap it to dim or restore
+let fpsEl=null, fpsFrames=0, fpsSince=0, fpsWorst=0, fpsLast=0;
+// Test 222: hidden unless asked for with ?fps=1 — on the phone it sat over the top buttons
+const FPS_ON=new URLSearchParams(location.search).get('fps')==='1';
+function fpsTick(now){
+    if(!PRIVATE_TEST_APP||!FPS_ON)return;
+    if(!fpsEl){
+        fpsEl=document.createElement('div');fpsEl.id='fps-readout';
+        fpsEl.style.cssText='position:fixed;top:4px;left:4px;z-index:2147483000;font:600 12px/1.35 ui-monospace,SFMono-Regular,Menlo,monospace;color:#fff;background:rgba(0,0,0,.62);padding:3px 7px;border-radius:7px;pointer-events:auto;direction:ltr;text-align:left';
+        fpsEl.onclick=()=>{fpsEl.dataset.off=fpsEl.dataset.off==='1'?'0':'1';fpsEl.style.opacity=fpsEl.dataset.off==='1'?'0.25':'1';};
+        document.body.appendChild(fpsEl);
+    }
+    if(fpsLast){const d=now-fpsLast;if(d>1500){fpsLast=now;fpsSince=now;fpsFrames=0;fpsWorst=0;return;}if(d>fpsWorst)fpsWorst=d;}
+    fpsLast=now;
+    if(!fpsSince){fpsSince=now;fpsWorst=0;fpsFrames=0;return;}
+    fpsFrames++;
+    const dt=now-fpsSince;
+    if(dt<500)return;
+    const fps=Math.round(fpsFrames*1000/dt);
+    const men=S?.people?S.people.filter(p=>p.role==='soldier'&&!p.dead).length:0;
+    fpsEl.textContent=`${fps} fps · ${Math.round(fpsWorst)} ms worst · ${men} men · lv${PERF.lv}`;
+    fpsSince=now;fpsFrames=0;fpsWorst=0;
+}
 function frame(now) {
+    fpsTick(now);
+    if(!recovery && renderer.getContext().isContextLost())noteBattlefieldLoss(now);
     if (recovery) {
         if (now - last < 1000 / fpsCap - 2) { requestAnimationFrame(frame); return; }
         last = now;
+        if(recovery===1&&recoveryLostAt!==null&&now-recoveryLostAt>12000&&!document.hidden)recoveryScreen(4,'graphicsFailed');
         if (recovery === 2 && !document.hidden) {
             try {
                 renderer.shadowMap.needsUpdate = true;
@@ -7722,6 +13091,11 @@ function frame(now) {
     }
     if (now - last < 1000 / fpsCap - 2) { requestAnimationFrame(frame); return; }
     const frameGap = now - last, frameT0 = performance.now();
+    // The pre-rendered disembarkation plays without competing live WebGL work.
+    // Keep advancing the scene clock so the cut back to playable posts is seamless.
+    if(campaignIntro?.alexandria&&campaignIntro.movieActive()){
+        last=now;campaignIntro.tick();requestAnimationFrame(frame);return;
+    }
     let simSteps = 0, simMs = 0, prepMs = 0, renderMs = 0;
     try { refreshBattleDecor(); } catch (e) { softErr(e); }
     perfTick(now - last);
@@ -7736,7 +13110,10 @@ function frame(now) {
         // one fault in a step must never stop the whole game (it used to freeze the screen): note it and go on
         pathFrame = true;
         const simT0 = performance.now();
-        while (acc >= FIXED && steps < maxSteps) { try { simulate(FIXED); } catch (e) { softErr(e); } acc -= FIXED; steps++; }
+        // A battle step can pause the game for a result, film or checkpoint.
+        // Do not run the next fixed step on that screen or carry leftover time into Resume.
+        while (acc >= FIXED && steps < maxSteps && !S.paused && !S.over) { try { simulate(FIXED); } catch (e) { softErr(e); } acc -= FIXED; steps++; }
+        if (S.paused || S.over) acc = 0;
         simMs = performance.now() - simT0; simSteps = steps;
         if (steps >= maxSteps) acc = 0;
     }
@@ -7745,15 +13122,22 @@ function frame(now) {
     prepMs = performance.now() - prepT0;
     // nothing to draw anew while a full-screen ad is up; with the game paused and the view still, a few frames
     // a second are enough (the phone's graphics rest under the result card and the menus)
-    const idle = S.paused && camMoving <= 0 && !intro && !FILM && !placing;
+    // Alexandria pauses combat, not the landing animation. A steady final
+    // camera must still draw the moving crew instead of dropping to idle FPS.
+    const idle = S.paused && camMoving <= 0 && !intro && !FILM && !placing && !campaignIntro?.alexandria;
     if (!adHold && (loadSaveFence || !idle || PERF.n % 8 === 0)) {
         const registr = renderer.info.registrations || { geometries: 0, textures: 0 }, g = registr.geometries, t = registr.textures;
         const renderT0 = performance.now();
         try {
             if (drawBattlefield() && loadSaveFence && loadPrepared) {
-                loadSaveFence = false; if(ONCASTLE)saveGame(true,false,true); hideLoading();
+                const recoveredLegacy=finishLegacyCastleCapture();
+                if(recoveredLegacy<0){requestAnimationFrame(frame);return;}
+                if(streetApplied&&!finishStagedStreet()){requestAnimationFrame(frame);return;}
+                if(streetContext&&streetLayoutRev<STREET_REV&&maybeAutoStreets()){requestAnimationFrame(frame);return;}
+                streetLoadPermit=false;streetContext=null;loadSaveFence=false; if(ONCASTLE)saveGame(true,false,true); hideLoading();
                 if (restoredFerryWarning) { toast(L('shipSaveRecovered'),true); restoredFerryWarning=0; restoredOrderWarning=0; }
                 else if (restoredOrderWarning) { toast(L('saveOrdersHeld'),true); restoredOrderWarning=0; }
+                else if(recoveredLegacy>0)toast(AE('القلعة المستولى عليها اتشالت، والجنود رجعوا لقلعتك الأساسية.','The former captured castle is gone. Its troops are back at your main castle.'));
                 renderProbe('LOAD', [performance.now(), 3, renderer.info.registrations.geometries - g]);
             }
         } catch (e) {
@@ -7767,7 +13151,7 @@ function frame(now) {
     // tell the brand screen the opening film is on screen (two frames drawn), so it can step aside
     if (!window.__introDrawn) { const io = document.getElementById('intro'); if (!io || io.classList.contains('on') || S.sides[0]) { introFrames++; if (introFrames >= 2) window.__introDrawn = true; } }
     barT -= real;
-    if (barT <= 0 && S.sides[0]) { barT = 0.5; fitBar(); refreshBar(); tickGoal(); if (!S.qb && PR.bank() > 0) { const gl = PR.takeBank(); S.glory += gl; toast(L('bankIn', gl)); } }
+    if (barT <= 0 && S.sides[0]) { barT = 0.5; fitBar(); refreshBar(); tickGoal(); if (!S.qb && !S.raid && !TEST_DEFENSE && !classicTraining() && PR.bank() > 0) { const gl = PR.takeBank(); S.glory += gl; toast(L('bankIn', gl)); } }
     if (!loadSaveFence && !S.paused && !S.over && S.sides[0]) { autoT -= real; if (autoT <= 0) { autoT = 30; saveGame(); } }
     toastT -= wall; if (toastT <= 0) $('toast').className = '';
     const frameEnd = performance.now();
@@ -7787,28 +13171,36 @@ function frame(now) {
         prevFrameMs=frameMs; prevSteps=simSteps; prevSimMs=simMs; prevPrepMs=prepMs; prevRenderMs=renderMs;
     }
     prevMeasured=measure;
+    collectJerusalemTrial(frameGap,simMs,prepMs,renderMs);
     requestAnimationFrame(frame);
 }
 let adHold = false;
 let adHoldT = 0;
-window.__adHold = (on) => { adHold = !!on; clearTimeout(adHoldT); if (adHold) adHoldT = setTimeout(() => { adHold = false; }, 90000); };   // never stuck dark if the ad's close is missed
+window.__adHold = (on) => { adHold = !!on; if(adHold)unitVoice.stop();clearTimeout(adHoldT); if (adHold) adHoldT = setTimeout(() => { adHold = false; }, 90000); };   // never stuck dark if the ad's close is missed
 const softSeen = new Set();
 function softErr(e) { const k = String(e && e.message); if (softSeen.has(k)) return; softSeen.add(k); console.error(e); try { if (window.__crash) window.__crash(e); } catch (_) {} }
 function simulate(dt) {
+    const storyFight=S.qb?.historyFight;
+    if(storyFight?.status==='opening'){tickChapterOpening(storyFight,dt);return;}
+    if(storyFight?.status==='entry'){pathTick();tickJerusalemEntry(storyFight,dt);return;}
+    if((STORY_HANDOFF&&S.qb?.storyPending)||(storyFight&&storyFight.status!=='fight'))return;
     S.t += dt; simN++;
+    if(S.t>60&&S.t-dt<=60)markPlayed();
     raidTick();
     pathTick();
     abilityAI(dt);
     siegeReserveTick(dt);
     if (!S.qb) battleTick(dt);
+    if(S.over||S.paused)return;
     if (S.giftT > 0) S.giftT -= dt;
     ecoT += dt;
-    if (ecoT >= 0.25) { if (!S.qb) { for (let s = 0; s < 2; s++) economyTick(s, ecoT); aiTick(1, ecoT); } ecoT = 0; }
+    if (ecoT >= 0.25) { if(S.raid?.fullHome)economyTick(0,ecoT);else if (!S.qb&&!S.raid?.computerMatch) { for (let s = 0; s < 2; s++) economyTick(s, ecoT); if(!TEST_HOME&&!ADVISOR_TEST&&!trainLock())aiTick(1, ecoT); } ecoT = 0; }
     qbTick(dt);
+    autoWallTick();
     // buildings rise, crops grow, workshops burn
     bridgeTick(dt);
     for (const b of S.buildings) {
-        if (b.rise < 1 && !b.bridgeWork) {
+        if (b.rise < 1 && !b.bridgeWork && (!S.raid?.fullHome||b.side===0)) {
             b.rise = Math.min(1, b.rise + dt / (b.kind === 'wall' ? 1.2 : 3.5));
             b.mesh.scale.y = 0.02 + b.rise * 0.98;
             if (Math.random() < dt * 6) dust(b.x + (Math.random() - 0.5) * b.def.w * 2, b.y + 0.3, b.z + (Math.random() - 0.5) * b.def.d * 2, 1, 0.5);
@@ -7817,7 +13209,7 @@ function simulate(dt) {
         if ((b.kind === 'farm' || b.kind === 'garden') && b.worker && b.worker.fig.name === 'farmer' && b.grow < 1) b.grow = Math.min(1, b.grow + dt / (b.kind === 'garden' ? 26 : 32));
         if (b.busy > 0) b.busy -= dt;
     }
-    const foes = S.sides.map((_, i) => enemiesOf(i));
+    const foes = S.sides.map((_, i) => enemiesOf(i)),contacts=buildMeleeContacts(S.people);
     for (const b of S.buildings) { if (b.kind === 'tower' || b.kind === 'keep') towerTick(b, dt, foes); else if (b.def.heavy || b.engine) heavyTick(b, dt, foes); if (b.def.gate) gateTick(b, dt, foes); }
     for (let sdI = 0; sdI < S.sides.length; sdI++) {
         const lord = S.sides[sdI].lord;
@@ -7838,11 +13230,11 @@ function simulate(dt) {
         if (p.dead) {
             p.deadT += dt;
             p.fig.fallen = Math.min(1, p.deadT * 2);
-            if (p.gone || p.deadT > 12) p.remove = true;
+            if (p.gone || p.deadT > (PERF.lv >= 3 ? 12 : 22)) p.remove = true;
             continue;
         }
         if (p.burn > 0) { p.burn -= dt; hurt(p, 5 * dt, p.burnBy); if (Math.random() < dt * 6) puff(p.x, p.y + 1.2, p.z, 0.6, 1, 0.6, 1); if (p.dead) continue; }
-        if (p.role === 'soldier' || p.role === 'lord') soldierTick(p, dt, foes[p.side]);
+        if (p.role === 'soldier' || p.role === 'lord') soldierTick(p, dt, foes[p.side], contacts);
         else if (p.role === 'worker') {
             if (!stepPerson(p, dt)) {
                 if (p.fig.name === 'peasant' && p.home) setFig(p, p.home.def.job);
@@ -7885,19 +13277,20 @@ function fleeCheck(p, foes, dt) {
 // A ford, bridge or gate is a single lane for clustered ground troops. Mark the
 // approach as well as the deck, since engines used to jam on the last dry point.
 function crossingCell(k) {
+    // 24 Dec 2026: the fords are wide now and are crossed in ranks, not one man at a time; bridges and gates stay single lanes
     const b = W.occ[k] >= 0 ? byId.get(W.occ[k]) : null;
-    return !!(W.flags[k] & W.F_FORD) || !!(b?.alive && b.rise >= 1 && (bridgeOpen(b) || (b.def.gate && b.gateMode !== 'shut')));
+    return !!(b?.alive && b.rise >= 1 && (bridgeOpen(b) || (b.def.gate && b.gateMode !== 'shut')));
 }
 function waterLane(k) {
     const span = crossingSpanAt.get(k);
     if (span) return span.key;
-    if (!W.CFG.river || !(W.flags[k] & W.F_FORD)) return '';
+    return '';   // fords are no longer a queue (24 Dec 2026): only bridge spans above have a lane
     const x = W.cellCenter(k%W.N,k/W.N|0)[0]; let best=0;
     for (let i=1;i<W.FORDS.length;i++) if (Math.abs(x-W.FORDS[i].x)<Math.abs(x-W.FORDS[best].x)) best=i;
     return 'ford:'+best;
 }
 function crossingIntent(p, cell) {
-    p._lane = -1; p._laneNow = false; p._waterKey = ''; p._waterNow = false; p.crossingStage=null;
+    p._lane = -1; p._laneNow = false; p._waterKey = ''; p._waterNow = false; p.crossingStage=null; p._dryGatePriority=Infinity;
     if (p.side !== 0 || p.boarded || p.docked || p.down || p.target ||
         (p.order !== 'move' && p.order !== 'attack') || !p.path || p.pi >= p.path.length) return;
     const here = crossingCell(cell);
@@ -7913,7 +13306,34 @@ function crossingIntent(p, cell) {
     }
     if (p._lane<0 && here) p._lane = cell;
     if (!p.commandMove?.bank) p._waterKey=wet;
+    if (waterEdgeQueue(p,wet)) p._fordEntry=p._entryK>=0&&waterLane(p._entryK)===wet; else p._fordEntry=false;
+    if((TEST_FIELD_MIX&&!S.raid||S.raid?.fullHome)&&!S.qb&&p.commandMove&&!wet&&p._lane>=0&&byId.get(W.occ[p._lane])?.def.gate){
+        // Pairwise heading comparisons at a turn can create a ring of men
+        // each waiting for the next. Give this dry approach a single order.
+        let px=p.x,pz=p.z,left=0;
+        for(let j=p.pi;j<Math.min(p.pi+5,p.path.length);j++){
+            const [x,z]=p.path[j];left+=Math.hypot(x-px,z-pz);px=x;pz=z;
+            if((p.pathCells?.[j]??W.idx(...W.cellOf(x,z)))===p._lane)break;
+        }
+        p._dryGatePriority=(here?-16:0)+Math.min(left,15);
+    }
 }
+// Castle groups can walk up to a ford's actual boundary. Do not spend the
+// entrance reservation on a unit still a few metres from water.
+function castleFordGroup(p,key){
+    return TEST_FIELD_MIX&&!S.qb&&!S.raid&&!TRAIN&&key.startsWith('ford:')&&p.order==='move'&&p.commandMove?.g.mode==='move';
+}
+// A player assault uses the same real water-edge admission as a ground
+// march. Horses or engines outside the entrance must not reserve the lane.
+function castleAssaultQueue(p,key){
+    return !!key&&PRIVATE_TEST_APP&&!TRAIN&&!S.qb&&!S.raid&&p.side===0&&p.order==='attack'&&S.battle?.att===0;
+}
+function assaultNeedsDryExit(p,building){
+    if(!castleAssaultQueue(p,p._waterKey||p.crossingMark?.key)||!p.path||p.pi>=p.path.length)return false;
+    // The first unmarked shore cell can still have water over its sloped edge.
+    return p._waterNow||W.isWater(p.x,p.z)||riverBank(p.x,p.z)!==riverBank(building.x,building.z);
+}
+const waterEdgeQueue=(p,key)=>castleFordGroup(p,key)||castleAssaultQueue(p,key);
 let crossingSerial=0;
 const crossingQueues=new Map();
 function advanceWaterQueues(lanes) {
@@ -7931,7 +13351,15 @@ function advanceWaterQueues(lanes) {
             }
             m.seen=now;
             if (p._waterNow && m.pass && !m.at) m.at=[p.x,p.z];
-            if (m.at && !p._waterNow) m.out=true;
+            if (m.at && !p._waterNow) {
+                if (!waterEdgeQueue(p,key) || (p.z-W.riverZ(p.x))*m.dir>0) m.out=true;
+                else {
+                    // Coming off a stepped water tile on the near bank is not crossing it.
+                    // Rejoin the same queue if his legal path still enters the ford.
+                    if(gate.head===p)gate.head=null;
+                    m.pass=false;m.at=null;m.progress=now;m.ticket=++crossingSerial;
+                }
+            }
             if ((p.x-m.x)**2+(p.z-m.z)**2>.25**2) { m.x=p.x;m.z=p.z;m.progress=now; }
             if (m.pass && !m.out && now-m.progress>4.5) {
                 if (gate.head===p) gate.head=null;
@@ -7953,7 +13381,7 @@ function advanceWaterQueues(lanes) {
         const a=[], b=[];
         for (const p of list) {
             const m=p.crossingMark;
-            if (m.pass || m.out || (m.retryAt||0)>now || p.pathWait) continue;
+            if (m.pass || m.out || (m.retryAt||0)>now || p.pathWait || (waterEdgeQueue(p,key)&&!p._fordEntry&&!p._waterNow)) continue;
             (m.dir===gate.dir?a:b).push(p);
         }
         const sorted=q=>q.sort((p,r)=>p.crossingMark.ticket-r.crossingMark.ticket);
@@ -7991,7 +13419,7 @@ function advanceWaterQueues(lanes) {
         for (const p of list) {
             const m=p.crossingMark;
             if (!m.pass && !m.out) {
-                p.crossingWait=true;
+                p.crossingWait=!waterEdgeQueue(p,key)||p._fordEntry||p._waterNow;
                 const g=p.commandMove?.g;
                 if (canStage && g && !g.bridgeNotice && !g.failureSaid && !g.partialDest && list.length>=16 && inside.length && gate.batch>=3) {
                     g.bridgeNotice=true;
@@ -8010,8 +13438,9 @@ function dryPush(p, x, z) {
     const [i, j] = W.cellOf(x, z), k = W.idx(i,j), old = W.idx(...W.cellOf(p.x,p.z));
     // A collision push may separate shapes within a lane, but it must never put
     // a waiting unit on the deck or dislodge a unit from its crossing lane.
-    if (k!==old && waterLane(k)!==waterLane(old)) return false;
+    if (k!==old && (waterLane(k)!==waterLane(old) || (TEST_FIELD_MIX&&p.commandMove&&p.order==='move'&&!moveGridClear(p,p.x,p.z,x,z)))) return false;
     return W.inGrid(i, j) && safeWaterCell(k) &&
+        !(p.order === 'ferry' && localFerry() && W.isWater(x,z)) &&
         (!p.commandMove?.bank || riverBank(x, z) === p.commandMove.bank);
 }
 function returnToBank(p, k) {
@@ -8055,7 +13484,15 @@ function separate(kp = 1) {
             if (!c) continue;
             for (const b of c) {
                 if (!(b.id > a.id)) continue;
-                if (a._waterKey && a._waterKey===b._waterKey) continue;
+                if (a._waterKey && a._waterKey===b._waterKey) {
+                    // In a ford, keep moving ranks separated without shoving through a bank.
+                    // Yield only behind a unit that's already entered, not behind one still queued.
+                    if(waterEdgeQueue(a,a._waterKey)&&waterEdgeQueue(b,b._waterKey)&&a.crossingMark?.pass&&b.crossingMark?.pass&&a._waterNow&&b._waterNow&&a.crossingMark.dir===b.crossingMark.dir){
+                        const dx=b.x-a.x,dz=b.z-a.z,along=dz*a.crossingMark.dir;
+                        if(dx*dx+dz*dz<1.40**2&&Math.abs(along)>.18){if(along>0)a.laneBrake=true;else b.laneBrake=true;}
+                    }
+                    continue;
+                }
                 if (a.side === b.side && a._lane >= 0 && b._lane >= 0 &&
                     (a._lane === b._lane || a._laneNow || b._laneNow)) {
                     const dx = b.x - a.x, dz = b.z - a.z;
@@ -8068,7 +13505,10 @@ function separate(kp = 1) {
                         const samePoint = Math.abs(av[0]-bv[0]) < 0.21 && Math.abs(av[1]-bv[1]) < 0.21;
                         if (samePoint || ix*jx + iz*jz > 0 || a._laneNow !== b._laneNow) {
                             let bAhead;
-                            if (a._laneNow !== b._laneNow) bAhead = b._laneNow;
+                            if (Number.isFinite(a._dryGatePriority)&&Number.isFinite(b._dryGatePriority)) {
+                                const ap=Math.round(a._dryGatePriority*16),bp=Math.round(b._dryGatePriority*16);
+                                bAhead=bp<ap||(bp===ap&&b.id<a.id);
+                            } else if (a._laneNow !== b._laneNow) bAhead = b._laneNow;
                             else if (samePoint) {
                                 const da = ix*ix + iz*iz, db = jx*jx + jz*jz;
                                 bAhead = db < da - 0.005;
@@ -8103,8 +13543,8 @@ function separate(kp = 1) {
                     if (am && bm && a.side === b.side && headOn) { const sx = -Math.cos(a.rot), sz = Math.sin(a.rot); const s = Math.sign(nx * sx + nz * sz) || 1; nx = sx * s; nz = sz * s; }
                     const wa = am && !bm ? 0.3 : 1, wb = bm && !am ? 0.3 : 1;
                     const ax = a.x - nx * push * wa, az = a.z - nz * push * wa, bx = b.x + nx * push * wb, bz = b.z + nz * push * wb;
-                    if ((!solidFor(a, ax, az) || solidFor(a, a.x, a.z)) && dryPush(a, ax, az)) { a.x = ax; a.z = az; }
-                    if ((!solidFor(b, bx, bz) || solidFor(b, b.x, b.z)) && dryPush(b, bx, bz)) { b.x = bx; b.z = bz; }
+                    if (!(a.dryCentering&&a.commandMove) && (!solidFor(a, ax, az) || solidFor(a, a.x, a.z)) && dryPush(a, ax, az)) { a.x = ax; a.z = az; }
+                    if (!(b.dryCentering&&b.commandMove) && (!solidFor(b, bx, bz) || solidFor(b, b.x, b.z)) && dryPush(b, bx, bz)) { b.x = bx; b.z = bz; }
                 }
             }
         }
@@ -8127,33 +13567,102 @@ function tickGrove(dt) {
     }
     for (const t of forest.userData.growing) if (!t.alive && t.grow > 0.6 && groveEligible(t)) { t.alive = true; W.flags[t.k] |= W.F_TREE; }
 }
+let districtRoad=null,districtRoadMat=null,districtRoadTime=0,districtRoadVersion=-1;
+function drawDistrictRoad(dt){
+    if((!districtMode()&&!cityStreetRules()&&!ADVISOR_TEST)||!S.sides[0]?.keep?.alive)return;
+    districtRoadTime-=dt;if(districtRoadTime>0||districtRoadVersion===pathVer)return;
+    districtRoadTime=.4;districtRoadVersion=pathVer;
+    const keep=S.sides[0].keep,
+        homes=S.buildings.filter(b=>b.alive&&b.side===0&&b!==keep&&b.def.cat&&!b.def.line&&!['gate','tower','mangtower','volleytower','mangonel','ballista'].includes(b.kind));
+    const all=[keep,...homes],bounds=all.reduce((a,b)=>[Math.min(a[0],b.i0-8),Math.max(a[1],b.i0+b.def.w+8),Math.min(a[2],b.j0-8),Math.max(a[3],b.j0+b.def.d+8)],[W.N,0,W.N,0]);
+    const walk=k=>{const i=k%W.N,j=(k/W.N)|0;return i>=bounds[0]&&i<=bounds[1]&&j>=bounds[2]&&j<=bounds[3]&&!(W.flags[k]&(W.F_TREE|W.F_EDGE|W.F_WATER|W.F_FORD))&&W.occ[k]<0;};
+    function approaches(b){
+        const [x,z]=doorOf(b),[i0,j0]=W.cellOf(x,z),out=[];
+        const add=(i,j)=>{if(W.inGrid(i,j)&&walk(W.idx(i,j)))out.push(W.idx(i,j));};
+        for(const [dx,dz] of [[0,0],[-1,0],[1,0],[0,1],[-1,1],[1,1],[0,2]])add(i0+dx,j0+dz);
+        for(let n=0;n<b.def.w;n++){add(b.i0+n,b.j0-1);add(b.i0+n,b.j0+b.def.d);}
+        for(let n=0;n<b.def.d;n++){add(b.i0-1,b.j0+n);add(b.i0+b.def.w,b.j0+n);}
+        return out;
+    }
+    const cells=districtRoadNetwork(W.N,all.map(approaches),walk);
+    if(districtRoad){scene.remove(districtRoad);districtRoad.geometry.dispose();districtRoad=null;}
+    if(!cells.length)return;
+    if(!districtRoadMat){
+        const cv=document.createElement('canvas');cv.width=cv.height=128;const p=cv.getContext('2d');p.fillStyle='#9e8a6c';p.fillRect(0,0,128,128);
+        for(let j=0;j<8;j++)for(let i=-1;i<9;i++){const t=(i*31+j*137+13)%22-8,r=196+t,g=177+t,b=142+t;p.fillStyle=`rgb(${r},${g},${b})`;p.fillRect((i+(j%2)*.5)*16+.5,j*16+.5,15,15);}
+        const tex=new THREE.CanvasTexture(cv);tex.wrapS=tex.wrapT=THREE.RepeatWrapping;tex.colorSpace=THREE.SRGBColorSpace;
+        districtRoadMat=new THREE.MeshStandardMaterial({map:tex,color:'#fff5df',roughness:1,side:THREE.DoubleSide,polygonOffset:true,polygonOffsetFactor:-1,polygonOffsetUnits:-2});
+    }
+    const verts=[],uv=[],idx=[];let n=0;const s=W.CELL*.5,r=s*.70, set=new Set(cells);
+    const square=(l,t,u,v)=>{
+        for(const [X,Z] of [[l,t],[l,v],[u,t],[u,v]]){verts.push(X,W.groundHeight(X,Z)+.12,Z);uv.push(X/3.6,Z/3.6);}
+        idx.push(n,n+1,n+2,n+2,n+1,n+3);n+=4;
+    };
+    for(const k of cells){const i=k%W.N,j=(k/W.N)|0,[x,z]=W.cellCenter(i,j);
+        // Four draped patches in the center follow uneven ground; the connector strips meet edge-to-edge.
+        for(const [l,u] of [[x-r,x],[x,x+r]])for(const [t,v] of [[z-r,z],[z,z+r]])square(l,t,u,v);
+        if(i>0&&set.has(k-1))square(x-s,z-r,x-r,z+r);
+        if(i+1<W.N&&set.has(k+1))square(x+r,z-r,x+s,z+r);
+        if(j>0&&set.has(k-W.N))square(x-r,z-s,x+r,z-r);
+        if(j+1<W.N&&set.has(k+W.N))square(x-r,z+r,x+r,z+s);
+    }
+    const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(verts,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));g.setIndex(idx);g.computeVertexNormals();
+    districtRoad=new THREE.Mesh(g,districtRoadMat);districtRoad.name='district-pedestrian-road';districtRoad.userData.cells=cells;districtRoad.receiveShadow=true;scene.add(districtRoad);
+}
 function animate(dt) {
+    if(S.raid?.arenaMatch&&S.raid.live&&!S.over&&!S.raid.live.done)liveTick();
+    drawDistrictRoad(dt);
+    if(castleInspectionBuilding&&!castleInspectionBuilding.alive)hidePanels();
+    if(HOME_TEST_TROOP_ART&&PERF.lv>=2)homeArtFallback=true;
+    if(S.sides[0]&&!S.raid)startTroopArt();
+    // 24 Dec 2026: the battle view no longer swaps the soldiers' look (that swap built new models and shadows at the
+    // moment the camera dived in, and the screen froze on the phone); it shows the same men as a manual zoom does
+    const troopArtOn=TEST_TROOP_ART&&(!HOME_TEST_TROOP_ART||!homeArtFallback&&troopArtState==='ready')&&!S.raid&&!recoveryGraphics&&pref('quality','high')!=='low';
+    if(STORY){hattinScene?.tick();hattinEnding?.tick(dt);campaignIntro?.tick();tickAlexandriaView(dt);tickHattinView(dt);}
     clock += dt;
     water.userData.tick(clock);
     tickGrove(dt * (S.paused ? 0 : S.speed));
-    seeTick(dt);
-    if (S.sides[0] && !S.paused && !S.qb && !loadSaveFence) { chopTick(dt * S.speed); patrolTick(dt * S.speed); prodTick(dt * S.speed); }
+    if(STORY&&(hattinScene?.active()||hattinEnding?.playing())){
+        const r=Math.cos(cam.pitch)*cam.dist;
+        forest.userData.see(cam.tx,cam.tz,cam.tx+Math.sin(cam.yaw)*r,cam.tz+Math.cos(cam.yaw)*r,true);
+        seeT=0;
+    }else seeTick(dt);
+    if (S.sides[0] && !S.paused && !S.qb && (!S.raid?.computerMatch||S.raid.fullHome) && !loadSaveFence) { chopTick(dt * S.speed); patrolTick(dt * S.speed); prodTick(dt * S.speed); }
     seasonTick(dt);
     for (const p of S.people) {
         const f = p.fig;
         f.x = p.x; f.y = p.y; f.z = p.z; f.rot = p.rot; f.carry = p.carry;
+        if(troopArtOn&&p.troop==='cav'){
+            const opponent=p.target&&!p.target.dead&&!p.target.down?p.target:p.targetB?.alive?p.targetB:null;
+            const distance=opponent?Math.hypot(p.x-opponent.x,p.z-opponent.z):Infinity;
+            const want=p.dead||p.boarded?0:f.pose==='strike'?1:Math.max(0,Math.min(1,(TROOPS.cav.range+8-distance)/6));
+            f.lanceReady=want>(f.lanceReady||0)&&f.pose==='strike'?1:(f.lanceReady||0)+(want-(f.lanceReady||0))*Math.min(1,dt*9);
+        }
     }
     syncMachines(dt);
     crowd.update(camera, !cine && cam.dist >= 145 && S.people.length > 140);
     heroes.enabled = pref('quality', 'high') !== 'low';
-    heroes.tick(crowd, { x: cam.tx, z: cam.tz }, cam.dist);
+    const introRoster=STORY_HANDOFF&&hattinScene?.active()?hattinScene.roster():null;
+    const renderPeople=introRoster||S.people,renderSides=introRoster?HATTIN_PREVIEW_SIDES:S.sides;
+    troopFoot?.prepareNear?.(renderPeople,renderSides,cam,troopArtOn);
+    heroes.tick(crowd,{x:cam.tx,z:cam.tz},cam.dist,troopArtOn?troopFoot?.skipHero:undefined);
+    troopMounts?.sync(renderPeople,renderSides,camera,cam.dist,troopArtOn,crowd.figures,S.t);
+    troopFoot?.sync(renderPeople,renderSides,cam.dist,troopArtOn,crowd.figures);
+    fieldBanners.update(introRoster ? [] : S.people, bannerColor, clock, cam.tx, cam.tz, Math.max(60, cam.dist * 1.3), !introRoster && cam.dist < 230);
+    armyBarTick(dt);
     beasts.deer(S.deer, dt);
     if (slowT > 0) slowT -= dt;
-    const sdt = dt * (S.paused || adHold ? 0 : S.speed) * (slowT > 0 ? 0.3 : 1);
+    const sdt = dt * (S.paused || adHold || STORY_HANDOFF&&S.qb?.storyPending ? 0 : S.speed) * (slowT > 0 ? 0.3 : 1);
     graze(sheep, sdt, W); graze(camels, sdt, W);
     beasts.sheep(sheep, dt); beasts.camel(camels, dt);
     fishes.tick(sdt, (x, z) => { if (Math.abs(x - cam.tx) < 40 && Math.abs(z - cam.tz) < 40) { for (let i = 0; i < 4; i++) puff(x, W.WATER_Y + 0.15, z, 0.35, 0.7, 0.8, 0); if (actx && Math.random() < 0.4) SND.splash(x, z); } });
     boatsTick(sdt);
-    ferryTick(sdt); rallyTick(sdt); if (!S.qb && !S.raid) reserveTickWar(sdt);
+    ferryTick(sdt);
+    rallyTick(sdt); if (!S.qb && !S.raid) reserveTickWar(sdt);
     caravanTick(sdt);
     for (let i = 0; i < harbour.length; i++) { harbour[i].position.y = W.WATER_Y - 0.3 + Math.sin(clock * 0.9 + i) * 0.12; harbour[i].rotation.z = Math.sin(clock * 0.7 + i * 2) * 0.03; }
     // the weather follows the season: clear summers, rain in the winter
-    const season = Math.floor(S.t / 300) % 4;
+    const season = STORY ? 1 : Math.floor(S.t / 300) % 4;
     const wetWant = W.CFG.dust ? 0 : season === 3 ? 0.85 : season === 2 ? 0.15 : 0, coverWant = [0.45, 0.2, 0.7, 1][season];
     wetNow += (wetWant - wetNow) * Math.min(1, dt * 0.3); coverNow += (coverWant - coverNow) * Math.min(1, dt * 0.3);
     weather.tick(dt, cam.tx, cam.tz, S.sides[0] ? wetNow : 0, coverNow);
@@ -8261,8 +13770,8 @@ function animate(dt) {
     alertTick(dt);
     cineTick(dt);
     soundTick(dt);
+    if(historicFight?.command?.members){const m=historicFight;m.command.members.tick(dt,[m.own,m.foes]);}
     ringsTick(); teamRingsTick();
-    introTick(dt);
 }
 addEventListener('resize', () => { renderer.setSize(innerWidth, innerHeight); camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); });
 camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix();
@@ -8276,122 +13785,94 @@ await W.loadStep(0.95);
 }
 requestAnimationFrame(frame);
 window.__gameReady = true;
+if(PRIVATE_TEST_APP&&!STORY&&!QB&&!TRAIN&&!RAID&&!ONCASTLE&&!q.has('mode')){
+    // Native code confirms this is the ordinary Test Castle and records one permission request.
+    try{window.AndroidNotify?.prepareStoryReminder?.();}catch{}
+}
 // ---------------------------------------------------------------- the opening
-// A dark screen and a tap (which also wakes the sound), then the camera flies in over the land at
-// dawn: the wind, a column of horsemen and spearmen marching under their banners, a few lines of the
-// story, and the name in gold over the castle ground. Once per launch; a tap on "skip" ends it.
-// the flight is laid out round the player's castle ground
-const IS = W.SEATS[0];
-const INTRO = [
-    { t: 0, tx: IS.x + 6, tz: IS.z - 16, dist: 135, pitch: 0.34, yaw: -0.75 },
-    { t: 5, tx: IS.x - 16, tz: IS.z - 2, dist: 55, pitch: 0.22, yaw: -0.3 },
-    { t: 10, tx: IS.x - 6, tz: IS.z - 2, dist: 20, pitch: 0.12, yaw: 0.9 },
-    { t: 14, tx: IS.x, tz: IS.z, dist: 70, pitch: 0.45, yaw: 1.2 },
-    { t: 17, tx: IS.x, tz: IS.z, dist: 90, pitch: 0.58, yaw: 1.45 }
-];
-const INTRO_LINES = [[1.2, 'in1'], [5.2, 'in2'], [9.6, 'in3']];
-let intro = null;
+// Play the bundled opening once on entry, or when selected explicitly from the menu.
+// Direct mode transitions and resumes keep their existing no-intro behaviour.
+let intro = null, introFrames = 0;
 function introWanted() {
-    if(ISOLATED_LARGE)return false;
     if (QB || RAID || q.has('auto') || q.has('nointro')) return false;
     try { if (sessionStorage.getItem('resume') || sessionStorage.getItem('introSeen')) return false; } catch (e) { return false; }
     return true;
 }
-let introFrames = 0;
 function startIntro() {
-    try { sessionStorage.setItem('introSeen', '1'); } catch (e) { /* storage off */ }
-    audio();
-    document.body.classList.add('intro');
-    $('intro-tap').classList.add('gone');
-    // the column: horsemen in front, spearmen and archers behind, marching east along the valley
-    const men = [];
-    const kinds = ['ay-cav', 'ay-cav', 'ay-spear', 'ay-spear', 'ay-spear', 'ay-archer', 'ay-sword', 'ay-lord'];
-    for (let r = 0; r < 14; r++) for (let c = 0; c < 5; c++) {
-        const k = r === 0 && c === 2 ? 'ay-lord' : r < 3 ? 'ay-cav' : kinds[2 + ((r + c) % 5)];
-        const x = IS.x - 24 - r * 2.6 + (Math.random() - 0.5) * 0.6, z = IS.z - 2 + (c - 2) * 1.8 + (Math.random() - 0.5) * 0.5;
-        const f = crowd.add(k, x, W.groundHeight(x, z), z);
-        f.rot = Math.PI / 2; f.walk = 1; f.pose = k === 'ay-archer' ? 'stand' : 'guard';
-        men.push(f);
-    }
-    intro = { t: 0, t0: performance.now(), men, li: 0, title: false, hoofT: 0 };
-    sun.color.copy(SUN_DUSK); sun.intensity = 2.2;
+    const root = $('intro'), movie = $('intro-opening-film'), portraitTitle=$('intro-portrait-title');
+    if (!root || !movie || intro || root.classList.contains('done')) return;
+    const state = {timer: 0};
+    intro = state;
+    movie.muted = muted;
+    movie.ontimeupdate=()=>{portraitTitle.hidden=movie.currentTime<3.36;};
+    movie.onended = endIntro;
+    movie.onerror = endIntro;
+    movie.onplaying = () => {
+        if (intro !== state) return;
+        document.body.classList.add('intro');
+        root.classList.add('playing');
+        $('intro-tap').classList.add('gone');
+        clearTimeout(state.timer);
+        state.timer = setTimeout(endIntro, 8500);
+    };
+    if (!movie.getAttribute('src')) movie.src = 'img/opening-liberation-film.mp4';
+    state.timer = setTimeout(endIntro, 2800);
+    Promise.resolve(movie.play()).catch(error => {
+        if (intro !== state) return;
+        if (error?.name !== 'NotAllowedError') { endIntro(); return; }
+        // Autoplay with audio can require a tap. Keep the existing tap screen available.
+        clearTimeout(state.timer);
+        movie.onerror = movie.onplaying = movie.onended = movie.ontimeupdate = null;
+        intro = null;
+    });
 }
 function endIntro() {
-    if (!intro) return;
-    for (const f of intro.men) crowd.remove(f);
+    const root = $('intro'), movie = $('intro-opening-film');
+    if (!root || root.classList.contains('done')) return;
+    clearTimeout(intro?.timer);
     intro = null;
+    try { sessionStorage.setItem('introSeen', '1'); } catch (e) { /* storage off */ }
+    if (movie) { movie.onerror = movie.onplaying = movie.onended = movie.ontimeupdate = null; movie.pause(); }
     document.body.classList.remove('intro');
-    $('intro').classList.add('done');
-    setTimeout(() => $('intro').remove(), 900);
-    sun.color.copy(SUN_DAY); sun.intensity = 2.9;
-    cam.tx = seatOf(0).x + 6; cam.tz = seatOf(0).z + 6; cam.dist = 52; cam.yaw = 0.55; cam.pitch = 0.92;
-    if (!firstTimeTraining()) $('start').classList.add('on');
-}
-const ease = t => t * t * (3 - 2 * t);
-function introTick(dt) {
-    if (!intro) return;
-    const I = intro; const t1 = (performance.now() - I.t0) / 1000; dt = Math.min(0.25, t1 - I.t); I.t = t1;
-    let a = INTRO[0], b = INTRO[INTRO.length - 1];
-    for (let i = 0; i < INTRO.length - 1; i++) if (I.t >= INTRO[i].t && I.t < INTRO[i + 1].t) { a = INTRO[i]; b = INTRO[i + 1]; break; }
-    const k = b === a ? 1 : ease(Math.min(1, Math.max(0, (I.t - a.t) / (b.t - a.t))));
-    for (const key of ['tx', 'tz', 'dist', 'pitch', 'yaw']) cam[key] = a[key] + (b[key] - a[key]) * k;
-    // in the middle of the flight the camera rides beside the head of the column
-    const ride = Math.max(0, 1 - Math.abs(I.t - 10) / 3.5);
-    if (ride > 0) { const hx = I.men[0].x + 3; cam.tx = cam.tx * (1 - ride) + hx * ride; }
-    // the column marches, raising dust
-    for (const f of I.men) {
-        f.x += dt * (f.k.mounted ? 2.1 : 1.9); f.y = W.groundHeight(f.x, f.z); f.phase += dt * (f.k.mounted ? 7 : 6);
-        if (Math.random() < dt * 0.5) puff(f.x - 0.8, f.y + 0.2, f.z, 0.8, 1.6, 0.3, 1);
-    }
-    if ((I.hoofT -= dt) <= 0 && I.t > 6 && I.t < 13) { I.hoofT = 0.35 + Math.random() * 0.3; SND.hooves(I.men[0].x, I.men[0].z, true); }
-    // the lines of the story, then the name
-    if (I.li < INTRO_LINES.length && I.t >= INTRO_LINES[I.li][0]) {
-        const el = $('intro-line'); el.classList.remove('on'); void el.offsetWidth;
-        el.textContent = L(INTRO_LINES[I.li][1]); el.classList.add('on'); I.li++;
-    }
-    if (!I.title && I.t >= 14) {
-        I.title = true; $('intro-line').classList.remove('on'); $('intro-title').classList.add('on');
-        fx('crash', cam.tx, cam.tz, 0.35, () => SND.crash(cam.tx, cam.tz));
-    }
-    if (I.t >= 17) endIntro();   // the name holds three seconds, then straight on (it used to hang on for six)
+    root.classList.add('done');
+    setTimeout(() => root.remove(), 900);
+    if (!firstTimeTraining()) {paintNextCastle();$('start').classList.add('on');}
 }
 $('intro-skip').onclick = (e) => { e.stopPropagation(); endIntro(); };
 $('intro-tap').onclick = () => startIntro();
 if (introWanted()) {
-    cam.tx = INTRO[0].tx; cam.tz = INTRO[0].tz; cam.dist = INTRO[0].dist; cam.pitch = INTRO[0].pitch; cam.yaw = INTRO[0].yaw;
     if (window.__boxgamesSplash) {
-        // brand first, film second: no title card in between; a tap during the brand still wakes the sound
-        addEventListener('pointerdown', () => audio(), { once: true, capture: true });
-        const begin0 = () => { $('intro').classList.add('on'); startIntro(); };
+        const begin0 = () => { const root = $('intro'); if (!root) return; root.classList.add('on'); startIntro(); };
         if (window.__boxgamesSplash === 'done') begin0();
         else document.addEventListener('boxgames-splash-done', begin0, { once: true });
-    } else {
-        $('intro').classList.add('on');
-    }
+    } else $('intro').classList.add('on');
 }
-else { $('intro').remove(); if (!arriving && !(QB || q.has('auto')) && firstTimeTraining()) { /* off to the lesson */ } else if (!arriving) $('start').classList.add('on'); }
+else { $('intro').remove(); if (!arriving && !(QB || legacyPracticeLink || q.has('auto')) && firstTimeTraining()) { /* off to the lesson */ } else if (!arriving) {paintNextCastle();$('start').classList.add('on');} }
 if (QB) document.body.classList.add('qbmode');
-if(ISOLATED_LARGE){$('start').classList.remove('on');$('review-lab').hidden=false;}
-if (!ISOLATED_LARGE && !RECOVERY_VIEW && q.has('auto') && !QB) begin(q.get('auto') === 'cr' ? 'cr' : 'ay');
-if (!ISOLATED_LARGE && !ONCASTLE && !QB && !q.has('auto')) { try { const cg = JSON.parse(sessionStorage.getItem('castlego') || 'null'); if (cg) { sessionStorage.removeItem('castlego'); castleMe = cg.me; castleFoe = cg.foe; castleMap = W.MAP; $('start').classList.remove('on'); withLoading(() => begin(null, cg.me, cg.foe)); } } catch (e) { /* a broken note */ } }
-if (QB) { try { const go = RESERVE_ONLY ? null : JSON.parse(sessionStorage.getItem('qbgo') || 'null'); if (!go) { $('start').classList.remove('on'); openArmyPick(); } if (go) { qbMe = go.me; qbFoes = go.foes; qbAlly = go.ally || 'ffa'; $('start').classList.remove('on'); beginQuick(); } } catch (e) { /* a broken note: the start card stays */ } }
+if (q.has('auto') && !QB && !TEST_HOME) begin(q.get('auto') === 'cr' ? 'cr' : 'ay');
+if (!isolatedEntry && !QB && !TEST_HOME && !legacyPracticeLink && !q.has('auto')) { try { const cg = JSON.parse(sessionStorage.getItem('castlego') || 'null'); if (cg) { sessionStorage.removeItem('castlego'); castleMe = cg.me; castleFoe = cg.foe; castleMap = W.MAP; $('start').classList.remove('on'); withLoading(() => {begin(null,cg.me,cg.foe);if(NEXT_CASTLE&&!saveGame(true,false))toast(L('captureSaveFailed'),true);}); } } catch (e) { /* a broken note */ } }
+if(LATER_STORY)setupLaterStory();
+else if (PROLOGUE) setupPrologue();
+else if (JERUSALEM) setupJerusalem();
+else if (STORY) setupHattin();
+else if (QB) { try { const go = RESERVE_ONLY ? null : JSON.parse(sessionStorage.getItem('qbgo') || 'null'); if (!go) { $('start').classList.remove('on'); openArmyPick(); } if (go) { qbMe = go.me; qbFoes = go.foes; qbAlly = go.ally || 'ffa'; $('start').classList.remove('on'); beginQuick(); } } catch (e) { /* a broken note: the start card stays */ } }
 else if (RAID) {
     let r = null; try { r = JSON.parse(sessionStorage.getItem('raid') || 'null'); } catch (e) { r = null; }
-    if (r && r.data) { try { sessionStorage.removeItem('raid'); } catch (e) { /* storage off */ } withLoading(() => raidBegin(r)); }
+    if (r && r.data && (!PRIVATE_TEST_APP||r.testGuest===true)) { try { sessionStorage.removeItem('raid'); } catch (e) { /* storage off */ } withLoading(() => raidBegin(r)); }
     else { const u = new URL(location.href); u.search = ''; location.replace(u.href); }
 }
-else if(!ISOLATED_LARGE&&!RECOVERY_VIEW){ let r = null; try { r = sessionStorage.getItem('resume'); sessionStorage.removeItem('resume'); } catch (e) { /* storage may be off */ } if (r) { const sv = savedGame(); if (sv) withLoading(() => loadGame(sv)); } }
-try { if (!ISOLATED_LARGE && sessionStorage.getItem('openOnline') && !QB && !RAID) { sessionStorage.removeItem('openOnline'); setTimeout(openOnline, 0); } } catch (e) { /* storage off */ }
+else if(!isolatedEntry&&!legacyPracticeLink&&!TEST_HOME) { let r = null; try { r = sessionStorage.getItem('resume'); sessionStorage.removeItem('resume'); } catch (e) { /* storage may be off */ } if (r) { const sv = savedGame(); if (sv) withLoading(() => loadGame(sv)); } }
+try { if (!isolatedEntry && !STORY && sessionStorage.getItem('openOnline') && !QB && !RAID && !TEST_HOME) { sessionStorage.removeItem('openOnline'); setTimeout(openOnline, 0); } } catch (e) { /* storage off */ }
 
 // a test hook: lets a script look at the state and step the clock
-window.__game = { saveGame, passFor, animate, camera, startFerry, loadShip, sailShip, unloadShip, cineOn, get rally() { return rally; }, get cine() { return cine; }, filmT: () => (FILM ? FILM.t : -1), filmSkip: (s) => { if (FILM) FILM.t += s; }, continueWar, renderer, scene, troopPortrait, TROOPS, reserveQA: (location.hostname === '127.0.0.1' && q.has('qa')) ? { qbRaise, reserveTick, kill, hurt, step: (dt) => { pathFrame = true; simulate(dt); }, occupied: reservePoint, bridgePlan, defenseCoach: { go: () => { startCoach(true); goalI=GOALS.findIndex(x=>x.key==='g9'); tickGoal(); }, preview: () => placing && ({kind:placing.kind,spots:placing.spots?.map(x=>x.slice()),chain:!!placing.chain}), hint:coachDefenseSpot }, grove: { step: tickGrove, eligible: groveEligible, closed: groveClosed, fell(t) { t.alive = false; forest.userData.fell(t); W.flags[t.k] &= ~W.F_TREE; } }, removeBuilding } : null, upgrade, castleFalls, S, cam, begin, simulate, order, train, addSoldier, addMachine, useAbility, startPlace, commitPlace, placeProblem, addBuilding, findSpot, W, frameOnce: () => { animate(0.016); placeCamera(); renderer.render(scene, camera); } };
+window.__game = {storyFight:(id,phase=0)=>{if(historicFight)return null;gameFightIn(id,()=>{});if(phase&&historicFight&&HISTORIC_FIGHTS[id][phase]){historicFight.phase=phase;loadFightPhase(historicFight);}return !!historicFight;},get historicCount(){const m=historicFight;return m?{own:m.own.filter(p=>!p.dead).length,foe:m.foes.filter(p=>!p.dead).length,props:m.props.length,citadels:m.props.filter(p=>p.userData?.storyCitadel).length,status:m.status,kind:m.def?.kind,phase:m.phase,t:Math.round(m.t||0)}:null;},get aim(){return aimEl;},get fight(){return historicFight?{id:historicFight.id,phase:historicFight.phase,scale:historicFight.scaleTrial,larger:historicFight.largerTrial,opening:historicFight.opening,why:historicFight.scaleWhy,perf:PERF.lv,rec:recoveryGraphics}:null;},get goal(){return {i:goalI,n:GOALS.length,key:GOALS[goalI]?.key,coach:coachOn,tut:JSON.parse(JSON.stringify({wallAutoSeen:tut.wallAutoSeen,wallAutoExplained:tut.wallAutoExplained,def:tut.def,defRound:tut.defRound}))};},get placing(){return placing?{kind:placing.kind}:null;},get troopArt(){return {state:troopArtState,foot:troopFoot?.information(),mount:troopMounts?.information(),mountRunning:troopMounts?.running?.(),near:troopFoot?.nearInfo?.()};}, saveGame, passFor, animate, camera, startFerry, loadShip, sailShip, unloadShip, cineOn, get rally() { return rally; }, get cine() { return cine; }, filmT: () => (FILM ? FILM.t : -1), filmSkip: (s) => { if (FILM) FILM.t += s; }, continueWar, renderer, scene, troopPortrait, TROOPS, reserveQA: (location.hostname === '127.0.0.1' && q.has('qa')) ? { qbRaise, reserveTick, kill, hurt, step: (dt) => { pathFrame = true; simulate(dt); }, occupied: reservePoint, bridgePlan, defenseCoach: { go: () => { startCoach(true); goalI=GOALS.findIndex(x=>x.key==='g9'); tickGoal(); }, preview: () => placing && ({kind:placing.kind,spots:placing.spots?.map(x=>x.slice()),chain:!!placing.chain}), hint:coachDefenseSpot }, grove: { step: tickGrove, eligible: groveEligible, closed: groveClosed, fell(t) { t.alive = false; forest.userData.fell(t); W.flags[t.k] &= ~W.F_TREE; } }, removeBuilding } : null, upgrade, castleFalls, S, cam, begin, simulate, stepSim:(dt=1/30)=>{pathFrame=true;simulate(dt);rallyTick(dt);}, order, train, addSoldier, addMachine, useAbility, startPlace, commitPlace, placeProblem, addBuilding, findSpot, W, frameOnce: (dt=0.016, draw=true) => { animate(dt); placeCamera(); if(draw)renderer.render(scene, camera); } };
 
 // ---- news from the online world when the game opens, and the phone's reminders
 (async () => {
-    if(ISOLATED_LARGE||RECOVERY_VIEW)return;
+    if(STORY || RESERVE_ONLY || entryPage.practice)return;
     const p = ON.profile();
-    if (RESERVE_ONLY) return;
     updateStorySettings();
+    if (RESERVE_ONLY || PRIVATE_TEST_APP) return;
     try { if (window.AndroidNotify) window.AndroidNotify.setup(p ? p.id : '', JSON.stringify({ title: L('ntTitle'), attacked: L('ntAttacked'), held: L('ntHeld') })); } catch (e) { /* an old app */ }
     if (!p) return;
     const m = await ON.me().catch(e => { if (e.httpStatus === 404 && e.message === 'no such player') ON.forgetDeleted(p.id); return null; }); if (!m || !m.attacks) return;
@@ -8402,56 +13883,237 @@ window.__game = { saveGame, passFor, animate, camera, startFerry, loadShip, sail
     fresh.slice(0, 3).reverse().forEach((a, n) => setTimeout(() => toast(a.won ? L('ntAttacked', a.name) : L('ntHeld', a.name)), 1500 + n * 3500));
 })();
 
+if(legacyPracticeLink)queueMicrotask(()=>openOnline());
+
+// The voice advisor always starts a disposable practice map. The save key is private to this exercise
+// because the real perimeter builder checkpoints each piece. No other save is removed or reused.
+function openAdvisorTraining(){
+    audio();
+    try{sessionStorage.setItem('introSeen','1');}catch{}
+    const u=new URL(location.pathname,location.origin);u.search='lang=ar&map=green&train=1&advisor=1&nointro=1';
+    showLoading();location.replace(u.href);
+}
+function bootVoiceAdvisor(){
+    document.body.classList.add('advisor-training');
+    try{localStorage.removeItem(ADVISOR_SAVE);}catch{}
+    $('start').classList.remove('on');
+    begin('ay');
+    $('toast').className='';
+    Object.assign(S.sides[0].res,{gold:4000,wood:600,bricks:2400,iron:80});
+    // The army on a training map starts with enough archers to learn the genuine man-walls order.
+    const [x,z]=S.sides[0].rally;
+    for(let i=0;i<4;i++)addSoldier(0,'archer',x-2+i*1.15,z+3.3);
+    tab='castle';fillTabs();fillMenu();refreshBar();
+    let panned=false,wavePeople=null;
+    const view0=[cam.dist,cam.yaw,cam.tx,cam.tz];
+    const state=()=>{
+        const own=S.buildings.filter(b=>b.side===0&&b.alive),tower=own.find(b=>b.kind==='tower'&&b.rise>=1);
+        const archers=soldiersOf(0).filter(p=>p.troop==='archer'),towerArchers=archers.filter(p=>p.onWall?.kind==='tower');
+        const wall=autoPerimeterJournal?.status==='finished'&&own.some(b=>b.autoDry&&b.kind==='gate'&&b.rise>=1)&&own.some(b=>b.autoDry&&b.kind==='wall'&&b.rise>=1);
+        if(advisorUI?.step()===0)panned||=Math.abs(cam.dist-view0[0])>3||Math.abs(cam.yaw-view0[1])>.18||Math.hypot(cam.tx-view0[2],cam.tz-view0[3])>4;
+        const targetDialog=!!document.querySelector('#auto-perimeter-dialog[open],#defensive-tower-chooser[open]');
+        const covered=targetDialog||$('loading').style.display!=='none'||['pause','settings','online','medals','tut','result','intro','newgame'].some(id=>$(id)?.classList.contains('on'));
+        return {done:[panned,!!wall,!!towerArchers.length,towerArchers.some(p=>p.pinned),!!wavePeople?.length&&wavePeople.every(p=>p.dead||p.hp<=0)&&S.sides[0].keep.alive],waveStarted:!!wavePeople,placing:!!placing,covered,details:[
+            'جرّب زر التكبير أو اللفّ، أو حرّك الكاميرا بإيدك.',
+            autoPerimeterJournal?.status==='active'?`البناء شغّال: ${autoPerimeterJournal.cursor} من ${autoPerimeterJournal.ops.length}.`:'من القلعة اختار «السور التلقائي». البوابة باللون الأزرق في المعاينة.',
+            !tower?(placing?'حرّك المعاينة لحد ما المكان يبقى صالح واضغط بناء.':'من القلعة اختار «برج دفاعي» وبعدها البرج العادي.'):'افتح الجيش واضغط «إلى الأسوار» عشان الرماة يطلعوا البرج.',
+            'في الجيش، اضغط «ثبّت اللي على الأسوار».',
+            wavePeople?'المهمة مش هتخلص غير لما الموجة تتصد فعلاً.':'الموجة مش هتبدأ إلا لما تضغط الزر.'
+        ]};
+    };
+    const hint=step=>{
+        const d=document;
+        if(step===0)return d.querySelector('#camctl [data-cam=in]');
+        const castle=()=>d.querySelector('#tabs [data-c=castle]'),army=()=>d.querySelector('#tabs [data-c=army]');
+        const beginTab=t=>$('dock').classList.contains('min')?d.querySelector('#tabs [data-fold]'):t();
+        if(step===1)return autoPerimeterJournal?.status==='active'?null:beginTab(()=>tab==='castle'?menu.querySelector('[data-auto-wall]'):castle());
+        if(step===2){
+            if(placing)return !$('place-ok').disabled?$('place-ok'):null;
+            if(S.buildings.some(b=>b.side===0&&b.alive&&b.kind==='tower')){
+                if(!S.buildings.some(b=>b.side===0&&b.alive&&b.kind==='tower'&&b.rise>=1))return null;
+                return beginTab(()=>tab==='army'?menu.querySelector('[data-cmd=walls]'):army());
+            }
+            return beginTab(()=>tab==='castle'?menu.querySelector('[data-tower-chooser]'):castle());
+        }
+        if(step===3)return beginTab(()=>tab==='army'?menu.querySelector('[data-cmd=pin]'):army());
+        return !wavePeople?$('advisor-main'):null;
+    };
+    const wave=()=>{
+        if(wavePeople)return false;
+        const k=S.sides[0].keep,gate=S.buildings.find(b=>b.alive&&b.autoDry&&b.kind==='gate');if(!gate)return false;
+        const tower=S.buildings.find(b=>b.alive&&b.kind==='tower'&&b.side===0&&b.rise>=1);if(!tower)return false;
+        const pass=passFor({side:1,role:'soldier',order:'attack'}),dest=doorOf(gate);
+        const dx=gate.x-k.x,dz=gate.z-k.z,l=Math.hypot(dx,dz)||1;
+        const bases=[];
+        for(let a=0;a<16;a++)for(const d of [11,14,17,20]){
+            const dir=Math.atan2(dz,dx)+(a%2?1:-1)*Math.ceil(a/2)*Math.PI/16;
+            const cx=gate.x+d*Math.cos(dir),cz=gate.z+d*Math.sin(dir),cell=W.cellOf(cx,cz);
+            if(((cx-gate.x)*dx+(cz-gate.z)*dz)/l<4||!W.inGrid(...cell)||W.occ[W.idx(...cell)]>=0||W.isWater(cx,cz)||pass(W.idx(...cell))<0||!W.findPath(cx,cz,...dest,pass).reached)continue;
+            bases.push({cx,cz,d:Math.hypot(cx-tower.x,cz-tower.z)});
+        }
+        const at=bases.sort((a,b)=>a.d-b.d)[0];if(!at)return false;
+        wavePeople=[];
+        for(let i=0;i<4;i++){
+            const p=addSoldier(1,'spear',at.cx,at.cz);p.hp=p.maxHp=Math.round(p.maxHp*.55);
+            p.order='attack';p.goalB=p.targetB=gate;walkTo(p,...dest);wavePeople.push(p);
+        }
+        startBattle(1,wavePeople.slice());
+        cam.goal=[(gate.x+tower.x)/2,(gate.z+tower.z)/2,62];
+        return true;
+    };
+    const exit=retry=>{
+        if(retry){openAdvisorTraining();return;}
+        const u=new URL(location.pathname,location.origin);u.search='lang=ar&nointro=1';location.replace(u.href);
+    };
+    advisorUI=makeAdvisor({portrait:()=>'img/advisor-portrait.jpg',inspect:state,hint,wave,onExit:exit,gameMuted:()=>muted||appBackgrounded});
+}
+// Private mode-entry practice. Keep menu continuations inert until the explicit practice exit.
+function wasEntryHandled(mode){try{return entryHandled(localStorage,mode);}catch{return false;}}
+function enterFromMenu(mode,openMode){
+    if(!PRIVATE_TEST_APP||TRAIN||ONCASTLE||QB||RAID||STORY||NEXT_CASTLE||wasEntryHandled(mode)){openMode();return;}
+    // The practice castle teaches building. Quick battle, reserve battle and the story open straight away:
+    // a castle-building lesson in front of them only stood between the player and the mode he picked.
+    if(mode==='battle'||mode==='reserves'||mode==='story'){openMode();return;}
+    // A saved game proves prior entry. Existing Castle resume and Online home saves are not migrated.
+    if((mode==='castle'&&savedGame()?.sides?.[0])||(mode==='online'&&testHomeData())||(mode==='story'&&historyProgress.read().done.length)){openMode();return;}
+    let map=null;
+    try{
+        const raw=localStorage.getItem(entrySaveKey(mode));
+        if(raw!==null){
+            const data=JSON.parse(raw);
+            if(!data?.sides?.[0]||!Array.isArray(data.buildings)||!Array.isArray(data.people)||!W.MAP_LIST.includes(data.map))throw Error('Bad practice save');
+            map=data.map;
+        }
+        sessionStorage.setItem('introSeen','1');
+    }catch{openMode();toast(trainCopy('saveError'),true);return;}
+    markEntrySeen(localStorage);   // Test 222: once for the whole game
+    audio();showLoading();location.href=entryURL(location.href,LANG,{practice:mode,map}).href;
+}
+function paintEntryPractice(){
+    const title=L(entryLabel(entryPage.practice));
+    paintTrainingWaveStatus();
+    const button=$('p-mode-entry');
+    button.textContent=L(tut.status==='completed'?'entryOpenMode':'entrySkipMode',title);
+    button.hidden=tut.status!=='completed';
+    // the same way out, visible on the screen (not only inside the pause card)
+    const quick=$('entry-skip');
+    // the skip shortcut belongs to an unfinished training: it goes away when the training is done
+    if(quick)quick.hidden=true;   // Test 222: no skipping the whole first training
+}
+function leaveEntryPractice(enterMode){
+    const mode=entryPage.practice;
+    if(!mode)return;
+    if(S.sides[0]&&!S.over&&!saveGame(true,false)&&!confirm(L('entryExitUnsaved')))return;
+    if(enterMode){
+        try{stageEntry(sessionStorage,mode);}catch{toast(trainCopy('saveError'),true);return;}
+    }
+    showLoading();location.replace(entryURL(location.href,LANG,{next:enterMode?mode:null}).href);
+}
+$('p-mode-entry').onclick=()=>leaveEntryPractice(true);
+if($('entry-skip'))$('entry-skip').onclick=()=>leaveEntryPractice(true);
 // ---- training mode opens straight into its own castle: the saved one, or a new one with the coach
-$('mm-train').onclick = () => { audio(); try { sessionStorage.setItem('introSeen', '1'); } catch (e) { /* storage off */ } const u = new URL(location.href); u.search = ''; u.hash = ''; u.searchParams.set('train', '1'); showLoading(); location.href = u.href; };
+function enterClassicTraining(startOver=false){
+    audio();const u=new URL(location.pathname,location.origin);u.searchParams.set('train','1');u.searchParams.set('lang',LANG);
+    try{
+        const raw=localStorage.getItem('saladin-train-1');let data=null;
+        try{data=JSON.parse(raw);}catch{}
+        if(startOver&&raw!==null){if(!confirm(L('trNewQ')))return;localStorage.removeItem('saladin-train-1');}
+        if(!startOver&&data?.map)u.searchParams.set('map',data.map);
+        sessionStorage.setItem('introSeen','1');
+    }catch{toast(trainCopy('saveError'),true);return;}
+    $('training-choice').close();showLoading();location.href=u.href;
+}
+function openClassicTraining(){
+    try{if(localStorage.getItem('saladin-train-1')===null){enterClassicTraining();return;}}catch{toast(trainCopy('saveError'),true);return;}
+    const dlg=$('training-choice');dlg.dir=LANG==='ar'?'rtl':'ltr';
+    $('training-choice-title').textContent=L('mmTrain');$('training-choice-note').textContent=trainCopy('resumeNote');
+    $('training-choice-close').setAttribute('aria-label',L('close'));
+    $('training-continue').textContent=trainCopy('continue');$('training-restart').textContent=trainCopy('restart');
+    if(!dlg.open)dlg.showModal();
+}
+$('mm-train').onclick=openClassicTraining;
+$('training-choice-close').onclick=()=>$('training-choice').close();
+$('training-continue').onclick=()=>enterClassicTraining();
+$('training-restart').onclick=()=>enterClassicTraining(true);
 try { if (localStorage.getItem('saladin-train-1')) $('mm-train-sub').textContent = L('mmTrainCont'); } catch (e) { /* storage off */ }
-if (ONCASTLE) {
+if (TEST_HOME) {
+    document.body.classList.add('oncastle');
+    const d=testHomeData();
+    if(!d&&localStorage.getItem(testSlotKey(W.MAP))!==null){$('loading').style.display='none';showMenu('main');toast(guestText('ما قدرناش نقرأ حفظ قلعة الأونلاين. حفظك ما اتغيّرش.','Could not read the Online castle save. It has not been overwritten.'),true);}
+    else if(TEST_DEFENSE&&!d?.testCastlePlaced)goTestCastle(d);
+    else {
+        guardOwnerReady=true;
+        testCastlePlaced=d?.testCastlePlaced===true;
+        $('start').classList.remove('on');
+        if(TEST_DEFENSE){document.body.classList.add('test-local-defense');$('p-save').hidden=true;$('p-exit').textContent=guestText('ارجع لقلعتك','Back to your castle');$('trainbadge').textContent=guestText('تمرين دفاع محلي','Local defense rehearsal');}
+        else{paintTestCastle();$('test-castle-actions').onclick=()=>testCastleHub($('on-body'));}
+        withLoading(()=>{
+            const continueOnline=!TEST_DEFENSE&&sessionStorage.getItem('test-online-street-continue')==='1';
+            sessionStorage.removeItem('test-online-street-continue');
+            if(d)loadGame(d,continueOnline);
+            else{begin(chosen==='cr'?'cr':'ay');toast(guestText('ابنِ أول مبنى عشان تفتح الغارات وتمرين الدفاع','Place your first building to unlock raids and defense rehearsal'));}
+            if(TEST_DEFENSE)startLocalDefense();
+        });
+    }
+} else if (ONCASTLE && PRIVATE_TEST_APP) {
+    guardReturn('offline');
+} else if (ONCASTLE) {
     document.body.classList.add('oncastle');
     const p=ON.profile();
     $('trainbadge').textContent=p&&p.ready?L('ocBadgeWar'):L('ocBadgeBuild');
     $('start').classList.remove('on');showLoading();
     const userRequested=sessionStorage.getItem('castle-guard-user-open')==='1'; sessionStorage.removeItem('castle-guard-user-open');
-    if(RECOVERY_VIEW){
-        const kind=q.get('recovery-draft'),key=draftKey(p?.id,kind),data=key?readRecoveryDraft(p.id,kind):null;
-        if(!data||recoveryMap(data.map)!==W.MAP)guardReturn('recovery-draft-unavailable');
-        else{
-            SAVE_KEY=key;guardOwnerReady=true;
-            $('trainbadge').textContent=LANG==='ar'?'مسودة استرداد على الجهاز فقط، مش للنشر.':'Recovery draft on this device only. Not published.';
-            $('p-save').textContent=LANG==='ar'?'احفظ المسودة على الجهاز':'Save recovery draft on this device';
-            withLoading(()=>loadGame(data));
-        }
-    }else if(!userRequested)guardReturn('reenter');
+    if(!userRequested)guardReturn('offline');
     else castleGuard.open(p).then(result=>{
-        if(result.kind!=='ready'){guardReturn(result.kind==='conflict'?'conflict-'+(result.reason||'different'):result.kind);return;}
-
+        if(result.kind!=='ready'){guardReturn(result.kind);return;}
         guardOwnerReady=true;
         guardLegacyMode=result.legacy===true;
         if (guardLegacyMode) {
-            $('trainbadge').textContent=LANG==='ar'?'القلعة أونلاين: النشر يدوي. النسخ القديمة تقدر تغيّر القلعة المنشورة.':'Online castle: publish manually. Older clients can still change the published castle.';
-            $('p-save').textContent=LANG==='ar'?'احفظ وانشر القلعة':'Save and publish castle';
+            $('trainbadge').textContent=AE('القلعة أونلاين: النشر يدوي. النسخ القديمة تقدر تغيّر القلعة المنشورة.','Online castle: publish manually. Older clients can still change the published castle.');
+            $('p-save').textContent=AE('احفظ وانشر القلعة','Save and publish castle');
         }
         if(result.save?.sides)withLoading(()=>loadGame(result.save));
         else withLoading(()=>{begin(chosen==='cr'?'cr':'ay');});
     },()=>guardReturn('offline'));
 }
-if (TRAIN) {
+if (ADVISOR_TEST) bootVoiceAdvisor();
+else if (TRAIN) {
     document.body.classList.add('trainmode');
+    if(classicTraining()){
+        document.body.classList.add('classic-training-view');
+        if(typeof ResizeObserver==='function')new ResizeObserver(alignTrainingWaveStatus).observe($('bar'));
+    }
+    if(practiceKey)paintEntryPractice();
     const sv = savedGame();
     $('start').classList.remove('on');
-    if (sv && sv.sides) withLoading(() => { loadGame(sv); if (goalI < GOALS.length) startCoach(true); });
+    if (sv && sv.sides) withLoading(() => { loadGame(sv); if (goalI < GOALS.length||tut.status==='active'&&tut.deferred.length) startCoach(true); });
+    else if(localStorage.getItem(SAVE_KEY)!==null){
+        if(practiceKey){location.replace(entryURL(location.href,LANG).href);}
+        else{$('loading').style.display='none';showMenu('main');toast(trainCopy('saveError'),true);}
+    }
     else begin(chosen === 'cr' ? 'cr' : 'ay');
+}
+
+// A URL alone cannot enter a mode. Consume the same-tab receipt made by the pause card first.
+if(entryPage.next){
+    let requested=false;
+    try{requested=takeEntry(sessionStorage,localStorage,entryPage.next);}catch{}
+    try{history.replaceState(null,'',entryURL(location.href,LANG).href);}catch{}
+    if(requested){
+        const open={castle:openCastleFromMenu,online:openOnlineFromMenu,battle:openBattleFromMenu,reserves:openReservesFromMenu,story:showStoryBook};
+        open[entryPage.next]();
+    }
 }
 
 // ---- live: every half minute the game says it is here; an attack on his castle that starts now is told at once
 let liveSeen = 0; try { liveSeen = +localStorage.getItem('saladin-live-seen') || 0; } catch (e) { /* storage off */ }
 async function livePing() {
-    if (ISOLATED_LARGE||RECOVERY_VIEW||!ON.profile() || RAID || QB) return null;
+    if (STORY || PRIVATE_TEST_APP || !ON.profile() || RAID || QB) return null;
     let r = null; try { r = await ON.ping(); } catch (e) { return null; }
     const fresh = (r && r.incoming || []).filter(a => a.started > liveSeen);
     if (fresh.length) {
         liveSeen = fresh[0].started; try { localStorage.setItem('saladin-live-seen', String(liveSeen)); } catch (e) { /* storage off */ }
         floatBig('⚔️'); toast(L('liveAttack', fresh[0].name), true);
-        if (typeof voiceOver === 'function') try { voiceOver('takbir_short'); } catch (e) { /* no sound */ }
     }
     // new preset messages: told once, counted on the Messages tab
     try {
@@ -8463,3 +14125,28 @@ async function livePing() {
 }
 setInterval(livePing, 30000);
 setTimeout(livePing, 4000);
+
+// Saladin Test restores the old main-menu placement, without a recurring native bridge call.
+if (PRIVATE_TEST_APP && typeof window.AndroidAds?.demoBanner === 'function') {
+    let menuBannerState = false;
+    // Test 221: the banner also stands on the result cards (castle battle, quick battle, end of war): still screens
+    // where it covers no play. In-game play itself carries no banner.
+    const onResultCard = () => !document.hidden && !capturePractice && !STORY && ['result','qbend','end'].some(id => $(id)?.classList.contains('on'));
+    const syncMenuBanner = () => {
+        const next = !document.hidden && (onAppHome() || onResultCard());
+        if (next === menuBannerState) return;
+        menuBannerState = next;
+        try { window.AndroidAds.demoBanner(next); } catch (_) { /* Ad UI is optional. */ }
+    };
+    const bannerObserver = new MutationObserver(syncMenuBanner);
+    for (const id of ['start','loading','mm','newgame','settings','medals','tut','online','qbend','qb','result','end','pause','info','intro','game-exit-confirm','delete-account','campaign-book']) {
+        const el = $(id);
+        if (el) bannerObserver.observe(el, {attributes:true,attributeFilter:['class','style','open','hidden']});
+    }
+    document.addEventListener('visibilitychange', syncMenuBanner);
+    window.addEventListener('pagehide', () => {
+        if (menuBannerState) { menuBannerState = false; try { window.AndroidAds.demoBanner(false); } catch (_) {} }
+    });
+    window.addEventListener('pageshow', syncMenuBanner);
+    syncMenuBanner();
+}

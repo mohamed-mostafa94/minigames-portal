@@ -1,13 +1,18 @@
+import {ageSurface} from './stage-surface-art.js';
+import {tierFinishMaterials} from './tier-finish.js';
+import { makeReviewBuilding, reviewBuildingMaterials } from './building-choice.js';
 // The buildings, in two hands. Saladin's side builds in the Levant's own way: dressed sandstone
 // and mud brick, flat roofs behind a parapet, a dome over the bread oven, pointed arches. The
 // Crusaders build in pale limestone with timber and red tile, square towers and pitched roofs.
 // Every building is a handful of meshes on shared, textured materials.
-import * as THREE from '../three.module.js?v=b140-box-recovery3';
+import * as THREE from '../three.module.js?v=b11dec-a';
 
 // ---------------------------------------------------------------- textures
-function tex(w, h, draw, rep = 1) {
+function tex(w, h, draw, rep = 1, finish = null) {
     const c = document.createElement('canvas'); c.width = w; c.height = h;
-    draw(c.getContext('2d'), w, h);
+    const ctx=c.getContext('2d');
+    draw(ctx, w, h);
+    if (finish) ageSurface(ctx,w,h,finish);
     const t = new THREE.CanvasTexture(c);
     t.wrapS = t.wrapT = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
     t.repeat.set(rep, rep);
@@ -43,7 +48,7 @@ function ashlar(base, mortar, rows = 8, tone = 18) {
         const img = ctx.getImageData(0, 0, w, h);
         for (let i = 0; i < img.data.length; i += 4) { const n = (Math.random() - 0.5) * 16; img.data[i] += n; img.data[i + 1] += n; img.data[i + 2] += n; }
         ctx.putImageData(img, 0, 0);
-    });
+    }, 1, 'stone');
 }
 function mudBrick() {
     return tex(256, 256, (ctx, w, h) => {
@@ -53,7 +58,7 @@ function mudBrick() {
             ctx.strokeStyle = 'rgba(90,60,35,0.35)'; ctx.lineWidth = 2; ctx.strokeRect(x, y, 32, 16);
         }
         for (let i = 0; i < 40; i++) { ctx.fillStyle = `rgba(230,210,180,${Math.random() * 0.12})`; ctx.fillRect(Math.random() * w, Math.random() * h, 30 + Math.random() * 60, 10 + Math.random() * 30); }
-    });
+    }, 1, 'plaster');
 }
 function brickTex() {
     return tex(256, 256, (ctx, w, h) => {
@@ -66,7 +71,7 @@ function brickTex() {
         const img = ctx.getImageData(0, 0, w, h);
         for (let i = 0; i < img.data.length; i += 4) { const n = (Math.random() - 0.5) * 18; img.data[i] += n; img.data[i + 1] += n; img.data[i + 2] += n; }
         ctx.putImageData(img, 0, 0);
-    });
+    }, 1, 'stone');
 }
 function planks() {
     return tex(256, 256, (ctx, w, h) => {
@@ -78,7 +83,7 @@ function planks() {
             for (let i = 0; i < 6; i++) { ctx.beginPath(); const xx = x + 4 + Math.random() * 24; ctx.moveTo(xx, 0); ctx.bezierCurveTo(xx + 4, h * 0.3, xx - 4, h * 0.6, xx + 2, h); ctx.stroke(); }
             ctx.fillStyle = 'rgba(20,12,6,0.5)'; ctx.fillRect(x, 0, 1.5, h);
         }
-    });
+    }, 1, 'wood');
 }
 function tiles() {
     return tex(256, 256, (ctx, w, h) => {
@@ -90,7 +95,7 @@ function tiles() {
             g.addColorStop(0, 'rgba(0,0,0,0.25)'); g.addColorStop(0.5, '#' + t.getHexString()); g.addColorStop(1, 'rgba(0,0,0,0.3)');
             ctx.fillStyle = g; ctx.fillRect(x, y, 22, 24);
         }
-    });
+    }, 1, 'stone');
 }
 function thatch() {
     return tex(256, 256, (ctx, w, h) => {
@@ -100,14 +105,14 @@ function thatch() {
             ctx.strokeStyle = `rgba(${60 + Math.random() * 90},${50 + Math.random() * 70},${30 + Math.random() * 30},0.5)`;
             ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + (Math.random() - 0.5) * 3, y + 10 + Math.random() * 12); ctx.stroke();
         }
-    });
+    }, 1, 'timber');
 }
 function plaster(base) {
     return tex(256, 256, (ctx, w, h) => {
         noiseFill(ctx, w, h, base, 14);
         for (let i = 0; i < 30; i++) { ctx.fillStyle = `rgba(120,95,65,${Math.random() * 0.08})`; ctx.beginPath(); ctx.arc(Math.random() * w, Math.random() * h, 10 + Math.random() * 40, 0, 7); ctx.fill(); }
         ctx.fillStyle = 'rgba(90,70,50,0.18)'; ctx.fillRect(0, h - 26, w, 26);
-    });
+    }, 1, 'plaster');
 }
 
 let MAT = null;
@@ -125,8 +130,8 @@ function mats() {
         plasterA: std(plaster('#d6c4a0')),
         plasterC: std(plaster('#d8d2c2')),
         dark: new THREE.MeshStandardMaterial({ color: '#2a2016', roughness: 1 }),
-        soil: std(tex(128, 128, (c, w, h) => { noiseFill(c, w, h, '#6e5236', 30); for (let y = 0; y < h; y += 8) { c.fillStyle = 'rgba(40,28,16,0.35)'; c.fillRect(0, y, w, 3); } })),
-        clay: std(tex(128, 128, (c, w, h) => noiseFill(c, w, h, '#a35f3c', 34))),
+        soil: std(tex(128, 128, (c, w, h) => { noiseFill(c, w, h, '#6e5236', 30); for (let y = 0; y < h; y += 8) { c.fillStyle = 'rgba(40,28,16,0.35)'; c.fillRect(0, y, w, 3); } }, 1, 'soil')),
+        clay: std(tex(128, 128, (c, w, h) => noiseFill(c, w, h, '#a35f3c', 34), 1, 'plaster')),
         cloth: new THREE.MeshStandardMaterial({ color: '#d8ccb0', roughness: 1, side: THREE.DoubleSide }),
         clothRed: new THREE.MeshStandardMaterial({ color: '#8e2a20', roughness: 1, side: THREE.DoubleSide }),
         clothGreen: new THREE.MeshStandardMaterial({ color: '#2f5a3a', roughness: 1, side: THREE.DoubleSide }),
@@ -135,6 +140,7 @@ function mats() {
         iron: new THREE.MeshStandardMaterial({ color: '#4a4844', roughness: 0.5, metalness: 0.6 }),
         rock: new THREE.MeshStandardMaterial({ color: '#7e786c', roughness: 1, flatShading: true }),
         fire: new THREE.MeshBasicMaterial({ color: '#ffb050' }),
+        campFlame: new THREE.MeshBasicMaterial({ vertexColors: true, toneMapped: false }),
         wheat: new THREE.MeshStandardMaterial({ color: '#c8aa5a', roughness: 1 }),
         green: new THREE.MeshStandardMaterial({ color: '#6c7f3a', roughness: 1 }),
         water: new THREE.MeshStandardMaterial({ color: '#3f6a6e', roughness: 0.15 })
@@ -303,7 +309,18 @@ B.campfire = () => {
     const g = new THREE.Group();
     for (let i = 0; i < 8; i++) { const r = block(0.35, 0.25, 0.3, M.rock, Math.cos(i / 8 * 6.28) * 0.75, 0, Math.sin(i / 8 * 6.28) * 0.75, i); g.add(r); }
     for (let i = 0; i < 4; i++) { const l = cylinder(0.07, 0.07, 1.0, M.wood, 0, 0.1, 0, 6); l.rotation.z = Math.PI / 2; l.rotation.y = i * 0.8; l.position.y = 0.15; g.add(l); }
-    const f = new THREE.Mesh(new THREE.ConeGeometry(0.35, 0.8, 7), M.fire); f.position.y = 0.45; g.add(f);
+    // Use the same campfire mesh and draw count. Its higher segments make room for a glowing core.
+    const flame = new THREE.ConeGeometry(.4, 1.02, 5, 2);
+    const p = flame.attributes.position, colours = new Float32Array(p.count * 3);
+    const coal=new THREE.Color('#f45116'),core=new THREE.Color('#fff09e'),tip=new THREE.Color('#f78b26'),c=new THREE.Color();
+    for(let i=0;i<p.count;i++){
+        const y=p.getY(i), t=(y+.51)/1.02, x=p.getX(i), z=p.getZ(i);
+        p.setXYZ(i,x+Math.sin(t*2.88)*.12, y,z+(t*t)*.075);
+        if(t<=.55)c.copy(coal).lerp(core,t/.55);else c.copy(core).lerp(tip,(t-.55)/.45);
+        colours[i*3]=c.r;colours[i*3+1]=c.g;colours[i*3+2]=c.b;
+    }
+    flame.setAttribute('color',new THREE.BufferAttribute(colours,3));
+    const f = new THREE.Mesh(flame, M.campFlame); f.position.y = .55; g.add(f);
     g.userData.fire = f;
     smokeSpot(g, 0, 0.9, 0);
     // logs to sit on
@@ -563,9 +580,10 @@ B.stockpile = (s) => {
     g.scale.setScalar(1.38); holder.add(g); holder.userData = g.userData;
     return holder;
 };
-B.granary = (s) => {
+B.granary = (s, stockOnly = false) => {
     const M = mats(), K = storeMats();
     const g = new THREE.Group();
+    if (!stockOnly) {
     const wall = s === 'ay' ? M.mud : M.plasterC;
     g.add(block(5.0, 2.8, 3.6, wall, 0, 0, -1.0));
     if (s === 'ay') { g.add(dome(1.2, M.plasterA, -1.2, 2.8, -1.0, 0.8)); g.add(dome(1.2, M.plasterA, 1.2, 2.8, -1.0, 0.8)); }
@@ -578,6 +596,7 @@ B.granary = (s) => {
     // tables for meat and fish, baskets for the bread
     g.add(block(1.5, 0.08, 1.0, M.wood, 0, 0.7, 1.75)); g.add(block(1.5, 0.08, 1.0, M.wood, 1.85, 0.7, 1.75));
     for (const x of [-0.65, 0.65, 1.2, 2.5]) for (const z of [1.35, 2.15]) g.add(block(0.08, 0.7, 0.08, M.wood, x, 0, z));
+    }
     const basket = sg('basket', () => { const c = new THREE.CylinderGeometry(0.2, 0.15, 0.2, 9); c.translate(0, 0.1, 0); return c; });
     const loaf = sg('loaf', () => { const c = new THREE.SphereGeometry(0.11, 8, 6); c.scale(1.4, 0.6, 1); return c; });
     bay(g, 'bread', 12, 4, i => {
@@ -635,12 +654,20 @@ B.barracks = (s) => {
     g.add(banner(s === 'ay' ? M.clothGreen : M.clothRed, 3.2, 0, 1.6, 4.2));
     return g;
 };
+// 24 Dec 2026: a curtain wall for a great castle: a battered stone foot wider than the wall, the wall itself,
+// a moulded course under the walk and the parapet with merlons on both faces (one material, so a piece stays one
+// draw call after merging). The height of the
+// walk (4.6 m, where the archers stand) is unchanged.
 B.wall = (s) => {
     const M = mats(), wall = s === 'ay' ? M.sand : M.lime;
     const g = new THREE.Group();
+    g.add(block(2.04, 0.55, 2.7, wall));                  // foot
+    g.add(block(2.04, 0.55, 2.42, wall, 0, 0.55, 0));      // battered step
     g.add(block(2.04, 4.6, 2.04, wall));
-    g.add(merlons(2.04, 4.6, wall, s, 'x', 0.75, 0.42));
-    g.add(merlons(2.04, 4.6, wall, s, 'x', -0.75, 0.42));
+    g.add(block(2.04, 0.2, 2.3, wall, 0, 3.75, 0));        // course under the walk
+    g.add(block(2.04, 0.16, 2.2, wall, 0, 4.44, 0));       // walk edge
+    g.add(merlons(2.04, 4.6, wall, s, 'x', 0.86, 0.36));
+    g.add(merlons(2.04, 4.6, wall, s, 'x', -0.86, 0.36));
     return g;
 };
 B.tower = (s) => {
@@ -713,19 +740,21 @@ B.shipyard = (s) => {
     return g;
 };
 // the catapult tower: a broad square tower of stone with a mangonel on its roof, built as one; only the engine turns
-B.mangtower = (s) => {
+function siegeTowerRoof(s, weapon) {
     const M = mats(), wall = s === 'ay' ? M.sand : M.lime;
     const g = new THREE.Group();
     g.add(block(5.6, 5.2, 5.6, wall));
     g.add(merlons(5.6, 5.2, wall, s, 'x', 2.6)); g.add(merlons(5.6, 5.2, wall, s, 'x', -2.6));
     g.add(merlons(5.6, 5.2, wall, s, 'z', 2.6)); g.add(merlons(5.6, 5.2, wall, s, 'z', -2.6));
     for (const y of [1.6, 3.4]) for (const [x, z] of [[0, 2.82], [2.82, 0], [0, -2.82], [-2.82, 0]]) g.add(block(z ? 0.25 : 0.06, 0.9, z ? 0.06 : 0.25, M.dark, x, y, z));
-    const top = B.mangonel(s); top.position.y = 5.2; top.scale.setScalar(1.05);
+    const top = B[weapon](s); top.name=weapon+'-roof-weapon'; top.position.y = 5.2; top.scale.setScalar(1.05);
     g.add(top);
     g.add(banner(s === 'ay' ? M.clothGreen : M.clothRed, 2.4, 5.2, 2.4, 2.2));
     g.userData.arm = top.userData.arm; g.userData.ammo = top.userData.ammo; g.userData.turn = top;
     return g;
-};
+}
+B.mangtower=s=>siegeTowerRoof(s,'mangonel');
+B.volleytower=s=>siegeTowerRoof(s,'springald');
 // a ballista: a great crossbow on a turning stand
 B.ballista = (s) => {
     const M = mats();
@@ -847,17 +876,17 @@ B.garden = (s) => {
     return g;
 };
 // a house of prayer: a small mosque with a dome and minaret, or a chapel with a bell gable
-B.worship = (s) => {
+B.worship = (s, plainRoof=false) => {
     const M = mats();
     const g = new THREE.Group();
     const wall = s === 'ay' ? M.plasterA : M.lime;
     g.add(block(5.0, 3.2, 4.4, wall, 0, 0, -0.2));
     if (s === 'ay') {
-        g.add(dome(1.6, M.plasterA, 0, 3.2, -0.2, 0.9));
+        g.add(dome(plainRoof?1.45:1.6, M.plasterA, 0, 3.2, -0.2, plainRoof?.57:.9));
         g.add(cylinder(0.45, 0.4, 6.6, wall, 2.1, 0, -1.9, 12));
         g.add(cylinder(0.55, 0.55, 0.3, M.wood, 2.1, 5.2, -1.9, 12));
-        g.add(dome(0.42, M.plasterA, 2.1, 6.6, -1.9, 1.3));
-        g.add(cylinder(0.03, 0.03, 0.5, M.gold, 2.1, 7.1, -1.9, 6));
+        g.add(dome(plainRoof?.35:.42, M.plasterA, 2.1, 6.6, -1.9, plainRoof?.57:1.3));
+        if(!plainRoof)g.add(cylinder(0.03, 0.03, 0.5, M.gold, 2.1, 7.1, -1.9, 6));
     } else {
         g.add(roof(5.0, 4.4, 2.0, M.tile, 0, 3.2, -0.2));
         g.add(block(1.2, 2.4, 0.5, wall, 0, 4.4, 2.0));
@@ -990,15 +1019,24 @@ B.khan = (s) => {
     return g;
 };
 
+const buildingQuery = new URLSearchParams(location.search);
+const buildingReview = location.origin==='https://appassets.androidplatform.net' && !buildingQuery.has('online') && (!buildingQuery.has('oncastle')||!buildingQuery.has('mode')&&!buildingQuery.has('story')) && !buildingQuery.has('raid') && buildingQuery.get('mode')!=='raid';
 export const BUILDERS = B;
-export function makeBuilding(kind, style) {
-    const g = (B[kind] || B.house)(style);
+export function makeGranaryStock() { return B.granary('ay',true); }
+export function makeBuilding(kind, style, plainDistrictRoofs=false, tier=1, useTestDefenderArt=false) {
+    const preview=(buildingReview||useTestDefenderArt) && style==='ay' && (kind==='house'||kind==='keep');
+    const g = preview ? makeReviewBuilding(kind,tier) : kind==='worship'?B.worship(style,plainDistrictRoofs):(B[kind] || B.house)(style);
+    if(preview && kind==='house') smokeSpot(g,-.60,3.71,-.54);
+    if(preview && kind==='keep'){
+        const fl=banner(mats().linen||mats().plasterA,-2.36,5.90,-1.00,1.55);
+        g.add(fl);g.userData.flags=[fl.userData.flag];
+    }
     g.traverse(o => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } });
     return g;
 }
 export function releaseBuildingAssets(root) {
     // The model kit shares textures, palettes and stock geometry between buildings. Never release these.
-    const shared = new Set([...Object.values(MAT || {}), ...Object.values(SM || {}), ...Object.values(SG)]);
+    const shared = new Set([...Object.values(MAT || {}), ...Object.values(SM || {}), ...Object.values(SG), ...reviewBuildingMaterials(), ...tierFinishMaterials()]);
     const own = new Set();
     root.traverse(o => {
         if (!o.isMesh) return;

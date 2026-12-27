@@ -2,8 +2,8 @@
 // renderer. A figure is six parts (body, two legs, two arms, and what he carries), and each part
 // of each kind of figure is one instanced mesh, so a hundred and fifty men cost a few dozen draw
 // calls instead of thousands. The legs and arms swing on their own joints every frame.
-import * as THREE from '../three.module.js?v=b140-box-recovery3';
-import { mergeGeos } from './world.js?v=b140-box-recovery3';
+import * as THREE from '../three.module.js?v=b11dec-a';
+import { mergeGeos } from './world.js?v=vegetation-review2';
 
 // ---------------------------------------------------------------- geometry kit
 function colored(geo, hex) {
@@ -162,13 +162,19 @@ function arm(o, right) {
     if (tool === 'sword') { L.push(box(0.012, 0.045, 0.82, 0, H, 0.5, '#c9c9c4')); L.push(box(0.2, 0.03, 0.03, 0, H, 0.08, '#7a6a3a')); }
     if (tool === 'saif') { const g = new THREE.BoxGeometry(0.012, 0.05, 0.8); const p2 = g.attributes.position; for (let i = 0; i < p2.count; i++) { const z = p2.getZ(i) + 0.4; p2.setY(i, p2.getY(i) + z * z * 0.12); } g.translate(0, H, 0.5); L.push(colored(g, '#c9c9c4')); L.push(box(0.18, 0.03, 0.03, 0, H, 0.08, '#b08a3a')); }
     if (tool === 'bow') { const cv = new THREE.QuadraticBezierCurve3(new THREE.Vector3(0, H + 0.02, -0.66), new THREE.Vector3(0, H - 0.3, 0), new THREE.Vector3(0, H + 0.02, 0.66)); L.push(colored(new THREE.TubeGeometry(cv, 10, 0.016, 4), '#5a3a20')); L.push(box(0.006, 0.006, 1.3, 0, H + 0.03, 0, '#d8d0c0')); }
-    if (tool === 'lance') { L.push(rod(0.022, 3.4, -1.2, '#6a4a2c')); const t = new THREE.ConeGeometry(0.04, 0.3, 5); t.rotateX(Math.PI / 2); t.translate(0, H, 2.35); L.push(colored(t, '#b8b8b2')); L.push(box(0.012, 0.16, 0.24, 0, H + 0.08, 1.9, o.pennant || '#2f5a3a')); }
     if (tool === 'sling') { L.push(box(0.01, 0.01, 0.5, 0, H - 0.25, 0.05, '#6a5030', 0.9)); L.push(ball(0.045, 0, H - 0.47, 0.16, '#8a8478')); }
     if (tool === 'pot') { L.push(ball(0.11, 0, H + 0.02, 0.06, '#9a5a34', 1, 1.2, 1)); L.push(ball(0.05, 0, H + 0.16, 0.06, '#ffb040')); }
     if (tool === 'dagger') { L.push(box(0.01, 0.035, 0.36, 0, H, 0.24, '#d0d0ca')); L.push(box(0.08, 0.02, 0.02, 0, H, 0.06, '#3a2a1a')); }
     if (tool === 'shield-round') L.push(ball(0.34, 0.0, H + 0.1, 0.1, o.shield || '#6b4a2c', 0.16, 1, 1));
     if (tool === 'shield-kite') { const sh = new THREE.CircleGeometry(0.36, 3); sh.rotateZ(Math.PI / 2); sh.scale(1.6, 0.85, 1); sh.rotateY(Math.PI / 2); sh.translate(0.06, H + 0.05, 0.1); const sh2 = sh.clone(); sh2.rotateY(Math.PI); sh2.translate(0.12, 0, 0.2); L.push(colored(sh, o.shield || '#9c2b23')); L.push(colored(sh2, o.shield || '#9c2b23')); }
     return mergeGeos(L);
+}
+// Review-only prop pivot: the hand supplies position; facing supplies orientation.
+function mountedProp(o) {
+    const shaft = new THREE.CylinderGeometry(.022,.022,3.4,5);shaft.rotateX(Math.PI/2);shaft.translate(0,0,.5);
+    const tip = new THREE.ConeGeometry(.04,.30,5);tip.rotateX(Math.PI/2);tip.translate(0,0,2.35);
+    const geo = mergeGeos([colored(shaft,'#6a4a2c'),colored(tip,'#c7c6ba'),box(.012,.16,.24,0,.08,1.90,o.pennant||'#2f5a3a')]);
+    shaft.dispose();tip.dispose();return geo;
 }
 function upperArm(o) {
     return mergeGeos([cyl(0.054, 0.066, 0.3, -0.3, o.sleeve || o.coat, 8), ball(0.052, 0, -ELBOW, 0, o.sleeve || o.coat)]);
@@ -286,6 +292,7 @@ export function createCrowd(scene, onBuffer = null) {
             armL: mk(upperArm(o)), armR: mk(upperArm(o)), foreL: mk(arm(o, false)), foreR: mk(arm(o, true)) };
         k.parts = PARTS.slice();
         if (o.horse) { const hm = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.75 }); const mh = geo => { const im = mk(geo); im.material = hm; return im; }; k.horse = mh(horseBody(o)); const lg = horseLeg(o); for (let i = 0; i < 4; i++) k['hl' + i] = mh(lg); k.parts.push(...HPARTS); k.mounted = true; }
+        if (o.horse && o.right==='lance') { k.lance=mk(mountedProp(o));k.parts.push('lance'); }
         k.farEligible = /^(ay|cr)-/.test(name) && !name.includes('lord') || name === 'assassin';
         k.arch = o; kinds[name] = k;
         return k;
@@ -367,7 +374,7 @@ export function createCrowd(scene, onBuffer = null) {
         paintTint(f);
     }
     const base = new THREE.Matrix4(), part = new THREE.Matrix4(), out = new THREE.Matrix4(), q = new THREE.Quaternion(), e = new THREE.Euler(), v = new THREE.Vector3(), s = new THREE.Vector3(1, 1, 1);
-    const upper = new THREE.Matrix4();
+    const upper = new THREE.Matrix4(), wrist = new THREE.Vector3();
     // a limb on two joints: hip and knee, or shoulder and elbow
     function limb(f, m1, m2, x, y, rx, rz, len, bend) {
         e.set(rx, 0, rz); q.setFromEuler(e);
@@ -513,6 +520,14 @@ export function createCrowd(scene, onBuffer = null) {
             const pz = f.pz || (f.pz = {}); pz.sw = sw + legLean; pz.kL = kneeL; pz.kR = kneeR; pz.aL = aL; pz.aR = aR; pz.eL = eL; pz.eR = eR; pz.look = look; pz.nod = nod; pz.bob = bob; pz.breath = still * Math.sin(clockT * 1.7 + f.idle) * 0.035 + (f.pose === 'guard' ? 0.12 : 0) - flinch * 0.25;
             limb(f, k.armL, k.foreL, -SHO_X, SHO_Y, aL, zL, ELBOW, eL);
             limb(f, k.armR, k.foreR, SHO_X, SHO_Y, aR, zR, ELBOW, eR);
+            if (k.lance) {
+                wrist.set(0,-.32,.012).applyMatrix4(out);
+                const hit=f.pose==='strike'&&f.swingT<.7 ? Math.max(0,1-f.swingT/.26) : 0,gallop=Math.sin(f.phase*2)*.035*f.walk;
+                const ready=Math.max(f.pose==='strike'?.85:0,f.lanceReady||0);
+                const pitch=f.fallen?-.12:f.pose==='cheer'?-1.37:-.92+.72*ready+.14*hit+gallop*(1-.8*ready);
+                e.set(pitch,f.rot+.045-.03*hit,0,'YXZ');q.setFromEuler(e);
+                part.compose(wrist,q,s.setScalar(f.scale*f.size*.97));k.lance.setMatrixAt(f.slot,part);
+            }
             if (f.carry && loads[f.carry]) {
                 const im = loads[f.carry];
                 if (im.count < 200) {

@@ -4,7 +4,14 @@ const OPEN = [
     { floor: 5, scale: 0.45, ceiling: 14, commit: 0.50 },
     { floor: 6, scale: 0.54, ceiling: 18, commit: 0.55 }
 ];
-export function campaignWaveDue(sent, fastFirst = false) { return !sent && fastFirst ? 60 : 600; }
+// Seconds of game time before the next wave. The first wave waits for the difficulty's own start
+// (easy 10 min, normal 7, hard 5); after that the computer comes back regularly (easy ~5.3 min,
+// normal 4, hard ~3.2) so the war keeps moving instead of a lone wave every 10 minutes.
+export function campaignWaveDue(sent, fastFirst = false, diff = null) {
+    if (!sent && fastFirst) return 60;
+    const first = diff?.first ?? 420, gap = diff?.gap ?? 160;
+    return !sent ? first : gap + 80;
+}
 
 export function campaignWaveSize(sent, defenders, attackers, committed, fieldCap, size) {
     sent = Math.max(0, Math.floor(sent || 0));

@@ -1,6 +1,6 @@
 // Private reserve battle. Queued entries have no scene object or simulation entity.
 export function makeReserve(cap) {
-    if (![100, 150].includes(cap)) throw new Error('Unsupported field limit');
+    if (![100, 110, 150, 160].includes(cap)) throw new Error('Unsupported field limit');
     return { cap, queues: [[], []], deployed: [0, 0], phase: 'forming', deployIn: 0, regroupIn: 0 };
 }
 export function enlist(state, side, type) {

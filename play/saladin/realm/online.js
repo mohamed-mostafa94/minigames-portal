@@ -1,18 +1,15 @@
 // The light online: the player's castle is kept on the game's server; others attack it against the computer,
 // and wins move trophies. Server: a Cloudflare Worker (see /online in the source). Nothing here is live play.
-const routeParams=new URLSearchParams(location.search);
-const ISOLATED_LARGE=routeParams.has('large-battle')||routeParams.has('recovery-draft');
 export const API = 'https://saladin-online.mmaa20020000.workers.dev';
 // the Web OAuth client ID from Google Cloud (APIs & Services → Credentials); the server must list it in GOOGLE_CLIENT_IDS
 export const DELETION_PAGE = API + '/account-deletion';
 export const GOOGLE_WEB_CLIENT_ID = '';
 const KEY = 'saladin-online-1';
 
-export function profile() { if(routeParams.has('large-battle'))return null;try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { return null; } }
+export function profile() { try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { return null; } }
 function keep(p) { try { localStorage.setItem(KEY, JSON.stringify(p)); } catch (e) { /* storage off */ } }
 
 async function call(path, body) {
-    if(ISOLATED_LARGE)throw new Error('Offline battle');
     const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 12000);
     try {
         const r = await fetch(API + path, body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body), signal: ctl.signal } : { signal: ctl.signal });
@@ -39,16 +36,17 @@ export function powerOf(save) {
 }
 // Guard indices refer to the corresponding snapshot's people array, never to a runtime model ID.
 export function castleGuardRows(save,troops,cap){
-    const people=save?.people,idx=save?.civilGuards,out=new Set();
+    const people=save?.people,idx=save?.civilGuards,out=new Set(),modern=new Set((Array.isArray(save?.castleGuardRoofs)?save.castleGuardRoofs:[]).filter(Array.isArray).map(r=>r[0]));
     if(!Array.isArray(people)||!Array.isArray(idx))return out;
     for(let n=0;n<idx.length&&n<people.length*2&&out.size<cap;n++){
         const i=idx[n],r=Number.isInteger(i)&&i>=0?people[i]:null,t=r&&Object.hasOwn(troops,r[2])?troops[r[2]]:null;
-        if(r?.[0]===0&&r[1]==='soldier'&&t&&!t.siege&&!t.mounted)out.add(i);
+        if(r?.[0]===0&&r[1]==='soldier'&&t&&!t.siege&&(!t.mounted||modern.has(i)&&!t.breach))out.add(i);
     }
     return out;
 }
 export function raidArmy(save,guards,troops){
-    return Array.isArray(save?.people)?save.people.flatMap((p,i)=>p?.[0]===0&&p[1]==='soldier'&&Object.hasOwn(troops,p[2])&&!guards.has(i)?[p[2]]:[]):[];
+    const aboard=new Set((Array.isArray(save?.ferryTrips)?save.ferryTrips:[]).flatMap(r=>Array.isArray(r?.[2])?r[2]:[]));
+    return Array.isArray(save?.people)?save.people.flatMap((p,i)=>p?.[0]===0&&p[1]==='soldier'&&Object.hasOwn(troops,p[2])&&!guards.has(i)&&!aboard.has(i)?[p[2]]:[]):[];
 }
 export function castleSnapshot(save){
     const rows=[],guards=[],idx=new Set(Array.isArray(save.civilGuards)?save.civilGuards:[]);

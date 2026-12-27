@@ -41,6 +41,7 @@ export const DEF = {
     mangonel: { ar: 'منجنيق', w: 2, d: 2, cost: { wood: 40, bricks: 10, iron: 4 }, hp: 700, cat: 'castle', range: 36, dmg: 45, cd: 6.5, heavy: 'stone' },
     shipyard: { ar: 'ترسانة السفن', w: 3, d: 3, cost: { wood: 60, bricks: 10, iron: 2 }, hp: 600, cat: 'castle', need: 'shore' },
     mangtower: { ar: 'برج المنجنيق', w: 3, d: 3, cost: { bricks: 30, wood: 40, iron: 6 }, hp: 2400, cat: 'castle', range: 44, dmg: 50, cd: 6.5, heavy: 'stone', lift: 5.2 },
+    volleytower: { ar: 'برج السهام التقيلة', w: 3, d: 3, cost: { bricks: 30, wood: 30, iron: 4 }, hp: 2400, cat: 'castle', range: 31, dmg: 9, cd: 4.5, heavy: 'volley', lift: 5.2 },
     ballista: { ar: 'قوس ثقيل', w: 2, d: 2, cost: { wood: 30, iron: 4 }, hp: 600, cat: 'castle', range: 30, dmg: 55, cd: 4.2, heavy: 'bolt' },
     moat: { ar: 'خندق', w: 1, d: 1, cost: { wood: 1 }, hp: 0, cat: 'castle', line: true, moat: true },
     bridge: { ar: 'جسر', w: 1, d: 1, cost: { wood: 4 }, hp: 500, cat: 'castle', line: true, bridge: true },

@@ -2,9 +2,9 @@
 // a worker), posed every frame from the same walk and work angles the crowd figures use. Further off
 // the light crowd figures take over. The models ship in the APK; if they are not there the game just
 // keeps the crowd figures.
-import * as THREE from '../three.module.js?v=b140-box-recovery3';
-import { GLTFLoader } from '../lib/GLTFLoader.js?v=b140-box-recovery3';
-import { clone as skClone } from '../lib/SkeletonUtils.js?v=b140-box-recovery3';
+import * as THREE from '../three.module.js?v=b11dec-a';
+import { GLTFLoader } from '../lib/GLTFLoader.js';
+import { clone as skClone } from '../lib/SkeletonUtils.js';
 
 const FILES = { ay: '../models/ayyubid-review.glb', cr: '../models/crusader-review.glb', wk: '../models/worker-crowd-lod.glb' };
 const WORKERS = new Set(['peasant', 'woodcutter', 'digger', 'farmer', 'hunter', 'fisher', 'craftsman', 'baker']);
@@ -48,8 +48,7 @@ export function createHeroes(scene, opts = {}) {
     let ready = false, enabled = true;
     const loader = new GLTFLoader();
     const qA = new THREE.Quaternion(), qB = new THREE.Quaternion(), qC = new THREE.Quaternion(), e = new THREE.Euler();
-    Promise.all(Object.entries(FILES).map(([k, file]) => new Promise((res) => {
-        const url = new URL(file, import.meta.url).href;
+    Promise.all(Object.entries(FILES).map(([k, url]) => new Promise((res) => {
         fetch(url, { method: 'HEAD' }).then(r => {
             if (!r.ok) return res();
             loader.load(url, g => { src[k] = g.scene; res(); }, undefined, () => res());
@@ -110,14 +109,14 @@ export function createHeroes(scene, opts = {}) {
     }
     const X = new THREE.Vector3(1, 0, 0), Z = new THREE.Vector3(0, 0, 1);
 
-    function tick(crowd, camTarget, camDist) {
+    function tick(crowd, camTarget, camDist, skip) {
         for (const k in pool) for (const h of pool[k]) h.used = false;
         if (!ready || !enabled || camDist > 34) { release(crowd); return; }
         // the nearest men of each sort to the middle of the view
         const near = { ay: [], cr: [], wk: [] };
         for (const f of crowd.figures) {
             f.lod = false;
-            if (!f.visible || f.fallen) continue;
+            if (!f.visible || f.fallen || skip?.(f)) continue;
             const m = modelFor(f.name); if (!m || !src[m]) continue;
             const d = Math.abs(f.x - camTarget.x) + Math.abs(f.z - camTarget.z);
             if (d > RANGE) continue;

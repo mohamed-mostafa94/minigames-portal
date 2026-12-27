@@ -1,7 +1,9 @@
+import {naturalTextures,naturalCanopy,naturalPalm,naturalPalmTrunk} from './natural-finish.js';
 // The land the two castles are built on: hills, a river with two fords, two ponds, forests,
 // clay banks and an iron hill for each side. Everything that decides where a building may stand
 // and how a man walks lives here: the height of the ground, the grid and the path finder.
-import * as THREE from '../three.module.js?v=b140-box-recovery3';
+import * as THREE from '../three.module.js?v=b11dec-a';
+import {ARENA,HOME_SEAT,ARENA_FORDS,ARENA_LAKES} from './arena-layout.js';
 
 export const HALF = 208;             // the map runs from -208 to 208 on both axes (metres)
 export const CELL = 2;               // one grid cell is 2 x 2 m
@@ -17,6 +19,9 @@ const GREEN_SEATS = [
 // The castle game is played on the green river valley. A quick battle may be fought on the dry hills of
 // Hattin, round the walled hill of Jerusalem, or on the sea coast at Acre (?map=hattin|jerusalem|acre).
 const MAPS = {
+    [ARENA]: {river:true,arena:true,ponds:ARENA_LAKES,iron:[{x:-125,z:121,r:9},{x:125,z:-121,r:9}],hills:[],rough:.5,trees:.6,
+        pal:{a:[118,139,83],b:[154,154,92],dry:[183,166,109]},tuft:.12,spots:[HOME_SEAT,[-HOME_SEAT[0],-HOME_SEAT[1]]],
+        mid:[0,0],clear:[-198,-191,198,191],castle:{seats:[HOME_SEAT,[-HOME_SEAT[0],-HOME_SEAT[1]]],woods:[[-138,65],[-39,149],[138,-65],[39,-149]],iron:[],ponds:[]}},
     green: { river: true, ponds: [{ x: -104, z: 96, r: 10 }, { x: 104, z: -96, r: 10 }, { x: -118, z: -96, r: 15 }, { x: 118, z: 96, r: 15 }, { x: -40, z: 150, r: 9 }, { x: 40, z: -150, r: 9 }, { x: -170, z: -40, r: 13 }, { x: 170, z: 40, r: 13 }],
         iron: [{ x: -30, z: 104, r: 12 }, { x: 30, z: -104, r: 12 }, { x: -150, z: 50, r: 14 }, { x: 150, z: -50, r: 14 }], hills: [], rough: 1, trees: 1,
         pal: { a: [92, 128, 58], b: [122, 146, 70], dry: [170, 156, 102] }, tuft: 0.16,
@@ -51,15 +56,70 @@ const MAPS = {
         spots: [[-60, -72], [70, -72], [10, -110], [10, -40]], mid: [10, -72], clear: [-100, -124, 120, -30],
         castle: { seats: [[-70, 120], [140, -110]], woods: [[-40, 160], [-110, 90], [170, -70], [100, -150]], iron: [{ x: 10, z: 165, r: 12 }, { x: 175, z: -165, r: 12 }], ponds: [{ x: -20, z: 100, r: 8 }, { x: 110, z: -170, r: 8 }] } }
 };
-export const MAP_LIST = ['green', 'hattin', 'jerusalem', 'acre', 'kerak', 'damietta'];
-const _mq = new URLSearchParams(location.search).get('map');
+export const MAP_LIST = ['green', 'hattin', 'jerusalem', 'acre', 'kerak', 'damietta', ARENA];
+const _storyQuery = new URLSearchParams(location.search);
+const _storyId = _storyQuery.get('story');
+const _storyOnly = location.origin==='https://appassets.androidplatform.net'&&['prologue','hattin','tiberias','ascalon','jerusalem','acre','arsuf','jaffa'].includes(_storyId);
+if(_storyOnly){
+ // 25 Dec 2026: every story battle on ground like its real place (he found them all alike). One walled city per
+ // battle, sized to the city; open battles have none. Sea, lake and river where the history has them.
+ // The prologue holds four battles far apart: Alexandria on the coast (its walled city beside the defenders),
+ // the Horns of Hama (two peaks above the field, the Orontes below), the green meadow of Marj Ayyun between two
+ // ridges with its springs (south), and Jacob's Ford on the Jordan (east).
+ if(_storyId==='prologue')MAPS.prologue={...MAPS.damietta,city:'alexandria',cityHolder:'ay',cityAt:{x:-82,z:22,w:46,d:40},sea:-146,trees:.44,
+   hills:[{x:36,z:-78,r:17,h:13},{x:78,z:-76,r:17,h:13},{x:57,z:-104,r:22,h:5},{x:-82,z:22,r:24,h:1.2,flat:true},
+          {x:-34,z:126,r:18,h:9},{x:64,z:126,r:18,h:8},{x:16,z:174,r:22,h:6}],
+   ponds:[{x:60,z:96,r:9},{x:-20,z:-120,r:10},{x:140,z:-40,r:9},{x:-3,z:112,r:3.4},{x:34,z:110,r:3}],
+   pal:{a:[157,150,101],b:[175,164,113],dry:[212,181,133]},clear:[-80,-95,95,82],
+   regions:[{x:-115,z:15,r:95,pal:{a:[198,182,132],b:[208,192,142],dry:[220,202,152]}},
+            {x:56,z:-62,r:78,palms:false,pal:{a:[168,148,96],b:[182,160,106],dry:[196,172,120]}},
+            {x:16,z:130,r:72,palms:false,pal:{a:[90,128,56],b:[110,140,64],dry:[148,148,90]}},
+            {x:108,z:55,r:58,palms:false,pal:{a:[108,114,70],b:[122,124,78],dry:[138,132,94]}}]};
+ if(_storyId==='jerusalem') MAPS.jerusalem={...MAPS.jerusalem,cityAt:{...MAPS.jerusalem.cityAt,w:62,d:54}};
+ // Tiberias: the walled town and its citadel on the western shore of the Sea of Galilee; dark basalt ground,
+ // olive slopes and the hills of Hattin to the west
+ MAPS.tiberias={...MAPS.hattin,city:'tiberias',cityHolder:'cr',cityAt:{x:60,z:-62,w:40,d:34},
+   ponds:[{x:158,z:-60,r:62},{x:152,z:40,r:50},{x:162,z:-150,r:50},{x:-46,z:34,r:3.4}],
+   hills:[{x:60,z:-62,r:24,h:1.5,flat:true},{x:-60,z:-40,r:40,h:9},{x:-40,z:70,r:36,h:7},{x:-90,z:-140,r:40,h:10},{x:10,z:-150,r:26,h:6}],
+   rough:1.2,trees:.3,pal:{a:[122,118,80],b:[140,132,92],dry:[158,144,108]},tuft:.12,wells:false,dust:false};
+ // Ascalon: a strong walled port on the dunes, pale sand, a few palms
+ MAPS.ascalon={...MAPS.acre,city:'ascalon',cityHolder:'cr',cityAt:{x:-58,z:-52,w:46,d:44},
+   hills:[{x:-58,z:-52,r:28,h:2.2,flat:true},{x:10,z:70,r:24,h:3},{x:40,z:-110,r:26,h:3.5},{x:80,z:20,r:22,h:2.5},{x:120,z:-50,r:28,h:3},{x:60,z:130,r:26,h:3}],
+   ponds:[{x:90,z:110,r:6}],rough:.6,trees:.14,pal:{a:[196,178,126],b:[208,190,138],dry:[222,204,156]},tuft:.1,dust:true};
+ // Arsuf: the open coastal plain, the sea to the west and the forest of Arsuf to the east; no city
+ MAPS.arsuf={...MAPS.acre,city:null,cityAt:null,forestBand:{x0:-16,x1:96},
+   hills:[{x:60,z:-40,r:30,h:4},{x:95,z:60,r:30,h:4},{x:150,z:-120,r:30,h:6}],ponds:[{x:-20,z:-120,r:5}],
+   rough:.8,trees:.5,pal:{a:[118,140,70],b:[138,152,82],dry:[180,170,112]},tuft:.18,
+   spots:[[-48,71],[62,-36],[0,-72],[15,90]],mid:[0,8],clear:[-91,-51,82,109]};
+ // Jaffa: the walled town on its hill over the sea, orchards and gardens round it
+ MAPS.jaffa={...MAPS.acre,city:'jaffa',cityHolder:'cr',cityAt:{x:-64,z:-70,w:40,d:36},
+   hills:[{x:-64,z:-70,r:26,h:5,flat:true},{x:40,z:-40,r:26,h:3},{x:80,z:70,r:28,h:4}],ponds:[{x:60,z:100,r:7}],
+   rough:.9,trees:.62,pal:{a:[134,142,80],b:[154,154,92],dry:[196,180,128]},tuft:.16,
+   spots:[[-35,20],[60,-15],[0,-59],[16,69]],mid:[0,0]};
+ // Acre: held by Saladin's garrison while the crusaders besiege it; the city larger on its point, Toron hill east
+ if(_storyId==='acre')MAPS.acre={...MAPS.acre,cityHolder:'ay',cityAt:{x:-62,z:-62,w:34,d:44},hills:[...MAPS.acre.hills,{x:40,z:-20,r:20,h:6}]};
+}
+const _mq = _storyOnly ? _storyId : _storyQuery.get('map');
 let _mover = null;
-try { const so = sessionStorage.getItem('mapgo'); if (so && MAPS[so]) { _mover = so; sessionStorage.removeItem('mapgo'); } } catch (e) { /* storage off */ }
+try { const so = sessionStorage.getItem('mapgo'); if (!_storyOnly && so && MAPS[so]) { _mover = so; sessionStorage.removeItem('mapgo'); } } catch (e) { /* storage off */ }
 // with no land named, a castle game opens on the land of its saved game, so «continue» needs no second load
 let _msave = null;
-try { const qs = new URLSearchParams(location.search); if (!qs.has('mode') && !qs.has('auto') && !qs.has('train') && location.hash !== '#battle') { const sv = JSON.parse(localStorage.getItem('saladin-save-1') || 'null'); if (sv && MAPS[sv.map]) _msave = sv.map; } } catch (e) { /* storage off or a broken save */ }
+try { const qs = new URLSearchParams(location.search); if (!_storyOnly && !qs.has('mode') && !qs.has('auto') && !qs.has('train') && location.hash !== '#battle') { const sv = JSON.parse(localStorage.getItem('saladin-save-1') || 'null'); if (sv && MAPS[sv.map]) _msave = sv.map; } } catch (e) { /* storage off or a broken save */ }
 export const MAP = MAPS[_mq] ? _mq : (_mover || _msave || 'green');
-export const CFG = MAPS[MAP];
+// 24 Dec 2026: the dry castle lands (Hattin, Jerusalem, Kerak) get the river too, so ships can sail and carry an
+// attack across. Only for a castle game, and never under a castle saved on that land before this change (its
+// buildings could stand where the river now runs): such a save keeps its dry valley.
+export const DRY_LAND_RIVER = (() => {
+    const c = MAPS[MAP]; if (!c || c.river || c.sea !== undefined || !c.castle) return false;
+    try {
+        const qs = new URLSearchParams(location.search);
+        if (_storyOnly || qs.has('mode') || qs.has('raid') || qs.has('oncastle') || location.hash === '#battle') return false;
+        const fresh = !sessionStorage.getItem('loadsave') && (!!_mover || !!sessionStorage.getItem('castlego'));
+        const sv = JSON.parse(localStorage.getItem('saladin-save-1') || 'null');
+        return fresh || !sv || sv.map !== MAP || sv.waterV >= 2;
+    } catch (e) { return false; }
+})();
+export const CFG = DRY_LAND_RIVER ? { ...MAPS[MAP], river: true } : MAPS[MAP];
 // a castle game on a named field adds its own ponds and iron hills to the field's
 export const PONDS = CFG.castle ? [...CFG.ponds, ...CFG.castle.ponds] : CFG.ponds;
 export const IRON_HILLS = CFG.castle ? [...CFG.iron, ...CFG.castle.iron] : CFG.iron;
@@ -73,7 +133,7 @@ function bankDist(x, z) {
 }
 // the shoreline of the sea at Acre, a little ragged
 export function seaX(z) { return CFG.sea === undefined ? -1e9 : CFG.sea + 7 * Math.sin(z * 0.028) + 3 * Math.sin(z * 0.09 + 2); }
-export const FORDS = [{ x: -26 }, { x: 34 }, { x: -112 }, { x: 108 }, { x: -172 }, { x: 168 }];
+export const FORDS = MAP===ARENA?ARENA_FORDS:[{ x: -26 }, { x: 34 }, { x: -112 }, { x: 108 }, { x: -172 }, { x: 168 }];
 
 // ---------------------------------------------------------------- noise
 let seed = 1337;
@@ -101,7 +161,7 @@ export function fbm(x, z, oct = 4) {
 
 // ---------------------------------------------------------------- the river
 export function riverZ(x) {
-    return 0.3 * x + 8 * Math.sin(x * 0.045) + 3.5 * Math.sin(x * 0.11 + 1.0);
+    return CFG.arena?9*Math.sin(x*.026):0.3 * x + 8 * Math.sin(x * 0.045) + 3.5 * Math.sin(x * 0.11 + 1.0);
 }
 function fordNear(x) {
     let best = 99;
@@ -109,11 +169,27 @@ function fordNear(x) {
     return best;
 }
 const RIVER_HALF = 6.5;
+const FORD_HALF = 8.6;   // was 4.2: a ford one file wide made every army queue and turn back at the water
 function riverDist(x, z) { return CFG.river ? Math.abs(z - riverZ(x)) : 999; }
 
+function arenaFold(x,z){return z<0||z===0&&x<0?[-x,-z]:[x,z];}
+function arenaHeight(x,z){
+    const [a,b]=arenaFold(x,z),smooth=t=>Math.max(0,Math.min(1,t)),blend=t=>t*t*(3-2*t);
+    const keep=Math.min(...SEATS.map(k=>Math.hypot(x-k.x,z-k.z)));
+    let h=.37+(fbm(a*.022+10,b*.022,3)-.52)*.88*blend(smooth((keep-65)/32));
+    const rim=Math.max(Math.abs(x),Math.abs(z));if(rim>HALF-13)h+=((rim-(HALF-13))/13)**2*4;
+    const d=riverDist(x,z),ford=fordNear(x)<FORD_HALF;
+    h+=(WATER_Y-(ford?.43:1.75)-h)*blend(smooth((11-d)/4));
+    const lake=Math.hypot(a+14,b-63),channelX=-14*(b/63),channelD=Math.abs(a-channelX);
+    const shore=blend(smooth((24-lake)/6));
+    const channel=b<66&&Math.abs(a)<30?blend(smooth((8-channelD)/3))*blend(smooth((70-b)/8)):0;
+    return h+(WATER_Y-1.65-h)*Math.max(shore,channel);
+}
 function rawHeight(x, z) {
+    if(CFG.arena)return arenaHeight(x,z);
     let h = (fbm(x * 0.022 + 3.1, z * 0.022 - 1.7) - 0.5) * 3.2 * CFG.rough + (fbm(x * 0.09, z * 0.09, 2) - 0.5) * 0.5;
     for (const hl of CFG.hills) {
+        if (DRY_LAND_RIVER && Math.abs(hl.z - riverZ(hl.x)) < hl.r + RIVER_HALF + 4) continue;
         const d = Math.hypot(x - hl.x, z - hl.z) / hl.r;
         if (d < 1.6) {
             const k = 1 - d / 1.6;
@@ -143,13 +219,14 @@ function rawHeight(x, z) {
     const sx = seaX(z);
     if (x < sx + 14) { const t = Math.min(1, (sx + 14 - x) / 22); h = h * (1 - t) + (WATER_Y - 2.6) * t; }
     const d = riverDist(x, z);
-    const ford = fordNear(x) < 5;
+    // 24 Dec 2026: fords are wide shallow crossings (about 18 m) so a whole army wades over in ranks
+    const ford = fordNear(x) < FORD_HALF + 0.8;
     if (d < RIVER_HALF + 3) {
         const k = Math.max(0, 1 - d / (RIVER_HALF + 3));
-        const bed = ford ? WATER_Y - 0.22 : WATER_Y - 1.9;
+        const bed = ford ? WATER_Y - 0.42 : WATER_Y - 1.9;
         const t = Math.pow(k, 0.8);
         h = h * (1 - t) + bed * t + (ford ? 0 : 0);
-        if (ford && d < RIVER_HALF) h = WATER_Y - 0.2 + (fbm(x * 0.6, z * 0.6, 2) - 0.5) * 0.12;
+        if (ford && d < RIVER_HALF) h = WATER_Y - 0.42 + (fbm(x * 0.6, z * 0.6, 2) - 0.5) * 0.1;   // knee deep: it reads as water, men still wade it
     }
     for (const p of PONDS) {
         const dp = Math.hypot(x - p.x, z - p.z) / p.r;
@@ -191,6 +268,21 @@ export function levelGround(x0, z0, x1, z1, y) {
     }
 }
 
+// Grade a narrow launch apron when a verified shipyard is committed. Never
+// convert banks, fords or walkable ground into water or change the route grid.
+export function gradeHarborBed(a,b){
+    const x0=Math.min(a[0],b[0])-4,z0=Math.min(a[1],b[1])-4,x1=Math.max(a[0],b[0])+4,z1=Math.max(a[1],b[1])+4;
+    const dx=b[0]-a[0],dz=b[1]-a[1],len=dx*dx+dz*dz||1,target=WATER_Y-1.25;
+    for(let z=Math.floor(z0);z<=Math.ceil(z1);z++)for(let x=Math.floor(x0);x<=Math.ceil(x1);x++){
+        const [i,j]=cellOf(x,z),f=flags[idx(i,j)];
+        if(!(f&F_WATER)||f&(F_FORD|F_EDGE))continue;
+        const t=Math.max(0,Math.min(1,((x-a[0])*dx+(z-a[1])*dz)/len)),r=Math.hypot(x-a[0]-t*dx,z-a[1]-t*dz);
+        const mix=Math.max(0,Math.min(1,(3-r)/.9)),k=(z+HALF)*HN+x+HALF;
+        if(mix&&HT[k]<WATER_Y-.23)HT[k]+=mix*(target-HT[k]);
+    }
+    return [x0,z0,x1,z1];
+}
+
 // ---------------------------------------------------------------- the grid
 export const F_WATER = 1, F_FORD = 2, F_CLAY = 4, F_IRON = 8, F_TREE = 16, F_BUILD = 32, F_WALL = 64, F_SHORE = 128, F_EDGE = 256;
 export const flags = new Uint16Array(N * N);
@@ -212,16 +304,18 @@ function classify() {
         const h = groundHeight(x, z);
         const dRiver = CFG.river ? riverDist(x, z) : bankDist(x, z) + RIVER_HALF;
         if (h < WATER_Y - 0.05) {
-            f |= fordNear(x) < 4.2 && dRiver < RIVER_HALF + 2 ? F_FORD : F_WATER;
+            // a ford only on a river: a lake or the sea has no ford strip across it (25 Dec 2026)
+            f |= CFG.river && fordNear(x) < FORD_HALF && dRiver < RIVER_HALF + 2 ? F_FORD : F_WATER;
         }
         if (Math.max(Math.abs(x), Math.abs(z)) > HALF - 14) f |= F_EDGE;
         // clay: the wet banks of the river and of the ponds
-        const n = fbm(x * 0.08 + 9, z * 0.08 - 4, 3);
+        const [a,b]=CFG.arena?arenaFold(x,z):[x,z];
+            const n = fbm(a * 0.08 + 9, b * 0.08 - 4, 3);
         if (!(f & (F_WATER | F_FORD))) {
             if (dRiver > RIVER_HALF + 1.5 && dRiver < RIVER_HALF + 9 && n > 0.47) f |= F_CLAY;
             for (const p of PONDS) {
                 const d = Math.hypot(x - p.x, z - p.z);
-                if (d > p.r * 1.05 && d < p.r * 1.75 && n > 0.38) f |= F_CLAY;
+                if (d > p.r * 1.05 && d < (_storyOnly && p.r > 20 ? p.r + 9 : p.r * 1.75) && n > 0.38) f |= F_CLAY;   // a lake keeps a narrow clay bank
             }
             for (const hl of IRON_HILLS) {
                 const d = Math.hypot(x - hl.x, z - hl.z);
@@ -383,10 +477,14 @@ async function paintGround() {
                 const x = -HALF + (px + 0.5) / S * HALF * 2, z = -HALF + (py + 0.5) / S * HALF * 2;
                 const h = groundHeight(x, z);
                 const n1 = fbm(x * 0.05, z * 0.05, 3), n2 = fbm(x * 0.35 + 7, z * 0.35, 2), n3 = vnoise(x * 1.7, z * 1.7);
-                let c = lerp3(grassA, grassB, Math.min(1, Math.max(0, n1 * 1.6 - 0.35)));
-                c = lerp3(c, dry, Math.min(1, Math.max(0, (h - 1.0) / 4 + (n2 - 0.5) * 0.6)));
+                // 25 Dec 2026: a map may hold lands of different colour (the prologue: Egypt's sand, the steppe at Hama,
+                // the green meadow of Marj Ayyun, the dark basalt by the Jordan)
+                let gA = grassA, gB = grassB, gD = dry;
+                if (CFG.regions) for (const rg of CFG.regions) { const dd = Math.hypot(x - rg.x, z - rg.z) / rg.r; if (dd < 1) { const k = Math.min(1, (1 - dd) * 2.2); gA = lerp3(gA, rg.pal.a, k); gB = lerp3(gB, rg.pal.b, k); gD = lerp3(gD, rg.pal.dry, k); } }
+                let c = lerp3(gA, gB, Math.min(1, Math.max(0, n1 * 1.6 - 0.35)));
+                c = lerp3(c, gD, Math.min(1, Math.max(0, (h - 1.0) / 4 + (n2 - 0.5) * 0.6)));
                 const e = Math.max(Math.abs(x), Math.abs(z));
-                if (e > HALF - 20) c = lerp3(c, dry, Math.min(1, (e - HALF + 20) / 10));
+                if (e > HALF - 20) c = lerp3(c, gD, Math.min(1, (e - HALF + 20) / 10));
                 for (const hl of CFG.hills) { const d = Math.hypot(x - hl.x, z - hl.z) / hl.r; if (d < 1.1 && !hl.flat) c = lerp3(c, rock, Math.max(0, 1 - d) * 0.7 * (0.6 + n2 * 0.5)); }
                 // castle grounds are trodden earth
                 for (const s of SEATS) {
@@ -404,7 +502,7 @@ async function paintGround() {
                 const band = (d, a, b) => Math.min(Math.max(0, (d - a) / 1.5), Math.max(0, (b - d) / 1.5), 1);
                 if (h > WATER_Y) {
                     cw = Math.max(cw, band(dr, RIVER_HALF + 1.5, RIVER_HALF + 9) * Math.min(1, Math.max(0, (nc - 0.44) / 0.06)));
-                    for (const p of PONDS) { const d = Math.hypot(x - p.x, z - p.z); cw = Math.max(cw, band(d, p.r * 1.05, p.r * 1.75) * Math.min(1, Math.max(0, (nc - 0.35) / 0.06))); }
+                    for (const p of PONDS) { const d = Math.hypot(x - p.x, z - p.z); cw = Math.max(cw, band(d, p.r * 1.05, _storyOnly && p.r > 20 ? p.r + 9 : p.r * 1.75) * Math.min(1, Math.max(0, (nc - 0.35) / 0.06))); }
                 }
                 if (cw > 0) c = lerp3(c, clay, 0.72 * cw * (0.7 + n3 * 0.3));
                 let iw = 0;
@@ -443,7 +541,7 @@ function detailTexture() {
     });
 }
 
-export function buildTerrain() {
+export async function buildTerrain() {
     const geo = new THREE.PlaneGeometry(HALF * 2, HALF * 2, 300, 300);
     geo.rotateX(-Math.PI / 2);
     const pos = geo.attributes.position;
@@ -451,14 +549,27 @@ export function buildTerrain() {
     geo.computeVertexNormals();
     terrainNormals(geo, 0, 0, TSEG, TSEG);   // the same rule the patches use later, so no seams show
     const map = groundTexture();
-    const detail = detailTexture();
+    const oldDetail = detailTexture();
+    const [, freshDetail] = await naturalTextures;
+    const detail = freshDetail || oldDetail;
+    if (freshDetail) oldDetail.dispose();
     const mat = new THREE.MeshStandardMaterial({ map, roughness: 0.96, metalness: 0 });
     mat.onBeforeCompile = (sh) => {
         sh.uniforms.uDetail = { value: detail };
         sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nvarying vec2 vWorldXZ;')
             .replace('#include <worldpos_vertex>', '#include <worldpos_vertex>\nvWorldXZ = (modelMatrix * vec4(transformed,1.0)).xz;');
         sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec2 vWorldXZ;\nuniform sampler2D uDetail;')
-            .replace('#include <map_fragment>', `#include <map_fragment>
+            .replace('#include <map_fragment>', freshDetail ? `#include <map_fragment>
+            vec2 fineGrains = texture2D(uDetail, vWorldXZ * .54).rg;
+            vec2 coarseGrains = texture2D(uDetail, vWorldXZ * .105).rg;
+            vec3 landColour = diffuseColor.rgb;
+            float grassWeight = smoothstep(-.027,.082,landColour.g-landColour.r);
+            float clayWeight = smoothstep(.038,.139,landColour.r-landColour.g);
+            float landLight = dot(landColour, vec3(.30,.58,.12));
+            float grassBlend = smoothstep(.13,.80,grassWeight*.76+coarseGrains.r*.30);
+            float detailValue = mix(fineGrains.g*.65+coarseGrains.g*.35, fineGrains.r*.75+coarseGrains.r*.25, grassBlend);
+            vec3 matteTone = mix(vec3(.291,.236,.157), vec3(.135,.183,.082), grassBlend) * (.79+landLight*1.24);
+            diffuseColor.rgb = mix(matteTone, landColour, .13+clayWeight*.54) * clamp(1.04+(detailValue-.5)*1.25,.45,1.54);` : `#include <map_fragment>
             float dt = texture2D(uDetail, vWorldXZ * 0.21).r * 0.6 + texture2D(uDetail, vWorldXZ * 0.047).r * 0.4;
             diffuseColor.rgb *= 0.68 + dt * 0.6;`);
     };
@@ -497,7 +608,7 @@ export function refreshTerrain(mesh, x0, z0, x1, z1) {
 }
 
 // ---------------------------------------------------------------- water
-export function buildWater() {
+export function buildWater({clearShallows=false}={}) {
     const nrm = canvasTex(256, 256, (ctx, w, h) => {
         const img = ctx.createImageData(w, h);
         const ht = (x, y) => fbm(x / w * 8, y / h * 8, 3);
@@ -513,22 +624,63 @@ export function buildWater() {
     nrm.repeat.set(24, 24);
     // two layers of ripples drifting different ways, and the water lighter where it is seen at a slant
     const nrm2 = nrm.clone(); nrm2.repeat.set(9, 9); nrm2.wrapS = nrm2.wrapT = THREE.RepeatWrapping;
-    const mat = new THREE.MeshPhysicalMaterial({
-        color: '#2f6470', roughness: 0.06, metalness: 0.0, transparent: true, opacity: 0.88,
-        normalMap: nrm, normalScale: new THREE.Vector2(0.32, 0.32), clearcoat: 1, clearcoatRoughness: 0.05,
-        clearcoatNormalMap: nrm2, clearcoatNormalScale: new THREE.Vector2(0.5, 0.5), sheen: 0.4, sheenColor: new THREE.Color('#9fd0d8')
+    // One static map of shore depth, sampled across the world. Turbidity, reflected sky and
+    // shallow ripples then stay attached to the shoreline as the camera moves.
+    const dim=256, depths=new Uint8Array(dim*dim), diameter=HALF*2;
+    function resample(x0=-HALF,z0=-HALF,x1=HALF,z1=HALF){
+    const pixel=v=>Math.max(0,Math.min(dim-1,Math.floor((v+HALF)/diameter*dim)));
+    for(let j=pixel(z0-3);j<=pixel(z1+3);j++)for(let i=pixel(x0-3);i<=pixel(x1+3);i++){
+        const x=(i+.5)/dim*diameter-HALF,z=(j+.5)/dim*diameter-HALF;
+        // 25 Dec 2026: a ford is knee deep, so its water drew almost clear and the crossing read as a dry sand bar
+        // cutting the river (a ship there looked beached). It is drawn as shallow water now; men still wade it.
+        let dep=Math.min(1,Math.max(0,(WATER_Y-groundHeight(x,z))/1.85));
+        if(dep>0){const [ci,cj]=cellOf(x,z);if(flags[idx(ci,cj)]&F_FORD)dep=Math.max(dep,.4);}
+        depths[j*dim+i]=Math.round(dep*255);
+    }
+    }
+    resample();
+    const map=new THREE.DataTexture(depths,dim,dim,THREE.RedFormat);map.minFilter=map.magFilter=THREE.LinearFilter;map.needsUpdate=true;
+    const t0={value:0},mat = new THREE.MeshPhysicalMaterial({
+        color: '#408080', roughness: 0.19, metalness: 0, transparent: true, opacity: 0.83,depthWrite:false,
+        normalMap: nrm, normalScale: new THREE.Vector2(.41,.41),clearcoat:.72,clearcoatRoughness:.15,
+        clearcoatNormalMap:nrm2,clearcoatNormalScale:new THREE.Vector2(.37,.37)
     });
-    mat.onBeforeCompile = (sh) => {
-        sh.fragmentShader = sh.fragmentShader.replace('#include <opaque_fragment>', `
-            float fres = pow(1.0 - clamp(dot(normalize(vViewPosition), vec3(0.0, 0.0, 1.0)) * -1.0 + 1.0, 0.0, 1.0), 3.0);
-            outgoingLight = mix(outgoingLight, vec3(0.62, 0.74, 0.78), clamp(1.0 - abs(normalize(vViewPosition).z), 0.0, 1.0) * 0.35);
+    mat.customProgramCacheKey=()=>clearShallows?'saladin-shore-water-clear-shallows6':'saladin-shore-water-preview4';
+    mat.onBeforeCompile=sh=>{
+        sh.uniforms.shoreMap={value:map};sh.uniforms.waterTime=t0;sh.uniforms.waterDiameter={value:diameter};
+        sh.vertexShader=sh.vertexShader.replace('#include <common>','#include <common>\nvarying vec2 vRiverXZ;')
+            .replace('#include <worldpos_vertex>','#include <worldpos_vertex>\nvRiverXZ=(modelMatrix*vec4(transformed,1.0)).xz;');
+        sh.fragmentShader=sh.fragmentShader.replace('#include <common>','#include <common>\n varying vec2 vRiverXZ;uniform sampler2D shoreMap;uniform float waterTime;uniform float waterDiameter;')
+            .replace('#include <opaque_fragment>', `
+            float depth=texture2D(shoreMap,vRiverXZ/waterDiameter+.5).r;
+            float deep=smoothstep(.05,.86,depth);
+            float angle=clamp(dot(normalize(vViewPosition),normal),0.,1.);
+            float fres=.045+.88*pow(1.-angle,4.3);
+            vec2 p=vRiverXZ;
+            float a=sin(p.x*1.17+p.y*.74-waterTime*.93+sin(p.y*.24)*1.3);
+            float b=sin(p.x*.45-p.y*1.64+waterTime*.77+sin(p.x*.19)*1.14);
+            float longSwell=sin(p.x*.24+p.y*.35-waterTime*.63+a*.45);
+            float dapple=sin(p.x*2.66-p.y*1.70+waterTime*1.24+b*1.1);
+            float crest=smoothstep(.59,.96,.45*a+.25*b+.15*longSwell+.15*dapple);
+            float flash=smoothstep(.71,.98,.34*a+.37*b+.29*dapple)*(1.-smoothstep(.3,.98,fres));
+            float shoreBand=smoothstep(.008,.035,depth)*(1.-smoothstep(.10,.21,depth));
+            float rim=pow(max(0.,sin(depth*61.+a*.7-waterTime*.95)),7.)*shoreBand*(.51+.49*dapple);
+            float sandGlow=(1.-smoothstep(.09,.47,depth))*max(0.,.36*a+.64*b);
+            vec3 shallows=mix(vec3(.231,.257,.154),vec3(.093,.218,.171),smoothstep(.018,.41,depth));
+            vec3 darkWater=vec3(.011,.066,.095);
+            vec3 waterBody=mix(shallows,darkWater,deep);
+            vec3 reflectedSky=mix(vec3(.288,.412,.439),vec3(.50,.63,.67),.5+.24*b+.22*longSwell);
+            outgoingLight=mix(outgoingLight*.39+waterBody*.64,reflectedSky,fres*.77);
+            outgoingLight+=vec3(.47,.59,.59)*(crest*(.105+.058*deep)+rim*.145+flash*.087)+vec3(.085,.084,.060)*sandGlow;
+            ${clearShallows?`float wetTint=max(.72,smoothstep(.003,.038,depth));
+            outgoingLight=mix(outgoingLight,mix(vec3(.022,.15,.177),vec3(.022,.082,.113),deep),wetTint*(.83-.26*deep));
+            diffuseColor.a=mix(.65,.88,smoothstep(.0,.6,depth))+fres*.05;`:`diffuseColor.a=mix(.10,.82,smoothstep(.029,.92,depth))+fres*.075;`}
             #include <opaque_fragment>`);
     };
-    const mesh = new THREE.Mesh(new THREE.PlaneGeometry(HALF * 2, HALF * 2, 1, 1), mat);
-    mesh.rotation.x = -Math.PI / 2;
-    mesh.position.y = WATER_Y;
-    mesh.renderOrder = 1;
-    mesh.userData.tick = (t) => { nrm.offset.set(t * 0.012, t * 0.007); nrm2.offset.set(-t * 0.006, t * 0.01); };
+    const mesh = new THREE.Mesh(new THREE.PlaneGeometry(diameter,diameter,1,1),mat);
+    mesh.name='depth-and-ripple-water';mesh.rotation.x=-Math.PI/2;mesh.position.y=WATER_Y;mesh.renderOrder=1;
+    mesh.userData.refreshDepth=(...bounds)=>{resample(...bounds);map.needsUpdate=true;};
+    mesh.userData.tick=(t)=>{t0.value=t;nrm.offset.set(t*.010,t*.006);nrm2.offset.set(-t*.005,t*.009);};
     return mesh;
 }
 
@@ -537,7 +689,8 @@ export function buildWater() {
 // a few hundred trees cost a handful of draw calls. A felled tree leaves a stump.
 export const trees = [];
 // the open ground round each castle, kept free of trees so there is room to build; the woods stand beyond it
-export const CLEAR_R = 52, TREE_LAYOUT = 2;
+export const CLEAR_R = 52, TREE_LAYOUT = CFG.arena?3:2;
+export function mirroredArenaTree(id){const t=trees[id];if(!CFG.arena||!t)return -1;return treeAt[flags.length-1-t.k];}
 export function plantTrees() {
     seed = 4242;
     const want = [];
@@ -556,6 +709,8 @@ export function plantTrees() {
         if (forest > 0.56) { p = (forest - 0.56) * 4.5 * CFG.trees; kind = rng() < 0.65 ? 0 : 1; }
         else if ((wetRiver || wetPond) && !(flags[k] & F_CLAY)) { p = 0.09; kind = 2; }
         else p = 0.008;
+        if (CFG.forestBand && x > CFG.forestBand.x0 && x < CFG.forestBand.x1) { const edge = Math.min(1, (x - CFG.forestBand.x0) / 18); const q = (0.04 + Math.max(0, forest - 0.36) * 0.3) * edge; if (q > p) { p = q; kind = rng() < 0.7 ? 1 : 0; } }
+        if (kind === 2 && CFG.regions && CFG.regions.some(rg => rg.palms === false && Math.hypot(x - rg.x, z - rg.z) < rg.r * .8)) kind = rng() < 0.6 ? 1 : 0;   // oaks, not palms, by the Orontes and the Jordan
         if (rng() < p) want.push([x + (rng() - 0.5) * 1.4, z + (rng() - 0.5) * 1.4, kind, k]);
     }
     // two woods kept close to each seat, so the first woodcutter has work within reach
@@ -576,7 +731,8 @@ export function plantTrees() {
         want.push([x, z, rng() < 0.7 ? 0 : 1, k]);
     }
     }
-    for (const [x, z, kind, k] of want) {
+    const chosen=CFG.arena?want.filter(([x,z])=>z>0||z===0&&x>=0).flatMap(w=>[w,[-w[0],-w[1],w[2],flags.length-1-w[3]]]):want;
+    for (const [x, z, kind, k] of chosen) {
         if (treeAt[k] >= 0) continue;
         const t = { id: trees.length, x, z, kind, wood: 6, alive: true, k, s: 0.8 + rng() * 0.5, r: rng() * Math.PI * 2, lean: 0, fallT: -1, claimed: null };
         treeAt[k] = t.id;
@@ -680,8 +836,13 @@ export function mergeGeos(list) {
     return out;
 }
 
-export function buildForest(list) {
+export async function buildForest(list) {
     const P = mergedTreeParts();
+    const [atlas] = await naturalTextures;
+    if (atlas) {
+        const art = {pine:naturalCanopy(mergeGeos,0),oak:naturalCanopy(mergeGeos,1),palm:naturalPalm(mergeGeos),palmTrunk:naturalPalmTrunk()};
+        for (const [name,g] of Object.entries(art)) { P[name].dispose(); P[name]=g; }
+    }
     // a few leaf points come out of the shaping as NaN: zero them, or every patch's bounding sphere is NaN and
     // the camera can no longer leave any patch out
     for (const geo of Object.values(P)) if (geo && geo.attributes) {
@@ -689,10 +850,11 @@ export function buildForest(list) {
         geo.computeBoundingSphere();
     }
     const bark = new THREE.MeshStandardMaterial({ color: '#5a4430', roughness: 1 });
-    const palmBark = new THREE.MeshStandardMaterial({ color: '#7a6346', roughness: 1 });
-    const pineM = new THREE.MeshStandardMaterial({ color: '#3d5232', roughness: 0.95, flatShading: true, vertexColors: true });
-    const oakM = new THREE.MeshStandardMaterial({ color: '#56693a', roughness: 0.95, flatShading: true, vertexColors: true });
-    const frondM = new THREE.MeshStandardMaterial({ color: '#5d7238', roughness: 0.9, side: THREE.DoubleSide, vertexColors: true });
+    const palmBark = new THREE.MeshStandardMaterial({ color: atlas?'#d9c9b3':'#7a6346', roughness: 1, ...(atlas?{map:atlas}:{}) });
+    const leafy = atlas ? { map:atlas, alphaTest:.46, side:THREE.DoubleSide, roughness:.92 } : null;
+    const pineM = new THREE.MeshStandardMaterial(leafy || { color: '#3d5232', roughness: 0.95, flatShading: true, vertexColors: true });
+    const oakM = new THREE.MeshStandardMaterial(leafy || { color: '#56693a', roughness: 0.95, flatShading: true, vertexColors: true });
+    const frondM = new THREE.MeshStandardMaterial(leafy || { color: '#5d7238', roughness: 0.9, side: THREE.DoubleSide, vertexColors: true });
     // the forest is cut into square patches, each its own set of instanced meshes, so the camera (and the
     // sun's shadow camera) draw only the patches in view instead of every tree on the map
     const NCH = 6, chW = (HALF * 2) / NCH;
@@ -738,7 +900,9 @@ export function buildForest(list) {
     for (const t of list) {
         place(t);
         const k = chunks[t.ch];
-        tint.setHSL(0.24 + (rng() - 0.5) * 0.05, 0.3 + rng() * 0.15, 0.45 + rng() * 0.15);
+        const h=rng(),sat=rng(),light=rng();
+        if(atlas) tint.setRGB(.47+light*.24,.70+sat*.23,.54+h*.24);
+        else tint.setHSL(0.24 + (h - 0.5) * 0.05, 0.3 + sat * 0.15, 0.45 + light * 0.15);
         if (t.kind === 0) k.pines.setColorAt(t.slot, tint);
         if (t.kind === 1) k.oaks.setColorAt(t.slot, tint);
         if (t.kind === 2) k.palms.setColorAt(t.slot, tint);
@@ -784,6 +948,12 @@ export function buildForest(list) {
         fell(t) { growing.delete(t); t.fallT = 0; t.grow = undefined; touched.add(t); },
         // a felled tree comes back: a sapling that grows to full size over some minutes
         clear(t) { this.cancelGrowth(t); },
+        restoreStoryClear(snapshots) {
+            for (const {tree:t,state,wasGrowing} of snapshots) {
+                Object.assign(t,state);if(wasGrowing)growing.add(t);place(t);
+            }
+            flush();
+        },
         cancelGrowth(t, defer = false) {
             growing.delete(t); touched.delete(t); t.alive = false; t.fallT = 99; t.grow = undefined; t.downT = 0;
             place(t); if (!defer) flush();
@@ -821,7 +991,6 @@ export function buildScatter() {
     const group = new THREE.Group();
     const rockG = new THREE.DodecahedronGeometry(0.6, 0); jitter(rockG, 0.25);
     const rockM = new THREE.MeshStandardMaterial({ color: '#8a8274', roughness: 1, flatShading: true });
-    // Allocate the exact upper bound: one entry per attempted placement. Never draw past the instance buffer.
     const rocks = new THREE.InstancedMesh(rockG, rockM, IRON_HILLS.length * 70 + 120);
     const m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), e = new THREE.Euler(), s = new THREE.Vector3(), p = new THREE.Vector3();
     let n = 0;
@@ -856,10 +1025,20 @@ export function buildScatter() {
     }
     reeds.count = n;
     group.add(reeds);
-    // grass tufts on the green, so the plain has a surface and not only a colour
-    const tuftG = mergeGeos([0, 1, 2, 3, 4, 5].map(i => { const g = new THREE.PlaneGeometry(0.5, 0.36, 3, 1); const pp = g.attributes.position; for (let v = 0; v < pp.count; v++) if (pp.getY(v) > 0) pp.setX(v, pp.getX(v) * 1.5); g.translate(0, 0.18, 0); g.rotateY(i * Math.PI / 3 + (i > 2 ? Math.PI : 0)); return g; }));
-    { const nn = tuftG.attributes.normal; for (let v = 0; v < nn.count; v++) nn.setXYZ(v, 0, 1, 0); }
-    const tufts = new THREE.InstancedMesh(tuftG, new THREE.MeshStandardMaterial({ color: '#a8b064', roughness: 1 }), 4000);
+    // Short tapered blades replace the wide rectangular cards. Same batch, same placement.
+    const bladeVerts=[], bladeNormals=[];
+    for(let j=0;j<5;j++){
+        const a=j*2.39996, dx=Math.cos(a), dz=Math.sin(a), sx=-dz, sz=dx;
+        const w=.013+(j%3)*.004, h=.124+(j%4)*.033, b=.026+j*.007;
+        const side=[[-w,0,b],[w,0,b],[w*.59,h*.57,b+.031],[-w*.59,h*.57,b+.031],[0,h,b+.065]];
+        for(const i of [0,1,3,3,1,2,3,2,4]){
+            const [x,y,z]=side[i];bladeVerts.push(x*sx+z*dx,y,x*sz+z*dz);bladeNormals.push(0,1,0);
+        }
+    }
+    const tuftG=new THREE.BufferGeometry();
+    tuftG.setAttribute('position',new THREE.Float32BufferAttribute(bladeVerts,3));
+    tuftG.setAttribute('normal',new THREE.Float32BufferAttribute(bladeNormals,3));
+    const tufts = new THREE.InstancedMesh(tuftG, new THREE.MeshStandardMaterial({ color: '#728253', side:THREE.DoubleSide, roughness: 1 }), 4000);
     n = 0;
     const tc = new THREE.Color();
     for (let i = 0; i < 14000 && n < 4000; i++) {
@@ -871,7 +1050,7 @@ export function buildScatter() {
         if (fbm(x * 0.06, z * 0.06, 2) < (CFG.trees < 0.3 ? 0.55 : 0.42)) continue;
         e.set(0, rng() * 3, 0); q.setFromEuler(e); s.setScalar(0.6 + rng() * 0.9);
         m4.compose(p.set(x, h, z), q, s); tufts.setMatrixAt(n, m4);
-        tc.setHSL(CFG.tuft + rng() * 0.06, CFG.tuft < 0.13 ? 0.22 : 0.28, 0.5 + rng() * 0.14); tufts.setColorAt(n, tc);
+        tc.setHSL(CFG.tuft + .035 + rng() * .06, CFG.tuft < .13 ? .18 : .23, .43 + rng() * .14); tufts.setColorAt(n, tc);
         n++;
     }
     tufts.count = n;
@@ -886,7 +1065,7 @@ await loadStep(0.72);
 // The cost of reaching the goal from every cell around it (a Dijkstra search out from the goal), so a whole
 // army sent to one place gets every man's road from a single search instead of one search per man.
 // passable(k) is the cost of stepping onto cell k (-1: never). Searched out to maxNodes cells.
-export function distField(tx, tz, passable, maxNodes = 30000) {
+export function distField(tx, tz, passable, maxNodes = 30000, preciseQueue = false) {
     const NN = N * N;
     const D = new Float32Array(NN).fill(Infinity);
     const [ti, tj] = cellOf(tx, tz), goal = idx(ti, tj);
@@ -909,10 +1088,13 @@ export function distField(tx, tz, passable, maxNodes = 30000) {
             const nk = idx(ni, nj);
             if (a && b) { const p1 = passable(idx(i, nj)), p2 = passable(idx(ni, j)); if (p1 < 0 || p2 < 0 || p1 >= 10 || p2 >= 10) continue; }
             const nd = d + (a && b ? 1.414 : 1) + enter;
-            if (nd < D[nk]) { D[nk] = nd; hpush(nk, nd); }
+            if (nd < D[nk]) { D[nk] = nd;
+                // Keep queue and distance comparisons at the same precision. Otherwise a
+                // valid diagonal can round down in D and be mistaken for a stale queue entry.
+                hpush(nk, preciseQueue ? D[nk] : nd); }
         }
     }
-    return { D, goal };
+    return { D, goal, seen };
 }
 // a man's road down the field from where he stands to the goal: cell centres, and the cells
 export function fieldRoad(F, sx, sz, passable) {
