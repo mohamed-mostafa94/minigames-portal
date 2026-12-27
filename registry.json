@@ -281,7 +281,8 @@
    "note": null,
    "source": "gamepix",
    "redirect_to": "parkour-obby-jump-to-victory",
-   "redirected_at": "2026-12-27"
+   "redirected_at": "2026-12-27",
+   "permanent": true
   },
   {
    "slug": "flying-robot-transform-car-games",
@@ -482,7 +483,8 @@
    "note": null,
    "source": "gamemonetize",
    "redirect_to": "nuts-bolts-wood-puzzle",
-   "redirected_at": "2026-12-27"
+   "redirected_at": "2026-12-27",
+   "permanent": true
   },
   {
    "slug": "obby-drive-your-car-as-far-as-possible",
