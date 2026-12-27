@@ -24,6 +24,62 @@
   "en": "Play Cars VS Keyboard free in your browser: a white car drives across a giant keyboard, and every letter you type adds energy to the counter and pushes the level bar forward.",
   "fr": "Jouez à Cars VS Keyboard gratuitement dans le navigateur : une voiture blanche roule sur un clavier géant, et chaque lettre tapée ajoute de l'énergie au compteur et fait avancer la barre de niveau."
  },
+ "faq": {
+  "ar": [
+   [
+    "ما نوع لعبة Cars VS Keyboard؟",
+    "لعبة قيادة في المتصفح، سيارة تسير فوق لوحة مفاتيح عملاقة وتجمع الطاقة. الشاشة تعرض العدّاد وشريط المستوى واسم المستوى الحالي."
+   ],
+   [
+    "كيف ألعب؟",
+    "بالكتابة على لوحة المفاتيح. كل حرف يضيف طاقة إلى العدّاد ويدفع شريط المستوى خطوة من خمسين، واللعبة تسمع الحروف مباشرة دون أن تضغط على شيء قبلها."
+   ],
+   [
+    "هل أحتاج إلى الماوس؟",
+    "لا. الضغط على العالم بالماوس لا يحرك شيئًا، والكتابة وحدها هي التي تحرك السيارة والعدّاد. الماوس يفيد فقط في فتح المتجر أو الإعدادات."
+   ],
+   [
+    "كم عدد المستويات؟",
+    "لم أصل إلى نهاية المستوى الأول في جلستي، فالشريط كان عند 13/50. اللعبة تكتب اسم المستوى والرقم بجانبه، لكن ما بعد المستوى الأول لم أره."
+   ]
+  ],
+  "en": [
+   [
+    "What kind of game is Cars VS Keyboard?",
+    "A browser driving game where a car drives across a giant keyboard and collects energy. The screen shows the energy counter, the level bar and the current level name."
+   ],
+   [
+    "How do I play it?",
+    "By typing on your keyboard. Every letter adds energy to the counter and moves the level bar one step out of fifty, and the game picks up the letters straight away."
+   ],
+   [
+    "Do I need a mouse?",
+    "No. Clicking on the world does nothing; typing alone moves the car and the counter. The mouse is only useful for opening the Shop or Settings."
+   ],
+   [
+    "How many levels are there?",
+    "I did not finish the first level in my session, with the bar at 13/50. The game prints the level name and its number, but I did not see what comes after level one."
+   ]
+  ],
+  "fr": [
+   [
+    "Quel genre de jeu est Cars VS Keyboard ?",
+    "Un jeu de conduite dans le navigateur : une voiture roule sur un clavier géant et ramasse de l'énergie. L'écran affiche le compteur d'énergie, la barre de niveau et le nom du niveau en cours."
+   ],
+   [
+    "Comment jouer ?",
+    "En tapant sur le clavier. Chaque lettre ajoute de l'énergie au compteur et avance la barre de niveau d'un cran sur cinquante, et le jeu prend les lettres immédiatement."
+   ],
+   [
+    "Faut-il une souris ?",
+    "Non. Cliquer sur le monde ne fait rien ; seule la frappe déplace la voiture et le compteur. La souris sert seulement à ouvrir Shop ou Settings."
+   ],
+   [
+    "Combien y a-t-il de niveaux ?",
+    "Je n'ai pas terminé le premier niveau pendant ma session, la barre étant à 13/50. Le jeu affiche le nom du niveau et son numéro, mais je n'ai pas vu ce qui vient après."
+   ]
+  ]
+ },
  "slug": "cars-vs-keyboard",
- "at": "2026-12-27T18:38:38.919Z"
+ "at": "2026-12-27T18:41:58.357Z"
 }
