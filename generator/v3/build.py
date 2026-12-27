@@ -874,6 +874,9 @@ def platforms_block(l, g, web_href=None):
             if g['slug'] in OWN_ARTICLE and not web_href else '')
     return f'<section class="pl-box" aria-label="{esc(PL_TXT["head"][l])}"><h2>{esc(PL_TXT["head"][l])}</h2><div class="pl-grid">{web}{andr}{pcs}</div>{how}{more}</section>{js}'
 
+# 28 Dec 2026 (Mohamed): on phones the words broke the button row, so the button is the store icon alone and a tap shows the words
+SOON_JS = ("var o=document.querySelector('.toast'),t=document.createElement('div');if(o)o.remove();t.className='toast';t.setAttribute('role','status');"
+           "t.textContent=this.dataset.t;(document.fullscreenElement||document.body).appendChild(t);setTimeout(function(){t.remove()},2600)")
 SOON_TXT = {'en': 'Coming soon to Google Play', 'ar': 'قريباً على جوجل بلاي', 'fr': 'Bientôt sur Google Play'}
 GPL_TXT = {'en': 'Get it on Google Play', 'ar': 'حمّلها من جوجل بلاي', 'fr': 'Disponible sur Google Play'}
 OWN_KIND = {'en': 'Web game', 'ar': 'لعبة متصفح', 'fr': 'Jeu web'}
@@ -1305,7 +1308,8 @@ def page_game(l, g, by_cat, games):
              f'<button class="abtn rt-b" data-v="-1" type="button" aria-label="{esc(t(l, "dislike"))}"><svg viewBox="0 0 24 24" style="transform:rotate(180deg)"><path d="M7 10v10H4V10zm3 10h7.2a2 2 0 0 0 2-1.6l1.2-6A2 2 0 0 0 18.4 10H14l.8-4a1.8 1.8 0 0 0-3.3-1.3L10 9z"/></svg></button></span>'
              + (f'<a class="abtn abtn-gp" data-gp hidden href="https://play.google.com/store/apps/details?id={STORE[g["slug"]]}" target="_blank" rel="noopener" title="Google Play">'
                 f'<svg viewBox="0 0 24 24"><path d="M5 3.5v17l9-8.5z"/><path d="M5 3.5 17 10l-3 2.5M5 20.5 17 14l-3-1.5"/></svg><span>{esc(GP_TXT[l])}</span></a>' if g['slug'] in STORE
-                else f'<span class="abtn abtn-soon" title="Google Play">{esc(SOON_TXT[l])}</span>' if g['slug'] in STORE_SOON else '')
+                else f'<button type="button" class="abtn abtn-soon" style="cursor:pointer;opacity:1" title="{esc(SOON_TXT[l])}" aria-label="{esc(SOON_TXT[l])}" data-t="{esc(SOON_TXT[l])}" onclick="{SOON_JS}">'
+                     f'<svg viewBox="0 0 24 24" style="stroke:#22c55e"><path d="M5 3.5v17l9-8.5z"/><path d="M5 3.5 17 10l-3 2.5M5 20.5 17 14l-3-1.5"/></svg><span>{esc(SOON_TXT[l])}</span></button>' if g['slug'] in STORE_SOON else '')
              + f'<button class="abtn abtn-dl" id="dl" type="button" title="{esc(t(l, "install"))}"><svg viewBox="0 0 24 24"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg><span>{esc(t(l, "install"))}</span></button>'
              f'<button class="abtn fs-only" id="hb" type="button" title="{esc(t(l, "hide_bar"))}"><svg viewBox="0 0 24 24"><path d="M3 3l18 18M10.6 6.1A9.8 9.8 0 0 1 12 6c5 0 9 6 9 6a17 17 0 0 1-3 3.6M6.6 6.6C4.2 8.2 3 12 3 12s4 6 9 6a8.6 8.6 0 0 0 4.4-1.2"/></svg><span>{esc(t(l, "hide_bar"))}</span></button>'
              f'<button class="abtn qr-b" id="qrb" type="button" title="{esc(t(l, "on_phone"))}"><svg viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 18h2v2h-2zM14 18h2M18 14h2"/></svg><span>{esc(t(l, "on_phone"))}</span></button>'
