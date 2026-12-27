@@ -804,12 +804,57 @@ OWN_HUB = {'en': 'From Box Games', 'ar': 'أعمالنا', 'fr': 'Par Box Games'
 STORE = {'arrowmiz': 'com.techtopapp.arrowmaze', 'alnaji': 'app.alnaji.survivor'}
 GP_TXT = {'en': 'Get the app', 'ar': 'حمّل التطبيق', 'fr': "Télécharger l'app"}
 # 26 Dec 2026: our own games still in Google Play testing; their pages and their hub cards say «coming soon»
-STORE_SOON = {'stronghold-saladin-online', 'box-games-jawahir'}
+STORE_SOON = {'stronghold-saladin-online', 'box-games-jawahir', 'rocket-car-champion'}
+# 27 Dec 2026 (Mohamed): own games that also come for computers. Each platform: a link once it is out, None = «coming soon».
+# Android goes through STORE (Google Play id) / STORE_SOON above. To publish a build, put its link here.
+PLATFORMS = {'rocket-car-champion': {'windows': None, 'mac': None}}
+OWN_LOGO = {'rocket-car-champion'}   # the bar and the hub card show the game's own logo, not the card picture
+PL_TXT = {
+    'head': {'en': 'Download the game', 'ar': 'حمّل اللعبة', 'fr': 'Télécharger le jeu'},
+    'web': {'en': 'Browser', 'ar': 'المتصفح', 'fr': 'Navigateur'},
+    'android': {'en': 'Android', 'ar': 'أندرويد', 'fr': 'Android'},
+    'windows': {'en': 'Windows', 'ar': 'ويندوز', 'fr': 'Windows'},
+    'mac': {'en': 'Mac', 'ar': 'ماك', 'fr': 'Mac'},
+    'play': {'en': 'Play now, no download', 'ar': 'العب الآن بدون تحميل', 'fr': 'Jouer sans téléchargement'},
+    'gp': {'en': 'Google Play', 'ar': 'من جوجل بلاي', 'fr': 'Sur Google Play'},
+    'get': {'en': 'Download', 'ar': 'تحميل', 'fr': 'Télécharger'},
+    'soon': {'en': 'Coming soon', 'ar': 'قريباً', 'fr': 'Bientôt'},
+    'you': {'en': 'Your device', 'ar': 'جهازك', 'fr': 'Ton appareil'},
+}
+PL_ICON = {
+    'web': '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>',
+    'android': '<svg viewBox="0 0 24 24"><path d="M6 10h12v8a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1zM6 9a6 6 0 0 1 12 0zM8 4 9.5 6.5M16 4l-1.5 2.5M4 11v5M20 11v5M9 19v2M15 19v2"/></svg>',
+    'windows': '<svg viewBox="0 0 24 24"><path d="M3 5.5 10.5 4.5v7H3zM12 4.3 21 3v8.5h-9zM3 12.5h7.5v7L3 18.5zM12 12.5h9V21l-9-1.3z"/></svg>',
+    'mac': '<svg viewBox="0 0 24 24"><path d="M15.5 3c.2 1.4-.4 2.7-1.2 3.6-.9.9-2 1.5-3.2 1.4-.2-1.3.4-2.6 1.2-3.5.8-.9 2.1-1.5 3.2-1.5zM19.5 16.6c-.5 1.2-.8 1.7-1.5 2.7-1 1.4-2.3 3.1-4 3.1-1.5 0-1.9-1-3.9-1s-2.5 1-4 1c-1.7 0-2.9-1.6-3.9-3C-0.6 15.6 1.5 8.8 6 8.7c1.5 0 2.5 1 3.8 1 1.2 0 2-1 3.9-1 1.3 0 2.7.7 3.7 1.9-3.3 1.8-2.7 6.6.1 6z"/></svg>',
+}
+
+
+def platforms_block(l, g):
+    """27 Dec 2026: a download tile for each platform of our own multi-platform games; the visitor's own device is marked"""
+    plat = PLATFORMS.get(g['slug'])
+    if plat is None:
+        return ''
+    def tile(key, inner, href_=None, soon=False):
+        tag = f'<a class="pl-t" href="{href_}" target="_blank" rel="noopener"' if href_ else '<div class="pl-t' + (' pl-soon' if soon else '') + '"'
+        if href_:
+            tag += ''
+        close = '</a>' if href_ else '</div>'
+        return (f'{tag} data-pl="{key}">{PL_ICON[key]}<b>{esc(PL_TXT[key][l])}</b><span>{esc(inner)}</span>'
+                f'<i class="pl-you">{esc(PL_TXT["you"][l])}</i>{close}')
+    web = (f'<button type="button" class="pl-t pl-go" data-pl="web" onclick="var p=document.getElementById(\'play\');if(p){{p.scrollIntoView({{block:\'center\'}});p.click()}}">'
+           f'{PL_ICON["web"]}<b>{esc(PL_TXT["web"][l])}</b><span>{esc(PL_TXT["play"][l])}</span><i class="pl-you">{esc(PL_TXT["you"][l])}</i></button>')
+    gp = STORE.get(g['slug'])
+    andr = tile('android', PL_TXT['gp'][l], f'https://play.google.com/store/apps/details?id={gp}') if gp else tile('android', PL_TXT['soon'][l], soon=True)
+    pcs = ''.join(tile(k, PL_TXT['get'][l], plat[k]) if plat.get(k) else tile(k, PL_TXT['soon'][l], soon=True) for k in ('windows', 'mac'))
+    js = ("<script>(function(){var u=navigator.userAgent,k=/Android/i.test(u)?'android':/iPhone|iPad|iPod/i.test(u)?'web':"
+          "/Mac/i.test(u)?'mac':/Win/i.test(u)?'windows':'web',e=document.querySelector('.pl-grid [data-pl="'+k+'"]');if(e)e.classList.add('is-you')})()</script>")
+    return f'<section class="pl-box" aria-label="{esc(PL_TXT["head"][l])}"><h2>{esc(PL_TXT["head"][l])}</h2><div class="pl-grid">{web}{andr}{pcs}</div></section>{js}'
+
 SOON_TXT = {'en': 'Coming soon to Google Play', 'ar': 'قريباً على جوجل بلاي', 'fr': 'Bientôt sur Google Play'}
 GPL_TXT = {'en': 'Get it on Google Play', 'ar': 'حمّلها من جوجل بلاي', 'fr': 'Disponible sur Google Play'}
 OWN_KIND = {'en': 'Web game', 'ar': 'لعبة متصفح', 'fr': 'Jeu web'}
 OWN_PLAY = {'en': 'Play online', 'ar': 'العب الآن', 'fr': 'Jouer en ligne'}
-HUB_GAMES = ['arrowmiz', 'alnaji', 'modern-farm', 'stronghold-saladin-online', 'box-games-jawahir', 'box-games-sudoku', 'snake-2026', '2048']
+HUB_GAMES = ['arrowmiz', 'alnaji', 'rocket-car-champion', 'modern-farm', 'stronghold-saladin-online', 'box-games-jawahir', 'box-games-sudoku', 'snake-2026', '2048']
 ALL_GAMES = {}   # filled in main(): the hub page reads its game cards from the games themselves
 
 
@@ -834,8 +879,8 @@ def own_games_grid(l):
             store = ''
         gl = href(l, "game/" + slug + "/")   # 26 Dec 2026: the picture and the name open the game page too
         out.append(f'<article class="ow-card"><a class="ow-shot ow-wide" href="{gl}"><img src="{img}" alt="{esc(name)}" loading="lazy"></a>'
-                   f'<div class="ow-body"><div class="ow-top"><img class="ow-icon" src="{img}" alt="" style="object-fit:cover">'
-                   f'<span class="ow-kind">{esc(OWN_KIND[l])}</span></div><p class="ow-nm" dir="auto"><a href="{gl}">{esc(name)}</a></p>'
+                   f'<div class="ow-body"><div class="ow-top"><img class="ow-icon" src="{A(logo(g)) if slug in OWN_LOGO else img}" alt="" style="object-fit:cover">'
+                   f'<span class="ow-kind">{esc(OWN_KIND[l]) if slug not in PLATFORMS else esc(" · ".join(PL_TXT[k][l] for k in ("web", "android", "windows", "mac")))}</span></div><p class="ow-nm" dir="auto"><a href="{gl}">{esc(name)}</a></p>'
                    f'<p class="ow-desc">{esc(desc)}</p><div class="ow-cta"><a class="ow-btn" href="{href(l, "game/" + slug + "/")}">'
                    f'{esc(OWN_PLAY[l])}</a>{store}</div></div></article>')
     return '<div class="ow-grid">' + ''.join(out) + '</div>' if out else ''
@@ -1227,7 +1272,7 @@ def page_game(l, g, by_cat, games):
              f'<div class="st-side st-side-l">{"".join(card(l, x) for x in rel[:8])}</div>'
              f'<div class="st-side st-side-r">{"".join(card(l, x) for x in rel[8:16])}</div>'
              f'<i class="st-edge" id="sedge" aria-hidden="true"></i><button class="st-x" id="fsx" type="button" aria-label="{esc(t(l, "exit_full"))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg><b>Box Games</b></button></div>'
-             f'<div class="st-bar"><div class="st-name"><img src="{A(thumb(g))}" alt="" width="40" height="40" style="object-fit:cover"><div><p class="st-title" dir="auto">{esc(name)}</p>'
+             f'<div class="st-bar"><div class="st-name"><img src="{A(logo(g) if g["slug"] in OWN_LOGO else thumb(g))}" alt="" width="40" height="40" style="object-fit:cover"><div><p class="st-title" dir="auto">{esc(name)}</p>'
              f'<a class="chip" href="{href(l, f"category/{c}/")}">{esc(CATDATA[c][l]["name"])}</a></div></div>'
              f'<div class="st-act"><span class="rt" id="rt" data-g="{g["slug"]}">'
              f'<button class="abtn rt-b" data-v="1" type="button" aria-label="{esc(t(l, "like"))}"><svg viewBox="0 0 24 24"><path d="M7 10v10H4V10zm3 10h7.2a2 2 0 0 0 2-1.6l1.2-6A2 2 0 0 0 18.4 10H14l.8-4a1.8 1.8 0 0 0-3.3-1.3L10 9z"/></svg><b class="rt-n"></b></button>'
@@ -1244,7 +1289,7 @@ def page_game(l, g, by_cat, games):
     under = ''.join(card(l, x) for x in rel[12:24])
     more = ''.join(card(l, x) for x in rel[24:60])
     body += (f'<main class="mn mn-g">{crumbs}<div class="gl">'
-             f'<div class="gl-c">{stage}{info_table(l, g, r)}{ad("game", "ad-1")}</div>'
+             f'<div class="gl-c">{stage}{platforms_block(l, g)}{info_table(l, g, r)}{ad("game", "ad-1")}</div>'
              f'<aside class="gl-side" aria-label="{esc(t(l, "more_like"))}"><div class="side-g">{side}</div></aside>'
              f'<aside class="gl-ad">{ad("side_r", "ad-r")}{ad("side_l", "ad-sky")}</aside></div>'
              f'<div class="grid under-g">{under}</div>'
@@ -1795,8 +1840,9 @@ def main():
     # then the best 100 of GameMonetize («most played»), then the best 100 of GamePix (quality score), then the
     # rest as before. data/v3/popularity.json is refreshed every week by .github/workflows/popularity.yml.
     # 27 Dec 2026 (Mohamed): Modern Farm, our newest game, goes first and also shows in Arcade, not only Strategy
-    OWN = ['modern-farm', 'stronghold-saladin-online', 'arrowmiz', 'alnaji', 'box-games-jawahir', 'box-games-sudoku', 'snake-2026']
-    for s_, cs in {'modern-farm': ['strategy', 'arcade']}.items():
+    # 27 Dec 2026 (Mohamed): Rocket Car Champion, our newest game, first; it shows in Racing and Sports
+    OWN = ['rocket-car-champion', 'modern-farm', 'stronghold-saladin-online', 'arrowmiz', 'alnaji', 'box-games-jawahir', 'box-games-sudoku', 'snake-2026']
+    for s_, cs in {'modern-farm': ['strategy', 'arcade'], 'rocket-car-champion': ['racing', 'sports']}.items():
         if s_ in games:
             have_ = games[s_].get('cats') or [games[s_]['cat']]
             games[s_]['cats'] = have_ + [c for c in cs if c not in have_]
