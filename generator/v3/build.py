@@ -469,11 +469,48 @@ def repo_rules():
     # pipeline ever looks at the target: _redirects is served straight by Cloudflare Pages and no build
     # step reads it. Check it here, where a mistake stops the build and shows up in the Actions run,
     # instead of leaving a dead redirect that only whoever clicks the old URL months later will find.
-    dead = [(g.get('slug'), g.get('redirect_to')) for g in redirects
-            if not g.get('redirect_to')
-            or (g['redirect_to'] not in cat and not (V3 / 'games' / (str(g['redirect_to']) + '.json')).exists())]
+    def _target_page(t):
+        if not t:
+            return False
+        if str(t).startswith('/'):          # a hand-written target such as /games/ or /category/arcade/
+            return True
+        return t in cat or (V3 / 'games' / (str(t) + '.json')).exists()
+    dead = [(g.get('slug'), g.get('redirect_to')) for g in redirects if not _target_page(g.get('redirect_to'))]
     if dead:
         sys.exit('build stopped: redirect with no target page -> ' + ', '.join('%s -> %s' % d for d in dead))
+    # _redirects is served by Cloudflare Pages straight from the repo: no build step reads it, so a line
+    # typed in by hand never meets the registry that is supposed to be its source, and the old URL can end
+    # up on a 404. Compare both ways and stop the build on any disagreement.
+    red_file = SRC / '_redirects'
+    if red_file.exists():
+        want = set()
+        for g in redirects:
+            t = g.get('redirect_to')
+            if not t:
+                continue
+            tgt = t if str(t).startswith('/') else '/game/%s/' % t
+            ltgt = t if str(t).startswith('/') else '/:lang/game/%s/' % t
+            want.add('/game/%s* %s 301' % (g['slug'], tgt))
+            want.add('/:lang/game/%s* %s 301' % (g['slug'], ltgt))
+        baseline = set()
+        bf = SRC / 'tools/gen/redirect_baseline.txt'
+        if bf.exists():
+            baseline = {l.strip() for l in bf.read_text(encoding='utf-8').splitlines()
+                        if l.strip() and not l.strip().startswith('#')}
+        have = set()
+        for line in red_file.read_text(encoding='utf-8').splitlines():
+            line = line.strip()
+            if line and not line.startswith('#') and re.match(r'^/(:lang/)?game/[^ ]*\* ', line):
+                have.add(line)
+        extra = sorted(have - want - baseline)
+        missing = sorted(want - have)
+        if extra or missing:
+            why = []
+            if extra:
+                why.append('in _redirects but in neither registry.json nor the baseline: ' + ' | '.join(extra))
+            if missing:
+                why.append('a registry redirect with no line in _redirects: ' + ' | '.join(missing))
+            sys.exit('build stopped: redirect lines disagree -> ' + ' ; '.join(why))
     themes = ('christmas', 'santa', 'easter', 'halloween', 'diwali', 'hanukkah', 'ramadan', 'eid',
               'music', 'dance', 'song', 'rhythm', 'melody', 'incredibox')
     return drop, held, themes

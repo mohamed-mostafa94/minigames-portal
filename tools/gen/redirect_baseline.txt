@@ -1,0 +1,32 @@
+# Game redirect lines in _redirects that have no row in registry.json, frozen on 27 Dec 2026.
+# These predate the build check and nothing here records why each one was made, so they are listed
+# as they are instead of being given an invented reason. The check in generator/v3/build.py fails the
+# build for any game-redirect line that is neither in registry.json nor in this list, so a hand edit
+# to _redirects cannot slip through unnoticed. Removing a line from here is safe once its slug gets a
+# proper registry row.
+/game/8ball* /games/ 301
+/game/ran-and-jump-jumbo-runner* /game/ran-and-jump-jambo-runner/ 301
+/:lang/game/ran-and-jump-jumbo-runner* /:lang/game/ran-and-jump-jambo-runner/ 301
+/game/mini-golf* /category/arcade/ 301
+/game/cartoon-bricks* /game/brick-breaker-classic-arcade-fun/ 301
+/:lang/game/cartoon-bricks* /:lang/game/brick-breaker-classic-arcade-fun/ 301
+/game/join-pusher-3d* /games/ 301
+/game/join-scroll-run* /games/ 301
+/game/collect-the-gift* /games/ 301
+/game/labo-brick-train-game-for-kids* /games/ 301
+/game/your-past* /category/puzzle/ 301
+/game/hexa-sort-3d* /category/puzzle/ 301
+/game/level-eaten* /category/puzzle/ 301
+/game/crazy-chicken-jump* /game/grass-cutting-puzzle/ 301
+/game/chocolate-block* /game/candy-blocks-game/ 301
+/:lang/game/chocolate-block* /:lang/game/candy-blocks-game/ 301
+/game/clockhead* /game/clock-head/ 301
+/:lang/game/clockhead* /:lang/game/clock-head/ 301
+/game/jumperbot* /game/jumper-bot/ 301
+/:lang/game/jumperbot* /:lang/game/jumper-bot/ 301
+/game/santa-runner-online* /category/arcade/ 301
+/:lang/game/santa-runner-online* /:lang/category/arcade/ 301
+/game/shadow-duel* /category/arcade/ 301
+/game/snaklaus* /category/arcade/ 301
+/game/soccerlat-3d-football-online* /category/arcade/ 301
+/game/your-obby-labyrinth* /category/arcade/ 301
