@@ -7,7 +7,8 @@ import {enginePreview,fullTowerMix} from './engine-preview.js';
 import {sealedInterior} from './draft.js';
 import {auditGroundedDraft} from './grounded-audit.js';
 import {confirmLocalDraft,checkpointLocalPiece,stopLocalDraft} from './local-checkpoint.js';
-import {openAutoPerimeter} from './auto-perimeter-ui.js';
+import {openAutoPerimeter} from './auto-perimeter-ui.js?v=b228';
+import {FULL_GAME} from './full-game.js';
 import { makeBanners } from './battle-banners.js?v=b208';
 import { BRIEFING_AR } from './battle-briefings.js?v=b209';
 import { readPerimeterGrid, showPerimeterGrid } from './perimeter-local.js';
@@ -43,17 +44,17 @@ import { makeReserve, enlist, deployNext, elimination } from './reserve.js';
 // the river who builds the same way and comes for you.
 import * as THREE from '../three.module.js?v=b11dec-a';
 import { mergeGeometries } from '../lib/BufferGeometryUtils.js';
-import * as W from './world.js?v=vegetation-review2';
+import * as W from './world.js?v=b228';
 import { createCrowd, createHerds } from './crowd.js?v=b101';
-import { makeBuilding, makeGranaryStock, materials, setStock, releaseBuildingAssets } from './models.js?v=b103';
+import { makeBuilding, makeGranaryStock, materials, setStock, releaseBuildingAssets } from './models.js?v=b229';
 const SIEGE = ['mangonel', 'springald', 'ballista'];
 const BREACH = ['ram', 'ladder', 'siegetower'];
 const NEWT = ['cav', 'slinger', 'naft', 'assassin'];
 import { DEF, RES, FOODS, WEAPONS, STORE_OF, CATS, TROOPS, SIDES, TAX } from './defs.js?v=b91';
 import * as SND from './sound.js?v=b36';
 import { createHeroes } from './hero.js?v=b106b';
-import * as PR from './progress.js?v=b195-entry';
-import {parseEntryPage, entryLabel, entrySaveKey, entryURL, entryHandled, stageEntry, takeEntry, markEntrySeen} from './first-entry.js?v=b225';
+import * as PR from './progress.js?v=b228';
+import {parseEntryPage, entryLabel, entrySaveKey, entryURL, entryHandled, stageEntry, takeEntry, markEntrySeen} from './first-entry.js?v=b228';
 import * as ON from './online.js?v=b72';
 import { guard as makeCastleGuard } from './castle-guard.js?v=b138-guard-local1';
 import { createFish, createFlocks, graze, boatModel, shipModel, createWeather, cityModel, createDust, createBeasts } from './life.js?v=b91';
@@ -79,13 +80,13 @@ function sideName(sd) { if(S.raid?.testGuest&&!S.raid.localDefense&&sd?.matchNam
 const bn = k => k === 'worship' ? L(S.sides[0] && S.sides[0].style === 'cr' ? 'b_church' : 'b_mosque') : L('b_' + k), rn = r => L('r_' + r), tn = t => L(STORY&&t==='lord'?'hattinLeader':STORY&&t==='assassin'?'hattinScout':'tr_'+t), lordOf = st => L('l_' + st);
 const infoOf = k => { const v = L('i_' + k); return v === 'i_' + k ? '' : v; };
 
-const BUILD = 'b228-city-parity';
+const BUILD = 'b229-online-art-sites';
 
 window.__BUILD = BUILD;
 const $ = (id) => document.getElementById(id);
 const q = new URLSearchParams(location.search);
 let appBackgrounded=false;
-const PRIVATE_TEST_APP=location.origin==='https://appassets.androidplatform.net';
+const PRIVATE_TEST_APP=FULL_GAME;   // Test 228: the app and the website run the same full game
 const entryPage=parseEntryPage(location.origin,q,location.hash);
 const isolatedEntry=!!entryPage.practice||entryPage.landing;
 const practiceKey=entrySaveKey(entryPage.practice);
@@ -620,7 +621,9 @@ function placeProblem(side, kind, i0, j0) {
     if(def.need==='shore'&&!shore)return L('pShore');
     // own land: within reach of the keep
     const k = S.sides[side].keep;
-    if(k&&!def.bridge&&!withinCastleLand(side,k,x,z))return L('pFar');
+    // Test 228: clay and iron lie where the land has them; on some lands that is past the castle's usual reach, so
+    // a clay pit or a mine may stand on its source wherever it is (an outpost), on every land alike.
+    if(k&&!def.bridge&&!(def.need==='clay'||def.need==='iron')&&!withinCastleLand(side,k,x,z))return L('pFar');
     // the ground must not be too steep
     let lo = 99, hi = -99;
     for (const [i, j] of cells) { const [cx, cz] = W.cellCenter(i, j); const h = W.groundHeight(cx, cz); lo = Math.min(lo, h); hi = Math.max(hi, h); }
@@ -651,9 +654,7 @@ const STREET_EXEMPT=new Set(['wall','moat','gate','bridge','campfire']);
 const STREET_MOUNT=new Set(['tower','mangtower','volleytower','mangonel','ballista']);
 const PERIMETER_TOWERS=new Set(['tower','mangtower','volleytower']);
 const STREET_ANCHORS=new Set(['keep','campfire','shipyard','dock','fisher','claypit','mine']);
-// Test 228: this was gated on the app-only flag, so the website fell back to the old building art and the old
-// castle tiers while the phone showed the new city layout. Both now use the same rules and the same art.
-function cityStreetRules(){return !STORY&&!S.qb&&!S.raid&&(!ONCASTLE||TEST_HOME&&!TEST_DEFENSE)&&!ADVISOR_TEST&&!RESERVE_ONLY;}
+function cityStreetRules(){return PRIVATE_TEST_APP&&!STORY&&!S.qb&&!S.raid&&(!ONCASTLE||TEST_HOME&&!TEST_DEFENSE)&&!ADVISOR_TEST&&!RESERVE_ONLY;}
 function cityGapKind(kind){return !!DEF[kind]&&!STREET_EXEMPT.has(kind);}
 function cityMountAt(kind,i,j){
     if(!STREET_MOUNT.has(kind))return false;const d=DEF[kind];
@@ -921,11 +922,14 @@ function openAutoWall(fromEditor=false){
     }
     // Test 224: the full-wall plan is worked out on the next tick so the button answers at once
     // instead of freezing for about three seconds before the panel appears.
+    // Test 228: the flag was cleared before the second call, so the second call deferred again, forever: the wall
+    // panel never opened («بنجهّز مكان السور…» and nothing). The second call now goes straight to the plan.
     if(!autoWallDeferred){autoWallDeferred=true;toast(autoCopy('بنجهّز مكان السور…','Working out the wall…'));
-        setTimeout(()=>{autoWallDeferred=false;try{openAutoWall(fromEditor);}catch(_){}},0);return;}
+        setTimeout(()=>{try{openAutoWall(fromEditor);}catch(e){console.error('auto wall',e);toast(autoCopy('ما قدرناش نجهّز السور. جرّب تاني.','Could not work out the wall. Try again.'),true);}finally{autoWallDeferred=false;}},30);return;}
     const model=autoGuideModel();
     const training=trainingAutoWall();
-    const dialog=openAutoPerimeter({lang:LANG,arabic,model,onAdvice:training?showDefenseAdvice:null,available:()=>S.sides[0].res,practice:training,guide:training?trainCopy('perimeterLive'):'',confirm:(draft)=>{
+    const firstFree=!training&&autoWallFreeNow();
+    const dialog=openAutoPerimeter({lang:LANG,arabic,model,onAdvice:training?showDefenseAdvice:null,available:()=>S.sides[0].res,practice:training,free:firstFree,guide:training?trainCopy('perimeterLive'):'',confirm:(draft)=>{
         const stale=autoCopy('الأرض اتغيرت. افتح معاينة جديدة من غير ما يتخصم منك حاجة.','The ground changed. Open a new preview; nothing was charged.');
         if(!autoMode()||(placing&&placing!==draftFrom)||(training&&!trainingAutoWall())||!draft?.ok||draft.gates?.length!==2||!fullTowerMix(draft.towers)||autoPerimeterJournal?.status==='active')return stale;
         const world=autoGround();world.transientUnits=true;if(world.missingDoors.length||!auditGroundedDraft(world,draft).ok||!draft.ops.every(o=>autoDryPreview(0,o.kind,...o.base))||draft.protectedPlots?.some(p=>playerPlaceProblem(p.kind,...p.base)||!keepNearbyTroopLanes(p.kind,...p.base)))return stale;
@@ -935,6 +939,7 @@ function openAutoWall(fromEditor=false){
         const result=confirmLocalDraft({storage:localStorage,key:SAVE_KEY,expected:localStorage.getItem(SAVE_KEY),plan:ops,defs:DEF,gates,edge:draft.edge,suggested:(draft.protectedPlots||[]).map(p=>[p.kind,...p.base]),verifyPlan:checked=>JSON.stringify(checked)===JSON.stringify(ops)});
         if(result.status!=='saved')return autoCopy('ما قدرناش نحفظ خطة السور.','Could not save the perimeter plan.');
         autoPerimeterJournal=JSON.parse(result.raw).autoPerimeter;autoNext=S.t;autoStatus='';autoRetryBlocked=false;autoBlockedPieces.clear();
+        if(firstFree){autoPerimeterJournal.free=true;S.autoWallFreeUsed=true;saveGame(true,false);}   // Test 228: the first wall costs nothing
         if(draftFrom)cancelPlace();
         if(training){
             tut.wallAutoSeen=true;saveGame(true,false);coachAim(null);const b=draft.bounds,[x,z]=W.cellCenter(Math.round((b.left+b.right)/2),Math.round((b.top+b.bottom)/2));
@@ -960,54 +965,41 @@ function paintTrainingPerimeterProgress(){
     if(out.textContent!==msg)out.textContent=msg;
 }
 function autoWarn(ar,en){const text=autoCopy(ar,en);if(text===autoStatus)return;autoStatus=text;paintTrainingPerimeterProgress();toast(text,true);}
-// Test 221: the ring went down one piece every 0.65 s (0.18 s in training): a 171-piece ring kept the player
-// waiting for one to two minutes. Now 2 pieces per step, every 0.1 s in training and every 0.3 s otherwise
-// (more pieces in one frame made the frame itself stutter).
+// Test 228: the ring used to save the whole game twice per piece (a full JSON write and read-back), find a path to
+// every building and audit the whole remaining ring before each piece. A 170-piece ring took minutes and the
+// heavy frames froze the game. The ring was checked in full when it was confirmed, so now each frame places up to
+// 8 pieces with only the cheap per-piece check (ground free and level, nobody standing there), pays for them, and
+// the game is saved once every half second and at the end.
+// The first wall of a castle is free (Mohamed, 27 Dec): it is built at once without materials; later rings cost.
+const AUTO_BATCH=8;let autoSaveAt=0;
+function autoWallFreeNow(){return !S.autoWallFreeUsed;}
 function autoWallTick(){
-    const many=2;
-    for(let k=0;k<many;k++)if(!autoWallStep(k>0))break;
-}
-function autoWallStep(more){
-    const j=autoPerimeterJournal;if(!autoMode()||!j||j.status!=='active'||autoRetryBlocked||placing||loadSaveFence||recovery||(!more&&S.t<autoNext))return false;
-    const practice=trainLock()&&GOALS[goalI]?.key==='g9',free=practiceBuildFree();
-    autoNext=S.t+((ADVISOR_TEST||practice)?.1:.3);const next=j.ops[j.cursor];
-    if(!next?.base||!DEF[next.kind]||!Array.isArray(j.gates)||!j.gates.length){autoRetryBlocked=true;autoWarn('خطة السور محتاجة مراجعة.','Perimeter plan needs review.');return false;}
-    // Training provides the exact missing materials for the next piece, as in the manual lesson.
-    if(practice&&!free)for(const [key,qty] of Object.entries(DEF[next.kind].cost))S.sides[0].res[key]=Math.max(S.sides[0].res[key]||0,qty);
-    const affordable=j.ops.findIndex((o,i)=>i>=j.cursor&&DEF[o.kind]&&(free||canAfford(0,DEF[o.kind].cost)));
-    if(affordable<0){autoWarn('البناء مستني الموارد. هيكمّل لما تتوفر.','Waiting for materials. Construction will continue when they are available.');return false;}
-    const world=autoGround();world.transientUnits=true;
-    const gateList=j.gates.map(g=>({...g,kept:world.read(W.idx(...g.base))?.kind==='gate'}));
-    if(gateList.some(g=>g.kept&&world.read(W.idx(...g.base)).rise<1))return false;
-    const ops=j.ops.slice(j.cursor).map(o=>({...o,cells:DEF[o.kind]?footprintCells(...o.base,DEF[o.kind].w,DEF[o.kind].d):[]}));
-    // A single blocked plot must not stop the whole ring: skip it and keep building the rest,
-    // so a wall that ran out of bricks earlier still continues once they arrive.
-    let index=-1, piece=null, tried=0;
-    for(let i=affordable;i<j.ops.length&&tried<8;i++){
-        const o=j.ops[i];
-        if(!DEF[o.kind]||autoBlockedPieces.has(i)||autoOccupied(o))continue;
-        if(!(free||canAfford(0,DEF[o.kind].cost)))break;
-        tried++;
-        if(!autoDryPreview(0,o.kind,...o.base)||!auditGroundedDraft(world,{ok:true,ops,gates:gateList,edge:j.edge}).ok){autoBlockedPieces.add(i);continue;}
-        index=i;piece=o;break;
+    const j=autoPerimeterJournal;if(!autoMode()||!j||j.status!=='active'||autoRetryBlocked||placing||loadSaveFence||recovery)return;
+    if(!Array.isArray(j.ops)||!Array.isArray(j.gates)||!j.gates.length){autoRetryBlocked=true;autoWarn('خطة السور محتاجة مراجعة.','Perimeter plan needs review.');return;}
+    const practice=trainLock()&&GOALS[goalI]?.key==='g9',free=j.free===true||practiceBuildFree()||practice;
+    let placed=0,waiting=false;
+    while(placed<AUTO_BATCH&&j.cursor<j.ops.length){
+        const o=j.ops[j.cursor],d=DEF[o?.kind];
+        if(!d||!o.base){j.skipped=(j.skipped||0)+1;j.cursor++;continue;}
+        if(autoOccupied(o)){break;}                       // someone is standing on the plot: try again next frame
+        if(!autoDryPreview(0,o.kind,...o.base)){j.skipped=(j.skipped||0)+1;j.cursor++;continue;}   // plot taken since: skip it
+        if(!free&&!canAfford(0,d.cost)){waiting=true;break;}
+        const b=addBuilding(0,o.kind,...o.base,false,{dry:true});
+        if(!b){j.skipped=(j.skipped||0)+1;j.cursor++;continue;}
+        if(!free)pay(0,d.cost);
+        if(o.kind==='gate'){b.chainGateAxis=o.axis;b.mesh.rotation.y=o.axis===1?0:Math.PI/2;b.gateMode='open';}
+        j.cursor++;placed++;
     }
-    if(index<0){autoWarn('السور مستني: في مكان أو طريق مسدود في اللفة.','The ring is waiting: a plot or path is blocked.');return false;}
-    if(world.missingDoors.length){autoWarn('السور وقف مؤقتًا: الطريق أو مكان البناء اتغيّر.','Perimeter paused: the route or building plot changed.');return false;}
-    if(!saveGame(true,false)){autoWarn('البناء مستني لحد ما الحفظ يشتغل.','Construction is waiting until the game can save.');return false;}
-    const result=checkpointLocalPiece({storage:localStorage,key:SAVE_KEY,expected:localStorage.getItem(SAVE_KEY),defs:DEF,index,practiceFree:free,verifyStep:o=>autoDryPreview(0,o.kind,...o.base)&&!autoOccupied(o),hitPoints:k=>Math.round(DEF[k].hp*buildingMul(0,k))});
-    if(result.status!=='saved'){autoWarn('ما قدرناش نحفظ القطعة.','Could not save the next piece.');return false;}
-    // A durable checkpoint is authoritative. Fence all other save writers until the scene matches it.
-    loadSaveFence=true;
-    try{
-        const saved=JSON.parse(result.raw),b=addBuilding(0,piece.kind,...piece.base,false,{dry:true});
-        if(!b)throw new Error('Perimeter piece requires saved recovery');
-        if(piece.kind==='gate'){b.chainGateAxis=piece.axis;b.mesh.rotation.y=piece.axis===1?0:Math.PI/2;b.gateMode='open';}
-        Object.assign(S.sides[0].res,saved.sides[0].res);autoPerimeterJournal=saved.autoPerimeter;
-        loadSaveFence=false;autoStatus='';autoBlockedPieces.clear();refreshBar();paintTrainingPerimeterProgress();
-        if(autoPerimeterJournal.status==='finished'){toast(autoCopy('اتحطّت آخر قطعة في السور.','The last perimeter piece was placed.'));if(practice){tut.wallLessonBuilt=true;document.querySelector('#auto-perimeter-dialog[data-wall-progress][open]')?.close();tickGoal();coachTick();saveGame(true,false);}}
-        return autoPerimeterJournal.status==='active';
-    }catch{autoRetryBlocked=true;autoWarn('القطعة محفوظة. اقفل وافتح من جديد عشان تكمل بأمان.','The piece is saved. Reopen the castle to continue safely.');}
-    return false;
+    if(waiting)autoWarn('البناء مستني الموارد. هيكمّل لما تتوفر.','Waiting for materials. Construction will continue when they are available.');
+    else if(placed&&autoStatus){autoStatus='';}
+    if(placed){refreshBar();paintTrainingPerimeterProgress();}
+    const done=j.cursor>=j.ops.length;
+    if(done){
+        j.status='finished';
+        toast(autoCopy('السور اتبنى حوالين القلعة.','The wall is built around the castle.'));
+        if(practice){tut.wallLessonBuilt=true;document.querySelector('#auto-perimeter-dialog[data-wall-progress][open]')?.close();tickGoal();coachTick();}
+    }
+    if(placed&&(done||performance.now()>autoSaveAt)){autoSaveAt=performance.now()+500;saveGame(true,false);}
 }
 function addBuilding(side, kind, i0, j0, instant = false, placement = null) {
     const storyWall=STORY&&side===1&&kind==='wall'&&placement?.storyWall===true;
@@ -1316,7 +1308,7 @@ function dropOwnedDecor(b) {
     for (const geom of geoms) geom.dispose();
     for (const mat of mats) mat.dispose();
 }
-function tieredCastle(side){return side===0&&(cityStreetRules()||TEST_HOME||S.raid?.computerMatch)||side===1&&!!S.raid?.visualLevels;}
+function tieredCastle(side){return side===0&&(cityStreetRules()||TEST_HOME||S.raid?.computerMatch||S.raid?.testGuest===true)||side===1&&(!!S.raid?.visualLevels||S.raid?.testGuest===true);}   // Test 228: online matches use the new castle tiers on both sides
 function districtModel(side,kind,lv){
     if(!(districtMode()&&side===0||tieredCastle(side))||S.sides[side]?.style!=='ay'||!['house','granary','barracks'].includes(kind))return null;
     const rank=Math.min(5,Math.max(1,Math.floor(lv)||1));
@@ -5054,6 +5046,8 @@ function raidBegin(r) {
         banner(S.sides[1].matchName,guestText('ابني ودرّب وهاجم في الجولة. حفظ قلعتك الأصلية مش هيتغيّر.','Build, train and attack in this round. Your saved castle stays unchanged.'));
         const p=$('match-computer-tag');p.hidden=false;
         p.replaceChildren(portraitImage(portraitSource(r.portrait||{commander:S.sides[0].leader})),onlineNode('span',S.sides[0].matchName),onlineNode('span',guestText('ضد','vs')),portraitImage(commanderPortrait(fl)),onlineNode('span',S.sides[1].matchName));
+        // Test 228: the «you vs him» card stayed over the field all match long; it shows at the start, then goes
+        p.style.transition='opacity .6s';p.style.opacity='1';setTimeout(()=>{p.style.opacity='0';setTimeout(()=>{p.hidden=true;p.style.opacity='';},650);},6000);
     }
     document.body.classList.add('raidmode');
     if(S.raid.live){S.raid.live.total=S.buildings.filter(b=>b.side===1&&b.alive).reduce((n,b)=>n+Math.max(0,b.maxHp||0),0)||1;liveHud();}
@@ -5328,6 +5322,7 @@ function startLocalDefense(){
 }
 function testCastleHub(box){
     if(!testCastlePlaced||!saveGame(true,false)){toast(guestText('ابنِ مبنى في قلعتك واحفظه الأول','Place and save a building in your castle first'),true);return;}
+    try{const d=testHomeData();if(d?.testCastlePlaced)autoPublishCastle(d,true);}catch{}
     pause(false);S.paused=true;$('online').classList.add('on');guestLobby(box);
 }
 function onlineNode(tag,copy,cls){const e=document.createElement(tag);e.textContent=copy;if(cls)e.className=cls;return e;}
@@ -5450,7 +5445,15 @@ function testAccountPanel(box){
 function portraitImage(src,alt=''){
     const img=new Image();img.src=src;img.alt=alt;img.className='match-portrait';return img;
 }
-function testMatchSetup(box){
+function testQuickMatch(box,room){
+    const latest=testHomeData(),profile=testService().profile();
+    if(!latest?.testCastlePlaced){goTestCastle(latest);return;}
+    const army=ON.raidArmy(latest,ON.castleGuardRows(latest,TROOPS,CIVIL_GUARD_MAX),TROOPS);
+    if(!army.length){toast(guestText('مفيش جنود جاهزين للمعركة. اعمل جنود في قلعتك الأول.','No troops are ready to fight. Train soldiers in your castle first.'),true);return;}
+    const p=latest.sides[0],myStyle=p.style==='cr'?'cr':'ay',initial=p.leader||(myStyle==='cr'?'richard':'saladin');
+    testMatchmaking(box,{choice:readPortrait(localStorage,profile?.id,initial),profile,latest,army,myStyle,initial,room});
+}
+function testMatchSetup(box,only=null){
     stopGuestRead();const ctl=new AbortController();guestRequest=ctl;
     const own=testHomeData(),profile=testService().profile(),id=profile?.id;
     if(!own?.testCastlePlaced){goTestCastle(own);return;}
@@ -5497,7 +5500,9 @@ function testMatchSetup(box){
         if(!latest?.testCastlePlaced||!army.length){status.textContent=guestText('مفيش جنود جاهزين للمعركة. الحرس والجنود على السفن يفضلوا مكانهم.','No troops are ready to fight. Castle guards and embarked troops stay behind.');return;}
         testMatchmaking(box,{choice,profile,latest,army,myStyle,initial});
     };
-    show();box.replaceChildren(title,hero,strip,photo,browse,privacy,notice,opponent,friends,status,back);
+    show();
+    if(only==='room'){title.textContent=guestText('العب مع أصحابك','Play with friends');notice.textContent=guestText('اضغط «اعمل غرفة» وابعت الكود اللي هيظهر لصاحبك، أو اكتب كود غرفته واضغط «ادخل الغرفة».','Tap Open a room and send the code to your friend, or type his room code and tap Join room.');box.replaceChildren(title,notice,friends,status,back);return;}
+    box.replaceChildren(title,hero,strip,photo,browse,privacy,notice,opponent,friends,status,back);
 }
 // 24 Dec 2026: the search screen he asked for. Two circles: his portrait, and the opponent's circle turning
 // through the commanders while the game looks for a player who is online. A player online is taken first, then a
@@ -5616,12 +5621,25 @@ function guestLobby(box,track='hub'){
     edit.type=defend.type='button';edit.id='test-edit-castle';defend.id='test-defense';
     edit.onclick=()=>{stopGuestRead();goTestCastle(testHomeData());};
     const other=own.map===ARENA?testHomeData('green'):testHomeData(ARENA);
-    if(own.map!==ARENA||other){const arenaChoice=node('button',own.map===ARENA?guestText('ارجع لقلعتي القديمة','Open my original castle'):other?guestText('افتح قلعة الساحة المتوازنة','Open balanced-field castle'):guestText('ابدأ قلعة الساحة المتوازنة','Start a balanced-field castle'),'go');arenaChoice.type='button';arenaChoice.id='test-balanced-castle';arenaChoice.onclick=()=>{stopGuestRead();goTestCastle(other,false,own.map===ARENA?'green':ARENA);};actions.append(arenaChoice);}
+    if(own.map!==ARENA||other){const arenaChoice=node('button',own.map===ARENA?guestText('ارجع لقلعتي القديمة','Open my original castle'):other?guestText('افتح قلعة الساحة المتوازنة','Open balanced-field castle'):guestText('ابدأ قلعة الساحة المتوازنة','Start a balanced-field castle'),'go');arenaChoice.type='button';arenaChoice.id='test-balanced-castle';arenaChoice.onclick=()=>{stopGuestRead();goTestCastle(other,false,own.map===ARENA?'green':ARENA);};/* Test 228: one castle per player, no second-castle choice in the hub */}
     defend.onclick=()=>{stopGuestRead();goTestCastle(testHomeData(),true);};
     const practice=node('button',guestText('تمرّن ضد الكمبيوتر','Practice against the computer'),'go');practice.id='test-practice';practice.type='button';practice.onclick=()=>guestLobby(box,'practice');
     const snapshots=node('button',guestText('غارات على نُسخ القلاع','Raid saved castles'),'go');snapshots.id='test-snapshots';snapshots.type='button';snapshots.onclick=()=>guestLobby(box,'snapshots');
     const back=node('button',guestText('رجوع لاختيار اللعب','Back to play options'),'go');back.id='test-play-back';back.type='button';back.onclick=()=>guestLobby(box);
-    if(track==='hub'){const play=node('button',guestText('العب مع صاحبك أو دوّر على خصم','Play a friend or find an opponent'),'go');play.id='test-match-start';play.type='button';play.onclick=()=>testMatchSetup(box);actions.append(play,edit,practice,defend,snapshots);box.replaceChildren(heading,note,actions);return;}
+    // Test 228: one clear choice per way to play (Mohamed: «things are mixed together»). Play a live opponent (a
+    // human-like computer commander takes the seat when nobody is online), play friends in a room, attack the
+    // castles other players left online, or go back to building. Practice and defense rehearsal left the hub.
+    if(track==='hub'){
+        const play=node('button',guestText('⚔️ العب أونلاين','⚔️ Play online'),'go');play.id='test-match-start';play.type='button';play.onclick=()=>testQuickMatch(box,null);
+        const sub1=node('small',guestText('بندوّر على لاعب أونلاين، ولو مفيش حد بتلعب مع قائد تاني','We find a player online; if nobody is there you face another commander'),'hub-sub');
+        const friends=node('button',guestText('👥 العب مع أصحابك','👥 Play with friends'),'go');friends.id='test-friends';friends.type='button';friends.onclick=()=>testMatchSetup(box,'room');
+        const sub2=node('small',guestText('اعمل غرفة وابعت الكود لصاحبك، أو ادخل بكود غرفته','Open a room and send the code, or join with his code'),'hub-sub');
+        const raids=node('button',guestText('🏰 هاجم قلاع اللاعبين','🏰 Attack players’ castles'),'go');raids.id='test-snapshots';raids.type='button';raids.onclick=()=>guestLobby(box,'snapshots');
+        const sub3=node('small',guestText('قلاع اللاعبين المسجلين موجودة دايمًا، حتى لو أصحابها مش فاتحين','Registered players’ castles are always there, even when their owners are away'),'hub-sub');
+        edit.textContent=guestText('🔨 كمّل بناء قلعتي','🔨 Keep building my castle');
+        note.textContent=profile?guestText('قلعتك مسجّلة أونلاين وبتتحدّث لوحدها، وأي لاعب يقدر يشوفها ويهاجمها.','Your castle is registered online and updates by itself; any player can see and attack it.'):guestText('سجّل اسمك عشان قلعتك تفضل أونلاين واللاعبين يقدروا يهاجموها.','Register a name so your castle stays online for other players to attack.');
+        const opt=(b,sub)=>{const w=node('div','','hub-opt');w.style.cssText='display:flex;flex-direction:column;gap:4px;margin:6px 0';b.style.width='100%';if(sub){sub.style.cssText='opacity:.8;font-size:12px;text-align:center';w.append(b,sub);}else w.append(b);return w;};
+        box.replaceChildren(heading,note,opt(play,sub1),opt(friends,sub2),opt(raids,sub3),opt(edit));return;}
     if(track==='practice')note.textContent=guestText('تمرين من غير ترتيب. خصمك الكمبيوتر، مش لاعب أونلاين.','Unranked practice. Your opponent is the computer, not an online player.');
     box.replaceChildren(heading,note,status,list,...(track==='snapshots'?[retry]:[]),back);
     const fail=()=>{status.classList.remove('raid-no-army');status.textContent=guestText('ما قدرناش نتحقق من القلاع المتاحة. جرّب تاني.','Could not check which castles are available. Try again.');};
@@ -6485,7 +6503,10 @@ function plannedBuildingSites(inside=null,blocked=[],preference=[]){
 }
 function autoGuideModel(){
     const world=autoGround();world.transientUnits=true;
-    if(classicTraining()&&W.MAP==='green')world.referenceBounds=GREEN_TRAINING_PERIMETER;
+    // Test 228: the training's proven ring was given only to the training, so the same castle in a normal game
+    // got «no safe place for the full wall». Any castle whose keep sits in that district gets the same ring.
+    {const b=GREEN_TRAINING_PERIMETER,kp=S.sides[0]?.keep;
+     if(W.MAP==='green'&&kp?.cells?.every(([i,k])=>i>b.left+1&&i<b.right-1&&k>b.top+1&&k<b.bottom-1))world.referenceBounds=b;}
     if(!classicTraining()&&!TEST_HOME&&!ONCASTLE){
         const full=enginePreview({...world,full:true});
         if(full.initial?.ok)return full;
@@ -6550,10 +6571,32 @@ function guideEnclosure(){
     }
     return guideModelMemo={stamp,journal:j,inside:inside||new Set(),plots:plots||[]};
 }
+// Test 228: a clay pit, mine, hunter or fisher kept its spot only on the training land. Once a wall stood, only the
+// plots planned inside the wall were offered (clay outside the wall: no spot), and a source beyond the usual reach
+// or across the river was never offered. Now: the walled plot if there is one, else the usual search, else the
+// nearest legal spot beside the nearest source of that resource, on any land.
 function guidedResourceSite(kind){
     if(kind==='shipyard')return findHarborPlot();
-    const e=guideEnclosure();if(!e)return resourceSite(kind);
-    return e.plots.find(p=>p.kind===kind)?.point||null;
+    const e=guideEnclosure();
+    return (e&&e.plots.find(p=>p.kind===kind)?.point)||resourceSite(kind)||resourceSiteAnywhere(kind);
+}
+function resourceSiteAnywhere(kind){
+    const def=DEF[kind],kp=S.sides[0]?.keep;if(!def||!kp?.alive)return null;
+    let src=null;
+    if(def.need==='clay')src=nearestFlag(kp.x,kp.z,W.F_CLAY);
+    else if(def.need==='iron')src=nearestFlag(kp.x,kp.z,W.F_IRON);
+    else if(def.need==='shore')src=nearestFlag(kp.x,kp.z,W.F_SHORE);
+    else if(kind==='hunter'){const d=S.deer.filter(t=>!t.dead).sort((a,b)=>Math.hypot(a.x-kp.x,a.z-kp.z)-Math.hypot(b.x-kp.x,b.z-kp.z))[0];if(d)src=[d.x,d.z];}
+    else if(kind==='woodcutter'){const t=W.trees.filter(t=>t.alive&&!t.claimed).sort((a,b)=>Math.hypot(a.x-kp.x,a.z-kp.z)-Math.hypot(b.x-kp.x,b.z-kp.z))[0];if(t)src=[t.x,t.z];}
+    if(!src)return null;
+    const [si,sj]=W.cellOf(...src);let best=null,bd=1e9;
+    for(let r=0;r<=14&&!best;r++)for(let j=sj-r;j<=sj+r;j++)for(let i=si-r;i<=si+r;i++){
+        if(Math.max(Math.abs(i-si),Math.abs(j-sj))!==r||!W.inGrid(i,j)||!W.inGrid(i+def.w-1,j+def.d-1))continue;
+        if(playerPlaceProblem(kind,i,j))continue;
+        const [x,z]=centreOf(i,j,def.w,def.d),d=Math.hypot(x-kp.x,z-kp.z);
+        if(d<bd){bd=d;best=[i,j,x,z];}
+    }
+    return best;
 }
 function useSuggestedSite(found){
     const [i,j,x,z]=found;
@@ -7638,7 +7681,7 @@ function fillMenu() {
             <button class="item cmd ${qbMany > 1 ? 'on' : ''}" data-cmd="many"><i>✖️</i><span>${L('qbMany')}</span><small>×${qbMany}</small></button>
             ${STORY || S.qb.reserve || S.qb.reinf ? '' : `<button class="item cmd gold" data-cmd="reinf"><i>📺</i><span>${L('qbReinf')}</span><small>${L('qbReinfSub')}</small></button>`}` : `${ADVISOR_TEST?'':`<button class="item cmd danger" data-cmd="attack"><i>⚔️</i><span>${L('aAttack')}</span><small>${L('aAttackSub', sideName(S.sides[1]))}</small></button>`}
             <button class="item cmd" data-cmd="home"><i>🏰</i><span>${L('aHome')}</span><small>${L('aHomeSub')}</small></button>
-            ${(!castleGuardMode()||coachOn)?`<button class="item cmd" data-cmd="walls"><i>🧱</i><span>${L('aWalls')}</span><small>${L('aWallsSub')}</small></button>`:''}
+            ${true/* Test 228: the training taught this button, so every mode has it */?`<button class="item cmd" data-cmd="walls"><i>🧱</i><span>${L('aWalls')}</span><small>${L('aWallsSub')}</small></button>`:''}
             ${(() => { const pinned = soldiersOf(0).filter(p => p.pinned).length, up = soldiersOf(0).filter(p => (p.onWall || p.climb) && !p.pinned).length;
                 return (up && (!castleGuardMode()||coachOn) ? `<button class="item cmd" data-cmd="pin"><i>📌</i><span>${L('aPin')}</span><small>${L('aPinSub', menN(up))}</small></button>` : '') +
                     (pinned ? `<button class="item cmd on" data-cmd="unpin"><i>🔓</i><span>${L('aUnpin')}</span><small>${L('aUnpinSub', menN(pinned))}</small></button>` : ''); })()}
@@ -10580,10 +10623,18 @@ function finishClassicGreeting(){
         if(!queued.key.startsWith('wait-')||resourceCoach&&!resourceCoach.ready)classicExtra(queued.key);
     }}
 }
+// Test 228: the same line was started twice in one moment (two callers on one step), and a line that had already
+// been heard was started again. A line that really started playing in the last 25 s is not started again.
+const classicHeard=new Map();
 function playClassicLine(clip,done,blocked){
     if(appBackgrounded)return;
     if(muted||document.hidden){done?.();return;}
+    const heard=classicHeard.get(clip);
+    if(heard&&performance.now()-heard<25000){if(done)setTimeout(done,0);return;}
+    if(classicVoice.lastClip===clip&&performance.now()-classicVoice.lastStart<2000)return;   // the same line asked for twice at once
+    classicVoice.lastClip=clip;classicVoice.lastStart=performance.now();
     const media=classicVoice.media||(classicVoice.media=new Audio());
+    if(!media.dataset.heardWired){media.dataset.heardWired='1';media.addEventListener('playing',()=>{const m=/sfx\/advisor\/(.+)\.ogg/.exec(media.src);if(m)classicHeard.set(decodeURIComponent(m[1]),performance.now());});}
     if(!media.dataset.coachControls){media.dataset.coachControls='1';for(const key of ['playing','pause','ended','error'])media.addEventListener(key,syncClassicVoiceControl);}
     media.pause();media.onended=media.onerror=done||null;
     media.src=`sfx/advisor/${clip}.ogg`;
@@ -10745,6 +10796,9 @@ function wireLessonVoice(){
 function speakLesson(key){
     // Test 226: the lesson clips carried the same app-only gate as the coach, so they never played on the website.
     if(!classicTraining()||!coachOn||!key){lessonVoiceStop();return;}
+    // Test 228: only the lessons that have their own clip (the defence lessons) speak here; every other step is
+    // spoken by the coach's line. Both used to start together, so each step was heard twice.
+    if(!DEFENCE_LESSONS.has(key)){lessonVoiceStop();return;}
     wireLessonVoice();
     if(lessonVoice.key===key)return;
     try{if(localStorage.getItem('saladin-advisor-mute')==='1')return;}catch{}
@@ -12379,6 +12433,7 @@ function saveGame(quiet = true, syncOnline = true, baselineOnly = false) {
         ...(fixedRoofMounts.length?{fixedRoofMounts}:{}),
         ...(autoDryParts.length?{autoDryParts}:{}),
         ...(autoPerimeterJournal?{autoPerimeter:autoPerimeterJournal}:{}),
+        ...(S.autoWallFreeUsed?{autoWallFreeUsed:true}:{}),
         ...(cityStreetRules()&&streetLayoutRev?{streetLayoutRev}:{}),
         felled: W.trees.filter(t => !t.alive || t.grow !== undefined).map(t => t.id), treeV: W.TREE_LAYOUT,
         groveClosed: [...groveClosed].sort((a,b) => a-b),
@@ -12404,7 +12459,18 @@ function saveGame(quiet = true, syncOnline = true, baselineOnly = false) {
         lastSync=Date.now();
         castleGuard.write(ON.profile(),data,{quiet,leader:S.sides[0].leader,style:S.sides[0].style}).then(o=>{if(o.kind==='conflict'){toast(guardText('conflict'),true);sessionStorage.setItem('castle-guard-notice','conflict');}else if(o.kind==='offline'||o.kind==='storage'){lastSync=0;if(!quiet)toast(AE('اتحفظت القلعة على الجهاز، لكن ما قدرناش نأكد المزامنة. جرّب تاني.','Castle saved on this device. Sync could not be confirmed. Try again.'),true);}else if(!quiet&&guardLegacyMode){const ar=LANG==='ar';if(o.kind==='synced')toast(AE('القلعة اتنشرت أونلاين.','Castle published online.'));else if(o.kind==='unchanged')toast(AE('اتحفظت على الجهاز. مفيش تغيير جديد يتنشر.','Saved on this device. Nothing new to publish.'));else toast(AE('اتحفظت على الجهاز بس. جرّب النشر تاني.','Saved on this device only. Try publishing again.'),true);}});
     }
+    // Test 228: a registered player's Online castle is published on every save (at most every 90 s, and at once on
+    // a hand save), so it stays online for everyone to see and attack, even while he is away.
+    if (syncOnline && TEST_HOME && !TEST_DEFENSE && data.testCastlePlaced === true) autoPublishCastle(data, !quiet);
     return true;
+}
+let lastAutoPublish=0,autoPublishBusy=false;
+function autoPublishCastle(data,now){
+    const service=testService();
+    if(autoPublishBusy||!service?.profile?.()||typeof service.publish!=='function')return;
+    if(!now&&Date.now()-lastAutoPublish<90e3)return;
+    lastAutoPublish=Date.now();autoPublishBusy=true;
+    service.publish(data).catch(()=>{lastAutoPublish=Date.now()-60e3;}).finally(()=>{autoPublishBusy=false;});
 }
 function streetCastleUrl(map){
     const u=new URL(location.href);u.search='';u.hash='';u.searchParams.set('map',W.MAP_LIST.includes(map)?map:W.MAP);u.searchParams.set('lang',LANG);if(TEST_HOME)u.searchParams.set('oncastle','1');return u.href;
@@ -12576,6 +12642,7 @@ function loadGame(data,fromContinue=false) {
     if(streetApplied||legacyCaptureStage)streetLoadPermit=false;
     const dryJournal=data.autoPerimeter;
     autoPerimeterJournal=PRIVATE_TEST_APP&&cityStreetRules()&&!TEST_DEFENSE&&dryJournal?.v===1&&dryJournal.n===W.N&&dryJournal.map===W.MAP&&Array.isArray(dryJournal.ops)&&dryJournal.ops.length<=800&&['active','finished','stopped'].includes(dryJournal.status)?dryJournal:null;
+    S.autoWallFreeUsed=data.autoWallFreeUsed===true||!!dryJournal;   // a castle that already had a ring used its free one
     wallViewPick=null;lastWallTail=null;
     loadSaveFence = true; loadPrepared = false; showLoading();
     renderProbe('LOAD', [performance.now(), 1, data.people?.length || 0, data.buildings?.length || 0]);
@@ -13922,6 +13989,7 @@ try { if (!isolatedEntry && !STORY && sessionStorage.getItem('openOnline') && !Q
 
 // a test hook: lets a script look at the state and step the clock
 window.__game = {storyFight:(id,phase=0)=>{if(historicFight)return null;gameFightIn(id,()=>{});if(phase&&historicFight&&HISTORIC_FIGHTS[id][phase]){historicFight.phase=phase;loadFightPhase(historicFight);}return !!historicFight;},get historicCount(){const m=historicFight;return m?{own:m.own.filter(p=>!p.dead).length,foe:m.foes.filter(p=>!p.dead).length,props:m.props.length,citadels:m.props.filter(p=>p.userData?.storyCitadel).length,status:m.status,kind:m.def?.kind,phase:m.phase,t:Math.round(m.t||0)}:null;},get aim(){return aimEl;},get fight(){return historicFight?{id:historicFight.id,phase:historicFight.phase,scale:historicFight.scaleTrial,larger:historicFight.largerTrial,opening:historicFight.opening,why:historicFight.scaleWhy,perf:PERF.lv,rec:recoveryGraphics}:null;},get goal(){return {i:goalI,n:GOALS.length,key:GOALS[goalI]?.key,coach:coachOn,tut:JSON.parse(JSON.stringify({wallAutoSeen:tut.wallAutoSeen,wallAutoExplained:tut.wallAutoExplained,def:tut.def,defRound:tut.defRound}))};},get placing(){return placing?{kind:placing.kind}:null;},get troopArt(){return {state:troopArtState,foot:troopFoot?.information(),mount:troopMounts?.information(),mountRunning:troopMounts?.running?.(),near:troopFoot?.nearInfo?.()};}, saveGame, passFor, animate, camera, startFerry, loadShip, sailShip, unloadShip, cineOn, get rally() { return rally; }, get cine() { return cine; }, filmT: () => (FILM ? FILM.t : -1), filmSkip: (s) => { if (FILM) FILM.t += s; }, continueWar, renderer, scene, troopPortrait, TROOPS, reserveQA: (location.hostname === '127.0.0.1' && q.has('qa')) ? { qbRaise, reserveTick, kill, hurt, step: (dt) => { pathFrame = true; simulate(dt); }, occupied: reservePoint, bridgePlan, defenseCoach: { go: () => { startCoach(true); goalI=GOALS.findIndex(x=>x.key==='g9'); tickGoal(); }, preview: () => placing && ({kind:placing.kind,spots:placing.spots?.map(x=>x.slice()),chain:!!placing.chain}), hint:coachDefenseSpot }, grove: { step: tickGrove, eligible: groveEligible, closed: groveClosed, fell(t) { t.alive = false; forest.userData.fell(t); W.flags[t.k] &= ~W.F_TREE; } }, removeBuilding } : null, upgrade, castleFalls, S, cam, begin, simulate, stepSim:(dt=1/30)=>{pathFrame=true;simulate(dt);rallyTick(dt);}, order, train, addSoldier, addMachine, useAbility, startPlace, commitPlace, placeProblem, addBuilding, findSpot, W, frameOnce: (dt=0.016, draw=true) => { animate(dt); placeCamera(); if(draw)renderer.render(scene, camera); } };
+window.__game.siteProbe=k=>{try{const r=guidedResourceSite(k);const kp=S.sides[0]?.keep;const d=DEF[k];const f=d?.need==='clay'?W.F_CLAY:d?.need==='iron'?W.F_IRON:0;const n=f&&kp?nearestFlag(kp.x,kp.z,f):null;const why=n?(()=>{const [i,j]=W.cellOf(...n);const c={};for(let dj=-3;dj<=3;dj++)for(let di=-3;di<=3;di++){const w=playerPlaceProblem(k,i+di,j+dj)||'ok';c[w]=(c[w]||0)+1;}return c;})():null;return {why,site:r?r.slice(0,2):null,near:n?Math.round(Math.hypot(n[0]-kp.x,n[1]-kp.z)):null,need:d?.need||null};}catch(e){return String(e);}};
 
 // ---- news from the online world when the game opens, and the phone's reminders
 (async () => {

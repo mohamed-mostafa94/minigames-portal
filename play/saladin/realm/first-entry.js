@@ -1,5 +1,5 @@
 // Test app only. This module chooses local routes and storage keys; it never starts a game or calls Online.
-const TEST_ORIGIN = 'https://appassets.androidplatform.net';
+import {FULL_ORIGIN} from './full-game.js';
 const MODE_LABELS = Object.freeze({castle:'entryCastleName', online:'mmOnline', battle:'modeBattle', reserves:'mmReserves', story:'hattinMode'});
 const PREFIX = 'saladin-first-entry-v1';
 const RECEIPT_KEY = PREFIX + ':pending';
@@ -16,7 +16,7 @@ const seenVersion = storage => { try { const v = storage.getItem(ONCE_KEY); retu
 
 export function parseEntryPage(origin, params, hash='') {
     const empty = {practice:null, landing:false, next:null};
-    if (origin !== TEST_ORIGIN || hash || params.get('nointro') !== '1') return empty;
+    if (!FULL_ORIGIN.test(origin) || hash || params.get('nointro') !== '1') return empty;
     const options = [...params.keys()];
     const only = keys => options.length === new Set(options).size && options.every(k => keys.includes(k));
     const practice = params.get('entry-practice'), next = params.get('entry-next');

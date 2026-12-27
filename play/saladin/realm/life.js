@@ -3,7 +3,7 @@
 // Everything here is instanced or a single mesh, so it costs a few draw calls.
 import * as THREE from '../three.module.js?v=b11dec-a';
 import { livingCurve, maritimeTexture, pelageTexture, surfaceCoords } from './habitat-art.js';
-import { mergeGeos } from './world.js?v=vegetation-review2';
+import { mergeGeos } from './world.js?v=b228';
 
 function colored(geo, hex) {
     const g = geo.index ? geo.toNonIndexed() : geo;

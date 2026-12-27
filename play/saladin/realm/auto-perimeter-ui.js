@@ -1,7 +1,7 @@
 import {editable} from './draft.js';
 import { L } from './i18n.js';
 const colors={clear:'#607f52',tree:'#2b5239',water:'#366d8f',building:'#9b6751',wall:'#87958a',gate:'#8d775a',tower:'#c4964b',mangtower:'#c4964b',volleytower:'#b091e7',road:'#be9f73',resource:'#65587f',blocked:'#344231'};
-export function openAutoPerimeter({model,arabic,progress,confirm,stop,demo=false,guide='',lang='en',available=null,practice=false,onAdvice=null}){
+export function openAutoPerimeter({model,arabic,progress,confirm,stop,demo=false,guide='',lang='en',available=null,practice=false,onAdvice=null,free=false}){
  document.getElementById('auto-perimeter-dialog')?.remove();
  const d=document.createElement('dialog');d.id='auto-perimeter-dialog';d.dataset.plan=model?.reduced?'reduced':(model?.full?'full':'plain');d.dir=arabic?'rtl':'ltr';if(practice)d.dataset.practice='1';d.setAttribute('aria-labelledby','auto-perimeter-title');
  const t=(ar,en)=>arabic?ar:en;
@@ -78,7 +78,8 @@ export function openAutoPerimeter({model,arabic,progress,confirm,stop,demo=false
     state.textContent=t(`${n} مربع جوّه السور • ${b} طوبة • ${g} بوابة`,`${n} usable tiles • ${b} bricks • ${g} gates`)+towerCount+extra;
     if(selected.protectedPlots?.length)state.textContent+=t(` • ${selected.protectedPlots.length} مكان مقترح جوّه السور`,` • ${selected.protectedPlots.length} proposed plots inside`);
     if(selected.missingShore)state.textContent+=' · '+t('مفيش موقع ترسانة آمن جوّه السور في المعاينة دي.','No safe shipyard plot inside this layout.');
-    if(available&&!practice){const wallet=available(),miss=Object.entries(selected.cost).filter(([k,v])=>(wallet[k]||0)<v);if(miss.length)state.textContent+=' · '+L('pFullWaiting');}
+    if(free)state.textContent+=' · '+t('أول سور مجاني: هيتبني على طول من غير موارد','First wall is free: built at once, no materials needed');
+    else if(available&&!practice){const wallet=available(),miss=Object.entries(selected.cost).filter(([k,v])=>(wallet[k]||0)<v);if(miss.length)state.textContent+=' · '+L('pFullWaiting');}
     if(shrunk)state.textContent+=' · '+t('صغّرنا حدود السور شوية عشان يبقى فيه مكان آمن','Shrank the perimeter a little to a verified layout');
     if(model.reduced)state.textContent+=' · '+t('خطة أبسط: بوابة واحدة، لأن مفيش مكان آمن لبابين','Simpler plan: one gate, because no safe pair of gates was found');
    }else if(practice&&model.full&&selected?.reason==='entrances-not-verified')state.textContent=t('مش كل مداخل المباني ليها طريق مفتوح، فتغيير حدود السور مش هيحلّ المشكلة. مفيش حاجة اتبنت. اضغط × وبعدها «تخطّي السور بس» لو عايز تكمّل الدرس من غير السور التلقائي.','Not all building entrances have a clear path, so changing the wall outline will not fix this. Nothing was built. Close this and choose Skip just the wall to continue without the automatic wall.');

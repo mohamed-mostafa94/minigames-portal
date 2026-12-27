@@ -59,7 +59,7 @@ const MAPS = {
 export const MAP_LIST = ['green', 'hattin', 'jerusalem', 'acre', 'kerak', 'damietta', ARENA];
 const _storyQuery = new URLSearchParams(location.search);
 const _storyId = _storyQuery.get('story');
-const _storyOnly = location.origin==='https://appassets.androidplatform.net'&&['prologue','hattin','tiberias','ascalon','jerusalem','acre','arsuf','jaffa'].includes(_storyId);
+const _storyOnly = /^https:\/\/(appassets\.androidplatform\.net|(www\.)?boxgames\.online)$/.test(location.origin)&&['prologue','hattin','tiberias','ascalon','jerusalem','acre','arsuf','jaffa'].includes(_storyId);
 if(_storyOnly){
  // 25 Dec 2026: every story battle on ground like its real place (he found them all alike). One walled city per
  // battle, sized to the city; open battles have none. Sea, lake and river where the history has them.

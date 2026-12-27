@@ -1020,7 +1020,9 @@ B.khan = (s) => {
 };
 
 const buildingQuery = new URLSearchParams(location.search);
-const buildingReview = location.origin==='https://appassets.androidplatform.net' && !buildingQuery.has('online') && (!buildingQuery.has('oncastle')||!buildingQuery.has('mode')&&!buildingQuery.has('story')) && !buildingQuery.has('raid') && buildingQuery.get('mode')!=='raid';
+// Test 228: online matches and raids (mode=raid, online, oncastle+mode) drew the old keep and houses while the
+// castle itself used the new ones. Every mode of the full game now uses the same new building art.
+const buildingReview = /^https:\/\/(appassets\.androidplatform\.net|(www\.)?boxgames\.online)$/.test(location.origin) && !buildingQuery.has('story');
 export const BUILDERS = B;
 export function makeGranaryStock() { return B.granary('ay',true); }
 export function makeBuilding(kind, style, plainDistrictRoofs=false, tier=1, useTestDefenderArt=false) {

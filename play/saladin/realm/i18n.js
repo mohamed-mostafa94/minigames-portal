@@ -1025,7 +1025,7 @@ const IDX = { ar: 0, en: 1, fr: 2, zh: 3, ja: 4, id: 5 };
 function pick() {
     try {
         const params=new URLSearchParams(location.search),q=params.get('lang');
-        const story=location.origin==='https://appassets.androidplatform.net'&&['hattin','jerusalem','acre','arsuf','jaffa'].includes(params.get('story'));
+        const story=/^https:\/\/(appassets\.androidplatform\.net|(www\.)?boxgames\.online)$/.test(location.origin)&&['hattin','jerusalem','acre','arsuf','jaffa'].includes(params.get('story'));
         if (q && IDX[q] !== undefined) { if(!story)localStorage.setItem('lang', q); return q; }
         const s = localStorage.getItem('lang');
         if (s && IDX[s] !== undefined) return s;

@@ -1,6 +1,6 @@
 /* Decorative icons only. The original button elements, labels and handlers remain in place. */
 (()=>{
- if(location.origin!=='https://appassets.androidplatform.net')return;
+ if(!/^https:\/\/(appassets\.androidplatform\.net|(www\.)?boxgames\.online)$/.test(location.origin))return;
  const path={
   cont:'M12 21V13m-4 4 4-4 4 4M5 12V3l7 2 7-2v9M5 9h14',
   'mm-next-castle':'M3 20V9h4V4h3v5h4V4h3v5h4v11zM10 20v-5h4v5',
@@ -25,7 +25,7 @@
 /* Decor only. Load nothing invisible and pause as soon as the main menu leaves view. */
 (()=>{
  const root=document.documentElement, menu=document.getElementById('start'), main=document.getElementById('mm');
- if(location.origin!=='https://appassets.androidplatform.net'||!root.classList.contains('saladin-test-skin')||!menu||!main)return;
+ if(!/^https:\/\/(appassets\.androidplatform\.net|(www\.)?boxgames\.online)$/.test(location.origin)||!root.classList.contains('saladin-test-skin')||!menu||!main)return;
  const scene=document.createElement('div');scene.className='test-menu-edge-scene';scene.setAttribute('aria-hidden','true');menu.prepend(scene);
  const reduce=matchMedia('(prefers-reduced-motion:reduce)');let clip;
  const sync=()=>{

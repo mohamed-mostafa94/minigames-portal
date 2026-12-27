@@ -1,7 +1,7 @@
 /* The private boot cover reflects reported engine stages, not elapsed time. */
 (()=>{
  'use strict';
- if(location.origin!=='https://appassets.androidplatform.net')return;
+ if(!/^https:\/\/(appassets\.androidplatform\.net|(www\.)?boxgames\.online)$/.test(location.origin))return;
  document.documentElement.classList.add('saladin-test-skin');
  const q=new URLSearchParams(location.search),g=document.getElementById('loading');
  let lang=q.get('lang');try{lang ||= localStorage.getItem('lang');}catch{}

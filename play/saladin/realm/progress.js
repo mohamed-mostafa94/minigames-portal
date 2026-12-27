@@ -3,7 +3,7 @@ import {parseEntryPage} from './first-entry.js';
 // Daily missions and medals. Kept on the phone, apart from any one game: three missions a day that
 // pay glory into a bank the castle game draws on, and medals that stay for good.
 const route=new URLSearchParams(location.search);
-const testOrigin=location.origin==='https://appassets.androidplatform.net';
+const testOrigin=/^https:\/\/(appassets\.androidplatform\.net|(www\.)?boxgames\.online)$/.test(location.origin);
 const testOnline=testOrigin&&!route.has('story')&&(route.has('oncastle')||route.get('mode')==='raid');
 const KEY = testOnline?'saladin-test-online-progress-1':'saladin-progress-1';
 const entryPractice=!!parseEntryPage(location.origin,route,location.hash).practice;
