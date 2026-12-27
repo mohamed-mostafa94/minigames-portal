@@ -1,0 +1,117 @@
+{
+ "cat": "puzzle",
+ "tags": [
+  "puzzle",
+  "wood",
+  "screws",
+  "logic",
+  "brain",
+  "relaxing"
+ ],
+ "name": {
+  "ar": "Nuts & Bolts: Wood Puzzle",
+  "en": "Nuts & Bolts: Wood Puzzle",
+  "fr": "Nuts & Bolts: Wood Puzzle"
+ },
+ "title": {
+  "ar": "Nuts & Bolts: Wood Puzzle - أخرج البراغي من لوح خشبي",
+  "en": "Nuts & Bolts: Wood Puzzle - take the screws out of a wooden board",
+  "fr": "Nuts & Bolts: Wood Puzzle - retirez les vis d'une planche de bois"
+ },
+ "desc": {
+  "ar": "العب Nuts & Bolts: Wood Puzzle مجانًا في المتصفح: لوحة خشبية وألواح يثبّتها البراغي وعدّاد تنازلي. اضغط البرغي لتحريره واستنتج الترتيب الذي يُفرغ اللوحة.",
+  "en": "Play Nuts & Bolts: Wood Puzzle free in the browser: a wooden board, planks held by screws, and a countdown. Tap a screw to free it and work out the order that clears the board.",
+  "fr": "Jouez à Nuts & Bolts: Wood Puzzle gratuitement dans le navigateur : un plateau de bois, des lattes retenues par des vis et un compte à rebours. Touchez une vis pour la libérer et trouvez l'ordre qui vide le plateau."
+ },
+ "h1": {
+  "ar": "Nuts & Bolts: Wood Puzzle - برغي واحد في كل مرة، على لوحة خشبية",
+  "en": "Nuts & Bolts: Wood Puzzle - one screw at a time, on a wooden board",
+  "fr": "Nuts & Bolts: Wood Puzzle - une vis à la fois, sur un plateau de bois"
+ },
+ "body": {
+  "ar": "<p>Nuts &amp; Bolts: Wood Puzzle لغز في المتصفح يُلعب على لوح خشبي. لوحٌ صغير مثبّت ببرغي، ومهمتك أن تُخرج البراغي. اللعبة كلها هذه الحركة الواحدة، مكرّرة على لوحات تزداد صعوبة: برغي، ولوح، ولوحة يجب أن تفرغ في النهاية.</p>\n<figure><img src=\"/assets/content/nuts-bolts-wood-puzzle/140b71da-1.webp\" alt=\"شاشة العنوان الخاصة باللعبة: عبارة NUTS & BOLTS WOOD PUZZLE GAME بحروف خشبية على خلفية خشب داكن\" loading=\"lazy\"></figure>\n<h2>شكل اللوحة</h2>\n<p>اللوحة سطح خشبي فاتح بإطار خشبي أغمق حوله، على خلفية من عروق الخشب العمودية. ولوح صغير يعبر وسطها، يثبّته برغي واحد في المركز. والواجهة قليلة العناصر: سهم رجوع في أعلى اليسار، وترس في أعلى اليمين، وسهم أمام في أسفل اليسار، وزر إعادة دائرية في أسفل اليمين. وعلى الحافة العليا لوحة صغيرة مكتوب عليها LEVEL 1، وتحتها عدّاد تنازلي يعمل.</p>\n<figure><img src=\"/assets/content/nuts-bolts-wood-puzzle/140b71da-2.webp\" alt=\"المستوى الأول من اللوحة: لوح واحد يثبّته برغي واحد على سطح خشبي فاتح، وكلمة LEVEL 1 على الحافة العليا والعدّاد يقرأ 01:50\" loading=\"lazy\"></figure>\n<h2>كيف يبدأ المستوى</h2>\n<p>حين فُتح المستوى كان العدّاد يقرأ 01:50 وبدأ ينقص بمجرد أن صرت على اللوحة. وعند إعادة التشغيل رجع إلى 01:59، فالعدّاد لكل محاولة لا لكل مستوى: يُصفَّر مع اللوحة لا مع تقدّمك. واللوحة نفسها لا تتحرّك من تلقاء نفسها. لا شيء يسقط، ولا شيء يدقّ، ولا خصم أمامك. الشيء الوحيد الجاري هو العدّاد.</p>\n<h2>ماذا تفعل الحركة الواحدة</h2>\n<p>الضغط على البرغي هو الحركة. الضغطة الأولى رفعت الرأس من الخشب، ثم ارتفع البرغي خارج اللوح وبقي معلّقًا فوقه. هذه هي الميكانيكا كلها أمامك في المستوى الأول: تضغط برغيًا، فيخرج من اللوح الذي كان يثبّته.</p>\n<figure><img src=\"/assets/content/nuts-bolts-wood-puzzle/140b71da-3.webp\" alt=\"بعد الضغط على البرغي: البرغي ارتفع خارج اللوح والعدّاد يقرأ 01:45\" loading=\"lazy\"></figure>\n<p>في جلستي خرج البرغي من اللوح وبقي اللوح في مكانه على اللوحة. ولم يُحلّ المستوى أمامي، وظلّ العدّاد ينقص وأنا أنظر إلى اللوحة. فالمستوى الأول يعلّمك الحركة لا يختبرك: برغي واحد، ولوح واحد، ولوحة ليس عليها شيء آخر.</p>\n<h2>من أين تأتي الصعوبة</h2>\n<p>اللوحات التالية هي مقصد اللعبة، وشكلها يقول لك ما ستطلبه. اللوحة التي تتقاطع فيها ألواح عدة لا تُحلّ بترتيب عشوائي: اللوح المثبّت ببرغيين لا ينفك حتى يخرجا معًا، واللوح المستلقي فوق غيره يحجب البرغي الذي تحته. هذا هو اللغز، وهو لغز في الترتيب لا في السرعة، مع أن عدّادًا يعمل.</p>\n<h2>لمن تناسب</h2>\n<p>تناسب لاعبًا يحب لوحة هادئة وجلسة قصيرة: ينظر إلى الترتيب، ويستنتج أي برغي يجب أن يخرج أولًا، ثم يضغط. ولا تناسب من يريد حركة أو قصة أو لعبة تكافئ اليد السريعة. لا شيء هنا يحتاج إلى ردّ فعل.</p>\n<h2>ملاحظتان عمليتان</h2>\n<p>العدّاد يفرض على اللعبة حدًّا لا تفرضه الألغاز الخالصة، فاللوحة التي لا تقرأها بسرعة تُكلّفك المحاولة حتى وأنت تعرف الحل. وزر الإعادة في أسفل اليمين هو الذي تعود إليه: يمنحك عدّادًا جديدًا على اللوحة نفسها، وهذا ما تريده وأنت ما زلت تحسب الترتيب.</p>\n<h2>ما لم أجده على اللوحة</h2>\n<p>لم أرَ في المستوى الأول نقاطًا ولا نجومًا ولا عدّاد حركات، ولا شريط تقدّم للمراحل. ما رأيته هو رقم المستوى، والعدّاد التنازلي، وأربعة أزرار في الأركان. وهذا يعني أن اللعبة تقيس المحاولة بالوقت لا بعدد الضغطات، وأن نجاحك فيها مربوط بأن تقرأ اللوحة بسرعة قبل أن ينتهي العدّاد.</p>\n<h2>الإيقاع والجلسة</h2>\n<p>هذه لعبة تُفتح لدقيقتين لا لجلسة طويلة. اللوحة ساكنة، والحركة واحدة، والعدّاد هو الذي يضغط عليك. ومن يريد أن يلعبها على مهل سيجد أن العدّاد لا يسمح بذلك، ومن يريد إيقاعًا سريعًا لن يجده أيضًا لأن اللوحة لا تتغيّر إلا بضغطتك. فهي بين الاثنين: لغز هادئ بحدّ زمني.</p>\n<h2>لماذا يهمّ الترتيب</h2>\n<p>لو كانت كل لوحة برغيًا واحدًا ولوحًا واحدًا لما كان في اللعبة لغز. القيمة كلها في اللوحات المزدحمة، حيث يعتمد كل برغي على ما حوله. ومن يعتاد أن يبدأ بالبراغي الظاهرة على الأطراف سيجد نفسه عالقًا في لوحة تتقاطع فيها الألواح، لأن البرغي الذي في الوسط هو الذي يفتح الطريق لا الذي في الطرف.</p>\n<h2>كيف تواجه لوحة جديدة</h2>\n<p>ابحث عن البراغي التي تثبّت أكثر من لوح قبل أن تلمس شيئًا. البرغي في وسط تقاطع أنفع من برغي في طرف لوح واحد، لأن إخراجه يحرّر قطعتين معًا. وابدأ من الخارج إلى الداخل، واترك البراغي التي لا يعتمد عليها شيء إلى النهاية.</p>",
+  "en": "<p>Nuts &amp; Bolts: Wood Puzzle is a browser puzzle played on a wooden board. A plank is screwed down, and your job is to take the screws out. The whole game is that one motion, repeated on boards that get harder: a screw, a plank, and a board that has to end up empty.</p>\n<figure><img src=\"/assets/content/nuts-bolts-wood-puzzle/140b71da-1.webp\" alt=\"The game's own title screen: the words NUTS & BOLTS WOOD PUZZLE GAME in wooden letters on a dark wood background\" loading=\"lazy\"></figure>\n<h2>What the board looks like</h2>\n<p>The board is a pale wooden panel with a darker wood frame around it, set against a background of vertical wood grain. A single plank sits across the middle of it, held by one screw in the centre. The interface is sparse: a back arrow in the top-left corner, a gear in the top-right, a forward arrow in the bottom-left and a round restart button in the bottom-right. Along the top edge a small plate reads LEVEL 1, and under it a countdown runs.</p>\n<figure><img src=\"/assets/content/nuts-bolts-wood-puzzle/140b71da-2.webp\" alt=\"Level 1 of the board: one plank held by a single screw on a pale wooden panel, LEVEL 1 along the top edge and the countdown reading 01:50\" loading=\"lazy\"></figure>\n<h2>How a level starts</h2>\n<p>When the level opened, the countdown read 01:50 and started dropping as soon as I was on the board. A restart put it back at 01:59, so the clock is per attempt rather than per level: it resets with the board, not with your progress. The board itself does not move on its own. Nothing falls, nothing ticks, and there is no opponent. The only thing happening is the countdown.</p>\n<h2>What a move does</h2>\n<p>Tapping the screw is the move. The first tap lifted the head out of the wood; the screw then rose clear of the plank and hung above it. That is the whole mechanic in front of you on level one: you tap a screw, and the screw comes out of the plank it was holding.</p>\n<figure><img src=\"/assets/content/nuts-bolts-wood-puzzle/140b71da-3.webp\" alt=\"After tapping the screw: the screw lifted out of the plank while the countdown reads 01:45\" loading=\"lazy\"></figure>\n<p>In my session the screw came free of the plank and the plank stayed where it was on the board. The level did not clear in front of me, and the countdown kept running while I looked at the board. So the first level is teaching the motion rather than testing you: one screw, one plank, and a board that has nothing else on it.</p>\n<h2>Where the difficulty comes from</h2>\n<p>The later boards are the point of the game, and the shape of the thing tells you what they will ask. A board with several planks crossing each other cannot be cleared one screw at a time in any order: a plank held by two screws will not come loose until both are out, and a plank lying over another one blocks the screw underneath it. That is the puzzle, and it is a puzzle about order, not about speed, even though a countdown is running.</p>\n<h2>Who it suits</h2>\n<p>It suits a player who likes a quiet board and a short session: look at the arrangement, work out which screw has to come out first, and tap. It is a poor fit for anyone who wants action, a story, or a game that rewards fast hands. There is nothing to react to here.</p>\n<h2>Two practical notes</h2>\n<p>The countdown gives the game a limit that a pure puzzle would not have, so a board you cannot read quickly will cost you the attempt even when you know the answer. And the restart button in the bottom-right corner is the one to reach for: it puts a fresh clock on the same board, which is what you want while you are still working out the order.</p>\n<h2>How to approach a board</h2>\n<p>Find the screws that hold more than one plank before you touch anything. A screw in the middle of a crossing is worth more than a screw at the end of a single plank, because taking it out frees two pieces at once. Work from the outside in, and leave the screws that nothing depends on for last.</p>",
+  "fr": "<p>Nuts &amp; Bolts: Wood Puzzle est une énigme dans le navigateur, jouée sur une planche de bois. Une latte est vissée, et votre tâche est d'en retirer les vis. Tout le jeu tient dans ce geste unique, répété sur des plateaux de plus en plus difficiles : une vis, une latte, et un plateau qui doit finir vide.</p>\n<figure><img src=\"/assets/content/nuts-bolts-wood-puzzle/140b71da-1.webp\" alt=\"L'écran titre du jeu : les mots NUTS & BOLTS WOOD PUZZLE GAME en lettres de bois sur un fond de bois sombre\" loading=\"lazy\"></figure>\n<h2>À quoi ressemble le plateau</h2>\n<p>Le plateau est un panneau de bois clair entouré d'un cadre plus foncé, sur un fond de veines de bois verticales. Une latte le traverse en son milieu, retenue par une vis au centre. L'interface est dépouillée : une flèche de retour en haut à gauche, un engrenage en haut à droite, une flèche avant en bas à gauche et un bouton de reprise rond en bas à droite. Sur le bord supérieur, une petite plaque indique LEVEL 1, et en dessous un compte à rebours défile.</p>\n<figure><img src=\"/assets/content/nuts-bolts-wood-puzzle/140b71da-2.webp\" alt=\"Le premier niveau du plateau : une latte retenue par une seule vis sur un panneau de bois clair, LEVEL 1 sur le bord supérieur et le compte à rebours à 01:50\" loading=\"lazy\"></figure>\n<h2>Comment commence un niveau</h2>\n<p>À l'ouverture du niveau, le compte à rebours affichait 01:50 et il a commencé à descendre dès que je me suis trouvé sur le plateau. Une reprise l'a ramené à 01:59 : le chronomètre vaut pour une tentative et non pour le niveau, il repart avec le plateau et non avec votre progression. Le plateau lui-même ne bouge pas tout seul. Rien ne tombe, rien ne tique, et il n'y a pas d'adversaire. La seule chose qui se passe, c'est le compte à rebours.</p>\n<h2>Ce que fait un geste</h2>\n<p>Toucher la vis est le geste. Le premier contact a soulevé la tête hors du bois, puis la vis est sortie de la latte et est restée suspendue au-dessus. C'est toute la mécanique devant vous au premier niveau : vous touchez une vis, et la vis quitte la latte qu'elle retenait.</p>\n<figure><img src=\"/assets/content/nuts-bolts-wood-puzzle/140b71da-3.webp\" alt=\"Après avoir touché la vis : la vis soulevée hors de la latte, le compte à rebours à 01:45\" loading=\"lazy\"></figure>\n<p>Pendant ma session, la vis s'est dégagée de la latte et la latte est restée en place sur le plateau. Le niveau ne s'est pas terminé devant moi, et le compte à rebours a continué de descendre pendant que je regardais le plateau. Le premier niveau apprend donc le geste plutôt qu'il ne vous met à l'épreuve : une vis, une latte, et un plateau qui ne porte rien d'autre.</p>\n<h2>D'où vient la difficulté</h2>\n<p>Les plateaux suivants sont le vrai sujet du jeu, et leur forme annonce ce qu'ils demanderont. Un plateau où plusieurs lattes se croisent ne se résout pas dans n'importe quel ordre : une latte tenue par deux vis ne se libère pas avant que les deux soient sorties, et une latte posée sur une autre cache la vis qui se trouve dessous. Voilà l'énigme, et c'est une énigme d'ordre, non de vitesse, même si un compte à rebours tourne.</p>\n<h2>À qui il convient</h2>\n<p>Il convient à un joueur qui aime un plateau calme et une session courte : regarder la disposition, déduire quelle vis doit sortir d'abord, puis toucher. Il convient mal à qui cherche de l'action, une histoire, ou un jeu qui récompense les mains rapides. Rien ici ne demande de réflexe.</p>\n<h2>Deux remarques pratiques</h2>\n<p>Le compte à rebours impose au jeu une limite qu'une énigme pure n'aurait pas : un plateau que vous ne lisez pas vite vous coûtera la tentative même lorsque vous connaissez la réponse. Et le bouton de reprise en bas à droite est celui vers lequel revenir : il remet un chronomètre neuf sur le même plateau, ce que vous voulez tant que vous cherchez encore l'ordre.</p>\n<h2>Comment aborder un plateau</h2>\n<p>Repérez les vis qui retiennent plus d'une latte avant de toucher à quoi que ce soit. Une vis au milieu d'un croisement vaut mieux qu'une vis au bout d'une latte unique, parce que la retirer libère deux pièces d'un coup. Travaillez de l'extérieur vers l'intérieur, et gardez pour la fin les vis dont rien ne dépend.</p>"
+ },
+ "faq": {
+  "ar": [
+   {
+    "q": "ما نوع لعبة Nuts & Bolts: Wood Puzzle؟",
+    "a": "لغز على لوحة خشبية. ألواح يثبّتها البراغي، وتُخرج البراغي لتُفرغ اللوحة."
+   },
+   {
+    "q": "كيف تُلعب؟",
+    "a": "تضغط على البرغي فيخرج من اللوح الذي كان يثبّته. واللغز في الترتيب الذي تختاره على اللوحات التي تتقاطع فيها ألواح عدة."
+   },
+   {
+    "q": "هل هناك مؤقّت؟",
+    "a": "نعم. عدّاد تنازلي يعمل تحت رقم المستوى: قرأ 01:50 في أول نظرة، و01:59 بعد إعادة التشغيل، فهو للمحاولة لا للمستوى."
+   },
+   {
+    "q": "هل أحتاج إلى تثبيت شيء؟",
+    "a": "لا. تعمل في المتصفح دون تثبيت، وتُلعب بالضغط."
+   },
+   {
+    "q": "ماذا يحدث لو انتهى العدّاد؟",
+    "a": "تنتهي المحاولة وتبدأ اللوحة من جديد بعدّاد نظيف. لم أصل إلى نهاية العدّاد في جلستي، فأنا أصف العدّاد لا الشاشة التي تليه."
+   }
+  ],
+  "en": [
+   {
+    "q": "What kind of game is Nuts & Bolts: Wood Puzzle?",
+    "a": "A puzzle on a wooden board. Planks are held down by screws, and you take the screws out to clear the board."
+   },
+   {
+    "q": "How do you play it?",
+    "a": "Tap a screw and it comes out of the plank it was holding. The puzzle is the order you choose on boards where several planks cross each other."
+   },
+   {
+    "q": "Is there a timer?",
+    "a": "Yes. A countdown runs under the level number: it opened at 01:50 on my first look and at 01:59 after a restart, so it belongs to the attempt rather than to the level."
+   },
+   {
+    "q": "Do I need to install anything?",
+    "a": "No. It runs in the browser with nothing to install, and it is played by tapping."
+   },
+   {
+    "q": "What happens if the countdown runs out?",
+    "a": "The attempt ends and you start the board again with a fresh clock. I did not reach the end of the countdown in my session, so I am describing the clock, not the screen that follows it."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Quel genre de jeu est Nuts & Bolts: Wood Puzzle ?",
+    "a": "Une énigme sur un plateau de bois. Des lattes sont retenues par des vis, et vous retirez les vis pour vider le plateau."
+   },
+   {
+    "q": "Comment y joue-t-on ?",
+    "a": "Vous touchez une vis et elle quitte la latte qu'elle retenait. L'énigme tient à l'ordre choisi sur les plateaux où plusieurs lattes se croisent."
+   },
+   {
+    "q": "Y a-t-il un chronomètre ?",
+    "a": "Oui. Un compte à rebours défile sous le numéro de niveau : il affichait 01:50 à ma première ouverture et 01:59 après une reprise, il appartient donc à la tentative et non au niveau."
+   },
+   {
+    "q": "Faut-il installer quelque chose ?",
+    "a": "Non. Le jeu tourne dans le navigateur sans installation et se joue en touchant."
+   },
+   {
+    "q": "Que se passe-t-il quand le compte à rebours s'achève ?",
+    "a": "La tentative se termine et le plateau repart avec un chronomètre neuf. Je n'ai pas atteint la fin du compte à rebours pendant ma session : je décris le chronomètre, pas l'écran qui suit."
+   }
+  ]
+ },
+ "controls": {
+  "ar": "اضغط على البرغي لتُخرجه من اللوح. سهم الرجوع يخرج من المستوى، والترس يفتح الإعدادات، والسهم الأمامي ينتقل، والزر الدائري في أسفل اليمين يعيد اللوحة بعدّاد جديد.",
+  "en": "Tap a screw to take it out of the plank. The back arrow leaves the level, the gear opens the settings, the forward arrow moves on and the round button in the bottom-right corner restarts the board with a fresh countdown.",
+  "fr": "Touchez une vis pour la sortir de la latte. La flèche de retour quitte le niveau, l'engrenage ouvre les réglages, la flèche avant avance et le bouton rond en bas à droite relance le plateau avec un chronomètre neuf."
+ },
+ "embed": "https://playgama.com/export/game/nuts-bolts-wood-puzzle?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "w": 1280,
+ "h": 720,
+ "icon": "/assets/icons/added/nuts-bolts-wood-puzzle-140b71da.webp",
+ "cover": "/assets/content/nuts-bolts-wood-puzzle/cover-140b71da.webp",
+ "slug": "nuts-bolts-wood-puzzle",
+ "at": "2026-12-27T08:01:44.549Z",
+ "added": true
+}
