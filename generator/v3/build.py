@@ -1722,6 +1722,11 @@ def site_hygiene():
     for rel in listed:
         if rel.startswith(NOT_PAGES) or url_of(rel) in pages or not (SRC / rel).exists():
             continue
+        # 27 Dec 2026: an old page of a retired game (301 in registry.json) is not a page of the site: rewriting it
+        # here (new stylesheet name) put it back in the output, noindex, and stopped the build at the gate
+        _p = rel.split('/')
+        if 'game' in _p[:-1] and _p.index('game') + 1 < len(_p) - 1 and _p[_p.index('game') + 1] in DROP:
+            continue
         pages[url_of(rel)] = (SRC / rel, False)
     alt_re = re.compile(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">')
     alts = {}
