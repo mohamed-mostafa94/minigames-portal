@@ -1,0 +1,117 @@
+{
+ "cat": "racing",
+ "tags": [
+  "racing",
+  "truck",
+  "driving",
+  "simulator",
+  "arcade",
+  "highway"
+ ],
+ "name": {
+  "ar": "American Truck Racing Simulator",
+  "en": "American Truck Racing Simulator",
+  "fr": "American Truck Racing Simulator"
+ },
+ "title": {
+  "ar": "American Truck Racing Simulator - قُد شاحنة كبيرة على الطرق الأمريكية",
+  "en": "American Truck Racing Simulator - drive a big rig on American highways",
+  "fr": "American Truck Racing Simulator - conduisez un gros camion sur les autoroutes américaines"
+ },
+ "desc": {
+  "ar": "العب American Truck Racing Simulator مجانًا في المتصفح: ثماني مدن، وخمسة أشكال للمسارات، وثلاثة أشواط على مسار بيضاوي، وميدان من تسع عشرة شاحنة. اختر مدينة وشغّل المحرك وانطلق.",
+  "en": "Play American Truck Racing Simulator free in the browser: eight cities, five route shapes, three laps on an oval and a nineteen-truck field. Pick a city, start the engine and drive.",
+  "fr": "Jouez à American Truck Racing Simulator gratuitement dans le navigateur : huit villes, cinq formes de parcours, trois tours sur un ovale et un peloton de dix-neuf camions. Choisissez une ville, démarrez et roulez."
+ },
+ "h1": {
+  "ar": "American Truck Racing Simulator - شاحنة واحدة وثماني مدن وثلاثة أشواط",
+  "en": "American Truck Racing Simulator - one rig, eight cities, three laps",
+  "fr": "American Truck Racing Simulator - un camion, huit villes, trois tours"
+ },
+ "body": {
+  "ar": "<p>American Truck Racing Simulator لعبة سباقات في المتصفح تقوم على شاحنة كبيرة على الطرق السريعة الأمريكية. فتحتها من صفحة التشغيل على الموقع وضغطت زر البداية، وأول ما تقابله ليس طريقًا بل قائمة: ثماني مدن، وخمسة أشكال للمسارات، وشاحنة تنتظر التشغيل.</p>\n<figure><img src=\"/assets/content/american-truck-racing-simulator/14a75460-1.webp\" alt=\"شاشة العنوان الخاصة باللعبة: شاحنة أمريكية بالأحمر والأبيض والأزرق على طريق عند الغروب، وعبارة USA CITY TOUR تحت الشعار، وزر PRESS START\" loading=\"lazy\"></figure>\n<h2>الشاشة الأولى</h2>\n<p>شاشة العنوان طريق مرسوم عند الغروب: شاحنة بالأحمر والأبيض والأزرق ونجمة على المقطورة، ومطعم على اليسار، وعبارة USA CITY TOUR تحت الشعار، وBREVMANTECH 2026 في الزاوية. وزر واحد هو PRESS START، وبجانبه TAP / CLICK / ENTER.</p>\n<h2>اختيار مكان السباق</h2>\n<p>القائمة مرتبة في خطوتين مرقّمتين. تحت 01 / CHOOSE YOUR DESTINATION ثماني مدن: لوس أنجلوس وسان فرانسيسكو ولاس فيغاس وشيكاغو ونيويورك وميامي ودالاس وسياتل. وتحت 02 / PICK A ROUTE خمسة أشكال للمسار: البيضاوي والساحلي والتلال والمدينة والحافة. وفي جلستي كانت كلمة OPEN على المسار البيضاوي وحده، أما الأربعة الأخرى فكانت موسومة LOCKED. وأظهرت اللوحة اليمنى WORLD 01 / 08 ثم LOS ANGELES، والشاحنة التي أقودها باسم Patriot Prime.</p>\n<p>ووصفت البطاقة في أسفل اليسار السباق الذي كنت على وشك دخوله: حلبة هوليوود، والمحيط والوسط، وثلاثة أشواط، والوصول إلى المراكز الاثني عشر الأولى، وسطر تحتها يقول إن نقاط التفتيش تضيف وقتًا وإن الشاحنة يجب أن تظل تسير. وسجل المسيرة بجانبها يقرأ 0 / 49 مسارًا مكتملًا وأفضل وقت ما زال فارغًا. وعدّ السطر السفلي 8 مدن و40 مسارًا و7 شاحنات، وأظهر أعلى اليمين LV 1 مع 350 عملة.</p>\n<figure><img src=\"/assets/content/american-truck-racing-simulator/14a75460-2.webp\" alt=\"القائمة بعد البداية: ثماني مدن مع اختيار لوس أنجلوس، وخمسة أشكال للمسار البيضاوي منها مفتوح والباقي مغلق، وحلبة هوليوود ثلاثة أشواط والوصول إلى المراكز الاثني عشر الأولى، وزر START ENGINE\" loading=\"lazy\"></figure>\n<h2>ما يعرضه السباق نفسه</h2>\n<p>زر START ENGINE ينقلك مباشرة إلى مقصورة القيادة: الشاحنة من الخلف، وطريق سريع أمامها، ونخيل على الجانبين، وأبراج المدينة في الأفق. والشريط العلوي يقرأ 000 MPH مع مؤشر للسرعة وترس، ووقتًا قدره 46s، ومركزًا 19/19، وشوطًا 1/3، ومقياس نيترو مرسومًا في ثلاثة أشرطة.</p>\n<figure><img src=\"/assets/content/american-truck-racing-simulator/14a75460-3.webp\" alt=\"أول إطار من السباق من خلف الشاحنة: 000 MPH، والوقت 46s، والمركز 19/19، والشوط 1/3، وثلاثة أشرطة نيترو، ومهمة إنهاء السباق بشريط نيترو واحد\" loading=\"lazy\"></figure>\n<h2>المفاتيح كما تطبعها اللعبة على الشاشة</h2>\n<p>تعرض اللعبة خريطة مفاتيحها في أعلى السباق: W للوقود، وA وD لليمين واليسار، وS للفرامل، ومسافة أو shift للنيترو. وفي أعلى اليسار AUTO GAS OFF، وفي أعلى اليمين زر إيقاف مؤقت. ويتابع سطر ثانٍ أربعة أرقام حيّة: الاندفاع والحرارة والتماسك والمحرك، وكان التماسك والمحرك يقرآن 100% في الإطار الذي التقطته.</p>\n<h2>ما يطلبه السباق منك</h2>\n<p>جاء هذا السباق بمهمة مطبوعة في وسط الشاشة: أن تنتهي وقد بقي لديك شريط نيترو واحد. وترسم الخريطة المصغرة في الزاوية المسار البيضاوي وتحدد شاحنتك والمنافسين وخط النهاية، وبدأ عدّاد المركز عند 19/19، فالميدان تسع عشرة شاحنة. ثلاثة أشواط على مسار بيضاوي مع هدف الوصول إلى المراكز الاثني عشر الأولى سباق عن التزام الخط واستخدام النيترو في اللحظة المناسبة، لا عن استكشاف خريطة.</p>\n<h2>ما لم أصله</h2>\n<p>التقطت لحظة الانطلاق وأول إطار من السباق، لا شوطًا مكتملًا. لذلك أستطيع أن أقول ما تعرضه اللعبة وما تطلبه، ولا أستطيع أن أقول كيف يكون التحكم في السرعات العالية، ولا هل المنافسون هجوميون، ولا ما الذي تفتحه العملات ومخزن الشاحنات. المخزن زر في القائمة، وعدد العملات على الشاشة من الدقيقة الأولى.</p>\n<h2>لمن تناسب</h2>\n<p>تناسب لاعبًا يريد سباقًا قصيرًا بهدف واضح من غير قصة ينتظرها: يختار مدينة، ويختار مسارًا، ويقود ثلاثة أشواط، ويتجاوز اثنتي عشرة شاحنة. وهي معتمدة على لوحة المفاتيح أولًا، وتعمل في المتصفح، ولا تحتاج إلى أي تثبيت.</p>",
+  "en": "<p>American Truck Racing Simulator is a browser racing game built around one big rig on American highways. I opened it through our own player and pressed start, and the first thing it puts in front of you is a menu, not a road: eight cities, five route shapes, and a truck waiting for the ignition.</p>\n<figure><img src=\"/assets/content/american-truck-racing-simulator/14a75460-1.webp\" alt=\"The game's own title screen: a red, white and blue American truck on a sunset highway, USA CITY TOUR under the logo, and a PRESS START button\" loading=\"lazy\"></figure>\n<h2>The screen you land on</h2>\n<p>The title screen is a painted highway at sunset: a red, white and blue rig with a star on the trailer, a diner on the left, the words USA CITY TOUR under the logo and BREVMANTECH 2026 in the corner. One button, PRESS START, with TAP / CLICK / ENTER written beside it.</p>\n<h2>Choosing where to race</h2>\n<p>The menu is laid out in two numbered steps. Under 01 / CHOOSE YOUR DESTINATION there are eight cities: Los Angeles, San Francisco, Las Vegas, Chicago, New York, Miami, Dallas and Seattle. Under 02 / PICK A ROUTE there are five route shapes: Oval, Coast, Hills, City and Ridge. In my session only Oval carried the word OPEN; the other four were marked LOCKED. The panel on the right showed WORLD 01 / 08, LOS ANGELES, and the rig I was driving, Patriot Prime.</p>\n<p>The card at the bottom left described the race I was about to enter: Hollywood Speedway, Pacific / Downtown, three laps, finish top 12, and a line under it saying checkpoints add time and the truck has to keep rolling. The career log beside it read 0 / 49 routes cleared with the best time still blank. The footer counted 8 cities / 40 routes / 7 rigs, and the top right corner showed LV 1 with 350 coins.</p>\n<figure><img src=\"/assets/content/american-truck-racing-simulator/14a75460-2.webp\" alt=\"The menu after starting: eight destination cities with Los Angeles chosen, five route shapes with Oval marked OPEN and the rest LOCKED, Hollywood Speedway three laps and finish top 12, and a START ENGINE button\" loading=\"lazy\"></figure>\n<h2>What the race itself shows</h2>\n<p>START ENGINE drops you straight into the cab view: the rig from behind, a highway ahead, palm trees on both sides and the downtown skyline in front of you. The strip across the top reads 000 MPH with a gear indicator, a time of 46s, a position of 19/19, a lap counter of 1/3, and a nitro meter drawn as three bars.</p>\n<figure><img src=\"/assets/content/american-truck-racing-simulator/14a75460-3.webp\" alt=\"The first frame of the race from behind the truck: 000 MPH, TIME 46s, POSITION 19/19, LAP 1/3, three nitro bars, and the hunter mission to finish with one nitro left\" loading=\"lazy\"></figure>\n<h2>The controls the game prints on screen</h2>\n<p>It lists its own key map along the top of the race: W for gas, A and D for left and right, S for brake, and space or shift for nitro. AUTO GAS OFF sits in the top left corner and a pause button in the top right. A second line tracks four numbers live, draft, heat, grip and engine, with grip and engine both reading 100% in the frame I captured.</p>\n<h2>What the race asks of you</h2>\n<p>This run came with a hunter mission printed across the middle of the screen: finish with one nitro left. The minimap in the corner draws the oval and marks your truck, the rivals and the finish, and the position counter started at 19/19, so the field is nineteen trucks deep. Three laps on an oval with a top 12 target is a race about holding a line and spending the nitro at the right moment rather than about exploring a map.</p>\n<h2>What I did not get to</h2>\n<p>I captured the grid and the first frame of the race, not a finished lap. So I can tell you what the game shows and what it asks for, and I cannot tell you how the handling feels at speed, whether the rivals are aggressive, or what the truck depot and the coins unlock. The depot is a menu button, and the coin count is on the screen from the first minute.</p>\n<h2>Who it suits</h2>\n<p>It suits a player who wants a short race with a clear target and no story to sit through: pick a city, pick a route, drive three laps, beat twelve trucks. It is keyboard first, it runs in the browser, and there is nothing to install.</p>",
+  "fr": "<p>American Truck Racing Simulator est un jeu de course dans le navigateur construit autour d'un gros camion sur les autoroutes américaines. Je l'ai ouvert dans notre propre lecteur et j'ai appuyé sur le bouton de départ : la première chose qu'il montre n'est pas une route mais un menu, huit villes, cinq formes de parcours, et un camion qui attend le contact.</p>\n<figure><img src=\"/assets/content/american-truck-racing-simulator/14a75460-1.webp\" alt=\"L'écran titre du jeu : un camion américain rouge, blanc et bleu sur une autoroute au coucher du soleil, USA CITY TOUR sous le logo, et un bouton PRESS START\" loading=\"lazy\"></figure>\n<h2>L'écran d'arrivée</h2>\n<p>L'écran titre est une autoroute peinte au coucher du soleil : un camion rouge, blanc et bleu avec une étoile sur la remorque, un diner à gauche, les mots USA CITY TOUR sous le logo et BREVMANTECH 2026 dans le coin. Un seul bouton, PRESS START, avec TAP / CLICK / ENTER écrit à côté.</p>\n<h2>Choisir où courir</h2>\n<p>Le menu est disposé en deux étapes numérotées. Sous 01 / CHOOSE YOUR DESTINATION il y a huit villes : Los Angeles, San Francisco, Las Vegas, Chicago, New York, Miami, Dallas et Seattle. Sous 02 / PICK A ROUTE il y a cinq formes de parcours : Oval, Coast, Hills, City et Ridge. Pendant ma session, seul Oval portait le mot OPEN ; les quatre autres étaient marqués LOCKED. Le panneau de droite affichait WORLD 01 / 08, LOS ANGELES, et le camion que je conduisais, Patriot Prime.</p>\n<p>La carte en bas à gauche décrivait la course sur le point de commencer : Hollywood Speedway, Pacific / Downtown, trois tours, terminer dans les douze premiers, et une ligne en dessous indiquant que les points de contrôle ajoutent du temps et que le camion doit continuer de rouler. Le journal de carrière à côté indiquait 0 / 49 parcours terminés, le meilleur temps encore vide. Le pied de page comptait 8 villes / 40 parcours / 7 camions, et le coin supérieur droit affichait LV 1 avec 350 pièces.</p>\n<figure><img src=\"/assets/content/american-truck-racing-simulator/14a75460-2.webp\" alt=\"Le menu après le départ : huit villes de destination avec Los Angeles choisie, cinq formes de parcours dont Oval marqué OPEN et les autres LOCKED, Hollywood Speedway trois tours et terminer dans les douze premiers, et un bouton START ENGINE\" loading=\"lazy\"></figure>\n<h2>Ce que montre la course</h2>\n<p>START ENGINE vous place directement dans la cabine : le camion vu de derrière, une autoroute devant, des palmiers de chaque côté et les tours du centre-ville à l'horizon. La bande du haut affiche 000 MPH avec un indicateur de rapport, un temps de 46s, une position de 19/19, un compteur de tour à 1/3 et une jauge de nitro dessinée en trois barres.</p>\n<figure><img src=\"/assets/content/american-truck-racing-simulator/14a75460-3.webp\" alt=\"La première image de la course derrière le camion : 000 MPH, TIME 46s, POSITION 19/19, LAP 1/3, trois barres de nitro, et la mission de finir avec une nitro restante\" loading=\"lazy\"></figure>\n<h2>Les commandes imprimées à l'écran</h2>\n<p>Le jeu affiche sa propre carte des touches en haut de la course : W pour l'accélérateur, A et D pour gauche et droite, S pour le frein, et espace ou shift pour la nitro. AUTO GAS OFF se trouve en haut à gauche et un bouton de pause en haut à droite. Une seconde ligne suit quatre valeurs en direct, l'aspiration, la chaleur, l'adhérence et le moteur, l'adhérence et le moteur affichant 100% dans l'image que j'ai capturée.</p>\n<h2>Ce que la course demande</h2>\n<p>Cette manche arrivait avec une mission de chasse imprimée au milieu de l'écran : terminer avec une nitro restante. La mini-carte dans le coin dessine l'ovale et marque votre camion, les rivaux et l'arrivée, et le compteur de position partait de 19/19, donc le peloton compte dix-neuf camions. Trois tours sur un ovale avec un objectif de douze premiers, c'est une course de trajectoire et de timing sur la nitro, pas d'exploration.</p>\n<h2>Ce que je n'ai pas atteint</h2>\n<p>J'ai capturé la grille et la première image de la course, pas un tour terminé. Je peux donc dire ce que le jeu montre et ce qu'il demande, et je ne peux pas dire comment se comporte la conduite à haute vitesse, si les rivaux attaquent, ni ce que débloquent le dépôt et les pièces. Le dépôt est un bouton du menu, et le compteur de pièces est à l'écran dès la première minute.</p>\n<h2>À qui il convient</h2>\n<p>Il convient à un joueur qui veut une course courte avec un objectif clair et sans histoire à attendre : choisir une ville, choisir un parcours, faire trois tours, dépasser douze camions. Il se joue d'abord au clavier, il tourne dans le navigateur, et il n'y a rien à installer.</p>"
+ },
+ "faq": {
+  "ar": [
+   {
+    "q": "ما نوع لعبة American Truck Racing Simulator؟",
+    "a": "لعبة سباقات في المتصفح بشاحنة أمريكية كبيرة. تختار واحدة من ثماني مدن وواحدًا من خمسة أشكال للمسار، ثم تسابق ثلاثة أشواط ضد ميدان من تسع عشرة شاحنة."
+   },
+   {
+    "q": "كيف تُقاد؟",
+    "a": "بلوحة المفاتيح. الحرف W للوقود وA وD للتوجيه وS للفرامل، ومسافة أو shift للنيترو، واللعبة تطبع هذه المفاتيح في أعلى شاشة السباق."
+   },
+   {
+    "q": "كم عدد المدن والمسارات؟",
+    "a": "يعدّ السطر السفلي في القائمة 8 مدن و40 مسارًا و7 شاحنات. وفي جلستي كانت المدينة الأولى ومسار البيضاوي وحدهما مفتوحين، وبقية أشكال المسار موسومة LOCKED."
+   },
+   {
+    "q": "هل هناك ما يُثبَّت؟",
+    "a": "لا. تعمل في المتصفح وتبدأ من زر واحد في شاشة العنوان."
+   },
+   {
+    "q": "ما الهدف في السباق؟",
+    "a": "طلبت بطاقة حلبة هوليوود ثلاثة أشواط والوصول إلى المراكز الاثني عشر الأولى، وحمل السباق الذي فتحته مهمة أن تنتهي وقد بقي شريط نيترو واحد."
+   }
+  ],
+  "en": [
+   {
+    "q": "What kind of game is American Truck Racing Simulator?",
+    "a": "A browser racing game with a big American truck. You pick one of eight cities and one of five route shapes, then race three laps against a field of nineteen trucks."
+   },
+   {
+    "q": "How do you drive it?",
+    "a": "With the keyboard. W is gas, A and D steer, S brakes, and space or shift fires the nitro. The game prints this map along the top of the race."
+   },
+   {
+    "q": "How many cities and routes are there?",
+    "a": "The footer of the menu counts 8 cities, 40 routes and 7 rigs. In my session only the first city and the Oval route were open; the other route shapes were marked LOCKED."
+   },
+   {
+    "q": "Is there anything to install?",
+    "a": "No. It runs in the browser and starts from a single button on the title screen."
+   },
+   {
+    "q": "What is the target in a race?",
+    "a": "The card for Hollywood Speedway asked for three laps and a top 12 finish, and the run I opened carried a mission to finish with one nitro left."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Quel genre de jeu est American Truck Racing Simulator ?",
+    "a": "Un jeu de course dans le navigateur avec un gros camion américain. Vous choisissez une des huit villes et une des cinq formes de parcours, puis vous courez trois tours contre un peloton de dix-neuf camions."
+   },
+   {
+    "q": "Comment le conduit-on ?",
+    "a": "Au clavier. W est l'accélérateur, A et D dirigent, S freine, et espace ou shift déclenche la nitro. Le jeu imprime cette carte en haut de la course."
+   },
+   {
+    "q": "Combien y a-t-il de villes et de parcours ?",
+    "a": "Le pied du menu compte 8 villes, 40 parcours et 7 camions. Pendant ma session, seules la première ville et le parcours Oval étaient ouverts ; les autres formes étaient marquées LOCKED."
+   },
+   {
+    "q": "Faut-il installer quelque chose ?",
+    "a": "Non. Le jeu tourne dans le navigateur et démarre depuis un seul bouton sur l'écran titre."
+   },
+   {
+    "q": "Quel est l'objectif d'une course ?",
+    "a": "La carte de Hollywood Speedway demandait trois tours et une place dans les douze premiers, et la manche que j'ai ouverte portait une mission : terminer avec une nitro restante."
+   }
+  ]
+ },
+ "controls": {
+  "ar": "اضغط زر البداية، ثم استخدم W للوقود وA وD للتوجيه وS للفرامل، ومسافة أو shift للنيترو. زر START ENGINE يبدأ السباق، وسجل المسيرة يُفتح بالحرف H، ومخزن الشاحنات بالحرف G.",
+  "en": "Press start, then use W for gas, A and D to steer, S to brake, and space or shift for nitro. START ENGINE begins the race, the career log opens with H and the truck depot with G.",
+  "fr": "Appuyez sur le bouton de départ, puis utilisez W pour l'accélérateur, A et D pour diriger, S pour freiner, et espace ou shift pour la nitro. START ENGINE lance la course, le journal de carrière s'ouvre avec H et le dépôt avec G."
+ },
+ "embed": "https://playgama.com/export/game/american-truck-racing-simulator?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "w": 1280,
+ "h": 720,
+ "icon": "/assets/icons/added/american-truck-racing-simulator-14a75460.webp",
+ "cover": "/assets/content/american-truck-racing-simulator/cover-14a75460.webp",
+ "slug": "american-truck-racing-simulator",
+ "at": "2026-12-27T10:52:00.875Z",
+ "added": true
+}
