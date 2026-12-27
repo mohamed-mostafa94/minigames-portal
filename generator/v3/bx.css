@@ -248,7 +248,7 @@ html,body{overflow-x:clip}
 .stage[data-portrait="1"] .st-frame iframe{left:50%;right:auto;width:auto;height:100%;aspect-ratio:9/16;transform:translateX(-50%)}
 html[dir=rtl] .stage[data-portrait="1"] .st-frame iframe{transform:translateX(-50%)}
 .stage[data-portrait="1"]:not(.full):not(:fullscreen) .st-frame{aspect-ratio:16/9;max-height:calc(100vh - 230px)}
-@media (max-width:720px){.stage[data-portrait="1"] .st-frame iframe{left:0;width:100%;transform:none;aspect-ratio:auto}}
+@media (max-width:720px){.stage[data-portrait="1"] .st-frame iframe,html[dir=rtl] .stage[data-portrait="1"] .st-frame iframe{left:0;width:100%;transform:none;aspect-ratio:auto}}
 /* in full screen, games beside a tall game, as on Playgama */
 .st-side{display:none}
 @media (min-width:900px){
