@@ -34,7 +34,7 @@ def unpublished():
 
 
 def published():
-    out = subprocess.run(["git", "ls-files"], capture_output=True, text=True, check=True).stdout
+    out = subprocess.run(["git", "-c", "core.quotepath=false", "ls-files"], capture_output=True, text=True, check=True).stdout
     skip = unpublished()
     files = []
     for f in out.splitlines():
