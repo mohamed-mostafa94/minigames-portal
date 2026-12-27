@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta name="robots" content="noindex,follow">
+<meta charset="utf-8">
+<title>Rocket Car Champion</title>
+<link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<meta name="claude:search" content="لعبة كورة بالعربيات الصاروخية 3D بالعرض: كاميرا ورا العربية، استاد مقفول بجمهور وهتافات، نيترو وطيران وفرامل وتفجير، دخلة قبل الماتش، 1 ضد 1 و 2 ضد 2 و 3 ضد 3 ضد الكمبيوتر، ومعاها تدريب. 3D rocket car soccer in a closed night stadium with an animated crowd, boost, aerials, wall driving and demolitions, built with Godot.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Cairo:wght@700;900&family=Baloo+Bhaijaan+2:wght@600;800&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#05112a;color:#fff;font:700 17px/1.5 Cairo,Tahoma,sans-serif;touch-action:none;-webkit-user-select:none;user-select:none}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;outline:0;touch-action:none}
+#load{--w:100vw;--h:100vh;position:fixed;left:0;top:0;width:var(--w);height:var(--h);display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:12px;box-sizing:border-box;padding-bottom:4%;background:#05112a url(cover.jpg) 50% 15%/cover}
+#load::before{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,#05112a00 58%,#05112ae0 92%)}
+#load>*{position:relative}
+#bar{width:calc(var(--w)*.36);height:14px;border-radius:7px;background:#ffffff33;overflow:hidden}#bar i{display:block;height:100%;width:0;background:#ffcc5c;border-radius:7px;transition:width .2s}
+#say{margin:0;min-height:1.5em;font-size:18px;text-shadow:0 2px 10px #05112a}
+button{font:400 40px/1 Lalezar,Tahoma,sans-serif;color:#05112a;background:#ffcc5c;border:0;border-radius:12px;padding:16px 54px 12px;transform:skewX(-7deg);cursor:pointer}button:focus-visible{outline:4px solid #fff}
+/* الموبايل واقف بالطول: نلف الشاشة كلها بالعرض زي اللعبة */
+@media (orientation:portrait) and (pointer:coarse){#load{--w:100vh;--h:100vw;transform-origin:0 0;transform:translateX(100vw) rotate(90deg)}@supports(height:100dvh){#load{--w:100dvh}}}
+/* دخلة بوكس جيمز */
+#bxi{--w:100vw;--h:100vh;position:fixed;left:0;top:0;width:var(--w);height:var(--h);z-index:9;display:grid;place-items:center;background:radial-gradient(circle at 50% 42%,#37276f,#17122f 62%,#100d22);color:#fff;transition:opacity .4s;text-align:center}
+#bxi.off{opacity:0;pointer-events:none}#bxi>div{display:grid;justify-items:center}
+#bxi svg{filter:drop-shadow(0 14px 22px #0008);overflow:visible;width:auto;height:calc(var(--h)*.3)}
+#bxi path{animation:.62s cubic-bezier(.2,1.3,.4,1) both}#bxi .t{animation-name:bxt}#bxi .l{animation-name:bxl;animation-delay:.12s}#bxi .r{animation-name:bxr;animation-delay:.24s}
+@keyframes bxt{0%{transform:translateY(-90px);opacity:0}}@keyframes bxl{0%{transform:translate(-90px,40px);opacity:0}}@keyframes bxr{0%{transform:translate(90px,40px);opacity:0}}
+#bxi b{font:800 calc(var(--h)*.12)/1.1 'Baloo Bhaijaan 2',system-ui,sans-serif;margin-top:14px;animation:bxu .5s .55s both}#bxi i{font-style:normal;color:#ff7a45}
+#bxi small{font:600 max(15px,calc(var(--h)*.042))/1.4 'Baloo Bhaijaan 2',system-ui,sans-serif;opacity:.75;letter-spacing:.4px;animation:bxu .5s .7s both}@keyframes bxu{0%{transform:translateY(16px);opacity:0}}
+#bxi .bx{display:block;width:min(56vw,280px);height:8px;border-radius:9px;background:#ffffff24;margin-top:20px;overflow:hidden}#bxi .bx span{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#34dcc4,#8149f0 55%,#ff7a45);transform-origin:0 0;transform:scaleX(0);transition:transform .35s linear}#bxi em{font:600 max(13px,calc(var(--h)*.032))/1.5 'Baloo Bhaijaan 2',system-ui,sans-serif;opacity:.7;min-height:1.5em;margin-top:10px}
+@media (orientation:portrait) and (pointer:coarse){#bxi{--w:100vh;--h:100vw;transform-origin:0 0;transform:translateX(100vw) rotate(90deg)}@supports(height:100dvh){#bxi{--w:100dvh}}}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<canvas id="canvas" tabindex="0"></canvas>
+<div id="load"><div id="bar"><i></i></div><p id="say">بنجهّز الملعب…</p><button id="go" hidden>يلا بينا</button></div>
+<div id="bxi" aria-label="Box Games"><div><svg viewBox="0 0 120 130" aria-hidden="true"><path class="t" d="M60 4 113 34 60 64 7 34z" fill="#34dcc4"/><path class="l" d="M5 39 57 69V128L5 98z" fill="#8149f0"/><path class="r" d="M115 39 63 69V128l52-30z" fill="#5a30b8"/></svg><b dir="ltr">Box <i>Games</i></b><small dir="ltr">boxgames.online</small><span class="bx" dir="ltr"><span></span></span><em id="bxt"></em></div></div>
+<script>
+(function () { // برّه الصفحة: الصوت يقف. رجعت: يكمّل
+  var A = window.AudioContext || window.webkitAudioContext, L = [], out = false; if (!A) return;
+  var W = function (o) { var c = o ? new A(o) : new A(); L.push(c); return c; }; W.prototype = A.prototype; window.AudioContext = window.webkitAudioContext = W;
+  function set(v) { out = v; L.forEach(function (c) { if (c.state !== 'closed') (v ? c.suspend() : c.resume()).catch(function () {}); }); }
+  document.addEventListener('visibilitychange', function () { set(document.hidden); });
+  window.addEventListener('blur', function () { set(true); }); window.addEventListener('focus', function () { if (!document.hidden) set(false); });
+  window.addEventListener('pagehide', function () { set(true); });
+  ['pointerdown', 'keydown'].forEach(function (e) { window.addEventListener(e, function () { if (out) set(false); }, true); });
+})();
+</script>
+<script>window.__rcc=1;window.__go=0;window.T=(a,e)=>/^ar/i.test(navigator.language||'ar')?a:e;if(T(0,1)){document.documentElement.lang='en';document.documentElement.dir='ltr';document.getElementById('say').textContent='Preparing the pitch…';document.getElementById('go').textContent='Let\'s go'}</script>
+<script>/* تسجيل الهدف من الكانفس ومعاه صوت اللعبة */
+(()=>{let D=null,R=null,B=[],on=false;const C=AudioNode.prototype.connect;
+AudioNode.prototype.connect=function(d,...a){const x=C.call(this,d,...a);try{const c=this.context;if(d===c.destination&&c instanceof (window.AudioContext||window.webkitAudioContext)){if(!D||D.context!==c)D=c.createMediaStreamDestination();C.call(this,D)}}catch(e){}return x};
+window.__clip=k=>{const c=document.getElementById('canvas');try{
+ if(k==='start'){if(!c.captureStream||!window.MediaRecorder)return false;const s=c.captureStream(30);if(D)D.stream.getAudioTracks().forEach(t=>s.addTrack(t));
+  const m=['video/mp4;codecs=avc1.42E01F,mp4a.40.2','video/mp4','video/webm;codecs=vp9,opus','video/webm;codecs=vp8,opus','video/webm'].find(t=>MediaRecorder.isTypeSupported(t));if(!m)return false;
+  B=[];R=new MediaRecorder(s,{mimeType:m,videoBitsPerSecond:9e6});R.ondataavailable=e=>e.data.size&&B.push(e.data);
+  R.onstop=()=>{const b=new Blob(B,{type:m.split(';')[0]}),u=URL.createObjectURL(b),a=document.createElement('a');window.__clipBlob=b;a.href=u;a.download='RocketCar.'+(m.includes('mp4')?'mp4':'webm');document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000)};
+  R.start(500);return true}
+ if(R&&R.state!=='inactive')R.stop();return true}catch(e){console.warn(e);return false}}})();</script>
+<script>/* دخلة بوكس جيمز: الشعار يتحرك الأول، وبعدها الشاشة تفضل لحد ما اللعبة كلها تجهز وراها */
+(()=>{const t0=performance.now(),b=document.getElementById('bxi'),i=b.querySelector('.bx span'),AC=window.AudioContext||window.webkitAudioContext,L=[];
+window.__bx=v=>{i.style.transform='scaleX('+Math.min(v,Math.max(0,(performance.now()-t0-400)/2200))+')'};
+window.__bxi=()=>new Promise(r=>setTimeout(()=>{i.style.transform='scaleX(1)';setTimeout(()=>{b.classList.add('off');setTimeout(()=>{b.remove();r()},420)},300)},Math.max(0,2700-(performance.now()-t0))));
+/* المتصفح بيقفل الصوت لحد أول لمسة، فبنشغّله مع أي لمسة على الصفحة */
+if(AC){const P=class extends AC{constructor(o){super(o);L.push(this)}};window.AudioContext=P;window.webkitAudioContext=P}
+window.__snd=()=>{for(const c of L)if(c.state==='suspended')c.resume()};for(const n of ['pointerdown','touchend','keydown'])addEventListener(n,window.__snd,{capture:true,passive:true})})()</script>
+<script src="index.js"></script>
+<script type="module">
+import init, { decompress } from './unpack.js';
+const $ = i => document.getElementById(i), bar = document.querySelector('#bar i'), M = {"core": {"id": "fc74679e3b97", "raw": 39514754, "size": 6902599, "n": 9}, "game": {"id": "e0351c8e9ca1", "raw": 32785272, "size": 30874888, "n": 40}};
+const total = M.core.size + M.game.size, mb = n => (n / 1048576).toFixed(1);
+let got = 0, stage = 'load';
+const show = () => { bar.style.width = Math.min(92, got / total * 92) + '%'; window.__bx(got / total * .8); if (stage === 'load') $('bxt').textContent = $('say').textContent = T(`بنحمّل اللعبة: ${mb(got)} من ${mb(total)} ميجا`,`Loading: ${mb(got)} of ${mb(total)} MB`); };
+const b64 = s => { const b = atob(s), u = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; };
+const wait = ms => new Promise(r => setTimeout(r, ms));
+// كل جزء صغير، ولو وقف 15 ثانية بيتعاد لوحده بدل ما التحميل كله يعلّق
+async function part(url) {
+  for (let k = 0; ; k++) {
+    const c = new AbortController(); let t = setTimeout(() => c.abort(), 15000);
+    try {
+      const r = await fetch(url + (k ? '?r=' + k : ''), { signal: c.signal }); if (!r.ok) throw new Error(r.status);
+      const rd = r.body.getReader(), td = new TextDecoder(); let s = '';
+      for (;;) { const { done, value } = await rd.read(); if (done) break; clearTimeout(t); t = setTimeout(() => c.abort(), 15000); s += td.decode(value, { stream: true }); }
+      clearTimeout(t); return b64(s);
+    } catch (e) { clearTimeout(t); if (k > 7) throw e; if (k > 1) $('bxt') && ($('bxt').textContent = T('النت بطيء، بنحاول تاني…','Slow connection, retrying…')); await wait(600 * (k + 1)); }
+  }
+}
+// نسخة محفوظة على الجهاز علشان المرة الجاية تفتح بسرعة
+const db = await new Promise(r => { try { const q = indexedDB.open('rcc', 1); q.onupgradeneeded = () => q.result.createObjectStore('f'); q.onsuccess = () => r(q.result); q.onerror = () => r(null); setTimeout(() => r(null), 1500); } catch (e) { r(null); } });
+const load = k => new Promise(r => { if (!db) return r(null); try { const q = db.transaction('f').objectStore('f').get(k); q.onsuccess = () => r(q.result || null); q.onerror = () => r(null); } catch (e) { r(null); } });
+const save = (k, v) => { try { if (db) db.transaction('f', 'readwrite').objectStore('f').put(v, k); } catch (e) {} };
+const tidy = () => { try { const s = db && db.transaction('f', 'readwrite').objectStore('f'); if (s) s.getAllKeys().onsuccess = e => { for (const x of e.target.result) if (!x.includes(M.core.id) && !x.includes(M.game.id)) s.delete(x); }; } catch (e) {} };
+let run = 0; const line = [];
+const slot = async f => { if (run >= 4) await new Promise(r => line.push(r)); run++; try { return await f(); } finally { run--; const n = line.shift(); if (n) n(); } };
+async function bundle(name) {
+  const m = M[name], N = 786432, z = new Uint8Array(m.size);
+  await Promise.all([...Array(m.n).keys()].map(i => slot(async () => {
+    const key = `${name}-${m.id}-${i}`, want = Math.min(N, m.size - i * N); let p = await load(key);
+    if (!p || p.length !== want) { p = await part(name + String(i).padStart(2, '0') + '.txt'); save(key, p); }
+    z.set(p, i * N); got += p.length; show();
+  })));
+  return z;
+}
+// فك الضغط في Worker علشان الشاشة ما تقفش، ولو المتصفح رفض يتفك هنا عادي
+const unzip = async (z, w) => {
+  try {
+    const src = await (await fetch('unpack.js')).text(), u = URL.createObjectURL(new Blob([src + "\n;onmessage=async e=>{try{await N({module_or_path:e.data.w});const o=decompress(e.data.z);postMessage(o,[o.buffer])}catch(x){postMessage(null)}}"], { type: 'text/javascript' }));
+    const k = new Worker(u, { type: 'module' }); const o = await new Promise(r => { k.onmessage = e => r(e.data); k.onerror = () => r(null); setTimeout(() => r(null), 40000); k.postMessage({ z, w }); });
+    k.terminate(); URL.revokeObjectURL(u); if (o && o.length) return o;
+  } catch (e) {}
+  await paint(); await init({ module_or_path: w }); return decompress(z);
+};
+const paint = () => new Promise(r => requestAnimationFrame(() => setTimeout(r, 0)));
+try {
+  if (Engine.getMissingFeatures({ threads: false }).length) throw 'old';
+  show();
+  const [cz, gz, uw] = await Promise.all([bundle('core'), bundle('game'), part('unpack.txt')]);
+  tidy(); stage = 'open'; $('bxt').textContent = ''; window.__bx(.84); await paint();
+  const [pck, wasm] = await Promise.all([unzip(gz, uw), unzip(cz, uw)]); window.__bx(.9); await paint();
+  const real = window.fetch.bind(window);
+  window.fetch = (u, o) => { const s = String(u && u.url || u);
+    if (/index\.wasm(\?|$)/.test(s)) return Promise.resolve(new Response(wasm, { headers: { 'Content-Type': 'application/wasm' } }));
+    if (/index\.pck(\?|$)/.test(s)) return Promise.resolve(new Response(pck));
+    return real(u, o); };
+  const engine = new Engine({ args: [], canvasResizePolicy: 2, ensureCrossOriginIsolationHeaders: false, executable: 'index', experimentalVK: false, focusCanvas: true, gdextensionLibs: [], fileSizes: { 'index.pck': M.game.raw, 'index.wasm': M.core.raw }, canvas: $('canvas') });
+  window.__engine = engine;
+  $('go').onclick = async () => {
+    window.__snd(); window.__go = 1; $('load').hidden = true; $('canvas').focus();
+    if (matchMedia('(pointer:coarse)').matches) { try { await document.documentElement.requestFullscreen(); await screen.orientation.lock('landscape'); } catch (e) {} }
+  };
+  while (performance.now() < 1500) await wait(50);                      // حركة الشعار تخلص ناعمة قبل ما المحرك يقوم
+  await engine.startGame({ onProgress() {} }); window.__bx(.94);
+  for (let k = 0; !window.__ready; k++) { await wait(100); if (k === 400) $('bxt').textContent = T('الجهاز بيجهّز الملعب، استنى شوية…','Your device is preparing the pitch, hang on…'); if (k > 3000) throw new Error('slow'); }      // اللعبة بتبني الاستاد والعربيات والجمهور ورا الشاشة
+  await window.__bxi();
+  bar.style.width = '100%'; $('bar').hidden = true; $('say').textContent = matchMedia('(pointer:coarse)').matches ? T('امسك الموبايل بالعرض','Hold your phone sideways') : T('الحركة: WASD، النط: المسافة، النيترو: Shift، الكاميرا: C','Drive: WASD, jump: Space, boost: Shift, camera: C'); $('go').hidden = false; $('go').focus();
+} catch (e) {
+  console.error(e); { const b = $('bxi'); if (b) b.remove(); } $('say').textContent = e === 'old' ? T('المتصفح ده قديم على اللعبة، جرّب متصفح أحدث.','This browser is too old for the game. Try a newer one.') : T('النت وقف في النص. دوس نكمّل من نفس المكان.','The connection dropped. Press to continue from here.');
+  if (e !== 'old') { $('go').textContent = T('جرّب تاني','Try again'); $('go').hidden = false; $('go').onclick = () => location.reload(); }
+}
+</script>
+<script>/* شريط تحميل حقيقي: نسبة التجهيز جوه اللعبة نفسها */
+setInterval(function(){var p=window.__rccProg; if(!p||window.__ready) return; var b=document.querySelector('#bar i'); if(b) b.style.width=(92+Math.min(8,p*8))+'%'; var s=document.getElementById('say'); if(!s) return; var ar=/^ar/i.test(navigator.language||'ar'); s.textContent=(ar?'بنجهّز الملعب… ':'Preparing the pitch… ')+Math.round(p*100)+'%';},250)</script>
+</body>
+</html>
