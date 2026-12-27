@@ -448,12 +448,14 @@ HAVE = {}         # per language: the paths this build really produces (the lang
 def repo_rules():
     """The repo's own decisions: registry.json (removed, rejected, suspended, redirect) and
     noindex_hold.json (held by name), plus the refused themes from exclusions.py."""
-    drop, held = set(), set()
+    drop, held, redirects = set(), set(), []
     for f in (SRC / 'registry.json', SRC / 'tools/gen/registry.json'):
         if f.exists():
             for g in json.load(open(f, encoding='utf-8')).get('games', []):
                 if g.get('status') in ('rejected', 'removed', 'suspended', 'redirect'):
                     drop.add(g.get('slug'))
+                    if g.get('status') == 'redirect':
+                        redirects.append(g)
     for f in (SRC / 'tools/gen/noindex_hold.json', SRC / 'generator/tools-gen/noindex_hold.json', SRC / 'noindex_hold.json'):
         if f.exists():
             held |= set((json.load(open(f, encoding='utf-8')).get('held') or {}).keys())
@@ -463,6 +465,15 @@ def repo_rules():
         cat = {g['slug']: g for g in json.load(open(f, encoding='utf-8')).get('games', [])}
     global CATALOGUE
     CATALOGUE = cat
+    # A 301 whose target this build does not produce lands the visitor on a 404, and nothing else in the
+    # pipeline ever looks at the target: _redirects is served straight by Cloudflare Pages and no build
+    # step reads it. Check it here, where a mistake stops the build and shows up in the Actions run,
+    # instead of leaving a dead redirect that only whoever clicks the old URL months later will find.
+    dead = [(g.get('slug'), g.get('redirect_to')) for g in redirects
+            if not g.get('redirect_to')
+            or (g['redirect_to'] not in cat and not (V3 / 'games' / (str(g['redirect_to']) + '.json')).exists())]
+    if dead:
+        sys.exit('build stopped: redirect with no target page -> ' + ', '.join('%s -> %s' % d for d in dead))
     themes = ('christmas', 'santa', 'easter', 'halloween', 'diwali', 'hanukkah', 'ramadan', 'eid',
               'music', 'dance', 'song', 'rhythm', 'melody', 'incredibox')
     return drop, held, themes
