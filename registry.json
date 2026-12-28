@@ -12103,6 +12103,22 @@
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": "Christmas game: Mohamed rejected Christmas games in his own voice message of 13 Dec 2026 01:38 (content policy rule 7).",
    "note": null
+  },
+  {
+   "slug": "match-11",
+   "title": "Football Match 11",
+   "category": "sports",
+   "assigned_at": null,
+   "backfilled": null,
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": "2026-12-28T00:00:00+02:00",
+   "reason": null,
+   "note": null,
+   "source": "self"
   }
  ]
 }

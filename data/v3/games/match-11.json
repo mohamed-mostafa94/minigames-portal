@@ -1,0 +1,161 @@
+{
+ "cat": "sports",
+ "tags": [
+  "football",
+  "soccer",
+  "sports",
+  "3d",
+  "team",
+  "arabic",
+  "browser"
+ ],
+ "name": {
+  "en": "Football Match 11",
+  "ar": "ماتش 11: كرة القدم",
+  "fr": "Football Match 11"
+ },
+ "title": {
+  "en": "Football Match 11 - 3D Football in the Browser, Eleven a Side",
+  "ar": "ماتش 11: كرة القدم - كورة قدم 3D في المتصفح، حداشر ضد حداشر",
+  "fr": "Football Match 11 - Football 3D dans le navigateur, onze contre onze"
+ },
+ "desc": {
+  "en": "Play Football Match 11, a Box Games 3D football game in the browser: pick a team, build your own club with your face on a player, and play eleven a side. Free, no install.",
+  "ar": "العب ماتش 11، لعبة كورة قدم ثلاثية الأبعاد من بوكس جيمز في المتصفح: اختار فريقك، وكوّن فريقك بصورة وشك على لاعب، والعب حداشر ضد حداشر. مجانية وبلا تثبيت.",
+  "fr": "Jouez à Football Football Match 11, un jeu de football 3D de Box Games dans le navigateur : choisissez une équipe, créez votre club avec votre visage sur un joueur et jouez à onze contre onze. Gratuit, sans installation."
+ },
+ "h1": {
+  "en": "Football Match 11: eleven a side, in your browser",
+  "ar": "ماتش 11: كرة القدم، حداشر ضد حداشر في المتصفّح",
+  "fr": "Football Match 11 : onze contre onze dans votre navigateur"
+ },
+ "body": {
+  "en": "<p>Football Match 11 is a 3D football game that runs in the browser, and it is one of Box Games' own games rather than an outside title. Everything is drawn live with three.js: no download, no install, no account. The interface and the commentator are in Arabic by default, and the game plays eleven a side.</p>\n<p>You start on a stadium cover with one red button. Behind it sit four ways to play: a friendly match where you pick your team, the opponent and the stadium; a cup of four rounds; training for the skills; and My Teams, where you build a club of your own, with its name, kit and badge, then put your own face on a player from a photo. Squads, clubs and legends are all there to pick from before you build one.</p>\n<p>In a match you control one player, marked with a yellow arrow, and the rest of your team moves on its own; when you pass, control follows the ball. The buttons on screen do the work: a light tap passes along the ground and a longer press lifts it, a long press on shoot sets the power and the same button aims at a corner, and the skill button carries the player's own move. The settings let you move and resize every button, change the camera and the picture quality, and switch the commentator between Arabic and English. Your teams and your progress stay in this browser only.</p>",
+  "ar": "<p>ماتش 11 لعبة كورة قدم ثلاثية الأبعاد تعمل في المتصفّح، وهي من ألعاب بوكس جيمز نفسها لا من مزوّد خارجي. كل شيء مرسوم حيًّا بمكتبة three.js: بلا تحميل، وبلا تثبيت، وبلا حساب. والواجهة والمعلّق بالعربية افتراضيًا، واللعب حداشر ضد حداشر.</p>\n<p>تفتح على غلاف استاد وزرّ أحمر واحد. وراه أربع طرق للعب: ماتش ودي تختار فيه فريقك والمنافس والملعب، وكاس من أربعة أدوار، وتدريب على المهارات، و«فرقي» حيث تكوّن فريقك باسمه وقميصه وشعاره، وتحطّ صورة وشك على لاعب. وقبل ما تكوّن فريقك فيه منتخبات وأندية وأساطير تختار منها.</p>\n<p>في الماتش بتتحكّم في لاعب واحد عليه علامة صفرا، وباقي فريقك بيتحرّك لوحده، ولما تمرّر التحكّم يروح للي هيستلم. والأزرار على الشاشة هي كل حاجة: دوسة خفيفة تمرير أرضي، وطول الدوسة يرفعها، والدوس المطوّل على التسديد يحدّد القوة ونفس الزر بيوجّه للزاوية، وزر المهارة بيعمل حركة اللاعب. وفي الإعدادات تحرّك كل زرار وتكبّره، وتغيّر الكاميرا وجودة الصورة، وتختار المعلّق عربي أو إنجليزي. وفرقك وتقدّمك بيتحفظوا في المتصفّح ده بس.</p>",
+  "fr": "<p>Football Football Match 11 est un jeu de football 3D qui tourne dans le navigateur, et c'est un jeu de Box Games lui-même, pas un titre extérieur. Tout est dessiné en direct avec three.js : sans téléchargement, sans installation, sans compte. L'interface et le commentateur sont en arabe par défaut, et le jeu se joue à onze contre onze.</p>\n<p>Vous arrivez sur une couverture de stade avec un seul bouton rouge. Derrière, quatre façons de jouer : un match amical où vous choisissez votre équipe, l'adversaire et le stade ; une coupe de quatre tours ; un entraînement aux gestes techniques ; et Mes équipes, où vous créez votre club avec son nom, son maillot et son écusson, puis mettez votre propre visage sur un joueur à partir d'une photo. Sélections, clubs et légendes sont là avant de créer le vôtre.</p>\n<p>Pendant un match vous dirigez un seul joueur, marqué d'une flèche jaune, et le reste de l'équipe se déplace seul ; quand vous passez, le contrôle suit le ballon. Les boutons à l'écran font tout : une tape légère passe au sol, une pression plus longue lève le ballon, une longue pression sur tir règle la puissance et le même bouton vise un coin, et le bouton technique lance le geste du joueur. Les réglages permettent de déplacer et d'agrandir chaque bouton, de changer la caméra et la qualité de l'image, et de passer le commentateur en arabe ou en anglais. Vos équipes et votre progression restent dans ce navigateur uniquement.</p>"
+ },
+ "faq": {
+  "en": [
+   {
+    "q": "Is Football Match 11 free?",
+    "a": "Yes. It runs in the browser with no download, no install and no account."
+   },
+   {
+    "q": "Who made it?",
+    "a": "It is one of Box Games' own games, not an outside title."
+   },
+   {
+    "q": "How do I play on a phone?",
+    "a": "Turn the phone sideways. The game plays in landscape and the controls are the buttons drawn on the screen; Settings moves and resizes them."
+   },
+   {
+    "q": "Can I make my own team?",
+    "a": "Yes, in My Teams: give the club a name, choose the kit and the badge, pick the squad, and you can put your own face on a player from a photo."
+   },
+   {
+    "q": "Is my progress saved?",
+    "a": "Your teams and your settings are kept in this browser on this device. They do not move to another device or another browser."
+   }
+  ],
+  "ar": [
+   {
+    "q": "هل ماتش 11 مجانية؟",
+    "a": "نعم. تعمل في المتصفّح بلا تحميل ولا تثبيت ولا حساب."
+   },
+   {
+    "q": "من صنعها؟",
+    "a": "هي من ألعاب بوكس جيمز نفسها، لا من مزوّد خارجي."
+   },
+   {
+    "q": "إزاي ألعب على الموبايل؟",
+    "a": "لفّ الموبايل بالعرض. اللعبة بتشتغل بالعرض والتحكّم هو الأزرار المرسومة على الشاشة، ومن الإعدادات تحرّكها وتكبّرها."
+   },
+   {
+    "q": "أقدر أكون فريقي بنفسي؟",
+    "a": "أيوه، من «فرقي»: سمّي الفريق، واختار القميص والشعار، واختار اللاعيبة، وتقدر تحطّ صورة وشك على لاعب."
+   },
+   {
+    "q": "تقدّمي بيتحفظ؟",
+    "a": "فرقك وإعداداتك بيتحفظوا في المتصفّح ده على الجهاز ده، ومش بينتقلوا لجهاز تاني ولا متصفّح تاني."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Football Football Match 11 est-il gratuit ?",
+    "a": "Oui. Il tourne dans le navigateur, sans téléchargement, sans installation et sans compte."
+   },
+   {
+    "q": "Qui l'a fait ?",
+    "a": "C'est un jeu de Box Games lui-même, pas un titre extérieur."
+   },
+   {
+    "q": "Comment jouer sur téléphone ?",
+    "a": "Mettez le téléphone à l'horizontale. Le jeu se joue en paysage et les commandes sont les boutons dessinés à l'écran ; les réglages permettent de les déplacer et de les agrandir."
+   },
+   {
+    "q": "Puis-je créer ma propre équipe ?",
+    "a": "Oui, dans Mes équipes : donnez un nom au club, choisissez le maillot et l'écusson, composez l'effectif, et vous pouvez mettre votre visage sur un joueur à partir d'une photo."
+   },
+   {
+    "q": "Ma progression est-elle sauvegardée ?",
+    "a": "Vos équipes et vos réglages restent dans ce navigateur, sur cet appareil. Ils ne passent pas sur un autre appareil ni dans un autre navigateur."
+   }
+  ]
+ },
+ "controls": {
+  "en": "Everything is on screen: a light tap passes along the ground, a longer press lifts the pass, a long press on shoot sets the power and aims at a corner, and the skill button runs the player's own move. Switch player, press and tackle have their own buttons, and Settings moves and resizes all of them.",
+  "ar": "كل حاجة على الشاشة: دوسة خفيفة تمرير أرضي، وطول الدوسة يرفع الكورة، والدوس المطوّل على التسديد يحدّد القوة ويوجّه للزاوية، وزر المهارة بيعمل حركة اللاعب. وفيه أزرار لتبديل اللاعب والضغط والقطع، ومن الإعدادات تحرّكها وتكبّرها.",
+  "fr": "Tout est à l'écran : une tape légère passe au sol, une pression plus longue lève la passe, une longue pression sur tir règle la puissance et vise un coin, et le bouton technique lance le geste du joueur. Changer de joueur, presser et tacler ont leurs propres boutons, et les réglages les déplacent et les agrandissent."
+ },
+ "images": {
+  "en": [
+   {
+    "path": "/assets/content/match-11/5fbcf4c3-1.webp",
+    "alt": "Football Match 11 home screen with the Play match, Cup, Training and My Teams buttons",
+    "caption": "The home screen: Play match, Cup, Training and My Teams."
+   },
+   {
+    "path": "/assets/content/match-11/5fbcf4c3-2.webp",
+    "alt": "Choosing a national team and putting your own face on a player",
+    "caption": "My Teams: pick a squad, the kit and the badge, and put your face on a player."
+   }
+  ],
+  "ar": [
+   {
+    "path": "/assets/content/match-11/5fbcf4c3-1.webp",
+    "alt": "شاشة البداية في ماتش 11 وفيها العب ماتش والكاس وتدريب وفرقي",
+    "caption": "شاشة البداية: العب ماتش، الكاس، تدريب، فرقي."
+   },
+   {
+    "path": "/assets/content/match-11/5fbcf4c3-2.webp",
+    "alt": "اختيار منتخب وحطّ صورة وشك على لاعب",
+    "caption": "فرقي: اختار اللاعيبة والقميص والشعار، وحطّ وشك على لاعب."
+   }
+  ],
+  "fr": [
+   {
+    "path": "/assets/content/match-11/5fbcf4c3-1.webp",
+    "alt": "Écran d'accueil de Football Football Match 11 avec les boutons Jouer, Coupe, Entraînement et Mes équipes",
+    "caption": "L'écran d'accueil : Jouer, Coupe, Entraînement et Mes équipes."
+   },
+   {
+    "path": "/assets/content/match-11/5fbcf4c3-2.webp",
+    "alt": "Choix d'une sélection et ajout de votre visage sur un joueur",
+    "caption": "Mes équipes : l'effectif, le maillot, l'écusson, et votre visage sur un joueur."
+   }
+  ]
+ },
+ "credit": {
+  "en": "Sources: the game's own build sent by its owner, and a play session in the browser on 27 December 2026. Renderer: three.js. Logo and cover: Box Games.",
+  "ar": "المصادر: نسخة اللعبة اللي بعتها صاحبها، وجلسة لعب في المتصفّح في ٢٧ ديسمبر ٢٠٢٦. المحرّك: three.js. الشعار والغلاف: بوكس جيمز.",
+  "fr": "Sources : la version du jeu envoyée par son propriétaire, et une session de jeu dans le navigateur le 27 décembre 2026. Moteur : three.js. Logo et couverture : Box Games."
+ },
+ "embed": "https://boxgames.online/from-box-games/match-11/build/",
+ "w": 1280,
+ "h": 720,
+ "icon": "/assets/icons/added/match-11-5fbcf4c3.webp",
+ "cover": "/assets/content/match-11/cover-5fbcf4c3.webp",
+ "at": "2026-12-27T20:05:00.000Z",
+ "added": true,
+ "slug": "match-11"
+}
