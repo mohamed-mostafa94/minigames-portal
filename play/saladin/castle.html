@@ -983,8 +983,13 @@ body.classic-advisor:has(#place.on:not(.compact-wall)) #coach #coach-voice-row {
       // so no bare screen (the game's buttons over an empty land) shows between the two
       window.__boxgamesSplash = 'done'; document.dispatchEvent(new Event('boxgames-splash-done'));
       const t1 = performance.now();
+      const film = document.getElementById('intro-opening-film');
+      const filmShown = () => !!film && getComputedStyle(film).display !== 'none';
       const leave = () => {
-        if (!window.__introDrawn && performance.now() - t1 < 3000) { requestAnimationFrame(leave); return; }
+        // 29 Dec 2026 (Mohamed: الفيلم بيتاكل من أوله): الفيلم كان بيبدأ وهو لسه تحت البراند، فلما البراند
+        // يمشي بيظهر من نصه. بنستنى الفيلم يبان، وبعدين نرجّعه لأول فريم قبل ما البراند يمشي.
+        if (!window.__introDrawn && !filmShown() && performance.now() - t1 < 900) { requestAnimationFrame(leave); return; }
+        if (film && film.currentTime > 0.25) { try { film.currentTime = 0; film.play().catch(() => {}); } catch (_) {} }
         if (matchMedia('(prefers-reduced-motion: reduce)').matches) { splash.remove(); return; }
         splash.classList.add('leaving'); setTimeout(() => splash.remove(), 300);
       };
