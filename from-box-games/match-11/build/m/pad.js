@@ -40,7 +40,9 @@ export function setupPad(X) {
       if (hit(0)) X.press('pass'); if (up(0)) X.lift('pass'); if (hit(1)) X.press('pass'); if (up(1)) X.lift('pass', .5); if (hit(3)) X.press('thru'); if (up(3)) X.lift('thru'); if (hit(2)) X.press('shoot'); if (up(2)) X.lift('shoot'); if (hit(4)) X.swap(); if (hit(6)) X.skill('');
       const m = Math.hypot(a, b); if (m > .75 && !rx) { rx = 1; X.skill(Math.abs(a) > Math.abs(b) ? a > 0 ? 'nut' : 'elas' : b > 0 ? 'spin' : 'rain'); } if (m < .3) rx = 0; if (hit(9)) X.pause();
     } else if (used) {
-      const T = layer(), k = T ? T.id : ''; if (k !== top0) { top0 = k; focus?.classList.remove('pf'); focus = null; last = null; const I = items(T); if (I.length) start(I); }
+      const T = layer(), k = T ? T.id : ''; if (k !== top0) { top0 = k; focus?.classList.remove('pf'); focus = null; last = null; const I = items(T); if (I.length) start(I);
+        // الشاشة ساعات بتبني أزرارها بعد لحظة: لو اللي اتمسك زرار رجوع والزرار الأساسي ظهر بعده، نمسك الأساسي
+        setTimeout(() => { const L2 = layer(); if (!L2 || L2.id !== k) return; const I2 = items(L2), big = I2.find(b => b.classList.contains('big')); if (big && (!focus || !focus.isConnected || !I2.includes(focus) || focus.matches('[data-back],.nb'))) mark(big); }, 80); }
       const d = Math.hypot(x, z) > .5 ? Math.abs(x) > Math.abs(z) ? x > 0 ? 'r' : 'l' : z > 0 ? 'd' : 'u' : ''; if (d !== dir) { dir = d; rep = 0; } else if (d) rep -= dt; if (d && rep <= 0) { rep = rep === 0 ? .34 : .11; move(d === 'r' ? 1 : d === 'l' ? -1 : 0, d === 'd' ? 1 : d === 'u' ? -1 : 0); }
       if ((a || b) && focus?._move) focus._move(a * .75 * dt, b * .9 * dt); else if (b && T) { const o = focus && boxOf(focus) || T.querySelector('.box'); o?._by?.(-b * 620 * dt); } if (a && k === 'editor') X.S.spin += a * 3.4 * dt;
       if (hit(0)) { if (!X.skip()) press(); } if (hit(9)) { if (!X.skip()) (T?.querySelector('.big:not([disabled])') || focus)?.click(); } if (hit(1)) { if (!X.skip()) back(); } if (hit(4) || hit(6)) tabs(-1); if (hit(5) || hit(7)) tabs(1);
