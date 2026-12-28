@@ -159,6 +159,21 @@ if (t) { document.getElementById('gname').textContent = t; document.title = t; }
 const frame = document.getElementById('frame');
 if (FX) frame.classList.add('fx');
 const stage = document.getElementById('stage');
+// The game only hears the keyboard once its own frame has focus, and the click that opened the
+// player landed outside it. Focus the frame when it loads and on any press in the stage area, and
+// pass stray key presses through as a fallback, so a desktop player never sits with dead keys.
+const focusGame = () => { try { frame.focus({ preventScroll: true }); frame.contentWindow.focus(); } catch (e) { } };
+frame.addEventListener('load', () => setTimeout(focusGame, 60));
+stage.addEventListener('pointerdown', e => { if (e.target !== frame) focusGame(); }, true);
+const pass = e => {
+  if (document.activeElement === frame || !frame.contentDocument) return;
+  const t = e.target, tag = t && t.tagName;
+  if (/INPUT|TEXTAREA|SELECT/.test(tag) || (t && t.isContentEditable)) return;
+  if (e.code === 'Escape' || e.code === 'Tab' || !e.code) return;
+  try { frame.contentDocument.dispatchEvent(new KeyboardEvent(e.type, { code: e.code, key: e.key, bubbles: true, cancelable: true })); } catch (x) { return; }
+  if (e.code === 'Space' || e.code.indexOf('Arrow') === 0) e.preventDefault();
+};
+window.addEventListener('keydown', pass, true); window.addEventListener('keyup', pass, true);
 // The privacy button sits in the page flow above the stage, and the stage is fixed to the top of the
 // viewport. Without this the game's own top bar (pause, sound, back) sits under that button and cannot
 // be tapped. Measured 27 Dec 2026 in a real browser: the block is 64px tall on a 1600x813 desktop and on

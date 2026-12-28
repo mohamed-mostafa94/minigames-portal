@@ -224,7 +224,7 @@ var dead=function(){try{var v=$('view').getContext('webgl2');return !!v&&v.isCon
 var bad=function(d){if(!up&&!window.reopening&&dead()){window.reopening=true;var n=9;try{n=+sessionStorage.getItem('koora-try')||0;sessionStorage.setItem('koora-try',n+1)}catch(e){}if(n<4)return setTimeout(function(){location.reload()},1200);try{sessionStorage.removeItem('koora-try')}catch(e){}return window.oops('الرسوم وقفت','الموبايل قفل رسوم اللعبة عشان يوفّر ذاكرة. اقفل البرامج المفتوحة ودوس جرّب تاني. خطتك والكاس محفوظين.','start: '+d)}if(!up&&!window.reopening)window.oops('اللعبة ما فتحتش','ممكن يكون النت فصل وهي بتحمّل، أو ملف ناقص. اتأكد من النت وجرّب تاني.',d)};
 window.addEventListener('error',function(e){if(e.target&&e.target.tagName==='SCRIPT')bad('script: '+(e.target.src||'').split('/').pop());else if(e.message&&/main\.js|three/.test(e.filename||''))bad(e.message)},true);
 window.addEventListener('unhandledrejection',function(e){if(!up)bad(e.reason&&e.reason.message||e.reason)});
-setTimeout(function(){if(!up&&!on)bad('timeout')},90000);
+var wd=0,arm=function(ms){clearTimeout(wd);wd=setTimeout(function(){if(!up&&!on)bad('timeout')},ms)},bx0=window.bx;window.bx=function(v){arm(75000);if(bx0)bx0(v)};arm(90000);
 })();
 </script>
 <script type="module" src="m/main.js?v=20261228c"></script>
