@@ -5733,7 +5733,11 @@ async function openOnline() {
                     box.innerHTML = `<p>${L('onHello')}</p><input id="on-name" maxlength="24" value="${esc2(r.name)}"><button class="go" id="on-join">${L('onJoin')}</button><p class="note" id="on-msg"></p>`;
                     $('on-join').onclick = async () => { const n = ($('on-name').value || '').trim(); if (n) { try { await ON.setName(n); } catch (e) { /* the Google name stays */ } } openOnline(); };
                 } else openOnline();
-            } catch (e) { $('on-msg').textContent = /cancel/.test(e.message) ? L('onGoogleNo') : L('onOffline'); }
+            } catch (e) {
+                // Test 148: the same line covered a refused token, a blocked request and a dead network. Say which.
+                const why=/cancel/.test(e?.message)?'':(e?.httpStatus?'server '+e.httpStatus:(e?.name==='AbortError'?'no answer':'failed'));
+                $('on-msg').textContent = /cancel/.test(e?.message) ? L('onGoogleNo') : (why ? L('onOffline') + ' [' + why + ']' : L('onOffline'));
+            }
         };
         return;
     }
@@ -10670,9 +10674,17 @@ function finishClassicGreeting(){
 // Test 228: the same line was started twice in one moment (two callers on one step), and a line that had already
 // been heard was started again. A line that really started playing in the last 25 s is not started again.
 const classicHeard=new Map();
+// Test 148: the flat advisor clips (welcome, arrow, 01-05) are Arabic recordings, and the arrow hint was played
+// for every language, so a French or Japanese player heard Arabic in the middle of the lesson. Only Arabic may use
+// a clip that carries no language folder; every other language plays classic/<lang>/… or stays silent, because the
+// lesson text on the panel is already in the player's language.
+const classicClipFor=clip=>!clip||(!clip.startsWith('classic/')&&LANG!=='ar')?null:clip;
 function playClassicLine(clip,done,blocked){
     if(appBackgrounded)return;
     if(muted||document.hidden){done?.();return;}
+    const path=classicClipFor(clip);
+    if(!path){done?.();return;}
+    clip=path;
     const heard=classicHeard.get(clip);
     if(heard&&performance.now()-heard<25000){if(done)setTimeout(done,0);return;}
     if(classicVoice.lastClip===clip&&performance.now()-classicVoice.lastStart<2000)return;   // the same line asked for twice at once
