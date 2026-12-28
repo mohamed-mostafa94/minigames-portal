@@ -473,7 +473,7 @@ if (new URLSearchParams(location.search).get('mode') === 'reserves') {
     #intro.playing #intro-portrait-title:not([hidden]) { display: block; position: absolute; z-index: 2; top: max(6.5vh, env(safe-area-inset-top)); inset-inline: 9px; text-align: center; color: #f6d793; font-size: clamp(22px, 7.8vw, 40px); line-height: 1.4; text-shadow: 0 3px 8px #100802, 0 0 19px #1e1309; }
   }
   #intro.playing #intro-opening-film { display: block; }
-  #intro-tap { position: absolute; inset: 0; display: grid; place-content: center; gap: 18px; text-align: center; background: radial-gradient(ellipse at center, #1c140a, #050302); pointer-events: auto; cursor: pointer; transition: opacity 1.6s; }
+  #intro-tap { position: absolute; inset: 0; display: grid; place-content: center; gap: 18px; text-align: center; background: radial-gradient(ellipse at center, #1c140a, #050302); pointer-events: auto; cursor: pointer; transition: opacity .3s; }
   #intro-tap.gone { opacity: 0; pointer-events: none; }
   #intro-tap b { font-size: clamp(40px, 11vw, 92px); font-family: 'Noto Naskh Arabic', 'Amiri', 'Scheherazade New', serif; background: linear-gradient(180deg, #fff3c4, #e3b448 45%, #9c6b1c); -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 4px 18px rgba(227,180,72,.35)); }
   #intro-tap span { color: #e8d4a8; font-size: 15px; letter-spacing: 1px; animation: introPulse 1.8s ease-in-out infinite; }
@@ -990,6 +990,8 @@ body.classic-advisor:has(#place.on:not(.compact-wall)) #coach #coach-voice-row {
         // يمشي بيظهر من نصه. بنستنى الفيلم يبان، وبعدين نرجّعه لأول فريم قبل ما البراند يمشي.
         if (!window.__introDrawn && !filmShown() && performance.now() - t1 < 900) { requestAnimationFrame(leave); return; }
         if (film && film.currentTime > 0.25) { try { film.currentTime = 0; film.play().catch(() => {}); } catch (_) {} }
+        const tapCard = document.getElementById('intro-tap');
+        if (tapCard && film && !film.paused) { tapCard.classList.add('gone'); tapCard.style.display = 'none'; }
         if (matchMedia('(prefers-reduced-motion: reduce)').matches) { splash.remove(); return; }
         splash.classList.add('leaving'); setTimeout(() => splash.remove(), 300);
       };
