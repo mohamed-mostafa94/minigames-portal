@@ -808,7 +808,7 @@ OWN_HUB = {'en': 'From Box Games', 'ar': 'أعمالنا', 'fr': 'Par Box Games'
 STORE = {'arrowmiz': 'com.techtopapp.arrowmaze', 'alnaji': 'app.alnaji.survivor'}
 GP_TXT = {'en': 'Get the app', 'ar': 'حمّل التطبيق', 'fr': "Télécharger l'app"}
 # 26 Dec 2026: our own games still in Google Play testing; their pages and their hub cards say «coming soon»
-STORE_SOON = {'stronghold-saladin-online', 'box-games-jawahir', 'rocket-car-champion'}
+STORE_SOON = {'stronghold-saladin-online', 'box-games-jawahir', 'rocket-car-champion', 'match-11'}
 # 27 Dec 2026 (Mohamed): own games that also come for computers. Each platform: a link once it is out, None = «coming soon».
 # Android goes through STORE (Google Play id) / STORE_SOON above. To publish a build, put its link here.
 # An 'android' link here is a direct APK, used until the game has a Google Play id. 'mb' is shown next to the word download.
@@ -885,7 +885,7 @@ SOON_TXT = {'en': 'Coming soon to Google Play', 'ar': 'قريباً على جو�
 GPL_TXT = {'en': 'Get it on Google Play', 'ar': 'حمّلها من جوجل بلاي', 'fr': 'Disponible sur Google Play'}
 OWN_KIND = {'en': 'Web game', 'ar': 'لعبة متصفح', 'fr': 'Jeu web'}
 OWN_PLAY = {'en': 'Play online', 'ar': 'العب الآن', 'fr': 'Jouer en ligne'}
-HUB_GAMES = ['arrowmiz', 'alnaji', 'rocket-car-champion', 'modern-farm', 'stronghold-saladin-online', 'box-games-jawahir', 'box-games-sudoku', 'snake-2026', '2048']
+HUB_GAMES = ['arrowmiz', 'alnaji', 'match-11', 'rocket-car-champion', 'modern-farm', 'stronghold-saladin-online', 'box-games-jawahir', 'box-games-sudoku', 'snake-2026', '2048']
 ALL_GAMES = {}   # filled in main(): the hub page reads its game cards from the games themselves
 
 
@@ -929,7 +929,7 @@ def footer(l):
             f'<p class="copy">© 2026 Box Games · boxgames.online</p></footer>'
             f'<div class="ins" id="ins" hidden><img src="/assets/mark.v3.svg" alt="" width="36" height="36"><p data-ios="{esc(t(l, "install_ios"))}">{esc(t(l, "install_site"))}</p>'
             f'<button type="button" class="abtn abtn-p" id="insy">{esc(t(l, "install"))}</button><button type="button" class="abtn" id="insn">{esc(t(l, "later"))}</button></div>'
-            f'<script src="/assets/bx.{ASSET_HASH["js"]}.js" defer></script><script src="/assets/pg-ads.v4.js" defer></script><script src="/assets/box-privacy.v1.js" defer></script></body></html>')
+            f'<script src="/assets/bx.{ASSET_HASH["js"]}.js" defer></script><script src="/assets/pg-ads.v5.js" defer></script><script src="/assets/box-privacy.v1.js" defer></script></body></html>')
 
 
 def normalize_ar(gj):
@@ -1889,7 +1889,8 @@ def main():
         ASSET_HASH[k] = hashlib.sha1(b).hexdigest()[:8]
         (OUT / 'assets' / f'bx.{ASSET_HASH[k]}.{k}').write_bytes(b)
     shutil.copy(HERE / 'pg-ads.v3.js', OUT / 'assets' / 'pg-ads.v3.js')   # pages still cached with the old name
-    shutil.copy(HERE / 'pg-ads.v4.js', OUT / 'assets' / 'pg-ads.v4.js')
+    shutil.copy(HERE / 'pg-ads.v4.js', OUT / 'assets' / 'pg-ads.v4.js')   # pages still cached with the old name
+    shutil.copy(HERE / 'pg-ads.v5.js', OUT / 'assets' / 'pg-ads.v5.js')
     shutil.copy(HERE / 'mark.v3.svg', OUT / 'assets' / 'mark.v3.svg')
     shutil.copy(HERE / 'sw.js', OUT / 'sw.js')
     (OUT / ADMIN_PATH).mkdir(exist_ok=True)
@@ -1908,7 +1909,8 @@ def main():
     # rest as before. data/v3/popularity.json is refreshed every week by .github/workflows/popularity.yml.
     # 27 Dec 2026 (Mohamed): Modern Farm, our newest game, goes first and also shows in Arcade, not only Strategy
     # 27 Dec 2026 (Mohamed): Rocket Car Champion, our newest game, first; it shows in Racing and Sports
-    OWN = ['rocket-car-champion', 'modern-farm', 'stronghold-saladin-online', 'arrowmiz', 'alnaji', 'box-games-jawahir', 'box-games-sudoku', 'snake-2026']
+    # 28 Dec 2026 (Mohamed): Match 11, our newest game (online for now), first
+    OWN = ['match-11', 'rocket-car-champion', 'modern-farm', 'stronghold-saladin-online', 'arrowmiz', 'alnaji', 'box-games-jawahir', 'box-games-sudoku', 'snake-2026']
     for s_, cs in {'modern-farm': ['strategy', 'arcade'], 'rocket-car-champion': ['racing', 'sports']}.items():
         if s_ in games:
             have_ = games[s_].get('cats') or [games[s_]['cat']]
