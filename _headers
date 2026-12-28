@@ -145,3 +145,8 @@
 
 /sitemap-fr.xml
   Cache-Control: public, max-age=0, must-revalidate
+
+# the app's update manifest: the app polls it, so it must never be cached
+/app/manifest.json
+  Cache-Control: no-cache, max-age=0
+  Content-Type: application/json; charset=utf-8

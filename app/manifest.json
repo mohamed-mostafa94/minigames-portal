@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "games": {
+    "2048": {
+      "build": "048823cd55a7"
+    },
+    "arrowmiz": {
+      "build": "76581c18fee7"
+    },
+    "blocks": {
+      "build": "048823cd55a7"
+    },
+    "box-games-jawahir": {
+      "build": "4bdf47690f87"
+    },
+    "modern-farm": {
+      "build": "f8ec27f18b4f"
+    },
+    "rocket-car-champion": {
+      "build": "4a83742087c5"
+    },
+    "snake": {
+      "build": "048823cd55a7"
+    },
+    "snake-2026": {
+      "build": "f42fe63c2b25"
+    },
+    "stronghold-saladin": {
+      "build": "0f9df3d30145"
+    },
+    "box-games-sudoku": {
+      "build": "5af5ec9b78a5"
+    },
+    "alnaji": {
+      "build": "7c9198fc2e81"
+    }
+  },
+  "ads": {
+    "enabled": false,
+    "banner": "",
+    "interstitial": ""
+  }
+}
