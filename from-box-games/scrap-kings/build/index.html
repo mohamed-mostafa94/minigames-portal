@@ -99,12 +99,17 @@ html,body{margin:0;height:100%;background:#0a0908;color:#fff;overflow:hidden;tou
 #sk{position:fixed;inset:0;z-index:9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#0a0908;transition:opacity .4s;font:700 16px/1.5 system-ui,Tahoma,sans-serif}
 #sk b{font:800 26px/1.2 system-ui,Tahoma,sans-serif}
 #sk p{margin:0;opacity:.8}
+#sk s{max-width:min(80vw,420px);text-align:center;font:600 13px/1.5 system-ui,Tahoma,sans-serif;opacity:.65;min-height:1.4em;text-decoration:none}
 #sk .w{width:min(64vw,320px);height:10px;border-radius:6px;background:#ffffff22;overflow:hidden}
 #sk .w i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ffb347,#ff6b35);transition:width .2s}
+/* phone held upright: turn the whole page, loader and game, into landscape */
+html.rot body{position:fixed;left:0;top:0;width:100vh;height:100vw;overflow:hidden;transform-origin:0 0;transform:translateX(100vw) rotate(90deg)}
+html.rot #canvas{width:100vh!important;height:100vw!important}
+html.rot #sk{width:100vh;height:100vw}
 </style>
 </head>
 	<body>
-		<div id="sk"><b>ملوك الخردة</b><div class="w"><i></i></div><p>بنجهّز اللعبة… 0%</p></div><canvas id="canvas">
+		<div id="sk"><b>ملوك الخردة</b><div class="w"><i></i></div><p>بنجهّز اللعبة… 0%</p><s></s></div><canvas id="canvas">
 			Your browser does not support the canvas tag.
 		</canvas>
 
@@ -119,53 +124,79 @@ html,body{margin:0;height:100%;background:#0a0908;color:#fff;overflow:hidden;tou
 		</div>
 
 		<script>
-/* chunked loader: Cloudflare Pages refuses files over 25 MB, so the pack and the
-   engine binary arrive as 8 MB pieces, three at a time, and are handed to Godot
-   as Blobs (no 400 MB JS copy). Every piece retries before it gives up. */
+/* chunked loader: Cloudflare refuses files over 25 MB, so the pack and the engine
+   binary arrive in 8 MB pieces. Progress counts bytes as they arrive (not whole
+   pieces), a piece that stops sending bytes is dropped and retried, and the data
+   reaches Godot as a Blob so nothing is copied twice. */
 (function () {
-  var M = {"pck":{"n":44,"size":362693416},"wasm":{"n":5,"size":39514754},"chunk":8388608};
-  var bar = document.querySelector('#sk i'), say = document.querySelector('#sk p');
-  var total = M.pck.size + M.wasm.size, done = 0, parts = {pck: [], wasm: []}, ready = {};
+  var M = {"pck":{"n":21,"size":170034056},"wasm":{"n":5,"size":39514754},"chunk":8388608};
+  function applyOrient() {
+    var coarse = (window.matchMedia && matchMedia('(pointer:coarse)').matches) || ('ontouchstart' in window);
+    var upright = window.innerHeight > window.innerWidth;
+    document.documentElement.classList.toggle('rot', !!(coarse && upright));
+  }
+  applyOrient();
+  addEventListener('resize', applyOrient);
+  addEventListener('orientationchange', function () { setTimeout(applyOrient, 120); });
+  var bar = document.querySelector('#sk i'), say = document.querySelector('#sk p'), hint = document.querySelector('#sk s');
+  var total = M.pck.size + M.wasm.size, done = 0, parts = {pck: [], wasm: []}, ready = {}, started = Date.now();
 
-  function show(pct, text) {
+  function mb(n) { return Math.round(n / 1048576); }
+  function show() {
+    var pct = Math.min(99, Math.floor(done * 100 / total));
     if (bar) bar.style.width = pct + '%';
-    if (say && text) say.textContent = text;
+    if (say) say.textContent = 'بنجهّز اللعبة… ' + pct + '% (' + mb(done) + ' من ' + mb(total) + ' ميجا)';
+    if (hint && !hint.dataset.on && Date.now() - started > 25000 && pct < 3) {
+      hint.dataset.on = '1';
+      hint.textContent = 'التحميل بطيء على الشبكة دي. لو واقف خالص، افتح اللينك في كروم.';
+    }
   }
 
-  function once(url) {
-    var ctl = new AbortController();
-    var t = setTimeout(function () { ctl.abort(); }, 180000);
+  function piece(url, add, tries) {
+    var ctl = new AbortController(), watchdog, last = Date.now();
+    function arm() {
+      clearTimeout(watchdog);
+      watchdog = setTimeout(function () { ctl.abort(); }, 30000);
+    }
+    arm();
     return fetch(url, {signal: ctl.signal, cache: 'force-cache'}).then(function (r) {
-      clearTimeout(t);
       if (!r.ok) throw new Error(url + ' ' + r.status);
-      return r.arrayBuffer();
-    }, function (e) { clearTimeout(t); throw e; });
-  }
-
-  function grab(kind, i, tries) {
-    var url = (kind === 'pck' ? 'game/game' : 'core/core') + String(i).padStart(2, '0') + '.bin';
-    return once(url).catch(function (e) {
+      if (!r.body || !r.body.getReader) {
+        return r.arrayBuffer().then(function (b) { add(b.byteLength); return new Blob([b]); });
+      }
+      var reader = r.body.getReader(), got = [];
+      function pump() {
+        return reader.read().then(function (res) {
+          if (res.done) { clearTimeout(watchdog); return new Blob(got); }
+          got.push(res.value); add(res.value.length); last = Date.now(); arm();
+          return pump();
+        });
+      }
+      return pump();
+    }).then(function (blob) {
+      clearTimeout(watchdog);
+      return blob;
+    }).catch(function (e) {
+      clearTimeout(watchdog);
       if (tries <= 1) throw e;
-      return grab(kind, i, tries - 1);
-    }).then(function (b) {
-      parts[kind][i] = new Blob([b]);
-      done += b.byteLength;
-      var pct = Math.min(99, Math.round(done * 100 / total));
-      show(pct, 'بنجهّز اللعبة… ' + pct + '%');
+      if (say) say.textContent = 'بنعيد المحاولة…';
+      return new Promise(function (r) { setTimeout(r, 1200); }).then(function () { return piece(url, add, tries - 1); });
     });
   }
 
   function bundle(kind) {
-    var queue = [];
+    var queue = [], lanes = 3, workers = [];
     for (var i = 0; i < M[kind].n; i++) queue.push(i);
-    var workers = [];
-    var lanes = Math.min(3, queue.length);
     function lane() {
       if (!queue.length) return Promise.resolve();
       var i = queue.shift();
-      return grab(kind, i, 3).then(lane);
+      var url = (kind === 'pck' ? 'game/game' : 'core/core') + String(i).padStart(2, '0') + '.bin';
+      return piece(url, function (n) { done += n; show(); }, 3).then(function (blob) {
+        parts[kind][i] = blob;
+        return lane();
+      });
     }
-    for (var w = 0; w < lanes; w++) workers.push(lane());
+    for (var w = 0; w < Math.min(lanes, queue.length); w++) workers.push(lane());
     return Promise.all(workers).then(function () {
       ready[kind] = new Blob(parts[kind], {type: kind === 'wasm' ? 'application/wasm' : 'application/octet-stream'});
       parts[kind] = null;
@@ -190,13 +221,15 @@ html,body{margin:0;height:100%;background:#0a0908;color:#fff;overflow:hidden;tou
     });
   };
 
+  show();
   var go = Promise.all([bundle('pck'), bundle('wasm')]);
   go.then(function () {
-    show(100, 'بنجهّز اللعبة… 100%');
+    if (bar) bar.style.width = '100%';
+    if (say) say.textContent = 'بنجهّز اللعبة… 100%';
     var sk = document.querySelector('#sk');
     if (sk) { sk.style.opacity = '0'; setTimeout(function () { sk.remove(); }, 400); }
   }).catch(function (e) {
-    show(0, 'التحميل وقف — دوس لتجربة تاني.');
+    if (say) say.textContent = 'التحميل وقف — دوس هنا لتجربة تاني.';
     if (say) { say.style.cursor = 'pointer'; say.onclick = function () { location.reload(); }; }
     console.error(e);
   });
@@ -204,7 +237,7 @@ html,body{margin:0;height:100%;background:#0a0908;color:#fff;overflow:hidden;tou
 </script>
 <script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":362693416,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":170034056,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
