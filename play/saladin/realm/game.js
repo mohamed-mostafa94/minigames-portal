@@ -55,8 +55,8 @@ import * as SND from './sound.js?v=b36';
 import { createHeroes } from './hero.js?v=b106b';
 import * as PR from './progress.js?v=b228';
 import {parseEntryPage, entryLabel, entrySaveKey, entryURL, entryHandled, stageEntry, takeEntry, markEntrySeen} from './first-entry.js?v=b228';
-import * as ON from './online.js?v=b235';
-import { guard as makeCastleGuard } from './castle-guard.js?v=b235';
+import * as ON from './online.js?v=b237';
+import { guard as makeCastleGuard } from './castle-guard.js?v=b237';
 import { createFish, createFlocks, graze, boatModel, shipModel, createWeather, cityModel, createDust, createBeasts } from './life.js?v=b91';
 import { makeHattinScene, TRACKS } from './story-hattin.js?v=b233';
 import { makeHattinEnding } from './story-ending.js?v=2';
@@ -80,7 +80,7 @@ function sideName(sd) { if(S.raid?.testGuest&&!S.raid.localDefense&&sd?.matchNam
 const bn = k => k === 'worship' ? L(S.sides[0] && S.sides[0].style === 'cr' ? 'b_church' : 'b_mosque') : L('b_' + k), rn = r => L('r_' + r), tn = t => L(STORY&&t==='lord'?'hattinLeader':STORY&&t==='assassin'?'hattinScout':'tr_'+t), lordOf = st => L('l_' + st);
 const infoOf = k => { const v = L('i_' + k); return v === 'i_' + k ? '' : v; };
 
-const BUILD = 'b235-normal-store';
+const BUILD = 'b237-coach-camera-bridge';
 
 window.__BUILD = BUILD;
 const $ = (id) => document.getElementById(id);
@@ -6112,7 +6112,7 @@ const cv = renderer.domElement;
 cv.addEventListener('contextmenu', e => e.preventDefault());
 let lastMouse = false;
 cv.addEventListener('pointerdown', (e) => {
-    cancelAlexandriaView();cancelHattinView();audio(); lastMouse = e.pointerType === 'mouse';
+    cancelAlexandriaView();cancelHattinView();audio(); lastMouse = e.pointerType === 'mouse'; lastUserCam = performance.now();
     try { cv.setPointerCapture(e.pointerId); } catch (er) { /* a synthetic or lost pointer */ }
     $('selbox').style.display = 'none';
     cam.goal = null;
@@ -10508,6 +10508,7 @@ const trainTabs=()=>classicTraining()&&coachOn&&tut.tabs<CASTLE_TABS.length;
 const trainLock=()=>classicTraining()&&coachOn;
 const forcedTarget=(el)=>{coachOk=el;coachAim(el,el?.querySelector('span')?.textContent.trim()||el?.textContent.trim());};
 const TUT_TROOPS = ['archer', 'sword', 'slinger', 'cav', 'naft', 'assassin'], TUT_SIEGE = ['mangonel', 'ram'];   // the coach's own battle
+const COACH_WORLD_GOALS=new Set(['g9','g24','g25','g26','g27','g28','bridge-lesson','g28b']);
 const GOALS = [
     { key: 'g1', tab: 'res', kind: 'woodcutter', done: () => has('woodcutter') },
     { key: 'g2', tab: 'food', kinds: () => ['farm', 'hunter'], done: () => has('farm') || has('hunter') || has('fisher') },
@@ -11094,6 +11095,28 @@ const coachRowContacts=new Set();
 addEventListener('pointerdown',e=>{if(e.target.closest?.('#tabs,#menu'))coachRowContacts.add(e.pointerId);},true);
 for(const k of ['pointerup','pointercancel','lostpointercapture'])addEventListener(k,e=>coachRowContacts.delete(e.pointerId),true);
 addEventListener('blur',()=>coachRowContacts.clear());
+// Test 236: when the coach talks about something already standing in the world (the wall, the men on it),
+// and that thing is off the screen, the wall, the marker and the hand were all invisible and the player was
+// left guessing. Pan the camera to it, using the same rule the placement guide already uses, and yield to
+// his own drag for a couple of seconds so the lesson never fights his hand.
+let lastUserCam=0;
+function coachFocusWorld(x,z,pad=0.34){
+    if(!coachOn||typeof x!=='number'||typeof z!=='number'||!isFinite(x)||!isFinite(z))return false;
+    if(performance.now()-lastUserCam<2500)return false;
+    if(Math.hypot(x-cam.tx,z-cam.tz)<=cam.dist*pad)return false;
+    cam.goal=[x,z,Math.min(cam.dist,72)];
+    return true;
+}
+function coachWorldTarget(){
+    const men=S.people.filter(p=>p.side===0&&!p.dead&&(p.onWall||p.climb));
+    const walls=S.buildings.filter(b=>b.side===0&&b.alive&&(b.kind==='wall'||b.kind==='gate'||b.kind==='tower'||b.def?.bridge));
+    if(men.length){const m=men[0];return [m.x,m.z];}
+    if(walls.length){
+        const xs=walls.map(b=>b.x),zs=walls.map(b=>b.z);
+        return [(Math.min(...xs)+Math.max(...xs))/2,(Math.min(...zs)+Math.max(...zs))/2];
+    }
+    const k=S.sides[0]?.keep;return k?[k.x,k.z]:null;
+}
 function coachAim(el, text) {
     aimEl = el || null;
     if(resourceBarCueActive()&&el){el=bar.querySelector('[data-r=wood]')||bar;text=trainCopy('resourceBarPoint');}
@@ -11302,6 +11325,7 @@ function coachTick(replay=false) {
     const hidden = ['pause', 'result'].some(id => { const e = $(id); return e && e.classList.contains('on'); });
     if (hidden || S.raid || S.qb || (document.getElementById('auto-perimeter-dialog')?.open||$('training-defense-detail').open)) { coachAim(null); return; }
     const go = GOALS[goalI];if(!go){coachAim(null);return;}
+    if(COACH_WORLD_GOALS.has(go.key)){const t=coachWorldTarget();if(t)coachFocusWorld(t[0],t[1]);}
     if(defenseTourActive()){paintDefenseTour();return;}
     if(trainLock()&&go.key==='g9'&&wallLessonBuilt()&&!tut.wallAutoExplained&&!placing?.trainingCatapult){reviewCompletedWall($('coach-why'));return;}
     if(trainLock()&&go.key==='g9'&&wallLessonBuilt()&&tut.wallAutoExplained&&!tut.wallManualSeen&&!placing?.trainingCatapult){manualWallLesson($('coach-why'));return;}
