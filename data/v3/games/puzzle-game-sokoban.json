@@ -1,0 +1,90 @@
+{
+ "cat": "puzzle",
+ "tags": [
+  "puzzle",
+  "brain",
+  "block"
+ ],
+ "name": {
+  "ar": "Puzzle Game Sokoban",
+  "en": "Puzzle Game Sokoban",
+  "fr": "Puzzle Game Sokoban"
+ },
+ "title": {
+  "ar": "Puzzle Game Sokoban - لعبة دفع صناديق في المتصفح",
+  "en": "Puzzle Game Sokoban - a box-pushing puzzle in your browser",
+  "fr": "Puzzle Game Sokoban - un jeu de caisses dans le navigateur"
+ },
+ "desc": {
+  "ar": "العب Puzzle Game Sokoban مجانًا في متصفحك: ادفع الصناديق إلى المربعات المعلَّمة، مربعًا واحدًا في كل ضغطة، ومعك Hint وUndo.",
+  "en": "Play Puzzle Game Sokoban free in your browser: push the crates onto the marked squares, one cell at a time, with Hint and Undo beside you.",
+  "fr": "Jouez à Puzzle Game Sokoban gratuitement dans votre navigateur : poussez les caisses sur les cases marquées, une case à la fois, avec Hint et Undo à côté de vous."
+ },
+ "h1": {
+  "ar": "Puzzle Game Sokoban: ادفع الصناديق إلى علامة X",
+  "en": "Puzzle Game Sokoban: push the crates onto the X",
+  "fr": "Puzzle Game Sokoban : poussez les caisses sur le X"
+ },
+ "body": {
+  "ar": "<p>Puzzle Game Sokoban لعبة ألغاز دفع صناديق، وتفتح مباشرة على لوحة بلا قائمة أمامها. أول شاشة وصلت إليها مستوى اسمه Beginner 001: شبكة من بلاطات الطوب، وشخصية صغيرة بقبعة، وصندوق واقف على مربع عليه علامة X. والمطلوب هو مطلوب السوكوبان المعروف: دفع الصناديق إلى المربعات المعلَّمة، واسم المستوى يقول لك إن البداية هادئة.</p><h2>ما تعرضه الشاشة</h2><p>في الأعلى ثلاثة أشياء: زر Back على اليسار، واسم المستوى في الوسط، وزر الصوت على اليمين. وتحت الاسم زرّان: Hint وUndo. واللوحة نفسها بلاطات طوب بنّية، وفي يمينها كتلة من صناديق خشب غامقة، والشخصية واقفة على يسارها. وفي أسفل الشاشة لوحة أسهم: أعلى ويسار وأسفل ويمين. ولا مؤقّت ولا نتيجة ولا إعلان بينك وبين اللوحة.</p><h2>التحكم</h2><p>أسهم لوحة المفاتيح تحرّك الشخصية مربعًا واحدًا في كل ضغطة، ولوحة الأسهم أسفل الشاشة تفعل الشيء نفسه بالإصبع أو بالماوس. استخدمت أسهم لوحة المفاتيح: ضغطتان إلى اليمين، وواحدة إلى أعلى، ثم واحدة إلى اليسار وأخرى إلى أسفل. والشخصية تحركت في كل مرة وبقيت داخل الجدران، وهذا إحساس هذا النوع كله: مربع لكل ضغطة وبلا انزلاق. وزر Undo حاضر للحركة التي تندم عليها، وHint للحركة التي لا تراها.</p><h2>ما فعلته في جلستي</h2><p>فتحتها من مشغّلنا ولعبت جلسة قصيرة. ظهرت بطاقة المزوّد أولًا، ثم اللوحة. حرّكت الشخصية في الجانب الأيسر من الشبكة، ورأيت الصندوق ثابتًا على علامة X، ولم أستخدم إلا أسهم لوحة المفاتيح. وهذا ما تُظهره اللقطات الثلاث في هذه الصفحة: اللوحة الأولى، والشخصية بعد بضع حركات، والشخصية عائدة إلى اليسار بعد حركات أخرى.</p><h2>ما لم أره</h2><p>لم أنهِ المستوى، فلن أصف شاشة فوز لم أرها. ولم أفتح قائمة مستويات ولا صفحة إعدادات ولا أي متجر، ولم أجرّبها على هاتف. والذي أستطيع قوله هو ما عرضته اللوحة: مستوى واحد، وزرّان مساعدان، وزر صوت، وطريق للرجوع.</p><h2>شكل اللوحة كما رأيتها</h2><p>اللوحة مستطيل من بلاطات طوب بنّية، وفي يمينها كتلة من صناديق خشب غامقة مسدودة على الجدار، والشخصية واقفة على يسارها، والمربع المعلَّم بـX بجوار الصندوق مباشرة. هذا الشكل يقول لك إن المساحة محدودة: كل مربع في اللوحة له قيمة، ودفع صندوق إلى زاوية يعني أنك تحتاج Undo. ولا شيء على الشاشة يخبرك أنك أخطأت، لا صوت تحذير ولا وميض، الخطأ يظهر فقط حين تجد الصندوق في مكان لا يخرج منه.</p><h2>لماذا يهم زرّا Hint وUndo</h2><p>في هذا النوع من الألغاز تكون الحركة الواحدة قرارًا، لأن الصندوق لا يعود إلا إذا دفعته من الجهة الأخرى. ولهذا فإن Undo هنا ليس رفاهية: هو الطريقة الوحيدة للتراجع عن حركة أفسدت اللوحة، وHint هو الطريقة الوحيدة لرؤية الحركة التي لا تراها. والاثنان موجودان على الشاشة من أول مستوى، لا بعد شراء ولا بعد تسجيل.</p><h2>لمن تناسب</h2><p>تناسب جلسة ألغاز قصيرة وهادئة: لوحة واحدة، بلا ساعة، وبلا ضغط، وزر Undo للحركة التي تندم عليها. وإن كنت لعبت سوكوبان قبل الآن فالقواعد في يدك، وإن لم تكن لعبت فمستوى Beginner 001 مكان عادل لتعلّمها. وتعمل في المتصفح على الكمبيوتر والموبايل، ويصنّفها المزوّد لعبة ألغاز وتنشيط ذهني من أبريل ٢٠٢٥.</p>",
+  "en": "<p>Puzzle Game Sokoban is a box-pushing puzzle that opens straight onto a board, with no menu in front of it. The first screen I got was a level called Beginner 001: a grid of brick tiles, a small character in a hat, and a crate sitting on a square marked with an X. The job the board gives you is the old Sokoban one, push the crates onto the marked squares, and the level name tells you it starts gently.</p><h2>What the screen shows</h2><p>Along the top there are three things: a Back button on the left, the level name in the middle, and a sound toggle on the right. Under the name sit two buttons, Hint and Undo. The board itself is brown brick tiles with a block of dark wooden crates on its right side, and the character stands on the left of the crates. At the bottom of the screen there is an arrow pad: up, left, down and right. There is no timer, no score and no advert between you and the board.</p><h2>The controls</h2><p>The arrow keys on a keyboard move the character one cell at a time, and the pad at the bottom does the same thing with a finger or a mouse. I used the arrow keys: two presses to the right, one up, then one left and one down. The character moved each time and stayed inside the walls, which is the whole feel of the genre, one cell per press and no sliding. Undo sits right there for the move you regret, and Hint for the one you cannot see.</p><h2>What I did in my session</h2><p>I opened it through our own player and played a short session. The provider card came first, then the board. I moved the character around the left side of the grid, watched the crate stay on its X, and used the arrow keys only. That is what the three screenshots on this page show: the first board, the character after a few moves, and the character back on the left after a few more.</p><h2>What I did not see</h2><p>I did not finish the level, so I am not describing a win screen I never saw. I did not open a level list, a settings page or any shop, and I did not test it on a phone. What I can say is what the board showed me: one level, two helper buttons, a sound toggle and a way back.</p><h2>Who it suits</h2><p>It suits a short, quiet puzzle session: one board, no clock, no pressure, and an Undo button for the move you regret. If you have played Sokoban before, the rules are already in your hands. If you have not, Beginner 001 is a fair place to learn them. It runs in the browser on desktop and mobile, and the provider lists it as a puzzle and brain game from April 2025.</p>",
+  "fr": "<p>Puzzle Game Sokoban est un jeu de réflexion où l'on pousse des caisses, et il s'ouvre directement sur un plateau, sans menu devant lui. Le premier écran que j'ai eu s'appelle Beginner 001 : une grille de dalles de brique, un petit personnage coiffé d'un chapeau, et une caisse posée sur une case marquée d'un X. La consigne est celle du Sokoban classique, pousser les caisses sur les cases marquées, et le nom du niveau annonce une entrée en douceur.</p><h2>Ce que montre l'écran</h2><p>En haut, trois choses : un bouton Back à gauche, le nom du niveau au milieu, et un bouton de son à droite. Sous le nom, deux boutons : Hint et Undo. Le plateau est fait de dalles de brique brunes, avec un bloc de caisses en bois sombre sur sa droite, et le personnage se tient à gauche de ces caisses. En bas de l'écran, un pavé de flèches : haut, gauche, bas et droite. Il n'y a ni chronomètre, ni score, ni publicité entre vous et le plateau.</p><h2>Les commandes</h2><p>Les flèches du clavier déplacent le personnage d'une case à la fois, et le pavé du bas fait la même chose au doigt ou à la souris. J'ai utilisé les flèches : deux pressions vers la droite, une vers le haut, puis une vers la gauche et une vers le bas. Le personnage bougeait à chaque fois et restait à l'intérieur des murs, ce qui est tout le toucher du genre, une case par pression et aucun glissement. Le bouton Undo est là pour le coup que vous regrettez, et Hint pour celui que vous ne voyez pas.</p><h2>Ce que j'ai fait pendant ma session</h2><p>Je l'ai ouvert depuis notre lecteur et j'ai joué une courte session. La carte du fournisseur est venue d'abord, puis le plateau. J'ai déplacé le personnage sur la partie gauche de la grille, j'ai vu la caisse rester sur son X, et je n'ai utilisé que les flèches du clavier. C'est ce que montrent les trois captures de cette page : le premier plateau, le personnage après quelques déplacements, et le personnage revenu à gauche après quelques autres.</p><h2>Ce que je n'ai pas vu</h2><p>Je n'ai pas terminé le niveau, donc je ne décris pas un écran de victoire que je n'ai jamais vu. Je n'ai ouvert ni liste de niveaux, ni page de réglages, ni boutique, et je ne l'ai pas testé sur téléphone. Ce que je peux dire, c'est ce que le plateau m'a montré : un niveau, deux boutons d'aide, un bouton de son et un chemin de retour.</p><h2>À qui cela convient</h2><p>À une courte session de réflexion tranquille : un plateau, pas d'horloge, pas de pression, et un bouton Undo pour le coup que vous regrettez. Si vous avez déjà joué au Sokoban, les règles sont déjà dans vos mains. Sinon, Beginner 001 est un endroit honnête pour les apprendre. Le jeu tourne dans le navigateur sur ordinateur et sur mobile, et le fournisseur le classe comme jeu de réflexion et de logique d'avril 2025.</p>"
+ },
+ "faq": {
+  "ar": [
+   {
+    "q": "كيف ألعب Puzzle Game Sokoban؟",
+    "a": "استخدم أسهم لوحة المفاتيح أو لوحة الأسهم أسفل الشاشة لتحريك الشخصية مربعًا واحدًا في كل ضغطة، وادفع الصناديق إلى المربعات المعلَّمة بعلامة X."
+   },
+   {
+    "q": "هل هناك مؤقّت أو نتيجة؟",
+    "a": "ليس على اللوحة التي لعبتها. كان هناك اسم المستوى، وزر Hint، وزر Undo، وزر صوت، وزر Back، ولا ساعة ولا نتيجة في أي مكان على الشاشة."
+   },
+   {
+    "q": "هل تحتاج تحميلًا أو حسابًا؟",
+    "a": "تعمل في المتصفح من خلال مشغّلنا، بلا تحميل وبلا حساب."
+   }
+  ],
+  "en": [
+   {
+    "q": "How do I play Puzzle Game Sokoban?",
+    "a": "Use the arrow keys, or the arrow pad at the bottom of the screen, to move the character one cell at a time. Push the crates onto the squares marked with an X."
+   },
+   {
+    "q": "Is there a timer or a score?",
+    "a": "Not on the board I played. There was a level name, a Hint button, an Undo button, a sound toggle and a Back button, and no clock or score anywhere on the screen."
+   },
+   {
+    "q": "Does it cost anything or need a download?",
+    "a": "It runs in the browser through our player, with no download and no account."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Comment jouer à Puzzle Game Sokoban ?",
+    "a": "Utilisez les flèches du clavier, ou le pavé de flèches en bas de l'écran, pour déplacer le personnage d'une case à la fois. Poussez les caisses sur les cases marquées d'un X."
+   },
+   {
+    "q": "Y a-t-il un chronomètre ou un score ?",
+    "a": "Pas sur le plateau que j'ai joué. Il y avait le nom du niveau, un bouton Hint, un bouton Undo, un bouton de son et un bouton Back, sans horloge ni score à l'écran."
+   },
+   {
+    "q": "Faut-il un téléchargement ou un compte ?",
+    "a": "Il tourne dans le navigateur depuis notre lecteur, sans téléchargement et sans compte."
+   }
+  ]
+ },
+ "controls": {
+  "ar": "أسهم لوحة المفاتيح تحرّك الشخصية مربعًا واحدًا في كل ضغطة. ولوحة الأسهم أسفل الشاشة تفعل الشيء نفسه باللمس. وHint يعرض حركة، وUndo يتراجع بحركة.",
+  "en": "Arrow keys move the character one cell at a time. The arrow pad at the bottom of the screen does the same on touch. Hint shows a move, Undo takes one back.",
+  "fr": "Les flèches du clavier déplacent le personnage d'une case à la fois. Le pavé de flèches en bas de l'écran fait la même chose au toucher. Hint montre un coup, Undo en annule un."
+ },
+ "embed": "https://play.gamepix.com/puzzle-game-sokoban/embed?sid=99N79&w=1280&h=720&l=en&nr=1",
+ "w": 1280,
+ "h": 720,
+ "icon": "/assets/icons/added/puzzle-game-sokoban-18f9e14f.webp",
+ "cover": "/assets/content/puzzle-game-sokoban/cover-18f9e14f.webp",
+ "slug": "puzzle-game-sokoban",
+ "at": "2026-12-28T07:00:39.896Z",
+ "added": true
+}
