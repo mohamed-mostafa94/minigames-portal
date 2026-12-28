@@ -7,7 +7,8 @@ import { build, NATIONS, CLUBS, LEGENDS, MINE, newTeam, rate, squad, keeperKit, 
 import { com, setLang, setNames, getLang, hush, slot, li } from './lines.js';
 import { Ref, Tape, Entry, Champ, Fin, cheer } from './show.js';
 import { setupPad } from './pad.js';
-import { setupFront, Opening, SET, saveSet, record, loadTac, saveTac, saveCup, cupOf } from './front.js';
+import { setupFront, Opening, SET, saveSet, record, loadTac, saveTac, saveCup, cupOf } from './front.js?v=20261228';
+import { index as keyIndex, onKeys } from './keys.js?v=20261228';
 import { Ball, R } from './ball.js';
 import { Match, FORMS, HL, HW } from './match.js';
 import * as snd from './sound.js';
@@ -50,8 +51,9 @@ const press = k => { hold[k] = 0; if (M && M.owner?.t !== 0 && !(!M.owner && M.H
     B.addEventListener('pointerdown', e => { if (id !== null) return; e.preventDefault(); id = e.pointerId; B.setPointerCapture(id); [x0, y0] = local(e); k = ''; mark(); B.classList.add('down'); tm = setTimeout(() => F.classList.add('on'), 130); });
     B.addEventListener('pointermove', e => { if (e.pointerId !== id) return; const [x, y] = local(e), dx = x - x0, dy = y - y0; if (Math.hypot(dx, dy) < 22) k = ''; else { k = Math.abs(dx) > Math.abs(dy) ? dx > 0 ? 'nut' : 'elas' : dy > 0 ? 'spin' : 'rain'; F.classList.add('on'); } mark(); });
     const end = go => e => { if (e.pointerId !== id) return; id = null; clearTimeout(tm); F.classList.remove('on'); B.classList.remove('down'); if (go && M && !paused) M.skill(k); }; B.addEventListener('pointerup', end(true)); B.addEventListener('pointercancel', end(false)); }
-  const map = { ArrowUp: 'u', KeyW: 'u', ArrowDown: 'd', KeyS: 'd', ArrowLeft: 'l', KeyA: 'l', ArrowRight: 'r', KeyD: 'r' }, act = { Space: 'shoot', KeyX: 'pass', KeyK: 'pass', KeyL: 'shoot', KeyI: 'thru', KeyE: 'thru' };
-  const key = (e, v) => { if (/INPUT|TEXTAREA/.test(e.target.tagName) || !M || paused) return; if (map[e.code]) { keys[map[e.code]] = v; e.preventDefault(); const x = (keys.r ? 1 : 0) - (keys.l ? 1 : 0), z = (keys.d ? 1 : 0) - (keys.u ? 1 : 0), l = Math.hypot(x, z) || 1; inp.x = x / l; inp.z = z / l; } if (/Shift/.test(e.code)) inp.sprint = v; if (v && !e.repeat) { const t = { KeyC: '', KeyJ: '', Digit1: 'step', Digit2: 'elas', Digit3: 'spin', Digit4: 'nut', Digit5: 'rain' }[e.code]; if (t !== undefined) M.skill(t); } if (act[e.code]) { e.preventDefault(); if (v && !e.repeat) press(act[e.code]); if (!v) lift(act[e.code]); } };
+  // أزرار الكمبيوتر بتيجي من m/keys.js، واللاعب بيغيّرها من الإعدادات
+  let KB = keyIndex(); onKeys(() => { KB = keyIndex(); });
+  const key = (e, v) => { if (/INPUT|TEXTAREA/.test(e.target.tagName) || !M || paused) return; const b = KB[e.code]; if (!b) return; if (b.d) { keys[b.d] = v; e.preventDefault(); const x = (keys.r ? 1 : 0) - (keys.l ? 1 : 0), z = (keys.d ? 1 : 0) - (keys.u ? 1 : 0), l = Math.hypot(x, z) || 1; inp.x = x / l; inp.z = z / l; } if (b.run) inp.sprint = v; if (v && !e.repeat && b.skill !== undefined) M.skill(b.skill); if (b.a) { e.preventDefault(); if (v && !e.repeat) press(b.a); if (!v) lift(b.a); } };
   addEventListener('keydown', e => key(e, true)); addEventListener('keyup', e => key(e, false)); addEventListener('contextmenu', e => { if (!/INPUT|TEXTAREA/.test(e.target.tagName)) e.preventDefault(); });
 }
 
@@ -292,6 +294,6 @@ dressStar(); dressCrowd(); quality(); { const c = cam.clone(); c.position.set(20
 if (filmed) { await Promise.race([filmed, new Promise(r => setTimeout(r, 400))]); film.warm('open'); } setTimeout(() => film.load('walk', 'art/walk.mp4'), 1500);
 $('go').textContent = $('stage').classList.contains('nosnd') && getLang() ? 'ابدأ من غير صوت المعلّق' : 'ابدأ'; vReady = booted = true; mem.set('koora-boot', 0); try { sessionStorage.removeItem('koora-try'); } catch { } window.gameUp?.(); window.bxEnd?.(); { const b = $('go'); b.disabled = false; $('load').classList.add('off'); b.onclick = () => { try { snd.start(); } catch { } let first = false; try { first = !localStorage.getItem('koora-help'); localStorage.setItem('koora-help', '1'); } catch { } if (SET.open && !S.noShow) { S.show = 'open'; $('skip').classList.add('on'); const own = () => { only(); inHall(false); opening = new Opening(star, ball, st, sfx); snap = true; }; if (film.ready('open')) { film.play('open', { show: () => { only(); sfx.crowd(.5, 4.2, 4); }, tick: t => { if (t > 5.9) $('ttl').classList.add('on'); } }).then(ok => { if (S.show !== 'open' || S.ending) return; if (!ok) { film.hide(); return own(); } setTimeout(() => S.show === 'open' && openEnd(), 1100); }); } else own(); } else front.home(); if (first) S.first = true; }; }
 // زرار الرجوع بتاع الأندرويد: يقفل اللي مفتوح، وفي الماتش يعمل وقفة. false معناها إحنا في الرئيسية
-window.gameBack = () => { const v = b => b && !b.hidden && b.offsetParent !== null; const s = [...document.querySelectorAll('.scr:not(.off)')].pop(); const b = s && [...s.querySelectorAll('[data-back],#pkx,#nbk,#pno2,#edx,#cont')].find(v); if (b) { b.click(); return true; } if (M && v($('pause'))) { $('pause').click(); return true; } return !!M; };
+window.gameBack = () => { if (window.kbCancel?.()) return true; const v = b => b && !b.hidden && b.offsetParent !== null; const s = [...document.querySelectorAll('.scr:not(.off)')].pop(); const b = s && [...s.querySelectorAll('[data-back],#pkx,#nbk,#pno2,#edx,#cont')].find(v); if (b) { b.click(); return true; } if (M && v($('pause'))) { $('pause').click(); return true; } return !!M; };
 window.K = { film, hall, ease, net, front, SET, kit, st, VENUES, G, S, star, ball, inp, step, render, cam, ren, scene, begin, only, get M() { return M; }, get paused() { return paused; }, press, lift, NATIONS, CLUBS, choose, pre };
 if (!/manual/.test(location.hash)) requestAnimationFrame(t => { last = t; loop(t); });
