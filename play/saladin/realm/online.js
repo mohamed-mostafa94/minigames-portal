@@ -90,6 +90,37 @@ function googleToken() {
         document.head.appendChild(s);
     });
 }
+// One Tap (google.accounts.id.prompt) often never displays now, which left the dialog on "one moment…" for
+// ever. This renders Google's own button instead: the player taps it, picks the account, and the credential
+// comes back. It is the documented web flow and it does not depend on One Tap being allowed.
+export function googleButton(host) {
+    return new Promise((resolve, reject) => {
+        if (!host) { reject(new Error('no host')); return; }
+        let settled = false;
+        const done = (t) => { if (settled) return; settled = true; resolve(t); };
+        const fail = (e) => { if (settled) return; settled = true; reject(e); };
+        const render = () => {
+            try {
+                window.google.accounts.id.initialize({ client_id: GOOGLE_WEB_CLIENT_ID, callback: (r) => (r && r.credential ? done(r.credential) : fail(new Error('cancelled'))) });
+                window.google.accounts.id.renderButton(host, { theme: 'filled_black', size: 'large', shape: 'pill', text: 'continue_with', width: 300 });
+            } catch (e) { fail(e); return; }
+            // Google draws its button in an iframe of its own. If nothing appears, say so instead of leaving the
+            // dialog on "one moment…" for ever: a blocked script or a refused origin shows as a reason now.
+            setTimeout(() => { if (!settled && !host.querySelector('iframe')) fail(new Error('google button blocked')); }, 4000);
+        };
+        if (window.google && window.google.accounts) { render(); return; }
+        const s = document.createElement('script');
+        s.src = 'https://accounts.google.com/gsi/client';
+        s.onload = render;
+        s.onerror = () => fail(new Error('offline'));
+        document.head.appendChild(s);
+    });
+}
+export async function signInGoogleWith(idToken, leader, style) {
+    const r = await call('/auth/google', { idToken, leader, style });
+    const p = { id: r.id, secret: r.secret, name: r.name, google: true };
+    keep(p); return { ...p, isNew: r.isNew };
+}
 export async function signInGoogle(leader, style) {
     const idToken = await googleToken();
     const r = await call('/auth/google', { idToken, leader, style });

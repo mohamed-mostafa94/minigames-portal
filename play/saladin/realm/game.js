@@ -5724,11 +5724,16 @@ async function openOnline() {
     const myStyle = (sv && sv.sides && sv.sides[0].style) || 'ay';
     if (!p && ON.googleReady()) {
         // sign in with his Google account: the same player on any phone; then the name the others will see
-        box.innerHTML = `<p>${L('onGoogleHello')}</p><button class="go gbtn" id="on-google">${L('onGoogle')}</button><p class="note" id="on-msg"></p>`;
+        box.innerHTML = `<p>${L('onGoogleHello')}</p><div id="on-gbtn" hidden></div><button class="go gbtn" id="on-google">${L('onGoogle')}</button><p class="note" id="on-msg"></p>`;
         $('on-google').onclick = async () => {
             $('on-msg').textContent = L('onWait');
             try {
-                const r = await ON.signInGoogle(myLeader, myStyle);
+                if (!(window.AndroidAuth && window.AndroidAuth.available && window.AndroidAuth.available())) { $('on-google').hidden = true; $('on-gbtn').hidden = false; }
+                // the app answers with its own account picker; on the web Google's button is shown in place of
+                // ours, because One Tap can stay silent and leave the dialog waiting for ever
+                const r = (window.AndroidAuth && window.AndroidAuth.available && window.AndroidAuth.available())
+                    ? await ON.signInGoogle(myLeader, myStyle)
+                    : await ON.signInGoogleWith(await ON.googleButton($('on-gbtn')), myLeader, myStyle);
                 if (r.isNew) {
                     box.innerHTML = `<p>${L('onHello')}</p><input id="on-name" maxlength="24" value="${esc2(r.name)}"><button class="go" id="on-join">${L('onJoin')}</button><p class="note" id="on-msg"></p>`;
                     $('on-join').onclick = async () => { const n = ($('on-name').value || '').trim(); if (n) { try { await ON.setName(n); } catch (e) { /* the Google name stays */ } } openOnline(); };
