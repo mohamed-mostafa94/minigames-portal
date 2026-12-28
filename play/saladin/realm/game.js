@@ -25,6 +25,7 @@ import {makeWaterStage,stepWaterStage,WATER_FEATURE} from './hattin-water-stage.
 import {makeTestLive,publicCastle} from './test-live-online.js';
 import {makeLiveDuel,liveSearch} from './live-duel.js?v=b221';
 import {makeTestGoogle} from './test-google.js';
+import {makeTestGoogle as makeProdGoogle} from './google-prod.js?v=b238';
 import {storyFormation} from './story-formation.js';
 import {legacyCapturePlan,commitLegacyCapture} from './legacy-capture.js';
 import {storyOpeningTrial,storyArmy} from './story-scale-profiles.js?v=b212';
@@ -100,7 +101,10 @@ const onboardingKey=key=>practiceKey?`${practiceKey}:${key}`:key;
 const testLive=makeTestLive({storage:{getItem:k=>localStorage.getItem(k),setItem:(k,v)=>localStorage.setItem(k,v)}});
 // Test 229: the Google session and the chosen account lane lived in sessionStorage, which the app loses every time
 // it is closed, so the player had to sign in again on every launch. Both are kept on the device now.
-const testGoogle=makeTestGoogle({storage:localStorage});
+// 29 Dec 2026: the web page signs in with the production Google client (realm/google-prod.js);
+// the test identity module stays for the test profile (?profile=test or localStorage saladin-profile=test)
+const testProfile=()=>{try{return /(^|[?&])profile=test(&|$)/.test(location.search)||localStorage.getItem('saladin-profile')==='test';}catch(e){return false;}};
+const testGoogle=testProfile()?makeTestGoogle({storage:localStorage}):makeProdGoogle({storage:localStorage});
 const liveDuel=makeLiveDuel();
 const googleMode=()=>testGoogle?.available()&&localStorage.getItem('saladin-test-lane')==='google';
 const testService=()=>googleMode()?testGoogle:testLive;
