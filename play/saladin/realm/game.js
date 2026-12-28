@@ -14089,7 +14089,7 @@ function showLangGate() {
         b.lang = id;
         b.textContent = name;
         b.onclick = () => {
-            try { localStorage.setItem('lang', id); localStorage.setItem('lang-gate-v1', '1'); } catch (e) { /* storage off */ }
+            try { localStorage.setItem('lang', id); localStorage.setItem('lang-gate-v1', '1'); sessionStorage.setItem('lang-picked-v1', '1'); } catch (e) { /* storage off */ }
             const u = new URL(location.href);
             u.searchParams.set('lang', id);
             location.replace(u.href);
@@ -14112,7 +14112,14 @@ else if (introWanted()) {
         const begin0 = () => { const root = $('intro'); if (!root) return; root.classList.add('on'); startIntro(); };
         if (window.__boxgamesSplash === 'done') begin0();
         else document.addEventListener('boxgames-splash-done', begin0, { once: true });
-    } else $('intro').classList.add('on');
+    } else {
+        // 29 Dec 2026: بعد اختيار اللغة الصفحة بتعمل reload من غير براند، وكان بيقف على شاشة "دوس تبدأ"
+        // والفيلم ما بيجيش. لو اللاعب لسه مختار لغة، الفيلم يبدأ لوحده من أول فريم.
+        $('intro').classList.add('on');
+        let justPicked = false;
+        try { justPicked = sessionStorage.getItem('lang-picked-v1') === '1'; if (justPicked) sessionStorage.removeItem('lang-picked-v1'); } catch (e) { /* storage off */ }
+        if (justPicked) startIntro();
+    }
 }
 else { $('intro').remove(); if (!arriving && !(QB || legacyPracticeLink || q.has('auto')) && firstTimeTraining()) { /* off to the lesson */ } else if (!arriving) {paintNextCastle();$('start').classList.add('on');} }
 if (QB) document.body.classList.add('qbmode');
