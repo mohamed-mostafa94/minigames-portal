@@ -12,7 +12,8 @@ const AR=[
  'ومن هنا','بتبدأ المعركة.','دلوقتي قيادة الجيش','في إيدك.'
 ];
 export function captionAt(locale,t,track){
- const lines=locale==='ar'?EN:AR;
+ // Test 230: captions in the player's language (they were the other language: Arabic under the English voice)
+ const lines=locale==='ar'?AR:EN;
  if(t<.12)return '';
  const starts=[.12,...track.cues.slice(1),track.handoff,track.duration];
  const ranges=[[0,5],[5,8],[8,11],[11,13],[13,15]];

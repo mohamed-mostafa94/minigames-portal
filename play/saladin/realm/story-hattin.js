@@ -2,7 +2,7 @@ import {playArabicStory} from './story-arabic-narration.js';
 // Chapter-only cinematic accents and language tracks.
 import { TRACKS } from './hattin-tracks.js?v=3';
 export { TRACKS };
-import { captionAt } from './hattin-captions.js?v=4';
+import { captionAt } from './hattin-captions.js?v=b232';
 const clamp=x=>Math.max(0,Math.min(1,x));
 const ease = x => {const t=clamp(x);return t*t*(3-2*t);};
 const mix = (a,b,x) => a+(b-a)*x;
@@ -57,7 +57,7 @@ export function makeHattinScene({W,cam,crowd,root,narration,caption,filmFade,fil
  function start(){
   if(playing)return;
   select();playing=true;usingAudio=false;clockStarted=false;elapsed=0;waited=0;stage='';last=performance.now();cue=null;
-  caption.lang=modern()?'ar':run==='ar'?'en':'ar';caption.dir=caption.lang==='ar'?'rtl':'ltr';root.dataset.voice=run;delete root.dataset.voiceStatus;
+  caption.lang=modern()||run==='ar'?'ar':'en';caption.dir=caption.lang==='ar'?'rtl':'ltr';root.dataset.voice=run;delete root.dataset.voiceStatus;
   if(narration.readyState>0)narration.currentTime=0;
   for(const enemy of [true,false])for(let r=0;r<(enemy?8:7);r++)for(let c=0;c<5;c++){
    const chief=!enemy&&r===0&&c===2;

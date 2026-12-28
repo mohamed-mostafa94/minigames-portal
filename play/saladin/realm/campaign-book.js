@@ -39,7 +39,10 @@ export function bookCopy(id,lang){
 export function voiceTrack(id,language,available,extra=false){
  const prefer=language==='ar'?'ar':'en',other=prefer==='ar'?'en':'ar';
  const spoken=available.includes(prefer)?prefer:available.includes(other)?other:prefer;
- return {spoken,subtitle:spoken==='ar'?'en':'ar',file:available.includes(spoken)?`sfx/campaign-${extra?'extra-':''}${id}-${spoken}.ogg`:null,text:(extra?INTERLUDES[id]:(VOICES[id]||PROLOGUE_VOICES[id]))?.[spoken==='ar'?'en':'ar']||''};
+ // Test 230: the captions were the OTHER language (English voice, Arabic captions), so English, French and Asian
+ // players read Arabic. The captions now follow the player's language: Arabic for Arabic, English for the rest.
+ const sub=prefer;
+ return {spoken,subtitle:sub,file:available.includes(spoken)?`sfx/campaign-${extra?'extra-':''}${id}-${spoken}.ogg`:null,text:(extra?INTERLUDES[id]:(VOICES[id]||PROLOGUE_VOICES[id]))?.[sub]||''};
 }
 export function splitCaptions(text){
  const sentences=(text.match(/[^.!?؟]+[.!?؟]*/g)||[text]).map(s=>s.trim()).filter(Boolean);

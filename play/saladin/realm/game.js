@@ -58,10 +58,10 @@ import {parseEntryPage, entryLabel, entrySaveKey, entryURL, entryHandled, stageE
 import * as ON from './online.js?v=b72';
 import { guard as makeCastleGuard } from './castle-guard.js?v=b138-guard-local1';
 import { createFish, createFlocks, graze, boatModel, shipModel, createWeather, cityModel, createDust, createBeasts } from './life.js?v=b91';
-import { makeHattinScene, TRACKS } from './story-hattin.js?v=hattin-preview3';
+import { makeHattinScene, TRACKS } from './story-hattin.js?v=b232';
 import { makeHattinEnding } from './story-ending.js?v=2';
 import { campaignProgress,routeCopy,CHAPTERS,MAIN,BONUS } from './history-route.js';
-import { BOOK_SVG,bookCopy,voiceTrack,splitCaptions } from './campaign-book.js';
+import { BOOK_SVG,bookCopy,voiceTrack,splitCaptions } from './campaign-book.js?v=b232';
 import { HISTORIC_FIGHTS, fightLine } from './history-fights.js';
 import { ROAD_TO_HATTIN,EPISODES_1179 } from './road-to-hattin.js';
 import { fordStonework } from './jacobs-ford-scene.js';
@@ -80,7 +80,7 @@ function sideName(sd) { if(S.raid?.testGuest&&!S.raid.localDefense&&sd?.matchNam
 const bn = k => k === 'worship' ? L(S.sides[0] && S.sides[0].style === 'cr' ? 'b_church' : 'b_mosque') : L('b_' + k), rn = r => L('r_' + r), tn = t => L(STORY&&t==='lord'?'hattinLeader':STORY&&t==='assassin'?'hattinScout':'tr_'+t), lordOf = st => L('l_' + st);
 const infoOf = k => { const v = L('i_' + k); return v === 'i_' + k ? '' : v; };
 
-const BUILD = 'b230-signin-clay';
+const BUILD = 'b231-languages';
 
 window.__BUILD = BUILD;
 const $ = (id) => document.getElementById(id);
@@ -10048,7 +10048,7 @@ function setupHattin(){
     for(const l of LANGS)if(TRACKS[l.id]){const o=document.createElement('option');o.value=l.id;o.textContent=l.name;o.lang=l.id;select.append(o);}
     select.value=LANG;select.onchange=()=>{const u=new URL(location.href);u.searchParams.set('lang',select.value);location.replace(u.href);};
     if(STORY_STANDALONE)$('hattin-back').hidden=true;
-    hattinScene=makeHattinScene({W,cam,crowd,root,narration,caption,filmFade:$('hattin-film-fade'),filmTitle:$('hattin-film-title'),onReady:storyBattle,locale:()=>LANG,arabicTrack:PRIVATE_TEST_APP?arabicStoryTracks['opening-hattin']:null});
+    hattinScene=makeHattinScene({W,cam,crowd,root,narration,caption,filmFade:$('hattin-film-fade'),filmTitle:$('hattin-film-title'),onReady:storyBattle,locale:()=>LANG,arabicTrack:PRIVATE_TEST_APP&&LANG==='ar'?arabicStoryTracks['opening-hattin']:null});
     hattinEnding=makeHattinEnding({W,cam,crowd,S,root:$('hattin-victory'),title:$('hattin-victory-title'),skip:$('hattin-victory-skip'),hist:$('hattin-history'),histTitle:$('hattin-history-title'),histNote:$('hattin-history-note'),histBody:$('hattin-history-body'),histNext:$('hattin-history-next'),onResult:()=>{$('qbend').classList.add('on');$('qbend-again').focus();},copy:L,call:()=>playFactionVictory('ay'),hasNext:()=>historyProgress.canOpen('tiberias'),openNext:()=>{storyScreen='record';openStoryChapter(historyProgress.next('tiberias'));},nextLabel:bookText('الفصل التالي','Next chapter'),interlude:done=>beginChapterIntro('hattin',done,true)});
     $('hattin-history-open').onclick=()=>{$('qbend').classList.remove('on');storyScreen='record';hattinEnding.history();};
     $('hattin-back').onclick=storyToMenu;
