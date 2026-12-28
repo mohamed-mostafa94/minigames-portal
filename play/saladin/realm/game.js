@@ -55,8 +55,8 @@ import * as SND from './sound.js?v=b36';
 import { createHeroes } from './hero.js?v=b106b';
 import * as PR from './progress.js?v=b228';
 import {parseEntryPage, entryLabel, entrySaveKey, entryURL, entryHandled, stageEntry, takeEntry, markEntrySeen} from './first-entry.js?v=b228';
-import * as ON from './online.js?v=b72';
-import { guard as makeCastleGuard } from './castle-guard.js?v=b138-guard-local1';
+import * as ON from './online.js?v=b235';
+import { guard as makeCastleGuard } from './castle-guard.js?v=b235';
 import { createFish, createFlocks, graze, boatModel, shipModel, createWeather, cityModel, createDust, createBeasts } from './life.js?v=b91';
 import { makeHattinScene, TRACKS } from './story-hattin.js?v=b233';
 import { makeHattinEnding } from './story-ending.js?v=2';
@@ -80,12 +80,16 @@ function sideName(sd) { if(S.raid?.testGuest&&!S.raid.localDefense&&sd?.matchNam
 const bn = k => k === 'worship' ? L(S.sides[0] && S.sides[0].style === 'cr' ? 'b_church' : 'b_mosque') : L('b_' + k), rn = r => L('r_' + r), tn = t => L(STORY&&t==='lord'?'hattinLeader':STORY&&t==='assassin'?'hattinScout':'tr_'+t), lordOf = st => L('l_' + st);
 const infoOf = k => { const v = L('i_' + k); return v === 'i_' + k ? '' : v; };
 
-const BUILD = 'b234-wall-tap';
+const BUILD = 'b235-normal-store';
 
 window.__BUILD = BUILD;
 const $ = (id) => document.getElementById(id);
 const q = new URLSearchParams(location.search);
 let appBackgrounded=false;
+// Test 235 split: the full game runs everywhere, but the TEST SURFACE (the ?oncastle test castle slot
+// with its device-only save and badge, and the test online hub/identity) belongs to the private test
+// package only. The store package and the website run the normal game and the production online path.
+const TEST_APP=(()=>{try{const b=window.AndroidBuild;if(b&&typeof b.isTest==='function')return !!b.isTest();}catch(e){}return false;})();
 const PRIVATE_TEST_APP=FULL_GAME;   // Test 228: the app and the website run the same full game
 const entryPage=parseEntryPage(location.origin,q,location.hash);
 const isolatedEntry=!!entryPage.practice||entryPage.landing;
@@ -118,7 +122,7 @@ const STORY_STANDALONE=STORY&&q.has('standalone');
 const STORY_HANDOFF=STORY;
 if(STORY)document.body.classList.add('hattin-mode');
 const RESERVE_ONLY = !STORY&&q.get('mode') === 'reserves';
-const TEST_HOME=PRIVATE_TEST_APP&&!STORY&&!RESERVE_ONLY&&q.has('oncastle')&&!q.has('mode');
+const TEST_HOME=TEST_APP&&PRIVATE_TEST_APP&&!STORY&&!RESERVE_ONLY&&q.has('oncastle')&&!q.has('mode');
 const TEST_DEFENSE=TEST_HOME&&q.has('defense');
 const ADVISOR_TEST=PRIVATE_TEST_APP&&!STORY&&!q.has('mode')&&!q.has('oncastle')&&q.has('train')&&q.has('advisor')&&LANG==='ar';
 const ADVISOR_SAVE='saladin-advisor-rehearsal-1';
@@ -5686,13 +5690,31 @@ function guestLobby(box,track='hub'){
     if(track==='practice'){render(practiceOffers(W.MAP_LIST,LANG));return;}
     (profile?service.status().then(m=>{canRank=!usingGoogle&&m.ready;},()=>{canRank=false;}):Promise.resolve()).then(()=>open()?readList():null).then(o=>{if(o)render(o);},()=>{if(open())fail();});
 }
+// Test 235: carry a castle built in the test online slot into the normal save once, on the builds that no
+// longer have the test slot. Never overwrites a real castle, never runs twice.
+function seedNormalSaveFromTestSlot(){
+    try{
+        const MARK='saladin-seed-from-test-slot-1';
+        if(localStorage.getItem(MARK))return;
+        if(localStorage.getItem('saladin-save-1')!==null)return;
+        for(const k of ['saladin-test-online-castle-1','saladin-test-online-arena-1']){
+            const raw=localStorage.getItem(k);
+            if(!raw)continue;
+            const d=JSON.parse(raw);
+            if(!d||!Array.isArray(d.buildings)||!d.sides)continue;
+            localStorage.setItem('saladin-save-1',raw);
+            localStorage.setItem(MARK,k);
+            return;
+        }
+    }catch(e){ /* storage off or a broken slot: leave the game alone */ }
+}
 async function openOnline() {
     $('start').classList.remove('on');
     $('online').classList.add('on');
     const box = $('on-body');
     // Test 227: this used to be `if(PRIVATE_TEST_APP)`, so the site fell through to the older sign-in screen and
     // never showed the rooms. The online system is now the same everywhere.
-    if(!testService().profile())testAccountEntry(box);else testContinueOnline(box);return;
+    if(TEST_APP){if(!testService().profile())testAccountEntry(box);else testContinueOnline(box);return;}
     const p=ON.profile(),sv=onlineSave();
     const myLeader = (sv && sv.sides && sv.sides[0].leader) || (sv && sv.sides && sv.sides[0].style === 'cr' ? 'richard' : 'saladin');
     const myStyle = (sv && sv.sides && sv.sides[0].style) || 'ay';
@@ -12141,6 +12163,7 @@ const castleGuard=makeCastleGuard({transport:async (op,payload,body)=>{
 function guardText(kind){const ar=LANG==='ar';return kind==='conflict'?(AE('حفظ هذا الجهاز مختلف عن القلعة المنشورة. حفظنا النسختين من غير استبدال. افتح من الجهاز اللي عليه آخر حفظ.','This device save differs from the published castle. Neither copy was replaced. Open the device with your latest save.')):(AE('تعذّر التحقق من حفظ القلعة. لم نغيّر أي نسخة. جرّب مرة ثانية.','Could not verify the castle save. Neither copy was changed. Try again.'));}
 function guardReturn(kind){sessionStorage.setItem('castle-guard-notice',kind);sessionStorage.setItem('openOnline','1');const u=new URL(location.href);u.search='';u.hash='';location.replace(u.href);}
 
+if(!TEST_APP)seedNormalSaveFromTestSlot();
 const SAVE_KEY = ADVISOR_TEST ? ADVISOR_SAVE : TEST_HOME ? testSlotKey(W.MAP) : TRAIN ? (practiceKey||'saladin-train-1') : ONCASTLE ? ONLINE_SAVE : NEXT_CASTLE ? NEXT_CASTLE_KEY : 'saladin-save-1';
 const PEACE = TRAIN || ONCASTLE;
 function onlineSave() { try { return JSON.parse(localStorage.getItem(ONLINE_SAVE) || 'null'); } catch (e) { return null; } }

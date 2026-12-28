@@ -3,7 +3,7 @@
 export const API = 'https://saladin-online.mmaa20020000.workers.dev';
 // the Web OAuth client ID from Google Cloud (APIs & Services → Credentials); the server must list it in GOOGLE_CLIENT_IDS
 export const DELETION_PAGE = API + '/account-deletion';
-export const GOOGLE_WEB_CLIENT_ID = '';
+export const GOOGLE_WEB_CLIENT_ID = '906578015572-i0pg3nt6vr5tnm2p2l9q7ncrhbeqam7i';
 const KEY = 'saladin-online-1';
 
 export function profile() { try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { return null; } }
