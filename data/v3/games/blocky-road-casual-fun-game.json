@@ -12,7 +12,7 @@
   "fr": "Blocky Road - Une course en blocs sans fin, un saut et une file"
  },
  "desc": {
-  "ar": "العب Blocky Road مجاناً في متصفحك: خلّي الشخصية على الطريق، نطّ الفجوات وغيّر الحارة قبل ما الديناصور يلحقك. بدون تحميل، على الكمبيوتر والموبايل.",
+  "ar": "العب Blocky Road مجانًا في متصفحك: أبقِ الشخصية على الطريق، وانطّ الفجوات وغيّر الحارة قبل أن يلحقك الديناصور. بلا تحميل، على الكمبيوتر والموبايل.",
   "en": "Play Blocky Road online for free: keep the blocky runner on the road, jump the gaps and switch lanes before the dinosaur catches up. No download, on desktop and mobile.",
   "fr": "Jouez à Blocky Road gratuitement dans votre navigateur : gardez le coureur en blocs sur la route, sautez les trous et changez de file avant que le dinosaure ne vous rattrape. Sans téléchargement, sur ordinateur et mobile."
  },
@@ -34,18 +34,18 @@
    },
    {
     "q": "ما أزرار التحكم؟",
-    "a": "Space للنطة و Shift لتغيير الحارة على الكيبورد. وعلى الموبايل، لمسة على نص الشاشة الشمال بتغيّر الحارة ولمسة على اليمين بتنطّ."
+    "a": "Space للنطة وShift لتغيير الحارة على لوحة المفاتيح. وعلى الموبايل، لمسة على النصف الشمال من الشاشة تغيّر الحارة ولمسة على اليمين تنطّ."
    },
    {
     "q": "هل تعمل على الموبايل؟",
-    "a": "أيوة. الشاشة مقسومة: شمال لتغيير الحارة ويمين للنطة، فمش محتاج كيبورد."
+    "a": "نعم. الشاشة مقسومة: شمال لتغيير الحارة ويمين للنطة، فلا تحتاج لوحة مفاتيح."
    },
    {
     "q": "كيف أحصل على نتيجة أعلى؟",
-    "a": "بص على الخط الأصفر المتقطّع في نص الطريق. لما الشرطات تقف، يبقى قدامك فجوة أو ميّة، فنطّ قبل ما توصل لها."
+    "a": "انظر إلى الخط الأصفر المتقطّع في وسط الطريق. حين تتوقف الشرطات، فأمامك فجوة أو ماء، فانطّ قبل أن تصل إليها."
    },
    {
-    "q": "أحسن نتيجة بتتحفظ؟",
+    "q": "هل تُحفظ أفضل نتيجة؟",
     "a": "تعرض اللعبة أفضل نتيجة على شاشة النهاية، بجانب نتيجة الجولة التي أنهيتها."
    }
   ],
@@ -95,7 +95,7 @@
   ]
  },
  "controls": {
-  "ar": "Space للنطة · Shift لتغيير الحارة · على الموبايل: لمسة شمال بتغيّر الحارة ولمسة يمين بتنطّ",
+  "ar": "Space للنطة · Shift لتغيير الحارة · على الموبايل: لمسة شمال تغيّر الحارة ولمسة يمين تنطّ",
   "en": "Space to jump · Shift to change lane · on a phone, left tap changes lane and right tap jumps",
   "fr": "Space pour sauter · Shift pour changer de file · sur téléphone, un appui à gauche change de file et un appui à droite fait sauter"
  },
@@ -105,6 +105,6 @@
  "icon": "/assets/icons/added/blocky-road-casual-fun-game-7efd274a.webp",
  "cover": "/assets/content/blocky-road-casual-fun-game/cover-7efd274a.webp",
  "slug": "blocky-road-casual-fun-game",
- "at": "2026-12-28T05:25:51.562Z",
+ "at": "2026-12-28T05:26:11.256Z",
  "added": true
 }
