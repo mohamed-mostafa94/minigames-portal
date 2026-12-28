@@ -892,6 +892,19 @@ HUB_GAMES = ['scrap-kings', 'arrowmiz', 'alnaji', 'match-11', 'rocket-car-champi
 ALL_GAMES = {}   # filled in main(): the hub page reads its game cards from the games themselves
 
 
+def pl_kinds(slug):
+    """29 Dec 2026 (Mohamed): the hub card names only the platforms the game really is on. Scrap Kings has
+    no build yet, so its card says Browser alone while its page still shows the empty download place."""
+    plat = PLATFORMS.get(slug)
+    if not plat:
+        return ()
+    out = ['web']
+    for k in ('android', 'windows', 'mac'):
+        if plat.get(k) or (k == 'android' and slug in STORE):
+            out.append(k)
+    return tuple(out)
+
+
 def own_games_grid(l):
     """26 Dec 2026: the games on the hub page come from the games' own data, so the picture, the name and the text
     are the ones the site shows everywhere else; Play goes to the game's page on the site, which carries the store link"""
@@ -914,7 +927,7 @@ def own_games_grid(l):
         gl = href(l, "game/" + slug + "/")   # 26 Dec 2026: the picture and the name open the game page too
         out.append(f'<article class="ow-card"><a class="ow-shot ow-wide" href="{gl}"><img src="{img}" alt="{esc(name)}" loading="lazy"></a>'
                    f'<div class="ow-body"><div class="ow-top"><img class="ow-icon" src="{A(logo(g, l)) if slug in OWN_LOGO else img}" alt="" style="object-fit:cover">'
-                   f'<span class="ow-kind">{esc(OWN_KIND[l]) if slug not in PLATFORMS else esc(" · ".join(PL_TXT[k][l] for k in ("web", "android", "windows", "mac")))}</span></div><p class="ow-nm" dir="auto"><a href="{gl}">{esc(name)}</a></p>'
+                   f'<span class="ow-kind">{esc(OWN_KIND[l]) if not pl_kinds(slug) else esc(" · ".join(PL_TXT[k][l] for k in pl_kinds(slug)))}</span></div><p class="ow-nm" dir="auto"><a href="{gl}">{esc(name)}</a></p>'
                    f'<p class="ow-desc">{esc(desc)}</p><div class="ow-cta"><a class="ow-btn" href="{href(l, "game/" + slug + "/")}">'
                    f'{esc(OWN_PLAY[l])}</a>{store}</div>'
                    + (f'<p class="ow-read"><a href="{href(l, "from-box-games/" + slug + "/")}">{esc(READ_TXT[l])}</a></p>' if slug in OWN_ARTICLE else '')
