@@ -76,11 +76,11 @@ window.__bxi=()=>new Promise(r=>setTimeout(()=>{i.style.transform='scaleX(1)';se
 /* المتصفح بيقفل الصوت لحد أول لمسة، فبنشغّله مع أي لمسة على الصفحة */
 if(AC){const P=class extends AC{constructor(o){super(o);L.push(this)}};window.AudioContext=P;window.webkitAudioContext=P}
 window.__snd=()=>{for(const c of L)if(c.state==='suspended')c.resume()};for(const n of ['pointerdown','touchend','keydown'])addEventListener(n,window.__snd,{capture:true,passive:true})})()</script>
-<script>window.__glv="1b307dfc7467"</script><script src="gl.js"></script>
+<script>window.__glv="744097fc7467"</script><script src="gl.js"></script>
 <script src="index.js"></script>
 <script type="module">
 import init, { decompress } from './unpack.js';
-const $ = i => document.getElementById(i), bar = document.querySelector('#bar i'), M = {"core": {"id": "fc74679e3b97", "raw": 39514754, "size": 6902599, "n": 9}, "game": {"id": "1b307dfff6cd", "raw": 32946208, "size": 30021364, "n": 39}};
+const $ = i => document.getElementById(i), bar = document.querySelector('#bar i'), M = {"core": {"id": "fc74679e3b97", "raw": 39514754, "size": 6902599, "n": 9}, "game": {"id": "7440971a931e", "raw": 35813400, "size": 32212332, "n": 41}};
 const total = M.core.size + M.game.size, mb = n => (n / 1048576).toFixed(1);
 let got = 0, stage = 'load';
 const show = () => { bar.style.width = Math.min(92, got / total * 92) + '%'; window.__bx(got / total * .8); if (stage === 'load') $('bxt').textContent = $('say').textContent = T(`بنحمّل اللعبة: ${mb(got)} من ${mb(total)} ميجا`,`Loading: ${mb(got)} of ${mb(total)} MB`); };
