@@ -118,6 +118,11 @@
     "path": "/assets/content/match-11/5fbcf4c3-2.webp",
     "alt": "Choosing a national team and putting your own face on a player",
     "caption": "My Teams: pick a squad, the kit and the badge, and put your face on a player."
+   },
+   {
+    "path": "/assets/content/match-11/1a47d803-3.webp",
+    "alt": "A match in Football Match 11: Egypt 0-0 Morocco, with the player you control marked in yellow",
+    "caption": "In the match: the marker on the player you control, and the skill button lit."
    }
   ],
   "ar": [
@@ -130,6 +135,11 @@
     "path": "/assets/content/match-11/5fbcf4c3-2.webp",
     "alt": "اختيار منتخب وحطّ صورة وشك على لاعب",
     "caption": "فرقي: اختار اللاعيبة والقميص والشعار، وحطّ وشك على لاعب."
+   },
+   {
+    "path": "/assets/content/match-11/1a47d803-3.webp",
+    "alt": "لقطة من داخل مباراة في ماتش ١١: مصر والمغرب ٠–٠، واللاعب الذي تتحكّم فيه عليه علامة صفراء",
+    "caption": "داخل المباراة: مؤشر اللاعب الذي تتحكّم فيه، وزر المهارة متاح."
    }
   ],
   "fr": [
@@ -142,6 +152,11 @@
     "path": "/assets/content/match-11/5fbcf4c3-2.webp",
     "alt": "Choix d'une sélection et ajout de votre visage sur un joueur",
     "caption": "Mes équipes : l'effectif, le maillot, l'écusson, et votre visage sur un joueur."
+   },
+   {
+    "path": "/assets/content/match-11/1a47d803-3.webp",
+    "alt": "Un match dans Football Match 11 : Égypte 0-0 Maroc, avec le joueur que vous contrôlez marqué en jaune",
+    "caption": "Dans le match : le repère du joueur que vous contrôlez, et le bouton de geste technique disponible."
    }
   ]
  },
@@ -165,7 +180,7 @@
   "en": "/assets/content/match-11/cover-2b27a2ad-en.webp",
   "fr": "/assets/content/match-11/cover-2b27a2ad-en.webp"
  },
- "at": "2026-12-28T12:37:33.195Z",
+ "at": "2026-12-28T13:05:25.617Z",
  "added": true,
  "slug": "match-11",
  "images_where": {
