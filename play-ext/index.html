@@ -164,6 +164,7 @@ const stage = document.getElementById('stage');
 // pass stray key presses through as a fallback, so a desktop player never sits with dead keys.
 const focusGame = () => { try { frame.focus({ preventScroll: true }); frame.contentWindow.focus(); } catch (e) { } };
 frame.addEventListener('load', () => setTimeout(focusGame, 60));
+[150, 800, 2500].forEach(t => setTimeout(focusGame, t));
 stage.addEventListener('pointerdown', e => { if (e.target !== frame) focusGame(); }, true);
 const pass = e => {
   if (document.activeElement === frame || !frame.contentDocument) return;
