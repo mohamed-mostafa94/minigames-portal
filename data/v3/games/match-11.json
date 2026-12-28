@@ -155,11 +155,13 @@
  "h": 720,
  "icon": "/assets/icons/added/match-11-5fbcf4c3.webp",
  "icon_lang": {
+  "ar": "/assets/icons/added/match-11-5fbcf4c3.webp",
   "en": "/assets/icons/added/match-11-f9bf5715-en.webp",
   "fr": "/assets/icons/added/match-11-f9bf5715-en.webp"
  },
  "cover": "/assets/content/match-11/cover-5fbcf4c3.webp",
  "cover_lang": {
+  "ar": "/assets/content/match-11/cover-5fbcf4c3.webp",
   "en": "/assets/content/match-11/cover-2b27a2ad-en.webp",
   "fr": "/assets/content/match-11/cover-2b27a2ad-en.webp"
  },

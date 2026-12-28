@@ -206,7 +206,8 @@ def add_figs(prose, figs, where='end'):
 def added_game(a):
     """a game added from the admin page: turned into the same fields every other game page has"""
     slug = a['slug']
-    out = {'slug': slug, 'extra': {'category': a.get('cat'), 'icon': {'240': a.get('icon')}, 'embed': a.get('embed'), 'cover': a.get('cover') or ''}}
+    out = {'slug': slug, 'extra': {'category': a.get('cat'), 'icon': {'240': a.get('icon')}, 'embed': a.get('embed'), 'cover': a.get('cover') or '',
+                                    'cover_lang': a.get('cover_lang') or {}, 'icon_lang': a.get('icon_lang') or {}}}
     from urllib.parse import quote
     for l in LANGS:
         url = f'{SITE}/{PRE[l]}game/{slug}/'
@@ -606,6 +607,8 @@ def load_games():
         g['shot'] = ('/' + re.sub(r'^(\.\./)+', '', shot.group(1))) if shot else ''
         if ex.get('cover'):
             g['cover'] = ex['cover']   # a game added from the panel brings its own cover picture
+        g['cover_lang'] = ex.get('cover_lang') or {}   # a language with its own picture (28 Dec: the English Match 11 logo)
+        g['icon_lang'] = ex.get('icon_lang') or {}
         if g['shot'] and ASSETS and g['shot'] not in ASSETS:
             g['shot'] = real_img(g['shot'], slug, 'shots') if real_img(g['shot'], slug, 'shots') in ASSETS else ''
         fr = re.search(r'data-src="([^"]+)"', frame_html)
@@ -907,7 +910,7 @@ def own_games_grid(l):
             store = ''
         gl = href(l, "game/" + slug + "/")   # 26 Dec 2026: the picture and the name open the game page too
         out.append(f'<article class="ow-card"><a class="ow-shot ow-wide" href="{gl}"><img src="{img}" alt="{esc(name)}" loading="lazy"></a>'
-                   f'<div class="ow-body"><div class="ow-top"><img class="ow-icon" src="{A(logo(g)) if slug in OWN_LOGO else img}" alt="" style="object-fit:cover">'
+                   f'<div class="ow-body"><div class="ow-top"><img class="ow-icon" src="{A(logo(g, l)) if slug in OWN_LOGO else img}" alt="" style="object-fit:cover">'
                    f'<span class="ow-kind">{esc(OWN_KIND[l]) if slug not in PLATFORMS else esc(" · ".join(PL_TXT[k][l] for k in ("web", "android", "windows", "mac")))}</span></div><p class="ow-nm" dir="auto"><a href="{gl}">{esc(name)}</a></p>'
                    f'<p class="ow-desc">{esc(desc)}</p><div class="ow-cta"><a class="ow-btn" href="{href(l, "game/" + slug + "/")}">'
                    f'{esc(OWN_PLAY[l])}</a>{store}</div>'
@@ -1028,8 +1031,11 @@ def _thumb_base(g):
     return t if t in ASSETS else g['icon']
 
 
-def logo(g):
+def logo(g, l=None):
     """the game's logo alone: square, frame removed (made by make_thumbs.py)"""
+    _il = (g.get('icon_lang') or {}).get(l) if l else None
+    if _il:
+        return _il   # a language with its own logo keeps it in the bar, the manifest and the touch icon
     if g['slug'] in AHASH and f'/assets/thumbs/a/{g["slug"]}-{AHASH[g["slug"]]}-i.webp' in ASSETS:
         return f'/assets/thumbs/a/{g["slug"]}-{AHASH[g["slug"]]}-i.webp'
     t4 = f'/assets/thumbs/v4/{g["slug"]}-i.webp'   # 21 Dec: a logo redone (box-games-jawahir's was a blank picture placeholder)
@@ -1319,7 +1325,7 @@ def page_game(l, g, by_cat, games):
              f'<div class="st-side st-side-l">{"".join(card(l, x) for x in rel[:8])}</div>'
              f'<div class="st-side st-side-r">{"".join(card(l, x) for x in rel[8:16])}</div>'
              f'<i class="st-edge" id="sedge" aria-hidden="true"></i><button class="st-x" id="fsx" type="button" aria-label="{esc(t(l, "exit_full"))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg><b>Box Games</b></button></div>'
-             f'<div class="st-bar"><div class="st-name"><img src="{A(logo(g) if g["slug"] in OWN_LOGO else thumb(g, l))}" alt="" width="40" height="40" style="object-fit:cover"><div><p class="st-title" dir="auto">{esc(name)}</p>'
+             f'<div class="st-bar"><div class="st-name"><img src="{A(logo(g, l) if g["slug"] in OWN_LOGO else thumb(g, l))}" alt="" width="40" height="40" style="object-fit:cover"><div><p class="st-title" dir="auto">{esc(name)}</p>'
              f'<a class="chip" href="{href(l, f"category/{c}/")}">{esc(CATDATA[c][l]["name"])}</a></div></div>'
              f'<div class="st-act"><span class="rt" id="rt" data-g="{g["slug"]}">'
              f'<button class="abtn rt-b" data-v="1" type="button" aria-label="{esc(t(l, "like"))}"><svg viewBox="0 0 24 24"><path d="M7 10v10H4V10zm3 10h7.2a2 2 0 0 0 2-1.6l1.2-6A2 2 0 0 0 18.4 10H14l.8-4a1.8 1.8 0 0 0-3.3-1.3L10 9z"/></svg><b class="rt-n"></b></button>'
@@ -1387,7 +1393,7 @@ def page_game(l, g, by_cat, games):
              extra_head=f'<link rel="preload" as="image" href="{A(thumb(g, l))}" fetchpriority="high">' + og_fill,
              noindex=(g['slug'] in NOINDEX))
     h = h.replace('<link rel="manifest" href="/site.webmanifest">', f'<link rel="manifest" href="/{PRE[l]}game/{g["slug"]}/app.webmanifest">')
-    h = h.replace('<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon-180.png">', f'<link rel="apple-touch-icon" href="{A(logo(g))}">')
+    h = h.replace('<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon-180.png">', f'<link rel="apple-touch-icon" href="{A(logo(g, l))}">')
     return h + '<body class="pg-game">' + body + footer(l)
 
 
@@ -1667,7 +1673,7 @@ SHARE_VER = '|share1'   # the share picture's style (23 Dec 2026): a new style g
 _SHARE = None
 
 
-def share_card(g):
+def share_card(g, l='en'):
     """the game's 1200x630 share picture in the Box Games style (generator/v3/brand/share.py), made from the
     game's best clean picture: its cover, else its card picture, else its logo; never Playgama's framed picture"""
     global _SHARE
@@ -1677,9 +1683,14 @@ def share_card(g):
         _SHARE = importlib.util.module_from_spec(spec); spec.loader.exec_module(_SHARE)
         spec = importlib.util.spec_from_file_location('fix_pg_frames', HERE / 'fix_pg_frames.py')
         _SHARE.pg = importlib.util.module_from_spec(spec); spec.loader.exec_module(_SHARE.pg)
-    name = gname('en', g)
-    boxed_cover = bool(g.get('cover')) and _pgmod().boxed_file(g['cover'], g.get('icon'))   # a logo on plain bars: the logo itself
-    for src in ((g.get('icon') or '') if boxed_cover else (g.get('cover') or ''), _thumb_base(g), g.get('icon') or ''):
+    _langcov = (g.get('cover_lang') or {}).get(l) if l else None
+    if not _langcov:
+        l = 'en'   # only a language with its own picture gets its own share card; the rest keep the one they had
+    name = gname(l, g)
+    _cov = _langcov or g.get('cover') or ''
+    _ic = (g.get('icon_lang') or {}).get(l) or g.get('icon') or ''
+    boxed_cover = bool(_cov) and _pgmod().boxed_file(_cov, _ic)   # a logo on plain bars: the logo itself
+    for src in ((_ic) if boxed_cover else (_cov), _thumb_base(g), _ic):
         if not src.startswith('/assets/') or not (SRC / src.lstrip('/')).is_file() or _SHARE.pg.framed_file(src):
             continue
         out = f'/assets/og/v2/{g["slug"]}-{hashlib.md5((src + name + SHARE_VER).encode()).hexdigest()[:8]}.jpg'
@@ -1698,13 +1709,13 @@ def og_cards(games):
     """Every game page shares its Box Games share picture (og:image and twitter:image, 1200x630)."""
     fixed = 0
     for slug, g in games.items():
-        card = share_card(g)
-        if not card:
-            continue
-        url = SITE + card
-        tags = (f'<meta property="og:image" content="{url}"><meta property="og:image:width" content="1200">'
-                f'<meta property="og:image:height" content="630"><meta name="twitter:image" content="{url}">')
         for lang in LANGS:
+            card = share_card(g, lang)
+            if not card:
+                continue
+            url = SITE + card
+            tags = (f'<meta property="og:image" content="{url}"><meta property="og:image:width" content="1200">'
+                    f'<meta property="og:image:height" content="630"><meta name="twitter:image" content="{url}">')
             f = OUT / PRE[lang] / 'game' / slug / 'index.html'
             if not f.is_file():
                 continue
@@ -1961,7 +1972,7 @@ def main():
             big = f'/assets/thumbs/a/{g["slug"]}-{AHASH[g["slug"]]}-512.webp' if g['slug'] in AHASH else f'/assets/thumbs/v3/{g["slug"]}-512.webp'
             if g['slug'] not in AHASH and f'/assets/thumbs/v4/{g["slug"]}-512.webp' in ASSETS:
                 big = f'/assets/thumbs/v4/{g["slug"]}-512.webp'
-            icons = [{"src": logo(g), "sizes": "256x256", "type": "image/webp"}]
+            icons = [{"src": logo(g, l), "sizes": "256x256", "type": "image/webp"}]
             if big in ASSETS:
                 icons.append({"src": big, "sizes": "512x512", "type": "image/webp"})
             icons += [{"src": "/assets/favicon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/assets/favicon-512.png", "sizes": "512x512", "type": "image/png"}] if big not in ASSETS else []
@@ -1983,7 +1994,7 @@ def main():
             if g['slug'] in NOINDEX:
                 urls[l].pop()
         # the search list: small, loaded on first use
-        idx = [[g['slug'], gname(l, g), A(logo(g)), g['cat'], untag(g['lang']['en']['H1']), A(thumb(g, l))] for g in listed]
+        idx = [[g['slug'], gname(l, g), A(logo(g, l)), g['cat'], untag(g['lang']['en']['H1']), A(thumb(g, l))] for g in listed]
         (OUT / 'assets' / f'bx-index-{l}.json').write_text(json.dumps(idx, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     # sitemaps: one per language plus the index; the static pages are listed too (they live in the repo)
     for l in LANGS:
