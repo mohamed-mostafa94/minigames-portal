@@ -1,17 +1,17 @@
 ==TITLE
-Arrow Maze 2026 - a browser arrow puzzle
+Arrow Maze 2027 - a browser arrow puzzle
 
 ==DESC
 An arrow puzzle: tap a free arrow and it slides off the board, and the order you clear them in is the solution. 2,200 boards, in the browser, no install.
 
 ==LEDE
-Arrow Maze 2026 is a browser puzzle: a board full of coloured arrows, and every tap slides one arrow out of its way. For anyone who likes a short thinking puzzle on a phone or a laptop, with no account.
+Arrow Maze 2027 is a browser puzzle: a board full of coloured arrows, and every tap slides one arrow out of its way. For anyone who likes a short thinking puzzle on a phone or a laptop, with no account.
 
 ==ALT
-Arrow Maze 2026
+Arrow Maze 2027
 
 ==ARTICLE
-<h2 class="sec">What Arrow Maze 2026 is</h2>
+<h2 class="sec">What Arrow Maze 2027 is</h2>
 <p>The board is a grid of arrows, and each arrow has one fixed direction. Tap it and it slides the way its head points: if the path to the edge of the board is clear it leaves, and if another arrow is in the way it stays put.</p>
 <p>That is the whole game. Every arrow that leaves opens a path for another one, and the order you choose is the solution. There are 2,200 boards. The first is three arrows in a row; later boards tighten the space and add bent arrows pointing in all four directions.</p>
 <p>It runs in the browser on a phone or a computer, with no account, which is the shape it was built for: a short thinking puzzle you can pick up in a spare minute and put down again.</p>
@@ -29,7 +29,7 @@ Arrow Maze 2026
 <p>Tapping a blocked arrow does nothing: the arrow stays put, the board is not lost, and Restart is there whenever you want it. So the pressure here is not failure, it is the order, and that changes how you play. You can prod at a board, try a line, and think again without losing anything.</p>
 <p>Progress stays in the browser you play in, and Continue takes you back to where you stopped. Settings carries a Reset game progress button if you want the count to start over.</p>
 <h2 class="sec">How to play</h2>
-<p>Open Arrow Maze 2026 in the browser and press Play, or Continue to go back to where you stopped. Start with an arrow whose path to the edge of the board is clear and tap it; it slides out and the counter at the top goes down by one.</p>
+<p>Open Arrow Maze 2027 in the browser and press Play, or Continue to go back to where you stopped. Start with an arrow whose path to the edge of the board is clear and tap it; it slides out and the counter at the top goes down by one.</p>
 <p>Keep going. Every arrow that leaves opens a path for another one, and a blocked arrow does not move. If you are stuck, use the hint button, or restart the board from the Restart button. When the board is done you get stars and coins, and from there the next level or All levels.</p>
 <h2 class="sec">Ten interface languages</h2>
 <p>The interface comes in Arabic, English, French, Spanish, German, Portuguese, Turkish, Russian, Indonesian and Hindi, with switches for sound and for haptics. You choose the language in Settings, so the game's own buttons can be in the language you read.</p>
@@ -37,7 +37,7 @@ Arrow Maze 2026
 <p>A current browser on a phone or a computer, and a touchscreen or a mouse, and no account. The web build is version 1.4. There is also an Android build of the game on Google Play.</p>
 
 ==FAQ
-<details><summary>Do I have to install it?</summary><p>No. Arrow Maze 2026 runs in the browser on a phone or a computer. If you want the phone app, it is on Google Play.</p></details>
+<details><summary>Do I have to install it?</summary><p>No. Arrow Maze 2027 runs in the browser on a phone or a computer. If you want the phone app, it is on Google Play.</p></details>
 <details><summary>Does it need an account?</summary><p>No account and no sign-up; open the page and play.</p></details>
 <details><summary>What happens if I tap an arrow that is blocked?</summary><p>Nothing. The arrow stays put and the board is not lost, and Restart is there whenever you want it.</p></details>
 <details><summary>Do the coins cost money?</summary><p>No. You earn them by finishing boards, and the shop spends them on a hint, a level skip or the grid option.</p></details>

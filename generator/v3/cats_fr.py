@@ -71,7 +71,7 @@ body="""<h2>Jeux de puzzle gratuits en ligne</h2>
 <h3>Mahjong, sudoku et classiques</h3>
 <p>Les classiques ont aussi leur place. Candy Mahjong 3D fait passer l'association de tuiles en trois dimensions, Sudoku 2026 propose la célèbre grille de chiffres sur plusieurs niveaux, et Checkers Legend permet de jouer aux dames contre l'ordinateur.</p>
 <h3>Escape games et logique</h3>
-<p>Pour ceux qui aiment une histoire, les escape games comme 100 Doors Escape Puzzle cachent des indices dans chaque pièce et vous demandent de trouver la sortie. Les puzzles de flèches comme Arrow Escape, Arrow Maze 2026 et Arrows Out! relèvent de la logique pure : trouvez l'ordre dans lequel chaque flèche peut quitter le plateau.</p>
+<p>Pour ceux qui aiment une histoire, les escape games comme 100 Doors Escape Puzzle cachent des indices dans chaque pièce et vous demandent de trouver la sortie. Les puzzles de flèches comme Arrow Escape, Arrow Maze 2027 et Arrows Out! relèvent de la logique pure : trouvez l'ordre dans lequel chaque flèche peut quitter le plateau.</p>
 <h3>Puzzles de physique</h3>
 <p>Certains puzzles reposent sur la physique plutôt que sur une grille. Bridge Builder vous demande de concevoir un pont capable de supporter une charge, et Cannon Basket de trouver l'angle qui envoie la balle dans le panier. Ces jeux mêlent essais et erreurs et vrai raisonnement sur les forces et les trajectoires.</p>
 <h3>Un puzzle pour chaque moment</h3>

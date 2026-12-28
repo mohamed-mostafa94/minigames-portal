@@ -71,7 +71,7 @@ body="""<h2>Free online puzzle games</h2>
 <h3>Mahjong, sudoku and classics</h3>
 <p>Classic puzzles have their place too. Candy Mahjong 3D Matching Puzzle brings tile matching into three dimensions, Sudoku 2026 offers the famous number grid in several levels, and Checkers Legend lets you play the old board game against the computer.</p>
 <h3>Escape rooms and logic</h3>
-<p>For players who enjoy a story, escape games such as 100 Doors Escape Puzzle hide clues in each room and ask you to find the way out. Arrow puzzles like Arrow Escape, Arrow Maze 2026 and Arrows Out! are pure logic: work out the order in which every arrow can leave the board.</p>
+<p>For players who enjoy a story, escape games such as 100 Doors Escape Puzzle hide clues in each room and ask you to find the way out. Arrow puzzles like Arrow Escape, Arrow Maze 2027 and Arrows Out! are pure logic: work out the order in which every arrow can leave the board.</p>
 <h3>Physics puzzles</h3>
 <p>Some puzzles are built on physics rather than grids. Bridge Builder asks you to design a structure that can carry a load, and Cannon Basket asks you to find the angle that lands the ball. These games mix trial and error with real reasoning about forces and paths.</p>
 <h3>Puzzle games for every moment</h3>

@@ -1,17 +1,17 @@
 ==TITLE
-Labyrinthe des flèches 2026 - un puzzle de flèches
+Labyrinthe des flèches 2027 - un puzzle de flèches
 
 ==DESC
 Un puzzle de flèches : appuyez sur une flèche libre et elle sort du plateau, l'ordre choisi fait la solution. 2 200 plateaux, sans installation ni compte.
 
 ==LEDE
-Labyrinthe des flèches 2026 est un jeu de réflexion dans le navigateur : un plateau rempli de flèches colorées, et chaque appui fait sortir une flèche de son chemin. Pour qui aime une courte énigme sur téléphone ou ordinateur, sans compte.
+Labyrinthe des flèches 2027 est un jeu de réflexion dans le navigateur : un plateau rempli de flèches colorées, et chaque appui fait sortir une flèche de son chemin. Pour qui aime une courte énigme sur téléphone ou ordinateur, sans compte.
 
 ==ALT
-Labyrinthe des flèches 2026
+Labyrinthe des flèches 2027
 
 ==ARTICLE
-<h2 class="sec">Ce qu'est Labyrinthe des flèches 2026</h2>
+<h2 class="sec">Ce qu'est Labyrinthe des flèches 2027</h2>
 <p>Le plateau est une grille de flèches, et chaque flèche a une direction fixe. On appuie dessus et elle glisse dans le sens de sa pointe : si le chemin jusqu'au bord du plateau est libre, elle sort ; si une autre flèche la bloque, elle reste en place.</p>
 <p>Tout le jeu est là. Chaque flèche qui sort ouvre le passage d'une autre, et l'ordre choisi est la solution. Il y a 2 200 plateaux. Le premier, ce sont trois flèches sur une ligne ; ensuite l'espace se resserre et des flèches coudées pointent dans les quatre directions.</p>
 <p>Il tourne dans le navigateur, sur téléphone ou ordinateur, sans compte : c'est la forme pour laquelle il est fait, une courte énigme qu'on ouvre dans une minute libre et qu'on referme.</p>
@@ -29,7 +29,7 @@ Labyrinthe des flèches 2026
 <p>Appuyer sur une flèche bloquée ne fait rien : la flèche reste en place, le plateau n'est pas perdu, et Recommencer est disponible à tout moment. La pression n'est donc pas l'échec, c'est l'ordre, et cela change la façon de jouer. On peut tâter un plateau, essayer une ligne et réfléchir encore sans rien perdre.</p>
 <p>La progression reste dans le navigateur où vous jouez, et Continuer vous ramène où vous vous êtes arrêté. Les réglages contiennent un bouton de remise à zéro de la progression si vous voulez repartir de zéro.</p>
 <h2 class="sec">Comment jouer</h2>
-<p>Ouvrez Labyrinthe des flèches 2026 dans le navigateur et appuyez sur Jouer, ou sur Continuer pour reprendre où vous vous êtes arrêté. Commencez par une flèche dont le chemin jusqu'au bord est libre et appuyez : elle sort, et le compteur en haut diminue d'une unité.</p>
+<p>Ouvrez Labyrinthe des flèches 2027 dans le navigateur et appuyez sur Jouer, ou sur Continuer pour reprendre où vous vous êtes arrêté. Commencez par une flèche dont le chemin jusqu'au bord est libre et appuyez : elle sort, et le compteur en haut diminue d'une unité.</p>
 <p>Continuez : chaque flèche qui sort ouvre le passage d'une autre, et une flèche bloquée ne bouge pas. Si vous êtes bloqué, utilisez le bouton d'indice, ou recommencez le plateau. Le plateau terminé, les étoiles et les pièces s'affichent, puis le niveau suivant ou Tous les niveaux.</p>
 <h2 class="sec">Dix langues d'interface</h2>
 <p>L'interface existe en arabe, anglais, français, espagnol, allemand, portugais, turc, russe, indonésien et hindi, avec deux interrupteurs pour le son et les vibrations. La langue se choisit dans les réglages, donc les boutons du jeu peuvent être dans celle que vous lisez.</p>
