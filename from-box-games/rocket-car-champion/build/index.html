@@ -76,10 +76,11 @@ window.__bxi=()=>new Promise(r=>setTimeout(()=>{i.style.transform='scaleX(1)';se
 /* المتصفح بيقفل الصوت لحد أول لمسة، فبنشغّله مع أي لمسة على الصفحة */
 if(AC){const P=class extends AC{constructor(o){super(o);L.push(this)}};window.AudioContext=P;window.webkitAudioContext=P}
 window.__snd=()=>{for(const c of L)if(c.state==='suspended')c.resume()};for(const n of ['pointerdown','touchend','keydown'])addEventListener(n,window.__snd,{capture:true,passive:true})})()</script>
+<script>window.__glv="1b307dfc7467"</script><script src="gl.js"></script>
 <script src="index.js"></script>
 <script type="module">
 import init, { decompress } from './unpack.js';
-const $ = i => document.getElementById(i), bar = document.querySelector('#bar i'), M = {"core": {"id": "fc74679e3b97", "raw": 39514754, "size": 6902599, "n": 9}, "game": {"id": "381ce8bf9ebd", "raw": 32924620, "size": 30004488, "n": 39}};
+const $ = i => document.getElementById(i), bar = document.querySelector('#bar i'), M = {"core": {"id": "fc74679e3b97", "raw": 39514754, "size": 6902599, "n": 9}, "game": {"id": "1b307dfff6cd", "raw": 32946208, "size": 30021364, "n": 39}};
 const total = M.core.size + M.game.size, mb = n => (n / 1048576).toFixed(1);
 let got = 0, stage = 'load';
 const show = () => { bar.style.width = Math.min(92, got / total * 92) + '%'; window.__bx(got / total * .8); if (stage === 'load') $('bxt').textContent = $('say').textContent = T(`بنحمّل اللعبة: ${mb(got)} من ${mb(total)} ميجا`,`Loading: ${mb(got)} of ${mb(total)} MB`); };
@@ -142,7 +143,7 @@ try {
   };
   while (performance.now() < 1500) await wait(50);                      // حركة الشعار تخلص ناعمة قبل ما المحرك يقوم
   await engine.startGame({ onProgress() {} }); window.__bx(.94);
-  for (let k = 0; !window.__ready; k++) { await wait(100); if (k === 400) $('bxt').textContent = T('الجهاز بيجهّز الملعب، استنى شوية…','Your device is preparing the pitch, hang on…'); if (k > 3000) throw new Error('slow'); }      // اللعبة بتبني الاستاد والعربيات والجمهور ورا الشاشة
+  for (let k = 0; !window.__ready; k++) { await wait(100); const q = window.__rccProg || 0; window.__bx(.94 + q * .06); if (q && k < 400) $('bxt').textContent = $('say').textContent = T(`بنجهّز الملعب: ${Math.round(q * 100)}%`,`Preparing the pitch: ${Math.round(q * 100)}%`); if (k === 400) $('bxt').textContent = T('الجهاز بيجهّز الملعب، استنى شوية…','Your device is preparing the pitch, hang on…'); if (k > 3000) throw new Error('slow'); }      // اللعبة بتبني الاستاد والعربيات والجمهور ورا الشاشة
   await window.__bxi();
   bar.style.width = '100%'; $('bar').hidden = true; $('say').textContent = matchMedia('(pointer:coarse)').matches ? T('امسك الموبايل بالعرض','Hold your phone sideways') : T('الحركة: WASD، النط: المسافة، النيترو: Shift، الكاميرا: C','Drive: WASD, jump: Space, boost: Shift, camera: C'); $('go').hidden = false; $('go').focus();
 } catch (e) {

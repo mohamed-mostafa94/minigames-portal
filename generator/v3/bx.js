@@ -280,6 +280,23 @@
     full(true);   // every game opens over the whole screen; the visitor can come back to the page
     setTimeout(label, 150);
   });
+  // 28 Dec 2026 (Mohamed): a controller opens the game too — any button on it presses «play» once
+  (function () {
+    if (!navigator.getGamepads) return;
+    var up = {}, tm = 0;
+    function look() {
+      if (stage.classList.contains('on')) { clearInterval(tm); return; }
+      var L = []; try { L = navigator.getGamepads(); } catch (e) { clearInterval(tm); return; }
+      for (var i = 0; i < L.length; i++) {
+        var g = L[i]; if (!g) continue;
+        var d = false; for (var b = 0; b < g.buttons.length && b < 17; b++) if (g.buttons[b].pressed) d = true;
+        if (!d) up[i] = 1; else if (up[i]) { clearInterval(tm); play.click(); frame.addEventListener('load', function () { try { frame.focus(); } catch (e) {} }); return; }
+      }
+    }
+    function begin() { if (!tm) tm = setInterval(look, 80); }
+    window.addEventListener('gamepadconnected', begin);
+    try { if ([].some.call(navigator.getGamepads(), Boolean)) begin(); } catch (e) {}
+  })();
   function isFull() { return !!(doc.fullscreenElement || doc.webkitFullscreenElement) || stage.classList.contains('full'); }
   function label() { var b = $('fs'); b.querySelector('span').textContent = isFull() ? b.dataset.off : b.dataset.on; }
   $('fs').addEventListener('click', function () { if (isFull()) full(false); else { load(); full(true); } setTimeout(label, 120); });
