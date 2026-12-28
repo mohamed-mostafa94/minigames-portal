@@ -9385,6 +9385,9 @@ function fightBriefing(m){
  let gap=nearCity?[3600,3800,3800,5200]:[3800,3800,5200];
  if(said&&!muted&&!appBackgrounded){
    try{
+     // the briefing narrations exist only as Arabic recordings, so a player in any other language gets the
+     // written briefing alone instead of an Arabic voice in the middle of an English or French battle
+     if(LANG!=='ar')throw new Error('briefing narration is Arabic only');
      voice=new Audio(new URL(`../sfx/briefing/${m.id}-${m.phase}-ar.ogg`,import.meta.url).href);voice.volume=1;
      voice.onloadedmetadata=()=>{const d=Number.isFinite(voice?.duration)?voice.duration*1000:0;if(d>4000)gap=nearCity?[d*.26,d*.25,d*.25,Math.max(5200,d*.24+1500)]:[d*.34,d*.33,Math.max(5200,d*.33+1500)];};
      voice.onended=stopVoice;
@@ -10678,7 +10681,7 @@ const classicHeard=new Map();
 // for every language, so a French or Japanese player heard Arabic in the middle of the lesson. Only Arabic may use
 // a clip that carries no language folder; every other language plays classic/<lang>/… or stays silent, because the
 // lesson text on the panel is already in the player's language.
-const classicClipFor=clip=>!clip||(!clip.startsWith('classic/')&&LANG!=='ar')?null:clip;
+const classicClipFor=clip=>{if(!clip)return null;if(LANG==='ar')return clip;return clip.startsWith('classic/'+LANG+'/')?clip:null;};
 function playClassicLine(clip,done,blocked){
     if(appBackgrounded)return;
     if(muted||document.hidden){done?.();return;}
@@ -10866,6 +10869,8 @@ function speakLesson(key){
         try{classicVoice.media?.pause();}catch{}
         const a=lessonVoice.el;
         a.pause();
+        // only the Arabic recordings of these lessons were ever recorded; other languages read them silently
+        if(LANG!=='ar')return;
         a.src=new URL(`../sfx/lessons/${key}.${LANG}.ogg`,import.meta.url).href;
         a.play().catch(()=>{});
     }catch{}
@@ -14241,7 +14246,7 @@ function bootVoiceAdvisor(){
         if(retry){openAdvisorTraining();return;}
         const u=new URL(location.pathname,location.origin);u.search='lang=ar&nointro=1';location.replace(u.href);
     };
-    advisorUI=makeAdvisor({portrait:()=>'img/advisor-portrait.jpg',inspect:state,hint,wave,onExit:exit,gameMuted:()=>muted||appBackgrounded});
+    advisorUI=makeAdvisor({portrait:()=>'img/advisor-portrait.jpg',inspect:state,hint,wave,onExit:exit,gameMuted:()=>muted||appBackgrounded,voiceOn:()=>LANG==='ar'});
 }
 // Private mode-entry practice. Keep menu continuations inert until the explicit practice exit.
 function wasEntryHandled(mode){try{return entryHandled(localStorage,mode);}catch{return false;}}

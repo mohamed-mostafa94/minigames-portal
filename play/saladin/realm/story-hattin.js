@@ -11,7 +11,7 @@ export function makeHattinScene({W,cam,crowd,root,narration,caption,filmFade,fil
  let playing=false,last=0,elapsed=0,visual=[],clockStarted=false,usingAudio=false,cue=null,stage='',track=TRACKS.ar,run='ar',waited=0,lead,hero,speech=null;
  const modern=()=>run==='ar'?arabicTrack:null;
  narration.preload='auto';
- function select(){const lang=locale();run=TRACKS[lang]?lang:'ar';const a=modern();track=a?{file:a.audio,duration:a.duration,cues:a.sceneBeats,handoff:a.finalHandoffPhrase}:TRACKS[run];const src='sfx/'+track.file;if(!a&&narration.getAttribute('src')!==src)narration.src=src;}
+ function select(){const lang=locale();run=TRACKS[lang]?lang:(TRACKS.en?'en':'ar');const a=modern();track=a?{file:a.audio,duration:a.duration,cues:a.sceneBeats,handoff:a.finalHandoffPhrase}:TRACKS[run];const src='sfx/'+track.file;if(!a&&narration.getAttribute('src')!==src)narration.src=src;}
  const paintCaption=line=>{if(line!==cue){caption.textContent=cue=line;caption.hidden=!line;}};
  const mark=(name)=>{if(stage!==name){stage=name;root.dataset.shot=name;}};
  function show(t){

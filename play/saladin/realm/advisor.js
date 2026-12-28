@@ -6,7 +6,7 @@ const TASKS=[
  ['أول موجة','دافع عن السور في أول موجة. خلّي الرماة يغطّوا الطريق والحرس ثابت عند البوابة.']
 ];
 // An Arabic-only, local training experience. The caller owns simulation and proof of each action.
-export function makeAdvisor({portrait,inspect,hint,wave,onExit,gameMuted}){
+export function makeAdvisor({portrait,inspect,hint,wave,onExit,gameMuted,voiceOn=()=>true}){
  const q=id=>document.getElementById(id),card=q('advisor-card'),voice=new Audio();
  voice.preload='none';
  let step=-1,mode='welcome',target=null,toastAt=0,spoken=-2,muted=false;
@@ -14,7 +14,7 @@ export function makeAdvisor({portrait,inspect,hint,wave,onExit,gameMuted}){
  const stop=()=>{voice.pause();if(voice.readyState)voice.currentTime=0;};
  const announce=(s)=>{q('advisor-toast').textContent=s;q('advisor-toast').hidden=false;toastAt=performance.now()+3850;};
  function play(){
-  stop();if(mode!=='active'||step<0||muted||gameMuted()||document.hidden)return;
+  stop();if(mode!=='active'||step<0||muted||gameMuted()||document.hidden||!voiceOn())return;
   const url=new URL(`../sfx/advisor/0${step+1}.ogg`,import.meta.url).href;
   if(voice.src!==url)voice.src=url;
   voice.play().catch(()=>{}); // an explicit Replay tap is available if autoplay is restricted
