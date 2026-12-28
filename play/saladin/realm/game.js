@@ -10686,11 +10686,17 @@ const classicHeard=new Map();
 // for every language, so a French or Japanese player heard Arabic in the middle of the lesson. Only Arabic may use
 // a clip that carries no language folder; every other language plays classic/<lang>/… or stays silent, because the
 // lesson text on the panel is already in the player's language.
+// Some English lesson recordings are Arabic audio on an English filename (verified by transcribing them), so a
+// path check cannot catch them: they are listed here and stay silent until the English audio is re-recorded.
+const ARABIC_RECORDINGS=new Set(['classic/en/g1','classic/en/g3','classic/en/g5','classic/en/g8','classic/en/g10b',
+ 'classic/en/g11','classic/en/g18','classic/en/g20','classic/en/wall-chain','classic/en/guard-lesson',
+ 'classic/en/return-advice','classic/en/troop-cav','classic/en/troop-slinger','classic/en/troop-sword']);
 const classicClipFor=clip=>{if(!clip)return null;if(LANG==='ar')return clip;return clip.startsWith('classic/'+LANG+'/')?clip:null;};
+const classicClipPlayable=clip=>{const p=classicClipFor(clip);return p&&!ARABIC_RECORDINGS.has(p)?p:null;};
 function playClassicLine(clip,done,blocked){
     if(appBackgrounded)return;
     if(muted||document.hidden){done?.();return;}
-    const path=classicClipFor(clip);
+    const path=classicClipPlayable(clip);
     if(!path){done?.();return;}
     clip=path;
     const heard=classicHeard.get(clip);
