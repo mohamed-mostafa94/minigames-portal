@@ -82,20 +82,35 @@ window.__snd=()=>{for(const c of L)if(c.state==='suspended')c.resume()};for(cons
 import init, { decompress } from './unpack.js';
 const $ = i => document.getElementById(i), bar = document.querySelector('#bar i'), M = {"core": {"id": "fc74679e3b97", "raw": 39514754, "size": 6902599, "n": 9}, "game": {"id": "4ba0a22dd329", "raw": 35815224, "size": 32215757, "n": 41}};
 const total = M.core.size + M.game.size, mb = n => (n / 1048576).toFixed(1);
-let got = 0, stage = 'load';
-const show = () => { bar.style.width = Math.min(92, got / total * 92) + '%'; window.__bx(got / total * .8); if (stage === 'load') $('bxt').textContent = $('say').textContent = T(`بنحمّل اللعبة: ${mb(got)} من ${mb(total)} ميجا`,`Loading: ${mb(got)} of ${mb(total)} MB`); };
+let got = 0, done = 0, stage = 'load', netWait = false; const inflight = {};
+// 29 Dec 2026: الشريط بيتحرك بالبايت اللي وصل، مش لما الجزء كله يخلص
+const show = () => { got = done; for (const k in inflight) got += inflight[k]; bar.style.width = Math.min(92, got / total * 92) + '%'; window.__bx(got / total * .8); if (stage === 'load' && !netWait) $('bxt').textContent = $('say').textContent = T(`بنحمّل اللعبة: ${mb(got)} من ${mb(total)} ميجا`,`Loading: ${mb(got)} of ${mb(total)} MB`); };
+const waitOnline = () => new Promise(r => { if (navigator.onLine !== false) return r(); const h = () => { removeEventListener('online', h); r(); }; addEventListener('online', h); setTimeout(() => { removeEventListener('online', h); r(); }, 20000); });
+// 29 Dec 2026: انقطاع الشبكة مش خطأ نهائي — بنستنى الاتصال ونكمّل من نفس الجزء
+const setWait = v => { netWait = !!v; if (stage !== 'load') return; if (v) { $('bxt').textContent = $('say').textContent = T('النت واقف، بنستنى الاتصال…','No connection, waiting for it to come back…'); } else show(); };
+addEventListener('offline', () => setWait(true)); addEventListener('online', () => setWait(false));
 const b64 = s => { const b = atob(s), u = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; };
 const wait = ms => new Promise(r => setTimeout(r, ms));
 // كل جزء صغير، ولو وقف 15 ثانية بيتعاد لوحده بدل ما التحميل كله يعلّق
-async function part(url) {
+async function part(url, key) {
   for (let k = 0; ; k++) {
+    if (navigator.onLine === false) { setWait(true); await waitOnline(); setWait(false); k = 0; }
     const c = new AbortController(); let t = setTimeout(() => c.abort(), 15000);
+    inflight[key] = 0; show();
     try {
-      const r = await fetch(url + (k ? '?r=' + k : ''), { signal: c.signal }); if (!r.ok) throw new Error(r.status);
+      const r = await fetch(url + (k ? '?r=' + k : ''), { signal: c.signal }); if (!r.ok) { const er = new Error('HTTP ' + r.status); er.status = r.status; throw er; }
       const rd = r.body.getReader(), td = new TextDecoder(); let s = '';
-      for (;;) { const { done, value } = await rd.read(); if (done) break; clearTimeout(t); t = setTimeout(() => c.abort(), 15000); s += td.decode(value, { stream: true }); }
-      clearTimeout(t); return b64(s);
-    } catch (e) { clearTimeout(t); if (k > 7) throw e; if (k > 1) $('bxt') && ($('bxt').textContent = T('النت بطيء، بنحاول تاني…','Slow connection, retrying…')); await wait(600 * (k + 1)); }
+      for (;;) { const { done: d, value } = await rd.read(); if (d) break; clearTimeout(t); t = setTimeout(() => c.abort(), 15000); s += td.decode(value, { stream: true }); inflight[key] = Math.round(s.length * .75); show(); }
+      clearTimeout(t); delete inflight[key]; return b64(s);
+    } catch (e) {
+      clearTimeout(t); inflight[key] = 0; show();
+      const st = e && e.status;
+      // ملف ناقص على السيرفر = خطأ حقيقي (بعد كام محاولة)؛ غير كده بنفضل نحاول
+      if (st >= 400 && st < 500 && st !== 408 && st !== 429 && k > 3) { delete inflight[key]; throw e; }
+      if (k > 0) setWait(true);
+      await wait(Math.min(8000, 500 * (k + 1)));
+      setWait(false);
+    }
   }
 }
 // نسخة محفوظة على الجهاز علشان المرة الجاية تفتح بسرعة
@@ -109,8 +124,8 @@ async function bundle(name) {
   const m = M[name], N = 786432, z = new Uint8Array(m.size);
   await Promise.all([...Array(m.n).keys()].map(i => slot(async () => {
     const key = `${name}-${m.id}-${i}`, want = Math.min(N, m.size - i * N); let p = await load(key);
-    if (!p || p.length !== want) { p = await part(name + String(i).padStart(2, '0') + '.txt'); save(key, p); }
-    z.set(p, i * N); got += p.length; show();
+    if (!p || p.length !== want) { p = await part(name + String(i).padStart(2, '0') + '.txt', key); save(key, p); }
+    z.set(p, i * N); done += p.length; show();
   })));
   return z;
 }
@@ -143,11 +158,13 @@ try {
   };
   while (performance.now() < 1500) await wait(50);                      // حركة الشعار تخلص ناعمة قبل ما المحرك يقوم
   await engine.startGame({ onProgress() {} }); window.__bx(.94);
-  for (let k = 0; !window.__ready; k++) { await wait(100); const q = window.__rccProg || 0; window.__bx(.94 + q * .06); if (q && k < 400) $('bxt').textContent = $('say').textContent = T(`بنجهّز الملعب: ${Math.round(q * 100)}%`,`Preparing the pitch: ${Math.round(q * 100)}%`); if (k === 400) $('bxt').textContent = T('الجهاز بيجهّز الملعب، استنى شوية…','Your device is preparing the pitch, hang on…'); if (k > 3000) throw new Error('slow'); }      // اللعبة بتبني الاستاد والعربيات والجمهور ورا الشاشة
+  for (let k = 0; !window.__ready; k++) { await wait(100); const q = window.__rccProg || 0; window.__bx(.94 + q * .06); if (q && k < 400) $('bxt').textContent = $('say').textContent = T(`بنجهّز الملعب: ${Math.round(q * 100)}%`,`Preparing the pitch: ${Math.round(q * 100)}%`); if (k === 400) $('bxt').textContent = T('الجهاز بيجهّز الملعب، استنى شوية…','Your device is preparing the pitch, hang on…'); if (k > 3000) throw 'slow'; }      // اللعبة بتبني الاستاد والعربيات والجمهور ورا الشاشة
   await window.__bxi();
   bar.style.width = '100%'; $('bar').hidden = true; $('say').textContent = matchMedia('(pointer:coarse)').matches ? T('امسك الموبايل بالعرض','Hold your phone sideways') : T('الحركة: WASD، النط: المسافة، النيترو: Shift، الكاميرا: C','Drive: WASD, jump: Space, boost: Shift, camera: C'); $('go').hidden = false; $('go').focus();
 } catch (e) {
-  console.error(e); { const b = $('bxi'); if (b) b.remove(); } $('say').textContent = e === 'old' ? T('المتصفح ده قديم على اللعبة، جرّب متصفح أحدث.','This browser is too old for the game. Try a newer one.') : T('النت وقف في النص. دوس نكمّل من نفس المكان.','The connection dropped. Press to continue from here.');
+  console.error(e); { const b = $('bxi'); if (b) b.remove(); } $('say').textContent = e === 'old' ? T('المتصفح ده قديم على اللعبة، جرّب متصفح أحدث.','This browser is too old for the game. Try a newer one.')
+    : e === 'slow' ? T('اللعبة بتاخد وقت طويل على الجهاز ده. دوس نكمّل.','The game is taking very long on this device. Press to continue.')
+    : T('حصلت مشكلة في التحميل. دوس نكمّل من نفس المكان.','Something went wrong while loading. Press to continue from here.');
   if (e !== 'old') { $('go').textContent = T('جرّب تاني','Try again'); $('go').hidden = false; $('go').onclick = () => location.reload(); }
 }
 </script>
