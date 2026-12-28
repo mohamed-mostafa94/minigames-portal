@@ -14019,7 +14019,7 @@ function startIntro() {
         state.timer = setTimeout(endIntro, 8500);
     };
     if (!movie.getAttribute('src')) movie.src = 'img/opening-liberation-film.mp4';
-    state.timer = setTimeout(endIntro, 2800);
+    state.timer = setTimeout(endIntro, 9000);   // 29 Dec 2026: 2.8s كان بيقفل الفيلم قبل ما يبدأ لما يكون لسه بيحمّل
     Promise.resolve(movie.play()).catch(error => {
         if (intro !== state) return;
         if (error?.name !== 'NotAllowedError') { endIntro(); return; }
