@@ -7,8 +7,8 @@ import { build, NATIONS, CLUBS, LEGENDS, MINE, newTeam, rate, squad, keeperKit, 
 import { com, setLang, setNames, getLang, hush, slot, li } from './lines.js';
 import { Ref, Tape, Entry, Champ, Fin, cheer } from './show.js';
 import { setupPad } from './pad.js';
-import { setupFront, Opening, SET, saveSet, record, loadTac, saveTac, saveCup, cupOf } from './front.js?v=20261228b';
-import { index as keyIndex, onKeys } from './keys.js?v=20261228b';
+import { setupFront, Opening, SET, saveSet, record, loadTac, saveTac, saveCup, cupOf } from './front.js?v=20261228c';
+import { index as keyIndex, onKeys } from './keys.js?v=20261228c';
 import { Ball, R } from './ball.js';
 import { Match, FORMS, HL, HW } from './match.js';
 import * as snd from './sound.js';

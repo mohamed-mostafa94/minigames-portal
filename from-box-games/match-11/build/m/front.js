@@ -38,7 +38,7 @@ export function setupFront(X) {
   let cap = null, capT = 0;
   const stopCap = () => { if (!cap) return; cap = null; clearTimeout(capT); removeEventListener('keydown', grab, true); drawKeys(); };
   const grab = e => { e.preventDefault(); e.stopImmediatePropagation(); if (e.code === 'Escape') return stopCap(); if (!e.code || e.repeat) return; kbSet(cap, e.code); stopCap(); };
-  const drawKeys = () => { const m = kbGet(); $('s-kb').replaceChildren(...KBROWS.map(([a, t]) => { const d = el('div', 'kbr'); d.append(el('span', 'kbl', t)); const b = el('button', 'kb' + (cap === a ? ' wait' : ''), cap === a ? 'دوس الزرار' : m[a].length ? m[a].map(kbLabel).join(' / ') : 'مش متاح'); b.onclick = () => { cap = a; clearTimeout(capT); capT = setTimeout(stopCap, 9000); addEventListener('keydown', grab, true); drawKeys(); }; d.append(b); return d; })); };
+  const drawKeys = () => { const m = kbGet(); $('s-kb').replaceChildren(...KBROWS.map(([a, t]) => { const d = el('div', 'kbr'); d.append(el('span', 'kbl', t)); const b = el('button', 'kb' + (cap === a ? ' wait' : ''), cap === a ? 'دوس الزرار' : m[a].length ? [...new Set(m[a].map(kbLabel))].join(' / ') : 'مش متاح'); b.onclick = () => { cap = a; clearTimeout(capT); capT = setTimeout(stopCap, 9000); addEventListener('keydown', grab, true); drawKeys(); }; d.append(b); return d; })); };
   window.kbCancel = () => { if (!cap) return false; stopCap(); return true; };
   $('s-kreset').onclick = () => { stopCap(); kbReset(); drawKeys(); };
   drawKeys();
