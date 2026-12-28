@@ -222,8 +222,9 @@ def added_game(a):
         facts = (a.get('facts') or {}).get(l) or []
         imgs = (a.get('images') or {}).get(l) or []
         credit = (a.get('credit') or {}).get(l) or ''
-        cover = a.get('cover') or ''
-        share = a.get('share') or ''
+        cover = (a.get('cover_lang') or {}).get(l) or a.get('cover') or ''
+        share = (a.get('share_lang') or {}).get(l) or a.get('share') or ''
+        icon = (a.get('icon_lang') or {}).get(l) or a.get('icon') or ''
         absu = lambda p: (SITE + p) if p.startswith('/') else p
         figs = ''.join(
             f'<figure><img src="{html.escape(im.get("path", ""), quote=True)}" alt="{html.escape(im.get("alt", ""), quote=True)}" loading="lazy" decoding="async">'
@@ -234,7 +235,7 @@ def added_game(a):
             f'<link rel="alternate" hreflang="x-default" href="{SITE}/game/{slug}/">'
         ld = {"@context": "https://schema.org", "@type": "VideoGame", "name": name, "url": url, "description": desc, "inLanguage": l,
               "genre": a.get('cat'), "gamePlatform": ["Web Browser"], "applicationCategory": "Game", "operatingSystem": "Web Browser",
-              "image": SITE + (a.get('icon') or '')}
+              "image": SITE + icon}
         src = '../../' + ('../' if l != 'en' else '') + f'play-ext/?u={quote(a["embed"], safe="")}&t={quote(name)}&w={a.get("w", 800)}&h={a.get("h", 600)}&l={l}&nr=1'
         paras = ''.join(f'<p>{html.escape(x.strip())}</p>' for x in body.split('\n\n') if x.strip()) if '<' not in body else clean_body(body)
         # 22 Dec 2026 (main, from the live measurement): every admin-added game shipped with a
@@ -257,8 +258,8 @@ def added_game(a):
             'JSONLD': f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>',
             'H1': f'<h1>{html.escape((a.get("h1") or {}).get(l) or title)}</h1>',
             'FRAME': f'<iframe data-src="{html.escape(src, quote=True)}" data-gw="{a.get("w", 800)}" data-gh="{a.get("h", 600)}"></iframe>',
-            'POSTER': (f'<img class="poster-bg" src="{html.escape(cover, quote=True)}"><img class="poster-logo" src="{a.get("icon") or ""}">'
-                       if cover else f'<img class="poster-logo" src="{a.get("icon") or ""}">'),
+            'POSTER': (f'<img class="poster-bg" src="{html.escape(cover, quote=True)}"><img class="poster-logo" src="{icon}">'
+                       if cover else f'<img class="poster-logo" src="{icon}">'),
             'PROSE': f'<div class="article">{paras}{figs}{cred_p}</div>',
             'FAQ': faq, 'FACTS': facts, 'IMAGES': imgs,
             'CTRL': f'<div class="ctrl"><span>🎮</span><span>{html.escape(ctrl)}</span></div>' if ctrl else '',
@@ -896,7 +897,7 @@ def own_games_grid(l):
         name = gname(l, g)
         d = re.search(r'content="([^"]*)"', g['lang'][l].get('DESC', '')) if g['lang'].get(l) else None
         desc = html.unescape(d.group(1)) if d else ''
-        img = A(thumb(g))
+        img = A(thumb(g, l))
         if slug in STORE:
             store = (f'<a class="ow-btn ow-gp" href="https://play.google.com/store/apps/details?id={STORE[slug]}" '
                      f'target="_blank" rel="noopener">{esc(GPL_TXT[l])}</a>')
@@ -971,9 +972,27 @@ def gname(l, g):
     return nm or short_name(untag(g['lang'][l].get('H1_ORIG') or g['lang'][l]['H1']))
 
 
-def thumb(g):
+def thumb(g, l=None):
     """the game's card: the picture below, in the Box Games style (22 Dec 2026, generator/v3/brand/card.py);
     the branded copy's name carries a hash of the picture it was made from, so a new picture gets a new card"""
+    global _BRAND
+    il = (g.get('icon_lang') or {}).get(l) if l else None
+    if il:
+        # a language with its own logo gets its own card, made from that logo
+        alt = f'/assets/thumbs/v5/{g["slug"]}-{hashlib.md5((il + BRAND_VER).encode()).hexdigest()[:8]}.webp'
+        if alt not in ASSETS and not (SRC / alt.lstrip('/')).is_file():
+            try:
+                import importlib.util
+                if _BRAND is None:
+                    spec = importlib.util.spec_from_file_location('brand_card', HERE / 'brand' / 'card.py')
+                    _BRAND = importlib.util.module_from_spec(spec); spec.loader.exec_module(_BRAND)
+                _BRAND.make(SRC / il.lstrip('/'), SRC / alt.lstrip('/'))
+            except Exception as e:
+                print('brand card failed', g['slug'], l, e)
+                alt = None
+        if alt:
+            ASSETS.add(alt)
+            return alt
     base = _thumb_base(g)
     if not base.startswith('/assets/'):
         return base
@@ -984,7 +1003,6 @@ def thumb(g):
     if (SRC / base.lstrip('/')).exists():
         try:
             import importlib.util
-            global _BRAND
             if _BRAND is None:
                 spec = importlib.util.spec_from_file_location('brand_card', HERE / 'brand' / 'card.py')
                 _BRAND = importlib.util.module_from_spec(spec); spec.loader.exec_module(_BRAND)
@@ -1024,7 +1042,7 @@ def logo(g):
 def card(l, g, lazy=True):
     name = gname(l, g)
     return (f'<a class="cd" href="{href(l, "game/" + g["slug"] + "/")}" title="{esc(name)}">'
-            f'<span class="cd-im">{"<i class=" + chr(34) + "kb" + chr(34) + " title=" + chr(34) + esc(t(l, "pc_only")) + chr(34) + ">⌨</i>" if g["slug"] in PC else ""}<img src="{A(thumb(g))}" alt="{esc(name)}" width="480" height="360"{(" loading=" + chr(34) + "lazy" + chr(34)) if lazy else ""} decoding="async"></span>'
+            f'<span class="cd-im">{"<i class=" + chr(34) + "kb" + chr(34) + " title=" + chr(34) + esc(t(l, "pc_only")) + chr(34) + ">⌨</i>" if g["slug"] in PC else ""}<img src="{A(thumb(g, l))}" alt="{esc(name)}" width="480" height="360"{(" loading=" + chr(34) + "lazy" + chr(34)) if lazy else ""} decoding="async"></span>'
             f'<span class="cd-t" dir="auto">{esc(name)}</span></a>')
 
 
@@ -1282,14 +1300,14 @@ def page_game(l, g, by_cat, games):
     body = header(l, path, c)
     crumbs = (f'<nav class="crumbs" aria-label="breadcrumb"><a href="{href(l)}">{esc(t(l, "home"))}</a><span>›</span>'
               f'<a href="{href(l, f"category/{c}/")}">{esc(CATDATA[c][l]["name"])}</a><span>›</span><span>{esc(name)}</span></nav>')
-    shot = A(g.get('cover') or thumb(g))   # small (about 10 KB) and blurred behind the logo anyway
+    shot = A((g.get('cover_lang') or {}).get(l) or g.get('cover') or thumb(g, l))   # small (about 10 KB) and blurred behind the logo anyway
     stage = (f'<div class="qr" id="qr" hidden><div class="qr-in"><b>{esc(t(l, "on_phone"))}</b><div id="qrc"></div><p>{esc(t(l, "qr_note"))}</p><button type="button" class="abtn" id="qrx">✕</button></div></div>'
              f'<div class="stage" id="stage" style="--ar:{aspect}" data-portrait="{1 if g["portrait"] else 0}">'
              f'<div class="st-frame" style="--bg:url({shot})"><iframe id="gf" title="{esc(name)}" data-src="{esc(src)}" allow="fullscreen; autoplay; gamepad; clipboard-write" allowfullscreen></iframe><i class="st-grip" aria-hidden="true"></i>'
              f'<button class="st-poster" id="play" type="button" aria-label="{esc(t(l, "play"))} {esc(name)}">'
              f'<img class="st-bg" src="{shot}" alt="" aria-hidden="true" decoding="async">'
              # 21 Dec 2026: the player shows the same picture as the game's card in the lists, at the card's shape
-             f'<img class="st-ic st-card" src="{A(thumb(g))}" alt="{esc(name)}" width="480" height="360" decoding="async" fetchpriority="high">'
+             f'<img class="st-ic st-card" src="{A(thumb(g, l))}" alt="{esc(name)}" width="480" height="360" decoding="async" fetchpriority="high">'
              f'<span class="st-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>{esc(t(l, "play"))}</span>'
              f'<span class="st-sub">{esc(t(l, "play_sub"))}</span></button>'
              + (f'<div class="st-pc" id="pcn" hidden><b>⌨ {esc(t(l, "pc_only"))}</b><p>{esc(t(l, "pc_note"))}</p>'
@@ -1301,7 +1319,7 @@ def page_game(l, g, by_cat, games):
              f'<div class="st-side st-side-l">{"".join(card(l, x) for x in rel[:8])}</div>'
              f'<div class="st-side st-side-r">{"".join(card(l, x) for x in rel[8:16])}</div>'
              f'<i class="st-edge" id="sedge" aria-hidden="true"></i><button class="st-x" id="fsx" type="button" aria-label="{esc(t(l, "exit_full"))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg><b>Box Games</b></button></div>'
-             f'<div class="st-bar"><div class="st-name"><img src="{A(logo(g) if g["slug"] in OWN_LOGO else thumb(g))}" alt="" width="40" height="40" style="object-fit:cover"><div><p class="st-title" dir="auto">{esc(name)}</p>'
+             f'<div class="st-bar"><div class="st-name"><img src="{A(logo(g) if g["slug"] in OWN_LOGO else thumb(g, l))}" alt="" width="40" height="40" style="object-fit:cover"><div><p class="st-title" dir="auto">{esc(name)}</p>'
              f'<a class="chip" href="{href(l, f"category/{c}/")}">{esc(CATDATA[c][l]["name"])}</a></div></div>'
              f'<div class="st-act"><span class="rt" id="rt" data-g="{g["slug"]}">'
              f'<button class="abtn rt-b" data-v="1" type="button" aria-label="{esc(t(l, "like"))}"><svg viewBox="0 0 24 24"><path d="M7 10v10H4V10zm3 10h7.2a2 2 0 0 0 2-1.6l1.2-6A2 2 0 0 0 18.4 10H14l.8-4a1.8 1.8 0 0 0-3.3-1.3L10 9z"/></svg><b class="rt-n"></b></button>'
@@ -1364,9 +1382,9 @@ def page_game(l, g, by_cat, games):
              f'<button type="button" class="bx-more" data-more="{esc(t(l, "read_more"))}" data-less="{esc(t(l, "read_less"))}">{esc(t(l, "read_more"))}</button></article></main>')
 
     og_fill = '' if 'og:image' in (r.get('OG_IMAGE') or '') else \
-        f'<meta property="og:image" content="{SITE}{A(thumb(g))}"><meta name="twitter:image" content="{SITE}{A(thumb(g))}">'   # a few games had no share picture
+        f'<meta property="og:image" content="{SITE}{A(thumb(g, l))}"><meta name="twitter:image" content="{SITE}{A(thumb(g))}">'   # a few games had no share picture
     h = head(l, title='', desc='', canonical_path='', alt_paths='', raw=r,
-             extra_head=f'<link rel="preload" as="image" href="{A(thumb(g))}" fetchpriority="high">' + og_fill,
+             extra_head=f'<link rel="preload" as="image" href="{A(thumb(g, l))}" fetchpriority="high">' + og_fill,
              noindex=(g['slug'] in NOINDEX))
     h = h.replace('<link rel="manifest" href="/site.webmanifest">', f'<link rel="manifest" href="/{PRE[l]}game/{g["slug"]}/app.webmanifest">')
     h = h.replace('<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon-180.png">', f'<link rel="apple-touch-icon" href="{A(logo(g))}">')
@@ -1965,7 +1983,7 @@ def main():
             if g['slug'] in NOINDEX:
                 urls[l].pop()
         # the search list: small, loaded on first use
-        idx = [[g['slug'], gname(l, g), A(logo(g)), g['cat'], untag(g['lang']['en']['H1']), A(thumb(g))] for g in listed]
+        idx = [[g['slug'], gname(l, g), A(logo(g)), g['cat'], untag(g['lang']['en']['H1']), A(thumb(g, l))] for g in listed]
         (OUT / 'assets' / f'bx-index-{l}.json').write_text(json.dumps(idx, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     # sitemaps: one per language plus the index; the static pages are listed too (they live in the repo)
     for l in LANGS:
