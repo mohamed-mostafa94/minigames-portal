@@ -79,7 +79,7 @@ window.__snd=()=>{for(const c of L)if(c.state==='suspended')c.resume()};for(cons
 <script src="index.js"></script>
 <script type="module">
 import init, { decompress } from './unpack.js';
-const $ = i => document.getElementById(i), bar = document.querySelector('#bar i'), M = {"core": {"id": "fc74679e3b97", "raw": 39514754, "size": 6902599, "n": 9}, "game": {"id": "3e2d88b8eb67", "raw": 32923228, "size": 30001963, "n": 39}};
+const $ = i => document.getElementById(i), bar = document.querySelector('#bar i'), M = {"core": {"id": "fc74679e3b97", "raw": 39514754, "size": 6902599, "n": 9}, "game": {"id": "381ce8bf9ebd", "raw": 32924620, "size": 30004488, "n": 39}};
 const total = M.core.size + M.game.size, mb = n => (n / 1048576).toFixed(1);
 let got = 0, stage = 'load';
 const show = () => { bar.style.width = Math.min(92, got / total * 92) + '%'; window.__bx(got / total * .8); if (stage === 'load') $('bxt').textContent = $('say').textContent = T(`بنحمّل اللعبة: ${mb(got)} من ${mb(total)} ميجا`,`Loading: ${mb(got)} of ${mb(total)} MB`); };
