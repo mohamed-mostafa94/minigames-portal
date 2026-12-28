@@ -120,35 +120,55 @@ html,body{margin:0;height:100%;background:#0a0908;color:#fff;overflow:hidden;tou
 
 		<script>
 /* chunked loader: Cloudflare Pages refuses files over 25 MB, so the pack and the
-   engine binary arrive as 1 MB pieces and are stitched here before Godot starts. */
+   engine binary arrive as 8 MB pieces, three at a time, and are handed to Godot
+   as Blobs (no 400 MB JS copy). Every piece retries before it gives up. */
 (function () {
   var M = {"pck":{"n":44,"size":362693416},"wasm":{"n":5,"size":39514754},"chunk":8388608};
   var bar = document.querySelector('#sk i'), say = document.querySelector('#sk p');
-  var total = M.pck.size + M.wasm.size, done = 0, parts = {}, ready = {};
+  var total = M.pck.size + M.wasm.size, done = 0, parts = {pck: [], wasm: []}, ready = {};
 
-  function grab(kind, i) {
-    var url = (kind === 'pck' ? 'game/game' : 'core/core') + String(i).padStart(2, '0') + '.bin';
-    return fetch(url).then(function (r) {
+  function show(pct, text) {
+    if (bar) bar.style.width = pct + '%';
+    if (say && text) say.textContent = text;
+  }
+
+  function once(url) {
+    var ctl = new AbortController();
+    var t = setTimeout(function () { ctl.abort(); }, 180000);
+    return fetch(url, {signal: ctl.signal, cache: 'force-cache'}).then(function (r) {
+      clearTimeout(t);
       if (!r.ok) throw new Error(url + ' ' + r.status);
       return r.arrayBuffer();
+    }, function (e) { clearTimeout(t); throw e; });
+  }
+
+  function grab(kind, i, tries) {
+    var url = (kind === 'pck' ? 'game/game' : 'core/core') + String(i).padStart(2, '0') + '.bin';
+    return once(url).catch(function (e) {
+      if (tries <= 1) throw e;
+      return grab(kind, i, tries - 1);
     }).then(function (b) {
-      parts[kind][i] = new Uint8Array(b);
+      parts[kind][i] = new Blob([b]);
       done += b.byteLength;
-      var pct = Math.min(100, Math.round(done * 100 / total));
-      if (bar) bar.style.width = pct + '%';
-      if (say) say.textContent = 'بنجهّز اللعبة… ' + pct + '%';
-      return b;
+      var pct = Math.min(99, Math.round(done * 100 / total));
+      show(pct, 'بنجهّز اللعبة… ' + pct + '%');
     });
   }
 
   function bundle(kind) {
-    parts[kind] = parts[kind] || [];
-    var list = [];
-    for (var i = 0; i < M[kind].n; i++) list.push(grab(kind, i));
-    return Promise.all(list).then(function () {
-      var out = new Uint8Array(M[kind].size), at = 0;
-      for (var j = 0; j < M[kind].n; j++) { out.set(parts[kind][j], at); at += parts[kind][j].length; }
-      ready[kind] = out;
+    var queue = [];
+    for (var i = 0; i < M[kind].n; i++) queue.push(i);
+    var workers = [];
+    var lanes = Math.min(3, queue.length);
+    function lane() {
+      if (!queue.length) return Promise.resolve();
+      var i = queue.shift();
+      return grab(kind, i, 3).then(lane);
+    }
+    for (var w = 0; w < lanes; w++) workers.push(lane());
+    return Promise.all(workers).then(function () {
+      ready[kind] = new Blob(parts[kind], {type: kind === 'wasm' ? 'application/wasm' : 'application/octet-stream'});
+      parts[kind] = null;
     });
   }
 
@@ -158,25 +178,26 @@ html,body{margin:0;height:100%;background:#0a0908;color:#fff;overflow:hidden;tou
     var m = s.match(/index\.(pck|wasm)(\?|$)/);
     if (!m) return real(u, o);
     var kind = m[1] === 'pck' ? 'pck' : 'wasm';
-    return Promise.all([ready[kind + '_p'], Promise.resolve()]).then(function () {
-      var buf = ready[kind];
-      return new Response(new Blob([buf]), {
+    return go.then(function () {
+      var blob = ready[kind];
+      return new Response(blob, {
         status: 200,
         headers: {
           'Content-Type': kind === 'wasm' ? 'application/wasm' : 'application/octet-stream',
-          'Content-Length': String(buf.length)
+          'Content-Length': String(blob.size)
         }
       });
     });
   };
 
   var go = Promise.all([bundle('pck'), bundle('wasm')]);
-  ready.pck_p = go; ready.wasm_p = go;
   go.then(function () {
+    show(100, 'بنجهّز اللعبة… 100%');
     var sk = document.querySelector('#sk');
     if (sk) { sk.style.opacity = '0'; setTimeout(function () { sk.remove(); }, 400); }
   }).catch(function (e) {
-    if (say) say.textContent = 'مشكلة في التحميل — جرّب تحديث الصفحة.';
+    show(0, 'التحميل وقف — دوس لتجربة تاني.');
+    if (say) { say.style.cursor = 'pointer'; say.onclick = function () { location.reload(); }; }
     console.error(e);
   });
 })();
