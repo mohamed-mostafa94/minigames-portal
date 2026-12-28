@@ -1,11 +1,11 @@
 // 27 Dec 2026: real download links for Rocket Car Champion installers (/api/get/<file>).
 // Pages refuses a single file over 25 MiB, so each installer sits in downloads/ as 20 MiB parts and is
 // streamed here as one file. New build: add the parts under a new version folder and change VER and the sizes.
-const VER = '1.0.1', PART = 20971520;
+const VER = '1.0.2', PART = 20971520;
 const FILES = {
   'RocketCarChampion.apk': { key: 'apk', size: 66899059, type: 'application/vnd.android.package-archive' },
-  'RocketCarChampion-windows.zip': { key: 'win', size: 75154512, type: 'application/zip' },
-  'RocketCarChampion-mac.zip': { key: 'mac', size: 100020971, type: 'application/zip' },
+  'RocketCarChampion-windows.zip': { key: 'win', size: 75156945, type: 'application/zip' },
+  'RocketCarChampion-mac.zip': { key: 'mac', size: 100022800, type: 'application/zip' },
 };
 export async function onRequest({ request, env, params, waitUntil }) {
   const f = Object.hasOwn(FILES, params.file) ? FILES[params.file] : null;
