@@ -6,6 +6,7 @@ import { R, GX } from './ball.js';
 import { TRICK, trickPose } from './tricks.js';
 import { cradle } from './limbs.js';
 import { power, MOVES } from './teams.js';
+import { rooms } from './rooms.js?v=20261229';
 const cl = THREE.MathUtils.clamp, V3 = THREE.Vector3, PI = Math.PI, wrap = a => ((a + PI) % (2 * PI) + 2 * PI) % (2 * PI) - PI, VER = 6, sec = () => performance.now() / 1000;
 const PH = ['play', 'dead', 'ready', 'goal', 'end'], DT = ['kick', 'throw', 'corner', 'free', 'pen', 'goalkick'], SK = ['', 'step', 'elas', 'spin', 'nut', 'rain'], NONE = 255;
 
@@ -84,17 +85,17 @@ export function level(sq) { const d = (84 - power(sq)) / 100; for (const m of sq
 
 /* ---------- الغرفة ---------- */
 export function setupNet(X) {
-  const { $, el, G, S } = X; let main = null, room = null, host = false, code = '', gp = '', mine = '', foe = null, foeRaw = null, rd = false, frd = false, live = false, gn = 0, len = 0, note = '', off = [], busy = false;
+  const { $, el, G, S } = X; let main = null, room = null, host = false, code = '', gp = '', mine = '', foe = null, foeRaw = null, rd = false, frd = false, live = false, gn = 0, len = 0, note = '', off = [], busy = false, gt = 0;
   let ev = [], en = 0, tp = 0, acts = [], an = 0, seenA = 0, seenE = 0, ctl = 0, seenC = 0, beat = 0, tb = 0, ts = 0, tst = 0, rx = 0, fk = -1, frx = 0, loaded = 0, half = false, fhalf = false, ai = null, li = '', keys = null, warn = 0;
   const P = p => p && typeof p === 'object' ? p : {}, say = t => { note = t; draw(); }, put = o => { try { room?.presence(o)?.catch?.(() => { }); } catch { } }, lob = o => { try { main?.presence(o)?.catch?.(() => { }); } catch { } };
   const LEN = [[90, '3 دقايق'], [150, '5 دقايق'], [240, '8 دقايق']];
   function draw() {
     if (live) return; const in_ = !!room, full = in_ && !!foe; $('ntc').textContent = in_ && host && !foe ? code : ''; $('nth').hidden = in_; $('nvs').hidden = !in_; $('ntr1').hidden = in_ || busy || !main; $('ntr2').hidden = !in_; $('ntl').hidden = in_ || busy; $('nrd').disabled = !full; $('nrd').textContent = rd ? 'مستني صاحبك…' : 'جاهز'; $('nlen').textContent = 'المدة: ' + (LEN.find(l => l[0] === len) || LEN[1])[1]; $('nlen').disabled = !host;
     if (in_) { $('nva').replaceChildren(X.badge(G.me)); $('nvan').textContent = G.me.name; $('nra').textContent = rd ? 'جاهز' : ''; $('nvb').replaceChildren(...(foe ? [X.badge(foe.team)] : [])); $('nvbn').textContent = foe ? foe.team.name : 'لسه مدخلش'; $('nrb').textContent = frd ? 'جاهز' : ''; }
-    $('ntm').textContent = note || (busy ? 'بنوصّل…' : !main ? 'الأونلاين بيشتغل لما تفتح اللعبة من كلود وانت مسجّل دخول. ابعت اللعبة لصاحبك من زرار المشاركة، ويفتحها هو كمان من حسابه.' : !in_ ? 'اعمل ماتش وابعت الكود لصاحبك، أو ادخل بالكود اللي بعتهولك.' : !foe ? host ? 'ابعت الكود ده لصاحبك. يفتح اللعبة عنده، يختار فريقه، ويدخل بيه.' : 'بندوّر على الماتش…' : 'الفريقين بيتساووا في القوة، والفرق في لعبك وخطتك.'); list();
+    $('ntm').textContent = note || (busy ? 'بنوصّل…' : !main ? 'الأونلاين مش متاح دلوقتي. اتأكد إن النت شغال، وافتح الصفحة تاني وجرّب.' : !in_ ? 'اعمل ماتش وابعت الكود لصاحبك، أو ادخل بالكود اللي بعتهولك.' : !foe ? host ? 'ابعت الكود ده لصاحبك. يفتح اللعبة عنده، يختار فريقه، ويدخل بيه.' : 'بندوّر على الماتش…' : 'الفريقين بيتساووا في القوة، والفرق في لعبك وخطتك.'); list();
   }
   function list() { if (room || !main) return $('ntl').replaceChildren(); const L = []; try { for (const p of main.peers()) { const q = P(p.presence); if (!p.sameTab && /^\d{4}$/.test(q.g)) L.push([q.g, txt(q.n, 20)]); } } catch { } $('ntl').replaceChildren(...L.slice(0, 6).map(([c, n]) => { const b = el('button', 'chip', 'العب ضد ' + (n || c)); b.onclick = () => enter(c); return b; })); }
-  async function connect() { if (main) return main; busy = true; draw(); let t; try { main = await Promise.race([Promise.resolve(window.claude?.use?.('room') ?? null), new Promise(r => t = setTimeout(() => r(null), 15000))]); } catch { main = null; } clearTimeout(t); busy = false; if (main) { try { main.onPeers(() => { if (!live) list(); }, () => { main = null; if (!live) say('الاتصال بالأونلاين اتقفل. افتح اللعبة من جديد وجرّب.'); }); } catch { } } draw(); return main; }
+  async function connect() { if (main) return main; busy = true; draw(); let t; try { main = await Promise.race([Promise.resolve(rooms()), new Promise(r => t = setTimeout(() => r(null), 8000))]); } catch { main = null; } clearTimeout(t); busy = false; if (main) { try { main.onPeers(() => { if (!live) list(); }, () => { main = null; if (!live) say('الاتصال بالأونلاين اتقفل. افتح اللعبة من جديد وجرّب.'); }); } catch { } } draw(); return main; }
   async function open() { note = ''; len = len || G.half; X.only('net'); draw(); await connect(); }
   const listen = r => { off.push(r.onPeers(c => peers(c), () => lost('الاتصال فصل.'))); };
   async function make() {
@@ -112,7 +113,7 @@ export function setupNet(X) {
     const M = X.M(), was = host; shut(); const hd = S.hold; S.nt = null; if (was && M && M.phase !== 'end') { M.H[1] = null; M.duo = false; M.level = .5; S.hold = false; X.solo(); if (hd) X.go(); X.msg('صاحبك خرج، والكمبيوتر بيكمّل مكانه'); } else { X.quit(); X.only('net'); say(t === 'left' ? 'صاحبك خرج من الماتش.' : t); }
   }
   function peers(c) {
-    if (!room) return; const L = c.peers, self = L.find(p => p.sameTab); if (self) mine = self.peer; const other = gp && L.find(p => p.peer === gp); if (gp && !other && c.left.some(p => p.peer === gp)) return lost('left');
+    if (!room) return; const L = c.peers, self = L.find(p => p.sameTab); if (self) mine = self.peer; const other = gp && L.find(p => p.peer === gp); if (other && gt) { clearTimeout(gt); gt = 0; } if (gp && !other && c.left.some(p => p.peer === gp) && !gt) gt = setTimeout(() => { gt = 0; try { if (room && !room.peers().some(p => p.peer === gp)) lost('left'); } catch { } }, 10000);
     if (host) {
       if (!gp && !live) { const g = L.find(p => !p.sameTab && P(p.presence).j && P(p.presence).tm); if (g) { if (P(g.presence).v !== VER) return; const t = readTeam(P(g.presence).tm); if (t) { gp = g.peer; foe = t; foeRaw = P(g.presence).tm; put({ gp }); lob({ g: null, n: null }); note = ''; frd = !!P(g.presence).rd; draw(); } } return; }
       if (other) guestSays(P(other.presence));
