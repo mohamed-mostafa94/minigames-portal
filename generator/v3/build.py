@@ -812,7 +812,10 @@ STORE_SOON = {'stronghold-saladin-online', 'box-games-jawahir', 'rocket-car-cham
 # 27 Dec 2026 (Mohamed): own games that also come for computers. Each platform: a link once it is out, None = «coming soon».
 # Android goes through STORE (Google Play id) / STORE_SOON above. To publish a build, put its link here.
 # An 'android' link here is a direct APK, used until the game has a Google Play id. 'mb' is shown next to the word download.
-PLATFORMS = {'rocket-car-champion': {'android': '/api/get/RocketCarChampion.apk', 'windows': '/api/get/RocketCarChampion-windows.zip', 'mac': '/api/get/RocketCarChampion-mac.zip',
+# 29 Dec 2026 (Mohamed): Scrap Kings ships in the browser only for now. Its three platform tiles are written
+# with no link on purpose (the place is left empty): they say «coming soon» until a build exists.
+PLATFORMS = {'scrap-kings': {'android': None, 'windows': None, 'mac': None},
+             'rocket-car-champion': {'android': '/api/get/RocketCarChampion.apk', 'windows': '/api/get/RocketCarChampion-windows.zip', 'mac': '/api/get/RocketCarChampion-mac.zip',
                                      'ver': '1.0.2', 'mb': {'android': 67, 'windows': 75, 'mac': 100}}}
 PL_MB = {'en': 'Download · %d MB', 'ar': 'تحميل · %d ميجا', 'fr': 'Télécharger · %d Mo'}
 PL_HOW = {
@@ -823,8 +826,8 @@ PL_HOW = {
     'fr': ("Comment l'installer", ["Android : ouvrez le fichier APK et, si le téléphone le demande, autorisez l'installation depuis cette source.", 'Windows : décompressez le fichier et ouvrez RocketCarChampion.exe. Si une fenêtre bleue apparaît, choisissez Informations complémentaires, puis Exécuter quand même.',
                                    'Mac : décompressez le fichier et ouvrez le jeu. Si le Mac le bloque, allez dans Réglages Système, Confidentialité et sécurité, puis Ouvrir quand même.'], 'Version'),
 }
-OWN_LOGO = {'rocket-car-champion'}
-OWN_ARTICLE = {'rocket-car-champion'}   # 27 Dec 2026: a full article about the game on the hub
+OWN_LOGO = {'rocket-car-champion', 'scrap-kings'}
+OWN_ARTICLE = {'rocket-car-champion', 'scrap-kings'}   # 27 Dec 2026: a full article about the game on the hub
 READ_TXT = {'en': 'Everything about the game ›', 'ar': 'كل شيء عن اللعبة ›', 'fr': 'Tout sur le jeu ›'}   # the bar and the hub card show the game's own logo, not the card picture
 PL_TXT = {
     'head': {'en': 'Download the game', 'ar': 'حمّل اللعبة', 'fr': 'Télécharger le jeu'},
@@ -885,7 +888,7 @@ SOON_TXT = {'en': 'Coming soon to Google Play', 'ar': 'قريباً على جو�
 GPL_TXT = {'en': 'Get it on Google Play', 'ar': 'حمّلها من جوجل بلاي', 'fr': 'Disponible sur Google Play'}
 OWN_KIND = {'en': 'Web game', 'ar': 'لعبة متصفح', 'fr': 'Jeu web'}
 OWN_PLAY = {'en': 'Play online', 'ar': 'العب الآن', 'fr': 'Jouer en ligne'}
-HUB_GAMES = ['arrowmiz', 'alnaji', 'match-11', 'rocket-car-champion', 'modern-farm', 'stronghold-saladin-online', 'box-games-jawahir', 'box-games-sudoku', 'snake-2026', '2048']
+HUB_GAMES = ['scrap-kings', 'arrowmiz', 'alnaji', 'match-11', 'rocket-car-champion', 'modern-farm', 'stronghold-saladin-online', 'box-games-jawahir', 'box-games-sudoku', 'snake-2026', '2048']
 ALL_GAMES = {}   # filled in main(): the hub page reads its game cards from the games themselves
 
 
