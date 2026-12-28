@@ -80,7 +80,7 @@ function sideName(sd) { if(S.raid?.testGuest&&!S.raid.localDefense&&sd?.matchNam
 const bn = k => k === 'worship' ? L(S.sides[0] && S.sides[0].style === 'cr' ? 'b_church' : 'b_mosque') : L('b_' + k), rn = r => L('r_' + r), tn = t => L(STORY&&t==='lord'?'hattinLeader':STORY&&t==='assassin'?'hattinScout':'tr_'+t), lordOf = st => L('l_' + st);
 const infoOf = k => { const v = L('i_' + k); return v === 'i_' + k ? '' : v; };
 
-const BUILD = 'b233-online-land-harbor';
+const BUILD = 'b234-wall-tap';
 
 window.__BUILD = BUILD;
 const $ = (id) => document.getElementById(id);
@@ -7407,7 +7407,11 @@ function tap(cx, cy, mouse = false) {
         inspectTapCastle(surface.b);return;
     }
     if (near) { selectArmy(true); acknowledgeTroop(1); return; }
-    const b=castleGroundOccupant(p);
+    // Test 234: a tap on a wall, tower or gate must open its panel. The ground cell under the
+    // finger is often empty (the ray passes the wall's face and lands behind it), so take the
+    // nearest visible building surface first and only then fall back to the ground cell.
+    const surfaceAny=visibleCastleAt(p);
+    const b=(surfaceAny&&surfaceAny.b)||castleGroundOccupant(p);
     orderClick = false;
     if (armySel) {
         const men = chosenMen();
