@@ -58,10 +58,10 @@ import {parseEntryPage, entryLabel, entrySaveKey, entryURL, entryHandled, stageE
 import * as ON from './online.js?v=b72';
 import { guard as makeCastleGuard } from './castle-guard.js?v=b138-guard-local1';
 import { createFish, createFlocks, graze, boatModel, shipModel, createWeather, cityModel, createDust, createBeasts } from './life.js?v=b91';
-import { makeHattinScene, TRACKS } from './story-hattin.js?v=b232';
+import { makeHattinScene, TRACKS } from './story-hattin.js?v=b233';
 import { makeHattinEnding } from './story-ending.js?v=2';
 import { campaignProgress,routeCopy,CHAPTERS,MAIN,BONUS } from './history-route.js';
-import { BOOK_SVG,bookCopy,voiceTrack,splitCaptions } from './campaign-book.js?v=b232';
+import { BOOK_SVG,bookCopy,voiceTrack,splitCaptions } from './campaign-book.js?v=b233';
 import { HISTORIC_FIGHTS, fightLine } from './history-fights.js';
 import { ROAD_TO_HATTIN,EPISODES_1179 } from './road-to-hattin.js';
 import { fordStonework } from './jacobs-ford-scene.js';
@@ -80,7 +80,7 @@ function sideName(sd) { if(S.raid?.testGuest&&!S.raid.localDefense&&sd?.matchNam
 const bn = k => k === 'worship' ? L(S.sides[0] && S.sides[0].style === 'cr' ? 'b_church' : 'b_mosque') : L('b_' + k), rn = r => L('r_' + r), tn = t => L(STORY&&t==='lord'?'hattinLeader':STORY&&t==='assassin'?'hattinScout':'tr_'+t), lordOf = st => L('l_' + st);
 const infoOf = k => { const v = L('i_' + k); return v === 'i_' + k ? '' : v; };
 
-const BUILD = 'b231-languages';
+const BUILD = 'b233-online-land-harbor';
 
 window.__BUILD = BUILD;
 const $ = (id) => document.getElementById(id);
@@ -5449,7 +5449,7 @@ function portraitImage(src,alt=''){
 }
 function testQuickMatch(box,room){
     const latest=testHomeData(),profile=testService().profile();
-    if(!latest?.testCastlePlaced){goTestCastle(latest);return;}
+    if(!latest?.testCastlePlaced){testChooseLand(box);return;}
     const army=ON.raidArmy(latest,ON.castleGuardRows(latest,TROOPS,CIVIL_GUARD_MAX),TROOPS);
     if(!army.length){toast(guestText('مفيش جنود جاهزين للمعركة. اعمل جنود في قلعتك الأول.','No troops are ready to fight. Train soldiers in your castle first.'),true);return;}
     const p=latest.sides[0],myStyle=p.style==='cr'?'cr':'ay',initial=p.leader||(myStyle==='cr'?'richard':'saladin');
@@ -5458,7 +5458,7 @@ function testQuickMatch(box,room){
 function testMatchSetup(box,only=null){
     stopGuestRead();const ctl=new AbortController();guestRequest=ctl;
     const own=testHomeData(),profile=testService().profile(),id=profile?.id;
-    if(!own?.testCastlePlaced){goTestCastle(own);return;}
+    if(!own?.testCastlePlaced){testChooseLand(box);return;}
     const active=()=>guestRequest===ctl&&!ctl.signal.aborted&&$('online').classList.contains('on');
     box.dataset.mode='test-match';const node=onlineNode;
     const p=own.sides[0],myStyle=p.style==='cr'?'cr':'ay',initial=p.leader||(myStyle==='cr'?'richard':'saladin');
@@ -5610,7 +5610,7 @@ function guestLobby(box,track='hub'){
     const open=()=>guestRequest===ctl&&!ctl.signal.aborted&&$('online').classList.contains('on');
     const node=(tag,copy,cls)=>{const e=document.createElement(tag);e.textContent=copy;if(cls)e.className=cls;return e;};
     const own=testHomeData();
-    if(!own?.testCastlePlaced){goTestCastle(own);return;}
+    if(!own?.testCastlePlaced){testChooseLand(box);return;}
     const heading=node('p',guestText('العب أونلاين','Play online'),'onstate');
     const note=node('p',guestText('الغارات على نسخ من القلاع، مش لعب مباشر. انشر قلعتك من حسابك عشان تدخل الغارات المصنّفة.','Raids use snapshots, not live head-to-head. Publish through your Test profile to enter ranked raids.'),'note');
     if(track==='hub')note.textContent=own.map===ARENA?guestText('قلعتك تفضل على نفس مكانها في الساحة. لما المنافس يبني على نفس الساحة هتشوف القلعتين كاملتين.','Your plot stays where you built it. When your rival uses this field as well, both full castles appear.'):guestText('قلعتك القديمة محفوظة زي ما هي. الساحة المتوازنة ليها قلعة منفصلة.','Your original Online castle is unchanged. The balanced field has a separate castle slot.');
@@ -5641,7 +5641,8 @@ function guestLobby(box,track='hub'){
         edit.textContent=guestText('🔨 كمّل بناء قلعتي','🔨 Keep building my castle');
         note.textContent=profile?guestText('قلعتك مسجّلة أونلاين وبتتحدّث لوحدها، وأي لاعب يقدر يشوفها ويهاجمها.','Your castle is registered online and updates by itself; any player can see and attack it.'):guestText('سجّل اسمك عشان قلعتك تفضل أونلاين واللاعبين يقدروا يهاجموها.','Register a name so your castle stays online for other players to attack.');
         const opt=(b,sub)=>{const w=node('div','','hub-opt');w.style.cssText='display:flex;flex-direction:column;gap:4px;margin:6px 0';b.style.width='100%';if(sub){sub.style.cssText='opacity:.8;font-size:12px;text-align:center';w.append(b,sub);}else w.append(b);return w;};
-        box.replaceChildren(heading,note,opt(play,sub1),opt(friends,sub2),opt(raids,sub3),opt(edit));return;}
+        const land=node('button',guestText('🗺️ أرض قلعتي الأونلاين','🗺️ My Online castle land'),'go');land.id='test-choose-land';land.type='button';land.onclick=()=>{stopGuestRead();testChooseLand(box);};const sub4=node('small',guestText('اختار الأرض اللي قلعتك هتقف عليها في الأونلاين','Choose the terrain your Online castle stands on'),'hub-sub');
+        box.replaceChildren(heading,note,opt(play,sub1),opt(friends,sub2),opt(raids,sub3),opt(land,sub4),opt(edit));return;}
     if(track==='practice')note.textContent=guestText('تمرين من غير ترتيب. خصمك الكمبيوتر، مش لاعب أونلاين.','Unranked practice. Your opponent is the computer, not an online player.');
     box.replaceChildren(heading,note,status,list,...(track==='snapshots'?[retry]:[]),back);
     const fail=()=>{status.classList.remove('raid-no-army');status.textContent=guestText('ما قدرناش نتحقق من القلاع المتاحة. جرّب تاني.','Could not check which castles are available. Try again.');};
@@ -6398,6 +6399,14 @@ function ghostOf(kind) {
 // A recommendation is a ghost, not a building. Work with the same footprint and lane rules as Build.
 const RESOURCE_SITE_GUIDE = new Set(['shipyard','woodcutter','hunter','fisher','house','worship','stable','claypit','kiln','mine']);
 const CITY_SITE_GROUPS=[['house','worship'],['barracks','armory','spearmaker','bowyer','smith','stable','potter'],['farm','mill','bakery','granary'],['stockpile','kiln']];
+function touchesWater(i,j,w,d){
+    for(let a=i-1;a<=i+w;a++)for(let b=j-1;b<=j+d;b++){
+        if(!W.inGrid(a,b))continue;
+        const [x,z]=centreOf(a,b,1,1);
+        if(W.isWater(x,z))return true;
+    }
+    return false;
+}
 function resourceSite(kind,inside=null,reserved=null,proposed=[],preferred=null){
     if(kind==='shipyard')return findHarborPlot();
     const keep=S.sides[0]?.keep;if(!keep?.alive)return null;
@@ -6437,6 +6446,7 @@ function resourceSite(kind,inside=null,reserved=null,proposed=[],preferred=null)
         if((inside||reserved)&&cells.some(p=>!W.inGrid(...p)||inside&&!inside.has(W.idx(...p))||reserved?.has(W.idx(...p))))continue;
         if(cityStreetRules()&&cityGapKind(kind)&&proposed.some(o=>streetEnvelope({i,j,w:def.w,d:def.d,needsGap:true},{i:o.base[0],j:o.base[1],w:DEF[o.kind].w,d:DEF[o.kind].d,needsGap:cityGapKind(o.kind)})))continue;
         const [x,z]=centreOf(i,j,def.w,def.d);
+        if(kind==='dock'&&!touchesWater(i,j,def.w,def.d))continue;
         if(!withinCastleLand(0,keep,x,z)||!connected(...doorOf({x,z,def,kind})))continue;
         const castleD=Math.hypot(x-keep.x,z-keep.z), viewD=Math.hypot(x-cam.tx,z-cam.tz);
         let d=Infinity;
@@ -6446,7 +6456,7 @@ function resourceSite(kind,inside=null,reserved=null,proposed=[],preferred=null)
         const row=[...district,keep].reduce((rank,b)=>Math.min(rank,Math.abs(i-b.i0),Math.abs(j-b.j0),Math.abs(i+def.w-b.i0-b.def.w),Math.abs(j+def.d-b.j0-b.def.d)),7);
         const together=district.length?Math.min(...district.map(b=>Math.hypot(b.x-x,b.z-z))):castleD;
         const targetScore=targets.length?Math.sqrt(d)*(limited?1.05:.72):0;
-        const shoreline=kind==='shipyard'||kind==='fisher'||kind==='mine'||kind==='claypit';
+        const shoreline=kind==='shipyard'||kind==='fisher'||kind==='mine'||kind==='claypit'||kind==='dock';
         const rank=(preferred?.[0]===i&&preferred?.[1]===j?-100000:0)+targetScore+castleD*(shoreline?.31:.52)+together*.32+grow*2.6+row*2.9+viewD*.004;
         candidates.push([i,j,x,z,rank]);
     }

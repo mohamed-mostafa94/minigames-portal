@@ -2,7 +2,7 @@ import {playArabicStory} from './story-arabic-narration.js';
 // Chapter-only cinematic accents and language tracks.
 import { TRACKS } from './hattin-tracks.js?v=3';
 export { TRACKS };
-import { captionAt } from './hattin-captions.js?v=b232';
+import { captionAt } from './hattin-captions.js?v=b233';
 const clamp=x=>Math.max(0,Math.min(1,x));
 const ease = x => {const t=clamp(x);return t*t*(3-2*t);};
 const mix = (a,b,x) => a+(b-a)*x;
