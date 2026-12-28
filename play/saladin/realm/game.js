@@ -14043,7 +14043,71 @@ function endIntro() {
 }
 $('intro-skip').onclick = (e) => { e.stopPropagation(); endIntro(); };
 $('intro-tap').onclick = () => startIntro();
-if (introWanted()) {
+// Test 239: the first thing a player meets is the language choice, after the boxgames.online brand and before the
+// opening film and the tutorial. It is shown once per install; picking a language reloads into it so every string,
+// the reading direction and the tutorial narration start in that language instead of defaulting to Arabic.
+function langGateNeeded() {
+    try {
+        if (q.get('lang')) return false;
+        if (localStorage.getItem('lang-gate-v1') === '1') return false;
+    } catch (e) { return false; }
+    return true;
+}
+function showLangGate() {
+    if (document.getElementById('lang-gate')) return;
+    const LANGUAGES = [['ar', '\u0627\u0644\u0639\u0631\u0628\u064a\u0629'], ['en', 'English'], ['fr', 'Fran\u00e7ais'], ['zh', '\u4e2d\u6587'], ['ja', '\u65e5\u672c\u8a9e'], ['id', 'Indonesia']];
+    const style = document.createElement('style');
+    style.textContent = `
+#lang-gate{position:fixed;inset:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;padding:18px;
+  background:radial-gradient(120% 90% at 50% 0%,#2a2015 0%,#17110a 60%,#0d0905 100%);opacity:0;transition:opacity .25s ease}
+#lang-gate.on{opacity:1}
+#lang-gate .lg-card{width:100%;max-width:420px;text-align:center;color:#f6e5ca;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+#lang-gate .lg-globe{font-size:34px;line-height:1;margin:0 0 10px}
+#lang-gate .lg-title{font-size:19px;font-weight:700;margin:0 0 18px;display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-items:baseline;color:#f3d79a}
+#lang-gate .lg-sep{opacity:.6}
+#lang-gate .lg-list{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#lang-gate .lg-btn{min-height:52px;padding:10px 12px;border-radius:14px;border:1px solid #b48d5c;
+  background:linear-gradient(#3a2e1d,#2a2114);color:#f6e5ca;font-size:16px;font-weight:600;cursor:pointer}
+#lang-gate .lg-btn:active,#lang-gate .lg-btn:focus-visible{background:linear-gradient(#c9a05f,#a9814a);color:#1b1309;border-color:#f3d79a;outline:none}
+@media (max-width:360px){#lang-gate .lg-btn{min-height:48px;font-size:15px}}`;
+    document.head.appendChild(style);
+    const back = document.createElement('div');
+    back.id = 'lang-gate';
+    back.setAttribute('dir', 'ltr');
+    back.setAttribute('role', 'dialog');
+    back.setAttribute('aria-modal', 'true');
+    back.setAttribute('aria-label', 'Language');
+    back.innerHTML = '<div class="lg-card"><div class="lg-globe" aria-hidden="true">&#127757;</div>'
+        + '<h2 class="lg-title"><span lang="ar" dir="rtl">\u0627\u062e\u062a\u0631 \u0627\u0644\u0644\u063a\u0629</span><span class="lg-sep">&middot;</span><span>Choose your language</span></h2>'
+        + '<div class="lg-list"></div></div>';
+    const list = back.querySelector('.lg-list');
+    LANGUAGES.forEach(([id, name]) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'lg-btn';
+        b.dataset.lang = id;
+        b.lang = id;
+        b.textContent = name;
+        b.onclick = () => {
+            try { localStorage.setItem('lang', id); localStorage.setItem('lang-gate-v1', '1'); } catch (e) { /* storage off */ }
+            const u = new URL(location.href);
+            u.searchParams.set('lang', id);
+            location.replace(u.href);
+        };
+        list.appendChild(b);
+    });
+    document.body.appendChild(back);
+    requestAnimationFrame(() => back.classList.add('on'));
+    const first = list.querySelector('.lg-btn');
+    if (first) first.focus();
+}
+if (langGateNeeded()) {
+    // the brand owns the screen first; the language screen takes over the moment it leaves, in place of the film
+    const openGate = () => showLangGate();
+    if (window.__boxgamesSplash === 'pending') document.addEventListener('boxgames-splash-done', openGate, { once: true });
+    else openGate();
+}
+else if (introWanted()) {
     if (window.__boxgamesSplash) {
         const begin0 = () => { const root = $('intro'); if (!root) return; root.classList.add('on'); startIntro(); };
         if (window.__boxgamesSplash === 'done') begin0();
