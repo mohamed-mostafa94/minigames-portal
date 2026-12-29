@@ -42,6 +42,7 @@ async function start(j, d) {
     const len = +r.headers.get('content-length') || 0; if (j.len && len && len !== j.len) throw new Error('another file'); if (len) j.len = len;
     if (!j.open) {
       j.open = true; const h = new Headers(); for (const k of ['content-type', 'cache-control', 'etag', 'last-modified', 'content-language']) { const x = r.headers.get(k); if (x) h.set(k, x); }
+      const enc = r.headers.get('content-encoding') || (d.p && /^\/(?:shared|play|arena)\/index\.(?:wasm|pck)\.br$/.test(j.u.pathname) ? 'br' : ''); if (enc) h.set('content-encoding', enc); // some loaders look at it; the bytes handed on are unpacked, as always
       if (len && (RAW.test(j.u.pathname) || !d.p && !r.headers.get('content-encoding'))) h.set('content-length', len);
       j.ok(new Response(new ReadableStream({ start: (q) => { j.q = q; }, cancel: () => { close(j); } }), { status: 200, headers: h }));
     }
