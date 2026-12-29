@@ -5759,6 +5759,8 @@ async function openOnline() {
         <div id="on-state"></div>
         <button class="go" id="on-up">${sv && sv.sides ? L('onMyCastle') : L('onBuildCastle')}</button>
         <button class="go2" id="on-ready" style="display:none"></button>
+        <button class="go" id="on-friends">${AE('👥 اعمل غرفة مع صاحبك','👥 Play with friends')}</button>
+        <div id="on-room" hidden></div>
         <p class="note" id="on-ready-why"></p>
         <p class="note">${L('onAutoNote')}</p>
         <button type="button" id="on-delete">${privacyCopy().remove}</button>
@@ -5773,6 +5775,41 @@ async function openOnline() {
     $('on-up').onclick = () => {
         try { sessionStorage.setItem('introSeen', '1');sessionStorage.setItem('castle-guard-user-open','1'); } catch (e) { /* storage off */ }
         const u = new URL(location.href); u.search = ''; u.hash = ''; u.searchParams.set('oncastle', '1'); showLoading(); location.href = u.href;
+    };
+    // rooms: play with a friend by a 6-letter code, on the website, using the live room server
+    $('on-friends').onclick = async () => {
+        const box = $('on-room'); box.hidden = false; box.replaceChildren();
+        const st = document.createElement('p'); st.className = 'note';
+        const codeEl = document.createElement('b'); codeEl.dir = 'ltr';
+        codeEl.style.cssText = 'display:block;font-size:1.5em;letter-spacing:.14em;margin:6px 0';
+        const input = document.createElement('input'); input.maxLength = 6; input.autocomplete = 'off'; input.spellcheck = false; input.dir = 'ltr';
+        input.style.cssText = 'width:8em;text-align:center;letter-spacing:.14em;text-transform:uppercase;margin:0 6px';
+        input.setAttribute('aria-label', AE('كود الغرفة', 'Room code'));
+        const mk = (label, fn) => { const b = document.createElement('button'); b.className = 'go'; b.type = 'button'; b.textContent = label; b.onclick = fn; return b; };
+        let ctl = null;
+        const stop = () => { try { if (ctl) ctl.abort(); } catch (e) { /* already done */ } ctl = null; };
+        const go = async room => {
+            stop(); ctl = new AbortController();
+            const save = onlineSave();
+            if (!save || !save.sides) { st.textContent = AE('ابنِ قلعتك أونلاين الأول', 'Build your online castle first'); return; }
+            if (!p || !p.id || !p.secret) { st.textContent = AE('محتاج تسجّل دخولك الأول', 'Sign in first'); return; }
+            let castle = null; try { castle = publicCastle(save); } catch (e) { castle = null; }
+            if (!castle) { st.textContent = AE('ما قدرناش نقرا قلعتك', 'Could not read your castle'); return; }
+            if (room !== 'new' && !room) { st.textContent = AE('اكتب كود الغرفة الأول', 'Type the room code first'); return; }
+            codeEl.textContent = ''; st.textContent = room === 'new' ? AE('بندوّر على غرفة…', 'Opening a room…') : AE('بندخل الغرفة…', 'Joining the room…');
+            const got = await liveSearch(liveDuel, { who: { id: p.id, secret: p.secret }, castle, name: p.name || '', signal: ctl.signal, until: () => Date.now() + (room === 'new' ? 180000 : 40000), room,
+                onRoom: c => { codeEl.textContent = c; st.textContent = AE('ابعت الكود ده لصاحبك', 'Send this code to your friend'); } }).catch(() => null);
+            if (!got || !got.opponent) { codeEl.textContent = ''; st.textContent = AE('ما فيش حد دخل الغرفة. جرّب تاني.', 'Nobody joined the room. Try again.'); return; }
+            const o = got.opponent;
+            const guards = ON.castleGuardRows(save, TROOPS, CIVIL_GUARD_MAX);
+            const army = ON.raidArmy(save, guards, TROOPS);
+            sessionStorage.setItem('raid', JSON.stringify({ def: { id: '00000000-0000-4000-8000-' + String(got.match).slice(0, 12), name: String(o.name || 'Player').slice(0, 64), leader: o.leader, style: o.style, ai: false, lvl: 1 }, data: o.data || {}, army, leader: myLeader, style: myStyle, testGuest: true, playerName: p && p.name, live: { ticket: got.ticket, match: got.match } }));
+            const u2 = new URL(location.href); u2.search = ''; u2.hash = ''; u2.searchParams.set('mode', 'raid'); u2.searchParams.set('map', o.map || 'green'); u2.searchParams.set('lang', LANG);
+            showLoading(); location.href = u2.href;
+        };
+        box.append(mk(AE('👥 اعمل غرفة', '👥 Open a room'), () => go('new')),
+            mk(AE('ادخل بكود', 'Join with a code'), () => go((input.value || '').trim().toUpperCase())),
+            input, codeEl, st);
     };
     try {
         let m = null, meDown = false;
