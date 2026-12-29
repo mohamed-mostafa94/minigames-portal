@@ -1927,7 +1927,8 @@ def main():
     # 27 Dec 2026 (Mohamed): Modern Farm, our newest game, goes first and also shows in Arcade, not only Strategy
     # 27 Dec 2026 (Mohamed): Rocket Car Champion, our newest game, first; it shows in Racing and Sports
     # 28 Dec 2026 (Mohamed): Match 11, our newest game (online for now), first
-    OWN = ['match-11', 'rocket-car-champion', 'modern-farm', 'stronghold-saladin-online', 'arrowmiz', 'alnaji', 'box-games-jawahir', 'box-games-sudoku', 'snake-2026']
+    # 29 Dec 2026 (Mohamed): Car War (Scrap Kings) has its browser build now, so it leads Top picks
+    OWN = ['scrap-kings', 'match-11', 'rocket-car-champion', 'modern-farm', 'stronghold-saladin-online', 'arrowmiz', 'alnaji', 'box-games-jawahir', 'box-games-sudoku', 'snake-2026']
     for s_, cs in {'modern-farm': ['strategy', 'arcade'], 'rocket-car-champion': ['racing', 'sports']}.items():
         if s_ in games:
             have_ = games[s_].get('cats') or [games[s_]['cat']]
