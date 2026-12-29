@@ -73,7 +73,7 @@ import { makeProloguePlaces } from './prologue-places.js';
 import { CAMPAIGN_AUDIO,CAMPAIGN_EXTRA_AUDIO } from './campaign-audio.js';
 import { chapterCopy } from './later-chapters.js';
 import { HATTIN_PROFILES, hattinAi, storyGrade, storyCounts, buildStoryFort, deployStory } from './story-army.js?v=roster-review';
-import { L, LANG, LANGS, setLang, paint, dir as textDir } from './i18n.js?v=b256-noWebgl';
+import { L, LANG, LANGS, setLang, paint, dir as textDir } from './i18n.js?v=b257-noWebgl';
 import {MORE_COPY} from './extra-copy.js';
 function AE(ar,en){return LANG==='ar'?ar:LANG==='en'?en:(MORE_COPY[en]?.[LANG]||en);}
 
@@ -162,9 +162,9 @@ function probePan(now, dx, dz) {
     lastPanProbe=now;
     renderProbe('PAN', [now,S.t,S.battle?.n||0,cam.tx,cam.tz,cam.dist,dx*100,dz*100]);
 }
-// Some browsers refuse a WebGL2 context but still do WebGL1 (Edge on an Xbox is reported to be one),
-// and Chromium can keep a canvas poisoned after one failed request. So: try again on fresh canvases with
-// simpler settings, then force WebGL1, and only then say plainly that this browser cannot do 3D.
+// A browser that cannot create a WebGL context at all (Edge on an Xbox today) used to stop the module
+// here with an uncaught error and leave the loading screen frozen. Try simpler settings on fresh canvases,
+// then WebGL1, and only then say plainly what happened instead of hanging.
 function makeRenderer() {
     const tries = [
         { antialias: true, powerPreference: 'high-performance' },
