@@ -79,10 +79,10 @@ window.__snd=()=>{for(const c of L)if(c.state==='suspended')c.resume()};for(cons
 <script>/* النسخة الخفيفة بتشتغل لوحدها على الإكس بوكس والأندرويد القديم أو الضعيف بس. باقي الأجهزة بجودتها. ‏lite=1 للتجربة */
 (function(){var u=navigator.userAgent;window.__lite=/Xbox/i.test(u)||/Android/.test(u)&&(navigator.deviceMemory<=3||navigator.hardwareConcurrency<=4||+(/Android (\d+)/.exec(u)||[0,99])[1]<=9)||/[?&]lite=1/.test(location.search)?1:0;
 if(window.__lite){var d=window.devicePixelRatio||1;try{Object.defineProperty(window,'devicePixelRatio',{configurable:true,get:function(){return Math.min(d,(/Android/.test(u)?540:900)/Math.max(1,Math.min(innerHeight,innerWidth)))}})}catch(e){}}})()</script>
-<script>window.__glv="3d1d67fc7467"</script><script src="gl.js"></script>
+<script>window.__glv="5ad1e9831bf9"</script><script src="gl.js"></script>
 <script src="index.js"></script>
 <script type="module">
-const $ = i => document.getElementById(i), bar = document.querySelector('#bar i'), M = {"core": {"id": "fc74679e3b97", "raw": 39514754, "size": 10074695, "n": 13}, "game": {"id": "3d1d6732f49c", "raw": 36526608, "size": 34813597, "n": 45}};
+const $ = i => document.getElementById(i), bar = document.querySelector('#bar i'), M = {"core": {"id": "831bf96efdeb", "raw": 39514754, "size": 10074695, "n": 13}, "game": {"id": "5ad1e97afb04", "raw": 36526608, "size": 34813597, "n": 45}};
 const total = M.core.size + M.game.size, mb = n => (n / 1048576).toFixed(1);
 let got = 0, done = 0, stage = 'load', netWait = false, failed = false; const inflight = {};
 // 29 Dec 2026: الشريط بيتحرك بالبايت اللي وصل، مش لما الجزء كله يخلص
@@ -171,7 +171,8 @@ try {
   if (window.__lite || tm[3][1] - tm[0][1] > 12000) { let p = 0; const e = document.createElement('small'); e.dir = 'ltr'; e.style.cssText = 'position:absolute;left:12px;bottom:8px;opacity:.6;font:12px monospace'; e.textContent = '1.0.4 ' + tm.map(([n, t]) => { const d = ((t - p) / 1000).toFixed(1); p = t; return n + ' ' + d; }).join(' · ') + (window.__lite ? ' · lite' : ''); $('load').append(e); }
   bar.style.width = '100%'; $('bar').hidden = true; $('say').textContent = matchMedia('(pointer:coarse)').matches ? T('امسك الموبايل بالعرض','Hold your phone sideways') : T('الحركة: WASD، النط: المسافة، النيترو: Shift، الكاميرا: C','Drive: WASD, jump: Space, boost: Shift, camera: C'); $('go').hidden = false; $('go').focus();
 } catch (e) {
-  failed = true; stage = 'fail'; console.error(e); { const b = $('bxi'); if (b) b.remove(); } $('say').textContent = e === 'gl' ? T('الـ3D مقفول في المتصفح ده دلوقتي. اقفل المتصفح خالص وافتحه تاني، أو اعمل إعادة تشغيل للجهاز.','3D is switched off in this browser right now. Quit the browser fully and open it again, or restart the device.') : e === 'old' ? T('المتصفح ده قديم على اللعبة، جرّب متصفح أحدث.','This browser is too old for the game. Try a newer one.')
+  failed = true; stage = 'fail'; console.error(e); if (e !== 'gl' && e !== 'old' && e !== 'slow') { try { if (db) db.transaction('f', 'readwrite').objectStore('f').clear(); } catch (x) {} }      // المحفوظ ممكن يكون تالف: المرة الجاية ننزّل من جديد
+  { const b = $('bxi'); if (b) b.remove(); } $('say').textContent = e === 'gl' ? T('الـ3D مقفول في المتصفح ده دلوقتي. اقفل المتصفح خالص وافتحه تاني، أو اعمل إعادة تشغيل للجهاز.','3D is switched off in this browser right now. Quit the browser fully and open it again, or restart the device.') : e === 'old' ? T('المتصفح ده قديم على اللعبة، جرّب متصفح أحدث.','This browser is too old for the game. Try a newer one.')
     : e === 'slow' ? T('اللعبة بتاخد وقت طويل على الجهاز ده. دوس نكمّل.','The game is taking very long on this device. Press to continue.')
     : T('حصلت مشكلة في التحميل. دوس نكمّل من نفس المكان.','Something went wrong while loading. Press to continue from here.');
   if (e !== 'old') { $('go').textContent = T('جرّب تاني','Try again'); $('go').hidden = false; $('go').onclick = () => location.reload(); }
