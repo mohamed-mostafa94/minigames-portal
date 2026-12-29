@@ -42,7 +42,7 @@
    },
    {
     "q": "هل أحتاج إلى تحميل؟",
-    "a": "لا، اللعبة تعمل في المتصفح مباشرة. ومن يفضّل نسخة على جهازه يجد روابط أندرويد وويندوز وماك في هذه الصفحة."
+    "a": "لا، اللعبة تعمل في المتصفح مباشرة. ومن يفضّل نسخة على جهازه يجد روابط أندرويد وويندوز وماك ولينكس في هذه الصفحة."
    },
    {
     "q": "هل ألعب مع أصحابي؟",
@@ -64,7 +64,7 @@
    },
    {
     "q": "Do I need to download it?",
-    "a": "No. The game runs in the browser. If you prefer a copy on your own device, the Android, Windows and Mac downloads are on this page."
+    "a": "No. The game runs in the browser. If you prefer a copy on your own device, the Android, Windows, Mac and Linux downloads are on this page."
    },
    {
     "q": "Can I play with friends?",
@@ -86,7 +86,7 @@
    },
    {
     "q": "Faut-il le télécharger ?",
-    "a": "Non. Le jeu tourne dans le navigateur. Si tu préfères une version sur ton appareil, les téléchargements Android, Windows et Mac sont sur cette page."
+    "a": "Non. Le jeu tourne dans le navigateur. Si tu préfères une version sur ton appareil, les téléchargements Android, Windows, Mac et Linux sont sur cette page."
    },
    {
     "q": "Puis-je jouer avec des amis ?",

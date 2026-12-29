@@ -1263,6 +1263,12 @@ INFO_L = {
 }
 
 
+# 29 Dec 2026: our own games that take more than one kind of control say all of them (the table said «touch» only)
+OWN_PLAYS = {'scrap-kings': {'en': 'Keyboard and mouse, touch, PlayStation and Xbox controllers; two players on one screen',
+                             'ar': 'لوحة المفاتيح والماوس، واللمس، وأذرع بلايستيشن وإكس بوكس، ولاعبان على شاشة واحدة',
+                             'fr': 'Clavier et souris, tactile, manettes PlayStation et Xbox ; deux joueurs sur un écran'}}
+
+
 def info_table(l, g, r):
     """The information table under the player. Rows come from the page, never from a guess."""
     lab = INFO_L.get(l) or INFO_L['en']
@@ -1280,7 +1286,9 @@ def info_table(l, g, r):
     elif g.get('portrait') is not None:
         rows.append((lab['screen'], lab['portrait'] if g.get('portrait') else lab['landscape']))
     ctl = ' '.join((c.get('text') or '') + ' ' + (c.get('icon') or '') for c in (r.get('CONTROLS') or [])).lower()
-    if ctl:
+    if g['slug'] in OWN_PLAYS:
+        rows.append((lab['plays'], OWN_PLAYS[g['slug']].get(l) or OWN_PLAYS[g['slug']]['en']))
+    elif ctl:
         rows.append((lab['plays'], lab['kb'] if ('key' in ctl or 'arrow' in ctl or '⌨' in ctl) else lab['touch']))
     rows.append((lab['price'], lab['free']))
     host = str(g.get('ext') or '')
@@ -1936,7 +1944,7 @@ def main():
     # 28 Dec 2026 (Mohamed): Match 11, our newest game (online for now), first
     # 29 Dec 2026 (Mohamed): Car War (Scrap Kings) has its browser build now, so it leads Top picks
     OWN = ['scrap-kings', 'match-11', 'rocket-car-champion', 'modern-farm', 'stronghold-saladin-online', 'arrowmiz', 'alnaji', 'box-games-jawahir', 'box-games-sudoku', 'snake-2026']
-    for s_, cs in {'modern-farm': ['strategy', 'arcade'], 'rocket-car-champion': ['racing', 'sports']}.items():
+    for s_, cs in {'modern-farm': ['strategy', 'arcade'], 'rocket-car-champion': ['racing', 'sports'], 'scrap-kings': ['action', 'two-player']}.items():   # 29 Dec: Car War has two players on one device now
         if s_ in games:
             have_ = games[s_].get('cats') or [games[s_]['cat']]
             games[s_]['cats'] = have_ + [c for c in cs if c not in have_]
