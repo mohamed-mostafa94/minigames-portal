@@ -69,7 +69,7 @@ A['ar'] = dict(
 <h3>هل اللعبة مجانية؟</h3>
 <p>نعم، اللعب في المتصفح مجاني بالكامل، ولا تحتاج إلى حساب.</p>
 <h3>هل أحتاج إلى تحميل؟</h3>
-<p>لا. اللعبة تعمل في المتصفح من صفحة اللعبة على الموقع، ونسخ أندرويد وويندوز وماك ستوضع روابطها في مكانها هنا حين تصدر.</p>
+<p>لا. اللعبة تعمل في المتصفح من صفحة اللعبة على الموقع، ومن يفضّل نسخة على جهازه يجد روابط تحميل أندرويد وويندوز وماك في هذه الصفحة.</p>
 <h3>هل تعمل على الموبايل؟</h3>
 <p>نعم، فيها أزرار لمس وإعدادات لأحجامها ومواضعها، لكنها لعبة ثلاثية الأبعاد كبيرة، فإذا كان جهازك قديمًا فقد تكون التجربة على الكمبيوتر أفضل.</p>
 <h3>كيف ألعب مع صاحبي؟</h3>
@@ -132,7 +132,7 @@ A['en'] = dict(
 <h3>Is it free?</h3>
 <p>Yes. Playing in the browser is free and needs no account.</p>
 <h3>Do I need to download it?</h3>
-<p>No. It runs in the browser on its page on this site, and the Android, Windows and Mac builds will take their links here when they are out.</p>
+<p>No. It runs in the browser on its page on this site, and if you prefer a copy on your own device, the Android, Windows and Mac downloads are on this page.</p>
 <h3>Does it work on a phone?</h3>
 <p>Yes, with touch buttons and settings for their size and placement, but it is a heavy 3D game, so an older phone will do better on a computer.</p>
 <h3>How do I play with a friend?</h3>
@@ -194,13 +194,13 @@ A['fr'] = dict(
 <h3>Le jeu est-il gratuit ?</h3>
 <p>Oui. Jouer dans le navigateur est gratuit et ne demande aucun compte.</p>
 <h3>Faut-il le télécharger ?</h3>
-<p>Non. Le jeu tourne dans le navigateur sur sa page de ce site, et les versions Android, Windows et Mac prendront leurs liens ici quand elles sortiront.</p>
+<p>Non. Le jeu tourne dans le navigateur sur sa page de ce site, et si tu préfères une version sur ton appareil, les téléchargements Android, Windows et Mac sont sur cette page.</p>
 <h3>Fonctionne-t-il sur téléphone ?</h3>
 <p>Oui, avec des boutons tactiles réglables en taille et en place, mais c’est un jeu 3D lourd : un téléphone ancien sera mieux sur ordinateur.</p>
 <h3>Comment jouer avec un ami ?</h3>
 <p>Crée un salon et envoie-lui le code, ou mets les deux appareils sur le même Wi-Fi et le salon apparaît dans la liste des salons proches.</p>''')
 
-KIND = {'en': 'Game · Browser', 'ar': 'لعبة · المتصفح', 'fr': 'Jeu · Navigateur'}
+KIND = {'en': 'Game · Browser, Android, Windows, Mac', 'ar': 'لعبة · المتصفح وأندرويد وويندوز وماك', 'fr': 'Jeu · Navigateur, Android, Windows, Mac'}
 FIGRE = re.compile(r"\{fig\('([^']+)', '([^']*)'\)\}")
 
 for l, pre in PRE.items():
@@ -222,8 +222,8 @@ for l, pre in PRE.items():
     links = (f'<h2>{e(d["links_h"])}</h2><div class="pl-slot" data-slug="{SLUG}"></div>'
              f'<p><a href="{game}">{e(d["page"])}</a></p>')
     ld = {'@context': 'https://schema.org', '@type': 'VideoGame', 'name': 'Car War: Scrap Kings', 'url': url, 'inLanguage': l,
-          'description': d['desc'], 'genre': ['Action', 'Racing'], 'gamePlatform': ['Web browser'],
-          'operatingSystem': 'Web', 'applicationCategory': 'GameApplication',
+          'description': d['desc'], 'genre': ['Action', 'Racing'], 'gamePlatform': ['Web browser', 'Android', 'Windows', 'macOS'],
+          'operatingSystem': 'Android, Windows, macOS, Web', 'applicationCategory': 'GameApplication',
           'playMode': ['SinglePlayer', 'MultiPlayer'], 'image': 'https://boxgames.online/assets/content/scrap-kings/cover-b1.webp',
           'author': {'@type': 'Organization', 'name': 'Box Games', 'url': 'https://boxgames.online/'},
           'publisher': {'@type': 'Organization', 'name': 'Box Games', 'url': 'https://boxgames.online/'},

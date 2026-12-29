@@ -812,9 +812,9 @@ STORE_SOON = {'stronghold-saladin-online', 'box-games-jawahir', 'rocket-car-cham
 # 27 Dec 2026 (Mohamed): own games that also come for computers. Each platform: a link once it is out, None = «coming soon».
 # Android goes through STORE (Google Play id) / STORE_SOON above. To publish a build, put its link here.
 # An 'android' link here is a direct APK, used until the game has a Google Play id. 'mb' is shown next to the word download.
-# 29 Dec 2026 (Mohamed): Scrap Kings ships in the browser only for now. Its three platform tiles are written
-# with no link on purpose (the place is left empty): they say «coming soon» until a build exists.
-PLATFORMS = {'scrap-kings': {'android': None, 'windows': None, 'mac': None},
+# 29 Dec 2026 (Mohamed): Scrap Kings has its three builds now; 'exe' is the program's name in the Windows zip.
+PLATFORMS = {'scrap-kings': {'android': '/api/get/CarWarScrapKings.apk', 'windows': '/api/get/CarWarScrapKings-windows.zip', 'mac': '/api/get/CarWarScrapKings-mac.zip',
+                             'ver': '0.6.5', 'mb': {'android': 229, 'windows': 175, 'mac': 199}, 'exe': 'Car-War-Scrap-Kings.exe'},
              'rocket-car-champion': {'android': '/api/get/RocketCarChampion.apk', 'windows': '/api/get/RocketCarChampion-windows.zip', 'mac': '/api/get/RocketCarChampion-mac.zip',
                                      'ver': '1.0.2', 'mb': {'android': 67, 'windows': 75, 'mac': 100}}}
 PL_MB = {'en': 'Download · %d MB', 'ar': 'تحميل · %d ميجا', 'fr': 'Télécharger · %d Mo'}
@@ -874,6 +874,7 @@ def platforms_block(l, g, web_href=None):
     how = ''
     if any(str(plat.get(k) or '').startswith('/') for k in ('android', 'windows', 'mac')):
         ht, hl, hv = PL_HOW[l]
+        hl = [x.replace('RocketCarChampion.exe', plat.get('exe', 'RocketCarChampion.exe')) for x in hl]
         how = '<style>.pl-how{margin-top:12px;font-size:14px}.pl-how summary{cursor:pointer;font-weight:700;padding:6px 0}.pl-how summary span{font-weight:400;color:var(--dim)}.pl-how ul{margin:6px 0 0;padding-inline-start:20px;line-height:1.8}</style>' + f'<details class="pl-how"><summary>{esc(ht)} <span>({esc(hv)} <bdi>{esc(plat["ver"])}</bdi>)</span></summary><ul>' + ''.join(f'<li>{esc(x)}</li>' for x in hl) + '</ul></details>'
     js = ("<script>(function(){var u=navigator.userAgent,k=/Android/i.test(u)?'android':/iPhone|iPad|iPod/i.test(u)?'web':"
           "/Mac/i.test(u)?'mac':/Win/i.test(u)?'windows':'web',e=document.querySelector('.pl-grid [data-pl="'+k+'"]');if(e)e.classList.add('is-you')})()</script>")
