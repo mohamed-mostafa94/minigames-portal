@@ -48,8 +48,10 @@ silently.
    before it is promoted anywhere.
 
 ## Cards and board games
-Card games are allowed: the line is gambling and dice, not cards (he confirmed
-Four Colors stays). Chess, checkers, connect-style and solitaire games pass.
+Card games are off the site. Mohamed, 29 Dec 2026: «الورق ممنوع برضه». This replaces the earlier line on this page that allowed them (which
+said the line was gambling and dice, not cards, and that Four Colors stays): cards are refused too.
+Solitaire, poker, blackjack, rummy, klondike and freecell games are refused by slug in
+`tools/gen/exclusions.py`. Mahjong is not a card game and is not covered by this.
 
 ## Already excluded for other reasons (not content)
 - Games whose Y8 page shows no public iframe embed (no embed permission).
