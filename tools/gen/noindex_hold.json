@@ -62,12 +62,6 @@
    "evidence": "",
    "recheck": ""
   },
-  "emoji-solitaire": {
-   "date": "2026-12-15",
-   "reason": "a card game (solitaire); card games are off the site (15 Dec 2026, Main). Mahjong is not a card game and is not covered.",
-   "evidence": "",
-   "recheck": ""
-  },
   "midnight-house": {
    "date": "2026-12-15",
    "reason": "the game is gone from Playgama (API and page 404, 15 Dec 2026); retired.",
@@ -164,6 +158,11 @@
  },
  "content_holds": {},
  "released_by_decision": [
+  {
+   "slug": "emoji-solitaire",
+   "date": "2026-12-29",
+   "decision": "The 15 Dec 2026 hold was wrong: CONTENT_POLICY.md, section Cards and board games, says card games are allowed and solitaire games pass, and the line is gambling and dice, not cards. Hold removed on Main’s order, 29 Dec 2026. The page itself does not exist (410 in en, ar and fr) and the registry row still says rejected, so republishing it is a separate decision."
+  },
   {
    "slug": "chicago-mayhem",
    "date": "2026-12-15",
