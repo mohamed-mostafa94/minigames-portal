@@ -11,7 +11,7 @@
 <style>
 html,body{margin:0;height:100%;background:#0b0a09;overflow:hidden;touch-action:none;overscroll-behavior:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
 canvas{display:block;position:absolute;inset:0;outline:none;width:100%;height:100%}
-#boot{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:clamp(5px,1.5vh,14px);color:#e9e4d8;font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif;text-align:center;padding:0 16px clamp(8px,3vh,28px);box-sizing:border-box;background:url(cover.jpg?v=0.6.4) center bottom/cover #0b0a09}
+#boot{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:clamp(5px,1.5vh,14px);color:#e9e4d8;font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif;text-align:center;padding:0 16px clamp(8px,3vh,28px);box-sizing:border-box;background:url(cover.jpg?v=0.6.5) center bottom/cover #0b0a09}
 #boot img{position:absolute;left:18px;bottom:clamp(10px,3vh,28px);height:clamp(30px,8.5vh,70px)}
 h1{margin:0;font-size:clamp(15px,4.6vh,38px);line-height:1.2;font-weight:800}
 #boot p{margin:0;font-size:clamp(11px,2.4vh,17px);color:#cfc8b9;max-width:min(680px,70vw);line-height:1.5;text-shadow:0 1px 3px #000}
@@ -34,11 +34,18 @@ h1{margin:0;font-size:clamp(15px,4.6vh,38px);line-height:1.2;font-weight:800}
   <p id="msg">بنحمّل اللعبة</p>
 </div>
 <div id="turn"><svg viewBox="0 0 24 24" fill="none" stroke="#e0862c" stroke-width="1.6"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M20.5 9.5a8.8 8.8 0 0 1-1.2 6M19 17l.3-1.6 1.6.4" /></svg><div>لفّ الموبايل بالعرض علشان تلعب</div></div>
+<script>
+// the browser version has no limiter of its own: a soft one stands before the speakers, so many explosions together do not crackle
+(() => { try { const P = AudioNode.prototype, to = P.connect; P.connect = function (d, ...r) {
+  const c = this.context; if (d !== c.destination || !(c instanceof AudioContext)) return to.call(this, d, ...r);
+  if (!c.soft) { const s = c.soft = c.createDynamicsCompressor(); s.threshold.value = -8; s.knee.value = 6; s.ratio.value = 12; s.attack.value = .003; s.release.value = .16; to.call(s, c.destination); }
+  return to.call(this, c.soft, ...r); }; } catch {} })();
+</script>
 <script src="index.js"></script>
 <script>
 // The engine and the game are cut into small numbered pieces (none is over 6 MB), so any host accepts them.
-const PARTS = {"engine": {"n": 2, "size": 10074695}, "desktop": {"n": 12, "size": 69799331}, "mobile": {"n": 8, "size": 46544919}};
-const V = "0.6.4";
+const PARTS = {"engine": {"n": 2, "size": 10074695}, "desktop": {"n": 12, "size": 69799984}, "mobile": {"n": 8, "size": 46545398}};
+const V = "0.6.5";
 const $ = (i) => document.getElementById(i), msg = $("msg"), fill = $("fill");
 const phone = matchMedia("(pointer:coarse)").matches || /Android|iPhone|iPad|Mobile/i.test(navigator.userAgent);
 const fail = (t, e) => { if (e) console.error(e); $("bar").style.display = "none"; msg.textContent = t; };
