@@ -29,8 +29,8 @@ function job(r, u) {
 function hash(s) { let h = 7; for (let i = 0; i < s.length; i++) h = Math.imul(h, 31) + s.charCodeAt(i) | 0; return h >>> 0; }
 function pick(j) { // the usual way; when that crawls a file always gets the same door, so that the browser's own store finds it there the next time
   const t = now(), free = (d) => d.rest < t && !j.used.has(d.i); if (slow < t && !j.used.has(0)) return DOORS[0];
-  const own = DOORS[hash(j.u.pathname) % DOORS.length], top = Math.max(...DOORS.map((d) => d.v)); if (free(own) && !(own.v && own.v < top / 6)) return own;
-  const L = DOORS.filter(free).sort((a, b) => a.act.size / (a.v + 5e4) - b.act.size / (b.v + 5e4)); return L[0] || DOORS[0];
+  const own = DOORS[hash(j.u.pathname) % DOORS.length], top = Math.max(...DOORS.map((d) => d.v)); least = Math.min(...DOORS.map((d) => free(d) ? d.act.size : 99)); if (free(own) && own.act.size <= least && !(own.v && own.v < top / 6)) return own;
+  const L = DOORS.filter(free).sort((a, b) => (a.act.size + 1) / (a.v + top / 3 + 5e4) - (b.act.size + 1) / (b.v + top / 3 + 5e4)); return L[0] || DOORS[0];
 }
 async function start(j, d) {
   if (j.done) return; const c = new AbortController(), s = { d, c, n: 0, h: 2166136261, marks: [], t: now(), seen: now(), off: false }; j.srcs.add(s); j.used.add(d.i); j.tries++; j.begun = now(); d.act.add(s);
@@ -65,13 +65,20 @@ function close(j, but) { if (j.done) return; j.done = true; for (const s of j.sr
 function tick() {
   const t = now(); for (const d of DOORS) { if (d.act.size || d.got) d.v = d.v * .6 + d.got * 2 * .4; d.got = 0; } if (!JOBS.size) { clearInterval(timer); timer = 0; return; }
   const home = DOORS[0]; if (slow < t && home.v < CRAWL) for (const s of home.act) if (t - s.t > 1200) { slow = t + 600000; break; } // the usual way crawls: for ten minutes the files are spread over all doors
-  for (const j of JOBS) {
+  const want = []; for (const j of JOBS) {
     if (j.done) continue; const n = j.srcs.size, age = t - j.t; if (slow > t && n < 3) {
       const s = j.lead || [...j.srcs][0]; if (!s) continue; const v = s.n / Math.max(t - s.t, 1) * 1000, still = t - s.seen > 2500, left = j.len > j.sent ? (j.len - j.sent) / Math.max(v, 1) : 0;
       if (n === 1 && age > 700 && !s.n && !s.d.p) { start(j, pick(j)).catch(() => {}); drop(j, s, false); } // nothing has come yet: move it over
       else if (n === 1 && !j.lead && t - s.t > 5000 && still) drop(j, s, true); // nobody answers there
-      else if (t - j.begun > 1500 && (still || v < CRAWL / 2 && (left > 4 || !j.sent || !j.len))) { const d = pick(j); if (!j.used.has(d.i)) start(j, d); }
+      else if (t - j.begun > 1500 && still) { const d = pick(j); if (!j.used.has(d.i)) start(j, d); }
+      else if (t - j.begun > 1000 && t - s.t > 1000 && (left > 2 || !j.sent || !j.len)) want.push([left || 9, j]);
     }
     if (j.srcs.size > 1) for (const s of [...j.srcs]) if (s !== j.lead && j.lead && (t - s.seen > 6000 || t - s.t > 4000 && s.n < j.sent * .3)) drop(j, s, !s.n); else if (s === j.lead && t - s.seen > 8000) drop(j, s, true);
   }
+  // doors with nothing to do help the files that would still take longest, if they can be faster than what is left; whoever brings the next byte first is used
+  want.sort((a, b) => b[0] - a[0]); const top = Math.max(...DOORS.map((d) => d.v)); for (const [left, j] of want) {
+    const L = DOORS.filter((d) => !d.act.size && d.rest < t && !j.used.has(d.i)).sort((a, b) => b.v - a.v); if (!L.length) { if (j.used.size >= DOORS.length && j.srcs.size < 2) { j.used.clear(); for (const s of j.srcs) j.used.add(s.d.i); } continue; }
+    const guess = Math.max(L[0].v, top / 2, CRAWL); if (!j.len || j.len / guess < left * .8 || !j.sent) start(j, L[0]);
+  }
 }
+self.addEventListener('message', (e) => { if (e.data === 'roads' && e.ports[0]) e.ports[0].postMessage({ slow: slow > now(), doors: DOORS.map((d) => [d.p, Math.round(d.v / 1000), d.act.size, d.fails]), files: [...JOBS].map((j) => [j.u.pathname.split('/').pop(), j.sent, j.len, j.tries, [...j.srcs].map((s) => [s.d.p, s.n])]) }); }); // for looking in while testing
