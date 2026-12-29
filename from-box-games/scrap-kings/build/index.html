@@ -2,16 +2,16 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>حرب السيارات: ملوك الخردة | Car War: Scrap Kings</title>
 <meta name="description" content="حرب السيارات: ملوك الخردة. سوق، لمّ الأسلحة من المغارات، ودمّر خصومك لوحدك أو مع أصحابك أونلاين.">
-<meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#0b0a09">
 <link rel="icon" href="index.icon.png">
 <style>
 html,body{margin:0;height:100%;background:#0b0a09;overflow:hidden;touch-action:none;overscroll-behavior:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
 canvas{display:block;position:absolute;inset:0;outline:none;width:100%;height:100%}
-#boot{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:clamp(5px,1.5vh,14px);color:#e9e4d8;font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif;text-align:center;padding:0 16px clamp(8px,3vh,28px);box-sizing:border-box;background:url(cover.jpg?v=0.6.5) center bottom/cover #0b0a09}
+#boot{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:clamp(5px,1.5vh,14px);color:#e9e4d8;font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif;text-align:center;padding:0 16px clamp(8px,3vh,28px);box-sizing:border-box;background:url(cover.jpg?v=0.7.0) center bottom/cover #0b0a09}
 #boot img{position:absolute;left:18px;bottom:clamp(10px,3vh,28px);height:clamp(30px,8.5vh,70px)}
 h1{margin:0;font-size:clamp(15px,4.6vh,38px);line-height:1.2;font-weight:800}
 #boot p{margin:0;font-size:clamp(11px,2.4vh,17px);color:#cfc8b9;max-width:min(680px,70vw);line-height:1.5;text-shadow:0 1px 3px #000}
@@ -40,14 +40,42 @@ h1{margin:0;font-size:clamp(15px,4.6vh,38px);line-height:1.2;font-weight:800}
   const c = this.context; if (d !== c.destination || !(c instanceof AudioContext)) return to.call(this, d, ...r);
   if (!c.soft) { const s = c.soft = c.createDynamicsCompressor(); s.threshold.value = -8; s.knee.value = 6; s.ratio.value = 12; s.attack.value = .003; s.release.value = .16; to.call(s, c.destination); }
   return to.call(this, c.soft, ...r); }; } catch {} })();
+// Controllers need no extra program. Chrome, Edge and Safari know PlayStation and Xbox pads by themselves; where a browser
+// does not (Firefox before version 153, old USB pads) it hands over the raw buttons, and here they get the standard order.
+(() => {
+  const nav = navigator; if (!nav.getGamepads) return;
+  try { if ("gamepadInputEmulation" in nav) nav.gamepadInputEmulation = "gamepad"; } catch {} // old Xbox browser: a pad, not a mouse
+  const real = nav.getGamepads.bind(nav), plan = {}, linux = /Linux/.test(nav.userAgent) && !/Android/.test(nav.userAgent);
+  const maker = (p) => { const m = /vendor: ?([0-9a-f]{4})/i.exec(p.id) || /^([0-9a-f]{1,4})-[0-9a-f]{1,4}-/i.exec(p.id); return m ? m[1].padStart(4, "0").toLowerCase() : ""; };
+  const key = (v) => ({ pressed: v > .5, touched: v > .05, value: v });
+  const fix = (p) => {
+    if (!p || p.mapping === "standard") return p;
+    const who = maker(p), sony = who === "054c" && !linux, usb = who === "0810"; if (!sony && !usb) return p;
+    const b = p.buttons.map((q) => typeof q === "number" ? q : q.value), a = p.axes, B = (i) => b[i] || 0, A = (i) => a[i] || 0;
+    let up = 0, dn = 0, lf = 0, rt = 0;
+    if (a.length > 9) { const h = a[9]; if (h <= 1.01) { const k = Math.round((h + 1) * 3.5); up = +(k === 7 || k <= 1); rt = +(k >= 1 && k <= 3); dn = +(k >= 3 && k <= 5); lf = +(k >= 5); } }
+    else if (b.length >= 16) { const n = b.length - 4; up = b[n]; dn = b[n + 1]; lf = b[n + 2]; rt = b[n + 3]; }
+    let B16, X;
+    if (sony) { // which axes are the triggers? The ones that rest at -1
+      if (!plan[p.index]) { if (A(3) < -.9 && A(5) > -.5) plan[p.index] = "win"; else if (A(5) < -.9 && A(3) > -.5) plan[p.index] = "mac"; }
+      const mac = (plan[p.index] || (/Mac/.test(nav.userAgent) ? "mac" : "win")) === "mac", l2 = plan[p.index] ? (A(mac ? 4 : 3) + 1) / 2 : 0, r2 = plan[p.index] ? (A(mac ? 5 : 4) + 1) / 2 : 0;
+      B16 = [B(1), B(2), B(0), B(3), B(4), B(5), Math.max(l2, B(6)), Math.max(r2, B(7)), B(8), B(9), B(10), B(11), up, dn, lf, rt, B(12)]; X = [A(0), A(1), A(2), A(mac ? 3 : 5)];
+    } else { B16 = [B(2), B(1), B(3), B(0), B(6), B(7), B(4), B(5), B(8), B(9), B(10), B(11), up, dn, lf, rt, 0]; X = [A(0), A(1), a.length > 5 ? A(5) : A(3), A(2)]; }
+    return { id: p.id, index: p.index, connected: p.connected, timestamp: p.timestamp, mapping: "standard", axes: X, buttons: B16.map(key), vibrationActuator: p.vibrationActuator };
+  };
+  nav.getGamepads = () => Array.from(real(), fix);
+  addEventListener("gamepadconnected", (e) => { if (e.gamepad && e.gamepad.mapping !== "standard") try { Object.defineProperty(e, "gamepad", { value: fix(e.gamepad) }); } catch {} }, true);
+  addEventListener("gamepaddisconnected", (e) => { if (e.gamepad) delete plan[e.gamepad.index]; }, true);
+})();
 </script>
 <script src="index.js"></script>
 <script>
 // The engine and the game are cut into small numbered pieces (none is over 6 MB), so any host accepts them.
-const PARTS = {"engine": {"n": 2, "size": 10074695}, "desktop": {"n": 12, "size": 69799984}, "mobile": {"n": 8, "size": 46545398}};
-const V = "0.6.5";
+const PARTS = {"engine": {"n": 2, "size": 10074695}, "desktop": {"n": 12, "size": 69857300}, "mobile": {"n": 8, "size": 46598591}};
+const V = "0.7.0";
 const $ = (i) => document.getElementById(i), msg = $("msg"), fill = $("fill");
 const phone = matchMedia("(pointer:coarse)").matches || /Android|iPhone|iPad|Mobile/i.test(navigator.userAgent);
+const tv = /Xbox|PlayStation|SMART-?TV|Tizen|Web0S|webOS|NetCast|HbbTV|BRAVIA|Google ?TV|Android TV|AFT[A-Z]|CrKey|Roku/i.test(navigator.userAgent);
 const fail = (t, e) => { if (e) console.error(e); $("bar").style.display = "none"; msg.textContent = t; };
 let got = 0, all = 0;
 const tick = () => { const k = all ? got / all : 0; fill.style.width = (k * 100).toFixed(1) + "%"; msg.textContent = "بنحمّل اللعبة  " + Math.floor(k * 100) + "%"; };
@@ -81,7 +109,13 @@ async function whole(name) { // a few pieces at a time, joined in order, then un
     const engine = new Engine({ canvas: $("canvas"), executable: "index", canvasResizePolicy: 2, experimentalVK: true, focusCanvas: true, fileSizes: {}, onExit: () => location.reload() });
     await engine.init("index"); await engine.preloadFile(data, "game.pck"); wasm = data = null;
     $("bar").style.display = "none"; $("go").style.display = "block"; $("go").focus();
-    msg.textContent = phone ? "العب بالعرض، وتقدر توصّل دراع تحكم" : "سوق بـ W A S D، نيترو Shift، نطة Space، الرشاش كليك شمال، السلاح كليك يمين. ودراع التحكم شغّال برضه";
+    msg.textContent = tv ? "دوس أي زرار في الدراع علشان تبدأ. ولاتنين على نفس الشاشة: كل واحد بدراعه" : phone ? "العب بالعرض، وتقدر توصّل دراع تحكم" : "سوق بـ W A S D، نيترو Shift، نطة Space، الرشاش كليك شمال، السلاح كليك يمين. ودراع بلايستيشن أو إكس بوكس شغّال على طول من غير برامج";
+    let pads0 = null; // a controller can press the button too: there is no mouse in front of a television
+    const watch = () => {
+      if (!$("go") || $("go").disabled) return;
+      const now = Array.from(navigator.getGamepads ? navigator.getGamepads() : []).some((p) => p && p.buttons.some((b) => b.pressed));
+      if (now && pads0 === false) { $("go").click(); return; } pads0 = now; requestAnimationFrame(watch);
+    }; watch();
     $("go").onclick = async () => {
       $("go").disabled = true; msg.textContent = "ثواني واللعبة تبدأ";
       if (phone) try { await document.documentElement.requestFullscreen({ navigationUI: "hide" }); await screen.orientation.lock("landscape"); } catch {}

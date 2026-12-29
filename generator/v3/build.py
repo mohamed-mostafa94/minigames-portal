@@ -814,7 +814,7 @@ STORE_SOON = {'stronghold-saladin-online', 'box-games-jawahir', 'rocket-car-cham
 # An 'android' link here is a direct APK, used until the game has a Google Play id. 'mb' is shown next to the word download.
 # 29 Dec 2026 (Mohamed): Scrap Kings has its three builds now; 'exe' is the program's name in the Windows zip.
 PLATFORMS = {'scrap-kings': {'android': '/api/get/CarWarScrapKings.apk', 'windows': '/api/get/CarWarScrapKings-windows.zip', 'mac': '/api/get/CarWarScrapKings-mac.zip',
-                             'ver': '0.6.5', 'mb': {'android': 229, 'windows': 175, 'mac': 199}, 'exe': 'Car-War-Scrap-Kings.exe'},
+                             'ver': '0.7.0', 'mb': {'android': 230, 'windows': 175, 'mac': 199}, 'exe': 'Car-War-Scrap-Kings.exe'},
              'rocket-car-champion': {'android': '/api/get/RocketCarChampion.apk', 'windows': '/api/get/RocketCarChampion-windows.zip', 'mac': '/api/get/RocketCarChampion-mac.zip',
                                      'ver': '1.0.2', 'mb': {'android': 67, 'windows': 75, 'mac': 100}}}
 PL_MB = {'en': 'Download · %d MB', 'ar': 'تحميل · %d ميجا', 'fr': 'Télécharger · %d Mo'}

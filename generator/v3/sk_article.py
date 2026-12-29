@@ -21,9 +21,9 @@ A['ar'] = dict(
 <h2>أول تشغيل للعبة</h2>
 <p>أول ما تفتح الرابط تظهر شاشة تحميل عربية بعدّاد نسبة، لأن اللعبة ثلاثية الأبعاد وحجمها كبير نسبيًا مقارنة بألعاب المتصفح الخفيفة، فانتظر حتى يكتمل التحميل قبل أن تضغط أي شيء. بعدها تظهر مقدمة سينمائية قصيرة: عربية مصفّحة تقف وحدها على أرض مبلولة تحت المطر، وعلى يمين الشاشة بطاقة تعريف بالعربية وطبقها وسلاحها الخاص، وتحتها كلمة «المس الشاشة للتخطي».</p>
 <p>المقدمة ليست مجرد ديكور: هي أول مكان تتعرف فيه على فكرة اللعبة، لأن كل عربية في اللعبة لها شخصية مختلفة، بعضها كوبيه عضلات سريع وبعضها عربية نقل ثقيلة، ولكل واحدة سلاح خاص يغيّر طريقة لعبك.</p>
-{fig('sk-menu-b1', 'القائمة الرئيسية في حرب السيارات: ملوك الخردة: العربية في المنتصف وأزرار اللعب والجراج والإعدادات')}
+{fig('sk-menu-c1', 'القائمة الرئيسية في حرب السيارات: ملوك الخردة: العربية في المنتصف وأزرار اللعب والجراج والإعدادات')}
 <h2>القائمة الرئيسية</h2>
-<p>القائمة الرئيسية بسيطة ومباشرة: عربيتك في المنتصف على خلفية صحراوية، وعلى اليمين أربعة أزرار كبيرة: «العب لوحدك»، و«العب مع أصحابك وأونلاين»، و«الجراج والتطوير»، و«الإعدادات». وعلى اليسار اسم العربية المختارة وطبقها ووصف سلاحها الخاص، مع سهمين لتقليب العربيات قبل الدخول إلى أي طور.</p>
+<p>القائمة الرئيسية بسيطة ومباشرة: عربيتك في المنتصف على خلفية صحراوية، وعلى اليمين خمسة أزرار كبيرة: «العب لوحدك»، و«اتنين على نفس الجهاز»، و«العب مع أصحابك وأونلاين»، و«الجراج والتطوير»، و«الإعدادات». وعلى اليسار اسم العربية المختارة وطبقها ووصف سلاحها الخاص، مع سهمين لتقليب العربيات قبل الدخول إلى أي طور.</p>
 <p>هذه الشاشة نفسها تخبرك بعدد الخردة التي جمعتها، في أعلى اليسار، لأن الخردة هي عملة اللعبة الوحيدة، ولا تُشترى بمال حقيقي.</p>
 <h2>الساحات الخمس</h2>
 <p>عند الدخول إلى «العب لوحدك» تجد خمس ساحات ظاهرة وبطاقة سادسة بعلامة استفهام: صحراء أريزونا في أمريكا، ومينا روتردام في هولندا، وشط النيل في مصر، ووادي الجليد في النرويج، وطوكيو بالليل في اليابان، و«أي مكان» التي تختار لك ساحة عشوائية. لكل ساحة شكل وأرض مختلفة، واختيار الأرض ليس تفصيلًا جماليًا فقط، لأنه يغيّر طريقة المناورة والاختباء خلف العوائق.</p>
@@ -57,12 +57,18 @@ A['ar'] = dict(
 <p>على الكمبيوتر: W أو السهم الأعلى للبنزين، وS أو الأسفل للفرامل والرجوع، وA وD للدركسيون، وكليك شمال أو X للرشاش، وكليك يمين أو C أو Enter لضرب السلاح، وعجلة الماوس أو V أو Tab لتغيير السلاح، و1 إلى 6 لضرب سلاح معيّن مباشرة، وF لسلاح المغارة، وB للسلاح الخاص، وShift للنيترو، والمسافة للنطة ومرتين للشقلبة، وQ وE للفة 360 درجة، وZ لفرامل اليد، وR للنظر إلى الخلف، وM للخريطة، وEsc أو P للإيقاف المؤقت. وكل هذه الأزرار وذراع التحكم يعملان معًا إذا كنت تلعب على الكمبيوتر.</p>
 <p>وفي صفحة «التحكم» من الإعدادات تختار طريقة السواقة على الموبايل: اتجاه سهل، أو عصاية، أو أزرار، أو ميل الموبايل. وتشغّل أو تقفل البزين الأوتوماتيك، والرشاش الذي يضرب لوحده، ومساعدة التوجيه للهدف، وتضبط حساسية الدركسيون وحجم الأزرار ووضوحها وأماكنها. هذه الخيارات هي الفرق بين لعبة تُلعب بيد واحدة وأخرى تحتاج يدين، فجرّبها حتى تجد ما يناسبك.</p>
 {fig('sk-keys-b1', 'صفحة الكيبورد في الإعدادات: كل أزرار اللعب على الكمبيوتر')}
+<h2>لاعبان على جهاز واحد بشاشة مقسومة</h2>
+<p>من «اتنين على نفس الجهاز» يلعب شخصان معًا على شاشة واحدة، لكل منهما نصف الشاشة وعليه اسمه ولونه وخريطته وأسلحته. يمكن أن يلعب كلاهما بذراع تحكم، أو يلعب أحدهما بالذراع والآخر باللمس على الموبايل أو بلوحة المفاتيح على الكمبيوتر. وقبل البداية تعرض صفحة التجهيز الأذرع المتصلة، ويضغط كل لاعب أي زر في ذراعه للتأكد من أنها تعمل، ثم يختار سيارته.</p>
+{fig('sk-duo-c1', 'لاعبان على جهاز واحد: الشاشة مقسومة وكل لاعب يقود سيارته فوق الكوبري')}
+<p>وتختاران بين اللعب ضد بعضكما أو معًا ضد الكمبيوتر، وعدد سيارات الكمبيوتر من صفر إلى خمس، ونوع الجولة والساحة والصعوبة، وتقسيم الشاشة جنبًا إلى جنب أو من أعلى إلى أسفل. وإذا انفصلت ذراع في منتصف الجولة تتوقف اللعبة وحدها حتى تعود. ولمشاهدة اللعب على شاشة كبيرة يكفي توصيل الموبايل أو الكمبيوتر بالتلفزيون.</p>
+{fig('sk-duopage-c1', 'صفحة تجهيز اللاعبين: الأذرع المتصلة والأسماء والسيارات وتقسيم الشاشة')}
+{fig('sk-duo-ice-c1', 'وادي الجليد بشاشة مقسومة: لاعب على الثلج ولاعب على البحيرة المتجمدة')}
 <h2>اللعب مع الأصدقاء وأونلاين</h2>
-<p>الطور الثاني في القائمة هو «العب مع أصحابك وأونلاين». تكتب اسمك أولًا، ثم تختار بين ثلاثة: «لعب سريع مع أي حد»، أو «اعمل غرفة لأصحابك»، أو «ادخل بكود». والكود يمكن إرساله لأي صاحب في أي مكان، ويدخل معك نفس الماتش من الجهاز الذي يناسبه.</p>
+<p>الطور الثالث في القائمة هو «العب مع أصحابك وأونلاين». تكتب اسمك أولًا، ثم تختار بين ثلاثة: «لعب سريع مع أي حد»، أو «اعمل غرفة لأصحابك»، أو «ادخل بكود». والكود يمكن إرساله لأي صاحب في أي مكان، ويدخل معك نفس الماتش من الجهاز الذي يناسبه.</p>
 {fig('sk-online-b1', 'شاشة اللعب مع الأصدقاء: الاسم، ولعب سريع، وغرفة للأصحاب، ودخول بالكود')}
 <p>واللاعب من المتصفح يدخل الغرف نفسها مع من يلعب على الموبايل أو الكمبيوتر، بشرط أن يكون الجميع على نسخة اللعبة نفسها. وفي نسختي أندرويد والكمبيوتر طريق ثانٍ لا يحتاج إنترنت خارجيًا: غرفة على نفس الواي فاي أو على نقطة اتصال الموبايل، وقائمة «غرف قريبة منك» تظهر فيها غرف أصحابك على الشبكة نفسها وحدها. في أول زيارة تكون القائمة فارغة، لأنها تنتظر أن يعمل صاحبك غرفة على نفس الشبكة.</p>
 <h2>الإيقاف والإعدادات</h2>
-<p>في أي وقت داخل الماتش تضغط Esc أو زر الإيقاف فتظهر شاشة بأربعة اختيارات: «كمل»، و«من الأول» لتعيد الجولة، و«الإعدادات»، و«اخرج من الماتش». والإعدادات نفسها ست تبويبات: اللعب، والجرافيك، والصوت، والكيبورد، وذراع التحكم، والتحكم، فتقدر تخفف الجرافيك إذا كانت اللعبة ثقيلة على جهازك، أو تكبّر الأزرار إذا كانت صغيرة على شاشتك.</p>
+<p>في أي وقت داخل الماتش تضغط Esc أو زر الإيقاف فتظهر شاشة بأربعة اختيارات: «كمل»، و«من الأول» لتعيد الجولة، و«الإعدادات»، و«اخرج من الماتش». والإعدادات نفسها ست تبويبات: اللعب، والجرافيك، والصوت، والكيبورد، وذراع التحكم، والتحكم، فتقدر تخفف الجرافيك إذا كانت اللعبة ثقيلة على جهازك، أو تكبّر الأزرار إذا كانت صغيرة على شاشتك. وأذرع بلايستيشن وإكس بوكس تعمل مباشرة في المتصفح وعلى ويندوز وماك من غير أي برنامج إضافي. وفي أعلى صفحة الإعدادات زر يبدّل لغة اللعبة بين العربية والإنجليزية.</p>
 <h2>نصائح سريعة</h2>
 <p>اجمع السلاح قبل أن تقترب. لا تدخل وسط مجموعة خصوم في البداية. استخدم الساحة: العوائق والصخور والطرق الضيقة أفضل من مواجهة في العراء. احفظ سلاحك الخاص للموقف الذي يحتاجه، لأن لكل سلاح وقتًا. ولا تنسَ أن التصفية تعطيك ثلاث عربيات، فأنت لا تخسر الجولة من أول تدمير.</p>
 <h2>أسئلة شائعة</h2>
@@ -72,6 +78,8 @@ A['ar'] = dict(
 <p>لا. اللعبة تعمل في المتصفح من صفحة اللعبة على الموقع، ومن يفضّل نسخة على جهازه يجد روابط تحميل أندرويد وويندوز وماك في هذه الصفحة.</p>
 <h3>هل تعمل على الموبايل؟</h3>
 <p>نعم، فيها أزرار لمس وإعدادات لأحجامها ومواضعها، لكنها لعبة ثلاثية الأبعاد كبيرة، فإذا كان جهازك قديمًا فقد تكون التجربة على الكمبيوتر أفضل.</p>
+<h3>هل يلعب اثنان على جهاز واحد؟</h3>
+<p>نعم. من «اتنين على نفس الجهاز» تنقسم الشاشة نصفين، ويلزم ذراع تحكم واحدة على الأقل: لاعب بالذراع والآخر باللمس أو بلوحة المفاتيح، أو ذراعان.</p>
 <h3>كيف ألعب مع صاحبي؟</h3>
 <p>اعمل غرفة وأرسل له الكود، أو اجعلا الجهازين على نفس الواي فاي وستظهر الغرفة في قائمة الغرف القريبة.</p>''')
 A['en'] = dict(
@@ -87,9 +95,9 @@ A['en'] = dict(
 <h2>The first time you open it</h2>
 <p>The link opens on a loading screen with a percentage counter, because the game is 3D and heavy by browser-game standards, so let it finish before you touch anything. Then a short cinematic plays: an armoured car alone on wet ground in the rain, with a card on the right naming the car, its class and its special weapon, and tap the screen to skip underneath.</p>
 <p>The intro is not decoration. It is where you first meet the idea, because each car has its own character, some quick muscle coupes and some heavy trucks, and each special weapon changes how you play.</p>
-{fig('sk-menu-b1', 'The main menu: the car in the middle with the play, garage and settings buttons')}
+{fig('sk-menu-c1', 'The main menu: the car in the middle with the play, garage and settings buttons')}
 <h2>The main menu</h2>
-<p>The menu is plain: your car in the middle on a desert backdrop, and four large buttons on the right, Play alone, Play with friends and online, Garage and upgrades, and Settings. On the left the chosen car's name, class and special weapon are written, with two arrows to flick through the cars before you enter any mode. The same screen shows the scrap you have collected, top left, because scrap is the game's only currency and it is never bought with money.</p>
+<p>The menu is plain: your car in the middle on a desert backdrop, and five large buttons on the right, Play alone, Two Players, One Device, Play with friends and online, Garage and upgrades, and Settings. On the left the chosen car's name, class and special weapon are written, with two arrows to flick through the cars before you enter any mode. The same screen shows the scrap you have collected, top left, because scrap is the game's only currency and it is never bought with money.</p>
 <h2>The five arenas</h2>
 <p>Play alone shows five arenas and a sixth card with a question mark: Arizona Desert in America, Rotterdam Port in Holland, the Nile Bank in Egypt, Ice Valley in Norway and Tokyo at Night in Japan, plus Any place, which picks one for you. Each arena has its own ground and layout, and the ground is not only a look: it changes how you manoeuvre and where you can hide behind cover.</p>
 {fig('sk-setup-b1', 'Round setup: the five arenas, the Any place card, the round type, opponent count and difficulty')}
@@ -120,12 +128,18 @@ A['en'] = dict(
 <p>On a computer: W or up to accelerate, S or down to brake and reverse, A and D to steer, left click or X for the machine gun, right click, C or Enter to fire your weapon, the mouse wheel, V or Tab to switch weapon, 1 to 6 to fire a named weapon, F for the cave weapon, B for the special, Shift for nitro, Space to jump and twice to flip, Q and E for a 360 spin, Z for the handbrake, R to look behind, M for the map and Esc or P to pause. The keys and a controller both work.</p>
 <p>On the controls page of the settings you choose how the car steers on a phone: easy direction, joystick, buttons or tilting the phone. You also switch auto acceleration, the self-firing machine gun and aim assist on or off, and set steering sensitivity, button size, clarity and placement. Those options are the difference between a game you can play one-handed and one that needs both, so try them until one fits.</p>
 {fig('sk-keys-b1', 'The keyboard page in the settings: every key for playing on a computer')}
+<h2>Two players on one device, split screen</h2>
+<p>Two Players, One Device puts two people on the same screen, each with half of it and with a name, a colour, a map and weapons of their own. Both can use controllers, or one uses a controller while the other plays by touch on a phone or on the keyboard of a computer. Before the match a setup page shows the controllers it can see, each player presses any button to prove that his works, and then picks a car.</p>
+{fig('sk-duo-c1', 'Two players on one device: the screen is split and each drives a car over the bridge')}
+<p>You choose whether to fight each other or stand together against the computer, how many computer cars join in, from none to five, the round type, the arena and the difficulty, and whether the halves sit side by side or one above the other. If a controller drops out in the middle of a round, the game waits until it is back. To play on a big screen, connect the phone or the computer to a TV.</p>
+{fig('sk-duopage-c1', 'The setup page for two: connected controllers, names, cars and how the screen is split')}
+{fig('sk-duo-ice-c1', 'Ice Valley in split screen: one player on the snow and one on the frozen lake')}
 <h2>Playing with friends and online</h2>
-<p>The second mode is Play with friends and online. You type a name, then choose quick play against anyone, create a room for your friends, or join with a code. The code can go to a friend anywhere and he joins the same match from whatever device he has.</p>
+<p>The third mode is Play with friends and online. You type a name, then choose quick play against anyone, create a room for your friends, or join with a code. The code can go to a friend anywhere and he joins the same match from whatever device he has.</p>
 {fig('sk-online-b1', 'The friends screen: your name, quick play, a room for your friends, and joining by code')}
 <p>A player in the browser joins the same rooms as players on a phone or a computer, as long as everyone is on the same version of the game. The Android and computer versions also have a route that needs no outside connection: a room on the same Wi-Fi or on a phone hotspot, with a nearby-rooms list that fills with your friends' rooms on the same network. On a first visit the list is empty, because it waits for a friend to open a room there.</p>
 <h2>Pausing and settings</h2>
-<p>At any point Esc or the pause button shows four choices: resume, restart the round, settings, and leave the match. The settings hold six tabs, play, graphics, sound, keyboard, controller and controls, so you can lower the graphics if the game feels heavy, or enlarge the buttons if they are small on your screen.</p>
+<p>At any point Esc or the pause button shows four choices: resume, restart the round, settings, and leave the match. The settings hold six tabs, play, graphics, sound, keyboard, controller and controls, so you can lower the graphics if the game feels heavy, or enlarge the buttons if they are small on your screen. PlayStation and Xbox controllers work straight away in the browser, on Windows and on Mac, with no extra program. A button at the top of the settings page switches the game between Arabic and English.</p>
 <h2>Quick tips</h2>
 <p>Collect a weapon before you close in. Do not drive into a group of rivals at the start. Use the arena: rocks, cover and narrow roads beat an open fight. Save the special weapon for the moment that needs it. And remember elimination gives you three cars, so one wreck does not end the round.</p>
 <h2>Questions people ask</h2>
@@ -135,6 +149,8 @@ A['en'] = dict(
 <p>No. It runs in the browser on its page on this site, and if you prefer a copy on your own device, the Android, Windows and Mac downloads are on this page.</p>
 <h3>Does it work on a phone?</h3>
 <p>Yes, with touch buttons and settings for their size and placement, but it is a heavy 3D game, so an older phone will do better on a computer.</p>
+<h3>Can two people play on one device?</h3>
+<p>Yes. Two Players, One Device splits the screen in half. You need at least one controller: one player uses it and the other plays by touch or on the keyboard, or both use controllers.</p>
 <h3>How do I play with a friend?</h3>
 <p>Create a room and send him the code, or put both devices on the same Wi-Fi and the room appears in the nearby list.</p>''')
 A['fr'] = dict(
@@ -150,9 +166,9 @@ A['fr'] = dict(
 <h2>La première ouverture</h2>
 <p>Le lien s’ouvre sur un écran de chargement avec un pourcentage, car le jeu est en 3D et lourd pour un jeu de navigateur : laisse-le finir avant de toucher à quoi que ce soit. Ensuite passe une courte cinématique : une voiture blindée seule sur un sol mouillé, sous la pluie, avec à droite une carte qui nomme la voiture, sa catégorie et son arme spéciale, et dessous les mots touche l’écran pour passer.</p>
 <p>L’introduction n’est pas décorative : chaque voiture a un caractère différent, certains coupés muscle rapides et certains camions lourds, et l’arme spéciale de chacune change ta façon de jouer.</p>
-{fig('sk-menu-b1', 'Le menu principal : la voiture au centre, avec les boutons de jeu, de garage et de réglages')}
+{fig('sk-menu-c1', 'Le menu principal : la voiture au centre, avec les boutons de jeu, de garage et de réglages')}
 <h2>Le menu principal</h2>
-<p>Le menu est simple : ta voiture au centre sur un fond de désert, et quatre grands boutons à droite, Jouer seul, Jouer avec tes amis et en ligne, Garage et améliorations, et Réglages. À gauche sont écrits le nom de la voiture choisie, sa catégorie et son arme spéciale, avec deux flèches pour passer de l’une à l’autre. Le même écran montre la ferraille réunie, en haut à gauche, car c’est la seule monnaie du jeu et elle ne s’achète jamais avec de l’argent réel.</p>
+<p>Le menu est simple : ta voiture au centre sur un fond de désert, et cinq grands boutons à droite, Jouer seul, Deux joueurs, un appareil, Jouer avec tes amis et en ligne, Garage et améliorations, et Réglages. À gauche sont écrits le nom de la voiture choisie, sa catégorie et son arme spéciale, avec deux flèches pour passer de l’une à l’autre. Le même écran montre la ferraille réunie, en haut à gauche, car c’est la seule monnaie du jeu et elle ne s’achète jamais avec de l’argent réel.</p>
 <h2>Les cinq arènes</h2>
 <p>Jouer seul affiche cinq arènes et une sixième carte marquée d’un point d’interrogation : désert d’Arizona aux États-Unis, port de Rotterdam aux Pays-Bas, rive du Nil en Égypte, vallée de glace en Norvège et Tokyo de nuit au Japon, plus N’importe où, qui en choisit une pour toi. Chaque arène a son sol et sa disposition, et le sol n’est pas qu’un décor : il change ta façon de manœuvrer et de te cacher derrière un abri.</p>
 {fig('sk-setup-b1', 'Préparation de la manche : les cinq arènes, la carte N’importe où, le type, le nombre d’adversaires et la difficulté')}
@@ -182,12 +198,18 @@ A['fr'] = dict(
 <p>Sur ordinateur : W ou haut pour accélérer, S ou bas pour freiner et reculer, A et D pour diriger, clic gauche ou X pour la mitrailleuse, clic droit, C ou Entrée pour tirer avec ton arme, la molette, V ou Tab pour changer d’arme, 1 à 6 pour tirer une arme précise, F pour l’arme de grotte, B pour l’arme spéciale, Maj pour le nitro, Espace pour sauter et deux fois pour un salto, Q et E pour un 360, Z pour le frein à main, R pour regarder derrière, M pour la carte et Échap ou P pour la pause. Les touches et une manette fonctionnent ensemble.</p>
 <p>Sur la page commandes des réglages, tu choisis la façon de conduire sur téléphone : direction simple, joystick, boutons ou inclinaison. Tu actives ou coupes l’accélération automatique, la mitrailleuse qui tire seule et l’aide à la visée, et tu règles la sensibilité, la taille, la netteté et la place des boutons. Ces options font la différence entre un jeu à une main et un jeu à deux, alors essaie-les jusqu’à trouver la bonne.</p>
 {fig('sk-keys-b1', 'La page clavier des réglages : toutes les touches pour jouer sur ordinateur')}
+<h2>À deux sur un même appareil, écran partagé</h2>
+<p>Le mode Deux joueurs, un appareil réunit deux personnes sur le même écran : chacune a sa moitié, avec son nom, sa couleur, sa carte et ses armes. Les deux peuvent jouer à la manette, ou l’une à la manette et l’autre au toucher sur téléphone ou au clavier sur ordinateur. Avant le match, une page de préparation montre les manettes reconnues, chaque joueur appuie sur un bouton pour vérifier que la sienne marche, puis choisit sa voiture.</p>
+{fig('sk-duo-c1', 'Deux joueurs sur un appareil : l’écran est partagé et chacun conduit sa voiture sur le pont')}
+<p>Vous choisissez de vous affronter ou de jouer ensemble contre l’ordinateur, le nombre de voitures de l’ordinateur, de zéro à cinq, le type de manche, l’arène, la difficulté, et un partage côte à côte ou l’un au-dessus de l’autre. Si une manette se déconnecte en pleine manche, le jeu attend son retour. Pour jouer sur grand écran, il suffit de relier le téléphone ou l’ordinateur à la télévision.</p>
+{fig('sk-duopage-c1', 'La page de préparation à deux : manettes connectées, noms, voitures et partage de l’écran')}
+{fig('sk-duo-ice-c1', 'La vallée de glace en écran partagé : un joueur sur la neige, l’autre sur le lac gelé')}
 <h2>Jouer entre amis et en ligne</h2>
-<p>Le deuxième mode est Jouer avec tes amis et en ligne. Tu écris un nom, puis tu choisis une partie rapide contre n’importe qui, un salon pour tes amis, ou une entrée avec un code. Le code peut partir chez un ami n’importe où et il rejoint le même match depuis l’appareil qu’il veut.</p>
+<p>Le troisième mode est Jouer avec tes amis et en ligne. Tu écris un nom, puis tu choisis une partie rapide contre n’importe qui, un salon pour tes amis, ou une entrée avec un code. Le code peut partir chez un ami n’importe où et il rejoint le même match depuis l’appareil qu’il veut.</p>
 {fig('sk-online-b1', 'L’écran entre amis : ton nom, la partie rapide, un salon pour tes amis et l’entrée par code')}
 <p>Un joueur dans le navigateur rejoint les mêmes salons que ceux qui jouent sur téléphone ou ordinateur, à condition que tous aient la même version du jeu. Les versions Android et ordinateur ont aussi une voie sans connexion extérieure : un salon sur le même Wi-Fi ou sur le partage de connexion du téléphone, avec une liste de salons proches qui se remplit avec les salons de tes amis sur le même réseau. À la première visite la liste est vide, car elle attend qu’un ami ouvre un salon sur ce réseau.</p>
 <h2>Pause et réglages</h2>
-<p>À tout moment dans un match, Échap ou le bouton pause affiche quatre choix : reprendre, recommencer la manche, réglages, et quitter le match. Les réglages comptent six onglets, jeu, graphismes, son, clavier, manette et commandes, pour baisser les graphismes si le jeu est lourd ou agrandir les boutons s’ils sont petits sur ton écran.</p>
+<p>À tout moment dans un match, Échap ou le bouton pause affiche quatre choix : reprendre, recommencer la manche, réglages, et quitter le match. Les réglages comptent six onglets, jeu, graphismes, son, clavier, manette et commandes, pour baisser les graphismes si le jeu est lourd ou agrandir les boutons s’ils sont petits sur ton écran. Les manettes PlayStation et Xbox marchent directement dans le navigateur, sous Windows et sur Mac, sans aucun programme en plus. Un bouton en haut de la page des réglages fait passer le jeu de l’arabe à l’anglais.</p>
 <h2>Conseils rapides</h2>
 <p>Ramasse une arme avant d’approcher. Ne fonce pas dans un groupe de rivaux au départ. Sers-toi de l’arène : rochers, abris et routes étroites valent mieux qu’un combat à découvert. Garde l’arme spéciale pour le moment qui la demande. Et souviens-toi que l’élimination te donne trois voitures : une destruction ne termine pas la manche.</p>
 <h2>Questions fréquentes</h2>
@@ -197,6 +219,8 @@ A['fr'] = dict(
 <p>Non. Le jeu tourne dans le navigateur sur sa page de ce site, et si tu préfères une version sur ton appareil, les téléchargements Android, Windows et Mac sont sur cette page.</p>
 <h3>Fonctionne-t-il sur téléphone ?</h3>
 <p>Oui, avec des boutons tactiles réglables en taille et en place, mais c’est un jeu 3D lourd : un téléphone ancien sera mieux sur ordinateur.</p>
+<h3>Peut-on jouer à deux sur un seul appareil ?</h3>
+<p>Oui. Le mode Deux joueurs, un appareil partage l’écran en deux. Il faut au moins une manette : un joueur la prend et l’autre joue au toucher ou au clavier, ou bien les deux ont une manette.</p>
 <h3>Comment jouer avec un ami ?</h3>
 <p>Crée un salon et envoie-lui le code, ou mets les deux appareils sur le même Wi-Fi et le salon apparaît dans la liste des salons proches.</p>''')
 
@@ -224,7 +248,7 @@ for l, pre in PRE.items():
     ld = {'@context': 'https://schema.org', '@type': 'VideoGame', 'name': 'Car War: Scrap Kings', 'url': url, 'inLanguage': l,
           'description': d['desc'], 'genre': ['Action', 'Racing'], 'gamePlatform': ['Web browser', 'Android', 'Windows', 'macOS'],
           'operatingSystem': 'Android, Windows, macOS, Web', 'applicationCategory': 'GameApplication',
-          'playMode': ['SinglePlayer', 'MultiPlayer'], 'image': 'https://boxgames.online/assets/content/scrap-kings/cover-b1.webp',
+          'playMode': ['SinglePlayer', 'CoOp', 'MultiPlayer'], 'image': 'https://boxgames.online/assets/content/scrap-kings/cover-b1.webp',
           'author': {'@type': 'Organization', 'name': 'Box Games', 'url': 'https://boxgames.online/'},
           'publisher': {'@type': 'Organization', 'name': 'Box Games', 'url': 'https://boxgames.online/'},
           'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'}}
