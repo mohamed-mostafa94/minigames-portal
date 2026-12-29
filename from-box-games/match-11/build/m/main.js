@@ -6,7 +6,7 @@ import { loadModel, badge, shirt, loadFace, kitQ } from './kit.js';
 import { build, NATIONS, CLUBS, LEGENDS, MINE, newTeam, rate, squad, keeperKit, shadeOf, lum, dist, applyEdits, allFaces } from './teams.js';
 import { com, setLang, setNames, getLang, hush, slot, li } from './lines.js';
 import { Ref, Tape, Entry, Champ, Fin, cheer } from './show.js';
-import { setupPad } from './pad.js?v=20261229c';
+import { setupPad } from './pad.js?v=20261229d';
 import { setupFront, Opening, SET, saveSet, record, loadTac, saveTac, saveCup, cupOf } from './front.js?v=20261228d';
 import { index as keyIndex, onKeys, index2 as keyIndex2 } from './keys.js?v=20261229a';
 import { Ball, R } from './ball.js';
@@ -90,7 +90,7 @@ const cone = new THREE.Mesh(new THREE.ConeGeometry(.17, .3, 4).rotateX(Math.PI),
 
 /* ---------- الاختيارات ---------- */
 const G = { me: NATIONS[0], op: NATIONS[1], sq: squad(NATIONS[0]), osq: squad(NATIONS[1]), sel: 9, form: '4-3-3', ment: 0, level: SET.lvl, half: SET.len, cup: null, pickOp: false, mode: 'match' }, S = { t: 0, scene: 'menu', slow: 1, spin: 0 };
-let tab = NATIONS; const show = (id, v = true) => $(id).classList.toggle('off', !v), only = (...a) => { versus(a.includes('pre')); S.near = a.includes('menu') || a.includes('pick'); $('stage').classList.toggle('over', a.length > 0); ['menu', 'pre', 'tac', 'stop', 'editor', 'help', 'pick', 'home', 'set', 'net', 'boot'].forEach(i => show(i, a.includes(i))); };
+let tab = NATIONS; const show = (id, v = true) => $(id).classList.toggle('off', !v), only = (...a) => { versus(a.includes('pre')); S.near = a.includes('menu') || a.includes('pick'); $('stage').classList.toggle('over', a.length > 0); ['menu', 'pre', 'tac', 'stop', 'editor', 'help', 'pick', 'home', 'set', 'net', 'boot', 'ass'].forEach(i => show(i, a.includes(i))); };
 // طقم المنافس: لازم يبان عن طقمك وعن العشب
 const GRASS = '#4c8a3a', away = (t, vs) => [t, { ...t, a: t.b, b: t.a, pat: 'plain', sh: t.b, so: t.b }, { ...t, a: '#f3f4f6', b: lum(t.a) > .8 ? t.b : t.a, pat: 'plain', sh: '#f3f4f6', so: '#f3f4f6' }, { ...t, a: '#1c1f27', b: lum(t.a) < .2 ? '#f3f4f6' : t.a, pat: 'plain', sh: '#1c1f27', so: '#1c1f27' }].find(k => dist(k.a, vs.a) > 125 && (dist(k.a, GRASS) > 95 || k === t && lum(vs.a) > .55)) || t;
 // نجم المنافس بيقف قدام نجمك في شاشة ما قبل الماتش
@@ -124,7 +124,35 @@ $('tn').onclick = () => { tab = NATIONS; drawGrid(); }; $('tc').onclick = () => 
 const tabOf = t => t.mine ? MINE : t.legend ? LEGENDS : t.club ? CLUBS : NATIONS;
 const cycle = (id, list, get, set) => { const f = () => { const [k, v] = list.find(l => l[0] === get())[1].split(': '); $(id).replaceChildren(el('span', '', k), el('b', '', v)); }; $(id).onclick = () => { set(list[(list.findIndex(l => l[0] === get()) + 1) % list.length][0]); f(); }; f(); return f; };
 cycle('lang', [['ar', 'المعلّق: عربي'], ['en', 'المعلّق: إنجليزي'], ['', 'المعلّق: من غير']], getLang, v => { setLang(v); SET.lang = v; saveSet(); }); cycle('venb', [...VENUES.map(v => [v.id, 'الملعب: ' + v.name]), ['any', 'الملعب: عشوائي']], () => SET.ven, v => { SET.ven = v; saveSet(); if (v !== 'any') st.set(v); }); cycle('lvl', [[.25, 'الصعوبة: سهل'], [.5, 'الصعوبة: متوسط'], [.85, 'الصعوبة: صعب']], () => G.level, v => { G.level = SET.lvl = v; saveSet(); }); cycle('len', [[90, 'المدة: 3 دقايق'], [150, 'المدة: 5 دقايق'], [240, 'المدة: 8 دقايق']], () => G.half, v => { G.half = SET.len = v; saveSet(); });
-$('next').onclick = () => { if (G.mode === 'local2' && !G.pickOp) { G.pickOp = true; tab = tabOf(G.op); only('menu'); drawGrid(); card(); return; } if (G.mode === 'net' && !G.pickOp) return S.net(); if (!G.pickOp && G.me === G.op) return; const p = G.pickOp; G.pickOp = false; if (G.mode === 'cup' && !p) return cup(); pre(); }; $('chop').onclick = () => { if (G.cup) { G.cup = null; saveCup(null); return teams(); } G.pickOp = true; tab = tabOf(G.op); only('menu'); drawGrid(); card(); }; const teams = () => { G.pickOp = false; only('menu'); tab = tabOf(G.me); drawGrid(); card(); }; $('back').onclick = () => { G.cup = null; teams(); }; $('tmx').onclick = () => { if (G.pickOp) { const two = G.mode === 'local2'; G.pickOp = false; return two ? teams() : pre(); } front.home(); };
+$('next').onclick = () => { if (G.mode === 'local2' && !G.pickOp) { G.pickOp = true; tab = tabOf(G.op); only('menu'); drawGrid(); card(); return; } if (G.mode === 'net' && !G.pickOp) return S.net(); if (!G.pickOp && G.me === G.op) return; const p = G.pickOp; G.pickOp = false; if (G.mode === 'cup' && !p) return cup(); if (G.mode === 'local2' && assPads().length) return assOpen(); pre(); }; // مين بيلعب بإيه: كل واحد يدوس على جهازه قبل الماتش
+const ASS = { open: false, d: { 1: null, 2: null }, was: new Map(), raf: 0 };
+const assPads = () => { try { return [...(navigator.getGamepads?.() || [])].filter(p => p && p.connected).sort((a, b) => a.index - b.index); } catch { return []; } };
+const devTxt = d => !d ? 'مستني…' : d.t === 'pad' ? 'دراع ' + d.n : d.t === 'kb' ? 'كيبورد' : 'لمس';
+const sameDev = (a, b) => !!a && !!b && a.t === 'pad' && b.t === 'pad' && a.i === b.i;   // نفس الدراع ما ياخدش الاتنين؛ الكيبورد واللمس ينفعوا للاتنين
+function assPaint() { for (const k of [1, 2]) { $('ad' + k).textContent = devTxt(ASS.d[k]); $('ar' + k).classList.toggle('on', !!ASS.d[k]); } $('ago').disabled = !(ASS.d[1] && ASS.d[2]); }
+function assClaim(d) {
+  if (!ASS.open) return;
+  if (sameDev(ASS.d[1], d)) return;
+  if (!ASS.d[1]) ASS.d[1] = d; else if (!ASS.d[2]) ASS.d[2] = d; else return;
+  assPaint();
+}
+function assLoop() {
+  if (!ASS.open) return;
+  assPads().forEach((q, k) => {
+    const B = q.buttons.map(b => b.pressed || b.value > .5), w = ASS.was.get(q.index) || [];
+    ASS.was.set(q.index, B);
+    if (B.some((v, i) => v && !w[i]) || Math.hypot(q.axes[0] || 0, q.axes[1] || 0) > .6) assClaim({ t: 'pad', i: q.index, n: k + 1 });
+  });
+  ASS.raf = requestAnimationFrame(assLoop);
+}
+const assOpen = () => { ASS.open = true; ASS.d = { 1: null, 2: null }; ASS.was.clear(); assPaint(); only('ass'); cancelAnimationFrame(ASS.raf); assLoop(); };
+const assClose = () => { ASS.open = false; cancelAnimationFrame(ASS.raf); };
+addEventListener('keydown', e => { if (!ASS.open) return; if (/^(F5|F12|Tab|Escape|Enter|NumpadEnter)$/.test(e.code)) return; assClaim({ t: 'kb' }); }, true);
+$('ago').onclick = () => { if (!ASS.d[1] || !ASS.d[2]) return; G.dev = { p1: ASS.d[1], p2: ASS.d[2] }; assClose(); pre(); };
+$('aback').onclick = () => { assClose(); G.dev = null; pre(); };
+for (const b of document.querySelectorAll('#ass [data-kb]')) b.onclick = () => assClaim({ t: 'kb' });
+for (const b of document.querySelectorAll('#ass [data-touch]')) b.onclick = () => assClaim({ t: 'touch' });
+$('chop').onclick = () => { if (G.cup) { G.cup = null; saveCup(null); return teams(); } G.pickOp = true; tab = tabOf(G.op); only('menu'); drawGrid(); card(); }; const teams = () => { G.pickOp = false; only('menu'); tab = tabOf(G.me); drawGrid(); card(); }; $('back').onclick = () => { G.cup = null; teams(); }; $('tmx').onclick = () => { if (G.pickOp) { const two = G.mode === 'local2'; G.pickOp = false; return two ? teams() : pre(); } front.home(); };
 const put = (i, t) => $(i).replaceChildren(badge(t)), ROUNDS = ['دور الـ16', 'ربع النهائي', 'نصف النهائي', 'النهائي'];
 const power = q => 'القوة ' + Math.round(q.slice(0, 11).reduce((s, m) => s + rate(m), 0) / 11);
 function pre() { $('var').textContent = power(G.sq); $('vbr').textContent = power(G.osq); put('va', G.me); put('vb', G.op); $('van').textContent = G.me.name; $('vbn').textContent = G.op.name; $('vr').textContent = G.cup ? 'الكاس: ' + ROUNDS[G.cup.round] : 'ماتش ودي'; $('chop').textContent = G.cup ? 'كاس جديد' : G.mode === 'local2' ? 'غيّر فريق اللاعب التاني' : 'غيّر المنافس'; only('pre'); }
@@ -286,7 +314,7 @@ function ui() {
   if (A && M.phase !== 'goal' && !S.show && !(M.phase === 'dead' && ref.show?.card)) { r1.visible = cone.visible = true; r1.position.set(A.wx, .02, A.wz); cone.position.set(A.wx, 2.22 + Math.sin(T * 5) * .05, A.wz); cone.rotation.y = T * 2; const e = A.info.energy; if ($('an').textContent !== A.info.name) { $('an').textContent = A.info.name; $('ano').textContent = A.info.no; } $('en').style.transform = `scaleX(${e})`; $('en').classList.toggle('low', e < .32); } else r1.visible = cone.visible = false;
   const rv = M.H[0]?.recv, R2 = rv && rv !== A ? rv : null, CA = M.phase === 'ready' && M.dead?.type === 'corner' && M.dead.t === 0 && !S.nt ? M.dead.aim : null; r2.visible = !!R2 || !!CA; if (!CA) cone.scale.setScalar(1); r2.scale.setScalar(CA ? 2 + Math.sin(T * 6) * .15 : 1); if (CA) { r2.position.set(CA.x, .03, CA.z); cone.visible = true; cone.position.set(CA.x, 2.9 + Math.sin(T * 5) * .12, CA.z); cone.scale.setScalar(2.6); r1.visible = false; } else if (R2) r2.position.set(R2.x, .02, R2.z); const mg = M.men[0][0], h = S.hold ? 'مستني صاحبك يحمّل الماتش…' : M.owner === mg && M.phase === 'play' && !mg.kick && !mg.act && !mg.order ? 'وجّه ودوس تمرير، أو تسديد لكورة طويلة' : G.train ? S.hint2 : M.phase === 'ready' && (M.taker?.t === 0 || M.dead?.type === 'pen') ? S.hint : ''; if (h !== hintO) { hintO = h; $('hint').textContent = h; $('hint').classList.toggle('on', !!h); } $('hint').classList.toggle('low', !!CA); radar();
 }
-const pad = setupPad({ S, inp, press, lift, live: () => !!M && !paused && !S.show, on: v => { S.pad = v; $('stage').classList.toggle('gpad', v); }, swap: () => { if (M && M.owner?.t !== 0) M.pass(0); }, skill: k => M?.skill(k), pause: () => $('pause').click(), skip: () => S.show ? userSkip() || true : false, inp2, press2, lift2, skill2: k => M?.skill(k, 1), duo: () => !!(M && M.H && M.H[1]), pick2: () => G.mode === 'local2' && !!G.pickOp });
+const pad = setupPad({ S, inp, press, lift, live: () => !!M && !paused && !S.show, on: v => { S.pad = v; $('stage').classList.toggle('gpad', v); }, swap: () => { if (M && M.owner?.t !== 0) M.pass(0); }, skill: k => M?.skill(k), pause: () => $('pause').click(), skip: () => S.show ? userSkip() || true : false, inp2, press2, lift2, skill2: k => M?.skill(k, 1), duo: () => !!(M && M.H && M.H[1]), pick2: () => G.mode === 'local2' && !!G.pickOp, dev: () => G.mode === 'local2' ? G.dev || null : null, ass: () => ASS.open });
 function render(raw, draw = true) { pad(raw); net.tick(); com.pump(paused || S.show ? null : M); const d = paused ? 0 : raw * S.slow, n = Math.ceil(d / .0175); for (let i = 0; i < n; i++) step(d / n); if (S.hall) hall.step(raw, T, star, cam.aspect, S.face && !S.body); else st.step(raw, T, cam.position); ren.toneMappingExposure = S.hall ? 1.3 : st.lights.exp * 1.32; ball.draw(d); camera(raw, T); ui(); if (!draw || film.on || lost) return; if (S.hall) hall.draw(star, cam, S.face && !S.body); else ren.render(scene, cam); }
 // لو الموبايل بيتقل: ننزّل الدقة الأول، وبعدها الظل. ولو مرتاح بنعلّي الدقة واحدة واحدة
 let deg = 0, top = 2.3, fast = 0, upAt = 0; function ease() { slowN = fast = 0; top = Math.min(top, ratio * .95); const k = st.lights.key; if (ratio > 1.15 || deg > 1 && ratio > .85) { ratio = Math.max(.8, ratio * .84); resize(); } else if (!deg && k.castShadow) { deg = 1; k.shadow.mapSize.set(1024, 1024); k.shadow.map?.dispose(); k.shadow.map = null; } else if (deg < 2) { deg = 2; k.castShadow = false; } }

@@ -36,7 +36,10 @@ export function setupPad(X) {
   const was2 = new Map(); let pad2on = false;
   const readPad = g => { const B = g.buttons.map(b => b.pressed || b.value > .5); let x = dead(g.axes[0] || 0), z = dead(g.axes[1] || 0); if (B[14]) x = -1; if (B[15]) x = 1; if (B[12]) z = -1; if (B[13]) z = 1; const l = Math.hypot(x, z); if (l > 1) { x /= l; z /= l; } return { B, x, z }; };
   return dt => {
-    const L = get(), pads = L.filter(q => q && q.connected).sort((a, b) => a.index - b.index), g2 = pads[1];
+    const L = get(), pads = L.filter(q => q && q.connected).sort((a, b) => a.index - b.index);
+    // لو اللاعبين وزّعوا الأجهزة قبل الماتش، كل دراع يلعب بصاحبه
+    const dev = X.dev ? X.dev() : null, byDev = d => d && d.t === 'pad' ? pads.find(z => z.index === d.i) || null : null;
+    const g2 = dev && dev.p2 ? byDev(dev.p2) : pads[1];
     // الدراع التاني ما ياخدش اللاعب التاني غير لما يدوس فعلاً: دراع موصّل وساكت ما يقفلش الكيبورد ولا اللمس
     if (!X.live()) pad2on = false;
     if (g2 && X.inp2 && X.live() && X.duo && X.duo()) {
@@ -51,14 +54,15 @@ export function setupPad(X) {
       was2.set(g2.index, r2.B);
     }
     let g = pads[0] || null;
-    if (pads[1] && X.pick2 && X.pick2()) { g = pads[1]; use(true); }   // اللاعب التاني بيختار فريقه بدراعه
+    if (pads[1] && X.pick2 && X.pick2()) { g = pads[1]; use(true); }
+    if (X.live() && dev && dev.p1) g = byDev(dev.p1);   // اللاعب الأول: الدراع اللي اختاره، أو مفيش لو اختار كيبورد/لمس   // اللاعب التاني بيختار فريقه بدراعه
     if (!g) return; if (g.index !== idx) was = g.buttons.map(b => b.pressed || b.value > .5); idx = g.index; const B = g.buttons.map(b => b.pressed || b.value > .5), hit = i => B[i] && !was[i], up = i => !B[i] && was[i]; let x = dead(g.axes[0] || 0), z = dead(g.axes[1] || 0); if (B[14]) x = -1; if (B[15]) x = 1; if (B[12]) z = -1; if (B[13]) z = 1;
     const a = dead(g.axes[2] || 0), b = dead(g.axes[3] || 0); if (x || z || a || b || B.some(Boolean)) use(true);
     if (X.live()) {
       if (focus) { focus.classList.remove('pf'); focus = null; } top0 = ''; const l = Math.hypot(x, z); if (l > 1) { x /= l; z /= l; } if (l || X.padMove) { X.inp.x = x; X.inp.z = z; X.padMove = l > 0; } if (B[7] || B[5] || was[7] || was[5]) X.inp.sprint = !!(B[7] || B[5]);
       if (hit(0)) X.press('pass'); if (up(0)) X.lift('pass'); if (hit(1)) X.press('pass'); if (up(1)) X.lift('pass', .5); if (hit(3)) X.press('thru'); if (up(3)) X.lift('thru'); if (hit(2)) X.press('shoot'); if (up(2)) X.lift('shoot'); if (hit(4)) X.swap(); if (hit(6)) X.skill('');
       const m = Math.hypot(a, b); if (m > .75 && !rx) { rx = 1; X.skill(Math.abs(a) > Math.abs(b) ? a > 0 ? 'nut' : 'elas' : b > 0 ? 'spin' : 'rain'); } if (m < .3) rx = 0; if (hit(9)) X.pause();
-    } else if (used) {
+    } else if (used && !(X.ass && X.ass())) {
       const T = layer(), k = T ? T.id : ''; if (k !== top0) { top0 = k; focus?.classList.remove('pf'); focus = null; last = null; const I = items(T); if (I.length) start(I);
         // الشاشة ساعات بتبني أزرارها بعد لحظة: لو اللي اتمسك زرار رجوع والزرار الأساسي ظهر بعده، نمسك الأساسي
         setTimeout(() => { const L2 = layer(); if (!L2 || L2.id !== k) return; const I2 = items(L2), big = I2.find(b => b.classList.contains('big')); if (big && (!focus || !focus.isConnected || !I2.includes(focus) || focus.matches('[data-back],.nb'))) mark(big); }, 80); }
