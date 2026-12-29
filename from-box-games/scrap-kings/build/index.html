@@ -10,13 +10,14 @@
 <style>
 html,body{margin:0;height:100%;background:#0b0a09;overflow:hidden;touch-action:none;overscroll-behavior:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
 canvas{display:block;position:absolute;inset:0;outline:none;width:100%;height:100%}
-#boot{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:clamp(5px,1.5vh,14px);color:#e9e4d8;font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif;text-align:center;padding:0 16px clamp(8px,3vh,28px);box-sizing:border-box;background:url(cover.jpg?v=0.7.1) center bottom/cover #0b0a09}
+#boot{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:clamp(5px,1.5vh,14px);color:#e9e4d8;font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif;text-align:center;padding:0 16px clamp(8px,3vh,28px);box-sizing:border-box;background:url(cover.jpg?v=0.7.2) center bottom/cover #0b0a09}
 #boot img{position:absolute;left:18px;bottom:clamp(10px,3vh,28px);height:clamp(30px,8.5vh,70px)}
 h1{margin:0;font-size:clamp(15px,4.6vh,38px);line-height:1.2;font-weight:800}
 #boot p{margin:0;font-size:clamp(11px,2.4vh,17px);color:#cfc8b9;max-width:min(680px,70vw);line-height:1.5;text-shadow:0 1px 3px #000}
 #bar{width:min(420px,76vw);height:8px;background:rgba(255,255,255,.16)}
 #bar i{display:block;height:100%;width:0;background:#e0862c}
 #go{display:none;border:0;background:#e0862c;color:#17110a;font:800 clamp(16px,3.8vh,28px) "Cairo","Segoe UI",Tahoma,Arial,sans-serif;padding:.32em 2.2em;cursor:pointer}
+#alt{display:none;border:0;background:none;color:#cfc8b9;font:600 clamp(11px,2.3vh,16px) "Cairo","Segoe UI",Tahoma,Arial,sans-serif;text-decoration:underline;padding:.3em;cursor:pointer;text-shadow:0 1px 3px #000}
 #go:focus-visible{outline:3px solid #e9e4d8;outline-offset:4px}
 #turn{display:none;position:absolute;inset:0;background:#0b0a09;color:#e9e4d8;align-items:center;justify-content:center;flex-direction:column;gap:18px;font:700 22px "Cairo","Segoe UI",Tahoma,Arial,sans-serif;z-index:5;text-align:center}
 #turn svg{width:84px;height:84px}
@@ -31,6 +32,7 @@ h1{margin:0;font-size:clamp(15px,4.6vh,38px);line-height:1.2;font-weight:800}
   <div id="bar" role="progressbar" aria-label="تحميل اللعبة"><i id="fill"></i></div>
   <button id="go">ابدأ اللعب</button>
   <p id="msg">بنحمّل اللعبة</p>
+  <button id="alt"></button>
 </div>
 <div id="turn"><svg viewBox="0 0 24 24" fill="none" stroke="#e0862c" stroke-width="1.6"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M20.5 9.5a8.8 8.8 0 0 1-1.2 6M19 17l.3-1.6 1.6.4" /></svg><div>لفّ الموبايل بالعرض علشان تلعب</div></div>
 <script>
@@ -67,14 +69,49 @@ h1{margin:0;font-size:clamp(15px,4.6vh,38px);line-height:1.2;font-weight:800}
   addEventListener("gamepaddisconnected", (e) => { if (e.gamepad) delete plan[e.gamepad.index]; }, true);
 })();
 </script>
-<script src="index.js"></script>
+<script src="index.js?v=0.7.2"></script>
 <script>
 // The engine and the game are cut into small numbered pieces (none is over 6 MB), so any host accepts them.
-const PARTS = {"engine": {"n": 2, "size": 10074695}, "desktop": {"n": 12, "size": 69857697}, "mobile": {"n": 8, "size": 46599476}};
-const V = "0.7.1";
+const PARTS = {"engine": {"n": 2, "size": 10074695}, "desktop": {"n": 12, "size": 69866859}, "mobile": {"n": 8, "size": 46611123}, "lite_desktop": {"n": 6, "size": 33111711}, "lite_mobile": {"n": 6, "size": 33418346}};
+const V = "0.7.2";
 const $ = (i) => document.getElementById(i), msg = $("msg"), fill = $("fill");
-const phone = matchMedia("(pointer:coarse)").matches || /Android|iPhone|iPad|Mobile/i.test(navigator.userAgent);
-const tv = /Xbox|PlayStation|SMART-?TV|Tizen|Web0S|webOS|NetCast|HbbTV|BRAVIA|Google ?TV|Android TV|AFT[A-Z]|CrKey|Roku/i.test(navigator.userAgent);
+const UA = navigator.userAgent, ASK = new URLSearchParams(location.search);
+const phone = matchMedia("(pointer:coarse)").matches || /Android|iPhone|iPad|Mobile/i.test(UA);
+const tv = /Xbox|PlayStation|SMART-?TV|Tizen|Web0S|webOS|NetCast|HbbTV|BRAVIA|Google ?TV|Android TV|AFT[A-Z]|CrKey|Roku/i.test(UA);
+// What can this device do? 0 very weak, 1 weak, 2 medium, 3 strong. The same rules as src/device.gd; the list of graphics chips is data/gpu.json.
+const GPUS = [["swiftshader|llvmpipe|softpipe|software|basic render|gdi generic|virgl|svga3d|virtualbox|parallels",0],["mali-?(3|4)\\d\\d\\b|mali-t(6|7|82|83)|mali-g31",0],["mali-t(86|88)|mali-g(51|52|310)\\b",1],["mali-g(57|68|71|72|76|510)\\b",2],["mali-g(77|78|61\\d|62\\d|71\\d|72\\d|9\\d\\d)|immortalis",3],["adreno\\D*(2\\d\\d|3\\d\\d|40\\d|41[0-7]|50[0-8])\\b",0],["adreno\\D*(418|42\\d|430|509|51\\d|61[0-3]|702)\\b",1],["adreno\\D*(530|540|61[4-9]|620|642|643|644|710|720|722|810)",2],["adreno\\D*(6[3-9]\\d|7\\d\\d|8\\d\\d|x\\d)",3],["powervr.*(sgx|g6|ge8|ge9|gx6)",0],["powervr.*(gm9|dxt)",2],["powervr",1],["videocore|vivante|etnaviv|lima|panfrost",0],["xclipse",3],["tegra x|shield",2],["tegra",1],["apple (m\\d|a1[4-9]|a2\\d)",3],["apple a([5-9]|10|11)\\b",1],["apple",2],["rtx|gtx|titan|quadro|tesla|geforce (4|5)\\d\\d\\d",3],["geforce (8|9)\\d\\d\\d|geforce (2|3|4)\\d\\dm?\\b|geforce g ",0],["geforce|nvidia|nouveau|nvk",2],["radeon.*(rx|pro|vii|vega|(6|7|8)\\d\\dm)|vangogh|van gogh|custom gpu|steam deck",3],["radeon.*(hd [2-6]\\d\\d\\d|r[2-4] )",0],["radeon (hd|r5|r6|r7)|radeon\\(tm\\) (hd|r5|r6|r7)",1],["radeon|amd|\\bati\\b",2],["intel.*(arc|battlemage|lunar|meteor)",3],["intel.*(iris.*xe|uhd|iris)",2],["intel.*hd graphics (5|6)\\d\\d",1],["intel.*(hd graphics (4|5)\\d\\d\\d|haswell|broadwell|ivybridge)",1],["intel",0]];
+const keep = { get: (k) => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }, set: (k, v) => { try { v === null ? localStorage.removeItem(k) : localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+function judge(name, mb, cpu, isPhone, isTv) {
+  const n = name.toLowerCase(), hit = GPUS.find((q) => new RegExp(q[0]).test(n));
+  let t = hit ? hit[1] : isTv ? 0 : (mb && mb < 3400) || (cpu && cpu <= 4) ? 1 : 2;
+  if (mb) t = Math.min(t, mb < 1900 ? 0 : mb < 2900 ? 1 : mb < 4200 && isPhone ? 2 : 3);
+  if (cpu) t = Math.min(t, cpu <= 2 || (isPhone && cpu <= 4) ? 1 : 3);
+  if (isTv) t = Math.min(t, n.includes("tegra") ? 2 : 1);
+  return t;
+}
+// A note while the game runs. If it is still there next time, the browser closed the page by itself (too heavy): start one step lighter.
+let running = false, tier = 2;
+const mark = (on) => keep.set("cw_run", on && running ? { t: tier } : null);
+const fell = (t) => { const n = (keep.get("cw_cuts") || 0) + 1, go = n >= (t <= 1 ? 1 : 2); keep.set("cw_cuts", go ? 0 : n); if (go) { keep.set("cw_cap", Math.max(0, t - 1)); keep.set("cw_ok", 0); } }; // a good device has to do it twice
+const ended = keep.get("cw_run"); if (ended) { keep.set("cw_run", null); fell(ended.t); }
+addEventListener("pagehide", () => mark(false)); document.addEventListener("visibilitychange", () => { mark(!document.hidden); if (document.hidden) hid = Date.now(); }); let hid = 0;
+const lighter = () => { // out of memory or the picture was lost: again, one step lighter
+  if (!running) return; running = false; mark(false); let n = 9; try { n = +(sessionStorage.cwN || 0) + 1; sessionStorage.cwN = n; } catch {}
+  if (Date.now() - hid > 4000 && !document.hidden) fell(tier); // not when it only slept in the background
+  if (n > 3) { document.body.appendChild(Object.assign(document.createElement("div"), { textContent: "الجهاز ده مش قادر يكمّل اللعبة. اقفل البرامج والصفحات التانية وجرّب تاني، أو نزّل نسخة الأندرويد أو الكمبيوتر.", style: "position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;background:#0b0a09;color:#e9e4d8;font:700 20px Cairo,Tahoma,sans-serif" })); return; }
+  location.reload();
+};
+document.addEventListener("webglcontextlost", (e) => { if (e.target === $("canvas")) lighter(); }, true);
+const heavy = (m) => { if (/out of memory|memory access|unreachable|abort|RuntimeError|allocat/i.test(String(m))) lighter(); };
+addEventListener("error", (e) => heavy(e.message)); addEventListener("unhandledrejection", (e) => heavy(e.reason));
+setInterval(() => { if (!running || document.hidden || $("boot")) return; keep.set("cw_cuts", 0); const c = keep.get("cw_cap"); if (c === null) return; const k = (keep.get("cw_ok") || 0) + 1; keep.set("cw_ok", k); if (k >= 3) { keep.set("cw_ok", 0); keep.set("cw_cap", c >= 2 ? null : c + 1); } }, 480000); // quiet for long: one step more may be tried again
+// How many real lines the canvas gets: a weak chip should not fill a sharp screen's every point. The game may ask for fewer (cwCap).
+let lines = 9999;
+try {
+  const d = Object.getOwnPropertyDescriptor(window, "devicePixelRatio") || Object.getOwnPropertyDescriptor(Window.prototype, "devicePixelRatio"), real = d.get.bind(window);
+  Object.defineProperty(window, "devicePixelRatio", { configurable: true, get: () => Math.min(real(), Math.max(lines / (Math.min(innerWidth, innerHeight) || 720), .4)) });
+} catch {}
+window.cwCap = (n) => { lines = Math.min(lines, n); };
 const fail = (t, e) => { if (e) console.error(e); $("bar").style.display = "none"; msg.textContent = t; };
 let got = 0, all = 0;
 const tick = () => { const k = all ? got / all : 0; fill.style.width = (k * 100).toFixed(1) + "%"; msg.textContent = "بنحمّل اللعبة  " + Math.floor(k * 100) + "%"; };
@@ -97,17 +134,25 @@ async function whole(name) { // a few pieces at a time, joined in order, then un
 (async () => {
   try {
     const gl = document.createElement("canvas").getContext("webgl2");
-    if (!gl || typeof WebAssembly !== "object" || typeof DecompressionStream === "undefined") return fail("المتصفح ده مش بيشغّل اللعبة. جرّب آخر نسخة من كروم أو سفاري أو فايرفوكس.");
-    const ask = new URLSearchParams(location.search).get("pack"), pack = PARTS[ask] ? ask : gl.getExtension("WEBGL_compressed_texture_s3tc") && !phone ? "desktop" : gl.getExtension("WEBGL_compressed_texture_etc") ? "mobile" : "desktop";
+    if (!gl || typeof WebAssembly !== "object" || typeof DecompressionStream === "undefined" || !WebAssembly.validate(new Uint8Array([0, 97, 115, 109, 1, 0, 0, 0, 1, 5, 1, 96, 0, 1, 123, 3, 2, 1, 0, 10, 10, 1, 8, 0, 65, 0, 253, 15, 253, 98, 11]))) /* the engine needs WebAssembly SIMD */ return fail(tv ? "متصفح التلفزيون ده قديم على اللعبة. نزّل نسخة الأندرويد لو التلفزيون أندرويد، أو وصّل موبايل أو كمبيوتر بكابل HDMI." : "المتصفح ده مش بيشغّل اللعبة. جرّب آخر نسخة من كروم أو سفاري أو فايرفوكس.");
+    const dbg = gl.getExtension("WEBGL_debug_renderer_info"), gpu = String(gl.getParameter(dbg ? dbg.UNMASKED_RENDERER_WEBGL : gl.RENDERER) || ""), net = navigator.connection || {};
+    const ram = Math.round((navigator.deviceMemory || 0) * 1024), cores = navigator.hardwareConcurrency || 0, cap = keep.get("cw_cap");
+    tier = judge(gpu, ram, cores, phone, tv); if (/^apple gpu$/i.test(gpu) && !phone) tier = 3; if (/Xbox/i.test(UA)) tier = 2;
+    const own = tier; if (cap !== null) tier = Math.min(tier, cap); if (/^[0-3]$/.test(ASK.get("tier") || "")) tier = +ASK.get("tier");
+    const s3 = !!gl.getExtension("WEBGL_compressed_texture_s3tc"), etc = !!gl.getExtension("WEBGL_compressed_texture_etc"), lite = tier <= 1 || !!net.saveData || /2g/.test(net.effectiveType || "") || !(s3 || etc);
+    const kind = (s3 && !phone) || !etc ? "desktop" : "mobile", ask = ASK.get("pack"), pack = PARTS[ask] ? ask : (lite ? "lite_" : "") + kind;
+    lines = [540, 810, 1080, 9999][tier]; window.CW = { tier, gpu, ram, cores, lite: pack.startsWith("lite"), pack };
+    if (tier < own || tier > 0) { $("alt").textContent = tier < own ? "رجّع الجودة العادية" : "الجهاز بيقطّع؟ شغّل النسخة الخفيفة"; $("alt").onclick = () => { keep.set("cw_cap", tier < own ? null : 0); keep.set("cw_ok", 0); location.reload(); }; }
     const lose = gl.getExtension("WEBGL_lose_context"); if (lose) lose.loseContext();
     all = PARTS.engine.size + PARTS[pack].size; tick();
     let [wasm, data] = await Promise.all([whole("engine"), whole(pack)]);
     msg.textContent = "بنجهّز اللعبة";
+    running = true; mark(true);
     const real = window.fetch.bind(window);
     window.fetch = (u, o) => String(u.url || u).endsWith("index.wasm") ? Promise.resolve(new Response(wasm, { headers: { "Content-Type": "application/wasm" } })) : real(u, o);
     const engine = new Engine({ canvas: $("canvas"), executable: "index", canvasResizePolicy: 2, experimentalVK: true, focusCanvas: true, fileSizes: {}, onExit: () => location.reload() });
     await engine.init("index"); await engine.preloadFile(data, "game.pck"); wasm = data = null;
-    $("bar").style.display = "none"; $("go").style.display = "block"; $("go").focus();
+    $("bar").style.display = "none"; $("go").style.display = "block"; $("go").focus(); if ($("alt").textContent) $("alt").style.display = "block";
     msg.textContent = tv ? "دوس أي زرار في الدراع علشان تبدأ. ولاتنين على نفس الشاشة: كل واحد بدراعه" : phone ? "العب بالعرض، وتقدر توصّل دراع تحكم" : "سوق بـ W A S D، نيترو Shift، نطة Space، الرشاش كليك شمال، السلاح كليك يمين. ودراع بلايستيشن أو إكس بوكس شغّال على طول من غير برامج";
     let pads0 = null; // a controller can press the button too: there is no mouse in front of a television
     const watch = () => {
@@ -116,13 +161,13 @@ async function whole(name) { // a few pieces at a time, joined in order, then un
       if (now && pads0 === false) { $("go").click(); return; } pads0 = now; requestAnimationFrame(watch);
     }; watch();
     $("go").onclick = async () => {
-      $("go").disabled = true; msg.textContent = "ثواني واللعبة تبدأ";
+      $("go").disabled = true; $("alt").remove(); msg.textContent = tier ? "ثواني واللعبة تبدأ" : "بنجهّز اللعبة على قد جهازك، استنى شوية";
       if (phone) try { await document.documentElement.requestFullscreen({ navigationUI: "hide" }); await screen.orientation.lock("landscape"); } catch {}
       const args = ["--main-pack", "game.pck"], s = new URLSearchParams(location.search).get("server");
       if (s && ["localhost", "127.0.0.1"].includes(location.hostname)) args.push("--", "--server=" + s);
-      try { await engine.start({ args }); $("boot").remove(); $("canvas").focus(); } catch (e) { fail("حصلت مشكلة في تشغيل اللعبة. حدّث الصفحة وجرّب تاني.", e); }
+      try { await engine.start({ args }); $("boot").remove(); $("canvas").focus(); } catch (e) { fail("حصلت مشكلة في تشغيل اللعبة. حدّث الصفحة وجرّب تاني.", e); lighter(); }
     };
-  } catch (e) { fail("التحميل وقف. اتأكد من النت وحدّث الصفحة.", e); }
+  } catch (e) { fail("التحميل وقف. اتأكد من النت وحدّث الصفحة.", e); heavy(e); }
 })();
 addEventListener("contextmenu", (e) => e.preventDefault());
 addEventListener("keydown", (e) => { if (["Space", "ArrowUp", "ArrowDown", "Tab"].includes(e.code) && !$("boot")) e.preventDefault(); });
