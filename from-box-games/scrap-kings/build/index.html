@@ -10,7 +10,7 @@
 <style>
 html,body{margin:0;height:100%;background:#0b0a09;overflow:hidden;touch-action:none;overscroll-behavior:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
 canvas{display:block;position:absolute;inset:0;outline:none;width:100%;height:100%}
-#boot{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:clamp(5px,1.5vh,14px);color:#e9e4d8;font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif;text-align:center;padding:0 16px clamp(8px,3vh,28px);box-sizing:border-box;background:url(cover.jpg?v=0.7.2) center bottom/cover #0b0a09}
+#boot{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:clamp(5px,1.5vh,14px);color:#e9e4d8;font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif;text-align:center;padding:0 16px clamp(8px,3vh,28px);box-sizing:border-box;background:url(cover.jpg?v=0.7.3) center bottom/cover #0b0a09}
 #boot img{position:absolute;left:18px;bottom:clamp(10px,3vh,28px);height:clamp(30px,8.5vh,70px)}
 h1{margin:0;font-size:clamp(15px,4.6vh,38px);line-height:1.2;font-weight:800}
 #boot p{margin:0;font-size:clamp(11px,2.4vh,17px);color:#cfc8b9;max-width:min(680px,70vw);line-height:1.5;text-shadow:0 1px 3px #000}
@@ -69,21 +69,37 @@ h1{margin:0;font-size:clamp(15px,4.6vh,38px);line-height:1.2;font-weight:800}
   addEventListener("gamepaddisconnected", (e) => { if (e.gamepad) delete plan[e.gamepad.index]; }, true);
 })();
 </script>
-<script src="index.js?v=0.7.2"></script>
+<script src="index.js?v=0.7.3"></script>
 <script>
-// The engine and the game are cut into small numbered pieces (none is over 6 MB), so any host accepts them.
-const PARTS = {"engine": {"n": 2, "size": 10074695}, "desktop": {"n": 12, "size": 69866859}, "mobile": {"n": 8, "size": 46611123}, "lite_desktop": {"n": 6, "size": 33111711}, "lite_mobile": {"n": 6, "size": 33418346}};
-const V = "0.7.2";
+// The engine and the game are cut into small pieces, each named after what is in it (none is over 6 MB), so any host accepts them.
+const PARTS = {"engine":[["f77972a8ba9c4fb3",3576640,13000000],["3382215a506bf31e",2713424,13000000],["d6de89183c890b21",3522453,13000000],["fdb26f76f2691101",260220,514754]],"desktop":[["24ab4c5118a6be25",45,112],["ff5c6f86d5057478",2131671,2191168],["facdeb5fec03715d",4072773,4157744],["fca7b510545a27aa",2408695,2437600],["4f9a55fd09591045",1441009,1477712],["77d536131de6a1c6",4266548,4359600],["2e8589a9bb57a720",3356830,3414608],["ccb4ccf402e4da2f",2003049,2053024],["e9ff74b4eb8f5f67",1160825,1566752],["5eb241ed20cff4cc",3002930,5282560],["0be90747d73cc3ab",3210361,4888736],["1758fce56d4ac30c",3693038,5375584],["653e71667cc701f7",1302458,1621312],["3c09cd585c4749a9",1379541,1966512],["7abbed0c7c9ab03f",1022725,2229456],["47f275f58abfbaac",682898,1154320],["d5d3f8dbd255bca2",4025510,5400000],["2df269723ed50fe8",657597,891536],["b993b8dec101b717",3475069,4718832],["e0143c63b58b270a",2256726,3326000],["c79ce5a2fd7cc695",914042,1446320],["d3eb6af861920ddf",1836305,3381920],["38e2eed50957d958",1278993,2068272],["c5cded70b41e4c64",1680753,2447408],["5aa58a1e78edc003",1031783,1530320],["70df7315d0cec2d7",3575850,5137264],["5f99f7966f151063",3944685,5354624],["7ec8d11665a279ca",1193840,1748656],["df4aa09e10aeae7c",1314229,2796880],["810632011755fc74",1019062,1398304],["20f3f237cc9b079a",1270790,2085216],["4d8ac11e18cad37e",1177745,1764912],["629cfafd01a87ee4",1676792,2447408],["3a20ea67fe9d4afd",1336760,4369920],["ae4a90488ebb8637",923275,1300032],["6a8eb5e0d8c23df8",8211,31600],["8c81f3f8cf0840c2",47734,100708]],"mobile":[["deaaea89256db75a",44,112],["f153a2c014daa340",2131655,2191168],["c0343195f7374157",4072778,4157744],["fcbd875f30967092",2408686,2437600],["bb99fc195a1491e5",1441026,1477712],["02dd59b14cb88cb8",4266610,4359600],["5eca0eee2f312e95",3356896,3414624],["c68aca19f0eec175",2003058,2053024],["3852efa6a09d121a",1160815,1566752],["cc9a81a8c59a1e9b",1985199,3749728],["e7893d5a853331a2",4123154,5390912],["11daa704ad3b3be6",1516689,2799312],["56e7d464e0d182a3",3503915,4678720],["41f68e229d0cf572",1424573,1889760],["ef15f8b3815fc8d7",2189976,3719824],["9b5a6d31d8547839",1157821,1584560],["c6e26348f99cc6f8",1583782,2168464],["f92d4692149550d2",2173808,2804096],["869e8dd9821ca690",1423957,2559744],["d363ef3d8f182866",1457607,1976544],["cb5b32f9b246738d",2186974,5087408],["ce291e3424e4c897",923276,1300032],["fd749f035cfe6f44",8211,31600],["98ddfeb81909e3ad",47706,100708]],"lite_desktop":[["06eedfbdd62685fe",45,112],["ff5c6f86d5057478",2131671,2191168],["facdeb5fec03715d",4072773,4157744],["fca7b510545a27aa",2408695,2437600],["4f9a55fd09591045",1441009,1477712],["77d536131de6a1c6",4266548,4359600],["2e8589a9bb57a720",3356830,3414608],["ccb4ccf402e4da2f",2003049,2053024],["e9ff74b4eb8f5f67",1160825,1566752],["922f0bfcfa1d3477",731170,1379024],["6ac2238b6666f042",1921106,2379152],["89afff71edd57be9",785799,1359648],["298a886006e9b2ca",1579274,2093168],["671cb00a4d8d8996",620381,1339120],["04a33072f83870ef",1235242,1740944],["7a54538c2aab650a",1242117,1625424],["91760b241df5e246",1287551,1854784],["6518072d2f792104",947954,1461232],["dfa5ea77244b4727",898152,1690688],["ae4a90488ebb8637",923275,1300032],["6a8eb5e0d8c23df8",8211,31600],["f6e14f2ff1f5d986",47614,100708]],"lite_mobile":[["d83806b2ce0309bc",45,112],["f153a2c014daa340",2131655,2191168],["c0343195f7374157",4072778,4157744],["fcbd875f30967092",2408686,2437600],["bb99fc195a1491e5",1441026,1477712],["02dd59b14cb88cb8",4266610,4359600],["5eca0eee2f312e95",3356896,3414624],["c68aca19f0eec175",2003058,2053024],["3852efa6a09d121a",1160815,1566752],["ac32719602aaf48c",756745,1379024],["b431a258e7ef6642",2203722,2670544],["6e387acb9bea2a57",1771901,2617120],["844eab41859063a7",886512,1404512],["5ada57f2e7b005ac",1404436,2219856],["0e69da73b5a27515",1142432,1485600],["5e928f40627ff6f4",1843573,2751536],["41397d8333d481f0",1541942,2394992],["ce291e3424e4c897",923276,1300032],["fd749f035cfe6f44",8211,31600],["59fae00979b393ab",47613,100708]]};
+const V = "0.7.3";
 const $ = (i) => document.getElementById(i), msg = $("msg"), fill = $("fill");
 const UA = navigator.userAgent, ASK = new URLSearchParams(location.search);
 const phone = matchMedia("(pointer:coarse)").matches || /Android|iPhone|iPad|Mobile/i.test(UA);
 const tv = /Xbox|PlayStation|SMART-?TV|Tizen|Web0S|webOS|NetCast|HbbTV|BRAVIA|Google ?TV|Android TV|AFT[A-Z]|CrKey|Roku/i.test(UA);
 // What can this device do? 0 very weak, 1 weak, 2 medium, 3 strong. The same rules as src/device.gd; the list of graphics chips is data/gpu.json.
-const GPUS = [["swiftshader|llvmpipe|softpipe|software|basic render|gdi generic|virgl|svga3d|virtualbox|parallels",0],["mali-?(3|4)\\d\\d\\b|mali-t(6|7|82|83)|mali-g31",0],["mali-t(86|88)|mali-g(51|52|310)\\b",1],["mali-g(57|68|71|72|76|510)\\b",2],["mali-g(77|78|61\\d|62\\d|71\\d|72\\d|9\\d\\d)|immortalis",3],["adreno\\D*(2\\d\\d|3\\d\\d|40\\d|41[0-7]|50[0-8])\\b",0],["adreno\\D*(418|42\\d|430|509|51\\d|61[0-3]|702)\\b",1],["adreno\\D*(530|540|61[4-9]|620|642|643|644|710|720|722|810)",2],["adreno\\D*(6[3-9]\\d|7\\d\\d|8\\d\\d|x\\d)",3],["powervr.*(sgx|g6|ge8|ge9|gx6)",0],["powervr.*(gm9|dxt)",2],["powervr",1],["videocore|vivante|etnaviv|lima|panfrost",0],["xclipse",3],["tegra x|shield",2],["tegra",1],["apple (m\\d|a1[4-9]|a2\\d)",3],["apple a([5-9]|10|11)\\b",1],["apple",2],["rtx|gtx|titan|quadro|tesla|geforce (4|5)\\d\\d\\d",3],["geforce (8|9)\\d\\d\\d|geforce (2|3|4)\\d\\dm?\\b|geforce g ",0],["geforce|nvidia|nouveau|nvk",2],["radeon.*(rx|pro|vii|vega|(6|7|8)\\d\\dm)|vangogh|van gogh|custom gpu|steam deck",3],["radeon.*(hd [2-6]\\d\\d\\d|r[2-4] )",0],["radeon (hd|r5|r6|r7)|radeon\\(tm\\) (hd|r5|r6|r7)",1],["radeon|amd|\\bati\\b",2],["intel.*(arc|battlemage|lunar|meteor)",3],["intel.*(iris.*xe|uhd|iris)",2],["intel.*hd graphics (5|6)\\d\\d",1],["intel.*(hd graphics (4|5)\\d\\d\\d|haswell|broadwell|ivybridge)",1],["intel",0]];
+const GPUS = [["swiftshader|llvmpipe|softpipe|software|basic render|gdi generic|virgl|svga3d|virtualbox|parallels",0],["mali-?(3|4)\\d\\d\\b|mali-t(6|7|82|83)|mali-g31",0],["mali-t(86|88)|mali-g(51|52|310)\\b",1],["mali-g(57|68|71|72|76|510)\\b",2],["mali-g(77|78|61\\d|62\\d|71\\d|72\\d|9\\d\\d)|immortalis",3],["adreno\\D*(2\\d\\d|3\\d\\d|40\\d|41[0-7]|50[0-8])\\b",0],["adreno\\D*(418|42\\d|430|509|51\\d|61[0-3]|702)\\b",1],["adreno\\D*(530|540|61[4-9]|620|642|643|644|710|720|722|810)",2],["adreno\\D*(6[3-9]\\d|7\\d\\d|8\\d\\d|x\\d)",3],["powervr.*(sgx|g6|ge8|ge9|gx6)",0],["powervr.*(gm9|dxt)",2],["powervr",1],["videocore|vivante|etnaviv|lima|panfrost",0],["xclipse",3],["tegra x|shield",2],["tegra",1],["apple (m\\d|a1[4-9]|a2\\d)",3],["apple a([5-9]|10|11)\\b",1],["apple",2],["rtx|gtx|titan|quadro|tesla|geforce (4|5)\\d\\d\\d",3],["geforce (8|9)\\d\\d\\d|geforce (2|3|4)\\d\\dm?\\b|geforce g ",0],["geforce|nvidia|nouveau|nvk",2],["radeon.*(rx|pro|vii|vega|(6|7|8)\\d\\dm)|vangogh|van gogh|custom gpu|steam deck",3],["radeon.*(hd [2-6]\\d\\d\\d|r[2-4] )",0],["radeon (r5|r6|r7)|radeon\\(tm\\) (r5|r6|r7)",2],["radeon (hd|r[0-9])|radeon\\(tm\\) (hd|r[0-9])",1],["radeon|amd|\\bati\\b",2],["intel.*(arc|battlemage|lunar|meteor)",3],["intel.*(iris.*xe|uhd|iris)",2],["intel.*hd graphics (5|6)\\d\\d",2],["intel.*(hd graphics (4|5)\\d\\d\\d|haswell|broadwell|ivybridge)",1],["intel",1]];
 const keep = { get: (k) => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }, set: (k, v) => { try { v === null ? localStorage.removeItem(k) : localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
-function judge(name, mb, cpu, isPhone, isTv) {
-  const n = name.toLowerCase(), hit = GPUS.find((q) => new RegExp(q[0]).test(n));
-  let t = hit ? hit[1] : isTv ? 0 : (mb && mb < 3400) || (cpu && cpu <= 4) ? 1 : 2;
+function speed(gl) { // millions of points a second with about the work the game's ground needs: ten looks into a picture and some sums each
+  try {
+    const sh = (t, s) => { const o = gl.createShader(t); gl.shaderSource(o, s); gl.compileShader(o); return o; }, p = gl.createProgram(), S = 512;
+    gl.attachShader(p, sh(gl.VERTEX_SHADER, "#version 300 es\nvoid main(){vec2 q=vec2((gl_VertexID<<1)&2,gl_VertexID&2);gl_Position=vec4(q*2.-1.,0.,1.);}"));
+    gl.attachShader(p, sh(gl.FRAGMENT_SHADER, "#version 300 es\nprecision highp float;uniform sampler2D t;uniform float k;out vec4 c;void main(){vec2 u=gl_FragCoord.xy/512.;vec4 a=vec4(k);for(int i=0;i<10;i++){vec4 s=texture(t,u*(1.+float(i)*.37)+a.xy*.02);a=a*.7+s*.4;vec3 n=normalize(a.xyz+.1);a.xyz+=pow(max(dot(n,vec3(.5,.7,.5)),0.),8.)*.1+fract(sin(a.yzx*12.9))*.01;}c=a;}"));
+    gl.linkProgram(p); if (!gl.getProgramParameter(p, gl.LINK_STATUS)) return 0; gl.useProgram(p);
+    const tex = (w, d) => { const x = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, x); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, w, w, 0, gl.RGBA, gl.UNSIGNED_BYTE, d); return x; }, px = new Uint8Array(S * S * 4); for (let i = 0; i < px.length; i++) px[i] = (i * 7919) >> 3;
+    const to = tex(S, null), fb = gl.createFramebuffer(); gl.bindFramebuffer(gl.FRAMEBUFFER, fb); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, to, 0);
+    tex(S, px); gl.generateMipmap(gl.TEXTURE_2D); gl.viewport(0, 0, S, S); const k = gl.getUniformLocation(p, "k"), one = new Uint8Array(4);
+    const run = (n) => { const t = performance.now(); for (let i = 0; i < n; i++) { gl.uniform1f(k, i * .001); gl.drawArrays(gl.TRIANGLES, 0, 3); } gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, one); return performance.now() - t; };
+    run(1); let n = 1, best = 0; const t0 = performance.now();
+    while (performance.now() - t0 < 160) { const ms = run(n); if (ms > 6) best = Math.max(best, n * S * S / ms / 1000); if (ms < 22 && n < 4096) n *= 2; }
+    return Math.round(best);
+  } catch { return 0; }
+}
+function judge(name, mb, cpu, isPhone, isTv, sp) { // sp: the measured speed, 0 when it could not be measured. A computer goes by what was measured, a phone by its chip when the list knows it
+  const n = name.toLowerCase(), hit = GPUS.find((q) => new RegExp(q[0]).test(n)), by = !sp ? -1 : sp < 300 ? 0 : sp < 1000 ? 1 : sp < 5000 ? 2 : 3, sure = hit && !/or similar/.test(n);
+  let t = hit ? hit[1] : by >= 0 ? by : isTv ? 0 : (mb && mb < 3400) || (cpu && cpu <= 4) ? 1 : 2;
+  if (by >= 0 && !isPhone && !isTv) t = sure && hit[1] > 0 ? Math.max(by, hit[1] - 1) : by;
   if (mb) t = Math.min(t, mb < 1900 ? 0 : mb < 2900 ? 1 : mb < 4200 && isPhone ? 2 : 3);
   if (cpu) t = Math.min(t, cpu <= 2 || (isPhone && cpu <= 4) ? 1 : 3);
   if (isTv) t = Math.min(t, n.includes("tegra") ? 2 : 1);
@@ -92,7 +108,7 @@ function judge(name, mb, cpu, isPhone, isTv) {
 // A note while the game runs. If it is still there next time, the browser closed the page by itself (too heavy): start one step lighter.
 let running = false, tier = 2;
 const mark = (on) => keep.set("cw_run", on && running ? { t: tier } : null);
-const fell = (t) => { const n = (keep.get("cw_cuts") || 0) + 1, go = n >= (t <= 1 ? 1 : 2); keep.set("cw_cuts", go ? 0 : n); if (go) { keep.set("cw_cap", Math.max(0, t - 1)); keep.set("cw_ok", 0); } }; // a good device has to do it twice
+const fell = (t) => { const n = (keep.get("cw_cuts3") || 0) + 1, go = n >= (t <= 1 ? 1 : 2); keep.set("cw_cuts3", go ? 0 : n); if (go) { keep.set("cw_cap3", Math.max(0, t - 1)); keep.set("cw_ok", 0); } }; // a good device has to do it twice
 const ended = keep.get("cw_run"); if (ended) { keep.set("cw_run", null); fell(ended.t); }
 addEventListener("pagehide", () => mark(false)); document.addEventListener("visibilitychange", () => { mark(!document.hidden); if (document.hidden) hid = Date.now(); }); let hid = 0;
 const lighter = () => { // out of memory or the picture was lost: again, one step lighter
@@ -104,13 +120,15 @@ const lighter = () => { // out of memory or the picture was lost: again, one ste
 document.addEventListener("webglcontextlost", (e) => { if (e.target === $("canvas")) lighter(); }, true);
 const heavy = (m) => { if (/out of memory|memory access|unreachable|abort|RuntimeError|allocat/i.test(String(m))) lighter(); };
 addEventListener("error", (e) => heavy(e.message)); addEventListener("unhandledrejection", (e) => heavy(e.reason));
-setInterval(() => { if (!running || document.hidden || $("boot")) return; keep.set("cw_cuts", 0); const c = keep.get("cw_cap"); if (c === null) return; const k = (keep.get("cw_ok") || 0) + 1; keep.set("cw_ok", k); if (k >= 3) { keep.set("cw_ok", 0); keep.set("cw_cap", c >= 2 ? null : c + 1); } }, 480000); // quiet for long: one step more may be tried again
+setInterval(() => { if (!running || document.hidden || $("boot")) return; keep.set("cw_cuts3", 0); const c = keep.get("cw_cap3"); if (c === null) return; const k = (keep.get("cw_ok") || 0) + 1; keep.set("cw_ok", k); if (k >= 3) { keep.set("cw_ok", 0); keep.set("cw_cap3", c >= 2 ? null : c + 1); } }, 480000); // quiet for long: one step more may be tried again
 // How many real lines the canvas gets: a weak chip should not fill a sharp screen's every point. The game may ask for fewer (cwCap).
 let lines = 9999;
 try {
   const d = Object.getOwnPropertyDescriptor(window, "devicePixelRatio") || Object.getOwnPropertyDescriptor(Window.prototype, "devicePixelRatio"), real = d.get.bind(window);
   Object.defineProperty(window, "devicePixelRatio", { configurable: true, get: () => Math.min(real(), Math.max(lines / (Math.min(innerWidth, innerHeight) || 720), .4)) });
 } catch {}
+window.cwSlow = (l) => { const c = Math.max(0, Math.min(1, l)); if (tier > c) { keep.set("cw_cap3", c); keep.set("cw_ok", 0); } }; // the game had to give up its richer picture: next time the small pictures come by themselves
+window.cwPick = (n) => { keep.set("cw_pick", n > 1 ? n : null); if (n > 3) lines = 9999; else if (n > 2) lines = Math.max(lines, 1440); }; // chosen by hand in the settings: that counts more than any guess
 window.cwCap = (n) => { lines = Math.min(lines, n); };
 const fail = (t, e) => { if (e) console.error(e); $("bar").style.display = "none"; msg.textContent = t; };
 let got = 0, all = 0;
@@ -126,25 +144,34 @@ async function piece(url) {
     } catch (e) { got -= mine; if (i >= 4) throw e; await new Promise((k) => setTimeout(k, 900 * (i + 1))); }
   }
 }
-async function whole(name) { // a few pieces at a time, joined in order, then unpacked
-  const p = PARTS[name], B = new Array(p.n); let next = 0;
-  await Promise.all([0, 1, 2].map(async () => { while (next < p.n) { const i = next++; B[i] = await piece(`data/${name}.${String(i + 1).padStart(2, "0")}.bin?v=${V}`); } }));
-  return new Response(new Blob(B).stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();
+async function whole(name) { // a few pieces at a time; each is unpacked by itself and put in its place
+  const p = PARTS[name], out = new Uint8Array(p.reduce((a, q) => a + q[2], 0)), at = []; let sum = 0, next = 0; for (const q of p) { at.push(sum); sum += q[2]; }
+  await Promise.all([0, 1, 2, 3].map(async () => {
+    while (next < p.length) {
+      const i = next++;
+      for (let t = 0; ; t++) {
+        const b = await piece(`data/${p[i][0]}.bin`);
+        try { const u = new Uint8Array(await new Response(b.stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer()); if (u.length !== p[i][2]) throw new Error("piece " + i); out.set(u, at[i]); break; } catch (e) { got -= b.size; if (t >= 2) throw e; }
+      }
+    }
+  }));
+  return out.buffer;
 }
 (async () => {
   try {
     const gl = document.createElement("canvas").getContext("webgl2");
     if (!gl || typeof WebAssembly !== "object" || typeof DecompressionStream === "undefined" || !WebAssembly.validate(new Uint8Array([0, 97, 115, 109, 1, 0, 0, 0, 1, 5, 1, 96, 0, 1, 123, 3, 2, 1, 0, 10, 10, 1, 8, 0, 65, 0, 253, 15, 253, 98, 11]))) /* the engine needs WebAssembly SIMD */ return fail(tv ? "متصفح التلفزيون ده قديم على اللعبة. نزّل نسخة الأندرويد لو التلفزيون أندرويد، أو وصّل موبايل أو كمبيوتر بكابل HDMI." : "المتصفح ده مش بيشغّل اللعبة. جرّب آخر نسخة من كروم أو سفاري أو فايرفوكس.");
     const dbg = gl.getExtension("WEBGL_debug_renderer_info"), gpu = String(gl.getParameter(dbg ? dbg.UNMASKED_RENDERER_WEBGL : gl.RENDERER) || ""), net = navigator.connection || {};
-    const ram = Math.round((navigator.deviceMemory || 0) * 1024), cores = navigator.hardwareConcurrency || 0, cap = keep.get("cw_cap");
-    tier = judge(gpu, ram, cores, phone, tv); if (/^apple gpu$/i.test(gpu) && !phone) tier = 3; if (/Xbox/i.test(UA)) tier = 2;
-    const own = tier; if (cap !== null) tier = Math.min(tier, cap); if (/^[0-3]$/.test(ASK.get("tier") || "")) tier = +ASK.get("tier");
-    const s3 = !!gl.getExtension("WEBGL_compressed_texture_s3tc"), etc = !!gl.getExtension("WEBGL_compressed_texture_etc"), lite = tier <= 1 || !!net.saveData || /2g/.test(net.effectiveType || "") || !(s3 || etc);
+    const sp = speed(gl), ram = Math.round((navigator.deviceMemory || 0) * 1024), cores = navigator.hardwareConcurrency || 0, cap = keep.get("cw_cap3");
+    tier = judge(gpu, ram, cores, phone, tv, sp); if (/^apple gpu$/i.test(gpu) && !phone) tier = 3; if (/Xbox/i.test(UA)) tier = 2;
+    const own = tier; if (cap !== null) tier = Math.min(tier, cap); const pick = keep.get("cw_pick"); if (pick >= 3) tier = Math.max(tier, pick - 1);
+    if (/^[0-3]$/.test(ASK.get("tier") || "")) tier = +ASK.get("tier");
+    const s3 = !!gl.getExtension("WEBGL_compressed_texture_s3tc"), etc = !!gl.getExtension("WEBGL_compressed_texture_etc"), lite = tier <= (phone || tv ? 1 : 0) || !!net.saveData || /2g/.test(net.effectiveType || "") || !(s3 || etc);
     const kind = (s3 && !phone) || !etc ? "desktop" : "mobile", ask = ASK.get("pack"), pack = PARTS[ask] ? ask : (lite ? "lite_" : "") + kind;
-    lines = [540, 810, 1080, 9999][tier]; window.CW = { tier, gpu, ram, cores, lite: pack.startsWith("lite"), pack };
-    if (tier < own || tier > 0) { $("alt").textContent = tier < own ? "رجّع الجودة العادية" : "الجهاز بيقطّع؟ شغّل النسخة الخفيفة"; $("alt").onclick = () => { keep.set("cw_cap", tier < own ? null : 0); keep.set("cw_ok", 0); location.reload(); }; }
+    lines = (phone || tv ? [540, 810, 1080, 9999] : [720, 1080, 1440, 9999])[tier]; window.CW = { tier, speed: sp, gpu, ram, cores, lite: pack.startsWith("lite"), pack };
+    if (tier < own && cap !== null) { $("alt").textContent = "رجّع الجودة العادية"; $("alt").onclick = () => { keep.set("cw_cap3", null); keep.set("cw_ok", 0); location.reload(); }; }
     const lose = gl.getExtension("WEBGL_lose_context"); if (lose) lose.loseContext();
-    all = PARTS.engine.size + PARTS[pack].size; tick();
+    all = [...PARTS.engine, ...PARTS[pack]].reduce((a, q) => a + q[1], 0); tick();
     let [wasm, data] = await Promise.all([whole("engine"), whole(pack)]);
     msg.textContent = "بنجهّز اللعبة";
     running = true; mark(true);
