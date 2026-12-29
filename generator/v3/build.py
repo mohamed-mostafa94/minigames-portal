@@ -441,6 +441,10 @@ def apply_edit(gj, ov):
             r['FAQ'] = [x for x in fq if x.get('q') and x.get('a')]
         if ct:
             r['CTRL'] = f'<div class="ctrl"><span>🎮</span><span>{html.escape(ct)}</span></div>'
+            # 29 Dec 2026: a page whose migrated data carries structured CONTROLS rows renders those and
+            # ignores CTRL, so the line typed on the admin page never appeared. When the admin writes the
+            # control line, it wins over the migrated rows.
+            r['CONTROLS'] = []
     return gj
 ADDED_NAME = {}
 ADDED_AT = {}
