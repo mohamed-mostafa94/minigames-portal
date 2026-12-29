@@ -6,7 +6,7 @@ import { loadModel, badge, shirt, loadFace, kitQ } from './kit.js';
 import { build, NATIONS, CLUBS, LEGENDS, MINE, newTeam, rate, squad, keeperKit, shadeOf, lum, dist, applyEdits, allFaces } from './teams.js';
 import { com, setLang, setNames, getLang, hush, slot, li } from './lines.js';
 import { Ref, Tape, Entry, Champ, Fin, cheer } from './show.js';
-import { setupPad } from './pad.js?v=20261229b';
+import { setupPad } from './pad.js?v=20261229c';
 import { setupFront, Opening, SET, saveSet, record, loadTac, saveTac, saveCup, cupOf } from './front.js?v=20261228d';
 import { index as keyIndex, onKeys, index2 as keyIndex2 } from './keys.js?v=20261229a';
 import { Ball, R } from './ball.js';

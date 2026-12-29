@@ -38,7 +38,7 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 #pads2 #thru2{right:98px;bottom:18px;width:60px;height:60px;font-size:13.5px;background:radial-gradient(circle at 50% 26%,#4d9ff0,#10559f 72%)}
 #pads2 .pad.down{background:var(--paper);color:var(--ink);text-shadow:none;transform:scale(.95)}
 #stage.duo2.gpad #pads,#stage.duo2.gpad #pads2,#stage.duo2.gpad #stick,#stage.duo2.gpad #stick2{opacity:0!important;pointer-events:none}
-#stage.duo2.gpad #zone,#stage.duo2.gpad #zone2{pointer-events:none}
+#stage.duo2.gpad #zone,#stage.duo2.gpad #zone2{pointer-events:auto}/* اللمس ما يتقفلش أبدًا: لمسة واحدة ترجّع التحكم للمس */
 </style></head>
 <body>
 <div id="stage">
@@ -251,6 +251,6 @@ window.addEventListener('unhandledrejection',function(e){if(!up)bad(e.reason&&e.
 var wd=0,arm=function(ms){clearTimeout(wd);wd=setTimeout(function(){if(!up&&!on)bad('timeout')},ms)},bx0=window.bx;window.bx=function(v){arm(75000);if(bx0)bx0(v)};arm(90000);
 })();
 </script>
-<script type="module" src="m/main.js?v=20261229b"></script>
+<script type="module" src="m/main.js?v=20261229c"></script>
 </body>
 </html>

@@ -31,18 +31,23 @@ export function setupPad(X) {
   // L1 و R1: التبويب أو العنصر اللي بعده
   function tabs(d) { const L = layer(); if (!L) return; const T = { menu: ['tn', 'tc', 'tl', 'tm'].map($), tac: [...$('tabs').children], editor: [...$('edl').children], pick: [...$('pkt').children] }[L.id]; if (!T?.length) return; const i = T.findIndex(b => b.classList.contains('sel')), n = T[(Math.max(0, i) + d + T.length) % T.length], id = L.id; n.click(); const N = { menu: T, tac: [...$('tabs').children], editor: [...$('edl').children], pick: [...$('pkt').children] }[id].find(b => b.classList.contains('sel')); if (N) boxOf(N)?._see?.(N); if (id === 'menu') { focus?.classList.remove('pf'); focus = null; last = null; start(items(L).filter(b => boxOf(b))); } }
   const use = v => { if (used === v) return; used = v; X.on(v); if (!v) { focus?.classList.remove('pf'); focus = null; } };
-  addEventListener('gamepadconnected', e => { idx = e.gamepad.index; }); addEventListener('gamepaddisconnected', () => { idx = -1; use(false); X.inp.x = X.inp.z = 0; X.inp.sprint = false; }); addEventListener('pointerdown', e => { if (e.isTrusted && !(performance.now() < (X.tapAt || 0))) use(false); }, true);
+  addEventListener('gamepadconnected', e => { idx = e.gamepad.index; }); addEventListener('gamepaddisconnected', () => { idx = -1; pad2on = false; use(false); X.inp.x = X.inp.z = 0; X.inp.sprint = false; }); addEventListener('pointerdown', e => { if (e.isTrusted && !(performance.now() < (X.tapAt || 0))) use(false); }, true);
   // دراعين على نفس الجهاز: الأول للاعب الأول، والتاني للاعب التاني
-  const was2 = new Map();
+  const was2 = new Map(); let pad2on = false;
   const readPad = g => { const B = g.buttons.map(b => b.pressed || b.value > .5); let x = dead(g.axes[0] || 0), z = dead(g.axes[1] || 0); if (B[14]) x = -1; if (B[15]) x = 1; if (B[12]) z = -1; if (B[13]) z = 1; const l = Math.hypot(x, z); if (l > 1) { x /= l; z /= l; } return { B, x, z }; };
   return dt => {
     const L = get(), pads = L.filter(q => q && q.connected).sort((a, b) => a.index - b.index), g2 = pads[1];
+    // الدراع التاني ما ياخدش اللاعب التاني غير لما يدوس فعلاً: دراع موصّل وساكت ما يقفلش الكيبورد ولا اللمس
+    if (!X.live()) pad2on = false;
     if (g2 && X.inp2 && X.live() && X.duo && X.duo()) {
       const r2 = readPad(g2), w2 = was2.get(g2.index) || [], h2 = i => r2.B[i] && !w2[i], u2 = i => !r2.B[i] && w2[i];
-      use(true); X.inp2.x = r2.x; X.inp2.z = r2.z; X.inp2.sprint = !!(r2.B[7] || r2.B[5]);
-      if (h2(0)) X.press2('pass'); if (u2(0)) X.lift2('pass'); if (h2(1)) X.press2('pass'); if (u2(1)) X.lift2('pass', .5);
-      if (h2(2)) X.press2('shoot'); if (u2(2)) X.lift2('shoot'); if (h2(3)) X.press2('thru'); if (u2(3)) X.lift2('thru');
-      if (h2(6)) X.skill2('');
+      if (r2.x || r2.z || r2.B.some(Boolean)) { pad2on = true; use(true); }
+      if (pad2on) {
+        X.inp2.x = r2.x; X.inp2.z = r2.z; X.inp2.sprint = !!(r2.B[7] || r2.B[5]);
+        if (h2(0)) X.press2('pass'); if (u2(0)) X.lift2('pass'); if (h2(1)) X.press2('pass'); if (u2(1)) X.lift2('pass', .5);
+        if (h2(2)) X.press2('shoot'); if (u2(2)) X.lift2('shoot'); if (h2(3)) X.press2('thru'); if (u2(3)) X.lift2('thru');
+        if (h2(6)) X.skill2('');
+      }
       was2.set(g2.index, r2.B);
     }
     let g = pads[0] || null;
