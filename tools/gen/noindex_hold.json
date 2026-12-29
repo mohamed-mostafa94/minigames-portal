@@ -137,86 +137,10 @@
    "evidence": "Live read 2026-12-16 without a cache-buster: en/ar/fr all served index,follow and sitemap-games.xml carried 3 medieval-pong lines. Main, 16 Dec 2026: close the index now, do not wait.",
    "recheck": "only after the reviewer says whether the figure appears in the gameplay; if it does not, restore index,follow with the new cover and a play_tests record"
   },
-  "motorcycle-racer-road-mayhem": {
-   "date": "2026-12-17",
-   "reason": "New page from the 17 Dec racing batch. Held noindex until a play test shows the game rendering in the frame; there is no play evidence for it yet.",
-   "evidence": "Batch added 2026-12-17 through batch-A/batch-B; no play-test row with a screenshot exists for this slug in tools/gen/play_tests.json."
-  },
-  "never-leave-the-road": {
-   "date": "2026-12-17",
-   "reason": "New page from the 17 Dec racing batch. Held noindex until a play test shows the game rendering in the frame; there is no play evidence for it yet.",
-   "evidence": "Batch added 2026-12-17 through batch-A/batch-B; no play-test row with a screenshot exists for this slug in tools/gen/play_tests.json."
-  },
-  "crazy-road-mountain-pass": {
-   "date": "2026-12-17",
-   "reason": "New page from the 17 Dec racing batch. Held noindex until a play test shows the game rendering in the frame; there is no play evidence for it yet.",
-   "evidence": "Batch added 2026-12-17 through batch-A/batch-B; no play-test row with a screenshot exists for this slug in tools/gen/play_tests.json."
-  },
-  "one-more-descent": {
-   "date": "2026-12-17",
-   "reason": "New page from the 17 Dec racing batch. Held noindex until a play test shows the game rendering in the frame; there is no play evidence for it yet.",
-   "evidence": "Batch added 2026-12-17 through batch-A/batch-B; no play-test row with a screenshot exists for this slug in tools/gen/play_tests.json."
-  },
-  "wrong-lane-on-the-edge": {
-   "date": "2026-12-17",
-   "reason": "New page from the 17 Dec racing batch. Held noindex until a play test shows the game rendering in the frame; there is no play evidence for it yet.",
-   "evidence": "Batch added 2026-12-17 through batch-A/batch-B; no play-test row with a screenshot exists for this slug in tools/gen/play_tests.json."
-  },
-  "extreme-car-driving-simulator-classic": {
-   "date": "2026-12-17",
-   "reason": "New page from the 17 Dec racing batch. Held noindex until a play test shows the game rendering in the frame; there is no play evidence for it yet.",
-   "evidence": "Batch added 2026-12-17 through batch-A/batch-B; no play-test row with a screenshot exists for this slug in tools/gen/play_tests.json."
-  },
-  "hustle--drift-in-zil": {
-   "date": "2026-12-17",
-   "reason": "New page from the 17 Dec racing batch. Held noindex until a play test shows the game rendering in the frame; there is no play evidence for it yet.",
-   "evidence": "Batch added 2026-12-17 through batch-A/batch-B; no play-test row with a screenshot exists for this slug in tools/gen/play_tests.json."
-  },
-  "moto-escape-keyboard-1-speed": {
-   "date": "2026-12-17",
-   "reason": "New page from the 17 Dec racing batch. Held noindex until a play test shows the game rendering in the frame; there is no play evidence for it yet.",
-   "evidence": "Batch added 2026-12-17 through batch-A/batch-B; no play-test row with a screenshot exists for this slug in tools/gen/play_tests.json."
-  },
-  "pitbike-obby": {
-   "date": "2026-12-17",
-   "reason": "New page from the 17 Dec racing batch. Held noindex until a play test shows the game rendering in the frame; there is no play evidence for it yet.",
-   "evidence": "Batch added 2026-12-17 through batch-A/batch-B; no play-test row with a screenshot exists for this slug in tools/gen/play_tests.json."
-  },
-  "m5-cs-winter-drift": {
-   "date": "2026-12-17",
-   "reason": "New racing page, held from search pending checked play evidence.",
-   "evidence": "New page at game/m5-cs-winter-drift/index.html and language copies; no screenshot-backed play result was supplied to this publishing step."
-  },
-  "extreme-car-driving-stunts": {
-   "date": "2026-12-17",
-   "reason": "New racing page, held from search pending checked play evidence.",
-   "evidence": "New page at game/extreme-car-driving-stunts/index.html and language copies; no screenshot-backed play result was supplied to this publishing step."
-  },
-  "flying-robot-transform-car-games": {
-   "date": "2026-12-17",
-   "reason": "New racing page, held from search pending checked play evidence.",
-   "evidence": "New page at game/flying-robot-transform-car-games/index.html and language copies; no screenshot-backed play result was supplied to this publishing step."
-  },
-  "obby-supercar-race-on-keyboard": {
-   "date": "2026-12-17",
-   "reason": "New racing page, held from search pending checked play evidence.",
-   "evidence": "New page at game/obby-supercar-race-on-keyboard/index.html and language copies; no screenshot-backed play result was supplied to this publishing step."
-  },
-  "obby-drive-your-car-as-far-as-possible": {
-   "date": "2026-12-17",
-   "reason": "New racing page, held from search pending checked play evidence.",
-   "evidence": "New page at game/obby-drive-your-car-as-far-as-possible/index.html and language copies; no screenshot-backed play result was supplied to this publishing step."
-  },
   "road-chase-zombie-shooter": {
    "date": "2026-12-17",
    "reason": "New racing page, held from search pending checked play evidence.",
    "evidence": "New page at game/road-chase-zombie-shooter/index.html and language copies; no screenshot-backed play result was supplied to this publishing step."
-  },
-  "steal-a-bird": {
-   "date": "2026-12-23",
-   "reason": "Held back from the opening round: the owner asked for a new share (OG) picture made from a screenshot inside the game, and every change now goes to him before it goes live. The page opens once the picture is approved.",
-   "evidence": "Main, 23 Dec 2026 17:02, relaying Mohamed.",
-   "recheck": ""
   },
   "fail-run-online": {
    "date": "2026-12-26",
