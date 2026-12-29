@@ -14,3 +14,7 @@ export function setKey(a, c) { if (!DEF[a] || !c) return; const m = get(); for (
 export function reset() { try { localStorage.removeItem(K); } catch { } fire(); }
 export function index() { const m = get(), o = {}; for (const a in m) for (const c of m[a]) o[c] = a === 'run' ? { run: 1 } : AC[a] ? { a: AC[a] } : SK[a] !== undefined ? { skill: SK[a] } : { d: a }; return o; }
 export const onKeys = f => addEventListener('koora-keys', f);
+
+// لاعب تاني على نفس الجهاز: أزرار منفصلة ما بتتصادمش مع أزرار اللاعب الأول
+export const DEF2 = { u: ['KeyT'], d: ['KeyG'], l: ['KeyF'], r: ['KeyH'], run: ['KeyR'], pass: ['KeyY'], shoot: ['KeyU'], thru: ['KeyO'], s1: ['Digit6'], s2: ['Digit7'], s3: ['Digit8'], s4: ['Digit9'], s5: ['Digit0'], sx: ['KeyN'] };
+export function index2() { const o = {}; for (const a in DEF2) for (const c of DEF2[a]) o[c] = a === 'run' ? { run: 1 } : AC[a] ? { a: AC[a] } : SK[a] !== undefined ? { skill: SK[a] } : { d: a }; return o; }
