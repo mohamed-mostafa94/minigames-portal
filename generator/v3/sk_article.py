@@ -21,37 +21,46 @@ A['ar'] = dict(
 <h2>أول تشغيل للعبة</h2>
 <p>أول ما تفتح الرابط تظهر شاشة تحميل عربية بعدّاد نسبة، لأن اللعبة ثلاثية الأبعاد وحجمها كبير نسبيًا مقارنة بألعاب المتصفح الخفيفة، فانتظر حتى يكتمل التحميل قبل أن تضغط أي شيء. بعدها تظهر مقدمة سينمائية قصيرة: عربية مصفّحة تقف وحدها على أرض مبلولة تحت المطر، وعلى يمين الشاشة بطاقة تعريف بالعربية وطبقها وسلاحها الخاص، وتحتها كلمة «المس الشاشة للتخطي».</p>
 <p>المقدمة ليست مجرد ديكور: هي أول مكان تتعرف فيه على فكرة اللعبة، لأن كل عربية في اللعبة لها شخصية مختلفة، بعضها كوبيه عضلات سريع وبعضها عربية نقل ثقيلة، ولكل واحدة سلاح خاص يغيّر طريقة لعبك.</p>
-{fig('sk-1-a1', 'القائمة الرئيسية في حرب السيارات: ملوك الخردة: العربية في المنتصف وأزرار اللعب والجراج والإعدادات')}
+{fig('sk-menu-b1', 'القائمة الرئيسية في حرب السيارات: ملوك الخردة: العربية في المنتصف وأزرار اللعب والجراج والإعدادات')}
 <h2>القائمة الرئيسية</h2>
 <p>القائمة الرئيسية بسيطة ومباشرة: عربيتك في المنتصف على خلفية صحراوية، وعلى اليمين أربعة أزرار كبيرة: «العب لوحدك»، و«العب مع أصحابك وأونلاين»، و«الجراج والتطوير»، و«الإعدادات». وعلى اليسار اسم العربية المختارة وطبقها ووصف سلاحها الخاص، مع سهمين لتقليب العربيات قبل الدخول إلى أي طور.</p>
 <p>هذه الشاشة نفسها تخبرك بعدد الخردة التي جمعتها، في أعلى اليسار، لأن الخردة هي عملة اللعبة الوحيدة، ولا تُشترى بمال حقيقي.</p>
 <h2>الساحات الخمس</h2>
 <p>عند الدخول إلى «العب لوحدك» تجد خمس ساحات ظاهرة وبطاقة سادسة بعلامة استفهام: صحراء أريزونا في أمريكا، ومينا روتردام في هولندا، وشط النيل في مصر، ووادي الجليد في النرويج، وطوكيو بالليل في اليابان، و«أي مكان» التي تختار لك ساحة عشوائية. لكل ساحة شكل وأرض مختلفة، واختيار الأرض ليس تفصيلًا جماليًا فقط، لأنه يغيّر طريقة المناورة والاختباء خلف العوائق.</p>
-{fig('sk-2-a1', 'شاشة تجهيز الجولة: الساحات الخمس وبطاقة «أي مكان» واختيار النوع وعدد الخصوم والصعوبة')}
+{fig('sk-setup-b1', 'شاشة تجهيز الجولة: الساحات الخمس وبطاقة «أي مكان» واختيار النوع وعدد الخصوم والصعوبة')}
+{fig('sk-nile-b1', 'شط النيل: العربية تعبر على سطح المياه تحت الكوبري')}
+{fig('sk-tokyo-b1', 'طوكيو بالليل: بوابة النقل وانفجار وسط الشوارع المضيئة')}
+{fig('sk-ice-b1', 'وادي الجليد في النرويج: قفزة من فوق منصة خشبية على الثلج')}
+{fig('sk-port-b1', 'مينا روتردام وقت الغروب: أوناش الميناء والحاويات')}
 <h2>تجهيز الجولة</h2>
 <p>قبل أن تبدأ تختار أربعة أشياء. الأول الساحة. والثاني نوع الجولة: «تصفية» أو «بالوقت». والثالث عدد الخصوم، من عدو واحد إلى خمسة. والرابع الصعوبة: سهل أو متوسط أو صعب. والقاعدة مكتوبة على الشاشة نفسها بجوار الاختيارات: «تصفية: معاك 3 عربيات، ودمّر كل الخصوم علشان تعدي الجولة». أي أن التصفية ليست جولة واحدة بل سلسلة، ولديك ثلاث محاولات داخل الجولة الواحدة.</p>
 <p>اسم عربيتك يظهر أسفل الشاشة قبل الضغط على «ابدأ الجولة 1»، فتتأكد أنك دخلت بالعربية التي تريدها لا بغيرها.</p>
 <h2>الشاشة أثناء الماتش</h2>
-<p>داخل الماتش الشاشة مقسومة بوضوح. أعلى اليسار رقم الدروع، وتحته اسم عربيتك وعدّاد الخرطوش. وفي الوسط «باقي» بعدد الخصوم الذين لم يُدمَّروا بعد، وبجوارها رقم الجولة. وفي أعلى اليمين خريطة صغيرة تريك مكانك في الساحة والطريق الرئيسي، وهي مهمة لأن الساحات كبيرة والخصوم يتحركون.</p>
-<p>على يمين الشاشة أزرار التحكم للموبايل: سهم «نطة»، وزر «فرامل»، وزر «لفة»، وزر «خاص» للسلاح الخاص، ودائرة تحكم للاتجاه. وعلى الكمبيوتر تستخدم لوحة المفاتيح، وتستطيع أن ترى كل زر وتغيّره من الإعدادات.</p>
-{fig('sk-3-a1', 'داخل الماتش: الدروع والاسم والخرطوش أعلى اليسار، وباقي الخصوم والجولة في الوسط، والخريطة في الزاوية')}
+<p>داخل الماتش الشاشة مقسومة بوضوح. أعلى اليسار اسم عربيتك وتحته شريطان: واحد لصحة العربية وواحد لألواح التصفيح المركبة عليها، ثم عدد العربيات الباقية لك. وفي الوسط «باقي» بعدد الخصوم الذين لم يُدمَّروا بعد، وبجوارها رقم الجولة، وتحتها سهم يشير إلى أقرب خصم والمسافة بينكما بالمتر. وأسفل الشاشة الأسلحة التي تحملها وعدد طلقات كل سلاح. وفي أعلى اليمين خريطة صغيرة تريك مكانك في الساحة والطريق الرئيسي، وهي مهمة لأن الساحات كبيرة والخصوم يتحركون.</p>
+<p>على يمين الشاشة أزرار التحكم للموبايل: سهم «نطة»، وزر «فرامل»، وزر «لفة»، وزر «خاص» للسلاح الخاص، ودائرة تحكم للاتجاه. وعلى الكمبيوتر تستخدم لوحة المفاتيح والماوس، وتجد كل زر مكتوبًا في صفحة «الكيبورد» من الإعدادات.</p>
+{fig('sk-match-b1', 'داخل الماتش في صحراء أريزونا: حالة العربية أعلى اليسار، والسهم إلى أقرب خصم في الوسط، والخريطة في الزاوية')}
+<h2>الخريطة الكبيرة والبوابات ومغارات السلاح</h2>
+<p>صحراء أريزونا هي أكبر ساحات اللعبة: تبدأ العربيات متباعدة، فتبحث عن خصومك بدل أن تجدهم أمامك. زر M يفتح الخريطة كاملة: مكانك بالأبيض، ويظهر الخصم بالأحمر حين يضرب أو يقترب منك، ومعهما البوابات ومنصات الإطلاق وأماكن السلاح والتصليح. والبوابات البرتقالية والزرقاء تنقلك إلى الطرف الآخر من الخريطة.</p>
+<p>أما البوابة الخضراء فتدخلك مغارة تحت الأرض فيها أقوى أسلحة اللعبة: الصواريخ بعيدة المدى، وغارة على مكان تختاره من الخريطة، ومدفع القنص، وعجل الطيران الذي ترتفع به وتضرب من فوق.</p>
+{fig('sk-map-b1', 'خريطة صحراء أريزونا كاملة: البوابات ومغارات السلاح ومنصات الإطلاق وأماكن التصليح')}
 <h2>السلاح والذخيرة</h2>
 <p>أهم شيء تفهمه مبكرًا: أنت لا تبدأ الجولة مسلحًا. حين تحاول أن تضرب وأنت بلا ذخيرة تظهر لك رسالة واضحة في وسط الشاشة: «مافيش ذخيرة. لِمّ سلاح من الطريق». والأرض مليئة بالأشياء التي تُلتقط: صناديق سلاح، وقطع عربية، وذخيرة، وتظهر أمامك بأيقونات واضحة وبعدد بجوارها.</p>
 <p>لذلك أول دقيقة في أي جولة هي مشوار جمع وليس قتالًا. من يذهب للسلاح أولًا ويحافظ على مسافة من الخصوم في البداية يبدأ القتال وهو مسلح، ومن يندفع نحو الخصم فورًا يجد نفسه يهرب بلا سلاح. والرشاش في بعض الأحيان يضرب لوحده إذا شغّلت خيار «الرشاش بيضرب لوحده» من الإعدادات، وهذا مفيد على الموبايل.</p>
 <h2>السيارات والجراج</h2>
 <p>من «الجراج والتطوير» تختار عربيتك وتطورها. الشاشة تعرض العربية بزواياها، وأمامها أربعة أعمدة تقيس أداءها: السرعة، والتسارع، والتدريع، والتحكم. وتحتها أربعة بنود للتطوير: الموتور، والصاج، والسلاح، والكاوتش، ولكل بند سعر بالخردة، وتحته زر تغيير العجل.</p>
 <p>كل عربية لها سلاح خاص مختلف. مثال واضح هو «العقرب»، وهي كوبيه عضلات، وسلاحها الخاص «خط النار»: انطلاقة تترك وراءها خط نار على الأرض يضر من يمر عليه. هذا النوع من الأسلحة يجعل الساحة نفسها سلاحًا، لأنك تستطيع أن تغلق طريقًا على خصمك بدل أن تطارده.</p>
-{fig('sk-4-a1', 'الجراج: العقرب وأعمدة السرعة والتسارع والتدريع والتحكم وبنود التطوير الأربعة')}
+{fig('sk-garage-b1', 'الجراج: عربية «الوحش» وأعمدة السرعة والتسارع والتدريع والتحكم وبنود التطوير الأربعة')}
 <h2>الخردة والتطوير</h2>
 <p>الخردة هي ما يجعلك تتقدم، ومصدرها واضح ومكتوب على شاشة الجراج نفسها: «الخردة بتلقاها من العربيات اللي بتدمرها». أي أن كل عربية تدمرها في الجولة تعطيك خردة تطور بها الموتور أو الصاج أو السلاح أو الكاوتش. ولا يمكن شراء الخردة بمال، فاللعبة لا تبيع قوة، بل تعطيك قوة مقابل لعب.</p>
 <p>التطوير ليس رفاهية: عربية بموتور أقوى تصل إلى صندوق السلاح قبل خصمها، وصاج أقوى يعطيك ثواني إضافية قبل أن تُدمَّر، وسلاح مطور ينهي الجولة أسرع.</p>
 <h2>التحكم على الكمبيوتر والموبايل</h2>
-<p>على الكمبيوتر: W أو السهم الأعلى للبزين، وS أو الأسفل للفرامل والرجوع، وA وD للدركسيون، وC أو Enter لضرب السلاح، و1 إلى 7 لضرب سلاح معيّن مباشرة، وV أو Tab لتغيير السلاح، وF للرشاش، وX للصاروخ البعيد المدى، وShift للسلاح الخاص، وB للنيترو، وQ وE للفة 360 درجة، والمسافة للنطة، وZ أو Ctrl لفرامل اليد، وEsc للإيقاف المؤقت. وكل هذه الأزرار وذراع التحكم يعملان معًا إذا كنت تلعب على الكمبيوتر.</p>
+<p>على الكمبيوتر: W أو السهم الأعلى للبنزين، وS أو الأسفل للفرامل والرجوع، وA وD للدركسيون، وكليك شمال أو X للرشاش، وكليك يمين أو C أو Enter لضرب السلاح، وعجلة الماوس أو V أو Tab لتغيير السلاح، و1 إلى 6 لضرب سلاح معيّن مباشرة، وF لسلاح المغارة، وB للسلاح الخاص، وShift للنيترو، والمسافة للنطة ومرتين للشقلبة، وQ وE للفة 360 درجة، وZ لفرامل اليد، وR للنظر إلى الخلف، وM للخريطة، وEsc أو P للإيقاف المؤقت. وكل هذه الأزرار وذراع التحكم يعملان معًا إذا كنت تلعب على الكمبيوتر.</p>
 <p>وفي صفحة «التحكم» من الإعدادات تختار طريقة السواقة على الموبايل: اتجاه سهل، أو عصاية، أو أزرار، أو ميل الموبايل. وتشغّل أو تقفل البزين الأوتوماتيك، والرشاش الذي يضرب لوحده، ومساعدة التوجيه للهدف، وتضبط حساسية الدركسيون وحجم الأزرار ووضوحها وأماكنها. هذه الخيارات هي الفرق بين لعبة تُلعب بيد واحدة وأخرى تحتاج يدين، فجرّبها حتى تجد ما يناسبك.</p>
+{fig('sk-keys-b1', 'صفحة الكيبورد في الإعدادات: كل أزرار اللعب على الكمبيوتر')}
 <h2>اللعب مع الأصدقاء وأونلاين</h2>
 <p>الطور الثاني في القائمة هو «العب مع أصحابك وأونلاين». تكتب اسمك أولًا، ثم تختار بين ثلاثة: «لعب سريع مع أي حد»، أو «اعمل غرفة لأصحابك»، أو «ادخل بكود». والكود يمكن إرساله لأي صاحب في أي مكان، ويدخل معك نفس الماتش من الجهاز الذي يناسبه.</p>
-{fig('sk-5-a1', 'شاشة اللعب مع الأصدقاء: الاسم، ولعب سريع، وغرفة للأصحاب، ودخول بالكود')}
-<p>وبجوار ذلك طريق ثانٍ لا يحتاج إنترنت خارجيًا: غرفة على نفس الواي فاي أو على نقطة اتصال الموبايل، وقائمة «غرف قريبة منك» تظهر فيها غرف أصحابك على الشبكة نفسها وحدها. في أول زيارة تكون القائمة فارغة، لأنها تنتظر أن يعمل صاحبك غرفة على نفس الشبكة.</p>
+{fig('sk-online-b1', 'شاشة اللعب مع الأصدقاء: الاسم، ولعب سريع، وغرفة للأصحاب، ودخول بالكود')}
+<p>واللاعب من المتصفح يدخل الغرف نفسها مع من يلعب على الموبايل أو الكمبيوتر، بشرط أن يكون الجميع على نسخة اللعبة نفسها. وفي نسختي أندرويد والكمبيوتر طريق ثانٍ لا يحتاج إنترنت خارجيًا: غرفة على نفس الواي فاي أو على نقطة اتصال الموبايل، وقائمة «غرف قريبة منك» تظهر فيها غرف أصحابك على الشبكة نفسها وحدها. في أول زيارة تكون القائمة فارغة، لأنها تنتظر أن يعمل صاحبك غرفة على نفس الشبكة.</p>
 <h2>الإيقاف والإعدادات</h2>
 <p>في أي وقت داخل الماتش تضغط Esc أو زر الإيقاف فتظهر شاشة بأربعة اختيارات: «كمل»، و«من الأول» لتعيد الجولة، و«الإعدادات»، و«اخرج من الماتش». والإعدادات نفسها ست تبويبات: اللعب، والجرافيك، والصوت، والكيبورد، وذراع التحكم، والتحكم، فتقدر تخفف الجرافيك إذا كانت اللعبة ثقيلة على جهازك، أو تكبّر الأزرار إذا كانت صغيرة على شاشتك.</p>
 <h2>نصائح سريعة</h2>
@@ -78,34 +87,43 @@ A['en'] = dict(
 <h2>The first time you open it</h2>
 <p>The link opens on a loading screen with a percentage counter, because the game is 3D and heavy by browser-game standards, so let it finish before you touch anything. Then a short cinematic plays: an armoured car alone on wet ground in the rain, with a card on the right naming the car, its class and its special weapon, and tap the screen to skip underneath.</p>
 <p>The intro is not decoration. It is where you first meet the idea, because each car has its own character, some quick muscle coupes and some heavy trucks, and each special weapon changes how you play.</p>
-{fig('sk-1-a1', 'The main menu: the car in the middle with the play, garage and settings buttons')}
+{fig('sk-menu-b1', 'The main menu: the car in the middle with the play, garage and settings buttons')}
 <h2>The main menu</h2>
 <p>The menu is plain: your car in the middle on a desert backdrop, and four large buttons on the right, Play alone, Play with friends and online, Garage and upgrades, and Settings. On the left the chosen car's name, class and special weapon are written, with two arrows to flick through the cars before you enter any mode. The same screen shows the scrap you have collected, top left, because scrap is the game's only currency and it is never bought with money.</p>
 <h2>The five arenas</h2>
 <p>Play alone shows five arenas and a sixth card with a question mark: Arizona Desert in America, Rotterdam Port in Holland, the Nile Bank in Egypt, Ice Valley in Norway and Tokyo at Night in Japan, plus Any place, which picks one for you. Each arena has its own ground and layout, and the ground is not only a look: it changes how you manoeuvre and where you can hide behind cover.</p>
-{fig('sk-2-a1', 'Round setup: the five arenas, the Any place card, the round type, opponent count and difficulty')}
+{fig('sk-setup-b1', 'Round setup: the five arenas, the Any place card, the round type, opponent count and difficulty')}
+{fig('sk-nile-b1', 'The Nile Bank: the car crosses the water under the bridge')}
+{fig('sk-tokyo-b1', 'Tokyo at Night: a gate and an explosion among the lit streets')}
+{fig('sk-ice-b1', 'Ice Valley in Norway: a jump off a wooden ramp onto the snow')}
+{fig('sk-port-b1', 'Rotterdam Port at sunset: cranes and containers')}
 <h2>Setting up a round</h2>
 <p>Before you start you choose four things: the arena; the round type, Elimination or Timed; the number of opponents, one to five; and the difficulty, easy, medium or hard. The rule sits on the same screen next to the choices: in elimination you have three cars, and you destroy every opponent to pass the round. So elimination is not one fight but a run, and you have three lives inside the round. Your car's name is shown at the bottom before you press start round one, so you can see you are going in with the car you meant.</p>
 <h2>The screen during a match</h2>
-<p>Top left: your armour number, your car's name and the shell counter. In the middle: how many opponents are left, and the round number. Top right: a small map showing where you are and where the main road goes, which matters because the arenas are large and the rivals keep moving.</p>
-<p>Down the right side are the phone controls: a jump arrow, brake, drift, the special weapon button and a steering circle. On a computer you use the keyboard, and every key can be seen and changed in the settings.</p>
-{fig('sk-3-a1', 'In a match: armour, name and shells top left, opponents left and the round in the middle, map in the corner')}
+<p>Top left: your car's name over two bars, one for the car itself and one for the armour plates bolted to it, then how many cars you have left. In the middle: how many opponents are left and the round number, with an arrow under them that points to the nearest rival and gives the distance in metres. At the bottom: the weapons you carry and the shots left in each. Top right: a small map showing where you are and where the main road goes, which matters because the arenas are large and the rivals keep moving.</p>
+<p>Down the right side are the phone controls: a jump arrow, brake, drift, the special weapon button and a steering circle. On a computer you use the keyboard and mouse, and the keyboard page of the settings lists every key.</p>
+{fig('sk-match-b1', 'A match in the Arizona Desert: the state of your car top left, the arrow to the nearest rival in the middle, the map in the corner')}
+<h2>The big map, the gates and the weapon caves</h2>
+<p>The Arizona Desert is the largest arena in the game: cars start far apart, so you search for your rivals instead of finding them in front of you. The M key opens the whole map: you are white, a rival shows in red when he fires or comes close, and the map also marks the gates, the launch pads, the weapons and the repairs. The orange and blue gates carry you to the far side of the map.</p>
+<p>A green gate takes you into an underground cave that holds the strongest weapons in the game: long-range missiles, a strike on a spot you choose on the map, a sniper cannon, and flying wheels that lift the car so you can shoot from above.</p>
+{fig('sk-map-b1', 'The full map of the Arizona Desert: gates, weapon caves, launch pads and repairs')}
 <h2>Weapons and ammunition</h2>
 <p>You do not start a round armed. Try to fire with nothing and the game puts it plainly across the middle of the screen: no ammo, pick a weapon up from the road. The ground is full of pickups, weapon crates, car parts and ammunition, each with a clear icon and a number beside it.</p>
 <p>So the first minute of any round is a collecting trip, not a fight. Whoever goes for a weapon first and keeps distance early starts the fight armed, and whoever charges straight at a rival finds himself running with nothing. The machine gun can also fire on its own if you switch on auto fire in the settings, which helps on a phone.</p>
 <h2>Cars and the garage</h2>
 <p>Garage and upgrades shows the car from every side with four bars in front of it: speed, acceleration, armour and handling. Below them four things can be upgraded, engine, body, weapon and tyres, each with a scrap price, and a button under them changes the wheels.</p>
 <p>Every car has a different special weapon. The Scorpion is a clear example: a muscle coupe whose special is a line of fire, a dash that leaves a burning trail on the ground. That kind of weapon makes the arena itself a weapon, because you can close a route on a rival instead of chasing him.</p>
-{fig('sk-4-a1', 'The garage: the Scorpion, its four bars and the four upgrade lines')}
+{fig('sk-garage-b1', 'The garage: the Beast pickup, its four bars and the four upgrade lines')}
 <h2>Scrap and upgrades</h2>
 <p>Scrap is what moves you forward, and the garage screen says where it comes from: scrap is what you take from the cars you destroy. Every car you wreck in a round pays for an engine, body, weapon or tyre upgrade, and scrap cannot be bought with money, so the game sells no power, it gives it for playing. A stronger engine reaches a weapon crate first, better armour gives you a few more seconds, and a better weapon ends a round sooner.</p>
 <h2>Controls on computer and phone</h2>
-<p>On a computer: W or up to accelerate, S or down to brake and reverse, A and D to steer, C or Enter to fire, 1 to 7 to fire a named weapon, V or Tab to switch weapon, F for the machine gun, X for the long-range missile, Shift for the special, B for nitro, Q and E for a 360 spin, Space to jump, Z or Ctrl for the handbrake and Esc to pause. The keys and a controller both work.</p>
+<p>On a computer: W or up to accelerate, S or down to brake and reverse, A and D to steer, left click or X for the machine gun, right click, C or Enter to fire your weapon, the mouse wheel, V or Tab to switch weapon, 1 to 6 to fire a named weapon, F for the cave weapon, B for the special, Shift for nitro, Space to jump and twice to flip, Q and E for a 360 spin, Z for the handbrake, R to look behind, M for the map and Esc or P to pause. The keys and a controller both work.</p>
 <p>On the controls page of the settings you choose how the car steers on a phone: easy direction, joystick, buttons or tilting the phone. You also switch auto acceleration, the self-firing machine gun and aim assist on or off, and set steering sensitivity, button size, clarity and placement. Those options are the difference between a game you can play one-handed and one that needs both, so try them until one fits.</p>
+{fig('sk-keys-b1', 'The keyboard page in the settings: every key for playing on a computer')}
 <h2>Playing with friends and online</h2>
 <p>The second mode is Play with friends and online. You type a name, then choose quick play against anyone, create a room for your friends, or join with a code. The code can go to a friend anywhere and he joins the same match from whatever device he has.</p>
-{fig('sk-5-a1', 'The friends screen: your name, quick play, a room for your friends, and joining by code')}
-<p>Beside that there is a route that needs no outside connection: a room on the same Wi-Fi or on a phone hotspot, with a nearby-rooms list that fills with your friends' rooms on the same network. On a first visit the list is empty, because it waits for a friend to open a room there.</p>
+{fig('sk-online-b1', 'The friends screen: your name, quick play, a room for your friends, and joining by code')}
+<p>A player in the browser joins the same rooms as players on a phone or a computer, as long as everyone is on the same version of the game. The Android and computer versions also have a route that needs no outside connection: a room on the same Wi-Fi or on a phone hotspot, with a nearby-rooms list that fills with your friends' rooms on the same network. On a first visit the list is empty, because it waits for a friend to open a room there.</p>
 <h2>Pausing and settings</h2>
 <p>At any point Esc or the pause button shows four choices: resume, restart the round, settings, and leave the match. The settings hold six tabs, play, graphics, sound, keyboard, controller and controls, so you can lower the graphics if the game feels heavy, or enlarge the buttons if they are small on your screen.</p>
 <h2>Quick tips</h2>
@@ -132,33 +150,42 @@ A['fr'] = dict(
 <h2>La première ouverture</h2>
 <p>Le lien s’ouvre sur un écran de chargement avec un pourcentage, car le jeu est en 3D et lourd pour un jeu de navigateur : laisse-le finir avant de toucher à quoi que ce soit. Ensuite passe une courte cinématique : une voiture blindée seule sur un sol mouillé, sous la pluie, avec à droite une carte qui nomme la voiture, sa catégorie et son arme spéciale, et dessous les mots touche l’écran pour passer.</p>
 <p>L’introduction n’est pas décorative : chaque voiture a un caractère différent, certains coupés muscle rapides et certains camions lourds, et l’arme spéciale de chacune change ta façon de jouer.</p>
-{fig('sk-1-a1', 'Le menu principal : la voiture au centre, avec les boutons de jeu, de garage et de réglages')}
+{fig('sk-menu-b1', 'Le menu principal : la voiture au centre, avec les boutons de jeu, de garage et de réglages')}
 <h2>Le menu principal</h2>
 <p>Le menu est simple : ta voiture au centre sur un fond de désert, et quatre grands boutons à droite, Jouer seul, Jouer avec tes amis et en ligne, Garage et améliorations, et Réglages. À gauche sont écrits le nom de la voiture choisie, sa catégorie et son arme spéciale, avec deux flèches pour passer de l’une à l’autre. Le même écran montre la ferraille réunie, en haut à gauche, car c’est la seule monnaie du jeu et elle ne s’achète jamais avec de l’argent réel.</p>
 <h2>Les cinq arènes</h2>
 <p>Jouer seul affiche cinq arènes et une sixième carte marquée d’un point d’interrogation : désert d’Arizona aux États-Unis, port de Rotterdam aux Pays-Bas, rive du Nil en Égypte, vallée de glace en Norvège et Tokyo de nuit au Japon, plus N’importe où, qui en choisit une pour toi. Chaque arène a son sol et sa disposition, et le sol n’est pas qu’un décor : il change ta façon de manœuvrer et de te cacher derrière un abri.</p>
-{fig('sk-2-a1', 'Préparation de la manche : les cinq arènes, la carte N’importe où, le type, le nombre d’adversaires et la difficulté')}
+{fig('sk-setup-b1', 'Préparation de la manche : les cinq arènes, la carte N’importe où, le type, le nombre d’adversaires et la difficulté')}
+{fig('sk-nile-b1', 'La rive du Nil : la voiture traverse l’eau sous le pont')}
+{fig('sk-tokyo-b1', 'Tokyo de nuit : un portail et une explosion au milieu des rues éclairées')}
+{fig('sk-ice-b1', 'La vallée de glace en Norvège : un saut depuis une rampe en bois sur la neige')}
+{fig('sk-port-b1', 'Le port de Rotterdam au coucher du soleil : grues et conteneurs')}
 <h2>Préparer une manche</h2>
 <p>Avant de commencer, tu choisis quatre choses : l’arène ; le type de manche, élimination ou chronométrée ; le nombre d’adversaires, de un à cinq ; et la difficulté, facile, moyenne ou difficile. La règle est écrite sur le même écran, à côté des choix : en élimination tu as trois voitures, et tu détruis tous les adversaires pour passer la manche. L’élimination n’est donc pas un seul combat mais une série, avec trois vies dans la manche. Le nom de ta voiture s’affiche en bas avant que tu appuies sur départ, pour que tu voies avec quelle voiture tu entres.</p>
 <h2>L’écran pendant un match</h2>
-<p>En haut à gauche : ton blindage, le nom de ta voiture et le compteur de munitions. Au milieu : le nombre d’adversaires restants et le numéro de la manche. En haut à droite : une petite carte qui montre où tu es et où va la route principale, ce qui compte parce que les arènes sont grandes et les rivaux bougent. Sur la droite, les commandes du téléphone : saut, frein, dérapage, arme spéciale et un cercle de direction. Sur ordinateur tu utilises le clavier, et chaque touche se change dans les réglages.</p>
-{fig('sk-3-a1', 'Pendant un match : blindage, nom et munitions en haut à gauche, adversaires restants au milieu, carte dans le coin')}
+<p>En haut à gauche : le nom de ta voiture au-dessus de deux barres, une pour la voiture et une pour les plaques de blindage fixées dessus, puis le nombre de voitures qu’il te reste. Au milieu : le nombre d’adversaires restants et le numéro de la manche, avec dessous une flèche vers le rival le plus proche et sa distance en mètres. En bas : les armes que tu portes et les tirs restants. En haut à droite : une petite carte qui montre où tu es et où va la route principale, ce qui compte parce que les arènes sont grandes et les rivaux bougent. Sur la droite, les commandes du téléphone : saut, frein, dérapage, arme spéciale et un cercle de direction. Sur ordinateur tu utilises le clavier et la souris, et la page clavier des réglages montre toutes les touches.</p>
+{fig('sk-match-b1', 'Un match dans le désert d’Arizona : l’état de ta voiture en haut à gauche, la flèche vers le rival le plus proche au milieu, la carte dans le coin')}
+<h2>La grande carte, les portails et les grottes d’armes</h2>
+<p>Le désert d’Arizona est la plus grande arène du jeu : les voitures partent loin les unes des autres, et tu cherches tes rivaux au lieu de les trouver devant toi. La touche M ouvre la carte entière : tu es en blanc, un rival apparaît en rouge quand il tire ou s’approche, et la carte montre aussi les portails, les rampes de lancement, les armes et les réparations. Les portails orange et bleus t’emmènent de l’autre côté de la carte.</p>
+<p>Un portail vert te fait entrer dans une grotte souterraine qui garde les armes les plus fortes du jeu : les missiles longue portée, une frappe sur un endroit choisi sur la carte, le canon de précision, et des roues volantes qui soulèvent la voiture pour tirer d’en haut.</p>
+{fig('sk-map-b1', 'La carte entière du désert d’Arizona : portails, grottes d’armes, rampes de lancement et réparations')}
 <h2>Armes et munitions</h2>
 <p>On ne commence pas une manche armé. Si tu tires sans rien, le jeu l’écrit en clair au milieu de l’écran : pas de munitions, ramasse une arme sur la route. Le sol est couvert d’objets à prendre, caisses d’armes, pièces de voiture et munitions, chacun avec une icône nette et un nombre à côté.</p>
 <p>La première minute d’une manche est donc une collecte, pas un combat. Celui qui va chercher une arme d’abord et garde ses distances commence le combat armé, et celui qui fonce sur un rival se retrouve à fuir sans rien. La mitrailleuse peut aussi tirer toute seule si tu actives cette option dans les réglages, ce qui aide sur téléphone.</p>
 <h2>Les voitures et le garage</h2>
 <p>Garage et améliorations montre la voiture sous tous les angles avec quatre barres devant elle : vitesse, accélération, blindage et maniabilité. Dessous, quatre éléments s’améliorent, moteur, carrosserie, arme et pneus, chacun avec un prix en ferraille, et un bouton sous eux change les roues.</p>
 <p>Chaque voiture a une arme spéciale différente. Le Scorpion en est l’exemple clair : un coupé muscle dont la spéciale est une ligne de feu, une accélération qui laisse une traînée enflammée au sol. Ce genre d’arme fait de l’arène une arme aussi, car tu peux fermer une route à un rival au lieu de le poursuivre.</p>
-{fig('sk-4-a1', 'Le garage : le Scorpion, ses quatre barres et les quatre lignes d’amélioration')}
+{fig('sk-garage-b1', 'Le garage : le pick-up la Bête, ses quatre barres et les quatre lignes d’amélioration')}
 <h2>Ferraille et améliorations</h2>
 <p>La ferraille fait avancer, et l’écran du garage dit d’où elle vient : elle vient des voitures que tu détruis. Chaque voiture détruite paie une amélioration de moteur, de carrosserie, d’arme ou de pneus, et la ferraille ne s’achète pas : le jeu ne vend pas de puissance, il la donne en échange de jeu. Un moteur plus fort atteint une caisse d’arme avant un rival, un meilleur blindage te donne quelques secondes de plus, et une meilleure arme termine la manche plus vite.</p>
 <h2>Commandes sur ordinateur et téléphone</h2>
-<p>Sur ordinateur : W ou haut pour accélérer, S ou bas pour freiner et reculer, A et D pour diriger, C ou Entrée pour tirer, 1 à 7 pour tirer une arme précise, V ou Tab pour changer d’arme, F pour la mitrailleuse, X pour le missile longue portée, Maj pour l’arme spéciale, B pour le nitro, Q et E pour un 360, Espace pour sauter, Z ou Ctrl pour le frein à main et Échap pour la pause. Les touches et une manette fonctionnent ensemble.</p>
+<p>Sur ordinateur : W ou haut pour accélérer, S ou bas pour freiner et reculer, A et D pour diriger, clic gauche ou X pour la mitrailleuse, clic droit, C ou Entrée pour tirer avec ton arme, la molette, V ou Tab pour changer d’arme, 1 à 6 pour tirer une arme précise, F pour l’arme de grotte, B pour l’arme spéciale, Maj pour le nitro, Espace pour sauter et deux fois pour un salto, Q et E pour un 360, Z pour le frein à main, R pour regarder derrière, M pour la carte et Échap ou P pour la pause. Les touches et une manette fonctionnent ensemble.</p>
 <p>Sur la page commandes des réglages, tu choisis la façon de conduire sur téléphone : direction simple, joystick, boutons ou inclinaison. Tu actives ou coupes l’accélération automatique, la mitrailleuse qui tire seule et l’aide à la visée, et tu règles la sensibilité, la taille, la netteté et la place des boutons. Ces options font la différence entre un jeu à une main et un jeu à deux, alors essaie-les jusqu’à trouver la bonne.</p>
+{fig('sk-keys-b1', 'La page clavier des réglages : toutes les touches pour jouer sur ordinateur')}
 <h2>Jouer entre amis et en ligne</h2>
 <p>Le deuxième mode est Jouer avec tes amis et en ligne. Tu écris un nom, puis tu choisis une partie rapide contre n’importe qui, un salon pour tes amis, ou une entrée avec un code. Le code peut partir chez un ami n’importe où et il rejoint le même match depuis l’appareil qu’il veut.</p>
-{fig('sk-5-a1', 'L’écran entre amis : ton nom, la partie rapide, un salon pour tes amis et l’entrée par code')}
-<p>À côté, une voie sans connexion extérieure : un salon sur le même Wi-Fi ou sur le partage de connexion du téléphone, avec une liste de salons proches qui se remplit avec les salons de tes amis sur le même réseau. À la première visite la liste est vide, car elle attend qu’un ami ouvre un salon sur ce réseau.</p>
+{fig('sk-online-b1', 'L’écran entre amis : ton nom, la partie rapide, un salon pour tes amis et l’entrée par code')}
+<p>Un joueur dans le navigateur rejoint les mêmes salons que ceux qui jouent sur téléphone ou ordinateur, à condition que tous aient la même version du jeu. Les versions Android et ordinateur ont aussi une voie sans connexion extérieure : un salon sur le même Wi-Fi ou sur le partage de connexion du téléphone, avec une liste de salons proches qui se remplit avec les salons de tes amis sur le même réseau. À la première visite la liste est vide, car elle attend qu’un ami ouvre un salon sur ce réseau.</p>
 <h2>Pause et réglages</h2>
 <p>À tout moment dans un match, Échap ou le bouton pause affiche quatre choix : reprendre, recommencer la manche, réglages, et quitter le match. Les réglages comptent six onglets, jeu, graphismes, son, clavier, manette et commandes, pour baisser les graphismes si le jeu est lourd ou agrandir les boutons s’ils sont petits sur ton écran.</p>
 <h2>Conseils rapides</h2>
@@ -187,8 +214,8 @@ for l, pre in PRE.items():
                      (r'<meta property="og:description" content="[^"]*"', f'<meta property="og:description" content="{e(d["desc"])}"'),
                      (r'<meta name="twitter:title" content="[^"]*"', f'<meta name="twitter:title" content="{e(d["title"])}"'),
                      (r'<meta name="twitter:description" content="[^"]*"', f'<meta name="twitter:description" content="{e(d["desc"])}"'),
-                     (r'<meta property="og:image" content="[^"]*"', '<meta property="og:image" content="https://boxgames.online/assets/content/scrap-kings/cover-splash-a1.webp"'),
-                     (r'<meta name="twitter:image" content="[^"]*"', '<meta name="twitter:image" content="https://boxgames.online/assets/content/scrap-kings/cover-splash-a1.webp"')]:
+                     (r'<meta property="og:image" content="[^"]*"', '<meta property="og:image" content="https://boxgames.online/assets/content/scrap-kings/cover-b1.webp"'),
+                     (r'<meta name="twitter:image" content="[^"]*"', '<meta name="twitter:image" content="https://boxgames.online/assets/content/scrap-kings/cover-b1.webp"')]:
         s = re.sub(pat, val, s)
     s = re.sub(r'<meta property="og:image:alt" content="[^"]*"', '<meta property="og:image:alt" content="Car War: Scrap Kings"', s)
     game = f'/{pre}game/{SLUG}/'
@@ -197,15 +224,15 @@ for l, pre in PRE.items():
     ld = {'@context': 'https://schema.org', '@type': 'VideoGame', 'name': 'Car War: Scrap Kings', 'url': url, 'inLanguage': l,
           'description': d['desc'], 'genre': ['Action', 'Racing'], 'gamePlatform': ['Web browser'],
           'operatingSystem': 'Web', 'applicationCategory': 'GameApplication',
-          'playMode': ['SinglePlayer', 'MultiPlayer'], 'image': 'https://boxgames.online/assets/content/scrap-kings/cover-splash-a1.webp',
+          'playMode': ['SinglePlayer', 'MultiPlayer'], 'image': 'https://boxgames.online/assets/content/scrap-kings/cover-b1.webp',
           'author': {'@type': 'Organization', 'name': 'Box Games', 'url': 'https://boxgames.online/'},
           'publisher': {'@type': 'Organization', 'name': 'Box Games', 'url': 'https://boxgames.online/'},
           'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'}}
     cta = f'<p class="ow-cta"><a class="ow-btn" href="{game}">{e(d["play"])}</a></p>'
     body = FIGRE.sub(lambda m: fig(m.group(1), m.group(2)), d['body'])
-    main = (f'<main class="ow"><div class="ow-head"><img alt="Car War: Scrap Kings" src="/assets/icons/added/scrap-kings-icon-a1.webp"><div><h1>{e(d["h1"])}</h1>'
+    main = (f'<main class="ow"><div class="ow-head"><img alt="Car War: Scrap Kings" src="/assets/icons/added/scrap-kings-logo-c-v3-512.webp"><div><h1>{e(d["h1"])}</h1>'
             f'<span class="ow-kind">{e(KIND[l])}</span></div></div><p class="ow-lede">{e(d["lede"])}</p>{cta}'
-            f'<div class="ow-more">{fig("cover-splash-a1", "Car War: Scrap Kings")}{links}{body}{links}</div>'
+            f'<div class="ow-more">{fig("cover-b1", "Car War: Scrap Kings")}{links}{body}{links}</div>'
             f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></main>')
     s = re.sub(r'<main class="ow">.*?</main>', lambda m: main, s, count=1, flags=re.S)
     out = Path(f'data/v3/legacy/{pre}from-box-games/{SLUG}/index.html')

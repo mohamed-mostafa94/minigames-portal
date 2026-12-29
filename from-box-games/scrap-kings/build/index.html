@@ -1,346 +1,91 @@
 <!DOCTYPE html>
-<html lang="en">
-	<head>
-		<meta charset="utf-8">
-		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
-		<title>ملوك الخردة — سكراب كينجز</title>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>حرب السيارات: ملوك الخردة | Car War: Scrap Kings</title>
+<meta name="description" content="حرب السيارات: ملوك الخردة. سوق، لمّ الأسلحة من المغارات، ودمّر خصومك لوحدك أو مع أصحابك أونلاين.">
 <meta name="robots" content="noindex,nofollow">
-		<style>
-html, body, #canvas {
-	margin: 0;
-	padding: 0;
-	border: 0;
-}
-
-body {
-	color: white;
-	background-color: black;
-	overflow: hidden;
-	touch-action: none;
-}
-
-#canvas {
-	display: block;
-}
-
-#canvas:focus {
-	outline: none;
-}
-
-#status, #status-splash, #status-progress {
-	position: absolute;
-	left: 0;
-	right: 0;
-}
-
-#status, #status-splash {
-	top: 0;
-	bottom: 0;
-}
-
-#status {
-	background-color: #0d0b0a;
-	display: flex;
-	flex-direction: column;
-	justify-content: center;
-	align-items: center;
-	visibility: hidden;
-}
-
-#status-splash {
-	max-height: 100%;
-	max-width: 100%;
-	margin: auto;
-}
-
-#status-splash.show-image--false {
-	display: none;
-}
-
-#status-splash.fullsize--true {
-	height: 100%;
-	width: 100%;
-	object-fit: contain;
-}
-
-#status-splash.use-filter--false {
-	image-rendering: pixelated;
-}
-
-#status-progress, #status-notice {
-	display: none;
-}
-
-#status-progress {
-	bottom: 10%;
-	width: 50%;
-	margin: 0 auto;
-}
-
-#status-notice {
-	background-color: #5b3943;
-	border-radius: 0.5rem;
-	border: 1px solid #9b3943;
-	color: #e0e0e0;
-	font-family: 'Noto Sans', 'Droid Sans', Arial, sans-serif;
-	line-height: 1.3;
-	margin: 0 2rem;
-	overflow: hidden;
-	padding: 1rem;
-	text-align: center;
-	z-index: 1;
-}
-		</style>
-		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
-<link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
-
-	<style>
-html,body{margin:0;height:100%;background:#0a0908;color:#fff;overflow:hidden;touch-action:none}
-#sk{position:fixed;inset:0;z-index:9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#0a0908;transition:opacity .4s;font:700 16px/1.5 system-ui,Tahoma,sans-serif}
-#sk b{font:800 26px/1.2 system-ui,Tahoma,sans-serif}
-#sk p{margin:0;opacity:.8}
-#sk s{max-width:min(80vw,420px);text-align:center;font:600 13px/1.5 system-ui,Tahoma,sans-serif;opacity:.65;min-height:1.4em;text-decoration:none}
-#sk .w{width:min(64vw,320px);height:10px;border-radius:6px;background:#ffffff22;overflow:hidden}
-#sk .w i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ffb347,#ff6b35);transition:width .2s}
-/* phone held upright: turn the whole page, loader and game, into landscape */
-html.rot body{position:fixed;left:0;top:0;width:100vh;height:100vw;overflow:hidden;transform-origin:0 0;transform:translateX(100vw) rotate(90deg)}
-html.rot #canvas{width:100vh!important;height:100vw!important}
-html.rot #sk{width:100vh;height:100vw}
+<meta name="theme-color" content="#0b0a09">
+<link rel="icon" href="index.icon.png">
+<style>
+html,body{margin:0;height:100%;background:#0b0a09;overflow:hidden;touch-action:none;overscroll-behavior:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+canvas{display:block;position:absolute;inset:0;outline:none;width:100%;height:100%}
+#boot{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:clamp(5px,1.5vh,14px);color:#e9e4d8;font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif;text-align:center;padding:0 16px clamp(8px,3vh,28px);box-sizing:border-box;background:url(cover.jpg?v=0.6.4) center bottom/cover #0b0a09}
+#boot img{position:absolute;left:18px;bottom:clamp(10px,3vh,28px);height:clamp(30px,8.5vh,70px)}
+h1{margin:0;font-size:clamp(15px,4.6vh,38px);line-height:1.2;font-weight:800}
+#boot p{margin:0;font-size:clamp(11px,2.4vh,17px);color:#cfc8b9;max-width:min(680px,70vw);line-height:1.5;text-shadow:0 1px 3px #000}
+#bar{width:min(420px,76vw);height:8px;background:rgba(255,255,255,.16)}
+#bar i{display:block;height:100%;width:0;background:#e0862c}
+#go{display:none;border:0;background:#e0862c;color:#17110a;font:800 clamp(16px,3.8vh,28px) "Cairo","Segoe UI",Tahoma,Arial,sans-serif;padding:.32em 2.2em;cursor:pointer}
+#go:focus-visible{outline:3px solid #e9e4d8;outline-offset:4px}
+#turn{display:none;position:absolute;inset:0;background:#0b0a09;color:#e9e4d8;align-items:center;justify-content:center;flex-direction:column;gap:18px;font:700 22px "Cairo","Segoe UI",Tahoma,Arial,sans-serif;z-index:5;text-align:center}
+#turn svg{width:84px;height:84px}
+@media (orientation:portrait) and (pointer:coarse){#turn{display:flex}}
 </style>
 </head>
-	<body>
-		<div id="sk"><b>ملوك الخردة</b><div class="w"><i></i></div><p>بنجهّز اللعبة… 0%</p><s></s></div><canvas id="canvas">
-			Your browser does not support the canvas tag.
-		</canvas>
-
-		<noscript>
-			Your browser does not support JavaScript.
-		</noscript>
-
-		<div id="status">
-			<img id="status-splash" class="show-image--false fullsize--true use-filter--true" src="index.png" alt="">
-			<progress id="status-progress"></progress>
-			<div id="status-notice"></div>
-		</div>
-
-		<script>
-/* chunked loader: Cloudflare refuses files over 25 MB, so the pack and the engine
-   binary arrive in 8 MB pieces. Progress counts bytes as they arrive (not whole
-   pieces), a piece that stops sending bytes is dropped and retried, and the data
-   reaches Godot as a Blob so nothing is copied twice. */
-(function () {
-  var M = {"pck":{"n":21,"size":170034056},"wasm":{"n":5,"size":39514754},"chunk":8388608};
-  function applyOrient() {
-    var coarse = (window.matchMedia && matchMedia('(pointer:coarse)').matches) || ('ontouchstart' in window);
-    var upright = window.innerHeight > window.innerWidth;
-    document.documentElement.classList.toggle('rot', !!(coarse && upright));
-  }
-  applyOrient();
-  addEventListener('resize', applyOrient);
-  addEventListener('orientationchange', function () { setTimeout(applyOrient, 120); });
-  var bar = document.querySelector('#sk i'), say = document.querySelector('#sk p'), hint = document.querySelector('#sk s');
-  var total = M.pck.size + M.wasm.size, done = 0, parts = {pck: [], wasm: []}, ready = {}, started = Date.now();
-
-  function mb(n) { return Math.round(n / 1048576); }
-  function show() {
-    var pct = Math.min(99, Math.floor(done * 100 / total));
-    if (bar) bar.style.width = pct + '%';
-    if (say) say.textContent = 'بنجهّز اللعبة… ' + pct + '% (' + mb(done) + ' من ' + mb(total) + ' ميجا)';
-    if (hint && !hint.dataset.on && Date.now() - started > 25000 && pct < 3) {
-      hint.dataset.on = '1';
-      hint.textContent = 'التحميل بطيء على الشبكة دي. لو واقف خالص، افتح اللينك في كروم.';
-    }
-  }
-
-  function piece(url, add, tries) {
-    var ctl = new AbortController(), watchdog, last = Date.now();
-    function arm() {
-      clearTimeout(watchdog);
-      watchdog = setTimeout(function () { ctl.abort(); }, 30000);
-    }
-    arm();
-    return fetch(url, {signal: ctl.signal, cache: 'force-cache'}).then(function (r) {
-      if (!r.ok) throw new Error(url + ' ' + r.status);
-      if (!r.body || !r.body.getReader) {
-        return r.arrayBuffer().then(function (b) { add(b.byteLength); return new Blob([b]); });
-      }
-      var reader = r.body.getReader(), got = [];
-      function pump() {
-        return reader.read().then(function (res) {
-          if (res.done) { clearTimeout(watchdog); return new Blob(got); }
-          got.push(res.value); add(res.value.length); last = Date.now(); arm();
-          return pump();
-        });
-      }
-      return pump();
-    }).then(function (blob) {
-      clearTimeout(watchdog);
-      return blob;
-    }).catch(function (e) {
-      clearTimeout(watchdog);
-      if (tries <= 1) throw e;
-      if (say) say.textContent = 'بنعيد المحاولة…';
-      return new Promise(function (r) { setTimeout(r, 1200); }).then(function () { return piece(url, add, tries - 1); });
-    });
-  }
-
-  function bundle(kind) {
-    var queue = [], lanes = 3, workers = [];
-    for (var i = 0; i < M[kind].n; i++) queue.push(i);
-    function lane() {
-      if (!queue.length) return Promise.resolve();
-      var i = queue.shift();
-      var url = (kind === 'pck' ? 'game/game' : 'core/core') + String(i).padStart(2, '0') + '.bin';
-      return piece(url, function (n) { done += n; show(); }, 3).then(function (blob) {
-        parts[kind][i] = blob;
-        return lane();
-      });
-    }
-    for (var w = 0; w < Math.min(lanes, queue.length); w++) workers.push(lane());
-    return Promise.all(workers).then(function () {
-      ready[kind] = new Blob(parts[kind], {type: kind === 'wasm' ? 'application/wasm' : 'application/octet-stream'});
-      parts[kind] = null;
-    });
-  }
-
-  var real = window.fetch.bind(window);
-  window.fetch = function (u, o) {
-    var s = String((u && u.url) || u);
-    var m = s.match(/index\.(pck|wasm)(\?|$)/);
-    if (!m) return real(u, o);
-    var kind = m[1] === 'pck' ? 'pck' : 'wasm';
-    return go.then(function () {
-      var blob = ready[kind];
-      return new Response(blob, {
-        status: 200,
-        headers: {
-          'Content-Type': kind === 'wasm' ? 'application/wasm' : 'application/octet-stream',
-          'Content-Length': String(blob.size)
-        }
-      });
-    });
-  };
-
-  show();
-  var go = Promise.all([bundle('pck'), bundle('wasm')]);
-  go.then(function () {
-    if (bar) bar.style.width = '100%';
-    if (say) say.textContent = 'بنجهّز اللعبة… 100%';
-    var sk = document.querySelector('#sk');
-    if (sk) { sk.style.opacity = '0'; setTimeout(function () { sk.remove(); }, 400); }
-  }).catch(function (e) {
-    if (say) say.textContent = 'التحميل وقف — دوس هنا لتجربة تاني.';
-    if (say) { say.style.cursor = 'pointer'; say.onclick = function () { location.reload(); }; }
-    console.error(e);
-  });
-})();
-</script>
+<body>
+<canvas id="canvas" tabindex="0"></canvas>
+<div id="boot">
+  <img src="logo.png" alt="Box Games">
+  <h1>حرب السيارات: ملوك الخردة</h1>
+  <div id="bar" role="progressbar" aria-label="تحميل اللعبة"><i id="fill"></i></div>
+  <button id="go">ابدأ اللعب</button>
+  <p id="msg">بنحمّل اللعبة</p>
+</div>
+<div id="turn"><svg viewBox="0 0 24 24" fill="none" stroke="#e0862c" stroke-width="1.6"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M20.5 9.5a8.8 8.8 0 0 1-1.2 6M19 17l.3-1.6 1.6.4" /></svg><div>لفّ الموبايل بالعرض علشان تلعب</div></div>
 <script src="index.js"></script>
-		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":170034056,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
-const GODOT_THREADS_ENABLED = false;
-const engine = new Engine(GODOT_CONFIG);
-
-(function () {
-	const statusOverlay = document.getElementById('status');
-	const statusProgress = document.getElementById('status-progress');
-	const statusNotice = document.getElementById('status-notice');
-
-	let initializing = true;
-	let statusMode = '';
-
-	function setStatusMode(mode) {
-		if (statusMode === mode || !initializing) {
-			return;
-		}
-		if (mode === 'hidden') {
-			statusOverlay.remove();
-			initializing = false;
-			return;
-		}
-		statusOverlay.style.visibility = 'visible';
-		statusProgress.style.display = mode === 'progress' ? 'block' : 'none';
-		statusNotice.style.display = mode === 'notice' ? 'block' : 'none';
-		statusMode = mode;
-	}
-
-	function setStatusNotice(text) {
-		while (statusNotice.lastChild) {
-			statusNotice.removeChild(statusNotice.lastChild);
-		}
-		const lines = text.split('\n');
-		lines.forEach((line) => {
-			statusNotice.appendChild(document.createTextNode(line));
-			statusNotice.appendChild(document.createElement('br'));
-		});
-	}
-
-	function displayFailureNotice(err) {
-		console.error(err);
-		if (err instanceof Error) {
-			setStatusNotice(err.message);
-		} else if (typeof err === 'string') {
-			setStatusNotice(err);
-		} else {
-			setStatusNotice('An unknown error occurred.');
-		}
-		setStatusMode('notice');
-		initializing = false;
-	}
-
-	const missing = Engine.getMissingFeatures({
-		threads: GODOT_THREADS_ENABLED,
-	});
-
-	if (missing.length !== 0) {
-		if (GODOT_CONFIG['serviceWorker'] && GODOT_CONFIG['ensureCrossOriginIsolationHeaders'] && 'serviceWorker' in navigator) {
-			let serviceWorkerRegistrationPromise;
-			try {
-				serviceWorkerRegistrationPromise = navigator.serviceWorker.getRegistration();
-			} catch (err) {
-				serviceWorkerRegistrationPromise = Promise.reject(new Error('Service worker registration failed.'));
-			}
-			// There's a chance that installing the service worker would fix the issue
-			Promise.race([
-				serviceWorkerRegistrationPromise.then((registration) => {
-					if (registration != null) {
-						return Promise.reject(new Error('Service worker already exists.'));
-					}
-					return registration;
-				}).then(() => engine.installServiceWorker()),
-				// For some reason, `getRegistration()` can stall
-				new Promise((resolve) => {
-					setTimeout(() => resolve(), 2000);
-				}),
-			]).then(() => {
-				// Reload if there was no error.
-				window.location.reload();
-			}).catch((err) => {
-				console.error('Error while registering service worker:', err);
-			});
-		} else {
-			// Display the message as usual
-			const missingMsg = 'Error\nThe following features required to run Godot projects on the Web are missing:\n';
-			displayFailureNotice(missingMsg + missing.join('\n'));
-		}
-	} else {
-		setStatusMode('progress');
-		engine.startGame({
-			'onProgress': function (current, total) {
-				if (current > 0 && total > 0) {
-					statusProgress.value = current;
-					statusProgress.max = total;
-				} else {
-					statusProgress.removeAttribute('value');
-					statusProgress.removeAttribute('max');
-				}
-			},
-		}).then(() => {
-			setStatusMode('hidden');
-		}, displayFailureNotice);
-	}
-}());
-		</script>
-	</body>
+<script>
+// The engine and the game are cut into small numbered pieces (none is over 6 MB), so any host accepts them.
+const PARTS = {"engine": {"n": 2, "size": 10074695}, "desktop": {"n": 12, "size": 69799331}, "mobile": {"n": 8, "size": 46544919}};
+const V = "0.6.4";
+const $ = (i) => document.getElementById(i), msg = $("msg"), fill = $("fill");
+const phone = matchMedia("(pointer:coarse)").matches || /Android|iPhone|iPad|Mobile/i.test(navigator.userAgent);
+const fail = (t, e) => { if (e) console.error(e); $("bar").style.display = "none"; msg.textContent = t; };
+let got = 0, all = 0;
+const tick = () => { const k = all ? got / all : 0; fill.style.width = (k * 100).toFixed(1) + "%"; msg.textContent = "بنحمّل اللعبة  " + Math.floor(k * 100) + "%"; };
+async function piece(url) {
+  for (let i = 0; ; i++) {
+    let mine = 0;
+    try {
+      const r = await fetch(url); if (!r.ok) throw new Error(url + " " + r.status);
+      const rd = r.body.getReader(), L = [];
+      for (;;) { const { done, value } = await rd.read(); if (done) break; L.push(value); mine += value.length; got += value.length; tick(); }
+      return new Blob(L);
+    } catch (e) { got -= mine; if (i >= 4) throw e; await new Promise((k) => setTimeout(k, 900 * (i + 1))); }
+  }
+}
+async function whole(name) { // a few pieces at a time, joined in order, then unpacked
+  const p = PARTS[name], B = new Array(p.n); let next = 0;
+  await Promise.all([0, 1, 2].map(async () => { while (next < p.n) { const i = next++; B[i] = await piece(`data/${name}.${String(i + 1).padStart(2, "0")}.bin?v=${V}`); } }));
+  return new Response(new Blob(B).stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();
+}
+(async () => {
+  try {
+    const gl = document.createElement("canvas").getContext("webgl2");
+    if (!gl || typeof WebAssembly !== "object" || typeof DecompressionStream === "undefined") return fail("المتصفح ده مش بيشغّل اللعبة. جرّب آخر نسخة من كروم أو سفاري أو فايرفوكس.");
+    const ask = new URLSearchParams(location.search).get("pack"), pack = PARTS[ask] ? ask : gl.getExtension("WEBGL_compressed_texture_s3tc") && !phone ? "desktop" : gl.getExtension("WEBGL_compressed_texture_etc") ? "mobile" : "desktop";
+    const lose = gl.getExtension("WEBGL_lose_context"); if (lose) lose.loseContext();
+    all = PARTS.engine.size + PARTS[pack].size; tick();
+    let [wasm, data] = await Promise.all([whole("engine"), whole(pack)]);
+    msg.textContent = "بنجهّز اللعبة";
+    const real = window.fetch.bind(window);
+    window.fetch = (u, o) => String(u.url || u).endsWith("index.wasm") ? Promise.resolve(new Response(wasm, { headers: { "Content-Type": "application/wasm" } })) : real(u, o);
+    const engine = new Engine({ canvas: $("canvas"), executable: "index", canvasResizePolicy: 2, experimentalVK: true, focusCanvas: true, fileSizes: {}, onExit: () => location.reload() });
+    await engine.init("index"); await engine.preloadFile(data, "game.pck"); wasm = data = null;
+    $("bar").style.display = "none"; $("go").style.display = "block"; $("go").focus();
+    msg.textContent = phone ? "العب بالعرض، وتقدر توصّل دراع تحكم" : "سوق بـ W A S D، نيترو Shift، نطة Space، الرشاش كليك شمال، السلاح كليك يمين. ودراع التحكم شغّال برضه";
+    $("go").onclick = async () => {
+      $("go").disabled = true; msg.textContent = "ثواني واللعبة تبدأ";
+      if (phone) try { await document.documentElement.requestFullscreen({ navigationUI: "hide" }); await screen.orientation.lock("landscape"); } catch {}
+      const args = ["--main-pack", "game.pck"], s = new URLSearchParams(location.search).get("server");
+      if (s && ["localhost", "127.0.0.1"].includes(location.hostname)) args.push("--", "--server=" + s);
+      try { await engine.start({ args }); $("boot").remove(); $("canvas").focus(); } catch (e) { fail("حصلت مشكلة في تشغيل اللعبة. حدّث الصفحة وجرّب تاني.", e); }
+    };
+  } catch (e) { fail("التحميل وقف. اتأكد من النت وحدّث الصفحة.", e); }
+})();
+addEventListener("contextmenu", (e) => e.preventDefault());
+addEventListener("keydown", (e) => { if (["Space", "ArrowUp", "ArrowDown", "Tab"].includes(e.code) && !$("boot")) e.preventDefault(); });
+</script>
+</body>
 </html>
-
