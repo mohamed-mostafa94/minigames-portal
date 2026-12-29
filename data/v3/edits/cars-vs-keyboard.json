@@ -21,7 +21,7 @@
  },
  "desc": {
   "en": "Play Cars VS Keyboard free in your browser: a white car drives across a giant keyboard, and every letter you type adds energy to the counter and pushes the level bar forward.",
-  "ar": "العب Cars VS Keyboard مجانًا في المتصفح: سيارة بيضاء تسير فوق لوحة مفاتيح عملاقة، وكل حرف تكتبه يضيف طاقة إلى العدّاد ويدفع شريط المستوى إلى الأمام. اجمع الطاقة وطوّر سيارتك. اختبار1954",
+  "ar": "العب Cars VS Keyboard مجانًا في المتصفح: سيارة بيضاء تسير فوق لوحة مفاتيح عملاقة، وكل حرف تكتبه يضيف طاقة إلى العدّاد ويدفع شريط المستوى إلى الأمام. اجمع الطاقة وطوّر سيارتك.",
   "fr": "Jouez à Cars VS Keyboard gratuitement dans le navigateur : une voiture blanche roule sur un clavier géant, et chaque lettre tapée ajoute de l'énergie au compteur et fait avancer la barre de niveau."
  },
  "faq": {
@@ -81,7 +81,7 @@
   ]
  },
  "slug": "cars-vs-keyboard",
- "at": "2026-12-29T17:58:52.700Z",
+ "at": "2026-12-29T18:04:37.276Z",
  "cat": "racing",
  "tags": [],
  "name": {
