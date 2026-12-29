@@ -259,22 +259,47 @@
   function full(on) {
     if (on) {
       var el = stage, req = el.requestFullscreen || el.webkitRequestFullscreen;
-      var go = function () { stage.classList.add('full'); root.classList.add('lock'); };
+      var go = function () { stage.classList.add('full'); root.classList.add('lock'); tilt(); };
       if (req) {
         try {
           var p = req.call(el, { navigationUI: 'hide' });
           if (p && p.then) p.then(function () {
-            if (stage.dataset.portrait !== '1' && screen.orientation && screen.orientation.lock && small) screen.orientation.lock('landscape').catch(function () {});
+            tilt();
           }).catch(go);
         } catch (e) { go(); }
       } else go();
     } else {
       if (doc.fullscreenElement || doc.webkitFullscreenElement) (doc.exitFullscreen || doc.webkitExitFullscreen).call(doc);
       try { if (screen.orientation && screen.orientation.unlock) screen.orientation.unlock(); } catch (e) {}
-      stage.classList.remove('full'); root.classList.remove('lock');
+      stage.classList.remove('full', 'rot'); root.classList.remove('lock');
       unhide();   // the game stays in view, ready to play
     }
   }
+  // 29 Dec 2026 (Mohamed): a landscape game on a phone held upright turns itself, with no «turn your phone» prompt.
+  // The system turns the screen where it can (orientation lock inside full screen). iOS Safari has neither an
+  // element full screen nor an orientation lock, so there the picture takes a quarter turn instead and the game
+  // fills the screen the visitor is already holding.
+  var rotOn = false;
+  function rotStyle() {
+    if (rotOn) return; rotOn = true;
+    var s = doc.createElement('style'); s.id = 'st-rot';
+    s.textContent = 'html body .stage.rot{position:fixed!important;inset:auto!important;top:50%!important;left:50%!important;' +
+      'width:100vh!important;height:100vw!important;max-height:none!important;border-radius:0!important;overflow:hidden!important;' +
+      'transform:translate(-50%,-50%) rotate(90deg)!important;transform-origin:center center!important}';
+    doc.head.appendChild(s);
+  }
+  function turn() {
+    if (!isFull() || !small || stage.dataset.portrait === '1' || innerWidth > innerHeight) { stage.classList.remove('rot'); return; }
+    rotStyle(); stage.classList.add('rot');
+  }
+  function tilt() {
+    if (!small || stage.dataset.portrait === '1') { stage.classList.remove('rot'); return; }
+    var lock = screen.orientation && screen.orientation.lock;
+    if (lock) { try { var p = lock.call(screen.orientation, 'landscape'); if (p && p.catch) p.catch(function () {}); } catch (e) {} }
+    setTimeout(turn, 400);   // the system's turn is not instant; where it happened, turn() leaves the picture alone
+  }
+  window.addEventListener('resize', turn);
+  window.addEventListener('orientationchange', function () { setTimeout(turn, 300); });
   play.addEventListener('click', function () {
     load();
     full(true);   // every game opens over the whole screen; the visitor can come back to the page

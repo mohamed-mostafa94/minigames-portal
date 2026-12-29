@@ -1,3 +1,6 @@
+/*
+  X-Robots-Tag: noindex, nofollow
+
 # No catch-all Cache-Control: Cloudflare concatenates the values of every matching rule and the
 # browser obeys the first one, so a /* max-age=0 here would put max-age=0 in front of the
 # immutable rules below (that is what happened to index.wasm.br). Pages already serves HTML with
