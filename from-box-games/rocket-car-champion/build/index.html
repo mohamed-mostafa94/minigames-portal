@@ -79,10 +79,10 @@ window.__snd=()=>{for(const c of L)if(c.state==='suspended')c.resume()};for(cons
 <script>/* النسخة الخفيفة بتشتغل لوحدها على الإكس بوكس والأندرويد القديم أو الضعيف بس. باقي الأجهزة بجودتها. ‏lite=1 للتجربة */
 (function(){var u=navigator.userAgent;window.__lite=/Xbox/i.test(u)||/Android/.test(u)&&(navigator.deviceMemory<=3||navigator.hardwareConcurrency<=4||+(/Android (\d+)/.exec(u)||[0,99])[1]<=9)||/[?&]lite=1/.test(location.search)?1:0;
 if(window.__lite){var d=window.devicePixelRatio||1;try{Object.defineProperty(window,'devicePixelRatio',{configurable:true,get:function(){return Math.min(d,(/Android/.test(u)?540:900)/Math.max(1,Math.min(innerHeight,innerWidth)))}})}catch(e){}}})()</script>
-<script>window.__glv="c3fffe2c7008"</script><script src="gl.js?v=c3fffe2c7008"></script>
-<script src="index.js?v=c3fffe2c7008"></script>
+<script>window.__glv="8c97d097d096"</script><script src="gl.js?v=8c97d097d096"></script>
+<script src="index.js?v=8c97d097d096"></script>
 <script type="module">
-const $ = i => document.getElementById(i), bar = document.querySelector('#bar i'), M = {"core": {"id": "831bf96efdeb", "raw": 39514754, "size": 10074695, "n": 13}, "game": {"id": "5ad1e97afb04", "raw": 36526608, "size": 34813597, "n": 45}};
+const $ = i => document.getElementById(i), bar = document.querySelector('#bar i'), M = {"core": {"id": "831bf96efdeb", "raw": 39514754, "size": 10074695, "n": 13}, "game": {"id": "a496253748c4", "raw": 36540048, "size": 34827825, "n": 45}};
 const total = M.core.size + M.game.size, mb = n => (n / 1048576).toFixed(1);
 let got = 0, done = 0, stage = 'load', netWait = false, failed = false; const inflight = {};
 // 29 Dec 2026: الشريط بيتحرك بالبايت اللي وصل، مش لما الجزء كله يخلص
@@ -168,7 +168,7 @@ try {
   for (let k = 0; !window.__ready; k++) { await wait(100); const q = window.__rccProg || 0; window.__bx(.94 + q * .06); if (q && k < 400) $('bxt').textContent = $('say').textContent = T(`بنجهّز الملعب: ${Math.round(q * 100)}%`,`Preparing the pitch: ${Math.round(q * 100)}%`); if (k === 400) $('bxt').textContent = T('الجهاز بيجهّز الملعب، استنى شوية…','Your device is preparing the pitch, hang on…'); if (k > 3000) throw 'slow'; }      // اللعبة بتبني الاستاد والعربيات والجمهور ورا الشاشة
   mark('scene'); await window.__bxi();
   // جهاز بطيء: بنكتب كل مرحلة أخدت كام ثانية، علشان نعرف نسرّع إيه
-  if (window.__lite || tm[3][1] - tm[0][1] > 12000) { let p = 0; const e = document.createElement('small'); e.dir = 'ltr'; e.style.cssText = 'position:absolute;left:12px;bottom:8px;opacity:.6;font:12px monospace'; e.textContent = '1.0.4 ' + tm.map(([n, t]) => { const d = ((t - p) / 1000).toFixed(1); p = t; return n + ' ' + d; }).join(' · ') + (window.__lite ? ' · lite' : ''); $('load').append(e); }
+  if (window.__lite || tm[3][1] - tm[0][1] > 12000) { let p = 0; const e = document.createElement('small'); e.dir = 'ltr'; e.style.cssText = 'position:absolute;left:12px;bottom:8px;opacity:.6;font:12px monospace'; e.textContent = '1.0.5 ' + tm.map(([n, t]) => { const d = ((t - p) / 1000).toFixed(1); p = t; return n + ' ' + d; }).join(' · ') + (window.__lite ? ' · lite' : ''); $('load').append(e); }
   bar.style.width = '100%'; $('bar').hidden = true; $('say').textContent = matchMedia('(pointer:coarse)').matches ? T('امسك الموبايل بالعرض','Hold your phone sideways') : T('الحركة: WASD، النط: المسافة، النيترو: Shift، الكاميرا: C','Drive: WASD, jump: Space, boost: Shift, camera: C'); $('go').hidden = false; $('go').focus();
 } catch (e) {
   failed = true; stage = 'fail'; console.error(e); if (e !== 'gl' && e !== 'old' && e !== 'slow') { try { if (db) db.transaction('f', 'readwrite').objectStore('f').clear(); } catch (x) {} }      // المحفوظ ممكن يكون تالف: المرة الجاية ننزّل من جديد
