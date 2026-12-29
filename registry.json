@@ -11740,7 +11740,7 @@
    "tested_by": "boxgames page reviewer",
    "input": null,
    "published_at": null,
-   "reason": "failed: menu loaded in ~30s but an Earned 500 coins popup could not be dismissed; gameplay never started",
+   "reason": "failed: menu loaded in ~30s; the Earned 500 coins popup is dismissible, but every PLAY opened a rewarded ad and the menu came back with the same popup (3 attempts), so gameplay never started",
    "note": null,
    "provider_id": "93744",
    "embed": "https://html5.gamemonetize.co/xhl2lk2hxs2soe7b7hy8dwq6q33oacyk/",
