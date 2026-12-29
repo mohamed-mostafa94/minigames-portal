@@ -1,16 +1,18 @@
 // 27 Dec 2026: real download links for our own games' installers (/api/get/<file>).
 // Pages refuses a single file over 25 MiB, so each installer sits in downloads/ as 20 MiB parts and is
 // streamed here as one file. New build: add the parts under a new version folder and change the folder and the sizes.
+// 29 Dec 2026: Linux added; the 0.7.1 Android and Linux files, Windows and Mac stay on the 0.7.0 ones (same game, same online rooms).
 // 29 Dec 2026: Car War: Scrap Kings added (up to 229 MB), and a stopped download goes on from where it stopped (Range).
-const PART = 20971520, RCC = 'rocket-car-champion/1.0.2', SK = 'scrap-kings/0.7.0';
+const PART = 20971520, RCC = 'rocket-car-champion/1.0.2', SK = 'scrap-kings/0.7.0', SK1 = 'scrap-kings/0.7.1';
 const APK = 'application/vnd.android.package-archive', ZIP = 'application/zip';
 const FILES = {
   'RocketCarChampion.apk': { dir: RCC, key: 'apk', size: 66899059, type: APK },
   'RocketCarChampion-windows.zip': { dir: RCC, key: 'win', size: 75156945, type: ZIP },
   'RocketCarChampion-mac.zip': { dir: RCC, key: 'mac', size: 100022800, type: ZIP },
-  'CarWarScrapKings.apk': { dir: SK, key: 'apk', size: 230455865, type: APK },
+  'CarWarScrapKings.apk': { dir: SK1, key: 'apk', size: 256081432, type: APK },
   'CarWarScrapKings-windows.zip': { dir: SK, key: 'win', size: 175160968, type: ZIP },
   'CarWarScrapKings-mac.zip': { dir: SK, key: 'mac', size: 199472049, type: ZIP },
+  'CarWarScrapKings-linux.zip': { dir: SK1, key: 'linux', size: 165453207, type: ZIP },
 };
 // "bytes=a-b", "bytes=a-" or "bytes=-n" -> [first, last]; null: the whole file; false: outside the file
 function range(h, size) {

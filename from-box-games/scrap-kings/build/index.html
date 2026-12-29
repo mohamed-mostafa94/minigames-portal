@@ -2,7 +2,6 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>حرب السيارات: ملوك الخردة | Car War: Scrap Kings</title>
 <meta name="description" content="حرب السيارات: ملوك الخردة. سوق، لمّ الأسلحة من المغارات، ودمّر خصومك لوحدك أو مع أصحابك أونلاين.">
@@ -11,7 +10,7 @@
 <style>
 html,body{margin:0;height:100%;background:#0b0a09;overflow:hidden;touch-action:none;overscroll-behavior:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
 canvas{display:block;position:absolute;inset:0;outline:none;width:100%;height:100%}
-#boot{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:clamp(5px,1.5vh,14px);color:#e9e4d8;font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif;text-align:center;padding:0 16px clamp(8px,3vh,28px);box-sizing:border-box;background:url(cover.jpg?v=0.7.0) center bottom/cover #0b0a09}
+#boot{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:clamp(5px,1.5vh,14px);color:#e9e4d8;font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif;text-align:center;padding:0 16px clamp(8px,3vh,28px);box-sizing:border-box;background:url(cover.jpg?v=0.7.1) center bottom/cover #0b0a09}
 #boot img{position:absolute;left:18px;bottom:clamp(10px,3vh,28px);height:clamp(30px,8.5vh,70px)}
 h1{margin:0;font-size:clamp(15px,4.6vh,38px);line-height:1.2;font-weight:800}
 #boot p{margin:0;font-size:clamp(11px,2.4vh,17px);color:#cfc8b9;max-width:min(680px,70vw);line-height:1.5;text-shadow:0 1px 3px #000}
@@ -71,8 +70,8 @@ h1{margin:0;font-size:clamp(15px,4.6vh,38px);line-height:1.2;font-weight:800}
 <script src="index.js"></script>
 <script>
 // The engine and the game are cut into small numbered pieces (none is over 6 MB), so any host accepts them.
-const PARTS = {"engine": {"n": 2, "size": 10074695}, "desktop": {"n": 12, "size": 69857300}, "mobile": {"n": 8, "size": 46598591}};
-const V = "0.7.0";
+const PARTS = {"engine": {"n": 2, "size": 10074695}, "desktop": {"n": 12, "size": 69857697}, "mobile": {"n": 8, "size": 46599476}};
+const V = "0.7.1";
 const $ = (i) => document.getElementById(i), msg = $("msg"), fill = $("fill");
 const phone = matchMedia("(pointer:coarse)").matches || /Android|iPhone|iPad|Mobile/i.test(navigator.userAgent);
 const tv = /Xbox|PlayStation|SMART-?TV|Tizen|Web0S|webOS|NetCast|HbbTV|BRAVIA|Google ?TV|Android TV|AFT[A-Z]|CrKey|Roku/i.test(navigator.userAgent);

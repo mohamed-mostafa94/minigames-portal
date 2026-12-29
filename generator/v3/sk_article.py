@@ -60,7 +60,7 @@ A['ar'] = dict(
 <h2>لاعبان على جهاز واحد بشاشة مقسومة</h2>
 <p>من «اتنين على نفس الجهاز» يلعب شخصان معًا على شاشة واحدة، لكل منهما نصف الشاشة وعليه اسمه ولونه وخريطته وأسلحته. يمكن أن يلعب كلاهما بذراع تحكم، أو يلعب أحدهما بالذراع والآخر باللمس على الموبايل أو بلوحة المفاتيح على الكمبيوتر. وقبل البداية تعرض صفحة التجهيز الأذرع المتصلة، ويضغط كل لاعب أي زر في ذراعه للتأكد من أنها تعمل، ثم يختار سيارته.</p>
 {fig('sk-duo-c1', 'لاعبان على جهاز واحد: الشاشة مقسومة وكل لاعب يقود سيارته فوق الكوبري')}
-<p>وتختاران بين اللعب ضد بعضكما أو معًا ضد الكمبيوتر، وعدد سيارات الكمبيوتر من صفر إلى خمس، ونوع الجولة والساحة والصعوبة، وتقسيم الشاشة جنبًا إلى جنب أو من أعلى إلى أسفل. وإذا انفصلت ذراع في منتصف الجولة تتوقف اللعبة وحدها حتى تعود. ولمشاهدة اللعب على شاشة كبيرة يكفي توصيل الموبايل أو الكمبيوتر بالتلفزيون.</p>
+<p>وتختاران بين اللعب ضد بعضكما أو معًا ضد الكمبيوتر، وعدد سيارات الكمبيوتر من صفر إلى خمس، ونوع الجولة والساحة والصعوبة، وتقسيم الشاشة جنبًا إلى جنب أو من أعلى إلى أسفل. وإذا انفصلت ذراع في منتصف الجولة تتوقف اللعبة وحدها حتى تعود. وللعب على شاشة كبيرة يمكن تثبيت نسخة الأندرويد على تلفزيون أندرويد أو Google TV نفسه وتوصيل الأذرع بالبلوتوث، أو توصيل الموبايل أو الكمبيوتر بأي تلفزيون.</p>
 {fig('sk-duopage-c1', 'صفحة تجهيز اللاعبين: الأذرع المتصلة والأسماء والسيارات وتقسيم الشاشة')}
 {fig('sk-duo-ice-c1', 'وادي الجليد بشاشة مقسومة: لاعب على الثلج ولاعب على البحيرة المتجمدة')}
 <h2>اللعب مع الأصدقاء وأونلاين</h2>
@@ -75,7 +75,7 @@ A['ar'] = dict(
 <h3>هل اللعبة مجانية؟</h3>
 <p>نعم، اللعب في المتصفح مجاني بالكامل، ولا تحتاج إلى حساب.</p>
 <h3>هل أحتاج إلى تحميل؟</h3>
-<p>لا. اللعبة تعمل في المتصفح من صفحة اللعبة على الموقع، ومن يفضّل نسخة على جهازه يجد روابط تحميل أندرويد وويندوز وماك في هذه الصفحة.</p>
+<p>لا. اللعبة تعمل في المتصفح من صفحة اللعبة على الموقع، ومن يفضّل نسخة على جهازه يجد روابط تحميل أندرويد وويندوز وماك ولينكس في هذه الصفحة.</p>
 <h3>هل تعمل على الموبايل؟</h3>
 <p>نعم، فيها أزرار لمس وإعدادات لأحجامها ومواضعها، لكنها لعبة ثلاثية الأبعاد كبيرة، فإذا كان جهازك قديمًا فقد تكون التجربة على الكمبيوتر أفضل.</p>
 <h3>هل يلعب اثنان على جهاز واحد؟</h3>
@@ -131,7 +131,7 @@ A['en'] = dict(
 <h2>Two players on one device, split screen</h2>
 <p>Two Players, One Device puts two people on the same screen, each with half of it and with a name, a colour, a map and weapons of their own. Both can use controllers, or one uses a controller while the other plays by touch on a phone or on the keyboard of a computer. Before the match a setup page shows the controllers it can see, each player presses any button to prove that his works, and then picks a car.</p>
 {fig('sk-duo-c1', 'Two players on one device: the screen is split and each drives a car over the bridge')}
-<p>You choose whether to fight each other or stand together against the computer, how many computer cars join in, from none to five, the round type, the arena and the difficulty, and whether the halves sit side by side or one above the other. If a controller drops out in the middle of a round, the game waits until it is back. To play on a big screen, connect the phone or the computer to a TV.</p>
+<p>You choose whether to fight each other or stand together against the computer, how many computer cars join in, from none to five, the round type, the arena and the difficulty, and whether the halves sit side by side or one above the other. If a controller drops out in the middle of a round, the game waits until it is back. To play on a big screen, install the Android version on an Android TV or Google TV and pair the controllers by Bluetooth, or connect the phone or the computer to any TV.</p>
 {fig('sk-duopage-c1', 'The setup page for two: connected controllers, names, cars and how the screen is split')}
 {fig('sk-duo-ice-c1', 'Ice Valley in split screen: one player on the snow and one on the frozen lake')}
 <h2>Playing with friends and online</h2>
@@ -146,7 +146,7 @@ A['en'] = dict(
 <h3>Is it free?</h3>
 <p>Yes. Playing in the browser is free and needs no account.</p>
 <h3>Do I need to download it?</h3>
-<p>No. It runs in the browser on its page on this site, and if you prefer a copy on your own device, the Android, Windows and Mac downloads are on this page.</p>
+<p>No. It runs in the browser on its page on this site, and if you prefer a copy on your own device, the Android, Windows, Mac and Linux downloads are on this page.</p>
 <h3>Does it work on a phone?</h3>
 <p>Yes, with touch buttons and settings for their size and placement, but it is a heavy 3D game, so an older phone will do better on a computer.</p>
 <h3>Can two people play on one device?</h3>
@@ -201,7 +201,7 @@ A['fr'] = dict(
 <h2>À deux sur un même appareil, écran partagé</h2>
 <p>Le mode Deux joueurs, un appareil réunit deux personnes sur le même écran : chacune a sa moitié, avec son nom, sa couleur, sa carte et ses armes. Les deux peuvent jouer à la manette, ou l’une à la manette et l’autre au toucher sur téléphone ou au clavier sur ordinateur. Avant le match, une page de préparation montre les manettes reconnues, chaque joueur appuie sur un bouton pour vérifier que la sienne marche, puis choisit sa voiture.</p>
 {fig('sk-duo-c1', 'Deux joueurs sur un appareil : l’écran est partagé et chacun conduit sa voiture sur le pont')}
-<p>Vous choisissez de vous affronter ou de jouer ensemble contre l’ordinateur, le nombre de voitures de l’ordinateur, de zéro à cinq, le type de manche, l’arène, la difficulté, et un partage côte à côte ou l’un au-dessus de l’autre. Si une manette se déconnecte en pleine manche, le jeu attend son retour. Pour jouer sur grand écran, il suffit de relier le téléphone ou l’ordinateur à la télévision.</p>
+<p>Vous choisissez de vous affronter ou de jouer ensemble contre l’ordinateur, le nombre de voitures de l’ordinateur, de zéro à cinq, le type de manche, l’arène, la difficulté, et un partage côte à côte ou l’un au-dessus de l’autre. Si une manette se déconnecte en pleine manche, le jeu attend son retour. Pour jouer sur grand écran, installe la version Android sur une Android TV ou Google TV et associe les manettes en Bluetooth, ou relie le téléphone ou l’ordinateur à n’importe quelle télévision.</p>
 {fig('sk-duopage-c1', 'La page de préparation à deux : manettes connectées, noms, voitures et partage de l’écran')}
 {fig('sk-duo-ice-c1', 'La vallée de glace en écran partagé : un joueur sur la neige, l’autre sur le lac gelé')}
 <h2>Jouer entre amis et en ligne</h2>
@@ -216,7 +216,7 @@ A['fr'] = dict(
 <h3>Le jeu est-il gratuit ?</h3>
 <p>Oui. Jouer dans le navigateur est gratuit et ne demande aucun compte.</p>
 <h3>Faut-il le télécharger ?</h3>
-<p>Non. Le jeu tourne dans le navigateur sur sa page de ce site, et si tu préfères une version sur ton appareil, les téléchargements Android, Windows et Mac sont sur cette page.</p>
+<p>Non. Le jeu tourne dans le navigateur sur sa page de ce site, et si tu préfères une version sur ton appareil, les téléchargements Android, Windows, Mac et Linux sont sur cette page.</p>
 <h3>Fonctionne-t-il sur téléphone ?</h3>
 <p>Oui, avec des boutons tactiles réglables en taille et en place, mais c’est un jeu 3D lourd : un téléphone ancien sera mieux sur ordinateur.</p>
 <h3>Peut-on jouer à deux sur un seul appareil ?</h3>
@@ -224,7 +224,7 @@ A['fr'] = dict(
 <h3>Comment jouer avec un ami ?</h3>
 <p>Crée un salon et envoie-lui le code, ou mets les deux appareils sur le même Wi-Fi et le salon apparaît dans la liste des salons proches.</p>''')
 
-KIND = {'en': 'Game · Browser, Android, Windows, Mac', 'ar': 'لعبة · المتصفح وأندرويد وويندوز وماك', 'fr': 'Jeu · Navigateur, Android, Windows, Mac'}
+KIND = {'en': 'Game · Browser, Android, Android TV, Windows, Mac, Linux', 'ar': 'لعبة · المتصفح وأندرويد وتلفزيون أندرويد وويندوز وماك ولينكس', 'fr': 'Jeu · Navigateur, Android, Android TV, Windows, Mac, Linux'}
 FIGRE = re.compile(r"\{fig\('([^']+)', '([^']*)'\)\}")
 
 for l, pre in PRE.items():
@@ -246,8 +246,8 @@ for l, pre in PRE.items():
     links = (f'<h2>{e(d["links_h"])}</h2><div class="pl-slot" data-slug="{SLUG}"></div>'
              f'<p><a href="{game}">{e(d["page"])}</a></p>')
     ld = {'@context': 'https://schema.org', '@type': 'VideoGame', 'name': 'Car War: Scrap Kings', 'url': url, 'inLanguage': l,
-          'description': d['desc'], 'genre': ['Action', 'Racing'], 'gamePlatform': ['Web browser', 'Android', 'Windows', 'macOS'],
-          'operatingSystem': 'Android, Windows, macOS, Web', 'applicationCategory': 'GameApplication',
+          'description': d['desc'], 'genre': ['Action', 'Racing'], 'gamePlatform': ['Web browser', 'Android', 'Android TV', 'Windows', 'macOS', 'Linux'],
+          'operatingSystem': 'Android, Windows, macOS, Linux, Web', 'applicationCategory': 'GameApplication',
           'playMode': ['SinglePlayer', 'CoOp', 'MultiPlayer'], 'image': 'https://boxgames.online/assets/content/scrap-kings/cover-b1.webp',
           'author': {'@type': 'Organization', 'name': 'Box Games', 'url': 'https://boxgames.online/'},
           'publisher': {'@type': 'Organization', 'name': 'Box Games', 'url': 'https://boxgames.online/'},

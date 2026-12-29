@@ -813,8 +813,11 @@ STORE_SOON = {'stronghold-saladin-online', 'box-games-jawahir', 'rocket-car-cham
 # Android goes through STORE (Google Play id) / STORE_SOON above. To publish a build, put its link here.
 # An 'android' link here is a direct APK, used until the game has a Google Play id. 'mb' is shown next to the word download.
 # 29 Dec 2026 (Mohamed): Scrap Kings has its three builds now; 'exe' is the program's name in the Windows zip.
-PLATFORMS = {'scrap-kings': {'android': '/api/get/CarWarScrapKings.apk', 'windows': '/api/get/CarWarScrapKings-windows.zip', 'mac': '/api/get/CarWarScrapKings-mac.zip',
-                             'ver': '0.7.0', 'mb': {'android': 230, 'windows': 175, 'mac': 199}, 'exe': 'Car-War-Scrap-Kings.exe'},
+PLATFORMS = {'scrap-kings': {'android': '/api/get/CarWarScrapKings.apk', 'windows': '/api/get/CarWarScrapKings-windows.zip', 'mac': '/api/get/CarWarScrapKings-mac.zip', 'linux': '/api/get/CarWarScrapKings-linux.zip',
+                             'ver': '0.7', 'mb': {'android': 256, 'windows': 175, 'mac': 199, 'linux': 165}, 'exe': 'Car-War-Scrap-Kings.exe', 'how': {   # 29 Dec 2026: Linux / Steam Deck and Android TV added
+                                 'en': ['Linux and Steam Deck: unzip the file and open Car-War-Scrap-Kings.x86_64. If it does not start, open its properties and allow it to run as a program.', 'Android TV and Google TV: open this page on the TV or send it the APK file, install it, and pair the controllers by Bluetooth.'],
+                                 'ar': ['لينكس وستيم ديك: فك الضغط وافتح Car-War-Scrap-Kings.x86_64. لو لم يعمل فافتح خصائص الملف واسمح بتشغيله كبرنامج.', 'تلفزيون أندرويد وGoogle TV: افتح هذه الصفحة من التلفزيون أو انقل إليه ملف APK، ثم ثبّته ووصّل الأذرع بالبلوتوث.'],
+                                 'fr': ["Linux et Steam Deck : décompressez le fichier et ouvrez Car-War-Scrap-Kings.x86_64. S'il ne démarre pas, autorisez son exécution dans ses propriétés.", "Android TV et Google TV : ouvrez cette page sur la télévision ou envoyez-lui le fichier APK, installez-le et associez les manettes en Bluetooth."]}},
              'rocket-car-champion': {'android': '/api/get/RocketCarChampion.apk', 'windows': '/api/get/RocketCarChampion-windows.zip', 'mac': '/api/get/RocketCarChampion-mac.zip',
                                      'ver': '1.0.2', 'mb': {'android': 67, 'windows': 75, 'mac': 100}}}
 PL_MB = {'en': 'Download · %d MB', 'ar': 'تحميل · %d ميجا', 'fr': 'Télécharger · %d Mo'}
@@ -835,6 +838,7 @@ PL_TXT = {
     'android': {'en': 'Android', 'ar': 'أندرويد', 'fr': 'Android'},
     'windows': {'en': 'Windows', 'ar': 'ويندوز', 'fr': 'Windows'},
     'mac': {'en': 'Mac', 'ar': 'ماك', 'fr': 'Mac'},
+    'linux': {'en': 'Linux, Steam Deck', 'ar': 'لينكس وستيم ديك', 'fr': 'Linux, Steam Deck'},
     'play': {'en': 'Play now, no download', 'ar': 'العب الآن بدون تحميل', 'fr': 'Jouer sans téléchargement'},
     'gp': {'en': 'Google Play', 'ar': 'من جوجل بلاي', 'fr': 'Sur Google Play'},
     'get': {'en': 'Download', 'ar': 'تحميل', 'fr': 'Télécharger'},
@@ -844,6 +848,7 @@ PL_TXT = {
 PL_ICON = {
     'web': '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>',
     'android': '<svg viewBox="0 0 24 24"><path d="M6 10h12v8a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1zM6 9a6 6 0 0 1 12 0zM8 4 9.5 6.5M16 4l-1.5 2.5M4 11v5M20 11v5M9 19v2M15 19v2"/></svg>',
+    'linux': '<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M7 9l3 2.5L7 14M12.5 14H16M8 21h8"/></svg>',
     'windows': '<svg viewBox="0 0 24 24"><path d="M3 5.5 10.5 4.5v7H3zM12 4.3 21 3v8.5h-9zM3 12.5h7.5v7L3 18.5zM12 12.5h9V21l-9-1.3z"/></svg>',
     'mac': '<svg viewBox="0 0 24 24"><path d="M15.5 3c.2 1.4-.4 2.7-1.2 3.6-.9.9-2 1.5-3.2 1.4-.2-1.3.4-2.6 1.2-3.5.8-.9 2.1-1.5 3.2-1.5zM19.5 16.6c-.5 1.2-.8 1.7-1.5 2.7-1 1.4-2.3 3.1-4 3.1-1.5 0-1.9-1-3.9-1s-2.5 1-4 1c-1.7 0-2.9-1.6-3.9-3C-0.6 15.6 1.5 8.8 6 8.7c1.5 0 2.5 1 3.8 1 1.2 0 2-1 3.9-1 1.3 0 2.7.7 3.7 1.9-3.3 1.8-2.7 6.6.1 6z"/></svg>',
 }
@@ -870,17 +875,19 @@ def platforms_block(l, g, web_href=None):
         return tile(k, PL_MB[l] % mb if mb else PL_TXT['get'][l], plat[k]) if plat.get(k) else tile(k, PL_TXT['soon'][l], soon=True)
     gp = STORE.get(g['slug'])
     andr = tile('android', PL_TXT['gp'][l], f'https://play.google.com/store/apps/details?id={gp}') if gp else own('android')
-    pcs = ''.join(own(k) for k in ('windows', 'mac'))
+    pcs = ''.join(own(k) for k in ('windows', 'mac') + (('linux',) if plat.get('linux') else ()))   # only a game with a Linux build shows that tile
     how = ''
     if any(str(plat.get(k) or '').startswith('/') for k in ('android', 'windows', 'mac')):
         ht, hl, hv = PL_HOW[l]
-        hl = [x.replace('RocketCarChampion.exe', plat.get('exe', 'RocketCarChampion.exe')) for x in hl]
+        hl = [x.replace('RocketCarChampion.exe', plat.get('exe', 'RocketCarChampion.exe')) for x in hl] + plat.get('how', {}).get(l, [])
         how = '<style>.pl-how{margin-top:12px;font-size:14px}.pl-how summary{cursor:pointer;font-weight:700;padding:6px 0}.pl-how summary span{font-weight:400;color:var(--dim)}.pl-how ul{margin:6px 0 0;padding-inline-start:20px;line-height:1.8}</style>' + f'<details class="pl-how"><summary>{esc(ht)} <span>({esc(hv)} <bdi>{esc(plat["ver"])}</bdi>)</span></summary><ul>' + ''.join(f'<li>{esc(x)}</li>' for x in hl) + '</ul></details>'
-    js = ("<script>(function(){var u=navigator.userAgent,k=/Android/i.test(u)?'android':/iPhone|iPad|iPod/i.test(u)?'web':"
-          "/Mac/i.test(u)?'mac':/Win/i.test(u)?'windows':'web',e=document.querySelector('.pl-grid [data-pl="'+k+'"]');if(e)e.classList.add('is-you')})()</script>")
+    # 29 Dec 2026: the quotes inside [data-pl="..."] used to end the Python text, so the page asked for [data-pl=+k+], failed, and never marked the visitor's device
+    js = ('''<script>(function(){var u=navigator.userAgent,k=/Android/i.test(u)?'android':/iPhone|iPad|iPod/i.test(u)?'web':/Mac/i.test(u)?(navigator.maxTouchPoints>1?'web':'mac'):/Win/i.test(u)?'windows':/Linux/i.test(u)?'linux':'web','''
+          '''q=function(n){return document.querySelector('.pl-grid [data-pl="'+n+'"]')},e=q(k)||q('web');if(e)e.classList.add('is-you')})()</script>''')
+    five = '<style>@media (min-width:601px){.pl-grid.pl-5{grid-template-columns:repeat(5,1fr)}}@media (max-width:600px){.pl-5 .pl-go{grid-column:span 2}}</style>' if plat.get('linux') else ''
     more = (f'<p class="ow-read"><a href="{href(l, "from-box-games/" + g["slug"] + "/")}">{esc(READ_TXT[l])}</a></p>'
             if g['slug'] in OWN_ARTICLE and not web_href else '')
-    return f'<section class="pl-box" aria-label="{esc(PL_TXT["head"][l])}"><h2>{esc(PL_TXT["head"][l])}</h2><div class="pl-grid">{web}{andr}{pcs}</div>{how}{more}</section>{js}'
+    return f'<section class="pl-box" aria-label="{esc(PL_TXT["head"][l])}"><h2>{esc(PL_TXT["head"][l])}</h2>{five}<div class="pl-grid{" pl-5" if five else ""}">{web}{andr}{pcs}</div>{how}{more}</section>{js}'
 
 # 28 Dec 2026 (Mohamed): on phones the words broke the button row, so the button is the store icon alone and a tap shows the words
 SOON_JS = ("var o=document.querySelector('.toast'),t=document.createElement('div');if(o)o.remove();t.className='toast';t.setAttribute('role','status');"
