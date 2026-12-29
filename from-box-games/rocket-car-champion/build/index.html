@@ -40,11 +40,17 @@ button{font:400 40px/1 Lalezar,Tahoma,sans-serif;color:#05112a;background:#ffcc5
 #bxi small{font:600 max(15px,calc(var(--h)*.042))/1.4 'Baloo Bhaijaan 2',system-ui,sans-serif;opacity:.75;letter-spacing:.4px;animation:bxu .5s .7s both}@keyframes bxu{0%{transform:translateY(16px);opacity:0}}
 #bxi .bx{display:block;width:min(56vw,280px);height:8px;border-radius:9px;background:#ffffff24;margin-top:20px;overflow:hidden}#bxi .bx span{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#34dcc4,#8149f0 55%,#ff7a45);transform-origin:0 0;transform:scaleX(0);transition:transform .35s linear}#bxi em{font:600 max(13px,calc(var(--h)*.032))/1.5 'Baloo Bhaijaan 2',system-ui,sans-serif;opacity:.7;min-height:1.5em;margin-top:10px}
 @media (orientation:portrait) and (pointer:coarse){#bxi{--w:100vh;--h:100vw;transform-origin:0 0;transform:translateX(100vw) rotate(90deg)}@supports(height:100dvh){#bxi{--w:100dvh}}}
+#film{--w:100vw;--h:100vh;position:fixed;left:0;top:0;width:var(--w);height:var(--h);background:#000;pointer-events:none;overflow:hidden;z-index:3}#film video{width:100%;height:100%;object-fit:cover;display:block}
+#film img{position:absolute;left:50%;top:30%;width:calc(var(--h)*1.14);max-width:92%;transform:translate(-50%,-50%) scale(1.7);opacity:0}#film img.on{transform:translate(-50%,-50%);opacity:1;transition:transform .42s cubic-bezier(.1,.8,.2,1),opacity .33s}
+#film span{position:absolute;left:24px;bottom:18px;color:#ffffffbf;font:700 max(13px,calc(var(--h)*.03))/1.4 Cairo,Tahoma,sans-serif}#film::after{content:'';position:absolute;inset:0;background:#02050f;opacity:0;transition:opacity .3s}#film.dark::after{opacity:1}
+@supports(height:100dvh){#film{--h:100dvh}}
+@media (orientation:portrait) and (pointer:coarse){#film{--w:100vh;--h:100vw;transform-origin:0 0;transform:translateX(100vw) rotate(90deg)}@supports(height:100dvh){#film{--w:100dvh}}}
 [hidden]{display:none!important}
 </style>
 </head>
 <body>
 <canvas id="canvas" tabindex="0"></canvas>
+<div id="film" hidden dir="ltr"><video playsinline preload="auto" disablepictureinpicture></video><img src="logo.webp" alt=""><span></span></div>
 <div id="load"><div id="bar"><i></i></div><p id="say">بنجهّز الملعب…</p><button id="go" hidden>يلا بينا</button></div>
 <div id="bxi" aria-label="Box Games"><div><svg viewBox="0 0 120 130" aria-hidden="true"><path class="t" d="M60 4 113 34 60 64 7 34z" fill="#34dcc4"/><path class="l" d="M5 39 57 69V128L5 98z" fill="#8149f0"/><path class="r" d="M115 39 63 69V128l52-30z" fill="#5a30b8"/></svg><b dir="ltr">Box <i>Games</i></b><small dir="ltr">boxgames.online</small><span class="bx" dir="ltr"><span></span></span><em id="bxt"></em></div></div>
 <script>
@@ -79,14 +85,14 @@ window.__snd=()=>{for(const c of L)if(c.state==='suspended')c.resume()};for(cons
 <script>/* النسخة الخفيفة بتشتغل لوحدها على الإكس بوكس والأندرويد القديم أو الضعيف بس. باقي الأجهزة بجودتها. ‏lite=1 للتجربة */
 (function(){var u=navigator.userAgent;window.__lite=/Xbox/i.test(u)||/Android/.test(u)&&(navigator.deviceMemory<=3||navigator.hardwareConcurrency<=4||+(/Android (\d+)/.exec(u)||[0,99])[1]<=9)||/[?&]lite=1/.test(location.search)?1:0;
 if(window.__lite){var d=window.devicePixelRatio||1;try{Object.defineProperty(window,'devicePixelRatio',{configurable:true,get:function(){return Math.min(d,(/Android/.test(u)?540:900)/Math.max(1,Math.min(innerHeight,innerWidth)))}})}catch(e){}}})()</script>
-<script>window.__glv="a56a6c6a99f0"</script><script src="gl.js?v=a56a6c6a99f0"></script>
-<script src="index.js?v=a56a6c6a99f0"></script>
+<script>window.__glv="7d8febb4080c"</script><script src="gl.js?v=7d8febb4080c"></script>
+<script src="index.js?v=7d8febb4080c"></script><script src="xz.js?v=1"></script>
 <script type="module">
-const $ = i => document.getElementById(i), bar = document.querySelector('#bar i'), M = {"core": {"id": "831bf96efdeb", "raw": 39514754, "size": 10074695, "n": 13}, "game": {"id": "c42a44dc3365", "raw": 36542960, "size": 34831240, "n": 45}};
+const $ = i => document.getElementById(i), bar = document.querySelector('#bar i'), M = {"core": {"id": "d9ed002f79e4", "raw": 39514754, "size": 6769148, "n": 9}, "game": {"id": "26852466684f", "raw": 8112868, "size": 7879990, "n": 11}, "parts": {"car_bike": ["d2a13189de8d", 662136], "car_chopper": ["44516b248f06", 598492], "car_formula": ["e376312ed109", 241852], "car_microbus": ["b5f4e8517829", 271712], "car_monster": ["6fc616c24962", 651996], "car_scooter": ["c037382a4529", 548476], "car_scorpion": ["d4ef43cb8144", 503264], "car_shark": ["5057e081783b", 384028], "car_super": ["4ff2e7ece39e", 334300], "car_suv": ["fc2a895b8754", 403540], "car_taxi": ["a90e3c389fa6", 310296], "car_truck": ["bea30ad3c395", 285468], "car_tuktuk": ["5be1306078b1", 226300], "car_ufo": ["ed3f2c461e0d", 320468], "crowd": ["7faf4bc5a4b1", 1370992], "st1": ["8b01582ba5d6", 910020], "st2": ["8dcdce757d8b", 631172], "st3": ["fe82b888a3f7", 759300], "st4": ["43e2ca607374", 858948], "st5": ["aca1f451f16f", 672740], "st6": ["d0002b595f47", 788772], "st7": ["4d75b6744b8a", 782724], "st8": ["131add2d4371", 760004], "st9": ["e5395ae6754d", 987492], "vo_eg0": ["2c641988075b", 1105516], "vo_eg1": ["168e0f67b036", 1017148], "vo_eg2": ["9b6b7c2eeb37", 687588], "vo_eg3": ["da79641162f2", 564628], "vo_eg4": ["9d3adc05d733", 1618836], "vo_en0": ["86566996f083", 420492], "vo_en1": ["03a80b16cf03", 360844], "vo_en2": ["82463f42a79b", 243436], "vo_en4": ["447346cadcf4", 323596]}, "film": ["10326d3cc441", 4631295]};
 const total = M.core.size + M.game.size, mb = n => (n / 1048576).toFixed(1);
 let got = 0, done = 0, stage = 'load', netWait = false, failed = false; const inflight = {};
 // 29 Dec 2026: الشريط بيتحرك بالبايت اللي وصل، مش لما الجزء كله يخلص
-const show = () => { if (failed) return; got = done; for (const k in inflight) got += inflight[k]; bar.style.width = Math.min(92, got / total * 92) + '%'; window.__bx(got / total * .8); if (stage === 'load' && !netWait) $('bxt').textContent = $('say').textContent = T(`بنحمّل اللعبة: ${mb(got)} من ${mb(total)} ميجا`,`Loading: ${mb(got)} of ${mb(total)} MB`); };
+const show = () => { if (failed || stage !== 'load') return; got = done; for (const k in inflight) got += inflight[k]; bar.style.width = Math.min(92, got / total * 92) + '%'; window.__bx(got / total * .8); if (stage === 'load' && !netWait) $('bxt').textContent = $('say').textContent = T(`بنحمّل اللعبة: ${mb(got)} من ${mb(total)} ميجا`,`Loading: ${mb(got)} of ${mb(total)} MB`); };
 const waitOnline = () => new Promise(r => { if (navigator.onLine !== false) return r(); const h = () => { removeEventListener('online', h); r(); }; addEventListener('online', h); setTimeout(() => { removeEventListener('online', h); r(); }, 20000); });
 // 29 Dec 2026: انقطاع الشبكة مش خطأ نهائي — بنستنى الاتصال ونكمّل من نفس الجزء
 const setWait = (v, why) => { netWait = !!v; if (stage !== 'load' || failed) return; if (v) { $('bxt').textContent = $('say').textContent = why === 'offline' ? T('النت واقف، بنستنى الاتصال…','No connection, waiting for it to come back…') : T('التحميل بيتعاد…','Retrying the download…'); } else show(); };
@@ -129,7 +135,8 @@ async function part(url, key) {
 const db = await new Promise(r => { try { const q = indexedDB.open('rcc', 1); q.onupgradeneeded = () => q.result.createObjectStore('f'); q.onsuccess = () => r(q.result); q.onerror = () => r(null); setTimeout(() => r(null), 1500); } catch (e) { r(null); } });
 const load = k => new Promise(r => { if (!db) return r(null); try { const q = db.transaction('f').objectStore('f').get(k); q.onsuccess = () => r(q.result || null); q.onerror = () => r(null); } catch (e) { r(null); } });
 const save = (k, v) => { try { if (db) db.transaction('f', 'readwrite').objectStore('f').put(v, k); } catch (e) {} };
-const tidy = () => { try { const s = db && db.transaction('f', 'readwrite').objectStore('f'); if (s) s.getAllKeys().onsuccess = e => { for (const x of e.target.result) if (!x.includes(M.core.id) && !x.includes(M.game.id) && x !== 'gl-' + window.__glv) s.delete(x); }; } catch (e) {} };
+const tidy = () => { try { const s = db && db.transaction('f', 'readwrite').objectStore('f'); if (s) s.getAllKeys().onsuccess = e => { for (const x of e.target.result) if (!keep.some(q => x.includes(q)) && x !== 'gl-' + window.__glv) s.delete(x); }; } catch (e) {} };
+const keep = [M.core.id, M.game.id, M.film[0], ...Object.values(M.parts).map(q => q[0])];
 let run = 0; const line = [];
 const slot = async f => { if (run >= 4) await new Promise(r => line.push(r)); run++; try { return await f(); } finally { run--; const n = line.shift(); if (n) n(); } };
 // الأجزاء بتتفك أول بأول وهي بتنزل، من غير ما نجمعها كلها في الذاكرة ولا نستنى آخر التحميل
@@ -141,10 +148,32 @@ function bundle(name) {
     if (!p || p.length !== want) { p = await part(name + String(i).padStart(2, '0') + '.bin?v=' + m.id, key); if (p.length !== want) throw Error('short part ' + key); save(key, p); }
     done += p.length; show(); return p;
   })); P.forEach(p => p.catch(() => {})); let i = 0;
-  return gz(new ReadableStream({ async pull(c) { if (i >= P.length) return c.close(); const p = await P[i]; P[i++] = null; c.enqueue(p); } }, { highWaterMark: 0 }));
+  return (name === 'core' ? q => new window['xz-decompress'].XzReadableStream(q) : gz)(new ReadableStream({ async pull(c) { if (i >= P.length) return c.close(); const p = await P[i]; P[i++] = null; c.enqueue(p); } }, { highWaterMark: 0 }));
 }
 const fold = async (st, n) => { const u = new Uint8Array(n), r = st.getReader(); let k = 0; for (;;) { const { done, value } = await r.read(); if (done) break; u.set(value, k); k += value.length; } if (k !== n) throw Error('size ' + k); return u; };
 const compile = async () => { const st = await bundle('core'); if (!WebAssembly.compileStreaming) return WebAssembly.compile(await fold(st, M.core.raw)); return WebAssembly.compileStreaming(new Response(st, { headers: { 'Content-Type': 'application/wasm' } })); };
+// 30 Dec 2026: باقي اللعبة بينزل بعد الأساسي: فيديو الدخلة، وبعده أصوات الجمهور والمعلّق، وبعدهم العربيات والملاعب.
+// اللي اللعبة تطلبه (__need) بيقفز أول الطابور. كل جزء محفوظ لوحده، فالتحديث الجاي ينزّل اللي اتغيّر بس.
+const X = M.parts, came = [], asked = new Set(), taken = new Set(); let Q = [], going = 0, base = false, live = null, film = '';
+window.__pn = 0; window.__pk = i => came[i]; window.__hold = 0;
+const grab = async (url, id, size) => { const key = 'x-' + id; let p = await load(key); if (!p || p.length !== size) { p = await part(url + '?v=' + id, key); if (p.length !== size) throw Error('short ' + url); save(key, p); } return p; };
+const pump = () => { while (base && going < 2 && Q.length) {
+  const i = window.__hold ? Q.findIndex(k => asked.has(k)) : 0; if (i < 0) return; const k = Q.splice(i, 1)[0]; if (taken.has(k)) continue; taken.add(k); going++;
+  (async () => { try { const p = await grab('x_' + k + '.bin', X[k][0], X[k][1]); await ready; live.copyToFS('/parts/' + k + '.pck', p.slice().buffer); came.push(k); window.__pn = came.length; } catch (e) { console.warn('part', k, e); taken.delete(k); asked.delete(k); await wait(3000); } finally { going--; pump(); } })(); } };
+let up; const ready = new Promise(r => up = r);
+window.__need = k => { const L = Object.keys(X).filter(q => q === k || (k.startsWith('vo_') && q.startsWith(k))).filter(q => !taken.has(q) && !asked.has(q)); if (!L.length) return; L.forEach(q => asked.add(q)); Q = L.concat(Q.filter(q => !L.includes(q))); pump(); };
+setInterval(pump, 2000);
+const rest = async () => { base = true; const vo = T('vo_eg', 'vo_en'), all = Object.keys(X), a = all.filter(k => k.startsWith(vo));
+  Q = Q.concat(['crowd', ...a, ...(window.__lite ? [] : all.filter(k => /^(car_|st)/.test(k)))].filter(k => !Q.includes(k) && !taken.has(k)));
+  pump(); if (going < 1) return; };
+// فيديو الدخلة: بيشتغل في الصفحة فوق اللعبة، ولو لسه ما وصلش كله (نت بطيء) بندخل على القايمة على طول والمرة الجاية يظهر
+const V = $('film'), FV = V.querySelector('video'), FL = V.querySelector('img'), FS = V.querySelector('span'); let fst = 0;
+FS.textContent = matchMedia('(pointer:coarse)').matches ? T('المس للتخطي', 'Tap to skip') : T('اضغط أي زرار للتخطي', 'Press any button to skip');
+const filmEnd = () => { if (fst === 1) fst = 2; FV.pause(); requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(() => { V.hidden = true; FV.removeAttribute('src'); }, 60))); if (film) { URL.revokeObjectURL(film); film = ''; } };
+FV.onended = FV.onerror = () => { if (fst === 1) fst = 2; };
+FV.ontimeupdate = () => { const t = FV.currentTime; if (t > 5.65) FL.classList.add('on'); V.classList.toggle('dark', t > 7.6); if (t > 7.92) FV.onended(); };
+const filmGo = () => { if (!film) return; fst = 1; FV.src = film; FV.volume = Math.min(1, window.__fv == null ? 1 : window.__fv); FV.muted = window.__fv === 0; V.hidden = false; const p = FV.play(); if (p) p.catch(() => { fst = 2; }); };
+window.__film = q => { if (q === 0) { filmEnd(); return 0; } return fst; };
 const tm = [], mark = n => tm.push([n, performance.now()]);
 const paint = () => new Promise(r => requestAnimationFrame(() => setTimeout(r, 0)));
 try {
@@ -152,7 +181,7 @@ try {
   show();
   const core = compile(); core.catch(() => {});                          // المحرك بيتجهّز وباقي اللعبة لسه بتنزل
   let pck = await fold(await bundle('game'), M.game.raw); mark('load');
-  tidy(); stage = 'open'; $('bxt').textContent = T('بنفتح اللعبة…','Opening the game…'); window.__bx(.84); await paint();
+  tidy(); stage = 'open'; grab('film.mp4', M.film[0], M.film[1]).then(p => { if (!fst && !window.__go) { film = URL.createObjectURL(new Blob([p], { type: 'video/mp4' })); } }).catch(() => {}).finally(rest); $('bxt').textContent = T('بنفتح اللعبة…','Opening the game…'); window.__bx(.84); await paint();
   let mod = await core; mark('engine'); window.__bx(.9); await paint();
   const real = window.fetch.bind(window), inst = WebAssembly.instantiateStreaming;
   window.fetch = (u, o) => /index\.wasm(\?|$)/.test(String(u && u.url || u)) ? Promise.resolve(new Response('', { headers: { 'Content-Type': 'application/wasm' } })) : real(u, o);
@@ -160,15 +189,15 @@ try {
   const engine = new Engine({ args: [], canvasResizePolicy: 2, ensureCrossOriginIsolationHeaders: false, executable: 'index', experimentalVK: false, focusCanvas: true, gdextensionLibs: [], fileSizes: { 'index.pck': M.game.raw, 'index.wasm': M.core.raw }, canvas: $('canvas') });
   window.__engine = engine;
   $('go').onclick = async () => {
-    window.__snd(); window.__go = 1; $('load').hidden = true; $('canvas').focus();
+    window.__snd(); filmGo(); window.__go = 1; $('load').hidden = true; $('canvas').focus();
     if (matchMedia('(pointer:coarse)').matches) { try { await document.documentElement.requestFullscreen(); await screen.orientation.lock('landscape'); } catch (e) {} }
   };
   while (performance.now() < 1500) await wait(50);                      // حركة الشعار تخلص ناعمة قبل ما المحرك يقوم
-  await Promise.all([engine.init('index'), engine.preloadFile(pck.buffer, 'index.pck')]); pck = null; await engine.start({ args: ['--main-pack', 'index.pck'] }); mark('start'); window.__bx(.94);
+  await Promise.all([engine.init('index'), engine.preloadFile(pck.buffer, 'index.pck')]); pck = null; await engine.start({ args: ['--main-pack', 'index.pck'] }); mark('start'); live = engine; up(); window.__bx(.94);
   for (let k = 0; !window.__ready; k++) { await wait(100); const q = window.__rccProg || 0; window.__bx(.94 + q * .06); if (q && k < 400) $('bxt').textContent = $('say').textContent = T(`بنجهّز الملعب: ${Math.round(q * 100)}%`,`Preparing the pitch: ${Math.round(q * 100)}%`); if (k === 400) $('bxt').textContent = T('الجهاز بيجهّز الملعب، استنى شوية…','Your device is preparing the pitch, hang on…'); if (k > 3000) throw 'slow'; }      // اللعبة بتبني الاستاد والعربيات والجمهور ورا الشاشة
   mark('scene'); await window.__bxi();
   // جهاز بطيء: بنكتب كل مرحلة أخدت كام ثانية، علشان نعرف نسرّع إيه
-  if (window.__lite || tm[3][1] - tm[0][1] > 12000) { let p = 0; const e = document.createElement('small'); e.dir = 'ltr'; e.style.cssText = 'position:absolute;left:12px;bottom:8px;opacity:.6;font:12px monospace'; e.textContent = '1.0.6 ' + tm.map(([n, t]) => { const d = ((t - p) / 1000).toFixed(1); p = t; return n + ' ' + d; }).join(' · ') + (window.__lite ? ' · lite' : ''); $('load').append(e); }
+  if (window.__lite || tm[3][1] - tm[0][1] > 12000) { let p = 0; const e = document.createElement('small'); e.dir = 'ltr'; e.style.cssText = 'position:absolute;left:12px;bottom:8px;opacity:.6;font:12px monospace'; e.textContent = '1.0.7 ' + tm.map(([n, t]) => { const d = ((t - p) / 1000).toFixed(1); p = t; return n + ' ' + d; }).join(' · ') + (window.__lite ? ' · lite' : ''); $('load').append(e); }
   bar.style.width = '100%'; $('bar').hidden = true; $('say').textContent = matchMedia('(pointer:coarse)').matches ? T('امسك الموبايل بالعرض','Hold your phone sideways') : T('الحركة: WASD، النط: المسافة، النيترو: Shift، الكاميرا: C','Drive: WASD, jump: Space, boost: Shift, camera: C'); $('go').hidden = false; $('go').focus();
 } catch (e) {
   failed = true; stage = 'fail'; console.error(e); if (e !== 'gl' && e !== 'old' && e !== 'slow') { try { if (db) db.transaction('f', 'readwrite').objectStore('f').clear(); } catch (x) {} }      // المحفوظ ممكن يكون تالف: المرة الجاية ننزّل من جديد
