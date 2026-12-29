@@ -76,11 +76,11 @@ window.__bxi=()=>new Promise(r=>setTimeout(()=>{i.style.transform='scaleX(1)';se
 /* المتصفح بيقفل الصوت لحد أول لمسة، فبنشغّله مع أي لمسة على الصفحة */
 if(AC){const P=class extends AC{constructor(o){super(o);L.push(this)}};window.AudioContext=P;window.webkitAudioContext=P}
 window.__snd=()=>{for(const c of L)if(c.state==='suspended')c.resume()};for(const n of ['pointerdown','touchend','keydown'])addEventListener(n,window.__snd,{capture:true,passive:true})})()</script>
-<script>window.__glv="4ba0a2fc7467"</script><script src="gl.js"></script>
+<script>window.__glv="f59af8fc7467"</script><script src="gl.js"></script>
 <script src="index.js"></script>
 <script type="module">
 import init, { decompress } from './unpack.js';
-const $ = i => document.getElementById(i), bar = document.querySelector('#bar i'), M = {"core": {"id": "fc74679e3b97", "raw": 39514754, "size": 6902599, "n": 9}, "game": {"id": "4ba0a22dd329", "raw": 35815224, "size": 32215757, "n": 41}};
+const $ = i => document.getElementById(i), bar = document.querySelector('#bar i'), M = {"core": {"id": "fc74679e3b97", "raw": 39514754, "size": 6902599, "n": 9}, "game": {"id": "f59af895c737", "raw": 35842348, "size": 32240377, "n": 41}};
 const total = M.core.size + M.game.size, mb = n => (n / 1048576).toFixed(1);
 let got = 0, done = 0, stage = 'load', netWait = false, failed = false; const inflight = {};
 // 29 Dec 2026: الشريط بيتحرك بالبايت اللي وصل، مش لما الجزء كله يخلص
