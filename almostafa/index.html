@@ -224,16 +224,6 @@ button.sm{padding:5px 10px;font-size:13px}button:disabled{opacity:.5;cursor:wait
     return fetch('/api/admin/' + path, { method: body ? 'POST' : 'GET', headers: { 'x-admin-key': KEY, 'content-type': 'application/json' }, body: body ? JSON.stringify(body) : undefined })
       .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { if (!r.ok) throw new Error(j.error || ('خطأ ' + r.status)); return j; }); });
   }
-  // 29 Dec 2026: GitHub refuses a save when someone else committed at the same moment (Update is not a
-  // fast forward). Retry a few times, and if it still fails say it in Arabic instead of GitHub's text.
-  function apiRetry(path, body, tries) {
-    return api(path, body).catch(function (e) {
-      var m = String((e && e.message) || '');
-      if (!/fast forward|could not move the branch/i.test(m)) throw e;
-      if (tries > 1) return new Promise(function (r) { setTimeout(r, 1500); }).then(function () { return apiRetry(path, body, tries - 1); });
-      throw new Error('حد تاني كان بيحفظ في نفس اللحطة — اضغط حفظ تاني');
-    });
-  }
   function untag(s) { var d = document.createElement('div'); d.innerHTML = s || ''; return (d.textContent || '').trim(); }
   function attr(s, name) { var m = (s || '').match(new RegExp(name + '="([^"]*)"')); return m ? untag(m[1]) : ''; }
 
@@ -308,7 +298,7 @@ button.sm{padding:5px 10px;font-size:13px}button:disabled{opacity:.5;cursor:wait
   function blank() { return { en: {}, ar: {}, fr: {} }; }
   function L(l) { return S.lang[l]; }
   function openNew() {
-    S = { kind: 'new', slug: '', cat: 'arcade', tags: [], lang: blank(), icon: '', cover: '', files: {}, base: null, w: 800, h: 600, embed: '', ctrl0: { en: '', ar: '', fr: '' } };
+    S = { kind: 'new', slug: '', cat: 'arcade', tags: [], lang: blank(), icon: '', cover: '', files: {}, base: null, w: 800, h: 600, embed: '' };
     ['en', 'ar', 'fr'].forEach(function (l) { S.lang[l] = { name: '', title: '', desc: '', h1: '', body: '', faq: [], controls: '' }; });
     $('etitle').textContent = 'لعبة جديدة'; $('slug').disabled = false; $('newonly').hidden = false; $('whenbox').hidden = false; $('view').hidden = true;
     fillForm(); show('edit');
@@ -333,7 +323,6 @@ button.sm{padding:5px 10px;font-size:13px}button:disabled{opacity:.5;cursor:wait
         }
         S.lang[l] = x;
       });
-      S.ctrl0 = { en: S.lang.en.controls, ar: S.lang.ar.controls, fr: S.lang.fr.controls };
       S.cat = (b.added ? b.cat : e.cat) || ix.cat || 'arcade';
       S.icon = (b.added ? b.icon : (e.icon_set && e.icon)) || '';
       S.cover = (b.added ? b.cover : e.cover) || '';
@@ -593,10 +582,7 @@ button.sm{padding:5px 10px;font-size:13px}button:disabled{opacity:.5;cursor:wait
     if (S.files.logo) { icon = '/assets/icons/added/' + slug + '-' + stamp + '.webp'; files.push({ path: icon.slice(1), data: S.files.logo.url.split(',')[1] }); }
     if (S.files.cover) { cover = '/assets/content/' + slug + '/cover-' + stamp + '.webp'; files.push({ path: cover.slice(1), data: S.files.cover.url.split(',')[1] }); }
     var per = function (k) { var o = {}; ['en', 'ar', 'fr'].forEach(function (l) { o[l] = L(l)[k]; }); return o; };
-    // the control line goes only for a language the reviewer actually changed: the page's migrated
-    // CONTROLS rows stay as they are unless someone rewrites the line here
-    var ctrlDirty = function () { var o = {}, i0 = S.ctrl0 || {}; ['en', 'ar', 'fr'].forEach(function (l) { if ((L(l).controls || '') !== (i0[l] || '')) o[l] = L(l).controls; }); return o; };
-    var rec = { cat: S.cat, tags: S.tags, name: per('name'), title: per('title'), desc: per('desc'), h1: per('h1'), body: per('body'), faq: per('faq'), controls: (S.kind === 'edit' ? ctrlDirty() : per('controls')) };
+    var rec = { cat: S.cat, tags: S.tags, name: per('name'), title: per('title'), desc: per('desc'), h1: per('h1'), body: per('body'), faq: per('faq'), controls: per('controls') };
     var kind = S.kind === 'edit' ? 'edit' : 'added';
     if (kind === 'added') {
       if (!/^https:\/\//.test(S.embed)) return msg('smsg', 'err', 'حط لينك اللعبة (https://…).');
@@ -613,7 +599,7 @@ button.sm{padding:5px 10px;font-size:13px}button:disabled{opacity:.5;cursor:wait
     }
     var btn = $('save'); btn.disabled = true; msg('smsg', 'info', 'بيحفظ…');
     var when = S.kind === 'new' && $('when').value ? new Date($('when').value) : null;
-    apiRetry('save', { slug: slug, kind: kind, record: rec, files: files, publish_at: when ? when.toISOString() : '' }, 3).then(function (r) {
+    api('save', { slug: slug, kind: kind, record: rec, files: files, publish_at: when ? when.toISOString() : '' }).then(function (r) {
       if (r.scheduled) {
         S.files = {}; $('when').value = '';
         msg('smsg', 'ok', '🗓 اتجدولت ✔ هتتنشر لوحدها يوم ' + esc(new Date(r.scheduled).toLocaleString('ar-EG')) + '. تقدر تشوفها أو تلغيها من صفحة «النشر التلقائي».');
