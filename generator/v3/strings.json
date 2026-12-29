@@ -79,6 +79,16 @@
   "ar": "ملء الشاشة",
   "fr": "Plein écran"
  },
+ "wide_on": {
+  "en": "Whole screen",
+  "ar": "شاشة كاملة",
+  "fr": "Écran entier"
+ },
+ "wide_off": {
+  "en": "Smaller screen",
+  "ar": "تصغير الشاشة",
+  "fr": "Réduire l'écran"
+ },
  "exit_full": {
   "en": "Exit full screen",
   "ar": "الخروج من ملء الشاشة",

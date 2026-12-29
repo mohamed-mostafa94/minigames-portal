@@ -4,7 +4,7 @@
 // 29 Dec 2026: Car War: Scrap Kings is cut by what is inside it (web/build_downloads.py in the game's source): every piece in downloads/scrap-kings/p is named
 // after its bytes, the systems share most of them, and a new version only adds the pieces that changed. Its lists stand in SKL, [name, size] in order.
 // 29 Dec 2026: Car War: Scrap Kings added (up to 229 MB), and a stopped download goes on from where it stopped (Range).
-const PART = 20971520, RCC = 'rocket-car-champion/1.0.5';
+const PART = 20971520, RCC = 'rocket-car-champion/1.0.6';
 const SKL = {
   apk: '702553b5133ee89a:2236851 343274fd3b5a514b:20000000 2e137ff09967fda9:4282576 ccd07a244dbe92e1:20000000 2bf87d2f98ad45ac:5366962 6441b9dbadfcb88e:4729847 cf9b86d9fe9f0ef6:3594311 2111794d5da8b3c6:6895261 e1c42aa5a1602447:3504300 a09a717744599aa2:5393590 7623b865f81309a8:5798068 2f6da8eca92eba7a:9393534 6a66815c4b0d404d:4822024 b7c231f52454e856:4228895 b05f827dd28fc4d0:4278577 9a93674239b96bd5:4832512 c2a71989ee9b8f52:4686830 a55b402300f4c98b:10813011 2841c00a6c27e868:5983422 cf5c96200a648ec1:13659113 d6d38be00270e639:5307816 696c66d2153ca616:3948163 007a362babc30683:3573730 526aa84c05044c3d:9219091 27f4274f583d9191:4789866 e9acd5ba921a2155:6061678 12a4417973c562ee:3597820 87c75f7991f1dc11:12469254 136695a621d827f2:13231092 952ab8d31a7fce23:4068955 e664c964e094e44d:20000000 396fa3ef97185db3:2377787 5b8492dd1438eb54:11958640 f62e299fa1bb5f9d:17367052 53449f3917218a7f:6950721 71dd43365eeb9434:406939',
   win: 'c86f6d8bfbbcc535:53 156ed69ffe89dc67:20000000 6871690ddbd9d99d:17953026 d8edae27e92fc5bf:3670525 223807a6dd88b46a:5161167 8298587d0e73c2c7:14301699 043d61f0f3c77a5a:3950684 bf7fe9a508fa5faf:15228636 5be764eec0ebaf15:6144721 d9874637ee464998:19809323 9fe9e81c283cb420:13007975 ecf0ce202bba0de7:5755315 cf6b53ece6f73dbf:7243874 6b10b93082be4f03:4397647 9fb87ce8073742ac:13527737 b4501cc87ef5086d:7097395 7fb8a45c594531c9:12588624 402ee827ca3f497a:3729744 8efb3750e515cfdc:586459',
@@ -13,9 +13,9 @@ const SKL = {
 };
 const APK = 'application/vnd.android.package-archive', ZIP = 'application/zip';
 const FILES = {
-  'RocketCarChampion.apk': { dir: RCC, key: 'apk', size: 93540335, type: APK },
-  'RocketCarChampion-windows.zip': { dir: RCC, key: 'win', size: 75878705, type: ZIP },
-  'RocketCarChampion-mac.zip': { dir: RCC, key: 'mac', size: 100745852, type: ZIP },
+  'RocketCarChampion.apk': { dir: RCC, key: 'apk', size: 93544431, type: APK },
+  'RocketCarChampion-windows.zip': { dir: RCC, key: 'win', size: 75881369, type: ZIP },
+  'RocketCarChampion-mac.zip': { dir: RCC, key: 'mac', size: 100749302, type: ZIP },
   'CarWarScrapKings.apk': { key: 'apk', list: SKL.apk, type: APK },
   'CarWarScrapKings-windows.zip': { key: 'win', list: SKL.win, type: ZIP },
   'CarWarScrapKings-mac.zip': { key: 'mac', list: SKL.mac, type: ZIP },

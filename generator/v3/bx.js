@@ -253,7 +253,7 @@
   // 28 Dec 2026 (Mohamed): leaving full screen always brings the bar back (it stayed hidden after «hide the bar»),
   // and on a phone the page stops where the bar is in view
   function unhide() {
-    stage.classList.remove('nobar');
+    stage.classList.remove('nobar'); wide(false);
     if (small) setTimeout(function () { stage.scrollIntoView({ block: stage.offsetHeight > innerHeight * 0.7 ? 'end' : 'center' }); }, 250);
   }
   function full(on) {
@@ -352,6 +352,15 @@
   var hb = $('hb'), sb = $('sb');
   if (hb) hb.addEventListener('click', function () { stage.classList.add('nobar'); });
   if (sb) sb.addEventListener('click', function () { stage.classList.remove('nobar'); });
+  // 29 Dec 2026 (Mohamed): full screen on a computer keeps a column for the ads; this button (only in the games of WIDE in build.py) gives the game the whole screen.
+  // The bar goes too (the small tab at the bottom brings it back), and leaving full screen puts everything back
+  var wd = $('wide');
+  function wide(on) {
+    if (!wd) return;
+    stage.classList.toggle('wide', on); wd.querySelector('span').textContent = on ? wd.dataset.off : wd.dataset.on;
+    if (on) { stage.classList.add('nobar'); try { frame.focus(); } catch (e) {} }
+  }
+  if (wd) wd.addEventListener('click', function () { wide(!stage.classList.contains('wide')); });
   // opened as an installed game: start it at once
   if (/[?&]app=1/.test(location.search) || standalone) { load(); stage.classList.add('full'); root.classList.add('lock'); setTimeout(label, 100); }
 

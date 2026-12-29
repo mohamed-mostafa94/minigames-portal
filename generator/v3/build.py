@@ -819,7 +819,9 @@ PLATFORMS = {'scrap-kings': {'android': '/api/get/CarWarScrapKings.apk', 'window
                                  'ar': ['لينكس وستيم ديك: فك الضغط وافتح Car-War-Scrap-Kings.x86_64. لو لم يعمل فافتح خصائص الملف واسمح بتشغيله كبرنامج.', 'تلفزيون أندرويد وGoogle TV: افتح هذه الصفحة من التلفزيون أو انقل إليه ملف APK، ثم ثبّته ووصّل الأذرع بالبلوتوث.'],
                                  'fr': ["Linux et Steam Deck : décompressez le fichier et ouvrez Car-War-Scrap-Kings.x86_64. S'il ne démarre pas, autorisez son exécution dans ses propriétés.", "Android TV et Google TV : ouvrez cette page sur la télévision ou envoyez-lui le fichier APK, installez-le et associez les manettes en Bluetooth."]}},
              'rocket-car-champion': {'android': '/api/get/RocketCarChampion.apk', 'windows': '/api/get/RocketCarChampion-windows.zip', 'mac': '/api/get/RocketCarChampion-mac.zip',
-                                     'ver': '1.0.5', 'mb': {'android': 94, 'windows': 76, 'mac': 101}}}
+                                     'ver': '1.0.6', 'mb': {'android': 94, 'windows': 76, 'mac': 101}}}
+# 29 Dec 2026 (Mohamed): games whose bar has the «whole screen, no side ads» button on a computer
+WIDE = {'rocket-car-champion'}
 PL_MB = {'en': 'Download · %d MB', 'ar': 'تحميل · %d ميجا', 'fr': 'Télécharger · %d Mo'}
 PL_HOW = {
     'en': ('How to install', ['Android: open the APK file, and if the phone asks, allow installing from this source.', 'Windows: unzip the file and open RocketCarChampion.exe. If a blue window appears, choose More info, then Run anyway.',
@@ -1370,7 +1372,8 @@ def page_game(l, g, by_cat, games):
              f'<button class="abtn fs-only" id="hb" type="button" title="{esc(t(l, "hide_bar"))}"><svg viewBox="0 0 24 24"><path d="M3 3l18 18M10.6 6.1A9.8 9.8 0 0 1 12 6c5 0 9 6 9 6a17 17 0 0 1-3 3.6M6.6 6.6C4.2 8.2 3 12 3 12s4 6 9 6a8.6 8.6 0 0 0 4.4-1.2"/></svg><span>{esc(t(l, "hide_bar"))}</span></button>'
              f'<button class="abtn qr-b" id="qrb" type="button" title="{esc(t(l, "on_phone"))}"><svg viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 18h2v2h-2zM14 18h2M18 14h2"/></svg><span>{esc(t(l, "on_phone"))}</span></button>'
              f'<button class="abtn" id="shr" type="button"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>{esc(t(l, "share"))}</span></button>'
-             f'<button class="abtn abtn-p" id="fs" type="button" data-on="{esc(t(l, "fullscreen"))}" data-off="{esc(t(l, "exit_full"))}"><svg class="fs-in" viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg><svg class="fs-out" viewBox="0 0 24 24"><path d="M4 9h5V4M20 9h-5V4M4 15h5v5M20 15h-5v5"/></svg><span>{esc(t(l, "fullscreen"))}</span></button></div></div></div>')
+             + (f'<button class="abtn wide-b" id="wide" type="button" data-on="{esc(t(l, "wide_on"))}" data-off="{esc(t(l, "wide_off"))}"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3zM8 9l-3 3 3 3M16 9l3 3-3 3"/></svg><span>{esc(t(l, "wide_on"))}</span></button>' if g['slug'] in WIDE else '')
+             + f'<button class="abtn abtn-p" id="fs" type="button" data-on="{esc(t(l, "fullscreen"))}" data-off="{esc(t(l, "exit_full"))}"><svg class="fs-in" viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg><svg class="fs-out" viewBox="0 0 24 24"><path d="M4 9h5V4M20 9h-5V4M4 15h5v5M20 15h-5v5"/></svg><span>{esc(t(l, "fullscreen"))}</span></button></div></div></div>')
     side = ''.join(card(l, x) for x in rel[:8])
     under = ''.join(card(l, x) for x in rel[12:24])
     more = ''.join(card(l, x) for x in rel[24:60])

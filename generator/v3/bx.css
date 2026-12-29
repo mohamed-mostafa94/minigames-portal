@@ -388,6 +388,13 @@ html[dir=rtl] .stage[data-portrait="1"] .st-frame iframe{transform:translateX(-5
     position:fixed!important;top:0!important;right:0!important;bottom:0!important;left:auto!important;width:320px;height:100vh;height:100dvh;
     box-sizing:border-box;background:#0b0e12;border-left:1px solid #1d232c;z-index:6}
 }
+/* 29 Dec 2026: the visitor can give the game that column too (the «whole screen» button in the bar) */
+.wide-b{display:none!important}
+@media (min-width:1100px) and (pointer:fine){
+  .stage.full.on .wide-b,.stage:fullscreen.on .wide-b{display:flex!important}
+  .stage.wide.full.on .st-frame,.stage.wide:fullscreen.on .st-frame,.stage.wide.full.on .st-bar,.stage.wide:fullscreen.on .st-bar{margin-right:0!important;width:100%!important}
+  .stage.wide.full.on .fs-ad,.stage.wide:fullscreen.on .fs-ad{display:none!important}
+}
 
 /* 21 Dec 2026: the side ads beside the game (300x250 over 300x600) need about 1,020px of height; between 900 and
    1,020 the tall one was cut off at the bottom - there the square makes room for it */
