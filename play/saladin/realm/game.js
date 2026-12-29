@@ -8333,7 +8333,7 @@ function applyQuality() {
     renderer.setSize(innerWidth, innerHeight);
 }
 function applyLogo() {
-    const src = (typeof LANG !== 'undefined' ? LANG : document.documentElement.lang) === 'ar' ? 'img/logo-ar.jpg' : 'img/logo-en.jpg';
+    const src = (typeof LANG !== 'undefined' ? LANG : document.documentElement.lang) === 'ar' ? 'img/logo-ar.jpg?v=b255' : 'img/logo-en.jpg?v=b255';
     for (const id of ['menu-logo', 'intro-logo']) { const el = document.getElementById(id); if (el && !el.src.endsWith(src)) el.src = src; }
 }
 // the resource bar starts where the buttons end, however many buttons there are

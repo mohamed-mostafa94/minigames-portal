@@ -66,8 +66,8 @@ if (new URLSearchParams(location.search).get('mode') === 'reserves') {
   #jserr { position: fixed; left: 8px; right: 8px; bottom: 8px; z-index: 99; display: none; padding: 8px 12px; border-radius: 10px; background: rgba(90,16,10,.92); color: #fff; font: 12px/1.4 system-ui, sans-serif; white-space: pre-wrap; max-height: 40vh; overflow: auto; direction: ltr; text-align: left; }
   @media (prefers-reduced-motion: reduce) { #studio-splash { transition: none; } }
   #loading { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; background: #1a120b; color: var(--gold); font-size: 18px; z-index: 50; overflow: hidden; }
-  #loading .ld-bg { position: absolute; inset: -40px; background: url(img/logo-ar.jpg) center/cover; filter: blur(22px) brightness(0.45) saturate(1.2); transform: scale(1.1); }
-  #loading .ld-art { position: relative; height: min(62vh, 78vw); aspect-ratio: 1; border-radius: 18px; box-shadow: 0 0 0 2px #c9a24a88, 0 18px 50px #000c; background: url(img/logo-ar.jpg) center/cover; animation: ldZoom 9s ease-in-out infinite alternate; }
+  #loading .ld-bg { position: absolute; inset: -40px; background: url(img/logo-ar.jpg?v=b255) center/cover; filter: blur(22px) brightness(0.45) saturate(1.2); transform: scale(1.1); }
+  #loading .ld-art { position: relative; height: min(62vh, 78vw); aspect-ratio: 1; border-radius: 18px; box-shadow: 0 0 0 2px #c9a24a88, 0 18px 50px #000c; background: url(img/logo-ar.jpg?v=b255) center/cover; animation: ldZoom 9s ease-in-out infinite alternate; }
   #loading .ld-txt { position: relative; font-weight: 700; text-shadow: 0 2px 6px #000; letter-spacing: .5px; }
   #loading .ld-bar { position: relative; width: min(320px, 70vw); height: 6px; border-radius: 3px; background: #0008; overflow: hidden; box-shadow: 0 0 0 1px #c9a24a55; }
   #loading .ld-bar i { position: absolute; inset: 0; width: 40%; background: linear-gradient(90deg, transparent, #f0c45a, transparent); animation: ldRun 1.3s linear infinite; }
@@ -1005,7 +1005,7 @@ body.classic-advisor:has(#place.on:not(.compact-wall)) #coach #coach-voice-row {
 </script>
 <div id="loading"><div class="ld-bg"></div><div class="ld-art"></div><div class="ld-txt" data-i18n="loading"></div><div class="ld-bar"><i></i></div><div class="ld-engine"><strong class="ld-title" data-i18n="title"></strong><div class="ld-row"><span class="ld-stage" aria-live="polite"></span><span class="ld-percent"></span></div><progress max="100" value="0"></progress><p class="ld-tip"></p></div></div>
 <script src="realm/test-loading.js?v=b228"></script>
-<script>try { var lg = (new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang') || (navigator.language || 'ar').slice(0, 2)); if (lg !== 'ar') document.querySelectorAll('#loading .ld-bg, #loading .ld-art').forEach(function (e) { e.style.backgroundImage = 'url(img/logo-en.jpg)'; }); } catch (_) {}</script>
+<script>try { var lg = (new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang') || (navigator.language || 'ar').slice(0, 2)); if (lg !== 'ar') document.querySelectorAll('#loading .ld-bg, #loading .ld-art').forEach(function (e) { e.style.backgroundImage = 'url(img/logo-en.jpg?v=b255)'; }); } catch (_) {}</script>
 <div id="bar"></div>
 <div id="tools"><button id="mute">🔊</button><button id="speed">×1</button><button id="help">?</button><button id="setbtn">⚙</button><button id="medalbtn">🏅</button><button id="pausebtn">⏸</button><button id="gift">🎁</button><button id="cinebtn" style="display:none">🎥</button></div>
 <div id="render-recovery" hidden><div class="recovery-card"><p id="render-recovery-status" role="status"></p><button class="go" id="render-recovery-resume" data-i18n="resume" hidden>كمّل</button><button class="go" id="render-recovery-menu" data-i18n="mainMenu">القايمة الرئيسية</button></div></div>
@@ -1050,7 +1050,7 @@ body.classic-advisor:has(#place.on:not(.compact-wall)) #coach #coach-voice-row {
 <div id="intro">
 <video id="intro-opening-film" preload="none" playsinline></video>
 <h1 id="intro-portrait-title" data-i18n="introTitle" hidden>حملة تحرير الأقصى</h1>
-<div id="intro-tap"><img class="logo-img" id="intro-logo" src="img/logo-ar.jpg" alt="صلاح الدين"><span data-i18n="tapStart">اضغط للبدء</span></div>
+<div id="intro-tap"><img class="logo-img" id="intro-logo" src="img/logo-ar.jpg?v=b255" alt="صلاح الدين"><span data-i18n="tapStart">اضغط للبدء</span></div>
 <button id="intro-skip" data-i18n="skip">تخطي ⏭</button></div>
 <div id="qbhud"></div>
 <div id="selbar"></div><div id="selbox"></div>
@@ -1096,7 +1096,7 @@ body.classic-advisor:has(#place.on:not(.compact-wall)) #coach #coach-voice-row {
 <button type="button" id="test-castle-actions" hidden></button><div id="labels"></div>
 <div id="dock"><div id="tabs"></div><div id="menu"></div></div>
 <div id="start"><div class="card"><button class="gear" id="start-set">⚙</button><button class="gear medalg" id="start-medals">🏅</button>
-  <img class="logo-img menu-logo" id="menu-logo" src="img/logo-ar.jpg" alt="صلاح الدين">
+  <img class="logo-img menu-logo" id="menu-logo" src="img/logo-ar.jpg?v=b255" alt="صلاح الدين">
   <div id="mm">
     <button class="go cont" id="cont" style="display:none"><span data-i18n="continueGame">كمّل اللعبة المحفوظة</span><small id="cont-sub"></small></button>
     <button class="mm" id="mm-next-castle" hidden><i>🏰</i><b data-i18n="captureResumeNew">كمّل القلعة الجديدة</b></button>
@@ -1128,7 +1128,7 @@ addEventListener('error', function (e) { var l = document.querySelector('#loadin
 </script>
 <dialog id="delete-account" dir="auto" style="max-width:min(28rem,85vw);max-height:85vh;overflow:auto;background:#251c12;color:#f6e5ca;padding:1rem;border:1px solid #b48d5c;border-radius:.8rem"><h2></h2><p class="delete-description"></p><div class="langs"><button type="button" class="delete-yes"></button><button type="button" class="delete-web"></button><button type="button" class="delete-recovery"></button><button type="button" class="delete-cancel"></button></div><p class="delete-output" role="status"></p><input class="delete-code" aria-label="One-time deletion code" readonly hidden style="width:95%"><button type="button" class="delete-page" style="background:#3b2a18;color:#f6e5ca;border:1px solid #b48d5c;border-radius:.6rem;padding:.45rem .65rem" hidden></button></dialog>
 <dialog id="game-exit-confirm" aria-labelledby="game-exit-title" aria-describedby="game-exit-hint"><h2 id="game-exit-title"></h2><p id="game-exit-hint"></p><div class="history-actions"><button id="game-exit-cancel" type="button" autofocus></button><button id="game-exit-yes" type="button"></button></div></dialog>
-<script type="module" src="./realm/game.js?v=b254"></script>
+<script type="module" src="./realm/game.js?v=b255"></script>
 
 </body>
 </html>
