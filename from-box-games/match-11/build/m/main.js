@@ -8,13 +8,13 @@ import { com, setLang, setNames, getLang, hush, slot, li } from './lines.js';
 import { Ref, Tape, Entry, Champ, Fin, cheer } from './show.js';
 import { setupPad } from './pad.js?v=20261228d';
 import { setupFront, Opening, SET, saveSet, record, loadTac, saveTac, saveCup, cupOf } from './front.js?v=20261228d';
-import { index as keyIndex, onKeys } from './keys.js?v=20261228d';
+import { index as keyIndex, onKeys, index2 as keyIndex2 } from './keys.js?v=20261229a';
 import { Ball, R } from './ball.js';
 import { Match, FORMS, HL, HW } from './match.js';
 import * as snd from './sound.js';
 import { setupEditor } from './editor.js';
 import { TRICK } from './tricks.js';
-import { setupNet, Ghost, level } from './net.js';
+import { setupNet, Ghost, level } from './net.js?v=20261229a';
 import { buildHall, setupFilm } from './hall.js';
 const $ = i => document.getElementById(i), cl = THREE.MathUtils.clamp, lerp = THREE.MathUtils.lerp, sfx = snd.sfx, V3 = THREE.Vector3;
 const el = (t, c = '', x = '') => { const e = document.createElement(t); if (c) e.className = c; if (x !== '') e.textContent = x; return e; };
@@ -38,7 +38,9 @@ function resize() { if (/INPUT|TEXTAREA/.test(document.activeElement?.tagName) &
 const local = e => turned ? [e.clientY, innerWidth - e.clientX] : [e.clientX, e.clientY]; addEventListener('resize', resize); resize();
 
 /* ---------- التحكم ---------- */
-const inp = { x: 0, z: 0, sprint: false }, sinp = { get x() { return S.rot ? inp.x * Math.cos(S.rot) + inp.z * Math.sin(S.rot) : inp.x * (S.side || 1); }, get z() { return S.rot ? inp.z * Math.cos(S.rot) - inp.x * Math.sin(S.rot) : inp.z * (S.side || 1); }, get sprint() { return inp.sprint; } }, hold = { pass: -1, shoot: -1, thru: -1 }, keys = {}; let M = null, paused = false;
+const inp = { x: 0, z: 0, sprint: false }, sinp = { get x() { return S.rot ? inp.x * Math.cos(S.rot) + inp.z * Math.sin(S.rot) : inp.x * (S.side || 1); }, get z() { return S.rot ? inp.z * Math.cos(S.rot) - inp.x * Math.sin(S.rot) : inp.z * (S.side || 1); }, get sprint() { return inp.sprint; } }, hold = { pass: -1, shoot: -1, thru: -1 }, keys = {};
+const inp2 = { x: 0, z: 0, sprint: false }, sinp2 = { get x() { return S.rot ? inp2.x * Math.cos(S.rot) + inp2.z * Math.sin(S.rot) : inp2.x * (S.side || 1); }, get z() { return S.rot ? inp2.z * Math.cos(S.rot) - inp2.x * Math.sin(S.rot) : inp2.z * (S.side || 1); }, get sprint() { return inp2.sprint; } }, hold2 = { pass: -1, shoot: -1, thru: -1 }, keys2 = {};
+let M = null, paused = false;
 const press = k => { hold[k] = 0; if (M && M.owner?.t !== 0 && !(!M.owner && M.H[0]?.recv && M.phase === 'play')) { if (k === 'shoot') { M.fire(0); hold.shoot = -1; } if (k === 'thru') { M.call(true); hold.thru = -1; } } }, lift = (k, min = 0) => { if (k === 'thru') M?.call(false); if (hold[k] < 0) return; const v = Math.max(hold[k], min); hold[k] = -1; if (!M || paused || S.show) return; if (k === 'pass') M.pass(v); else if (k === 'thru') M.thru(v); else M.fire(cl(v / .8, 0, 1)); };
 {
   let id = null, ox = 0, oy = 0; const base = $('stick'), nub = $('nub'), RAD = 50, Z = $('zone');
@@ -53,6 +55,12 @@ const press = k => { hold[k] = 0; if (M && M.owner?.t !== 0 && !(!M.owner && M.H
     const end = go => e => { if (e.pointerId !== id) return; id = null; clearTimeout(tm); F.classList.remove('on'); B.classList.remove('down'); if (go && M && !paused) M.skill(k); }; B.addEventListener('pointerup', end(true)); B.addEventListener('pointercancel', end(false)); }
   // أزرار الكمبيوتر بتيجي من m/keys.js، واللاعب بيغيّرها من الإعدادات
   let KB = keyIndex(); onKeys(() => { KB = keyIndex(); });
+  // لاعب تاني على نفس الجهاز: مدخلات وأزرار منفصلة عن اللاعب الأول
+  let KB2 = keyIndex2();
+  const press2 = k => { hold2[k] = 0; if (M && M.H[1] && M.owner?.t !== 1 && !(!M.owner && M.H[1]?.recv && M.phase === 'play')) { if (k === 'shoot') { M.fire(0, 1); hold2.shoot = -1; } if (k === 'thru') { M.call(true, 1); hold2.thru = -1; } } };
+  const lift2 = (k, min = 0) => { if (k === 'thru') M?.call(false, 1); if (hold2[k] < 0) return; const v = Math.max(hold2[k], min); hold2[k] = -1; if (!M || paused || S.show) return; if (k === 'pass') M.pass(v, 1); else if (k === 'thru') M.thru(v, 1); else M.fire(cl(v / .8, 0, 1), 1); };
+  const key2 = (e, v) => { if (/INPUT|TEXTAREA/.test(e.target.tagName) || !M || paused || !M.H[1]) return; const b = KB2[e.code]; if (!b) return; if (b.d) { keys2[b.d] = v; e.preventDefault(); const x = (keys2.r ? 1 : 0) - (keys2.l ? 1 : 0), z = (keys2.d ? 1 : 0) - (keys2.u ? 1 : 0), l = Math.hypot(x, z) || 1; inp2.x = x / l; inp2.z = z / l; } if (b.run) inp2.sprint = v; if (v && !e.repeat && b.skill !== undefined) M.skill(b.skill, 1); if (b.a) { e.preventDefault(); if (v && !e.repeat) press2(b.a); if (!v) lift2(b.a); } };
+  addEventListener('keydown', e => key2(e, true)); addEventListener('keyup', e => key2(e, false));
   const key = (e, v) => { if (/INPUT|TEXTAREA/.test(e.target.tagName) || !M || paused) return; const b = KB[e.code]; if (!b) return; if (b.d) { keys[b.d] = v; e.preventDefault(); const x = (keys.r ? 1 : 0) - (keys.l ? 1 : 0), z = (keys.d ? 1 : 0) - (keys.u ? 1 : 0), l = Math.hypot(x, z) || 1; inp.x = x / l; inp.z = z / l; } if (b.run) inp.sprint = v; if (v && !e.repeat && b.skill !== undefined) M.skill(b.skill); if (b.a) { e.preventDefault(); if (v && !e.repeat) press(b.a); if (!v) lift(b.a); } };
   addEventListener('keydown', e => key(e, true)); addEventListener('keyup', e => key(e, false)); addEventListener('contextmenu', e => { if (!/INPUT|TEXTAREA/.test(e.target.tagName)) e.preventDefault(); });
 }
@@ -144,7 +152,7 @@ async function revive() {
   S.dressed = null; lost = false; quality(); ratio = Math.min(ratio, 1.3); resize(); slowN = fast = frames = 0; last = performance.now(); $('stage').classList.remove('lost'); if (M && !S.nt && !paused && !S.show && (M.phase === 'play' || M.phase === 'ready')) stopScreen('pause');
 }
 async function begin() {
-    const N = S.nt; S.hold = S.left = false; if (N) { G.cup = null; if (!G.op.net) S.op0 = G.op; G.op = N.foe.team; G.osq = N.foe.sq; level(G.sq); level(G.osq); if (VENUES.some(v => v.id === N.cfg.ven)) st.set(N.cfg.ven); } else if (SET.ven === 'any' && !G.train) st.set(VENUES[Math.random() * VENUES.length | 0].id);
+    const N = S.nt, L2 = !N && G.mode === 'local2'; S.hold = S.left = false; if (N) { G.cup = null; if (!G.op.net) S.op0 = G.op; G.op = N.foe.team; G.osq = N.foe.sq; level(G.sq); level(G.osq); if (VENUES.some(v => v.id === N.cfg.ven)) st.set(N.cfg.ven); } else if (SET.ven === 'any' && !G.train) st.set(VENUES[Math.random() * VENUES.length | 0].id);
   try { snd.start(); } catch { } snd.stadium(!G.train); only(); $('wipe').classList.add('on'); await new Promise(r => setTimeout(r, 260)); const walk = !N && !G.train && !S.noShow && SET.entry ? walkOut() : null; G.kit1 = away(G.op, G.me); G.k0 = keeperKit(G.me, G.kit1); G.k1 = keeperKit(G.op, G.me); if (G.k1.a === G.k0.a) G.k1 = { ...G.k1, a: '#b9bec9' };
   { const f = (l, no) => l.find(c => dist(c, '#28502f') > 95 && (!no || dist(c, no) > 130)) || '#ffffff', c0 = f([G.me.a, G.me.b, '#ffffff']); G.rc = [c0, f([G.kit1.a, G.kit1.b, '#ffffff', '#111318', '#3aa0ff'], c0)]; }
   S.load = true; G.subs = G.osubs = 0; for (const m of [...G.sq, ...G.osq]) Object.assign(m, { energy: 1, out: false, goals: 0, cards: 0, red: false });
@@ -152,9 +160,10 @@ async function begin() {
   for (const m of G.sq.slice(1, 11)) if (star.model.userData.warm(m.look)) await breath();
   roots.forEach(r => r.removeFromParent()); dressCrowd(); const forms = Object.keys(FORMS); G.goals = []; if (N && S.nt !== N) { S.load = false; return; }
   const on = N?.host ? function (k, d) { net.push(this, k, d); event(k, d); } : event;
-  M = new (N && !N.host ? Ghost : Match)({ lib, models, ball, duo: !!N, tx: net.act, foeSwap, teams: [{ squad: G.sq, form: G.form, pts: G.pts, ment: G.ment, tac: G.tac, takers: G.takers }, N ? { squad: G.osq, ...N.foe.tac } : { squad: G.osq, form: forms[Math.random() * 6 | 0], ment: 0, tac: { press: 1, width: Math.random() * 3 | 0, pass: Math.random() * 3 | 0 }, p0: Math.random() < .3 ? 2 : 1 }], human: true, level: N ? .6 : cl(G.level * 1.12 - .19 + (G.cup ? G.cup.round * .06 : 0), 0, 1), half: N ? N.cfg.len : G.half, golden: !!G.cup, first: N ? N.cfg.first : Math.random() < .5 ? 0 : 1, on }); M.inp = sinp; S.load = false;
+  M = new (N && !N.host ? Ghost : Match)({ lib, models, ball, duo: !!N || L2, tx: net.act, foeSwap, teams: [{ squad: G.sq, form: G.form, pts: G.pts, ment: G.ment, tac: G.tac, takers: G.takers }, N ? { squad: G.osq, ...N.foe.tac } : { squad: G.osq, form: forms[Math.random() * 6 | 0], ment: 0, tac: { press: 1, width: Math.random() * 3 | 0, pass: Math.random() * 3 | 0 }, p0: Math.random() < .3 ? 2 : 1 }], human: true, level: N ? .6 : cl(G.level * 1.12 - .19 + (G.cup ? G.cup.round * .06 : 0), 0, 1), half: N ? N.cfg.len : G.half, golden: !!G.cup, first: N ? N.cfg.first : Math.random() < .5 ? 0 : 1, on }); M.inp = sinp; if (L2 && M.H[1]) M.H[1].inp = sinp2; S.load = false;
   M.all.forEach(m => { m.idleClip = m.i ? lib.clips.rest : lib.clips.gkIdle; m.idleT = Math.random() * 8; m.stT = 0; }); roots = [...M.all.map(m => m.root), ref.root]; ref.reset(); tape.clear(); S.side = 1; S.heat = 0; S.shake = 0; com.setup(G); if (!G.train && !S.noShow && (N ? N.cfg.entry : SET.entry)) com.intro(M, 0); scene.add(...roots); inHall(false); star.root.visible = false; S.scene = 'match'; S.slow = 1; paused = false; snap = true; window.M = M;
   put('ba', G.me); put('bb', G.op); $('na').textContent = G.me.name; $('nb').textContent = G.op.name; $('sda').style.setProperty('--k', G.rc[0]); $('sdb').style.setProperty('--k', G.rc[1]); $('who2').style.setProperty('--k', G.me.a); $('who2').style.setProperty('--ki', lum(G.me.a) > .55 ? '#12141b' : '#fff'); hud(); if (!walk) $('wipe').classList.remove('on');
+  if (L2) msg('اللاعب التاني: T F G H حركة، R جري، Y تمرير، U تسديد، O بينية، 6 7 8 9 0 مهارات');
   if (G.train) { const P = [[8, -6], [15, 5], [22, -10], [22, 10], [28, 0], [33, -7], [33, 7], [37, 0], [12, -16], [12, 16]]; M.idle = true; M.men[1].forEach(m => { if (m.i) { [m.hx, m.hz] = P[m.i - 1]; m.x = m.hx; m.z = m.hz; } }); play(); S.hint2 = 'عدّي من المدافعين: اسحب زرار المهارة فوق أو تحت أو يمين أو شمال'; return; }
   $('stage').classList.toggle('guest', !!N && !N.host); if (S.noShow || !(N ? N.cfg.entry : SET.entry)) return play(); if (walk) { const m = M; await walk; $('wipe').classList.remove('on'); if (M !== m) return; await flash(); if (M !== m) return; if (S.left) { S.left = false; play(); if (paused) $('hud').classList.remove('on'); return; } } S.show = 'entry'; entry = new Entry(M, ref, !!walk); $('hud').classList.remove('on'); $('skip').classList.add('on'); sfx.crowd(.5, .3, 3);
 }
@@ -287,6 +296,9 @@ const quality = () => { const q = SET.q, sh = Math.min(LITE + falls > 1 ? 0 : LI
 let helpFrom = 'home'; const help = f => { helpFrom = f; only('help'); }; $('helpx').onclick = () => helpFrom === 'home' ? front.home() : only(helpFrom);
 const front = setupFront({ $, el, G, S, only, scroller, drag, local, badge, rate, shirt, kitOf: i => i ? G.me : keeperKit(G.me, G.op), tap, help, M: () => M, starName: () => { const m = G.sq[G.sel]; return `${m.no} ${m.name}، ${m.pos}`; }, teams, mine: () => { G.pickOp = false; only('menu'); tab = MINE; drawGrid(); card(); }, train: () => { G.train = true; begin(); }, cupInfo, cupGo, quality, cam: v => { zoom = v; }, names: setNames, lang: setLang, vol: v => snd.volume(v) });
 const net = setupNet({ $, el, G, S, only, badge, inp, begin: nt => { S.nt = nt; begin(); }, go, M: () => M, ask: (...a) => S.ask(...a), msg, skip, second, foeSwap, back: () => teams(), tactics: () => openTac('net'), frozen: () => paused || !!S.show || S.hold, paused: () => paused, quiet: () => !$('stop').classList.contains('off') || !$('tac').classList.contains('off'), venue: () => SET.ven === 'any' ? VENUES[Math.random() * VENUES.length | 0].id : SET.ven, rep: () => !!SET.rep && !S.noShow, entry: () => !!SET.entry && !S.noShow, quit: leave, solo: () => { if (S.stop === 'half' && paused) { $('cont').disabled = false; $('cont').textContent = 'الشوط التاني'; } } }); S.net = net.open;
+// الرئيسية: أونلاين على طول، واتنين على نفس الجهاز
+$('ho').onclick = () => { G.mode = 'net'; G.cup = null; S.net(); };
+$('h2').onclick = () => { G.mode = 'local2'; G.cup = null; teams(); };
 $('setp').onclick = () => S.settings('stop'); { let id = null; try { id = localStorage.getItem('koora-team'); } catch { } const t = [...NATIONS, ...CLUBS, ...LEGENDS, ...MINE].find(t => t.id === id); if (t) { G.me = t; if (G.op === t) G.op = NATIONS[0]; G.sq = squad(t); G.osq = squad(G.op); } loadTac(G); }
 // نرفع الخامات واحدة واحدة ونجهّز الألوان قبل أول صورة، بدل ما كله ينزل على كارت الشاشة في لحظة. لو الرسوم وقفت بنستنى الفتح من جديد
 const rest1 = () => new Promise(r => setTimeout(() => { if (!lost) r(); }, 0)), feed = async (sc, c) => { const T = new Set(); sc.traverse(o => { for (const m of [o.material].flat()) if (m) for (const k in m) if (m[k]?.isTexture && !m[k].isRenderTargetTexture && m[k].image) T.add(m[k]); }); for (const t of T) { try { ren.initTexture(t); } catch { } await rest1(); } await Promise.race([ren.compileAsync(sc, c).catch(() => { }), new Promise(r => setTimeout(r, 6000))]); await rest1(); };
