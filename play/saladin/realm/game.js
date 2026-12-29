@@ -10709,7 +10709,7 @@ function playClassicLine(clip,done,blocked){
     if(!media.dataset.heardWired){media.dataset.heardWired='1';media.addEventListener('playing',()=>{const m=/sfx\/advisor\/(.+)\.ogg/.exec(media.src);if(m)classicHeard.set(decodeURIComponent(m[1]),performance.now());});}
     if(!media.dataset.coachControls){media.dataset.coachControls='1';for(const key of ['playing','pause','ended','error'])media.addEventListener(key,syncClassicVoiceControl);}
     media.pause();media.onended=media.onerror=done||null;
-    media.src=`sfx/advisor/${clip}.ogg`;
+    media.src=`sfx/advisor/${clip}.ogg?v=b248`;
     media.play().catch(err=>{if(err?.name==='NotAllowedError'&&blocked)blocked();else if(!clip.endsWith('welcome')||err?.name!=='NotAllowedError')done?.();});
 }
 function startClassicGreeting(firstMode=false){
@@ -11161,7 +11161,7 @@ function coachAim(el, text) {
         const earlyTab=el.matches('#tabs [data-c]')&&trainTabs();
         // 24 Dec 2026: the training's Automatic wall card sat off the end of the row and the hand vanished; the
         // row now slides once to show it, as it does for the early cards
-        const earlyCard=(el.matches('#menu [data-k]')&&trainLock()&&!trainTabs()&&goalI<FIRST_WALL_GOAL)||(el.matches('#menu [data-auto-wall]')&&classicTraining());
+        const earlyCard=(el.matches('#menu [data-k]')&&trainLock()&&!trainTabs()&&goalI<FIRST_WALL_GOAL)||(el.matches('#menu [data-auto-wall]')&&classicTraining())||(classicTraining()&&el.matches('#menu [data-k],#menu [data-train]'));
         let r0=el.getBoundingClientRect();
         if((earlyTab||earlyCard)&&r0.width&&box.width){
             const key=earlyTab?`tour:${tut.tabs}:${box.width}`:`card:${goalI}:${tab}:${el.dataset.k||'auto-wall'}:${box.width}`;
