@@ -21,7 +21,23 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 </style>
 <script type="importmap">{"imports":{"three":"./lib/three/three.module.js","three/addons/":"./lib/three/addons/"}}</script>
 <link rel="modulepreload" href="m/anim.js"><link rel="modulepreload" href="m/ball.js"><link rel="modulepreload" href="m/bank.js"><link rel="modulepreload" href="m/editor.js"><link rel="modulepreload" href="m/face.js"><link rel="modulepreload" href="m/front.js?v=20261228d"><link rel="modulepreload" href="m/keys.js?v=20261228d"><link rel="modulepreload" href="m/hair.js"><link rel="modulepreload" href="m/hall.js"><link rel="modulepreload" href="m/headmap.js"><link rel="modulepreload" href="m/keeper.js"><link rel="modulepreload" href="m/kit.js"><link rel="modulepreload" href="m/latin.js"><link rel="modulepreload" href="m/limbs.js"><link rel="modulepreload" href="m/lines.js"><link rel="modulepreload" href="m/match.js"><link rel="modulepreload" href="m/moves.js"><link rel="modulepreload" href="m/names.js"><link rel="modulepreload" href="m/net.js"><link rel="modulepreload" href="m/pad.js"><link rel="modulepreload" href="m/say.js"><link rel="modulepreload" href="m/show.js"><link rel="modulepreload" href="m/sound.js"><link rel="modulepreload" href="m/specs.js"><link rel="modulepreload" href="m/stadium.js"><link rel="modulepreload" href="m/teams.js"><link rel="modulepreload" href="m/tricks.js"><link rel="modulepreload" href="m/voice.js">
-</head>
+<style id="duo2css">
+#zone2,#stick2,#pads2{display:none}
+#stage.duo2 #zone2{display:block;position:absolute;left:54%;top:18%;width:46%;bottom:0;touch-action:none}
+#stage.duo2 #stick2{display:block;position:absolute;right:104px;top:calc(100% - 98px);width:0;height:0;opacity:.5;pointer-events:none}
+#stage.duo2 #stick2.on{opacity:1}
+#stick2::before{content:"";position:absolute;inset:-58px;border-radius:50%;background:radial-gradient(circle,rgba(9,12,20,.16) 52%,rgba(9,12,20,.42));box-shadow:inset 0 0 0 2px rgba(255,255,255,.42)}
+#nub2{position:absolute;left:-22px;top:-22px;width:44px;height:44px;border-radius:50%;background:radial-gradient(circle at 50% 30%,#fff,#c9d0dc);box-shadow:0 4px 12px rgba(0,0,0,.32);opacity:.85}
+#stage.duo2 #pads{right:auto;left:0;transform:scale(calc(var(--bs,1)*-1),var(--bs,1));transform-origin:0 100%}
+#stage.duo2 #pads .pad{transform:scaleX(-1)}
+#stage.duo2 #pads2{display:block;position:absolute;right:0;bottom:0;width:0;height:0;transform:scale(var(--bs,1));transform-origin:100% 100%}
+#pads2 .pad{position:absolute;border-radius:50%;display:grid;place-items:center;font-weight:700;border:0;background:radial-gradient(circle at 50% 28%,rgba(70,82,106,.82),rgba(10,13,22,.80) 74%);box-shadow:inset 0 0 0 2px rgba(255,255,255,.58),0 6px 16px rgba(0,0,0,.30);text-shadow:0 1px 3px rgba(0,0,0,.45);opacity:.74}
+#pads2 #shoot2{right:14px;bottom:80px;width:76px;height:76px;font-size:15.5px;background:radial-gradient(circle at 50% 26%,#f4505f,#c10e27 70%)}
+#pads2 #pass2{right:168px;bottom:14px;width:76px;height:76px;font-size:15.5px;background:radial-gradient(circle at 50% 26%,#2fae68,#0c6337 72%)}
+#pads2 #run2{right:16px;bottom:12px;width:60px;height:60px;font-size:13px}
+#pads2 #thru2{right:98px;bottom:18px;width:60px;height:60px;font-size:13.5px;background:radial-gradient(circle at 50% 26%,#4d9ff0,#10559f 72%)}
+#pads2 .pad.down{background:var(--paper);color:var(--ink);text-shadow:none;transform:scale(.95)}
+</style></head>
 <body>
 <div id="stage">
   <canvas id="view"></canvas>
@@ -50,12 +66,13 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
   </style>
   <canvas id="film" width="16" height="9" aria-hidden="true"></canvas><div id="fcap"></div>
   <div id="hud">
-    <div id="zone"></div><div id="stick"><div id="nub"></div></div>
+    <div id="zone"></div><div id="stick"><div id="nub"></div></div><div id="zone2"></div><div id="stick2"><div id="nub2"></div></div>
     <div id="score"><span id="clk">0</span><span class="sd" id="sda"><i id="ba"></i><span id="na"></span></span><b id="sa">0</b><b id="sb">0</b><span class="sd" id="sdb"><span id="nb"></span><i id="bb"></i></span></div>
     <button class="ib" id="pause" aria-label="وقفة"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 5.5v13M15.5 5.5v13" stroke-width="3.4"/></svg></button><button class="ib" id="cam" aria-label="الكاميرا"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5A1.5 1.5 0 0 1 4.500 7h2.200l1.400-2.200h7.800L17.300 7h2.200A1.500 1.500 0 0 1 21 8.500v9A1.500 1.500 0 0 1 19.500 19h-15A1.500 1.500 0 0 1 3 17.500z"/><circle cx="12" cy="12.700" r="3.400"/></svg></button><button class="ib" id="snd" aria-label="صوت اللعبة"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.500h3.500L12 5.500v13L7.500 14.500H4z" fill="currentColor"/><path class="w" d="M15.500 9a4.200 4.200 0 0 1 0 6M18.200 6.500a7.800 7.800 0 0 1 0 11"/><path class="x" d="M16 9.500l5 5M21 9.500l-5 5"/></svg></button>
     <div id="fps"></div><div id="who2"><b id="ano"></b><div><span id="an"></span><div id="enb"><div id="en"></div></div></div></div><div id="hint"></div><canvas id="radar" width="236" height="152"></canvas>
     <div id="powb"><div id="pow"></div></div><div id="pads"><button class="pad" id="run">سرعة</button><button class="pad" id="pass">تمرير</button><button class="pad" id="thru">بينية</button><button class="pad" id="shoot">تسديد</button><button class="pad no" id="skill"><span><b>مهارة</b><i id="skn"></i></span></button><div id="fan"><span style="left:0;top:-58px" data-k="rain">فوق الراس</span><span style="left:0;top:58px" data-k="spin">لفّة</span><span style="left:-78px;top:0" data-k="elas">فليب فلاب</span><span style="left:70px;top:0" data-k="nut">كوبري</span></div></div>
   </div>
+  <div id="pads2"><button class="pad" id="run2">سرعة</button><button class="pad" id="pass2">تمرير</button><button class="pad" id="thru2">بينية</button><button class="pad" id="shoot2">تسديد</button></div>
   <div id="arb"><b>اسحب أي زرار لمكانه المناسب ليك</b><button class="sm" id="ar0">رجّع الأصلي</button><button class="sm" id="ar1" data-back>تمام</button></div>
   <div id="cap" role="status"></div><div id="tts"></div><div id="gl"></div><div id="msg"></div><div id="rep">إعادة</div><div id="cht"></div><div id="so"></div><button id="skip">تخطي</button><div id="wipe"></div><div id="flash"></div>
   <style>
