@@ -39,13 +39,16 @@ const branch = (env) => env.SITE_BRANCH || 'preview-template-v3';
 
 async function gh(env, path, init) {
   const r = await fetch('https://api.github.com/repos/' + env.GITHUB_REPO + path, Object.assign({}, init, {
-    headers: { 'authorization': 'Bearer ' + env.GITHUB_TOKEN, 'accept': 'application/vnd.github+json', 'user-agent': 'boxgames-admin', 'content-type': 'application/json' }
+    headers: Object.assign({ 'authorization': 'Bearer ' + env.GITHUB_TOKEN, 'accept': 'application/vnd.github+json', 'user-agent': 'boxgames-admin', 'content-type': 'application/json' },
+                           (init && init.fresh) ? { 'cache-control': 'no-cache', 'pragma': 'no-cache' } : {})
   }));
   const body = await r.json().catch(() => ({}));
   return { ok: r.ok, status: r.status, body };
 }
 async function readJson(env, path) {
-  const r = await gh(env, '/contents/' + path + '?ref=' + encodeURIComponent(branch(env)), { method: 'GET' });
+  // 29 Dec 2026: GitHub keeps a copy of this answer for up to a minute, so a game opened again right after a save
+  // came back with the old text, and saving that form put the old text back. The time stamp asks for a fresh copy.
+  const r = await gh(env, '/contents/' + path + '?ref=' + encodeURIComponent(branch(env)) + '&t=' + Date.now(), { method: 'GET', fresh: true });
   if (r.status === 404) return null;
   if (!r.ok) throw new Error('GitHub: ' + (r.body.message || r.status));
   if (r.body.content) return JSON.parse(unb64(r.body.content.replace(/\n/g, '')));
@@ -281,7 +284,13 @@ export async function onRequest({ request, env, params }) {
         if (!f.data || f.data.length > 4 * 1024 * 1024) return json({ error: 'a picture is too big (4 MB at most): ' + f.path }, 400);
         out.push({ path: f.path, data: f.data });
       }
-      const rec = Object.assign({}, record, { slug, at: new Date().toISOString() });
+      // 29 Dec 2026 (Mohamed: «anything done from the panel gets wiped»): a save used to replace the whole file with
+      // the form, so whatever the form does not show (pictures in the article, a name or picture changed since the
+      // form was opened, the downloads of our own games) was lost, and a form opened on an old copy put old text
+      // back. Now the save is laid over the file as it is on GitHub at this moment: only what the form sends changes.
+      const curPath = (kind === 'added' ? 'data/v3/games/' : 'data/v3/edits/') + slug + '.json';
+      const cur = (kind === 'added' || kind === 'edit') ? await readJson(env, curPath) : null;
+      const rec = Object.assign({}, cur || {}, record, { slug, at: new Date().toISOString() });
       if (kind === 'added') {
         if (!/^https:\/\//.test(rec.embed || '')) return json({ error: 'the game link must start with https://' }, 400);
         if (!(rec.name && rec.name.en)) return json({ error: 'the English name is needed' }, 400);

@@ -587,10 +587,15 @@ button.sm{padding:5px 10px;font-size:13px}button:disabled{opacity:.5;cursor:wait
     if (kind === 'added') {
       if (!/^https:\/\//.test(S.embed)) return msg('smsg', 'err', 'حط لينك اللعبة (https://…).');
       if (!icon) return msg('smsg', 'err', 'ارفع أيقونة اللعبة.');
-      rec = Object.assign({}, S.base || {}, rec, { embed: S.embed, w: S.w, h: S.h, icon: icon, cover: cover || '' });
+      // 29 Dec 2026: only what this form holds goes to the server, which lays it over the file as it is now; the copy
+      // read when the game was opened (S.base) is not sent back, so it cannot undo a change made since then.
+      // The logo and the cover go only when they are new pictures (or for a new game).
+      rec = Object.assign({}, rec, { embed: S.embed, w: S.w, h: S.h });
+      if (S.kind === 'new' || S.files.logo) rec.icon = icon;
+      if (S.kind === 'new' || S.files.cover) rec.cover = cover || '';
     } else {
-      if (S.files.logo) { rec.icon = icon; rec.icon_set = true; } else if (S.icon) { rec.icon = S.icon; rec.icon_set = true; }
-      if (cover) rec.cover = cover;
+      if (S.files.logo) { rec.icon = icon; rec.icon_set = true; }
+      if (S.files.cover) rec.cover = cover;
     }
     var btn = $('save'); btn.disabled = true; msg('smsg', 'info', 'بيحفظ…');
     var when = S.kind === 'new' && $('when').value ? new Date($('when').value) : null;
