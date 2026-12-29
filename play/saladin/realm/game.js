@@ -10709,7 +10709,7 @@ function playClassicLine(clip,done,blocked){
     if(!media.dataset.heardWired){media.dataset.heardWired='1';media.addEventListener('playing',()=>{const m=/sfx\/advisor\/(.+)\.ogg/.exec(media.src);if(m)classicHeard.set(decodeURIComponent(m[1]),performance.now());});}
     if(!media.dataset.coachControls){media.dataset.coachControls='1';for(const key of ['playing','pause','ended','error'])media.addEventListener(key,syncClassicVoiceControl);}
     media.pause();media.onended=media.onerror=done||null;
-    media.src=`sfx/advisor/${clip}.ogg?v=b248`;
+    media.src=`sfx/advisor/${clip}.ogg?v=b250`;
     media.play().catch(err=>{if(err?.name==='NotAllowedError'&&blocked)blocked();else if(!clip.endsWith('welcome')||err?.name!=='NotAllowedError')done?.();});
 }
 function startClassicGreeting(firstMode=false){
