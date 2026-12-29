@@ -192,8 +192,8 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
   <div id="ass" class="scr off"><div id="abx">
     <h2>مين بيلعب بإيه؟</h2>
     <p id="ahint">كل واحد يدوس أي زرار على الدراع بتاعه، أو على الكيبورد. اللي على اللمس يدوس «لمس».</p>
-    <div class="arow" id="ar1"><b>اللاعب الأول</b><span id="ad1">مستني…</span><button class="sm" data-kb="1">كيبورد</button><button class="sm" data-touch="1">لمس</button></div>
-    <div class="arow" id="ar2"><b>اللاعب التاني</b><span id="ad2">مستني…</span><button class="sm" data-kb="2">كيبورد</button><button class="sm" data-touch="2">لمس</button></div>
+    <div class="arow" id="ar1"><b>اللاعب الأول</b><span id="ad1">مستني…</span><i id="ai1" class="ai"></i><button class="sm" data-kb="1">كيبورد</button><button class="sm" data-touch="1">لمس</button></div>
+    <div class="arow" id="ar2"><b>اللاعب التاني</b><span id="ad2">مستني…</span><i id="ai2" class="ai"></i><button class="sm" data-kb="2">كيبورد</button><button class="sm" data-touch="2">لمس</button></div>
     <div class="row"><button class="big" id="ago" disabled>يلا نبدأ</button><button class="sm" id="aback" data-back>رجوع</button></div>
   </div></div>
   <div id="pre" class="scr off"><i class="bgi"></i>
@@ -243,6 +243,7 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
   .arow>b{font-size:clamp(13px,2.4vh,16px);min-width:88px}
   .arow>span{flex:1;min-width:80px;font-size:clamp(12px,2.1vh,14.5px);color:#e6ebf3}
   .arow.on{box-shadow:inset 0 0 0 2px var(--gold)}
+  .ai{font-style:normal;font-size:clamp(11px,1.9vh,13px);color:#7ee08a;min-width:0;white-space:nowrap}
   .arow .sm{min-height:34px;font-size:13px}
 </style>
 <div id="ask" class="off"><div><b id="askh"></b><p id="askp"></p><input id="askt" autocomplete="off"><textarea id="askm" hidden></textarea><div class="row"><button class="big sp" id="asko">تمام</button><button class="sm" id="askx">إلغاء</button></div></div></div>
@@ -267,6 +268,6 @@ window.addEventListener('unhandledrejection',function(e){if(!up)bad(e.reason&&e.
 var wd=0,arm=function(ms){clearTimeout(wd);wd=setTimeout(function(){if(!up&&!on)bad('timeout')},ms)},bx0=window.bx;window.bx=function(v){arm(75000);if(bx0)bx0(v)};arm(90000);
 })();
 </script>
-<script type="module" src="m/main.js?v=20261229e"></script>
+<script type="module" src="m/main.js?v=20261229g"></script>
 </body>
 </html>

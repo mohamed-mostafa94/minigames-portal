@@ -6,7 +6,7 @@ import { loadModel, badge, shirt, loadFace, kitQ } from './kit.js';
 import { build, NATIONS, CLUBS, LEGENDS, MINE, newTeam, rate, squad, keeperKit, shadeOf, lum, dist, applyEdits, allFaces } from './teams.js';
 import { com, setLang, setNames, getLang, hush, slot, li } from './lines.js';
 import { Ref, Tape, Entry, Champ, Fin, cheer } from './show.js';
-import { setupPad } from './pad.js?v=20261229e';
+import { setupPad } from './pad.js?v=20261229g';
 import { setupFront, Opening, SET, saveSet, record, loadTac, saveTac, saveCup, cupOf } from './front.js?v=20261228d';
 import { index as keyIndex, onKeys, index2 as keyIndex2 } from './keys.js?v=20261229a';
 import { Ball, R } from './ball.js';
@@ -158,9 +158,22 @@ function assLoop() {
     if (ready) return assStart();          // الاتنين اتحددوا: الدوسة الجديدة بتبدأ
   }
   } catch (e) { }
+  try { assLive(); } catch (e) { }
   ASS.raf = requestAnimationFrame(assLoop);
 }
 const assStart = () => { if (!ASS.d[1] || !ASS.d[2]) return; G.dev = { p1: ASS.d[1], p2: ASS.d[2] }; assClose(); pre(); };
+// مؤشر حي: بيوري إن الدراع بيوصل وبيتحرك فعلاً
+function assLive() {
+  const pads = assPads();
+  for (const k of [1, 2]) {
+    const el = $('ai' + k), d = ASS.d[k]; if (!el) continue;
+    const q = d && d.t === 'pad' ? pads.find(z => z.index === d.i) || pads.find(z => d.id && z.id === d.id) : null;
+    if (!q) { el.textContent = d && d.t === 'pad' ? 'الدراع مش واصل' : ''; continue; }
+    const A = q.axes || [], stick = Math.hypot(A[0] || 0, A[1] || 0) > .4 || Math.hypot(A[2] || 0, A[3] || 0) > .4;
+    const btn = Array.from(q.buttons || []).some(b => b.pressed || b.value > .5);
+    el.textContent = stick ? 'العصاية شغالة ✓' : btn ? 'الأزرار شغالة ✓' : 'واصل ✓' + (q.mapping === 'standard' ? '' : ' · نوع مختلف');
+  }
+}
 const assOpen = () => { ASS.open = true; ASS.d = { 1: null, 2: null }; ASS.was.clear(); assPaint(); only('ass'); cancelAnimationFrame(ASS.raf); assLoop(); };
 const assClose = () => { ASS.open = false; cancelAnimationFrame(ASS.raf); };
 addEventListener('keydown', e => { if (!ASS.open) return; if (/^(F5|F12|Tab|Escape|Enter|NumpadEnter)$/.test(e.code)) return; assClaim({ t: 'kb' }); }, true);
@@ -202,7 +215,7 @@ async function revive() {
   S.dressed = null; lost = false; quality(); ratio = Math.min(ratio, 1.3); resize(); slowN = fast = frames = 0; last = performance.now(); $('stage').classList.remove('lost'); if (M && !S.nt && !paused && !S.show && (M.phase === 'play' || M.phase === 'ready')) stopScreen('pause');
 }
 async function begin() {
-    const N = S.nt, L2 = !N && G.mode === 'local2'; S.hold = S.left = false; if (N) { G.cup = null; if (!G.op.net) S.op0 = G.op; G.op = N.foe.team; G.osq = N.foe.sq; level(G.sq); level(G.osq); if (VENUES.some(v => v.id === N.cfg.ven)) st.set(N.cfg.ven); } else if (SET.ven === 'any' && !G.train) st.set(VENUES[Math.random() * VENUES.length | 0].id);
+    const N = S.nt, L2 = !N && (G.mode === 'local2' || !!G.dev);   // لو شاشة توزيع الأجهزة اشتغلت، يبقى ماتش اتنين مهما كان المود S.hold = S.left = false; if (N) { G.cup = null; if (!G.op.net) S.op0 = G.op; G.op = N.foe.team; G.osq = N.foe.sq; level(G.sq); level(G.osq); if (VENUES.some(v => v.id === N.cfg.ven)) st.set(N.cfg.ven); } else if (SET.ven === 'any' && !G.train) st.set(VENUES[Math.random() * VENUES.length | 0].id);
   try { snd.start(); } catch { } snd.stadium(!G.train); only(); $('wipe').classList.add('on'); await new Promise(r => setTimeout(r, 260)); const walk = !N && !G.train && !S.noShow && SET.entry ? walkOut() : null; G.kit1 = away(G.op, G.me); G.k0 = keeperKit(G.me, G.kit1); G.k1 = keeperKit(G.op, G.me); if (G.k1.a === G.k0.a) G.k1 = { ...G.k1, a: '#b9bec9' };
   { const f = (l, no) => l.find(c => dist(c, '#28502f') > 95 && (!no || dist(c, no) > 130)) || '#ffffff', c0 = f([G.me.a, G.me.b, '#ffffff']); G.rc = [c0, f([G.kit1.a, G.kit1.b, '#ffffff', '#111318', '#3aa0ff'], c0)]; }
   S.load = true; G.subs = G.osubs = 0; for (const m of [...G.sq, ...G.osq]) Object.assign(m, { energy: 1, out: false, goals: 0, cards: 0, red: false });
@@ -331,6 +344,19 @@ function ui() {
   const rv = M.H[0]?.recv, R2 = rv && rv !== A ? rv : null, CA = M.phase === 'ready' && M.dead?.type === 'corner' && M.dead.t === 0 && !S.nt ? M.dead.aim : null; r2.visible = !!R2 || !!CA; if (!CA) cone.scale.setScalar(1); r2.scale.setScalar(CA ? 2 + Math.sin(T * 6) * .15 : 1); if (CA) { r2.position.set(CA.x, .03, CA.z); cone.visible = true; cone.position.set(CA.x, 2.9 + Math.sin(T * 5) * .12, CA.z); cone.scale.setScalar(2.6); r1.visible = false; } else if (R2) r2.position.set(R2.x, .02, R2.z); const mg = M.men[0][0], h = S.hold ? 'مستني صاحبك يحمّل الماتش…' : M.owner === mg && M.phase === 'play' && !mg.kick && !mg.act && !mg.order ? 'وجّه ودوس تمرير، أو تسديد لكورة طويلة' : G.train ? S.hint2 : M.phase === 'ready' && (M.taker?.t === 0 || M.dead?.type === 'pen') ? S.hint : ''; if (h !== hintO) { hintO = h; $('hint').textContent = h; $('hint').classList.toggle('on', !!h); } $('hint').classList.toggle('low', !!CA); radar();
 }
 const pad = setupPad({ S, inp, press, lift, live: () => !!M && !paused && !S.show, on: v => { S.pad = v; $('stage').classList.toggle('gpad', v); }, swap: () => { if (M && M.owner?.t !== 0) M.pass(0); }, skill: k => M?.skill(k), pause: () => $('pause').click(), skip: () => S.show ? userSkip() || true : false, inp2, press2, lift2, skill2: k => M?.skill(k, 1), duo: () => !!(M && M.H && M.H[1]), pick2: () => G.mode === 'local2' && !!G.pickOp, dev: () => G.mode === 'local2' ? G.dev || null : null, ass: () => ASS.open });
+
+// شاشة تشخيص للدراعات: تظهر بس لما العنوان يكون فيه ?diag=1
+if (/[?&]diag=1/.test(location.search)) {
+  const d = document.createElement('div');
+  d.style.cssText = 'position:fixed;left:6px;top:6px;z-index:99;background:rgba(0,0,0,.75);color:#8ef;font:12px/1.5 monospace;padding:6px 8px;border-radius:6px;white-space:pre;direction:ltr;pointer-events:none';
+  document.body.append(d);
+  const gp = () => { try { return [...(navigator.getGamepads?.() || [])].filter(q => q && q.connected); } catch { return []; } };
+  setInterval(() => {
+    const g = gp(), D = G.dev || {}, nm = x => x && x.t === 'pad' ? 'pad' + x.i : x ? x.t : '-';
+    const line = q => q ? 'pad' + q.index + ' ' + (q.mapping === 'standard' ? 'std' : 'RAW') + ' ax[' + [0, 1, 2, 3].map(k => (q.axes[k] || 0).toFixed(2)).join(',') + '] btn' + Array.from(q.buttons).filter(b => b.pressed).length : 'none';
+    d.textContent = ['pads ' + g.length + '  dev ' + nm(D.p1) + ' / ' + nm(D.p2), 'p0 ' + line(g[0]), 'p1 ' + line(g[1]), 'H1 ' + (M && M.H[1] ? 1 : 0) + '  act ' + (M?.H[0]?.active?.i ?? '-') + '/' + (M?.H[1]?.active?.i ?? '-'), 'inp1 ' + inp.x.toFixed(2) + ',' + inp.z.toFixed(2) + '  inp2 ' + inp2.x.toFixed(2) + ',' + inp2.z.toFixed(2)].join('\n');
+  }, 250);
+}
 function render(raw, draw = true) { pad(raw); net.tick(); com.pump(paused || S.show ? null : M); const d = paused ? 0 : raw * S.slow, n = Math.ceil(d / .0175); for (let i = 0; i < n; i++) step(d / n); if (S.hall) hall.step(raw, T, star, cam.aspect, S.face && !S.body); else st.step(raw, T, cam.position); ren.toneMappingExposure = S.hall ? 1.3 : st.lights.exp * 1.32; ball.draw(d); camera(raw, T); ui(); if (!draw || film.on || lost) return; if (S.hall) hall.draw(star, cam, S.face && !S.body); else ren.render(scene, cam); }
 // لو الموبايل بيتقل: ننزّل الدقة الأول، وبعدها الظل. ولو مرتاح بنعلّي الدقة واحدة واحدة
 let deg = 0, top = 2.3, fast = 0, upAt = 0; function ease() { slowN = fast = 0; top = Math.min(top, ratio * .95); const k = st.lights.key; if (ratio > 1.15 || deg > 1 && ratio > .85) { ratio = Math.max(.8, ratio * .84); resize(); } else if (!deg && k.castShadow) { deg = 1; k.shadow.mapSize.set(1024, 1024); k.shadow.map?.dispose(); k.shadow.map = null; } else if (deg < 2) { deg = 2; k.castShadow = false; } }

@@ -31,10 +31,18 @@ export function setupPad(X) {
   // L1 و R1: التبويب أو العنصر اللي بعده
   function tabs(d) { const L = layer(); if (!L) return; const T = { menu: ['tn', 'tc', 'tl', 'tm'].map($), tac: [...$('tabs').children], editor: [...$('edl').children], pick: [...$('pkt').children] }[L.id]; if (!T?.length) return; const i = T.findIndex(b => b.classList.contains('sel')), n = T[(Math.max(0, i) + d + T.length) % T.length], id = L.id; n.click(); const N = { menu: T, tac: [...$('tabs').children], editor: [...$('edl').children], pick: [...$('pkt').children] }[id].find(b => b.classList.contains('sel')); if (N) boxOf(N)?._see?.(N); if (id === 'menu') { focus?.classList.remove('pf'); focus = null; last = null; start(items(L).filter(b => boxOf(b))); } }
   const use = v => { if (used === v) return; used = v; X.on(v); if (!v) { focus?.classList.remove('pf'); focus = null; } };
-  addEventListener('gamepadconnected', e => { idx = e.gamepad.index; }); addEventListener('gamepaddisconnected', () => { idx = -1; pad2on = false; use(false); X.inp.x = X.inp.z = 0; X.inp.sprint = false; }); addEventListener('pointerdown', e => { if (e.isTrusted && !(performance.now() < (X.tapAt || 0))) use(false); }, true);
+  addEventListener('gamepadconnected', e => { idx = e.gamepad.index; }); addEventListener('gamepaddisconnected', e => { idx = -1; pad2on = false; AX.delete(e.gamepad?.index); use(false); X.inp.x = X.inp.z = 0; X.inp.sprint = false; }); addEventListener('pointerdown', e => { if (e.isTrusted && !(performance.now() < (X.tapAt || 0))) use(false); }, true);
   // دراعين على نفس الجهاز: الأول للاعب الأول، والتاني للاعب التاني
   const was2 = new Map(); let pad2on = false;
-  const readPad = g => { const B = g.buttons.map(b => b.pressed || b.value > .5); let x = dead(g.axes[0] || 0), z = dead(g.axes[1] || 0); if (B[14]) x = -1; if (B[15]) x = 1; if (B[12]) z = -1; if (B[13]) z = 1; const l = Math.hypot(x, z); if (l > 1) { x /= l; z /= l; } return { B, x, z }; };
+  // دراع مش قياسي (DirectInput وأشباهه): نشوف بأنفسنا أي محورين هما العصاية
+  const AX = new Map();
+  const axPair = g => {
+    const A = g.axes || [], m0 = Math.max(Math.abs(A[0] || 0), Math.abs(A[1] || 0)), m1 = Math.max(Math.abs(A[2] || 0), Math.abs(A[3] || 0));
+    let st = AX.get(g.index); if (!st) AX.set(g.index, st = { p: g.mapping === 'standard' ? 0 : -1 });
+    if (g.mapping !== 'standard') { if (m1 > .55 && m0 < .25) st.p = 1; else if (m0 > .55 && m1 < .25) st.p = 0; }
+    return st.p === 1 ? 2 : 0;
+  };
+  const readPad = g => { const B = g.buttons.map(b => b.pressed || b.value > .5), p = axPair(g); let x = dead(g.axes[p] || 0), z = dead(g.axes[p + 1] || 0); if (B[14]) x = -1; if (B[15]) x = 1; if (B[12]) z = -1; if (B[13]) z = 1; const l = Math.hypot(x, z); if (l > 1) { x /= l; z /= l; } return { B, x, z, p }; };
   return dt => {
     const L = get(), pads = L.filter(q => q && q.connected).sort((a, b) => a.index - b.index);
     // لو اللاعبين وزّعوا الأجهزة قبل الماتش، كل دراع يلعب بصاحبه
@@ -50,7 +58,9 @@ export function setupPad(X) {
     const fall = n => d => d && d.t === 'pad' ? (byDev(d) || pads[n] || null) : null;
     let g2 = dev && dev.p2 ? fall(1)(dev.p2) : pads[1];
     // لو اللاعب التاني متسجل كيبورد/لمس بس فيه دراع تاني موصّل، أول ما يدوس ياخده
-    if (!g2) { const p1p = dev && dev.p1 ? byDev(dev.p1) : (pads[0] || null); const spare = pads.find(z => !p1p || z.index !== p1p.index); if (spare) g2 = spare; }
+    const p1p = dev && dev.p1 ? byDev(dev.p1) : (pads[0] || null);
+    if (g2 && p1p && g2.index === p1p.index) g2 = pads.find(z => z.index !== p1p.index) || null;   // لو الاتنين اتحسبوا نفس الدراع، خد التاني للاعب التاني
+    if (!g2) { const spare = pads.find(z => !p1p || z.index !== p1p.index); if (spare) g2 = spare; }
     // الدراع التاني ما ياخدش اللاعب التاني غير لما يدوس فعلاً: دراع موصّل وساكت ما يقفلش الكيبورد ولا اللمس
     if (!X.live()) pad2on = false;
     if (g2 && X.inp2 && X.live() && X.duo && X.duo()) {
@@ -67,7 +77,7 @@ export function setupPad(X) {
     let g = pads[0] || null;
     if (pads[1] && X.pick2 && X.pick2()) { g = pads[1]; use(true); }
     if (X.live() && dev && dev.p1) g = fall(0)(dev.p1);   // اللاعب الأول: الدراع اللي اختاره، أو مفيش لو اختار كيبورد/لمس   // اللاعب التاني بيختار فريقه بدراعه
-    if (!g) return; if (g.index !== idx) was = g.buttons.map(b => b.pressed || b.value > .5); idx = g.index; const B = g.buttons.map(b => b.pressed || b.value > .5), hit = i => B[i] && !was[i], up = i => !B[i] && was[i]; let x = dead(g.axes[0] || 0), z = dead(g.axes[1] || 0); if (B[14]) x = -1; if (B[15]) x = 1; if (B[12]) z = -1; if (B[13]) z = 1;
+    if (!g) return; if (g.index !== idx) was = g.buttons.map(b => b.pressed || b.value > .5); idx = g.index; const R1 = readPad(g), B = R1.B, hit = i => B[i] && !was[i], up = i => !B[i] && was[i]; let x = R1.x, z = R1.z;
     const a = dead(g.axes[2] || 0), b = dead(g.axes[3] || 0); if (x || z || a || b || B.some(Boolean)) { use(true); X.padSeen = true; }
     if (X.live()) {
       if (focus) { focus.classList.remove('pf'); focus = null; } top0 = ''; const l = Math.hypot(x, z); if (l > 1) { x /= l; z /= l; } if (l || X.padMove) { X.inp.x = x; X.inp.z = z; X.padMove = l > 0; } if (B[7] || B[5] || was[7] || was[5]) X.inp.sprint = !!(B[7] || B[5]);
