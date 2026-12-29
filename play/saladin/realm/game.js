@@ -5819,7 +5819,7 @@ async function openOnline() {
                 b.disabled = true; b.textContent = L('onWait');
                 try {
                     const c = b.dataset.raid.startsWith('ai-') ? aiRivals(m ? m.trophies : 1000, myStyle).find(x => x.id === b.dataset.raid) : await ON.castle(b.dataset.raid);
-                    sessionStorage.setItem('raid', JSON.stringify({ def: { id: c.id, name: c.name, leader: c.leader, style: c.style, trophies: c.trophies, ai: !!c.ai, lvl: c.lvl }, data: c.data || {}, army, leader: myLeader, style: myStyle }));
+                    sessionStorage.setItem('raid', JSON.stringify({ def: { id: c.id, name: c.name, leader: c.leader, style: c.style, trophies: c.trophies, ai: !!c.ai, lvl: c.lvl }, data: c.data || {}, army, leader: myLeader, style: myStyle, testGuest: true, playerName: p && p.name }));
                     const u = new URL(location.href); u.search = ''; u.hash = ''; u.searchParams.set('mode', 'raid'); u.searchParams.set('map', c.map || 'green');
                     showLoading(); location.href = u.href;
                 } catch (e) { b.textContent = L('onOffline'); b.disabled = false; }
