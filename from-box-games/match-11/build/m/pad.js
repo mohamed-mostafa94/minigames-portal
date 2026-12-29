@@ -38,13 +38,24 @@ export function setupPad(X) {
   return dt => {
     const L = get(), pads = L.filter(q => q && q.connected).sort((a, b) => a.index - b.index);
     // لو اللاعبين وزّعوا الأجهزة قبل الماتش، كل دراع يلعب بصاحبه
-    const dev = X.dev ? X.dev() : null, byDev = d => d && d.t === 'pad' ? pads.find(z => z.index === d.i) || null : null;
-    const g2 = dev && dev.p2 ? byDev(dev.p2) : pads[1];
+    // دراع حقيقي: ندوّر عليه بالرقم، وبعدها بالمعرّف، وبعدها بالترتيب - عشان لو الأرقام اتغيّرت مايقفلش حد
+    const dev = X.dev ? X.dev() : null;
+    const byDev = d => {
+      if (!d || d.t !== 'pad') return null;
+      const byIdx = pads.find(z => z.index === d.i) || null;
+      if (byIdx && (!d.id || byIdx.id === d.id)) return byIdx;          // نفس الرقم ونفس الجهاز
+      const byId = d.id ? pads.find(z => z.id === d.id) || null : null;  // الرقم اتغيّر، نمسك بالمعرّف
+      return byId || byIdx;
+    };
+    const fall = n => d => d && d.t === 'pad' ? (byDev(d) || pads[n] || null) : null;
+    let g2 = dev && dev.p2 ? fall(1)(dev.p2) : pads[1];
+    // لو اللاعب التاني متسجل كيبورد/لمس بس فيه دراع تاني موصّل، أول ما يدوس ياخده
+    if (!g2) { const p1p = dev && dev.p1 ? byDev(dev.p1) : (pads[0] || null); const spare = pads.find(z => !p1p || z.index !== p1p.index); if (spare) g2 = spare; }
     // الدراع التاني ما ياخدش اللاعب التاني غير لما يدوس فعلاً: دراع موصّل وساكت ما يقفلش الكيبورد ولا اللمس
     if (!X.live()) pad2on = false;
     if (g2 && X.inp2 && X.live() && X.duo && X.duo()) {
       const r2 = readPad(g2), w2 = was2.get(g2.index) || [], h2 = i => r2.B[i] && !w2[i], u2 = i => !r2.B[i] && w2[i];
-      if (r2.x || r2.z || r2.B.some(Boolean)) { pad2on = true; use(true); }
+      if (r2.x || r2.z || r2.B.some(Boolean)) { pad2on = true; use(true); X.padSeen = true; }
       if (pad2on) {
         X.inp2.x = r2.x; X.inp2.z = r2.z; X.inp2.sprint = !!(r2.B[7] || r2.B[5]);
         if (h2(0)) X.press2('pass'); if (u2(0)) X.lift2('pass'); if (h2(1)) X.press2('pass'); if (u2(1)) X.lift2('pass', .5);
@@ -55,9 +66,9 @@ export function setupPad(X) {
     }
     let g = pads[0] || null;
     if (pads[1] && X.pick2 && X.pick2()) { g = pads[1]; use(true); }
-    if (X.live() && dev && dev.p1) g = byDev(dev.p1);   // اللاعب الأول: الدراع اللي اختاره، أو مفيش لو اختار كيبورد/لمس   // اللاعب التاني بيختار فريقه بدراعه
+    if (X.live() && dev && dev.p1) g = fall(0)(dev.p1);   // اللاعب الأول: الدراع اللي اختاره، أو مفيش لو اختار كيبورد/لمس   // اللاعب التاني بيختار فريقه بدراعه
     if (!g) return; if (g.index !== idx) was = g.buttons.map(b => b.pressed || b.value > .5); idx = g.index; const B = g.buttons.map(b => b.pressed || b.value > .5), hit = i => B[i] && !was[i], up = i => !B[i] && was[i]; let x = dead(g.axes[0] || 0), z = dead(g.axes[1] || 0); if (B[14]) x = -1; if (B[15]) x = 1; if (B[12]) z = -1; if (B[13]) z = 1;
-    const a = dead(g.axes[2] || 0), b = dead(g.axes[3] || 0); if (x || z || a || b || B.some(Boolean)) use(true);
+    const a = dead(g.axes[2] || 0), b = dead(g.axes[3] || 0); if (x || z || a || b || B.some(Boolean)) { use(true); X.padSeen = true; }
     if (X.live()) {
       if (focus) { focus.classList.remove('pf'); focus = null; } top0 = ''; const l = Math.hypot(x, z); if (l > 1) { x /= l; z /= l; } if (l || X.padMove) { X.inp.x = x; X.inp.z = z; X.padMove = l > 0; } if (B[7] || B[5] || was[7] || was[5]) X.inp.sprint = !!(B[7] || B[5]);
       if (hit(0)) X.press('pass'); if (up(0)) X.lift('pass'); if (hit(1)) X.press('pass'); if (up(1)) X.lift('pass', .5); if (hit(3)) X.press('thru'); if (up(3)) X.lift('thru'); if (hit(2)) X.press('shoot'); if (up(2)) X.lift('shoot'); if (hit(4)) X.swap(); if (hit(6)) X.skill('');

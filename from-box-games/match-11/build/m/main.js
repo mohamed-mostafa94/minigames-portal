@@ -6,7 +6,7 @@ import { loadModel, badge, shirt, loadFace, kitQ } from './kit.js';
 import { build, NATIONS, CLUBS, LEGENDS, MINE, newTeam, rate, squad, keeperKit, shadeOf, lum, dist, applyEdits, allFaces } from './teams.js';
 import { com, setLang, setNames, getLang, hush, slot, li } from './lines.js';
 import { Ref, Tape, Entry, Champ, Fin, cheer } from './show.js';
-import { setupPad } from './pad.js?v=20261229d';
+import { setupPad } from './pad.js?v=20261229e';
 import { setupFront, Opening, SET, saveSet, record, loadTac, saveTac, saveCup, cupOf } from './front.js?v=20261228d';
 import { index as keyIndex, onKeys, index2 as keyIndex2 } from './keys.js?v=20261229a';
 import { Ball, R } from './ball.js';
@@ -124,31 +124,47 @@ $('tn').onclick = () => { tab = NATIONS; drawGrid(); }; $('tc').onclick = () => 
 const tabOf = t => t.mine ? MINE : t.legend ? LEGENDS : t.club ? CLUBS : NATIONS;
 const cycle = (id, list, get, set) => { const f = () => { const [k, v] = list.find(l => l[0] === get())[1].split(': '); $(id).replaceChildren(el('span', '', k), el('b', '', v)); }; $(id).onclick = () => { set(list[(list.findIndex(l => l[0] === get()) + 1) % list.length][0]); f(); }; f(); return f; };
 cycle('lang', [['ar', 'المعلّق: عربي'], ['en', 'المعلّق: إنجليزي'], ['', 'المعلّق: من غير']], getLang, v => { setLang(v); SET.lang = v; saveSet(); }); cycle('venb', [...VENUES.map(v => [v.id, 'الملعب: ' + v.name]), ['any', 'الملعب: عشوائي']], () => SET.ven, v => { SET.ven = v; saveSet(); if (v !== 'any') st.set(v); }); cycle('lvl', [[.25, 'الصعوبة: سهل'], [.5, 'الصعوبة: متوسط'], [.85, 'الصعوبة: صعب']], () => G.level, v => { G.level = SET.lvl = v; saveSet(); }); cycle('len', [[90, 'المدة: 3 دقايق'], [150, 'المدة: 5 دقايق'], [240, 'المدة: 8 دقايق']], () => G.half, v => { G.half = SET.len = v; saveSet(); });
-$('next').onclick = () => { if (G.mode === 'local2' && !G.pickOp) { G.pickOp = true; tab = tabOf(G.op); only('menu'); drawGrid(); card(); return; } if (G.mode === 'net' && !G.pickOp) return S.net(); if (!G.pickOp && G.me === G.op) return; const p = G.pickOp; G.pickOp = false; if (G.mode === 'cup' && !p) return cup(); if (G.mode === 'local2' && assPads().length) return assOpen(); pre(); }; // مين بيلعب بإيه: كل واحد يدوس على جهازه قبل الماتش
+$('next').onclick = () => { if (G.mode === 'local2' && !G.pickOp) { G.pickOp = true; tab = tabOf(G.op); only('menu'); drawGrid(); card(); return; } if (G.mode === 'net' && !G.pickOp) return S.net(); if (!G.pickOp && G.me === G.op) return; const p = G.pickOp; G.pickOp = false; if (G.mode === 'cup' && !p) return cup(); if (G.mode === 'local2' && (assPads().length || (pad && pad.padSeen))) return assOpen(); pre(); }; // مين بيلعب بإيه: كل واحد يدوس على جهازه قبل الماتش
 const ASS = { open: false, d: { 1: null, 2: null }, was: new Map(), raf: 0 };
 const assPads = () => { try { return [...(navigator.getGamepads?.() || [])].filter(p => p && p.connected).sort((a, b) => a.index - b.index); } catch { return []; } };
 const devTxt = d => !d ? 'مستني…' : d.t === 'pad' ? 'دراع ' + d.n : d.t === 'kb' ? 'كيبورد' : 'لمس';
 const sameDev = (a, b) => !!a && !!b && a.t === 'pad' && b.t === 'pad' && a.i === b.i;   // نفس الدراع ما ياخدش الاتنين؛ الكيبورد واللمس ينفعوا للاتنين
-function assPaint() { for (const k of [1, 2]) { $('ad' + k).textContent = devTxt(ASS.d[k]); $('ar' + k).classList.toggle('on', !!ASS.d[k]); } $('ago').disabled = !(ASS.d[1] && ASS.d[2]); }
+function assPaint() { for (const k of [1, 2]) { $('ad' + k).textContent = devTxt(ASS.d[k]); $('ar' + k).classList.toggle('on', !!ASS.d[k]); } $('ago').disabled = !(ASS.d[1] && ASS.d[2]); $('ahint').textContent = ASS.d[1] && ASS.d[2] ? 'تمام. دوس أي زرار على أي دراع للبدء، أو «يلا نبدأ».' : 'كل واحد يدوس أي زرار على الدراع بتاعه، أو على الكيبورد. اللي على اللمس يدوس «لمس».'; }
 function assClaim(d) {
-  if (!ASS.open) return;
-  if (sameDev(ASS.d[1], d)) return;
-  if (!ASS.d[1]) ASS.d[1] = d; else if (!ASS.d[2]) ASS.d[2] = d; else return;
-  assPaint();
+  if (!ASS.open) return false;
+  const A = ASS.d, mine = k => A[k] && A[k].t === 'pad' && d.t === 'pad' && A[k].i === d.i;
+  if (d.t === 'pad') {
+    if (mine(1) || mine(2)) return false;                  // نفس الدراع ما ياخدش الاتنين
+    if (A[1] && A[1].t !== 'pad') { A[1] = d; assPaint(); return true; }   // الدراع بيكسب على كيبورد/لمس
+    if (A[2] && A[2].t !== 'pad') { A[2] = d; assPaint(); return true; }
+    if (!A[1]) { A[1] = d; assPaint(); return true; }
+    if (!A[2]) { A[2] = d; assPaint(); return true; }
+    return false;
+  }
+  if (!A[1]) { A[1] = d; assPaint(); return true; }
+  if (!A[2]) { A[2] = d; assPaint(); return true; }
+  return false;
 }
 function assLoop() {
   if (!ASS.open) return;
-  assPads().forEach((q, k) => {
-    const B = q.buttons.map(b => b.pressed || b.value > .5), w = ASS.was.get(q.index) || [];
+  try {
+  const ready = !!(ASS.d[1] && ASS.d[2]);
+  for (const [k, q] of assPads().entries()) {
+    const B = Array.from(q.buttons || []).map(b => b.pressed || b.value > .5), w = ASS.was.get(q.index) || [];
     ASS.was.set(q.index, B);
-    if (B.some((v, i) => v && !w[i]) || Math.hypot(q.axes[0] || 0, q.axes[1] || 0) > .6) assClaim({ t: 'pad', i: q.index, n: k + 1 });
-  });
+    if (!(B.some((v, i) => v && !w[i]) || Math.hypot(q.axes[0] || 0, q.axes[1] || 0) > .6)) continue;
+    // دوسة على دراع لسه ما اتسجلش: بيسجّل نفسه الأول (حتى لو المكان كان مكتوب كيبورد)
+    if (assClaim({ t: 'pad', i: q.index, id: q.id, n: k + 1 })) continue;
+    if (ready) return assStart();          // الاتنين اتحددوا: الدوسة الجديدة بتبدأ
+  }
+  } catch (e) { }
   ASS.raf = requestAnimationFrame(assLoop);
 }
+const assStart = () => { if (!ASS.d[1] || !ASS.d[2]) return; G.dev = { p1: ASS.d[1], p2: ASS.d[2] }; assClose(); pre(); };
 const assOpen = () => { ASS.open = true; ASS.d = { 1: null, 2: null }; ASS.was.clear(); assPaint(); only('ass'); cancelAnimationFrame(ASS.raf); assLoop(); };
 const assClose = () => { ASS.open = false; cancelAnimationFrame(ASS.raf); };
 addEventListener('keydown', e => { if (!ASS.open) return; if (/^(F5|F12|Tab|Escape|Enter|NumpadEnter)$/.test(e.code)) return; assClaim({ t: 'kb' }); }, true);
-$('ago').onclick = () => { if (!ASS.d[1] || !ASS.d[2]) return; G.dev = { p1: ASS.d[1], p2: ASS.d[2] }; assClose(); pre(); };
+$('ago').onclick = () => assStart();
 $('aback').onclick = () => { assClose(); G.dev = null; pre(); };
 for (const b of document.querySelectorAll('#ass [data-kb]')) b.onclick = () => assClaim({ t: 'kb' });
 for (const b of document.querySelectorAll('#ass [data-touch]')) b.onclick = () => assClaim({ t: 'touch' });
