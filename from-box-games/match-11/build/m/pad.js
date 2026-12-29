@@ -61,6 +61,10 @@ export function setupPad(X) {
     const p1p = dev && dev.p1 ? byDev(dev.p1) : (pads[0] || null);
     if (g2 && p1p && g2.index === p1p.index) g2 = pads.find(z => z.index !== p1p.index) || null;   // لو الاتنين اتحسبوا نفس الدراع، خد التاني للاعب التاني
     if (!g2) { const spare = pads.find(z => !p1p || z.index !== p1p.index); if (spare) g2 = spare; }
+    // أول دراع تاني يتلمس هو بتاع اللاعب التاني، حتى لو التسجيل في الشاشة كان غلط
+    if (X.live() && X.duo && X.duo() && pads.length > 1) {
+      for (const z of pads) { if (p1p && z.index === p1p.index) continue; if (g2 && z.index === g2.index && pad2on) break; const r = readPad(z); if (r.x || r.z || r.B.some(Boolean)) { g2 = z; break; } }
+    }
     // الدراع التاني ما ياخدش اللاعب التاني غير لما يدوس فعلاً: دراع موصّل وساكت ما يقفلش الكيبورد ولا اللمس
     if (!X.live()) pad2on = false;
     if (g2 && X.inp2 && X.live() && X.duo && X.duo()) {

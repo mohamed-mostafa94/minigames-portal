@@ -6,7 +6,7 @@ import { loadModel, badge, shirt, loadFace, kitQ } from './kit.js';
 import { build, NATIONS, CLUBS, LEGENDS, MINE, newTeam, rate, squad, keeperKit, shadeOf, lum, dist, applyEdits, allFaces } from './teams.js';
 import { com, setLang, setNames, getLang, hush, slot, li } from './lines.js';
 import { Ref, Tape, Entry, Champ, Fin, cheer } from './show.js';
-import { setupPad } from './pad.js?v=20261229g';
+import { setupPad } from './pad.js?v=20261229h';
 import { setupFront, Opening, SET, saveSet, record, loadTac, saveTac, saveCup, cupOf } from './front.js?v=20261228d';
 import { index as keyIndex, onKeys, index2 as keyIndex2 } from './keys.js?v=20261229a';
 import { Ball, R } from './ball.js';
@@ -90,7 +90,7 @@ const cone = new THREE.Mesh(new THREE.ConeGeometry(.17, .3, 4).rotateX(Math.PI),
 
 /* ---------- الاختيارات ---------- */
 const G = { me: NATIONS[0], op: NATIONS[1], sq: squad(NATIONS[0]), osq: squad(NATIONS[1]), sel: 9, form: '4-3-3', ment: 0, level: SET.lvl, half: SET.len, cup: null, pickOp: false, mode: 'match' }, S = { t: 0, scene: 'menu', slow: 1, spin: 0 };
-let tab = NATIONS; const show = (id, v = true) => $(id).classList.toggle('off', !v), only = (...a) => { versus(a.includes('pre')); S.near = a.includes('menu') || a.includes('pick'); $('stage').classList.toggle('over', a.length > 0); ['menu', 'pre', 'tac', 'stop', 'editor', 'help', 'pick', 'home', 'set', 'net', 'boot', 'ass'].forEach(i => show(i, a.includes(i))); };
+let tab = NATIONS; const show = (id, v = true) => $(id).classList.toggle('off', !v), only = (...a) => { versus(a.includes('pre')); S.near = a.includes('menu') || a.includes('pick'); $('stage').classList.toggle('over', a.length > 0); ['menu', 'pre', 'tac', 'stop', 'editor', 'help', 'pick', 'home', 'set', 'net', 'boot', 'ass'].forEach(i => show(i, a.includes(i))); if (!a.includes('ass')) window.__assClose?.(); };
 // طقم المنافس: لازم يبان عن طقمك وعن العشب
 const GRASS = '#4c8a3a', away = (t, vs) => [t, { ...t, a: t.b, b: t.a, pat: 'plain', sh: t.b, so: t.b }, { ...t, a: '#f3f4f6', b: lum(t.a) > .8 ? t.b : t.a, pat: 'plain', sh: '#f3f4f6', so: '#f3f4f6' }, { ...t, a: '#1c1f27', b: lum(t.a) < .2 ? '#f3f4f6' : t.a, pat: 'plain', sh: '#1c1f27', so: '#1c1f27' }].find(k => dist(k.a, vs.a) > 125 && (dist(k.a, GRASS) > 95 || k === t && lum(vs.a) > .55)) || t;
 // نجم المنافس بيقف قدام نجمك في شاشة ما قبل الماتش
@@ -176,6 +176,7 @@ function assLive() {
 }
 const assOpen = () => { ASS.open = true; ASS.d = { 1: null, 2: null }; ASS.was.clear(); assPaint(); only('ass'); cancelAnimationFrame(ASS.raf); assLoop(); };
 const assClose = () => { ASS.open = false; cancelAnimationFrame(ASS.raf); };
+window.__assClose = () => { if (ASS.open) assClose(); };
 addEventListener('keydown', e => { if (!ASS.open) return; if (/^(F5|F12|Tab|Escape|Enter|NumpadEnter)$/.test(e.code)) return; assClaim({ t: 'kb' }); }, true);
 $('ago').onclick = () => assStart();
 $('aback').onclick = () => { assClose(); G.dev = null; pre(); };
@@ -343,7 +344,7 @@ function ui() {
   if (A && M.phase !== 'goal' && !S.show && !(M.phase === 'dead' && ref.show?.card)) { r1.visible = cone.visible = true; r1.position.set(A.wx, .02, A.wz); cone.position.set(A.wx, 2.22 + Math.sin(T * 5) * .05, A.wz); cone.rotation.y = T * 2; const e = A.info.energy; if ($('an').textContent !== A.info.name) { $('an').textContent = A.info.name; $('ano').textContent = A.info.no; } $('en').style.transform = `scaleX(${e})`; $('en').classList.toggle('low', e < .32); } else r1.visible = cone.visible = false;
   const rv = M.H[0]?.recv, R2 = rv && rv !== A ? rv : null, CA = M.phase === 'ready' && M.dead?.type === 'corner' && M.dead.t === 0 && !S.nt ? M.dead.aim : null; r2.visible = !!R2 || !!CA; if (!CA) cone.scale.setScalar(1); r2.scale.setScalar(CA ? 2 + Math.sin(T * 6) * .15 : 1); if (CA) { r2.position.set(CA.x, .03, CA.z); cone.visible = true; cone.position.set(CA.x, 2.9 + Math.sin(T * 5) * .12, CA.z); cone.scale.setScalar(2.6); r1.visible = false; } else if (R2) r2.position.set(R2.x, .02, R2.z); const mg = M.men[0][0], h = S.hold ? 'مستني صاحبك يحمّل الماتش…' : M.owner === mg && M.phase === 'play' && !mg.kick && !mg.act && !mg.order ? 'وجّه ودوس تمرير، أو تسديد لكورة طويلة' : G.train ? S.hint2 : M.phase === 'ready' && (M.taker?.t === 0 || M.dead?.type === 'pen') ? S.hint : ''; if (h !== hintO) { hintO = h; $('hint').textContent = h; $('hint').classList.toggle('on', !!h); } $('hint').classList.toggle('low', !!CA); radar();
 }
-const pad = setupPad({ S, inp, press, lift, live: () => !!M && !paused && !S.show, on: v => { S.pad = v; $('stage').classList.toggle('gpad', v); }, swap: () => { if (M && M.owner?.t !== 0) M.pass(0); }, skill: k => M?.skill(k), pause: () => $('pause').click(), skip: () => S.show ? userSkip() || true : false, inp2, press2, lift2, skill2: k => M?.skill(k, 1), duo: () => !!(M && M.H && M.H[1]), pick2: () => G.mode === 'local2' && !!G.pickOp, dev: () => G.mode === 'local2' ? G.dev || null : null, ass: () => ASS.open });
+const pad = setupPad({ S, inp, press, lift, live: () => !!M && !paused && !S.show, on: v => { S.pad = v; $('stage').classList.toggle('gpad', v); }, swap: () => { if (M && M.owner?.t !== 0) M.pass(0); }, skill: k => M?.skill(k), pause: () => $('pause').click(), skip: () => S.show ? userSkip() || true : false, inp2, press2, lift2, skill2: k => M?.skill(k, 1), duo: () => !!(M && M.H && M.H[1]), pick2: () => G.mode === 'local2' && !!G.pickOp, dev: () => G.mode === 'local2' ? G.dev || null : null, ass: () => !$('ass').classList.contains('off') });
 
 // شاشة تشخيص للدراعات: تظهر بس لما العنوان يكون فيه ?diag=1
 if (/[?&]diag=1/.test(location.search)) {
