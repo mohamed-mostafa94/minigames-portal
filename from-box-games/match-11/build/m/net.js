@@ -90,13 +90,13 @@ export function setupNet(X) {
   const P = p => p && typeof p === 'object' ? p : {}, say = t => { note = t; draw(); }, put = o => { try { room?.presence(o)?.catch?.(() => { }); } catch { } }, lob = o => { try { main?.presence(o)?.catch?.(() => { }); } catch { } };
   const LEN = [[90, '3 دقايق'], [150, '5 دقايق'], [240, '8 دقايق']];
   function draw() {
-    if (live) return; const in_ = !!room, full = in_ && !!foe; $('ntc').textContent = in_ && host && !foe ? code : ''; $('nth').hidden = in_; $('nvs').hidden = !in_; $('ntr1').hidden = in_ || busy || !main; $('ntr2').hidden = !in_; $('ntl').hidden = in_ || busy; $('nrd').disabled = !full; $('nrd').textContent = rd ? 'مستني صاحبك…' : 'جاهز'; $('nlen').textContent = 'المدة: ' + (LEN.find(l => l[0] === len) || LEN[1])[1]; $('nlen').disabled = !host;
+    if (live) return; const in_ = !!room, full = in_ && !!foe; $('ntc').textContent = in_ && host && !foe ? code : ''; $('nth').hidden = in_; $('nvs').hidden = !in_; { const r0 = $('ntr0'); if (r0) r0.hidden = !(in_ && host && !!code); } $('ntr1').hidden = in_ || busy || !main; $('ntr2').hidden = !in_; $('ntl').hidden = in_ || busy; $('nrd').disabled = !full; $('nrd').textContent = rd ? 'مستني صاحبك…' : 'جاهز'; $('nlen').textContent = 'المدة: ' + (LEN.find(l => l[0] === len) || LEN[1])[1]; $('nlen').disabled = !host;
     if (in_) { $('nva').replaceChildren(X.badge(G.me)); $('nvan').textContent = G.me.name; $('nra').textContent = rd ? 'جاهز' : ''; $('nvb').replaceChildren(...(foe ? [X.badge(foe.team)] : [])); $('nvbn').textContent = foe ? foe.team.name : 'لسه مدخلش'; $('nrb').textContent = frd ? 'جاهز' : ''; }
     $('ntm').textContent = note || (busy ? 'بنوصّل…' : !main ? 'الأونلاين مش متاح دلوقتي. اتأكد إن النت شغال، وافتح الصفحة تاني وجرّب.' : !in_ ? 'اعمل ماتش وابعت الكود لصاحبك، أو ادخل بالكود اللي بعتهولك.' : !foe ? host ? 'ابعت الكود ده لصاحبك. يفتح اللعبة عنده، يختار فريقه، ويدخل بيه.' : 'بندوّر على الماتش…' : 'الفريقين بيتساووا في القوة، والفرق في لعبك وخطتك.'); list();
   }
   function list() { if (room || !main) return $('ntl').replaceChildren(); const L = []; try { for (const p of main.peers()) { const q = P(p.presence); if (!p.sameTab && /^\d{4}$/.test(q.g)) L.push([q.g, txt(q.n, 20)]); } } catch { } $('ntl').replaceChildren(...L.slice(0, 6).map(([c, n]) => { const b = el('button', 'chip', 'العب ضد ' + (n || c)); b.onclick = () => enter(c); return b; })); }
   async function connect() { if (main) return main; busy = true; draw(); let t; try { main = await Promise.race([Promise.resolve(rooms()), new Promise(r => t = setTimeout(() => r(null), 8000))]); } catch { main = null; } clearTimeout(t); busy = false; if (main) { try { main.onPeers(() => { if (!live) list(); }, () => { main = null; if (!live) say('الاتصال بالأونلاين اتقفل. افتح اللعبة من جديد وجرّب.'); }); } catch { } } draw(); return main; }
-  async function open() { note = ''; len = len || G.half; X.only('net'); draw(); await connect(); }
+  async function open() { note = ''; len = len || G.half; X.only('net'); draw(); await connect(); const q = (location.search.match(/[?&]room=(\d{4})/) || [])[1]; if (q && !room) enter(q); }
   const listen = r => { off.push(r.onPeers(c => peers(c), () => lost('الاتصال فصل.'))); };
   async function make() {
     if (busy || room) return; busy = true; note = ''; draw(); try { for (let i = 0; i < 5; i++) { const c = String(1000 + Math.random() * 9000 | 0), r = await main.join('koora-' + c); await new Promise(z => setTimeout(z, 350)); if (r.peers().some(p => !p.sameTab)) { r.leave(); continue; } room = r; code = c; break; } } catch { room = null; } busy = false; if (!room) return say('معرفناش نفتح ماتش دلوقتي. جرّب تاني بعد شوية.');
@@ -150,6 +150,10 @@ export function setupNet(X) {
   }
   $('nmk').onclick = make; $('njn').onclick = async () => { const v = await X.ask('كود الماتش', '', { num: true, note: 'الأربع أرقام اللي بعتهملك صاحبك' }); if (v) enter(v); };
   $('nrd').onclick = () => { if (!foe) return; rd = !rd; put({ rd: rd ? 1 : 0 }); draw(); if (host && rd && frd) start(); }; $('nlen').onclick = () => { if (!host) return; len = LEN[(LEN.findIndex(l => l[0] === len) + 1) % 3][0]; rd = false; put({ len, rd: 0 }); draw(); }; $('ntac').onclick = () => X.tactics();
+  const copyT = async t => { try { await navigator.clipboard.writeText(t); return true; } catch { try { const a = document.createElement('textarea'); a.value = t; document.body.append(a); a.select(); const ok = document.execCommand('copy'); a.remove(); return ok; } catch { return false; } } };
+  const shareLink = () => location.origin + location.pathname + '?room=' + code;
+  $('ncp').onclick = async () => { if (!code) return; say((await copyT(code)) ? 'اتنسخ الكود. ابعته لصاحبك.' : 'الكود: ' + code); };
+  $('nsh').onclick = async () => { if (!code) return; say((await copyT(shareLink())) ? 'اتنسخ اللينك. صاحبك يفتحه ويلعب على طول.' : 'اللينك: ' + shareLink()); };
   $('nbk').onclick = () => { if (room) { shut(); note = ''; draw(); } else X.back(); };
   addEventListener('pagehide', () => { try { room?.leave(); } catch { } });
   return {
