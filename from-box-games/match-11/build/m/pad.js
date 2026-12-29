@@ -45,7 +45,9 @@ export function setupPad(X) {
       if (h2(6)) X.skill2('');
       was2.set(g2.index, r2.B);
     }
-    let g = pads[0] || null; if (!g) return; idx = g.index; const B = g.buttons.map(b => b.pressed || b.value > .5), hit = i => B[i] && !was[i], up = i => !B[i] && was[i]; let x = dead(g.axes[0] || 0), z = dead(g.axes[1] || 0); if (B[14]) x = -1; if (B[15]) x = 1; if (B[12]) z = -1; if (B[13]) z = 1;
+    let g = pads[0] || null;
+    if (pads[1] && X.pick2 && X.pick2()) { g = pads[1]; use(true); }   // اللاعب التاني بيختار فريقه بدراعه
+    if (!g) return; if (g.index !== idx) was = g.buttons.map(b => b.pressed || b.value > .5); idx = g.index; const B = g.buttons.map(b => b.pressed || b.value > .5), hit = i => B[i] && !was[i], up = i => !B[i] && was[i]; let x = dead(g.axes[0] || 0), z = dead(g.axes[1] || 0); if (B[14]) x = -1; if (B[15]) x = 1; if (B[12]) z = -1; if (B[13]) z = 1;
     const a = dead(g.axes[2] || 0), b = dead(g.axes[3] || 0); if (x || z || a || b || B.some(Boolean)) use(true);
     if (X.live()) {
       if (focus) { focus.classList.remove('pf'); focus = null; } top0 = ''; const l = Math.hypot(x, z); if (l > 1) { x /= l; z /= l; } if (l || X.padMove) { X.inp.x = x; X.inp.z = z; X.padMove = l > 0; } if (B[7] || B[5] || was[7] || was[5]) X.inp.sprint = !!(B[7] || B[5]);
