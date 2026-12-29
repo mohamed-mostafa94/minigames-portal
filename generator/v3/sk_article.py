@@ -9,19 +9,19 @@ def fig(n, alt):
     return f'<figure class="ow-fig"><img src="{IMG(n)}" alt="{e(alt)}" width="1280" height="720" loading="lazy"></figure>'
 A = {}
 A['ar'] = dict(
-    title='ملوك الخردة — سكراب كينجز: كل ما تريد معرفته عن حرب العربيات من بوكس جيمز',
-    h1='ملوك الخردة — سكراب كينجز: الدليل الكامل لحرب العربيات',
-    desc='كل شيء عن ملوك الخردة — سكراب كينجز من بوكس جيمز: الساحات الخمس، والتصفية والجولة بالوقت، والشاشة أثناء الماتش، والأسلحة التي تُلتقط من الطريق، والجراج والتطوير بالخردة، والتحكم على الكمبيوتر والموبايل، واللعب مع الأصدقاء بالكود أو على نفس الواي فاي.',
+    title='حرب السيارات: ملوك الخردة - Car War: Scrap Kings | كل ما تريد معرفته عن حرب العربيات من بوكس جيمز',
+    h1='حرب السيارات: ملوك الخردة - الدليل الكامل لحرب العربيات',
+    desc='كل شيء عن حرب السيارات: ملوك الخردة من بوكس جيمز: الساحات الخمس، والتصفية والجولة بالوقت، والشاشة أثناء الماتش، والأسلحة التي تُلتقط من الطريق، والجراج والتطوير بالخردة، والتحكم على الكمبيوتر والموبايل، واللعب مع الأصدقاء بالكود أو على نفس الواي فاي.',
     lede='لعبة حرب عربيات ثلاثية الأبعاد من تطوير بوكس جيمز: خمس ساحات من صحراء أريزونا إلى طوكيو، وجولات تصفية أو بالوقت، ومن عدو واحد إلى خمسة، وأسلحة تُجمع من الأرض، وجراج تطور فيه عربيتك بالخردة التي تأخذها من العربيات التي تدمرها. تعمل في المتصفح بدون تحميل.',
     play='العب الآن في المتصفح', page='صفحة اللعبة على الموقع',
     links_h='روابط اللعب والتحميل',
-    body='''<h2>ما هي ملوك الخردة</h2>
-<p>ملوك الخردة، أو Scrap Kings، لعبة حرب عربيات ثلاثية الأبعاد من تطوير فريق بوكس جيمز. الفكرة ليست سباقًا ولا مطاردة: أنت في ساحة مغلقة مع عربيات مسلحة أخرى، والفائز هو من يبقى أخيرًا. كل عربية لها دروع وعدّاد، وكل واحدة تحمل سلاحًا خاصًا يميزها عن غيرها، والجولة تنتهي إما بتدمير كل الخصوم وإما بالوقت.</p>
+    body='''<h2>ما هي حرب السيارات: ملوك الخردة</h2>
+<p>حرب السيارات: ملوك الخردة، أو Car War: Scrap Kings، لعبة حرب عربيات ثلاثية الأبعاد من تطوير فريق بوكس جيمز. الفكرة ليست سباقًا ولا مطاردة: أنت في ساحة مغلقة مع عربيات مسلحة أخرى، والفائز هو من يبقى أخيرًا. كل عربية لها دروع وعدّاد، وكل واحدة تحمل سلاحًا خاصًا يميزها عن غيرها، والجولة تنتهي إما بتدمير كل الخصوم وإما بالوقت.</p>
 <p>كتبت هذا المقال بعد أن لعبت اللعبة بنفسي من المتصفح: دخلت جولة كاملة في صحراء أريزونا، وجربت القيادة والفرامل واللفة والقفز، وفتحت القائمة والإعدادات والجراج وشاشة اللعب مع الأصدقاء. كل تفصيل هنا مما ظهر على الشاشة، وليس مما يشبه اللعبة.</p>
 <h2>أول تشغيل للعبة</h2>
 <p>أول ما تفتح الرابط تظهر شاشة تحميل عربية بعدّاد نسبة، لأن اللعبة ثلاثية الأبعاد وحجمها كبير نسبيًا مقارنة بألعاب المتصفح الخفيفة، فانتظر حتى يكتمل التحميل قبل أن تضغط أي شيء. بعدها تظهر مقدمة سينمائية قصيرة: عربية مصفّحة تقف وحدها على أرض مبلولة تحت المطر، وعلى يمين الشاشة بطاقة تعريف بالعربية وطبقها وسلاحها الخاص، وتحتها كلمة «المس الشاشة للتخطي».</p>
 <p>المقدمة ليست مجرد ديكور: هي أول مكان تتعرف فيه على فكرة اللعبة، لأن كل عربية في اللعبة لها شخصية مختلفة، بعضها كوبيه عضلات سريع وبعضها عربية نقل ثقيلة، ولكل واحدة سلاح خاص يغيّر طريقة لعبك.</p>
-{fig('sk-1-a1', 'القائمة الرئيسية في ملوك الخردة: العربية في المنتصف وأزرار اللعب والجراج والإعدادات')}
+{fig('sk-1-a1', 'القائمة الرئيسية في حرب السيارات: ملوك الخردة: العربية في المنتصف وأزرار اللعب والجراج والإعدادات')}
 <h2>القائمة الرئيسية</h2>
 <p>القائمة الرئيسية بسيطة ومباشرة: عربيتك في المنتصف على خلفية صحراوية، وعلى اليمين أربعة أزرار كبيرة: «العب لوحدك»، و«العب مع أصحابك وأونلاين»، و«الجراج والتطوير»، و«الإعدادات». وعلى اليسار اسم العربية المختارة وطبقها ووصف سلاحها الخاص، مع سهمين لتقليب العربيات قبل الدخول إلى أي طور.</p>
 <p>هذه الشاشة نفسها تخبرك بعدد الخردة التي جمعتها، في أعلى اليسار، لأن الخردة هي عملة اللعبة الوحيدة، ولا تُشترى بمال حقيقي.</p>
@@ -66,14 +66,14 @@ A['ar'] = dict(
 <h3>كيف ألعب مع صاحبي؟</h3>
 <p>اعمل غرفة وأرسل له الكود، أو اجعلا الجهازين على نفس الواي فاي وستظهر الغرفة في قائمة الغرف القريبة.</p>''')
 A['en'] = dict(
-    title='Scrap Kings: everything about the car-combat game by Box Games',
-    h1='Scrap Kings: the complete guide to the car combat game',
-    desc='Everything about Scrap Kings by Box Games: the five arenas, elimination and timed rounds, the in-match screen, the weapons you pick up from the road, the garage and scrap upgrades, the controls on computer and phone, and playing with friends by code or on the same Wi-Fi.',
+    title='Car War: Scrap Kings - everything about the car-combat game by Box Games',
+    h1='Car War: Scrap Kings - the complete guide to the car combat game',
+    desc='Everything about Car War: Scrap Kings by Box Games: the five arenas, elimination and timed rounds, the in-match screen, the weapons you pick up from the road, the garage and scrap upgrades, the controls on computer and phone, and playing with friends by code or on the same Wi-Fi.',
     lede='A 3D car-combat game made by Box Games: five arenas from the Arizona desert to Tokyo, elimination or timed rounds, one to five opponents, weapons collected off the ground, and a garage where you upgrade your car with the scrap you take from the cars you destroy. It runs in the browser with nothing to install.',
     play='Play now in the browser', page='The game page on the site',
     links_h='Play and download links',
-    body='''<h2>What Scrap Kings is</h2>
-<p>Scrap Kings is a 3D car-combat game made by the Box Games team. It is not a race and not a chase: you are in a closed arena with other armed cars, and the last one standing wins. Every car has armour and a counter, every car carries a special weapon of its own, and a round ends either when every opponent is destroyed or when the clock runs out.</p>
+    body='''<h2>What Car War: Scrap Kings is</h2>
+<p>Car War: Scrap Kings is a 3D car-combat game made by the Box Games team. It is not a race and not a chase: you are in a closed arena with other armed cars, and the last one standing wins. Every car has armour and a counter, every car carries a special weapon of its own, and a round ends either when every opponent is destroyed or when the clock runs out.</p>
 <p>I wrote this after playing it myself in the browser: a full round in the Arizona desert, with driving, braking, drifting and jumping, then the menu, the settings, the garage and the friends screen. Everything here comes from what the screen showed.</p>
 <h2>The first time you open it</h2>
 <p>The link opens on a loading screen with a percentage counter, because the game is 3D and heavy by browser-game standards, so let it finish before you touch anything. Then a short cinematic plays: an armoured car alone on wet ground in the rain, with a card on the right naming the car, its class and its special weapon, and tap the screen to skip underneath.</p>
@@ -120,14 +120,14 @@ A['en'] = dict(
 <h3>How do I play with a friend?</h3>
 <p>Create a room and send him the code, or put both devices on the same Wi-Fi and the room appears in the nearby list.</p>''')
 A['fr'] = dict(
-    title='Scrap Kings : tout sur le jeu de combat de voitures de Box Games',
-    h1='Scrap Kings : le guide complet du combat de voitures',
-    desc='Tout sur Scrap Kings de Box Games : les cinq arènes, les manches en élimination et chronométrées, l’écran pendant le match, les armes à ramasser sur la route, le garage et les améliorations en ferraille, les commandes sur ordinateur et téléphone, et le jeu entre amis par code ou sur le même Wi-Fi.',
+    title='Car War: Scrap Kings - tout sur le jeu de combat de voitures de Box Games',
+    h1='Car War: Scrap Kings - le guide complet du combat de voitures',
+    desc='Tout sur Car War: Scrap Kings de Box Games : les cinq arènes, les manches en élimination et chronométrées, l’écran pendant le match, les armes à ramasser sur la route, le garage et les améliorations en ferraille, les commandes sur ordinateur et téléphone, et le jeu entre amis par code ou sur le même Wi-Fi.',
     lede='Un jeu de combat de voitures en 3D créé par Box Games : cinq arènes du désert d’Arizona à Tokyo, des manches en élimination ou chronométrées, de un à cinq adversaires, des armes ramassées au sol, et un garage où tu améliores ta voiture avec la ferraille prise aux voitures que tu détruis. Il tourne dans le navigateur, sans rien installer.',
     play='Jouer maintenant dans le navigateur', page='La page du jeu sur le site',
     links_h='Liens pour jouer et télécharger',
-    body='''<h2>Qu’est-ce que Scrap Kings</h2>
-<p>Scrap Kings est un jeu de combat de voitures en 3D créé par l’équipe Box Games. Ce n’est ni une course ni une poursuite : tu es dans une arène fermée avec d’autres voitures armées, et le dernier en vie gagne. Chaque voiture a un blindage et un compteur, chaque voiture porte une arme spéciale qui lui est propre, et une manche se termine soit quand tous les adversaires sont détruits, soit quand le temps est écoulé.</p>
+    body='''<h2>Qu’est-ce que Car War: Scrap Kings</h2>
+<p>Car War: Scrap Kings est un jeu de combat de voitures en 3D créé par l’équipe Box Games. Ce n’est ni une course ni une poursuite : tu es dans une arène fermée avec d’autres voitures armées, et le dernier en vie gagne. Chaque voiture a un blindage et un compteur, chaque voiture porte une arme spéciale qui lui est propre, et une manche se termine soit quand tous les adversaires sont détruits, soit quand le temps est écoulé.</p>
 <p>J’ai écrit ceci après y avoir joué moi-même dans le navigateur : une manche complète dans le désert d’Arizona, avec conduite, freinage, dérapage et saut, puis le menu, les réglages, le garage et l’écran entre amis. Tout ce qui suit vient de ce que l’écran montrait.</p>
 <h2>La première ouverture</h2>
 <p>Le lien s’ouvre sur un écran de chargement avec un pourcentage, car le jeu est en 3D et lourd pour un jeu de navigateur : laisse-le finir avant de toucher à quoi que ce soit. Ensuite passe une courte cinématique : une voiture blindée seule sur un sol mouillé, sous la pluie, avec à droite une carte qui nomme la voiture, sa catégorie et son arme spéciale, et dessous les mots touche l’écran pour passer.</p>
@@ -190,11 +190,11 @@ for l, pre in PRE.items():
                      (r'<meta property="og:image" content="[^"]*"', '<meta property="og:image" content="https://boxgames.online/assets/content/scrap-kings/cover-splash-a1.webp"'),
                      (r'<meta name="twitter:image" content="[^"]*"', '<meta name="twitter:image" content="https://boxgames.online/assets/content/scrap-kings/cover-splash-a1.webp"')]:
         s = re.sub(pat, val, s)
-    s = re.sub(r'<meta property="og:image:alt" content="[^"]*"', '<meta property="og:image:alt" content="Scrap Kings"', s)
+    s = re.sub(r'<meta property="og:image:alt" content="[^"]*"', '<meta property="og:image:alt" content="Car War: Scrap Kings"', s)
     game = f'/{pre}game/{SLUG}/'
     links = (f'<h2>{e(d["links_h"])}</h2><div class="pl-slot" data-slug="{SLUG}"></div>'
              f'<p><a href="{game}">{e(d["page"])}</a></p>')
-    ld = {'@context': 'https://schema.org', '@type': 'VideoGame', 'name': 'Scrap Kings', 'url': url, 'inLanguage': l,
+    ld = {'@context': 'https://schema.org', '@type': 'VideoGame', 'name': 'Car War: Scrap Kings', 'url': url, 'inLanguage': l,
           'description': d['desc'], 'genre': ['Action', 'Racing'], 'gamePlatform': ['Web browser'],
           'operatingSystem': 'Web', 'applicationCategory': 'GameApplication',
           'playMode': ['SinglePlayer', 'MultiPlayer'], 'image': 'https://boxgames.online/assets/content/scrap-kings/cover-splash-a1.webp',
@@ -203,9 +203,9 @@ for l, pre in PRE.items():
           'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'}}
     cta = f'<p class="ow-cta"><a class="ow-btn" href="{game}">{e(d["play"])}</a></p>'
     body = FIGRE.sub(lambda m: fig(m.group(1), m.group(2)), d['body'])
-    main = (f'<main class="ow"><div class="ow-head"><img alt="Scrap Kings" src="/assets/icons/added/scrap-kings-icon-a1.webp"><div><h1>{e(d["h1"])}</h1>'
+    main = (f'<main class="ow"><div class="ow-head"><img alt="Car War: Scrap Kings" src="/assets/icons/added/scrap-kings-icon-a1.webp"><div><h1>{e(d["h1"])}</h1>'
             f'<span class="ow-kind">{e(KIND[l])}</span></div></div><p class="ow-lede">{e(d["lede"])}</p>{cta}'
-            f'<div class="ow-more">{fig("cover-splash-a1", "Scrap Kings")}{links}{body}{links}</div>'
+            f'<div class="ow-more">{fig("cover-splash-a1", "Car War: Scrap Kings")}{links}{body}{links}</div>'
             f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></main>')
     s = re.sub(r'<main class="ow">.*?</main>', lambda m: main, s, count=1, flags=re.S)
     out = Path(f'data/v3/legacy/{pre}from-box-games/{SLUG}/index.html')
