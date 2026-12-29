@@ -20,7 +20,7 @@
 name: site-build
 on:
   push:
-    branches: [main, preview-template-v3]
+    branches: [main, preview-template-v3, player-rotate-ios-20261229]
     paths:
       - 'data/v3/**'
       - 'generator/v3/**'
