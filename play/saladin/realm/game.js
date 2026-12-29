@@ -5793,7 +5793,8 @@ async function openOnline() {
             const save = onlineSave();
             if (!save || !save.sides) { st.textContent = AE('ابنِ قلعتك أونلاين الأول', 'Build your online castle first'); return; }
             if (!p || !p.id || !p.secret) { st.textContent = AE('محتاج تسجّل دخولك الأول', 'Sign in first'); return; }
-            let castle = null; try { castle = ON.castleSnapshot(save); } catch (e) { castle = null; }
+            let snapC = null; try { snapC = ON.castleSnapshot(save); } catch (e) { snapC = null; }
+            const castle = snapC ? { leader: myLeader, style: myStyle, map: save.map || 'green', power: ON.powerOf(save), data: JSON.stringify(snapC) } : null;
             if (!castle) { st.textContent = AE('ما قدرناش نقرا قلعتك', 'Could not read your castle'); return; }
             if (room !== 'new' && !room) { st.textContent = AE('اكتب كود الغرفة الأول', 'Type the room code first'); return; }
             codeEl.textContent = ''; st.textContent = room === 'new' ? AE('بندوّر على غرفة…', 'Opening a room…') : AE('بندخل الغرفة…', 'Joining the room…');
