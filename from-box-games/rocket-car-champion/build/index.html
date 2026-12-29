@@ -79,8 +79,8 @@ window.__snd=()=>{for(const c of L)if(c.state==='suspended')c.resume()};for(cons
 <script>/* النسخة الخفيفة بتشتغل لوحدها على الإكس بوكس والأندرويد القديم أو الضعيف بس. باقي الأجهزة بجودتها. ‏lite=1 للتجربة */
 (function(){var u=navigator.userAgent;window.__lite=/Xbox/i.test(u)||/Android/.test(u)&&(navigator.deviceMemory<=3||navigator.hardwareConcurrency<=4||+(/Android (\d+)/.exec(u)||[0,99])[1]<=9)||/[?&]lite=1/.test(location.search)?1:0;
 if(window.__lite){var d=window.devicePixelRatio||1;try{Object.defineProperty(window,'devicePixelRatio',{configurable:true,get:function(){return Math.min(d,(/Android/.test(u)?540:900)/Math.max(1,Math.min(innerHeight,innerWidth)))}})}catch(e){}}})()</script>
-<script>window.__glv="5ad1e9831bf9"</script><script src="gl.js"></script>
-<script src="index.js"></script>
+<script>window.__glv="c3fffe2c7008"</script><script src="gl.js?v=c3fffe2c7008"></script>
+<script src="index.js?v=c3fffe2c7008"></script>
 <script type="module">
 const $ = i => document.getElementById(i), bar = document.querySelector('#bar i'), M = {"core": {"id": "831bf96efdeb", "raw": 39514754, "size": 10074695, "n": 13}, "game": {"id": "5ad1e97afb04", "raw": 36526608, "size": 34813597, "n": 45}};
 const total = M.core.size + M.game.size, mb = n => (n / 1048576).toFixed(1);
@@ -101,7 +101,7 @@ async function part(url, key) {
     const c = new AbortController(); let t = setTimeout(() => c.abort(), 15000);
     inflight[key] = 0; show();
     try {
-      const r = await fetch(url + (k ? '?r=' + k : ''), { signal: c.signal }); if (!r.ok) { const er = new Error('HTTP ' + r.status); er.status = r.status; throw er; }
+      const r = await fetch(url + (k ? '&r=' + k : ''), { signal: c.signal }); if (!r.ok) { const er = new Error('HTTP ' + r.status); er.status = r.status; throw er; }
       let u;
       // بعض الـ WebView مش بتدعم القراءة بالتدريج؛ بنقرا الملف كله مرة واحدة بدل ما نفضل نحاول للأبد
       if (!r.body || typeof r.body.getReader !== 'function') { u = new Uint8Array(await r.arrayBuffer()); inflight[key] = u.length; show(); }
@@ -129,16 +129,16 @@ async function part(url, key) {
 const db = await new Promise(r => { try { const q = indexedDB.open('rcc', 1); q.onupgradeneeded = () => q.result.createObjectStore('f'); q.onsuccess = () => r(q.result); q.onerror = () => r(null); setTimeout(() => r(null), 1500); } catch (e) { r(null); } });
 const load = k => new Promise(r => { if (!db) return r(null); try { const q = db.transaction('f').objectStore('f').get(k); q.onsuccess = () => r(q.result || null); q.onerror = () => r(null); } catch (e) { r(null); } });
 const save = (k, v) => { try { if (db) db.transaction('f', 'readwrite').objectStore('f').put(v, k); } catch (e) {} };
-const tidy = () => { try { const s = db && db.transaction('f', 'readwrite').objectStore('f'); if (s) s.getAllKeys().onsuccess = e => { for (const x of e.target.result) if (!x.includes(M.core.id) && !x.includes(M.game.id)) s.delete(x); }; } catch (e) {} };
+const tidy = () => { try { const s = db && db.transaction('f', 'readwrite').objectStore('f'); if (s) s.getAllKeys().onsuccess = e => { for (const x of e.target.result) if (!x.includes(M.core.id) && !x.includes(M.game.id) && x !== 'gl-' + window.__glv) s.delete(x); }; } catch (e) {} };
 let run = 0; const line = [];
 const slot = async f => { if (run >= 4) await new Promise(r => line.push(r)); run++; try { return await f(); } finally { run--; const n = line.shift(); if (n) n(); } };
 // الأجزاء بتتفك أول بأول وهي بتنزل، من غير ما نجمعها كلها في الذاكرة ولا نستنى آخر التحميل
 const gz = async st => { if (window.DecompressionStream) return st.pipeThrough(new DecompressionStream('gzip'));
-  const { Gunzip } = await import('./gunzip.js'); const G = new Gunzip(); return st.pipeThrough(new TransformStream({ start(c) { G.ondata = d => { if (d.length) c.enqueue(d); }; }, transform(x) { G.push(x); }, flush() { G.push(new Uint8Array(0), true); } })); };
+  const { Gunzip } = await import('./gunzip.js?v=1'); const G = new Gunzip(); return st.pipeThrough(new TransformStream({ start(c) { G.ondata = d => { if (d.length) c.enqueue(d); }; }, transform(x) { G.push(x); }, flush() { G.push(new Uint8Array(0), true); } })); };
 function bundle(name) {
   const m = M[name], N = 786432, P = [...Array(m.n).keys()].map(i => slot(async () => {
     const key = `${name}-${m.id}-${i}`, want = Math.min(N, m.size - i * N); let p = await load(key);
-    if (!p || p.length !== want) { p = await part(name + String(i).padStart(2, '0') + '.bin', key); if (p.length !== want) throw Error('short part ' + key); save(key, p); }
+    if (!p || p.length !== want) { p = await part(name + String(i).padStart(2, '0') + '.bin?v=' + m.id, key); if (p.length !== want) throw Error('short part ' + key); save(key, p); }
     done += p.length; show(); return p;
   })); P.forEach(p => p.catch(() => {})); let i = 0;
   return gz(new ReadableStream({ async pull(c) { if (i >= P.length) return c.close(); const p = await P[i]; P[i++] = null; c.enqueue(p); } }, { highWaterMark: 0 }));

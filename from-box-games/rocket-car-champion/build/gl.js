@@ -102,7 +102,7 @@
     db(function (d) { try { if (d) { var q = d.transaction('f').objectStore('f').get(K); q.onsuccess = function () { if (q.result) { var t0 = tab; fill(q.result); tab = t0; pump(); } }; } } catch (e) {}
       // لو الجهاز ده ليه برامج مختلفة عن اللي معانا، بنحفظها علشان المرة الجاية
       setTimeout(function () { try { if (d && extra.length > 4) d.transaction('f', 'readwrite').objectStore('f').put(pack(extra), K); } catch (e) {} }, 150000); });
-    if (window.DecompressionStream) fetch('gl.txt').then(function (r) { return r.ok ? r.text() : Promise.reject(); }).then(function (s) { var b = atob(s), u = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return new Response(new Blob([u]).stream().pipeThrough(new DecompressionStream('gzip'))).json(); }).then(function (o) { fill(o); pump(); }).catch(function () { tab = tab || -1; }); else tab = -1; setTimeout(function () { tab = tab || -1; }, 20000);
+    if (window.DecompressionStream) fetch('gl.txt?v=' + (window.__glv || '')).then(function (r) { return r.ok ? r.text() : Promise.reject(); }).then(function (s) { var b = atob(s), u = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return new Response(new Blob([u]).stream().pipeThrough(new DecompressionStream('gzip'))).json(); }).then(function (o) { fill(o); pump(); }).catch(function () { tab = tab || -1; }); else tab = -1; setTimeout(function () { tab = tab || -1; }, 20000);
   } catch (e) { tab = -1; console.warn('gl', e); }
 })();
 /* دراع التحكم من أول شاشة: أي زرار فيه = يلا بينا */
