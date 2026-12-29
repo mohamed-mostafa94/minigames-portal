@@ -6,7 +6,7 @@ import { loadModel, badge, shirt, loadFace, kitQ } from './kit.js';
 import { build, NATIONS, CLUBS, LEGENDS, MINE, newTeam, rate, squad, keeperKit, shadeOf, lum, dist, applyEdits, allFaces } from './teams.js';
 import { com, setLang, setNames, getLang, hush, slot, li } from './lines.js';
 import { Ref, Tape, Entry, Champ, Fin, cheer } from './show.js';
-import { setupPad } from './pad.js?v=20261229h';
+import { setupPad } from './pad.js?v=20261229k';
 import { setupFront, Opening, SET, saveSet, record, loadTac, saveTac, saveCup, cupOf } from './front.js?v=20261228d';
 import { index as keyIndex, onKeys, index2 as keyIndex2 } from './keys.js?v=20261229a';
 import { Ball, R } from './ball.js';
@@ -355,7 +355,11 @@ if (/[?&]diag=1/.test(location.search)) {
   setInterval(() => {
     const g = gp(), D = G.dev || {}, nm = x => x && x.t === 'pad' ? 'pad' + x.i : x ? x.t : '-';
     const line = q => q ? 'pad' + q.index + ' ' + (q.mapping === 'standard' ? 'std' : 'RAW') + ' ax[' + [0, 1, 2, 3].map(k => (q.axes[k] || 0).toFixed(2)).join(',') + '] btn' + Array.from(q.buttons).filter(b => b.pressed).length : 'none';
-    d.textContent = ['pads ' + g.length + '  dev ' + nm(D.p1) + ' / ' + nm(D.p2), 'p0 ' + line(g[0]), 'p1 ' + line(g[1]), 'H1 ' + (M && M.H[1] ? 1 : 0) + '  act ' + (M?.H[0]?.active?.i ?? '-') + '/' + (M?.H[1]?.active?.i ?? '-'), 'inp1 ' + inp.x.toFixed(2) + ',' + inp.z.toFixed(2) + '  inp2 ' + inp2.x.toFixed(2) + ',' + inp2.z.toFixed(2)].join('\n');
+    const rows = ['pads ' + g.length + '  dev ' + nm(D.p1) + ' / ' + nm(D.p2)];
+    for (let k = 0; k < 4; k++) rows.push('p' + k + ' ' + line(g[k]));
+    rows.push('H1 ' + (M && M.H[1] ? 1 : 0) + '  act ' + (M?.H[0]?.active?.i ?? '-') + '/' + (M?.H[1]?.active?.i ?? '-'));
+    rows.push('inp1 ' + inp.x.toFixed(2) + ',' + inp.z.toFixed(2) + '  inp2 ' + inp2.x.toFixed(2) + ',' + inp2.z.toFixed(2));
+    d.textContent = rows.join('\n');
   }, 250);
 }
 function render(raw, draw = true) { pad(raw); net.tick(); com.pump(paused || S.show ? null : M); const d = paused ? 0 : raw * S.slow, n = Math.ceil(d / .0175); for (let i = 0; i < n; i++) step(d / n); if (S.hall) hall.step(raw, T, star, cam.aspect, S.face && !S.body); else st.step(raw, T, cam.position); ren.toneMappingExposure = S.hall ? 1.3 : st.lights.exp * 1.32; ball.draw(d); camera(raw, T); ui(); if (!draw || film.on || lost) return; if (S.hall) hall.draw(star, cam, S.face && !S.body); else ren.render(scene, cam); }
