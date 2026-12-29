@@ -73,7 +73,7 @@ import { makeProloguePlaces } from './prologue-places.js';
 import { CAMPAIGN_AUDIO,CAMPAIGN_EXTRA_AUDIO } from './campaign-audio.js';
 import { chapterCopy } from './later-chapters.js';
 import { HATTIN_PROFILES, hattinAi, storyGrade, storyCounts, buildStoryFort, deployStory } from './story-army.js?v=roster-review';
-import { L, LANG, LANGS, setLang, paint, dir as textDir } from './i18n.js?v=reminder-handset-review';
+import { L, LANG, LANGS, setLang, paint, dir as textDir } from './i18n.js?v=b256-noWebgl';
 import {MORE_COPY} from './extra-copy.js';
 function AE(ar,en){return LANG==='ar'?ar:LANG==='en'?en:(MORE_COPY[en]?.[LANG]||en);}
 
@@ -162,7 +162,25 @@ function probePan(now, dx, dz) {
     lastPanProbe=now;
     renderProbe('PAN', [now,S.t,S.battle?.n||0,cam.tx,cam.tz,cam.dist,dx*100,dz*100]);
 }
-const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
+// Some browsers refuse a WebGL2 context but still do WebGL1 (Edge on an Xbox is reported to be one),
+// and Chromium can keep a canvas poisoned after one failed request. So: try again on fresh canvases with
+// simpler settings, then force WebGL1, and only then say plainly that this browser cannot do 3D.
+function makeRenderer() {
+    const tries = [
+        { antialias: true, powerPreference: 'high-performance' },
+        { antialias: true },
+        { antialias: false, powerPreference: 'default', failIfMajorPerformanceCaveat: false },
+        { antialias: false, alpha: false, depth: true, stencil: false, preserveDrawingBuffer: false, failIfMajorPerformanceCaveat: false },
+    ];
+    for (const opts of tries) { try { return new THREE.WebGLRenderer(opts); } catch (e) { /* next */ } }
+    for (const opts of tries) { try { return new THREE.WebGL1Renderer(opts); } catch (e) { /* next */ } }
+    return null;
+}
+const renderer = makeRenderer();
+if (!renderer) {
+    try { const ld = $('loading'); if (ld) ld.style.display = 'none'; recoveryScreen(1, 'noWebgl'); } catch (e) { /* the screen may not exist yet */ }
+    throw new Error('WebGL unavailable');
+}
 renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 1.75));
 renderer.setSize(innerWidth, innerHeight);
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
