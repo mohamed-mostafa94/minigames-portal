@@ -27,7 +27,10 @@ THEMES = ("christmas", "santa", "easter", "halloween", "diwali", "hanukkah",
           "ديوالي", "حانوكا", "رمضان", "العيد",
           # Main, 17 Dec 2026: music is off Mohamed's sites. The matched word is what gets written
           # into the record, so a false catch shows up in the report instead of disappearing.
-          "music", "dance", "song", "rhythm", "melody", "incredibox")
+          "music", "dance", "song", "rhythm", "melody", "incredibox",
+          # Mohamed, 29 Dec 2026: cards are off the site too ("الورق ممنوع برضه"), which replaces the
+          # line in CONTENT_POLICY.md that allowed them. Mahjong is not a card game and is not here.
+          "solitaire", "poker", "blackjack", "rummy", "klondike", "freecell", "card-game", "cards")
 # "sprunki" is not a theme: 17 Dec 2026 the word caught sprunki-collect-all-characters, a 2D
 # platformer that only uses Sprunki characters, and its own description says so. The music game
 # sprunki-2c27-1 is held by its own record, and its title carries "Incredibox" which still matches.
