@@ -73,7 +73,7 @@ import { makeProloguePlaces } from './prologue-places.js';
 import { CAMPAIGN_AUDIO,CAMPAIGN_EXTRA_AUDIO } from './campaign-audio.js';
 import { chapterCopy } from './later-chapters.js';
 import { HATTIN_PROFILES, hattinAi, storyGrade, storyCounts, buildStoryFort, deployStory } from './story-army.js?v=roster-review';
-import { L, LANG, LANGS, setLang, paint, dir as textDir } from './i18n.js?v=b257-noWebgl';
+import { L, LANG, LANGS, setLang, paint, dir as textDir } from './i18n.js?v=b258-noWebgl';
 import {MORE_COPY} from './extra-copy.js';
 function AE(ar,en){return LANG==='ar'?ar:LANG==='en'?en:(MORE_COPY[en]?.[LANG]||en);}
 
@@ -162,9 +162,9 @@ function probePan(now, dx, dz) {
     lastPanProbe=now;
     renderProbe('PAN', [now,S.t,S.battle?.n||0,cam.tx,cam.tz,cam.dist,dx*100,dz*100]);
 }
-// A browser that cannot create a WebGL context at all (Edge on an Xbox today) used to stop the module
-// here with an uncaught error and leave the loading screen frozen. Try simpler settings on fresh canvases,
-// then WebGL1, and only then say plainly what happened instead of hanging.
+// Some browsers refuse a WebGL2 context but still do WebGL1 (Edge on an Xbox is reported to be one),
+// and Chromium can keep a canvas poisoned after one failed request. So: try again on fresh canvases with
+// simpler settings, then force WebGL1, and only then say plainly that this browser cannot do 3D.
 function makeRenderer() {
     const tries = [
         { antialias: true, powerPreference: 'high-performance' },
@@ -178,7 +178,18 @@ function makeRenderer() {
 }
 const renderer = makeRenderer();
 if (!renderer) {
-    try { const ld = $('loading'); if (ld) ld.style.display = 'none'; recoveryScreen(1, 'noWebgl'); } catch (e) { /* the screen may not exist yet */ }
+    // Nothing below this line can run, and recoveryScreen() is not usable yet: it writes module state that is
+    // declared further down. Show the same recovery card directly so the player gets a sentence, not a frozen bar.
+    try {
+        const ld = $('loading'); if (ld) ld.style.display = 'none';
+        const rc = $('render-recovery');
+        if (rc) {
+            rc.setAttribute('dir', LANG === 'ar' ? 'rtl' : 'ltr');
+            const st = $('render-recovery-status'); if (st) st.textContent = L('noWebgl');
+            const mb = $('render-recovery-menu'); if (mb) { mb.textContent = L('mainMenu'); mb.focus(); }
+            rc.hidden = false;
+        }
+    } catch (e) { /* the card may not exist yet */ }
     throw new Error('WebGL unavailable');
 }
 renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 1.75));
