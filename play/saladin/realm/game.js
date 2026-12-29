@@ -5799,8 +5799,9 @@ async function openOnline() {
             if (room !== 'new' && !room) { st.textContent = AE('اكتب كود الغرفة الأول', 'Type the room code first'); return; }
             codeEl.textContent = ''; st.textContent = room === 'new' ? AE('بندوّر على غرفة…', 'Opening a room…') : AE('بندخل الغرفة…', 'Joining the room…');
             const got = await liveSearch(liveDuel, { who: { id: p.id, secret: p.secret }, castle, name: p.name || '', signal: ctl.signal, until: () => Date.now() + (room === 'new' ? 180000 : 40000), room,
-                onRoom: c => { codeEl.textContent = c; st.textContent = AE('ابعت الكود ده لصاحبك', 'Send this code to your friend'); } }).catch(() => null);
-            if (!got || !got.opponent) { codeEl.textContent = ''; st.textContent = AE('ما فيش حد دخل الغرفة. جرّب تاني.', 'Nobody joined the room. Try again.'); return; }
+                onRoom: c => { codeEl.textContent = c; st.textContent = AE('ابعت الكود ده لصاحبك', 'Send this code to your friend'); },
+                onError: err => { st.textContent = AE('السيرفر قال: ', 'The server said: ') + (err && err.message ? err.message : String(err)); } }).catch(() => null);
+            if (!got || !got.opponent) { codeEl.textContent = ''; if (!/السيرفر|server said/i.test(st.textContent || '')) st.textContent = AE('ما فيش حد دخل الغرفة. جرّب تاني.', 'Nobody joined the room. Try again.'); return; }
             const o = got.opponent;
             const guards = ON.castleGuardRows(save, TROOPS, CIVIL_GUARD_MAX);
             const army = ON.raidArmy(save, guards, TROOPS);
