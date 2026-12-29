@@ -29,7 +29,8 @@ A['ar'] = dict(
 <p>عند الدخول إلى «العب لوحدك» تجد خمس ساحات ظاهرة وبطاقة سادسة بعلامة استفهام: صحراء أريزونا في أمريكا، ومينا روتردام في هولندا، وشط النيل في مصر، ووادي الجليد في النرويج، وطوكيو بالليل في اليابان، و«أي مكان» التي تختار لك ساحة عشوائية. لكل ساحة شكل وأرض مختلفة، واختيار الأرض ليس تفصيلًا جماليًا فقط، لأنه يغيّر طريقة المناورة والاختباء خلف العوائق.</p>
 {fig('sk-setup-b1', 'شاشة تجهيز الجولة: الساحات الخمس وبطاقة «أي مكان» واختيار النوع وعدد الخصوم والصعوبة')}
 {fig('sk-nile-b1', 'شط النيل: العربية تعبر على سطح المياه تحت الكوبري')}
-{fig('sk-tokyo-b1', 'طوكيو بالليل: بوابة النقل وانفجار وسط الشوارع المضيئة')}
+<p>وفي طوكيو شوارع واضحة الحدود: طريق دائري مغلق بسور ولوحات أسهم مضيئة تدلك على اتجاه الدوران، ومبانٍ تمر السيارة من داخلها، منها سوق مغطى ومركز تجاري بممرين متقاطعين ومبنى مرفوع على أعمدة، وطريق علوي، وأربع بوابات في نهايات الشوارع.</p>
+{fig('sk-tokyo-d1', 'طوكيو بالليل: شارع مضيء ينتهي ببوابة نقل، وعلى يمينه مدخل السوق المغطى')}
 {fig('sk-ice-b1', 'وادي الجليد في النرويج: قفزة من فوق منصة خشبية على الثلج')}
 {fig('sk-port-b1', 'مينا روتردام وقت الغروب: أوناش الميناء والحاويات')}
 <h2>تجهيز الجولة</h2>
@@ -105,7 +106,8 @@ A['en'] = dict(
 <p>Play alone shows five arenas and a sixth card with a question mark: Arizona Desert in America, Rotterdam Port in Holland, the Nile Bank in Egypt, Ice Valley in Norway and Tokyo at Night in Japan, plus Any place, which picks one for you. Each arena has its own ground and layout, and the ground is not only a look: it changes how you manoeuvre and where you can hide behind cover.</p>
 {fig('sk-setup-b1', 'Round setup: the five arenas, the Any place card, the round type, opponent count and difficulty')}
 {fig('sk-nile-b1', 'The Nile Bank: the car crosses the water under the bridge')}
-{fig('sk-tokyo-b1', 'Tokyo at Night: a gate and an explosion among the lit streets')}
+<p>Tokyo has streets with a clear edge: a ring road closed by a guard rail, lit arrow boards that show which way to turn, and houses you can drive through, among them a covered shopping street, a department store with two crossing passages and a building raised on columns, plus an expressway overhead and four gates at the ends of the streets.</p>
+{fig('sk-tokyo-d1', 'Tokyo at Night: a lit street that ends at a transport gate, with the covered arcade on its right')}
 {fig('sk-ice-b1', 'Ice Valley in Norway: a jump off a wooden ramp onto the snow')}
 {fig('sk-port-b1', 'Rotterdam Port at sunset: cranes and containers')}
 <h2>Setting up a round</h2>
@@ -179,7 +181,8 @@ A['fr'] = dict(
 <p>Jouer seul affiche cinq arènes et une sixième carte marquée d’un point d’interrogation : désert d’Arizona aux États-Unis, port de Rotterdam aux Pays-Bas, rive du Nil en Égypte, vallée de glace en Norvège et Tokyo de nuit au Japon, plus N’importe où, qui en choisit une pour toi. Chaque arène a son sol et sa disposition, et le sol n’est pas qu’un décor : il change ta façon de manœuvrer et de te cacher derrière un abri.</p>
 {fig('sk-setup-b1', 'Préparation de la manche : les cinq arènes, la carte N’importe où, le type, le nombre d’adversaires et la difficulté')}
 {fig('sk-nile-b1', 'La rive du Nil : la voiture traverse l’eau sous le pont')}
-{fig('sk-tokyo-b1', 'Tokyo de nuit : un portail et une explosion au milieu des rues éclairées')}
+<p>À Tokyo, les rues ont des limites nettes : un périphérique fermé par une glissière, des panneaux fléchés lumineux qui indiquent où tourner, et des immeubles que l’on traverse en voiture, dont une galerie marchande couverte, un grand magasin aux deux passages croisés et un bâtiment sur pilotis, avec une voie express en hauteur et quatre portails au bout des rues.</p>
+{fig('sk-tokyo-d1', 'Tokyo de nuit : une rue éclairée qui mène à un portail, avec l’entrée de la galerie couverte à droite')}
 {fig('sk-ice-b1', 'La vallée de glace en Norvège : un saut depuis une rampe en bois sur la neige')}
 {fig('sk-port-b1', 'Le port de Rotterdam au coucher du soleil : grues et conteneurs')}
 <h2>Préparer une manche</h2>
