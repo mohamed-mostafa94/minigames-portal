@@ -1,0 +1,110 @@
+{
+ "cat": "puzzle",
+ "tags": [],
+ "name": {
+  "ar": "Cozy Jigsaw Puzzles",
+  "en": "Cozy Jigsaw Puzzles",
+  "fr": "Cozy Jigsaw Puzzles"
+ },
+ "title": {
+  "ar": "Cozy Jigsaw Puzzles، بازل حقيقي في المتصفح بالقطع والفراغات",
+  "en": "Cozy Jigsaw Puzzles - Build a Real Jigsaw in Your Browser",
+  "fr": "Cozy Jigsaw Puzzles - Un vrai puzzle à assembler dans le navigateur"
+ },
+ "desc": {
+  "ar": "العب Cozy Jigsaw Puzzles مجانًا في متصفحك: لوح بازل حقيقي تسحب القطع وتضعها في مكانها، بلا تحميل وبلا حساب، على الحاسوب والهاتف.",
+  "en": "Play Cozy Jigsaw Puzzles online for free: a real jigsaw board with draggable pieces, no download and no account. Works on desktop and mobile.",
+  "fr": "Jouez à Cozy Jigsaw Puzzles gratuitement dans votre navigateur : un vrai plateau de puzzle avec des pièces à glisser, sans téléchargement ni compte. Sur ordinateur et mobile."
+ },
+ "h1": {
+  "ar": "لعبة Cozy Jigsaw Puzzles أونلاين – اسحب القطعة وضعها في فراغها",
+  "en": "Cozy Jigsaw Puzzles online - drag the pieces into their holes",
+  "fr": "Cozy Jigsaw Puzzles en ligne - glissez les pièces dans leurs trous"
+ },
+ "body": {
+  "ar": "<p>Cozy Jigsaw Puzzles هي هواية البازل الورقي التي نصنعها على الطاولة، لكنها في تبويب داخل المتصفح. لوح واحد، وصورة واحدة مقطّعة إلى قطع، ودرج فيه قطع تنتظر من يسحبها إلى مكانها. لا وقت، ولا نقاط، ولا خصم. تأخذ القطعة، تمرّ بها على اللوح، تتركها، فإما أن تدخل أو لا تدخل.</p>\n<figure><img src=\"/assets/content/cozy-jigsaw-puzzles/1e20146a-1.webp\" alt=\"شاشة بداية Cozy Jigsaw Puzzles: أيقونة بازل صفرا وزرار تشغيل أخضر على خلفية بنفسجي غامق\" loading=\"lazy\"></figure>\n<p>وشاشة البداية لا تقول شيئًا من هذا. خلفية بنفسجية غامقة، وأشكال بازل باهتة مرسومة عليها، وقطعة بازل صفراء تشبه الشعار، والاسم بحروف صفراء كبيرة، وزرّ تشغيل أخضر واحد. لا قائمة ولا إعدادات ولا شرح تحته. ضغطنا على التشغيل فجاء اللوح.</p>\n<p>اللوح الذي ظهر لنا صورة قطّة صغيرة جالسة في سلّة بيضاء، حولها بكرات صوف حمراء وصفراء وخضراء وزرقاء، وداخل السلّة وسادة بمطبوع وردي. الصورة مقطّعة على شبكة قطع، عددناها ثمانيًا وأربعين قطعة، وخطوط القطع ظاهرة على الصورة كلها. وثلاث قطع كانت مرفوعة وموضوعة في درج على طرف الشاشة الأيمن، والفراغات الثلاثة التي تركتها كانت تُظهر الخلفية البنفسجية من داخل الصورة.</p>\n<figure><img src=\"/assets/content/cozy-jigsaw-puzzles/1e20146a-2.webp\" alt=\"لوح البازل: صورة قطة صغيرة في سلة، و٤٨ قطعة، وتلات فراغات وثلاث قطع مستنية في الدرج على اليمين\" loading=\"lazy\"></figure>\n<p>والسحب هو اللعبة كلها. ضغطنا على القطعة العليا في الدرج، وحرّكناها بهدوء إلى الفراغ الأعلى على اليسار، وتركناها. استقرّت في مكانها وانغلق الفراغ. والقطعة الثانية فعلت الشيء نفسه: ارتفعت، وعبرت إلى الوسط، وتُركت، فجلست في فراغها بلا ضجيج. لم نحتج إلى تدوير أي قطعة، ولم نحتج إلى دقّة، لأن القطعة التي تُترك قريبًا من فراغها تدخل من تلقاء نفسها.</p>\n<p>وهذه السماحة هي سبب أن اللعبة هادئة لا مملّة. على الطاولة الحقيقية يجب أن تُضبط القطعة باليد، وهنا اللعبة هي التي تقوم بالعمل الدقيق، وكل ما عليك أن ترى أين تنتمي القطعة. وهذا أيضًا ما يجعلها تناسب لوحة التتبّع على الحاسوب والهاتف، حيث يغطّي الإصبع من القطعة أكثر مما يغطّي مؤشّر الفأرة.</p>\n<figure><img src=\"/assets/content/cozy-jigsaw-puzzles/1e20146a-3.webp\" alt=\"نفس اللوح بعد ما اتحطت قطعتين في مكانهم، وفضل فراغ واحد وقطعة واحدة في الدرج\" loading=\"lazy\"></figure>\n<p>ولاحظنا شيئًا صغيرًا: على جانبي الشاشة شريطان غامقان، واللوح نفسه يأخذ وسط العرض الكبير، فلا شيء يُغطّى، والصورة كلها تُرى من أول لحظة إلى آخرها. والدرج على اليمين فيه قطع مرصوصة فوق بعضها، وكلما سحبت قطعة خلا مكانها قليلًا، فحين تقترب من النهاية تجد الدرج فارغًا، وهذا إحساس جميل في ذاته.</p>\n<p>والقطع نفسها هي الشيء الجميل في النظر. كل قطعة تحمل جزءًا من الصورة، فالطريقة الوحيدة لوضعها صحيحًا هي أن تقرأ الصورة: خطّ أذن القطّة، وحرف السلّة، وتقوّس بكرة الصوف. وخطوط القطع مرسومة بالأبيض بشكل باهت فوق الصورة، وهذا يساعد في البداية وأنت تبحث عن شكل الفراغ، ثم يقلّ أثره بعد أن تبدأ الصورة بالامتلاء.</p>\n<p>والذي أعجبنا: تُفهم في ثانية، ولا تعاقبك أبدًا، ولوح يمكنك تركه والعودة إليه بعد حين. والذي نقوله لكل جديد: ابدأ بالقطع التي فيها حرف مستقيم، لأن حدود الصورة أسهل ما يُطابَق، واعمل من الأركان إلى الداخل. والدرج على اليمين هو المكان الوحيد للقطع السائبة، فلا يمكن أن تضيع منك قطعة خلف اللوح.</p>\n<p>والصورة نفسها تساعد: الصوف الأحمر والأصفر والأخضر والأزرق يمنح كل ركن لونه، والسلّة البيضاء تمنح خطوطًا فاتحة سهلة، فالقطعة التي فيها جزء من بكرة صفراء لا تختلط بالتي فيها ورد أحمر. ومع الوقت تبدأ في معرفة القطعة من لونها قبل أن تنظر إلى شكلها.</p>\n<p>وإن أحببت اللعب على الحاسوب: المؤشّر يمشي معك بالقطعة دائمًا، ولا زرّ أيمن ولا اختصارات تحتاج إلى تعلّمها. وإن لعبت على الهاتف في الوضع الأفقي، فالعمل نفسه يُؤدّى بإصبع واحد، والقطعة تتحرّك مع الإصبع حتى تتركه. ولا شيء يقطع عليك اللوح في وسطه، وهذا ما يُبقي الجلسة هادئة من أولها إلى آخرها.</p>\n<p>تناسب من: كل من يريد عشر دقائق هادئة، وكل من يحبّ الإحساس الذي يأتي عند انغلاق فراغ. ولا تناسب من: من يريد ضغطًا أو سرعة أو نتيجة يتفوّق بها. هذه بازل بالمعنى القديم، ومسرورة بأن تبقى كذلك.</p>",
+  "en": "<p>Cozy Jigsaw Puzzles is the paper-and-cardboard hobby rebuilt for a browser tab. One board, one photograph cut into pieces, and a tray of loose pieces waiting to be dragged home. No timer, no score, no opponent. You pick up a piece, you carry it across the board, you let go, and either it fits or it does not.</p>\n<figure><img src=\"/assets/content/cozy-jigsaw-puzzles/1e20146a-1.webp\" alt=\"The Cozy Jigsaw Puzzles title screen: a yellow jigsaw icon and a green play button on a dark purple background\" loading=\"lazy\"></figure>\n<p>The title screen is quiet about all of that. A dark purple background, faint jigsaw shapes printed across it, a yellow jigsaw piece as a logo, the name in yellow capitals and one green play button. There is no menu, no settings and no explanation underneath. We pressed play and the board arrived.</p>\n<p>The board we got was a photograph of a tabby kitten sitting in a white wicker basket, with balls of red, yellow, green and blue yarn around it and a pink floral cushion inside. The picture was cut into a grid of pieces, forty-eight of them by our count, with visible cut lines running across the whole image. Three pieces had been lifted out and set on a tray at the right edge of the screen, and the three holes they left behind showed the dark purple background through the picture.</p>\n<figure><img src=\"/assets/content/cozy-jigsaw-puzzles/1e20146a-2.webp\" alt=\"The jigsaw board: a photo of a kitten in a basket split into 48 pieces, with three holes and three loose pieces waiting in a tray on the right\" loading=\"lazy\"></figure>\n<p>Dragging is the entire interaction. We pressed on the top piece in the tray, moved it slowly to the top left hole, and let go. It snapped in and the picture closed up. The second piece behaved the same way: picked up, carried to the middle, dropped, and it settled into the gap with a small settle rather than a fuss. We did not have to rotate anything and we did not have to be exact, because a piece dropped near its hole went in on its own.</p>\n<p>That tolerance is the reason the game feels calm rather than fiddly. On a real table a jigsaw piece has to be lined up by hand; here the game does the fine work, and your job is only to see where the piece belongs. It also means the game works on a laptop trackpad and on a phone, where a fingertip covers more of the piece than a mouse pointer does.</p>\n<figure><img src=\"/assets/content/cozy-jigsaw-puzzles/1e20146a-3.webp\" alt=\"The same board after two pieces were dropped into place, with one hole and one piece left in the tray\" loading=\"lazy\"></figure>\n<p>The pieces themselves are the interesting part to look at. Each one carries a fragment of the photograph, so the only way to place it is to read the picture: the stripe of a kitten's ear, the edge of a wicker rim, the curve of a yarn ball. The cut lines are drawn faintly in white over the image, which helps at the start when you are hunting for a hole's shape and stops mattering once the picture starts to fill in.</p>\n<p>What we liked: it takes one second to understand, it never punishes you, and a board can be left and returned to. What we would tell a new player: start with the pieces that show a straight edge, since the border of the photograph is the easiest thing to match, and work inward from the corners. The tray on the right is the only place loose pieces live, so you never lose one behind the board.</p>\n<p>Who it suits: anyone who wants ten quiet minutes, and anyone who likes the specific satisfaction of a gap closing. Who it does not suit: players who want pressure, speed or a score to beat. This is a puzzle in the oldest sense, and it is happy to stay that way.</p>",
+  "fr": "<p>Cozy Jigsaw Puzzles, c'est le puzzle en carton de la table de salon, refait pour un onglet de navigateur. Un plateau, une photo découpée en pièces, et un tiroir de pièces libres qui attendent d'être glissées à leur place. Pas de chrono, pas de score, pas d'adversaire. Vous prenez une pièce, vous la portez en travers du plateau, vous la lâchez, et soit elle entre, soit elle n'entre pas.</p>\n<figure><img src=\"/assets/content/cozy-jigsaw-puzzles/1e20146a-1.webp\" alt=\"L'écran d'accueil de Cozy Jigsaw Puzzles : une icône de puzzle jaune et un bouton de lecture vert sur fond violet foncé\" loading=\"lazy\"></figure>\n<p>L'écran d'accueil n'en dit rien. Un fond violet foncé, des formes de puzzle imprimées en filigrane, une pièce de puzzle jaune en guise de logo, le nom en capitales jaunes et un seul bouton de lecture vert. Pas de menu, pas de réglages, pas d'explication en dessous. Nous avons appuyé sur lecture et le plateau est arrivé.</p>\n<p>Le plateau reçu était la photo d'un chaton tigré assis dans un panier en osier blanc, entouré de pelotes de laine rouge, jaune, verte et bleue, avec un coussin à fleurs roses à l'intérieur du panier. L'image était découpée en une grille de pièces, quarante-huit à notre compte, avec les lignes de coupe visibles sur toute la photo. Trois pièces avaient été retirées et posées dans un tiroir au bord droit de l'écran, et les trois trous laissés derrière montraient le fond violet à travers l'image.</p>\n<figure><img src=\"/assets/content/cozy-jigsaw-puzzles/1e20146a-2.webp\" alt=\"Le plateau : une photo de chaton dans un panier découpée en 48 pièces, avec trois trous et trois pièces posées dans un tiroir à droite\" loading=\"lazy\"></figure>\n<p>Le glissement est toute l'interaction. Nous avons appuyé sur la pièce du haut du tiroir, l'avons portée lentement vers le trou en haut à gauche, puis lâchée. Elle s'est mise en place et l'image s'est refermée. La deuxième pièce a fait pareil : prise, portée au milieu, lâchée, et elle s'est installée dans son creux sans discuter. Nous n'avons eu à faire tourner aucune pièce et nous n'avons pas eu à être précis, parce qu'une pièce lâchée près de son trou y entre d'elle-même.</p>\n<p>Cette tolérance est ce qui rend le jeu calme plutôt que pénible. Sur une vraie table, il faut aligner la pièce à la main ; ici, c'est le jeu qui fait le travail fin, et votre rôle se limite à voir où va la pièce. C'est aussi ce qui le rend jouable au pavé tactile d'un portable et sur un téléphone, où un doigt couvre plus de la pièce qu'un curseur de souris.</p>\n<figure><img src=\"/assets/content/cozy-jigsaw-puzzles/1e20146a-3.webp\" alt=\"Le même plateau après deux pièces placées, avec un trou et une pièce restant dans le tiroir\" loading=\"lazy\"></figure>\n<p>Les pièces elles-mêmes sont la partie la plus agréable à regarder. Chacune porte un fragment de la photo, donc la seule façon de la placer est de lire l'image : la rayure de l'oreille du chaton, le bord de l'osier, la courbe d'une pelote. Les lignes de coupe sont tracées en blanc, discrètement, sur l'image : cela aide au début quand on cherche la forme d'un trou, et cela cesse d'avoir de l'importance une fois que la photo se remplit.</p>\n<p>Ce qui nous a plu : c'est compris en une seconde, ça ne punit jamais, et un plateau peut être laissé puis repris. Ce que nous dirions à un nouveau joueur : commencez par les pièces qui montrent un bord droit, car le cadre de la photo est la chose la plus facile à faire correspondre, puis avancez vers le centre. Le tiroir de droite est le seul endroit où vivent les pièces libres, donc aucune ne se perd derrière le plateau.</p>\n<p>Pour qui c'est : ceux qui veulent dix minutes tranquilles, et ceux qui aiment la satisfaction précise d'un trou qui se ferme. Pour qui ce n'est pas : les joueurs qui veulent de la pression, de la vitesse ou un score à battre. C'est un puzzle au sens le plus ancien, et il est très bien comme ça.</p>"
+ },
+ "faq": {
+  "ar": [
+   {
+    "q": "هل Cozy Jigsaw Puzzles مجانية؟",
+    "a": "نعم، مجانية بالكامل. تعمل من المتصفح بلا تحميل ولا تثبيت ولا تسجيل حساب."
+   },
+   {
+    "q": "كيف ألعبها؟",
+    "a": "اسحب قطعة من الدرج الذي على اليمين وضعها على اللوح. القطعة التي تُترك قريبًا من فراغها تستقرّ فيه من تلقاء نفسها."
+   },
+   {
+    "q": "هل أحتاج إلى تدوير القطع؟",
+    "a": "لا. كل القطع في اتجاهها الصحيح من البداية، فكل عملك أن تجد مكانها."
+   },
+   {
+    "q": "هل تعمل على الهاتف؟",
+    "a": "نعم. سحب القطعة بالإصبع يفعل ما يفعله المؤشّر."
+   },
+   {
+    "q": "هل يمكن أن أخسر؟",
+    "a": "لا وقت ولا خسارة. تنتهي حين يُملأ آخر فراغ."
+   }
+  ],
+  "en": [
+   {
+    "q": "Is Cozy Jigsaw Puzzles free?",
+    "a": "Yes. It runs in the browser with no download, no install and no account."
+   },
+   {
+    "q": "How do you play it?",
+    "a": "Drag a piece from the tray on the right onto the board. A piece dropped close to its hole snaps into place."
+   },
+   {
+    "q": "Do you have to rotate the pieces?",
+    "a": "No. Every piece is already the right way up, so you only have to find where it goes."
+   },
+   {
+    "q": "Does it work on a phone?",
+    "a": "Yes. Dragging a piece with a fingertip works the same as with a mouse."
+   },
+   {
+    "q": "Can you lose?",
+    "a": "There is no timer and no fail state. You finish when the last hole is filled."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Cozy Jigsaw Puzzles est-il gratuit ?",
+    "a": "Oui. Il tourne dans le navigateur, sans téléchargement, sans installation et sans compte."
+   },
+   {
+    "q": "Comment y jouer ?",
+    "a": "Faites glisser une pièce du tiroir de droite vers le plateau. Une pièce déposée près de son trou se met en place d'elle-même."
+   },
+   {
+    "q": "Faut-il faire tourner les pièces ?",
+    "a": "Non. Toutes les pièces sont déjà dans le bon sens : il suffit de trouver où elles vont."
+   },
+   {
+    "q": "Fonctionne-t-il sur téléphone ?",
+    "a": "Oui. Glisser une pièce du doigt fonctionne comme à la souris."
+   },
+   {
+    "q": "Peut-on perdre ?",
+    "a": "Il n'y a ni chrono ni échec. La partie se termine quand le dernier trou est rempli."
+   }
+  ]
+ },
+ "controls": {
+  "ar": "اسحب القطعة من الدرج الذي على اليمين وضعها على اللوح · القطعة التي تقترب من فراغها تستقرّ فيه من تلقاء نفسها",
+  "en": "Drag a piece from the tray on the right onto the board · a piece dropped close to its hole snaps into place",
+  "fr": "Faites glisser une pièce depuis le tiroir à droite jusqu'au plateau · une pièce déposée près de son trou se met en place toute seule"
+ },
+ "embed": "https://playgama.com/export/game/cozy-jigsaw-puzzles?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "w": 1280,
+ "h": 720,
+ "icon": "/assets/icons/added/cozy-jigsaw-puzzles-1e20146a.webp",
+ "cover": "/assets/content/cozy-jigsaw-puzzles/cover-1e20146a.webp",
+ "slug": "cozy-jigsaw-puzzles",
+ "at": "2026-12-29T07:00:29.480Z",
+ "added": true
+}
