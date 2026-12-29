@@ -5775,9 +5775,17 @@ async function openOnline() {
         const u = new URL(location.href); u.search = ''; u.hash = ''; u.searchParams.set('oncastle', '1'); showLoading(); location.href = u.href;
     };
     try {
-        const m = await ON.me();
+        let m = null, meDown = false;
+        try { m = await ON.me(); } catch (e) { meDown = true; }
         // build mode (protected) or in battles; an older server has no such switch
         const legacy = !m || m.ready === undefined, ready = !legacy && !!m.ready, shield = !legacy && m.shield_until > Date.now() ? m.shield_until : 0;
+        if (meDown) {
+            // the dialog must still work when the server does not answer: say so instead of a dead button
+            $('on-state').innerHTML = `<p class="onstate build">${L('onStateBuild')}</p>`;
+            const rb0 = $('on-ready'); rb0.style.display = ''; rb0.textContent = L('onGoWar'); rb0.classList.remove('war');
+            rb0.onclick = () => toast(L('onOffline'), true);
+            $('on-ready-why').textContent = L('onOffline');
+        }
         if (!legacy) {
             $('on-state').innerHTML = `<p class="onstate ${ready ? 'war' : 'build'}">${ready ? L('onStateWar') : L('onStateBuild')}</p>${shield ? `<p class="note">${L('onShield', new Date(shield).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }))}</p>` : ''}`;
             const rb = $('on-ready'); rb.style.display = ''; rb.textContent = ready ? L('onBackBuild') : L('onGoWar');
@@ -14341,7 +14349,7 @@ if (TEST_HOME) {
             if(TEST_DEFENSE)startLocalDefense();
         });
     }
-} else if (ONCASTLE && PRIVATE_TEST_APP) {
+} else if (ONCASTLE && PRIVATE_TEST_APP && TEST_APP) {
     guardReturn('offline');
 } else if (ONCASTLE) {
     document.body.classList.add('oncastle');
