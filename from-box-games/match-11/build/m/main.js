@@ -304,6 +304,9 @@ const net = setupNet({ $, el, G, S, only, badge, inp, begin: nt => { S.nt = nt; 
 // الرئيسية: أونلاين على طول، واتنين على نفس الجهاز
 $('ho').onclick = () => { G.mode = 'net'; G.cup = null; S.net(); };
 $('h2').onclick = () => { G.mode = 'local2'; G.cup = null; teams(); };
+// لينك الدعوة: اللعبة تفتح على غرفة صاحبك على طول بعد ما يدوس ابدأ
+{ const rm = (location.search.match(/[?&]room=(\d{4})/) || [])[1];
+  if (rm) { let n = 0; const t = setInterval(() => { n++; if (!$('home').classList.contains('off')) { clearInterval(t); try { G.mode = 'net'; S.net(); } catch { } setTimeout(() => { try { history.replaceState(null, '', location.pathname); } catch { } }, 15000); } else if (n > 300) clearInterval(t); }, 400); } }
 $('setp').onclick = () => S.settings('stop'); { let id = null; try { id = localStorage.getItem('koora-team'); } catch { } const t = [...NATIONS, ...CLUBS, ...LEGENDS, ...MINE].find(t => t.id === id); if (t) { G.me = t; if (G.op === t) G.op = NATIONS[0]; G.sq = squad(t); G.osq = squad(G.op); } loadTac(G); }
 // نرفع الخامات واحدة واحدة ونجهّز الألوان قبل أول صورة، بدل ما كله ينزل على كارت الشاشة في لحظة. لو الرسوم وقفت بنستنى الفتح من جديد
 const rest1 = () => new Promise(r => setTimeout(() => { if (!lost) r(); }, 0)), feed = async (sc, c) => { const T = new Set(); sc.traverse(o => { for (const m of [o.material].flat()) if (m) for (const k in m) if (m[k]?.isTexture && !m[k].isRenderTargetTexture && m[k].image) T.add(m[k]); }); for (const t of T) { try { ren.initTexture(t); } catch { } await rest1(); } await Promise.race([ren.compileAsync(sc, c).catch(() => { }), new Promise(r => setTimeout(r, 6000))]); await rest1(); };
