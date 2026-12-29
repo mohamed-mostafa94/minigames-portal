@@ -76,11 +76,13 @@ window.__bxi=()=>new Promise(r=>setTimeout(()=>{i.style.transform='scaleX(1)';se
 /* المتصفح بيقفل الصوت لحد أول لمسة، فبنشغّله مع أي لمسة على الصفحة */
 if(AC){const P=class extends AC{constructor(o){super(o);L.push(this)}};window.AudioContext=P;window.webkitAudioContext=P}
 window.__snd=()=>{for(const c of L)if(c.state==='suspended')c.resume()};for(const n of ['pointerdown','touchend','keydown'])addEventListener(n,window.__snd,{capture:true,passive:true})})()</script>
-<script>window.__glv="f59af8fc7467"</script><script src="gl.js"></script>
+<script>/* النسخة الخفيفة بتشتغل لوحدها على الإكس بوكس والأندرويد القديم أو الضعيف بس. باقي الأجهزة بجودتها. ‏lite=1 للتجربة */
+(function(){var u=navigator.userAgent;window.__lite=/Xbox/i.test(u)||/Android/.test(u)&&(navigator.deviceMemory<=3||navigator.hardwareConcurrency<=4||+(/Android (\d+)/.exec(u)||[0,99])[1]<=9)||/[?&]lite=1/.test(location.search)?1:0;
+if(window.__lite){var d=window.devicePixelRatio||1;try{Object.defineProperty(window,'devicePixelRatio',{configurable:true,get:function(){return Math.min(d,(/Android/.test(u)?540:900)/Math.max(1,Math.min(innerHeight,innerWidth)))}})}catch(e){}}})()</script>
+<script>window.__glv="3d1d67fc7467"</script><script src="gl.js"></script>
 <script src="index.js"></script>
 <script type="module">
-import init, { decompress } from './unpack.js';
-const $ = i => document.getElementById(i), bar = document.querySelector('#bar i'), M = {"core": {"id": "fc74679e3b97", "raw": 39514754, "size": 6902599, "n": 9}, "game": {"id": "f59af895c737", "raw": 35842348, "size": 32240377, "n": 41}};
+const $ = i => document.getElementById(i), bar = document.querySelector('#bar i'), M = {"core": {"id": "fc74679e3b97", "raw": 39514754, "size": 10074695, "n": 13}, "game": {"id": "3d1d6732f49c", "raw": 36526608, "size": 34813597, "n": 45}};
 const total = M.core.size + M.game.size, mb = n => (n / 1048576).toFixed(1);
 let got = 0, done = 0, stage = 'load', netWait = false, failed = false; const inflight = {};
 // 29 Dec 2026: الشريط بيتحرك بالبايت اللي وصل، مش لما الجزء كله يخلص
@@ -89,7 +91,6 @@ const waitOnline = () => new Promise(r => { if (navigator.onLine !== false) retu
 // 29 Dec 2026: انقطاع الشبكة مش خطأ نهائي — بنستنى الاتصال ونكمّل من نفس الجزء
 const setWait = (v, why) => { netWait = !!v; if (stage !== 'load' || failed) return; if (v) { $('bxt').textContent = $('say').textContent = why === 'offline' ? T('النت واقف، بنستنى الاتصال…','No connection, waiting for it to come back…') : T('التحميل بيتعاد…','Retrying the download…'); } else show(); };
 addEventListener('offline', () => setWait(true)); addEventListener('online', () => setWait(false));
-const b64 = s => { const b = atob(s), u = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; };
 const wait = ms => new Promise(r => setTimeout(r, ms));
 // كل جزء صغير، ولو وقف 15 ثانية بيتعاد لوحده بدل ما التحميل كله يعلّق
 async function part(url, key) {
@@ -101,15 +102,16 @@ async function part(url, key) {
     inflight[key] = 0; show();
     try {
       const r = await fetch(url + (k ? '?r=' + k : ''), { signal: c.signal }); if (!r.ok) { const er = new Error('HTTP ' + r.status); er.status = r.status; throw er; }
-      let s = '';
+      let u;
       // بعض الـ WebView مش بتدعم القراءة بالتدريج؛ بنقرا الملف كله مرة واحدة بدل ما نفضل نحاول للأبد
-      if (!r.body || typeof r.body.getReader !== 'function') { s = await r.text(); inflight[key] = Math.round(s.length * .75); show(); }
+      if (!r.body || typeof r.body.getReader !== 'function') { u = new Uint8Array(await r.arrayBuffer()); inflight[key] = u.length; show(); }
       else {
-        const rd = r.body.getReader(), td = new TextDecoder();
-        for (;;) { const { done: d, value } = await rd.read(); if (d) break; clearTimeout(t); t = setTimeout(() => c.abort(), 15000); s += td.decode(value, { stream: true }); inflight[key] = Math.round(s.length * .75); show(); }
+        const rd = r.body.getReader(), C = []; let n = 0;
+        for (;;) { const { done: d, value } = await rd.read(); if (d) break; clearTimeout(t); t = setTimeout(() => c.abort(), 15000); C.push(value); n += value.length; inflight[key] = n; show(); }
+        u = new Uint8Array(n); n = 0; for (const x of C) { u.set(x, n); n += x.length; }
       }
-      clearTimeout(t); if (!s) { inflight[key] = 0; throw Object.assign(Error('empty body'), { status: 500 }); }
-      delete inflight[key]; return b64(s);
+      clearTimeout(t); if (!u.length) { inflight[key] = 0; throw Object.assign(Error('empty body'), { status: 500 }); }
+      delete inflight[key]; return u;
     } catch (e) {
       clearTimeout(t); inflight[key] = 0; show();
       const st = e && e.status;
@@ -130,36 +132,31 @@ const save = (k, v) => { try { if (db) db.transaction('f', 'readwrite').objectSt
 const tidy = () => { try { const s = db && db.transaction('f', 'readwrite').objectStore('f'); if (s) s.getAllKeys().onsuccess = e => { for (const x of e.target.result) if (!x.includes(M.core.id) && !x.includes(M.game.id)) s.delete(x); }; } catch (e) {} };
 let run = 0; const line = [];
 const slot = async f => { if (run >= 4) await new Promise(r => line.push(r)); run++; try { return await f(); } finally { run--; const n = line.shift(); if (n) n(); } };
-async function bundle(name) {
-  const m = M[name], N = 786432, z = new Uint8Array(m.size);
-  await Promise.all([...Array(m.n).keys()].map(i => slot(async () => {
+// الأجزاء بتتفك أول بأول وهي بتنزل، من غير ما نجمعها كلها في الذاكرة ولا نستنى آخر التحميل
+const gz = async st => { if (window.DecompressionStream) return st.pipeThrough(new DecompressionStream('gzip'));
+  const { Gunzip } = await import('./gunzip.js'); const G = new Gunzip(); return st.pipeThrough(new TransformStream({ start(c) { G.ondata = d => { if (d.length) c.enqueue(d); }; }, transform(x) { G.push(x); }, flush() { G.push(new Uint8Array(0), true); } })); };
+function bundle(name) {
+  const m = M[name], N = 786432, P = [...Array(m.n).keys()].map(i => slot(async () => {
     const key = `${name}-${m.id}-${i}`, want = Math.min(N, m.size - i * N); let p = await load(key);
-    if (!p || p.length !== want) { p = await part(name + String(i).padStart(2, '0') + '.txt', key); if (p.length !== want) throw Error('short part ' + key); save(key, p); }
-    z.set(p, i * N); done += p.length; show();
-  })));
-  return z;
+    if (!p || p.length !== want) { p = await part(name + String(i).padStart(2, '0') + '.bin', key); if (p.length !== want) throw Error('short part ' + key); save(key, p); }
+    done += p.length; show(); return p;
+  })); P.forEach(p => p.catch(() => {})); let i = 0;
+  return gz(new ReadableStream({ async pull(c) { if (i >= P.length) return c.close(); const p = await P[i]; P[i++] = null; c.enqueue(p); } }, { highWaterMark: 0 }));
 }
-// فك الضغط في Worker علشان الشاشة ما تقفش، ولو المتصفح رفض يتفك هنا عادي
-const unzip = async (z, w) => {
-  try {
-    const src = await (await fetch('unpack.js')).text(), u = URL.createObjectURL(new Blob([src + "\n;onmessage=async e=>{try{await N({module_or_path:e.data.w});const o=decompress(e.data.z);postMessage(o,[o.buffer])}catch(x){postMessage(null)}}"], { type: 'text/javascript' }));
-    const k = new Worker(u, { type: 'module' }); const o = await new Promise(r => { k.onmessage = e => r(e.data); k.onerror = () => r(null); setTimeout(() => r(null), 40000); k.postMessage({ z, w }); });
-    k.terminate(); URL.revokeObjectURL(u); if (o && o.length) return o;
-  } catch (e) {}
-  await paint(); await init({ module_or_path: w }); return decompress(z);
-};
+const fold = async (st, n) => { const u = new Uint8Array(n), r = st.getReader(); let k = 0; for (;;) { const { done, value } = await r.read(); if (done) break; u.set(value, k); k += value.length; } if (k !== n) throw Error('size ' + k); return u; };
+const compile = async () => { const st = await bundle('core'); if (!WebAssembly.compileStreaming) return WebAssembly.compile(await fold(st, M.core.raw)); return WebAssembly.compileStreaming(new Response(st, { headers: { 'Content-Type': 'application/wasm' } })); };
+const tm = [], mark = n => tm.push([n, performance.now()]);
 const paint = () => new Promise(r => requestAnimationFrame(() => setTimeout(r, 0)));
 try {
-  if (Engine.getMissingFeatures({ threads: false }).length) throw 'old';
+  { const F = Engine.getMissingFeatures({ threads: false }); if (F.length) throw F.some(x => /WebGL/i.test(x)) && window.WebGL2RenderingContext ? 'gl' : 'old'; }
   show();
-  const [cz, gz, uw] = await Promise.all([bundle('core'), bundle('game'), part('unpack.txt')]);
-  tidy(); stage = 'open'; $('bxt').textContent = ''; window.__bx(.84); await paint();
-  const [pck, wasm] = await Promise.all([unzip(gz, uw), unzip(cz, uw)]); window.__bx(.9); await paint();
-  const real = window.fetch.bind(window);
-  window.fetch = (u, o) => { const s = String(u && u.url || u);
-    if (/index\.wasm(\?|$)/.test(s)) return Promise.resolve(new Response(wasm, { headers: { 'Content-Type': 'application/wasm' } }));
-    if (/index\.pck(\?|$)/.test(s)) return Promise.resolve(new Response(pck));
-    return real(u, o); };
+  const core = compile(); core.catch(() => {});                          // المحرك بيتجهّز وباقي اللعبة لسه بتنزل
+  let pck = await fold(await bundle('game'), M.game.raw); mark('load');
+  tidy(); stage = 'open'; $('bxt').textContent = T('بنفتح اللعبة…','Opening the game…'); window.__bx(.84); await paint();
+  let mod = await core; mark('engine'); window.__bx(.9); await paint();
+  const real = window.fetch.bind(window), inst = WebAssembly.instantiateStreaming;
+  window.fetch = (u, o) => /index\.wasm(\?|$)/.test(String(u && u.url || u)) ? Promise.resolve(new Response('', { headers: { 'Content-Type': 'application/wasm' } })) : real(u, o);
+  WebAssembly.instantiateStreaming = async (r, im) => { WebAssembly.instantiateStreaming = inst; window.fetch = real; const m = mod; mod = null; return { module: m, instance: await WebAssembly.instantiate(m, im) }; };
   const engine = new Engine({ args: [], canvasResizePolicy: 2, ensureCrossOriginIsolationHeaders: false, executable: 'index', experimentalVK: false, focusCanvas: true, gdextensionLibs: [], fileSizes: { 'index.pck': M.game.raw, 'index.wasm': M.core.raw }, canvas: $('canvas') });
   window.__engine = engine;
   $('go').onclick = async () => {
@@ -167,12 +164,14 @@ try {
     if (matchMedia('(pointer:coarse)').matches) { try { await document.documentElement.requestFullscreen(); await screen.orientation.lock('landscape'); } catch (e) {} }
   };
   while (performance.now() < 1500) await wait(50);                      // حركة الشعار تخلص ناعمة قبل ما المحرك يقوم
-  await engine.startGame({ onProgress() {} }); window.__bx(.94);
+  await Promise.all([engine.init('index'), engine.preloadFile(pck.buffer, 'index.pck')]); pck = null; await engine.start({ args: ['--main-pack', 'index.pck'] }); mark('start'); window.__bx(.94);
   for (let k = 0; !window.__ready; k++) { await wait(100); const q = window.__rccProg || 0; window.__bx(.94 + q * .06); if (q && k < 400) $('bxt').textContent = $('say').textContent = T(`بنجهّز الملعب: ${Math.round(q * 100)}%`,`Preparing the pitch: ${Math.round(q * 100)}%`); if (k === 400) $('bxt').textContent = T('الجهاز بيجهّز الملعب، استنى شوية…','Your device is preparing the pitch, hang on…'); if (k > 3000) throw 'slow'; }      // اللعبة بتبني الاستاد والعربيات والجمهور ورا الشاشة
-  await window.__bxi();
+  mark('scene'); await window.__bxi();
+  // جهاز بطيء: بنكتب كل مرحلة أخدت كام ثانية، علشان نعرف نسرّع إيه
+  if (window.__lite || tm[3][1] - tm[0][1] > 12000) { let p = 0; const e = document.createElement('small'); e.dir = 'ltr'; e.style.cssText = 'position:absolute;left:12px;bottom:8px;opacity:.6;font:12px monospace'; e.textContent = '1.0.4 ' + tm.map(([n, t]) => { const d = ((t - p) / 1000).toFixed(1); p = t; return n + ' ' + d; }).join(' · ') + (window.__lite ? ' · lite' : ''); $('load').append(e); }
   bar.style.width = '100%'; $('bar').hidden = true; $('say').textContent = matchMedia('(pointer:coarse)').matches ? T('امسك الموبايل بالعرض','Hold your phone sideways') : T('الحركة: WASD، النط: المسافة، النيترو: Shift، الكاميرا: C','Drive: WASD, jump: Space, boost: Shift, camera: C'); $('go').hidden = false; $('go').focus();
 } catch (e) {
-  failed = true; stage = 'fail'; console.error(e); { const b = $('bxi'); if (b) b.remove(); } $('say').textContent = e === 'old' ? T('المتصفح ده قديم على اللعبة، جرّب متصفح أحدث.','This browser is too old for the game. Try a newer one.')
+  failed = true; stage = 'fail'; console.error(e); { const b = $('bxi'); if (b) b.remove(); } $('say').textContent = e === 'gl' ? T('الـ3D مقفول في المتصفح ده دلوقتي. اقفل المتصفح خالص وافتحه تاني، أو اعمل إعادة تشغيل للجهاز.','3D is switched off in this browser right now. Quit the browser fully and open it again, or restart the device.') : e === 'old' ? T('المتصفح ده قديم على اللعبة، جرّب متصفح أحدث.','This browser is too old for the game. Try a newer one.')
     : e === 'slow' ? T('اللعبة بتاخد وقت طويل على الجهاز ده. دوس نكمّل.','The game is taking very long on this device. Press to continue.')
     : T('حصلت مشكلة في التحميل. دوس نكمّل من نفس المكان.','Something went wrong while loading. Press to continue from here.');
   if (e !== 'old') { $('go').textContent = T('جرّب تاني','Try again'); $('go').hidden = false; $('go').onclick = () => location.reload(); }

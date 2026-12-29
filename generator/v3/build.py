@@ -819,7 +819,7 @@ PLATFORMS = {'scrap-kings': {'android': '/api/get/CarWarScrapKings.apk', 'window
                                  'ar': ['لينكس وستيم ديك: فك الضغط وافتح Car-War-Scrap-Kings.x86_64. لو لم يعمل فافتح خصائص الملف واسمح بتشغيله كبرنامج.', 'تلفزيون أندرويد وGoogle TV: افتح هذه الصفحة من التلفزيون أو انقل إليه ملف APK، ثم ثبّته ووصّل الأذرع بالبلوتوث.'],
                                  'fr': ["Linux et Steam Deck : décompressez le fichier et ouvrez Car-War-Scrap-Kings.x86_64. S'il ne démarre pas, autorisez son exécution dans ses propriétés.", "Android TV et Google TV : ouvrez cette page sur la télévision ou envoyez-lui le fichier APK, installez-le et associez les manettes en Bluetooth."]}},
              'rocket-car-champion': {'android': '/api/get/RocketCarChampion.apk', 'windows': '/api/get/RocketCarChampion-windows.zip', 'mac': '/api/get/RocketCarChampion-mac.zip',
-                                     'ver': '1.0.3', 'mb': {'android': 67, 'windows': 75, 'mac': 100}}}
+                                     'ver': '1.0.4', 'mb': {'android': 94, 'windows': 76, 'mac': 101}}}
 PL_MB = {'en': 'Download · %d MB', 'ar': 'تحميل · %d ميجا', 'fr': 'Télécharger · %d Mo'}
 PL_HOW = {
     'en': ('How to install', ['Android: open the APK file, and if the phone asks, allow installing from this source.', 'Windows: unzip the file and open RocketCarChampion.exe. If a blue window appears, choose More info, then Run anyway.',
