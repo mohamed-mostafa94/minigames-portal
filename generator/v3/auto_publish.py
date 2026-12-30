@@ -363,6 +363,8 @@ def make(item, settings, key):
     icon = get(g['icon_url'] + '?width=512', binary=True)
     cover = get(g['cover_url'] + '?width=1280', binary=True) if g['cover_url'] else None
     shots = screenshots(g)
+    if len(shots) < 3:
+        raise ValueError('fewer than 3 in-game screenshots: not publishing')
     min_words = int(settings.get('min_words') or 550)
     pics = [icon] + ([cover] if cover else [icon]) + shots
     kw = kw_text(keywords(g['name'], g['cat']))
