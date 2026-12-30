@@ -237,7 +237,8 @@ def added_game(a):
         ld = {"@context": "https://schema.org", "@type": "VideoGame", "name": name, "url": url, "description": desc, "inLanguage": l,
               "genre": a.get('cat'), "gamePlatform": ["Web Browser"], "applicationCategory": "Game", "operatingSystem": "Web Browser",
               "image": SITE + icon}
-        src = '../../' + ('../' if l != 'en' else '') + f'play-ext/?u={quote(a["embed"], safe="")}&t={quote(name)}&w={a.get("w", 800)}&h={a.get("h", 600)}&l={l}&nr=1'
+        emb = a['embed'] + (('&' if '?' in a['embed'] else '?') + 'lang=' + ('ar' if l == 'ar' else 'en') if slug in GAME_LANG else '')   # 31 Dec 2026 (Mohamed): the game opens in the language of the page
+        src = '../../' + ('../' if l != 'en' else '') + f'play-ext/?u={quote(emb, safe="")}&t={quote(name)}&w={a.get("w", 800)}&h={a.get("h", 600)}&l={l}&nr=1'
         paras = ''.join(f'<p>{html.escape(x.strip())}</p>' for x in body.split('\n\n') if x.strip()) if '<' not in body else clean_body(body)
         # 22 Dec 2026 (main, from the live measurement): every admin-added game shipped with a
         # 3-row info table because added_game() hard-coded CHIP='' and never set CONTROLS.
@@ -823,8 +824,9 @@ STORE_SOON = {'stronghold-saladin-online', 'box-games-jawahir', 'rocket-car-cham
 # Android goes through STORE (Google Play id) / STORE_SOON above. To publish a build, put its link here.
 # An 'android' link here is a direct APK, used until the game has a Google Play id. 'mb' is shown next to the word download.
 # 29 Dec 2026 (Mohamed): Scrap Kings has its three builds now; 'exe' is the program's name in the Windows zip.
+GAME_LANG = {'scrap-kings'}   # own games that read ?lang=ar / ?lang=en
 PLATFORMS = {'scrap-kings': {'android': '/api/get/CarWarScrapKings.apk', 'windows': '/api/get/CarWarScrapKings-windows.zip', 'mac': '/api/get/CarWarScrapKings-mac.zip', 'linux': '/api/get/CarWarScrapKings-linux.zip',
-                             'ver': '0.7.7', 'mb': {'android': 281, 'windows': 176, 'mac': 200, 'linux': 167}, 'exe': 'Car-War-Scrap-Kings.exe', 'how': {   # 29 Dec 2026: Linux / Steam Deck and Android TV added
+                             'ver': '1.1.0', 'mb': {'android': 312, 'windows': 175, 'mac': 198, 'linux': 165}, 'exe': 'Car-War-Scrap-Kings.exe', 'how': {   # 29 Dec 2026: Linux / Steam Deck and Android TV added
                                  'en': ['Linux and Steam Deck: unzip the file and open Car-War-Scrap-Kings.x86_64. If it does not start, open its properties and allow it to run as a program.', 'Android TV and Google TV: open this page on the TV or send it the APK file, install it, and pair the controllers by Bluetooth.'],
                                  'ar': ['لينكس وستيم ديك: فك الضغط وافتح Car-War-Scrap-Kings.x86_64. لو لم يعمل فافتح خصائص الملف واسمح بتشغيله كبرنامج.', 'تلفزيون أندرويد وGoogle TV: افتح هذه الصفحة من التلفزيون أو انقل إليه ملف APK، ثم ثبّته ووصّل الأذرع بالبلوتوث.'],
                                  'fr': ["Linux et Steam Deck : décompressez le fichier et ouvrez Car-War-Scrap-Kings.x86_64. S'il ne démarre pas, autorisez son exécution dans ses propriétés.", "Android TV et Google TV : ouvrez cette page sur la télévision ou envoyez-lui le fichier APK, installez-le et associez les manettes en Bluetooth."]}},
