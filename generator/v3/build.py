@@ -829,7 +829,7 @@ PLATFORMS = {'scrap-kings': {'android': '/api/get/CarWarScrapKings.apk', 'window
                                  'ar': ['لينكس وستيم ديك: فك الضغط وافتح Car-War-Scrap-Kings.x86_64. لو لم يعمل فافتح خصائص الملف واسمح بتشغيله كبرنامج.', 'تلفزيون أندرويد وGoogle TV: افتح هذه الصفحة من التلفزيون أو انقل إليه ملف APK، ثم ثبّته ووصّل الأذرع بالبلوتوث.'],
                                  'fr': ["Linux et Steam Deck : décompressez le fichier et ouvrez Car-War-Scrap-Kings.x86_64. S'il ne démarre pas, autorisez son exécution dans ses propriétés.", "Android TV et Google TV : ouvrez cette page sur la télévision ou envoyez-lui le fichier APK, installez-le et associez les manettes en Bluetooth."]}},
              'rocket-car-champion': {'android': '/api/get/RocketCarChampion.apk', 'windows': '/api/get/RocketCarChampion-windows.zip', 'mac': '/api/get/RocketCarChampion-mac.zip',
-                                     'ver': '1.0.8', 'mb': {'android': 93, 'windows': 75, 'mac': 100}}}
+                                     'ver': '1.0.13', 'mb': {'android': 93, 'windows': 75, 'mac': 100}}}
 # 29 Dec 2026 (Mohamed): games whose bar has the «whole screen, no side ads» button on a computer
 WIDE = {'rocket-car-champion'}
 PL_MB = {'en': 'Download · %d MB', 'ar': 'تحميل · %d ميجا', 'fr': 'Télécharger · %d Mo'}
