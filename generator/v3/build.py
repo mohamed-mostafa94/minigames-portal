@@ -741,7 +741,13 @@ def head(l, *, title, desc, canonical_path, alt_paths, extra_head='', og_image=N
                  "var h=a.getAttribute('href')||'';var m=h.match(/^\\/(ar|fr)(\\/|$)/);if(m)localStorage.setItem('bg_lang',m[1]);"
                  "else if(h.charAt(0)==='/')localStorage.setItem('bg_lang','en');},true);if(localStorage.getItem('bg_lang'))return;"
                  "if((navigator.language||'').slice(0,2).toLowerCase()!=='ar')return;var p=location.pathname;if(p.indexOf('/ar/')===0||p==='/ar')return;"
-                 "location.replace('/ar'+p+location.search);}catch(e){}})();</script>")
+                 "location.replace('/ar'+p+location.search);}catch(e){}})();</script>"
+                 "<script>(function(){function go(){var im=document.querySelectorAll('img[data-src]');if(!im.length)return;"
+                 "if(!('IntersectionObserver' in window)){for(var i=0;i<im.length;i++){im[i].src=im[i].getAttribute('data-src');}return;}"
+                 "var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var t=e.target;"
+                 "t.src=t.getAttribute('data-src');t.removeAttribute('data-src');io.unobserve(t);});},{rootMargin:'200px'});"
+                 "for(var i=0;i<im.length;i++){io.observe(im[i]);}}"
+                 "if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();</script>")
     boot = ("<script>(function(){try{var t=localStorage.getItem('bg_theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch(e){}})();</script>")
     common = (f'<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">{robots}'
               f'<meta name="color-scheme" content="dark light"><meta name="theme-color" content="#0B0E12">'
@@ -1075,10 +1081,16 @@ def logo(g, l=None):
     return t if t in ASSETS else g['icon']
 
 
+# 30 Dec 2026 (main): a game page pulled 74 card pictures, ~1.4 MB, and they fought the game itself for the
+# bandwidth. A lazy card now carries its address in data-src and a 1x1 placeholder, and the script below
+# fills it in when the card comes within 200px of the viewport.
+PIX = "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+
+
 def card(l, g, lazy=True):
     name = gname(l, g)
     return (f'<a class="cd" href="{href(l, "game/" + g["slug"] + "/")}" title="{esc(name)}">'
-            f'<span class="cd-im">{"<i class=" + chr(34) + "kb" + chr(34) + " title=" + chr(34) + esc(t(l, "pc_only")) + chr(34) + ">⌨</i>" if g["slug"] in PC else ""}<img src="{A(thumb(g, l))}" alt="{esc(name)}" width="480" height="360"{(" loading=" + chr(34) + "lazy" + chr(34)) if lazy else ""} decoding="async"></span>'
+            f'<span class="cd-im">{"<i class=" + chr(34) + "kb" + chr(34) + " title=" + chr(34) + esc(t(l, "pc_only")) + chr(34) + ">⌨</i>" if g["slug"] in PC else ""}<img {("data-src=" + chr(34) + A(thumb(g, l)) + chr(34) + " src=" + chr(34) + PIX + chr(34) + " loading=" + chr(34) + "lazy" + chr(34)) if lazy else ("src=" + chr(34) + A(thumb(g, l)) + chr(34))} alt="{esc(name)}" width="480" height="360" decoding="async"></span>'
             f'<span class="cd-t" dir="auto">{esc(name)}</span></a>')
 
 
@@ -1428,8 +1440,14 @@ def page_game(l, g, by_cat, games):
 
     og_fill = '' if 'og:image' in (r.get('OG_IMAGE') or '') else \
         f'<meta property="og:image" content="{SITE}{A(thumb(g, l))}"><meta name="twitter:image" content="{SITE}{A(thumb(g))}">'   # a few games had no share picture
+    # 30 Dec 2026: the game itself runs on <slug>.games.playgama.net, not on playgama.com, so the existing
+    # preconnect did not cover it. One hint, no behaviour change.
+    game_pre = ''
+    if 'playgama.com' in (g.get('embed') or ''):
+        game_pre = (f'<link rel="preconnect" href="https://{g["slug"]}.games.playgama.net" crossorigin>'
+                    f'<link rel="dns-prefetch" href="https://{g["slug"]}.games.playgama.net">')
     h = head(l, title='', desc='', canonical_path='', alt_paths='', raw=r,
-             extra_head=f'<link rel="preload" as="image" href="{A(thumb(g, l))}" fetchpriority="high">' + og_fill,
+             extra_head=game_pre + f'<link rel="preload" as="image" href="{A(thumb(g, l))}" fetchpriority="high">' + og_fill,
              noindex=(g['slug'] in NOINDEX))
     h = h.replace('<link rel="manifest" href="/site.webmanifest">', f'<link rel="manifest" href="/{PRE[l]}game/{g["slug"]}/app.webmanifest">')
     h = h.replace('<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon-180.png">', f'<link rel="apple-touch-icon" href="{A(logo(g, l))}">')
