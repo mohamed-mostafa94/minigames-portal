@@ -1090,7 +1090,7 @@ PIX = "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=
 def card(l, g, lazy=True):
     name = gname(l, g)
     return (f'<a class="cd" href="{href(l, "game/" + g["slug"] + "/")}" title="{esc(name)}">'
-            f'<span class="cd-im">{"<i class=" + chr(34) + "kb" + chr(34) + " title=" + chr(34) + esc(t(l, "pc_only")) + chr(34) + ">⌨</i>" if g["slug"] in PC else ""}<img {("data-src=" + chr(34) + A(thumb(g, l)) + chr(34) + " src=" + chr(34) + PIX + chr(34) + " loading=" + chr(34) + "lazy" + chr(34)) if lazy else ("src=" + chr(34) + A(thumb(g, l)) + chr(34))} alt="{esc(name)}" width="480" height="360" decoding="async"></span>'
+            f'<span class="cd-im">{"<i class=" + chr(34) + "kb" + chr(34) + " title=" + chr(34) + esc(t(l, "pc_only")) + chr(34) + ">⌨</i>" if g["slug"] in PC else ""}<img src="{A(thumb(g, l))}" alt="{esc(name)}" width="480" height="360"{(" loading=" + chr(34) + "lazy" + chr(34)) if lazy else ""} decoding="async"></span>'
             f'<span class="cd-t" dir="auto">{esc(name)}</span></a>')
 
 
