@@ -1,0 +1,135 @@
+{
+ "cat": "arcade",
+ "tags": [
+  "arcade",
+  "brick breaker",
+  "breakout",
+  "ball",
+  "paddle",
+  "retro",
+  "pixel"
+ ],
+ "name": {
+  "ar": "Asteroid Breaker",
+  "en": "Asteroid Breaker",
+  "fr": "Asteroid Breaker"
+ },
+ "title": {
+  "ar": "Asteroid Breaker - تكسير طوب بكسل على ساحة نجوم",
+  "en": "Asteroid Breaker - A Pixel Brick Breaker in Portrait",
+  "fr": "Asteroid Breaker - Un casse-briques pixel en portrait"
+ },
+ "desc": {
+  "ar": "العب Asteroid Breaker مجانًا: لعبة تكسير طوب بكسلي على ساحة نجوم، مجداف واحد وكرة على شكل معيّن وصفوف طوب تفضّيها، بمقاس الهاتف.",
+  "en": "Play Asteroid Breaker online for free: a pixel brick breaker on a starfield, one paddle, a diamond ball and rows of bricks to clear, sized for a phone.",
+  "fr": "Jouez à Asteroid Breaker gratuitement : un casse-briques pixel sur un champ étoilé, une raquette, une balle en losange et des rangées de briques à vider, au format téléphone."
+ },
+ "h1": {
+  "ar": "Asteroid Breaker: تكسير طوب على ساحة نجوم",
+  "en": "Asteroid Breaker: a brick breaker on a field of stars",
+  "fr": "Asteroid Breaker : casser des briques sur un champ étoilé"
+ },
+ "body": {
+  "ar": "<p>تفتح ASTEROID BREAKER على ساحة بنفسجية غامقة مليئة بنجوم صغيرة، والاسم في الأعلى بالعرض بحروف بكسل سميكة: ASTEROID بالأبيض وBREAKER بالأصفر. وتحت الاسم مكتوب BEST: 0. وتحت العنوان تضع اللعبة معاينة للوحة نفسها: صفوف طوب أحمر وأصفر وأخضر وسماوي، وفيها شكلان معيّنان أصفرّان مدسوسان بين الطوب، ومجداف أبيض رفيع في الأسفل على اليسار. والأزرار كتلتان على اليمين: PLAY أخضر وتحته MANAGER أزرق. والأطراف هادئة: أيقونة عملة مكتوب عليها 0 في الأعلى على اليسار، ونوتة موسيقية وزرّ Pause في الأعلى على اليمين. هذه هي القائمة كلها، شاشة واحدة بلا تمرير.</p>\n<figure><img src=\"/assets/content/asteroid-breaker/23468f05-1.webp\" alt=\"قائمة Asteroid Breaker على ساحة بنفسجي غامق مليانة نجوم: العنوان البكسلي ASTEROID أبيض فوق BREAKER أصفر، وتحته BEST: 0، وصفوف طوب أحمر وأصفر وأخضر وسماوي وفيهم اثنان على شكل معيّن أصفر، ومجداف أبيض رفيع تحت على الشمال، وزرار PLAY أخضر فوق زرار MANAGER أزرق على اليمين\" loading=\"lazy\"></figure>\n<p>وزرّ PLAY ينزلك إلى الساحة مباشرة. يختفي العنوان والأزرار، ويصعد الطوب، ويأخذ المجداف الحدّ السفلي، ويتحوّل الشريط العلوي إلى خطّ رفيع: أيقونات العملات نفسها على اليسار، وعدّاد نتيجة على 0، وزرّ Pause على اليمين. والكرة شكل معيّن صغير تبدأ على المجداف. حرّكت المؤشّر فزحف المجداف على الحدّ السفلي خلفه، ثم انطلقت الكرة من تلقاء نفسها وبدأت تنطّ.</p>\n<p>والكرة الأولى أدّت العمل. أبقيت المجداف تحتها فصعدت داخل الطوب، وكل موضع ضربته كانت الطوبة فيه تختفي. وارتفعت النتيجة من 0 إلى 12 قبل أن تنزل الكرة وتتجاوز المجداف. لا انفجار ولا صوت أستطيع الحكم عليه، لأنني لعبت بلا صوت: الطوبة ببساطة لم تبقَ، والرقم في الأعلى يزيد. والكرة التي تسقط في فراغ وتظلّ تنطّ تأخذ معها عدة طوبات في الصعود الواحد. والطوب في الساحة مرتّب صفوفًا، والصفّ الأعلى سماوي وتحته أخضر، وكلما نزلت في الصفوف صارت الألوان أسخن، كما كانت ظاهرة في معاينة القائمة.</p>\n<p>وحين تتجاوز الكرة المجداف، تكتب الساحة بالأحمر BALL LOST في وسط الشاشة. بعدها تعود الكرة إلى المجداف، ويظهر فوقها سطر أصفر صغير مكتوب عليه TAP TO LAUNCH. ضغطة واحدة فتنطلق الكرة الثانية. وهذه الكرة رفعت النتيجة من 12 إلى 24، وعندها صارت الصفوف العليا أرفع بوضوح.</p>\n<figure><img src=\"/assets/content/asteroid-breaker/23468f05-2.webp\" alt=\"ساحة اللعب في Asteroid Breaker في البداية: صفوف طوب سماوي وأخضر على أعلى ساحة نجوم بنفسجي، وكرة صغيرة على شكل معيّن في الهواء، ومجداف أبيض على الحدّ السفلي، وشريط أعلى فيه عدّاد نتيجة على 0 وزرّ Pause على اليمين\" loading=\"lazy\"></figure>\n<p>والشكل بسيط وثابت: خلفية بنفسجية مزرقة مسطّحة عليها رشّة نجوم صغيرة، وصفوف طوب سماوي وأخضر وألوان أسخن إلى الأسفل في معاينة القائمة، ومجداف أبيض يبقى مقروءًا على الغامق. ولا شيء في ساحة اللعب يزاحم الطوب. والعنوان البكسلي هو الزينة الوحيدة في اللعبة، وهو مستحق مكانه.</p>\n<p>وهي لعبة بورتريه، 720 في 1280، والشكل يناسبها. الساحة طويلة وعرضها عمود واحد، فللكرة مسافة تنزل منها وأنت تراها قادمة. وعلى الهاتف يعني هذا أن اللعبة كلها في عرض يد واحدة، ولا شيء يُسحب أو يُكبَّر. والتحكّم هو المجداف وحده: تحرّك على الحدّ السفلي، واضغط لتطلق. لا أزرار تُتعلَّم. وإن أمسكت الهاتف بيد واحدة، يمشي الإبهام على الحدّ السفلي ويسير المجداف معه، وتبقى الكرة في وسط الشاشة فوقه، فعينك لا تتنقّل بين شيئين.</p>\n<p>ومع كل كرة جديدة تستمرّ النتيجة من حيث توقّفت، فلا تُصفَّر بين الكرات، وهذا ما يجعل الكرة الطويلة الواحدة تستحقّ العناء.</p>\n<figure><img src=\"/assets/content/asteroid-breaker/23468f05-3.webp\" alt=\"نفس الساحة بعد فترة من اللعب: الصفوف العليا متكسّرة في أجزاء، وعدّاد النتيجة يشير إلى 24، والكرة عالية في النجوم، والمجداف الأبيض في انتظارها في الأسفل\" loading=\"lazy\"></figure>\n<p>والشيء الذي يستحق أن تعرفه قبل البدء هو ما لم تُظهره جلستي. غلاف اللعبة نفسه يعرض ثلاثة أفعال: BREAK وDODGE وUPGRADE، ويرسم كويكبات بنّية وطلقات على شكل نجمة تخرج من المجداف. لكن في الساحة التي لعبتها قابلت طوبًا وكرة ومجدافًا فقط: لم ينزل كويكب، ولم يطلق شيء إلى الأعلى. وزرّ MANAGER في القائمة هو على الأرجح مكان الترقيات، لكنني لم أفتحه، فلن أقول لك ماذا يبيع وبكم. وإن كانت الكويكبات والمتجر تظهر، فلم تظهر في أول كرتين من جلستي.</p>\n<p>والذي لا تحسمه جلسة قصيرة: كم صفًّا تنزل الساحة، وهل تتسارع الكرة، وهل يبقى BEST محفوظًا بعد إغلاق الصفحة، وما يحدث عند إفراغ لوحة كاملة. والذي أستطيع قوله إن اللعبة تبدأ بلا شرح، وتقول لك ما تفعله في كلمتين حين تحتاج، وتُقرأ بوضوح في البورتريه. ولعبت بلا صوت، فليست عندي فكرة عن الموسيقى داخل اللعب، ولا إن كان هناك صوت عند تكسير الطوبة. وكلعبة متصفّح تُفتح في خمس دقائق فارغة، فهذا كافٍ.</p>",
+  "en": "<p>ASTEROID BREAKER opens on a dark purple field of stars, with its name across the top in chunky pixel letters: ASTEROID in white, BREAKER in yellow. Under it sits BEST: 0. Below the title the game puts a preview of its own board: rows of bricks in red, yellow, green and cyan, two yellow diamond shapes tucked between them, and a thin white paddle at the bottom left. The buttons are two blocks stacked on the right, a green PLAY and, under it, a blue MANAGER. The corners are quiet: a coin icon reading 0 top left, a music note and a pause button top right. That is the whole menu, one screen, no scrolling.</p>\n<figure><img src=\"/assets/content/asteroid-breaker/23468f05-1.webp\" alt=\"The Asteroid Breaker menu on a dark purple starfield: the pixel title ASTEROID in white over BREAKER in yellow, BEST: 0 under it, rows of red, yellow, green and cyan bricks with two yellow diamonds among them, a thin white paddle at the bottom left, and a green PLAY button above a blue MANAGER button on the right\" loading=\"lazy\"></figure>\n<p>PLAY drops you straight into the field. The title and the buttons go, the bricks move up, the paddle takes the bottom edge, and the top bar becomes a thin strip: the same coin icons on the left, a score counter at 0, and the pause button on the right. The ball is a small diamond and it starts on the paddle. I moved my pointer and the paddle slid along the bottom to follow it, then the ball left on its own and started bouncing.</p>\n<p>The first ball did the work. I kept the paddle under it and it went up into the field, and where it hit, a brick was gone. The score climbed from 0 to 12 before the ball came down past the paddle. There is no explosion and no sound cue I can report, because I played with the sound off: the brick simply is not there any more and the number at the top goes up. A ball that lands in a gap and keeps bouncing takes several bricks on one trip.</p>\n<p>When the ball gets past the paddle the field says so in red, BALL LOST, across the middle of the screen. Then the ball reappears sitting on the paddle and a small yellow line above it reads TAP TO LAUNCH. One tap and the second ball is away. That ball took the score from 12 to 24, and by then the top rows of the field were noticeably thinner.</p>\n<figure><img src=\"/assets/content/asteroid-breaker/23468f05-2.webp\" alt=\"The Asteroid Breaker play field at the start: cyan and green brick rows across the top of a purple starfield, a small diamond ball in mid-air, a white paddle along the bottom edge, and a top bar with a score counter reading 0 and a pause button on the right\" loading=\"lazy\"></figure>\n<p>The look is simple and it holds: a flat purple-blue background with a scatter of small stars, brick rows in cyan and green with warmer colours further down in the menu preview, and a white paddle that stays readable against the dark. Nothing on the play field competes with the bricks. The pixel title is the only decorative thing in the game and it earns its place.</p>\n<p>It is a portrait game, 720 by 1280, and the shape suits it. The field is tall and one column wide, so the ball has a long way to fall and you see it coming. On a phone that means the whole game is one hand's width, with nothing to scroll or zoom. The controls are just the paddle: move along the bottom edge, tap to launch. No buttons to learn.</p>\n<figure><img src=\"/assets/content/asteroid-breaker/23468f05-3.webp\" alt=\"The same Asteroid Breaker field later in the run: the top rows broken away in patches, the score counter reading 24 in the top bar, the diamond ball high in the starfield and the white paddle waiting at the bottom\" loading=\"lazy\"></figure>\n<p>The thing worth knowing before you start is what my session did not show. The game's own cover advertises three verbs, BREAK, DODGE, UPGRADE, and pictures brown asteroids and star-shaped shots coming off the paddle. In the field I played I met bricks, a ball and a paddle, and nothing else: no asteroid fell and nothing shot upwards. The MANAGER button on the menu is presumably where upgrades live, but I did not open it, so I cannot tell you what it sells or what it costs. If the asteroids and the shop turn up, they were not in the first two balls of my run.</p>\n<p>What a short session does not settle: how deep the field goes, whether the ball speeds up, whether BEST survives a reload, or what happens when a board is cleared. What I can say is that the game starts without a tutorial, tells you what to do in two words when you need it, and reads cleanly in portrait. For a browser game you pick up in a spare five minutes, that is enough.</p>",
+  "fr": "<p>ASTEROID BREAKER s'ouvre sur un champ violet sombre rempli de petites étoiles, avec son nom en haut en grosses lettres pixel : ASTEROID en blanc, BREAKER en jaune. Juste en dessous, BEST: 0. Sous le titre, le jeu affiche un aperçu de son propre plateau : des rangées de briques rouges, jaunes, vertes et cyan, deux formes de losange jaune glissées entre elles, et une fine raquette blanche en bas à gauche. Les boutons sont deux blocs empilés à droite, un PLAY vert et, dessous, un MANAGER bleu. Les coins sont calmes : une icône de pièce affichant 0 en haut à gauche, une note de musique et un bouton pause en haut à droite. C'est tout le menu, un seul écran, sans défilement.</p>\n<figure><img src=\"/assets/content/asteroid-breaker/23468f05-1.webp\" alt=\"Le menu d'Asteroid Breaker sur un champ d'etoiles violet sombre : le titre pixel ASTEROID en blanc sur BREAKER en jaune, BEST: 0 en dessous, des rangees de briques rouges, jaunes, vertes et cyan avec deux losanges jaunes parmi elles, une fine raquette blanche en bas a gauche, et un bouton PLAY vert au-dessus d'un bouton MANAGER bleu a droite\" loading=\"lazy\"></figure>\n<p>PLAY vous dépose directement dans le champ. Le titre et les boutons disparaissent, les briques montent, la raquette prend le bord du bas, et la barre du haut devient une fine bande : les mêmes icônes de pièces à gauche, un compteur de score à 0, et le bouton pause à droite. La balle est un petit losange et elle démarre sur la raquette. J'ai bougé mon pointeur et la raquette a glissé le long du bas pour le suivre, puis la balle est partie toute seule et a commencé à rebondir.</p>\n<p>La première balle a fait le travail. J'ai gardé la raquette dessous et elle est montée dans le champ, et là où elle frappait, une brique disparaissait. Le score est passé de 0 à 12 avant que la balle redescende au-delà de la raquette. Il n'y a pas d'explosion : la brique n'est simplement plus là et le nombre en haut augmente. J'ai joué sans le son, donc je ne peux rien dire de l'audio. Une balle qui tombe dans un trou et continue de rebondir emporte plusieurs briques en un seul passage.</p>\n<p>Quand la balle dépasse la raquette, le champ l'annonce en rouge, BALL LOST, au milieu de l'écran. Puis la balle réapparaît posée sur la raquette et une petite ligne jaune au-dessus indique TAP TO LAUNCH. Un toucher et la deuxième balle part. Cette balle a fait passer le score de 12 à 24, et les rangées du haut étaient nettement plus fines à ce moment-là.</p>\n<figure><img src=\"/assets/content/asteroid-breaker/23468f05-2.webp\" alt=\"Le terrain d'Asteroid Breaker au demarrage : des rangees de briques cyan et vertes en haut d'un champ d'etoiles violet, une petite balle en losange en l'air, une raquette blanche le long du bord du bas, et une barre du haut avec un compteur de score a 0 et un bouton pause a droite\" loading=\"lazy\"></figure>\n<p>Le style est simple et il tient : un fond violet-bleu plat avec une poignée d'étoiles, des rangées de briques cyan et vertes avec des couleurs plus chaudes plus bas dans l'aperçu du menu, et une raquette blanche qui reste lisible sur le fond sombre. Rien sur le terrain ne concurrence les briques, et le titre pixel est la seule chose décorative du jeu.</p>\n<p>C'est un jeu en portrait, 720 sur 1280, et la forme lui va. Le terrain est haut et large d'une seule colonne, donc la balle a de la distance à parcourir et on la voit venir. Sur un téléphone, tout le jeu tient dans la largeur d'une main, sans défilement ni zoom. Les contrôles se limitent à la raquette : bouger le long du bord du bas, toucher pour lancer. Aucun bouton à apprendre. Et si vous tenez le téléphone d'une seule main, le pouce parcourt le bord du bas et la raquette suit, la balle restant au milieu de l'écran au-dessus, sans que l'œil ait à sauter d'un point à l'autre.</p>\n<figure><img src=\"/assets/content/asteroid-breaker/23468f05-3.webp\" alt=\"Le meme terrain plus tard dans la partie : les rangees du haut percees par endroits, le compteur de score a 24, la balle en losange haut dans les etoiles et la raquette blanche qui attend en bas\" loading=\"lazy\"></figure>\n<p>Ce qu'il faut savoir avant de commencer, c'est ce que ma session n'a pas montré. La couverture du jeu annonce trois verbes, BREAK, DODGE, UPGRADE, et dessine des astéroïdes bruns et des tirs en forme d'étoile sortant de la raquette. Dans le terrain que j'ai joué, je n'ai rencontré que des briques, une balle et une raquette : aucun astéroïde n'est descendu et rien n'a tiré vers le haut. Le bouton MANAGER du menu est sans doute là où vivent les améliorations, mais je ne l'ai pas ouvert, donc je ne peux pas dire ce qu'il vend ni ce qu'il coûte. Si les astéroïdes et la boutique arrivent, ils n'étaient pas dans les deux premières balles de ma partie.</p>\n<p>Ce qu'une courte session ne tranche pas : la profondeur du terrain, la balle accélère ou non, BEST survit à un rechargement ou non, et ce qui se passe quand un plateau est vide. Ce que je peux dire, c'est que le jeu démarre sans tutoriel, vous dit quoi faire en deux mots quand il le faut, et se lit proprement en portrait. J'ai joué sans le son, donc je n'ai aucune idée de la musique en jeu, ni s'il y a un bruit quand une brique casse. Pour un jeu de navigateur qu'on attrape en cinq minutes libres, c'est assez.</p>"
+ },
+ "faq": {
+  "ar": [
+   {
+    "q": "ما نوع لعبة Asteroid Breaker؟",
+    "a": "لعبة تكسير طوب. مجداف أسفل الشاشة يحافظ على كرة على شكل معيّن، والكرة تفضّي صفوف الطوب الملوّن فوقه."
+   },
+   {
+    "q": "كيف تُلعب؟",
+    "a": "المجداف يمشي خلف المؤشّر على الحدّ السفلي. اضغط لتبعث الكرة إلى الأعلى، ثم أبقِ المجداف تحتها وهي عائدة."
+   },
+   {
+    "q": "ماذا يحدث إذا تجاوزت الكرة المجداف؟",
+    "a": "يظهر كلام أحمر BALL LOST في وسط الساحة، وتعود الكرة إلى المجداف، ويظهر سطر أصفر مكتوب عليه TAP TO LAUNCH يدعوك إلى إطلاقها مرة أخرى."
+   },
+   {
+    "q": "هل تعمل على الهاتف؟",
+    "a": "نعم، وهي مصمّمة له. الساحة 720 في 1280 وتأخذ الشاشة كلها في الوضع الرأسي، فلا شيء يحتاج إلى تكبير أو تمرير."
+   },
+   {
+    "q": "هل هناك عدّاد وقت؟",
+    "a": "لم أرَ أيًّا. الشريط العلوي فيه عدّاد عملات والنتيجة وزرّ Pause، ولا ساعة."
+   },
+   {
+    "q": "هل هناك كويكبات وترقيات؟",
+    "a": "غلاف اللعبة يعرض BREAK وDODGE وUPGRADE ويرسم كويكبات وطلقات على شكل نجمة، والقائمة فيها زرّ MANAGER. في الكرتين التي لعبتها لم أقابل سوى طوب وكرة، ولم أفتح MANAGER."
+   }
+  ],
+  "en": [
+   {
+    "q": "What kind of game is Asteroid Breaker?",
+    "a": "A brick breaker. A paddle at the bottom of the screen keeps a diamond ball in play, and the ball clears rows of coloured bricks above it."
+   },
+   {
+    "q": "How do you play it?",
+    "a": "The paddle follows your pointer along the bottom edge. Tap or click to send the ball up, then keep the paddle under it as it comes back down."
+   },
+   {
+    "q": "What happens when you miss the ball?",
+    "a": "Red text reading BALL LOST appears in the middle of the field, the ball returns to the paddle, and a yellow TAP TO LAUNCH line tells you to send it again."
+   },
+   {
+    "q": "Does it work on a phone?",
+    "a": "Yes, it is built for one. The field is 720 by 1280 and fills the screen in portrait, so nothing needs zooming or scrolling."
+   },
+   {
+    "q": "Is there a timer?",
+    "a": "None that I saw. The top bar shows a coin count, the score and a pause button, but no clock."
+   },
+   {
+    "q": "Are there asteroids and upgrades?",
+    "a": "The cover art advertises BREAK, DODGE and UPGRADE and shows asteroids and star-shaped shots, and the menu has a MANAGER button. In the two balls I played I only met bricks and a ball, and I did not open MANAGER."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Quel genre de jeu est Asteroid Breaker ?",
+    "a": "Un casse-briques. Une raquette en bas de l'écran garde une balle en forme de losange en jeu, et la balle vide les rangées de briques colorées au-dessus."
+   },
+   {
+    "q": "Comment y jouer ?",
+    "a": "La raquette suit le pointeur le long du bord du bas. Touchez pour envoyer la balle vers le haut, puis gardez la raquette dessous au retour."
+   },
+   {
+    "q": "Que se passe-t-il si la balle dépasse la raquette ?",
+    "a": "BALL LOST s'affiche en rouge au milieu du terrain, la balle revient sur la raquette, et une ligne jaune TAP TO LAUNCH vous invite à la relancer."
+   },
+   {
+    "q": "Est-ce que ça marche sur téléphone ?",
+    "a": "Oui, il est fait pour ça. Le terrain fait 720 sur 1280 et occupe tout l'écran en portrait, sans zoom ni défilement."
+   },
+   {
+    "q": "Y a-t-il un chronomètre ?",
+    "a": "Je n'en ai pas vu. La barre du haut contient un compteur de pièces, le score et le bouton pause, mais aucune horloge."
+   },
+   {
+    "q": "Y a-t-il des astéroïdes et des améliorations ?",
+    "a": "La couverture annonce BREAK, DODGE et UPGRADE avec des astéroïdes et des tirs en étoile, et le menu a un bouton MANAGER. Dans mes deux balles je n'ai vu que des briques et une balle, et je n'ai pas ouvert MANAGER."
+   }
+  ]
+ },
+ "controls": {
+  "ar": "تحرّك على الحدّ السفلي لتزحف المجداف، واضغط لتطلق الكرة. وحين تخسر كرة تعود إلى المجداف ويظهر TAP TO LAUNCH.",
+  "en": "Move along the bottom edge to slide the paddle, and tap or click to launch the ball. After a lost ball it goes back on the paddle and TAP TO LAUNCH appears.",
+  "fr": "Bougez le long du bord du bas pour faire glisser la raquette, et touchez pour lancer la balle. Quand une balle est perdue, elle revient sur la raquette et TAP TO LAUNCH apparaît."
+ },
+ "embed": "https://playgama.com/export/game/asteroid-breaker?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "w": 720,
+ "h": 1280,
+ "icon": "/assets/icons/added/asteroid-breaker-23468f05.webp",
+ "cover": "/assets/content/asteroid-breaker/cover-23468f05.webp",
+ "credit": {
+  "ar": "اللقطات الثلاث من جلسة لعب لي في ٣٠ ديسمبر ٢٠٢٦. والغلاف والإيكون من صور اللعبة نفسها كما يوفّرها ناشرها Playgama.",
+  "en": "The three screenshots are from my own play session on 30 December 2026. The cover and the icon are the game's own artwork supplied by its publisher, Playgama.",
+  "fr": "Les trois captures viennent de ma propre session de jeu le 30 décembre 2026. La couverture et l'icône sont les visuels du jeu fournis par son éditeur, Playgama."
+ },
+ "slug": "asteroid-breaker",
+ "at": "2026-12-30T07:00:37.182Z",
+ "added": true
+}
