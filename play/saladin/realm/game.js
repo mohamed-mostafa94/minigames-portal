@@ -8525,6 +8525,26 @@ $('start-set').onclick = openSettings;
 $('settings-top-x').onclick = () => $('set-close').click();
 $('set-close').onclick = () => { $('settings').classList.remove('on'); S.paused = setWasPaused; };
 if (pref('muted', '') === '1') { muted = true; $('mute').textContent = '🔇'; }
+// first run on a weak or old phone starts on the low tier; his own choice in settings always wins
+(function firstRunQuality(){
+    let stored = null;
+    try { stored = localStorage.getItem('quality'); } catch (e) { return; }
+    if (stored) return;
+    let weak = false;
+    try {
+        const mem = navigator.deviceMemory || 0, cores = navigator.hardwareConcurrency || 0;
+        if (mem && mem <= 3) weak = true;
+        if (cores && cores <= 4) weak = true;
+        const m = /Android\s+(\d+)/i.exec(navigator.userAgent || '');
+        if (m && +m[1] <= 9) weak = true;
+        const gl = renderer.getContext();
+        const ext = gl && gl.getExtension('WEBGL_debug_renderer_info');
+        const gpu = ext ? String(gl.getParameter(ext.UNMASKED_RENDERER_WEBGL) || '') : '';
+        if (/Mali-4|Mali-T|Adreno\s*[3-5]\d\d|PowerVR\s*SGX|SwiftShader|Software/i.test(gpu)) weak = true;
+        if (gl && gl.getParameter(gl.MAX_TEXTURE_SIZE) < 4096) weak = true;
+    } catch (e) { /* unknown device: keep the normal tier */ }
+    if (weak) { try { localStorage.setItem('quality', 'low'); } catch (e) {} }
+})();
 if (pref('quality', 'high') === 'low') applyQuality();
 fpsCap = +pref('fps', matchMedia('(pointer: coarse)').matches ? '30' : '60');
 // a phone gets a lighter shadow map; the shadows still show
@@ -13018,6 +13038,8 @@ function comeBack() {
     if (awayPaused) { awayPaused = false; pause(true); } // explicit resume for gameplay
     campaignIntro?.resume();hattinScene?.resume();
     if(awayOpeningVideo){const movie=awayOpeningVideo;awayOpeningVideo=null;if(movie.isConnected&&!movie.ended&&$('intro').classList.contains('playing'))movie.play().catch(()=>{});}
+    appFocused = true; // coming back to the front always resumes drawing, even if no focus event arrives
+    resumeFrames();
 }
 addEventListener('visibilitychange', () => { if (document.hidden) goAway(); else comeBack(); });
 addEventListener('blur', () => { if (document.hidden) goAway(); });
@@ -13238,6 +13260,16 @@ document.querySelectorAll('#camctl [data-cam]').forEach(b => {
 
 // ---------------------------------------------------------------- the main loop
 let last = performance.now(), barT = 0, ecoT = 0;
+// ---- old-device protection: the render loop stops when the app is not in front
+let appFocused = true, framesStopped = false;
+function resumeFrames(){ if(!framesStopped) return; framesStopped = false; last = performance.now(); prevMeasured = false; requestAnimationFrame(frame); }
+// window focus lost (ad overlay, system dialog) or regained: stop drawing, then carry on
+window.__appFocus = (on) => { on = !!on; if (on === appFocused) return; appFocused = on; if (on) resumeFrames(); };
+// safety nets: if drawing ever stops while the page is visible and the app is in front, a tap or two seconds bring it back
+function wakeIfStuck(){ if(!framesStopped || appBackgrounded || document.hidden) return; appFocused = true; resumeFrames(); }
+addEventListener('pointerdown', wakeIfStuck, true);
+addEventListener('touchstart', wakeIfStuck, true);
+setInterval(wakeIfStuck, 2000);
 const FIXED = 1 / 30;
 let simN = 0;
 let acc = 0;
@@ -13361,6 +13393,8 @@ function fpsTick(now){
     fpsSince=now;fpsFrames=0;fpsWorst=0;
 }
 function frame(now) {
+    // old-device protection: no frame is drawn or scheduled while the app is away
+    if (appBackgrounded || document.hidden || !appFocused) { framesStopped = true; return; }
     fpsTick(now);
     if(!recovery && renderer.getContext().isContextLost())noteBattlefieldLoss(now);
     if (recovery) {
