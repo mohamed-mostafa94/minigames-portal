@@ -228,5 +228,30 @@ try {
  }
  },300);
 })()</script>
-<div style="position:fixed;left:8px;bottom:8px;z-index:9999;pointer-events:none;font:600 11px/1 system-ui,sans-serif;letter-spacing:.08em;color:#fff;background:rgba(0,0,0,.55);padding:6px 9px;border-radius:6px">STAGING BUILD · fixes</div></body>
+<div style="position:fixed;left:8px;bottom:8px;z-index:9999;pointer-events:none;font:600 11px/1 system-ui,sans-serif;letter-spacing:.08em;color:#fff;background:rgba(0,0,0,.55);padding:6px 9px;border-radius:6px">STAGING BUILD · fixes</div>
+<script>/* STAGING: version-gate + one-tap reset for stale local game data */
+(function(){
+  try{
+    var cur = (window.__glv || '0') + '|' + (document.documentElement.getAttribute('data-build') || '');
+    var K = 'rcc-cache-v';
+    var prev = null; try { prev = localStorage.getItem(K); } catch(e) {}
+    if (prev && prev !== cur) {
+      try { indexedDB.deleteDatabase('rcc'); } catch(e) {}
+      try { localStorage.removeItem(K); } catch(e) {}
+      console.log('[stage] build changed', prev, '->', cur, ': local part cache cleared');
+    }
+    try { localStorage.setItem(K, cur); } catch(e) {}
+  } catch(e) {}
+  window.__stageReset = function(){
+    try { indexedDB.deleteDatabase('rcc'); } catch(e) {}
+    try { localStorage.clear(); } catch(e) {}
+    try { sessionStorage.clear(); } catch(e) {}
+    var go = function(){ location.replace(location.pathname + '?reset=' + Date.now()); };
+    if (window.caches && caches.keys) { caches.keys().then(function(ks){ return Promise.all(ks.map(function(k){ return caches.delete(k); })); }).then(go, go); } else { go(); }
+  };
+})();
+</script>
+<button id="stage-reset" type="button" style="position:fixed;right:10px;bottom:10px;z-index:99999;font:600 12px/1 system-ui,sans-serif;color:#fff;background:#b3261e;border:0;border-radius:7px;padding:9px 12px;cursor:pointer">Reset game data</button>
+<script>document.getElementById('stage-reset').onclick = function(){ if (window.__stageReset) window.__stageReset(); };</script>
+</body>
 </html>
