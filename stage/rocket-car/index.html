@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
-<head><base href="/from-box-games/rocket-car-champion/build/"><script>/* lang-param: honour ?lang=<code> (alias ?l=) before the engine reads the browser locale.
+<head><base href="/from-box-games/rocket-car-champion/build/"><script>/* STAGING: ?reset=1 clears local game data (IndexedDB parts, storage, caches) then reloads clean */
+(function(){ if(!/[?&]reset=1/.test(location.search)) return;
+  try { indexedDB.deleteDatabase('rcc'); } catch(e) {}
+  try { localStorage.clear(); sessionStorage.clear(); } catch(e) {}
+  var go = function(){ location.replace(location.pathname + '?after=' + Date.now()); };
+  try { if (window.caches && caches.keys) { caches.keys().then(function(ks){ return Promise.all(ks.map(function(k){ return caches.delete(k); })); }).then(go, go); return; } } catch(e) {}
+  go();
+})();</script><script>/* lang-param: honour ?lang=<code> (alias ?l=) before the engine reads the browser locale.
    Seeds the first run only: a language saved in the game's own settings still wins on return visits.
    A malformed or unknown code is ignored, so the browser language applies as before.
    The build itself ships Arabic and English only, so fr falls through to English. */
@@ -251,7 +258,6 @@ try {
   };
 })();
 </script>
-<button id="stage-reset" type="button" style="position:fixed;right:10px;bottom:10px;z-index:99999;font:600 12px/1 system-ui,sans-serif;color:#fff;background:#b3261e;border:0;border-radius:7px;padding:9px 12px;cursor:pointer">Reset game data</button>
-<script>document.getElementById('stage-reset').onclick = function(){ if (window.__stageReset) window.__stageReset(); };</script>
+
 </body>
 </html>
