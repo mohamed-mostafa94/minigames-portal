@@ -1,0 +1,136 @@
+{
+ "cat": "puzzle",
+ "tags": [
+  "bubble shooter",
+  "bubble",
+  "match",
+  "puzzle",
+  "portrait",
+  "aim",
+  "colors",
+  "casual"
+ ],
+ "name": {
+  "ar": "Bubble Blast",
+  "en": "Bubble Blast",
+  "fr": "Bubble Blast"
+ },
+ "title": {
+  "ar": "Bubble Blast",
+  "en": "Bubble Blast",
+  "fr": "Bubble Blast"
+ },
+ "desc": {
+  "ar": "العب Bubble Blast مجانًا على الإنترنت: لعبة فقاعات طولية تفرقع فيها ثلاث فقاعات متطابقة، وعدّاد يتابع كل طلقة، وسهم يبدّل اللون التالي.",
+  "en": "Play Bubble Blast online for free: a portrait bubble shooter where three matching bubbles pop, one counter tracks every shot, and a swap arrow changes the next colour.",
+  "fr": "Jouez à Bubble Blast gratuitement en ligne : un jeu de bulles en portrait où trois bulles identiques éclatent, un compteur suit chaque tir et une flèche échange la couleur suivante."
+ },
+ "h1": {
+  "ar": "لعبة فقاعات تملأ شاشة الهاتف",
+  "en": "A bubble shooter that fills a phone screen",
+  "fr": "Un jeu de bulles qui remplit l'écran du téléphone"
+ },
+ "body": {
+  "ar": "<p>لا تفتح Bubble Blast على قائمة. الساحة موجودة من أول لحظة: صفوف من الفقاعات اللامعة متراصّة في الأعلى بأحمر وبرتقالي وأصفر وأزرق، وشريط تقدّم رفيع تحمل حافته العليا ثلاث ميداليات نجمية، وكبسولة صغيرة في أعلى اليسار فيها ثلاث فقاعات. وفي الأسفل يجلس القاذف، والفقاعة التي ستطلقها الآن داخل حلقة بيضاء، وإلى جوارها الفقاعة التالية على سهم أبيض دائري، وعلى اليسار عدّاد غامق كان يقرأ ١٢ عند فتح المستوى. وزرّان مقفلان بقفلين في الزاوية اليمنى السفلى يقرآن Lvl 31 و Lvl 27، هما الشيئان الوحيدان على الشاشة اللذان ليسا من الساحة. لا زرّ بداية، ولا تعليمات، ولا قائمة. اللعبة التي تحمل على شاشتها اسم Bubble Breeze هي نفسها المعروفة باسم Bubble Blast.</p>\n<figure><img src=\"/assets/content/bubble-blast/286d138c-1.webp\" alt=\"لعبة Bubble Blast في بداية المستوى الأول بالوضع الطولي: مثلث كامل من الفقاعات اللامعة الحمراء والبرتقالية والصفراء والزرقاء متراصّ أسفل الشريط العلوي، والنتيجة تقرأ 0 فوقه، وعدّاد يقرأ 12 بجوار القاذف، وفقاعة برتقالية داخل الحلقة البيضاء في الأسفل، وفقاعة زرقاء على سهم التبديل، ويد مؤشّر في الساحة الفارغة تحت الكومة\" loading=\"lazy\"></figure>\n<p>التصويب بلمسة. المس الموضع الذي تريد أن تذهب إليه الفقاعة، فيظهر خط منقّط يمتد من القاذف إلى ذلك الموضع، وينحني عند الموضع الذي سيرتدّ منه الطلق لو اصطدم بحائط، فالمسار ظاهر على الشاشة قبل أن تطلق. ارفع إصبعك، فتسير الفقاعة على هذا الخط وتلتصق حيث تصل. وعلى الحاسوب بالفأرة نفس الشيء. والطلقة في الفراغ ليست بلا ثمن: الفقاعة تلتصق بأسفل الكومة وتبقى معلّقة، فالطلقة الضائعة تترك الكومة أطول قليلًا.</p>\n<p>ثلاث فقاعات أو أكثر من اللون نفسه إذا تلامست تفرقع وتختفي، والفراغ الذي تتركه يبقى مفتوحًا. هذه هي القاعدة كلها، واللعبة لا تشرحها في أي مكان. والعدّاد في اليسار ينقص واحدًا مع كل فقاعة تطلقها، طابقت أم لم تطابق. وفي الجلسة التي جاءت منها الصور مرّ على ١٢ ثم ١٠ ثم ١، وأنا أنزل الكومة طلقة بعد طلقة، والنتيجة في أعلى اليمين ارتفعت من ٠ إلى ١٦٠ ثم إلى ٧٧٠.</p>\n<p>والسهم الدائري بجوار القاذف هو القدر الوحيد من التخطيط الذي تمنحه اللعبة. لمستُه في وسط المستوى، فصارت الفقاعة الحمراء التي في اليد زرقاء، وصارت الزرقاء التي على السهم حمراء، من غير أن ينقص العدّاد. فإذا كان اللون التالي أسوأ من الذي خلفه، أمكنك تأجيله دورة واحدة.</p>\n<figure><img src=\"/assets/content/bubble-blast/286d138c-2.webp\" alt=\"نفس الساحة بعد عدة طلقات: مجموعات اختفت من المثلث، والنتيجة تقرأ 160، والعدّاد نزل إلى 10، وخط تصويب منقّط يمتد من القاذف إلى الكومة، وفقاعة زرقاء في القاذف وأخرى برتقالية على سهم التبديل\" loading=\"lazy\"></figure>\n<p>ويتغيّر لون العدّاد وهو ينزل. عند ١٠ كان لا يزال في كبسولة رمادية غامقة، وعند ١ صار أحمر. ولم يصل إلى الصفر في جلستي، فلا أستطيع أن أقول ما يحدث حينها. ولم أُكمل المستوى: الكومة نزلت إلى تجمّع صغير في الزاوية العليا اليمنى، والشريط الأصفر في الحافة العليا تقدّم مع النتيجة ولم يكتمل.</p>\n<p>واللعبة طولية، ٧٢٠ في ١٢٨٠، وتملأ الإطار: الكومة في الأعلى، والقاذف في الأسفل، ولا تمرير ولا تكبير. والتصويب لمسة واحدة في أي موضع من الساحة، فتبقى الشاشة كلها في متناول الإبهام، وتُلعب بالطريقة نفسها على الحاسوب بالفأرة.</p>\n<figure><img src=\"/assets/content/bubble-blast/286d138c-3.webp\" alt=\"في وقت متأخّر من المستوى: الكومة تقلّصت إلى تجمّع صغير في أعلى اليمين، والنتيجة 770، والعدّاد تحوّل إلى الأحمر ويقرأ 1، وشريط التقدّم في الحافة العليا شبه ممتلئ، وفقاعة زرقاء في القاذف وخط التصويب المنقّط يصعد إلى اليمين\" loading=\"lazy\"></figure>\n<p>وما لا تحسمه جلسة قصيرة: ما يفتحه الزرّان المقفلان وبأي ترتيب، وماذا تعلّم الميداليات الثلاث على شريط التقدّم، وشدة مقاومة الكومة بعد المستويات الأولى. ولم يعترض شيء من ذلك طريق الفقاعات العشر الأولى. الساحة تعمل من لحظة التحميل، والخط المنقّط يستجيب لكل موضع تلمسه، وكل طلقة تسأل سؤالًا واحدًا: إلى أين تذهب، وبالسهم، أي لون يأتي بعدها.</p><p>والكومة نفسها تتحرّك أمامك. في أول المستوى كانت مثلثًا كاملًا يبدأ عريضًا من أعلى الشاشة ويضيق كلما نزل، وبعد بضع طلقات ظهرت فيه فجوات، وبعد أن بلغت النتيجة ٧٧٠ لم يبقَ منها إلا تجمّع صغير في الزاوية العليا اليمنى. والنتيجة ترتفع مع كل فقاعة تفرقع، لا مع كل طلقة: الطلقة الواحدة قد تفرقع مجموعة كاملة فتقفز النتيجة، وقد لا تفرقع شيئًا فلا تتغيّر. والشريط الأصفر في الحافة العليا يتقدّم مع النتيجة، ويبقى في مكانه عندما تطلق في الفراغ.</p><p>والساحة عمود ضيّق بين حاجزين رأسيين، والفقاعة ترتدّ عن الحاجزين وعن السقف، ولهذا يصعب التصويب على الأطراف: الخط المنقّط ينحني عند الحاجز، وما تراه قبل الطلقة هو ما يحدث بعدها. ولم يقاطع اللعب في جلستي أي إعلان، ولا ظهرت نافذة تطلب مني شيئًا، ولا وجدت زرًّا يعيد المستوى من أوله.</p>",
+  "en": "<p>Bubble Blast does not open on a menu. The board is already there: rows of glossy bubbles packed across the top in red, orange, yellow and blue, a thin progress bar with three star medallions running along the top edge, and a small pill at the top left holding three little bubbles. At the bottom sits the launcher, the bubble you are about to fire resting inside a white ring, the next bubble beside it on a white circular arrow, and a dark counter to the left that read 12 when the level opened. Two padlocked buttons in the bottom right, reading Lvl 31 and Lvl 27, are the only things on the screen that are not the board itself. No start button, no tutorial, no menu. The game carries Bubble Breeze on its own start screen and is known as Bubble Blast.</p>\n<figure><img src=\"/assets/content/bubble-blast/286d138c-1.webp\" alt=\"Bubble Blast at the start of level 1 in portrait: a full triangle of glossy red, orange, yellow and blue bubbles packed under the top bar, the score reading 0 above it, a counter reading 12 beside the launcher, an orange bubble in the white ring at the bottom, a blue bubble on the swap arrow and a pointing hand in the empty field below the stack\" loading=\"lazy\"></figure>\n<p>Aim with a tap. A dotted line runs from the launcher to wherever you touch, and it bends where the shot would meet a wall, so the path is on screen before you commit. Let go and the bubble travels that line and sticks where it lands. On a desktop the same tap is a click with the mouse. A shot into open space is not free: the bubble attaches to the underside of the stack and hangs there, so a wasted turn leaves you a slightly longer pile.</p>\n<p>Three or more bubbles of the same colour touching pop and vanish, and the hole they leave stays open. That is the whole rule, and the game does not explain it anywhere. The counter on the left drops by one for every bubble you fire, whether it matched or not. In the run behind these screenshots it went 12, then 10, then 1 as I worked the stack down, and the score at the top right climbed from 0 to 160 and then to 770.</p>\n<p>The circular arrow beside the launcher is the one piece of planning the game hands you. I tapped it in the middle of a level and the red bubble in the ring became blue while the blue bubble on the arrow became red, with no cost to the counter. So when the next colour is worse than the one behind it, you can push it back a turn.</p>\n<figure><img src=\"/assets/content/bubble-blast/286d138c-2.webp\" alt=\"The same board after a few shots: groups have popped out of the triangle, the score reads 160, the counter is down to 10, a dotted aim line runs from the launcher up to the stack, a blue bubble sits in the launcher and an orange one on the swap arrow\" loading=\"lazy\"></figure>\n<p>The counter changes colour as it runs down. At 10 it still sat in a dark grey pill; at 1 it was red. It never reached zero in my session, so I cannot tell you what happens then. I also did not clear the level: the stack came down to a small cluster in the top right corner, and the yellow bar along the top edge advanced with the score without ever filling.</p>\n<p>The game is portrait, 720 by 1280, and it fills the frame: the stack at the top, the launcher at the bottom, no scrolling and nothing to zoom. Aiming is one tap anywhere on the board, so the whole screen stays inside a thumb's reach, and it plays the same on a desktop with a mouse.</p>\n<figure><img src=\"/assets/content/bubble-blast/286d138c-3.webp\" alt=\"Late in the level: the stack is cut down to a small cluster in the top right corner, the score is at 770, the counter has turned red and reads 1, the progress bar along the top edge is mostly filled, a blue bubble sits in the launcher and the dotted aim line runs up to the right\" loading=\"lazy\"></figure>\n<p>What a short session does not settle: what the two padlocked buttons open and in what order, what the three medallions on the progress bar mark, and how hard the stack pushes back once the levels move on. None of it got in the way of the first ten bubbles. The board is live the moment the game loads, the dotted line answers every touch, and each shot asks one question: where it goes, and with the arrow, which colour goes next.</p>",
+  "fr": "<p>Bubble Blast ne s'ouvre pas sur un menu. La grille est déjà là : des rangées de bulles brillantes serrées en haut, rouges, orange, jaunes et bleues, une fine barre de progression avec trois médailles en étoile sur le bord supérieur, et une petite pastille en haut à gauche qui contient trois bulles. En bas se trouve le lanceur, la bulle que vous allez tirer posée dans un anneau blanc, la bulle suivante à côté sur une flèche circulaire blanche, et à gauche un compteur sombre qui affichait 12 à l'ouverture du niveau. Deux boutons cadenassés dans le coin inférieur droit, affichant Lvl 31 et Lvl 27, sont les seuls éléments de l'écran qui ne font pas partie de la grille. Pas de bouton de départ, pas de tutoriel, pas de menu. Le jeu, qui affiche Bubble Breeze sur son propre écran de démarrage, est connu sous le nom de Bubble Blast.</p>\n<figure><img src=\"/assets/content/bubble-blast/286d138c-1.webp\" alt=\"Bubble Blast au début du niveau 1 en portrait : un triangle complet de bulles brillantes rouges, orange, jaunes et bleues serré sous la barre supérieure, le score affichant 0 au-dessus, un compteur affichant 12 à côté du lanceur, une bulle orange dans l'anneau blanc en bas, une bulle bleue sur la flèche d'échange et une main qui pointe dans le champ vide sous la pile\" loading=\"lazy\"></figure>\n<p>On vise d'un toucher. Une ligne pointillée part du lanceur vers l'endroit que vous touchez, et elle se plie là où le tir rencontrerait une paroi : le trajet est donc visible avant de tirer. On relâche, et la bulle suit cette ligne et se colle là où elle arrive. Sur ordinateur, ce toucher est un clic de souris. Un tir dans le vide n'est pas gratuit : la bulle s'accroche sous la pile et y reste, donc un tour perdu laisse une pile un peu plus longue.</p>\n<p>Trois bulles de la même couleur ou plus qui se touchent éclatent et disparaissent, et le trou qu'elles laissent reste ouvert. C'est toute la règle, et le jeu ne l'explique nulle part. Le compteur à gauche baisse d'une unité à chaque bulle tirée, qu'elle ait éclaté quelque chose ou non. Dans la partie d'où viennent ces captures il est passé de 12 à 10 puis à 1 pendant que je réduisais la pile, et le score en haut à droite est monté de 0 à 160 puis à 770.</p>\n<p>La flèche circulaire à côté du lanceur est la seule décision à préparer que le jeu offre. Je l'ai touchée au milieu d'un niveau : la bulle rouge dans l'anneau est devenue bleue et la bleue sur la flèche est devenue rouge, sans rien coûter au compteur. Quand la couleur suivante est pire que celle qui attend derrière, on peut donc la repousser d'un tour.</p>\n<figure><img src=\"/assets/content/bubble-blast/286d138c-2.webp\" alt=\"La même grille après quelques tirs : des groupes ont éclaté dans le triangle, le score affiche 160, le compteur est descendu à 10, une ligne de visée pointillée part du lanceur vers la pile, une bulle bleue est dans le lanceur et une orange sur la flèche d'échange\" loading=\"lazy\"></figure>\n<p>Le compteur change de couleur en descendant. À 10 il était encore dans une pastille gris foncé ; à 1 il était rouge. Il n'a jamais atteint zéro dans ma partie, donc je ne peux pas dire ce qui se passe alors. Je n'ai pas non plus terminé le niveau : la pile est descendue à un petit amas dans le coin supérieur droit, et la barre jaune du bord supérieur a avancé avec le score sans se remplir.</p>\n<p>Le jeu est en portrait, 720 par 1280, et il remplit l'image : la pile en haut, le lanceur en bas, rien à faire défiler et rien à zoomer. La visée se fait d'un appui n'importe où sur la grille, donc tout l'écran reste à portée du pouce, et le jeu se joue pareil à la souris sur un ordinateur.</p>\n<figure><img src=\"/assets/content/bubble-blast/286d138c-3.webp\" alt=\"Plus tard dans le niveau : la pile est réduite à un petit amas en haut à droite, le score est à 770, le compteur est passé au rouge et affiche 1, la barre de progression du bord supérieur est presque pleine, une bulle bleue est dans le lanceur et la ligne de visée pointillée monte vers la droite\" loading=\"lazy\"></figure>\n<p>Ce qu'une courte partie ne règle pas : ce que les deux boutons cadenassés ouvrent et dans quel ordre, ce que les trois médailles de la barre marquent, et à quel point la pile résiste quand les niveaux avancent. Rien de tout cela ne m'a gêné pendant les dix premières bulles. La grille est active dès le chargement, la ligne pointillée répond à chaque toucher, et chaque tir pose une seule question : où il part, et avec la flèche, quelle couleur vient ensuite.</p>"
+ },
+ "faq": {
+  "ar": [
+   {
+    "q": "ما هي اللعبة؟",
+    "a": "لعبة فقاعات. صفوف من الفقاعات الملوّنة تتدلّى من أعلى الشاشة، وتطلق أنت فقاعة واحدة في كل مرة من قاذف في الأسفل."
+   },
+   {
+    "q": "كيف تُلعب؟",
+    "a": "المس موضع الطلقة فيظهر خط منقّط يبيّن المسار، ثم تنطلق الفقاعة عليه، وعلى الحاسوب بالفأرة نفس الشيء. وثلاث فقاعات أو أكثر من اللون نفسه إذا تلامست تفرقع وتختفي."
+   },
+   {
+    "q": "هل هناك قائمة أو تعليمات؟",
+    "a": "لم أرَ أيًّا منهما. الساحة تعمل من لحظة التحميل، بلا زرّ بداية وبلا شرح على الشاشة."
+   },
+   {
+    "q": "ما وظيفة السهم الدائري؟",
+    "a": "يبدّل الفقاعة التي في يدك بالفقاعة التالية، من غير أن ينقص العدّاد. لمستُه في وسط المستوى فتبادل اللونان موضعيهما."
+   },
+   {
+    "q": "كم فقاعة تملك؟",
+    "a": "العدّاد بدأ من ١٢ في المستوى الذي لعبته. وكان ينقص واحدًا مع كل طلقة، طابقت أم لم تطابق، وصار أحمر عند ١."
+   },
+   {
+    "q": "هل تعمل على الهاتف؟",
+    "a": "نعم. اللعبة ٧٢٠ في ١٢٨٠ بالوضع الطولي وتملأ الشاشة، والطلقة نقرة واحدة في أي موضع من الساحة."
+   }
+  ],
+  "en": [
+   {
+    "q": "What kind of game is Bubble Blast?",
+    "a": "A bubble shooter. Rows of coloured bubbles hang from the top of the screen and you fire single bubbles into them from a launcher at the bottom."
+   },
+   {
+    "q": "How do you play it?",
+    "a": "Tap where you want the shot to go and a dotted line shows the path; on a desktop that tap is a click. Three or more bubbles of the same colour that touch pop and disappear."
+   },
+   {
+    "q": "Is there a menu or a tutorial?",
+    "a": "None that I saw. The board is live as soon as the game loads, with no start button and no explanation on screen."
+   },
+   {
+    "q": "What is the circular arrow for?",
+    "a": "It swaps the bubble in your hand with the next one, at no cost to the counter. I tapped it mid-level and the two colours changed places."
+   },
+   {
+    "q": "How many bubbles do you get?",
+    "a": "The counter started at 12 in the level I played. It went down by one per shot, matched or not, and it was red at 1."
+   },
+   {
+    "q": "Does it work on a phone?",
+    "a": "Yes. The game is 720 by 1280 in portrait and fills the screen, and a shot is one tap anywhere on the board, with nothing to scroll or zoom."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Quel genre de jeu est Bubble Blast ?",
+    "a": "Un jeu de bulles. Des rangées de bulles colorées pendent en haut de l'écran et vous tirez des bulles une par une depuis un lanceur en bas."
+   },
+   {
+    "q": "Comment y joue-t-on ?",
+    "a": "On touche l'endroit où l'on veut tirer et une ligne pointillée montre le trajet ; sur ordinateur, ce toucher est un clic. Trois bulles de la même couleur ou plus qui se touchent éclatent et disparaissent."
+   },
+   {
+    "q": "Y a-t-il un menu ou un tutoriel ?",
+    "a": "Aucun que j'aie vu. La grille est active dès le chargement, sans bouton de départ et sans explication à l'écran."
+   },
+   {
+    "q": "À quoi sert la flèche circulaire ?",
+    "a": "Elle échange la bulle en main avec la suivante, sans rien coûter au compteur. Je l'ai touchée au milieu d'un niveau et les deux couleurs ont changé de place."
+   },
+   {
+    "q": "Combien de bulles a-t-on ?",
+    "a": "Le compteur partait de 12 dans le niveau que j'ai joué. Il baissait d'une unité par tir, réussi ou non, et il était rouge à 1."
+   },
+   {
+    "q": "Est-ce que ça marche sur téléphone ?",
+    "a": "Oui. Le jeu est en 720 par 1280 en portrait et remplit l'écran, et un tir se fait d'un appui n'importe où sur la grille."
+   }
+  ]
+ },
+ "controls": {
+  "ar": "المس الموضع الذي تريد أن تذهب إليه الفقاعة، فيظهر خط منقّط يبيّن المسار، ثم تنطلق الفقاعة عليه. وعلى الحاسوب بالفأرة نفس الشيء. والسهم الدائري بجوار القاذف يبدّل الفقاعة التي في يدك بالفقاعة التالية.",
+  "en": "Tap where you want the bubble to go and a dotted line shows the path, then the bubble fires along it. On a desktop the same tap is a click with the mouse. The circular arrow beside the launcher swaps the bubble in your hand with the next one.",
+  "fr": "Touchez l'endroit où la bulle doit aller : une ligne pointillée montre le trajet, puis la bulle part le long de cette ligne. Sur ordinateur, ce toucher est un clic de souris. La flèche circulaire à côté du lanceur échange la bulle en main avec la suivante."
+ },
+ "embed": "https://playgama.com/export/game/bubble-blast?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "w": 720,
+ "h": 1280,
+ "icon": "/assets/icons/added/bubble-blast-286d138c.webp",
+ "cover": "/assets/content/bubble-blast/cover-286d138c.webp",
+ "credit": {
+  "ar": "اللقطات الثلاث من جلسة لعب لي في ٢٩ ديسمبر ٢٠٢٦. والغلاف والإيكون من صور اللعبة نفسها كما يوفّرها ناشرها Playgama.",
+  "en": "The three screenshots are from my own play session on 29 December 2026. The cover and the icon are the game's own artwork supplied by its publisher, Playgama.",
+  "fr": "Les trois captures viennent de ma propre session de jeu le 29 décembre 2026. La couverture et l'icône sont les visuels du jeu fournis par son éditeur, Playgama."
+ },
+ "slug": "bubble-blast",
+ "at": "2026-12-31T07:00:48.812Z",
+ "added": true
+}
