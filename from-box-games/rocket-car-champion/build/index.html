@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
-<head><script>/* lang-param: honour ?lang=<code> (alias ?l=) before the engine reads the browser locale.
+<head><script>/* ?reset=1 clears local game data (IndexedDB parts, storage, caches) then reloads clean */
+(function(){ if(!/[?&]reset=1/.test(location.search)) return;
+  try { indexedDB.deleteDatabase('rcc'); } catch(e) {}
+  try { localStorage.clear(); sessionStorage.clear(); } catch(e) {}
+  var go = function(){ location.replace(location.pathname + '?after=' + Date.now()); };
+  try { if (window.caches && caches.keys) { caches.keys().then(function(ks){ return Promise.all(ks.map(function(k){ return caches.delete(k); })); }).then(go, go); return; } } catch(e) {}
+  go();
+})();</script><script>/* lang-param: honour ?lang=<code> (alias ?l=) before the engine reads the browser locale.
    Seeds the first run only: a language saved in the game's own settings still wins on return visits.
    A malformed or unknown code is ignored, so the browser language applies as before.
    The build itself ships Arabic and English only, so fr falls through to English. */
@@ -83,7 +90,7 @@ window.__bxi=()=>new Promise(r=>setTimeout(()=>{i.style.transform='scaleX(1)';se
 if(AC){const P=class extends AC{constructor(o){super(o);L.push(this)}};window.AudioContext=P;window.webkitAudioContext=P}
 window.__snd=()=>{for(const c of L)if(c.state==='suspended')c.resume()};for(const n of ['pointerdown','touchend','keydown'])addEventListener(n,window.__snd,{capture:true,passive:true})})()</script>
 <script>/* النسخة الخفيفة بتشتغل لوحدها على الإكس بوكس والأندرويد القديم أو الضعيف بس. باقي الأجهزة بجودتها. ‏lite=1 للتجربة */
-(function(){var u=navigator.userAgent;window.__lite=/Xbox/i.test(u)||/Android/.test(u)&&(navigator.deviceMemory<=3||navigator.hardwareConcurrency<=4||+(/Android (\d+)/.exec(u)||[0,99])[1]<=9)||/[?&]lite=1/.test(location.search)?1:0;
+(function(){var u=navigator.userAgent;window.__lite=/Xbox/i.test(u)||/Android/.test(u)&&(navigator.deviceMemory<=3||navigator.hardwareConcurrency<=4||+(/Android (\d+)/.exec(u)||[0,99])[1]<=9)||(matchMedia('(pointer:coarse)').matches&&Math.min(innerWidth,innerHeight)<860)||/[?&]lite=1/.test(location.search)?1:0;
 if(window.__lite){var d=window.devicePixelRatio||1;try{Object.defineProperty(window,'devicePixelRatio',{configurable:true,get:function(){return Math.min(d,(/Android/.test(u)?540:900)/Math.max(1,Math.min(innerHeight,innerWidth)))}})}catch(e){}}})()</script>
 <script>window.__glv="8d201e6d9603"</script><script src="gl.js?v=8d201e6d9603"></script>
 <script src="index.js?v=8d201e6d9603"></script><script src="xz.js?v=1"></script>
@@ -181,7 +188,7 @@ try {
   show();
   const core = compile(); core.catch(() => {});                          // المحرك بيتجهّز وباقي اللعبة لسه بتنزل
   let pck = await fold(await bundle('game'), M.game.raw); mark('load');
-  tidy(); stage = 'open'; grab('film.mp4', M.film[0], M.film[1]).then(p => { if (!fst && !window.__go) { film = URL.createObjectURL(new Blob([p], { type: 'video/mp4' })); } }).catch(() => {}).finally(rest); $('bxt').textContent = T('بنفتح اللعبة…','Opening the game…'); window.__bx(.84); await paint();
+  tidy(); stage = 'open'; window.__filmOn = /[?&]film=1/.test(location.search); if (window.__filmOn) { grab('film.mp4', M.film[0], M.film[1]).then(p => { if (!fst && !window.__go) { film = URL.createObjectURL(new Blob([p], { type: 'video/mp4' })); } }).catch(() => {}).finally(rest); } else { fst = 2; rest(); } $('bxt').textContent = T('اللعبة جاهزة — بنكمّل الباقي في الخلفية','Ready to play — finishing extras in the background…'); window.__bx(.84); await paint();
   let mod = await core; mark('engine'); window.__bx(.9); await paint();
   const real = window.fetch.bind(window), inst = WebAssembly.instantiateStreaming;
   window.fetch = (u, o) => /index\.wasm(\?|$)/.test(String(u && u.url || u)) ? Promise.resolve(new Response('', { headers: { 'Content-Type': 'application/wasm' } })) : real(u, o);
@@ -228,5 +235,28 @@ try {
  }
  },300);
 })()</script>
+<script>/* version-gate + reset for stale local game data */
+(function(){
+  try{
+    var cur = (window.__glv || '0') + '|' + (document.documentElement.getAttribute('data-build') || '');
+    var K = 'rcc-cache-v';
+    var prev = null; try { prev = localStorage.getItem(K); } catch(e) {}
+    if (prev && prev !== cur) {
+      try { indexedDB.deleteDatabase('rcc'); } catch(e) {}
+      try { localStorage.removeItem(K); } catch(e) {}
+      console.log('[rcc] build changed', prev, '->', cur, ': local part cache cleared');
+    }
+    try { localStorage.setItem(K, cur); } catch(e) {}
+  } catch(e) {}
+  window.__stageReset = function(){
+    try { indexedDB.deleteDatabase('rcc'); } catch(e) {}
+    try { localStorage.clear(); } catch(e) {}
+    try { sessionStorage.clear(); } catch(e) {}
+    var go = function(){ location.replace(location.pathname + '?reset=' + Date.now()); };
+    if (window.caches && caches.keys) { caches.keys().then(function(ks){ return Promise.all(ks.map(function(k){ return caches.delete(k); })); }).then(go, go); } else { go(); }
+  };
+})();
+</script>
+
 </body>
 </html>

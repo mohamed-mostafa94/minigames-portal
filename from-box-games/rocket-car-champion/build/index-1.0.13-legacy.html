@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><script>/* lang-param: honour ?lang=<code> (alias ?l=) before the engine reads the browser locale.
+   Seeds the first run only: a language saved in the game's own settings still wins on return visits.
+   A malformed or unknown code is ignored, so the browser language applies as before.
+   The build itself ships Arabic and English only, so fr falls through to English. */
+(function(){try{
+ var q=new URLSearchParams(location.search);
+ var v=((q.get('lang')||q.get('l')||'')+'').trim().toLowerCase();
+ if(!/^[a-z]{2,3}(-[a-z0-9]{1,8})*$/.test(v))return;
+ var tag=v==='ar'?'ar-EG':(v==='en'?'en-US':v);
+ try{Object.defineProperty(navigator,'language',{get:function(){return tag;},configurable:true});}catch(e){}
+ try{Object.defineProperty(navigator,'languages',{get:function(){return [tag];},configurable:true});}catch(e){}
+}catch(e){}})()</script><meta name="robots" content="noindex,follow">
+<meta charset="utf-8">
+<title>Rocket Car Champion</title>
+<link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<meta name="claude:search" content="لعبة كورة بالعربيات الصاروخية 3D بالعرض: كاميرا ورا العربية، استاد مقفول بجمهور وهتافات، نيترو وطيران وفرامل وتفجير، دخلة قبل الماتش، 1 ضد 1 و 2 ضد 2 و 3 ضد 3 ضد الكمبيوتر، ومعاها تدريب. 3D rocket car soccer in a closed night stadium with an animated crowd, boost, aerials, wall driving and demolitions, built with Godot.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Cairo:wght@700;900&family=Baloo+Bhaijaan+2:wght@600;800&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#05112a;color:#fff;font:700 17px/1.5 Cairo,Tahoma,sans-serif;touch-action:none;-webkit-user-select:none;user-select:none}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;outline:0;touch-action:none}
+#load{--w:100vw;--h:100vh;position:fixed;left:0;top:0;width:var(--w);height:var(--h);display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:12px;box-sizing:border-box;padding-bottom:4%;background:#05112a url(cover.jpg) 50% 15%/cover}
+#load::before{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,#05112a00 58%,#05112ae0 92%)}
+#load>*{position:relative}
+#bar{width:calc(var(--w)*.36);height:14px;border-radius:7px;background:#ffffff33;overflow:hidden}#bar i{display:block;height:100%;width:0;background:#ffcc5c;border-radius:7px;transition:width .2s}
+#say{margin:0;min-height:1.5em;font-size:18px;text-shadow:0 2px 10px #05112a}
+button{font:400 40px/1 Lalezar,Tahoma,sans-serif;color:#05112a;background:#ffcc5c;border:0;border-radius:12px;padding:16px 54px 12px;transform:skewX(-7deg);cursor:pointer}button:focus-visible{outline:4px solid #fff}
+/* الموبايل واقف بالطول: نلف الشاشة كلها بالعرض زي اللعبة */
+@media (orientation:portrait) and (pointer:coarse){#load{--w:100vh;--h:100vw;transform-origin:0 0;transform:translateX(100vw) rotate(90deg)}@supports(height:100dvh){#load{--w:100dvh}}}
+/* دخلة بوكس جيمز */
+#bxi{--w:100vw;--h:100vh;position:fixed;left:0;top:0;width:var(--w);height:var(--h);z-index:9;display:grid;place-items:center;background:radial-gradient(circle at 50% 42%,#37276f,#17122f 62%,#100d22);color:#fff;transition:opacity .4s;text-align:center}
+#bxi.off{opacity:0;pointer-events:none}#bxi>div{display:grid;justify-items:center}
+#bxi svg{filter:drop-shadow(0 14px 22px #0008);overflow:visible;width:auto;height:calc(var(--h)*.3)}
+#bxi path{animation:.62s cubic-bezier(.2,1.3,.4,1) both}#bxi .t{animation-name:bxt}#bxi .l{animation-name:bxl;animation-delay:.12s}#bxi .r{animation-name:bxr;animation-delay:.24s}
+@keyframes bxt{0%{transform:translateY(-90px);opacity:0}}@keyframes bxl{0%{transform:translate(-90px,40px);opacity:0}}@keyframes bxr{0%{transform:translate(90px,40px);opacity:0}}
+#bxi b{font:800 calc(var(--h)*.12)/1.1 'Baloo Bhaijaan 2',system-ui,sans-serif;margin-top:14px;animation:bxu .5s .55s both}#bxi i{font-style:normal;color:#ff7a45}
+#bxi small{font:600 max(15px,calc(var(--h)*.042))/1.4 'Baloo Bhaijaan 2',system-ui,sans-serif;opacity:.75;letter-spacing:.4px;animation:bxu .5s .7s both}@keyframes bxu{0%{transform:translateY(16px);opacity:0}}
+#bxi .bx{display:block;width:min(56vw,280px);height:8px;border-radius:9px;background:#ffffff24;margin-top:20px;overflow:hidden}#bxi .bx span{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#34dcc4,#8149f0 55%,#ff7a45);transform-origin:0 0;transform:scaleX(0);transition:transform .35s linear}#bxi em{font:600 max(13px,calc(var(--h)*.032))/1.5 'Baloo Bhaijaan 2',system-ui,sans-serif;opacity:.7;min-height:1.5em;margin-top:10px}
+@media (orientation:portrait) and (pointer:coarse){#bxi{--w:100vh;--h:100vw;transform-origin:0 0;transform:translateX(100vw) rotate(90deg)}@supports(height:100dvh){#bxi{--w:100dvh}}}
+#film{--w:100vw;--h:100vh;position:fixed;left:0;top:0;width:var(--w);height:var(--h);background:#000;pointer-events:none;overflow:hidden;z-index:3}#film video{width:100%;height:100%;object-fit:cover;display:block}
+#film img{position:absolute;left:50%;top:30%;width:calc(var(--h)*1.14);max-width:92%;transform:translate(-50%,-50%) scale(1.7);opacity:0}#film img.on{transform:translate(-50%,-50%);opacity:1;transition:transform .42s cubic-bezier(.1,.8,.2,1),opacity .33s}
+#film span{position:absolute;left:24px;bottom:18px;color:#ffffffbf;font:700 max(13px,calc(var(--h)*.03))/1.4 Cairo,Tahoma,sans-serif}#film::after{content:'';position:absolute;inset:0;background:#02050f;opacity:0;transition:opacity .3s}#film.dark::after{opacity:1}
+@supports(height:100dvh){#film{--h:100dvh}}
+@media (orientation:portrait) and (pointer:coarse){#film{--w:100vh;--h:100vw;transform-origin:0 0;transform:translateX(100vw) rotate(90deg)}@supports(height:100dvh){#film{--w:100dvh}}}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<canvas id="canvas" tabindex="0"></canvas>
+<div id="film" hidden dir="ltr"><video playsinline preload="auto" disablepictureinpicture></video><img src="logo.webp" alt=""><span></span></div>
+<div id="load"><div id="bar"><i></i></div><p id="say">بنجهّز الملعب…</p><button id="go" hidden>يلا بينا</button></div>
+<div id="bxi" aria-label="Box Games"><div><svg viewBox="0 0 120 130" aria-hidden="true"><path class="t" d="M60 4 113 34 60 64 7 34z" fill="#34dcc4"/><path class="l" d="M5 39 57 69V128L5 98z" fill="#8149f0"/><path class="r" d="M115 39 63 69V128l52-30z" fill="#5a30b8"/></svg><b dir="ltr">Box <i>Games</i></b><small dir="ltr">boxgames.online</small><span class="bx" dir="ltr"><span></span></span><em id="bxt"></em></div></div>
+<script>
+(function () { // برّه الصفحة: الصوت يقف. رجعت: يكمّل
+  var A = window.AudioContext || window.webkitAudioContext, L = [], out = false; if (!A) return;
+  var W = function (o) { var c = o ? new A(o) : new A(); L.push(c); return c; }; W.prototype = A.prototype; window.AudioContext = window.webkitAudioContext = W;
+  function set(v) { out = v; L.forEach(function (c) { if (c.state !== 'closed') (v ? c.suspend() : c.resume()).catch(function () {}); }); }
+  document.addEventListener('visibilitychange', function () { set(document.hidden); });
+  window.addEventListener('blur', function () { set(true); }); window.addEventListener('focus', function () { if (!document.hidden) set(false); });
+  window.addEventListener('pagehide', function () { set(true); });
+  ['pointerdown', 'keydown'].forEach(function (e) { window.addEventListener(e, function () { if (out) set(false); }, true); });
+})();
+</script>
+<script>window.__rcc=1;window.__go=0;window.T=(a,e)=>/^ar/i.test(navigator.language||'ar')?a:e;if(T(0,1)){document.documentElement.lang='en';document.documentElement.dir='ltr';document.getElementById('say').textContent='Preparing the pitch…';document.getElementById('go').textContent='Let\'s go'}</script>
+<script>/* تسجيل الهدف من الكانفس ومعاه صوت اللعبة */
+(()=>{let D=null,R=null,B=[],on=false;const C=AudioNode.prototype.connect;
+AudioNode.prototype.connect=function(d,...a){const x=C.call(this,d,...a);try{const c=this.context;if(d===c.destination&&c instanceof (window.AudioContext||window.webkitAudioContext)){if(!D||D.context!==c)D=c.createMediaStreamDestination();C.call(this,D)}}catch(e){}return x};
+window.__clip=k=>{const c=document.getElementById('canvas');try{
+ if(k==='start'){if(!c.captureStream||!window.MediaRecorder)return false;const s=c.captureStream(30);if(D)D.stream.getAudioTracks().forEach(t=>s.addTrack(t));
+  const m=['video/mp4;codecs=avc1.42E01F,mp4a.40.2','video/mp4','video/webm;codecs=vp9,opus','video/webm;codecs=vp8,opus','video/webm'].find(t=>MediaRecorder.isTypeSupported(t));if(!m)return false;
+  B=[];R=new MediaRecorder(s,{mimeType:m,videoBitsPerSecond:9e6});R.ondataavailable=e=>e.data.size&&B.push(e.data);
+  R.onstop=()=>{const b=new Blob(B,{type:m.split(';')[0]}),u=URL.createObjectURL(b),a=document.createElement('a');window.__clipBlob=b;a.href=u;a.download='RocketCar.'+(m.includes('mp4')?'mp4':'webm');document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000)};
+  R.start(500);return true}
+ if(R&&R.state!=='inactive')R.stop();return true}catch(e){console.warn(e);return false}}})();</script>
+<script>/* دخلة بوكس جيمز: الشعار يتحرك الأول، وبعدها الشاشة تفضل لحد ما اللعبة كلها تجهز وراها */
+(()=>{const t0=performance.now(),b=document.getElementById('bxi'),i=b.querySelector('.bx span'),AC=window.AudioContext||window.webkitAudioContext,L=[];
+window.__bx=v=>{i.style.transform='scaleX('+Math.min(v,Math.max(0,(performance.now()-t0-400)/2200))+')'};
+window.__bxi=()=>new Promise(r=>setTimeout(()=>{i.style.transform='scaleX(1)';setTimeout(()=>{b.classList.add('off');setTimeout(()=>{b.remove();r()},420)},300)},Math.max(0,2700-(performance.now()-t0))));
+/* المتصفح بيقفل الصوت لحد أول لمسة، فبنشغّله مع أي لمسة على الصفحة */
+if(AC){const P=class extends AC{constructor(o){super(o);L.push(this)}};window.AudioContext=P;window.webkitAudioContext=P}
+window.__snd=()=>{for(const c of L)if(c.state==='suspended')c.resume()};for(const n of ['pointerdown','touchend','keydown'])addEventListener(n,window.__snd,{capture:true,passive:true})})()</script>
+<script>/* النسخة الخفيفة بتشتغل لوحدها على الإكس بوكس والأندرويد القديم أو الضعيف بس. باقي الأجهزة بجودتها. ‏lite=1 للتجربة */
+(function(){var u=navigator.userAgent;window.__lite=/Xbox/i.test(u)||/Android/.test(u)&&(navigator.deviceMemory<=3||navigator.hardwareConcurrency<=4||+(/Android (\d+)/.exec(u)||[0,99])[1]<=9)||/[?&]lite=1/.test(location.search)?1:0;
+if(window.__lite){var d=window.devicePixelRatio||1;try{Object.defineProperty(window,'devicePixelRatio',{configurable:true,get:function(){return Math.min(d,(/Android/.test(u)?540:900)/Math.max(1,Math.min(innerHeight,innerWidth)))}})}catch(e){}}})()</script>
+<script>window.__glv="8d201e6d9603"</script><script src="gl.js?v=8d201e6d9603"></script>
+<script src="index.js?v=8d201e6d9603"></script><script src="xz.js?v=1"></script>
+<script type="module">
+const $ = i => document.getElementById(i), bar = document.querySelector('#bar i'), M = {"core": {"id": "d9ed002f79e4", "raw": 39514754, "size": 6769148, "n": 9}, "game": {"id": "7da9fe91b61b", "raw": 8125796, "size": 7892777, "n": 11}, "parts": {"car_bike": ["d2a13189de8d", 662136], "car_chopper": ["44516b248f06", 598492], "car_formula": ["e376312ed109", 241852], "car_microbus": ["b5f4e8517829", 271712], "car_monster": ["6fc616c24962", 651996], "car_scooter": ["c037382a4529", 548476], "car_scorpion": ["d4ef43cb8144", 503264], "car_shark": ["5057e081783b", 384028], "car_super": ["4ff2e7ece39e", 334300], "car_suv": ["fc2a895b8754", 403540], "car_taxi": ["a90e3c389fa6", 310296], "car_truck": ["bea30ad3c395", 285468], "car_tuktuk": ["5be1306078b1", 226300], "car_ufo": ["ed3f2c461e0d", 320468], "crowd": ["7faf4bc5a4b1", 1370992], "st1": ["8b01582ba5d6", 910020], "st2": ["8dcdce757d8b", 631172], "st3": ["fe82b888a3f7", 759300], "st4": ["43e2ca607374", 858948], "st5": ["aca1f451f16f", 672740], "st6": ["d0002b595f47", 788772], "st7": ["4d75b6744b8a", 782724], "st8": ["131add2d4371", 760004], "st9": ["e5395ae6754d", 987492], "vo_eg0": ["2c641988075b", 1105516], "vo_eg1": ["168e0f67b036", 1017148], "vo_eg2": ["9b6b7c2eeb37", 687588], "vo_eg3": ["da79641162f2", 564628], "vo_eg4": ["9d3adc05d733", 1618836], "vo_en0": ["86566996f083", 420492], "vo_en1": ["03a80b16cf03", 360844], "vo_en2": ["82463f42a79b", 243436], "vo_en4": ["447346cadcf4", 323596]}, "film": ["10326d3cc441", 4631295]};
+const total = M.core.size + M.game.size, mb = n => (n / 1048576).toFixed(1);
+let got = 0, done = 0, stage = 'load', netWait = false, failed = false; const inflight = {};
+// 29 Dec 2026: الشريط بيتحرك بالبايت اللي وصل، مش لما الجزء كله يخلص
+const show = () => { if (failed || stage !== 'load') return; got = done; for (const k in inflight) got += inflight[k]; bar.style.width = Math.min(92, got / total * 92) + '%'; window.__bx(got / total * .8); if (stage === 'load' && !netWait) $('bxt').textContent = $('say').textContent = T(`بنحمّل اللعبة: ${mb(got)} من ${mb(total)} ميجا`,`Loading: ${mb(got)} of ${mb(total)} MB`); };
+const waitOnline = () => new Promise(r => { if (navigator.onLine !== false) return r(); const h = () => { removeEventListener('online', h); r(); }; addEventListener('online', h); setTimeout(() => { removeEventListener('online', h); r(); }, 20000); });
+// 29 Dec 2026: انقطاع الشبكة مش خطأ نهائي — بنستنى الاتصال ونكمّل من نفس الجزء
+const setWait = (v, why) => { netWait = !!v; if (stage !== 'load' || failed) return; if (v) { $('bxt').textContent = $('say').textContent = why === 'offline' ? T('النت واقف، بنستنى الاتصال…','No connection, waiting for it to come back…') : T('التحميل بيتعاد…','Retrying the download…'); } else show(); };
+addEventListener('offline', () => setWait(true)); addEventListener('online', () => setWait(false));
+const wait = ms => new Promise(r => setTimeout(r, ms));
+// كل جزء صغير، ولو وقف 15 ثانية بيتعاد لوحده بدل ما التحميل كله يعلّق
+async function part(url, key) {
+  let moved = false;
+  for (let k = 0; ; k++) {
+    if (failed) throw Error('stopped');
+    if (navigator.onLine === false) { setWait(true, 'offline'); await waitOnline(); setWait(false); k = 0; continue; }
+    const c = new AbortController(); let t = setTimeout(() => c.abort(), 15000);
+    inflight[key] = 0; show();
+    try {
+      const r = await fetch(url + (k ? '&r=' + k : ''), { signal: c.signal }); if (!r.ok) { const er = new Error('HTTP ' + r.status); er.status = r.status; throw er; }
+      let u;
+      // بعض الـ WebView مش بتدعم القراءة بالتدريج؛ بنقرا الملف كله مرة واحدة بدل ما نفضل نحاول للأبد
+      if (!r.body || typeof r.body.getReader !== 'function') { u = new Uint8Array(await r.arrayBuffer()); inflight[key] = u.length; show(); }
+      else {
+        const rd = r.body.getReader(), C = []; let n = 0;
+        for (;;) { const { done: d, value } = await rd.read(); if (d) break; clearTimeout(t); t = setTimeout(() => c.abort(), 15000); C.push(value); n += value.length; inflight[key] = n; show(); }
+        u = new Uint8Array(n); n = 0; for (const x of C) { u.set(x, n); n += x.length; }
+      }
+      clearTimeout(t); if (!u.length) { inflight[key] = 0; throw Object.assign(Error('empty body'), { status: 500 }); }
+      delete inflight[key]; return u;
+    } catch (e) {
+      clearTimeout(t); inflight[key] = 0; show();
+      const st = e && e.status;
+      // ملف ناقص على السيرفر = خطأ حقيقي (بعد كام محاولة)؛ غير كده بنفضل نحاول
+      if (st >= 400 && st < 500 && st !== 408 && st !== 429 && k > 3) { delete inflight[key]; throw e; }
+      // جزء ما اتحركش خالص بعد محاولات كتير (سيرفر محلي بيرفض، WebView قافل الطلب) = خطأ حقيقي
+      if (!moved && k >= 19) { delete inflight[key]; throw e || Error('stalled'); }
+      if (k > 0) setWait(true, navigator.onLine === false ? 'offline' : 'retry');
+      await wait(Math.min(8000, 500 * (k + 1)));
+      setWait(false);
+    }
+  }
+}
+// نسخة محفوظة على الجهاز علشان المرة الجاية تفتح بسرعة
+const db = await new Promise(r => { try { const q = indexedDB.open('rcc', 1); q.onupgradeneeded = () => q.result.createObjectStore('f'); q.onsuccess = () => r(q.result); q.onerror = () => r(null); setTimeout(() => r(null), 1500); } catch (e) { r(null); } });
+const load = k => new Promise(r => { if (!db) return r(null); try { const q = db.transaction('f').objectStore('f').get(k); q.onsuccess = () => r(q.result || null); q.onerror = () => r(null); } catch (e) { r(null); } });
+const save = (k, v) => { try { if (db) db.transaction('f', 'readwrite').objectStore('f').put(v, k); } catch (e) {} };
+const tidy = () => { try { const s = db && db.transaction('f', 'readwrite').objectStore('f'); if (s) s.getAllKeys().onsuccess = e => { for (const x of e.target.result) if (!keep.some(q => x.includes(q)) && x !== 'gl-' + window.__glv) s.delete(x); }; } catch (e) {} };
+const keep = [M.core.id, M.game.id, M.film[0], ...Object.values(M.parts).map(q => q[0])];
+let run = 0; const line = [];
+const slot = async f => { if (run >= 4) await new Promise(r => line.push(r)); run++; try { return await f(); } finally { run--; const n = line.shift(); if (n) n(); } };
+// الأجزاء بتتفك أول بأول وهي بتنزل، من غير ما نجمعها كلها في الذاكرة ولا نستنى آخر التحميل
+const gz = async st => { if (window.DecompressionStream) return st.pipeThrough(new DecompressionStream('gzip'));
+  const { Gunzip } = await import('./gunzip.js?v=1'); const G = new Gunzip(); return st.pipeThrough(new TransformStream({ start(c) { G.ondata = d => { if (d.length) c.enqueue(d); }; }, transform(x) { G.push(x); }, flush() { G.push(new Uint8Array(0), true); } })); };
+function bundle(name) {
+  const m = M[name], N = 786432, P = [...Array(m.n).keys()].map(i => slot(async () => {
+    const key = `${name}-${m.id}-${i}`, want = Math.min(N, m.size - i * N); let p = await load(key);
+    if (!p || p.length !== want) { p = await part(name + String(i).padStart(2, '0') + '.bin?v=' + m.id, key); if (p.length !== want) throw Error('short part ' + key); save(key, p); }
+    done += p.length; show(); return p;
+  })); P.forEach(p => p.catch(() => {})); let i = 0;
+  return (name === 'core' ? q => new window['xz-decompress'].XzReadableStream(q) : gz)(new ReadableStream({ async pull(c) { if (i >= P.length) return c.close(); const p = await P[i]; P[i++] = null; c.enqueue(p); } }, { highWaterMark: 0 }));
+}
+const fold = async (st, n) => { const u = new Uint8Array(n), r = st.getReader(); let k = 0; for (;;) { const { done, value } = await r.read(); if (done) break; u.set(value, k); k += value.length; } if (k !== n) throw Error('size ' + k); return u; };
+const compile = async () => { const st = await bundle('core'); if (!WebAssembly.compileStreaming) return WebAssembly.compile(await fold(st, M.core.raw)); return WebAssembly.compileStreaming(new Response(st, { headers: { 'Content-Type': 'application/wasm' } })); };
+// 30 Dec 2026: باقي اللعبة بينزل بعد الأساسي: فيديو الدخلة، وبعده أصوات الجمهور والمعلّق، وبعدهم العربيات والملاعب.
+// اللي اللعبة تطلبه (__need) بيقفز أول الطابور. كل جزء محفوظ لوحده، فالتحديث الجاي ينزّل اللي اتغيّر بس.
+const X = M.parts, came = [], asked = new Set(), taken = new Set(); let Q = [], going = 0, base = false, live = null, film = '';
+window.__pn = 0; window.__pk = i => came[i]; window.__hold = 0;
+const grab = async (url, id, size) => { const key = 'x-' + id; let p = await load(key); if (!p || p.length !== size) { p = await part(url + '?v=' + id, key); if (p.length !== size) throw Error('short ' + url); save(key, p); } return p; };
+const pump = () => { while (base && going < 2 && Q.length) {
+  const i = window.__hold ? Q.findIndex(k => asked.has(k)) : 0; if (i < 0) return; const k = Q.splice(i, 1)[0]; if (taken.has(k)) continue; taken.add(k); going++;
+  (async () => { try { const p = await grab('x_' + k + '.bin', X[k][0], X[k][1]); await ready; live.copyToFS('/parts/' + k + '.pck', p.slice().buffer); came.push(k); window.__pn = came.length; } catch (e) { console.warn('part', k, e); taken.delete(k); asked.delete(k); await wait(3000); } finally { going--; pump(); } })(); } };
+let up; const ready = new Promise(r => up = r);
+window.__need = k => { const L = Object.keys(X).filter(q => q === k || (k.startsWith('vo_') && q.startsWith(k))).filter(q => !taken.has(q) && !asked.has(q)); if (!L.length) return; L.forEach(q => asked.add(q)); Q = L.concat(Q.filter(q => !L.includes(q))); pump(); };
+setInterval(pump, 2000);
+const rest = async () => { base = true; const vo = T('vo_eg', 'vo_en'), all = Object.keys(X), a = all.filter(k => k.startsWith(vo));
+  Q = Q.concat(['crowd', ...a, ...(window.__lite ? [] : all.filter(k => /^(car_|st)/.test(k)))].filter(k => !Q.includes(k) && !taken.has(k)));
+  pump(); if (going < 1) return; };
+// فيديو الدخلة: بيشتغل في الصفحة فوق اللعبة، ولو لسه ما وصلش كله (نت بطيء) بندخل على القايمة على طول والمرة الجاية يظهر
+const V = $('film'), FV = V.querySelector('video'), FL = V.querySelector('img'), FS = V.querySelector('span'); let fst = 0;
+FS.textContent = matchMedia('(pointer:coarse)').matches ? T('المس للتخطي', 'Tap to skip') : T('اضغط أي زرار للتخطي', 'Press any button to skip');
+const filmEnd = () => { if (fst === 1) fst = 2; FV.pause(); requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(() => { V.hidden = true; FV.removeAttribute('src'); }, 60))); if (film) { URL.revokeObjectURL(film); film = ''; } };
+FV.onended = FV.onerror = () => { if (fst === 1) fst = 2; };
+FV.ontimeupdate = () => { const t = FV.currentTime; if (t > 5.65) FL.classList.add('on'); V.classList.toggle('dark', t > 7.6); if (t > 7.92) FV.onended(); };
+const filmGo = () => { if (!film) return; fst = 1; FV.src = film; FV.volume = Math.min(1, window.__fv == null ? 1 : window.__fv); FV.muted = window.__fv === 0; V.hidden = false; const p = FV.play(); if (p) p.catch(() => { fst = 2; }); };
+window.__film = q => { if (q === 0) { filmEnd(); return 0; } return fst; };
+const tm = [], mark = n => tm.push([n, performance.now()]);
+const paint = () => new Promise(r => requestAnimationFrame(() => setTimeout(r, 0)));
+try {
+  { const F = Engine.getMissingFeatures({ threads: false }); if (F.length) throw F.some(x => /WebGL/i.test(x)) && window.WebGL2RenderingContext ? 'gl' : 'old'; }
+  show();
+  const core = compile(); core.catch(() => {});                          // المحرك بيتجهّز وباقي اللعبة لسه بتنزل
+  let pck = await fold(await bundle('game'), M.game.raw); mark('load');
+  tidy(); stage = 'open'; grab('film.mp4', M.film[0], M.film[1]).then(p => { if (!fst && !window.__go) { film = URL.createObjectURL(new Blob([p], { type: 'video/mp4' })); } }).catch(() => {}).finally(rest); $('bxt').textContent = T('بنفتح اللعبة…','Opening the game…'); window.__bx(.84); await paint();
+  let mod = await core; mark('engine'); window.__bx(.9); await paint();
+  const real = window.fetch.bind(window), inst = WebAssembly.instantiateStreaming;
+  window.fetch = (u, o) => /index\.wasm(\?|$)/.test(String(u && u.url || u)) ? Promise.resolve(new Response('', { headers: { 'Content-Type': 'application/wasm' } })) : real(u, o);
+  WebAssembly.instantiateStreaming = async (r, im) => { WebAssembly.instantiateStreaming = inst; window.fetch = real; const m = mod; mod = null; return { module: m, instance: await WebAssembly.instantiate(m, im) }; };
+  const engine = new Engine({ args: [], canvasResizePolicy: 2, ensureCrossOriginIsolationHeaders: false, executable: 'index', experimentalVK: false, focusCanvas: true, gdextensionLibs: [], fileSizes: { 'index.pck': M.game.raw, 'index.wasm': M.core.raw }, canvas: $('canvas') });
+  window.__engine = engine;
+  $('go').onclick = async () => {
+    window.__snd(); filmGo(); window.__go = 1; $('load').hidden = true; $('canvas').focus();
+    if (matchMedia('(pointer:coarse)').matches) { try { await document.documentElement.requestFullscreen(); await screen.orientation.lock('landscape'); } catch (e) {} }
+  };
+  while (performance.now() < 1500) await wait(50);                      // حركة الشعار تخلص ناعمة قبل ما المحرك يقوم
+  await Promise.all([engine.init('index'), engine.preloadFile(pck.buffer, 'index.pck')]); pck = null; await engine.start({ args: ['--main-pack', 'index.pck'] }); mark('start'); live = engine; up(); window.__bx(.94);
+  for (let k = 0; !window.__ready; k++) { await wait(100); const q = window.__rccProg || 0; window.__bx(.94 + q * .06); if (q && k < 400) $('bxt').textContent = $('say').textContent = T(`بنجهّز الملعب: ${Math.round(q * 100)}%`,`Preparing the pitch: ${Math.round(q * 100)}%`); if (k === 400) $('bxt').textContent = T('الجهاز بيجهّز الملعب، استنى شوية…','Your device is preparing the pitch, hang on…'); if (k > 3000) throw 'slow'; }      // اللعبة بتبني الاستاد والعربيات والجمهور ورا الشاشة
+  mark('scene'); await window.__bxi();
+  // جهاز بطيء: بنكتب كل مرحلة أخدت كام ثانية، علشان نعرف نسرّع إيه
+  if (window.__lite || tm[3][1] - tm[0][1] > 12000) { let p = 0; const e = document.createElement('small'); e.dir = 'ltr'; e.style.cssText = 'position:absolute;left:12px;bottom:8px;opacity:.6;font:12px monospace'; e.textContent = '1.0.13 ' + tm.map(([n, t]) => { const d = ((t - p) / 1000).toFixed(1); p = t; return n + ' ' + d; }).join(' · ') + (window.__lite ? ' · lite' : ''); $('load').append(e); }
+  bar.style.width = '100%'; $('bar').hidden = true; $('say').textContent = matchMedia('(pointer:coarse)').matches ? T('امسك الموبايل بالعرض','Hold your phone sideways') : T('الحركة: WASD، النط: المسافة، النيترو: Shift، الكاميرا: C','Drive: WASD, jump: Space, boost: Shift, camera: C'); $('go').hidden = false; $('go').focus();
+} catch (e) {
+  failed = true; stage = 'fail'; console.error(e); if (e !== 'gl' && e !== 'old' && e !== 'slow') { try { if (db) db.transaction('f', 'readwrite').objectStore('f').clear(); } catch (x) {} }      // المحفوظ ممكن يكون تالف: المرة الجاية ننزّل من جديد
+  { const b = $('bxi'); if (b) b.remove(); } $('say').textContent = e === 'gl' ? T('الـ3D مقفول في المتصفح ده دلوقتي. اقفل المتصفح خالص وافتحه تاني، أو اعمل إعادة تشغيل للجهاز.','3D is switched off in this browser right now. Quit the browser fully and open it again, or restart the device.') : e === 'old' ? T('المتصفح ده قديم على اللعبة، جرّب متصفح أحدث.','This browser is too old for the game. Try a newer one.')
+    : e === 'slow' ? T('اللعبة بتاخد وقت طويل على الجهاز ده. دوس نكمّل.','The game is taking very long on this device. Press to continue.')
+    : T('حصلت مشكلة في التحميل. دوس نكمّل من نفس المكان.','Something went wrong while loading. Press to continue from here.');
+  if (e !== 'old') { $('go').textContent = T('جرّب تاني','Try again'); $('go').hidden = false; $('go').onclick = () => location.reload(); }
+}
+</script>
+<script>/* شريط تحميل حقيقي + حالة صادقة في آخر خطوة */
+(function(){
+ var lastP=-1, lastChange=Date.now(), ar=/^ar/i.test(navigator.language||'ar');
+ function dots(now){var n=1+Math.floor((now/450)%4);return new Array(n).join('·');}
+ setInterval(function(){
+ var s=document.getElementById('say'); if(!s) return;
+ var now=Date.now(); var p=window.__rccProg;
+ if(window.__ready){ return; }
+ if(typeof p==='number' && p>0){
+ if(Math.abs(p-lastP)>=0.005){ lastP=p; lastChange=now; }
+ var pct=Math.round(p*100); var b=document.querySelector('#bar i');
+ if(b) b.style.width=(92+Math.min(8,p*8))+'%';
+ var stalled=(now-lastChange)>2600;
+ s.textContent = stalled
+ ? (ar ? 'بنجهّز الملعب… آخر خطوة، أول تحميل بياخد وقت أطول'+dots(now) : 'Preparing the pitch… final step, the first load takes longer'+dots(now))
+ : (ar ? 'بنجهّز الملعب… '+pct+'%' : 'Preparing the pitch… '+pct+'%');
+ } else {
+ return;
+ }
+ },300);
+})()</script>
+</body>
+</html>
