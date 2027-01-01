@@ -34,6 +34,9 @@ const FILES = {
   'Nazim-1.1.17-vc36.apk': { dir: 'nazim/1.1.17-vc36', key: 'apk', size: 15321455, type: APK },
   // 1 Jan 2027: direct build of Towam for users who install it themselves (same package, vc305).
   'Towam-3.85.5-vc305-direct.apk': { dir: 'towam/3.85.5-vc305-direct', key: 'apk', size: 12661760, type: APK },
+  // 1 Jan 2027: direct builds for manual installs (no ad initialiser in Arrow Maze, no analytics config in Modern Farm).
+  'ArrowMaze-1.4-vc41-direct.apk': { dir: 'arrow-maze/1.4-vc41-direct', key: 'apk', size: 19958616, type: APK },
+  'ModernFarm-4.5.4-vc30-direct.apk': { dir: 'modern-farm/4.5.4-vc30-direct', key: 'apk', size: 8503386, type: APK },
 
   // 1 Jan 2027: newer signed builds for alternative stores. The old CarWarScrapKings.apk stays as it is.
   'CarWar-1.1.0-vc41.apk': { dir: 'car-war/1.1.0-vc41', key: 'apk', size: 342435831, type: APK },
