@@ -28,6 +28,11 @@ const FILES = {
   'Mushafi-1.4.21-vc202612032.apk': { dir: 'mushafi/1.4.21-vc202612032', key: 'apk', size: 18562761, type: APK },
   'Mushafi-1.4.21-vc202612033.apk': { dir: 'mushafi/1.4.21-vc202612033', key: 'apk', size: 18562761, type: APK },
 
+  // 1 Jan 2027: signed, gate-free builds offered by direct URL for alternative stores.
+  'ModernFarm-4.5.1-vc27.apk': { dir: 'modern-farm/4.5.1-vc27', key: 'apk', size: 8503386, type: APK },
+  'Towam-3.85.4-vc304.apk': { dir: 'towam/3.85.4-vc304', key: 'apk', size: 12665856, type: APK },
+  'Nazim-1.1.17-vc36.apk': { dir: 'nazim/1.1.17-vc36', key: 'apk', size: 15321455, type: APK },
+
   'CarWarScrapKings-windows.zip': { key: 'win', list: SKL.win, type: ZIP },
   'CarWarScrapKings-mac.zip': { key: 'mac', list: SKL.mac, type: ZIP },
   'CarWarScrapKings-linux.zip': { key: 'linux', list: SKL.linux, type: ZIP },
