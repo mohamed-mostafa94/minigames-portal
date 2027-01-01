@@ -8,6 +8,8 @@ const KEY = 'saladin-online-1';
 
 export function profile() { try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { return null; } }
 function keep(p) { try { localStorage.setItem(KEY, JSON.stringify(p)); } catch (e) { /* storage off */ } }
+// A profile the server no longer knows is worse than none: forgetting it lets register() make a real account.
+export function resetProfile() { try { localStorage.removeItem(KEY); } catch (e) { /* storage off */ } }
 
 async function call(path, body) {
     const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 12000);

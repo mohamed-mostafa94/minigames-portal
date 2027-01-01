@@ -1,7 +1,7 @@
 // Local-only prototype. There are no production endpoints in this module.
 export const LOCAL_SLOT='saladin-oncastle-1';
 const META='saladin-oncastle-guard-local-v1';
-import {castleSnapshot} from './online.js?v=b237';
+import {castleSnapshot} from './online.js?v=b260';
 export const project=castleSnapshot;
 const canonical=v=>Array.isArray(v)?'['+v.map(canonical).join(',')+']':v&&typeof v==='object'?'{'+Object.keys(v).filter(k=>v[k]!==undefined).sort().map(k=>JSON.stringify(k)+':'+canonical(v[k])).join(',')+'}':JSON.stringify(v??null);
 const same=(a,b)=>canonical(a)===canonical(b);

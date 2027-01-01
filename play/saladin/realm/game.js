@@ -56,8 +56,8 @@ import * as SND from './sound.js?v=b36';
 import { createHeroes } from './hero.js?v=b106b';
 import * as PR from './progress.js?v=b228';
 import {parseEntryPage, entryLabel, entrySaveKey, entryURL, entryHandled, stageEntry, takeEntry, markEntrySeen} from './first-entry.js?v=b228';
-import * as ON from './online.js?v=b237';
-import { guard as makeCastleGuard } from './castle-guard.js?v=b237';
+import * as ON from './online.js?v=b260';
+import { guard as makeCastleGuard } from './castle-guard.js?v=b260';
 import { createFish, createFlocks, graze, boatModel, shipModel, createWeather, cityModel, createDust, createBeasts } from './life.js?v=b91';
 import { makeHattinScene, TRACKS } from './story-hattin.js?v=b233';
 import { makeHattinEnding } from './story-ending.js?v=2';
@@ -5848,10 +5848,25 @@ async function openOnline() {
         // build mode (protected) or in battles; an older server has no such switch
         const legacy = !m || m.ready === undefined, ready = !legacy && !!m.ready, shield = !legacy && m.shield_until > Date.now() ? m.shield_until : 0;
         if (meDown) {
-            // the dialog must still work when the server does not answer: say so instead of a dead button
+            // 2 Jan 2027 (b260): the server did not answer for this profile. Pressing retries, and if the server no
+            // longer knows the account (404/401) he is offered a fresh guest profile instead of a button that only
+            // says "offline".
             $('on-state').innerHTML = `<p class="onstate build">${L('onStateBuild')}</p>`;
             const rb0 = $('on-ready'); rb0.style.display = ''; rb0.textContent = L('onGoWar'); rb0.classList.remove('war');
-            rb0.onclick = () => toast(L('onOffline'), true);
+            rb0.onclick = async () => {
+                if (rb0.disabled) return;
+                rb0.disabled = true;
+                let again = null, code = 0;
+                try { again = await ON.me(); } catch (e) { code = (e && e.httpStatus) || 0; }
+                rb0.disabled = false;
+                if (again) { openOnline(); return; }
+                if (code === 404 || code === 401) {
+                    if (!confirm(AE('السيرفر مش لاقي حسابك ده. نعمل حساب جديد بنفس الاسم؟','The server no longer has this account. Create a fresh one with the same name?'))) return;
+                    try { ON.resetProfile(); await ON.register((p && p.name) || 'Player', myLeader, myStyle); openOnline(); return; }
+                    catch (e) { toast(L('onOffline'), true); return; }
+                }
+                toast(L('onOffline'), true);
+            };
             $('on-ready-why').textContent = L('onOffline');
         }
         if (!legacy) {
@@ -12302,6 +12317,20 @@ const ONCASTLE = !STORY && q.has('oncastle');
 const ONLINE_SAVE = 'saladin-oncastle-1';
 let guardOwnerReady=false,guardLegacyMode=false;
 const castleGuard=makeCastleGuard({transport:async (op,payload,body)=>{
+    // 2 Jan 2027 (b260): a legacy account (the server's default: read() answers legacy:true) cannot write through the
+    // protected /castle-owner/write endpoint, which answers 400 invalid castle, while the older /castle endpoint still
+    // takes the same castle. So a legacy write goes the old way and the new revision is read back, which keeps the
+    // guard working against both server builds.
+    if(op==='write'&&body&&body.legacy&&body.body){
+        const castle=body.body;
+        const power=ON.powerOf(castle);
+        const put=await fetch(ON.API+'/castle',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:payload.id,secret:payload.secret,name:body.name,leader:body.leader,style:body.style,map:castle.map||'green',power,data:JSON.stringify(castle)})});
+        if(!put.ok)throw Object.assign(Error('Castle publish failed'),{status:put.status});
+        const back=await fetch(ON.API+'/castle-owner/read',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:payload.id,secret:payload.secret})});
+        if(!back.ok)throw Object.assign(Error('Castle check failed'),{status:back.status});
+        const state=await back.json();
+        return {rev:Number.isSafeInteger(state&&state.rev)?state.rev:0,published:state&&state.published};
+    }
     const r=await fetch(ON.API+'/castle-owner/'+op,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:payload.id,secret:payload.secret,...body})});
     if(!r.ok)throw Object.assign(Error('Castle check failed'),{status:r.status});
     return r.json();
