@@ -33,6 +33,10 @@ const FILES = {
   'Towam-3.85.4-vc304.apk': { dir: 'towam/3.85.4-vc304', key: 'apk', size: 12665856, type: APK },
   'Nazim-1.1.17-vc36.apk': { dir: 'nazim/1.1.17-vc36', key: 'apk', size: 15321455, type: APK },
 
+  // 1 Jan 2027: newer signed builds for alternative stores. The old CarWarScrapKings.apk stays as it is.
+  'CarWar-1.1.0-vc41.apk': { dir: 'car-war/1.1.0-vc41', key: 'apk', size: 342435831, type: APK },
+  'Saladin-1.6-vc152.apk': { dir: 'saladin/1.6-vc152', key: 'apk', size: 59823465, type: APK },
+
   'CarWarScrapKings-windows.zip': { key: 'win', list: SKL.win, type: ZIP },
   'CarWarScrapKings-mac.zip': { key: 'mac', list: SKL.mac, type: ZIP },
   'CarWarScrapKings-linux.zip': { key: 'linux', list: SKL.linux, type: ZIP },
