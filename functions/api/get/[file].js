@@ -14,6 +14,9 @@ const SKL = {
 const APK = 'application/vnd.android.package-archive', ZIP = 'application/zip';
 const FILES = {
   'RocketCarChampion.apk': { dir: RCC, key: 'apk', size: 93007869, type: APK },
+  // 1 Jan 2027: the properly signed 1.0.13 installer (198 MB) for direct-URL uploads, e.g. Uptodown.
+  'RocketCarChampion-1.0.13.apk': { dir: 'rocket-car-champion/1.0.13-vc43', key: 'apk', size: 198295362, type: APK },
+
   'RocketCarChampion-windows.zip': { dir: RCC, key: 'win', size: 75346614, type: ZIP },
   'RocketCarChampion-mac.zip': { dir: RCC, key: 'mac', size: 100214022, type: ZIP },
   'CarWarScrapKings.apk': { key: 'apk', list: SKL.apk, type: APK },
