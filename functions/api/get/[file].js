@@ -24,6 +24,7 @@ const FILES = {
   // 1 Jan 2027: signed store builds offered by direct URL for upload portals.
   'ArrowMaze-1.4-vc39.apk': { dir: 'arrow-maze/1.4-vc39', key: 'apk', size: 19971985, type: APK },
   'AlNaji-0.13.12-vc142.apk': { dir: 'alnaji/0.13.12-vc142', key: 'apk', size: 18553716, type: APK },
+  'Mushafi-1.4.21-vc202612032.apk': { dir: 'mushafi/1.4.21-vc202612032', key: 'apk', size: 18562761, type: APK },
 
   'CarWarScrapKings-windows.zip': { key: 'win', list: SKL.win, type: ZIP },
   'CarWarScrapKings-mac.zip': { key: 'mac', list: SKL.mac, type: ZIP },
