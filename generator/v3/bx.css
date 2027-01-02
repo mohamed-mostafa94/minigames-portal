@@ -211,7 +211,7 @@ html.lock,html.lock body{overflow:hidden}
   .hero{padding:16px}
   .hero-c{gap:12px}.hero-ic{width:46px;height:46px;padding:10px}
   .st-name .st-title{font-size:16px}
-  .st-frame{width:100%;aspect-ratio:auto!important;height:max(300px,56vw);max-height:none!important}
+  .st-frame{width:100%;aspect-ratio:var(--ar,16/9)!important;height:auto;max-height:none!important}
   .st-bar{flex-wrap:wrap;gap:10px;padding:10px}
   .st-name{min-width:0;flex:1 1 100%}
   .st-act{flex:1 1 100%;gap:6px}
