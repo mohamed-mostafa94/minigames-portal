@@ -355,6 +355,15 @@ html[dir=rtl] .stage[data-portrait="1"] .st-frame iframe{transform:translateX(-5
 @media (max-width:720px) and (orientation:portrait){
   .stage.on[data-portrait="1"]:not(.full):not(:fullscreen) .st-frame{height:calc(100vh - 60px);height:calc(100dvh - 60px);max-height:none!important}
 }
+/* 2 Jan 2027: a landscape game played fullscreen on a phone held upright kept the whole screen and stretched to
+   it, so the picture sat at the top and the game's own background filled the rest. It now keeps the game's shape,
+   fits the width and centres, with the stage painted black around it. Portrait games are untouched. */
+@media (max-width:720px) and (orientation:portrait){
+  .stage.full:not([data-portrait="1"]),.stage:fullscreen:not([data-portrait="1"]){background:#000}
+  .stage.full:not([data-portrait="1"]) .st-frame,.stage:fullscreen:not([data-portrait="1"]) .st-frame{
+    aspect-ratio:var(--ar,16/9)!important;flex:0 0 auto!important;height:auto!important;width:100%!important;
+    max-height:none!important;margin:auto!important}
+}
 /* when a game has grown to the phone's screen, a strip at the edge stays for scrolling the page (the game itself keeps every touch) */
 .st-grip{display:none}
 @media (max-width:720px) and (orientation:portrait){
