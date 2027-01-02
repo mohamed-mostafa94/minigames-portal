@@ -1,0 +1,110 @@
+{
+ "cat": "puzzle",
+ "tags": [
+  "puzzle",
+  "logic",
+  "boat",
+  "route",
+  "casual",
+  "mobile"
+ ],
+ "name": {
+  "ar": "Duckturn Bay",
+  "en": "Duckturn Bay",
+  "fr": "Duckturn Bay"
+ },
+ "title": {
+  "ar": "Duckturn Bay: أرسل القوارب وأعد البطات إلى البيت",
+  "en": "Duckturn Bay: Tap the Boats and Bring the Ducklings Home",
+  "fr": "Duckturn Bay : envoyez les bateaux et ramenez les canetons"
+ },
+ "desc": {
+  "ar": "العب Duckturn Bay مجانًا على الإنترنت: المس القارب ليعبر الخليج، والتقط البطات الواقفة على خط سيره، ورتّب الإرسال مع العوامات البنفسجية التي تنقلب بعد مرور كل قارب.",
+  "en": "Play Duckturn Bay online for free: tap a boat to send it across the bay, pick up the ducklings on its line, and plan around the purple buoys that flip direction after every boat passes.",
+  "fr": "Jouez à Duckturn Bay gratuitement en ligne : touchez un bateau pour le faire traverser la baie, récupérez les canetons sur sa ligne, et composez avec les bouées violettes qui changent de sens après chaque passage."
+ },
+ "h1": {
+  "ar": "المس القارب ودعه يمضي وراقب العوامة وهي تنقلب",
+  "en": "Tap a boat, let it sail, and watch the buoy turn",
+  "fr": "Touchez un bateau, laissez-le partir, et regardez la bouée se retourner"
+ },
+ "body": {
+  "ar": "<p>تفتح لعبة Duckturn Bay على مستوى مباشرة. لا شاشة بداية يمر بها اللاعب، ولا متجر، ولا فيديو تعليمي. يعرض المستوى الأول شبكة مربعة من المربعات الزرقاء الفاتحة بحافة منقطة وأربع قواعد حمراء في الأركان، وداخلها قارب أحمر وأبيض، وبطة صفراء، وعوامة بنفسجية تحمل سهمًا أبيض. فوق الشبكة ثلاثة عناصر في صف واحد: عدّاد البطات 0/2، واسم المستوى، وعدّاد الحركات 0/2. وتحتها يكتب اللعبة ما تريده: Tap a boat to rescue the ducks!</p>\n<figure><img src=\"/assets/content/duckturn-bay/32b9bff3-1.webp\" alt=\"Duckturn Bay screenshot 1\" loading=\"lazy\"></figure>\n<p>القارب لا يسير إلا في اتجاه واحد، هو اتجاه سهمه، ويستمر حتى يخرج من الشبكة. ولمسة واحدة تحركه، فتصعد البطة الواقفة على خط سيره، ويتحرك العدّاد في الأعلى. القاعدة كلها في هذا. واللعبة لا تشرحها في نص طويل، ولا تحتاج إلى ذلك، لأن المستوى الأول قارب واحد وبطة واحدة. ومن هنا يبدأ الحساب: كل حركة تنقص من الرصيد، والقارب الذي يخرج من الشبكة لا يعود، فالسؤال في كل مستوى هو بأي قارب تبدأ، وأي قارب تتركه للمرحلة التالية.</p>\n<figure><img src=\"/assets/content/duckturn-bay/32b9bff3-2.webp\" alt=\"Duckturn Bay screenshot 2\" loading=\"lazy\"></figure>\n<p>الشبكة في الصورة الأولى هي المستوى الثاني، وهو أول مستوى يطرح سؤالًا. بطان، وثلاثة قوارب، وحركتان، والسطر فوق الشبكة يقرأ 2 moves, 3 boats. Which should stay? قاربان يتجهان إلى اليمين ويقفان متتاليين عند الحافة اليسرى، والثالث يتجه إلى الأسفل من الركن الأعلى الأيمن. إرسال القاربين المتجهين إلى اليمين ليس الحل: على أحدهما أن يبقى مكانه، لأن القارب الذي يغادر الشبكة يُستهلك، وعدّاد الحركات لا يسأل هل أنقذ أحدًا في طريقه.</p>\n<figure><img src=\"/assets/content/duckturn-bay/32b9bff3-3.webp\" alt=\"Duckturn Bay screenshot 3\" loading=\"lazy\"></figure>\n<p>العوامات البنفسجية هي التي تحول اللعبة من عدّ إلى أحجية. كل عوامة تحمل سهمًا واحدًا، وبعد مرور أي قارب بها ينقلب السهم. أرسل قاربًا عبر عوامة تشير إلى اليمين، فسيجدها القارب التالي مشيرة إلى اليسار. واللعبة تقول ذلك بنفسها في السطر الذي يحل محل التعليم الأول: The buoy flipped! Send the next boat. وعلى شبكة فيها عوامتان، فإن ترتيب إرسال القوارب هو ما يحدد المسارات، والمسار يحدد أي البطات يمكن الوصول إليه قبل نفاد الحركات.</p>\n<p>الصورة الثانية هي المستوى نفسه بعد حركة واحدة. القارب الأول مضى، وعدّاد البطات يقرأ 1/2، وعدّاد الحركات يقرأ 1/2، والعوامة في الوسط تشير الآن إلى اليسار بعد أن كانت تشير إلى اليمين قبل لحظة. لا شيء يتحرك على الشبكة من أجل الحركة وحدها. القارب ينزلق، والبطة تصعد، والسهم ينقلب، ثم تسكن الشبكة من جديد، وهذا ما يجعل القرار التالي سهل القراءة على شاشة صغيرة. والشبكة نفسها مربعة في وسط الخليج، حولها ماء وأرض ومرج أخضر ومنارة، ولا شيء منها يغطي المربعات ولا يزاحمها.</p>\n<p>ينتهي المستوى الأول في حركتين إذا أُرسلت القوارب بالترتيب الصحيح، فترد اللعبة ببطاقة: Perfect rescue! في الأعلى، وثلاث نجوم ذهبية، ثم Rescued 2/2 و Moves 2 و Goal 2 في صف، وثلاثة أزرار تحتها. زر Next level يكمل، و Try again يعيد المستوى، و Levels يفتح الخريطة. والنجوم الثلاث لا تعني «انتهى»: صف النجوم يقول إن هدف الحركات تحقق بالضبط، لا أن اللاعب نجا بحركة زائدة.</p>\n<p>ما أعجبني هو قلة ما تطلبه اللعبة. المستوى يستغرق ثواني، والشبكة على شاشة واحدة دون تمرير، ومجموع القواعد يسع في جملة. لا مؤقت ينزل، ولا شريط طاقة، ولا شاشة فشل تعيد اللاعب إلى المستوى الأول. وحجم اللعبة صغير، فهي تفتح في نحو ثانية على اتصال عادي، ولا تنتظر تحميلًا طويلًا قبل أول لمسة. وما لم أفتحه هو صف الأزرار في أسفل اليسار، Levels و Daily و Hats، وكأس Expert البنفسجية في الركن الأعلى الأيمن؛ لم ألعب سوى المستويين الأول والثاني، فلا أستطيع أن أقول ما وراءها. وأمر يستحق المعرفة قبل البدء: يظهر إعلان بين المستويين، واللمسات التي تقع أثناء عدّه التنازلي لا تصل إلى اللعبة. انتظر حتى يُغلق، ثم أرسل القارب التالي.</p>",
+  "en": "<p>Duckturn Bay opens straight into a level. There is no title screen to click through, no shop and no tutorial video. Level 1 shows a square grid of pale blue tiles with a dashed edge and four red corner posts, and inside it one red and white boat, one yellow duckling and a purple buoy with a white arrow on it. Above the grid three things sit in a row: a duck counter reading 0/2, the level name, and a move counter reading 0/2. Under them the game says what it wants: Tap a boat to rescue the ducks!</p>\n<figure><img src=\"/assets/content/duckturn-bay/32b9bff3-1.webp\" alt=\"Duckturn Bay screenshot 1\" loading=\"lazy\"></figure>\n<p>A boat only travels one way, the way its arrow points, and it keeps going until it leaves the board. Tapping it sets it moving; a duckling standing on that line climbs aboard, and the counter above ticks over. That is the whole rule. The game never explains it in a wall of text, and it does not need to, because the first level is a single boat and a single duck.</p>\n<figure><img src=\"/assets/content/duckturn-bay/32b9bff3-2.webp\" alt=\"Duckturn Bay screenshot 2\" loading=\"lazy\"></figure>\n<p>The board in the first picture is Level 2, and it is the first one that asks a question. Two ducklings, three boats, two moves, and the line above the grid reads 2 moves, 3 boats. Which should stay? Two of the boats point right and sit nose to tail on the left edge, the third points down from the top right corner. Sending both right pointing boats is not the answer: one of them has to stay where it is, because a boat that sails off the board is spent, and the move counter does not care whether it rescued anybody on the way.</p>\n<figure><img src=\"/assets/content/duckturn-bay/32b9bff3-3.webp\" alt=\"Duckturn Bay screenshot 3\" loading=\"lazy\"></figure>\n<p>The purple buoys are what turn this from counting into a puzzle. Each buoy carries one arrow, and after any boat passes it the arrow flips. Send a boat through a buoy pointing right and the next boat to arrive will find it pointing left. The game says so itself, in the line that replaces the first instruction: The buoy flipped! Send the next boat. On a board with two buoys the order you send the boats in decides the routes, and the route decides which ducklings are reachable before the moves run out.</p>\n<p>The second picture is the same level one move later. The first boat has sailed, the duck counter reads 1/2, the move counter reads 1/2, and the buoy in the middle now points left where it pointed right a moment earlier. Nothing on the board moves for the sake of it. The boat slides, the duckling hops on, the arrow turns, and the board goes still again, which makes the next decision easy to read on a small screen.</p>\n<p>Level 1 finishes in two moves if the boats go in the right order, and the game answers with a card: Perfect rescue! across the top, three gold stars, then Rescued 2/2, Moves 2 and Goal 2 in a row, and three buttons underneath. Next level carries on, Try again resets the level, and Levels opens the map. Getting three stars is not the same as finishing: the star row is the game telling you that the goal number was met exactly, not that you scraped through with a move to spare.</p>\n<p>What I liked is how little the game asks for. A level takes a few seconds, the board is one screen with no scrolling, and the whole rule set fits in a sentence. There is no timer counting down, no energy bar and no failure screen that starts you over from the first level. What I did not open is the row of buttons along the bottom left, Levels, Daily and Hats, and the purple Expert trophy in the top right corner; I only played the first two levels, so I cannot tell you what is behind them. One thing worth knowing before you start: an advert appears between levels, and taps made while its countdown is running do not reach the game. Wait for it to close, then send the next boat.</p>",
+  "fr": "<p>Duckturn Bay s'ouvre directement sur un niveau. Pas d'écran titre à traverser, pas de boutique, pas de vidéo d'introduction. Le niveau 1 montre une grille carrée de cases bleu pâle avec un bord en pointillés et quatre plots rouges aux coins, et dedans un bateau rouge et blanc, un caneton jaune et une bouée violette portant une flèche blanche. Au-dessus de la grille, trois éléments alignés : un compteur de canetons à 0/2, le nom du niveau, et un compteur de coups à 0/2. En dessous, le jeu annonce ce qu'il attend : Tap a boat to rescue the ducks!</p>\n<figure><img src=\"/assets/content/duckturn-bay/32b9bff3-1.webp\" alt=\"Duckturn Bay screenshot 1\" loading=\"lazy\"></figure>\n<p>Un bateau ne va que dans un sens, celui de sa flèche, et il continue jusqu'à sortir du plateau. Un appui le met en route ; un caneton placé sur sa ligne monte à bord et le compteur au-dessus avance. Toute la règle tient là. Le jeu ne l'explique pas dans un pavé de texte, et il n'en a pas besoin : le premier niveau, c'est un bateau et un caneton.</p>\n<figure><img src=\"/assets/content/duckturn-bay/32b9bff3-2.webp\" alt=\"Duckturn Bay screenshot 2\" loading=\"lazy\"></figure>\n<p>Le plateau de la première image est le niveau 2, le premier qui pose une question. Deux canetons, trois bateaux, deux coups, et la ligne au-dessus de la grille affiche 2 moves, 3 boats. Which should stay? Deux bateaux pointent vers la droite et se suivent au bord gauche, le troisième pointe vers le bas depuis le coin supérieur droit. Envoyer les deux bateaux de droite n'est pas la solution : l'un des deux doit rester en place, parce qu'un bateau qui quitte le plateau est dépensé, et le compteur de coups ne regarde pas s'il a sauvé quelqu'un en chemin.</p>\n<figure><img src=\"/assets/content/duckturn-bay/32b9bff3-3.webp\" alt=\"Duckturn Bay screenshot 3\" loading=\"lazy\"></figure>\n<p>Les bouées violettes transforment le comptage en casse-tête. Chaque bouée porte une flèche, et dès qu'un bateau la dépasse, la flèche s'inverse. Faites passer un bateau par une bouée qui pointe à droite et le bateau suivant la trouvera pointée à gauche. Le jeu le dit lui-même, dans la phrase qui remplace la première consigne : The buoy flipped! Send the next boat. Sur un plateau à deux bouées, l'ordre dans lequel vous envoyez les bateaux décide des trajets, et le trajet décide quels canetons sont atteignables avant la fin des coups.</p>\n<p>La deuxième image montre le même niveau un coup plus tard. Le premier bateau est parti, le compteur de canetons affiche 1/2, celui des coups 1/2, et la bouée du milieu pointe maintenant à gauche là où elle pointait à droite un instant avant. Rien ne bouge sur le plateau pour le plaisir. Le bateau glisse, le caneton monte, la flèche tourne, et le plateau se fige de nouveau, ce qui rend la décision suivante lisible sur un petit écran.</p>\n<p>Le niveau 1 se termine en deux coups si les bateaux partent dans le bon ordre, et le jeu répond par une carte : Perfect rescue! en haut, trois étoiles dorées, puis Rescued 2/2, Moves 2 et Goal 2 sur une ligne, et trois boutons en dessous. Next level continue, Try again remet le niveau à zéro, et Levels ouvre la carte. Les trois étoiles ne veulent pas dire « terminé » : la rangée d'étoiles indique que l'objectif a été atteint pile, pas que vous avez fini avec un coup de rabais.</p>\n<p>Ce que j'ai aimé, c'est le peu que le jeu demande. Un niveau dure quelques secondes, le plateau tient sur un écran sans défilement, et l'ensemble des règles tient en une phrase. Pas de chronomètre, pas de barre d'énergie, pas d'écran d'échec qui renvoie au premier niveau. Ce que je n'ai pas ouvert : la rangée de boutons en bas à gauche, Levels, Daily et Hats, et le trophée violet Expert en haut à droite ; je n'ai joué que les deux premiers niveaux, donc je ne peux pas vous dire ce qu'il y a derrière. Une chose à savoir avant de commencer : une publicité s'affiche entre deux niveaux, et les appuis faits pendant son compte à rebours n'atteignent pas le jeu. Attendez qu'elle se ferme, puis envoyez le bateau suivant.</p>"
+ },
+ "faq": {
+  "ar": [
+   {
+    "q": "ما نوع لعبة Duckturn Bay؟",
+    "a": "أحجية مسارات على شبكة مربعة. ترسل قوارب عبر الخليج، وكل قارب يصعد بالبطات الواقفة على خط سيره، والعوامات البنفسجية تغيّر اتجاهها بعد مرور كل قارب، فقد تفتح الحركة نفسها مسارًا وتغلق آخر."
+   },
+   {
+    "q": "هل يمكن لعبها على الهاتف؟",
+    "a": "نعم. اللعب كله بلمسة، والشبكة تسع شاشة واحدة دون تمرير، ولا تحتاج لوحة مفاتيح ولا فأرة. تعمل في المتصفح دون تثبيت."
+   },
+   {
+    "q": "كم يستغرق المستوى؟",
+    "a": "ثواني قليلة. كل مستوى يمنح عددًا محددًا من الحركات يظهر في الشريط العلوي، والهدف إنقاذ كل البطات في حدودها. الترتيب الخاطئ يستهلك حركة، وعدّاد الحركات هو ما ينبهك إلى ذلك."
+   },
+   {
+    "q": "هل في اللعبة مؤقت أو نظام أرواح؟",
+    "a": "لا. لا عدّاد تنازلي ولا شريط طاقة. إذا نفدت الحركات، يعيد زر Try again المستوى، أو تختاره من خريطة Levels، ويبدأ عدّاد الحركات من جديد معه."
+   }
+  ],
+  "en": [
+   {
+    "q": "What kind of game is Duckturn Bay?",
+    "a": "A route puzzle on a square grid. You send boats across the bay, each boat picks up the ducklings standing on its line, and the purple buoys change direction after every boat that passes them, so the same move can open one route and close another."
+   },
+   {
+    "q": "Can I play it on a phone?",
+    "a": "Yes. The whole game is a tap, the board fits one screen without scrolling, and nothing needs a keyboard or a mouse. It runs in the browser without installing anything."
+   },
+   {
+    "q": "How long is a level?",
+    "a": "A few seconds. Each level gives you a fixed number of moves, shown in the top bar, and the goal is to rescue every duckling within them. A wrong order costs a move, and the move counter is what tells you so."
+   },
+   {
+    "q": "Is there a timer or a life system?",
+    "a": "No. There is no countdown and no energy bar. If the moves run out you can restart the level with Try again or start it over from the Levels map, and the move counter resets with it."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Quel genre de jeu est Duckturn Bay ?",
+    "a": "Un puzzle de trajets sur une grille carrée. Vous envoyez des bateaux à travers la baie, chaque bateau embarque les canetons placés sur sa ligne, et les bouées violettes changent de sens après chaque passage : un même coup peut donc ouvrir un trajet et en fermer un autre."
+   },
+   {
+    "q": "Peut-on y jouer sur téléphone ?",
+    "a": "Oui. Tout se joue d'un appui, le plateau tient sur un écran sans défilement, et rien ne demande de clavier ni de souris. Le jeu tourne dans le navigateur, sans installation."
+   },
+   {
+    "q": "Combien de temps dure un niveau ?",
+    "a": "Quelques secondes. Chaque niveau accorde un nombre fixe de coups, affiché dans la barre du haut, et l'objectif est de sauver tous les canetons dans cette limite. Un mauvais ordre coûte un coup, et c'est le compteur qui vous le signale."
+   },
+   {
+    "q": "Y a-t-il un chronomètre ou un système de vies ?",
+    "a": "Non. Pas de compte à rebours, pas de barre d'énergie. Si les coups sont épuisés, Try again relance le niveau ou la carte Levels permet de le reprendre, et le compteur de coups repart avec lui."
+   }
+  ]
+ },
+ "controls": {
+  "ar": "المس القارب فيسير في اتجاه سهمه حتى يخرج من الشبكة، وتصعد البطات الواقفة على خط سيره. العوامة البنفسجية تقلب سهمها بعد مرور أي قارب، فيحدد ترتيب الإرسال المسارات المتاحة. أزرار Undo و Restart و Hint تحت الشبكة، وأزرار Levels و Daily و Hats في الركن الأسفل الأيسر.",
+  "en": "Tap a boat and it sails in the direction of its arrow until it leaves the grid. Ducklings on that line climb aboard. A purple buoy flips its arrow after any boat passes it, so the order you send the boats in decides the routes. Undo, Restart and Hint sit under the board, and Levels, Daily and Hats sit in the bottom left corner.",
+  "fr": "Touchez un bateau : il part dans la direction de sa flèche jusqu'à sortir de la grille. Les canetons sur cette ligne montent à bord. Une bouée violette retourne sa flèche après le passage d'un bateau, donc l'ordre d'envoi décide des trajets. Undo, Restart et Hint sont sous le plateau, et Levels, Daily et Hats dans le coin inférieur gauche."
+ },
+ "embed": "https://html5.gamemonetize.co/1f8tttd3mbyhmstk4w2wgpvdeejdnm79/",
+ "w": 1280,
+ "h": 720,
+ "icon": "/assets/icons/added/duckturn-bay-32b9bff3.webp",
+ "cover": "/assets/content/duckturn-bay/cover-32b9bff3.webp",
+ "credit": {
+  "ar": "اللقطات الثلاث من جلسة لعب لي في ١ يناير ٢٠٢٧. والغلاف والإيكون من صور اللعبة نفسها كما يوفّرها ناشرها GameMonetize.",
+  "en": "The three screenshots are from my own play session on 1 January 2027. The cover and the icon are the game's own artwork supplied by its publisher, GameMonetize.",
+  "fr": "Les trois captures viennent de ma propre session de jeu le 1 janvier 2027. La couverture et l'icône sont les visuels du jeu fournis par son éditeur, GameMonetize."
+ },
+ "slug": "duckturn-bay",
+ "at": "2027-01-02T07:00:46.174Z",
+ "added": true
+}
